@@ -11,7 +11,12 @@ import type { Peak } from "../types/geography";
 import type { Units } from "../lib/format";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import "maplibre-gl/dist/maplibre-gl.css";
-import { peakFocusPadding, peakFocusZoom, worldZoom } from "../lib/camera";
+import {
+  clusterDiscoveryZoom,
+  peakFocusPadding,
+  peakFocusZoom,
+  worldZoom,
+} from "../lib/camera";
 import { buildPeakFeatures } from "../map/peakFeatures";
 import { createStyle, peakLabelField } from "../map/style";
 
@@ -217,17 +222,18 @@ export default function MapGlobe({
         },
       });
 
-      liveMap.on("click", "peak-clusters", (event) => {
-        const feature = event.features?.[0];
-        if (!feature) return;
-        const clusterId = feature.properties?.cluster_id as number | undefined;
-        const coordinates = (feature.geometry as { coordinates: [number, number] }).coordinates;
-        const source = liveMap.getSource("peaks") as GeoJSONSource | undefined;
-        if (clusterId === undefined || !source) return;
-        void source
-          .getClusterExpansionZoom(clusterId)
-          .then((zoom) => liveMap.easeTo({ center: coordinates, zoom, duration: 700 }))
-          .catch(() => undefined);
+      /* A summit marker is deliberately small, but the discovery target should
+         not be. This nearly transparent circle sits below the labels and gives
+         the pointer a 16 px hit radius around every unclustered peak. */
+      liveMap.addLayer({
+        id: "peak-hit",
+        type: "circle",
+        source: "peaks",
+        filter: ["!", ["has", "point_count"]],
+        paint: {
+          "circle-color": "rgba(5, 7, 12, 0.01)",
+          "circle-radius": 16,
+        },
       });
 
       liveMap.addLayer({
@@ -274,8 +280,7 @@ export default function MapGlobe({
               bearing: liveMap.getBearing(),
               padding,
               curve: 1.25,
-              speed: 1.05,
-              maxDuration: 1100,
+              duration: 900,
               essential: true,
             });
           }
@@ -284,26 +289,108 @@ export default function MapGlobe({
         if (slug) onSelectRef.current?.(slug);
       }
 
-      liveMap.on("click", "peak-points", (event) => {
-        const feature = event.features?.[0];
-        const coordinates = (feature?.geometry as { coordinates?: [number, number] } | undefined)
-          ?.coordinates;
-        selectPeak(feature?.properties?.slug as string | undefined, coordinates);
-      });
-
-      liveMap.on("click", "peak-labels", (event) => {
-        const feature = event.features?.[0];
-        const slug = feature?.properties?.slug as string | undefined;
-        if (slug && onOpenPeakRef.current) {
-          onOpenPeakRef.current(slug);
+      function moveToCluster(
+        coordinates: [number, number],
+        targetZoom: number,
+      ) {
+        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        liveMap.stop();
+        if (reducedMotion) {
+          liveMap.jumpTo({ center: coordinates, zoom: targetZoom });
           return;
         }
-        const coordinates = (feature?.geometry as { coordinates?: [number, number] } | undefined)
-          ?.coordinates;
-        selectPeak(slug, coordinates);
+        /* `flyTo` turns a flight into an instant jump when its computed
+           duration exceeds `maxDuration`; an explicit duration keeps the
+           discovery dive animated even when it starts at world zoom. */
+        liveMap.flyTo({
+          center: coordinates,
+          zoom: targetZoom,
+          curve: 1.35,
+          duration: 1000,
+          essential: true,
+        });
+      }
+
+      liveMap.on("click", (event) => {
+        const cluster = liveMap.queryRenderedFeatures(event.point, {
+          layers: ["peak-clusters"],
+        })[0];
+        if (cluster) {
+          const clusterId = cluster.properties?.cluster_id as number | undefined;
+          const coordinates = (cluster.geometry as { coordinates: [number, number] })
+            .coordinates;
+          const source = liveMap.getSource("peaks") as GeoJSONSource | undefined;
+          if (clusterId === undefined || !source) return;
+          const currentZoom = liveMap.getZoom();
+          void source
+            .getClusterExpansionZoom(clusterId)
+            .then((expansionZoom) => {
+              moveToCluster(
+                coordinates,
+                clusterDiscoveryZoom(currentZoom, expansionZoom),
+              );
+            })
+            .catch(() => {
+              moveToCluster(
+                coordinates,
+                clusterDiscoveryZoom(currentZoom, currentZoom + 1),
+              );
+            });
+          return;
+        }
+
+        const hits = liveMap.queryRenderedFeatures(event.point, {
+          layers: ["peak-hit"],
+        });
+        let feature = hits[0];
+        for (const candidate of hits.slice(1)) {
+          const candidateCoordinates = (
+            candidate.geometry as { coordinates?: [number, number] } | undefined
+          )?.coordinates;
+          const featureCoordinates = (
+            feature?.geometry as { coordinates?: [number, number] } | undefined
+          )?.coordinates;
+          if (!candidateCoordinates || !featureCoordinates) continue;
+          const candidatePoint = liveMap.project(candidateCoordinates);
+          const featurePoint = liveMap.project(featureCoordinates);
+          if (
+            Math.hypot(
+              candidatePoint.x - event.point.x,
+              candidatePoint.y - event.point.y,
+            ) <
+            Math.hypot(
+              featurePoint.x - event.point.x,
+              featurePoint.y - event.point.y,
+            )
+          ) {
+            feature = candidate;
+          }
+        }
+        if (feature) {
+          const coordinates = (feature.geometry as { coordinates?: [number, number] } | undefined)
+            ?.coordinates;
+          selectPeak(feature.properties?.slug as string | undefined, coordinates);
+          return;
+        }
+
+        /* A marker wins over its own label inside the forgiving hit area;
+           labels still open the full page when clicked away from a marker. */
+        const label = liveMap.queryRenderedFeatures(event.point, {
+          layers: ["peak-labels"],
+        })[0];
+        if (!label) return;
+        const labelSlug = label.properties?.slug as string | undefined;
+        if (labelSlug && onOpenPeakRef.current) {
+          onOpenPeakRef.current(labelSlug);
+          return;
+        }
+        const labelCoordinates = (
+          label.geometry as { coordinates?: [number, number] } | undefined
+        )?.coordinates;
+        selectPeak(labelSlug, labelCoordinates);
       });
 
-      for (const layer of ["peak-clusters", "peak-points", "peak-labels"]) {
+      for (const layer of ["peak-clusters", "peak-hit", "peak-labels"]) {
         liveMap.on("mouseenter", layer, () => {
           liveMap.getCanvas().style.cursor = "pointer";
         });
