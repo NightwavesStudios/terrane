@@ -133,10 +133,12 @@ describe("App", () => {
     const bass = renderAt("/lists/seven-summits-bass");
     expect(bass).toContain("All 7 peaks");
     expect(bass).toContain("Mount Kosciuszko");
+    expect(bass).toContain('href="/peaks/mount-everest"');
 
     const messner = renderAt("/lists/seven-summits-messner");
     expect(messner).toContain("All 7 peaks");
     expect(messner).toContain("Puncak Jaya");
+    expect(messner).toContain('href="/peaks/mount-everest"');
 
     const volcanic = renderAt("/lists/volcanic-seven");
     expect(volcanic).toContain("All 7 peaks");

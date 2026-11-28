@@ -252,6 +252,23 @@ describe("complete list registry", () => {
   it("publishes both Seven Summits definitions instead of flattening them", () => {
     expect(SEVEN_SUMMITS_BASS_PEAKS).toHaveLength(7);
     expect(SEVEN_SUMMITS_MESSNER_PEAKS).toHaveLength(7);
+    for (const list of [
+      SEVEN_SUMMITS_BASS_LIST,
+      SEVEN_SUMMITS_MESSNER_LIST,
+    ]) {
+      expect(list.sourceUrl).toBe(
+        "https://en.wikipedia.org/wiki/Seven_Summits",
+      );
+      expect(list.publisherUrl).toBe(
+        "https://en.wikipedia.org/wiki/Seven_Summits",
+      );
+      expect(list.license).toBe("Wikipedia data CC BY-SA 4.0");
+      expect(
+        list.peaks.every(
+          (peak) => peak.sourceUrl && peak.elevationSourceUrl,
+        ),
+      ).toBe(true);
+    }
     expect(SEVEN_SUMMITS_BASS_PEAKS.map((peak) => peak.slug)).toContain(
       "mount-kosciuszko",
     );

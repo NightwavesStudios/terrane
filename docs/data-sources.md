@@ -146,7 +146,7 @@ The list requires 4,000 feet of elevation and at least 120 feet of clean promine
 | Membership, elevations, coordinates and variants | [Wikipedia: Seven Summits](https://en.wikipedia.org/wiki/Seven_Summits) (CC BY-SA 4.0) |
 | Rules | Publisher-published challenge definitions: Bass and Messner |
 
-Both definitions are published as separate lists. The Bass edition uses Kosciuszko; the Messner edition uses Puncak Jaya. Six summits are shared, and each definition adds one different Australian-continent peak. This is not a single “official” roster; the difference is the point.
+Both definitions are published as separate lists. The Bass edition uses Kosciuszko; the Messner edition uses Puncak Jaya. Six summits are shared, and each definition adds one different Australian-continent peak. This is not a single “official” roster; the difference is the point. These two lists are Terrane's seven-continent high-points coverage; their union has eight distinct records because the Australian-continent definition changes one summit.
 
 ## Volcanic Seven Summits
 
