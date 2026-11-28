@@ -56,7 +56,7 @@ Signing out deletes the D1 session; it does not delete the record. Delete accoun
 
 ## Data changes
 
-1. Update the seed in `src/data/nh48.ts`, `src/data/co14ers.ts`, `src/data/munros.ts`, `src/data/adk46.ts` or `src/data/catskills.ts`, then register it in `src/data/lists.ts`.
+1. Update the seed in `src/data/nh48.ts`, `src/data/co14ers.ts`, `src/data/munros.ts`, `src/data/adk46.ts`, `src/data/catskills.ts`, `src/data/newengland67.ts`, `src/data/newengland100.ts`, `src/data/northeast115.ts`, `src/data/georgia4000.ts`, `src/data/sevenSummits.ts`, `src/data/california14ers.ts`, `src/data/stateHighpoints.ts`, `src/data/uiaa4000.ts`, `src/data/sevenSecondSummits.ts`, `src/data/eightThousanders.ts`, `src/data/corbetts.ts`, `src/data/donalds.ts`, `src/data/wainwrights.ts`, `src/data/furths.ts` or `src/data/grahams.ts`, then register it in `src/data/lists.ts`.
 2. Keep the publisher, edition, version, rules and source URL explicit.
 3. Update `docs/data-sources.md`.
 4. Add or update a contract test. A list fail must fail on count, duplicate slug or missing provenance.
@@ -64,7 +64,7 @@ Signing out deletes the D1 session; it does not delete the record. Delete accoun
 
 The Catskill list is the current 33-peak roster after the 2021 revision. Do not restore Graham or Doubletop; the four winter repeats are a membership rule, not extra entries.
 
-Colorado and New Hampshire share a peak name (Mount Lincoln), so slugs are globally unique: `mount-lincoln` is New Hampshire and `mount-lincoln-co` is Colorado.
+Colorado and New Hampshire share a peak name (Mount Lincoln), so slugs are globally unique: `mount-lincoln` is New Hampshire and `mount-lincoln-co` is Colorado. Vermont's Mount Wilson uses `mount-wilson-vt` because Colorado already owns `mount-wilson`. Shared New England and Northeast peaks keep one slug and one page; list membership and rank live in `listIds` and `listRanks`, never in duplicate records.
 
 ## CSV import
 
@@ -74,7 +74,7 @@ Settings → Import CSV. Use the in-app template or the format in `docs/data-sou
 
 Last checked 28 November 2026:
 
-- `npm test` — 87 tests across 20 files, including the D1 repository and the passkey account API against Miniflare D1.
+- `npm test` — 107 tests across 20 files, including the shared-membership contract, the D1 repository and the passkey account API against Miniflare D1.
 - `npm run build` — SPA and Worker bundle succeed; the only warning is the existing MapLibre chunk size.
 - Deployed preview browser pass — fresh passkey account at 320 px, empty record, saved NH 48 climb, reload persistence, sign-out, passkey sign-in with the same credential, recovery-key sign-in in a separate context, and account deletion. Layout checks at 320, 390 and 1440 px showed no horizontal overflow; `Discover` and the compact account header remained intact.
 - The WebAuthn browser pass used a software authenticator producing valid attestations and assertions; the server verified them with `@simplewebauthn/server`. This is not a real Face ID/Touch ID hardware test.
@@ -94,6 +94,6 @@ Not present or not run:
 
 ## Recovery
 
-The JSON export contains the profile, all five list progresses, list starts and every trip with display dates and peak names. Keep it before deleting an account or clearing browser storage. CSV export is one row per trip peak and can be imported back through the documented template.
+The JSON export contains the profile, every list's progress, list starts and every trip with display dates and peak names. Keep it before deleting an account or clearing browser storage. CSV export is one row per trip peak and can be imported back through the documented template.
 
 If the Worker returns 500s after a deploy, inspect the Sites deployment receipt and the Worker logs. `ensureSchema` creates missing D1 tables on first request; it does not migrate a table that already exists. A schema change needs an explicit D1 migration, not a rename of an existing column.

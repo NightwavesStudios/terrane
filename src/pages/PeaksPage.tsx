@@ -5,17 +5,16 @@ import FilterChips from "../components/FilterChips";
 import PageHeader from "../components/PageHeader";
 import PeakTable from "../components/PeakTable";
 import SearchField from "../components/SearchField";
-import { LISTS, PEAKS, peakListLabel } from "../data/lists";
+import { LISTS, PEAKS, listShortName, peakListLabel } from "../data/lists";
 import { useRecord } from "../state/RecordContext";
 
-type Filter = "All peaks" | "NH 48" | "Colorado 14ers" | "Munros" | "ADK 46" | "Catskills" | "Climbed" | "Remaining";
-
-const filters: Filter[] = ["All peaks", "NH 48", "Colorado 14ers", "Munros", "ADK 46", "Catskills", "Climbed", "Remaining"];
+const listFilters = LISTS.map((list) => ({ id: list.id, label: listShortName(list) }));
+const filters = ["All peaks", ...listFilters.map((item) => item.label), "Climbed", "Remaining"];
 
 export default function PeaksPage() {
   const { completedSlugs, profile, units } = useRecord();
   const [query, setQuery] = useState("");
-  const [filter, setFilter] = useState<Filter>("All peaks");
+  const [filter, setFilter] = useState("All peaks");
   const [sort, setSort] = useState("elevation");
 
   const peaks = useMemo(() => {
@@ -27,11 +26,8 @@ export default function PeaksPage() {
         (peak.range ?? "").toLowerCase().includes(term) ||
         peakListLabel(peak).toLowerCase().includes(term);
       if (!matches) return false;
-      if (filter === "NH 48") return peak.listIds?.includes("nh48");
-      if (filter === "Colorado 14ers") return peak.listIds?.includes("co14ers");
-      if (filter === "Munros") return peak.listIds?.includes("munros");
-      if (filter === "ADK 46") return peak.listIds?.includes("adk46");
-      if (filter === "Catskills") return peak.listIds?.includes("catskill3500");
+      const listFilter = listFilters.find((item) => item.label === filter);
+      if (listFilter) return peak.listIds?.includes(listFilter.id);
       if (filter === "Climbed") return completedSlugs.has(peak.slug);
       if (filter === "Remaining") return !completedSlugs.has(peak.slug);
       return true;
@@ -52,7 +48,7 @@ export default function PeaksPage() {
             Every <span className="display-italic">summit.</span>
           </>
         }
-        description={`${PEAKS.length} peaks across ${LISTS.length} complete lists. Search by name, range or list.`}
+        description={`${PEAKS.length} unique peaks across ${LISTS.length} complete lists. Search by name, range or list.`}
       />
 
       <section className="catalog-toolbar" aria-label="Peak discovery controls">
@@ -77,7 +73,7 @@ export default function PeaksPage() {
         label="Filter peaks"
         items={filters}
         active={filter}
-        onSelect={(value) => setFilter(value as Filter)}
+        onSelect={setFilter}
       />
 
       <div className="results-meta">

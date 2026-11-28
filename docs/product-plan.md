@@ -31,15 +31,15 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 | Surface | Current state |
 |---|---|
 | **Explore** | Blue-hour MapLibre globe, Discover search and catalogue entry points. |
-| **Peaks** | 467 sourced summits across five complete lists, with search, filters, sorting and detail pages. |
-| **Lists** | NH 48, Colorado 14ers (58 named), Munros (282), Adirondack 46 and the current Catskill 33. Publisher, edition and rules stay visible. |
+| **Peaks** | 1,471 unique sourced summits across twenty-two complete lists, with search, filters, sorting and detail pages. |
+| **Lists** | NH 48, Colorado 14ers (58 named), Munros (282), Adirondack 46, Catskill 33, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams. Publisher, edition, rules and shared memberships stay visible. |
 | **Log** | Quick log, historical backfill, edit and delete, with day/month/year precision. |
 | **Progress** | Started-list rings, current-list focus, days out, completions, annual recap, ten launch marks and JSON/CSV export. |
 | **Import** | Documented CSV import with row-level errors and duplicate merge/keep/skip review. |
 | **Settings** | Passkey account, display name, units, sync status, local-record import, export and account deletion. |
 | **Accounts** | WebAuthn passkeys plus a one-time recovery key; D1-backed profiles, revisioned records and sessions. |
 
-Release checks: `npm test` (87 tests) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
+Release checks: `npm test` (107 tests) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
 
 ## Product rules
 
@@ -92,7 +92,7 @@ No analytics collection is configured. The next validation round should answer:
 
 ## Not now
 
-Global atlas ingestion, additional peak lists, public profiles, social features, routes or conditions, photos, GPX, offline maps, custom-list building, paid tiers, native apps and the full badge backlog.
+Global atlas ingestion, lists beyond the twenty-two published here, public profiles, social features, routes or conditions, photos, GPX, offline maps, custom-list building, paid tiers, native apps and the full badge backlog.
 
 These are not rejected forever. They are deferred until the current record is validated.
 
@@ -103,7 +103,7 @@ The next step is a scope conversation, not a committed roadmap. The questions ar
 1. Publish the Sites production environment, or keep the preview as the only account environment?
 2. Give Vercel a real backend, or reduce it to an explicitly static mirror?
 3. Run the real-device passkey and 10-user validation now, or finish more interface work first?
-4. What did the first cohort actually ask for that the current five lists and record do not provide?
+4. What did the first cohort actually ask for that the current twenty-two lists and record do not provide?
 5. Which expansion is worth earning next: deeper archive tools, another list, or broader discovery?
 
 Until those are answered, do not add a new product surface.

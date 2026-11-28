@@ -12,27 +12,27 @@ import { useRecord } from "../state/RecordContext";
 import type { Peak } from "../types/geography";
 import Icon from "./Icon";
 
+const listSearchTerms = [
+  ...new Set(LISTS.flatMap((list) => [list.region, ...(list.searchTerms ?? [])]).filter(Boolean)),
+];
+
 function matchingPeaks(term: string): Peak[] {
   const query = term.trim().toLowerCase();
   if (!query) return [];
   return PEAKS.filter((peak) =>
-    [
-      peak.name,
-      peak.range,
-      peakListLabel(peak),
-      "new hampshire",
-      "colorado",
-      "scotland",
-      "munros",
-      "adirondack",
-      "catskills",
-    ]
+    [peak.name, peak.range, peakListLabel(peak), ...listSearchTerms]
       .filter(Boolean)
       .some((value) => value!.toLowerCase().includes(query)),
   ).slice(0, 8);
 }
 
-const featured = LISTS.map((list) => list.peaks[0]).filter(Boolean);
+const featured = [
+  ...new Map(
+    LISTS.map((list) => list.peaks[0])
+      .filter(Boolean)
+      .map((peak) => [peak.slug, peak]),
+  ).values(),
+];
 
 export default function Discover() {
   const [open, setOpen] = useState(false);

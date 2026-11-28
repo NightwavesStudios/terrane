@@ -172,35 +172,32 @@ const TERRAIN_SOURCE = {
  */
 export function createStyle({
   globe = false,
-  units = "metric",
-}: { globe?: boolean; units?: Units } = {}): StyleSpecification {
+}: { globe?: boolean } = {}): StyleSpecification {
   const style = structuredClone(MAP_STYLE);
   if (globe) style.projection = { type: "globe" };
-  const peakLabels = style.layers.find((layer) => layer.id === "label-peak");
-  if (peakLabels?.type === "symbol") {
-    peakLabels.layout = { ...peakLabels.layout, "text-field": peakLabelField(units) };
-  }
   return style;
 }
 
-/** Keep basemap summit elevations in the same unit as the record. */
+/**
+ * The label under a catalogue peak. It deliberately reads the catalogue's own
+ * elevation fields, not the basemap's `ele`, so only real Terrane records are
+ * labelled on the globe.
+ */
 export function peakLabelField(units: Units): ExpressionSpecification {
-  const elevation =
+  const elevation = [
+    "round",
     units === "imperial"
-      ? [
-          "concat",
-          ["to-string", ["round", ["*", ["to-number", ["get", "ele"]], 3.28084]]],
-          " ft",
-        ]
-      : ["concat", ["to-string", ["get", "ele"]], " m"];
+      ? ["coalesce", ["get", "elevationFt"], ["*", ["to-number", ["get", "elevationM"]], 3.28084]]
+      : ["to-number", ["get", "elevationM"]],
+  ];
 
   return [
     "format",
-    ["coalesce", ["get", "name:en"], ["get", "name"]],
+    ["get", "name"],
     {},
     "\n",
     {},
-    ["case", ["has", "ele"], elevation, ""],
+    ["concat", ["to-string", elevation], units === "imperial" ? " ft" : " m"],
     { "font-scale": 0.72 },
   ] as unknown as ExpressionSpecification;
 }
@@ -1102,45 +1099,6 @@ const MAP_STYLE: StyleSpecification = {
         "text-halo-width": 1,
         "text-halo-blur": 0.5,
         "text-opacity": ["interpolate", ["linear"], ["zoom"], 12, 0, 12.8, 0.45],
-      },
-    },
-    {
-      id: "label-peak",
-      type: "symbol",
-      source: "openmaptiles",
-      "source-layer": "mountain_peak",
-      minzoom: 9.5,
-      /* Named summits with their elevation, straight from the basemap: the alpine
-         typography the destination dots could never carry, because most summits
-         are not in our catalogue. Rank keeps the count honest — the top of a range
-         names itself, every shoulder does not. */
-      filter: [
-        "all",
-        ["has", "name"],
-        [
-          "any",
-          ["<=", ["coalesce", ["get", "rank"], 999], 12],
-          [">=", ["coalesce", ["get", "ele"], 0], 3000],
-        ],
-      ],
-      layout: {
-        "text-field": peakLabelField("metric"),
-        "text-font": FONTS.regular,
-        "text-size": ["interpolate", ["linear"], ["zoom"], 9.5, 9.5, 14, 11],
-        "text-letter-spacing": 0.02,
-        "text-anchor": "top",
-        "text-offset": [0, 0.4],
-        "text-max-width": 8,
-        "text-padding": 5,
-        "text-optional": true,
-        "symbol-sort-key": ["coalesce", ["get", "rank"], 99],
-      },
-      paint: {
-        "text-color": PALETTE.labelPeak,
-        "text-halo-color": PALETTE.space,
-        "text-halo-width": 1.2,
-        "text-halo-blur": 0.5,
-        "text-opacity": ["interpolate", ["linear"], ["zoom"], 9.5, 0, 10.5, 0.85],
       },
     },
     {

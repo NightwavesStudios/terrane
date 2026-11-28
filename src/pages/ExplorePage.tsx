@@ -1,5 +1,5 @@
 import { lazy, Suspense, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
 import { LISTS, PEAKS, peakListLabel } from "../data/lists";
@@ -10,6 +10,7 @@ const Globe = lazy(() => import("../components/MapGlobe"));
 
 export default function ExplorePage() {
   const [selectedSlug, setSelectedSlug] = useState<string | null>(null);
+  const navigate = useNavigate();
   const { profile, units } = useRecord();
   const selected = selectedSlug ? PEAKS.find((peak) => peak.slug === selectedSlug) : undefined;
   const logTarget = selected ? `/log?peak=${selected.slug}` : "/log";
@@ -20,7 +21,12 @@ export default function ExplorePage() {
   return (
     <section className="home" aria-label="Terrane globe">
       <Suspense fallback={<div className="globe" aria-hidden="true" />}>
-        <Globe peaks={PEAKS} units={units} onSelect={setSelectedSlug} />
+        <Globe
+          peaks={PEAKS}
+          units={units}
+          onSelect={setSelectedSlug}
+          onOpenPeak={(slug) => navigate(`/peaks/${slug}`)}
+        />
       </Suspense>
       <div className="globe-veil" aria-hidden="true" />
       <div className="vignette" aria-hidden="true" />

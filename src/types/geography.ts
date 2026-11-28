@@ -14,6 +14,8 @@ export interface Peak {
   isHighpoint?: boolean;
   rank?: number;
   listIds?: string[];
+  /** Rank in each list this peak belongs to; ranks are list-specific. */
+  listRanks?: Record<string, number>;
   sourceUrl?: string;
   elevationSourceUrl?: string;
   osmUrl?: string;

@@ -1,15 +1,15 @@
 # Terrane
 
-A quiet record of mountains: a blue-hour globe, five complete peak lists, a
-private climbing journal, a passport of marks and a portable archive. The home
+A quiet record of mountains: a blue-hour globe, twenty-two complete peak lists,
+a private climbing journal, a passport of marks and a portable archive. The home
 page remains the camera, terrain and a small Discover panel; the record is the
 through-line.
 
 ## Sections
 
 - **Explore** — the interactive globe, Discover search and all catalogue peaks.
-- **Peaks** — 467 sourced summits with search, list filters, sorting and detail pages.
-- **Lists** — the New Hampshire 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46 and current 33-peak Catskill 3500, each with explicit start, rules, edition and progress.
+- **Peaks** — 1,471 unique sourced summits with search, list filters, sorting and detail pages.
+- **Lists** — the NH 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46, Catskill 3500, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams, each with explicit start, rules, edition and progress.
 - **Progress** — started-list rings, days out, ten launch marks, annual recaps, list completions and JSON/CSV export.
 - **Log** — quick log, history backfill, edit and delete, with date precision preserved.
 - **Import** — documented CSV import with unmatched-row reporting and duplicate merge/keep/skip review.
@@ -48,8 +48,25 @@ Only real sourced data is seeded. New Hampshire membership is from the AMC 2026
 list via NH48.info; Colorado is 58 named fourteeners from 14ers.com with NGS
 2024 elevations; the Munros are the SMC 282 list with DoBIH v18 facts (CC BY
 4.0); the Adirondack 46 follows the 46ers list; the Catskills use the current
-33-peak club list, not the old 35. The Colorado 58/53/54 prominence distinction
-and the Catskill 2021 revision are stated rather than hidden. See
+33-peak club list, not the old 35. The AMC's New England 67, New England Hundred
+Highest and Northeast 115 reuse those summit records and add the missing Maine,
+Vermont and Adirondack members. Georgia's 32 peaks come from the Georgia
+Appalachian Trail Club's 4,000 Challenge, with USGS GNIS coordinates. California
+uses the 12-summit 14,000-foot / 300-foot-prominence rule. The 50 state
+highpoints follow the Highpointers Club and the USGS/Wikipedia elevation table,
+including non-summit high points. The UIAA Alpine 4000ers are the 82-summit
+catalogue, with parent coordinates used once where only a massif coordinate is
+published. The UIAA-recognised fourteen eight-thousanders reuse Everest and K2
+and add the other twelve. Both Seven Summits definitions are published: Bass
+uses Kosciuszko, Messner uses Puncak Jaya; both Seven Second Summits definitions
+are published too, with Townsend under Bass and Sumantri under Messner. The
+Corbetts (222) and Donalds (89) follow SMC membership and share seven records;
+the Wainwrights are the 214 fells in Wainwright's seven-volume guide; the 34
+Furths add the SMC's 3,000 ft mountains outside Scotland and share four records
+with the Wainwrights; the 231 Grahams share 23 lowland records with the Donalds.
+All five use DoBIH v18.5 facts under CC BY 4.0. The Colorado 58/53/54 prominence
+distinction, the Catskill 2021 revision and each continent variant are stated
+rather than hidden. See
 [docs/data-sources.md](docs/data-sources.md) and the in-app `/about/data` page.
 
 ## Commands

@@ -41,8 +41,8 @@ function terrainExaggeration(zoom: number): number {
 }
 
 function applyPeakLabelUnits(map: MapLibreMap, units: Units) {
-  if (!map.getLayer("label-peak")) return;
-  map.setLayoutProperty("label-peak", "text-field", peakLabelField(units));
+  if (!map.getLayer("peak-labels")) return;
+  map.setLayoutProperty("peak-labels", "text-field", peakLabelField(units));
 }
 
 /** The old way back to the opening camera. */
@@ -87,12 +87,19 @@ interface Props {
   peaks?: Peak[];
   units?: Units;
   onSelect?: (slug: string) => void;
+  onOpenPeak?: (slug: string) => void;
 }
 
-export default function MapGlobe({ peaks = [], units = "imperial", onSelect }: Props) {
+export default function MapGlobe({
+  peaks = [],
+  units = "imperial",
+  onSelect,
+  onOpenPeak,
+}: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
+  const onOpenPeakRef = useRef(onOpenPeak);
   const unitsRef = useRef(units);
   unitsRef.current = units;
   const [failed, setFailed] = useState(false);
@@ -101,6 +108,10 @@ export default function MapGlobe({ peaks = [], units = "imperial", onSelect }: P
   useEffect(() => {
     onSelectRef.current = onSelect;
   }, [onSelect]);
+
+  useEffect(() => {
+    onOpenPeakRef.current = onOpenPeak;
+  }, [onOpenPeak]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -130,7 +141,13 @@ export default function MapGlobe({ peaks = [], units = "imperial", onSelect }: P
         .filter((peak) => typeof peak.lat === "number" && typeof peak.lon === "number")
         .map((peak) => ({
           type: "Feature" as const,
-          properties: { slug: peak.slug, name: peak.name },
+          properties: {
+            slug: peak.slug,
+            name: peak.name,
+            elevationM: peak.elevationM,
+            elevationFt: peak.elevationFt,
+            prominenceM: peak.prominenceM,
+          },
           geometry: {
             type: "Point" as const,
             coordinates: [peak.lon, peak.lat],
@@ -227,12 +244,34 @@ export default function MapGlobe({ peaks = [], units = "imperial", onSelect }: P
           .catch(() => undefined);
       });
 
-      liveMap.on("click", "peak-points", (event) => {
-        const feature = event.features?.[0];
-        const slug = feature?.properties?.slug as string | undefined;
-        const coordinates = (feature?.geometry as { coordinates?: [number, number] } | undefined)
-          ?.coordinates;
+      liveMap.addLayer({
+        id: "peak-labels",
+        type: "symbol",
+        source: "peaks",
+        filter: ["!", ["has", "point_count"]],
+        minzoom: 9.5,
+        layout: {
+          "text-field": peakLabelField(unitsRef.current),
+          "text-font": ["Noto Sans Regular"],
+          "text-size": ["interpolate", ["linear"], ["zoom"], 9.5, 9.5, 14, 11],
+          "text-letter-spacing": 0.02,
+          "text-anchor": "top",
+          "text-offset": [0, 0.55],
+          "text-max-width": 8,
+          "text-padding": 5,
+          "text-optional": true,
+          "symbol-sort-key": ["-", ["coalesce", ["get", "prominenceM"], 0]],
+        },
+        paint: {
+          "text-color": "#d7e5ee",
+          "text-halo-color": "#04070c",
+          "text-halo-width": 1.2,
+          "text-halo-blur": 0.5,
+          "text-opacity": ["interpolate", ["linear"], ["zoom"], 9.5, 0, 10.5, 0.85],
+        },
+      });
 
+      function selectPeak(slug: string | undefined, coordinates: [number, number] | undefined) {
         if (coordinates) {
           const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
           const center: [number, number] = [coordinates[0], coordinates[1]];
@@ -257,9 +296,28 @@ export default function MapGlobe({ peaks = [], units = "imperial", onSelect }: P
         }
 
         if (slug) onSelectRef.current?.(slug);
+      }
+
+      liveMap.on("click", "peak-points", (event) => {
+        const feature = event.features?.[0];
+        const coordinates = (feature?.geometry as { coordinates?: [number, number] } | undefined)
+          ?.coordinates;
+        selectPeak(feature?.properties?.slug as string | undefined, coordinates);
       });
 
-      for (const layer of ["peak-clusters", "peak-points"]) {
+      liveMap.on("click", "peak-labels", (event) => {
+        const feature = event.features?.[0];
+        const slug = feature?.properties?.slug as string | undefined;
+        if (slug && onOpenPeakRef.current) {
+          onOpenPeakRef.current(slug);
+          return;
+        }
+        const coordinates = (feature?.geometry as { coordinates?: [number, number] } | undefined)
+          ?.coordinates;
+        selectPeak(slug, coordinates);
+      });
+
+      for (const layer of ["peak-clusters", "peak-points", "peak-labels"]) {
         liveMap.on("mouseenter", layer, () => {
           liveMap.getCanvas().style.cursor = "pointer";
         });
@@ -293,7 +351,7 @@ export default function MapGlobe({ peaks = [], units = "imperial", onSelect }: P
     try {
       map = new MapLibreMap({
         container,
-        style: createStyle({ globe: true, units: unitsRef.current }),
+        style: createStyle({ globe: true }),
         center: WORLD,
         zoom: worldZoom(container.clientWidth, container.clientHeight),
         pitch: 0,
@@ -315,6 +373,9 @@ export default function MapGlobe({ peaks = [], units = "imperial", onSelect }: P
 
       const liveMap = map;
       mapRef.current = liveMap;
+      if (import.meta.env.DEV) {
+        (window as unknown as { __terraneMap?: MapLibreMap }).__terraneMap = liveMap;
+      }
       liveMap.scrollZoom.setWheelZoomRate(1 / 450);
       liveMap.scrollZoom.setZoomRate(1 / 120);
 
@@ -377,6 +438,10 @@ export default function MapGlobe({ peaks = [], units = "imperial", onSelect }: P
         if (revealTimer !== undefined) window.clearTimeout(revealTimer);
         if (failTimer !== undefined) window.clearTimeout(failTimer);
         resizeObserver.disconnect();
+        if (import.meta.env.DEV) {
+          const debugWindow = window as unknown as { __terraneMap?: MapLibreMap };
+          if (debugWindow.__terraneMap === liveMap) delete debugWindow.__terraneMap;
+        }
         if (mapRef.current === liveMap) mapRef.current = null;
         liveMap.remove();
         stage?.removeAttribute("data-map");

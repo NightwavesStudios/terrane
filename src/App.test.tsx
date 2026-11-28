@@ -12,19 +12,21 @@ function renderAt(path: string) {
 }
 
 describe("App", () => {
-  it("renders the five-destination shell and the 467-peak index", () => {
+  it("renders the five-destination shell and the 1,471-peak index", () => {
     const html = renderAt("/peaks");
 
     expect(html).toContain("Explore");
     expect(html).toContain("Peaks");
     expect(html).toContain("Lists");
     expect(html).toContain("Progress");
-    expect(html).toContain("467 peaks across 5 complete lists");
+    expect(html).toContain("1471 unique peaks across 22 complete lists");
     expect(html).toContain("Mount Elbert");
     expect(html).toContain("14,438 ft");
     expect(html).toContain("Mount Washington");
     expect(html).toContain("Ben Nevis");
     expect(html).toContain("Mount Marcy");
+    expect(html).toContain("K2");
+    expect(html).toContain("Mont Blanc");
   });
 
   it("renders the Progress empty state without invented statistics", () => {
@@ -41,7 +43,7 @@ describe("App", () => {
     const html = renderAt("/lists/nh48");
 
     expect(html).toContain("The");
-         expect(html).toContain("New Hampshire 48.");
+    expect(html).toContain("New Hampshire 48.");
     expect(html).toContain("All 48 peaks");
     expect(html).toContain("Not started");
     expect(html).toContain("Mount Tecumseh");
@@ -58,6 +60,83 @@ describe("App", () => {
     expect(data).toContain("NH48.info catalog");
     expect(data).toContain("OpenStreetMap");
     expect(data).toContain("58 named summits");
+  });
+
+  it("renders the New England 67 with shared New Hampshire records", () => {
+    const html = renderAt("/lists/new-england-67");
+    expect(html).toContain("All 67 peaks");
+    expect(html).toContain("Katahdin, Baxter Peak");
+    expect(html).toContain("Mount Washington");
+  });
+
+  it("renders the Georgia 4,000 list", () => {
+    const html = renderAt("/lists/georgia-4000");
+    expect(html).toContain("All 32 peaks");
+    expect(html).toContain("Brasstown Bald");
+  });
+
+  it("renders the Corbetts, Donalds, Wainwrights, Furths and Grahams", () => {
+    const corbetts = renderAt("/lists/corbetts");
+    expect(corbetts).toContain("All 222 peaks");
+    expect(corbetts).toContain("Merrick");
+
+    const donalds = renderAt("/lists/donalds");
+    expect(donalds).toContain("All 89 peaks");
+    expect(donalds).toContain("Merrick");
+
+    const wainwrights = renderAt("/lists/wainwrights");
+    expect(wainwrights).toContain("All 214 peaks");
+    expect(wainwrights).toContain("Scafell Pike");
+
+    const furths = renderAt("/lists/furths");
+    expect(furths).toContain("All 34 peaks");
+    expect(furths).toContain("Snowdon");
+
+    const grahams = renderAt("/lists/grahams");
+    expect(grahams).toContain("All 231 peaks");
+    expect(grahams).toContain("Beinn Talaidh");
+  });
+
+  it("renders the California, state-highpoint and UIAA lists", () => {
+    const california = renderAt("/lists/california-14ers");
+    expect(california).toContain("All 12 peaks");
+    expect(california).toContain("Mount Whitney");
+
+    const states = renderAt("/lists/state-highpoints");
+    expect(states).toContain("All 50 peaks");
+    expect(states).toContain("Mount Rainier");
+    expect(states).toContain("Ebright Azimuth");
+
+    const uiaa = renderAt("/lists/uiaa-4000");
+    expect(uiaa).toContain("All 82 peaks");
+    expect(uiaa).toContain("Mont Blanc");
+  });
+
+  it("renders both Seven Second Summits definitions", () => {
+    const bass = renderAt("/lists/seven-second-summits-bass");
+    expect(bass).toContain("All 7 peaks");
+    expect(bass).toContain("Mount Townsend");
+
+    const messner = renderAt("/lists/seven-second-summits-messner");
+    expect(messner).toContain("All 7 peaks");
+    expect(messner).toContain("Sumantri");
+  });
+
+  it("renders the fourteen eight-thousanders", () => {
+    const html = renderAt("/lists/eight-thousanders");
+    expect(html).toContain("All 14 peaks");
+    expect(html).toContain("Kangchenjunga");
+    expect(html).toContain("Shishapangma");
+  });
+
+  it("renders both Seven Summits definitions", () => {
+    const bass = renderAt("/lists/seven-summits-bass");
+    expect(bass).toContain("All 7 peaks");
+    expect(bass).toContain("Mount Kosciuszko");
+
+    const messner = renderAt("/lists/seven-summits-messner");
+    expect(messner).toContain("All 7 peaks");
+    expect(messner).toContain("Puncak Jaya");
   });
 
   it("renders the Colorado list without pretending it is the CMC 54", () => {
@@ -82,5 +161,15 @@ describe("App", () => {
 
     const munros = renderAt("/peaks/ben-nevis-beinn-nibheis");
     expect(munros).toContain("DoBIH record");
+
+    const sharedScottish = renderAt("/peaks/merrick");
+    expect(sharedScottish).toContain("Corbetts");
+    expect(sharedScottish).toContain("Donalds");
+    expect(sharedScottish).toContain("DoBIH record");
+
+    const wainwright = renderAt("/peaks/scafell-pike");
+    expect(wainwright).toContain("Wainwrights");
+    expect(wainwright).toContain("Furths");
+    expect(wainwright).toContain("DoBIH record");
   });
 });

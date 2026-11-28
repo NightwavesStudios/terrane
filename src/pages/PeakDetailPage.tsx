@@ -5,6 +5,7 @@ import {
   getListForPeak,
   getPeak,
   PEAKS,
+  peakRankInList,
   type MountainList,
 } from "../data/lists";
 import { formatElevation } from "../lib/format";
@@ -18,11 +19,37 @@ function sourceLabel(listId: string | undefined): string {
     case "co14ers":
       return "14ers.com peak page";
     case "munros":
+    case "corbetts":
+    case "donalds":
+    case "wainwrights":
+    case "furths":
+    case "grahams":
       return "DoBIH record";
     case "adk46":
       return "Wikipedia peak article";
     case "catskill3500":
       return "Catskill Hiker peak page";
+    case "newengland67":
+    case "newengland100":
+      return "Wikipedia peak article";
+    case "northeast115":
+      return "Source list record";
+    case "georgia4000":
+      return "Georgia Appalachian Trail Club peak list";
+    case "seven-summits-bass":
+    case "seven-summits-messner":
+      return "Wikipedia Seven Summits article";
+    case "california14ers":
+      return "Wikipedia California 14ers list";
+    case "state-highpoints":
+      return "Highpointers Club state highpoint guide";
+    case "uiaa4000":
+      return "UIAA 4,000m Alps list";
+    case "seven-second-summits-bass":
+    case "seven-second-summits-messner":
+      return "Wikipedia Seven Second Summits article";
+    case "eight-thousanders":
+      return "Wikipedia eight-thousanders list";
     default:
       return "Catalogue record";
   }
@@ -32,14 +59,8 @@ export default function PeakDetailPage() {
   const { slug = "" } = useParams();
   const peak = getPeak(slug);
   const navigate = useNavigate();
-  const {
-    profile,
-    units,
-    progressFor,
-    trips,
-    completedSlugs,
-    startList,
-  } = useRecord();
+  const { profile, units, progressFor, trips, completedSlugs, startList } =
+    useRecord();
 
   if (!peak) {
     return (
@@ -62,6 +83,7 @@ export default function PeakDetailPage() {
 
   const lists = getListForPeak(peak);
   const primaryList = lists[0];
+  const primaryRank = peakRankInList(peak, primaryList?.id);
   const climbed = completedSlugs.has(peak.slug);
   const peakTrips = getPeakTrips(trips, peak.slug);
   const attempted = !climbed && peakTrips.length > 0;
@@ -98,10 +120,10 @@ export default function PeakDetailPage() {
           <div className="peak-hero__intro">
             <p className="eyebrow">
               {primaryList?.title ?? "Catalogue"}
-              {typeof peak.rank === "number" ? (
+              {typeof primaryRank === "number" ? (
                 <>
                   {" "}
-                  <span aria-hidden="true">·</span> #{peak.rank}
+                  <span aria-hidden="true">·</span> #{primaryRank}
                 </>
               ) : null}
             </p>
@@ -145,7 +167,9 @@ export default function PeakDetailPage() {
           </div>
           <div>
             <dt>Prominence</dt>
-            <dd>{formatElevation(peak.prominenceM, units, peak.prominenceFt)}</dd>
+            <dd>
+              {formatElevation(peak.prominenceM, units, peak.prominenceFt)}
+            </dd>
           </div>
           <div>
             <dt>Range</dt>
@@ -171,13 +195,20 @@ export default function PeakDetailPage() {
               {peakTrips.length ? (
                 <div className="trip-list">
                   {peakTrips.slice(0, 4).map((trip) => (
-                    <Link key={trip.id} to={`/log?trip=${trip.id}`} className="trip-row">
+                    <Link
+                      key={trip.id}
+                      to={`/log?trip=${trip.id}`}
+                      className="trip-row"
+                    >
                       <span>
                         <strong>{formatTripDate(trip)}</strong>
                         <small>
                           {trip.title ||
                             trip.peaks
-                              .map((item) => PEAK_NAMES.get(item.slug) ?? item.slug)
+                              .map(
+                                (item) =>
+                                  PEAK_NAMES.get(item.slug) ?? item.slug,
+                              )
                               .join(", ")}
                         </small>
                       </span>
@@ -189,7 +220,8 @@ export default function PeakDetailPage() {
                 </div>
               ) : (
                 <p className="detail-copy">
-                  No climb recorded yet. Your ascents, attempts and notes will appear here.
+                  No climb recorded yet. Your ascents, attempts and notes will
+                  appear here.
                 </p>
               )}
             </section>
@@ -236,7 +268,10 @@ export default function PeakDetailPage() {
           </div>
 
           <aside className="peak-body__aside">
-            <section className="peak-sources" aria-labelledby="peak-sources-title">
+            <section
+              className="peak-sources"
+              aria-labelledby="peak-sources-title"
+            >
               <p className="eyebrow">Sources</p>
               <h2 id="peak-sources-title">Where this comes from</h2>
               <p>
@@ -257,7 +292,7 @@ export default function PeakDetailPage() {
                     </a>
                   </>
                 ) : null}
-                . Checked 27 November 2026.
+                . Checked 28 November 2026.
               </p>
               {peak.prominenceM === undefined ? (
                 <p className="peak-sources__note">
@@ -271,7 +306,11 @@ export default function PeakDetailPage() {
                   </a>
                 ) : null}
                 {peak.elevationSourceUrl ? (
-                  <a href={peak.elevationSourceUrl} target="_blank" rel="noreferrer">
+                  <a
+                    href={peak.elevationSourceUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
                     Elevation source <span aria-hidden="true">↗</span>
                   </a>
                 ) : null}
@@ -281,16 +320,21 @@ export default function PeakDetailPage() {
                   </a>
                 ) : null}
                 {primaryList ? (
-                  <a href={primaryList.sourceUrl} target="_blank" rel="noreferrer">
+                  <a
+                    href={primaryList.sourceUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
                     List publisher <span aria-hidden="true">↗</span>
                   </a>
                 ) : null}
               </div>
               {primaryList ? (
                 <p className="peak-sources__note">
-                  Membership follows {primaryList.publisher}, {primaryList.edition}.
-                  {primaryList.license ? ` ${primaryList.license}.` : ""} Terrane is
-                  not the official record.
+                  Membership follows {primaryList.publisher},{" "}
+                  {primaryList.edition}.
+                  {primaryList.license ? ` ${primaryList.license}.` : ""}{" "}
+                  Terrane is not the official record.
                 </p>
               ) : null}
             </section>
