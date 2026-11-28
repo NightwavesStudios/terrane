@@ -12,14 +12,14 @@ function renderAt(path: string) {
 }
 
 describe("App", () => {
-  it("renders the five-destination shell and the 1,471-peak index", () => {
+  it("renders the five-destination shell and the 1,475-peak index", () => {
     const html = renderAt("/peaks");
 
     expect(html).toContain("Explore");
     expect(html).toContain("Peaks");
     expect(html).toContain("Lists");
     expect(html).toContain("Progress");
-    expect(html).toContain("1471 unique peaks across 22 complete lists");
+    expect(html).toContain("1475 unique peaks across 23 complete lists");
     expect(html).toContain("Mount Elbert");
     expect(html).toContain("14,438 ft");
     expect(html).toContain("Mount Washington");
@@ -129,7 +129,7 @@ describe("App", () => {
     expect(html).toContain("Shishapangma");
   });
 
-  it("renders both Seven Summits definitions", () => {
+  it("renders both Seven Summits definitions and the Volcanic Seven", () => {
     const bass = renderAt("/lists/seven-summits-bass");
     expect(bass).toContain("All 7 peaks");
     expect(bass).toContain("Mount Kosciuszko");
@@ -137,6 +137,11 @@ describe("App", () => {
     const messner = renderAt("/lists/seven-summits-messner");
     expect(messner).toContain("All 7 peaks");
     expect(messner).toContain("Puncak Jaya");
+
+    const volcanic = renderAt("/lists/volcanic-seven");
+    expect(volcanic).toContain("All 7 peaks");
+    expect(volcanic).toContain("Ojos del Salado");
+    expect(volcanic).toContain("Mount Sidley");
   });
 
   it("renders the Colorado list without pretending it is the CMC 54", () => {
@@ -144,6 +149,14 @@ describe("App", () => {
     expect(html).toContain("All 58 peaks");
     expect(html).toContain("Colorado Mountain Club recognises 54");
     expect(html).toContain("Mount Elbert");
+  });
+
+  it("links a shared peak from every list that contains it", () => {
+    const wainwrights = renderAt("/lists/wainwrights");
+    expect(wainwrights).toContain('href="/peaks/scafell-pike"');
+
+    const furths = renderAt("/lists/furths");
+    expect(furths).toContain('href="/peaks/scafell-pike"');
   });
 
   it("labels peak sources and maps by the peak's list", () => {

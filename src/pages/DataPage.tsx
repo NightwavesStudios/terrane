@@ -80,7 +80,10 @@ export default function DataPage() {
             the Georgia Appalachian Trail Club's 32-peak list. Both Seven
             Summits definitions are published — Bass uses Kosciuszko, Messner
             uses Puncak Jaya — rather than presenting one variant as the only
-            truth.
+            truth. The Volcanic Seven adds the highest volcano on each
+            continent. It reuses Kilimanjaro, Mount Elbrus and Ojos del Salado
+            as the same catalogue records and adds four volcano records; it is
+            a recognised challenge, not a single governing club roster.
           </p>
           <p>
             California's 14ers use the explicit 12-summit rule: at least 14,000

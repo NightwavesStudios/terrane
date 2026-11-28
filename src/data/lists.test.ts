@@ -46,10 +46,14 @@ import {
   STATE_HIGHPOINTS_PEAKS,
 } from "./stateHighpoints";
 import { UIAA_4000_LIST, UIAA_4000_PEAKS } from "./uiaa4000";
+import {
+  VOLCANIC_SEVEN_LIST,
+  VOLCANIC_SEVEN_PEAKS,
+} from "./volcanicSeven";
 import { WAINWRIGHTS_LIST, WAINWRIGHTS_PEAKS } from "./wainwrights";
 
 describe("complete list registry", () => {
-  it("has all twenty-two complete lists", () => {
+  it("has all twenty-three complete lists", () => {
     expect(LISTS.map((list) => list.id)).toEqual([
       "nh48",
       "co14ers",
@@ -73,6 +77,7 @@ describe("complete list registry", () => {
       "wainwrights",
       "furths",
       "grahams",
+      "volcanic-seven",
     ]);
     expect(NH48_LIST.peaks).toHaveLength(48);
     expect(CO14ERS_LIST.peaks).toHaveLength(58);
@@ -111,15 +116,17 @@ describe("complete list registry", () => {
     expect(FURTHS_PEAKS).toHaveLength(34);
     expect(GRAHAMS_LIST.peaks).toHaveLength(231);
     expect(GRAHAMS_PEAKS).toHaveLength(231);
-    expect(PEAKS).toHaveLength(1471);
+    expect(VOLCANIC_SEVEN_LIST.peaks).toHaveLength(7);
+    expect(VOLCANIC_SEVEN_PEAKS).toHaveLength(7);
+    expect(PEAKS).toHaveLength(1475);
     expect(
       LISTS.reduce((total, list) => total + list.peaks.length, 0),
-    ).toBe(1757);
+    ).toBe(1764);
   });
 
-  it("keeps peak identity unique across all 1,471 entries", () => {
-    expect(PEAKS).toHaveLength(1471);
-    expect(new Set(PEAKS.map((peak) => peak.slug)).size).toBe(1471);
+  it("keeps peak identity unique across all 1,475 entries", () => {
+    expect(PEAKS).toHaveLength(1475);
+    expect(new Set(PEAKS.map((peak) => peak.slug)).size).toBe(1475);
     expect(getPeak("mount-marcy")?.listIds).toEqual([
       "adk46",
       "northeast115",
@@ -506,6 +513,56 @@ describe("complete list registry", () => {
     expect(getPeak("scafell-pike")?.listRanks?.wainwrights).toBe(1);
   });
 
+  it("keeps the Volcanic Seven complete and shares its existing summits", () => {
+    expect(VOLCANIC_SEVEN_PEAKS.map((peak) => peak.slug)).toEqual([
+      "ojos-del-salado",
+      "kilimanjaro",
+      "mount-elbrus",
+      "pico-de-orizaba",
+      "damavand",
+      "mount-giluwe",
+      "mount-sidley",
+    ]);
+    expect(VOLCANIC_SEVEN_PEAKS.map((peak) => peak.rank)).toEqual([
+      1, 2, 3, 4, 5, 6, 7,
+    ]);
+    expect(VOLCANIC_SEVEN_PEAKS.every((peak) => peak.sourceUrl)).toBe(true);
+    expect(VOLCANIC_SEVEN_PEAKS.every((peak) => peak.lat !== undefined)).toBe(
+      true,
+    );
+    expect(VOLCANIC_SEVEN_PEAKS.every((peak) => peak.lon !== undefined)).toBe(
+      true,
+    );
+    expect(VOLCANIC_SEVEN_LIST.sourceUrl).toBe(
+      "https://en.wikipedia.org/wiki/Volcanic_Seven_Summits",
+    );
+
+    expect(getPeak("kilimanjaro")?.listIds).toEqual([
+      "seven-summits-bass",
+      "seven-summits-messner",
+      "volcanic-seven",
+    ]);
+    expect(getPeak("mount-elbrus")?.listIds).toEqual([
+      "seven-summits-bass",
+      "seven-summits-messner",
+      "volcanic-seven",
+    ]);
+    expect(getPeak("ojos-del-salado")?.listIds).toEqual([
+      "seven-second-summits-bass",
+      "seven-second-summits-messner",
+      "volcanic-seven",
+    ]);
+    for (const slug of [
+      "pico-de-orizaba",
+      "damavand",
+      "mount-giluwe",
+      "mount-sidley",
+    ]) {
+      expect(getPeak(slug)?.listIds).toEqual(["volcanic-seven"]);
+      expect(getPeak(slug)?.listRanks?.["volcanic-seven"]).toBeGreaterThan(0);
+    }
+  });
+
   it("keeps the 34 Furths and 231 Grahams complete and shared", () => {
     expect(FURTHS_LIST.sourceUrl).toContain("dobih/downloads");
     expect(GRAHAMS_LIST.sourceUrl).toContain("dobih/downloads");
@@ -615,6 +672,7 @@ describe("complete list registry", () => {
     expect(getList("wainwrights")?.title).toBe("Wainwrights");
     expect(getList("furths")?.title).toBe("Furths");
     expect(getList("grahams")?.title).toBe("Grahams");
+    expect(getList("volcanic-seven")?.title).toBe("Volcanic Seven Summits");
     expect(getList("corbetts")?.publisher).toBe(
       "Scottish Mountaineering Club",
     );
@@ -628,7 +686,17 @@ describe("complete list registry", () => {
     expect(getList("grahams")?.publisher).toBe("Scottish Mountaineering Club");
     expect(getList("furths")?.license).toBe("DoBIH data CC BY 4.0");
     expect(getList("grahams")?.license).toBe("DoBIH data CC BY 4.0");
+    expect(getList("volcanic-seven")?.license).toBe(
+      "Wikipedia data CC BY-SA 4.0",
+    );
     expect(getList("missing")).toBeUndefined();
+  });
+
+  it("asserts a publisher source for every complete list", () => {
+    for (const list of LISTS) {
+      expect(list.sourceUrl, list.id).toMatch(/^https:\/\//);
+      expect(list.publisherUrl, list.id).toMatch(/^https:\/\//);
+    }
   });
 
   it("states the Colorado 58/53/54 rule rather than flattening it", () => {

@@ -1,6 +1,6 @@
 # Terrane
 
-A quiet record of mountains: a blue-hour globe, twenty-two complete peak lists,
+A quiet record of mountains: a blue-hour globe, twenty-three complete peak lists,
 a private climbing journal, a passport of marks and a portable archive. The home
 page remains the camera, terrain and a small Discover panel; the record is the
 through-line.
@@ -8,8 +8,8 @@ through-line.
 ## Sections
 
 - **Explore** — the interactive globe, Discover search and all catalogue peaks.
-- **Peaks** — 1,471 unique sourced summits with search, list filters, sorting and detail pages.
-- **Lists** — the NH 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46, Catskill 3500, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams, each with explicit start, rules, edition and progress.
+- **Peaks** — 1,475 unique sourced summits with search, list filters, sorting and detail pages.
+- **Lists** — the NH 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46, Catskill 3500, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams, each with explicit start, rules, edition and progress.
 - **Progress** — started-list rings, days out, ten launch marks, annual recaps, list completions and JSON/CSV export.
 - **Log** — quick log, history backfill, edit and delete, with date precision preserved.
 - **Import** — documented CSV import with unmatched-row reporting and duplicate merge/keep/skip review.

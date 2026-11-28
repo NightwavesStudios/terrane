@@ -148,6 +148,15 @@ The list requires 4,000 feet of elevation and at least 120 feet of clean promine
 
 Both definitions are published as separate lists. The Bass edition uses Kosciuszko; the Messner edition uses Puncak Jaya. Six summits are shared, and each definition adds one different Australian-continent peak. This is not a single “official” roster; the difference is the point.
 
+## Volcanic Seven Summits
+
+| Field | Source |
+|---|---|
+| Membership, elevations, prominence and coordinates | [Wikipedia: Volcanic Seven Summits](https://en.wikipedia.org/wiki/Volcanic_Seven_Summits) (CC BY-SA 4.0) |
+| Peak facts | Linked Wikipedia summit articles |
+
+The seven members are the highest volcano on each continent: Ojos del Salado, Kilimanjaro, Mount Elbrus, Pico de Orizaba, Damavand, Mount Giluwe and Mount Sidley. Kilimanjaro, Mount Elbrus and Ojos del Salado reuse their existing catalogue records and gain this membership; the other four are additions. The Volcanic Seven is a recognised challenge rather than a single governing-club roster, and the page says so.
+
 ## California 14ers
 
 | Field | Source |
@@ -198,7 +207,7 @@ All 14 members are present. Everest and K2 reuse their existing catalogue record
 ## Checked dates and limits
 
 - Seed retrieval: November 2026.
-- Twenty-two complete lists, 1,471 unique peaks, 1,757 list memberships. No global peak inventory is included in this build.
+- Twenty-three complete lists, 1,475 unique peaks, 1,764 list memberships. No global peak inventory is included in this build.
 - No elevation is invented for an unknown field. No peak is added to complete a count.
 - Terrane summaries are its own words; publisher names, editions and links are attributed.
 

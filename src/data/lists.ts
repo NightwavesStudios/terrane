@@ -24,6 +24,7 @@ import {
 } from "./sevenSecondSummits";
 import { STATE_HIGHPOINTS_LIST } from "./stateHighpoints";
 import { UIAA_4000_LIST } from "./uiaa4000";
+import { VOLCANIC_SEVEN_LIST, VOLCANIC_SEVEN_PEAKS } from "./volcanicSeven";
 import { WAINWRIGHTS_LIST, WAINWRIGHTS_PEAKS } from "./wainwrights";
 
 export interface MountainList {
@@ -100,6 +101,7 @@ export const LISTS: MountainList[] = [
   { ...WAINWRIGHTS_LIST, peaks: WAINWRIGHTS_PEAKS },
   { ...FURTHS_LIST, peaks: FURTHS_PEAKS },
   { ...GRAHAMS_LIST, peaks: GRAHAMS_PEAKS },
+  { ...VOLCANIC_SEVEN_LIST, peaks: VOLCANIC_SEVEN_PEAKS },
 ];
 
 /**

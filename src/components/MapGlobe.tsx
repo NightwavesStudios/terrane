@@ -12,6 +12,7 @@ import type { Units } from "../lib/format";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { peakFocusPadding, peakFocusZoom, worldZoom } from "../lib/camera";
+import { buildPeakFeatures } from "../map/peakFeatures";
 import { createStyle, peakLabelField } from "../map/style";
 
 setWorkerUrl(maplibreWorkerUrl);
@@ -137,22 +138,7 @@ export default function MapGlobe({
     let failTimer: number | undefined;
 
     function addPeakLayers(liveMap: MapLibreMap) {
-      const features = peaks
-        .filter((peak) => typeof peak.lat === "number" && typeof peak.lon === "number")
-        .map((peak) => ({
-          type: "Feature" as const,
-          properties: {
-            slug: peak.slug,
-            name: peak.name,
-            elevationM: peak.elevationM,
-            elevationFt: peak.elevationFt,
-            prominenceM: peak.prominenceM,
-          },
-          geometry: {
-            type: "Point" as const,
-            coordinates: [peak.lon, peak.lat],
-          },
-        }));
+      const features = buildPeakFeatures(peaks);
 
       liveMap.addSource("peaks", {
         type: "geojson",
