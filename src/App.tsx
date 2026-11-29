@@ -1,5 +1,6 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import AppShell from "./components/AppShell";
+import CragsPage from "./pages/CragsPage";
 import DataPage from "./pages/DataPage";
 import ExplorePage from "./pages/ExplorePage";
 import ImportPage from "./pages/ImportPage";
@@ -9,6 +10,7 @@ import LogPage from "./pages/LogPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import PeakDetailPage from "./pages/PeakDetailPage";
 import PeaksPage from "./pages/PeaksPage";
+import PlaceDetailPage from "./pages/PlaceDetailPage";
 import ProgressPage from "./pages/ProgressPage";
 import SettingsPage from "./pages/SettingsPage";
 import SignInPage from "./pages/SignInPage";
@@ -22,6 +24,8 @@ export function AppRoutes() {
           <Route index element={<ExplorePage />} />
           <Route path="peaks" element={<PeaksPage />} />
           <Route path="peaks/:slug" element={<PeakDetailPage />} />
+          <Route path="crags" element={<CragsPage />} />
+          <Route path="places/:slug" element={<PlaceDetailPage />} />
           <Route path="lists" element={<ListsPage />} />
           <Route path="lists/:slug" element={<ListDetailPage />} />
           <Route path="log" element={<LogPage />} />

@@ -42,7 +42,7 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 | **Settings** | Passkey account, display name, units, sync status, local-record import, export and account deletion. |
 | **Accounts** | WebAuthn passkeys plus a one-time recovery key; D1-backed profiles, revisioned records and sessions. |
 
-Release checks: `npm test` (142 tests at this phase; 153 after the catalogue wiring) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
+Release checks: `npm test` (142 tests at this phase; 157 after the catalogue and crag/place pilot) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
 
 ## Product rules
 
@@ -107,7 +107,7 @@ No analytics collection is configured. The next validation round should answer:
 
 ## Not now
 
-Global atlas ingestion, non-summit catalogue records, lists beyond the twenty-three published here, public profiles, social features, routes or conditions, photos, GPX, offline maps, custom-list building, paid tiers, native apps and the full badge backlog.
+Global atlas ingestion, a global non-summit catalogue beyond the first 46-place crag pilot, lists beyond the twenty-three published here, public profiles, social features, routes or conditions, photos, GPX, offline maps, custom-list building, paid tiers, native apps and the full badge backlog.
 
 These are not rejected forever. They are deferred until the current record is validated.
 

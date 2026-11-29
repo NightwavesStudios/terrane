@@ -13,6 +13,7 @@ interface NavItem {
 const items: NavItem[] = [
   { to: "/", label: "Explore", icon: "compass" },
   { to: "/peaks", label: "Peaks", icon: "peak" },
+  { to: "/crags", label: "Crags", icon: "crag" },
   { to: "/lists", label: "Lists", icon: "list" },
   { to: "/progress", label: "Progress", icon: "progress" },
 ];
@@ -32,7 +33,7 @@ export default function PrimaryNav() {
   const { pathname } = useLocation();
   const accountHref = profile ? "/settings" : "/signin?mode=signin";
   const onSignIn = pathname === "/signin";
-  const showLogCta = !/^\/(log|signin|lists\/|peaks\/)/.test(pathname);
+  const showLogCta = !/^\/(log|signin|lists\/|peaks\/|places\/)/.test(pathname);
 
   return (
     <>
@@ -86,6 +87,10 @@ export default function PrimaryNav() {
         <NavLink to="/peaks" className={linkClass}>
           <Icon name="peak" size={20} />
           <span>Peaks</span>
+        </NavLink>
+        <NavLink to="/crags" className={linkClass}>
+          <Icon name="crag" size={20} />
+          <span>Crags</span>
         </NavLink>
         <NavLink
           to="/log"

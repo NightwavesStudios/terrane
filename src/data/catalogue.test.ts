@@ -10,9 +10,11 @@ import {
   getPlace,
   LISTS,
   PEAKS,
+  PLACES,
   type ListSeed,
 } from "./catalogue";
 import { LIST_SEEDS } from "./lists";
+import { PLACE_SEEDS } from "./places";
 
 const metadata = {
   id: "test-list",
@@ -34,13 +36,17 @@ function seed(peakSlugs: string[], overrides: Partial<ListSeed> = {}): ListSeed 
 const alpha: Peak = { slug: "alpha", name: "Alpha", elevationM: 1000 };
 const beta: Peak = { slug: "beta", name: "Beta", elevationM: 2000 };
 
+function peakPlaces() {
+  return CATALOGUE.places.filter((place) => place.kind === "peak");
+}
+
 describe("generalised catalogue", () => {
   it("projects every peak to one peak place and one summit objective", () => {
-    expect(CATALOGUE.places).toHaveLength(1475);
+    expect(peakPlaces()).toHaveLength(1475);
     expect(CATALOGUE.objectives).toHaveLength(1475);
-    expect(CATALOGUE.places).toHaveLength(PEAKS.length);
+    expect(peakPlaces()).toHaveLength(PEAKS.length);
     expect(CATALOGUE.objectives).toHaveLength(PEAKS.length);
-    for (const place of CATALOGUE.places) expect(place.kind).toBe("peak");
+    for (const place of peakPlaces()) expect(place.kind).toBe("peak");
     for (const objective of CATALOGUE.objectives) {
       expect(objective.kind).toBe("summit");
       expect(objective.placeSlug).toBe(objective.slug);
@@ -50,7 +56,7 @@ describe("generalised catalogue", () => {
 
   it("keeps every peak slug as the place, objective and peak identity", () => {
     const peakSlugs = PEAKS.map((peak) => peak.slug).sort();
-    expect(CATALOGUE.places.map((place) => place.slug).sort()).toEqual(peakSlugs);
+    expect(peakPlaces().map((place) => place.slug).sort()).toEqual(peakSlugs);
     expect(CATALOGUE.objectives.map((objective) => objective.slug).sort()).toEqual(
       peakSlugs,
     );
@@ -104,8 +110,8 @@ describe("generalised catalogue", () => {
     }
   });
 
-  it("does not invent disciplines, licences, verification dates or confidence", () => {
-    for (const place of CATALOGUE.places) expect(place.disciplines).toEqual([]);
+  it("does not invent peak disciplines, licences, verification dates or confidence", () => {
+    for (const place of peakPlaces()) expect(place.disciplines).toEqual([]);
     for (const objective of CATALOGUE.objectives) {
       expect(objective.disciplines).toEqual([]);
       for (const source of objective.sources) {
@@ -115,6 +121,38 @@ describe("generalised catalogue", () => {
         expect(source.confidence).toBeUndefined();
       }
     }
+  });
+
+  it("adds the sourced non-peak places without touching peak identities", () => {
+    expect(PLACES).toHaveLength(PLACE_SEEDS.length);
+    expect(PLACES).toHaveLength(46);
+    expect(PLACES.every((place) => place.kind !== "peak")).toBe(true);
+    expect(getPlace("rumney")?.kind).toBe("crag");
+    expect(getPeak("rumney")).toBeUndefined();
+
+    const peakSlugs = new Set(PEAKS.map((peak) => peak.slug));
+    for (const place of PLACES) {
+      expect(peakSlugs.has(place.slug), place.slug).toBe(false);
+      expect(place.sources.length, place.slug).toBeGreaterThan(0);
+      expect(place.facts?.climbs, place.slug).toBeGreaterThan(0);
+      for (const source of place.sources) {
+        expect(source.sourceUrl).not.toBe("");
+        expect(source.license).toBe("CC0-1.0");
+        expect(source.verifiedAt).toBe("2026-11-29");
+      }
+      if (place.parentSlug) {
+        expect(getPlace(place.parentSlug), place.slug).toBeDefined();
+      }
+    }
+  });
+
+  it("drops a non-peak place whose slug collides with a peak", () => {
+    const catalogue = buildCatalogue(
+      [alpha],
+      [],
+      [{ ...PLACE_SEEDS[0], slug: "alpha" }],
+    );
+    expect(catalogue.places.map((place) => place.slug)).toEqual(["alpha"]);
   });
 
   it("keeps the first peak when a slug is duplicated", () => {
@@ -159,6 +197,6 @@ describe("generalised catalogue", () => {
     expect(one.places).toHaveLength(1);
     expect(one.objectives).toHaveLength(1);
     expect(one.lists).toEqual([]);
-    expect(CATALOGUE.places).toHaveLength(PEAKS.length);
+    expect(peakPlaces()).toHaveLength(PEAKS.length);
   });
 });

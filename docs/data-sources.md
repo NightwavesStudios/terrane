@@ -204,6 +204,27 @@ Both definitions are published. The Bass edition uses Mount Townsend for the Aus
 
 All 14 members are present. Everest and K2 reuse their existing catalogue records and gain this membership; the other twelve are additions. The UIAA list is a mountaineering catalogue, not a finisher award.
 
+## Crag and place pilot
+
+The first non-peak catalogue is 46 sourced places in three regions:
+
+- **New Hampshire** — 18 crags and climbing areas, including Rumney, Pawtuckaway, Cathedral Ledge, Cannon Cliff and the White Mountains sub-regions.
+- **The Gunks, New York** — 11 records: the ridge area, the Trapps, Near Trapps, Peterskill, Millbrook and the bouldering areas.
+- **Red River Gorge, Kentucky** — 17 records: the gorge and its preserves/regions, plus individual walls such as the Chocolate Factory, Motherlode, Emerald City and Military Wall.
+
+| Field | Source |
+|---|---|
+| Area identity, hierarchy and coordinates | [OpenBeta](https://openbeta.io/) area records via the public GraphQL API, retrieved 29 November 2026 |
+| Recorded climb count | OpenBeta `totalClimbs` aggregate |
+| Discipline tags | OpenBeta `aggregate.byDiscipline` counts; a discipline is shown only when its count is above zero |
+| Licence | OpenBeta climbing data is published under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+
+Every crag and place page links the exact OpenBeta area URL it came from. The
+catalogue does not add access notes, facilities, parking, campsites, route
+descriptions or conditions; those need a separate reviewed source. The counts
+are recorded climbs in OpenBeta, not a claim that every route is open or safe.
+Do not treat this layer as a guidebook or a land-access authority.
+
 ## Retired White Mountains discovery pilot
 
 The 47-record non-peak pilot — 29 points, 3 routes and 15 areas — shipped on
@@ -217,7 +238,8 @@ access note or licence. Raw POIs are not rendered on the globe.
 ## Checked dates and limits
 
 - Seed retrieval: November 2026.
-- Twenty-three complete lists, 1,475 unique peaks, 1,764 list memberships. No global peak inventory or non-summit climbing catalogue is included in this build.
+- Twenty-three complete lists, 1,475 unique peaks, 1,764 list memberships. No global peak inventory is included in this build.
+- The crag/place pilot has 46 OpenBeta records in New Hampshire, the Gunks and the Red River Gorge, checked 29 November 2026. It is a first regional layer, not a global climbing catalogue.
 - Climb styles and custom climbs are personal record data, not sourced catalogue facts.
 - No elevation is invented for an unknown field. No peak is added to complete a count.
 - Terrane summaries are its own words; publisher names, editions and links are attributed.

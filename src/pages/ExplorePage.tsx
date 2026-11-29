@@ -2,7 +2,7 @@ import { lazy, Suspense, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
-import { LISTS, PEAKS, getPeak, peakListLabel } from "../data/catalogue";
+import { LISTS, PEAKS, PLACES, getPeak, peakListLabel } from "../data/catalogue";
 import { formatElevation } from "../lib/format";
 import { useRecord } from "../state/RecordContext";
 
@@ -22,13 +22,15 @@ export default function ExplorePage() {
     : `/signin?returnTo=${encodeURIComponent(logTarget)}`;
 
   return (
-    <section className="home" aria-label="Terrane globe and peaks">
+    <section className="home" aria-label="Terrane globe, peaks and crags">
       <Suspense fallback={<div className="globe" aria-hidden="true" />}>
         <Globe
           peaks={PEAKS}
+          places={PLACES}
           units={units}
           onSelect={(slug) => setSelected(slug)}
           onOpenPeak={(slug) => navigate(`/peaks/${slug}`)}
+          onOpenPlace={(slug) => navigate(`/places/${slug}`)}
         />
       </Suspense>
       <div className="globe-veil" aria-hidden="true" />
@@ -39,7 +41,7 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${LISTS.length} lists and ${PEAKS.length} peaks`}
+        aria-label={`${LISTS.length} lists, ${PEAKS.length} peaks and ${PLACES.length} crags`}
       >
         <Link to="/lists">
           <strong>{LISTS.length}</strong> lists
@@ -48,6 +50,10 @@ export default function ExplorePage() {
         <span>
           <strong>{PEAKS.length}</strong> peaks
         </span>
+        <span aria-hidden="true">/</span>
+        <Link to="/crags">
+          <strong>{PLACES.length}</strong> crags
+        </Link>
       </div>
 
       {selectedPeak ? (

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
-import { LISTS } from "../data/catalogue";
+import { LISTS, PLACES } from "../data/catalogue";
 
 export default function DataPage() {
   return (
@@ -171,6 +171,30 @@ export default function DataPage() {
         </section>
 
         <section className="data-card">
+          <p className="eyebrow">Crag &amp; place pilot</p>
+          <h2>{PLACES.length} sourced non-peak places.</h2>
+          <p>
+            The crag index adds crags, boulder areas and climbing regions in
+            New Hampshire, the Gunks and the Red River Gorge. Every record links
+            to its OpenBeta area page and keeps the OpenBeta recorded-climb
+            count and discipline tags. OpenBeta publishes this climbing data
+            under CC0-1.0.
+          </p>
+          <p>
+            These are sourced climbing areas, not a facility layer: no parking,
+            campsites, huts, trailheads or route descriptions are included, and
+            none of these records joins a peak list. The counts are OpenBeta
+            aggregates and describe recorded climbs, not access rights or
+            conditions. Check the land manager before climbing.
+          </p>
+          <div className="form-actions">
+            <Link to="/crags" className="button">
+              Open the crag index
+            </Link>
+          </div>
+        </section>
+
+        <section className="data-card">
           <p className="eyebrow">Current boundary</p>
           <h2>What is not here yet.</h2>
           <p>
@@ -180,10 +204,12 @@ export default function DataPage() {
             state highpoints, the UIAA Alpine 4000ers, the 14
             eight-thousanders, both Seven Summits and both Seven Second
             Summits definitions, the 222 Corbetts, the 89 Donalds, the 214
-            Wainwrights, the 34 Furths and the 231 Grahams. It does not contain
-            a global peak catalogue or a non-summit climbing catalogue. Other
-            regions and climbing venues need the same curation, licensing and
-            provenance before they are published.
+            Wainwrights, the 34 Furths and the 231 Grahams, plus the first{" "}
+            {PLACES.length}-place crag pilot in New Hampshire, the Gunks and the
+            Red River Gorge. It does not contain a global peak catalogue or a
+            global non-summit climbing catalogue. Other regions and climbing
+            venues need the same curation, licensing and provenance before they
+            are published.
           </p>
           <p>
             Your private log can record a climbing style and custom

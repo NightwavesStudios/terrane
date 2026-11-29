@@ -73,6 +73,8 @@ export interface Place {
   /** Empty means unknown, not "no climbing". */
   disciplines: Discipline[];
   summary?: string;
+  /** Sourced, displayable facts such as a recorded climb count. */
+  facts?: Record<string, string | number>;
   sources: Provenance[];
 }
 

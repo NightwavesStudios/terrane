@@ -8,6 +8,7 @@ The globe is the way in; the record is still the through-line.
 
 - **Explore** — the interactive globe, Discover search and all catalogue peaks.
 - **Peaks** — 1,475 unique sourced summits with search, list filters, sorting and detail pages.
+- **Crags** — 46 sourced crags, boulder areas and climbing regions in New Hampshire, the Gunks and the Red River Gorge, with a searchable index, detail pages and a globe layer.
 - **Lists** — the NH 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46, Catskill 3500, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams, each with explicit start, rules, edition and progress.
 - **Progress** — started-list rings, days out, climbing styles, ten launch marks, annual recaps, list completions and JSON/CSV export.
 - **Log** — quick log, history backfill, edit and delete, with a climbing style, custom non-catalogue climbs and date precision preserved.
@@ -65,12 +66,14 @@ Furths add the SMC's 3,000 ft mountains outside Scotland and share four records
 with the Wainwrights; the 231 Grahams share 23 lowland records with the Donalds.
 All five use DoBIH v18.5 facts under CC BY 4.0. The Colorado 58/53/54 prominence
 distinction, the Catskill 2021 revision and each continent variant are stated
-rather than hidden. The sourced catalogue is summit-only: 1,475 peaks, with no
-non-peak catalogue records. Your private log can add a climbing style and
-custom non-catalogue climbs such as boulder problems, crag routes or cave
-trips; those are personal record entries, not sourced facts and not list
-progress. See [docs/data-sources.md](docs/data-sources.md) and the in-app
-`/about/data` page.
+rather than hidden. The peak lists are summit-only: 1,475 peaks. A separate
+first crag/place pilot adds 46 sourced OpenBeta areas in New Hampshire, the
+Gunks and the Red River Gorge, with recorded-climb counts, discipline tags and
+CC0-1.0 provenance; these are places, not peak-list members. Your private log
+can also add a climbing style and custom non-catalogue climbs such as boulder
+problems, crag routes or cave trips; those are personal record entries, not
+sourced facts and not list progress. See [docs/data-sources.md](docs/data-sources.md)
+and the in-app `/about/data` page.
 
 ## Commands
 

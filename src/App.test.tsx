@@ -13,11 +13,12 @@ function renderAt(path: string) {
 }
 
 describe("App", () => {
-  it("renders the five-destination shell and the 1,475-peak index", () => {
+  it("renders the six-destination shell and the 1,475-peak index", () => {
     const html = renderAt("/peaks");
 
     expect(html).toContain("Explore");
     expect(html).toContain("Peaks");
+    expect(html).toContain("Crags");
     expect(html).toContain("Lists");
     expect(html).toContain("Progress");
     expect(html).toContain("1475 unique peaks across 23 complete lists");
@@ -53,10 +54,24 @@ describe("App", () => {
     }
   });
 
-  it("does not publish the retired non-peak pilot", () => {
+  it("publishes the sourced crag pilot and not the retired facility pilot", () => {
     const home = renderAt("/");
+    expect(home).toContain("/crags");
     expect(home).not.toContain("White Mountains");
     expect(home).not.toContain("/places");
+
+    const crags = renderAt("/crags");
+    expect(crags).toContain("Every");
+    expect(crags).toContain("46 of 46 places");
+    expect(crags).toContain("Rumney");
+    expect(crags).toContain("The Gunks");
+    expect(crags).toContain("Red River Gorge");
+
+    const detail = renderAt("/places/rumney");
+    expect(detail).toContain("Rumney");
+    expect(detail).toContain("1,098");
+    expect(detail).toContain("OpenBeta");
+    expect(detail).toContain("CC0-1.0");
 
     const data = renderAt("/about/data");
     expect(data).not.toContain("White Mountains pilot");

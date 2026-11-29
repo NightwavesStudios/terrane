@@ -7,6 +7,7 @@ import type {
 } from "../types/catalogue";
 import type { Peak } from "../types/geography";
 import { LIST_SEEDS, type MountainList } from "./lists";
+import { PLACE_SEEDS } from "./places";
 
 /** A published list as membership input: metadata plus ordered objective slugs. */
 export interface ListSeed extends Omit<MountainList, "peaks"> {
@@ -147,6 +148,7 @@ function listMetadata(seed: ListSeed): Omit<ListSeed, "peakSlugs"> {
 export function buildCatalogue(
   peaks: readonly Peak[],
   lists: readonly ListSeed[] = [],
+  additionalPlaces: readonly Place[] = [],
 ): Catalogue {
   const unique: Peak[] = [];
   const seen = new Set<string>();
@@ -157,11 +159,22 @@ export function buildCatalogue(
     unique.push(peak);
   }
 
-  const places = unique.map(placeFor);
+  const peakPlaces = unique.map(placeFor);
   const objectives = unique.map(objectiveFor);
   const objectiveBySlug = new Map(
     objectives.map((objective) => [objective.slug, objective]),
   );
+
+  /* Non-peak places share the catalogue namespace with peak places. A place
+     whose slug is empty or collides with a peak is dropped rather than
+     shadowing a summit or creating a duplicate route. */
+  const placeSlugs = new Set(peakPlaces.map((place) => place.slug));
+  const extraPlaces: Place[] = [];
+  for (const place of additionalPlaces) {
+    if (!place.slug || placeSlugs.has(place.slug)) continue;
+    placeSlugs.add(place.slug);
+    extraPlaces.push(place);
+  }
 
   const catalogueLists: CatalogueList[] = lists.map((seed) => {
     const objectiveSlugs = resolveObjectiveSlugs(seed.peakSlugs, objectiveBySlug);
@@ -184,12 +197,13 @@ export function buildCatalogue(
     };
   });
 
-  return { places, objectives, lists: catalogueLists };
+  return { places: [...peakPlaces, ...extraPlaces], objectives, lists: catalogueLists };
 }
 
 /** Build the runtime catalogue from the raw publisher-list seeds. */
 export function catalogueFromSeeds(
   seeds: readonly MountainList[],
+  additionalPlaces: readonly Place[] = [],
 ): Catalogue {
   const peaks = buildPeakCatalogue(seeds);
   const lists: ListSeed[] = seeds.map((seed) => {
@@ -201,16 +215,20 @@ export function catalogueFromSeeds(
     };
   });
 
-  return buildCatalogue(peaks, lists);
+  return buildCatalogue(peaks, lists, additionalPlaces);
 }
 
-export const CATALOGUE: Catalogue = catalogueFromSeeds(LIST_SEEDS);
+export const CATALOGUE: Catalogue = catalogueFromSeeds(LIST_SEEDS, PLACE_SEEDS);
 
 /** Peak-shaped projection of the catalogue, kept for existing consumers. */
 export const PEAKS: Peak[] = CATALOGUE.objectives.flatMap((objective) =>
   objective.peak ? [objective.peak] : [],
 );
 export const LISTS: CatalogueList[] = CATALOGUE.lists;
+/** Non-peak places, in seed order, for the crag/place index and map. */
+export const PLACES: Place[] = CATALOGUE.places.filter(
+  (place) => place.kind !== "peak",
+);
 
 export const PEAKS_BY_SLUG = new Map(PEAKS.map((peak) => [peak.slug, peak]));
 export const OBJECTIVE_BY_SLUG = new Map(
