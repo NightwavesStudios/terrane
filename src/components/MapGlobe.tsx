@@ -1,28 +1,81 @@
 import { useEffect, useRef, useState } from "react";
 import {
   AttributionControl,
+  LngLat,
   Map as MapLibreMap,
   NavigationControl,
   setWorkerUrl,
+  type ExpressionSpecification,
   type GeoJSONSource,
   type IControl,
 } from "maplibre-gl";
 import type { Peak } from "../types/geography";
+import type { DiscoveryBounds, DiscoveryPlace } from "../types/discovery";
 import type { Units } from "../lib/format";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import "maplibre-gl/dist/maplibre-gl.css";
 import {
+  boundsCenter,
+  boundsFitZoom,
+  boundsOfPoints,
   clusterDiscoveryZoom,
   peakFocusPadding,
   peakFocusZoom,
+  placeFocusZoom,
   worldZoom,
 } from "../lib/camera";
 import { buildPeakFeatures } from "../map/peakFeatures";
+import { buildPlaceFeatures } from "../map/placeFeatures";
 import { createStyle, peakLabelField } from "../map/style";
 
 setWorkerUrl(maplibreWorkerUrl);
 
 const WORLD: [number, number] = [12, 22];
+
+const PEAK_LAYER_IDS = [
+  "peak-clusters",
+  "peak-cluster-count",
+  "peak-point-halo",
+  "peak-points",
+  "peak-hit",
+  "peak-labels",
+];
+
+const PLACE_LAYER_IDS = [
+  "place-clusters",
+  "place-cluster-count",
+  "place-halo",
+  "place-points",
+  "place-hit",
+  "place-labels",
+];
+
+/** Warm cream for a cluster, then a discovery colour per category. */
+const PLACE_POINT_COLOR = [
+  "match",
+  ["get", "category"],
+  "range",
+  "#8dd6bf",
+  "wilderness",
+  "#6fc9a8",
+  "park",
+  "#a7d9b8",
+  "notch",
+  "#9fb3c8",
+  "lake",
+  "#5ad2de",
+  "waterfall",
+  "#8fe6ee",
+  "ravine",
+  "#b9c7ff",
+  "hut",
+  "#f7eeda",
+  "drive",
+  "#d8a06a",
+  "heritage",
+  "#e2b98c",
+  "#f7eeda",
+] as unknown as ExpressionSpecification;
 
 /**
  * The old camera's height ramp: the wider the view, the more the relief has to
@@ -49,6 +102,149 @@ function terrainExaggeration(zoom: number): number {
 function applyPeakLabelUnits(map: MapLibreMap, units: Units) {
   if (!map.getLayer("peak-labels")) return;
   map.setLayoutProperty("peak-labels", "text-field", peakLabelField(units));
+}
+
+function applyLayerVisibility(
+  map: MapLibreMap,
+  showPeaks: boolean,
+  showPlaces: boolean,
+) {
+  for (const id of PEAK_LAYER_IDS) {
+    if (map.getLayer(id)) {
+      map.setLayoutProperty(id, "visibility", showPeaks ? "visible" : "none");
+    }
+  }
+  for (const id of PLACE_LAYER_IDS) {
+    if (map.getLayer(id)) {
+      map.setLayoutProperty(id, "visibility", showPlaces ? "visible" : "none");
+    }
+  }
+}
+
+interface FitPadding {
+  top: number;
+  right: number;
+  bottom: number;
+  left: number;
+}
+
+/**
+ * Keep a fitted collection clear of the nav, the map-tools stack and the
+ * bottom bar. On a narrow view the tools occupy the top right, so the safe
+ * rectangle starts below them; on a wide screen they only need a right inset.
+ */
+function chromePadding(width: number): FitPadding {
+  if (width <= 900) {
+    return { top: 250, right: 64, bottom: 104, left: 48 };
+  }
+  return { top: 120, right: 300, bottom: 96, left: 56 };
+}
+
+function normalizeLongitude(lon: number): number {
+  return ((((lon + 180) % 360) + 360) % 360) - 180;
+}
+
+/**
+ * Fit a geographic box with MapLibre's own camera maths. Longitudes are
+ * shifted around the box centre first, so a date-line box stays its real
+ * width instead of being read by LngLatBounds as a world-spanning box.
+ */
+function fitCameraForBounds(
+  map: MapLibreMap,
+  bounds: DiscoveryBounds,
+  padding: FitPadding,
+): { center: [number, number]; zoom: number } | null {
+  const centerLon = (bounds.west + bounds.east) / 2;
+  const west = bounds.west - centerLon;
+  const east = bounds.east - centerLon;
+  const camera = map.cameraForBounds(
+    [
+      [west, bounds.south],
+      [east, bounds.north],
+    ],
+    { padding, bearing: 0, pitch: 0 },
+  );
+  if (!camera?.center || typeof camera.zoom !== "number") return null;
+  const cameraCenter = LngLat.convert(camera.center);
+  return {
+    center: [
+      normalizeLongitude(cameraCenter.lng + centerLon),
+      cameraCenter.lat,
+    ],
+    zoom: camera.zoom,
+  };
+}
+
+/**
+ * Read every member of a cluster, not a sample. The current catalogue is
+ * small, but the loop is paged so a larger source cannot silently bring back
+ * the old "too big to fit, dive anyway" behaviour.
+ */
+async function collectClusterLeaves(
+  source: GeoJSONSource,
+  clusterId: number,
+  pointCount: number,
+): Promise<[number, number][]> {
+  const total = Math.max(0, Math.floor(pointCount));
+  if (!total) return [];
+  const pageSize = Math.min(5000, total);
+  const points: [number, number][] = [];
+  let offset = 0;
+
+  while (offset < total) {
+    const batch = await source.getClusterLeaves(
+      clusterId,
+      Math.min(pageSize, total - offset),
+      offset,
+    );
+    if (!batch.length) break;
+    offset += batch.length;
+    for (const leaf of batch) {
+      const coordinates = (
+        leaf.geometry as { coordinates?: [number, number] } | undefined
+      )?.coordinates;
+      if (coordinates) points.push(coordinates);
+    }
+  }
+
+  return points;
+}
+
+/** Frame the whole discovery region below the map chrome. */
+function applyAreaFocus(liveMap: MapLibreMap, bounds: DiscoveryBounds) {
+  const canvas = liveMap.getCanvas();
+  if (!canvas.clientWidth || !canvas.clientHeight) return;
+  const fitted = fitCameraForBounds(
+    liveMap,
+    bounds,
+    chromePadding(canvas.clientWidth),
+  );
+  const fallbackZoom = Math.min(
+    11,
+    boundsFitZoom(bounds, canvas.clientWidth, canvas.clientHeight, 64),
+  );
+  const center = fitted?.center ?? boundsCenter(bounds);
+  const zoom = Math.min(
+    11,
+    Math.max(liveMap.getMinZoom(), (fitted?.zoom ?? fallbackZoom) - 0.05),
+  );
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
+  liveMap.stop();
+  if (reducedMotion) {
+    liveMap.jumpTo({ center, zoom, bearing: 0, pitch: 0 });
+    return;
+  }
+  liveMap.flyTo({
+    center,
+    zoom,
+    bearing: 0,
+    pitch: 0,
+    duration: 1300,
+    curve: 1.2,
+    essential: true,
+  });
 }
 
 /** The old way back to the opening camera. */
@@ -91,23 +287,45 @@ class ResetControl implements IControl {
 
 interface Props {
   peaks?: Peak[];
+  places?: DiscoveryPlace[];
   units?: Units;
+  showPeaks?: boolean;
+  showPlaces?: boolean;
+  focusRequest?: { id: number; bounds: DiscoveryBounds } | null;
   onSelect?: (slug: string) => void;
+  onSelectPlace?: (slug: string) => void;
   onOpenPeak?: (slug: string) => void;
+  onOpenPlace?: (slug: string) => void;
 }
 
 export default function MapGlobe({
   peaks = [],
+  places = [],
   units = "imperial",
+  showPeaks = true,
+  showPlaces = true,
+  focusRequest = null,
   onSelect,
+  onSelectPlace,
   onOpenPeak,
+  onOpenPlace,
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
+  const onSelectPlaceRef = useRef(onSelectPlace);
   const onOpenPeakRef = useRef(onOpenPeak);
+  const onOpenPlaceRef = useRef(onOpenPlace);
   const unitsRef = useRef(units);
   unitsRef.current = units;
+  const showPeaksRef = useRef(showPeaks);
+  showPeaksRef.current = showPeaks;
+  const showPlacesRef = useRef(showPlaces);
+  showPlacesRef.current = showPlaces;
+  const focusRequestRef = useRef(focusRequest);
+  focusRequestRef.current = focusRequest;
+  const appliedFocusIdRef = useRef<number | null>(null);
+  const focusTimerRef = useRef<number | undefined>(undefined);
   const [failed, setFailed] = useState(false);
   const [retryKey, setRetryKey] = useState(0);
 
@@ -116,8 +334,16 @@ export default function MapGlobe({
   }, [onSelect]);
 
   useEffect(() => {
+    onSelectPlaceRef.current = onSelectPlace;
+  }, [onSelectPlace]);
+
+  useEffect(() => {
     onOpenPeakRef.current = onOpenPeak;
   }, [onOpenPeak]);
+
+  useEffect(() => {
+    onOpenPlaceRef.current = onOpenPlace;
+  }, [onOpenPlace]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -130,10 +356,65 @@ export default function MapGlobe({
   }, [units]);
 
   useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap) return;
+    try {
+      applyLayerVisibility(liveMap, showPeaks, showPlaces);
+    } catch {
+      // The load handler applies the current mode once the style is ready.
+    }
+  }, [showPeaks, showPlaces]);
+
+  /**
+   * A deep-linked focus can arrive before the lazy map has a canvas. Retry
+   * briefly until the map and its dimensions exist, then apply the request
+   * once. The load handler also calls this so a request that arrives during
+   * mounting is not lost.
+   */
+  function applyPendingFocus(attempt = 0) {
+    const request = focusRequestRef.current;
+    if (!request) return;
+    if (appliedFocusIdRef.current === request.id) return;
+    const liveMap = mapRef.current;
+    const canvas = liveMap?.getCanvas();
+    if (!liveMap || !canvas?.clientWidth || !canvas.clientHeight) {
+      if (attempt < 60 && focusTimerRef.current === undefined) {
+        focusTimerRef.current = window.setTimeout(() => {
+          focusTimerRef.current = undefined;
+          applyPendingFocus(attempt + 1);
+        }, 100);
+      }
+      return;
+    }
+    applyAreaFocus(liveMap, request.bounds);
+    appliedFocusIdRef.current = request.id;
+  }
+
+  /* Area focus: fit the whole region, not a fixed zoom. */
+  useEffect(() => {
+    if (!focusRequest) return;
+    appliedFocusIdRef.current = null;
+    if (focusTimerRef.current !== undefined) {
+      window.clearTimeout(focusTimerRef.current);
+      focusTimerRef.current = undefined;
+    }
+    applyPendingFocus(0);
+    return () => {
+      if (focusTimerRef.current !== undefined) {
+        window.clearTimeout(focusTimerRef.current);
+        focusTimerRef.current = undefined;
+      }
+    };
+    // applyPendingFocus reads the current refs; the request id is the trigger.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [focusRequest]);
+
+  useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
     const stage = container.closest(".home");
     stage?.removeAttribute("data-map");
+    appliedFocusIdRef.current = null;
     setFailed(false);
 
     let disposed = false;
@@ -149,7 +430,10 @@ export default function MapGlobe({
         type: "geojson",
         data: { type: "FeatureCollection", features },
         cluster: true,
-        clusterMaxZoom: 9,
+        /* Summit-group fits land near 8.5 at narrow width and 9.1 at desktop.
+           Keep the cutoff below both so a fitted dive reveals the summits
+           themselves rather than another cluster ring. */
+        clusterMaxZoom: 7,
         clusterRadius: 34,
       });
 
@@ -262,10 +546,149 @@ export default function MapGlobe({
           "text-opacity": ["interpolate", ["linear"], ["zoom"], 9.5, 0, 10.5, 0.85],
         },
       });
+    }
 
-      function selectPeak(slug: string | undefined, coordinates: [number, number] | undefined) {
+    function addPlaceLayers(liveMap: MapLibreMap) {
+      const features = buildPlaceFeatures(places);
+
+      liveMap.addSource("places", {
+        type: "geojson",
+        data: { type: "FeatureCollection", features },
+        cluster: true,
+                /* The pilot is small enough to show every place once the area focus
+           lands on the region; only the world and multi-state views need a
+           cluster. MapLibre clusters at the tile zoom, so the cutoff sits one
+           level below the area-focus fit. */
+        clusterMaxZoom: 6,
+        clusterRadius: 28,
+      });
+
+      liveMap.addLayer({
+        id: "place-clusters",
+        type: "circle",
+        source: "places",
+        filter: ["has", "point_count"],
+        paint: {
+          "circle-color": [
+            "step",
+            ["get", "point_count"],
+            "#d8a06a",
+            10,
+            "#e7bd8c",
+            40,
+            "#f3d8b4",
+          ],
+          "circle-radius": [
+            "step",
+            ["get", "point_count"],
+            15,
+            10,
+            19,
+            40,
+            23,
+          ],
+          "circle-stroke-width": 1,
+          "circle-stroke-color": "rgba(247, 238, 218, 0.55)",
+          "circle-opacity": 0.94,
+        },
+      });
+
+      liveMap.addLayer({
+        id: "place-cluster-count",
+        type: "symbol",
+        source: "places",
+        filter: ["has", "point_count"],
+        layout: {
+          "text-field": ["get", "point_count_abbreviated"],
+          "text-font": ["Noto Sans Bold"],
+          "text-size": 10,
+          "text-allow-overlap": true,
+        },
+        paint: { "text-color": "#0b0d0f" },
+      });
+
+      liveMap.addLayer({
+        id: "place-halo",
+        type: "circle",
+        source: "places",
+        filter: ["!", ["has", "point_count"]],
+        paint: {
+          "circle-color": "rgba(216, 160, 106, 0.17)",
+          "circle-radius": 12,
+          "circle-blur": 0.45,
+        },
+      });
+
+      liveMap.addLayer({
+        id: "place-points",
+        type: "circle",
+        source: "places",
+        filter: ["!", ["has", "point_count"]],
+        paint: {
+          "circle-color": PLACE_POINT_COLOR,
+          "circle-radius": [
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            6,
+            3.2,
+            11,
+            4.6,
+            14,
+            5.2,
+          ],
+          "circle-stroke-width": 1,
+          "circle-stroke-color": "rgba(5, 7, 12, 0.72)",
+        },
+      });
+
+      liveMap.addLayer({
+        id: "place-hit",
+        type: "circle",
+        source: "places",
+        filter: ["!", ["has", "point_count"]],
+        paint: {
+          "circle-color": "rgba(5, 7, 12, 0.01)",
+          "circle-radius": 18,
+        },
+      });
+
+      liveMap.addLayer({
+        id: "place-labels",
+        type: "symbol",
+        source: "places",
+        filter: ["!", ["has", "point_count"]],
+        minzoom: 9.2,
+        layout: {
+          "text-field": ["get", "name"],
+          "text-font": ["Noto Sans Regular"],
+          "text-size": ["interpolate", ["linear"], ["zoom"], 9.2, 9.5, 14, 11.5],
+          "text-letter-spacing": 0.01,
+          "text-anchor": "top",
+          "text-offset": [0, 0.7],
+          "text-max-width": 9,
+          "text-padding": 6,
+          "text-optional": true,
+        },
+        paint: {
+          "text-color": "#d8eee5",
+          "text-halo-color": "#04070c",
+          "text-halo-width": 1.2,
+          "text-halo-blur": 0.5,
+          "text-opacity": ["interpolate", ["linear"], ["zoom"], 9.2, 0, 10.2, 0.88],
+        },
+      });
+    }
+
+    function addInteractions(liveMap: MapLibreMap) {
+      function selectPeak(
+        slug: string | undefined,
+        coordinates: [number, number] | undefined,
+      ) {
         if (coordinates) {
-          const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          const reducedMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)",
+          ).matches;
           const center: [number, number] = [coordinates[0], coordinates[1]];
           const zoom = peakFocusZoom(liveMap.getZoom());
           const padding = peakFocusPadding(window.innerWidth);
@@ -289,66 +712,180 @@ export default function MapGlobe({
         if (slug) onSelectRef.current?.(slug);
       }
 
+      function selectPlace(
+        slug: string | undefined,
+        coordinates: [number, number] | undefined,
+      ) {
+        if (coordinates) {
+          const reducedMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)",
+          ).matches;
+          const center: [number, number] = [coordinates[0], coordinates[1]];
+          const zoom = placeFocusZoom(liveMap.getZoom());
+          const padding = peakFocusPadding(window.innerWidth);
+          liveMap.stop();
+          if (reducedMotion) {
+            liveMap.jumpTo({ center, zoom });
+          } else {
+            liveMap.flyTo({
+              center,
+              zoom,
+              pitch: 20,
+              bearing: liveMap.getBearing(),
+              padding,
+              curve: 1.2,
+              duration: 850,
+              essential: true,
+            });
+          }
+        }
+
+        if (slug) onSelectPlaceRef.current?.(slug);
+      }
+
       function moveToCluster(
         coordinates: [number, number],
         targetZoom: number,
       ) {
-        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const currentZoom = liveMap.getZoom();
+        const reducedMotion = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
+        /* A world-to-region move gets a longer, more deliberate flight than a
+           short hop between neighbouring clusters. Keep it bounded so the
+           map never turns a dive into an instant jump. */
+        const duration = Math.min(
+          1500,
+          Math.max(750, 650 + Math.abs(targetZoom - currentZoom) * 90),
+        );
         liveMap.stop();
         if (reducedMotion) {
-          liveMap.jumpTo({ center: coordinates, zoom: targetZoom });
+          liveMap.jumpTo({
+            center: coordinates,
+            zoom: targetZoom,
+            bearing: 0,
+            pitch: 0,
+          });
           return;
         }
-        /* `flyTo` turns a flight into an instant jump when its computed
-           duration exceeds `maxDuration`; an explicit duration keeps the
-           discovery dive animated even when it starts at world zoom. */
         liveMap.flyTo({
           center: coordinates,
           zoom: targetZoom,
-          curve: 1.35,
-          duration: 1000,
+          bearing: 0,
+          pitch: 0,
+          curve: 1.3,
+          duration,
           essential: true,
         });
       }
 
+      /**
+       * Fit every member of the clicked group before choosing the dive. The
+       * fit is the ceiling for clusters of any size; only a failed leaf read
+       * falls back, and that fallback is a small move rather than the old
+       * 10.5–13.5 lunge. The animation length then scales with the distance.
+       */
+      async function diveIntoCluster(
+        source: GeoJSONSource,
+        clusterId: number,
+        fallbackCenter: [number, number],
+        pointCount: number,
+      ) {
+        const currentZoom = liveMap.getZoom();
+        let expansionZoom = currentZoom + 1;
+        try {
+          expansionZoom = await source.getClusterExpansionZoom(clusterId);
+        } catch {
+          // The fit below is the real target; expansion only informs the dive.
+        }
+
+        let fitZoom: number | undefined;
+        let center = fallbackCenter;
+        if (pointCount > 0) {
+          try {
+            const points = await collectClusterLeaves(
+              source,
+              clusterId,
+              pointCount,
+            );
+            const bounds = boundsOfPoints(points);
+            if (bounds) {
+              const canvas = liveMap.getCanvas();
+              const fitted = fitCameraForBounds(
+                liveMap,
+                bounds,
+                chromePadding(canvas.clientWidth),
+              );
+              if (fitted) {
+                center = fitted.center;
+                fitZoom = Math.max(
+                  liveMap.getMinZoom(),
+                  fitted.zoom - 0.16,
+                );
+              } else {
+                center = boundsCenter(bounds);
+                fitZoom = boundsFitZoom(
+                  bounds,
+                  canvas.clientWidth,
+                  canvas.clientHeight,
+                  84,
+                );
+              }
+            }
+          } catch {
+            // Keep the clicked centre; clusterDiscoveryZoom still avoids a lunge.
+          }
+        }
+
+        moveToCluster(
+          center,
+          clusterDiscoveryZoom(currentZoom, expansionZoom, fitZoom),
+        );
+      }
+
       liveMap.on("click", (event) => {
-        const cluster = liveMap.queryRenderedFeatures(event.point, {
+        /* Discoveries render above summits, so a discovery cluster wins when
+           the two overlap at world scale. */
+        const placeCluster = liveMap.queryRenderedFeatures(event.point, {
+          layers: ["place-clusters"],
+        })[0];
+        const peakCluster = liveMap.queryRenderedFeatures(event.point, {
           layers: ["peak-clusters"],
         })[0];
+        const cluster = placeCluster ?? peakCluster;
         if (cluster) {
+          const isPlace = cluster.layer?.id === "place-clusters";
+          const source = liveMap.getSource(isPlace ? "places" : "peaks") as
+            | GeoJSONSource
+            | undefined;
           const clusterId = cluster.properties?.cluster_id as number | undefined;
-          const coordinates = (cluster.geometry as { coordinates: [number, number] })
-            .coordinates;
-          const source = liveMap.getSource("peaks") as GeoJSONSource | undefined;
+          const coordinates = (
+            cluster.geometry as { coordinates: [number, number] }
+          ).coordinates;
           if (clusterId === undefined || !source) return;
-          const currentZoom = liveMap.getZoom();
-          void source
-            .getClusterExpansionZoom(clusterId)
-            .then((expansionZoom) => {
-              moveToCluster(
-                coordinates,
-                clusterDiscoveryZoom(currentZoom, expansionZoom),
-              );
-            })
-            .catch(() => {
-              moveToCluster(
-                coordinates,
-                clusterDiscoveryZoom(currentZoom, currentZoom + 1),
-              );
-            });
+          void diveIntoCluster(
+            source,
+            clusterId,
+            coordinates,
+            Number(cluster.properties?.point_count ?? 0),
+          );
           return;
         }
 
         const hits = liveMap.queryRenderedFeatures(event.point, {
-          layers: ["peak-hit"],
+          layers: ["peak-hit", "place-hit"],
         });
         let feature = hits[0];
         for (const candidate of hits.slice(1)) {
           const candidateCoordinates = (
-            candidate.geometry as { coordinates?: [number, number] } | undefined
+            candidate.geometry as
+              | { coordinates?: [number, number] }
+              | undefined
           )?.coordinates;
           const featureCoordinates = (
-            feature?.geometry as { coordinates?: [number, number] } | undefined
+            feature?.geometry as
+              | { coordinates?: [number, number] }
+              | undefined
           )?.coordinates;
           if (!candidateCoordinates || !featureCoordinates) continue;
           const candidatePoint = liveMap.project(candidateCoordinates);
@@ -367,30 +904,59 @@ export default function MapGlobe({
           }
         }
         if (feature) {
-          const coordinates = (feature.geometry as { coordinates?: [number, number] } | undefined)
-            ?.coordinates;
-          selectPeak(feature.properties?.slug as string | undefined, coordinates);
+          const coordinates = (
+            feature.geometry as
+              | { coordinates?: [number, number] }
+              | undefined
+          )?.coordinates;
+          const slug = feature.properties?.slug as string | undefined;
+          if (feature.layer?.id === "place-hit") {
+            selectPlace(slug, coordinates);
+          } else {
+            selectPeak(slug, coordinates);
+          }
           return;
         }
 
         /* A marker wins over its own label inside the forgiving hit area;
            labels still open the full page when clicked away from a marker. */
-        const label = liveMap.queryRenderedFeatures(event.point, {
-          layers: ["peak-labels"],
-        })[0];
+        const label =
+          liveMap.queryRenderedFeatures(event.point, {
+            layers: ["place-labels"],
+          })[0] ??
+          liveMap.queryRenderedFeatures(event.point, {
+            layers: ["peak-labels"],
+          })[0];
         if (!label) return;
         const labelSlug = label.properties?.slug as string | undefined;
+        const labelCoordinates = (
+          label.geometry as
+            | { coordinates?: [number, number] }
+            | undefined
+        )?.coordinates;
+        if (label.layer?.id === "place-labels") {
+          if (labelSlug && onOpenPlaceRef.current) {
+            onOpenPlaceRef.current(labelSlug);
+            return;
+          }
+          selectPlace(labelSlug, labelCoordinates);
+          return;
+        }
         if (labelSlug && onOpenPeakRef.current) {
           onOpenPeakRef.current(labelSlug);
           return;
         }
-        const labelCoordinates = (
-          label.geometry as { coordinates?: [number, number] } | undefined
-        )?.coordinates;
         selectPeak(labelSlug, labelCoordinates);
       });
 
-      for (const layer of ["peak-clusters", "peak-hit", "peak-labels"]) {
+      for (const layer of [
+        "peak-clusters",
+        "place-clusters",
+        "peak-hit",
+        "place-hit",
+        "peak-labels",
+        "place-labels",
+      ]) {
         liveMap.on("mouseenter", layer, () => {
           liveMap.getCanvas().style.cursor = "pointer";
         });
@@ -485,8 +1051,24 @@ export default function MapGlobe({
         applyTerrain(liveMap);
         try {
           addPeakLayers(liveMap);
+          addPlaceLayers(liveMap);
+          applyLayerVisibility(
+            liveMap,
+            showPeaksRef.current,
+            showPlacesRef.current,
+          );
+          addInteractions(liveMap);
         } catch (error) {
-          console.error("Terrane peak layers", error);
+          console.error("Terrane discovery layers", error);
+        }
+        /* A deep link can request the region before this map has finished
+           mounting, so apply the pending focus once the camera is usable. */
+        if (focusRequestRef.current) {
+          try {
+            applyPendingFocus(0);
+          } catch {
+            // The map still opens; the area button remains available.
+          }
         }
         try {
           applyPeakLabelUnits(liveMap, unitsRef.current);
@@ -510,6 +1092,10 @@ export default function MapGlobe({
         disposed = true;
         if (revealTimer !== undefined) window.clearTimeout(revealTimer);
         if (failTimer !== undefined) window.clearTimeout(failTimer);
+        if (focusTimerRef.current !== undefined) {
+          window.clearTimeout(focusTimerRef.current);
+          focusTimerRef.current = undefined;
+        }
         resizeObserver.disconnect();
         if (import.meta.env.DEV) {
           const debugWindow = window as unknown as { __terraneMap?: MapLibreMap };
@@ -526,7 +1112,7 @@ export default function MapGlobe({
         stage?.removeAttribute("data-map");
       };
     }
-  }, [retryKey, peaks]);
+  }, [retryKey, peaks, places]);
 
   return (
     <div className="globe">

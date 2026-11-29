@@ -1,13 +1,13 @@
 # Terrane
 
-A quiet record of mountains: a blue-hour globe, twenty-three complete peak lists,
-a private climbing journal, a passport of marks and a portable archive. The home
-page remains the camera, terrain and a small Discover panel; the record is the
-through-line.
+A quiet record of mountains and the places around them: a blue-hour globe,
+twenty-three complete peak lists, a first discovery region in the White
+Mountains, a private climbing journal, a passport of marks and a portable
+archive. The globe is the way in; the record is still the through-line.
 
 ## Sections
 
-- **Explore** — the interactive globe, Discover search and all catalogue peaks.
+- **Explore** — the interactive globe with summit and discovery layers, White Mountains area focus, Discover search and all catalogue peaks.
 - **Peaks** — 1,475 unique sourced summits with search, list filters, sorting and detail pages.
 - **Lists** — the NH 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46, Catskill 3500, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams, each with explicit start, rules, edition and progress.
 - **Progress** — started-list rings, days out, ten launch marks, annual recaps, list completions and JSON/CSV export.
@@ -66,8 +66,13 @@ Furths add the SMC's 3,000 ft mountains outside Scotland and share four records
 with the Wainwrights; the 231 Grahams share 23 lowland records with the Donalds.
 All five use DoBIH v18.5 facts under CC BY 4.0. The Colorado 58/53/54 prominence
 distinction, the Catskill 2021 revision and each continent variant are stated
-rather than hidden. See
-[docs/data-sources.md](docs/data-sources.md) and the in-app `/about/data` page.
+rather than hidden. The discovery pilot is separate from the peak catalogue: 47
+sourced non-peak places in the White Mountains, with coordinates from Wikidata
+and facts from the AMC, NH State Parks, the US Forest Service and linked
+Wikipedia articles. The raw Terrane POI cells were audited and intentionally not
+used as the discovery catalogue; the audit is in
+[docs/data-sources.md](docs/data-sources.md). See that file and the in-app
+`/about/data` page.
 
 ## Commands
 

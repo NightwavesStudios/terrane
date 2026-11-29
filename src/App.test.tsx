@@ -182,6 +182,27 @@ describe("App", () => {
     expect(sharedPage).toContain("50 U.S. State Highpoints");
   });
 
+  it("renders a White Mountains discovery place and its nearby summits", () => {
+    const html = renderAt("/places/arethusa-falls");
+
+    expect(html).toContain("Arethusa Falls");
+    expect(html).toContain("Waterfall");
+    expect(html).toContain("Crawford Notch State Park");
+    expect(html).toContain("Where this comes from");
+    expect(html).toContain("Summits nearby");
+    expect(html).toContain('href="/peaks/');
+    expect(html).toContain("does not change your peak record");
+  });
+
+  it("puts the White Mountains discovery pilot on the map without replacing peaks", () => {
+    const html = renderAt("/");
+
+    expect(html).toContain("White Mountains");
+    expect(html).toContain("47 places");
+    expect(html).toContain("Discover");
+    expect(html).toContain("1475");
+  });
+
   it("labels peak sources and maps by the peak's list", () => {
     const adk = renderAt("/peaks/mount-marcy");
     expect(adk).toContain("Wikipedia peak article");

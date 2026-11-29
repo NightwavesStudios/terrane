@@ -1,6 +1,6 @@
 # Terrane — Product Plan
 
-- **Status:** current · v4.0 · 28 November 2026
+- **Status:** current · v4.1 · 29 November 2026
 - **Supersedes:** v3.0 and its phased global-atlas roadmap
 - **North star:** people trust Terrane with their real climbing history and return to keep it current.
 
@@ -9,6 +9,8 @@
 A private, list-aware record of mountains. Terrane helps someone who is already pursuing named peak lists consolidate their history, understand their progress, and keep a record worth returning to.
 
 The globe and catalogue are the way in. The record is the product.
+
+The 29 November build opens a second axis: a first curated discovery region in the White Mountains, beside the peak catalogue rather than inside it. It is one region with 47 sourced places, not a global atlas, and it does not change the list or record contracts.
 
 This phase is deliberately not a global peak directory. The previous global-atlas roadmap is retired as a commitment; expansion is a later decision, made only after the current record earns it.
 
@@ -30,7 +32,7 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 
 | Surface | Current state |
 |---|---|
-| **Explore** | Blue-hour MapLibre globe, Discover search and catalogue entry points. |
+| **Explore** | Blue-hour MapLibre globe with summit and discovery layers, White Mountains area focus, Discover search and catalogue entry points. |
 | **Peaks** | 1,475 unique sourced summits across twenty-three complete lists, with search, filters, sorting and detail pages. |
 | **Lists** | NH 48, Colorado 14ers (58 named), Munros (282), Adirondack 46, Catskill 33, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams. Publisher, edition, rules and shared memberships stay visible. |
 | **Log** | Quick log, historical backfill, edit and delete, with day/month/year precision. |
@@ -39,7 +41,7 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 | **Settings** | Passkey account, display name, units, sync status, local-record import, export and account deletion. |
 | **Accounts** | WebAuthn passkeys plus a one-time recovery key; D1-backed profiles, revisioned records and sessions. |
 
-Release checks: `npm test` (116 tests) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
+Release checks: `npm test` (137 tests) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
 
 ## Product rules
 
@@ -104,7 +106,7 @@ The next step is a scope conversation, not a committed roadmap. The questions ar
 2. Give Vercel a real backend, or reduce it to an explicitly static mirror?
 3. Run the real-device passkey and 10-user validation now, or finish more interface work first?
 4. What did the first cohort actually ask for that the current twenty-three lists and record do not provide?
-5. Which expansion is worth earning next: deeper archive tools, another list, or broader discovery?
+5. How far to extend the White Mountains discovery model — another region, trails, or the raw POI facility layer — now that the first region is shipped?
 
 Until those are answered, do not add a new product surface.
 

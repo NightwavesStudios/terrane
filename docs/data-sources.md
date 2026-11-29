@@ -204,10 +204,38 @@ Both definitions are published. The Bass edition uses Mount Townsend for the Aus
 
 All 14 members are present. Everest and K2 reuse their existing catalogue records and gain this membership; the other twelve are additions. The UIAA list is a mountaineering catalogue, not a finisher award.
 
+## White Mountains discovery pilot
+
+The first discovery region is a curated set of 47 non-peak places in the White Mountains of New Hampshire and western Maine. It is deliberately regional; no global POI layer is published.
+
+| Field | Source |
+|---|---|
+| Mountain huts (8) | [Appalachian Mountain Club high huts](https://www.outdoors.org/lodging-camping/huts/) |
+| State parks, Flume Gorge and Echo Lake | [NH State Parks](https://www.nhstateparks.org/find-parks-trails) |
+| White Mountain National Forest | [US Forest Service](https://www.fs.usda.gov/whitemountain) |
+| Waterfalls, lakes, ranges, passes, ravines, scenic roads and heritage | The Wikipedia article linked from each place page |
+| Coordinates | Wikidata (CC0), checked against the linked source |
+| Summaries, access notes and route context | Terrane editorial copy, not copied from the source |
+
+The set covers 8 huts, 7 waterfalls, 6 lakes, 7 mountain ranges, 1 wilderness, 7 parks or reserves, 3 passes, 3 ravines, 3 scenic roads and 2 heritage sites. No summit from the peak catalogue is repeated as a discovery place. All coordinates fall inside the published region bounds used by the map's area-focus control.
+
+### Terrane POI cells audit
+
+The separate Terrane POI cells store was audited before this pilot and was not used as the discovery catalogue.
+
+- The published store advertises `poi/6/{x}/{y}.json`, `trails/6/{x}/{y}.json`, `manifest.json` and `coverage.json`. The point cells are real, but the trail cells are served at z7: the z6 NH trail path returns 404 while `trails/7/38/45.json` returns 200.
+- The z6 point cells carry 13 facility kinds: camp, hut, shelter, water, parking, view, picnic, pass, caravan, toilets, shower, info and trailhead. The manifest's destination categories — lake, waterfall, range, park and the rest — are not present in the published point payload.
+- The 11 cells covering the White Mountains contain 3,509 points, 1,569 distinct normalised names and 21,995 point pairs within 120 m. The same facility often appears from both USFS and RIDB, for example Hastings and Hastings Campground, or Sugarloaf I and Sugarloaf 1 Campground. Much of the remaining density is different facility kinds at one campground.
+- Cell records have no description, access note or per-record licence, only a source id. The point payload is a facility index, not editorial destination data.
+- Trail cells carry a name, class, length and simplified LineString, and can reach about 12 MB per cell. They are not bundled in this build.
+
+Conclusion: the store is a useful future facility and trail layer, but it is not a discovery catalogue. The pilot uses curated records with one named source each; raw POIs are not rendered on the globe.
+
 ## Checked dates and limits
 
 - Seed retrieval: November 2026.
 - Twenty-three complete lists, 1,475 unique peaks, 1,764 list memberships. No global peak inventory is included in this build.
+- The White Mountains discovery pilot has 47 places, checked 29 November 2026. It is one region, not a global place catalogue.
 - No elevation is invented for an unknown field. No peak is added to complete a count.
 - Terrane summaries are its own words; publisher names, editions and links are attributed.
 

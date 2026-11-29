@@ -62,6 +62,8 @@ Signing out deletes the D1 session; it does not delete the record. Delete accoun
 4. Add or update a contract test. A list fail must fail on count, duplicate slug or missing provenance.
 5. Run tests, typecheck and build before shipping.
 
+Discovery places live in `src/data/whiteMountains.ts`, one region per file. Keep one named source per place, re-check that every point falls inside the region bounds, and do not turn raw POI cells into editorial places. The POI audit and current place counts are in `docs/data-sources.md`.
+
 The Catskill list is the current 33-peak roster after the 2021 revision. Do not restore Graham or Doubletop; the four winter repeats are a membership rule, not extra entries.
 
 Colorado and New Hampshire share a peak name (Mount Lincoln), so slugs are globally unique: `mount-lincoln` is New Hampshire and `mount-lincoln-co` is Colorado. Vermont's Mount Wilson uses `mount-wilson-vt` because Colorado already owns `mount-wilson`. Shared New England and Northeast peaks keep one slug and one page; list membership and rank live in `listIds` and `listRanks`, never in duplicate records.
@@ -72,11 +74,12 @@ Settings → Import CSV. Use the in-app template or the format in `docs/data-sou
 
 ## Verification
 
-Last checked 28 November 2026:
+Last checked 29 November 2026:
 
-- `npm test` — 116 tests across 22 files, including every published list route, the shared-membership and map-feature contracts, the camera discovery behaviour, the D1 repository and the passkey account API against Miniflare D1.
+- `npm test` — 137 tests across 24 files, including every published list route, the shared-membership and map-feature contracts, the White Mountains place contract, the place route, the all-member cluster-fit camera behaviour, the D1 repository and the passkey account API against Miniflare D1.
 - `npm run build` — SPA and Worker bundle succeed; the only warning is the existing MapLibre chunk size.
-- Deployed preview browser pass — fresh passkey account at 320 px, empty record, saved NH 48 climb, reload persistence, sign-out, passkey sign-in with the same credential, recovery-key sign-in in a separate context, and account deletion. Layout checks at 320, 390 and 1440 px showed no horizontal overflow; `Discover` and the compact account header remained intact.
+- Discovery pilot — 47 place records validated for count, unique slugs, bounds, non-peak identity, sources and map features. Cluster-fit and area-focus camera math are covered by unit tests.
+- Deployed preview browser pass (28 November, before the discovery pilot) — fresh passkey account at 320 px, empty record, saved NH 48 climb, reload persistence, sign-out, passkey sign-in with the same credential, recovery-key sign-in in a separate context, and account deletion. Layout checks at 320, 390 and 1440 px showed no horizontal overflow; `Discover` and the compact account header remained intact.
 - The WebAuthn browser pass used a software authenticator producing valid attestations and assertions; the server verified them with `@simplewebauthn/server`. This is not a real Face ID/Touch ID hardware test.
 
 Vercel static mirror checked on the same date:
@@ -91,6 +94,7 @@ Not present or not run:
 - The 10-user cohort and retention measurement.
 - A real Face ID/Touch ID/hardware-key pass; the browser pass used a software authenticator.
 - Automated browser tests in the repository; the browser pass was manual/scripted in the Cloud browser.
+- A browser click-through of the new discovery layers, layer toggle, area-focus control and place preview. The data contracts, camera math and production build were checked; the map interaction was not.
 
 ## Recovery
 
