@@ -48,6 +48,8 @@ function sourceLabel(listId: string | undefined): string {
     case "seven-second-summits-bass":
     case "seven-second-summits-messner":
       return "Wikipedia Seven Second Summits article";
+    case "volcanic-seven":
+      return "Wikipedia Volcanic Seven Summits article";
     case "eight-thousanders":
       return "Wikipedia eight-thousanders list";
     default:

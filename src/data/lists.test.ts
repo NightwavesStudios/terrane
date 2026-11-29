@@ -716,6 +716,28 @@ describe("complete list registry", () => {
     }
   });
 
+  it("keeps every list membership unique and resolvable in the catalogue", () => {
+    expect(LISTS).toHaveLength(23);
+    expect(new Set(LISTS.map((list) => list.id)).size).toBe(LISTS.length);
+    expect(new Set(LISTS.map((list) => list.slug)).size).toBe(LISTS.length);
+
+    for (const list of LISTS) {
+      const slugs = list.peaks.map((peak) => peak.slug);
+      expect(new Set(slugs).size, list.id).toBe(list.peaks.length);
+
+      for (const entry of list.peaks) {
+        const record = getPeak(entry.slug);
+        expect(record, `${list.id}:${entry.slug}`).toBeDefined();
+        expect(record?.listIds, `${list.id}:${entry.slug}`).toContain(list.id);
+        if (entry.rank !== undefined) {
+          expect(record?.listRanks?.[list.id], `${list.id}:${entry.slug}`).toBe(
+            entry.rank,
+          );
+        }
+      }
+    }
+  });
+
   it("states the Colorado 58/53/54 rule rather than flattening it", () => {
     expect(CO14ERS_LIST.rules).toContain("58 named");
     expect(CO14ERS_LIST.rules).toContain("53");

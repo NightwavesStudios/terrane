@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter } from "react-router-dom";
 import { AppRoutes } from "./App";
+import { LISTS } from "./data/lists";
 
 function renderAt(path: string) {
   return renderToStaticMarkup(
@@ -47,6 +48,17 @@ describe("App", () => {
     expect(html).toContain("All 48 peaks");
     expect(html).toContain("Not started");
     expect(html).toContain("Mount Tecumseh");
+  });
+
+  it("renders every published list with its complete membership", () => {
+    for (const list of LISTS) {
+      const html = renderAt(`/lists/${list.slug}`);
+      const first = list.peaks[0];
+
+      expect(html, list.id).toContain(list.title);
+      expect(html, list.id).toContain(`All ${list.peaks.length} peaks`);
+      expect(html, list.id).toContain(`/peaks/${first.slug}`);
+    }
   });
 
   it("renders the local-record surface and all list sources", () => {
@@ -159,6 +171,15 @@ describe("App", () => {
 
     const furths = renderAt("/lists/furths");
     expect(furths).toContain('href="/peaks/scafell-pike"');
+
+    const newEngland = renderAt("/lists/new-england-67");
+    const states = renderAt("/lists/state-highpoints");
+    expect(newEngland).toContain('href="/peaks/mount-washington"');
+    expect(states).toContain('href="/peaks/mount-washington"');
+
+    const sharedPage = renderAt("/peaks/mount-washington");
+    expect(sharedPage).toContain("New England 67");
+    expect(sharedPage).toContain("50 U.S. State Highpoints");
   });
 
   it("labels peak sources and maps by the peak's list", () => {
@@ -186,5 +207,8 @@ describe("App", () => {
     expect(wainwright).toContain("Wainwrights");
     expect(wainwright).toContain("Furths");
     expect(wainwright).toContain("DoBIH record");
+
+    const volcanic = renderAt("/peaks/pico-de-orizaba");
+    expect(volcanic).toContain("Wikipedia Volcanic Seven Summits article");
   });
 });
