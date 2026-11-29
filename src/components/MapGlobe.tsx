@@ -15,6 +15,7 @@ import type { Units } from "../lib/format";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import "maplibre-gl/dist/maplibre-gl.css";
 import {
+  areaFocusZoom,
   boundsCenter,
   boundsFitZoom,
   boundsOfPoints,
@@ -130,14 +131,19 @@ interface FitPadding {
 
 /**
  * Keep a fitted collection clear of the nav, the map-tools stack and the
- * bottom bar. On a narrow view the tools occupy the top right, so the safe
- * rectangle starts below them; on a wide screen they only need a right inset.
+ * bottom bar, with equal insets on each axis.
+ *
+ * `cameraForBounds` centres the bounds inside its padded box, but a zoom step
+ * pivots on the canvas centre. An asymmetric box therefore leaves the fitted
+ * centre offset, and the first zoom step slides the wide-side members off the
+ * frame. Equal insets keep the collection centred, so the headroom is real;
+ * the larger side of the chrome sets the inset.
  */
-function chromePadding(width: number): FitPadding {
+function collectionPadding(width: number): FitPadding {
   if (width <= 900) {
-    return { top: 250, right: 64, bottom: 104, left: 48 };
+    return { top: 250, right: 64, bottom: 250, left: 64 };
   }
-  return { top: 120, right: 300, bottom: 96, left: 56 };
+  return { top: 120, right: 300, bottom: 120, left: 300 };
 }
 
 function normalizeLongitude(lon: number): number {
@@ -211,22 +217,28 @@ async function collectClusterLeaves(
 }
 
 /** Frame the whole discovery region below the map chrome. */
-function applyAreaFocus(liveMap: MapLibreMap, bounds: DiscoveryBounds) {
+function applyAreaFocus(
+  liveMap: MapLibreMap,
+  bounds: DiscoveryBounds,
+  memberCount = 0,
+) {
   const canvas = liveMap.getCanvas();
   if (!canvas.clientWidth || !canvas.clientHeight) return;
   const fitted = fitCameraForBounds(
     liveMap,
     bounds,
-    chromePadding(canvas.clientWidth),
+    collectionPadding(canvas.clientWidth),
   );
-  const fallbackZoom = Math.min(
-    11,
-    boundsFitZoom(bounds, canvas.clientWidth, canvas.clientHeight, 64),
+  const fallbackZoom = boundsFitZoom(
+    bounds,
+    canvas.clientWidth,
+    canvas.clientHeight,
+    64,
   );
   const center = fitted?.center ?? boundsCenter(bounds);
-  const zoom = Math.min(
-    11,
-    Math.max(liveMap.getMinZoom(), (fitted?.zoom ?? fallbackZoom) - 0.05),
+  const zoom = Math.max(
+    liveMap.getMinZoom(),
+    areaFocusZoom(fitted?.zoom ?? fallbackZoom, memberCount),
   );
   const reducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)",
@@ -243,6 +255,40 @@ function applyAreaFocus(liveMap: MapLibreMap, bounds: DiscoveryBounds) {
     pitch: 0,
     duration: 1300,
     curve: 1.2,
+    essential: true,
+  });
+}
+
+/**
+ * A place deep link lands where clicking its map point would: the point under
+ * the camera at the same neighbourhood zoom, with room above the preview card
+ * on a narrow screen.
+ */
+function applyPlaceFocus(
+  liveMap: MapLibreMap,
+  place: { lat: number; lon: number },
+) {
+  const canvas = liveMap.getCanvas();
+  if (!canvas.clientWidth || !canvas.clientHeight) return;
+  const center: [number, number] = [place.lon, place.lat];
+  const zoom = placeFocusZoom(liveMap.getZoom());
+  const padding = peakFocusPadding(window.innerWidth);
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
+  liveMap.stop();
+  if (reducedMotion) {
+    liveMap.jumpTo({ center, zoom });
+    return;
+  }
+  liveMap.flyTo({
+    center,
+    zoom,
+    pitch: 12,
+    bearing: liveMap.getBearing(),
+    padding,
+    curve: 1.2,
+    duration: 1200,
     essential: true,
   });
 }
@@ -285,13 +331,18 @@ class ResetControl implements IControl {
   }
 }
 
+/** A deep link's camera request: an area fit or one place. */
+export type MapFocusRequest =
+  | { id: number; bounds: DiscoveryBounds; memberCount?: number }
+  | { id: number; place: { lat: number; lon: number } };
+
 interface Props {
   peaks?: Peak[];
   places?: DiscoveryPlace[];
   units?: Units;
   showPeaks?: boolean;
   showPlaces?: boolean;
-  focusRequest?: { id: number; bounds: DiscoveryBounds } | null;
+  focusRequest?: MapFocusRequest | null;
   onSelect?: (slug: string) => void;
   onSelectPlace?: (slug: string) => void;
   onOpenPeak?: (slug: string) => void;
@@ -386,7 +437,11 @@ export default function MapGlobe({
       }
       return;
     }
-    applyAreaFocus(liveMap, request.bounds);
+    if ("place" in request) {
+      applyPlaceFocus(liveMap, request.place);
+    } else {
+      applyAreaFocus(liveMap, request.bounds, request.memberCount ?? 0);
+    }
     appliedFocusIdRef.current = request.id;
   }
 
@@ -792,13 +847,6 @@ export default function MapGlobe({
         pointCount: number,
       ) {
         const currentZoom = liveMap.getZoom();
-        let expansionZoom = currentZoom + 1;
-        try {
-          expansionZoom = await source.getClusterExpansionZoom(clusterId);
-        } catch {
-          // The fit below is the real target; expansion only informs the dive.
-        }
-
         let fitZoom: number | undefined;
         let center = fallbackCenter;
         if (pointCount > 0) {
@@ -814,14 +862,11 @@ export default function MapGlobe({
               const fitted = fitCameraForBounds(
                 liveMap,
                 bounds,
-                chromePadding(canvas.clientWidth),
+                collectionPadding(canvas.clientWidth),
               );
               if (fitted) {
                 center = fitted.center;
-                fitZoom = Math.max(
-                  liveMap.getMinZoom(),
-                  fitted.zoom - 0.16,
-                );
+                fitZoom = Math.max(liveMap.getMinZoom(), fitted.zoom);
               } else {
                 center = boundsCenter(bounds);
                 fitZoom = boundsFitZoom(
@@ -839,7 +884,7 @@ export default function MapGlobe({
 
         moveToCluster(
           center,
-          clusterDiscoveryZoom(currentZoom, expansionZoom, fitZoom),
+          clusterDiscoveryZoom(currentZoom, fitZoom, pointCount),
         );
       }
 

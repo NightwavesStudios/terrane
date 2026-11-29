@@ -76,9 +76,10 @@ Settings → Import CSV. Use the in-app template or the format in `docs/data-sou
 
 Last checked 29 November 2026:
 
-- `npm test` — 137 tests across 24 files, including every published list route, the shared-membership and map-feature contracts, the White Mountains place contract, the place route, the all-member cluster-fit camera behaviour, the D1 repository and the passkey account API against Miniflare D1.
+- `npm test` — 146 tests across 24 files, including every published list route, the shared-membership and map-feature contracts, the White Mountains place contract, the place route, the all-member cluster-fit camera behaviour, the D1 repository and the passkey account API against Miniflare D1.
 - `npm run build` — SPA and Worker bundle succeed; the only warning is the existing MapLibre chunk size.
 - Discovery pilot — 47 place records validated for count, unique slugs, bounds, non-peak identity, sources and map features. Cluster-fit and area-focus camera math are covered by unit tests.
+- Discovery browser pass (29 November) — all six family focuses at 320, 375 and 1440 px held every member (100%) at landing, +0.5 and +1 zoom inside the safe map frame; cluster taps at 320 and 1440 px landed at fit minus headroom and held every member through +1; place deep links landed at z10.2 at 375 and 1440 px; all seven `/places` tabs filtered correctly with no horizontal overflow at 320 and 375 px.
 - Deployed preview browser pass (28 November, before the discovery pilot) — fresh passkey account at 320 px, empty record, saved NH 48 climb, reload persistence, sign-out, passkey sign-in with the same credential, recovery-key sign-in in a separate context, and account deletion. Layout checks at 320, 390 and 1440 px showed no horizontal overflow; `Discover` and the compact account header remained intact.
 - The WebAuthn browser pass used a software authenticator producing valid attestations and assertions; the server verified them with `@simplewebauthn/server`. This is not a real Face ID/Touch ID hardware test.
 
@@ -94,7 +95,7 @@ Not present or not run:
 - The 10-user cohort and retention measurement.
 - A real Face ID/Touch ID/hardware-key pass; the browser pass used a software authenticator.
 - Automated browser tests in the repository; the browser pass was manual/scripted in the Cloud browser.
-- A browser click-through of the new discovery layers, layer toggle, area-focus control and place preview. The data contracts, camera math and production build were checked; the map interaction was not.
+- A repeatable automated browser suite in the repository; the discovery pass above was scripted in the Cloud browser.
 
 ## Recovery
 

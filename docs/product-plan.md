@@ -33,6 +33,7 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 | Surface | Current state |
 |---|---|
 | **Explore** | Blue-hour MapLibre globe with summit and discovery layers, White Mountains area focus, Discover search and catalogue entry points. |
+| **Places** | 47 sourced White Mountains places, browsable by six families and linked straight to the map. Separate from the peak catalogue and the record. |
 | **Peaks** | 1,475 unique sourced summits across twenty-three complete lists, with search, filters, sorting and detail pages. |
 | **Lists** | NH 48, Colorado 14ers (58 named), Munros (282), Adirondack 46, Catskill 33, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams. Publisher, edition, rules and shared memberships stay visible. |
 | **Log** | Quick log, historical backfill, edit and delete, with day/month/year precision. |
@@ -41,7 +42,7 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 | **Settings** | Passkey account, display name, units, sync status, local-record import, export and account deletion. |
 | **Accounts** | WebAuthn passkeys plus a one-time recovery key; D1-backed profiles, revisioned records and sessions. |
 
-Release checks: `npm test` (137 tests) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
+Release checks: `npm test` (146 tests) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
 
 ## Product rules
 
@@ -52,6 +53,21 @@ Release checks: `npm test` (137 tests) and `npm run build` pass. The deployed pr
 - **Mobile is the primary shell.** The five-item bottom navigation, compact header and full-screen Discover are part of the product, not a fallback.
 - **Truth over completeness.** A missing field stays unknown. A list ships only when membership, source, edition and rules are complete.
 - **No new surface without evidence.** A feature must answer a current goal or a named open gate.
+
+### How discovery tabs are chosen
+
+Place tabs are not hand-picked shortlists. They are the sourced `category`
+field grouped into six families (Stays, Water, Passes & ravines, Drives,
+Heritage, Landscapes), so a tab cannot go stale when a place is added and no
+place can sit in two tabs. A family earns a tab when it has at least two
+records, a distinct reason to go and one named source per record.
+
+"Adventures" is deliberately not a tab yet. It would promise a route, not a
+place: trailhead, distance, time, difficulty and a source for each. The current
+records carry coordinates, access copy and a source but no route metadata, so
+an Adventures tab would be a POI dump with a more active name. It becomes
+eligible when route records exist; until then the type families are the honest
+browse surface.
 
 ## Architecture
 

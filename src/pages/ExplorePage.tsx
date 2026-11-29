@@ -4,14 +4,17 @@ import Discover from "../components/Discover";
 import Icon from "../components/Icon";
 import { LISTS, PEAKS, getPeak, peakListLabel } from "../data/lists";
 import {
+  DISCOVERY_FAMILIES,
   WHITE_MOUNTAINS_PLACES,
   WHITE_MOUNTAINS_REGION,
   categoryLabel,
+  familyBounds,
   getPlace,
+  placesInFamily,
 } from "../data/whiteMountains";
 import { formatElevation } from "../lib/format";
 import { useRecord } from "../state/RecordContext";
-import type { DiscoveryBounds } from "../types/discovery";
+import type { MapFocusRequest } from "../components/MapGlobe";
 
 const Globe = lazy(() => import("../components/MapGlobe"));
 
@@ -28,12 +31,13 @@ type Selection = { kind: "peak" | "place"; slug: string } | null;
 export default function ExplorePage() {
   const [layerMode, setLayerMode] = useState<LayerMode>("all");
   const [selected, setSelected] = useState<Selection>(null);
-  const [focusRequest, setFocusRequest] = useState<{
-    id: number;
-    bounds: DiscoveryBounds;
-  } | null>(null);
+  const [focusRequest, setFocusRequest] = useState<MapFocusRequest | null>(null);
   const [searchParams] = useSearchParams();
   const regionParam = searchParams.get("region");
+  const placeParam = searchParams.get("place");
+  const familyParam = searchParams.get("family");
+  const activeFamily =
+    DISCOVERY_FAMILIES.find((family) => family.id === familyParam) ?? null;
   const navigate = useNavigate();
   const { profile, units } = useRecord();
 
@@ -47,18 +51,48 @@ export default function ExplorePage() {
     : `/signin?returnTo=${encodeURIComponent(logTarget)}`;
 
   useEffect(() => {
+    if (placeParam || activeFamily) return;
     if (regionParam !== WHITE_MOUNTAINS_REGION.slug) return;
     setFocusRequest({
       id: Date.now(),
       bounds: WHITE_MOUNTAINS_REGION.bounds,
+      memberCount: WHITE_MOUNTAINS_PLACES.length,
     });
     setLayerMode("all");
-  }, [regionParam]);
+  }, [regionParam, placeParam, activeFamily]);
+
+  /* A family link from the place index fits that family, not the whole pilot. */
+  useEffect(() => {
+    if (placeParam || !activeFamily) return;
+    const bounds = familyBounds(activeFamily.id);
+    if (!bounds) return;
+    setFocusRequest({
+      id: Date.now(),
+      bounds,
+      memberCount: placesInFamily(activeFamily.id).length,
+    });
+    setLayerMode("places");
+    setSelected(null);
+  }, [activeFamily, placeParam]);
+
+  /* A place link from the index or a place page opens the map on that point. */
+  useEffect(() => {
+    if (!placeParam) return;
+    const place = getPlace(placeParam);
+    if (!place) return;
+    setFocusRequest({
+      id: Date.now(),
+      place: { lat: place.lat, lon: place.lon },
+    });
+    setLayerMode("all");
+    setSelected({ kind: "place", slug: place.slug });
+  }, [placeParam]);
 
   function focusWhiteMountains() {
     setFocusRequest({
       id: Date.now(),
       bounds: WHITE_MOUNTAINS_REGION.bounds,
+      memberCount: WHITE_MOUNTAINS_PLACES.length,
     });
     setLayerMode("all");
     setSelected(null);
@@ -127,9 +161,9 @@ export default function ExplorePage() {
           <strong>{PEAKS.length}</strong> peaks
         </span>
         <span aria-hidden="true">/</span>
-        <span>
+        <Link to="/places">
           <strong>{WHITE_MOUNTAINS_PLACES.length}</strong> places
-        </span>
+        </Link>
       </div>
 
       {selectedPlace ? (

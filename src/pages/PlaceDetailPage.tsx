@@ -6,6 +6,7 @@ import {
   WHITE_MOUNTAINS_PLACES,
   WHITE_MOUNTAINS_REGION,
   categoryLabel,
+  familyForCategory,
   getPlace,
   placesInCategory,
 } from "../data/whiteMountains";
@@ -77,15 +78,18 @@ export default function PlaceDetailPage() {
           </div>
 
           <div className="peak-hero__aside">
-            <span className="place-category">
+            <Link
+              to={`/places?kind=${familyForCategory(place.category).id}`}
+              className="place-category"
+            >
               {categoryLabel(place.category)}
-            </span>
+            </Link>
             <div className="peak-hero__actions">
               <Link
-                to={`/?region=${WHITE_MOUNTAINS_REGION.slug}`}
+                to={`/?place=${place.slug}`}
                 className="button button--bright"
               >
-                <Icon name="compass" size={16} /> Show on globe
+                <Icon name="pin" size={16} /> See on map
               </Link>
             </div>
             <p className="peak-hero__note">

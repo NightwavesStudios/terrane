@@ -264,6 +264,14 @@ export default function Discover() {
                       </Link>
                     ))}
                   </div>
+                  <Link
+                    to="/places"
+                    className="discover-more"
+                    onClick={() => setOpen(false)}
+                  >
+                    All {WHITE_MOUNTAINS_PLACES.length} places{" "}
+                    <span aria-hidden="true">→</span>
+                  </Link>
                   <p className="discover-kicker">Go straight to a list</p>
                   <div className="discover-lists">
                     {LISTS.map((list) => (

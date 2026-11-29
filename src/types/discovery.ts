@@ -18,6 +18,22 @@ export type DiscoveryCategory =
   | "drive"
   | "heritage";
 
+/** A browse tab: a small group of related place types, derived from the data. */
+export type DiscoveryFamilyId =
+  | "stays"
+  | "water"
+  | "passes"
+  | "drives"
+  | "heritage"
+  | "landscapes";
+
+export interface DiscoveryFamily {
+  id: DiscoveryFamilyId;
+  label: string;
+  summary: string;
+  categories: DiscoveryCategory[];
+}
+
 /** The two map layers: area-scale landscapes and point-scale experiences. */
 export type DiscoveryLayer = "landscape" | "experience";
 

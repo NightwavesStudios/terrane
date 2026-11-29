@@ -2,14 +2,18 @@ import { describe, expect, it } from "vitest";
 import { PEAKS } from "./lists";
 import {
   DISCOVERY_CATEGORY_META,
+  DISCOVERY_FAMILIES,
   DISCOVERY_REGIONS,
   WHITE_MOUNTAINS_PLACES,
   WHITE_MOUNTAINS_REGION,
   categoryLabel,
   discoveryLayer,
+  familyBounds,
+  familyForCategory,
   getPlace,
   inRegionBounds,
   placesInCategory,
+  placesInFamily,
   placesInRegion,
 } from "./whiteMountains";
 
@@ -87,6 +91,50 @@ describe("White Mountains discovery pilot", () => {
     expect(placesInCategory("waterfall")).toHaveLength(7);
     for (const category of Object.keys(DISCOVERY_CATEGORY_META)) {
       expect(placesInCategory(category as keyof typeof DISCOVERY_CATEGORY_META).length).toBeGreaterThan(0);
+    }
+  });
+
+  it("groups every place into exactly one browse family", () => {
+    const counts = Object.fromEntries(
+      DISCOVERY_FAMILIES.map((family) => [family.id, placesInFamily(family.id).length]),
+    );
+    expect(counts).toEqual({
+      stays: 8,
+      water: 13,
+      passes: 6,
+      drives: 3,
+      heritage: 2,
+      landscapes: 15,
+    });
+
+    const seen = new Set<string>();
+    for (const family of DISCOVERY_FAMILIES) {
+      for (const place of placesInFamily(family.id)) {
+        expect(seen.has(place.slug), place.slug).toBe(false);
+        seen.add(place.slug);
+      }
+    }
+    expect(seen.size).toBe(WHITE_MOUNTAINS_PLACES.length);
+    expect(familyForCategory("waterfall").id).toBe("water");
+    expect(familyForCategory("park").id).toBe("landscapes");
+    expect(familyForCategory("hut").label).toBe("Stays");
+  });
+
+  it("gives every family tight bounds around its own members", () => {
+    for (const family of DISCOVERY_FAMILIES) {
+      const places = placesInFamily(family.id);
+      const bounds = familyBounds(family.id);
+      expect(bounds, family.id).not.toBeNull();
+      if (!bounds) continue;
+      for (const place of places) {
+        expect(inRegionBounds(place, bounds), `${family.id}/${place.slug}`).toBe(
+          true,
+        );
+      }
+      expect(places.some((place) => place.lon === bounds.west)).toBe(true);
+      expect(places.some((place) => place.lon === bounds.east)).toBe(true);
+      expect(places.some((place) => place.lat === bounds.south)).toBe(true);
+      expect(places.some((place) => place.lat === bounds.north)).toBe(true);
     }
   });
 });

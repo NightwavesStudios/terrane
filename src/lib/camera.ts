@@ -124,30 +124,46 @@ export function boundsFitZoom(
 }
 
 /**
+ * Air left between a fitted collection and the camera, in zoom levels.
+ *
+ * Landing exactly on the fit puts the edge members on the padding line, so
+ * the first zoom step pushes them out. Hold back one full zoom step, plus a
+ * little for dense groups, capped so a large collection still reads as a
+ * collection rather than drifting back out to a region view.
+ */
+export function collectionHeadroom(memberCount: number): number {
+  const counted = 1 + 0.05 * Math.log2(Math.max(1, memberCount));
+  return Math.min(1.2, counted);
+}
+
+/** The zoom for an area fit, held back by the same one-step headroom. */
+export function areaFocusZoom(fitZoom: number, memberCount: number): number {
+  return Math.max(0, fitZoom - collectionHeadroom(memberCount));
+}
+
+/**
  * A cluster click is a discovery gesture, not a lunge.
  *
  * The original camera flew to the cluster's expansion zoom, which often left
  * the group as another cluster. The later camera always dived to 10.5 or more,
- * which revealed the members but pushed wide groups beyond the viewport. This
- * keeps the decisive dive and caps it at the zoom where the whole group fits:
- * the collection arrives on screen, with all of its members visible, instead
- * of either staying collapsed or scattering off the edges.
+ * which revealed the members but pushed wide groups beyond the viewport. The
+ * fit of the actual member bounds is the ceiling; the target is the fit minus
+ * one zoom step of headroom, so the whole collection is on screen and the next
+ * zoom step still keeps it there. Neither a fixed zoom floor nor an expansion
+ * floor is involved: either one puts the edge members back on the frame.
  *
- * There is no size cutoff: the fit is the ceiling for every cluster. If the
- * leaves cannot be read, the click still makes a small, safe move rather than
- * reverting to the old extreme dive.
+ * The camera always advances a little, so a click is never a no-op, but it can
+ * never pass the fit: every member stays inside the padded frame.
  */
 export function clusterDiscoveryZoom(
   currentZoom: number,
-  expansionZoom: number,
   fitZoom?: number,
+  memberCount = 0,
 ): number {
-  const dive = Math.min(
-    13.5,
-    Math.max(10.5, currentZoom + 2.5, expansionZoom + 1.5),
-  );
-  if (fitZoom === undefined) return Math.min(dive, currentZoom + 0.75);
-  return Math.min(dive, fitZoom);
+  if (fitZoom === undefined) return currentZoom + 0.75;
+  const eased = fitZoom - collectionHeadroom(memberCount);
+  const target = Math.max(eased, Math.min(fitZoom, currentZoom + 0.4));
+  return Math.min(fitZoom, Math.max(0, target));
 }
 
 /** Keep a selected peak or place above the mobile preview panel. */

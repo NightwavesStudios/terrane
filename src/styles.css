@@ -1207,6 +1207,12 @@ button:not(:disabled) {
   flex-direction: column;
   align-items: flex-end;
   gap: 8px;
+  /* Only the controls should take taps, not the empty gaps between them. */
+  pointer-events: none;
+}
+
+.map-tools > * {
+  pointer-events: auto;
 }
 
 .search-open {

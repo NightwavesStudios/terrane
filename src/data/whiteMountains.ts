@@ -1,6 +1,8 @@
 import type {
   DiscoveryBounds,
   DiscoveryCategory,
+  DiscoveryFamily,
+  DiscoveryFamilyId,
   DiscoveryLayer,
   DiscoveryPlace,
   DiscoveryRegion,
@@ -49,6 +51,56 @@ export const DISCOVERY_CATEGORY_META: Record<
   drive: { label: "Scenic drive", layer: "experience", color: "#d8a06a" },
   heritage: { label: "Heritage", layer: "experience", color: "#e2b98c" },
 };
+
+/**
+ * Browse families. These are not hand-picked lists: each family is a group of
+ * existing sourced categories, so a place cannot drift between tabs and a new
+ * place joins the right tab by its type alone.
+ */
+export const DISCOVERY_FAMILIES: DiscoveryFamily[] = [
+  {
+    id: "stays",
+    label: "Stays",
+    summary:
+      "Eight AMC huts, from roadside Lonesome Lake to Lakes of the Clouds above treeline.",
+    categories: ["hut"],
+  },
+  {
+    id: "water",
+    label: "Water",
+    summary:
+      "Waterfalls and lakes: roadside plunges, swimming beaches and quiet ponds.",
+    categories: ["waterfall", "lake"],
+  },
+  {
+    id: "passes",
+    label: "Passes & ravines",
+    summary:
+      "The notches that cut the range and the ravines that climb into it.",
+    categories: ["notch", "ravine"],
+  },
+  {
+    id: "drives",
+    label: "Drives",
+    summary:
+      "Scenic byways, a toll road and a cog railway to the summit of Mount Washington.",
+    categories: ["drive"],
+  },
+  {
+    id: "heritage",
+    label: "Heritage",
+    summary:
+      "A grand 1902 hotel and the site of the Old Man of the Mountain.",
+    categories: ["heritage"],
+  },
+  {
+    id: "landscapes",
+    label: "Landscapes",
+    summary:
+      "Ranges, wilderness and protected areas that frame everything else.",
+    categories: ["range", "wilderness", "park"],
+  },
+];
 
 const AMC_HUTS = "https://www.outdoors.org/lodging-camping/huts/";
 
@@ -858,6 +910,36 @@ export function placesInRegion(regionId: string): DiscoveryPlace[] {
 
 export function placesInCategory(category: DiscoveryCategory): DiscoveryPlace[] {
   return WHITE_MOUNTAINS_PLACES.filter((place) => place.category === category);
+}
+
+export function familyForCategory(
+  category: DiscoveryCategory,
+): DiscoveryFamily {
+  const family = DISCOVERY_FAMILIES.find((candidate) =>
+    candidate.categories.includes(category),
+  );
+  if (!family) throw new Error(`No discovery family for ${category}`);
+  return family;
+}
+
+export function placesInFamily(id: DiscoveryFamilyId): DiscoveryPlace[] {
+  const family = DISCOVERY_FAMILIES.find((candidate) => candidate.id === id);
+  if (!family) return [];
+  return WHITE_MOUNTAINS_PLACES.filter((place) =>
+    family.categories.includes(place.category),
+  );
+}
+
+/** Tight bounds around a family's own places, for focusing that collection. */
+export function familyBounds(id: DiscoveryFamilyId): DiscoveryBounds | null {
+  const places = placesInFamily(id);
+  if (!places.length) return null;
+  return {
+    west: Math.min(...places.map((place) => place.lon)),
+    south: Math.min(...places.map((place) => place.lat)),
+    east: Math.max(...places.map((place) => place.lon)),
+    north: Math.max(...places.map((place) => place.lat)),
+  };
 }
 
 /** The White Mountains region used by the pilot; kept as a named export. */

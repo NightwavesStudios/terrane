@@ -192,6 +192,33 @@ describe("App", () => {
     expect(html).toContain("Summits nearby");
     expect(html).toContain('href="/peaks/');
     expect(html).toContain("does not change your peak record");
+    expect(html).toContain("See on map");
+    expect(html).toContain('href="/?place=arethusa-falls"');
+    expect(html).toContain('href="/places?kind=water"');
+  });
+
+  it("browses discovery places by family and jumps to the map", () => {
+    const html = renderAt("/places");
+
+    expect(html).toContain("Beyond the");
+    expect(html).toContain("Arethusa Falls");
+    expect(html).toContain("Lakes of the Clouds Hut");
+    expect(html).toContain("Passes &amp; ravines");
+    expect(html).toContain("Grouped by sourced place type");
+    expect(html).toContain('href="/?place=arethusa-falls"');
+    expect(html).toContain('href="/places/arethusa-falls"');
+    expect(html).toContain('href="/?region=white-mountains"');
+  });
+
+  it("focuses the active family from its filtered place view", () => {
+    const water = renderAt("/places?kind=water");
+    expect(water).toContain("13 places");
+    expect(water).toContain('href="/?family=water"');
+    expect(water).toContain("Focus on the map");
+
+    const heritage = renderAt("/places?kind=heritage");
+    expect(heritage).toContain("2 places");
+    expect(heritage).toContain('href="/?family=heritage"');
   });
 
   it("puts the White Mountains discovery pilot on the map without replacing peaks", () => {
@@ -199,6 +226,7 @@ describe("App", () => {
 
     expect(html).toContain("White Mountains");
     expect(html).toContain("47 places");
+    expect(html).toContain('href="/places"');
     expect(html).toContain("Discover");
     expect(html).toContain("1475");
   });
