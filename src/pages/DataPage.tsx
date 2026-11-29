@@ -1,10 +1,6 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
-import { LISTS } from "../data/lists";
-import {
-  WHITE_MOUNTAINS_PLACES,
-  WHITE_MOUNTAINS_REGION,
-} from "../data/whiteMountains";
+import { LISTS } from "../data/catalogue";
 
 export default function DataPage() {
   return (
@@ -104,91 +100,6 @@ export default function DataPage() {
         </section>
 
         <section className="data-card">
-          <p className="eyebrow">The White Mountains pilot</p>
-          <h2>{WHITE_MOUNTAINS_PLACES.length} places that are not peaks.</h2>
-          <p>
-            The discovery pilot adds the huts, waterfalls, lakes, passes,
-            ravines, scenic roads and historic sites around the White
-            Mountains. It is a curated regional set, not a global POI dump:
-            every place carries a point, a source and a short access note, and
-            no summit from the lists is repeated. Places are separate from the
-            peak catalogue and do not affect list progress or your record.
-          </p>
-          <table className="source-table">
-            <thead>
-              <tr>
-                <th scope="col">Field</th>
-                <th scope="col">Source</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Mountain huts</th>
-                <td data-label="Source">
-                  <a
-                    href="https://www.outdoors.org/lodging-camping/huts/"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    Appalachian Mountain Club
-                  </a>
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">Parks and forest</th>
-                <td data-label="Source">
-                  <a
-                    href="https://www.nhstateparks.org/find-parks-trails"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    NH State Parks
-                  </a>{" "}
-                  and{" "}
-                  <a
-                    href="https://www.fs.usda.gov/whitemountain"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    US Forest Service
-                  </a>
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">
-                  Waterfalls, lakes, ranges, passes, ravines, roads and heritage
-                </th>
-                <td data-label="Source">
-                  Wikipedia articles linked from each place page
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">Coordinates</th>
-                <td data-label="Source">
-                  Wikidata (CC0), checked against the linked source on{" "}
-                  {WHITE_MOUNTAINS_REGION.checked}
-                </td>
-              </tr>
-              <tr>
-                <th scope="row">Summaries and access notes</th>
-                <td data-label="Source">
-                  Terrane editorial copy, not copied from the source
-                </td>
-              </tr>
-            </tbody>
-          </table>
-          <p>
-            The raw Terrane POI cells were audited first. They are real
-            OpenStreetMap, US Forest Service and RIDB records, but they are
-            facility-scale (campgrounds, parking, toilets, shelters), they
-            repeat the same place across sources, and they do not carry the
-            destination categories or editorial access notes a discovery
-            surface needs. The pilot therefore uses curated records with one
-            named source each. Raw POIs are not rendered on the globe.
-          </p>
-        </section>
-
-        <section className="data-card">
           <p className="eyebrow">Peak facts</p>
           <h2>Where the fields come from.</h2>
           <table className="source-table">
@@ -269,10 +180,16 @@ export default function DataPage() {
             state highpoints, the UIAA Alpine 4000ers, the 14
             eight-thousanders, both Seven Summits and both Seven Second
             Summits definitions, the 222 Corbetts, the 89 Donalds, the 214
-            Wainwrights, the 34 Furths             and the 231 Grahams, plus the first sourced discovery region, the
-            White Mountains. It does not contain a global peak catalogue or a
-            global place catalogue. Other regions need the same curation,
-            licensing and provenance before they are published.
+            Wainwrights, the 34 Furths and the 231 Grahams. It does not contain
+            a global peak catalogue or a non-summit climbing catalogue. Other
+            regions and climbing venues need the same curation, licensing and
+            provenance before they are published.
+          </p>
+          <p>
+            Your private log can record a climbing style and custom
+            non-catalogue climbs such as boulder problems, crag routes or cave
+            trips. Those are personal record entries: they do not become sourced
+            catalogue facts and do not change list progress.
           </p>
           <p>
             Signed-in records are stored in Terrane's D1 account database and

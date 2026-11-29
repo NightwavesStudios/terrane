@@ -1,12 +1,10 @@
 import { describe, expect, it } from "vitest";
 import {
-  areaFocusZoom,
   boundsCenter,
   boundsFitZoom,
   boundsOfPoints,
   clusterDiscoveryZoom,
   collectionHeadroom,
-  placeFocusZoom,
 } from "./camera";
 
 describe("collectionHeadroom", () => {
@@ -65,17 +63,6 @@ describe("clusterDiscoveryZoom", () => {
   });
 });
 
-describe("areaFocusZoom", () => {
-  it("leaves a full zoom step of context below the fitted region", () => {
-    expect(areaFocusZoom(8.46, 47)).toBeCloseTo(7.26, 2);
-    expect(areaFocusZoom(8.46, 47) + 1).toBeLessThanOrEqual(8.46);
-  });
-
-  it("never drops below the ground", () => {
-    expect(areaFocusZoom(0.4, 47)).toBe(0);
-  });
-});
-
 describe("boundsOfPoints", () => {
   it("returns null for an empty group", () => {
     expect(boundsOfPoints([])).toBeNull();
@@ -131,13 +118,5 @@ describe("boundsFitZoom", () => {
   it("clamps to the map's practical zoom range", () => {
     const point = { west: -71.4, south: 44.2, east: -71.4, north: 44.2 };
     expect(boundsFitZoom(point, 1000, 700, 50)).toBe(18);
-  });
-});
-
-describe("placeFocusZoom", () => {
-  it("moves in without taking a waterfall to street level", () => {
-    expect(placeFocusZoom(1)).toBe(10.2);
-    expect(placeFocusZoom(10)).toBe(11.1);
-    expect(placeFocusZoom(14)).toBe(12.2);
   });
 });

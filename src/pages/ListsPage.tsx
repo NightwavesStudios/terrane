@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
-import { LISTS } from "../data/lists";
+import { LISTS } from "../data/catalogue";
 import { useRecord } from "../state/RecordContext";
 
 export default function ListsPage() {

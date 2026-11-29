@@ -92,6 +92,37 @@ same,2024-01-15,mount-washington`,
     expect(preview.errors[0].message).toContain("appears twice");
   });
 
+  it("reads a style and defaults legacy files to summit", () => {
+    const styled = parseImportCsv(
+      `date,peak_slug,style
+2024-01-01,mount-washington,scramble`,
+    );
+    expect(styled.errors).toEqual([]);
+    expect(styled.groups[0].style).toBe("scramble");
+
+    const legacy = parseImportCsv(`date,peak_slug
+2024-01-01,mount-washington`);
+    expect(legacy.errors).toEqual([]);
+    expect(legacy.groups[0].style).toBe("summit");
+
+    const unknown = parseImportCsv(
+      `date,peak_slug,style
+2024-01-01,mount-washington,underwater`,
+    );
+    expect(unknown.groups).toHaveLength(0);
+    expect(unknown.errors[0].message).toContain("Unknown style");
+  });
+
+  it("requires one style across a multi-row trip", () => {
+    const preview = parseImportCsv(
+      `trip_id,date,peak_slug,style
+ridge,2024-01-01,mount-washington,scramble
+ridge,2024-01-01,mount-monroe,rock`,
+    );
+    expect(preview.validRows).toBe(1);
+    expect(preview.errors[0].message).toContain("same style");
+  });
+
   it("fails clearly when the header is incomplete", () => {
     expect(parseImportCsv("date,notes\n2024-01-01,hello").errors[0].message).toContain("peak column");
     expect(parseImportCsv("").errors[0].message).toContain("empty");

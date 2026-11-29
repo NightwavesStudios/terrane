@@ -1,16 +1,33 @@
 import { z } from "zod";
-import { LISTS, PEAKS } from "../data/lists";
+import { LISTS, PEAKS } from "../data/catalogue";
 import type { RecordData } from "../types/account";
 
 const LIST_IDS = new Set(LISTS.map((list) => list.id));
 const PEAK_SLUGS = new Set(PEAKS.map((peak) => peak.slug));
 const OUTCOMES = new Set(["summit", "attempt", "traverse"]);
 const PRECISIONS = new Set(["day", "month", "year"]);
+const CLIMB_STYLES = [
+  "summit",
+  "scramble",
+  "mountaineering",
+  "rock",
+  "ice",
+  "mixed",
+  "boulder",
+  "cave",
+] as const;
 const DATE_SHAPE = /^\d{4}-\d{2}-\d{2}$/;
 const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z$/;
 
 const peakSchema = z.object({
   slug: z.string().min(1).max(160),
+  outcome: z.enum(["summit", "attempt", "traverse"]),
+});
+
+const customClimbSchema = z.object({
+  id: z.string().min(1).max(120),
+  name: z.string().min(1).max(160),
+  area: z.string().max(160).optional(),
   outcome: z.enum(["summit", "attempt", "traverse"]),
 });
 
@@ -21,7 +38,9 @@ const tripSchema = z.object({
   precision: z.enum(["day", "month", "year"]),
   source: z.enum(["manual", "backfill"]),
   notes: z.string().max(20_000),
-  peaks: z.array(peakSchema).min(1).max(25),
+  peaks: z.array(peakSchema).max(25),
+  style: z.enum(CLIMB_STYLES).optional(),
+  customClimbs: z.array(customClimbSchema).max(25).optional(),
   createdAt: z.string().regex(ISO),
   updatedAt: z.string().regex(ISO),
 });
@@ -83,6 +102,26 @@ export const recordDataSchema = z
           path: ["trips", index, "date"],
           message: "Year-precision dates must be stored on 1 January.",
         });
+      }
+
+      if (!trip.peaks.length && !(trip.customClimbs?.length ?? 0)) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["trips", index],
+          message: "A trip needs at least one climb.",
+        });
+      }
+
+      const seenCustom = new Set<string>();
+      for (const [climbIndex, climb] of (trip.customClimbs ?? []).entries()) {
+        if (seenCustom.has(climb.id)) {
+          ctx.addIssue({
+            code: "custom",
+            path: ["trips", index, "customClimbs", climbIndex, "id"],
+            message: "Custom climb ids must be unique within a trip.",
+          });
+        }
+        seenCustom.add(climb.id);
       }
 
       const seenPeaks = new Set<string>();

@@ -1,4 +1,4 @@
-import { LISTS } from "../data/lists";
+import { LISTS } from "../data/catalogue";
 import type { ListCompletion, ListStart, Trip } from "../types/record";
 import { listProgress } from "./progress";
 

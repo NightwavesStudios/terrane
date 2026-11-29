@@ -1,16 +1,17 @@
 # Terrane — Product Plan
 
-- **Status:** current · v4.1 · 29 November 2026
+- **Status:** phase record · v4.2 · 29 November 2026
+- **Positioning superseded:** [Product direction](./product-direction.md) (v2.0, 29 November 2026). Terrane is now a global discovery and personal adventure platform for climbing; this file remains the record of the shipped list-and-record phase.
 - **Supersedes:** v3.0 and its phased global-atlas roadmap
 - **North star:** people trust Terrane with their real climbing history and return to keep it current.
 
 ## What Terrane is
 
-A private, list-aware record of mountains. Terrane helps someone who is already pursuing named peak lists consolidate their history, understand their progress, and keep a record worth returning to.
+A private, list-aware record of climbing. Terrane helps someone who is already pursuing named peak lists consolidate their history, understand their progress, and keep a record worth returning to.
 
 The globe and catalogue are the way in. The record is the product.
 
-The 29 November build opens a second axis: a first curated discovery region in the White Mountains, beside the peak catalogue rather than inside it. It is one region with 47 sourced records — 29 places, 3 routes and 15 areas — not a global atlas, and it does not change the list or record contracts.
+The sourced catalogue is summits only. The log is broader: an experience carries a style — summit, scramble, mountaineering, rock, ice, mixed, boulder or cave — and may include custom climbs outside the catalogue. Those are personal record data; they never become sourced facts or list progress.
 
 This phase is deliberately not a global peak directory. The previous global-atlas roadmap is retired as a commitment; expansion is a later decision, made only after the current record earns it.
 
@@ -32,21 +33,20 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 
 | Surface | Current state |
 |---|---|
-| **Explore** | Blue-hour MapLibre globe with summit and discovery layers, White Mountains area focus, Discover search and catalogue entry points. |
-| **Places** | 47 sourced White Mountains records — 29 places, 3 routes and 15 areas — browsable by six families and linked straight to the map. Separate from the peak catalogue and the record. |
+| **Explore** | Blue-hour MapLibre globe with the summit layer, Discover search and catalogue entry points. |
 | **Peaks** | 1,475 unique sourced summits across twenty-three complete lists, with search, filters, sorting and detail pages. |
 | **Lists** | NH 48, Colorado 14ers (58 named), Munros (282), Adirondack 46, Catskill 33, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams. Publisher, edition, rules and shared memberships stay visible. |
-| **Log** | Quick log, historical backfill, edit and delete, with day/month/year precision. |
-| **Progress** | Started-list rings, current-list focus, days out, completions, annual recap, ten launch marks and JSON/CSV export. |
+| **Log** | Quick log, historical backfill, edit and delete, with a climbing style, custom non-catalogue climbs and day/month/year precision. |
+| **Progress** | Started-list rings, current-list focus, days out, climbing styles, completions, annual recap, ten launch marks and JSON/CSV export. |
 | **Import** | Documented CSV import with row-level errors and duplicate merge/keep/skip review. |
 | **Settings** | Passkey account, display name, units, sync status, local-record import, export and account deletion. |
 | **Accounts** | WebAuthn passkeys plus a one-time recovery key; D1-backed profiles, revisioned records and sessions. |
 
-Release checks: `npm test` (151 tests) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
+Release checks: `npm test` (142 tests at this phase; 153 after the catalogue wiring) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
 
 ## Product rules
 
-- **The record comes first.** Discovery should lead to a climb, a list or a record action; it should not become a separate product.
+- **The record comes first.** Every catalogue surface should lead to a climb, a list or a log action; it should not become a separate product.
 - **One primary action per screen.** Secondary actions are quiet. Do not duplicate the same CTA in the header and page body.
 - **Quiet over clever.** The visual identity is the blue-hour globe, the diamond mark, restrained type and generous space. No game layer, feed or points.
 - **Private by default.** No public profiles, location sharing, analytics pixels or third-party tracking. Export and delete remain first-class.
@@ -54,50 +54,17 @@ Release checks: `npm test` (151 tests) and `npm run build` pass. The deployed pr
 - **Truth over completeness.** A missing field stays unknown. A list ships only when membership, source, edition and rules are complete.
 - **No new surface without evidence.** A feature must answer a current goal or a named open gate.
 
-### How discovery tabs are chosen
+### Sourced catalogue, personal log
 
-Place tabs are not hand-picked shortlists. They are the sourced `category`
-field grouped into six families (Stays, Water, Passes & ravines, Drives,
-Heritage, Landscapes), so a tab cannot go stale when a place is added and no
-place can sit in two tabs. A family earns a tab when it has at least two
-records, a distinct reason to go and one named source per record.
+The catalogue is a sourced record of summits. A climb log is personal: the
+style describes what the climber did, and a custom climb names an objective the
+catalogue does not carry. Neither is promoted into the sourced catalogue, and
+neither changes list membership or completion.
 
-"Adventures" is deliberately not a tab yet. It would promise a route, not a
-place: trailhead, distance, time, difficulty and a source for each. The current
-records carry coordinates, access copy and a source but no route metadata, so
-an Adventures tab would be a POI dump with a more active name. It becomes
-eligible when route records exist; until then the type families are the honest
-browse surface.
-
-### What counts as a record
-
-Not every point on a map is a destination, so the pilot publishes three kinds
-and states which one each record is. The kind follows the sourced type and is
-never chosen per record:
-
-- **Place** — one named feature at a point you can walk up to: a hut, waterfall,
-  lake, pass, ravine or historic site. 29 of the 47.
-- **Route** — a linear way through the range: the Kancamagus Highway, the Mount
-  Washington Auto Road, the Cog Railway. 3 of the 47.
-- **Area** — a named landscape or protected area: a range, the Pemigewasset
-  Wilderness, the national forest, a state park or scenic area. 15 of the 47.
-  Areas are labelled as areas and never counted as pins.
-
-The bar for adding anything:
-
-1. A real, named thing at a known location — or a named route or area.
-2. One live source that names it. Wikidata is a coordinate check, never the
-   citation; a dead link is a defect, not a placeholder.
-3. Access copy: how you actually get there, and any fee, season or closure.
-4. No summits. Those belong to the catalogue and the lists.
-5. No filler: not a town, a trailhead, a parking lot, a generic viewpoint, or a
-   second name for a record that already exists.
-
-The 29 November audit applied that bar to the existing 47: six dead citations
-and one coordinate-only citation were replaced with named sources, and two
-records had their geography corrected. No record was added to reach a round
-number. Until the facility store described in `docs/data-sources.md` gains
-per-record descriptions and licences, it stays out of the catalogue.
+A future non-summit catalogue record — a crag, boulder area or cave — needs the
+same bar as every published list: a real named place, one live source, access
+facts, coordinates and an explicit rule for what belongs. Until then the
+catalogue stays summits-only rather than becoming a POI dump.
 
 ## Architecture
 
@@ -140,7 +107,7 @@ No analytics collection is configured. The next validation round should answer:
 
 ## Not now
 
-Global atlas ingestion, lists beyond the twenty-three published here, public profiles, social features, routes or conditions, photos, GPX, offline maps, custom-list building, paid tiers, native apps and the full badge backlog.
+Global atlas ingestion, non-summit catalogue records, lists beyond the twenty-three published here, public profiles, social features, routes or conditions, photos, GPX, offline maps, custom-list building, paid tiers, native apps and the full badge backlog.
 
 These are not rejected forever. They are deferred until the current record is validated.
 
@@ -152,7 +119,7 @@ The next step is a scope conversation, not a committed roadmap. The questions ar
 2. Give Vercel a real backend, or reduce it to an explicitly static mirror?
 3. Run the real-device passkey and 10-user validation now, or finish more interface work first?
 4. What did the first cohort actually ask for that the current twenty-three lists and record do not provide?
-5. How far to extend the White Mountains discovery model — another region, trails, or the raw POI facility layer — now that the first region is shipped?
+5. What sourced climbing content comes next — crags, boulder areas or caves — and under what admission bar?
 
 Until those are answered, do not add a new product surface.
 

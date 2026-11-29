@@ -5,78 +5,29 @@ import {
   Map as MapLibreMap,
   NavigationControl,
   setWorkerUrl,
-  type ExpressionSpecification,
   type GeoJSONSource,
   type IControl,
 } from "maplibre-gl";
 import type { Peak } from "../types/geography";
-import type { DiscoveryBounds, DiscoveryPlace } from "../types/discovery";
 import type { Units } from "../lib/format";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import "maplibre-gl/dist/maplibre-gl.css";
 import {
-  areaFocusZoom,
   boundsCenter,
   boundsFitZoom,
   boundsOfPoints,
   clusterDiscoveryZoom,
   peakFocusPadding,
   peakFocusZoom,
-  placeFocusZoom,
   worldZoom,
+  type GeoBounds,
 } from "../lib/camera";
 import { buildPeakFeatures } from "../map/peakFeatures";
-import { buildPlaceFeatures } from "../map/placeFeatures";
 import { createStyle, peakLabelField } from "../map/style";
 
 setWorkerUrl(maplibreWorkerUrl);
 
 const WORLD: [number, number] = [12, 22];
-
-const PEAK_LAYER_IDS = [
-  "peak-clusters",
-  "peak-cluster-count",
-  "peak-point-halo",
-  "peak-points",
-  "peak-hit",
-  "peak-labels",
-];
-
-const PLACE_LAYER_IDS = [
-  "place-clusters",
-  "place-cluster-count",
-  "place-halo",
-  "place-points",
-  "place-hit",
-  "place-labels",
-];
-
-/** Warm cream for a cluster, then a discovery colour per category. */
-const PLACE_POINT_COLOR = [
-  "match",
-  ["get", "category"],
-  "range",
-  "#8dd6bf",
-  "wilderness",
-  "#6fc9a8",
-  "park",
-  "#a7d9b8",
-  "notch",
-  "#9fb3c8",
-  "lake",
-  "#5ad2de",
-  "waterfall",
-  "#8fe6ee",
-  "ravine",
-  "#b9c7ff",
-  "hut",
-  "#f7eeda",
-  "drive",
-  "#d8a06a",
-  "heritage",
-  "#e2b98c",
-  "#f7eeda",
-] as unknown as ExpressionSpecification;
 
 /**
  * The old camera's height ramp: the wider the view, the more the relief has to
@@ -103,23 +54,6 @@ function terrainExaggeration(zoom: number): number {
 function applyPeakLabelUnits(map: MapLibreMap, units: Units) {
   if (!map.getLayer("peak-labels")) return;
   map.setLayoutProperty("peak-labels", "text-field", peakLabelField(units));
-}
-
-function applyLayerVisibility(
-  map: MapLibreMap,
-  showPeaks: boolean,
-  showPlaces: boolean,
-) {
-  for (const id of PEAK_LAYER_IDS) {
-    if (map.getLayer(id)) {
-      map.setLayoutProperty(id, "visibility", showPeaks ? "visible" : "none");
-    }
-  }
-  for (const id of PLACE_LAYER_IDS) {
-    if (map.getLayer(id)) {
-      map.setLayoutProperty(id, "visibility", showPlaces ? "visible" : "none");
-    }
-  }
 }
 
 interface FitPadding {
@@ -157,7 +91,7 @@ function normalizeLongitude(lon: number): number {
  */
 function fitCameraForBounds(
   map: MapLibreMap,
-  bounds: DiscoveryBounds,
+  bounds: GeoBounds,
   padding: FitPadding,
 ): { center: [number, number]; zoom: number } | null {
   const centerLon = (bounds.west + bounds.east) / 2;
@@ -216,83 +150,6 @@ async function collectClusterLeaves(
   return points;
 }
 
-/** Frame the whole discovery region below the map chrome. */
-function applyAreaFocus(
-  liveMap: MapLibreMap,
-  bounds: DiscoveryBounds,
-  memberCount = 0,
-) {
-  const canvas = liveMap.getCanvas();
-  if (!canvas.clientWidth || !canvas.clientHeight) return;
-  const fitted = fitCameraForBounds(
-    liveMap,
-    bounds,
-    collectionPadding(canvas.clientWidth),
-  );
-  const fallbackZoom = boundsFitZoom(
-    bounds,
-    canvas.clientWidth,
-    canvas.clientHeight,
-    64,
-  );
-  const center = fitted?.center ?? boundsCenter(bounds);
-  const zoom = Math.max(
-    liveMap.getMinZoom(),
-    areaFocusZoom(fitted?.zoom ?? fallbackZoom, memberCount),
-  );
-  const reducedMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)",
-  ).matches;
-  liveMap.stop();
-  if (reducedMotion) {
-    liveMap.jumpTo({ center, zoom, bearing: 0, pitch: 0 });
-    return;
-  }
-  liveMap.flyTo({
-    center,
-    zoom,
-    bearing: 0,
-    pitch: 0,
-    duration: 1300,
-    curve: 1.2,
-    essential: true,
-  });
-}
-
-/**
- * A place deep link lands where clicking its map point would: the point under
- * the camera at the same neighbourhood zoom, with room above the preview card
- * on a narrow screen.
- */
-function applyPlaceFocus(
-  liveMap: MapLibreMap,
-  place: { lat: number; lon: number },
-) {
-  const canvas = liveMap.getCanvas();
-  if (!canvas.clientWidth || !canvas.clientHeight) return;
-  const center: [number, number] = [place.lon, place.lat];
-  const zoom = placeFocusZoom(liveMap.getZoom());
-  const padding = peakFocusPadding(window.innerWidth);
-  const reducedMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)",
-  ).matches;
-  liveMap.stop();
-  if (reducedMotion) {
-    liveMap.jumpTo({ center, zoom });
-    return;
-  }
-  liveMap.flyTo({
-    center,
-    zoom,
-    pitch: 12,
-    bearing: liveMap.getBearing(),
-    padding,
-    curve: 1.2,
-    duration: 1200,
-    essential: true,
-  });
-}
-
 /** The old way back to the opening camera. */
 class ResetControl implements IControl {
   private map: MapLibreMap | null = null;
@@ -331,52 +188,25 @@ class ResetControl implements IControl {
   }
 }
 
-/** A deep link's camera request: an area fit or one place. */
-export type MapFocusRequest =
-  | { id: number; bounds: DiscoveryBounds; memberCount?: number }
-  | { id: number; place: { lat: number; lon: number } };
-
 interface Props {
   peaks?: Peak[];
-  places?: DiscoveryPlace[];
   units?: Units;
-  showPeaks?: boolean;
-  showPlaces?: boolean;
-  focusRequest?: MapFocusRequest | null;
   onSelect?: (slug: string) => void;
-  onSelectPlace?: (slug: string) => void;
   onOpenPeak?: (slug: string) => void;
-  onOpenPlace?: (slug: string) => void;
 }
 
 export default function MapGlobe({
   peaks = [],
-  places = [],
   units = "imperial",
-  showPeaks = true,
-  showPlaces = true,
-  focusRequest = null,
   onSelect,
-  onSelectPlace,
   onOpenPeak,
-  onOpenPlace,
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
-  const onSelectPlaceRef = useRef(onSelectPlace);
   const onOpenPeakRef = useRef(onOpenPeak);
-  const onOpenPlaceRef = useRef(onOpenPlace);
   const unitsRef = useRef(units);
   unitsRef.current = units;
-  const showPeaksRef = useRef(showPeaks);
-  showPeaksRef.current = showPeaks;
-  const showPlacesRef = useRef(showPlaces);
-  showPlacesRef.current = showPlaces;
-  const focusRequestRef = useRef(focusRequest);
-  focusRequestRef.current = focusRequest;
-  const appliedFocusIdRef = useRef<number | null>(null);
-  const focusTimerRef = useRef<number | undefined>(undefined);
   const [failed, setFailed] = useState(false);
   const [retryKey, setRetryKey] = useState(0);
 
@@ -385,16 +215,8 @@ export default function MapGlobe({
   }, [onSelect]);
 
   useEffect(() => {
-    onSelectPlaceRef.current = onSelectPlace;
-  }, [onSelectPlace]);
-
-  useEffect(() => {
     onOpenPeakRef.current = onOpenPeak;
   }, [onOpenPeak]);
-
-  useEffect(() => {
-    onOpenPlaceRef.current = onOpenPlace;
-  }, [onOpenPlace]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -407,69 +229,10 @@ export default function MapGlobe({
   }, [units]);
 
   useEffect(() => {
-    const liveMap = mapRef.current;
-    if (!liveMap) return;
-    try {
-      applyLayerVisibility(liveMap, showPeaks, showPlaces);
-    } catch {
-      // The load handler applies the current mode once the style is ready.
-    }
-  }, [showPeaks, showPlaces]);
-
-  /**
-   * A deep-linked focus can arrive before the lazy map has a canvas. Retry
-   * briefly until the map and its dimensions exist, then apply the request
-   * once. The load handler also calls this so a request that arrives during
-   * mounting is not lost.
-   */
-  function applyPendingFocus(attempt = 0) {
-    const request = focusRequestRef.current;
-    if (!request) return;
-    if (appliedFocusIdRef.current === request.id) return;
-    const liveMap = mapRef.current;
-    const canvas = liveMap?.getCanvas();
-    if (!liveMap || !canvas?.clientWidth || !canvas.clientHeight) {
-      if (attempt < 60 && focusTimerRef.current === undefined) {
-        focusTimerRef.current = window.setTimeout(() => {
-          focusTimerRef.current = undefined;
-          applyPendingFocus(attempt + 1);
-        }, 100);
-      }
-      return;
-    }
-    if ("place" in request) {
-      applyPlaceFocus(liveMap, request.place);
-    } else {
-      applyAreaFocus(liveMap, request.bounds, request.memberCount ?? 0);
-    }
-    appliedFocusIdRef.current = request.id;
-  }
-
-  /* Area focus: fit the whole region, not a fixed zoom. */
-  useEffect(() => {
-    if (!focusRequest) return;
-    appliedFocusIdRef.current = null;
-    if (focusTimerRef.current !== undefined) {
-      window.clearTimeout(focusTimerRef.current);
-      focusTimerRef.current = undefined;
-    }
-    applyPendingFocus(0);
-    return () => {
-      if (focusTimerRef.current !== undefined) {
-        window.clearTimeout(focusTimerRef.current);
-        focusTimerRef.current = undefined;
-      }
-    };
-    // applyPendingFocus reads the current refs; the request id is the trigger.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [focusRequest]);
-
-  useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
     const stage = container.closest(".home");
     stage?.removeAttribute("data-map");
-    appliedFocusIdRef.current = null;
     setFailed(false);
 
     let disposed = false;
@@ -603,138 +366,6 @@ export default function MapGlobe({
       });
     }
 
-    function addPlaceLayers(liveMap: MapLibreMap) {
-      const features = buildPlaceFeatures(places);
-
-      liveMap.addSource("places", {
-        type: "geojson",
-        data: { type: "FeatureCollection", features },
-        cluster: true,
-                /* The pilot is small enough to show every place once the area focus
-           lands on the region; only the world and multi-state views need a
-           cluster. MapLibre clusters at the tile zoom, so the cutoff sits one
-           level below the area-focus fit. */
-        clusterMaxZoom: 6,
-        clusterRadius: 28,
-      });
-
-      liveMap.addLayer({
-        id: "place-clusters",
-        type: "circle",
-        source: "places",
-        filter: ["has", "point_count"],
-        paint: {
-          "circle-color": [
-            "step",
-            ["get", "point_count"],
-            "#d8a06a",
-            10,
-            "#e7bd8c",
-            40,
-            "#f3d8b4",
-          ],
-          "circle-radius": [
-            "step",
-            ["get", "point_count"],
-            15,
-            10,
-            19,
-            40,
-            23,
-          ],
-          "circle-stroke-width": 1,
-          "circle-stroke-color": "rgba(247, 238, 218, 0.55)",
-          "circle-opacity": 0.94,
-        },
-      });
-
-      liveMap.addLayer({
-        id: "place-cluster-count",
-        type: "symbol",
-        source: "places",
-        filter: ["has", "point_count"],
-        layout: {
-          "text-field": ["get", "point_count_abbreviated"],
-          "text-font": ["Noto Sans Bold"],
-          "text-size": 10,
-          "text-allow-overlap": true,
-        },
-        paint: { "text-color": "#0b0d0f" },
-      });
-
-      liveMap.addLayer({
-        id: "place-halo",
-        type: "circle",
-        source: "places",
-        filter: ["!", ["has", "point_count"]],
-        paint: {
-          "circle-color": "rgba(216, 160, 106, 0.17)",
-          "circle-radius": 12,
-          "circle-blur": 0.45,
-        },
-      });
-
-      liveMap.addLayer({
-        id: "place-points",
-        type: "circle",
-        source: "places",
-        filter: ["!", ["has", "point_count"]],
-        paint: {
-          "circle-color": PLACE_POINT_COLOR,
-          "circle-radius": [
-            "interpolate",
-            ["linear"],
-            ["zoom"],
-            6,
-            3.2,
-            11,
-            4.6,
-            14,
-            5.2,
-          ],
-          "circle-stroke-width": 1,
-          "circle-stroke-color": "rgba(5, 7, 12, 0.72)",
-        },
-      });
-
-      liveMap.addLayer({
-        id: "place-hit",
-        type: "circle",
-        source: "places",
-        filter: ["!", ["has", "point_count"]],
-        paint: {
-          "circle-color": "rgba(5, 7, 12, 0.01)",
-          "circle-radius": 18,
-        },
-      });
-
-      liveMap.addLayer({
-        id: "place-labels",
-        type: "symbol",
-        source: "places",
-        filter: ["!", ["has", "point_count"]],
-        minzoom: 9.2,
-        layout: {
-          "text-field": ["get", "name"],
-          "text-font": ["Noto Sans Regular"],
-          "text-size": ["interpolate", ["linear"], ["zoom"], 9.2, 9.5, 14, 11.5],
-          "text-letter-spacing": 0.01,
-          "text-anchor": "top",
-          "text-offset": [0, 0.7],
-          "text-max-width": 9,
-          "text-padding": 6,
-          "text-optional": true,
-        },
-        paint: {
-          "text-color": "#d8eee5",
-          "text-halo-color": "#04070c",
-          "text-halo-width": 1.2,
-          "text-halo-blur": 0.5,
-          "text-opacity": ["interpolate", ["linear"], ["zoom"], 9.2, 0, 10.2, 0.88],
-        },
-      });
-    }
-
     function addInteractions(liveMap: MapLibreMap) {
       function selectPeak(
         slug: string | undefined,
@@ -765,37 +396,6 @@ export default function MapGlobe({
         }
 
         if (slug) onSelectRef.current?.(slug);
-      }
-
-      function selectPlace(
-        slug: string | undefined,
-        coordinates: [number, number] | undefined,
-      ) {
-        if (coordinates) {
-          const reducedMotion = window.matchMedia(
-            "(prefers-reduced-motion: reduce)",
-          ).matches;
-          const center: [number, number] = [coordinates[0], coordinates[1]];
-          const zoom = placeFocusZoom(liveMap.getZoom());
-          const padding = peakFocusPadding(window.innerWidth);
-          liveMap.stop();
-          if (reducedMotion) {
-            liveMap.jumpTo({ center, zoom });
-          } else {
-            liveMap.flyTo({
-              center,
-              zoom,
-              pitch: 20,
-              bearing: liveMap.getBearing(),
-              padding,
-              curve: 1.2,
-              duration: 850,
-              essential: true,
-            });
-          }
-        }
-
-        if (slug) onSelectPlaceRef.current?.(slug);
       }
 
       function moveToCluster(
@@ -889,104 +489,48 @@ export default function MapGlobe({
       }
 
       liveMap.on("click", (event) => {
-        /* Discoveries render above summits, so a discovery cluster wins when
-           the two overlap at world scale. */
-        const placeCluster = liveMap.queryRenderedFeatures(event.point, {
-          layers: ["place-clusters"],
-        })[0];
         const peakCluster = liveMap.queryRenderedFeatures(event.point, {
           layers: ["peak-clusters"],
         })[0];
-        const cluster = placeCluster ?? peakCluster;
-        if (cluster) {
-          const isPlace = cluster.layer?.id === "place-clusters";
-          const source = liveMap.getSource(isPlace ? "places" : "peaks") as
+        if (peakCluster) {
+          const source = liveMap.getSource("peaks") as
             | GeoJSONSource
             | undefined;
-          const clusterId = cluster.properties?.cluster_id as number | undefined;
+          const clusterId = peakCluster.properties?.cluster_id as number | undefined;
           const coordinates = (
-            cluster.geometry as { coordinates: [number, number] }
+            peakCluster.geometry as { coordinates: [number, number] }
           ).coordinates;
           if (clusterId === undefined || !source) return;
           void diveIntoCluster(
             source,
             clusterId,
             coordinates,
-            Number(cluster.properties?.point_count ?? 0),
+            Number(peakCluster.properties?.point_count ?? 0),
           );
           return;
         }
 
-        const hits = liveMap.queryRenderedFeatures(event.point, {
-          layers: ["peak-hit", "place-hit"],
-        });
-        let feature = hits[0];
-        for (const candidate of hits.slice(1)) {
-          const candidateCoordinates = (
-            candidate.geometry as
-              | { coordinates?: [number, number] }
-              | undefined
-          )?.coordinates;
-          const featureCoordinates = (
-            feature?.geometry as
-              | { coordinates?: [number, number] }
-              | undefined
-          )?.coordinates;
-          if (!candidateCoordinates || !featureCoordinates) continue;
-          const candidatePoint = liveMap.project(candidateCoordinates);
-          const featurePoint = liveMap.project(featureCoordinates);
-          if (
-            Math.hypot(
-              candidatePoint.x - event.point.x,
-              candidatePoint.y - event.point.y,
-            ) <
-            Math.hypot(
-              featurePoint.x - event.point.x,
-              featurePoint.y - event.point.y,
-            )
-          ) {
-            feature = candidate;
-          }
-        }
-        if (feature) {
+        const hit = liveMap.queryRenderedFeatures(event.point, {
+          layers: ["peak-hit"],
+        })[0];
+        if (hit) {
           const coordinates = (
-            feature.geometry as
-              | { coordinates?: [number, number] }
-              | undefined
+            hit.geometry as { coordinates?: [number, number] } | undefined
           )?.coordinates;
-          const slug = feature.properties?.slug as string | undefined;
-          if (feature.layer?.id === "place-hit") {
-            selectPlace(slug, coordinates);
-          } else {
-            selectPeak(slug, coordinates);
-          }
+          selectPeak(hit.properties?.slug as string | undefined, coordinates);
           return;
         }
 
         /* A marker wins over its own label inside the forgiving hit area;
            labels still open the full page when clicked away from a marker. */
-        const label =
-          liveMap.queryRenderedFeatures(event.point, {
-            layers: ["place-labels"],
-          })[0] ??
-          liveMap.queryRenderedFeatures(event.point, {
-            layers: ["peak-labels"],
-          })[0];
+        const label = liveMap.queryRenderedFeatures(event.point, {
+          layers: ["peak-labels"],
+        })[0];
         if (!label) return;
         const labelSlug = label.properties?.slug as string | undefined;
         const labelCoordinates = (
-          label.geometry as
-            | { coordinates?: [number, number] }
-            | undefined
+          label.geometry as { coordinates?: [number, number] } | undefined
         )?.coordinates;
-        if (label.layer?.id === "place-labels") {
-          if (labelSlug && onOpenPlaceRef.current) {
-            onOpenPlaceRef.current(labelSlug);
-            return;
-          }
-          selectPlace(labelSlug, labelCoordinates);
-          return;
-        }
         if (labelSlug && onOpenPeakRef.current) {
           onOpenPeakRef.current(labelSlug);
           return;
@@ -994,14 +538,7 @@ export default function MapGlobe({
         selectPeak(labelSlug, labelCoordinates);
       });
 
-      for (const layer of [
-        "peak-clusters",
-        "place-clusters",
-        "peak-hit",
-        "place-hit",
-        "peak-labels",
-        "place-labels",
-      ]) {
+      for (const layer of ["peak-clusters", "peak-hit", "peak-labels"]) {
         liveMap.on("mouseenter", layer, () => {
           liveMap.getCanvas().style.cursor = "pointer";
         });
@@ -1096,24 +633,9 @@ export default function MapGlobe({
         applyTerrain(liveMap);
         try {
           addPeakLayers(liveMap);
-          addPlaceLayers(liveMap);
-          applyLayerVisibility(
-            liveMap,
-            showPeaksRef.current,
-            showPlacesRef.current,
-          );
           addInteractions(liveMap);
         } catch (error) {
-          console.error("Terrane discovery layers", error);
-        }
-        /* A deep link can request the region before this map has finished
-           mounting, so apply the pending focus once the camera is usable. */
-        if (focusRequestRef.current) {
-          try {
-            applyPendingFocus(0);
-          } catch {
-            // The map still opens; the area button remains available.
-          }
+          console.error("Terrane map layers", error);
         }
         try {
           applyPeakLabelUnits(liveMap, unitsRef.current);
@@ -1137,10 +659,6 @@ export default function MapGlobe({
         disposed = true;
         if (revealTimer !== undefined) window.clearTimeout(revealTimer);
         if (failTimer !== undefined) window.clearTimeout(failTimer);
-        if (focusTimerRef.current !== undefined) {
-          window.clearTimeout(focusTimerRef.current);
-          focusTimerRef.current = undefined;
-        }
         resizeObserver.disconnect();
         if (import.meta.env.DEV) {
           const debugWindow = window as unknown as { __terraneMap?: MapLibreMap };
@@ -1157,7 +675,7 @@ export default function MapGlobe({
         stage?.removeAttribute("data-map");
       };
     }
-  }, [retryKey, peaks, places]);
+  }, [retryKey, peaks]);
 
   return (
     <div className="globe">

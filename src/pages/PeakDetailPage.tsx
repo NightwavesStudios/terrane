@@ -1,13 +1,14 @@
 import { Link, useNavigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
+import { climbStyleLabel, tripStyle } from "../data/climbStyles";
 import {
   getListForPeak,
   getPeak,
   PEAKS,
   peakRankInList,
-  type MountainList,
-} from "../data/lists";
+} from "../data/catalogue";
+import type { CatalogueList } from "../types/catalogue";
 import { formatElevation } from "../lib/format";
 import { formatTripDate, getPeakTrips } from "../lib/progress";
 import { PEAK_NAMES, useRecord } from "../state/RecordContext";
@@ -100,7 +101,7 @@ export default function PeakDetailPage() {
       ? `${peak.lat.toFixed(4)}, ${peak.lon.toFixed(4)}`
       : "Unknown";
 
-  function startListFor(list: MountainList) {
+  function startListFor(list: CatalogueList) {
     if (!profile) {
       navigate(
         `/signin?returnTo=${encodeURIComponent(`/lists/${list.slug}?start=1`)}`,
@@ -215,7 +216,7 @@ export default function PeakDetailPage() {
                         </small>
                       </span>
                       <span className="trip-row__outcome">
-                        {trip.peaks[0]?.outcome ?? "summit"}
+                        {climbStyleLabel(tripStyle(trip))}
                       </span>
                     </Link>
                   ))}

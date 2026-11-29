@@ -1,3 +1,4 @@
+import type { MountainListMetadata } from "../types/catalogue";
 import type { Peak } from "../types/geography";
 import { ADK46_LIST, ADK46_PEAKS } from "./adk46";
 import { CALIFORNIA_14ERS_LIST, CALIFORNIA_14ERS_PEAKS } from "./california14ers";
@@ -27,26 +28,16 @@ import { UIAA_4000_LIST } from "./uiaa4000";
 import { VOLCANIC_SEVEN_LIST, VOLCANIC_SEVEN_PEAKS } from "./volcanicSeven";
 import { WAINWRIGHTS_LIST, WAINWRIGHTS_PEAKS } from "./wainwrights";
 
-export interface MountainList {
-  id: string;
-  slug: string;
-  title: string;
-  publisher: string;
-  publisherUrl: string;
-  edition: string;
-  version: string;
-  sourceUrl: string;
-  elevationSourceUrl?: string;
-  license?: string;
-  description: string;
-  rules: string;
-  shortName?: string;
-  region?: string;
-  searchTerms?: string[];
+/**
+ * Raw publisher-list seeds. This file is input data only: it does not build the
+ * peak catalogue, resolve memberships or expose lookups. `src/data/catalogue.ts`
+ * owns the catalogue and derives every runtime view from these seeds.
+ */
+export interface MountainList extends MountainListMetadata {
   peaks: Peak[];
 }
 
-export const LISTS: MountainList[] = [
+export const LIST_SEEDS: MountainList[] = [
   {
     ...NH48_LIST,
     peaks: NH48_PEAKS,
@@ -103,96 +94,3 @@ export const LISTS: MountainList[] = [
   { ...GRAHAMS_LIST, peaks: GRAHAMS_PEAKS },
   { ...VOLCANIC_SEVEN_LIST, peaks: VOLCANIC_SEVEN_PEAKS },
 ];
-
-/**
- * Collapse list entries into one catalogue record per physical summit.
- *
- * The same summit can appear on several publisher lists. Its lists and ranks
- * are memberships, not duplicate peaks: search, logging, the globe and the peak
- * page must all use the same record.
- */
-export function buildPeakCatalogue(lists: MountainList[]): Peak[] {
-  const bySlug = new Map<string, Peak>();
-
-  for (const list of lists) {
-    for (const entry of list.peaks) {
-      const existing = bySlug.get(entry.slug);
-      if (!existing) {
-        bySlug.set(entry.slug, {
-          ...entry,
-          listIds: [...new Set([...(entry.listIds ?? []), list.id])],
-          listRanks:
-            entry.rank === undefined ? undefined : { [list.id]: entry.rank },
-        });
-        continue;
-      }
-
-      existing.listIds = [
-        ...new Set([
-          ...(existing.listIds ?? []),
-          ...(entry.listIds ?? []),
-          list.id,
-        ]),
-      ];
-      if (entry.rank !== undefined) {
-        existing.listRanks = {
-          ...(existing.listRanks ?? {}),
-          [list.id]: entry.rank,
-        };
-      }
-
-      // Keep the first complete fact for shared peaks; fill only what is missing.
-      existing.elevationFt ??= entry.elevationFt;
-      existing.prominenceM ??= entry.prominenceM;
-      existing.prominenceFt ??= entry.prominenceFt;
-      existing.location ??= entry.location;
-      existing.range ??= entry.range;
-      existing.description ??= entry.description;
-      existing.lat ??= entry.lat;
-      existing.lon ??= entry.lon;
-      existing.isHighpoint ??= entry.isHighpoint;
-      existing.sourceUrl ??= entry.sourceUrl;
-      existing.elevationSourceUrl ??= entry.elevationSourceUrl;
-      existing.osmUrl ??= entry.osmUrl;
-    }
-  }
-
-  return [...bySlug.values()];
-}
-
-export const PEAKS: Peak[] = buildPeakCatalogue(LISTS);
-
-export const PEAKS_BY_SLUG = new Map(PEAKS.map((peak) => [peak.slug, peak]));
-export const LIST_BY_ID = new Map(LISTS.map((list) => [list.id, list]));
-export const LIST_BY_SLUG = new Map(LISTS.map((list) => [list.slug, list]));
-
-export function getPeak(slug: string): Peak | undefined {
-  return PEAKS_BY_SLUG.get(slug);
-}
-
-export function getList(slug: string): MountainList | undefined {
-  return LIST_BY_SLUG.get(slug) ?? LIST_BY_ID.get(slug);
-}
-
-export function getListForPeak(peak: Peak): MountainList[] {
-  return (peak.listIds ?? [])
-    .map((id) => LIST_BY_ID.get(id))
-    .filter((list): list is MountainList => Boolean(list));
-}
-
-export function listShortName(list: MountainList): string {
-  return list.shortName ?? list.title;
-}
-
-export function peakRankInList(
-  peak: Peak,
-  listId: string | undefined,
-): number | undefined {
-  return listId ? (peak.listRanks?.[listId] ?? peak.rank) : peak.rank;
-}
-
-export function peakListLabel(peak: Peak): string {
-  return getListForPeak(peak)
-    .map((list) => listShortName(list))
-    .join(" · ");
-}

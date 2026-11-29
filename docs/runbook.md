@@ -62,7 +62,7 @@ Signing out deletes the D1 session; it does not delete the record. Delete accoun
 4. Add or update a contract test. A list fail must fail on count, duplicate slug or missing provenance.
 5. Run tests, typecheck and build before shipping.
 
-Discovery places live in `src/data/whiteMountains.ts`, one region per file. Keep one named source per place, re-check that every point falls inside the region bounds, and do not turn raw POI cells into editorial places. The POI audit and current place counts are in `docs/data-sources.md`.
+A trip may carry an optional `style` and custom non-catalogue climbs. These are additive JSON fields: records written before styles read as summit and need no D1 migration. Custom climbs count in the personal log, never in list progress or sourced catalogue facts.
 
 The Catskill list is the current 33-peak roster after the 2021 revision. Do not restore Graham or Doubletop; the four winter repeats are a membership rule, not extra entries.
 
@@ -70,17 +70,15 @@ Colorado and New Hampshire share a peak name (Mount Lincoln), so slugs are globa
 
 ## CSV import
 
-Settings → Import CSV. Use the in-app template or the format in `docs/data-sources.md`. Review reports bad rows by number. Duplicate rows can merge into the existing trip, stay separate or be skipped; nothing commits until the review action.
+Settings → Import CSV. Use the in-app template or the format in `docs/data-sources.md`; the optional `style` column defaults to summit. Review reports bad rows by number. Duplicate rows can merge into the existing trip, stay separate or be skipped; nothing commits until the review action.
 
 ## Verification
 
 Last checked 29 November 2026:
 
-- `npm test` — 151 tests across 24 files, including every published list route, the shared-membership and map-feature contracts, the White Mountains record contract and its place/route/area kinds, the place route, the all-member cluster-fit camera behaviour, the D1 repository and the passkey account API against Miniflare D1.
+- `npm test` — 153 tests across 25 files, including every published list route, the catalogue projection and page-wiring contracts, the shared-membership and map-feature contracts, the climb-style and custom-climb record contract, the all-member cluster-fit camera behaviour, the D1 repository and the passkey account API against Miniflare D1.
 - `npm run build` — SPA and Worker bundle succeed; the only warning is the existing MapLibre chunk size.
-- Discovery pilot — 47 records (29 places, 3 routes, 15 areas) validated for count, unique slugs and points, bounds, non-peak identity, named sources and map features. Cluster-fit and area-focus camera math are covered by unit tests.
-- Discovery browser pass (29 November) — all six family focuses at 320, 375 and 1440 px held every member (100%) at landing, +0.5 and +1 zoom inside the safe map frame; cluster taps at 320 and 1440 px landed at fit minus headroom and held every member through +1; place deep links landed at z10.2 at 375 and 1440 px; all seven `/places` tabs filtered correctly with no horizontal overflow at 320 and 375 px.
-- Deployed preview browser pass (28 November, before the discovery pilot) — fresh passkey account at 320 px, empty record, saved NH 48 climb, reload persistence, sign-out, passkey sign-in with the same credential, recovery-key sign-in in a separate context, and account deletion. Layout checks at 320, 390 and 1440 px showed no horizontal overflow; `Discover` and the compact account header remained intact.
+- Deployed preview browser pass (28 November) — fresh passkey account at 320 px, empty record, saved NH 48 climb, reload persistence, sign-out, passkey sign-in with the same credential, recovery-key sign-in in a separate context, and account deletion. Layout checks at 320, 390 and 1440 px showed no horizontal overflow; `Discover` and the compact account header remained intact.
 - The WebAuthn browser pass used a software authenticator producing valid attestations and assertions; the server verified them with `@simplewebauthn/server`. This is not a real Face ID/Touch ID hardware test.
 
 Vercel static mirror checked on the same date:
@@ -95,10 +93,9 @@ Not present or not run:
 - The 10-user cohort and retention measurement.
 - A real Face ID/Touch ID/hardware-key pass; the browser pass used a software authenticator.
 - Automated browser tests in the repository; the browser pass was manual/scripted in the Cloud browser.
-- A repeatable automated browser suite in the repository; the discovery pass above was scripted in the Cloud browser.
 
 ## Recovery
 
-The JSON export contains the profile, every list's progress, list starts and every trip with display dates and peak names. Keep it before deleting an account or clearing browser storage. CSV export is one row per trip peak and can be imported back through the documented template.
+The JSON export contains the profile, every list's progress, list starts and every trip with its style, display date and peak names, including custom climbs. Keep it before deleting an account or clearing browser storage. CSV export is one row per catalogue peak and can be imported back through the documented template; custom climbs live in the JSON archive.
 
 If the Worker returns 500s after a deploy, inspect the Sites deployment receipt and the Worker logs. `ensureSchema` creates missing D1 tables on first request; it does not migrate a table that already exists. A schema change needs an explicit D1 migration, not a rename of an existing column.

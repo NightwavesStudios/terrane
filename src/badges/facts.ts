@@ -1,5 +1,5 @@
 import catalogJson from "../../data/badges.json";
-import { getList, getPeak, LISTS } from "../data/lists";
+import { getList, getPeak, LISTS } from "../data/catalogue";
 import { listProgress } from "../lib/progress";
 import type { ListCompletion, ListStart, Profile, Trip } from "../types/record";
 import {

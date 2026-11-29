@@ -2,11 +2,24 @@ import { useState } from "react";
 import { Link, Navigate, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
-import { getList, PEAKS } from "../data/lists";
+import {
+  CLIMB_STYLES,
+  DEFAULT_CLIMB_STYLE,
+  climbStyleSummary,
+  climbSuccessLabel,
+  tripStyle,
+} from "../data/climbStyles";
+import { getList, PEAKS } from "../data/catalogue";
 import { dateForPrecision, dateInputForPrecision } from "../lib/progress";
 import { useRecord } from "../state/RecordContext";
 import type { Peak } from "../types/geography";
-import type { DatePrecision, PeakOutcome, Trip, TripSource } from "../types/record";
+import type {
+  ClimbStyle,
+  DatePrecision,
+  PeakOutcome,
+  Trip,
+  TripSource,
+} from "../types/record";
 
 function today(): string {
   const now = new Date();
@@ -20,18 +33,17 @@ function safeReturnTo(value: string | null): string {
   return "/progress";
 }
 
-const outcomes: { value: PeakOutcome; label: string }[] = [
-  { value: "summit", label: "Summit" },
-  { value: "attempt", label: "Attempt" },
-  { value: "traverse", label: "Traverse" },
-];
-
 interface FormProps {
   editing?: Trip;
   initialPeak?: string;
   mode: TripSource;
   listPeaks: Peak[];
   returnTo: string;
+}
+
+interface DraftCustomClimb {
+  name: string;
+  area: string;
 }
 
 function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps) {
@@ -43,11 +55,23 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
       ? [initialPeak]
       : [];
   });
+  const [customClimbs, setCustomClimbs] = useState<DraftCustomClimb[]>(
+    () =>
+      editing?.customClimbs?.map((climb) => ({
+        name: climb.name,
+        area: climb.area ?? "",
+      })) ?? [],
+  );
+  const [customName, setCustomName] = useState("");
+  const [customArea, setCustomArea] = useState("");
+  const [style, setStyle] = useState<ClimbStyle>(
+    editing ? tripStyle(editing) : DEFAULT_CLIMB_STYLE,
+  );
   const [picker, setPicker] = useState("");
   const [precision, setPrecision] = useState<DatePrecision>(editing?.precision ?? "day");
   const [date, setDate] = useState(editing?.date ?? today());
   const [outcome, setOutcome] = useState<PeakOutcome>(
-    editing?.peaks[0]?.outcome ?? "summit",
+    editing?.peaks[0]?.outcome ?? editing?.customClimbs?.[0]?.outcome ?? "summit",
   );
   const [title, setTitle] = useState(editing?.title ?? "");
   const [notes, setNotes] = useState(editing?.notes ?? "");
@@ -55,6 +79,12 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
   const [error, setError] = useState("");
   const [confirmingDelete, setConfirmingDelete] = useState(false);
   const source: TripSource = editing?.source ?? mode;
+  const selectedCount = selected.length + customClimbs.length;
+  const outcomeOptions: { value: PeakOutcome; label: string }[] = [
+    { value: "summit", label: climbSuccessLabel(style) },
+    { value: "attempt", label: "Attempt" },
+    { value: "traverse", label: "Traverse" },
+  ];
 
   function addPeak(slug: string) {
     if (!slug || selected.includes(slug)) return;
@@ -67,6 +97,32 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
     setSelected((current) => current.filter((item) => item !== slug));
   }
 
+  function addCustomClimb() {
+    const name = customName.trim();
+    const area = customArea.trim();
+    if (!name) {
+      setError("Give the climb a name.");
+      return;
+    }
+    const duplicate = customClimbs.some(
+      (climb) =>
+        climb.name.toLowerCase() === name.toLowerCase() &&
+        climb.area.toLowerCase() === area.toLowerCase(),
+    );
+    if (duplicate) {
+      setError("That climb is already on this trip.");
+      return;
+    }
+    setCustomClimbs((current) => [...current, { name, area }]);
+    setCustomName("");
+    setCustomArea("");
+    setError("");
+  }
+
+  function removeCustomClimb(index: number) {
+    setCustomClimbs((current) => current.filter((_, itemIndex) => itemIndex !== index));
+  }
+
   function buildInput() {
     return {
       title,
@@ -76,12 +132,18 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
       notes,
       peakSlugs: selected,
       outcome,
+      style,
+      customClimbs: customClimbs.map((climb) => ({
+        name: climb.name,
+        area: climb.area || undefined,
+        outcome,
+      })),
     };
   }
 
   function validate(): boolean {
-    if (!selected.length) {
-      setError("Add at least one peak.");
+    if (!selectedCount) {
+      setError("Add at least one climb.");
       return false;
     }
     if (!/^\d{4}/.test(date)) {
@@ -120,10 +182,10 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
       >
         <section className="form-section">
           <div className="form-section__head">
-            <h2>Peak</h2>
-            <span className="form-hint">{selected.length} selected</span>
+            <h2>Climb</h2>
+            <span className="form-hint">{selectedCount} selected</span>
           </div>
-          {selected.length ? (
+          {selected.length || customClimbs.length ? (
             <div className="selected-peaks">
               {selected.map((slug) => {
                 const peak = listPeaks.find((item) => item.slug === slug);
@@ -140,14 +202,27 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
                   </span>
                 );
               })}
+              {customClimbs.map((climb, index) => (
+                <span className="selected-peak" key={`${climb.name}-${index}`}>
+                  {climb.name}
+                  {climb.area ? ` · ${climb.area}` : ""}
+                  <button
+                    type="button"
+                    onClick={() => removeCustomClimb(index)}
+                    aria-label={`Remove ${climb.name}`}
+                  >
+                    ×
+                  </button>
+                </span>
+              ))}
             </div>
           ) : null}
           <label className="form-field">
-            <span>Add a peak</span>
+            <span>Add a summit</span>
             <select
               value={picker}
               onChange={(event) => addPeak(event.target.value)}
-              aria-label="Add a peak"
+              aria-label="Add a summit"
             >
               <option value="">Choose a peak</option>
               {available.map((peak) => (
@@ -157,6 +232,61 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
               ))}
             </select>
           </label>
+
+          <label className="form-field">
+            <span>Style</span>
+            <select
+              value={style}
+              onChange={(event) => setStyle(event.target.value as ClimbStyle)}
+            >
+              {CLIMB_STYLES.map((option) => (
+                <option value={option.id} key={option.id}>
+                  {option.label}
+                </option>
+              ))}
+            </select>
+          </label>
+          <p className="form-hint form-hint--start">{climbStyleSummary(style)}</p>
+
+          <div className="form-custom">
+            <div className="form-section__head">
+              <h3>Another climb</h3>
+              <span className="form-hint">Not in the catalogue</span>
+            </div>
+            <div className="form-grid">
+              <label className="form-field">
+                <span>Climb name</span>
+                <input
+                  value={customName}
+                  onChange={(event) => {
+                    setCustomName(event.target.value);
+                    setError("");
+                  }}
+                  placeholder="A boulder problem or route"
+                />
+              </label>
+              <label className="form-field">
+                <span>
+                  Area <em>optional</em>
+                </span>
+                <input
+                  value={customArea}
+                  onChange={(event) => setCustomArea(event.target.value)}
+                  placeholder="Crag, boulder field or cave"
+                />
+              </label>
+            </div>
+            <div className="form-actions">
+              <button
+                type="button"
+                className="button button--small"
+                onClick={addCustomClimb}
+                disabled={!customName.trim()}
+              >
+                <Icon name="plus" size={14} /> Add another climb
+              </button>
+            </div>
+          </div>
         </section>
 
         <section className="form-section">
@@ -207,7 +337,7 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
           <div className="outcome-field">
             <span>Outcome</span>
             <div className="segmented" role="group" aria-label="Outcome">
-              {outcomes.map((item) => (
+              {outcomeOptions.map((item) => (
                 <button
                   key={item.value}
                   type="button"

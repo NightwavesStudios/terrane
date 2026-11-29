@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter } from "react-router-dom";
 import { AppRoutes } from "./App";
-import { LISTS } from "./data/lists";
+import { getObjective, LISTS } from "./data/catalogue";
 
 function renderAt(path: string) {
   return renderToStaticMarkup(
@@ -28,6 +28,39 @@ describe("App", () => {
     expect(html).toContain("Mount Marcy");
     expect(html).toContain("K2");
     expect(html).toContain("Mont Blanc");
+  });
+
+  it("serves peak pages and list memberships from the generalised catalogue", () => {
+    const list = LISTS.find((candidate) => candidate.id === "nh48");
+    expect(list).toBeDefined();
+
+    const memberships = list!.objectiveSlugs;
+    expect(memberships).toHaveLength(48);
+
+    const first = memberships[0];
+    const objective = getObjective(first);
+    expect(objective?.kind).toBe("summit");
+    expect(objective?.peak).toBeDefined();
+
+    const peakHtml = renderAt(`/peaks/${first}`);
+    expect(peakHtml).toContain(objective!.name);
+    expect(peakHtml).toContain(list!.title);
+
+    const listHtml = renderAt(`/lists/${list!.slug}`);
+    expect(listHtml).toContain(`All ${memberships.length} peaks`);
+    for (const slug of memberships.slice(0, 3)) {
+      expect(listHtml).toContain(`/peaks/${slug}`);
+    }
+  });
+
+  it("does not publish the retired non-peak pilot", () => {
+    const home = renderAt("/");
+    expect(home).not.toContain("White Mountains");
+    expect(home).not.toContain("/places");
+
+    const data = renderAt("/about/data");
+    expect(data).not.toContain("White Mountains pilot");
+    expect(data).not.toContain("47 places");
   });
 
   it("renders the Progress empty state without invented statistics", () => {
@@ -180,75 +213,6 @@ describe("App", () => {
     const sharedPage = renderAt("/peaks/mount-washington");
     expect(sharedPage).toContain("New England 67");
     expect(sharedPage).toContain("50 U.S. State Highpoints");
-  });
-
-  it("renders a White Mountains discovery place and its nearby summits", () => {
-    const html = renderAt("/places/arethusa-falls");
-
-    expect(html).toContain("Arethusa Falls");
-    expect(html).toContain("Waterfall");
-    expect(html).toContain("Crawford Notch State Park");
-    expect(html).toContain("Where this comes from");
-    expect(html).toContain("Summits nearby");
-    expect(html).toContain('href="/peaks/');
-    expect(html).toContain("does not change your peak record");
-    expect(html).toContain("See on map");
-    expect(html).toContain('href="/?place=arethusa-falls"');
-    expect(html).toContain('href="/places?kind=water"');
-  });
-
-  it("browses discovery places by family and jumps to the map", () => {
-    const html = renderAt("/places");
-
-    expect(html).toContain("Beyond the");
-    expect(html).toContain("Arethusa Falls");
-    expect(html).toContain("Lakes of the Clouds Hut");
-    expect(html).toContain("Passes &amp; ravines");
-    expect(html).toContain(
-      "47 sourced records in the White Mountains: 29 places, 3 routes and 15 areas",
-    );
-    expect(html).toContain("Waterfall · Place");
-    expect(html).toContain("Scenic drive · Route");
-    expect(html).toContain("Mountain range · Area");
-    expect(html).toContain('href="/?place=arethusa-falls"');
-    expect(html).toContain('href="/places/arethusa-falls"');
-    expect(html).toContain('href="/?region=white-mountains"');
-  });
-
-  it("labels an area record as an area rather than a place to stand", () => {
-    const area = renderAt("/places/presidential-range");
-    expect(area).toContain("Presidential Range");
-    expect(area).toContain("A landscape or protected area, not a point.");
-    expect(area).toContain(
-      "An area record, not a summit and not a point on the map.",
-    );
-
-    const landscapes = renderAt("/places?kind=landscapes");
-    expect(landscapes).toContain("15 areas");
-
-    const place = renderAt("/places/arethusa-falls");
-    expect(place).toContain("One named feature you can stand at.");
-  });
-
-  it("focuses the active family from its filtered place view", () => {
-    const water = renderAt("/places?kind=water");
-    expect(water).toContain("13 places");
-    expect(water).toContain('href="/?family=water"');
-    expect(water).toContain("Focus on the map");
-
-    const heritage = renderAt("/places?kind=heritage");
-    expect(heritage).toContain("2 places");
-    expect(heritage).toContain('href="/?family=heritage"');
-  });
-
-  it("puts the White Mountains discovery pilot on the map without replacing peaks", () => {
-    const html = renderAt("/");
-
-    expect(html).toContain("White Mountains");
-    expect(html).toContain("47 places");
-    expect(html).toContain('href="/places"');
-    expect(html).toContain("Discover");
-    expect(html).toContain("1475");
   });
 
   it("labels peak sources and maps by the peak's list", () => {

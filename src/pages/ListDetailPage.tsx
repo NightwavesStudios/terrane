@@ -4,7 +4,7 @@ import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import PeakTable from "../components/PeakTable";
 import ProgressRing from "../components/ProgressRing";
-import { getList, PEAKS } from "../data/lists";
+import { getList, PEAKS } from "../data/catalogue";
 import { listVersionChange } from "../lib/listVersion";
 import { useRecord } from "../state/RecordContext";
 

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { peakListLabel } from "../data/lists";
+import { peakListLabel } from "../data/catalogue";
 import { formatElevation, type Units } from "../lib/format";
 import type { Peak } from "../types/geography";
 import Icon from "./Icon";

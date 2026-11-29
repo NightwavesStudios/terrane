@@ -2,7 +2,8 @@ import { useState, type ChangeEvent } from "react";
 import { Link, Navigate, useNavigate } from "react-router-dom";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
-import { PEAKS } from "../data/lists";
+import { climbStyleLabel } from "../data/climbStyles";
+import { PEAKS } from "../data/catalogue";
 import { IMPORT_HEADERS, IMPORT_TEMPLATE, parseImportCsv, type ImportPreview } from "../lib/import";
 import { useRecord } from "../state/RecordContext";
 import type { NewTripInput } from "../types/record";
@@ -86,6 +87,7 @@ export default function ImportPage() {
         peakSlugs: group.peaks.map((peak) => peak.slug),
         outcome: group.peaks[0]?.outcome ?? "summit",
         peaks: group.peaks,
+        style: group.style,
       });
     }
 
@@ -128,7 +130,7 @@ export default function ImportPage() {
           <p>
             The template uses a header row. Required: <code>date</code> and either{" "}
             <code>peak_slug</code> or <code>peak_name</code>. Optional: <code>trip_id</code>,{" "}
-            <code>precision</code>, <code>outcome</code>, <code>title</code>, <code>notes</code>.
+            <code>precision</code>, <code>style</code>, <code>outcome</code>, <code>title</code>, <code>notes</code>.
             Rows with the same <code>trip_id</code> become one trip.
           </p>
           <div className="import-template">
@@ -229,7 +231,9 @@ export default function ImportPage() {
                   <div className="import-row" role="row" key={group.key}>
                     <span role="cell">
                       <strong>{group.title}</strong>
-                      <small>{group.date} · {group.precision}</small>
+                      <small>
+                        {group.date} · {group.precision} · {climbStyleLabel(group.style)}
+                      </small>
                     </span>
                     <span role="cell">
                       {group.peaks.map((peak) => PEAK_NAMES.get(peak.slug) ?? peak.slug).join(", ")}

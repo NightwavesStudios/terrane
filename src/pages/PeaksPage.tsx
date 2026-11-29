@@ -5,7 +5,7 @@ import FilterChips from "../components/FilterChips";
 import PageHeader from "../components/PageHeader";
 import PeakTable from "../components/PeakTable";
 import SearchField from "../components/SearchField";
-import { LISTS, PEAKS, listShortName, peakListLabel } from "../data/lists";
+import { LISTS, PEAKS, listShortName, peakListLabel } from "../data/catalogue";
 import { useRecord } from "../state/RecordContext";
 
 const listFilters = LISTS.map((list) => ({ id: list.id, label: listShortName(list) }));

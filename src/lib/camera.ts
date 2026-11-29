@@ -12,11 +12,6 @@ export function peakFocusZoom(currentZoom: number): number {
   return Math.min(11.2, Math.max(7.8, currentZoom + 1.9));
 }
 
-/** A discovery needs a little more context than a single summit marker. */
-export function placeFocusZoom(currentZoom: number): number {
-  return Math.min(12.2, Math.max(10.2, currentZoom + 1.1));
-}
-
 export interface GeoBounds {
   west: number;
   south: number;
@@ -136,11 +131,6 @@ export function collectionHeadroom(memberCount: number): number {
   return Math.min(1.2, counted);
 }
 
-/** The zoom for an area fit, held back by the same one-step headroom. */
-export function areaFocusZoom(fitZoom: number, memberCount: number): number {
-  return Math.max(0, fitZoom - collectionHeadroom(memberCount));
-}
-
 /**
  * A cluster click is a discovery gesture, not a lunge.
  *
@@ -166,7 +156,7 @@ export function clusterDiscoveryZoom(
   return Math.min(fitZoom, Math.max(0, target));
 }
 
-/** Keep a selected peak or place above the mobile preview panel. */
+/** Keep a selected peak above the mobile preview panel. */
 export function peakFocusPadding(width: number): { bottom: number } {
   return { bottom: width <= 700 ? Math.min(340, Math.max(240, width * 0.8)) : 0 };
 }

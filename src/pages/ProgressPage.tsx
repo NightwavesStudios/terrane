@@ -5,7 +5,8 @@ import EmptyState from "../components/EmptyState";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import ProgressRing from "../components/ProgressRing";
-import { LISTS } from "../data/lists";
+import { CLIMB_STYLES, climbStyleLabel, tripStyle } from "../data/climbStyles";
+import { LISTS } from "../data/catalogue";
 import { exportCsv, exportJson } from "../lib/export";
 import { formatTripDate, tripPeakNames } from "../lib/progress";
 import { recapForYear, recapYears } from "../lib/recap";
@@ -150,6 +151,10 @@ export default function ProgressPage() {
           <span>Unique summits</span>
         </div>
         <div>
+          <strong>{stats.climbs}</strong>
+          <span>Climbs logged</span>
+        </div>
+        <div>
           <strong>{stats.daysOut}</strong>
           <span>{stats.daysOut === 1 ? "Day out" : "Days out"}</span>
         </div>
@@ -165,6 +170,25 @@ export default function ProgressPage() {
           <span>Lists started</span>
         </div>
       </section>
+
+      {CLIMB_STYLES.some((style) => stats.styles[style.id]) ? (
+        <section className="record-panel" aria-labelledby="styles-title">
+          <div className="panel-heading">
+            <div>
+              <p className="eyebrow">Styles</p>
+              <h2 id="styles-title">How you climb</h2>
+            </div>
+          </div>
+          <div className="style-list">
+            {CLIMB_STYLES.filter((style) => stats.styles[style.id]).map((style) => (
+              <div key={style.id}>
+                <span>{style.label}</span>
+                <strong>{stats.styles[style.id]}</strong>
+              </div>
+            ))}
+          </div>
+        </section>
+      ) : null}
 
       <section className="record-panel" aria-labelledby="lists-progress-title">
         <div className="panel-heading">
@@ -214,19 +238,24 @@ export default function ProgressPage() {
           </div>
           {trips.length ? (
             <div className="trip-table">
-              {trips.slice(0, 6).map((trip) => (
-                <Link to={`/log?trip=${trip.id}`} className="trip-table__row" key={trip.id}>
-                  <span className="trip-table__date">{formatTripDate(trip)}</span>
-                  <span className="trip-table__main">
-                    <strong>{trip.title}</strong>
-                    <small>{tripPeakNames(trip, PEAK_NAMES)}</small>
-                  </span>
-                  <span className="trip-table__count">
-                    {trip.peaks.length} {trip.peaks.length === 1 ? "peak" : "peaks"}
-                  </span>
-                  <Icon name="arrow" size={15} />
-                </Link>
-              ))}
+              {trips.slice(0, 6).map((trip) => {
+                const climbCount = trip.peaks.length + (trip.customClimbs?.length ?? 0);
+                return (
+                  <Link to={`/log?trip=${trip.id}`} className="trip-table__row" key={trip.id}>
+                    <span className="trip-table__date">{formatTripDate(trip)}</span>
+                    <span className="trip-table__main">
+                      <strong>{trip.title}</strong>
+                      <small>
+                        {tripPeakNames(trip, PEAK_NAMES)} · {climbStyleLabel(tripStyle(trip))}
+                      </small>
+                    </span>
+                    <span className="trip-table__count">
+                      {climbCount} {climbCount === 1 ? "climb" : "climbs"}
+                    </span>
+                    <Icon name="arrow" size={15} />
+                  </Link>
+                );
+              })}
             </div>
           ) : (
             <div className="panel-empty">

@@ -10,7 +10,8 @@ import {
 } from "react";
 import { buildFacts } from "../badges/facts";
 import { missingLaunchAwards, sourceTripForBadge } from "../badges/awards";
-import { getList, PEAKS } from "../data/lists";
+import { DEFAULT_CLIMB_STYLE } from "../data/climbStyles";
+import { getList, PEAKS } from "../data/catalogue";
 import { NH48_LIST } from "../data/nh48";
 import { missingCompletions } from "../lib/completions";
 import { listProgress, statsFor, summitSlugs } from "../lib/progress";
@@ -129,6 +130,15 @@ function storeUnitsPreference(units: Units): void {
 
 function tripFrom(input: NewTripInput, existing?: Trip): Trip {
   const now = new Date().toISOString();
+  const customClimbs = (input.customClimbs ?? [])
+    .map((climb) => ({
+      id: newId(),
+      name: climb.name.trim(),
+      area: climb.area?.trim() || undefined,
+      outcome: climb.outcome,
+    }))
+    .filter((climb) => climb.name.length > 0);
+
   return {
     id: existing?.id ?? newId(),
     title: input.title?.trim() || "Climbing day",
@@ -139,6 +149,8 @@ function tripFrom(input: NewTripInput, existing?: Trip): Trip {
     peaks: input.peaks?.length
       ? input.peaks
       : input.peakSlugs.map((slug) => ({ slug, outcome: input.outcome })),
+    style: input.style ?? DEFAULT_CLIMB_STYLE,
+    customClimbs: customClimbs.length ? customClimbs : undefined,
     createdAt: existing?.createdAt ?? now,
     updatedAt: now,
   };

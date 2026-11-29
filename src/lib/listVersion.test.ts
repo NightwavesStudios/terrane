@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { LISTS, type MountainList } from "../data/lists";
+import { LISTS } from "../data/catalogue";
+import type { CatalogueList } from "../types/catalogue";
 import { NH48_PEAKS } from "../data/nh48";
 import { listVersionChange } from "./listVersion";
 import type { ListStart } from "../types/record";
@@ -20,7 +21,7 @@ describe("list version changes", () => {
   });
 
   it("shows new and removed peaks without altering the start snapshot", () => {
-    const changed: MountainList = {
+    const changed: CatalogueList = {
       ...LISTS[0],
       version: "amc-2027",
       peaks: [...LISTS[0].peaks.slice(0, 47)],

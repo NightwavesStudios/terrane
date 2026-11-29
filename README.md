@@ -1,17 +1,16 @@
 # Terrane
 
-A quiet record of mountains and the places around them: a blue-hour globe,
-twenty-three complete peak lists, a first discovery region in the White
-Mountains, a private climbing journal, a passport of marks and a portable
-archive. The globe is the way in; the record is still the through-line.
+A quiet record of climbing: a blue-hour globe, twenty-three complete peak
+lists, a private climbing journal, a passport of marks and a portable archive.
+The globe is the way in; the record is still the through-line.
 
 ## Sections
 
-- **Explore** — the interactive globe with summit and discovery layers, White Mountains area focus, Discover search and all catalogue peaks.
+- **Explore** — the interactive globe, Discover search and all catalogue peaks.
 - **Peaks** — 1,475 unique sourced summits with search, list filters, sorting and detail pages.
 - **Lists** — the NH 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46, Catskill 3500, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams, each with explicit start, rules, edition and progress.
-- **Progress** — started-list rings, days out, ten launch marks, annual recaps, list completions and JSON/CSV export.
-- **Log** — quick log, history backfill, edit and delete, with date precision preserved.
+- **Progress** — started-list rings, days out, climbing styles, ten launch marks, annual recaps, list completions and JSON/CSV export.
+- **Log** — quick log, history backfill, edit and delete, with a climbing style, custom non-catalogue climbs and date precision preserved.
 - **Import** — documented CSV import with unmatched-row reporting and duplicate merge/keep/skip review.
 - **Settings** — passkey account, name and units, sync status, local-record import, export and account deletion.
 
@@ -66,12 +65,11 @@ Furths add the SMC's 3,000 ft mountains outside Scotland and share four records
 with the Wainwrights; the 231 Grahams share 23 lowland records with the Donalds.
 All five use DoBIH v18.5 facts under CC BY 4.0. The Colorado 58/53/54 prominence
 distinction, the Catskill 2021 revision and each continent variant are stated
-rather than hidden. The discovery pilot is separate from the peak catalogue: 47
-sourced non-peak places in the White Mountains, with coordinates from Wikidata
-and facts from the AMC, NH State Parks, the US Forest Service and linked
-Wikipedia articles. The raw Terrane POI cells were audited and intentionally not
-used as the discovery catalogue; the audit is in
-[docs/data-sources.md](docs/data-sources.md). See that file and the in-app
+rather than hidden. The sourced catalogue is summit-only: 1,475 peaks, with no
+non-peak catalogue records. Your private log can add a climbing style and
+custom non-catalogue climbs such as boulder problems, crag routes or cave
+trips; those are personal record entries, not sourced facts and not list
+progress. See [docs/data-sources.md](docs/data-sources.md) and the in-app
 `/about/data` page.
 
 ## Commands
@@ -96,6 +94,7 @@ its chunk size.
 
 ## Documentation
 
-- [Product plan](docs/product-plan.md) — current goals, shipped scope, open gates and next decisions.
+- [Product direction](docs/product-direction.md) — current direction, gap against the shipped build and the ordered rebuild plan.
+- [Product plan](docs/product-plan.md) — phase record of the shipped list-and-record build, its goals, gates and decisions.
 - [Runbook](docs/runbook.md) — deployment, storage, account recovery, data changes and verification.
 - [Data sources](docs/data-sources.md) — list provenance, licences and CSV format.

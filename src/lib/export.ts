@@ -1,4 +1,5 @@
-import { LISTS, PEAKS } from "../data/lists";
+import { climbStyleLabel, tripStyle } from "../data/climbStyles";
+import { LISTS, PEAKS } from "../data/catalogue";
 import { NH48_LIST } from "../data/nh48";
 import { formatTripDate, listProgress } from "./progress";
 import type { RecordState } from "../types/record";
@@ -59,6 +60,8 @@ export function buildExport(state: RecordState) {
     },
     trips: state.trips.map((trip) => ({
       ...trip,
+      style: tripStyle(trip),
+      styleLabel: climbStyleLabel(tripStyle(trip)),
       displayDate: formatTripDate(trip),
       peakNames: trip.peaks.map((peak) => ({
         slug: peak.slug,
@@ -79,13 +82,14 @@ export function exportJson(state: RecordState) {
 
 export function buildCsv(state: RecordState): string {
   const rows = [
-    ["trip_id", "date", "precision", "source", "peak_slug", "peak_name", "outcome", "title", "notes"],
+    ["trip_id", "date", "precision", "source", "style", "peak_slug", "peak_name", "outcome", "title", "notes"],
     ...state.trips.flatMap((trip) =>
       trip.peaks.map((peak) => [
         trip.id,
         trip.date,
         trip.precision,
         trip.source,
+        tripStyle(trip),
         peak.slug,
         PEAKS.find((candidate) => candidate.slug === peak.slug)?.name ?? peak.slug,
         peak.outcome,

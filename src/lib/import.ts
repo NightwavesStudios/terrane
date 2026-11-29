@@ -1,11 +1,19 @@
-import { PEAKS } from "../data/lists";
-import type { DatePrecision, PeakOutcome, Trip, TripPeak } from "../types/record";
+import { DEFAULT_CLIMB_STYLE, isClimbStyle } from "../data/climbStyles";
+import { PEAKS } from "../data/catalogue";
+import type {
+  ClimbStyle,
+  DatePrecision,
+  PeakOutcome,
+  Trip,
+  TripPeak,
+} from "../types/record";
 
 export const IMPORT_HEADERS = [
   "trip_id",
   "date",
   "precision",
   "source",
+  "style",
   "peak_slug",
   "peak_name",
   "outcome",
@@ -14,9 +22,9 @@ export const IMPORT_HEADERS = [
 ] as const;
 
 export const IMPORT_TEMPLATE = `${IMPORT_HEADERS.join(",")}
-nh-2024-01,2024-01-15,day,backfill,mount-washington,,summit,Presidential winter,"Cold, clear, worth it."
-nh-2024-01,2024-01-15,day,backfill,mount-monroe,,summit,Presidential winter,"Cold, clear, worth it."
-co-2024-08,2024-08-01,month,backfill,mount-elbert,,summit,Colorado road trip,
+nh-2024-01,2024-01-15,day,backfill,summit,mount-washington,,summit,Presidential winter,"Cold, clear, worth it."
+nh-2024-01,2024-01-15,day,backfill,summit,mount-monroe,,summit,Presidential winter,"Cold, clear, worth it."
+co-2024-08,2024-08-01,month,backfill,summit,mount-elbert,,summit,Colorado road trip,
 `;
 
 export interface ImportRow {
@@ -38,6 +46,7 @@ export interface ImportGroup {
   key: string;
   date: string;
   precision: DatePrecision;
+  style: ClimbStyle;
   title: string;
   notes: string;
   peaks: TripPeak[];
@@ -214,6 +223,16 @@ export function parseImportCsv(text: string, existingTrips: Trip[] = []): Import
       return;
     }
 
+    const styleText = (cellAt(row, headers, "style") || DEFAULT_CLIMB_STYLE).toLowerCase();
+    if (!isClimbStyle(styleText)) {
+      errors.push({
+        rowNumber,
+        message: `Unknown style “${styleText}”; use one of the published climbing styles.`,
+      });
+      return;
+    }
+    const style = styleText;
+
     const slug = cellAt(row, headers, "peak_slug", "peak");
     const name = cellAt(row, headers, "peak_name");
     const peak = resolvePeak(slug, name);
@@ -241,6 +260,7 @@ export function parseImportCsv(text: string, existingTrips: Trip[] = []): Import
         key,
         date,
         precision,
+        style,
         title,
         notes,
         peaks: [],
@@ -252,6 +272,10 @@ export function parseImportCsv(text: string, existingTrips: Trip[] = []): Import
 
     if (group.date !== date || group.precision !== precision) {
       errors.push({ rowNumber, message: "Rows sharing a trip_id must share the same date and precision." });
+      return;
+    }
+    if (group.style !== style) {
+      errors.push({ rowNumber, message: "Rows sharing a trip_id must share the same style." });
       return;
     }
     if (group.peaks.some((item) => item.slug === peak.slug)) {

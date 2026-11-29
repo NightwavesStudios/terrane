@@ -8,6 +8,7 @@ import {
   listProgress,
   statsFor,
   summitSlugs,
+  tripPeakNames,
 } from "./progress";
 import type { Trip } from "../types/record";
 
@@ -78,5 +79,26 @@ describe("record progress", () => {
       attempts: 1,
       winterTrips: 0,
     });
+  });
+
+  it("counts custom climbs and records the style of the day", () => {
+    const boulderTrip = trip({
+      id: "trip-boulder",
+      style: "boulder",
+      peaks: [],
+      customClimbs: [
+        { id: "climb-1", name: "The Nose", area: "Pawtuckaway", outcome: "summit" },
+        { id: "climb-2", name: "The Slab", area: "Pawtuckaway", outcome: "attempt" },
+      ],
+    });
+
+    expect(statsFor([boulderTrip])).toMatchObject({
+      uniquePeaks: 0,
+      summits: 0,
+      climbs: 2,
+      attempts: 1,
+      styles: { boulder: 1 },
+    });
+    expect(tripPeakNames(boulderTrip, new Map())).toContain("The Nose");
   });
 });

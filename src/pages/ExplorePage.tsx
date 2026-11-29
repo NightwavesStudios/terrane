@@ -1,159 +1,45 @@
-import { lazy, Suspense, useEffect, useState } from "react";
-import { Link, useNavigate, useSearchParams } from "react-router-dom";
+import { lazy, Suspense, useState } from "react";
+import { Link, useNavigate } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
-import { LISTS, PEAKS, getPeak, peakListLabel } from "../data/lists";
-import {
-  DISCOVERY_FAMILIES,
-  WHITE_MOUNTAINS_PLACES,
-  WHITE_MOUNTAINS_REGION,
-  categoryLabel,
-  kindLabel,
-  placeKind,
-  familyBounds,
-  getPlace,
-  placesInFamily,
-} from "../data/whiteMountains";
+import { LISTS, PEAKS, getPeak, peakListLabel } from "../data/catalogue";
 import { formatElevation } from "../lib/format";
 import { useRecord } from "../state/RecordContext";
-import type { MapFocusRequest } from "../components/MapGlobe";
 
 const Globe = lazy(() => import("../components/MapGlobe"));
 
-const LAYER_MODES = [
-  { id: "all", label: "All" },
-  { id: "peaks", label: "Summits" },
-  { id: "places", label: "Places" },
-] as const;
-
-type LayerMode = (typeof LAYER_MODES)[number]["id"];
-
-type Selection = { kind: "peak" | "place"; slug: string } | null;
+type Selection = string | null;
 
 export default function ExplorePage() {
-  const [layerMode, setLayerMode] = useState<LayerMode>("all");
   const [selected, setSelected] = useState<Selection>(null);
-  const [focusRequest, setFocusRequest] = useState<MapFocusRequest | null>(null);
-  const [searchParams] = useSearchParams();
-  const regionParam = searchParams.get("region");
-  const placeParam = searchParams.get("place");
-  const familyParam = searchParams.get("family");
-  const activeFamily =
-    DISCOVERY_FAMILIES.find((family) => family.id === familyParam) ?? null;
   const navigate = useNavigate();
   const { profile, units } = useRecord();
 
-  const selectedPeak =
-    selected?.kind === "peak" ? getPeak(selected.slug) : undefined;
-  const selectedPlace =
-    selected?.kind === "place" ? getPlace(selected.slug) : undefined;
+  const selectedPeak = selected ? getPeak(selected) : undefined;
   const logTarget = selectedPeak ? `/log?peak=${selectedPeak.slug}` : "/log";
   const logHref = profile
     ? logTarget
     : `/signin?returnTo=${encodeURIComponent(logTarget)}`;
 
-  useEffect(() => {
-    if (placeParam || activeFamily) return;
-    if (regionParam !== WHITE_MOUNTAINS_REGION.slug) return;
-    setFocusRequest({
-      id: Date.now(),
-      bounds: WHITE_MOUNTAINS_REGION.bounds,
-      memberCount: WHITE_MOUNTAINS_PLACES.length,
-    });
-    setLayerMode("all");
-  }, [regionParam, placeParam, activeFamily]);
-
-  /* A family link from the place index fits that family, not the whole pilot. */
-  useEffect(() => {
-    if (placeParam || !activeFamily) return;
-    const bounds = familyBounds(activeFamily.id);
-    if (!bounds) return;
-    setFocusRequest({
-      id: Date.now(),
-      bounds,
-      memberCount: placesInFamily(activeFamily.id).length,
-    });
-    setLayerMode("places");
-    setSelected(null);
-  }, [activeFamily, placeParam]);
-
-  /* A place link from the index or a place page opens the map on that point. */
-  useEffect(() => {
-    if (!placeParam) return;
-    const place = getPlace(placeParam);
-    if (!place) return;
-    setFocusRequest({
-      id: Date.now(),
-      place: { lat: place.lat, lon: place.lon },
-    });
-    setLayerMode("all");
-    setSelected({ kind: "place", slug: place.slug });
-  }, [placeParam]);
-
-  function focusWhiteMountains() {
-    setFocusRequest({
-      id: Date.now(),
-      bounds: WHITE_MOUNTAINS_REGION.bounds,
-      memberCount: WHITE_MOUNTAINS_PLACES.length,
-    });
-    setLayerMode("all");
-    setSelected(null);
-  }
-
   return (
-    <section className="home" aria-label="Terrane globe and discoveries">
+    <section className="home" aria-label="Terrane globe and peaks">
       <Suspense fallback={<div className="globe" aria-hidden="true" />}>
         <Globe
           peaks={PEAKS}
-          places={WHITE_MOUNTAINS_PLACES}
           units={units}
-          showPeaks={layerMode !== "places"}
-          showPlaces={layerMode !== "peaks"}
-          focusRequest={focusRequest}
-          onSelect={(slug) => setSelected({ kind: "peak", slug })}
-          onSelectPlace={(slug) => setSelected({ kind: "place", slug })}
+          onSelect={(slug) => setSelected(slug)}
           onOpenPeak={(slug) => navigate(`/peaks/${slug}`)}
-          onOpenPlace={(slug) => navigate(`/places/${slug}`)}
         />
       </Suspense>
       <div className="globe-veil" aria-hidden="true" />
       <div className="vignette" aria-hidden="true" />
       <div className="map-tools">
-        <div className="map-layers" role="group" aria-label="Map layers">
-          {LAYER_MODES.map((mode) => (
-            <button
-              key={mode.id}
-              type="button"
-              className={`map-layers__button${layerMode === mode.id ? " is-active" : ""}`}
-              aria-pressed={layerMode === mode.id}
-              onClick={() => setLayerMode(mode.id)}
-            >
-              {mode.label}
-            </button>
-          ))}
-        </div>
-
-        <button
-          type="button"
-          className="area-focus"
-          onClick={focusWhiteMountains}
-          aria-label={`Focus the map on the White Mountains, ${WHITE_MOUNTAINS_PLACES.length} discovery places`}
-        >
-          <span className="area-focus__text">
-            <strong>White Mountains</strong>
-            <small>
-              {WHITE_MOUNTAINS_PLACES.length} places · New Hampshire
-            </small>
-          </span>
-          <Icon name="arrow" size={14} />
-        </button>
-
         <Discover />
       </div>
 
       <div
         className="explore-meta"
-        aria-label={`${LISTS.length} lists, ${PEAKS.length} peaks and ${WHITE_MOUNTAINS_PLACES.length} discovery places`}
+        aria-label={`${LISTS.length} lists and ${PEAKS.length} peaks`}
       >
         <Link to="/lists">
           <strong>{LISTS.length}</strong> lists
@@ -162,39 +48,7 @@ export default function ExplorePage() {
         <span>
           <strong>{PEAKS.length}</strong> peaks
         </span>
-        <span aria-hidden="true">/</span>
-        <Link to="/places">
-          <strong>{WHITE_MOUNTAINS_PLACES.length}</strong> places
-        </Link>
       </div>
-
-      {selectedPlace ? (
-        <aside
-          className="globe-preview globe-preview--place"
-          aria-label={`${selectedPlace.name} preview`}
-        >
-          <button
-            type="button"
-            className="globe-preview__close"
-            onClick={() => setSelected(null)}
-            aria-label="Close place preview"
-          >
-            ×
-          </button>
-          <p className="eyebrow">
-            {categoryLabel(selectedPlace.category)} ·{" "}
-            {kindLabel(placeKind(selectedPlace))}
-          </p>
-          <h2>{selectedPlace.name}</h2>
-          <p className="globe-preview__summary">{selectedPlace.summary}</p>
-          <p className="globe-preview__meta">{selectedPlace.access}</p>
-          <div className="globe-preview__actions">
-            <Link to={`/places/${selectedPlace.slug}`} className="button">
-              Open place
-            </Link>
-          </div>
-        </aside>
-      ) : null}
 
       {selectedPeak ? (
         <aside

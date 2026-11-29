@@ -802,6 +802,29 @@
   font-size: 12px;
 }
 
+.form-custom {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px dashed var(--line);
+}
+
+.form-custom .form-section__head {
+  margin-bottom: 10px;
+}
+
+.form-custom h3 {
+  margin: 0;
+  color: var(--paper);
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.form-custom .form-actions {
+  margin-top: 12px;
+}
+
 .form-actions {
   display: flex;
   flex-wrap: wrap;

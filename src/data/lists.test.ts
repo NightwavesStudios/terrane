@@ -22,8 +22,8 @@ import {
   getList,
   getListForPeak,
   getPeak,
-  type MountainList,
-} from "./lists";
+} from "./catalogue";
+import type { MountainList } from "./lists";
 import { MUNROS_LIST, MUNROS_PEAKS } from "./munros";
 import { NE67_LIST, NE67_PEAKS } from "./newengland67";
 import { NEHH_LIST, NEHH_PEAKS } from "./newengland100";

@@ -2,6 +2,20 @@ export type DatePrecision = "day" | "month" | "year";
 export type TripSource = "manual" | "backfill";
 export type PeakOutcome = "summit" | "attempt" | "traverse";
 
+/**
+ * How a climb was done. This is personal record data, not a sourced fact about
+ * the mountain; the same summit can be a walk or a mountaineering day.
+ */
+export type ClimbStyle =
+  | "summit"
+  | "scramble"
+  | "mountaineering"
+  | "rock"
+  | "ice"
+  | "mixed"
+  | "boulder"
+  | "cave";
+
 export interface Profile {
   id: string;
   displayName: string;
@@ -15,6 +29,20 @@ export interface TripPeak {
   outcome: PeakOutcome;
 }
 
+/** A named climb that is not in the sourced summit catalogue. */
+export interface CustomClimb {
+  id: string;
+  name: string;
+  area?: string;
+  outcome: PeakOutcome;
+}
+
+export interface NewCustomClimb {
+  name: string;
+  area?: string;
+  outcome: PeakOutcome;
+}
+
 export interface Trip {
   id: string;
   title: string;
@@ -23,6 +51,10 @@ export interface Trip {
   source: TripSource;
   notes: string;
   peaks: TripPeak[];
+  /** Absent on records written before styles were added; treat as summit. */
+  style?: ClimbStyle;
+  /** Boulder problems, crag routes, cave trips and other non-catalogue climbs. */
+  customClimbs?: CustomClimb[];
   createdAt: string;
   updatedAt: string;
 }
@@ -73,6 +105,8 @@ export interface NewTripInput {
   outcome: PeakOutcome;
   /** Per-peak outcomes for imports and multi-outcome trips. */
   peaks?: TripPeak[];
+  style?: ClimbStyle;
+  customClimbs?: NewCustomClimb[];
 }
 
 export interface ListProgress {

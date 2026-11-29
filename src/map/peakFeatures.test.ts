@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { PEAKS, getPeak } from "../data/lists";
+import { PEAKS, getPeak } from "../data/catalogue";
 import { buildPeakFeatures } from "./peakFeatures";
 
 describe("buildPeakFeatures", () => {

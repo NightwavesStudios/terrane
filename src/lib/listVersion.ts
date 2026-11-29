@@ -1,4 +1,4 @@
-import type { MountainList } from "../data/lists";
+import type { CatalogueList } from "../types/catalogue";
 import type { ListStart } from "../types/record";
 
 export interface ListVersionChange {
@@ -14,7 +14,7 @@ export interface ListVersionChange {
  * user started it. A later publisher change is shown, never silently applied to
  * the old record.
  */
-export function listVersionChange(list: MountainList, start?: ListStart): ListVersionChange {
+export function listVersionChange(list: CatalogueList, start?: ListStart): ListVersionChange {
   if (!start) {
     return {
       changed: false,

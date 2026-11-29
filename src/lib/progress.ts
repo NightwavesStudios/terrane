@@ -1,7 +1,8 @@
-import { getList } from "../data/lists";
+import { CLIMB_STYLES, tripStyle } from "../data/climbStyles";
+import { getList } from "../data/catalogue";
 import { NH48_LIST } from "../data/nh48";
 import type { Peak } from "../types/geography";
-import type { ListProgress, Trip, TripPeak } from "../types/record";
+import type { ClimbStyle, ListProgress, Trip, TripPeak } from "../types/record";
 
 const MONTHS = [
   "January",
@@ -67,8 +68,11 @@ export function tripPeakLabels(peaks: TripPeak[]): string[] {
 }
 
 export function tripPeakNames(trip: Trip, names: Map<string, string>): string {
-  const labels = trip.peaks.map((peak) => names.get(peak.slug) ?? peak.slug);
-  if (labels.length === 0) return "No peaks";
+  const labels = [
+    ...trip.peaks.map((peak) => names.get(peak.slug) ?? peak.slug),
+    ...(trip.customClimbs ?? []).map((climb) => climb.name),
+  ];
+  if (labels.length === 0) return "No climbs";
   if (labels.length === 1) return labels[0];
   if (labels.length === 2) return `${labels[0]} and ${labels[1]}`;
   return `${labels[0]} + ${labels.length - 1} more`;
@@ -104,12 +108,23 @@ export function dateInputForPrecision(
 
 export function statsFor(trips: Trip[]) {
   const climbed = summitSlugs(trips);
-  const attempts = trips.flatMap((trip) => trip.peaks).filter((peak) => peak.outcome === "attempt").length;
+  const customClimbs = trips.flatMap((trip) => trip.customClimbs ?? []);
+  const climbs = trips.reduce(
+    (total, trip) => total + trip.peaks.length + (trip.customClimbs?.length ?? 0),
+    0,
+  );
+  const attempts = [...trips.flatMap((trip) => trip.peaks), ...customClimbs].filter(
+    (climb) => climb.outcome === "attempt",
+  ).length;
   const winter = trips.filter((trip) => {
     const month = Number(trip.date.slice(5, 7));
     return month === 12 || month === 1 || month === 2 || month === 3;
   }).length;
   const daysOut = new Set(trips.map((trip) => trip.date)).size;
+  const styles = Object.fromEntries(
+    CLIMB_STYLES.map((style) => [style.id, 0]),
+  ) as Record<ClimbStyle, number>;
+  for (const trip of trips) styles[tripStyle(trip)] += 1;
 
   return {
     uniquePeaks: climbed.size,
@@ -117,9 +132,11 @@ export function statsFor(trips: Trip[]) {
       (total, trip) => total + trip.peaks.filter((peak) => peak.outcome === "summit").length,
       0,
     ),
+    climbs,
     trips: trips.length,
     daysOut,
     attempts,
     winterTrips: winter,
+    styles,
   };
 }

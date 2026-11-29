@@ -204,67 +204,21 @@ Both definitions are published. The Bass edition uses Mount Townsend for the Aus
 
 All 14 members are present. Everest and K2 reuse their existing catalogue records and gain this membership; the other twelve are additions. The UIAA list is a mountaineering catalogue, not a finisher award.
 
-## White Mountains discovery pilot
+## Retired White Mountains discovery pilot
 
-The first discovery region is a curated set of 47 non-peak records in the White Mountains of New Hampshire and western Maine: 29 point places, 3 routes and 15 areas. It is deliberately regional; no global POI layer is published.
+The 47-record non-peak pilot — 29 points, 3 routes and 15 areas — shipped on
+29 November 2026 and was removed from the product the same day. Its records,
+sources and map layer are no longer part of the build.
 
-| Field | Source |
-|---|---|
-| Mountain huts (8) | [Appalachian Mountain Club high huts](https://www.outdoors.org/lodging-camping/huts/) |
-| State parks, Flume Gorge and Echo Lake | [NH State Parks](https://www.nhstateparks.org/find-parks-trails) |
-| Forest Service sites: Glen Ellis, Sabbaday Falls, Greeley Ponds, Russell Pond, The Bowl | [White Mountain National Forest](https://www.fs.usda.gov/r09/whitemountain/recreation) and [Northern Research Station](https://research.fs.usda.gov/nrs/rnas/locations/bowl) |
-| Screw Auger Falls | [Maine Bureau of Parks and Lands](https://www.maine.gov/graftonnotch) |
-| King Ravine | [Randolph Mountain Club](https://randolphmountainclub.org/) Recommended Hikes |
-| Remaining waterfalls, lakes, ranges, passes, ravines, scenic roads and heritage | The Wikipedia article linked from each record |
-| Coordinates | Wikidata (CC0), checked against the linked source; a Wikidata node is never the citation |
-| Summaries, access notes and route context | Terrane editorial copy, not copied from the source |
-
-The set covers 8 huts, 7 waterfalls, 6 lakes, 7 mountain ranges, 1 wilderness, 7 parks or reserves, 3 passes, 3 ravines, 3 scenic roads and 2 heritage sites. No summit from the peak catalogue is repeated as a discovery record. All coordinates fall inside the published region bounds used by the map's area-focus control.
-
-### Record kinds
-
-Every record is exactly one kind, decided by its sourced type, so an area is never
-counted as a point of interest:
-
-| Kind | Meaning | Records |
-|---|---|---|
-| Place | One named feature you can stand at: hut, waterfall, lake, pass, ravine, heritage site | 29 |
-| Route | A linear way through the range: scenic byway, toll road, cog railway | 3 |
-| Area | A landscape or protected area: range, wilderness, national forest, state park, scenic area | 15 |
-
-The kinds follow the category table in `src/data/whiteMountains.ts`; a test
-asserts the two cannot diverge and that each browse family holds one kind.
-
-### Source audit (29 November 2026)
-
-Every citation was requested and checked, not assumed. Six records pointed at
-Wikipedia titles that return 404 — Glen Ellis Falls, King Ravine, Sabbaday
-Falls, Screw Auger Falls, Greeley Ponds and The Bowl — and Russell Pond cited a
-bare Wikidata node. Each was repointed to a named source: US Forest Service
-recreation pages for Glen Ellis, Sabbaday, Greeley Ponds and Russell Pond, the
-USFS Northern Research Station page for The Bowl, the Maine Bureau of Parks and
-Lands for Screw Auger Falls and the Randolph Mountain Club guide for King
-Ravine. The same pass corrected two geographic errors: Greeley Ponds sits in Mad
-River Notch between Mount Osceola and Mount Kancamagus, not between the two
-Osceolas, and The Bowl has no pond and no trail into its main valley.
-
-### Terrane POI cells audit
-
-The separate Terrane POI cells store was audited before this pilot and was not used as the discovery catalogue.
-
-- The published store advertises `poi/6/{x}/{y}.json`, `trails/6/{x}/{y}.json`, `manifest.json` and `coverage.json`. The point cells are real, but the trail cells are served at z7: the z6 NH trail path returns 404 while `trails/7/38/45.json` returns 200.
-- The z6 point cells carry 13 facility kinds: camp, hut, shelter, water, parking, view, picnic, pass, caravan, toilets, shower, info and trailhead. The manifest's destination categories — lake, waterfall, range, park and the rest — are not present in the published point payload.
-- The 11 cells covering the White Mountains contain 3,509 points, 1,569 distinct normalised names and 21,995 point pairs within 120 m. The same facility often appears from both USFS and RIDB, for example Hastings and Hastings Campground, or Sugarloaf I and Sugarloaf 1 Campground. Much of the remaining density is different facility kinds at one campground.
-- Cell records have no description, access note or per-record licence, only a source id. The point payload is a facility index, not editorial destination data.
-- Trail cells carry a name, class, length and simplified LineString, and can reach about 12 MB per cell. They are not bundled in this build.
-
-Conclusion: the store is a useful future facility and trail layer, but it is not a discovery catalogue. The pilot uses curated records with one named source each; raw POIs are not rendered on the globe.
+The separate Terrane POI cells remain unsuitable as a catalogue: they are
+facility-scale, repeat across sources and carry no per-record description,
+access note or licence. Raw POIs are not rendered on the globe.
 
 ## Checked dates and limits
 
 - Seed retrieval: November 2026.
-- Twenty-three complete lists, 1,475 unique peaks, 1,764 list memberships. No global peak inventory is included in this build.
-- The White Mountains discovery pilot has 47 records — 29 places, 3 routes and 15 areas — checked 29 November 2026. It is one region, not a global place catalogue.
+- Twenty-three complete lists, 1,475 unique peaks, 1,764 list memberships. No global peak inventory or non-summit climbing catalogue is included in this build.
+- Climb styles and custom climbs are personal record data, not sourced catalogue facts.
 - No elevation is invented for an unknown field. No peak is added to complete a count.
 - Terrane summaries are its own words; publisher names, editions and links are attributed.
 
@@ -279,8 +233,9 @@ One row per peak. UTF-8 CSV with a header row; quoted fields may contain commas,
 | `peak_name` | One of these | Exact catalogue name, case-insensitive |
 | `trip_id` | No | Rows sharing it become one trip |
 | `precision` | No | `day` (default), `month`, `year` |
+| `style` | No | `summit` (default), `scramble`, `mountaineering`, `rock`, `ice`, `mixed`, `boulder`, `cave` |
 | `outcome` | No | `summit` (default), `attempt`, `traverse` |
 | `title` | No | Trip title |
 | `notes` | No | Free text |
 
-The in-app template adds `source` and `peak_name` for round-tripping an export. Invalid rows are reported with row numbers and are never silently imported. A duplicate peak on the same date offers merge, keep separate or skip before commit.
+The in-app template adds `source`, `style` and `peak_name` for round-tripping a peak export. Custom non-catalogue climbs are included in JSON export; CSV stays one row per catalogue peak and does not import custom climbs yet. Invalid rows are reported with row numbers and are never silently imported. A duplicate peak on the same date offers merge, keep separate or skip before commit.
