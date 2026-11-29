@@ -3,14 +3,31 @@ import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import {
   DISCOVERY_FAMILIES,
+  DISCOVERY_KIND_META,
   WHITE_MOUNTAINS_PLACES,
   WHITE_MOUNTAINS_REGION,
   categoryLabel,
+  kindCounts,
+  kindLabel,
+  placeKind,
   placesInFamily,
 } from "../data/whiteMountains";
-import type { DiscoveryFamilyId } from "../types/discovery";
+import type {
+  DiscoveryFamilyId,
+  DiscoveryPlace,
+} from "../types/discovery";
 
 type FamilyTab = DiscoveryFamilyId | "all";
+
+/** "29 places", "3 routes", "15 areas"; a mixed list stays "records". */
+function countLabel(places: DiscoveryPlace[]): string {
+  const [kind, ...others] = [...new Set(places.map(placeKind))];
+  if (!kind || others.length) {
+    return places.length === 1 ? "record" : "records";
+  }
+  const noun = DISCOVERY_KIND_META[kind].label.toLowerCase();
+  return places.length === 1 ? noun : `${noun}s`;
+}
 
 export default function PlacesPage() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -18,6 +35,7 @@ export default function PlacesPage() {
   const active =
     DISCOVERY_FAMILIES.find((family) => family.id === requested) ?? null;
   const places = active ? placesInFamily(active.id) : WHITE_MOUNTAINS_PLACES;
+  const counts = kindCounts();
 
   function select(tab: FamilyTab) {
     setSearchParams(tab === "all" ? {} : { kind: tab }, { replace: true });
@@ -32,7 +50,7 @@ export default function PlacesPage() {
             Beyond the <span className="display-italic">summits.</span>
           </>
         }
-        description={`${WHITE_MOUNTAINS_PLACES.length} sourced places in the White Mountains: huts, water, passes, ravines, drives, heritage and the landscapes around them. Separate from the peak catalogue and your record.`}
+        description={`${WHITE_MOUNTAINS_PLACES.length} sourced records in the White Mountains: ${counts.poi} places, ${counts.route} routes and ${counts.area} areas. Separate from the peak catalogue and your record.`}
         aside={
           <Link
             to={
@@ -81,17 +99,20 @@ export default function PlacesPage() {
 
       <div className="results-meta">
         <span>
-          {places.length} {places.length === 1 ? "place" : "places"}
+          {places.length} {countLabel(places)}
         </span>
-        <span>{active ? active.summary : "Grouped by sourced place type"}</span>
+        <span>
+          {active
+            ? active.summary
+            : `${counts.poi} places · ${counts.route} routes · ${counts.area} areas`}
+        </span>
       </div>
 
       <div className="places-grid">
         {places.map((place) => (
           <article className="place-card" key={place.slug}>
             <p className="place-card__meta">
-              {categoryLabel(place.category)} ·{" "}
-              {WHITE_MOUNTAINS_REGION.shortName}
+              {categoryLabel(place.category)} · {kindLabel(placeKind(place))}
             </p>
             <h2>
               <Link to={`/places/${place.slug}`}>{place.name}</Link>
@@ -108,8 +129,8 @@ export default function PlacesPage() {
       </div>
 
       <p className="page-footnote">
-        Tabs are the sourced place types, grouped; every record carries
-        coordinates, access notes and a source.{" "}
+        Every record is marked Place, Route or Area, so a range is never read as
+        a pin, and each carries coordinates, access notes and a source.{" "}
         <Link to="/about/data">Data and sources</Link>.
       </p>
     </div>

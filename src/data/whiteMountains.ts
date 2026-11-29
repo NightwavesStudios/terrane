@@ -3,6 +3,7 @@ import type {
   DiscoveryCategory,
   DiscoveryFamily,
   DiscoveryFamilyId,
+  DiscoveryKind,
   DiscoveryLayer,
   DiscoveryPlace,
   DiscoveryRegion,
@@ -50,6 +51,38 @@ export const DISCOVERY_CATEGORY_META: Record<
   hut: { label: "Mountain hut", layer: "experience", color: "#f7eeda" },
   drive: { label: "Scenic drive", layer: "experience", color: "#d8a06a" },
   heritage: { label: "Heritage", layer: "experience", color: "#e2b98c" },
+};
+
+/**
+ * What each record actually is. This is the audit that keeps the pilot from
+ * becoming a dump of pins: 29 point places, 3 routes and 15 areas.
+ *
+ * A record only counts as a point of interest when it is a single named feature
+ * at a location (hut, waterfall, lake, pass, ravine, historic site). Scenic roads
+ * and the cog railway are routes; ranges, the wilderness, the national forest and
+ * the state parks are areas. Nothing generic — a town, a trailhead, a parking lot
+ * or a viewpoint picked to fill a gap — is eligible at all.
+ */
+export const DISCOVERY_KIND_META: Record<
+  DiscoveryKind,
+  { label: string; note: string }
+> = {
+  poi: { label: "Place", note: "One named feature you can stand at." },
+  route: { label: "Route", note: "A linear way through the range." },
+  area: { label: "Area", note: "A landscape or protected area, not a point." },
+};
+
+const KIND_BY_CATEGORY: Record<DiscoveryCategory, DiscoveryKind> = {
+  hut: "poi",
+  waterfall: "poi",
+  lake: "poi",
+  notch: "poi",
+  ravine: "poi",
+  heritage: "poi",
+  drive: "route",
+  range: "area",
+  wilderness: "area",
+  park: "area",
 };
 
 /**
@@ -286,11 +319,12 @@ export const WHITE_MOUNTAINS_PLACES: DiscoveryPlace[] = [
     summary:
       "A three-tier cascade a short walk from the Kancamagus Highway.",
     detail:
-      "Sabbaday Brook drops through a series of slides and pools just off NH 112, making this one of the easiest waterfall stops in the Whites. A gravel path and wooden steps lead to the falls in about ten minutes. The middle tier is the one to linger at; the upper chute is best after rain.",
+      "Sabbaday Brook drops through a series of slides and pools just off NH 112, making this one of the easiest waterfall stops in the Whites. An evenly graded gravel trail and a stone staircase lead to the falls in about fifteen minutes. The middle tier is the one to linger at; the upper chute is best after rain. Swimming is not allowed.",
     access:
-      "About 0.7 miles round trip on a gravel path and steps from the Sabbaday Falls lot.",
-    sourceUrl: "https://en.wikipedia.org/wiki/Sabbaday_Falls",
-    sourceLabel: "Wikipedia",
+      "About 15 minutes each way on a gravel trail from the paved lot; fee site spring through fall.",
+    sourceUrl:
+      "https://www.fs.usda.gov/r09/whitemountain/recreation/sabbaday-falls-observation-site",
+    sourceLabel: "US Forest Service",
   },
   {
     slug: "glen-ellis-falls",
@@ -300,13 +334,14 @@ export const WHITE_MOUNTAINS_PLACES: DiscoveryPlace[] = [
     lat: 44.24431,
     lon: -71.25251,
     summary:
-      "A 64-foot waterfall in Pinkham Notch, reached through a stone tunnel under Route 16.",
+      "A 66-foot waterfall in Pinkham Notch, reached through a stone tunnel under Route 16.",
     detail:
-      "Glen Ellis Falls pours over a granite ledge into a clear pool below the road, and the path to it starts at a small parking area in Pinkham Notch. The trail drops through a stone tunnel and then down a long staircase to the base. It is a five-minute stop with a lot of reward, and the rocks are slick.",
+      "Glen Ellis Falls pours over a granite ledge into a clear pool below the road, and the path to it starts at a small parking area in Pinkham Notch. The trail drops through a stone tunnel and then down a long staircase to the base. It is a short stop with a lot of reward, and the rocks are slick.",
     access:
-      "About 0.5 miles round trip from the Glen Ellis Falls parking area; stairs.",
-    sourceUrl: "https://en.wikipedia.org/wiki/Glen_Ellis_Falls",
-    sourceLabel: "Wikipedia",
+      "About 0.5 miles round trip from the Glen Ellis Scenic Area parking area; stairs, recreation fee.",
+    sourceUrl:
+      "https://www.fs.usda.gov/r09/whitemountain/recreation/glen-ellis-scenic-area",
+    sourceLabel: "US Forest Service",
   },
   {
     slug: "dianas-baths",
@@ -332,7 +367,7 @@ export const WHITE_MOUNTAINS_PLACES: DiscoveryPlace[] = [
     lat: 44.27,
     lon: -70.9892,
     summary:
-      "A long series of granite slides and cascades in Evans Notch, on the Maine side.",
+      "A 90-foot two-tier slide on Bickford Brook, in Evans Notch on the Maine side.",
     detail:
       "Bickford Brook drops down a series of open granite slides, with views back across Evans Notch and the Baldface-Royce Range. The loop via the Bickford Brook and Blueberry Mountain trails is quiet even in summer. It is a wilder, less developed waterfall walk than the roadside stops.",
     access:
@@ -348,13 +383,13 @@ export const WHITE_MOUNTAINS_PLACES: DiscoveryPlace[] = [
     lat: 44.57176,
     lon: -70.90142,
     summary:
-      "A roadside waterfall in Grafton Notch, where the Bear River cuts through granite.",
+      "A 23-foot waterfall in a narrow gorge in Grafton Notch, where the Bear River cuts through granite.",
     detail:
-      "Screw Auger Falls is a short walk from Route 26, where the Bear River drops through a polished chute and into a pool. The surrounding gorge is part of Grafton Notch State Park, and the walk is easy enough for a road-trip stop. Spring runoff is the best time to see it.",
+      "Screw Auger Falls is a 23-foot waterfall in a narrow gorge, a short walk from Route 26, where the Bear River drops through a polished chute into a pool below. The gorge is part of Grafton Notch State Park, and the walk is easy enough for a road-trip stop. Spring runoff is the best time to see it.",
     access:
-      "A short walk from the Screw Auger Falls parking area on Route 26, Grafton Notch State Park, Maine.",
-    sourceUrl: "https://en.wikipedia.org/wiki/Screw_Auger_Falls",
-    sourceLabel: "Wikipedia",
+      "A short walk from the Screw Auger Falls lot on Route 26, Grafton Notch State Park, Maine; day-use fee May to October.",
+    sourceUrl: "https://www.maine.gov/graftonnotch",
+    sourceLabel: "Maine Bureau of Parks and Lands",
   },
 
   /* ── lakes ─────────────────────────────────────────────────────────── */
@@ -450,11 +485,12 @@ export const WHITE_MOUNTAINS_PLACES: DiscoveryPlace[] = [
     summary:
       "A quiet pond and campground in Waterville Valley, at the edge of the Sandwich Range.",
     detail:
-      "Russell Pond is a small, quiet pond in the northwestern corner of Waterville Valley, with a USFS campground and trails into the Sandwich Range. The pond is stocked for fishing and the loop around it is easy. It is a good base for the Tripyramids and Mount Osceola.",
+      "Russell Pond is a small, spring-fed pond in the northwestern corner of Waterville Valley, with a Forest Service campground on the hillside above it and trails into the Sandwich Range. The pond is stocked for fishing, boats are non-motorised, and there is a beach and boat ramp. It is a good base for the Tripyramids and Mount Osceola.",
     access:
-      "Russell Pond Campground, off Tripoli Road; seasonal.",
-    sourceUrl: "https://www.wikidata.org/wiki/Q49309526",
-    sourceLabel: "Wikidata",
+      "Russell Pond Campground, off Tripoli Road; mid-May to mid-October.",
+    sourceUrl:
+      "https://www.fs.usda.gov/r09/whitemountain/recreation/russell-pond-campground",
+    sourceLabel: "US Forest Service",
   },
 
   /* ── ranges and wild country ───────────────────────────────────────── */
@@ -678,13 +714,13 @@ export const WHITE_MOUNTAINS_PLACES: DiscoveryPlace[] = [
     lat: 43.938888888,
     lon: -71.398611111,
     summary:
-      "A protected glacial cirque in Waterville Valley, with a small pond and old forest.",
+      "A protected glacial cirque above Wonalancet, holding unlogged old-growth forest.",
     detail:
-      "The Bowl is a deep cirque on the eastern side of Waterville Valley, set aside as a research natural area. A trail climbs steeply from the valley floor to a quiet pond ringed by spruce and fir. It is a place for forest and solitude rather than a summit view.",
+      "The Bowl is a deep cirque between Mount Whiteface and Mount Passaconaway, set aside as a Forest Service research natural area. There is no record of logging or fire in the main valley, and some trees are four centuries old. Trails skirt the rim; there is no trail into the main valley, so most visitors look down into it from the Blueberry Ledge and Rollins trails.",
     access:
-      "A steep trail from the Waterville Valley trailhead; no road access to the bowl.",
-    sourceUrl: "https://en.wikipedia.org/wiki/The_Bowl_Natural_Area",
-    sourceLabel: "Wikipedia",
+      "From the Ferncroft trailhead via the Dicey's Mill Trail, which skirts the cirque; no trail enters the main valley, and camping and fires are prohibited.",
+    sourceUrl: "https://research.fs.usda.gov/nrs/rnas/locations/bowl",
+    sourceLabel: "US Forest Service Research",
   },
   {
     slug: "greeley-ponds-scenic-area",
@@ -694,13 +730,14 @@ export const WHITE_MOUNTAINS_PLACES: DiscoveryPlace[] = [
     lat: 44.009166666,
     lon: -71.503055555,
     summary:
-      "Two quiet ponds below East Osceola, in a protected valley off the Kancamagus.",
+      "Two quiet ponds in Mad River Notch, in a protected scenic area off the Kancamagus.",
     detail:
-      "Greeley Ponds are a pair of small, cold ponds in a spruce basin between Mount Osceola and East Osceola. The valley is a scenic area, and the trail through it is an old logging road with a few wet sections. It is a good place to see moose and to escape the ridge crowds.",
+      "Greeley Ponds are a pair of small, cold ponds at the head of the Mad River, in the notch between Mount Osceola and Mount Kancamagus. The valley has been the Greeley Ponds Scenic Area since 1964, and the trail through it is an old logging road with a few wet sections. It is a good place to see moose and to escape the ridge crowds.",
     access:
-      "Greeley Ponds trailhead on the Kancamagus Highway; about 4.5 miles round trip to the ponds.",
-    sourceUrl: "https://en.wikipedia.org/wiki/Greeley_Ponds",
-    sourceLabel: "Wikipedia",
+      "1.7 miles one way from the Greeley Ponds trailhead on the Kancamagus Highway; the Livermore Road approach is longer.",
+    sourceUrl:
+      "https://www.fs.usda.gov/r09/whitemountain/recreation/greeley-pond-trailhead-kancamagus-hwy",
+    sourceLabel: "US Forest Service",
   },
 
   /* ── mountain passes ───────────────────────────────────────────────── */
@@ -799,8 +836,9 @@ export const WHITE_MOUNTAINS_PLACES: DiscoveryPlace[] = [
       "King Ravine cuts into the north side of Mount Adams, a broad bowl of talus and spruce below the Presidential ridge. The King Ravine Trail climbs through boulders and a natural subway of fallen rock, with views back into the ravine. It is a rough, slow route and one of the most dramatic approaches to the northern Presidentials.",
     access:
       "From the Appalachia trailhead via the Air Line and King Ravine trails; rough, steep ground.",
-    sourceUrl: "https://en.wikipedia.org/wiki/King_Ravine",
-    sourceLabel: "Wikipedia",
+    sourceUrl:
+      "https://randolphmountainclub.org/wp-content/uploads/Recommended-Hikes-1.pdf",
+    sourceLabel: "Randolph Mountain Club",
   },
 
   /* ── scenic roads ──────────────────────────────────────────────────── */
@@ -897,7 +935,31 @@ export function getPlace(slug: string): DiscoveryPlace | undefined {
 }
 
 export function discoveryLayer(category: DiscoveryCategory): DiscoveryLayer {
-  return DISCOVERY_CATEGORY_META[category].layer;
+  return categoryKind(category) === "area" ? "landscape" : "experience";
+}
+
+export function categoryKind(category: DiscoveryCategory): DiscoveryKind {
+  return KIND_BY_CATEGORY[category];
+}
+
+export function placeKind(
+  place: Pick<DiscoveryPlace, "category">,
+): DiscoveryKind {
+  return categoryKind(place.category);
+}
+
+/** The noun for one record of a kind: "Place", "Route" or "Area". */
+export function kindLabel(kind: DiscoveryKind): string {
+  return DISCOVERY_KIND_META[kind].label;
+}
+
+/** The honest split: how many records are places, routes and areas. */
+export function kindCounts(): Record<DiscoveryKind, number> {
+  const counts: Record<DiscoveryKind, number> = { poi: 0, route: 0, area: 0 };
+  for (const place of WHITE_MOUNTAINS_PLACES) {
+    counts[placeKind(place)] += 1;
+  }
+  return counts;
 }
 
 export function categoryLabel(category: DiscoveryCategory): string {

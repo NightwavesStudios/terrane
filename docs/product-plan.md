@@ -10,7 +10,7 @@ A private, list-aware record of mountains. Terrane helps someone who is already 
 
 The globe and catalogue are the way in. The record is the product.
 
-The 29 November build opens a second axis: a first curated discovery region in the White Mountains, beside the peak catalogue rather than inside it. It is one region with 47 sourced places, not a global atlas, and it does not change the list or record contracts.
+The 29 November build opens a second axis: a first curated discovery region in the White Mountains, beside the peak catalogue rather than inside it. It is one region with 47 sourced records — 29 places, 3 routes and 15 areas — not a global atlas, and it does not change the list or record contracts.
 
 This phase is deliberately not a global peak directory. The previous global-atlas roadmap is retired as a commitment; expansion is a later decision, made only after the current record earns it.
 
@@ -33,7 +33,7 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 | Surface | Current state |
 |---|---|
 | **Explore** | Blue-hour MapLibre globe with summit and discovery layers, White Mountains area focus, Discover search and catalogue entry points. |
-| **Places** | 47 sourced White Mountains places, browsable by six families and linked straight to the map. Separate from the peak catalogue and the record. |
+| **Places** | 47 sourced White Mountains records — 29 places, 3 routes and 15 areas — browsable by six families and linked straight to the map. Separate from the peak catalogue and the record. |
 | **Peaks** | 1,475 unique sourced summits across twenty-three complete lists, with search, filters, sorting and detail pages. |
 | **Lists** | NH 48, Colorado 14ers (58 named), Munros (282), Adirondack 46, Catskill 33, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams. Publisher, edition, rules and shared memberships stay visible. |
 | **Log** | Quick log, historical backfill, edit and delete, with day/month/year precision. |
@@ -42,7 +42,7 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 | **Settings** | Passkey account, display name, units, sync status, local-record import, export and account deletion. |
 | **Accounts** | WebAuthn passkeys plus a one-time recovery key; D1-backed profiles, revisioned records and sessions. |
 
-Release checks: `npm test` (146 tests) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
+Release checks: `npm test` (151 tests) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
 
 ## Product rules
 
@@ -68,6 +68,36 @@ records carry coordinates, access copy and a source but no route metadata, so
 an Adventures tab would be a POI dump with a more active name. It becomes
 eligible when route records exist; until then the type families are the honest
 browse surface.
+
+### What counts as a record
+
+Not every point on a map is a destination, so the pilot publishes three kinds
+and states which one each record is. The kind follows the sourced type and is
+never chosen per record:
+
+- **Place** — one named feature at a point you can walk up to: a hut, waterfall,
+  lake, pass, ravine or historic site. 29 of the 47.
+- **Route** — a linear way through the range: the Kancamagus Highway, the Mount
+  Washington Auto Road, the Cog Railway. 3 of the 47.
+- **Area** — a named landscape or protected area: a range, the Pemigewasset
+  Wilderness, the national forest, a state park or scenic area. 15 of the 47.
+  Areas are labelled as areas and never counted as pins.
+
+The bar for adding anything:
+
+1. A real, named thing at a known location — or a named route or area.
+2. One live source that names it. Wikidata is a coordinate check, never the
+   citation; a dead link is a defect, not a placeholder.
+3. Access copy: how you actually get there, and any fee, season or closure.
+4. No summits. Those belong to the catalogue and the lists.
+5. No filler: not a town, a trailhead, a parking lot, a generic viewpoint, or a
+   second name for a record that already exists.
+
+The 29 November audit applied that bar to the existing 47: six dead citations
+and one coordinate-only citation were replaced with named sources, and two
+records had their geography corrected. No record was added to reach a round
+number. Until the facility store described in `docs/data-sources.md` gains
+per-record descriptions and licences, it stays out of the catalogue.
 
 ## Architecture
 

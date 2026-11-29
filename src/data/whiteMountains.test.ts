@@ -1,17 +1,23 @@
 import { describe, expect, it } from "vitest";
 import { PEAKS } from "./lists";
+import type { DiscoveryCategory } from "../types/discovery";
 import {
   DISCOVERY_CATEGORY_META,
   DISCOVERY_FAMILIES,
+  DISCOVERY_KIND_META,
   DISCOVERY_REGIONS,
   WHITE_MOUNTAINS_PLACES,
   WHITE_MOUNTAINS_REGION,
+  categoryKind,
   categoryLabel,
   discoveryLayer,
   familyBounds,
   familyForCategory,
   getPlace,
   inRegionBounds,
+  kindCounts,
+  kindLabel,
+  placeKind,
   placesInCategory,
   placesInFamily,
   placesInRegion,
@@ -80,6 +86,57 @@ describe("White Mountains discovery pilot", () => {
     expect(
       WHITE_MOUNTAINS_PLACES.filter((place) => discoveryLayer(place.category) === "experience"),
     ).toHaveLength(32);
+  });
+
+  it("separates point places, routes and areas instead of counting it all as POI", () => {
+    expect(kindCounts()).toEqual({ poi: 29, route: 3, area: 15 });
+    expect(kindLabel("poi")).toBe("Place");
+    expect(kindLabel("route")).toBe("Route");
+    expect(kindLabel("area")).toBe("Area");
+    expect(DISCOVERY_KIND_META.area.note).toContain("not a point");
+
+    for (const family of DISCOVERY_FAMILIES) {
+      const kinds = new Set(placesInFamily(family.id).map(placeKind));
+      expect(kinds.size, family.id).toBe(1);
+    }
+    expect(
+      placesInFamily("drives").every((place) => placeKind(place) === "route"),
+    ).toBe(true);
+    expect(
+      placesInFamily("landscapes").every((place) => placeKind(place) === "area"),
+    ).toBe(true);
+    expect(
+      placesInFamily("stays").every((place) => placeKind(place) === "poi"),
+    ).toBe(true);
+  });
+
+  it("keeps every category table in agreement with its kind", () => {
+    for (const category of Object.keys(
+      DISCOVERY_CATEGORY_META,
+    ) as DiscoveryCategory[]) {
+      expect(["poi", "route", "area"], category).toContain(
+        categoryKind(category),
+      );
+      expect(discoveryLayer(category), category).toBe(
+        DISCOVERY_CATEGORY_META[category].layer,
+      );
+    }
+  });
+
+  it("cites a named source per record, never a bare coordinate node", () => {
+    for (const place of WHITE_MOUNTAINS_PLACES) {
+      const source = new URL(place.sourceUrl);
+      expect(source.protocol, place.slug).toBe("https:");
+      expect(source.host, place.slug).not.toBe("www.wikidata.org");
+      expect(place.sourceLabel, place.slug).not.toBe("Wikidata");
+    }
+  });
+
+  it("gives every record its own point, so nothing is a duplicated pin", () => {
+    const points = WHITE_MOUNTAINS_PLACES.map(
+      (place) => `${place.lat.toFixed(4)},${place.lon.toFixed(4)}`,
+    );
+    expect(new Set(points).size).toBe(WHITE_MOUNTAINS_PLACES.length);
   });
 
   it("exposes category labels and lookup helpers", () => {

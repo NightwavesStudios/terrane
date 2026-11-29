@@ -3,11 +3,14 @@ import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import { PEAKS } from "../data/lists";
 import {
+  DISCOVERY_KIND_META,
   WHITE_MOUNTAINS_PLACES,
   WHITE_MOUNTAINS_REGION,
   categoryLabel,
   familyForCategory,
   getPlace,
+  kindLabel,
+  placeKind,
   placesInCategory,
 } from "../data/whiteMountains";
 import { formatElevation } from "../lib/format";
@@ -39,6 +42,7 @@ export default function PlaceDetailPage() {
   }
 
   const coordinates = `${place.lat.toFixed(4)}, ${place.lon.toFixed(4)}`;
+  const kind = placeKind(place);
 
   const nearbyPeaks = PEAKS.flatMap((peak) => {
     if (typeof peak.lat !== "number" || typeof peak.lon !== "number") return [];
@@ -93,8 +97,9 @@ export default function PlaceDetailPage() {
               </Link>
             </div>
             <p className="peak-hero__note">
-              A discovery place, not a summit. It does not change your peak
-              record.
+              {kind === "area"
+                ? "An area record, not a summit and not a point on the map."
+                : "A discovery place, not a summit. It does not change your peak record."}
             </p>
           </div>
         </header>
@@ -103,6 +108,12 @@ export default function PlaceDetailPage() {
           <div>
             <dt>Place type</dt>
             <dd>{categoryLabel(place.category)}</dd>
+          </div>
+          <div>
+            <dt>Record</dt>
+            <dd>
+              {kindLabel(kind)} — {DISCOVERY_KIND_META[kind].note}
+            </dd>
           </div>
           <div>
             <dt>Region</dt>

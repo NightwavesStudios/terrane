@@ -37,6 +37,17 @@ export interface DiscoveryFamily {
 /** The two map layers: area-scale landscapes and point-scale experiences. */
 export type DiscoveryLayer = "landscape" | "experience";
 
+/**
+ * What a record is on the ground.
+ *
+ * A hut, a waterfall or a lake is a `poi`: one named feature at a point you can
+ * walk up to. A scenic road or railway is a `route`: linear, with no single spot
+ * to stand on. A range, wilderness, forest or state park is an `area`: a
+ * landscape, not a pin. The kind follows the place type, so a tab can never mix
+ * kinds and a range can never be counted as a point of interest.
+ */
+export type DiscoveryKind = "poi" | "route" | "area";
+
 export interface DiscoveryPlace {
   slug: string;
   name: string;

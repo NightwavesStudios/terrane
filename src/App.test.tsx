@@ -204,10 +204,30 @@ describe("App", () => {
     expect(html).toContain("Arethusa Falls");
     expect(html).toContain("Lakes of the Clouds Hut");
     expect(html).toContain("Passes &amp; ravines");
-    expect(html).toContain("Grouped by sourced place type");
+    expect(html).toContain(
+      "47 sourced records in the White Mountains: 29 places, 3 routes and 15 areas",
+    );
+    expect(html).toContain("Waterfall · Place");
+    expect(html).toContain("Scenic drive · Route");
+    expect(html).toContain("Mountain range · Area");
     expect(html).toContain('href="/?place=arethusa-falls"');
     expect(html).toContain('href="/places/arethusa-falls"');
     expect(html).toContain('href="/?region=white-mountains"');
+  });
+
+  it("labels an area record as an area rather than a place to stand", () => {
+    const area = renderAt("/places/presidential-range");
+    expect(area).toContain("Presidential Range");
+    expect(area).toContain("A landscape or protected area, not a point.");
+    expect(area).toContain(
+      "An area record, not a summit and not a point on the map.",
+    );
+
+    const landscapes = renderAt("/places?kind=landscapes");
+    expect(landscapes).toContain("15 areas");
+
+    const place = renderAt("/places/arethusa-falls");
+    expect(place).toContain("One named feature you can stand at.");
   });
 
   it("focuses the active family from its filtered place view", () => {

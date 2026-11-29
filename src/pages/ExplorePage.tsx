@@ -8,6 +8,8 @@ import {
   WHITE_MOUNTAINS_PLACES,
   WHITE_MOUNTAINS_REGION,
   categoryLabel,
+  kindLabel,
+  placeKind,
   familyBounds,
   getPlace,
   placesInFamily,
@@ -181,7 +183,7 @@ export default function ExplorePage() {
           </button>
           <p className="eyebrow">
             {categoryLabel(selectedPlace.category)} ·{" "}
-            {WHITE_MOUNTAINS_REGION.shortName}
+            {kindLabel(placeKind(selectedPlace))}
           </p>
           <h2>{selectedPlace.name}</h2>
           <p className="globe-preview__summary">{selectedPlace.summary}</p>
