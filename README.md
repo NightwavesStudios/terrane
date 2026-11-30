@@ -36,7 +36,11 @@ removes the profile, record, passkeys, sessions and recovery key.
 Place contributions are separate from the private record. They live in D1, are
 public only after a moderator approves them, and are published under CC0. Set
 `MODERATOR_EMAILS` on the Worker to a comma-separated list of account emails;
-local Vite development reads `TERRANE_MODERATOR_EMAILS`.
+local Vite development reads `TERRANE_MODERATOR_EMAILS`. New place discoveries
+enter a separate candidate staging queue: automated checks can flag and rank
+them, but a named moderator must approve and then publish them in two separate
+actions. Candidates are never public or searchable. See
+[candidate pipeline](docs/candidate-pipeline.md).
 
 The Sites preview is the canonical account environment. Production is not
 published. The Vercel build is a static mirror: catalogue and guest browsing

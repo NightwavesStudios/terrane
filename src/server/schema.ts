@@ -76,6 +76,32 @@ const SCHEMA = [
     reviewer_id TEXT NOT NULL,
     promoted_at TEXT NOT NULL
   )`,
+  `CREATE TABLE IF NOT EXISTS place_candidates (
+    id TEXT PRIMARY KEY,
+    status TEXT NOT NULL,
+    discipline TEXT NOT NULL,
+    subtype TEXT NOT NULL,
+    name TEXT NOT NULL,
+    country TEXT NOT NULL DEFAULT '',
+    proposed_id TEXT NOT NULL,
+    score INTEGER NOT NULL DEFAULT 0,
+    payload TEXT NOT NULL,
+    created_at TEXT NOT NULL,
+    updated_at TEXT NOT NULL,
+    reviewer_id TEXT,
+    reviewed_at TEXT,
+    decision_note TEXT,
+    published_at TEXT
+  )`,
+  "CREATE INDEX IF NOT EXISTS place_candidates_status ON place_candidates(status)",
+  "CREATE INDEX IF NOT EXISTS place_candidates_proposed ON place_candidates(proposed_id)",
+  `CREATE TABLE IF NOT EXISTS published_places (
+    id TEXT PRIMARY KEY,
+    candidate_id TEXT NOT NULL UNIQUE,
+    payload TEXT NOT NULL,
+    published_at TEXT NOT NULL,
+    published_by TEXT NOT NULL
+  )`,
 ];
 
 const ready = new WeakMap<object, Promise<void>>();

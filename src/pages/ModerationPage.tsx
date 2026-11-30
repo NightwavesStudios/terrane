@@ -3,11 +3,15 @@ import { Link, Navigate } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import {
   fetchApprovedPlaceRecords,
+  fetchCandidateQueue,
   fetchModerationQueue,
   promoteApprovedPlace,
+  publishStagedCandidate,
   reviewContribution,
+  reviewStagedCandidate,
 } from "../lib/api";
 import { useRecord } from "../state/RecordContext";
+import type { Candidate } from "../types/candidate";
 import type { ApprovedPlace, Contribution } from "../types/contribution";
 
 function placeLabel(contribution: Contribution): string {
@@ -18,6 +22,9 @@ function placeLabel(contribution: Contribution): string {
 export default function ModerationPage() {
   const { profile, hydrated, isModerator } = useRecord();
   const [queue, setQueue] = useState<Contribution[]>([]);
+  const [candidates, setCandidates] = useState<Candidate[]>([]);
+  const [candidateNotes, setCandidateNotes] = useState<Record<string, string>>({});
+  const [candidateBusy, setCandidateBusy] = useState<string | null>(null);
   const [approved, setApproved] = useState<ApprovedPlace[]>([]);
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState<string | null>(null);
@@ -33,11 +40,16 @@ export default function ModerationPage() {
     }
     let cancelled = false;
     setLoading(true);
-    Promise.all([fetchModerationQueue(), fetchApprovedPlaceRecords()])
-      .then(([contributions, places]) => {
+    Promise.all([
+      fetchModerationQueue(),
+      fetchApprovedPlaceRecords(),
+      fetchCandidateQueue().catch(() => []),
+    ])
+      .then(([contributions, places, staged]) => {
         if (cancelled) return;
         setQueue(contributions);
         setApproved(places);
+        setCandidates(staged);
       })
       .catch((caught) => {
         if (!cancelled)
@@ -97,6 +109,61 @@ export default function ModerationPage() {
       setError(caught instanceof Error ? caught.message : "The review was not saved.");
     } finally {
       setBusy(null);
+    }
+  }
+
+  async function reviewCandidate(
+    id: string,
+    status: "approved" | "rejected" | "needs_reverification",
+  ) {
+    setCandidateBusy(id);
+    setMessage("");
+    setError("");
+    try {
+      const updated = await reviewStagedCandidate(
+        id,
+        status,
+        candidateNotes[id],
+      );
+      setCandidates((current) =>
+        current.map((candidate) => (candidate.id === id ? updated : candidate)),
+      );
+      setMessage(
+        status === "approved"
+          ? "Candidate approved. Publish it separately when ready."
+          : status === "rejected"
+            ? "Candidate rejected and retained in staging."
+            : "Candidate marked for re-verification.",
+      );
+    } catch (caught) {
+      setError(
+        caught instanceof Error ? caught.message : "The candidate review was not saved.",
+      );
+    } finally {
+      setCandidateBusy(null);
+    }
+  }
+
+  async function publishCandidate(id: string) {
+    setCandidateBusy(id);
+    setMessage("");
+    setError("");
+    try {
+      const result = await publishStagedCandidate(id);
+      setCandidates((current) =>
+        current.map((candidate) =>
+          candidate.id === id ? result.candidate : candidate,
+        ),
+      );
+      setMessage(
+        `${result.place.name} published as ${result.place.id}. Public surfaces still need a discipline page before it is linked.`,
+      );
+    } catch (caught) {
+      setError(
+        caught instanceof Error ? caught.message : "The candidate was not published.",
+      );
+    } finally {
+      setCandidateBusy(null);
     }
   }
 
@@ -205,6 +272,151 @@ export default function ModerationPage() {
           <p>Approved places appear in the place index immediately.</p>
         </section>
       )}
+
+      <section className="data-card" aria-labelledby="candidate-title">
+        <p className="eyebrow">Candidate staging</p>
+        <h2 id="candidate-title">Discovery candidates.</h2>
+        <p>
+          Candidates are never public and never searchable. Automated checks
+          can prioritise research but cannot approve a place; approval and
+          publication are two separate human actions.
+        </p>
+        {candidates.length ? (
+          <div className="list-index">
+            {candidates.map((candidate) => (
+              <article className="data-card" key={candidate.id}>
+                <p className="eyebrow">
+                  {candidate.status.replaceAll("_", " ")} ·{" "}
+                  {candidate.subtype.replaceAll("_", " ")} ·{" "}
+                  {candidate.country || "Country unknown"}
+                </p>
+                <h3>{candidate.name}</h3>
+                <p>
+                  Score {candidate.score}/100 · {candidate.discipline} ·{" "}
+                  {candidate.sources.length} sources · duplicate:{" "}
+                  {candidate.duplicateStatus} · licensing:{" "}
+                  {candidate.licensingStatus}
+                </p>
+                {candidate.aliases.length ? (
+                  <p className="page-footnote">
+                    Also known as {candidate.aliases.join(", ")}.
+                  </p>
+                ) : null}
+                <ul className="candidate-checks">
+                  {candidate.checks.map((entry) => (
+                    <li
+                      className={`candidate-check candidate-check--${entry.status}`}
+                      key={entry.id}
+                    >
+                      <strong>{entry.label}:</strong> {entry.detail}
+                    </li>
+                  ))}
+                </ul>
+                {candidate.rejectionReasons.length ? (
+                  <p className="form-error">
+                    Rejected by checks: {candidate.rejectionReasons.join(" ")}
+                  </p>
+                ) : null}
+                {candidate.sensitivityFlags.length ? (
+                  <p className="page-footnote">
+                    Sensitivity: {candidate.sensitivityFlags.join(", ")}.{" "}
+                    {candidate.sensitivityNote ?? "No suppression note yet."}
+                  </p>
+                ) : null}
+                <p>
+                  {candidate.sources.map((source) => (
+                    <a
+                      key={source.id}
+                      href={source.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-link candidate-source"
+                    >
+                      {source.publisher}
+                    </a>
+                  ))}
+                </p>
+                <p className="page-footnote">
+                  Discovered from {candidate.discoverySourceId} · identity:{" "}
+                  {candidate.identityConfidence} · location:{" "}
+                  {candidate.locationConfidence} · relevance:{" "}
+                  {candidate.destinationRelevance}
+                </p>
+                {candidate.status === "awaiting_review" ? (
+                  <>
+                    <label className="form-field">
+                      <span>Review note (required for rejection)</span>
+                      <input
+                        type="text"
+                        value={candidateNotes[candidate.id] ?? ""}
+                        onChange={(event) =>
+                          setCandidateNotes((current) => ({
+                            ...current,
+                            [candidate.id]: event.target.value,
+                          }))
+                        }
+                        placeholder="Why this decision is defensible"
+                      />
+                    </label>
+                    <div className="form-actions">
+                      <button
+                        type="button"
+                        className="button button--bright"
+                        onClick={() => void reviewCandidate(candidate.id, "approved")}
+                        disabled={candidateBusy !== null}
+                      >
+                        {candidateBusy === candidate.id ? "Saving…" : "Approve"}
+                      </button>
+                      <button
+                        type="button"
+                        className="button button--danger"
+                        onClick={() => void reviewCandidate(candidate.id, "rejected")}
+                        disabled={candidateBusy !== null}
+                      >
+                        Reject
+                      </button>
+                      <button
+                        type="button"
+                        className="button"
+                        onClick={() =>
+                          void reviewCandidate(candidate.id, "needs_reverification")
+                        }
+                        disabled={candidateBusy !== null}
+                      >
+                        Needs re-verification
+                      </button>
+                    </div>
+                  </>
+                ) : null}
+                {candidate.status === "approved" ? (
+                  <div className="form-actions">
+                    <button
+                      type="button"
+                      className="button button--bright"
+                      onClick={() => void publishCandidate(candidate.id)}
+                      disabled={candidateBusy !== null}
+                    >
+                      {candidateBusy === candidate.id ? "Publishing…" : "Publish"}
+                    </button>
+                  </div>
+                ) : null}
+                {candidate.status === "published" && candidate.publication ? (
+                  <p className="page-footnote">
+                    Published as {candidate.publication.publishedId} on{" "}
+                    {candidate.publication.publishedAt.slice(0, 10)}.
+                  </p>
+                ) : null}
+              </article>
+            ))}
+          </div>
+        ) : (
+          <p className="detail-copy">
+            No candidates are staged. Discovery scripts write candidates here
+            first; nothing enters a public catalogue from this queue without
+            approval and a separate publish step.
+          </p>
+        )}
+      </section>
 
       {approved.length ? (
         <section className="data-card" aria-labelledby="promotion-title">

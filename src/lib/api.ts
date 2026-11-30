@@ -7,6 +7,7 @@ import {
   type RegistrationResponseJSON,
 } from "@simplewebauthn/browser";
 import type { RecordData, AccountSession } from "../types/account";
+import type { Candidate, CandidateStatus } from "../types/candidate";
 import type { Place } from "../types/catalogue";
 import type {
   ApprovedPlace,
@@ -250,6 +251,37 @@ export async function reviewContribution(
     },
   );
   return result.contribution;
+}
+
+export async function fetchCandidateQueue(
+  status?: CandidateStatus,
+): Promise<Candidate[]> {
+  const query = status ? `?status=${encodeURIComponent(status)}` : "";
+  const result = await request<{ candidates: Candidate[] }>(
+    `/api/candidates/moderation${query}`,
+  );
+  return result.candidates;
+}
+
+export async function reviewStagedCandidate(
+  id: string,
+  status: "approved" | "rejected" | "needs_reverification",
+  note?: string,
+): Promise<Candidate> {
+  const result = await request<{ candidate: Candidate }>(
+    `/api/candidates/${encodeURIComponent(id)}/review`,
+    { method: "POST", body: JSON.stringify({ status, note }) },
+  );
+  return result.candidate;
+}
+
+export async function publishStagedCandidate(
+  id: string,
+): Promise<{ candidate: Candidate; place: { id: string; name: string } }> {
+  return request<{ candidate: Candidate; place: { id: string; name: string } }>(
+    `/api/candidates/${encodeURIComponent(id)}/publish`,
+    { method: "POST" },
+  );
 }
 
 export async function rotateRecoveryKey(): Promise<string> {

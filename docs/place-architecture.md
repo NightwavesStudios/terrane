@@ -200,3 +200,6 @@ not fill it with unreviewed POIs.
 - The taxonomy is intentionally broader than the current UI; no empty public
   category is created from it.
 - Human review is a named person in the record, not an automated claim.
+
+The staging and review implementation is described in
+[candidate-pipeline.md](candidate-pipeline.md).

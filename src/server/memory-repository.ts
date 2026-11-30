@@ -1,4 +1,6 @@
 import type { RecordData } from "../types/account";
+import type { Candidate, CandidateStatus } from "../types/candidate";
+import type { PlaceEntity } from "../types/place";
 import type {
   ApprovedPlace,
   Contribution,
@@ -30,6 +32,8 @@ export class MemoryRepository implements Repository {
     string,
     { sourceUrl: string; reviewerId: string; promotedAt: string }
   >();
+  private readonly candidates = new Map<string, Candidate>();
+  private readonly publishedCandidates = new Map<string, PlaceEntity>();
 
   async getProfile(userId: string): Promise<Profile | null> {
     const stored = this.users.get(userId);
@@ -201,5 +205,51 @@ export class MemoryRepository implements Repository {
       promotedAt: new Date().toISOString(),
     });
     return this.approvedPlace(contribution);
+  }
+
+  async createCandidate(candidate: Candidate): Promise<Candidate> {
+    if (this.candidates.has(candidate.id)) {
+      throw new Error("Candidate already exists.");
+    }
+    this.candidates.set(candidate.id, clone(candidate));
+    return clone(candidate);
+  }
+
+  async listCandidates(status?: CandidateStatus): Promise<Candidate[]> {
+    return [...this.candidates.values()]
+      .filter((candidate) => !status || candidate.status === status)
+      .sort((left, right) => right.updatedAt.localeCompare(left.updatedAt))
+      .map(clone);
+  }
+
+  async getCandidate(id: string): Promise<Candidate | null> {
+    const candidate = this.candidates.get(id);
+    return candidate ? clone(candidate) : null;
+  }
+
+  async saveCandidate(candidate: Candidate): Promise<Candidate> {
+    if (!this.candidates.has(candidate.id)) {
+      throw new Error("Candidate not found.");
+    }
+    this.candidates.set(candidate.id, clone(candidate));
+    return clone(candidate);
+  }
+
+  async publishCandidate(
+    candidate: Candidate,
+    place: PlaceEntity,
+    _reviewer: Profile,
+  ): Promise<Candidate> {
+    if (!this.candidates.has(candidate.id)) {
+      throw new Error("Candidate not found.");
+    }
+    this.candidates.set(candidate.id, clone(candidate));
+    this.publishedCandidates.set(place.id, clone(place));
+    return clone(candidate);
+  }
+
+  /** Test seam: the published projection is never returned by a public route yet. */
+  listPublishedCandidatePlaces(): PlaceEntity[] {
+    return [...this.publishedCandidates.values()].map(clone);
   }
 }

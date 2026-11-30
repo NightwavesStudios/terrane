@@ -1,4 +1,6 @@
 import type { RecordData } from "../types/account";
+import type { Candidate, CandidateStatus } from "../types/candidate";
+import type { PlaceEntity } from "../types/place";
 import type {
   ApprovedPlace,
   Contribution,
@@ -74,6 +76,17 @@ function asContribution(row: ContributionRow): Contribution {
     reviewNote: row.review_note ?? undefined,
   };
 }
+
+interface CandidateRow {
+  payload: string;
+}
+
+function asCandidate(row: CandidateRow): Candidate {
+  return JSON.parse(row.payload) as Candidate;
+}
+
+const CANDIDATE_COLUMNS =
+  "id, status, discipline, subtype, name, country, proposed_id, score, payload, created_at, updated_at, reviewer_id, reviewed_at, decision_note, published_at";
 
 function asApprovedPlace(row: ContributionRow): ApprovedPlace {
   return {
@@ -345,5 +358,120 @@ export class D1Repository implements Repository {
       .bind(slug, sourceUrl, reviewer.id, new Date().toISOString())
       .run();
     return this.getApprovedPlace(slug);
+  }
+
+  async createCandidate(candidate: Candidate): Promise<Candidate> {
+    await ensureSchema(this.db);
+    await this.db
+      .prepare(
+        "INSERT INTO place_candidates (id, status, discipline, subtype, name, country, proposed_id, score, payload, created_at, updated_at, reviewer_id, reviewed_at, decision_note, published_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+      )
+      .bind(
+        candidate.id,
+        candidate.status,
+        candidate.discipline,
+        candidate.subtype,
+        candidate.name,
+        candidate.country,
+        candidate.proposedId,
+        candidate.score,
+        JSON.stringify(candidate),
+        candidate.createdAt,
+        candidate.updatedAt,
+        candidate.review?.reviewerId ?? null,
+        candidate.review?.reviewedAt ?? null,
+        candidate.review?.note ?? null,
+        candidate.publication?.publishedAt ?? null,
+      )
+      .run();
+    return candidate;
+  }
+
+  async listCandidates(status?: CandidateStatus): Promise<Candidate[]> {
+    await ensureSchema(this.db);
+    const result = status
+      ? await this.db
+          .prepare(
+            `SELECT ${CANDIDATE_COLUMNS} FROM place_candidates WHERE status = ? ORDER BY updated_at DESC`,
+          )
+          .bind(status)
+          .all<CandidateRow>()
+      : await this.db
+          .prepare(
+            `SELECT ${CANDIDATE_COLUMNS} FROM place_candidates ORDER BY updated_at DESC`,
+          )
+          .all<CandidateRow>();
+    return (result.results ?? []).map(asCandidate);
+  }
+
+  async getCandidate(id: string): Promise<Candidate | null> {
+    await ensureSchema(this.db);
+    const row = await this.db
+      .prepare(`SELECT ${CANDIDATE_COLUMNS} FROM place_candidates WHERE id = ?`)
+      .bind(id)
+      .first<CandidateRow>();
+    return row ? asCandidate(row) : null;
+  }
+
+  async saveCandidate(candidate: Candidate): Promise<Candidate> {
+    await ensureSchema(this.db);
+    await this.db
+      .prepare(
+        "UPDATE place_candidates SET status = ?, discipline = ?, subtype = ?, name = ?, country = ?, proposed_id = ?, score = ?, payload = ?, updated_at = ?, reviewer_id = ?, reviewed_at = ?, decision_note = ?, published_at = ? WHERE id = ?",
+      )
+      .bind(
+        candidate.status,
+        candidate.discipline,
+        candidate.subtype,
+        candidate.name,
+        candidate.country,
+        candidate.proposedId,
+        candidate.score,
+        JSON.stringify(candidate),
+        candidate.updatedAt,
+        candidate.review?.reviewerId ?? null,
+        candidate.review?.reviewedAt ?? null,
+        candidate.review?.note ?? null,
+        candidate.publication?.publishedAt ?? null,
+        candidate.id,
+      )
+      .run();
+    return candidate;
+  }
+
+  async publishCandidate(
+    candidate: Candidate,
+    place: PlaceEntity,
+    reviewer: Profile,
+  ): Promise<Candidate> {
+    await ensureSchema(this.db);
+    await this.db.batch([
+      this.db
+        .prepare(
+          "UPDATE place_candidates SET status = ?, payload = ?, updated_at = ?, reviewer_id = ?, reviewed_at = ?, decision_note = ?, published_at = ? WHERE id = ?",
+        )
+        .bind(
+          candidate.status,
+          JSON.stringify(candidate),
+          candidate.updatedAt,
+          candidate.review?.reviewerId ?? reviewer.id,
+          candidate.review?.reviewedAt ?? null,
+          candidate.review?.note ?? null,
+          candidate.publication?.publishedAt ?? null,
+          candidate.id,
+        ),
+      this.db
+        .prepare(
+          "INSERT OR IGNORE INTO published_places (id, candidate_id, payload, published_at, published_by) VALUES (?, ?, ?, ?, ?)",
+        )
+        .bind(
+          place.id,
+          candidate.id,
+          JSON.stringify(place),
+          candidate.publication?.publishedAt ?? new Date().toISOString(),
+          reviewer.id,
+        ),
+    ]);
+    return candidate;
   }
 }

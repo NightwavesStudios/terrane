@@ -2,8 +2,28 @@ import { Hono, type Context } from "hono";
 import { deleteCookie, getCookie, setCookie } from "hono/cookie";
 import { z } from "zod";
 import type { RecordData } from "../types/account";
-import { PLACES } from "../data/catalogue";
+import { PEAKS, PLACES } from "../data/catalogue";
 import { slugify } from "../lib/slugify";
+import {
+  buildCandidate,
+  canTransitionCandidate,
+  candidatePublicationIssues,
+  candidateToPlace,
+  normalizeCandidate,
+  queueCandidate,
+  runCandidateChecks,
+} from "../lib/candidatePipeline";
+import {
+  CANDIDATE_CONFIDENCE,
+  CANDIDATE_STATUSES,
+  DESTINATION_RELEVANCE,
+  DUPLICATE_STATUSES,
+  LICENSING_STATUSES,
+  type CandidateInput,
+  type CandidateStatus,
+  type KnownIdentity,
+} from "../types/candidate";
+import type { ApprovedPlace } from "../types/contribution";
 import type { Profile } from "../types/record";
 import {
   AuthError,
@@ -133,7 +153,115 @@ const reviewBody = z.object({
 
 const promotionBody = z.object({ sourceUrl: httpsUrl });
 
+const candidatePosition = z.tuple([
+  z.number().min(-180).max(180),
+  z.number().min(-90).max(90),
+]);
+
+const candidateGeometry = z.discriminatedUnion("type", [
+  z.object({ type: z.literal("Point"), coordinates: candidatePosition }),
+  z.object({
+    type: z.literal("LineString"),
+    coordinates: z.array(candidatePosition).min(2).max(50_000),
+  }),
+  z.object({
+    type: z.literal("Polygon"),
+    coordinates: z.array(z.array(candidatePosition).min(4)).min(1),
+  }),
+  z.object({
+    type: z.literal("MultiPolygon"),
+    coordinates: z
+      .array(z.array(z.array(candidatePosition).min(4)).min(1))
+      .min(1),
+  }),
+]);
+
+const candidateSource = z.object({
+  id: z.string().trim().min(1).max(120),
+  publisher: z.string().trim().min(1).max(160),
+  url: httpsUrl,
+  license: z.string().trim().min(1).max(120),
+  recordId: z.string().trim().max(200).optional(),
+  checkedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+  independenceKey: z.string().trim().min(1).max(300),
+  fields: z.array(z.string().trim().max(80)).max(40).optional(),
+});
+
+const candidateBody = z.object({
+  proposedId: z.string().trim().max(200).optional(),
+  name: z.string().trim().min(1).max(160),
+  aliases: z.array(z.string().trim().max(160)).max(20).optional(),
+  discipline: z.enum([
+    "climbing",
+    "mountaineering",
+    "hiking",
+    "camping",
+    "caving",
+    "water",
+    "natural_landmark",
+  ]),
+  subtype: z.string().trim().min(1).max(80),
+  geometry: candidateGeometry,
+  country: z.string().trim().max(120).optional(),
+  countryCode: z.string().trim().max(3).optional(),
+  regionPath: z.array(z.string().trim().max(120)).max(12).optional(),
+  parentId: z.string().trim().max(200).optional(),
+  sources: z.array(candidateSource).min(1).max(20),
+  discoverySourceId: z.string().trim().max(120).optional(),
+  identityConfidence: z.enum(CANDIDATE_CONFIDENCE).optional(),
+  locationConfidence: z.enum(CANDIDATE_CONFIDENCE).optional(),
+  destinationRelevance: z.enum(DESTINATION_RELEVANCE).optional(),
+  duplicateStatus: z.enum(DUPLICATE_STATUSES).optional(),
+  sensitivityFlags: z.array(z.string().trim().max(80)).max(20).optional(),
+  sensitivityNote: z.string().trim().max(500).optional(),
+  suppressExactLocation: z.boolean().optional(),
+  accessSummary: z.string().trim().max(500).optional(),
+  licensingStatus: z.enum(LICENSING_STATUSES).optional(),
+});
+
+const candidateReviewBody = z
+  .object({
+    status: z.enum(["approved", "rejected", "needs_reverification"]),
+    note: z.string().trim().max(1_000).optional(),
+  })
+  .superRefine((value, ctx) => {
+    if (
+      value.status !== "approved" &&
+      (!value.note || value.note.trim().length < 3)
+    ) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["note"],
+        message: "A rejection or re-verification needs a short reason.",
+      });
+    }
+  });
+
 const EXISTING_PLACE_SLUGS = new Set(PLACES.map((place) => place.slug));
+
+function knownIdentities(approved: ApprovedPlace[]): KnownIdentity[] {
+  return [
+    ...PEAKS.map((peak) => ({
+      id: peak.slug,
+      name: peak.name,
+      lat: peak.lat,
+      lon: peak.lon,
+    })),
+    ...PLACES.map((place) => ({
+      id: place.slug,
+      name: place.name,
+      country: place.country,
+      lat: place.lat,
+      lon: place.lon,
+    })),
+    ...approved.map((place) => ({
+      id: place.slug,
+      name: place.name,
+      lat: place.lat,
+      lon: place.lon,
+    })),
+  ];
+}
 
 export function createApp({
   repo,
@@ -355,6 +483,24 @@ export function createApp({
     await next();
   });
 
+  app.use("/api/candidates", async (c, next) => {
+    const user = await currentUser(c);
+    if (!user) {
+      return problem(401, "Sign in required", "Sign in with a passkey to review candidates.");
+    }
+    c.set("user", user);
+    await next();
+  });
+
+  app.use("/api/candidates/*", async (c, next) => {
+    const user = await currentUser(c);
+    if (!user) {
+      return problem(401, "Sign in required", "Sign in with a passkey to review candidates.");
+    }
+    c.set("user", user);
+    await next();
+  });
+
   app.patch("/api/me", async (c) => {
     let body: unknown;
     try {
@@ -568,6 +714,175 @@ export function createApp({
       }
       throw error;
     }
+  });
+
+  app.get("/api/candidates/moderation", async (c) => {
+    const user = await loadProfile(c.get("user"));
+    if (!isModerator(user)) {
+      return problem(403, "Moderator required", "This account cannot review candidates.");
+    }
+    const requested = c.req.query("status");
+    const parsed = requested
+      ? z.enum(CANDIDATE_STATUSES).safeParse(requested)
+      : null;
+    if (requested && !parsed?.success) {
+      return problem(400, "Invalid status", "That candidate status is not known.");
+    }
+    const candidates = await repo.listCandidates(
+      parsed?.success ? (parsed.data as CandidateStatus) : undefined,
+    );
+    return c.json({ candidates });
+  });
+
+  app.post("/api/candidates", async (c) => {
+    const user = await loadProfile(c.get("user"));
+    if (!isModerator(user)) {
+      return problem(403, "Moderator required", "This account cannot stage candidates.");
+    }
+    let body: unknown;
+    try {
+      body = await c.req.json();
+    } catch {
+      return problem(400, "Invalid request", "Expected a JSON body.");
+    }
+    const parsed = candidateBody.safeParse(body);
+    if (!parsed.success) {
+      return problem(
+        400,
+        "Invalid candidate",
+        parsed.error.issues[0]?.message ?? "Check the candidate fields.",
+      );
+    }
+
+    const known = knownIdentities(await repo.listApprovedPlaces());
+    const discovered = buildCandidate(
+      parsed.data as unknown as CandidateInput,
+      crypto.randomUUID(),
+    );
+    const normalized = normalizeCandidate(discovered);
+    const checked = runCandidateChecks(normalized, known);
+    const candidate =
+      checked.status === "checks_passed" ? queueCandidate(checked) : checked;
+    await repo.createCandidate(candidate);
+    return c.json({ candidate }, 201);
+  });
+
+  app.post("/api/candidates/:id/review", async (c) => {
+    const user = await loadProfile(c.get("user"));
+    if (!isModerator(user)) {
+      return problem(403, "Moderator required", "This account cannot review candidates.");
+    }
+    let body: unknown;
+    try {
+      body = await c.req.json();
+    } catch {
+      return problem(400, "Invalid request", "Expected a JSON body.");
+    }
+    const parsed = candidateReviewBody.safeParse(body);
+    if (!parsed.success) {
+      return problem(
+        400,
+        "Invalid review",
+        parsed.error.issues[0]?.message ?? "Choose approve, reject or re-verify.",
+      );
+    }
+
+    const candidate = await repo.getCandidate(c.req.param("id"));
+    if (!candidate) return problem(404, "Candidate not found", "No staged candidate has that id.");
+    const target = parsed.data.status;
+    if (!canTransitionCandidate(candidate.status, target)) {
+      return problem(
+        409,
+        "Invalid transition",
+        `A ${candidate.status} candidate cannot become ${target}.`,
+      );
+    }
+    if (
+      target === "approved" &&
+      (candidate.rejectionReasons.length ||
+        candidate.checks.some((entry) => entry.status === "fail"))
+    ) {
+      return problem(
+        409,
+        "Checks failed",
+        "A candidate with a failing check cannot be approved.",
+      );
+    }
+
+    const now = new Date().toISOString();
+    const updated = {
+      ...candidate,
+      status: target,
+      review: {
+        decision: target,
+        reviewerId: user.id,
+        reviewerName: user.displayName,
+        note: parsed.data.note ?? "",
+        reviewedAt: now,
+      },
+      updatedAt: now,
+      history: [
+        ...candidate.history,
+        {
+          status: target,
+          actorId: user.id,
+          actorName: user.displayName,
+          note: parsed.data.note,
+          at: now,
+        },
+      ],
+    };
+    await repo.saveCandidate(updated);
+    return c.json({ candidate: updated });
+  });
+
+  app.post("/api/candidates/:id/publish", async (c) => {
+    const user = await loadProfile(c.get("user"));
+    if (!isModerator(user)) {
+      return problem(403, "Moderator required", "This account cannot publish candidates.");
+    }
+    const candidate = await repo.getCandidate(c.req.param("id"));
+    if (!candidate) return problem(404, "Candidate not found", "No staged candidate has that id.");
+    const issues = candidatePublicationIssues(candidate);
+    if (issues.length) {
+      return problem(409, "Not ready to publish", issues.join(" "));
+    }
+    const known = knownIdentities(await repo.listApprovedPlaces());
+    if (known.some((identity) => identity.id === candidate.proposedId)) {
+      return problem(
+        409,
+        "Identity already exists",
+        `A production identity already uses ${candidate.proposedId}.`,
+      );
+    }
+
+    const now = new Date().toISOString();
+    const published = {
+      ...candidate,
+      status: "published" as const,
+      publication: {
+        publishedId: candidate.proposedId,
+        publishedAt: now,
+        publishedBy: user.id,
+      },
+      updatedAt: now,
+      history: [
+        ...candidate.history,
+        {
+          status: "published" as const,
+          actorId: user.id,
+          actorName: user.displayName,
+          note: "Published after human review.",
+          at: now,
+        },
+      ],
+    };
+    const place = candidateToPlace(published);
+    await repo.publishCandidate(published, place, user);
+    return c.json({
+      candidate: published,
+      place: { id: place.id, name: place.name, type: place.type },
+    });
   });
 
   app.get("/api/community/places", async (c) =>

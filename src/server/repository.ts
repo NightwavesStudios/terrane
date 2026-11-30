@@ -1,4 +1,6 @@
 import type { RecordData } from "../types/account";
+import type { Candidate, CandidateStatus } from "../types/candidate";
+import type { PlaceEntity } from "../types/place";
 import type {
   ApprovedPlace,
   Contribution,
@@ -56,6 +58,15 @@ export interface Repository {
     reviewer: Profile,
     sourceUrl: string,
   ): Promise<ApprovedPlace | null>;
+  createCandidate(candidate: Candidate): Promise<Candidate>;
+  listCandidates(status?: CandidateStatus): Promise<Candidate[]>;
+  getCandidate(id: string): Promise<Candidate | null>;
+  saveCandidate(candidate: Candidate): Promise<Candidate>;
+  publishCandidate(
+    candidate: Candidate,
+    place: PlaceEntity,
+    reviewer: Profile,
+  ): Promise<Candidate>;
 }
 
 export function emptyRecord(profile: Profile): RecordState {

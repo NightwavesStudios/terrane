@@ -1,6 +1,14 @@
 import { Miniflare } from "miniflare";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import type { RecordData } from "../types/account";
+import {
+  buildCandidate,
+  candidateToPlace,
+  normalizeCandidate,
+  queueCandidate,
+  runCandidateChecks,
+} from "../lib/candidatePipeline";
+import type { Candidate, CandidateInput } from "../types/candidate";
 import type { Profile } from "../types/record";
 import { D1Repository } from "./d1-repository";
 import type { D1Database } from "./d1";
@@ -139,6 +147,74 @@ describe("D1Repository", () => {
       promotionSourceUrl: "https://example.gov/d1-review-crag",
     });
     expect(promoted?.verifiedAt).toBeDefined();
+  });
+
+  it("stages, reviews and publishes a candidate in D1", async () => {
+    const input: CandidateInput = {
+      name: "D1 Test Mountain",
+      discipline: "mountaineering",
+      subtype: "mountain",
+      geometry: { type: "Point", coordinates: [7.5, 46.5] },
+      country: "Switzerland",
+      sources: [
+        {
+          id: "wikidata",
+          publisher: "Wikidata",
+          url: "https://www.wikidata.org/wiki/Q123",
+          license: "CC0-1.0",
+          recordId: "Q123",
+          checkedAt: "2026-11-30",
+          independenceKey: "wikidata:Q123",
+        },
+      ],
+      licensingStatus: "clear",
+      identityConfidence: "high",
+      locationConfidence: "high",
+      destinationRelevance: "medium",
+    };
+    const checked = runCandidateChecks(
+      normalizeCandidate(
+        buildCandidate(input, "d1-candidate", new Date("2026-11-30T00:00:00Z")),
+      ),
+      [],
+    );
+    const queued = queueCandidate(checked);
+    await repo.createCandidate(queued);
+    expect((await repo.listCandidates("awaiting_review")).map((item) => item.id)).toContain(
+      "d1-candidate",
+    );
+
+    const approved: Candidate = {
+      ...queued,
+      status: "approved",
+      review: {
+        decision: "approved",
+        reviewerId: profile.id,
+        reviewerName: profile.displayName,
+        note: "D1 review.",
+        reviewedAt: "2026-11-30T12:00:00.000Z",
+      },
+    };
+    await repo.saveCandidate(approved);
+    expect((await repo.getCandidate("d1-candidate"))?.status).toBe("approved");
+
+    const published: Candidate = {
+      ...approved,
+      status: "published",
+      publication: {
+        publishedId: "d1-test-mountain",
+        publishedAt: "2026-11-30T12:05:00.000Z",
+        publishedBy: profile.id,
+      },
+    };
+    await repo.publishCandidate(
+      published,
+      candidateToPlace(published),
+      profile,
+    );
+    const loaded = await repo.getCandidate("d1-candidate");
+    expect(loaded?.status).toBe("published");
+    expect(loaded?.publication?.publishedId).toBe("d1-test-mountain");
   });
 
   it("updates the profile and deletes both tables for the account", async () => {

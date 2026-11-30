@@ -4269,6 +4269,31 @@ body {
   margin-top: 8px;
 }
 
+.candidate-checks {
+  display: grid;
+  gap: 4px;
+  margin: 14px 0;
+  padding: 0;
+  list-style: none;
+  color: var(--paper-dim);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.candidate-check--fail strong,
+.candidate-check--fail {
+  color: #f1a7a7;
+}
+
+.candidate-check--warn {
+  color: #e8d3a2;
+}
+
+.candidate-source + .candidate-source::before {
+  content: " · ";
+  color: var(--muted);
+}
+
 .spot-children {
   margin: 22px 0 0;
   border-top: 1px solid var(--line);
