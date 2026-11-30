@@ -272,7 +272,7 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
       filter: ["!", ["has", "point_count"]],
       paint: {
         "circle-color": "#84c7ad",
-        "circle-radius": 2.4,
+        "circle-radius": 3.4,
         "circle-stroke-width": 0.8,
         "circle-stroke-color": "#05070c",
         "circle-opacity": 0.92,
@@ -396,7 +396,7 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
       filter: ["!", ["has", "point_count"]],
       paint: {
         "circle-color": "#b9a7e6",
-        "circle-radius": 2,
+        "circle-radius": 3,
         "circle-stroke-width": 0.7,
         "circle-stroke-color": "#05070c",
         "circle-opacity": 0.92,
@@ -841,7 +841,7 @@ export default function MapGlobe({
         filter: ["!", ["has", "point_count"]],
         paint: {
           "circle-color": "#f7eeda",
-          "circle-radius": 3.5,
+          "circle-radius": 4.5,
           "circle-stroke-width": 1,
           "circle-stroke-color": "#05070c",
         },
