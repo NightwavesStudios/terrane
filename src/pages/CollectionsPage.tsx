@@ -3,6 +3,7 @@ import { Link, Navigate } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import { CATALOGUE, OBJECTIVE_BY_SLUG } from "../data/catalogue";
 import { completedRouteSlugs } from "../lib/progress";
+import { savedLocationHref } from "../lib/savedLocations";
 import { useRecord } from "../state/RecordContext";
 import type { UserList } from "../types/record";
 
@@ -118,7 +119,7 @@ export default function CollectionsPage() {
             Your private <span className="display-italic">lists.</span>
           </>
         }
-        description="A private wishlist or plan of catalogue objectives. User lists never change publisher-list progress and are never public."
+        description="A private wishlist or plan of catalogue objectives, climbing spots, caves and places. User lists never change publisher-list progress and are never public."
         aside={
           <div className="status-card">
             <span className="status-card__label">Your lists</span>
@@ -238,10 +239,13 @@ export default function CollectionsPage() {
               <article className="data-card" key={list.id}>
                 <p className="eyebrow">
                   Private · {done} of {list.objectiveSlugs.length} climbed
+                  {list.locations?.length
+                    ? ` · ${list.locations.length} saved`
+                    : ""}
                 </p>
                 <h2>{list.title}</h2>
                 {list.description ? <p>{list.description}</p> : null}
-                {list.objectiveSlugs.length ? (
+                {list.objectiveSlugs.length || list.locations?.length ? (
                   <div className="selected-peaks">
                     {list.objectiveSlugs.map((slug) => (
                       <Link
@@ -251,6 +255,15 @@ export default function CollectionsPage() {
                       >
                         {OBJECTIVE_BY_SLUG.get(slug)?.name ?? slug}
                         {completed.has(slug) ? " ✓" : ""}
+                      </Link>
+                    ))}
+                    {(list.locations ?? []).map((location) => (
+                      <Link
+                        to={savedLocationHref(location)}
+                        className="selected-peak"
+                        key={`${location.kind}:${location.slug}`}
+                      >
+                        {location.name}
                       </Link>
                     ))}
                   </div>
@@ -287,8 +300,8 @@ export default function CollectionsPage() {
           <p className="eyebrow">Nothing yet</p>
           <h2>Build the first private list.</h2>
           <p>
-            Search for a peak or route above, add it, and give the collection a
-            title.
+            Search for a peak or route above, or save a climbing spot, cave or
+            place from its page, and give the collection a title.
           </p>
         </section>
       )}

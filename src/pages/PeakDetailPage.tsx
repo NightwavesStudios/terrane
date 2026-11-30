@@ -2,6 +2,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
+import SaveButton from "../components/SaveButton";
 import { climbStyleLabel, tripStyle } from "../data/climbStyles";
 import {
   getListForPeak,
@@ -150,6 +151,9 @@ export default function PeakDetailPage() {
                 <Icon name="check" size={16} />
                 {climbed ? "Log another climb" : "Log this climb"}
               </Link>
+              <SaveButton
+                target={{ kind: "peak", slug: peak.slug, name: peak.name }}
+              />
               {primaryList ? (
                 <Link to={`/lists/${primaryList.slug}`} className="button">
                   <Icon name="list" size={16} /> Open list

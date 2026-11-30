@@ -4,6 +4,7 @@ import ContributionForm from "../components/ContributionForm";
 import Icon from "../components/Icon";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
+import SaveButton from "../components/SaveButton";
 import { getListsForPlace, getPlace, listShortName } from "../data/catalogue";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { fetchApprovedPlace } from "../lib/api";
@@ -60,6 +61,11 @@ function PlaceRecord({ place }: { place: Place }) {
         eyebrow={`Places / ${place.kind.replace("_", " ")}`}
         title={<>{place.name}.</>}
         description={place.summary}
+        actions={
+          <SaveButton
+            target={{ kind: "place", slug: place.slug, name: place.name }}
+          />
+        }
         aside={
           <div className="status-card">
             <span className="status-card__label">Coverage</span>
@@ -258,6 +264,11 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         eyebrow={`Places / ${kindLabel}`}
         title={<>{spot.name}.</>}
         description={`${spot.region ? `${spot.region}, ` : ""}${spot.country}. A climbing location in the OpenBeta index.`}
+        actions={
+          <SaveButton
+            target={{ kind: "spot", slug: spot.slug, name: spot.name }}
+          />
+        }
         aside={
           <div className="status-card">
             <span className="status-card__label">Mountain Project</span>

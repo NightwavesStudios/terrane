@@ -3,6 +3,7 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
+import SaveButton from "../components/SaveButton";
 import { CAVES_META } from "../data/cavesMeta";
 import {
   loadCaveSystem,
@@ -90,6 +91,11 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
             ? "One mapped entrance"
             : `${entrances.length} mapped entrances`
         } in OpenStreetMap.`}
+        actions={
+          <SaveButton
+            target={{ kind: "cave", slug: system.slug, name: system.name }}
+          />
+        }
         aside={
           <div className="status-card">
             <span className="status-card__label">Source</span>

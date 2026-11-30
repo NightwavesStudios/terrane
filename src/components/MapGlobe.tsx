@@ -62,6 +62,15 @@ function applyPeakLabelUnits(map: MapLibreMap, units: Units) {
   map.setLayoutProperty("peak-labels", "text-field", peakLabelField(units));
 }
 
+const PEAK_LAYERS = [
+  "peak-clusters",
+  "peak-cluster-count",
+  "peak-point-halo",
+  "peak-points",
+  "peak-hit",
+  "peak-labels",
+] as const;
+
 const SPOT_LAYERS = [
   "spot-clusters",
   "spot-cluster-count",
@@ -561,21 +570,21 @@ interface Props {
   peaks?: Peak[];
   spots?: ClimbingSpot[];
   caves?: CaveSystem[];
+  showPeaks?: boolean;
   showSpots?: boolean;
   showCaves?: boolean;
   focus?: GlobeFocus | null;
   location?: UserLocation | null;
   units?: Units;
-  onSelect?: (slug: string) => void;
+  onSelect?: (kind: "peak" | "spot" | "cave", slug: string) => void;
   onOpenPeak?: (slug: string) => void;
-  onOpenSpot?: (slug: string) => void;
-  onOpenCave?: (slug: string) => void;
 }
 
 export default function MapGlobe({
   peaks = [],
   spots = [],
   caves = [],
+  showPeaks = true,
   showSpots = true,
   showCaves = false,
   focus = null,
@@ -583,15 +592,11 @@ export default function MapGlobe({
   units = "imperial",
   onSelect,
   onOpenPeak,
-  onOpenSpot,
-  onOpenCave,
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
   const onOpenPeakRef = useRef(onOpenPeak);
-  const onOpenSpotRef = useRef(onOpenSpot);
-  const onOpenCaveRef = useRef(onOpenCave);
   const unitsRef = useRef(units);
   unitsRef.current = units;
   const [failed, setFailed] = useState(false);
@@ -605,14 +610,6 @@ export default function MapGlobe({
   useEffect(() => {
     onOpenPeakRef.current = onOpenPeak;
   }, [onOpenPeak]);
-
-  useEffect(() => {
-    onOpenSpotRef.current = onOpenSpot;
-  }, [onOpenSpot]);
-
-  useEffect(() => {
-    onOpenCaveRef.current = onOpenCave;
-  }, [onOpenCave]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -633,6 +630,20 @@ export default function MapGlobe({
       if (import.meta.env.DEV) console.error("Terrane spot layers", error);
     }
   }, [mapReady, spots]);
+
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
+    for (const layer of PEAK_LAYERS) {
+      if (liveMap.getLayer(layer)) {
+        liveMap.setLayoutProperty(
+          layer,
+          "visibility",
+          showPeaks ? "visible" : "none",
+        );
+      }
+    }
+  }, [mapReady, showPeaks, peaks]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -879,7 +890,8 @@ export default function MapGlobe({
     }
 
     function addInteractions(liveMap: MapLibreMap) {
-      function selectPeak(
+      function selectLocation(
+        kind: "peak" | "spot" | "cave",
         slug: string | undefined,
         coordinates: [number, number] | undefined,
       ) {
@@ -907,7 +919,7 @@ export default function MapGlobe({
           }
         }
 
-        if (slug) onSelectRef.current?.(slug);
+        if (slug) onSelectRef.current?.(kind, slug);
       }
 
       function moveToCluster(
@@ -1029,7 +1041,11 @@ export default function MapGlobe({
           const coordinates = (
             hit.geometry as { coordinates?: [number, number] } | undefined
           )?.coordinates;
-          selectPeak(hit.properties?.slug as string | undefined, coordinates);
+          selectLocation(
+            "peak",
+            hit.properties?.slug as string | undefined,
+            coordinates,
+          );
           return;
         }
 
@@ -1045,7 +1061,7 @@ export default function MapGlobe({
             onOpenPeakRef.current(labelSlug);
             return;
           }
-          selectPeak(labelSlug, labelCoordinates);
+          selectLocation("peak", labelSlug, labelCoordinates);
           return;
         }
 
@@ -1084,8 +1100,11 @@ export default function MapGlobe({
             layers: ["spot-hit"],
           })[0];
           const spotSlug = spotHit?.properties?.slug as string | undefined;
+          const spotCoordinates = (
+            spotHit?.geometry as { coordinates?: [number, number] } | undefined
+          )?.coordinates;
           if (spotSlug) {
-            onOpenSpotRef.current?.(spotSlug);
+            selectLocation("spot", spotSlug, spotCoordinates);
             return;
           }
         }
@@ -1125,7 +1144,10 @@ export default function MapGlobe({
             layers: ["cave-hit"],
           })[0];
           const caveSlug = caveHit?.properties?.slug as string | undefined;
-          if (caveSlug) onOpenCaveRef.current?.(caveSlug);
+          const caveCoordinates = (
+            caveHit?.geometry as { coordinates?: [number, number] } | undefined
+          )?.coordinates;
+          if (caveSlug) selectLocation("cave", caveSlug, caveCoordinates);
         }
       });
 

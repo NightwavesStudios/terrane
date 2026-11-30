@@ -1,4 +1,12 @@
-import { lazy, Suspense, useCallback, useEffect, useRef, useState } from "react";
+import {
+  lazy,
+  Suspense,
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import { Link, useNavigate } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
@@ -6,8 +14,13 @@ import { LISTS, PEAKS, getPeak, peakListLabel } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
-import { loadClimbingSpots, type ClimbingSpot } from "../lib/climbingSpots";
-import { formatAccuracy, formatElevation } from "../lib/format";
+import {
+  loadClimbingSpots,
+  spotDisciplineSummary,
+  type ClimbingSpot,
+} from "../lib/climbingSpots";
+import { formatAccuracy, formatDistance, formatElevation } from "../lib/format";
+import { distanceKm } from "../lib/geo";
 import type { PeakArea } from "../lib/peakAreas";
 import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
@@ -15,7 +28,7 @@ import type { GeoBounds } from "../lib/camera";
 
 const Globe = lazy(() => import("../components/MapGlobe"));
 
-type Selection = string | null;
+type Selection = { kind: "peak" | "spot" | "cave"; slug: string } | null;
 
 interface AreaFocus {
   bounds: GeoBounds;
@@ -31,6 +44,7 @@ export default function ExplorePage() {
   const [selected, setSelected] = useState<Selection>(null);
   const [spots, setSpots] = useState<ClimbingSpot[] | null>(null);
   const [caves, setCaves] = useState<CaveSystem[] | null>(null);
+  const [showPeaks, setShowPeaks] = useState(true);
   const [showSpots, setShowSpots] = useState(true);
   const [showCaves, setShowCaves] = useState(false);
   const [focus, setFocus] = useState<AreaFocus | null>(null);
@@ -80,34 +94,54 @@ export default function ExplorePage() {
     spots === null
       ? null
       : spots.filter((spot) => spot.parentKey === null).length;
-  const selectedPeak = selected ? getPeak(selected) : undefined;
+  const spotsBySlug = useMemo(
+    () => new Map((spots ?? []).map((spot) => [spot.slug, spot])),
+    [spots],
+  );
+  const cavesBySlug = useMemo(
+    () => new Map((caves ?? []).map((cave) => [cave.slug, cave])),
+    [caves],
+  );
+  const selectedPeak =
+    selected?.kind === "peak" ? getPeak(selected.slug) : undefined;
+  const selectedSpot =
+    selected?.kind === "spot" ? spotsBySlug.get(selected.slug) : undefined;
+  const selectedCave =
+    selected?.kind === "cave" ? cavesBySlug.get(selected.slug) : undefined;
   const logTarget = selectedPeak ? `/log?peak=${selectedPeak.slug}` : "/log";
   const logHref = profile
     ? logTarget
     : `/signin?returnTo=${encodeURIComponent(logTarget)}`;
 
+  function awayFrom(lat: number | null, lon: number | null): string {
+    if (!location || lat === null || lon === null) return "";
+    return `${formatDistance(
+      distanceKm(location.lat, location.lon, lat, lon),
+      units,
+    )} away`;
+  }
+
   return (
     <section
       className="home"
-      aria-label="Terrane globe, top-level climbing areas, caves and peaks"
+      aria-label="Terrane globe, mountains, crags and caves"
     >
       <Suspense fallback={<div className="globe" aria-hidden="true" />}>
         <Globe
           peaks={PEAKS}
           spots={spots ?? NO_SPOTS}
           caves={caves ?? NO_CAVES}
+          showPeaks={showPeaks}
           showSpots={showSpots}
           showCaves={showCaves}
           focus={focus}
           location={location}
           units={units}
-          onSelect={(slug) => {
+          onSelect={(kind, slug) => {
             setFocus(null);
-            setSelected(slug);
+            setSelected({ kind, slug });
           }}
           onOpenPeak={(slug) => navigate(`/peaks/${slug}`)}
-          onOpenSpot={(slug) => navigate(`/places/${slug}`)}
-          onOpenCave={(slug) => navigate(`/caves/${slug}`)}
         />
       </Suspense>
       <div className="globe-veil" aria-hidden="true" />
@@ -158,12 +192,26 @@ export default function ExplorePage() {
         <button
           type="button"
           className="search-open spot-toggle"
+          aria-pressed={showPeaks}
+          onClick={() => setShowPeaks((current) => !current)}
+        >
+          <Icon name="peak" size={15} />
+          <span className="search-open-label">
+            {showPeaks ? "Mountains on" : "Mountains off"}
+          </span>
+          <span className="spot-toggle__count">
+            {PEAKS.length.toLocaleString("en-US")}
+          </span>
+        </button>
+        <button
+          type="button"
+          className="search-open spot-toggle"
           aria-pressed={showSpots}
           onClick={() => setShowSpots((current) => !current)}
         >
-          <Icon name="pin" size={15} />
+          <Icon name="crag" size={15} />
           <span className="search-open-label">
-            {showSpots ? "Areas on" : "Areas off"}
+            {showSpots ? "Crags on" : "Crags off"}
           </span>
           <span className="spot-toggle__count">
             {rootSpotCount === null
@@ -215,22 +263,94 @@ export default function ExplorePage() {
       {focus ? (
         <aside
           className="globe-preview"
-          aria-label={`${focus.label} mountain area`}
+          aria-label={`${focus.label} mountain range`}
         >
           <button
             type="button"
             className="globe-preview__close"
             onClick={() => setFocus(null)}
-            aria-label="Close area preview"
+            aria-label="Close range preview"
           >
             ×
           </button>
-          <p className="eyebrow">Mountain area</p>
+          <p className="eyebrow">Mountain range</p>
           <h2>{focus.label}</h2>
           <p className="globe-preview__meta">
-            {focus.count} mapped peaks in this catalogue. This area has no page,
-            so the globe is the record.
+            {focus.count} mapped peaks in this catalogue. This range has no
+            page, so the globe is the record.
           </p>
+        </aside>
+      ) : null}
+
+      {selectedSpot ? (
+        <aside
+          className="globe-preview"
+          aria-label={`${selectedSpot.name} preview`}
+        >
+          <button
+            type="button"
+            className="globe-preview__close"
+            onClick={() => setSelected(null)}
+            aria-label="Close spot preview"
+          >
+            ×
+          </button>
+          <p className="eyebrow">
+            {selectedSpot.kind === "boulder_area"
+              ? "Bouldering area"
+              : selectedSpot.kind === "crag"
+                ? "Crag"
+                : "Climbing area"}{" "}
+            · {selectedSpot.country}
+          </p>
+          <h2>{selectedSpot.name}</h2>
+          <p className="globe-preview__meta">
+            {[
+              spotDisciplineSummary(selectedSpot, 2) || "Style not recorded",
+              selectedSpot.region,
+              awayFrom(selectedSpot.lat, selectedSpot.lon),
+            ]
+              .filter(Boolean)
+              .join(" · ")}
+          </p>
+          <div className="globe-preview__actions">
+            <Link to={`/places/${selectedSpot.slug}`} className="button">
+              View place
+            </Link>
+          </div>
+        </aside>
+      ) : null}
+
+      {selectedCave ? (
+        <aside
+          className="globe-preview"
+          aria-label={`${selectedCave.name} preview`}
+        >
+          <button
+            type="button"
+            className="globe-preview__close"
+            onClick={() => setSelected(null)}
+            aria-label="Close cave preview"
+          >
+            ×
+          </button>
+          <p className="eyebrow">Cave · {selectedCave.country}</p>
+          <h2>{selectedCave.name}</h2>
+          <p className="globe-preview__meta">
+            {[
+              selectedCave.entrances.length === 1
+                ? "1 mapped entrance"
+                : `${selectedCave.entrances.length} mapped entrances`,
+              awayFrom(selectedCave.lat, selectedCave.lon),
+            ]
+              .filter(Boolean)
+              .join(" · ")}
+          </p>
+          <div className="globe-preview__actions">
+            <Link to={`/caves/${selectedCave.slug}`} className="button">
+              View cave
+            </Link>
+          </div>
         </aside>
       ) : null}
 

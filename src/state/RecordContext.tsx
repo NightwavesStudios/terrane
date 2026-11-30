@@ -18,6 +18,7 @@ import { listProgress, statsFor, summitSlugs } from "../lib/progress";
 import type { Units } from "../lib/format";
 import { ApiError, deleteAccount, fetchAccount, saveRecord, signOutNow, updateAccountProfile } from "../lib/api";
 import { mergeRecords, recordData } from "../lib/mergeRecords";
+import { uniqueLocations } from "../lib/savedLocations";
 import type {
   BadgeAward,
   ListCompletion,
@@ -25,6 +26,7 @@ import type {
   NewTripInput,
   Profile,
   RecordState,
+  SavedLocation,
   Trip,
   TripPeak,
   UserList,
@@ -79,10 +81,16 @@ interface RecordContextValue {
     title: string,
     objectiveSlugs: string[],
     description?: string,
+    locations?: SavedLocation[],
   ) => UserList | undefined;
   updateUserList: (
     id: string,
-    patch: { title?: string; description?: string; objectiveSlugs?: string[] },
+    patch: {
+      title?: string;
+      description?: string;
+      objectiveSlugs?: string[];
+      locations?: SavedLocation[];
+    },
   ) => void;
   deleteUserList: (id: string) => void;
   deleteRecord: () => Promise<void>;
@@ -464,14 +472,21 @@ export function RecordProvider({ children }: { children: ReactNode }) {
   );
 
   const createUserList = useCallback(
-    (title: string, objectiveSlugs: string[], description?: string) => {
+    (
+      title: string,
+      objectiveSlugs: string[],
+      description?: string,
+      locations: SavedLocation[] = [],
+    ) => {
       if (!stateRef.current.profile) return undefined;
       const now = new Date().toISOString();
+      const savedLocations = uniqueLocations(locations);
       const list: UserList = {
         id: newId(),
         title: title.trim(),
         description: description?.trim() || undefined,
         objectiveSlugs: [...new Set(objectiveSlugs)],
+        ...(savedLocations.length ? { locations: savedLocations } : {}),
         createdAt: now,
         updatedAt: now,
       };
@@ -488,27 +503,39 @@ export function RecordProvider({ children }: { children: ReactNode }) {
   const updateUserList = useCallback(
     (
       id: string,
-      patch: { title?: string; description?: string; objectiveSlugs?: string[] },
+      patch: {
+        title?: string;
+        description?: string;
+        objectiveSlugs?: string[];
+        locations?: SavedLocation[];
+      },
     ) => {
       setState((current) => ({
         ...current,
-        userLists: (current.userLists ?? []).map((list) =>
-          list.id === id
-            ? {
-                ...list,
-                title: patch.title?.trim() || list.title,
-                description:
-                  patch.description === undefined
-                    ? list.description
-                    : patch.description.trim() || undefined,
-                objectiveSlugs:
-                  patch.objectiveSlugs === undefined
-                    ? list.objectiveSlugs
-                    : [...new Set(patch.objectiveSlugs)],
-                updatedAt: new Date().toISOString(),
-              }
-            : list,
-        ),
+        userLists: (current.userLists ?? []).map((list) => {
+          if (list.id !== id) return list;
+          const nextLocations =
+            patch.locations === undefined
+              ? list.locations
+              : uniqueLocations(patch.locations);
+          return {
+            ...list,
+            title: patch.title?.trim() || list.title,
+            description:
+              patch.description === undefined
+                ? list.description
+                : patch.description.trim() || undefined,
+            objectiveSlugs:
+              patch.objectiveSlugs === undefined
+                ? list.objectiveSlugs
+                : [...new Set(patch.objectiveSlugs)],
+            locations:
+              nextLocations && nextLocations.length
+                ? nextLocations
+                : undefined,
+            updatedAt: new Date().toISOString(),
+          };
+        }),
       }));
       markDirty();
     },

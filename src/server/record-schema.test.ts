@@ -121,6 +121,58 @@ describe("record schema", () => {
     ).not.toThrow();
   });
 
+  it("accepts saved spots, caves and places in a user list", () => {
+    const base = {
+      id: "weekend",
+      title: "Weekend plans",
+      objectiveSlugs: [],
+      createdAt: "2026-06-01T12:00:00.000Z",
+      updatedAt: "2026-06-01T12:00:00.000Z",
+    };
+    expect(() =>
+      parseRecordData({
+        ...record([]),
+        userLists: [
+          {
+            ...base,
+            locations: [
+              { kind: "spot", slug: "rumney", name: "Rumney" },
+              { kind: "cave", slug: "skocjan", name: "Škocjan" },
+              { kind: "place", slug: "tensleep-canyon", name: "Tensleep Canyon" },
+            ],
+          },
+        ],
+      }),
+    ).not.toThrow();
+
+    expect(() =>
+      parseRecordData({
+        ...record([]),
+        userLists: [
+          {
+            ...base,
+            locations: [
+              { kind: "cave", slug: "skocjan", name: "Škocjan" },
+              { kind: "cave", slug: "skocjan", name: "Again" },
+            ],
+          },
+        ],
+      }),
+    ).toThrow(/only once/);
+
+    expect(() =>
+      parseRecordData({
+        ...record([]),
+        userLists: [
+          {
+            ...base,
+            locations: [{ kind: "peak", slug: "mount-washington", name: "Mount Washington" }],
+          },
+        ],
+      }),
+    ).toThrow();
+  });
+
   it("rejects unknown and duplicate user-list objectives", () => {
     const base = {
       id: "wishlist",

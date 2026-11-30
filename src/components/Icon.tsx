@@ -12,6 +12,7 @@ export type IconName =
   | "plus"
   | "progress"
   | "search"
+  | "star"
   | "user";
 
 const paths: Record<IconName, ReactNode> = {
@@ -71,6 +72,9 @@ const paths: Record<IconName, ReactNode> = {
       <circle cx="10.8" cy="10.8" r="6.4" />
       <path d="m16 16 4.5 4.5" />
     </>
+  ),
+  star: (
+    <path d="m12 3.4 2.6 5.3 5.9.9-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.9L12 3.4Z" />
   ),
   user: (
     <>

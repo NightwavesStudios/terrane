@@ -80,11 +80,18 @@ const badgeSchema = z.object({
   sourceTripId: z.string().min(1).max(120).optional(),
 });
 
+const savedLocationSchema = z.object({
+  kind: z.enum(["spot", "cave", "place"]),
+  slug: z.string().min(1).max(160),
+  name: z.string().trim().min(1).max(160),
+});
+
 const userListSchema = z.object({
   id: z.string().min(1).max(120),
   title: z.string().trim().min(1).max(120),
   description: z.string().max(500).optional(),
   objectiveSlugs: z.array(z.string().min(1).max(160)).max(200),
+  locations: z.array(savedLocationSchema).max(200).optional(),
   createdAt: z.string().regex(ISO),
   updatedAt: z.string().regex(ISO),
 });
@@ -283,6 +290,19 @@ export const recordDataSchema = z
           });
         }
         seenMembers.add(slug);
+      }
+
+      const seenLocations = new Set<string>();
+      for (const [locationIndex, location] of (list.locations ?? []).entries()) {
+        const key = `${location.kind}:${location.slug}`;
+        if (seenLocations.has(key)) {
+          ctx.addIssue({
+            code: "custom",
+            path: ["userLists", listIndex, "locations", locationIndex],
+            message: "A location can appear only once in a user list.",
+          });
+        }
+        seenLocations.add(key);
       }
     }
 

@@ -1,6 +1,7 @@
 import {
   useDeferredValue,
   useEffect,
+  useMemo,
   useRef,
   useState,
   type FormEvent,
@@ -15,6 +16,14 @@ import {
 } from "../lib/climbingSpots";
 import { formatDistance, formatElevation } from "../lib/format";
 import { distanceKm } from "../lib/geo";
+import {
+  cavePoint,
+  nearestMatching,
+  peakPoint,
+  sortByDistance,
+  spotPoint,
+  type Nearby,
+} from "../lib/nearby";
 import { matchingPeakAreas, type PeakArea } from "../lib/peakAreas";
 import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
@@ -34,6 +43,7 @@ const SPOT_KIND_LABELS = {
 function matchingSpots(
   term: string,
   spots: ClimbingSpot[] | null,
+  limit = 6,
 ): ClimbingSpot[] {
   const query = term.trim().toLowerCase();
   if (!query || !spots) return [];
@@ -41,7 +51,7 @@ function matchingSpots(
   for (const spot of spots) {
     if (!spot.searchText.includes(query)) continue;
     matches.push(spot);
-    if (matches.length === 6) break;
+    if (matches.length === limit) break;
   }
   return matches;
 }
@@ -49,6 +59,7 @@ function matchingSpots(
 function matchingCaves(
   term: string,
   caves: CaveSystem[] | null,
+  limit = 6,
 ): CaveSystem[] {
   const query = term.trim().toLowerCase();
   if (!query || !caves) return [];
@@ -56,7 +67,7 @@ function matchingCaves(
   for (const cave of caves) {
     if (!cave.searchText.includes(query)) continue;
     matches.push(cave);
-    if (matches.length === 6) break;
+    if (matches.length === limit) break;
   }
   return matches;
 }
@@ -68,7 +79,7 @@ function matchingPeaks(term: string): Peak[] {
     [peak.name, peak.range, peakListLabel(peak), ...listSearchTerms]
       .filter(Boolean)
       .some((value) => value!.toLowerCase().includes(query)),
-  ).slice(0, 8);
+  );
 }
 
 const featured = [
@@ -91,6 +102,7 @@ export default function Discover({
   onLocate?: (area: PeakArea) => void;
 }) {
   const [open, setOpen] = useState(false);
+  const [nearMe, setNearMe] = useState(true);
   const [term, setTerm] = useState("");
   const [message, setMessage] = useState("");
   const triggerRef = useRef<HTMLButtonElement>(null);
@@ -98,12 +110,68 @@ export default function Discover({
   const field = useRef<HTMLInputElement>(null);
   const navigate = useNavigate();
   const { units } = useRecord();
-  const { location } = useUserLocation();
+  const { location, status, locate } = useUserLocation();
   const deferredTerm = useDeferredValue(term);
-  const results = matchingPeaks(term);
-  const spotResults = matchingSpots(deferredTerm, spots);
-  const caveResults = matchingCaves(deferredTerm, caves);
-  const areaResults = matchingPeakAreas(deferredTerm);
+  const nearActive = location !== null && nearMe;
+  const peakMatches = useMemo(
+    () => matchingPeaks(deferredTerm),
+    [deferredTerm],
+  );
+  const results = useMemo(
+    () =>
+      (nearActive && location
+        ? sortByDistance(location, peakMatches, peakPoint)
+        : peakMatches
+      ).slice(0, 8),
+    [nearActive, location, peakMatches],
+  );
+  const spotResults = useMemo(() => {
+    const query = deferredTerm.trim().toLowerCase();
+    if (!query || spots === null) return [] as ClimbingSpot[];
+    if (nearActive && location) {
+      return nearestMatching(
+        location,
+        spots,
+        (spot) => spot.searchText.includes(query),
+        spotPoint,
+        6,
+      ).map((entry) => entry.item);
+    }
+    return matchingSpots(deferredTerm, spots);
+  }, [deferredTerm, spots, nearActive, location]);
+  const caveResults = useMemo(() => {
+    const query = deferredTerm.trim().toLowerCase();
+    if (!query || caves === null) return [] as CaveSystem[];
+    if (nearActive && location) {
+      return nearestMatching(
+        location,
+        caves,
+        (cave) => cave.searchText.includes(query),
+        cavePoint,
+        6,
+      ).map((entry) => entry.item);
+    }
+    return matchingCaves(deferredTerm, caves);
+  }, [deferredTerm, caves, nearActive, location]);
+  const areaResults = useMemo(() => {
+    const found = matchingPeakAreas(deferredTerm, nearActive ? Infinity : 4);
+    const ordered =
+      nearActive && location
+        ? sortByDistance(location, found, (area) => ({
+            lat: area.center[1],
+            lon: area.center[0],
+          }))
+        : found;
+    return ordered.slice(0, 4);
+  }, [deferredTerm, nearActive, location]);
+  const nearbySpots = useMemo(() => {
+    if (!nearActive || !location || !spots) return [] as Nearby<ClimbingSpot>[];
+    return nearestMatching(location, spots, () => true, spotPoint, 6);
+  }, [nearActive, location, spots]);
+  const nearbyPeaks = useMemo(() => {
+    if (!nearActive || !location) return [] as Nearby<Peak>[];
+    return nearestMatching(location, PEAKS, () => true, peakPoint, 3);
+  }, [nearActive, location]);
 
   function awayLabel(
     lat: number | null | undefined,
@@ -236,8 +304,8 @@ export default function Discover({
           ? "The climbing spot index is still loading. Try again in a moment."
           : caves === null
             ? "The cave index is still loading. Try again in a moment."
-            : `No peak, area, climbing spot or cave matches “${term.trim()}”. Try a name, range or list.`
-        : "Search by peak, climbing spot, cave, area or list.",
+            : `No peak, crag, cave or range matches “${term.trim()}”. Try a name, range or list.`
+        : "Search by peak, crag, cave, range or list.",
     );
   }
 
@@ -296,8 +364,8 @@ export default function Discover({
                     setTerm(event.target.value);
                     setMessage("");
                   }}
-                  placeholder="Search a peak, spot, cave, area or list"
-                  aria-label="Search peaks, climbing spots, caves, areas and lists"
+                  placeholder="Search a peak, crag, cave, range or list"
+                  aria-label="Search peaks, crags, caves, ranges and lists"
                   spellCheck={false}
                   autoComplete="off"
                 />
@@ -318,8 +386,106 @@ export default function Discover({
               </div>
             </form>
 
+            <div className="discover-near">
+              <button
+                type="button"
+                className="discover-near__toggle"
+                aria-pressed={nearActive}
+                onClick={() => {
+                  if (!location) {
+                    locate();
+                    return;
+                  }
+                  setNearMe((current) => !current);
+                }}
+                disabled={status === "locating"}
+                title={
+                  location
+                    ? "Sort spots, peaks and caves by distance from you"
+                    : "Use this browser's location for this session only"
+                }
+              >
+                <Icon name="compass" size={14} />
+                Near me
+              </button>
+              <span className="discover-near__note">
+                {location
+                  ? nearMe
+                    ? "Nearest first"
+                    : "Tap to sort by distance"
+                  : status === "locating"
+                    ? "Finding you…"
+                    : status === "denied" ||
+                        status === "unavailable" ||
+                        status === "error"
+                      ? "Location is unavailable"
+                      : "Turn on location for nearby crags"}
+              </span>
+            </div>
+
             <div className="discover-body" aria-live="polite">
               {message ? <p className="discover-empty">{message}</p> : null}
+
+              {!term.trim() && nearActive ? (
+                <>
+                  <p className="discover-kicker">Near you</p>
+                  {nearbySpots.length ? (
+                    <div className="discover-results">
+                      {nearbySpots.map(({ item: spot, km }) => (
+                        <button
+                          type="button"
+                          key={spot.key}
+                          className="discover-result"
+                          onClick={() => goToSpot(spot)}
+                        >
+                          <span>
+                            <strong>{spot.name}</strong>
+                            <small>
+                              {SPOT_KIND_LABELS[spot.kind]} ·{" "}
+                              {spotDisciplineSummary(spot, 2) ||
+                                "Style not recorded"}{" "}
+                              · {spot.country} · {formatDistance(km, units)}{" "}
+                              away
+                            </small>
+                          </span>
+                          <Icon name="arrow" size={16} />
+                        </button>
+                      ))}
+                    </div>
+                  ) : (
+                    <p className="discover-empty">
+                      {spots === null
+                        ? "Loading the crag index…"
+                        : "No mapped climbing spot has coordinates nearby."}
+                    </p>
+                  )}
+                  <p className="discover-kicker">Closest peaks</p>
+                  <div className="discover-results">
+                    {nearbyPeaks.map(({ item: peak, km }) => (
+                      <button
+                        type="button"
+                        key={peak.slug}
+                        className="discover-result"
+                        onClick={() => goToPeak(peak)}
+                      >
+                        <span>
+                          <strong>{peak.name}</strong>
+                          <small>
+                            {peakListLabel(peak)} ·{" "}
+                            {formatElevation(
+                              peak.elevationM,
+                              units,
+                              peak.elevationFt,
+                            )}{" "}
+                            · {formatDistance(km, units)} away
+                          </small>
+                        </span>
+                        <Icon name="arrow" size={16} />
+                      </button>
+                    ))}
+                  </div>
+                </>
+              ) : null}
 
               {!term.trim() ? (
                 <>
@@ -338,7 +504,9 @@ export default function Discover({
                       </Link>
                     ))}
                   </div>
-                  <p className="discover-kicker">A few high places</p>
+                  {nearActive ? null : (
+                    <p className="discover-kicker">A few high places</p>
+                  )}
                 </>
               ) : null}
 
@@ -351,8 +519,7 @@ export default function Discover({
               !areaResults.length &&
               !message ? (
                 <p className="discover-empty">
-                  No indexed peak, area, climbing spot or cave matches that
-                  search.
+                  No indexed peak, crag, cave or range matches that search.
                 </p>
               ) : null}
 
@@ -394,7 +561,7 @@ export default function Discover({
                     ))}
                   </div>
                 </>
-              ) : !term.trim() ? (
+              ) : !term.trim() && !nearActive ? (
                 <div className="discover-results">
                   {featured.map((peak) => (
                     <button
@@ -418,7 +585,7 @@ export default function Discover({
 
               {areaResults.length ? (
                 <>
-                  <p className="discover-kicker">Mountain areas</p>
+                  <p className="discover-kicker">Mountain ranges</p>
                   <div className="discover-results">
                     {areaResults.map((area) => (
                       <button
@@ -430,7 +597,7 @@ export default function Discover({
                         <span>
                           <strong>{area.name}</strong>
                           <small>
-                            {area.count} peaks · no page, zoom to area
+                            {area.count} peaks · no page, zoom in
                           </small>
                         </span>
                         <Icon name="compass" size={16} />

@@ -34,10 +34,10 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 
 | Surface | Current state |
 |---|---|
-| **Explore** | Blue-hour MapLibre globe with the summit layer, Discover search and catalogue entry points. |
+| **Explore** | Blue-hour MapLibre globe with independent mountain, crag and cave layer toggles, Discover search with nearest-first results and nearby crag and peak suggestions once location is on, and catalogue entry points. |
 | **Peaks** | 1,475 unique sourced summits across twenty-three complete lists, with search, filters, sorting and detail pages. |
 | **Places** | 779 place pages: one verified USFS area and 778 named OpenStreetMap crags, areas and boulders under ODbL; moderated CC0 place submissions; places are not route inventories. |
-| **Collections** | Private user lists of catalogue peaks and routes, synced with the record; they never change publisher-list progress. |
+| **Collections** | Private user lists of catalogue peaks and routes plus saved climbing spots, caves and places, synced with the record; they never change publisher-list progress. |
 | **Lists** | NH 48, Colorado 14ers (58 named), Munros (282), Adirondack 46, Catskill 33, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams. Publisher, edition, rules and shared memberships stay visible. |
 | **Log** | Quick log, historical backfill, edit and delete, with a climbing style, custom non-catalogue climbs and day/month/year precision. |
 | **Progress** | Started-list rings, current-list focus, days out, climbing styles, completions, annual recap, ten launch marks and JSON/CSV export. |

@@ -75,12 +75,30 @@ export interface Trip {
   updatedAt: string;
 }
 
+/** A catalogue location saved to a private user list. Peaks save as objectives. */
+export type SavedLocationKind = "spot" | "cave" | "place";
+
+export interface SavedLocation {
+  kind: SavedLocationKind;
+  slug: string;
+  name: string;
+}
+
+/** Something a detail page or map preview can add to a private list. */
+export interface SaveTarget {
+  kind: "peak" | SavedLocationKind;
+  slug: string;
+  name: string;
+}
+
 export interface UserList {
   id: string;
   title: string;
   description?: string;
   /** Ordered catalogue objective slugs, peak or route. */
   objectiveSlugs: string[];
+  /** Saved climbing spots, caves and places; peaks stay in objectiveSlugs. */
+  locations?: SavedLocation[];
   createdAt: string;
   updatedAt: string;
 }
