@@ -119,6 +119,52 @@ describe("shared place validation", () => {
     );
   });
 
+  it("allows a source-audited register publication without per-record human review", () => {
+    expect(
+      validatePlace(
+        place({
+          publication: {
+            status: "published",
+            reviewMode: "source_audit",
+            approvedBy: "Register owner",
+            auditReportId: "source-audit:wikidata",
+            sampleSize: 25,
+          },
+          verification: {
+            level: "source_supported",
+            evidenceSourceIds: ["wikidata"],
+            humanReviewed: false,
+            reviewer: "Register owner",
+            reviewedAt: "2026-11-30",
+            automatedChecks: ["sample_check"],
+          },
+        }),
+      ),
+    ).toEqual([]);
+  });
+
+  it("requires an audit report and sample in source-audit mode", () => {
+    const codes = validatePlace(
+      place({
+        publication: {
+          status: "published",
+          reviewMode: "source_audit",
+          sampleSize: 24,
+        },
+        verification: {
+          level: "source_supported",
+          evidenceSourceIds: ["wikidata"],
+          humanReviewed: false,
+          automatedChecks: [],
+        },
+      }),
+    ).map((issue) => issue.code);
+    expect(codes).toContain("publication_requires_source_owner");
+    expect(codes).toContain("publication_requires_audit_report");
+    expect(codes).toContain("publication_requires_sample");
+    expect(codes).not.toContain("publication_requires_review");
+  });
+
   it("allows a published place only after review, verification and a checked source", () => {
     expect(
       validatePlace(

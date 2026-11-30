@@ -257,8 +257,8 @@ This compares the supplied brief with what the repository actually contains, upd
 | Places / objectives | Peak places and summit objectives; one verified Tensleep Canyon place with 12 sourced route objectives; 52,627 location-only climbing spots from OpenBeta under CC0, 38,701 with a direct Mountain Project area link and 47,465 with OpenBeta discipline totals; each spot carries a parent link and a child-shard index, so a spot page has a source breadcrumb and lists its direct sub-areas, `/places` browses from the 1,044 roots, and every sub-area keeps its own page and search entry. The direct ids cover 46% of Mountain Project's published 83,635 areas. 72,892 mapped cave entrances from OpenStreetMap under ODbL, grouped into 71,219 source records by a shared Wikipedia/Wikidata item or a name within 2 km. The audit publishes 42,920 entrances in 41,585 records across 176 countries: 1,295 records have destination evidence and 40,290 have a credible cave identity; 29,634 records are retained but suppressed with their evidence. Each cave page lists its entrances, its automated audit label and the exact OSM, Wikipedia, Wikidata, website, operator, opening hours, phone, address and wheelchair data the source records; cave pages keep the access and safety caveat and state that the label is not a field check. Moderated CC0 place submissions; freshness flags and moderator promotion with an official source. The old 46-record pilot was replaced by the full layer. A separate 350-record mountain discovery shortlist is a private review queue with zero published places |
 | Saved objectives / collections / goals | Private user lists of catalogue peaks and routes exist, and the same lists hold saved climbing spots, caves and places from their pages; publisher lists remain the only progress-bearing lists. Goals and reviewed public user lists are not implemented |
 | Photos | **None** — no upload, storage or display path |
-| Surfaces | `/` (globe with mountain, crag and optional cave layers, plus Discover with location-aware nearby suggestions), `/catalogue` (summits tab), `/peaks` (summits tab), `/peaks/:slug`, `/places` (combined catalogue), `/places/:slug` (spot or place), `/caves` (cave catalogue tab), `/caves/:slug`, `/moderation`, `/collections`, `/lists`, `/lists/:slug`, `/log`, `/progress`, `/import`, `/settings`, `/signin`, `/about/data` |
-| Navigation | Explore, Places, Lists, Saved; mobile keeps five destinations and adds Log; the peak-bagging Progress page remains routable at `/progress` but is no longer a tab; moderators reach the queue from Settings |
+| Surfaces | `/` (globe with mountain, crag and optional cave layers, plus Discover with location-aware nearby suggestions), `/discover` (published experience index), `/discover/route/:slug` (route objective), `/catalogue` (summits tab), `/peaks` (summits tab), `/peaks/:slug`, `/places` (combined catalogue), `/places/:slug` (spot or place), `/caves` (cave catalogue tab), `/caves/:slug`, `/moderation`, `/collections`, `/lists`, `/lists/:slug`, `/log`, `/progress`, `/import`, `/settings`, `/signin`, `/about/data` |
+| Navigation | Explore, Discover, Places, Lists, Saved; mobile adds Log as a sixth destination; the peak-bagging Progress page remains routable at `/progress` but is no longer a tab; moderators reach the queue from Settings |
 | Accounts | WebAuthn passkeys, recovery key, D1-backed revisioned records; moderated CC0 place contributions |
 | Tests | **274** tests across **40** files (the baseline plus catalogue, route-list, climbing-spot, cave and audit-class, mountain-range, discipline-collection, contribution, candidate-pipeline, mountain discovery, collection, saved-location, nearby-distance, freshness, location-distance, accuracy-ring and wiring tests) |
 
@@ -284,6 +284,31 @@ This compares the supplied brief with what the repository actually contains, upd
 ### 2.3 Assets the rebuild can use
 
 The globe (MapLibre, blue-hour style, terrain, hillshade, atmosphere), camera and cluster behaviour, the catalogue build pattern, list snapshots and completions, passkey accounts, revisioned D1 records, JSON/CSV export, CSV import and the test suite are working. The brief says not to start over; these are the parts that do not need replacing.
+
+### 2.4 Experience layer shipped after this audit (30 November 2026)
+
+The audit above describes the place-shaped build. The subsequent experience pass
+keeps the canonical places and adds a discovery layer above them:
+
+- **Place → Experience → Itinerary** is now an explicit model. A is a single
+destination or objective and ships; B is reserved for multi-stop itineraries and
+has no UI yet.
+- **3,755 published experiences** are promoted from 125,333 existing source
+  records: 1,461 summit objectives, 987 root climbing destinations, 1,295 cave
+  visits and 12 Tensleep route objectives. Nested climbing
+  records remain supporting components, and cave entrances without visitor
+  evidence remain geography.
+- **`/discover`** is an activity-filtered, distance-banded feed; the home globe
+  has a compact panel. Ranking uses evidence quality, activity fit and
+  straight-line distance, never popularity.
+- **Publication has two explicit modes.** Community/place records use `human`
+  review. Official registers can use `source_audit` with a named source owner,
+  an audit report and a 25-record sample; it is not field verification.
+- **No source import was added** in this pass. The next experience work is the
+  Phase 4 source expansion (USFS/RIDB/NPS/UNESCO/WSR/DOC/Ramsar) and the B
+  itinerary composer; see [experience architecture](experience-architecture.md).
+- The full suite is now **305 tests across 43 files**, including the experience
+  model, promotion rules, ranking and the source-audit place publication path.
 
 ---
 
@@ -365,7 +390,7 @@ The brief recommends Explore, Discover, Collections and My Record. Proposal:
 - add objective pages for non-summit objectives beyond the list-row/place-page view;
 - extend Discover with discipline and location filters for the spot layer.
 
-`/catalogue` and `/peaks` now open the summit tab of the combined `/places` catalogue; `/peaks/:slug` stays canonical for peaks. `/places/:slug` serves both the verified Tensleep Canyon record and the generated OpenBeta climbing spots. The spots are a clustered globe layer and a Discover result, and a crag page lists its direct sub-areas. Broader discipline filters, standalone non-summit objective pages and the full Collections navigation remain.
+`/catalogue` and `/peaks` now open the summit tab of the combined `/places` catalogue; `/peaks/:slug` stays canonical for peaks. `/places/:slug` serves both the verified Tensleep Canyon record and the generated OpenBeta climbing spots. The spots are a clustered globe layer and a Discover result, and a crag page lists its direct sub-areas. `/discover` adds experience-first activity and distance filters, and route objectives have `/discover/route/:slug` pages. Broader discipline-specific discovery beyond the experience index and the full Collections navigation remain.
 
 ### 3.8 Curated pilot catalogue
 
@@ -400,7 +425,7 @@ The brief supplies the risks and the judgement (“discover, save, pursue, recor
 | 3. Preserve and migrate peaks and lists | Complete — peaks, lists and memberships are served from the catalogue; every slug and membership is preserved and persisted record shapes are unchanged |
 | 4. Build a small curated catalogue | The 46-place OpenBeta pilot was retired on 30 November 2026; the full 52,627-spot OpenBeta layer replaced it. The cave audit publishes 42,920 of 72,892 source entrances after suppressing invalid, generic, no-stable-id, uncertain and sensitive records |
 | 5. Adapt globe, search, filters, map layers | Five cross-discipline discovery collections now sit above the publisher lists, with the Saved tab replacing Progress in the primary navigation. Spot layer shipped: 1,044 top-level climbing areas on the globe, with all 52,627 spots searchable in Discover and sub-spots listed on their parent page. Mountain, crag and cave layers toggle independently. Discover sorts results nearest first and suggests the closest crags and peaks when a session location fix exists. Cave layer shipped: 41,585 audited records from 42,920 published entrances (71,219 source records / 72,892 entrances), lazy-loaded, off by default, searchable in Discover, with page-less mountain ranges flying the camera to their bounds; discipline filters remain |
-| 6. Build place and objective pages | `/places/:slug` serves the verified place and all 52,627 spots; `/caves/:slug` serves the 41,585 published audited cave records with their entrance lists and outbound source links; suppressed source records are retained internally and have no public page. Non-summit route objectives still live on their list pages |
+| 6. Build place and objective pages | `/places/:slug` serves the verified place and all 52,627 spots; `/caves/:slug` serves the 41,585 published audited cave records with their entrance lists and outbound source links; suppressed source records are retained internally and have no public page. Route objectives have `/discover/route/:slug` pages linked from their list rows and discovery cards |
 | 7. Generalise collections | Not started |
 | 8. Generalise logging and My Record | Not started |
 | 9. Test, optimise, refine | Not started; the existing suite plus the new model tests passes |

@@ -230,6 +230,13 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       try {
         const account = await fetchAccount();
         if (cancelled) return;
+        if (!account) {
+          setMode("guest");
+          setIsModerator(false);
+          setState(EMPTY);
+          setSyncState("idle");
+          return;
+        }
         revisionRef.current = account.revision;
         stateRef.current = account.record;
         setState(account.record);

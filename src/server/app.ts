@@ -441,6 +441,14 @@ export function createApp({
     return c.body(null, 204);
   });
 
+  app.get("/api/session", async (c) => {
+    const user = await currentUser(c);
+    if (!user) return c.body(null, 204);
+    await loadProfile(user);
+    const snapshot = await repo.getRecord(user);
+    return c.json({ ...snapshot, moderator: isModerator(user) });
+  });
+
   app.use("/api/me", async (c, next) => {
     const user = await currentUser(c);
     if (!user) {

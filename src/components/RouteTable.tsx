@@ -35,7 +35,9 @@ export default function RouteTable({ objectives, completed, listId, limit }: Pro
               {index + 1}
             </span>
             <span className="peak-row__name" role="cell">
-              <Link to={`/places/${objective.placeSlug}`}>{objective.name}</Link>
+              <Link to={`/discover/route/${objective.slug}`}>
+                {objective.name}
+              </Link>
               <small>
                 {objective.facts?.routeType ?? "Route"}
                 {source ? (

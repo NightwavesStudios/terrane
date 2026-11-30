@@ -32,11 +32,13 @@ jobs:
           grep -E "^(Wrote|Hierarchy|Disciplines|New:)" /tmp/sync-spots.log >> "$GITHUB_STEP_SUMMARY" || true
       - name: Validate the refreshed catalogue
         run: npm test
+      - name: Rebuild the experience index
+        run: npm run build:experiences
       - name: Commit new or changed spots
         run: |
           git config user.name "terrane-sync"
           git config user.email "actions@users.noreply.github.com"
-          git add data/climbing-spots src/data/climbingSpotsMeta.ts
+          git add data/climbing-spots src/data/climbingSpotsMeta.ts data/experiences data/experience-audit-report.json src/data/experiencesMeta.ts
           if git diff --cached --quiet; then
             echo "No catalogue changes."
             exit 0

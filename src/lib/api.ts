@@ -60,8 +60,8 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   return payload as T;
 }
 
-export async function fetchAccount(): Promise<AccountSession> {
-  return request<AccountSession>("/api/me");
+export async function fetchAccount(): Promise<AccountSession | undefined> {
+  return request<AccountSession>("/api/session");
 }
 
 export async function saveRecord(record: RecordData, revision: number): Promise<{ revision: number }> {

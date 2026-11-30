@@ -98,6 +98,20 @@ describe("record API", () => {
     expect(me.headers.get("cache-control")).toContain("no-store");
   });
 
+  it("answers the session probe without a signed-out error", async () => {
+    const guest = await call("/api/session", {}, null);
+    expect(guest.status).toBe(204);
+    expect(guest.headers.get("cache-control")).toContain("no-store");
+
+    const account = await call("/api/session");
+    expect(account.status).toBe(200);
+    expect(await account.json()).toMatchObject({
+      profile: { id: user.id },
+      revision: 0,
+      record: { trips: [] },
+    });
+  });
+
   it("creates a profile and returns an empty record at revision zero", async () => {
     const response = await call("/api/me");
     expect(response.status).toBe(200);
