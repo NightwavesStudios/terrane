@@ -9,7 +9,7 @@ the through-line.
 ## Sections
 
 - **Explore** — the interactive globe, Discover search and the combined catalogue.
-- **Catalogue / Places** — one surface with two tabs. **Climbing spots** holds 52,627 locations from OpenBeta's worldwide index, 38,701 of them directly linked to their Mountain Project area; **Summits** holds 1,475 sourced summit objectives with search, list filters, sorting and detail pages. A spot page is a location, not a route inventory. Signed-in climbers can submit a sourced place under CC0; a moderator reviews it before publication. Source dates are shown and flagged when they age, and a moderator can promote an approved community place only by adding an official source.
+- **Catalogue / Places** — one surface with two tabs. **Climbing spots** holds 52,627 locations from OpenBeta's worldwide index, 38,701 of them directly linked to their Mountain Project area; the spots are also a clustered layer on the globe and searchable in Discover, and a crag page lists its direct sub-areas. **Summits** holds 1,475 sourced summit objectives with search, list filters, sorting and detail pages. A spot page is a location, not a route inventory. Signed-in climbers can submit a sourced place under CC0; a moderator reviews it before publication. Source dates are shown and flagged when they age, and a moderator can promote an approved community place only by adding an official source.
 - **Lists** — the NH 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46, Catskill 3500, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams, each with explicit start, rules, edition and progress. The Tensleep Canyon editorial route list adds twelve USFS-sourced routes across twelve walls. Private collections let a signed-in climber group any catalogue peaks or routes without changing publisher progress.
 - **Progress** — started-list rings, days out, climbing styles, ten launch marks, annual recaps, list completions and JSON/CSV export.
 - **Log** — quick log, history backfill, edit and delete, with a climbing style, custom non-catalogue climbs and date precision preserved.
@@ -79,8 +79,11 @@ route list is a curated selection, not a claim that every route at the area is
 present. The climbing spot catalogue adds 52,627 locations from OpenBeta's open
 index (CC0 1.0), checked on 30 November 2026: 38,701 carry a Mountain Project
 area id and link straight to that area, while the rest link to a Mountain
-Project name search. The records are location-only; no route, grade, description
-or photo is imported. Mountain Project's terms prohibit crawling its site, so the
+Project name search. Mountain Project's own about page reports 83,635 areas,
+so those direct ids cover 46% of its area count; the rest is not in OpenBeta's
+open index and is not claimed here. Each spot also carries its parent link, so a
+crag page lists its direct sub-areas. The records are location-only; no route,
+grade, description or photo is imported. Mountain Project's terms prohibit crawling its site, so the
 ids come from OpenBeta rather than mountainproject.com. Rock, bouldering, ice and mixed, scrambling and caving remain
 disciplines of an objective, not separate catalogues; they appear only when a
 sourced list exists, so no empty discipline tab is published. The earlier

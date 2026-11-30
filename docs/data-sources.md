@@ -268,6 +268,16 @@ US coverage and much thinner international coverage. It is not a complete
 inventory of every climbing location on earth, and absence is not evidence that
 no climbing exists.
 
+Mountain Project's own [about page](https://www.mountainproject.com/about)
+reports 83,635 areas and 365,540 routes, checked 30 November 2026. The 38,701
+direct ids therefore cover 46% of Mountain Project's area count, not all of it;
+the rest is not in OpenBeta's open index. No completeness is claimed.
+
+Each spot also carries a parent key and the shards that hold its direct children.
+A crag page links to its parent and lists its sub-areas; every sub-area keeps its
+own `/places/:slug` page and stays in the catalogue search. A country or US state
+parent is not published, so a top-level crag can correctly have no parent page.
+
 Mountain Project's terms prohibit crawling its site, and its content is
 copyrighted. Terrane does not fetch or scrape mountainproject.com and does not
 store MP route names, grades, descriptions or photos. The MP area id is a fact
@@ -307,7 +317,7 @@ promotion never deletes the original submission.
 - Seed retrieval: November 2026.
 - Twenty-three complete peak lists, 1,475 unique peaks, 1,764 peak-list memberships. No global peak inventory is included in this build.
 - One editorial route list: Tensleep Canyon, 12 routes across 12 normalized walls, sourced from the USFS Bighorn climbing inventory and checked 30 November 2026. This is a curated selection, not a complete Tensleep route inventory.
-- 52,627 climbing spots from OpenBeta: 38,701 with a direct Mountain Project area id and 13,926 with a Mountain Project name search. 38 countries, CC0 1.0, checked 30 November 2026. Location facts only; no routes, grades, descriptions or photos.
+- 52,627 climbing spots from OpenBeta: 38,701 with a direct Mountain Project area id and 13,926 with a Mountain Project name search. 38 countries, CC0 1.0, checked 30 November 2026. Location facts only: name, parent/child hierarchy, coordinates and source key; no routes, grades, descriptions or photos. Mountain Project's published 83,635 areas mean the direct ids cover 46% of its area count, not all of it.
 - Moderated place contributions are CC0 1.0. They are pending until a moderator approves them; approved records keep their public source URL and review date.
 - Place source freshness is computed from the checked date: current within six months, re-check due at six to twelve months, stale after a year, unchecked when no date exists. Promotion to verified requires a separate official source.
 - The Tensleep place uses the official USFS Tensleep Project Area boundary. No Mountain Project content is used for it. The spot catalogue stores only names, hierarchy, coordinates and MP area ids, and links out to Mountain Project; no MP descriptions, routes or photos are copied.

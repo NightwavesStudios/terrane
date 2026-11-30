@@ -19,6 +19,10 @@ export interface ClimbingSpot {
   lat: number | null;
   lon: number | null;
   kind: ClimbingSpotKind;
+  /** Parent spot key, or null when the parent is a country/state not published. */
+  parentKey: string | null;
+  /** Shards that hold this spot's direct children. */
+  childBuckets: number[];
   mountainProjectId: string | null;
   mountainProjectUrl: string;
   /** Lower-case name, region and country for the client-side filter. */
@@ -34,6 +38,8 @@ type RawSpot = [
   lat: number | null,
   lon: number | null,
   kind: SpotKindCode,
+  parentKey: string | null,
+  childBuckets: number[],
 ];
 
 const DATA_ROOT = "/data/climbing-spots";
@@ -77,7 +83,17 @@ export function mountainProjectUrl(name: string, key: string): string {
 }
 
 function toSpot(row: RawSpot): ClimbingSpot {
-  const [name, key, country, region, lat, lon, kindCode] = row;
+  const [
+    name,
+    key,
+    country,
+    region,
+    lat,
+    lon,
+    kindCode,
+    parentKey,
+    childBuckets,
+  ] = row;
   return {
     slug: climbingSpotSlug(name, key),
     name,
@@ -87,6 +103,8 @@ function toSpot(row: RawSpot): ClimbingSpot {
     lat,
     lon,
     kind: KIND_BY_CODE[kindCode],
+    parentKey,
+    childBuckets,
     mountainProjectId: /^\d+$/.test(key) ? key : null,
     mountainProjectUrl: mountainProjectUrl(name, key),
     searchText: `${name} ${region} ${country}`.toLowerCase(),
@@ -170,4 +188,30 @@ export async function loadClimbingSpot(
   const rows = await loadBucket(bucketForKey(key));
   const row = rows.find((candidate) => candidate[1] === key);
   return row ? toSpot(row) : undefined;
+}
+
+/** Load a spot by its stable key, for a parent link or a hierarchy walk. */
+export async function loadClimbingSpotByKey(
+  key: string,
+): Promise<ClimbingSpot | undefined> {
+  const rows = await loadBucket(bucketForKey(key));
+  const row = rows.find((candidate) => candidate[1] === key);
+  return row ? toSpot(row) : undefined;
+}
+
+/**
+ * Direct sub-areas of one spot. Only the parent's declared child shards are
+ * fetched, so a crag page does not need the whole world index. A missing
+ * child record is left out rather than turned into an invented name.
+ */
+export async function loadClimbingSpotChildren(
+  spot: ClimbingSpot,
+): Promise<ClimbingSpot[]> {
+  if (!spot.childBuckets.length) return [];
+  const buckets = await Promise.all(spot.childBuckets.map(loadBucket));
+  return buckets
+    .flat()
+    .filter((row) => row[7] === spot.key)
+    .map(toSpot)
+    .sort((a, b) => collator.compare(a.name, b.name));
 }

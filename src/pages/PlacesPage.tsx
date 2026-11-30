@@ -6,6 +6,7 @@ import PageHeader from "../components/PageHeader";
 import SummitCatalogue from "../components/SummitCatalogue";
 import { PEAKS } from "../data/catalogue";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
+import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
 import { loadClimbingSpots, type ClimbingSpot } from "../lib/climbingSpots";
 
 const KIND_LABELS = {
@@ -109,8 +110,9 @@ export default function PlacesPage({
             <span className="status-card__label">Coverage</span>
             <strong>{count(CLIMBING_SPOTS_META.count)} spots</strong>
             <span>
-              {count(CLIMBING_SPOTS_META.mountainProjectLinked)} direct Mountain
-              Project links
+              {count(CLIMBING_SPOTS_META.mountainProjectLinked)} of{" "}
+              {count(MOUNTAIN_PROJECT_STATS.areas)} Mountain Project areas
+              direct-linked
             </span>
           </div>
         }

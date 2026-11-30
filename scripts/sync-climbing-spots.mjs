@@ -147,6 +147,7 @@ function buildSpots(rawAreas) {
       lat: roundCoordinate(area.metadata?.lat),
       lon: roundCoordinate(area.metadata?.lng),
       kind: kindOf(area.metadata ?? {}),
+      tokens,
       depth: tokens.length,
     };
 
@@ -164,6 +165,37 @@ function buildSpots(rawAreas) {
     if (bNumeric) return 1;
     return a.key.localeCompare(b.key);
   });
+}
+
+/**
+ * Attach each area to the parent named by its path, and record which shards
+ * hold its children. A country or US state parent is not published, so those
+ * spots correctly have no parent page.
+ */
+function withHierarchy(spots) {
+  const keyByPath = new Map();
+  for (const spot of spots) keyByPath.set(spot.tokens.join("\u0000"), spot.key);
+
+  const childrenByParent = new Map();
+  for (const spot of spots) {
+    const parentPath = spot.tokens.slice(0, -1).join("\u0000");
+    const parentKey = keyByPath.get(parentPath) ?? null;
+    spot.parentKey = parentKey;
+    if (parentKey) {
+      const children = childrenByParent.get(parentKey) ?? [];
+      children.push(spot);
+      childrenByParent.set(parentKey, children);
+    }
+  }
+
+  for (const spot of spots) {
+    const buckets = (childrenByParent.get(spot.key) ?? []).map((child) =>
+      bucketOf(child.key),
+    );
+    spot.childBuckets = [...new Set(buckets)].sort((a, b) => a - b);
+  }
+
+  return spots;
 }
 
 async function readPreviousKeys() {
@@ -187,7 +219,7 @@ function bucketOf(key) {
 
 async function main() {
   const raw = await fetchAreas();
-  const spots = buildSpots(raw);
+  const spots = withHierarchy(buildSpots(raw));
 
   if (spots.length < MIN_EXPECTED_SPOTS) {
     throw new Error(
@@ -210,6 +242,8 @@ async function main() {
       spot.lat,
       spot.lon,
       spot.kind,
+      spot.parentKey,
+      spot.childBuckets,
     ]);
   }
 
@@ -246,8 +280,13 @@ export const CLIMBING_SPOTS_META = {
 `;
   await writeFile(META_FILE, meta, "utf8");
 
+  const parented = spots.filter((spot) => spot.parentKey).length;
+  const withChildren = spots.filter((spot) => spot.childBuckets.length).length;
   console.log(
     `Wrote ${spots.length} climbing spots across ${BUCKET_COUNT} buckets (${countries} countries, ${linked} directly linked to Mountain Project).`,
+  );
+  console.log(
+    `Hierarchy: ${parented} spots attached to a parent, ${withChildren} spots with children.`,
   );
   console.log(`New: ${added}. Removed: ${removed}. Generated ${generatedAt}.`);
 }

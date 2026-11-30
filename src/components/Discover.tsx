@@ -1,4 +1,5 @@
 import {
+  useDeferredValue,
   useEffect,
   useRef,
   useState,
@@ -7,6 +8,7 @@ import {
 } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { LISTS, PEAKS, peakListLabel } from "../data/catalogue";
+import type { ClimbingSpot } from "../lib/climbingSpots";
 import { formatElevation } from "../lib/format";
 import { useRecord } from "../state/RecordContext";
 import type { Peak } from "../types/geography";
@@ -15,6 +17,27 @@ import Icon from "./Icon";
 const listSearchTerms = [
   ...new Set(LISTS.flatMap((list) => [list.region, ...(list.searchTerms ?? [])]).filter(Boolean)),
 ];
+
+const SPOT_KIND_LABELS = {
+  area: "Area",
+  crag: "Crag",
+  boulder_area: "Bouldering area",
+} as const;
+
+function matchingSpots(
+  term: string,
+  spots: ClimbingSpot[] | null,
+): ClimbingSpot[] {
+  const query = term.trim().toLowerCase();
+  if (!query || !spots) return [];
+  const matches: ClimbingSpot[] = [];
+  for (const spot of spots) {
+    if (!spot.searchText.includes(query)) continue;
+    matches.push(spot);
+    if (matches.length === 6) break;
+  }
+  return matches;
+}
 
 function matchingPeaks(term: string): Peak[] {
   const query = term.trim().toLowerCase();
@@ -34,7 +57,11 @@ const featured = [
   ).values(),
 ];
 
-export default function Discover() {
+export default function Discover({
+  spots = null,
+}: {
+  spots?: ClimbingSpot[] | null;
+}) {
   const [open, setOpen] = useState(false);
   const [term, setTerm] = useState("");
   const [message, setMessage] = useState("");
@@ -43,7 +70,9 @@ export default function Discover() {
   const field = useRef<HTMLInputElement>(null);
   const navigate = useNavigate();
   const { units } = useRecord();
+  const deferredTerm = useDeferredValue(term);
   const results = matchingPeaks(term);
+  const spotResults = matchingSpots(deferredTerm, spots);
 
   useEffect(() => {
     if (!open) return;
@@ -93,6 +122,11 @@ export default function Discover() {
     navigate(`/peaks/${peak.slug}`);
   }
 
+  function goToSpot(spot: ClimbingSpot) {
+    setOpen(false);
+    navigate(`/places/${spot.slug}`);
+  }
+
   function trapFocus(event: ReactKeyboardEvent<HTMLElement>) {
     if (event.key !== "Tab" || !dialogRef.current) return;
     const focusable = Array.from(
@@ -118,10 +152,17 @@ export default function Discover() {
       goToPeak(results[0]);
       return;
     }
+    const spot = matchingSpots(term, spots)[0];
+    if (spot) {
+      goToSpot(spot);
+      return;
+    }
     setMessage(
       term.trim()
-        ? `No peak matches “${term.trim()}”. Try a name, range or list.`
-        : "Search by peak, range or list.",
+        ? spots === null
+          ? "The climbing spot index is still loading. Try again in a moment."
+          : `No peak or climbing spot matches “${term.trim()}”. Try a name, range or list.`
+        : "Search by peak, climbing spot, range or list.",
     );
   }
 
@@ -180,8 +221,8 @@ export default function Discover() {
                     setTerm(event.target.value);
                     setMessage("");
                   }}
-                  placeholder="Search a peak, range or list"
-                  aria-label="Search peaks, ranges and lists"
+                  placeholder="Search a peak, spot, range or list"
+                  aria-label="Search peaks, climbing spots, ranges and lists"
                   spellCheck={false}
                   autoComplete="off"
                 />
@@ -226,9 +267,19 @@ export default function Discover() {
                 </>
               ) : null}
 
-              {term.trim() && !results.length && !message ? (
+              {term.trim() &&
+              spots !== null &&
+              !results.length &&
+              !spotResults.length &&
+              !message ? (
                 <p className="discover-empty">
-                  No indexed peak matches that search.
+                  No indexed peak or climbing spot matches that search.
+                </p>
+              ) : null}
+
+              {term.trim() && spots === null && !results.length && !message ? (
+                <p className="discover-empty">
+                  Loading the climbing spot index…
                 </p>
               ) : null}
 
@@ -276,12 +327,59 @@ export default function Discover() {
                   ))}
                 </div>
               ) : null}
+
+              {spotResults.length ? (
+                <>
+                  <p className="discover-kicker">Climbing spots</p>
+                  <div className="discover-results">
+                    {spotResults.map((spot) => (
+                      <button
+                        type="button"
+                        key={spot.key}
+                        className="discover-result"
+                        onClick={() => goToSpot(spot)}
+                      >
+                        <span>
+                          <strong>{spot.name}</strong>
+                          <small>
+                            {SPOT_KIND_LABELS[spot.kind]} · {spot.country}
+                            {spot.region ? ` · ${spot.region}` : ""}
+                          </small>
+                        </span>
+                        <Icon name="arrow" size={16} />
+                      </button>
+                    ))}
+                  </div>
+                </>
+              ) : null}
+
+              {!term.trim() ? (
+                <div className="discover-lists">
+                  <Link
+                    to="/places"
+                    className="discover-list"
+                    onClick={() => setOpen(false)}
+                  >
+                    <span>All climbing spots</span>
+                    <small>
+                      {spots === null
+                        ? "Loading the index"
+                        : `${spots.length.toLocaleString("en-US")} locations`}
+                    </small>
+                    <Icon name="arrow" size={15} />
+                  </Link>
+                </div>
+              ) : null}
             </div>
 
             <div className="discover-foot">
               <span>
                 {PEAKS.length} peaks ·{" "}
-                {LISTS.filter((list) => list.subject === "peak").length} peak lists
+                {spots === null
+                  ? "loading spots"
+                  : `${spots.length.toLocaleString("en-US")} spots`}{" "}
+                · {LISTS.filter((list) => list.subject === "peak").length} peak
+                lists
               </span>
               <span className="discover-keys">
                 <kbd>esc</kbd> close

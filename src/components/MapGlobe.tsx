@@ -8,6 +8,7 @@ import {
   type GeoJSONSource,
   type IControl,
 } from "maplibre-gl";
+import type { ClimbingSpot } from "../lib/climbingSpots";
 import type { Peak } from "../types/geography";
 import type { Units } from "../lib/format";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
@@ -23,6 +24,7 @@ import {
   type GeoBounds,
 } from "../lib/camera";
 import { buildPeakFeatures } from "../map/peakFeatures";
+import { buildSpotFeatures } from "../map/spotFeatures";
 import { createStyle, peakLabelField } from "../map/style";
 
 setWorkerUrl(maplibreWorkerUrl);
@@ -54,6 +56,130 @@ function terrainExaggeration(zoom: number): number {
 function applyPeakLabelUnits(map: MapLibreMap, units: Units) {
   if (!map.getLayer("peak-labels")) return;
   map.setLayoutProperty("peak-labels", "text-field", peakLabelField(units));
+}
+
+const SPOT_LAYERS = [
+  "spot-clusters",
+  "spot-cluster-count",
+  "spot-points",
+  "spot-hit",
+] as const;
+
+/**
+ * Add the climbing spot source once. The layers sit below the summit layers so
+ * a crag never covers a named peak. Clustering keeps 52k locations cheap at
+ * world and regional zooms; an unclustered point opens its place page.
+ */
+function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
+  const data = {
+    type: "FeatureCollection" as const,
+    features: buildSpotFeatures(spots),
+  };
+  const existing = map.getSource("spots") as GeoJSONSource | undefined;
+  if (existing) {
+    existing.setData(data);
+    return;
+  }
+
+  map.addSource("spots", {
+    type: "geojson",
+    data,
+    cluster: true,
+    clusterMaxZoom: 8,
+    clusterRadius: 38,
+  });
+
+  const before = map.getLayer("peak-clusters") ? "peak-clusters" : undefined;
+
+  map.addLayer(
+    {
+      id: "spot-clusters",
+      type: "circle",
+      source: "spots",
+      filter: ["has", "point_count"],
+      paint: {
+        "circle-color": [
+          "step",
+          ["get", "point_count"],
+          "#7fb8a3",
+          50,
+          "#9acbb8",
+          200,
+          "#c4e3d5",
+        ],
+        "circle-radius": [
+          "step",
+          ["get", "point_count"],
+          10,
+          50,
+          13,
+          200,
+          17,
+        ],
+        "circle-stroke-width": 1,
+        "circle-stroke-color": "rgba(196, 227, 213, 0.45)",
+        "circle-opacity": 0.9,
+      },
+    },
+    before,
+  );
+
+  map.addLayer(
+    {
+      id: "spot-cluster-count",
+      type: "symbol",
+      source: "spots",
+      filter: ["has", "point_count"],
+      layout: {
+        "text-field": ["get", "point_count_abbreviated"],
+        "text-font": ["Noto Sans Bold"],
+        "text-size": 9,
+        "text-allow-overlap": true,
+      },
+      paint: { "text-color": "#05070c" },
+    },
+    before,
+  );
+
+  map.addLayer(
+    {
+      id: "spot-points",
+      type: "circle",
+      source: "spots",
+      filter: ["!", ["has", "point_count"]],
+      paint: {
+        "circle-color": "#84c7ad",
+        "circle-radius": 2.4,
+        "circle-stroke-width": 0.8,
+        "circle-stroke-color": "#05070c",
+        "circle-opacity": 0.92,
+      },
+    },
+    before,
+  );
+
+  map.addLayer(
+    {
+      id: "spot-hit",
+      type: "circle",
+      source: "spots",
+      filter: ["!", ["has", "point_count"]],
+      paint: {
+        "circle-color": "rgba(5, 7, 12, 0.01)",
+        "circle-radius": 10,
+      },
+    },
+    before,
+  );
+
+  for (const layer of ["spot-clusters", "spot-hit"] as const) {
+    map.on("mouseenter", layer, () => {
+      map.getCanvas().style.cursor = "pointer";
+    });
+    map.on("mouseleave", layer, () => {
+      map.getCanvas().style.cursor = "";
+    });
+  }
 }
 
 interface FitPadding {
@@ -190,24 +316,32 @@ class ResetControl implements IControl {
 
 interface Props {
   peaks?: Peak[];
+  spots?: ClimbingSpot[];
+  showSpots?: boolean;
   units?: Units;
   onSelect?: (slug: string) => void;
   onOpenPeak?: (slug: string) => void;
+  onOpenSpot?: (slug: string) => void;
 }
 
 export default function MapGlobe({
   peaks = [],
+  spots = [],
+  showSpots = true,
   units = "imperial",
   onSelect,
   onOpenPeak,
+  onOpenSpot,
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
   const onOpenPeakRef = useRef(onOpenPeak);
+  const onOpenSpotRef = useRef(onOpenSpot);
   const unitsRef = useRef(units);
   unitsRef.current = units;
   const [failed, setFailed] = useState(false);
+  const [mapReady, setMapReady] = useState(false);
   const [retryKey, setRetryKey] = useState(0);
 
   useEffect(() => {
@@ -217,6 +351,10 @@ export default function MapGlobe({
   useEffect(() => {
     onOpenPeakRef.current = onOpenPeak;
   }, [onOpenPeak]);
+
+  useEffect(() => {
+    onOpenSpotRef.current = onOpenSpot;
+  }, [onOpenSpot]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -229,11 +367,36 @@ export default function MapGlobe({
   }, [units]);
 
   useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
+    try {
+      ensureSpotLayers(liveMap, spots);
+    } catch (error) {
+      if (import.meta.env.DEV) console.error("Terrane spot layers", error);
+    }
+  }, [mapReady, spots]);
+
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
+    for (const layer of SPOT_LAYERS) {
+      if (liveMap.getLayer(layer)) {
+        liveMap.setLayoutProperty(
+          layer,
+          "visibility",
+          showSpots ? "visible" : "none",
+        );
+      }
+    }
+  }, [mapReady, showSpots]);
+
+  useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
     const stage = container.closest(".home");
     stage?.removeAttribute("data-map");
     setFailed(false);
+    setMapReady(false);
 
     let disposed = false;
     let map: MapLibreMap | null = null;
@@ -524,16 +687,56 @@ export default function MapGlobe({
         const label = liveMap.queryRenderedFeatures(event.point, {
           layers: ["peak-labels"],
         })[0];
-        if (!label) return;
-        const labelSlug = label.properties?.slug as string | undefined;
-        const labelCoordinates = (
-          label.geometry as { coordinates?: [number, number] } | undefined
-        )?.coordinates;
-        if (labelSlug && onOpenPeakRef.current) {
-          onOpenPeakRef.current(labelSlug);
+        if (label) {
+          const labelSlug = label.properties?.slug as string | undefined;
+          const labelCoordinates = (
+            label.geometry as { coordinates?: [number, number] } | undefined
+          )?.coordinates;
+          if (labelSlug && onOpenPeakRef.current) {
+            onOpenPeakRef.current(labelSlug);
+            return;
+          }
+          selectPeak(labelSlug, labelCoordinates);
           return;
         }
-        selectPeak(labelSlug, labelCoordinates);
+
+        if (liveMap.getLayer("spot-clusters")) {
+          const spotCluster = liveMap.queryRenderedFeatures(event.point, {
+            layers: ["spot-clusters"],
+          })[0];
+          if (spotCluster) {
+            const source = liveMap.getSource("spots") as
+              | GeoJSONSource
+              | undefined;
+            const clusterId = Number(spotCluster.properties?.cluster_id);
+            const clusterCoordinates = (
+              spotCluster.geometry as { coordinates: [number, number] }
+            ).coordinates;
+            if (source && Number.isFinite(clusterId)) {
+              void source
+                .getClusterExpansionZoom(clusterId)
+                .then((zoom) => {
+                  liveMap.easeTo({
+                    center: clusterCoordinates,
+                    zoom: Math.min(zoom, 15),
+                    duration: 500,
+                  });
+                })
+                .catch(() => {
+                  // A stale cluster id only means the view moved first.
+                });
+            }
+            return;
+          }
+        }
+
+        if (liveMap.getLayer("spot-hit")) {
+          const spotHit = liveMap.queryRenderedFeatures(event.point, {
+            layers: ["spot-hit"],
+          })[0];
+          const spotSlug = spotHit?.properties?.slug as string | undefined;
+          if (spotSlug) onOpenSpotRef.current?.(spotSlug);
+        }
       });
 
       for (const layer of [
@@ -644,6 +847,7 @@ export default function MapGlobe({
         } catch {
           // Summit labels are optional; the map remains usable without them.
         }
+        setMapReady(true);
       });
 
       liveMap.on("zoomend", () => applyTerrain(liveMap));

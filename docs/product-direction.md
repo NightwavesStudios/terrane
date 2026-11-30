@@ -249,15 +249,15 @@ This compares the supplied brief with what the repository actually contains, upd
 | Area | Current state |
 |---|---|
 | Catalogue | **1,475** summit objectives, **23** peak lists, **1,764** peak-list memberships, **12** route objectives on one editorial route list, and **52,627** climbing spot locations |
-| Mapping | **1,461** peaks with coordinates; **14** deliberately omitted from the globe; one verified Tensleep place; no route map layer and no spot map layer |
+| Mapping | **1,461** peaks with coordinates; **14** deliberately omitted from the globe; one verified Tensleep place; a clustered **52,627**-spot globe layer; no route map layer |
 | Peak record | `slug`, name, elevation, optional prominence, free-text `range`/`location`, coordinates, highpoint flag, list ids and ranks, source URLs — no `kind`, place, discipline or objective type |
 | Lists | Publisher, edition, version, rules, licence, region; versioned `ListStart` and immutable `ListCompletion` snapshots; peak and route subjects |
 | Activity record | `Trip` with `peaks: { slug, outcome }[]`, sourced `objectives: { slug, outcome }[]`, one `ClimbStyle`, optional private `customClimbs`, date precision, notes, source |
 | Server validation | Zod; unknown peak slugs, unknown route objectives and unknown lists are rejected; record JSON capped at 900,000 characters |
-| Places / objectives | Peak places and summit objectives; one verified Tensleep Canyon place with 12 sourced route objectives; 52,627 location-only climbing spots from OpenBeta under CC0, 38,701 with a direct Mountain Project area link; moderated CC0 place submissions; freshness flags and moderator promotion with an official source. The old 46-record pilot was replaced by the full layer |
+| Places / objectives | Peak places and summit objectives; one verified Tensleep Canyon place with 12 sourced route objectives; 52,627 location-only climbing spots from OpenBeta under CC0, 38,701 with a direct Mountain Project area link; each spot carries a parent link and a child-shard index, so a crag page lists its direct sub-areas and every sub-area keeps its own page and search entry. The direct ids cover 46% of Mountain Project's published 83,635 areas. Moderated CC0 place submissions; freshness flags and moderator promotion with an official source. The old 46-record pilot was replaced by the full layer |
 | Saved objectives / collections / goals | Private user lists of catalogue peaks and routes exist; publisher lists remain the only progress-bearing lists. Goals and reviewed public user lists are not implemented |
 | Photos | **None** — no upload, storage or display path |
-| Surfaces | `/`, `/catalogue` (summits tab), `/peaks` (summits tab), `/peaks/:slug`, `/places` (combined catalogue), `/places/:slug` (spot or place), `/moderation`, `/collections`, `/lists`, `/lists/:slug`, `/log`, `/progress`, `/import`, `/settings`, `/signin`, `/about/data` |
+| Surfaces | `/` (globe with the spot layer and Discover), `/catalogue` (summits tab), `/peaks` (summits tab), `/peaks/:slug`, `/places` (combined catalogue), `/places/:slug` (spot or place), `/moderation`, `/collections`, `/lists`, `/lists/:slug`, `/log`, `/progress`, `/import`, `/settings`, `/signin`, `/about/data` |
 | Navigation | Explore, Places, Lists, Progress; mobile keeps five destinations and adds Log; moderators reach the queue from Settings |
 | Accounts | WebAuthn passkeys, recovery key, D1-backed revisioned records; moderated CC0 place contributions |
 | Tests | **185** tests across **28** files (the baseline plus catalogue, route-list, climbing-spot, contribution, collection, freshness and wiring tests) |
@@ -363,10 +363,9 @@ The brief recommends Explore, Discover, Collections and My Record. Proposal:
 - keep `/peaks/:slug` canonical for peak places and their summit objective;
 - add `/places/:slug` for non-peak places only, avoiding a duplicate page for every peak;
 - add objective pages for non-summit objectives beyond the list-row/place-page view;
-- extend Discover with discipline and location filters;
-- add place/objective layers with zoom-dependent visibility and clustering.
+- extend Discover with discipline and location filters for the spot layer.
 
-`/catalogue` and `/peaks` now open the summit tab of the combined `/places` catalogue; `/peaks/:slug` stays canonical for peaks. `/places/:slug` serves both the verified Tensleep Canyon record and the generated OpenBeta climbing spots. Broader discipline filters, standalone non-summit objective pages and the full Explore/Discover/Collections navigation remain.
+`/catalogue` and `/peaks` now open the summit tab of the combined `/places` catalogue; `/peaks/:slug` stays canonical for peaks. `/places/:slug` serves both the verified Tensleep Canyon record and the generated OpenBeta climbing spots. The spots are a clustered globe layer and a Discover result, and a crag page lists its direct sub-areas. Broader discipline filters, standalone non-summit objective pages and the full Collections navigation remain.
 
 ### 3.8 Curated pilot catalogue
 
@@ -400,8 +399,8 @@ The brief supplies the risks and the judgement (“discover, save, pursue, recor
 | 2. Design the place/objective/activity model | Complete — model types, projection and tests |
 | 3. Preserve and migrate peaks and lists | Complete — peaks, lists and memberships are served from the catalogue; every slug and membership is preserved and persisted record shapes are unchanged |
 | 4. Build a small curated catalogue | Attempted, then retired — the 46-place OpenBeta pilot was removed on 30 November 2026; no non-peak records are published |
-| 5. Adapt globe, search, filters, map layers | Not started beyond the summit map — the crag layer and crag-index filters were removed with the pilot |
-| 6. Build place and objective pages | Not started — the pilot pages were removed; `/catalogue` indexes summit objectives only |
+| 5. Adapt globe, search, filters, map layers | Spot layer shipped: 52,627 clustered locations on the globe, searchable in Discover, with crag/sub-area pages; discipline filters remain |
+| 6. Build place and objective pages | `/places/:slug` serves the verified place and all 52,627 spots; non-summit route objectives still live on their list pages |
 | 7. Generalise collections | Not started |
 | 8. Generalise logging and My Record | Not started |
 | 9. Test, optimise, refine | Not started; the existing suite plus the new model tests passes |

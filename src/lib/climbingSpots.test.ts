@@ -17,6 +17,8 @@ type RawSpot = [
   lat: number | null,
   lon: number | null,
   kind: string,
+  parentKey: string | null,
+  childBuckets: number[],
 ];
 
 const directory = path.join(process.cwd(), "data", "climbing-spots");
@@ -55,8 +57,9 @@ describe("climbing spot catalogue", () => {
   it("keeps every record a location, not a route", () => {
     expect(
       firstProblems(rows, (row) => {
-        const [name, key, country, region, lat, lon, kind] = row;
-        if (row.length !== 7) return `${key}: wrong field count`;
+        const [name, key, country, region, lat, lon, kind, parentKey, childBuckets] =
+          row;
+        if (row.length !== 9) return `${key}: wrong field count`;
         if (!name || name.trim() !== name) return `${key}: bad name`;
         if (!/^(?:\d+|ob[0-9a-f]{12})$/.test(key)) return `${key}: bad key`;
         if (!country) return `${key}: missing country`;
@@ -64,6 +67,23 @@ describe("climbing spot catalogue", () => {
         if (lat !== null && (lat < -90 || lat > 90)) return `${key}: bad lat`;
         if (lon !== null && (lon < -180 || lon > 180)) return `${key}: bad lon`;
         if (!["a", "c", "b"].includes(kind)) return `${key}: bad kind`;
+        if (parentKey !== null && !/^(?:\d+|ob[0-9a-f]{12})$/.test(parentKey)) {
+          return `${key}: bad parent key`;
+        }
+        if (!Array.isArray(childBuckets)) return `${key}: missing child buckets`;
+        if (
+          childBuckets.some(
+            (bucket) =>
+              !Number.isInteger(bucket) ||
+              bucket < 0 ||
+              bucket >= CLIMBING_SPOTS_META.bucketCount,
+          )
+        ) {
+          return `${key}: bad child bucket`;
+        }
+        if (new Set(childBuckets).size !== childBuckets.length) {
+          return `${key}: repeated child bucket`;
+        }
         return null;
       }),
     ).toEqual([]);
@@ -112,6 +132,42 @@ describe("climbing spot catalogue", () => {
     );
     expect(climbingSpotKeyFromSlug("griffin-falls-105923472")).toBe("105923472");
     expect(climbingSpotKeyFromSlug("mount-washington")).toBeNull();
+  });
+
+  it("links every sub-area to a published parent and that parent's child shards", () => {
+    const byKey = new Map(rows.map((row) => [row[1], row]));
+    const problems: string[] = [];
+
+    for (const row of rows) {
+      const key = row[1];
+      const parentKey = row[7];
+      if (!parentKey) continue;
+      const parent = byKey.get(parentKey);
+      if (!parent) {
+        problems.push(`${key}: parent ${parentKey} is not published`);
+        continue;
+      }
+      /* OpenBeta can return a stale path token that differs from the parent's
+         display name, so the link and the child-shard index are the checks. */
+      if (!parent[8].includes(bucketForKey(key))) {
+        problems.push(`${key}: parent does not list the child shard`);
+      }
+      if (problems.length >= 5) break;
+    }
+
+    expect(problems).toEqual([]);
+  });
+
+  it("finds a known crag and its published walls", () => {
+    const parent = rows.find((row) => row[0] === "B. El Capitan");
+    expect(parent).toBeDefined();
+    if (!parent) return;
+    const children = rows.filter((row) => row[7] === parent[1]);
+    expect(children.map((row) => row[0])).toContain("4. East Buttress");
+    expect(children.length).toBeGreaterThan(0);
+    for (const child of children) {
+      expect(parent[8]).toContain(bucketForKey(child[1]));
+    }
   });
 
   it("keeps known places and excludes the country node", () => {

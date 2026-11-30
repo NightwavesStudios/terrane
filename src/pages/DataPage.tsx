@@ -2,12 +2,17 @@ import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import { LISTS, PLACES } from "../data/catalogue";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
+import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
 
 export default function DataPage() {
   const peakListCount = LISTS.filter((list) => list.subject === "peak").length;
   const routeListCount = LISTS.filter((list) => list.subject === "route").length;
+  const mountainProjectCoverage = Math.round(
+    (CLIMBING_SPOTS_META.mountainProjectLinked / MOUNTAIN_PROJECT_STATS.areas) *
+      100,
+  );
   const placeSources = PLACES.flatMap((place) => place.sources);
   const freshness = placeSources.reduce<Record<Freshness, number>>(
     (counts, source) => {
@@ -252,6 +257,41 @@ export default function DataPage() {
               Open the climbing spots
             </Link>
           </div>
+        </section>
+
+        <section className="data-card">
+          <p className="eyebrow">Coverage check</p>
+          <h2>
+            {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
+            of {MOUNTAIN_PROJECT_STATS.areas.toLocaleString("en-US")} Mountain
+            Project areas ({mountainProjectCoverage}%).
+          </h2>
+          <p>
+            Mountain Project&apos;s{" "}
+            <a
+              href={MOUNTAIN_PROJECT_STATS.sourceUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              published site statistics
+            </a>{" "}
+            report {MOUNTAIN_PROJECT_STATS.areas.toLocaleString("en-US")} areas
+            and {MOUNTAIN_PROJECT_STATS.routes.toLocaleString("en-US")} routes,
+            checked {MOUNTAIN_PROJECT_STATS.checkedAt}. This catalogue is not a
+            complete copy of that tree: it holds{" "}
+            {CLIMBING_SPOTS_META.count.toLocaleString("en-US")} locations, and{" "}
+            {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
+            carry a Mountain Project area id. OpenBeta&apos;s public statistics
+            report 42,602 crags; the rest of Mountain Project&apos;s tree is not
+            in the open dataset.
+          </p>
+          <p>
+            No claim of completeness is made. Mountain Project&apos;s terms
+            prohibit crawling its site, so Terrane does not fill the gap by
+            scraping; a spot enters only when an open source publishes it. The
+            daily sync can add new OpenBeta records but cannot invent the missing
+            ids.
+          </p>
         </section>
 
         <section className="data-card">

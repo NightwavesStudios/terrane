@@ -9,6 +9,8 @@ import { fetchApprovedPlace } from "../lib/api";
 import {
   climbingSpotKeyFromSlug,
   loadClimbingSpot,
+  loadClimbingSpotByKey,
+  loadClimbingSpotChildren,
   type ClimbingSpot,
 } from "../lib/climbingSpots";
 import { disciplineLabel } from "../lib/disciplines";
@@ -216,6 +218,30 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
       ? `${spot.lat.toFixed(5)}, ${spot.lon.toFixed(5)}`
       : "Not recorded";
   const kindLabel = SPOT_KIND_LABELS[spot.kind];
+  const [family, setFamily] = useState<{
+    parent: ClimbingSpot | null;
+    children: ClimbingSpot[];
+  } | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    setFamily(null);
+    Promise.all([
+      spot.parentKey
+        ? loadClimbingSpotByKey(spot.parentKey)
+        : Promise.resolve(undefined),
+      loadClimbingSpotChildren(spot),
+    ])
+      .then(([parent, children]) => {
+        if (!cancelled) setFamily({ parent: parent ?? null, children });
+      })
+      .catch(() => {
+        if (!cancelled) setFamily({ parent: null, children: [] });
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [spot]);
 
   return (
     <div className="content-page content-page--detail">
@@ -239,6 +265,19 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           </div>
         }
       />
+
+      {family?.parent ? (
+        <p className="detail-copy spot-parent">
+          Part of{" "}
+          <Link
+            to={`/places/${family.parent.slug}`}
+            className="text-link"
+          >
+            {family.parent.name}
+          </Link>
+          .
+        </p>
+      ) : null}
 
       <section className="data-card" aria-labelledby="spot-facts-title">
         <p className="eyebrow">Location</p>
@@ -280,6 +319,58 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
             ? "The Mountain Project link opens the area id recorded by OpenBeta. It is an outbound link; no Mountain Project page is copied into Terrane."
             : "No Mountain Project area id is published for this record, so the link opens a Mountain Project search for the spot's name rather than guessing a page."}
         </p>
+      </section>
+
+      <section className="data-card" aria-labelledby="spot-children-title">
+        <p className="eyebrow">Hierarchy</p>
+        <h2 id="spot-children-title">
+          {family === null
+            ? "Reading sub-areas."
+            : family.children.length
+              ? `${family.children.length} ${
+                  family.children.length === 1 ? "sub-area" : "sub-areas"
+                }.`
+              : "No sub-areas recorded."}
+        </h2>
+        <p>
+          Sub-areas keep their own place page and stay in the same catalogue
+          search. This open index may not list every wall, sector or boulder
+          group at this spot.
+        </p>
+        {family === null ? null : family.children.length ? (
+          <div className="spot-children">
+            {family.children.map((child) => (
+              <Link
+                to={`/places/${child.slug}`}
+                className="spot-child"
+                key={child.key}
+              >
+                <div>
+                  <p className="eyebrow">
+                    {SPOT_KIND_LABELS[child.kind]} · {child.country}
+                  </p>
+                  <h2>{child.name}</h2>
+                  <p>{child.region}</p>
+                </div>
+                <span className="spot-child__meta">
+                  {child.mountainProjectId ? "MP linked" : "OpenBeta only"}
+                  <br />
+                  <small>
+                    {child.lat !== null && child.lon !== null
+                      ? `${child.lat.toFixed(3)}, ${child.lon.toFixed(3)}`
+                      : "No coordinates"}
+                  </small>
+                </span>
+                <Icon name="arrow" size={18} />
+              </Link>
+            ))}
+          </div>
+        ) : (
+          <p className="detail-copy">
+            The open index records no sub-areas under this spot. That is not
+            evidence that none exist.
+          </p>
+        )}
       </section>
 
       <section className="data-card" aria-labelledby="spot-source-title">
