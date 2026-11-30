@@ -204,6 +204,29 @@ Both definitions are published. The Bass edition uses Mount Townsend for the Aus
 
 All 14 members are present. Everest and K2 reuse their existing catalogue records and gain this membership; the other twelve are additions. The UIAA list is a mountaineering catalogue, not a finisher award.
 
+## Global mountain discovery (review queue)
+
+| Field | Source |
+|---|---|
+| Discovery index, coordinates, elevation, prominence, country | [Wikidata](https://www.wikidata.org/) (CC0 1.0), queried 30 November 2026 |
+| Supporting context | English Wikipedia article links (CC BY-SA 4.0), same Wikidata lineage; not counted as an independent source |
+| Published records | None |
+
+This is deliberately not a new public peak list. The query is bounded to
+mountains with a recorded prominence of at least 1,000 m and a valid coordinate,
+elevation and country. It returned 1,797 rows, 1,491 records passed qualification
+and 78 existing peak identities were excluded. A 350-record shortlist across 121
+countries is written to `data/mountain-candidates.json` for human review; **zero
+candidates were published**. The candidate pipeline remains the only publication
+path and requires a named moderator to approve and then publish in two actions.
+
+Qualification uses unit-aware Wikidata statements, rejects impossible
+prominence/elevation pairs, and matches existing identities by canonical slug,
+name distance and proximity. Wikidata is a discovery index, not a survey: its
+prominence and elevation can be unsourced, stale or incomplete. Antarctica items
+without a country statement are currently outside the qualification rule. See
+[mountain discovery](mountain-discovery.md) for the full rules and limitations.
+
 ## Non-peak disciplines
 
 The 46-record OpenBeta crag pilot shipped on 29 November 2026 was replaced on
@@ -408,11 +431,12 @@ promotion never deletes the original submission.
 ## Checked dates and limits
 
 - Seed retrieval: November 2026.
-- Twenty-three complete peak lists, 1,475 unique peaks, 1,764 peak-list memberships. No global peak inventory is included in this build.
+- Twenty-three complete peak lists, 1,475 unique peaks, 1,764 peak-list memberships. No global peak inventory is included in this build. A separate 350-record mountain discovery shortlist is a private review queue and publishes no places.
 - One editorial route list: Tensleep Canyon, 12 routes across 12 normalized walls, sourced from the USFS Bighorn climbing inventory and checked 30 November 2026. This is a curated selection, not a complete Tensleep route inventory.
 - 52,627 climbing spots from OpenBeta: 38,701 with a direct Mountain Project area id and 13,926 with a Mountain Project name search. 47,465 carry OpenBeta discipline totals (trad, sport, bouldering, ice, mixed, alpine, aid, top rope, snow or deep-water solo). 38 countries, CC0 1.0, checked 30 November 2026. Location facts only: name, parent/child hierarchy, coordinates, source key and aggregate style counts; no routes, grades, descriptions or photos. Mountain Project's published 83,635 areas mean the direct ids cover 46% of its area count, not all of it.
 - 72,892 cave entrances from OpenStreetMap's natural=cave_entrance records, read from Cave World Map's monthly extract. 214 countries, ODbL 1.0, checked 30 November 2026. 51,974 named, 64,900 with an exact OSM element id; the 7,992 core records without an OSM id are held back as no-stable-identity. Grouped into 71,219 source records; 1,244 have more than one mapped entrance and 2,744 carry a visitor tag. The audit publishes 42,920 entrances in 41,585 records across 176 countries; 29,634 records are retained but suppressed as invalid, generic, no-stable-id, uncertain-grouping, co-located, duplicate or sensitive. Cave facts and outbound links only: no length, depth, difficulty, access status, safety claim, photograph or interior description.
 - Moderated place contributions are CC0 1.0. They are pending until a moderator approves them; approved records keep their public source URL and review date.
+- Mountain discovery candidates are a private Wikidata-derived review queue, not published places. The source is CC0 1.0; no candidate is searchable or public until a human approves and publishes it through the candidate pipeline.
 - Place source freshness is computed from the checked date: current within six months, re-check due at six to twelve months, stale after a year, unchecked when no date exists. Promotion to verified requires a separate official source.
 - The Tensleep place uses the official USFS Tensleep Project Area boundary. No Mountain Project content is used for it. The spot catalogue stores only names, hierarchy, coordinates and MP area ids, and links out to Mountain Project; no MP descriptions, routes or photos are copied.
 - The 46-record OpenBeta crag pilot was replaced by the full climbing spot catalogue on 30 November 2026.

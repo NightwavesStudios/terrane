@@ -111,7 +111,10 @@ audit label and the outbound OSM, Wikipedia, Wikidata, website, operator,
 opening hours, phone, address and wheelchair data where the source records them.
 The layer is a cave index, not a cave survey or access guide: it carries no
 length, depth, difficulty, access status or safety claim, and an entrance on the
-map is not permission to enter. Rock, bouldering, ice and mixed,
+map is not permission to enter. The separate mountain discovery pass stages 350
+Wikidata-derived candidates across 121 countries for human review and publishes
+**0**; they are not part of the public summit catalogue, search or globe. See
+[mountain discovery](docs/mountain-discovery.md). Rock, bouldering, ice and mixed,
 scrambling and cave trips remain disciplines of an objective, not separate route
 catalogues; those appear only when a sourced list exists, so no empty discipline
 tab is published. The earlier
@@ -133,6 +136,7 @@ npx tsc -b
 npm run build
 npm run sync:spots
 npm run sync:caves
+npm run discover:mountains
 node scripts/check-data-freshness.mjs
 ```
 
@@ -143,7 +147,10 @@ from the monthly OpenStreetMap-derived cave extract; the Sunday workflow does th
 same, and the script refuses to replace the catalogue below 60,000 entrances or
 60,000 cave records. A daily freshness check fails if the generated dates stop
 advancing. The schedule, alarms and manual publisher-list review are in
-[docs/data-refresh.md](docs/data-refresh.md). `npm run build`
+[docs/data-refresh.md](docs/data-refresh.md). `npm run discover:mountains` runs
+the bounded Wikidata discovery query, writes a private review shortlist and a
+report, and deliberately publishes nothing; see
+[mountain discovery](docs/mountain-discovery.md). `npm run build`
 typechecks, builds the SPA and bundles the Sites Worker into
 `dist-worker/index.js`; `freebuff.deploy.json` is the deploy manifest. The
 client-only `npm run dev` keeps guest browsing but has no D1 binding, so account
@@ -160,3 +167,4 @@ its chunk size.
 - [Product plan](docs/product-plan.md) — phase record of the shipped list-and-record build, its goals, gates and decisions.
 - [Runbook](docs/runbook.md) — deployment, storage, account recovery, data changes and verification.
 - [Data sources](docs/data-sources.md) — list provenance, licences and CSV format.
+- [Mountain discovery](docs/mountain-discovery.md) — Wikidata source assessment, qualification rules and the private review queue.

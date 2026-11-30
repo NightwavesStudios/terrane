@@ -1,0 +1,909 @@
+{
+  "generatedAt": "2026-11-30",
+  "source": "Wikidata Query Service",
+  "query": "SELECT ?item ?itemLabel ?coord\n  (MAX(?promM) AS ?prom)\n  (MAX(?elevM) AS ?elev)\n  (SAMPLE(?countryLabel) AS ?country)\n  (SAMPLE(?countryCode) AS ?cc)\n  (SAMPLE(?article) AS ?article)\nWHERE {\n  ?item wdt:P31/wdt:P279* wd:Q8502 ; wdt:P625 ?coord .\n  ?item p:P2660 ?promStmt .\n  ?promStmt psv:P2660 ?promValue .\n  ?promValue wikibase:quantityAmount ?promAmount ;\n             wikibase:quantityUnit ?promUnit .\n  FILTER(?promUnit IN (wd:Q11573, wd:Q3710))\n  BIND(IF(?promUnit = wd:Q3710, ?promAmount * 0.3048, ?promAmount) AS ?promM)\n  FILTER(?promM >= 1000)\n  OPTIONAL {\n    ?item p:P2044 ?elevStmt .\n    ?elevStmt psv:P2044 ?elevValue .\n    ?elevValue wikibase:quantityAmount ?elevAmount ;\n               wikibase:quantityUnit ?elevUnit .\n    FILTER(?elevUnit IN (wd:Q11573, wd:Q3710))\n    BIND(IF(?elevUnit = wd:Q3710, ?elevAmount * 0.3048, ?elevAmount) AS ?elevM)\n  }\n  OPTIONAL {\n    ?item wdt:P17 ?countryItem .\n    ?countryItem rdfs:label ?countryLabel .\n    FILTER(LANG(?countryLabel) = \"en\")\n    OPTIONAL { ?countryItem wdt:P297 ?countryCode }\n  }\n  OPTIONAL {\n    ?article schema:about ?item ;\n             schema:isPartOf <https://en.wikipedia.org/> .\n  }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". }\n}\nGROUP BY ?item ?itemLabel ?coord\nORDER BY DESC(?prom)\nLIMIT 3000",
+  "sourceUrl": "https://query.wikidata.org/sparql",
+  "license": "CC0-1.0",
+  "fetchedRows": 1797,
+  "qualified": 1491,
+  "deduped": 1491,
+  "selected": 350,
+  "published": 0,
+  "countriesSelected": 121,
+  "rejected": {
+    "duplicateQid": 128,
+    "coordinate": 0,
+    "name": 0,
+    "country": 55,
+    "elevationMissing": 37,
+    "elevationInvalid": 0,
+    "prominenceInvalid": 1,
+    "prominenceOverElevation": 7,
+    "existingIdentity": 78,
+    "slugCollision": 1,
+    "checksFailed": 0
+  },
+  "checkFailures": [],
+  "problems": {
+    "noCountry": [
+      {
+        "qid": "Q124982733",
+        "name": "Nocis volcano",
+        "elevationM": null,
+        "prominenceM": 9022,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q17189941",
+        "name": "Mount Vinson",
+        "elevationM": 4892,
+        "prominenceM": 4892,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q188982",
+        "name": "Mount Erebus",
+        "elevationM": 3794,
+        "prominenceM": 3794,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q678102",
+        "name": "Mount Siple",
+        "elevationM": 3110,
+        "prominenceM": 3110,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q6923858",
+        "name": "Mount Stephenson",
+        "elevationM": 2987,
+        "prominenceM": 2987,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q3321837",
+        "name": "Mount Francais",
+        "elevationM": 2760,
+        "prominenceM": 2760,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q1950606",
+        "name": "Mount Minto",
+        "elevationM": 4165,
+        "prominenceM": 2616,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q1929197",
+        "name": "Mount Kirkpatrick",
+        "elevationM": 4528,
+        "prominenceM": 2601,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q6922667",
+        "name": "Mount Parry",
+        "elevationM": 2520,
+        "prominenceM": 2520,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q924312",
+        "name": "Mount Sidley",
+        "elevationM": 4181,
+        "prominenceM": 2517,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q6922097",
+        "name": "Mount McDonald",
+        "elevationM": 2700,
+        "prominenceM": 2470,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q3861688",
+        "name": "Mount Lister",
+        "elevationM": 4025,
+        "prominenceM": 2325,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q6920868",
+        "name": "Mount Gaudry",
+        "elevationM": 2315,
+        "prominenceM": 2315,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q6923304",
+        "name": "Mount Rossel",
+        "elevationM": 2250,
+        "prominenceM": 2250,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q6921286",
+        "name": "Mount Hope",
+        "elevationM": 3239,
+        "prominenceM": 2242,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q358755",
+        "name": "Mount Takahe",
+        "elevationM": 3460,
+        "prominenceM": 2144,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q7756143",
+        "name": "Veten Mountain",
+        "elevationM": 2123,
+        "prominenceM": 2123,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q1950472",
+        "name": "Mount Foster",
+        "elevationM": 2105,
+        "prominenceM": 2105,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q1412427",
+        "name": "Mount Markham",
+        "elevationM": 4602,
+        "prominenceM": 2103,
+        "reason": "no country"
+      },
+      {
+        "qid": "Q358124",
+        "name": "Mount Murphy",
+        "elevationM": 2703,
+        "prominenceM": 2055,
+        "reason": "no country"
+      }
+    ],
+    "noElevation": [
+      {
+        "qid": "Q21588998",
+        "name": "Dumlu",
+        "country": "Turkey",
+        "elevationM": null,
+        "prominenceM": 3169,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q28724780",
+        "name": "Q28724780",
+        "country": "Indonesia",
+        "elevationM": null,
+        "prominenceM": 2365,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q4666831",
+        "name": "Abercrombie Mountain",
+        "country": "United States",
+        "elevationM": null,
+        "prominenceM": 2227.4784,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q115800430",
+        "name": "Calar Gallinero",
+        "country": "Spain",
+        "elevationM": null,
+        "prominenceM": 2049,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q62706961",
+        "name": "Cerro Las Conchas",
+        "country": "Mexico",
+        "elevationM": null,
+        "prominenceM": 1940,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q27783491",
+        "name": "Sierra de Minas Viejas",
+        "country": "Mexico",
+        "elevationM": null,
+        "prominenceM": 1890,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q27783781",
+        "name": "Sierra La Madera",
+        "country": "Mexico",
+        "elevationM": null,
+        "prominenceM": 1890,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q31750214",
+        "name": "Mount Simpson",
+        "country": "Papua New Guinea",
+        "elevationM": null,
+        "prominenceM": 1843,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q49034763",
+        "name": "Hanagita Peak",
+        "country": "United States",
+        "elevationM": null,
+        "prominenceM": 1830.0192,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q1950512",
+        "name": "Mount Hikurangi",
+        "country": "New Zealand",
+        "elevationM": null,
+        "prominenceM": 1752,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q734280",
+        "name": "Illinizas",
+        "country": "Ecuador",
+        "elevationM": null,
+        "prominenceM": 1750,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q27835626",
+        "name": "Cerro El Centinela (Torreón)",
+        "country": "Mexico",
+        "elevationM": null,
+        "prominenceM": 1647,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q27860060",
+        "name": "Sierra del Fraile",
+        "country": "Mexico",
+        "elevationM": null,
+        "prominenceM": 1592,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q23778944",
+        "name": "Loma Alto de la Bandera",
+        "country": "Dominican Republic",
+        "elevationM": null,
+        "prominenceM": 1512,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q27785399",
+        "name": "Cerro El Petacal",
+        "country": "Mexico",
+        "elevationM": null,
+        "prominenceM": 1465,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q4661726",
+        "name": "Aarid Maql Saab",
+        "country": "Lebanon",
+        "elevationM": null,
+        "prominenceM": 1462,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q27780159",
+        "name": "Sierra de San Marcos",
+        "country": "Mexico",
+        "elevationM": null,
+        "prominenceM": 1450,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q27779102",
+        "name": "Cerro del ¥wmaπB",
+        "country": "Mexico",
+        "elevationM": null,
+        "prominenceM": 1395,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q49038241",
+        "name": "Iceworm Peak",
+        "country": "United States",
+        "elevationM": null,
+        "prominenceM": 1371.6,
+        "reason": "no elevation"
+      },
+      {
+        "qid": "Q27785941",
+        "name": "Cerro El Carrizal",
+        "country": "Mexico",
+        "elevationM": null,
+        "prominenceM": 1360,
+        "reason": "no elevation"
+      }
+    ],
+    "prominenceOverElevation": [
+      {
+        "qid": "Q682455",
+        "name": "Mount Shishaldin",
+        "country": "United States",
+        "elevationM": 2857,
+        "prominenceM": 2869,
+        "reason": "prominence exceeds elevation"
+      },
+      {
+        "qid": "Q1570683",
+        "name": "Mount Halcon",
+        "country": "Philippines",
+        "elevationM": 2582,
+        "prominenceM": 2586,
+        "reason": "prominence exceeds elevation"
+      },
+      {
+        "qid": "Q485550",
+        "name": "Anamudi",
+        "country": "India",
+        "elevationM": 2236,
+        "prominenceM": 2480,
+        "reason": "prominence exceeds elevation"
+      },
+      {
+        "qid": "Q1866016",
+        "name": "Alaid",
+        "country": "Russia",
+        "elevationM": 2285,
+        "prominenceM": 2339,
+        "reason": "prominence exceeds elevation"
+      },
+      {
+        "qid": "Q1058508",
+        "name": "Makushin Volcano",
+        "country": "United States",
+        "elevationM": 1800,
+        "prominenceM": 2036,
+        "reason": "prominence exceeds elevation"
+      },
+      {
+        "qid": "Q1055779",
+        "name": "Cerro Azul",
+        "country": "Ecuador",
+        "elevationM": 1640,
+        "prominenceM": 1668,
+        "reason": "prominence exceeds elevation"
+      },
+      {
+        "qid": "Q26544",
+        "name": "La Soufrière",
+        "country": "Saint Vincent and the Grenadines",
+        "elevationM": 1220,
+        "prominenceM": 1234,
+        "reason": "prominence exceeds elevation"
+      }
+    ],
+    "existingIdentity": [
+      {
+        "qid": "Q513",
+        "name": "Mount Everest",
+        "country": "Nepal",
+        "elevationM": 8850,
+        "prominenceM": 8848.86,
+        "reason": "canonical slug already exists",
+        "existingSlug": "mount-everest",
+        "distanceKm": 0
+      },
+      {
+        "qid": "Q39739",
+        "name": "Aconcagua",
+        "country": "Argentina",
+        "elevationM": 6962,
+        "prominenceM": 6962,
+        "reason": "canonical slug already exists",
+        "existingSlug": "aconcagua",
+        "distanceKm": 0.01
+      },
+      {
+        "qid": "Q130018",
+        "name": "Denali",
+        "country": "United States",
+        "elevationM": 6190,
+        "prominenceM": 6155,
+        "reason": "canonical slug already exists",
+        "existingSlug": "denali",
+        "distanceKm": 0.01
+      },
+      {
+        "qid": "Q7296",
+        "name": "Mount Kilimanjaro",
+        "country": "Tanzania",
+        "elevationM": 5895,
+        "prominenceM": 5895,
+        "reason": "same base name within 5 km",
+        "existingSlug": "kilimanjaro",
+        "distanceKm": 0.01
+      },
+      {
+        "qid": "Q120306",
+        "name": "Mount Logan",
+        "country": "Canada",
+        "elevationM": 5959,
+        "prominenceM": 5250,
+        "reason": "canonical slug already exists",
+        "existingSlug": "mount-logan",
+        "distanceKm": 0
+      },
+      {
+        "qid": "Q238147",
+        "name": "Citlaltepetl",
+        "country": "Mexico",
+        "elevationM": 5636,
+        "prominenceM": 4922,
+        "reason": "existing peak within 1 km",
+        "existingSlug": "pico-de-orizaba",
+        "distanceKm": 0
+      },
+      {
+        "qid": "Q1045888",
+        "name": "Puncak Jaya",
+        "country": "Indonesia",
+        "elevationM": 4884,
+        "prominenceM": 4884,
+        "reason": "canonical slug already exists",
+        "existingSlug": "puncak-jaya",
+        "distanceKm": 0.52
+      },
+      {
+        "qid": "Q43105",
+        "name": "Mount Elbrus",
+        "country": "Russia",
+        "elevationM": 5642,
+        "prominenceM": 4741,
+        "reason": "canonical slug already exists",
+        "existingSlug": "mount-elbrus",
+        "distanceKm": 0
+      },
+      {
+        "qid": "Q583",
+        "name": "Mont Blanc",
+        "country": "France",
+        "elevationM": 4810.02,
+        "prominenceM": 4692,
+        "reason": "canonical slug already exists",
+        "existingSlug": "mont-blanc",
+        "distanceKm": 0
+      },
+      {
+        "qid": "Q40758",
+        "name": "Damavand",
+        "country": "Iran",
+        "elevationM": 5628,
+        "prominenceM": 4667,
+        "reason": "canonical slug already exists",
+        "existingSlug": "damavand",
+        "distanceKm": 0.48
+      },
+      {
+        "qid": "Q130736",
+        "name": "Nanga Parbat",
+        "country": "Pakistan",
+        "elevationM": 8126,
+        "prominenceM": 4608,
+        "reason": "canonical slug already exists",
+        "existingSlug": "nanga-parbat",
+        "distanceKm": 0.2
+      },
+      {
+        "qid": "Q131230",
+        "name": "Mauna Kea",
+        "country": "United States",
+        "elevationM": 4207.3,
+        "prominenceM": 4207.3,
+        "reason": "canonical slug already exists",
+        "existingSlug": "mauna-kea",
+        "distanceKm": 0.02
+      },
+      {
+        "qid": "Q194057",
+        "name": "Mount Rainier",
+        "country": "United States",
+        "elevationM": 4389,
+        "prominenceM": 4030,
+        "reason": "canonical slug already exists",
+        "existingSlug": "mount-rainier",
+        "distanceKm": 0.14
+      },
+      {
+        "qid": "Q43512",
+        "name": "K2",
+        "country": "Pakistan",
+        "elevationM": 8611,
+        "prominenceM": 4020,
+        "reason": "canonical slug already exists",
+        "existingSlug": "k2",
+        "distanceKm": 0.15
+      },
+      {
+        "qid": "Q82019",
+        "name": "Kanchenjunga",
+        "country": "Nepal",
+        "elevationM": 8586,
+        "prominenceM": 3922,
+        "reason": "existing peak within 1 km",
+        "existingSlug": "kangchenjunga",
+        "distanceKm": 0.09
+      },
+      {
+        "qid": "Q172070",
+        "name": "Mount Kenya",
+        "country": "Kenya",
+        "elevationM": 5199,
+        "prominenceM": 3825,
+        "reason": "canonical slug already exists",
+        "existingSlug": "mount-kenya",
+        "distanceKm": 13.22
+      },
+      {
+        "qid": "Q810817",
+        "name": "Batian",
+        "country": "Kenya",
+        "elevationM": 5199,
+        "prominenceM": 3825,
+        "reason": "existing peak within 1 km",
+        "existingSlug": "mount-kenya",
+        "distanceKm": 0.29
+      },
+      {
+        "qid": "Q233836",
+        "name": "Ojos del Salado",
+        "country": "Chile",
+        "elevationM": 6893,
+        "prominenceM": 3688,
+        "reason": "canonical slug already exists",
+        "existingSlug": "ojos-del-salado",
+        "distanceKm": 0
+      },
+      {
+        "qid": "Q165440",
+        "name": "Dhaulagiri",
+        "country": "Nepal",
+        "elevationM": 8167,
+        "prominenceM": 3357,
+        "reason": "existing peak within 1 km",
+        "existingSlug": "dhaulagiri-i",
+        "distanceKm": 0.52
+      },
+      {
+        "qid": "Q170070",
+        "name": "Manaslu",
+        "country": "Nepal",
+        "elevationM": 8163,
+        "prominenceM": 3092,
+        "reason": "canonical slug already exists",
+        "existingSlug": "manaslu",
+        "distanceKm": 0.23
+      }
+    ]
+  },
+  "selection": {
+    "globalLimit": 250,
+    "totalLimit": 350,
+    "countries": [
+      "Colombia",
+      "People's Republic of China",
+      "Kyrgyzstan",
+      "Pakistan",
+      "Ecuador",
+      "Malaysia",
+      "Venezuela",
+      "Ethiopia",
+      "United States",
+      "Guatemala",
+      "Taiwan",
+      "Tajikistan",
+      "Cameroon",
+      "Turkey",
+      "Morocco",
+      "Argentina",
+      "Indonesia",
+      "India",
+      "Chile",
+      "Costa Rica",
+      "New Zealand",
+      "Spain",
+      "Greenland",
+      "Bhutan",
+      "Papua New Guinea",
+      "Russia",
+      "Iran",
+      "Rwanda",
+      "Soviet Union",
+      "Canada",
+      "Yemen",
+      "Afghanistan",
+      "Tanzania",
+      "Mexico",
+      "Peru",
+      "Kazakhstan",
+      "Nepal",
+      "Dominican Republic",
+      "France",
+      "Bolivia",
+      "Equatorial Guinea",
+      "Myanmar",
+      "Chad",
+      "Timor-Leste",
+      "Philippines",
+      "Saudi Arabia",
+      "Madagascar",
+      "Oman",
+      "Cape Verde",
+      "Australia",
+      "Azerbaijan",
+      "Uganda",
+      "Brazil",
+      "Haiti",
+      "North Korea",
+      "Mongolia",
+      "Austria",
+      "Lesotho",
+      "Bulgaria",
+      "Sri Lanka",
+      "Lebanon",
+      "Greece",
+      "Norway",
+      "Egypt",
+      "Japan",
+      "Algeria",
+      "Guyana",
+      "Armenia",
+      "Slovakia",
+      "Portugal",
+      "Solomon Islands",
+      "Kenya",
+      "Italy",
+      "South Sudan",
+      "Jamaica",
+      "Albania",
+      "Laos",
+      "Honduras",
+      "Slovenia",
+      "Romania",
+      "Vietnam",
+      "Switzerland",
+      "United Kingdom",
+      "São Tomé and Príncipe",
+      "Iraq",
+      "Cuba",
+      "South Korea",
+      "Thailand",
+      "Israeli-occupied territories",
+      "Germany",
+      "Namibia",
+      "Uzbekistan",
+      "Vanuatu",
+      "North Macedonia",
+      "Samoa",
+      "Russian Empire",
+      "Turkmenistan",
+      "Sweden",
+      "Panama",
+      "South Africa",
+      "Cambodia",
+      "Georgia",
+      "Sierra Leone",
+      "El Salvador",
+      "Eritrea",
+      "Somalia",
+      "Zimbabwe",
+      "Angola",
+      "Montenegro",
+      "Nicaragua",
+      "Ukraine",
+      "Kosovo",
+      "Mozambique",
+      "Dominica",
+      "Fiji",
+      "Czech Republic",
+      "Bosnia and Herzegovina",
+      "Saint Kitts and Nevis",
+      "Croatia",
+      "South Georgia and the South Sandwich Islands",
+      "Tonga"
+    ],
+    "priorities": {
+      "high": 281,
+      "medium": 69
+    },
+    "top": [
+      {
+        "name": "Pico Cristóbal Colón",
+        "country": "Colombia",
+        "elevationM": 5775,
+        "prominenceM": 5509,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Namcha Barwa",
+        "country": "People's Republic of China",
+        "elevationM": 7782,
+        "prominenceM": 4106,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Jengish Chokusu",
+        "country": "Kyrgyzstan",
+        "elevationM": 7439,
+        "prominenceM": 4148,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Terich Mir",
+        "country": "Pakistan",
+        "elevationM": 7708,
+        "prominenceM": 3908,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Chimborazo",
+        "country": "Ecuador",
+        "elevationM": 6263.47,
+        "prominenceM": 4122,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Bogda Peak",
+        "country": "People's Republic of China",
+        "elevationM": 5448,
+        "prominenceM": 4122,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Mount Gongga",
+        "country": "People's Republic of China",
+        "elevationM": 7556,
+        "prominenceM": 3642,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Kongur Tagh",
+        "country": "People's Republic of China",
+        "elevationM": 7649,
+        "prominenceM": 3585,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Mount Kinabalu",
+        "country": "Malaysia",
+        "elevationM": 4095,
+        "prominenceM": 4095,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Pico Bolívar",
+        "country": "Venezuela",
+        "elevationM": 4978,
+        "prominenceM": 3957,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Ras Dashen",
+        "country": "Ethiopia",
+        "elevationM": 4533,
+        "prominenceM": 3997,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Mount Fairweather",
+        "country": "United States",
+        "elevationM": 4671,
+        "prominenceM": 3956,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Volcán Tajumulco",
+        "country": "Guatemala",
+        "elevationM": 4220,
+        "prominenceM": 3980,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Yushan Main Peak",
+        "country": "Taiwan",
+        "elevationM": 3952,
+        "prominenceM": 3952,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Ismoil Somoni Peak",
+        "country": "Tajikistan",
+        "elevationM": 7495,
+        "prominenceM": 3402,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Mount Cameroon",
+        "country": "Cameroon",
+        "elevationM": 4095,
+        "prominenceM": 3901,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Ritacuba Blanco",
+        "country": "Colombia",
+        "elevationM": 5410,
+        "prominenceM": 3645,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Mount Ararat",
+        "country": "Turkey",
+        "elevationM": 5137,
+        "prominenceM": 3611,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Jbel Toubkal",
+        "country": "Morocco",
+        "elevationM": 4167,
+        "prominenceM": 3756,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Mercedario",
+        "country": "Argentina",
+        "elevationM": 6800,
+        "prominenceM": 3356,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Mount Kerinci",
+        "country": "Indonesia",
+        "elevationM": 3805,
+        "prominenceM": 3805,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Nanda Devi",
+        "country": "India",
+        "elevationM": 7816,
+        "prominenceM": 3139,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Monte San Valentin",
+        "country": "Chile",
+        "elevationM": 4058,
+        "prominenceM": 3696,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Cerro Chirripó",
+        "country": "Costa Rica",
+        "elevationM": 3820,
+        "prominenceM": 3727,
+        "reviewPriority": "high"
+      },
+      {
+        "name": "Batura Sar",
+        "country": "Pakistan",
+        "elevationM": 7795,
+        "prominenceM": 3118,
+        "reviewPriority": "high"
+      }
+    ]
+  },
+  "limitations": [
+    "Wikidata is a discovery index, not an authoritative survey. Prominence and elevation can be unsourced, stale, in mixed units or inconsistent.",
+    "One source lineage (Wikidata; Wikipedia links share the same item) is not independent confirmation.",
+    "The query is bounded to items with a recorded prominence of at least 1,000 m and does not represent every mountain on Earth.",
+    "ISO country and English labels are used for search; border peaks can receive one country.",
+    "Access, closures, protection and sensitivity were not assessed.",
+    "No candidate was published. Human review, and a separate supporting source, are still required."
+  ]
+}
