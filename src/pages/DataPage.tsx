@@ -238,13 +238,22 @@ export default function DataPage() {
               {CLIMBING_SPOTS_META.source}
             </a>
             , whose climbing data is published under {CLIMBING_SPOTS_META.license}.
-            Every record keeps the place name, hierarchy, coordinates and a
-            source key.{" "}
+            Every record keeps the place name, hierarchy, coordinates, a source
+            key and OpenBeta&apos;s discipline totals.{" "}
             {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
             records carry a Mountain Project area id and link straight to that
             area; the rest link to a Mountain Project search for the name. The
             catalogue covers {CLIMBING_SPOTS_META.countries} countries and is
             refreshed by a daily GitHub workflow.
+          </p>
+          <p>
+            OpenBeta aggregates the styles recorded under each area, so the
+            catalogue names what the climbing is instead of stopping at
+            &ldquo;climbing spot.&rdquo;{" "}
+            {CLIMBING_SPOTS_META.withDisciplines.toLocaleString("en-US")} records
+            carry at least one of trad, sport, bouldering, ice, mixed, alpine,
+            aid or top rope. The rest say the style is not recorded rather than
+            guessing it.
           </p>
           <p>
             Mountain Project&apos;s terms prohibit crawling its site. Terrane
@@ -261,9 +270,9 @@ export default function DataPage() {
         </section>
 
         <section className="data-card">
-          <p className="eyebrow">Cave entrances</p>
+          <p className="eyebrow">Caves</p>
           <h2>
-            {CAVES_META.count.toLocaleString("en-US")} mapped entrances.
+            {CAVES_META.systems.toLocaleString("en-US")} mapped caves.
           </h2>
           <p>
             The cave layer is generated from OpenStreetMap&apos;s{" "}
@@ -277,23 +286,29 @@ export default function DataPage() {
             </a>{" "}
             and published under {CAVES_META.license}. It holds{" "}
             {CAVES_META.count.toLocaleString("en-US")} entrances across{" "}
-            {CAVES_META.countries} countries;{" "}
-            {CAVES_META.named.toLocaleString("en-US")} are named and{" "}
+            {CAVES_META.countries} countries, grouped into{" "}
+            {CAVES_META.systems.toLocaleString("en-US")} cave records;{" "}
+            {CAVES_META.named.toLocaleString("en-US")} entrances are named and{" "}
             {CAVES_META.withOsmId.toLocaleString("en-US")} carry an exact OSM
             element link. The rest keep the entrance name and location and link
             to an OSM name search rather than guessing an id.
           </p>
           <p>
-            This is an entrance index, not a cave survey or a route list. It
-            does not carry access, opening hours, difficulty, length, depth,
-            photographs or interior descriptions. An entrance on OpenStreetMap
-            is not permission to enter: caves can be gated, protected,
-            seasonally closed or dangerous. Check the land manager and go with
-            trained cavers.
+            Entrances share a cave record when they share a Wikipedia or
+            Wikidata item, or a name within 2 km in the same country;{" "}
+            {CAVES_META.multiEntrance.toLocaleString("en-US")} records have more
+            than one mapped entrance. The grouping is derived, not a survey.
+            This is a cave index, not a route list: it does not carry access
+            status, difficulty, length, depth, photographs or interior
+            descriptions. Website, operator, opening hours, phone, address and
+            wheelchair appear only when OpenStreetMap tags them. An entrance on
+            OpenStreetMap is not permission to enter: caves can be gated,
+            protected, seasonally closed or dangerous. Check the land manager
+            and go with trained cavers.
           </p>
           <div className="form-actions">
             <Link to="/caves" className="button">
-              Open the cave entrances
+              Open the caves
             </Link>
           </div>
         </section>
@@ -373,11 +388,12 @@ export default function DataPage() {
             from OpenBeta,{" "}
             {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
             of them with a direct Mountain Project area link, and{" "}
-            {CAVES_META.count.toLocaleString("en-US")} mapped cave entrances
-            from OpenStreetMap. The build still does not contain a global peak
+            {CAVES_META.systems.toLocaleString("en-US")} mapped caves holding{" "}
+            {CAVES_META.count.toLocaleString("en-US")} entrances from
+            OpenStreetMap. The build still does not contain a global peak
             catalogue or complete route databases for bouldering, ice and
-            mixed, scrambling or cave trips; the cave layer is an
-            entrance index, not a route or access inventory. Those enter when a
+            mixed, scrambling or cave trips; the cave layer is a mapped-cave
+            index, not a route or access inventory. Those enter when a
             sourced list exists. Other regions and venues need the same
             curation, licensing and provenance before they are published.
           </p>

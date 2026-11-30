@@ -8,8 +8,16 @@ import { PEAKS } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
-import { loadCaves, type Cave } from "../lib/caves";
-import { loadClimbingSpots, type ClimbingSpot } from "../lib/climbingSpots";
+import { loadCaveSystems, type CaveSystem } from "../lib/caves";
+import {
+  loadClimbingSpots,
+  spotDisciplineSummary,
+  type ClimbingSpot,
+} from "../lib/climbingSpots";
+import { formatAccuracy, formatDistance } from "../lib/format";
+import { distanceKm } from "../lib/geo";
+import { useUserLocation } from "../state/LocationContext";
+import { useRecord } from "../state/RecordContext";
 
 const KIND_LABELS = {
   area: "Area",
@@ -25,7 +33,7 @@ function count(value: number): string {
 }
 
 /**
- * The combined catalogue: worldwide climbing locations, mapped cave entrances
+ * The combined catalogue: worldwide climbing locations, mapped cave records
  * and the sourced summit layer on one surface. `/catalogue` and `/peaks` open
  * the summit tab; `/places` opens climbing spots and `/caves` opens entrances.
  */
@@ -48,12 +56,29 @@ export default function PlacesPage({
   const [visible, setVisible] = useState(PAGE_SIZE);
   const deferredQuery = useDeferredValue(query);
 
-  const [caves, setCaves] = useState<Cave[] | null>(null);
+  const [caves, setCaves] = useState<CaveSystem[] | null>(null);
   const [caveError, setCaveError] = useState("");
   const [caveQuery, setCaveQuery] = useState("");
   const [caveCountry, setCaveCountry] = useState("all");
   const [caveVisible, setCaveVisible] = useState(PAGE_SIZE);
   const deferredCaveQuery = useDeferredValue(caveQuery);
+  const { units } = useRecord();
+  const {
+    location,
+    status,
+    error: locationError,
+    locate,
+  } = useUserLocation();
+
+  function awayFor(lat: number | null, lon: number | null): string | null {
+    if (!location || lat === null || lon === null) return null;
+    return formatDistance(
+      distanceKm(location.lat, location.lon, lat, lon),
+      units,
+    );
+  }
+
+  const accuracy = location ? formatAccuracy(location.accuracyM, units) : "";
 
   useEffect(() => {
     if (tab !== "spots" || spots || error) return;
@@ -79,7 +104,7 @@ export default function PlacesPage({
   useEffect(() => {
     if (tab !== "caves" || caves || caveError) return;
     let cancelled = false;
-    loadCaves()
+    loadCaveSystems()
       .then((rows) => {
         if (!cancelled) setCaves(rows);
       })
@@ -137,7 +162,7 @@ export default function PlacesPage({
   }, [caves]);
 
   const caveFiltered = useMemo(() => {
-    if (!caves) return [] as Cave[];
+    if (!caves) return [] as CaveSystem[];
     const needle = deferredCaveQuery.trim().toLowerCase();
     return caves.filter((cave) => {
       if (caveCountry !== "all" && cave.country !== caveCountry) return false;
@@ -160,8 +185,7 @@ export default function PlacesPage({
         title={
           isCaves ? (
             <>
-              Every mapped cave{" "}
-              <span className="display-italic">entrance.</span>
+              Every mapped <span className="display-italic">cave.</span>
             </>
           ) : (
             <>
@@ -171,7 +195,7 @@ export default function PlacesPage({
         }
         description={
           isCaves
-            ? `${count(CAVES_META.count)} cave entrances across ${CAVES_META.countries} countries from OpenStreetMap, ${count(CAVES_META.withOsmId)} with an exact OSM element link.`
+            ? `${count(CAVES_META.systems)} cave records holding ${count(CAVES_META.count)} mapped entrances across ${CAVES_META.countries} countries from OpenStreetMap, ${count(CAVES_META.withOsmId)} with an exact OSM element link.`
             : `${count(CLIMBING_SPOTS_META.count)} climbing spots across ${CLIMBING_SPOTS_META.countries} countries, with ${count(CLIMBING_SPOTS_META.mountainProjectLinked)} linked straight to Mountain Project, plus ${count(PEAKS.length)} sourced summits.`
         }
         aside={
@@ -179,8 +203,9 @@ export default function PlacesPage({
             <span className="status-card__label">Coverage</span>
             {isCaves ? (
               <>
-                <strong>{count(CAVES_META.count)} entrances</strong>
+                <strong>{count(CAVES_META.systems)} caves</strong>
                 <span>
+                  {count(CAVES_META.count)} entrances ·{" "}
                   {count(CAVES_META.withOsmId)} exact OSM links ·{" "}
                   {CAVES_META.license}
                 </span>
@@ -216,7 +241,7 @@ export default function PlacesPage({
             aria-pressed={tab === "caves"}
             onClick={() => selectTab("caves")}
           >
-            Caves <small>{count(CAVES_META.count)}</small>
+            Caves <small>{count(CAVES_META.systems)}</small>
           </button>
           <button
             type="button"
@@ -231,8 +256,8 @@ export default function PlacesPage({
           {tab === "summits"
             ? "Sourced summits from complete publisher lists, with per-list membership and progress."
             : isCaves
-              ? "Every natural=cave_entrance record in the OpenStreetMap snapshot, named or unnamed. Entrance facts and outbound links only; no access, safety or interior claim."
-              : "Location-only climbing areas from OpenBeta's worldwide index. Mountain Project links are direct where the open record carries an area id; no route is imported."}{" "}
+              ? "Cave records built from natural=cave_entrance in the OpenStreetMap snapshot. Entrances are grouped by a shared Wikipedia/Wikidata item or a shared name within 2 km; each cave page lists its entrances. No access, safety or interior claim."
+              : "Location-only climbing areas from OpenBeta's worldwide index, labelled with the styles OpenBeta records where it has them. Mountain Project links are direct where the open record carries an area id; no route is imported."}{" "}
           <Link to="/about/data">Data and sources</Link>.
         </p>
       </section>
@@ -242,9 +267,9 @@ export default function PlacesPage({
       ) : isCaves ? (
         <>
           <section className="data-card" aria-labelledby="cave-search-title">
-            <p className="eyebrow">Find an entrance</p>
+            <p className="eyebrow">Find a cave</p>
             <h2 id="cave-search-title">
-              Search {count(CAVES_META.count)} cave entrances.
+              Search {count(CAVES_META.systems)} cave records.
             </h2>
             <div className="place-filters">
               <label className="form-field">
@@ -273,9 +298,27 @@ export default function PlacesPage({
             </div>
             <p className="page-footnote">
               {caves
-                ? `${count(caveFiltered.length)} of ${count(caves.length)} entrances.`
-                : "Loading the cave entrance index…"}{" "}
-              Each record is an entrance, not a cave survey.
+                ? `${count(caveFiltered.length)} of ${count(caves.length)} cave records.`
+                : "Loading the cave index…"}{" "}
+              {location
+                ? `Distances are straight-line from your current location${accuracy ? ` (${accuracy})` : ""}.`
+                : null}{" "}
+              {!location ? (
+                <>
+                  <button
+                    type="button"
+                    className="text-link"
+                    onClick={locate}
+                    disabled={status === "locating"}
+                  >
+                    {status === "locating" ? "Locating…" : "Use my location"}
+                  </button>{" "}
+                  to show how far each cave is.{" "}
+                </>
+              ) : null}
+              {locationError ? `${locationError} ` : ""}
+              Each record is a cave, not a cave survey; its mapped entrances are
+              listed on the page.
             </p>
           </section>
 
@@ -290,7 +333,7 @@ export default function PlacesPage({
           {!caves && !caveError ? (
             <section className="data-card" aria-busy="true">
               <p className="eyebrow">Loading</p>
-              <h2>Reading the world&apos;s cave entrances.</h2>
+              <h2>Reading the world&apos;s caves.</h2>
               <p>
                 {count(CAVES_META.count)} entrances are arriving as compressed
                 shards. The browser keeps the result for this session.
@@ -301,40 +344,46 @@ export default function PlacesPage({
           {caves && caveFiltered.length ? (
             <>
               <div className="list-index">
-                {caveFiltered.slice(0, caveVisible).map((cave) => (
+                {caveFiltered.slice(0, caveVisible).map((cave) => {
+                  const away = awayFor(cave.lat, cave.lon);
+                  return (
                   <Link
                     to={`/caves/${cave.slug}`}
                     className="list-index__row"
                     key={cave.key}
                   >
                     <div className="list-index__main">
-                      <p className="eyebrow">
-                        Cave entrance · {cave.country}
-                      </p>
-                      <h2>{cave.name || "Unnamed cave entrance"}</h2>
+                      <p className="eyebrow">Cave · {cave.country}</p>
+                      <h2>{cave.name}</h2>
                       <p>
                         {cave.elevationM !== null
                           ? `${cave.elevationM.toLocaleString("en-US")} m`
                           : `${cave.lat.toFixed(4)}, ${cave.lon.toFixed(4)}`}
-                        {cave.altNames.length
-                          ? ` · also ${cave.altNames[0]}`
+                        {cave.primary.altNames.length
+                          ? ` · also ${cave.primary.altNames[0]}`
                           : ""}
                       </p>
                       <span className="list-index__meta">
-                        {cave.osmUrl ? "Exact OSM element" : "OSM name search"}
+                        {cave.entrances.length === 1
+                          ? "1 mapped entrance"
+                          : `${cave.entrances.length} mapped entrances`}
                       </span>
                     </div>
                     <div className="list-index__progress">
                       <span className="list-index__meta">
-                        {cave.osmType ? cave.osmType : "OpenStreetMap"}
+                        {cave.primary.osmUrl
+                          ? "Exact OSM element"
+                          : "OSM name search"}
                       </span>
                       <small>
+                        {away ? `${away} away · ` : ""}
                         {cave.lat.toFixed(3)}, {cave.lon.toFixed(3)}
                       </small>
                     </div>
                     <Icon name="arrow" size={18} />
                   </Link>
-                ))}
+                  );
+                })}
               </div>
               {caveFiltered.length > caveVisible ? (
                 <div className="form-actions">
@@ -357,7 +406,7 @@ export default function PlacesPage({
           {caves && !caveFiltered.length ? (
             <section className="data-card">
               <p className="eyebrow">No match</p>
-              <h2>No cave entrance matches that search.</h2>
+              <h2>No cave matches that search.</h2>
               <p>Try a country, a region or a shorter name.</p>
             </section>
           ) : null}
@@ -405,7 +454,25 @@ export default function PlacesPage({
               {spots
                 ? `${count(filtered.length)} of ${count(spots.length)} spots.`
                 : "Loading the spot index…"}{" "}
-              Locations only: no routes, grades or descriptions are imported.
+              {location
+                ? `Distances are straight-line from your current location${accuracy ? ` (${accuracy})` : ""}.`
+                : null}{" "}
+              {!location ? (
+                <>
+                  <button
+                    type="button"
+                    className="text-link"
+                    onClick={locate}
+                    disabled={status === "locating"}
+                  >
+                    {status === "locating" ? "Locating…" : "Use my location"}
+                  </button>{" "}
+                  to show how far each spot is.{" "}
+                </>
+              ) : null}
+              {locationError ? `${locationError} ` : ""}
+              Locations only: no routes, grades or descriptions are imported;
+              style labels are OpenBeta&apos;s aggregate counts.
             </p>
           </section>
 
@@ -432,7 +499,9 @@ export default function PlacesPage({
           {spots && filtered.length ? (
             <>
               <div className="list-index">
-                {filtered.slice(0, visible).map((spot) => (
+                {filtered.slice(0, visible).map((spot) => {
+                  const away = awayFor(spot.lat, spot.lon);
+                  return (
                   <Link
                     to={`/places/${spot.slug}`}
                     className="list-index__row"
@@ -440,8 +509,9 @@ export default function PlacesPage({
                   >
                     <div className="list-index__main">
                       <p className="eyebrow">
-                        {KIND_LABELS[spot.kind]} · {spot.country}
-                        {spot.mountainProjectId ? " · Mountain Project" : ""}
+                        {KIND_LABELS[spot.kind]} ·{" "}
+                        {spotDisciplineSummary(spot, 2) || "Style not recorded"}{" "}
+                        · {spot.country}
                       </p>
                       <h2>{spot.name}</h2>
                       <p>
@@ -455,6 +525,7 @@ export default function PlacesPage({
                     <div className="list-index__progress">
                       <span className="list-index__meta">
                         {spot.mountainProjectId ? "MP area" : "OpenBeta"}
+                        {away ? ` · ${away} away` : ""}
                       </span>
                       <small>
                         {spot.lat !== null && spot.lon !== null
@@ -464,7 +535,8 @@ export default function PlacesPage({
                     </div>
                     <Icon name="arrow" size={18} />
                   </Link>
-                ))}
+                  );
+                })}
               </div>
               {filtered.length > visible ? (
                 <div className="form-actions">

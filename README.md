@@ -1,15 +1,16 @@
 # Terrane
 
 A quiet record of climbing: a blue-hour globe, 52,627 climbing spots linked to
-Mountain Project where the open index has an id, 72,892 mapped cave entrances,
-twenty-three complete peak lists, one sourced editorial route list, a private
+Mountain Project where the open index has an id, 72,892 mapped cave entrances
+grouped into 71,219 cave records, twenty-three complete peak lists, one sourced
+editorial route list, a private
 climbing journal, a passport of marks and a portable archive. The globe is the
 way in; the record is still the through-line.
 
 ## Sections
 
-- **Explore** — the interactive globe, Discover search and the combined catalogue.
-- **Catalogue / Places** — one surface with three tabs. **Climbing spots** holds 52,627 locations from OpenBeta's worldwide index, 38,701 of them directly linked to their Mountain Project area; the spots are also a clustered layer on the globe and searchable in Discover, and a crag page lists its direct sub-areas. **Caves** holds 72,892 mapped entrances from OpenStreetMap across 214 countries, with exact OSM, Wikipedia, Wikidata and operator links where the source publishes them; the entrances are an optional clustered globe layer and are searchable in Discover. **Summits** holds 1,475 sourced summit objectives with search, list filters, sorting and detail pages. A spot page is a location, not a route inventory. Signed-in climbers can submit a sourced place under CC0; a moderator reviews it before publication. Source dates are shown and flagged when they age, and a moderator can promote an approved community place only by adding an official source.
+- **Explore** — the interactive globe, Discover search and the combined catalogue. A browser location control drops a "You" marker with its accuracy circle on the globe and shows straight-line distances on spot, cave and peak pages, catalogue rows, Discover results and summit tables. The fix is kept in the page for the session and is not saved to your record.
+- **Catalogue / Places** — one surface with three tabs. **Climbing spots** holds 52,627 locations from OpenBeta's worldwide index, 38,701 of them directly linked to their Mountain Project area, and 47,465 carry OpenBeta's discipline totals so a row says Trad, Sport, Boulder, Ice, Mixed, Alpine, Aid or Top rope instead of a generic climbing label; the spots are also a clustered layer on the globe and searchable in Discover, and a crag page lists its direct sub-areas. **Caves** holds 71,219 cave records built from 72,892 OpenStreetMap entrances across 214 countries; a cave page lists its mapped entrances and the website, operator, opening hours, phone, address and wheelchair tags the source publishes, and the caves are an optional clustered globe layer searchable in Discover. **Summits** holds 1,475 sourced summit objectives with search, list filters, sorting and detail pages. A spot page is a location, not a route inventory. Signed-in climbers can submit a sourced place under CC0; a moderator reviews it before publication. Source dates are shown and flagged when they age, and a moderator can promote an approved community place only by adding an official source.
 - **Lists** — the NH 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46, Catskill 3500, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams, each with explicit start, rules, edition and progress. The Tensleep Canyon editorial route list adds twelve USFS-sourced routes across twelve walls. Private collections let a signed-in climber group any catalogue peaks or routes without changing publisher progress.
 - **Progress** — started-list rings, days out, climbing styles, ten launch marks, annual recaps, list completions and JSON/CSV export.
 - **Log** — quick log, history backfill, edit and delete, with a climbing style, custom non-catalogue climbs and date precision preserved.
@@ -73,7 +74,8 @@ with the Wainwrights; the 231 Grahams share 23 lowland records with the Donalds.
 All five use DoBIH v18.5 facts under CC BY 4.0. The Colorado 58/53/54 prominence
 distinction, the Catskill 2021 revision and each continent variant are stated
 rather than hidden. The catalogue has 1,475 peak objectives, one editorial route
-list, 52,627 climbing spot locations and 72,892 mapped cave entrances. Tensleep Canyon adds twelve routes drawn from the USFS
+list, 52,627 climbing spot locations and 72,892 mapped cave entrances in
+71,219 cave records. Tensleep Canyon adds twelve routes drawn from the USFS
 Bighorn climbing inventory and placed on a verified USFS project-area page. A
 route list is a curated selection, not a claim that every route at the area is
 present. The climbing spot catalogue adds 52,627 locations from OpenBeta's open
@@ -82,23 +84,30 @@ area id and link straight to that area, while the rest link to a Mountain
 Project name search. Mountain Project's own about page reports 83,635 areas,
 so those direct ids cover 46% of its area count; the rest is not in OpenBeta's
 open index and is not claimed here. Each spot also carries its parent link, so a
-crag page lists its direct sub-areas. The records are location-only; no route,
-grade, description or photo is imported. Mountain Project's terms prohibit crawling its site, so the
+crag page lists its direct sub-areas. OpenBeta's discipline aggregate is kept
+too: 47,465 spots name at least one of trad, sport, bouldering, ice, mixed,
+alpine, aid or top rope, while the rest say the style is not recorded. The
+records are location-only; no route, grade, description or photo is imported. Mountain Project's terms prohibit crawling its site, so the
 ids come from OpenBeta rather than mountainproject.com. The cave catalogue adds
 72,892 mapped entrances from OpenStreetMap's `natural=cave_entrance` records
 (ODbL 1.0), read from Cave World Map's monthly extract and checked on 30
-November 2026. 51,974 are named and 64,900 carry an exact OSM element link; the
-rest link to an OSM name search rather than a guessed id. Each entrance has a
-page and outbound OSM, Wikipedia, Wikidata and operator links where the source
-records them. The layer is an entrance index, not a cave survey or access guide:
-it carries no length, depth, difficulty, access status or safety claim, and an
-entrance on the map is not permission to enter. Rock, bouldering, ice and mixed,
+November 2026. The sync groups them into 71,219 cave records when entrances share
+a Wikipedia/Wikidata item or a name within 2 km; 1,244 records have more than one
+entrance. 51,974 entrances are named and 64,900 carry an exact OSM element link;
+the rest link to an OSM name search rather than a guessed id. Each cave page
+lists its entrances and the outbound OSM, Wikipedia, Wikidata, website, operator,
+opening hours, phone, address and wheelchair data where the source records them.
+The layer is a cave index, not a cave survey or access guide: it carries no
+length, depth, difficulty, access status or safety claim, and an entrance on the
+map is not permission to enter. Rock, bouldering, ice and mixed,
 scrambling and cave trips remain disciplines of an objective, not separate route
 catalogues; those appear only when a sourced list exists, so no empty discipline
 tab is published. The earlier
 46-record OpenBeta pilot was replaced by the full 52,627-record spot catalogue on
-30 November 2026. Your private log can also add a climbing style and
-custom non-catalogue climbs such as boulder problems, crag routes or cave trips;
+30 November 2026. Your private log can also add a climbing style — Summit,
+Scramble, Mountaineering, Trad, Sport, Multipitch, Big wall, Boulder, Ice, Mixed
+or Cave — and custom non-catalogue climbs such as boulder problems, crag routes
+or cave trips;
 those are personal record entries, not sourced facts and not list progress. See [docs/data-sources.md](docs/data-sources.md)
 and the in-app `/about/data` page.
 
@@ -117,7 +126,7 @@ npm run sync:caves
 `npm run sync:spots` refreshes `data/climbing-spots` from OpenBeta; the daily
 GitHub workflow runs it and commits the changed shards. `npm run sync:caves`
 refreshes `data/caves` from the monthly OpenStreetMap-derived cave extract; it
-refuses to replace the catalogue below 60,000 entrances. `npm run build`
+refuses to replace the catalogue below 60,000 entrances or 60,000 cave records. `npm run build`
 typechecks, builds the SPA and bundles the Sites Worker into
 `dist-worker/index.js`; `freebuff.deploy.json` is the deploy manifest. The
 client-only `npm run dev` keeps guest browsing but has no D1 binding, so account

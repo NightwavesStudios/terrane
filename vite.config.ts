@@ -24,8 +24,8 @@ const CATALOGUE_DIRS = [
 
 /**
  * The catalogues are text in the repository and compressed shards in the app.
- * The spot index alone is 8 MB of text but 2 MB gzipped; the cave layer adds
- * 8 MB of text and is loaded only when its tab, layer or search is used. Keep
+ * The spot index is 9 MB of text with its discipline totals; the cave layer
+ * adds 13 MB of text and is loaded only when its tab, layer or search is used. Keep
  * the diffable text in git and serve compressed shards in development and
  * production.
  */

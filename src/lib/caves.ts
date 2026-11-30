@@ -2,12 +2,12 @@ import { CAVES_META } from "../data/cavesMeta";
 import { slugify } from "./slugify";
 
 /**
- * A cave entrance from the generated OpenStreetMap snapshot.
+ * A mapped cave entrance from the generated OpenStreetMap snapshot.
  *
  * The record is an entrance, not a cave survey: it carries the name, country,
- * coordinates, the OSM element id when the extract publishes one, and the
- * outbound links the source records. It never claims that a cave is safe, open
- * or legally accessible.
+ * coordinates, the OSM element id when the extract publishes one, the visitor
+ * tags the source records and the outbound links. It never claims that a cave
+ * is safe, open or legally accessible.
  */
 export interface Cave {
   slug: string;
@@ -28,8 +28,46 @@ export interface Cave {
   osmSearchUrl: string;
   osmType: "node" | "way" | "relation" | null;
   osmId: number | null;
-  /** Lower-case name, alternative names and country for the client filter. */
+  operator: string | null;
+  openingHours: string | null;
+  phone: string | null;
+  address: string | null;
+  wheelchair: string | null;
+  capacity: number | null;
+  /** Stable key of the cave record this entrance belongs to. */
+  systemKey: string;
+  /** Shards that hold every entrance of the same cave. */
+  systemBuckets: number[];
+  /** The shared cave name, without a trailing entrance qualifier. */
+  systemName: string;
+  /** Lower-case names, alternative names and country for the client filter. */
   searchText: string;
+}
+
+/**
+ * One cave record: the map unit and the page.
+ *
+ * Entrances are grouped by a shared Wikipedia/Wikidata item, or by a shared
+ * normalized name within 2 km in the same country. The grouping is derived; it
+ * does not claim that the passages connect.
+ */
+export interface CaveSystem {
+  key: string;
+  slug: string;
+  name: string;
+  country: string;
+  lat: number;
+  lon: number;
+  elevationM: number | null;
+  primary: Cave;
+  entrances: Cave[];
+  /** Every entrance name and alternative name, lower-cased for search. */
+  searchText: string;
+}
+
+export interface CaveSystemPage {
+  system: CaveSystem;
+  requested: Cave;
 }
 
 type RawCave = [
@@ -46,14 +84,28 @@ type RawCave = [
   wikidata: string | null,
   osmType: string | null,
   osmId: number | null,
+  operator: string | null,
+  openingHours: string | null,
+  phone: string | null,
+  address: string | null,
+  wheelchair: string | null,
+  capacity: number | null,
+  systemKey: string,
+  systemBuckets: number[],
+  systemName: string,
 ];
 
 const DATA_ROOT = "/data/caves";
 const collator = new Intl.Collator("en", { sensitivity: "base" });
 
-/** A URL-safe identity. The key keeps repeated cave names from colliding. */
+/** A URL-safe identity for one entrance. The key keeps names from colliding. */
 export function caveSlug(name: string, key: string): string {
   return `${slugify(name || "cave")}-${key}`;
+}
+
+/** The page URL for a cave record, built from its primary entrance. */
+export function caveSystemSlug(cave: Cave): string {
+  return caveSlug(cave.systemName || cave.name || "cave", cave.systemKey);
 }
 
 /** Parse the stable key back out of a cave URL, or null for another page. */
@@ -88,13 +140,8 @@ function wikidataUrl(tag: string | null): string | null {
     : null;
 }
 
-function osmUrl(
-  type: string | null,
-  id: number | null,
-): string | null {
-  return type && id
-    ? `https://www.openstreetmap.org/${type}/${id}`
-    : null;
+function osmUrl(type: string | null, id: number | null): string | null {
+  return type && id ? `https://www.openstreetmap.org/${type}/${id}` : null;
 }
 
 function osmSearchUrl(name: string, lat: number, lon: number): string {
@@ -118,6 +165,15 @@ function toCave(row: RawCave): Cave {
     wikidata,
     osmType,
     osmId,
+    operator,
+    openingHours,
+    phone,
+    address,
+    wheelchair,
+    capacity,
+    systemKey,
+    systemBuckets,
+    systemName,
   ] = row;
   const type =
     osmType === "node" || osmType === "way" || osmType === "relation"
@@ -142,6 +198,15 @@ function toCave(row: RawCave): Cave {
     osmSearchUrl: osmSearchUrl(name, lat, lon),
     osmType: type,
     osmId,
+    operator,
+    openingHours,
+    phone,
+    address,
+    wheelchair,
+    capacity,
+    systemKey,
+    systemBuckets,
+    systemName,
     searchText: `${name} ${altNames.join(" ")} ${country}`.toLowerCase(),
   };
 }
@@ -188,7 +253,60 @@ function loadBucket(bucket: number): Promise<RawCave[]> {
   return pending;
 }
 
+function sortEntrances(entrances: Cave[]): Cave[] {
+  return entrances.slice().sort((a, b) => {
+    if (a.key === a.systemKey && b.key !== b.systemKey) return -1;
+    if (b.key === b.systemKey && a.key !== a.systemKey) return 1;
+    return (
+      collator.compare(a.name || "Unnamed cave", b.name || "Unnamed cave") ||
+      collator.compare(a.key, b.key)
+    );
+  });
+}
+
+function toSystem(key: string, members: Cave[]): CaveSystem {
+  const entrances = sortEntrances(members);
+  const primary =
+    entrances.find((entrance) => entrance.key === key) ?? entrances[0];
+  const name = primary.systemName || primary.name || "Unnamed cave";
+  const searchText = `${name} ${primary.country} ${entrances
+    .map((entrance) => `${entrance.name} ${entrance.altNames.join(" ")}`)
+    .join(" ")}`.toLowerCase();
+
+  return {
+    key,
+    slug: caveSlug(name, key),
+    name,
+    country: primary.country,
+    lat: primary.lat,
+    lon: primary.lon,
+    elevationM: primary.elevationM,
+    primary,
+    entrances,
+    searchText,
+  };
+}
+
+/** Group the full entrance catalogue into cave records, name-sorted. */
+export function buildCaveSystems(caves: Cave[]): CaveSystem[] {
+  const groups = new Map<string, Cave[]>();
+  for (const cave of caves) {
+    const group = groups.get(cave.systemKey);
+    if (group) group.push(cave);
+    else groups.set(cave.systemKey, [cave]);
+  }
+
+  return [...groups.entries()]
+    .map(([key, members]) => toSystem(key, members))
+    .sort(
+      (a, b) =>
+        collator.compare(a.name, b.name) ||
+        collator.compare(a.country, b.country),
+    );
+}
+
 let allCaves: Promise<Cave[]> | null = null;
+let allSystems: Promise<CaveSystem[]> | null = null;
 
 /** Load all 32 shards once and keep the merged, name-sorted result. */
 export function loadCaves(): Promise<Cave[]> {
@@ -206,7 +324,7 @@ export function loadCaves(): Promise<Cave[]> {
         .sort((a, b) => {
           if (Boolean(a.name) !== Boolean(b.name)) return a.name ? -1 : 1;
           return (
-            collator.compare(a.name || "Unnamed", b.name || "Unnamed") ||
+            collator.compare(a.name || "Unnamed cave", b.name || "Unnamed cave") ||
             collator.compare(a.country, b.country)
           );
         }),
@@ -219,6 +337,18 @@ export function loadCaves(): Promise<Cave[]> {
   return allCaves;
 }
 
+/** Load the catalogue grouped into one record per cave. */
+export function loadCaveSystems(): Promise<CaveSystem[]> {
+  if (allSystems) return allSystems;
+  allSystems = loadCaves()
+    .then(buildCaveSystems)
+    .catch((error: unknown) => {
+      allSystems = null;
+      throw error;
+    });
+  return allSystems;
+}
+
 /** Load one shard for a direct cave page rather than the whole catalogue. */
 export async function loadCave(slug: string): Promise<Cave | undefined> {
   const key = caveKeyFromSlug(slug);
@@ -229,7 +359,41 @@ export async function loadCave(slug: string): Promise<Cave | undefined> {
   return row ? toCave(row) : undefined;
 }
 
-/** A name search for the entrances whose source did not publish an OSM id. */
+/**
+ * Load a cave page from just the shards its entrances touch.
+ *
+ * The requested record can be any entrance of the cave; the caller compares
+ * `requested.slug` with `system.slug` and redirects to the canonical URL.
+ */
+export async function loadCaveSystem(
+  slug: string,
+): Promise<CaveSystemPage | undefined> {
+  const key = caveKeyFromSlug(slug);
+  if (!key) return undefined;
+
+  const rows = await loadBucket(caveBucketForKey(key));
+  const row = rows.find((candidate) => candidate[1] === key);
+  if (!row) return undefined;
+
+  const requested = toCave(row);
+  const buckets = await Promise.all(
+    requested.systemBuckets.map((bucket) => loadBucket(bucket)),
+  );
+  const members = buckets
+    .flat()
+    .filter((candidate) => candidate[19] === requested.systemKey)
+    .map(toCave);
+  if (!members.some((cave) => cave.key === requested.key)) {
+    members.push(requested);
+  }
+
+  return {
+    system: toSystem(requested.systemKey, members),
+    requested,
+  };
+}
+
+/** A name search for the entrances whose source did not publish a Wikipedia link. */
 export function wikipediaSearchUrl(name: string): string | null {
   return name
     ? `https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(name)}`

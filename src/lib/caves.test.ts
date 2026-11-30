@@ -23,6 +23,15 @@ type RawCave = [
   wikidata: string | null,
   osmType: string | null,
   osmId: number | null,
+  operator: string | null,
+  openingHours: string | null,
+  phone: string | null,
+  address: string | null,
+  wheelchair: string | null,
+  capacity: number | null,
+  systemKey: string,
+  systemBuckets: number[],
+  systemName: string,
 ];
 
 const directory = path.join(process.cwd(), "data", "caves");
@@ -60,7 +69,7 @@ describe("cave entrance catalogue", () => {
     expect(
       firstProblems((row) => {
         const [name, key, country, lat, lon, , , altNames] = row;
-        if (row.length !== 13) return `${key}: wrong field count`;
+        if (row.length !== 22) return `${key}: wrong field count`;
         if (typeof name !== "string") return `${key}: bad name`;
         if (!/^(?:[nwr]\d+|h[0-9a-f]{12})$/.test(key)) return `${key}: bad key`;
         if (!country || country.trim() !== country) {
@@ -102,7 +111,51 @@ describe("cave entrance catalogue", () => {
     expect(slugs.size).toBe(rows.length);
   });
 
-  it("counts the named and exactly linked entrances the page advertises", () => {
+  it("assigns every entrance to one cave record with its member shards", () => {
+    const byKey = new Map(rows.map((row) => [row[1], row]));
+    const systems = new Map<string, RawCave[]>();
+    const problems: string[] = [];
+
+    for (const row of rows) {
+      const [, key, , , , , , , , , , , , , , , , , , systemKey, bucketsForCave, systemName] =
+        row;
+      const primary = byKey.get(systemKey);
+      if (!primary) {
+        problems.push(`${key}: missing cave ${systemKey}`);
+        continue;
+      }
+      if (primary[19] !== systemKey) {
+        problems.push(`${key}: primary is not its own cave`);
+      }
+      if (!systemName || systemName !== primary[21]) {
+        problems.push(`${key}: cave name mismatch`);
+      }
+      if (!Array.isArray(bucketsForCave) || !bucketsForCave.length) {
+        problems.push(`${key}: no member shards`);
+      }
+      const group = systems.get(systemKey);
+      if (group) group.push(row);
+      else systems.set(systemKey, [row]);
+    }
+
+    for (const [systemKey, members] of systems) {
+      const listed = members[0][20];
+      const actual = [
+        ...new Set(members.map((row) => caveBucketForKey(row[1]))),
+      ].sort((a, b) => a - b);
+      if (JSON.stringify(listed) !== JSON.stringify(actual)) {
+        problems.push(`${systemKey}: member shard list mismatch`);
+      }
+    }
+
+    expect(problems.slice(0, 5)).toEqual([]);
+    expect(systems.size).toBe(CAVES_META.systems);
+    expect(
+      [...systems.values()].filter((members) => members.length > 1).length,
+    ).toBe(CAVES_META.multiEntrance);
+  });
+
+  it("counts the named, linked and visitor-data records the page advertises", () => {
     const named = rows.filter((row) => row[0]).length;
     const linked = rows.filter(
       (row) =>
@@ -111,9 +164,21 @@ describe("cave entrance catalogue", () => {
         row[9] ||
         row[10],
     ).length;
+    const direct = rows.filter(
+      (row) =>
+        row[8] ||
+        row[13] ||
+        row[14] ||
+        row[15] ||
+        row[16] ||
+        row[17] ||
+        row[18] !== null,
+    ).length;
     expect(named).toBe(CAVES_META.named);
     expect(linked).toBe(CAVES_META.withLinks);
+    expect(direct).toBe(CAVES_META.withDirectData);
     expect(linked).toBeGreaterThan(60_000);
+    expect(CAVES_META.multiEntrance).toBeGreaterThan(800);
   });
 
   it("round-trips a cave slug and rejects peak and spot slugs", () => {

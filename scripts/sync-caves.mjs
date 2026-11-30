@@ -34,6 +34,8 @@ const OUT_DIR = "data/caves";
 const META_FILE = "src/data/cavesMeta.ts";
 const MIN_EXPECTED_CAVES = 60_000;
 const MIN_EXPECTED_COUNTRIES = 150;
+const MIN_EXPECTED_SYSTEMS = 60_000;
+const MIN_EXPECTED_MULTI_ENTRANCE = 800;
 
 async function fetchSource(url) {
   let lastError;
@@ -178,6 +180,16 @@ function recordOf(feature) {
     wikidata: wikidataTag(properties.wikidata),
     osmType: exactOsm ? osmType : null,
     osmId: exactOsm ? osmId : null,
+    operator: cleanText(properties.operator) || null,
+    openingHours: cleanText(properties.opening_hours) || null,
+    phone: cleanText(properties.phone) || null,
+    address: cleanText(properties.address) || null,
+    wheelchair: cleanText(properties.wheelchair) || null,
+    capacity:
+      Number.isFinite(Number(properties.capacity)) &&
+      Number(properties.capacity) > 0
+        ? Number(properties.capacity)
+        : null,
   };
 }
 
@@ -196,12 +208,235 @@ function mergeRecords(left, right) {
     wikidata: preferred.wikidata ?? other.wikidata,
     osmType: preferred.osmType ?? other.osmType,
     osmId: preferred.osmId ?? other.osmId,
+    operator: preferred.operator ?? other.operator,
+    openingHours: preferred.openingHours ?? other.openingHours,
+    phone: preferred.phone ?? other.phone,
+    address: preferred.address ?? other.address,
+    wheelchair: preferred.wheelchair ?? other.wheelchair,
+    capacity: preferred.capacity ?? other.capacity,
   };
 }
 
 function bucketOf(key) {
   if (/^[nwr]\d+$/.test(key)) return Number(key.slice(1)) % BUCKET_COUNT;
   return Number.parseInt(key.slice(1, 9), 16) % BUCKET_COUNT;
+}
+
+/** Names that are too generic to prove two entrances share a cave. */
+const GENERIC_CAVE_NAMES = new Set([
+  "cave",
+  "caves",
+  "cavern",
+  "caverns",
+  "cave entrance",
+  "cave entrance area",
+  "grotte",
+  "grotta",
+  "gruta",
+  "grote",
+  "cueva",
+  "cuevas",
+  "shpella",
+  "bunker",
+  "bunker entrance",
+  "hole",
+  "rock shelter",
+  "rockshelter",
+  "abri",
+  "shelter",
+  "tunnel",
+  "mine",
+  "mine entrance",
+  "pothole",
+  "swallet",
+  "resurgence",
+]);
+
+/** Lower-case, accent-free identity used only to compare two entrance names. */
+function normalizeCaveName(name) {
+  return name
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/\([^)]*\)/g, " ")
+    .replace(
+      /\b(?:entrance|entrances|entrada|entradas|entree|entrée|eingang|ingang|exit|salida|sortie|ausgang|uitgang|portal|opening|mouth)\b/g,
+      " ",
+    )
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+/** Strip a trailing entrance qualifier such as "(ingresso 2)" or "num. 3". */
+function baseCaveName(name) {
+  return name
+    .replace(/\s*\([^)]*\)\s*$/, "")
+    .replace(/\s+(?:num|no|nr|number)\.?\s*\d+\s*$/i, "")
+    .trim();
+}
+
+function distanceKm(left, right) {
+  const radians = Math.PI / 180;
+  const dLat = (right.lat - left.lat) * radians;
+  const dLon = (right.lon - left.lon) * radians;
+  const h =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(left.lat * radians) *
+      Math.cos(right.lat * radians) *
+      Math.sin(dLon / 2) ** 2;
+  return 2 * 6371 * Math.asin(Math.min(1, Math.sqrt(h)));
+}
+
+/** The most common base name in a group, so "(entrance 2)" is not the title. */
+function systemNameFor(indices, records, fallbackIndex) {
+  const counts = new Map();
+  for (const index of indices) {
+    const base = baseCaveName(records[index].name) || records[index].name;
+    const entry = counts.get(base.toLowerCase());
+    if (entry) entry.count += 1;
+    else counts.set(base.toLowerCase(), { name: base, count: 1 });
+  }
+  const best = [...counts.values()].sort(
+    (left, right) =>
+      right.count - left.count ||
+      left.name.length - right.name.length ||
+      left.name.localeCompare(right.name),
+  )[0];
+  return (
+    best?.name.trim() ||
+    baseCaveName(records[fallbackIndex].name) ||
+    "Unnamed cave"
+  );
+}
+
+/**
+ * Assign every entrance to one cave record.
+ *
+ * Two entrances join the same cave when they share a Wikipedia article or a
+ * Wikidata item. A shared normalized name also joins them, but only within 2 km
+ * in the same country, and never for a generic name such as "Cave".
+ *
+ * This is a derived grouping, not a survey: it records that two mapped
+ * entrances are the same known cave, not that the passages connect.
+ */
+function assignCaveSystems(records) {
+  const parent = records.map((_, index) => index);
+
+  function find(index) {
+    let root = index;
+    while (parent[root] !== root) root = parent[root];
+    while (parent[index] !== index) {
+      const next = parent[index];
+      parent[index] = root;
+      index = next;
+    }
+    return root;
+  }
+
+  function union(left, right) {
+    const a = find(left);
+    const b = find(right);
+    if (a !== b) parent[b] = a;
+  }
+
+  const wikiIndex = new Map();
+  records.forEach((record, index) => {
+    for (const tag of [
+      record.wikidata ? `d:${record.wikidata}` : null,
+      record.wikipedia ? `w:${record.wikipedia.toLowerCase()}` : null,
+    ]) {
+      if (!tag) continue;
+      if (wikiIndex.has(tag)) union(wikiIndex.get(tag), index);
+      else wikiIndex.set(tag, index);
+    }
+  });
+
+  const byName = new Map();
+  records.forEach((record, index) => {
+    if (!record.name) return;
+    const name = normalizeCaveName(record.name);
+    if (name.length < 3 || GENERIC_CAVE_NAMES.has(name)) return;
+    const key = `${name}|${record.country}`;
+    const group = byName.get(key);
+    if (group) group.push(index);
+    else byName.set(key, [index]);
+  });
+
+  /* 0.02 degrees is about 2.2 km; check the eight neighbouring cells so a
+     pair that straddles a cell boundary is still compared. */
+  const cellSize = 0.02;
+  for (const indices of byName.values()) {
+    if (indices.length < 2) continue;
+    const cells = new Map();
+    for (const index of indices) {
+      const record = records[index];
+      const key = `${Math.floor(record.lat / cellSize)}:${Math.floor(record.lon / cellSize)}`;
+      const cell = cells.get(key);
+      if (cell) cell.push(index);
+      else cells.set(key, [index]);
+    }
+    for (const [key, cell] of cells) {
+      const [cellLat, cellLon] = key.split(":").map(Number);
+      for (let dLat = -1; dLat <= 1; dLat += 1) {
+        for (let dLon = -1; dLon <= 1; dLon += 1) {
+          const neighbour = cells.get(`${cellLat + dLat}:${cellLon + dLon}`);
+          if (!neighbour) continue;
+          for (const left of cell) {
+            for (const right of neighbour) {
+              if (left >= right) continue;
+              if (distanceKm(records[left], records[right]) <= 2) {
+                union(left, right);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  const groups = new Map();
+  records.forEach((_, index) => {
+    const root = find(index);
+    const group = groups.get(root);
+    if (group) group.push(index);
+    else groups.set(root, [index]);
+  });
+
+  const systems = [];
+  for (const indices of groups.values()) {
+    const primaryIndex = indices
+      .slice()
+      .sort((left, right) => {
+        const a = records[left];
+        const b = records[right];
+        const score = (record) =>
+          (record.website ? 8 : 0) +
+          (record.wikipedia ? 4 : 0) +
+          (record.wikidata ? 4 : 0) +
+          (record.osmId !== null ? 2 : 0) +
+          (record.description ? 1 : 0);
+        return (
+          score(b) - score(a) ||
+          a.name.length - b.name.length ||
+          a.key.localeCompare(b.key)
+        );
+      })[0];
+    const name = systemNameFor(indices, records, primaryIndex);
+    const buckets = [
+      ...new Set(indices.map((index) => bucketOf(records[index].key))),
+    ].sort((a, b) => a - b);
+    for (const index of indices) {
+      records[index].systemKey = records[primaryIndex].key;
+      records[index].systemName = name;
+      records[index].systemBuckets = buckets;
+    }
+    systems.push({
+      key: records[primaryIndex].key,
+      name,
+      count: indices.length,
+    });
+  }
+  return systems;
 }
 
 function buildCaves(features) {
@@ -241,7 +476,9 @@ function buildCaves(features) {
     );
   }
 
-  return { caves: [...mergedByKey.values()], skipped };
+  const caves = [...mergedByKey.values()];
+  const systems = assignCaveSystems(caves);
+  return { caves, skipped, systems };
 }
 
 function writeMeta(meta) {
@@ -249,8 +486,8 @@ function writeMeta(meta) {
  * Generated by scripts/sync-caves.mjs. Do not edit by hand.
  *
  * Source: OpenStreetMap contributors, ODbL 1.0, read from Cave World Map's
- * monthly static extract. Every record keeps only the entrance name, country,
- * coordinates, OSM element id and the links the source publishes.
+ * monthly static extract. Records keep the entrance facts, the visitor tags and
+ * outbound links the source publishes, plus the derived cave grouping.
  */
 export const CAVES_META = {
   generatedAt: ${JSON.stringify(meta.generatedAt)},
@@ -259,6 +496,9 @@ export const CAVES_META = {
   countries: ${meta.countries},
   withOsmId: ${meta.withOsmId},
   withLinks: ${meta.withLinks},
+  systems: ${meta.systems},
+  multiEntrance: ${meta.multiEntrance},
+  withDirectData: ${meta.withDirectData},
   bucketCount: ${BUCKET_COUNT},
   source: "OpenStreetMap via Cave World Map",
   sourceUrl: "https://caveworldmap.com",
@@ -277,7 +517,7 @@ async function main() {
   }
 
   const all = featureSets.flat();
-  const { caves, skipped } = buildCaves(all);
+  const { caves, skipped, systems } = buildCaves(all);
 
   const countries = new Set(caves.map((cave) => cave.country));
   const named = caves.filter((cave) => cave.name).length;
@@ -286,10 +526,31 @@ async function main() {
     (cave) =>
       cave.osmId !== null || cave.website || cave.wikipedia || cave.wikidata,
   ).length;
+  const multiEntrance = systems.filter((system) => system.count > 1).length;
+  const withDirectData = caves.filter(
+    (cave) =>
+      cave.website ||
+      cave.operator ||
+      cave.openingHours ||
+      cave.phone ||
+      cave.address ||
+      cave.wheelchair ||
+      cave.capacity !== null,
+  ).length;
 
   if (caves.length < MIN_EXPECTED_CAVES) {
     throw new Error(
       `Only ${caves.length} cave entrances were found; refusing to replace the catalogue (minimum ${MIN_EXPECTED_CAVES}).`,
+    );
+  }
+  if (systems.length < MIN_EXPECTED_SYSTEMS) {
+    throw new Error(
+      `Only ${systems.length} cave records were found; refusing to replace the catalogue (minimum ${MIN_EXPECTED_SYSTEMS}).`,
+    );
+  }
+  if (multiEntrance < MIN_EXPECTED_MULTI_ENTRANCE) {
+    throw new Error(
+      `Only ${multiEntrance} caves have more than one entrance; refusing to replace the catalogue.`,
     );
   }
   if (countries.size < MIN_EXPECTED_COUNTRIES) {
@@ -310,12 +571,20 @@ async function main() {
 
   const keys = new Set();
   const slugs = new Set();
+  const systemKeys = new Set(systems.map((system) => system.key));
   for (const cave of caves) {
     if (keys.has(cave.key)) throw new Error(`${cave.key}: duplicate key`);
     keys.add(cave.key);
     const slug = `${cave.name || "cave"}-${cave.key}`;
     if (slugs.has(slug)) throw new Error(`${slug}: duplicate slug`);
     slugs.add(slug);
+    if (!cave.systemKey || !systemKeys.has(cave.systemKey)) {
+      throw new Error(`${cave.key}: missing cave record ${cave.systemKey}`);
+    }
+    if (!cave.systemName) throw new Error(`${cave.key}: missing cave name`);
+    if (!cave.systemBuckets.includes(bucketOf(cave.key))) {
+      throw new Error(`${cave.key}: its own bucket is not in the cave record`);
+    }
   }
 
   const buckets = Array.from({ length: BUCKET_COUNT }, () => []);
@@ -334,6 +603,15 @@ async function main() {
       cave.wikidata,
       cave.osmType,
       cave.osmId,
+      cave.operator,
+      cave.openingHours,
+      cave.phone,
+      cave.address,
+      cave.wheelchair,
+      cave.capacity,
+      cave.systemKey,
+      cave.systemBuckets,
+      cave.systemName,
     ]);
   }
 
@@ -357,12 +635,18 @@ async function main() {
       countries: countries.size,
       withOsmId,
       withLinks,
+      systems: systems.length,
+      multiEntrance,
+      withDirectData,
     }),
     "utf8",
   );
 
   console.log(
-    `Wrote ${caves.length} cave entrances across ${BUCKET_COUNT} buckets (${countries.size} countries, ${named} named, ${withOsmId} with OSM ids, ${withLinks} with a source link).`,
+    `Wrote ${caves.length} cave entrances across ${BUCKET_COUNT} buckets (${countries.size} countries, ${named} named, ${withOsmId} with OSM ids, ${withLinks} with a source link, ${withDirectData} with visitor data).`,
+  );
+  console.log(
+    `Grouped them into ${systems.length} cave records; ${multiEntrance} have more than one mapped entrance.`,
   );
   console.log(
     `Skipped ${skipped} malformed features. Generated ${generatedAt}.`,

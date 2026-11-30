@@ -19,11 +19,16 @@ const CLIMB_STYLES = [
   "summit",
   "scramble",
   "mountaineering",
-  "rock",
+  "trad",
+  "sport",
+  "multipitch",
+  "bigwall",
   "ice",
   "mixed",
   "boulder",
   "cave",
+  /* Old records may still carry the whole-category rock style. */
+  "rock",
 ] as const;
 const DATE_SHAPE = /^\d{4}-\d{2}-\d{2}$/;
 const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z$/;

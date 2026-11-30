@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import { peakListLabel } from "../data/catalogue";
-import { formatElevation, type Units } from "../lib/format";
+import { formatDistance, formatElevation, type Units } from "../lib/format";
+import { distanceKm } from "../lib/geo";
+import { useUserLocation } from "../state/LocationContext";
 import type { Peak } from "../types/geography";
 import Icon from "./Icon";
 
@@ -13,6 +15,7 @@ interface Props {
 }
 
 export default function PeakTable({ peaks, completed, units, limit, label = "Peak list" }: Props) {
+  const { location } = useUserLocation();
   const rows = limit ? peaks.slice(0, limit) : peaks;
 
   return (
@@ -26,6 +29,15 @@ export default function PeakTable({ peaks, completed, units, limit, label = "Pea
       </div>
       {rows.map((peak) => {
         const climbed = completed.has(peak.slug);
+        const away =
+          location &&
+          typeof peak.lat === "number" &&
+          typeof peak.lon === "number"
+            ? formatDistance(
+                distanceKm(location.lat, location.lon, peak.lat, peak.lon),
+                units,
+              )
+            : null;
         return (
           <Link
             key={peak.slug}
@@ -38,7 +50,10 @@ export default function PeakTable({ peaks, completed, units, limit, label = "Pea
             </span>
             <span className="peak-row__name" role="cell">
               {peak.name}
-              <small>{peakListLabel(peak)}</small>
+              <small>
+                {peakListLabel(peak)}
+                {away ? ` · ${away} away` : ""}
+              </small>
             </span>
             <span className="peak-row__range" role="cell">
               {peak.range ?? "Unknown range"}

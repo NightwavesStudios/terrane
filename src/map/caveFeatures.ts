@@ -1,4 +1,4 @@
-import type { Cave } from "../lib/caves";
+import type { CaveSystem } from "../lib/caves";
 
 export interface CaveFeature {
   type: "Feature";
@@ -6,6 +6,7 @@ export interface CaveFeature {
     slug: string;
     name: string;
     country: string;
+    entrances: number;
   };
   geometry: {
     type: "Point";
@@ -14,31 +15,32 @@ export interface CaveFeature {
 }
 
 /**
- * One globe feature per geolocated cave entrance. The slug is the stable
- * identity; the map never needs the full record, and an entrance without a
- * finite coordinate is left off rather than placed at zero.
+ * One globe feature per cave record, not per entrance. Entrances that belong
+ * to the same cave are listed on its page. The slug is the stable identity; a
+ * record without a finite coordinate is left off rather than placed at zero.
  */
-export function buildCaveFeatures(caves: Cave[]): CaveFeature[] {
-  return caves
+export function buildCaveFeatures(systems: CaveSystem[]): CaveFeature[] {
+  return systems
     .filter(
-      (cave) =>
-        Number.isFinite(cave.lat) &&
-        Number.isFinite(cave.lon) &&
-        cave.lat >= -90 &&
-        cave.lat <= 90 &&
-        cave.lon >= -180 &&
-        cave.lon <= 180,
+      (system) =>
+        Number.isFinite(system.lat) &&
+        Number.isFinite(system.lon) &&
+        system.lat >= -90 &&
+        system.lat <= 90 &&
+        system.lon >= -180 &&
+        system.lon <= 180,
     )
-    .map((cave) => ({
+    .map((system) => ({
       type: "Feature" as const,
       properties: {
-        slug: cave.slug,
-        name: cave.name,
-        country: cave.country,
+        slug: system.slug,
+        name: system.name,
+        country: system.country,
+        entrances: system.entrances.length,
       },
       geometry: {
         type: "Point" as const,
-        coordinates: [cave.lon, cave.lat],
+        coordinates: [system.lon, system.lat],
       },
     }));
 }

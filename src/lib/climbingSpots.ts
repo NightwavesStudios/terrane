@@ -10,6 +10,27 @@ import { slugify } from "./slugify";
  */
 export type ClimbingSpotKind = "area" | "crag" | "boulder_area";
 
+/** The styles OpenBeta aggregates from the climbs recorded under an area. */
+export const SPOT_DISCIPLINE_LABELS = {
+  trad: "Trad",
+  sport: "Sport",
+  bouldering: "Boulder",
+  deepwatersolo: "Deep water solo",
+  alpine: "Alpine",
+  snow: "Snow",
+  ice: "Ice",
+  mixed: "Mixed",
+  aid: "Aid",
+  tr: "Top rope",
+} as const;
+
+export type SpotDiscipline = keyof typeof SPOT_DISCIPLINE_LABELS;
+
+export interface SpotDisciplineCount {
+  id: SpotDiscipline;
+  count: number;
+}
+
 export interface ClimbingSpot {
   slug: string;
   name: string;
@@ -23,6 +44,8 @@ export interface ClimbingSpot {
   parentKey: string | null;
   /** Shards that hold this spot's direct children. */
   childBuckets: number[];
+  /** Sourced climbing styles with at least one recorded climb, highest first. */
+  disciplines: SpotDisciplineCount[];
   mountainProjectId: string | null;
   mountainProjectUrl: string;
   /** Lower-case name, region and country for the client-side filter. */
@@ -40,6 +63,7 @@ type RawSpot = [
   kind: SpotKindCode,
   parentKey: string | null,
   childBuckets: number[],
+  disciplines: [code: string, count: number][],
 ];
 
 const DATA_ROOT = "/data/climbing-spots";
@@ -93,6 +117,7 @@ function toSpot(row: RawSpot): ClimbingSpot {
     kindCode,
     parentKey,
     childBuckets,
+    disciplines,
   ] = row;
   return {
     slug: climbingSpotSlug(name, key),
@@ -105,6 +130,21 @@ function toSpot(row: RawSpot): ClimbingSpot {
     kind: KIND_BY_CODE[kindCode],
     parentKey,
     childBuckets,
+    disciplines: disciplines
+      .filter(
+        ([code, total]) =>
+          code in SPOT_DISCIPLINE_LABELS &&
+          Number.isFinite(total) &&
+          total > 0,
+      )
+      .map(([code, total]) => ({
+        id: code as SpotDiscipline,
+        count: total,
+      }))
+      .sort(
+        (a, b) =>
+          b.count - a.count || a.id.localeCompare(b.id),
+      ),
     mountainProjectId: /^\d+$/.test(key) ? key : null,
     mountainProjectUrl: mountainProjectUrl(name, key),
     searchText: `${name} ${region} ${country}`.toLowerCase(),
@@ -197,6 +237,36 @@ export async function loadClimbingSpotByKey(
   const rows = await loadBucket(bucketForKey(key));
   const row = rows.find((candidate) => candidate[1] === key);
   return row ? toSpot(row) : undefined;
+}
+
+/**
+ * A short list for a catalogue row or search result. A style must reach a
+ * fifth of the area's leading count to be named, so six sport climbs under a
+ * 3,000-problem boulder field do not turn it into a sport area; the place page
+ * still shows every style and count.
+ */
+export function spotDisciplineSummary(
+  spot: ClimbingSpot,
+  limit = 3,
+): string {
+  const top = spot.disciplines[0];
+  if (!top) return "";
+  const cutoff = top.count * 0.2;
+  return spot.disciplines
+    .filter((discipline, index) => index === 0 || discipline.count >= cutoff)
+    .slice(0, limit)
+    .map((discipline) => SPOT_DISCIPLINE_LABELS[discipline.id])
+    .join(" · ");
+}
+
+/** The full style list with the recorded climb counts, for a place page. */
+export function spotDisciplineDetail(spot: ClimbingSpot): string {
+  return spot.disciplines
+    .map(
+      (discipline) =>
+        `${SPOT_DISCIPLINE_LABELS[discipline.id]} ${discipline.count.toLocaleString("en-US")}`,
+    )
+    .join(" · ");
 }
 
 /**

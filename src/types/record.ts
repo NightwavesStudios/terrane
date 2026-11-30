@@ -13,11 +13,16 @@ export type ClimbStyle =
   | "summit"
   | "scramble"
   | "mountaineering"
-  | "rock"
+  | "trad"
+  | "sport"
+  | "multipitch"
+  | "bigwall"
   | "ice"
   | "mixed"
   | "boulder"
-  | "cave";
+  | "cave"
+  /** Legacy whole-category rock style; new records choose a discipline. */
+  | "rock";
 
 export interface Profile {
   id: string;

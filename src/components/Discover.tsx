@@ -8,10 +8,15 @@ import {
 } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { LISTS, PEAKS, peakListLabel } from "../data/catalogue";
-import type { Cave } from "../lib/caves";
-import type { ClimbingSpot } from "../lib/climbingSpots";
-import { formatElevation } from "../lib/format";
+import type { CaveSystem } from "../lib/caves";
+import {
+  spotDisciplineSummary,
+  type ClimbingSpot,
+} from "../lib/climbingSpots";
+import { formatDistance, formatElevation } from "../lib/format";
+import { distanceKm } from "../lib/geo";
 import { matchingPeakAreas, type PeakArea } from "../lib/peakAreas";
+import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
 import type { Peak } from "../types/geography";
 import Icon from "./Icon";
@@ -41,10 +46,13 @@ function matchingSpots(
   return matches;
 }
 
-function matchingCaves(term: string, caves: Cave[] | null): Cave[] {
+function matchingCaves(
+  term: string,
+  caves: CaveSystem[] | null,
+): CaveSystem[] {
   const query = term.trim().toLowerCase();
   if (!query || !caves) return [];
-  const matches: Cave[] = [];
+  const matches: CaveSystem[] = [];
   for (const cave of caves) {
     if (!cave.searchText.includes(query)) continue;
     matches.push(cave);
@@ -78,7 +86,7 @@ export default function Discover({
   onLocate,
 }: {
   spots?: ClimbingSpot[] | null;
-  caves?: Cave[] | null;
+  caves?: CaveSystem[] | null;
   onRequestCaves?: () => void;
   onLocate?: (area: PeakArea) => void;
 }) {
@@ -90,11 +98,29 @@ export default function Discover({
   const field = useRef<HTMLInputElement>(null);
   const navigate = useNavigate();
   const { units } = useRecord();
+  const { location } = useUserLocation();
   const deferredTerm = useDeferredValue(term);
   const results = matchingPeaks(term);
   const spotResults = matchingSpots(deferredTerm, spots);
   const caveResults = matchingCaves(deferredTerm, caves);
   const areaResults = matchingPeakAreas(deferredTerm);
+
+  function awayLabel(
+    lat: number | null | undefined,
+    lon: number | null | undefined,
+  ): string {
+    if (
+      !location ||
+      typeof lat !== "number" ||
+      typeof lon !== "number"
+    ) {
+      return "";
+    }
+    return ` · ${formatDistance(
+      distanceKm(location.lat, location.lon, lat, lon),
+      units,
+    )} away`;
+  }
 
   useEffect(() => {
     if (!open || caves !== null || !term.trim()) return;
@@ -154,7 +180,7 @@ export default function Discover({
     navigate(`/places/${spot.slug}`);
   }
 
-  function goToCave(cave: Cave) {
+  function goToCave(cave: CaveSystem) {
     setOpen(false);
     navigate(`/caves/${cave.slug}`);
   }
@@ -209,7 +235,7 @@ export default function Discover({
         ? spots === null
           ? "The climbing spot index is still loading. Try again in a moment."
           : caves === null
-            ? "The cave entrance index is still loading. Try again in a moment."
+            ? "The cave index is still loading. Try again in a moment."
             : `No peak, area, climbing spot or cave matches “${term.trim()}”. Try a name, range or list.`
         : "Search by peak, climbing spot, cave, area or list.",
     );
@@ -340,7 +366,7 @@ export default function Discover({
                 <p className="discover-empty">
                   {spots === null
                     ? "Loading the climbing spot index…"
-                    : "Loading the cave entrance index…"}
+                    : "Loading the cave index…"}
                 </p>
               ) : null}
 
@@ -360,6 +386,7 @@ export default function Discover({
                           <small>
                             {peakListLabel(peak)} · {peak.range} ·{" "}
                             {formatElevation(peak.elevationM, units, peak.elevationFt)}
+                            {awayLabel(peak.lat, peak.lon)}
                           </small>
                         </span>
                         <Icon name="arrow" size={16} />
@@ -427,8 +454,12 @@ export default function Discover({
                         <span>
                           <strong>{spot.name}</strong>
                           <small>
-                            {SPOT_KIND_LABELS[spot.kind]} · {spot.country}
+                            {SPOT_KIND_LABELS[spot.kind]} ·{" "}
+                            {spotDisciplineSummary(spot, 2) ||
+                              "Style not recorded"}{" "}
+                            · {spot.country}
                             {spot.region ? ` · ${spot.region}` : ""}
+                            {awayLabel(spot.lat, spot.lon)}
                           </small>
                         </span>
                         <Icon name="arrow" size={16} />
@@ -440,7 +471,7 @@ export default function Discover({
 
               {caveResults.length ? (
                 <>
-                  <p className="discover-kicker">Cave entrances</p>
+                  <p className="discover-kicker">Caves</p>
                   <div className="discover-results">
                     {caveResults.map((cave) => (
                       <button
@@ -450,12 +481,16 @@ export default function Discover({
                         onClick={() => goToCave(cave)}
                       >
                         <span>
-                          <strong>{cave.name || "Unnamed cave entrance"}</strong>
+                          <strong>{cave.name}</strong>
                           <small>
-                            Cave entrance · {cave.country}
+                            Cave · {cave.country} ·{" "}
+                            {cave.entrances.length === 1
+                              ? "1 entrance"
+                              : `${cave.entrances.length} entrances`}
                             {cave.elevationM !== null
                               ? ` · ${formatElevation(cave.elevationM, units)}`
                               : ""}
+                            {awayLabel(cave.lat, cave.lon)}
                           </small>
                         </span>
                         <Icon name="arrow" size={16} />
@@ -485,11 +520,11 @@ export default function Discover({
                     className="discover-list"
                     onClick={() => setOpen(false)}
                   >
-                    <span>All cave entrances</span>
+                    <span>All caves</span>
                     <small>
                       {caves === null
                         ? "Loading the index"
-                        : `${caves.length.toLocaleString("en-US")} entrances`}
+                        : `${caves.length.toLocaleString("en-US")} caves`}
                     </small>
                     <Icon name="arrow" size={15} />
                   </Link>

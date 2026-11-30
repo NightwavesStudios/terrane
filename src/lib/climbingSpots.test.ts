@@ -7,6 +7,9 @@ import {
   climbingSpotKeyFromSlug,
   climbingSpotSlug,
   mountainProjectUrl,
+  spotDisciplineSummary,
+  SPOT_DISCIPLINE_LABELS,
+  type ClimbingSpot,
 } from "./climbingSpots";
 
 type RawSpot = [
@@ -19,6 +22,7 @@ type RawSpot = [
   kind: string,
   parentKey: string | null,
   childBuckets: number[],
+  disciplines: [code: string, count: number][],
 ];
 
 const directory = path.join(process.cwd(), "data", "climbing-spots");
@@ -57,9 +61,19 @@ describe("climbing spot catalogue", () => {
   it("keeps every record a location, not a route", () => {
     expect(
       firstProblems(rows, (row) => {
-        const [name, key, country, region, lat, lon, kind, parentKey, childBuckets] =
-          row;
-        if (row.length !== 9) return `${key}: wrong field count`;
+        const [
+          name,
+          key,
+          country,
+          region,
+          lat,
+          lon,
+          kind,
+          parentKey,
+          childBuckets,
+          disciplines,
+        ] = row;
+        if (row.length !== 10) return `${key}: wrong field count`;
         if (!name || name.trim() !== name) return `${key}: bad name`;
         if (!/^(?:\d+|ob[0-9a-f]{12})$/.test(key)) return `${key}: bad key`;
         if (!country) return `${key}: missing country`;
@@ -83,6 +97,31 @@ describe("climbing spot catalogue", () => {
         }
         if (new Set(childBuckets).size !== childBuckets.length) {
           return `${key}: repeated child bucket`;
+        }
+        if (!Array.isArray(disciplines)) return `${key}: missing disciplines`;
+        const seenDisciplines = new Set<string>();
+        for (const entry of disciplines) {
+          if (!Array.isArray(entry) || entry.length !== 2) {
+            return `${key}: bad discipline entry`;
+          }
+          const [code, total] = entry;
+          if (!Object.prototype.hasOwnProperty.call(SPOT_DISCIPLINE_LABELS, code)) {
+            return `${key}: unknown discipline ${code}`;
+          }
+          if (!Number.isInteger(total) || total <= 0) {
+            return `${key}: bad discipline count`;
+          }
+          if (seenDisciplines.has(code)) {
+            return `${key}: repeated discipline ${code}`;
+          }
+          seenDisciplines.add(code);
+        }
+        const sorted = [...disciplines].sort(
+          (left, right) =>
+            right[1] - left[1] || left[0].localeCompare(right[0]),
+        );
+        if (JSON.stringify(sorted) !== JSON.stringify(disciplines)) {
+          return `${key}: disciplines are not count-sorted`;
         }
         return null;
       }),
@@ -115,6 +154,43 @@ describe("climbing spot catalogue", () => {
     const linked = rows.filter((row) => /^\d+$/.test(row[1]));
     expect(linked).toHaveLength(CLIMBING_SPOTS_META.mountainProjectLinked);
     expect(linked.length).toBeGreaterThan(30_000);
+  });
+
+  it("keeps a trivial secondary style out of a catalogue row", () => {
+    const boulders = {
+      disciplines: [
+        { id: "bouldering", count: 3482 },
+        { id: "sport", count: 6 },
+        { id: "trad", count: 5 },
+      ],
+    } as ClimbingSpot;
+    expect(spotDisciplineSummary(boulders, 2)).toBe("Boulder");
+
+    const mixed = {
+      disciplines: [
+        { id: "trad", count: 960 },
+        { id: "bouldering", count: 325 },
+        { id: "sport", count: 207 },
+        { id: "aid", count: 106 },
+      ],
+    } as ClimbingSpot;
+    expect(spotDisciplineSummary(mixed, 2)).toBe("Trad · Boulder");
+    expect(
+      spotDisciplineSummary({ disciplines: [] } as unknown as ClimbingSpot),
+    ).toBe("");
+  });
+
+  it("counts the sourced disciplines the catalogue labels", () => {
+    const withDisciplines = rows.filter((row) => row[9].length);
+    expect(withDisciplines).toHaveLength(CLIMBING_SPOTS_META.withDisciplines);
+    expect(withDisciplines.length).toBeGreaterThan(45_000);
+
+    const codes = new Set(
+      rows.flatMap((row) => row[9].map(([code]) => code)),
+    );
+    expect([...codes]).toEqual(
+      expect.arrayContaining(["trad", "sport", "bouldering"]),
+    );
   });
 
   it("builds a direct area URL only from a published Mountain Project id", () => {

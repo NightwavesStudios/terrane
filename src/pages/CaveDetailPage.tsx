@@ -1,51 +1,117 @@
 import { useEffect, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
+import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
 import { CAVES_META } from "../data/cavesMeta";
-import { loadCave, wikipediaSearchUrl, type Cave } from "../lib/caves";
+import {
+  loadCaveSystem,
+  wikipediaSearchUrl,
+  type Cave,
+  type CaveSystemPage,
+} from "../lib/caves";
 import { formatElevation } from "../lib/format";
 import { freshnessFor, freshnessLabel } from "../lib/freshness";
 import { useRecord } from "../state/RecordContext";
 
-function CaveRecord({ cave }: { cave: Cave }) {
+function firstValue<T>(
+  caves: Cave[],
+  pick: (cave: Cave) => T | null,
+): T | null {
+  for (const cave of caves) {
+    const value = pick(cave);
+    if (value !== null && value !== undefined) return value;
+  }
+  return null;
+}
+
+function CaveRecord({ page }: { page: CaveSystemPage }) {
+  const { system } = page;
   const { units } = useRecord();
-  const coordinates = `${cave.lat.toFixed(5)}, ${cave.lon.toFixed(5)}`;
-  const osmHref = cave.osmUrl ?? cave.osmSearchUrl;
+  const primary = system.primary;
+  const entrances = system.entrances;
+  const entranceWord = entrances.length === 1 ? "entrance" : "entrances";
+  const coordinates = `${system.lat.toFixed(5)}, ${system.lon.toFixed(5)}`;
+  const osmHref = primary.osmUrl ?? primary.osmSearchUrl;
+  const mapHref = `https://www.openstreetmap.org/#map=15/${system.lat}/${system.lon}`;
   const wikipediaHref =
-    cave.wikipediaUrl ?? wikipediaSearchUrl(cave.name) ?? undefined;
-  const mapHref = `https://www.openstreetmap.org/#map=15/${cave.lat}/${cave.lon}`;
+    firstValue(entrances, (cave) => cave.wikipediaUrl) ??
+    wikipediaSearchUrl(system.name);
+  const wikidataHref = firstValue(entrances, (cave) => cave.wikidataUrl);
+  const website = firstValue(entrances, (cave) => cave.website);
+  const operator = firstValue(entrances, (cave) => cave.operator);
+  const openingHours = firstValue(entrances, (cave) => cave.openingHours);
+  const phone = firstValue(entrances, (cave) => cave.phone);
+  const address = firstValue(entrances, (cave) => cave.address);
+  const wheelchair = firstValue(entrances, (cave) => cave.wheelchair);
+  const capacity = firstValue(entrances, (cave) => cave.capacity);
+  const description = firstValue(entrances, (cave) => cave.description);
+  const altNames = [
+    ...new Set(entrances.flatMap((cave) => cave.altNames)),
+  ];
+
+  const elevations = entrances
+    .map((cave) => cave.elevationM)
+    .filter((value): value is number => value !== null);
+  const elevation =
+    elevations.length === 0
+      ? "Not recorded"
+      : Math.min(...elevations) === Math.max(...elevations)
+        ? formatElevation(Math.min(...elevations), units)
+        : `${formatElevation(Math.min(...elevations), units)} – ${formatElevation(
+            Math.max(...elevations),
+            units,
+          )}`;
+
+  const visitorFields: [string, string][] = [];
+  if (operator) visitorFields.push(["Operator", operator]);
+  if (openingHours) visitorFields.push(["Opening hours", openingHours]);
+  if (phone) visitorFields.push(["Phone", phone]);
+  if (address) visitorFields.push(["Address", address]);
+  if (wheelchair) {
+    visitorFields.push([
+      "Wheelchair",
+      wheelchair[0].toUpperCase() + wheelchair.slice(1),
+    ]);
+  }
+  if (capacity !== null) visitorFields.push(["Capacity", String(capacity)]);
 
   return (
     <div className="content-page content-page--detail">
       <Link to="/caves" className="back-link">
-        <Icon name="arrow" size={15} /> Back to cave entrances
+        <Icon name="arrow" size={15} /> Back to caves
       </Link>
 
       <PageHeader
-        eyebrow="Caves / Entrance"
-        title={<>{cave.name || "Unnamed cave entrance"}.</>}
-        description={`${cave.country}. A cave entrance mapped in OpenStreetMap.`}
+        eyebrow={`Caves / ${entrances.length > 1 ? "Cave system" : "Cave"}`}
+        title={<>{system.name}.</>}
+        description={`${system.country}. ${
+          entrances.length === 1
+            ? "One mapped entrance"
+            : `${entrances.length} mapped entrances`
+        } in OpenStreetMap.`}
         aside={
           <div className="status-card">
             <span className="status-card__label">Source</span>
             <strong>OpenStreetMap</strong>
             <span>
-              {cave.osmUrl
-                ? "The extract carries an exact OSM element link."
-                : "The extract carries no OSM element id; the link opens a name search."}
+              {primary.osmUrl
+                ? "The primary entrance carries an exact OSM element link."
+                : "The primary entrance has no OSM element id; the link opens a name search."}
             </span>
           </div>
         }
       />
 
+      <NearYou lat={system.lat} lon={system.lon} />
+
       <section className="data-card" aria-labelledby="cave-facts-title">
-        <p className="eyebrow">Entrance</p>
+        <p className="eyebrow">Cave record</p>
         <h2 id="cave-facts-title">Where it is.</h2>
         <dl className="peak-facts">
           <div>
             <dt>Country</dt>
-            <dd>{cave.country}</dd>
+            <dd>{system.country}</dd>
           </div>
           <div>
             <dt>Coordinates</dt>
@@ -53,24 +119,26 @@ function CaveRecord({ cave }: { cave: Cave }) {
           </div>
           <div>
             <dt>Elevation</dt>
+            <dd>{elevation}</dd>
+          </div>
+          <div>
+            <dt>Entrances</dt>
             <dd>
-              {cave.elevationM === null
-                ? "Not recorded"
-                : formatElevation(cave.elevationM, units)}
+              {entrances.length} mapped {entranceWord}
             </dd>
           </div>
           <div>
-            <dt>OSM element</dt>
+            <dt>Primary OSM element</dt>
             <dd>
-              {cave.osmType && cave.osmId
-                ? `${cave.osmType} ${cave.osmId}`
+              {primary.osmType && primary.osmId
+                ? `${primary.osmType} ${primary.osmId}`
                 : "Not published in this extract"}
             </dd>
           </div>
-          {cave.altNames.length ? (
+          {altNames.length ? (
             <div>
               <dt>Also known as</dt>
-              <dd>{cave.altNames.join(" · ")}</dd>
+              <dd>{altNames.join(" · ")}</dd>
             </div>
           ) : null}
         </dl>
@@ -81,17 +149,17 @@ function CaveRecord({ cave }: { cave: Cave }) {
             rel="noreferrer"
             className="button button--bright"
           >
-            {cave.osmUrl ? "Open on OpenStreetMap" : "Search OpenStreetMap"}{" "}
+            {primary.osmUrl ? "Open on OpenStreetMap" : "Search OpenStreetMap"}{" "}
             <span aria-hidden="true">↗</span>
           </a>
           <a href={mapHref} target="_blank" rel="noreferrer" className="button">
             Open the map
           </a>
           <Link to="/caves" className="button">
-            All cave entrances
+            All caves
           </Link>
         </div>
-        {!cave.osmUrl ? (
+        {!primary.osmUrl ? (
           <p className="page-footnote">
             This entrance comes from the same OpenStreetMap-derived extract, but
             its OSM element id was not published in the snapshot. The search
@@ -102,39 +170,67 @@ function CaveRecord({ cave }: { cave: Cave }) {
       </section>
 
       <section className="data-card" aria-labelledby="cave-detail-title">
-        <p className="eyebrow">More detail</p>
-        <h2 id="cave-detail-title">Follow the record.</h2>
-        {cave.description ? (
-          <p className="detail-copy">{cave.description}</p>
+        <p className="eyebrow">Direct data</p>
+        <h2 id="cave-detail-title">What the record says.</h2>
+        {description ? (
+          <p className="detail-copy">{description}</p>
         ) : (
           <p className="detail-copy">
-            The open snapshot records the entrance and its location. It does not
-            carry a cave survey, route description, photo or interior detail.
+            The open record carries no description for this cave. It does not
+            carry a survey, route description, photo or interior detail.
+          </p>
+        )}
+        {visitorFields.length ? (
+          <dl className="peak-facts">
+            {visitorFields.map(([label, value]) => (
+              <div key={label}>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
+        ) : (
+          <p className="page-footnote">
+            This record carries no website, operator, opening hours, phone,
+            address or wheelchair tag. Those fields stay unknown rather than
+            invented.
           </p>
         )}
         <div className="form-actions">
-          {cave.wikipediaUrl ? (
+          {website ? (
             <a
-              href={cave.wikipediaUrl}
+              href={website}
               target="_blank"
               rel="noreferrer"
+              className="button button--bright"
+            >
+              Official website <span aria-hidden="true">↗</span>
+            </a>
+          ) : null}
+          {phone ? (
+            <a
+              href={`tel:${phone.replace(/[^\d+]/g, "")}`}
               className="button"
             >
-              Wikipedia article <span aria-hidden="true">↗</span>
+              Call {phone}
             </a>
-          ) : wikipediaHref ? (
+          ) : null}
+          {wikipediaHref ? (
             <a
               href={wikipediaHref}
               target="_blank"
               rel="noreferrer"
               className="button"
             >
-              Search Wikipedia <span aria-hidden="true">↗</span>
+              {firstValue(entrances, (cave) => cave.wikipediaUrl)
+                ? "Wikipedia article"
+                : "Search Wikipedia"}{" "}
+              <span aria-hidden="true">↗</span>
             </a>
           ) : null}
-          {cave.wikidataUrl ? (
+          {wikidataHref ? (
             <a
-              href={cave.wikidataUrl}
+              href={wikidataHref}
               target="_blank"
               rel="noreferrer"
               className="button"
@@ -142,21 +238,60 @@ function CaveRecord({ cave }: { cave: Cave }) {
               Wikidata <span aria-hidden="true">↗</span>
             </a>
           ) : null}
-          {cave.website ? (
-            <a
-              href={cave.website}
-              target="_blank"
-              rel="noreferrer"
-              className="button"
-            >
-              Operator or official site <span aria-hidden="true">↗</span>
-            </a>
-          ) : null}
         </div>
         <p className="page-footnote">
-          Outbound links are supplied by the open record. Terrane does not copy
-          the destination&apos;s content.
+          Visitor tags come from OpenStreetMap and may be outdated. A website or
+          phone number is not an access permit. Outbound links are supplied by
+          the open record; Terrane does not copy the destination&apos;s content.
         </p>
+      </section>
+
+      <section className="data-card" aria-labelledby="cave-entrances-title">
+        <p className="eyebrow">Entrances</p>
+        <h2 id="cave-entrances-title">
+          {entrances.length} mapped {entranceWord}.
+        </h2>
+        <p>
+          {entrances.length > 1
+            ? "These entrances share a Wikipedia/Wikidata item, or a name within 2 km. The grouping is derived from the open map; it does not prove the passages connect."
+            : "This cave has one mapped entrance in the OpenStreetMap snapshot. An unmapped entrance is not evidence that none exists."}
+        </p>
+        <div className="spot-children">
+          {entrances.map((cave, index) => (
+            <div className="spot-child" key={cave.key}>
+              <div>
+                <p className="eyebrow">
+                  Entrance {index + 1}
+                  {cave.osmType ? ` · ${cave.osmType}` : ""}
+                </p>
+                <h2>{cave.name || "Unnamed entrance"}</h2>
+                <p>
+                  {cave.lat.toFixed(5)}, {cave.lon.toFixed(5)}
+                  {cave.elevationM !== null
+                    ? ` · ${formatElevation(cave.elevationM, units)}`
+                    : ""}
+                </p>
+              </div>
+              <span className="spot-child__meta">
+                {cave.altNames.length
+                  ? cave.altNames.join(" · ")
+                  : cave.country}
+                <br />
+                <small>
+                  {cave.osmUrl ? "Exact OSM element" : "OSM name search"}
+                </small>
+              </span>
+              <a
+                href={cave.osmUrl ?? cave.osmSearchUrl}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Open ${cave.name || "entrance"} on OpenStreetMap`}
+              >
+                <Icon name="arrow" size={18} />
+              </a>
+            </div>
+          ))}
+        </div>
       </section>
 
       <section className="data-card" aria-labelledby="cave-access-title">
@@ -169,8 +304,8 @@ function CaveRecord({ cave }: { cave: Cave }) {
           protections, and go with trained cavers and the right equipment.
         </p>
         <p className="detail-copy">
-          The snapshot does not publish opening hours, access status or a
-          difficulty grade. Those fields remain unknown rather than invented.
+          The snapshot does not publish a full access status or a difficulty
+          grade. Those fields remain unknown rather than invented.
         </p>
       </section>
 
@@ -229,10 +364,13 @@ function CaveRecord({ cave }: { cave: Cave }) {
           </tbody>
         </table>
         <p className="page-footnote">
-          Terrane stores the entrance name, country, coordinates, OSM element id
-          and outbound links only. It does not copy the cave interior, a survey,
-          a route or a photo. OpenStreetMap is community-mapped: an unmapped cave
-          is not evidence that none exists.
+          Terrane stores the entrance name, country, coordinates, OSM element
+          id, visitor tags and outbound links only. It does not copy the cave
+          interior, a survey, a route or a photo. Entrances are grouped into
+          {` ${CAVES_META.systems.toLocaleString("en-US")} `}
+          cave records by a shared open-map identity; OpenStreetMap is
+          community-mapped, so an unmapped cave is not evidence that none
+          exists.
         </p>
       </section>
     </div>
@@ -241,19 +379,19 @@ function CaveRecord({ cave }: { cave: Cave }) {
 
 export default function CaveDetailPage() {
   const { slug = "" } = useParams();
-  const [cave, setCave] = useState<Cave | null>(null);
+  const [page, setPage] = useState<CaveSystemPage | null>(null);
   const [lookup, setLookup] = useState<"loading" | "ready" | "missing">(
     "loading",
   );
 
   useEffect(() => {
     let cancelled = false;
-    setCave(null);
+    setPage(null);
     setLookup("loading");
-    loadCave(slug)
+    loadCaveSystem(slug)
       .then((found) => {
         if (cancelled) return;
-        setCave(found ?? null);
+        setPage(found ?? null);
         setLookup(found ? "ready" : "missing");
       })
       .catch(() => {
@@ -264,7 +402,12 @@ export default function CaveDetailPage() {
     };
   }, [slug]);
 
-  if (cave) return <CaveRecord cave={cave} />;
+  if (page) {
+    if (page.requested.key !== page.system.key) {
+      return <Navigate to={`/caves/${page.system.slug}`} replace />;
+    }
+    return <CaveRecord page={page} />;
+  }
 
   if (lookup === "loading") {
     return (
@@ -273,7 +416,7 @@ export default function CaveDetailPage() {
           eyebrow="Caves / Loading"
           title={
             <>
-              Reading the cave <span className="display-italic">entrance.</span>
+              Reading the <span className="display-italic">cave.</span>
             </>
           }
           description={`Looking up “${slug}”.`}
@@ -288,13 +431,13 @@ export default function CaveDetailPage() {
         eyebrow="Caves / Not found"
         title={
           <>
-            No cave <span className="display-italic">entrance.</span>
+            No cave <span className="display-italic">record.</span>
           </>
         }
-        description={`“${slug}” is not one of the ${CAVES_META.count.toLocaleString("en-US")} mapped cave entrances.`}
+        description={`“${slug}” is not one of the ${CAVES_META.systems.toLocaleString("en-US")} mapped caves.`}
       />
       <Link to="/caves" className="text-link">
-        Back to cave entrances <span aria-hidden="true">→</span>
+        Back to caves <span aria-hidden="true">→</span>
       </Link>
     </div>
   );

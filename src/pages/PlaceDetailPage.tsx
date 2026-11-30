@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import ContributionForm from "../components/ContributionForm";
 import Icon from "../components/Icon";
+import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
 import { getListsForPlace, getPlace, listShortName } from "../data/catalogue";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
@@ -11,6 +12,8 @@ import {
   loadClimbingSpot,
   loadClimbingSpotByKey,
   loadClimbingSpotChildren,
+  spotDisciplineDetail,
+  spotDisciplineSummary,
   type ClimbingSpot,
 } from "../lib/climbingSpots";
 import { disciplineLabel } from "../lib/disciplines";
@@ -65,6 +68,8 @@ function PlaceRecord({ place }: { place: Place }) {
           </div>
         }
       />
+
+      <NearYou lat={place.lat} lon={place.lon} />
 
       <section className="data-card" aria-labelledby="place-facts-title">
         <p className="eyebrow">Place</p>
@@ -266,6 +271,8 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         }
       />
 
+      <NearYou lat={spot.lat} lon={spot.lon} />
+
       {family?.parent ? (
         <p className="detail-copy spot-parent">
           Part of{" "}
@@ -296,6 +303,14 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
             <dd>{kindLabel[0].toUpperCase() + kindLabel.slice(1)}</dd>
           </div>
           <div>
+            <dt>Disciplines</dt>
+            <dd>
+              {spot.disciplines.length
+                ? spotDisciplineDetail(spot)
+                : "Not recorded"}
+            </dd>
+          </div>
+          <div>
             <dt>Coordinates</dt>
             <dd>{coordinates}</dd>
           </div>
@@ -319,6 +334,12 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
             ? "The Mountain Project link opens the area id recorded by OpenBeta. It is an outbound link; no Mountain Project page is copied into Terrane."
             : "No Mountain Project area id is published for this record, so the link opens a Mountain Project search for the spot's name rather than guessing a page."}
         </p>
+        {spot.disciplines.length ? (
+          <p className="page-footnote">
+            Discipline labels and counts come from OpenBeta&apos;s aggregate
+            for this area, including every climb recorded under its sub-areas.
+          </p>
+        ) : null}
       </section>
 
       <section className="data-card" aria-labelledby="spot-children-title">
@@ -334,8 +355,8 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         </h2>
         <p>
           Sub-areas keep their own place page and stay in the same catalogue
-          search. This open index may not list every wall, sector or boulder
-          group at this spot.
+          search; only top-level spots appear on the globe. This open index may
+          not list every wall, sector or boulder group at this spot.
         </p>
         {family === null ? null : family.children.length ? (
           <div className="spot-children">
@@ -350,7 +371,12 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
                     {SPOT_KIND_LABELS[child.kind]} · {child.country}
                   </p>
                   <h2>{child.name}</h2>
-                  <p>{child.region}</p>
+                  <p>
+                    {spotDisciplineSummary(child)
+                      ? `${spotDisciplineSummary(child)} · `
+                      : ""}
+                    {child.region}
+                  </p>
                 </div>
                 <span className="spot-child__meta">
                   {child.mountainProjectId ? "MP linked" : "OpenBeta only"}

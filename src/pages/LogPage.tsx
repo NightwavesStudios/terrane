@@ -3,10 +3,12 @@ import { Link, Navigate, useLocation, useNavigate, useSearchParams } from "react
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import {
+  CLIMB_STYLE_FAMILIES,
   CLIMB_STYLES,
   DEFAULT_CLIMB_STYLE,
   climbStyleSummary,
   climbSuccessLabel,
+  isClimbStyle,
   tripStyle,
 } from "../data/climbStyles";
 import { getList, getObjective, PEAKS } from "../data/catalogue";
@@ -86,7 +88,7 @@ function LogForm({
   const [customName, setCustomName] = useState("");
   const [customArea, setCustomArea] = useState("");
   const [style, setStyle] = useState<ClimbStyle>(
-    editing ? tripStyle(editing) : routeList ? "rock" : DEFAULT_CLIMB_STYLE,
+    editing ? tripStyle(editing) : routeList ? "sport" : DEFAULT_CLIMB_STYLE,
   );
   const [picker, setPicker] = useState("");
   const [objectivePicker, setObjectivePicker] = useState("");
@@ -133,6 +135,9 @@ function LogForm({
     setSelectedObjectives((current) => [...current, slug]);
     setObjectivePicker("");
     setError("");
+    const objective = listObjectives.find((item) => item.slug === slug);
+    const discipline = objective?.disciplines[0];
+    if (discipline && isClimbStyle(discipline)) setStyle(discipline);
   }
 
   function removeObjective(slug: string) {
@@ -323,11 +328,23 @@ function LogForm({
               value={style}
               onChange={(event) => setStyle(event.target.value as ClimbStyle)}
             >
-              {CLIMB_STYLES.map((option) => (
-                <option value={option.id} key={option.id}>
-                  {option.label}
-                </option>
-              ))}
+              {CLIMB_STYLE_FAMILIES.map((family) => {
+                const options = CLIMB_STYLES.filter(
+                  (option) =>
+                    option.family === family.id &&
+                    (!option.legacy || option.id === style),
+                );
+                if (!options.length) return null;
+                return (
+                  <optgroup label={family.label} key={family.id}>
+                    {options.map((option) => (
+                      <option value={option.id} key={option.id}>
+                        {option.label}
+                      </option>
+                    ))}
+                  </optgroup>
+                );
+              })}
             </select>
           </label>
           <p className="form-hint form-hint--start">{climbStyleSummary(style)}</p>

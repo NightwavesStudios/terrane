@@ -16,12 +16,14 @@ import PlacesPage from "./pages/PlacesPage";
 import ProgressPage from "./pages/ProgressPage";
 import SettingsPage from "./pages/SettingsPage";
 import SignInPage from "./pages/SignInPage";
+import { LocationProvider } from "./state/LocationContext";
 import { RecordProvider } from "./state/RecordContext";
 
 export function AppRoutes() {
   return (
-    <RecordProvider>
-      <Routes>
+    <LocationProvider>
+      <RecordProvider>
+        <Routes>
         <Route element={<AppShell />}>
           <Route index element={<ExplorePage />} />
           {/* One catalogue surface. The old peak entry points open its summit tab. */}
@@ -44,8 +46,9 @@ export function AppRoutes() {
           <Route path="about/data" element={<DataPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
-      </Routes>
-    </RecordProvider>
+        </Routes>
+      </RecordProvider>
+    </LocationProvider>
   );
 }
 

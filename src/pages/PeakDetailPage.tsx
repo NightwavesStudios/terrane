@@ -1,5 +1,6 @@
 import { Link, useNavigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
+import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
 import { climbStyleLabel, tripStyle } from "../data/climbStyles";
 import {
@@ -162,6 +163,8 @@ export default function PeakDetailPage() {
             ) : null}
           </div>
         </header>
+
+        <NearYou lat={peak.lat} lon={peak.lon} />
 
         <dl className="peak-facts" aria-label={`${peak.name} facts`}>
           <div>

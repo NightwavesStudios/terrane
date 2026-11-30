@@ -8,9 +8,10 @@ import {
   type GeoJSONSource,
   type IControl,
 } from "maplibre-gl";
-import type { Cave } from "../lib/caves";
+import type { CaveSystem } from "../lib/caves";
 import type { ClimbingSpot } from "../lib/climbingSpots";
 import type { Peak } from "../types/geography";
+import type { UserLocation } from "../types/location";
 import type { Units } from "../lib/format";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import "maplibre-gl/dist/maplibre-gl.css";
@@ -28,6 +29,7 @@ import { buildCaveFeatures } from "../map/caveFeatures";
 import { buildPeakFeatures } from "../map/peakFeatures";
 import { buildSpotFeatures } from "../map/spotFeatures";
 import { createStyle, peakLabelField } from "../map/style";
+import { buildUserLocationFeatures } from "../map/userLocation";
 
 setWorkerUrl(maplibreWorkerUrl);
 
@@ -74,10 +76,113 @@ const CAVE_LAYERS = [
   "cave-hit",
 ] as const;
 
+const USER_LOCATION_LAYERS = [
+  "user-location-accuracy",
+  "user-location-outline",
+  "user-location-halo",
+  "user-location-dot",
+  "user-location-label",
+] as const;
+
+/** Draw the current fix and its honest accuracy circle, or clear both. */
+function ensureUserLocationLayers(
+  map: MapLibreMap,
+  location: UserLocation | null,
+) {
+  if (!location) {
+    for (const layer of [...USER_LOCATION_LAYERS].reverse()) {
+      if (map.getLayer(layer)) map.removeLayer(layer);
+    }
+    if (map.getSource("user-location")) map.removeSource("user-location");
+    return;
+  }
+
+  const data = {
+    type: "FeatureCollection" as const,
+    features: buildUserLocationFeatures(location),
+  };
+  const existing = map.getSource("user-location") as GeoJSONSource | undefined;
+  if (existing) {
+    existing.setData(data);
+    return;
+  }
+
+  map.addSource("user-location", { type: "geojson", data });
+
+  map.addLayer({
+    id: "user-location-accuracy",
+    type: "fill",
+    source: "user-location",
+    filter: ["==", ["get", "kind"], "accuracy"],
+    paint: {
+      "fill-color": "#8fd7ff",
+      "fill-opacity": 0.12,
+    },
+  });
+
+  map.addLayer({
+    id: "user-location-outline",
+    type: "line",
+    source: "user-location",
+    filter: ["==", ["get", "kind"], "accuracy"],
+    paint: {
+      "line-color": "rgba(143, 215, 255, 0.55)",
+      "line-width": 1,
+    },
+  });
+
+  map.addLayer({
+    id: "user-location-halo",
+    type: "circle",
+    source: "user-location",
+    filter: ["==", ["get", "kind"], "point"],
+    paint: {
+      "circle-color": "rgba(124, 224, 192, 0.2)",
+      "circle-radius": 15,
+      "circle-stroke-width": 1,
+      "circle-stroke-color": "rgba(124, 224, 192, 0.55)",
+    },
+  });
+
+  map.addLayer({
+    id: "user-location-dot",
+    type: "circle",
+    source: "user-location",
+    filter: ["==", ["get", "kind"], "point"],
+    paint: {
+      "circle-color": "#bff6e6",
+      "circle-radius": 5.5,
+      "circle-stroke-width": 2,
+      "circle-stroke-color": "#05070c",
+    },
+  });
+
+  map.addLayer({
+    id: "user-location-label",
+    type: "symbol",
+    source: "user-location",
+    filter: ["==", ["get", "kind"], "point"],
+    layout: {
+      "text-field": "You",
+      "text-font": ["Noto Sans Bold"],
+      "text-size": 10,
+      "text-offset": [0, 1.5],
+      "text-anchor": "top",
+      "text-allow-overlap": true,
+    },
+    paint: {
+      "text-color": "#dff8f0",
+      "text-halo-color": "#05070c",
+      "text-halo-width": 2,
+    },
+  });
+}
+
 /**
- * Add the climbing spot source once. The layers sit below the summit layers so
- * a crag never covers a named peak. Clustering keeps 52k locations cheap at
- * world and regional zooms; an unclustered point opens its place page.
+ * Add the climbing spot source once. Only top-level areas become features, so
+ * sub-spots stay on their parent's page; the layers sit below the summit layers
+ * so a crag never covers a named peak. Clustering keeps them cheap at world and
+ * regional zooms; an unclustered point opens its place page.
  */
 function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
   const data = {
@@ -192,13 +297,13 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
 }
 
 /**
- * Add the cave entrance source once, below the climbing spots and summits.
- * Caves are off by default and only load when the layer, the cave catalogue or
- * Discover asks for them, so the opening globe is not paying for 73k extra
+ * Add the cave record source once, below the climbing spots and summits. Caves
+ * are off by default and only load when the layer, the cave catalogue or
+ * Discover asks for them, so the opening globe is not paying for 71k extra
  * points. The cluster count keeps the layer readable at world zooms; an
- * unclustered entrance opens its cave page.
+ * unclustered cave opens its page with the entrance list.
  */
-function ensureCaveLayers(map: MapLibreMap, caves: Cave[]) {
+function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
   if (!caves.length) return;
   const data = {
     type: "FeatureCollection" as const,
@@ -455,10 +560,11 @@ interface GlobeFocus {
 interface Props {
   peaks?: Peak[];
   spots?: ClimbingSpot[];
-  caves?: Cave[];
+  caves?: CaveSystem[];
   showSpots?: boolean;
   showCaves?: boolean;
   focus?: GlobeFocus | null;
+  location?: UserLocation | null;
   units?: Units;
   onSelect?: (slug: string) => void;
   onOpenPeak?: (slug: string) => void;
@@ -473,6 +579,7 @@ export default function MapGlobe({
   showSpots = true,
   showCaves = false,
   focus = null,
+  location = null,
   units = "imperial",
   onSelect,
   onOpenPeak,
@@ -564,6 +671,43 @@ export default function MapGlobe({
       }
     }
   }, [mapReady, showCaves, caves]);
+
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
+    try {
+      ensureUserLocationLayers(liveMap, location);
+    } catch (error) {
+      if (import.meta.env.DEV) console.error("Terrane location layer", error);
+    }
+  }, [mapReady, location]);
+
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady || !location) return;
+    const zoom = Math.max(liveMap.getZoom(), 11);
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    liveMap.stop();
+    if (reducedMotion) {
+      liveMap.jumpTo({
+        center: [location.lon, location.lat],
+        zoom,
+        bearing: 0,
+        pitch: 0,
+      });
+      return;
+    }
+    liveMap.flyTo({
+      center: [location.lon, location.lat],
+      zoom,
+      bearing: 0,
+      pitch: 0,
+      duration: 1400,
+      essential: true,
+    });
+  }, [mapReady, location]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -1024,8 +1168,10 @@ export default function MapGlobe({
       map = new MapLibreMap({
         container,
         style: createStyle({ globe: true }),
-        center: WORLD,
-        zoom: worldZoom(container.clientWidth, container.clientHeight),
+        center: location ? [location.lon, location.lat] : WORLD,
+        zoom: location
+          ? Math.max(11, worldZoom(container.clientWidth, container.clientHeight))
+          : worldZoom(container.clientWidth, container.clientHeight),
         pitch: 0,
         minZoom: 0.4,
         maxZoom: 16,

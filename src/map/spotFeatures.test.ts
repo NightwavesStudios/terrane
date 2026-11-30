@@ -14,6 +14,7 @@ function spot(overrides: Partial<ClimbingSpot> = {}): ClimbingSpot {
     kind: "crag",
     parentKey: null,
     childBuckets: [],
+    disciplines: [],
     mountainProjectId: "105923472",
     mountainProjectUrl: "https://www.mountainproject.com/area/105923472",
     searchText: "griffin falls montana usa",
@@ -34,5 +35,14 @@ describe("climbing spot globe features", () => {
     expect(
       buildSpotFeatures([spot({ key: "ob000000000001", lat: null, lon: null })]),
     ).toEqual([]);
+  });
+
+  it("keeps sub-spots off the globe so only top-level areas show", () => {
+    expect(
+      buildSpotFeatures([
+        spot(),
+        spot({ key: "ob000000000002", name: "The Slab", parentKey: "105923472" }),
+      ]).map((feature) => feature.properties.name),
+    ).toEqual(["Griffin Falls"]);
   });
 });

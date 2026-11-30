@@ -5,10 +5,11 @@ import Icon from "../components/Icon";
 import { LISTS, PEAKS, getPeak, peakListLabel } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
-import { loadCaves, type Cave } from "../lib/caves";
+import { loadCaveSystems, type CaveSystem } from "../lib/caves";
 import { loadClimbingSpots, type ClimbingSpot } from "../lib/climbingSpots";
-import { formatElevation } from "../lib/format";
+import { formatAccuracy, formatElevation } from "../lib/format";
 import type { PeakArea } from "../lib/peakAreas";
+import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
 import type { GeoBounds } from "../lib/camera";
 
@@ -24,18 +25,19 @@ interface AreaFocus {
 }
 
 const NO_SPOTS: ClimbingSpot[] = [];
-const NO_CAVES: Cave[] = [];
+const NO_CAVES: CaveSystem[] = [];
 
 export default function ExplorePage() {
   const [selected, setSelected] = useState<Selection>(null);
   const [spots, setSpots] = useState<ClimbingSpot[] | null>(null);
-  const [caves, setCaves] = useState<Cave[] | null>(null);
+  const [caves, setCaves] = useState<CaveSystem[] | null>(null);
   const [showSpots, setShowSpots] = useState(true);
   const [showCaves, setShowCaves] = useState(false);
   const [focus, setFocus] = useState<AreaFocus | null>(null);
   const cavesRequested = useRef(false);
   const navigate = useNavigate();
   const { profile, units } = useRecord();
+  const { location, status, error, locate } = useUserLocation();
 
   useEffect(() => {
     let cancelled = false;
@@ -54,7 +56,7 @@ export default function ExplorePage() {
   const requestCaves = useCallback(() => {
     if (cavesRequested.current) return;
     cavesRequested.current = true;
-    loadCaves()
+    loadCaveSystems()
       .then(setCaves)
       .catch(() => setCaves(NO_CAVES));
   }, []);
@@ -74,6 +76,10 @@ export default function ExplorePage() {
     });
   }
 
+  const rootSpotCount =
+    spots === null
+      ? null
+      : spots.filter((spot) => spot.parentKey === null).length;
   const selectedPeak = selected ? getPeak(selected) : undefined;
   const logTarget = selectedPeak ? `/log?peak=${selectedPeak.slug}` : "/log";
   const logHref = profile
@@ -83,7 +89,7 @@ export default function ExplorePage() {
   return (
     <section
       className="home"
-      aria-label="Terrane globe, climbing spots, cave entrances and peaks"
+      aria-label="Terrane globe, top-level climbing areas, caves and peaks"
     >
       <Suspense fallback={<div className="globe" aria-hidden="true" />}>
         <Globe
@@ -93,6 +99,7 @@ export default function ExplorePage() {
           showSpots={showSpots}
           showCaves={showCaves}
           focus={focus}
+          location={location}
           units={units}
           onSelect={(slug) => {
             setFocus(null);
@@ -106,6 +113,42 @@ export default function ExplorePage() {
       <div className="globe-veil" aria-hidden="true" />
       <div className="vignette" aria-hidden="true" />
       <div className="map-tools">
+        <button
+          type="button"
+          className="search-open location-toggle"
+          onClick={locate}
+          disabled={status === "locating"}
+          aria-label={
+            location ? "Update my current location" : "Show my current location"
+          }
+          title="Use this browser's location for this session only"
+        >
+          <Icon name="compass" size={15} />
+          <span className="search-open-label">
+            {status === "locating"
+              ? "Locating…"
+              : location
+                ? "You are here"
+                : "Locate me"}
+          </span>
+          {location ? (
+            <span className="spot-toggle__count">
+              {formatAccuracy(location.accuracyM, units) || "GPS"}
+            </span>
+          ) : null}
+        </button>
+        {error ? (
+          <p className="location-note" role="alert">
+            {error}{" "}
+            <button
+              type="button"
+              className="location-note__retry"
+              onClick={locate}
+            >
+              Try again
+            </button>
+          </p>
+        ) : null}
         <Discover
           spots={spots}
           caves={caves}
@@ -120,10 +163,12 @@ export default function ExplorePage() {
         >
           <Icon name="pin" size={15} />
           <span className="search-open-label">
-            {showSpots ? "Spots on" : "Spots off"}
+            {showSpots ? "Areas on" : "Areas off"}
           </span>
           <span className="spot-toggle__count">
-            {spots === null ? "…" : spots.length.toLocaleString("en-US")}
+            {rootSpotCount === null
+              ? "…"
+              : rootSpotCount.toLocaleString("en-US")}
           </span>
         </button>
         <button
@@ -146,7 +191,7 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${LISTS.filter((list) => list.subject === "peak").length} peak lists, ${PEAKS.length} peaks, ${CLIMBING_SPOTS_META.count} climbing spots and ${CAVES_META.count} cave entrances`}
+        aria-label={`${LISTS.filter((list) => list.subject === "peak").length} peak lists, ${PEAKS.length} peaks, ${CLIMBING_SPOTS_META.count} climbing spots and ${CAVES_META.systems} caves`}
       >
         <Link to="/lists">
           <strong>{LISTS.filter((list) => list.subject === "peak").length}</strong>{" "}
@@ -163,7 +208,7 @@ export default function ExplorePage() {
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/caves">
-          <strong>{CAVES_META.count.toLocaleString("en-US")}</strong> caves
+          <strong>{CAVES_META.systems.toLocaleString("en-US")}</strong> caves
         </Link>
       </div>
 
