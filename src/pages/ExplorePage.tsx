@@ -239,7 +239,7 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${LISTS.filter((list) => list.subject === "peak").length} peak lists, ${PEAKS.length} peaks, ${CLIMBING_SPOTS_META.count} climbing spots and ${CAVES_META.systems} caves`}
+        aria-label={`${LISTS.filter((list) => list.subject === "peak").length} peak lists, ${PEAKS.length} peaks, ${CLIMBING_SPOTS_META.count} climbing spots and ${CAVES_META.publishedSystems} caves`}
       >
         <Link to="/lists">
           <strong>{LISTS.filter((list) => list.subject === "peak").length}</strong>{" "}
@@ -256,7 +256,8 @@ export default function ExplorePage() {
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/caves">
-          <strong>{CAVES_META.systems.toLocaleString("en-US")}</strong> caves
+          <strong>{CAVES_META.publishedSystems.toLocaleString("en-US")}</strong>{" "}
+          caves
         </Link>
       </div>
 

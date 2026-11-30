@@ -22,14 +22,15 @@ continuously.
 
 1. Fetches the complete source snapshot. Both scripts refuse to write a partial
    or shrunken catalogue: climbing spots must exceed 35,000 records and cave
-   entrances 60,000, with minimums for countries, named entrances, OSM ids and
-   multi-entrance cave records.
-2. Rebuilds every shard and the generated meta file. The added/removed tally is
-   printed as `New: … Removed: …` and written to the workflow's run summary.
+   entrances 60,000, with minimums for countries, named entrances, OSM ids,
+   multi-entrance cave records and 35,000 cave records passing the audit.
+2. Rebuilds every shard and the generated meta file. Cave rows also receive the
+   deterministic audit code; the added/removed tally is printed as
+   `New: … Removed: …` and written to the workflow's run summary.
 3. Runs the **full test suite** before anything is committed. The suite checks
    shard counts against the generated meta, unique keys and slugs, field shapes,
-   coordinate ranges, hierarchy, cave grouping, curated collection links and the
-   app wiring.
+   coordinate ranges, hierarchy, cave grouping and audit-class counts, curated
+   collection links and the app wiring.
 4. Commits only when the tests pass, rebases on the current `main`, and pushes.
    A failed fetch, validation or push leaves the previous catalogue in place.
 
@@ -106,10 +107,13 @@ Review them at least quarterly and whenever a publisher announces an edition:
 
 ```bash
 npm run sync:spots             # OpenBeta
-npm run sync:caves             # Cave World Map / OpenStreetMap
+npm run sync:caves             # Cave World Map / OpenStreetMap + audit codes
+npm run audit:caves            # Re-audit the existing shards without fetching
 node scripts/check-data-freshness.mjs
 npm test
 ```
 
 Local runs write the same shards and meta files as CI; commit only after the
-suite passes.
+suite passes. `audit:caves` rewrites the audit code in every source row, updates
+`src/data/cavesMeta.ts` and writes `data/cave-audit-report.json`; suppressed rows
+stay in place. See [the cave audit](cave-audit.md).

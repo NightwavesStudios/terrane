@@ -1,4 +1,5 @@
 import { CAVES_META } from "../data/cavesMeta";
+import { type CaveAuditKey, caveAuditClassForCode } from "./caveAudit";
 import { slugify } from "./slugify";
 
 /**
@@ -42,6 +43,11 @@ export interface Cave {
   systemName: string;
   /** Lower-case names, alternative names and country for the client filter. */
   searchText: string;
+  /** Deterministic audit classification stored in the generated shard. */
+  auditClass: CaveAuditKey;
+  auditLabel: string;
+  /** False records stay in the shard as audit evidence but never load publicly. */
+  published: boolean;
 }
 
 /**
@@ -63,6 +69,8 @@ export interface CaveSystem {
   entrances: Cave[];
   /** Every entrance name and alternative name, lower-cased for search. */
   searchText: string;
+  auditClass: CaveAuditKey;
+  auditLabel: string;
 }
 
 export interface CaveSystemPage {
@@ -93,6 +101,7 @@ type RawCave = [
   systemKey: string,
   systemBuckets: number[],
   systemName: string,
+  auditCode: number,
 ];
 
 const DATA_ROOT = "/data/caves";
@@ -174,7 +183,9 @@ function toCave(row: RawCave): Cave {
     systemKey,
     systemBuckets,
     systemName,
+    auditCode,
   ] = row;
+  const audit = caveAuditClassForCode(auditCode);
   const type =
     osmType === "node" || osmType === "way" || osmType === "relation"
       ? osmType
@@ -208,6 +219,9 @@ function toCave(row: RawCave): Cave {
     systemBuckets,
     systemName,
     searchText: `${name} ${altNames.join(" ")} ${country}`.toLowerCase(),
+    auditClass: audit.key,
+    auditLabel: audit.label,
+    published: audit.published,
   };
 }
 
@@ -284,6 +298,8 @@ function toSystem(key: string, members: Cave[]): CaveSystem {
     primary,
     entrances,
     searchText,
+    auditClass: primary.auditClass,
+    auditLabel: primary.auditLabel,
   };
 }
 
@@ -297,6 +313,7 @@ export function buildCaveSystems(caves: Cave[]): CaveSystem[] {
   }
 
   return [...groups.entries()]
+    .filter(([, members]) => members.some((cave) => cave.published))
     .map(([key, members]) => toSystem(key, members))
     .sort(
       (a, b) =>
@@ -321,6 +338,7 @@ export function loadCaves(): Promise<Cave[]> {
       buckets
         .flat()
         .map(toCave)
+        .filter((cave) => cave.published)
         .sort((a, b) => {
           if (Boolean(a.name) !== Boolean(b.name)) return a.name ? -1 : 1;
           return (
@@ -356,7 +374,9 @@ export async function loadCave(slug: string): Promise<Cave | undefined> {
 
   const rows = await loadBucket(caveBucketForKey(key));
   const row = rows.find((candidate) => candidate[1] === key);
-  return row ? toCave(row) : undefined;
+  if (!row) return undefined;
+  const cave = toCave(row);
+  return cave.published ? cave : undefined;
 }
 
 /**
@@ -376,13 +396,15 @@ export async function loadCaveSystem(
   if (!row) return undefined;
 
   const requested = toCave(row);
+  if (!requested.published) return undefined;
   const buckets = await Promise.all(
     requested.systemBuckets.map((bucket) => loadBucket(bucket)),
   );
   const members = buckets
     .flat()
     .filter((candidate) => candidate[19] === requested.systemKey)
-    .map(toCave);
+    .map(toCave)
+    .filter((cave) => cave.published);
   if (!members.some((cave) => cave.key === requested.key)) {
     members.push(requested);
   }

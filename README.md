@@ -1,8 +1,9 @@
 # Terrane
 
 A quiet record of climbing: a blue-hour globe, 52,627 climbing spots linked to
-Mountain Project where the open index has an id, 72,892 mapped cave entrances
-grouped into 71,219 cave records, twenty-three complete peak lists, one sourced
+Mountain Project where the open index has an id, 42,920 audited cave entrances
+in 41,585 published cave records from a 72,892-entrance source snapshot,
+twenty-three complete peak lists, one sourced
 editorial route list, a private
 climbing journal, a passport of marks and a portable archive. The globe is the
 way in; the record is still the through-line.
@@ -10,7 +11,7 @@ way in; the record is still the through-line.
 ## Sections
 
 - **Explore** — the interactive globe, Discover search and the combined catalogue. Mountains, crags and caves each have their own layer toggle, so the globe can be read one subject at a time. Clicking a summit, climbing spot or cave flies the camera to it and opens a preview with a link to its page; the peak label still opens the summit page directly. A browser location control drops a "You" marker with its accuracy circle on the globe and shows straight-line distances on spot, cave and peak pages, catalogue rows, Discover results and summit tables. Once a location fix exists, Discover's Near me toggle lists the closest crags and peaks and sorts search results by distance; it is session-only and never uploaded. A save control on spot, cave, place and peak pages adds the location to a private list, creating "Want to go" on the first save.
-- **Catalogue / Places** — one surface with three tabs. **Climbing spots** holds 52,627 locations from OpenBeta's worldwide index, 38,701 of them directly linked to their Mountain Project area, and 47,465 carry OpenBeta's discipline totals so a row says Trad, Sport, Boulder, Ice, Mixed, Alpine, Aid or Top rope instead of a generic climbing label; the spots are also zoom-tiered clustered layers on the globe and searchable in Discover; browsing starts at the 1,044 published roots, a spot page has country-to-crag breadcrumbs and its direct sub-areas, and search still checks every leaf record. [Hierarchy notes](docs/climbing-hierarchy.md). **Caves** holds 71,219 cave records built from 72,892 OpenStreetMap entrances across 214 countries; a cave page lists its mapped entrances and the website, operator, opening hours, phone, address and wheelchair tags the source publishes, and the caves are an optional clustered globe layer searchable in Discover. **Summits** holds 1,475 sourced summit objectives with search, list filters, sorting and detail pages. A spot page is a location, not a route inventory. Signed-in climbers can submit a sourced place under CC0; a moderator reviews it before publication. Source dates are shown and flagged when they age, and a moderator can promote an approved community place only by adding an official source.
+- **Catalogue / Places** — one surface with three tabs. **Climbing spots** holds 52,627 locations from OpenBeta's worldwide index, 38,701 of them directly linked to their Mountain Project area, and 47,465 carry OpenBeta's discipline totals so a row says Trad, Sport, Boulder, Ice, Mixed, Alpine, Aid or Top rope instead of a generic climbing label; the spots are also zoom-tiered clustered layers on the globe and searchable in Discover; browsing starts at the 1,044 published roots, a spot page has country-to-crag breadcrumbs and its direct sub-areas, and search still checks every leaf record. [Hierarchy notes](docs/climbing-hierarchy.md). **Caves** holds 41,585 audited cave records built from 42,920 published OpenStreetMap entrances across 176 countries; the full source snapshot is 72,892 entrances in 214 countries, and the audit suppresses unnamed, generic, non-cave, no-stable-id, uncertain-grouping, co-located and sensitive records while retaining their evidence. A cave page lists its mapped entrances, its audit label and the website, operator, opening hours, phone, address and wheelchair tags the source publishes; the caves are an optional clustered globe layer searchable in Discover. [Audit notes](docs/cave-audit.md). **Summits** holds 1,475 sourced summit objectives with search, list filters, sorting and detail pages. A spot page is a location, not a route inventory. Signed-in climbers can submit a sourced place under CC0; a moderator reviews it before publication. Source dates are shown and flagged when they age, and a moderator can promote an approved community place only by adding an official source.
 - **Lists** — the NH 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46, Catskill 3500, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams, each with explicit start, rules, edition and progress. The Tensleep Canyon editorial route list adds twelve USFS-sourced routes across twelve walls. Five Terrane discovery collections cover sport climbing, bouldering, trad, ice and mixed, and show caves; they are shortlists for browsing, not progress lists.
 - **Saved** — private lists of catalogue peaks and routes plus saved climbing spots, caves and places, synced with the account; they never change publisher-list progress. A signed-in climber creates and edits them at `/collections`, which is the Saved tab.
 - **Progress** — started-list rings, days out, climbing styles, ten launch marks, annual recaps, list completions and JSON/CSV export. The page remains available at `/progress`, but the primary navigation points to Saved because publisher progress is peak- and route-shaped.
@@ -79,8 +80,9 @@ with the Wainwrights; the 231 Grahams share 23 lowland records with the Donalds.
 All five use DoBIH v18.5 facts under CC BY 4.0. The Colorado 58/53/54 prominence
 distinction, the Catskill 2021 revision and each continent variant are stated
 rather than hidden. The catalogue has 1,475 peak objectives, one editorial route
-list, 52,627 climbing spot locations and 72,892 mapped cave entrances in
-71,219 cave records. Tensleep Canyon adds twelve routes drawn from the USFS
+list, 52,627 climbing spot locations and 42,920 published cave entrances in
+41,585 audited cave records (from a 72,892-entrance source snapshot).
+Tensleep Canyon adds twelve routes drawn from the USFS
 Bighorn climbing inventory and placed on a verified USFS project-area page. A
 route list is a curated selection, not a claim that every route at the area is
 present. The climbing spot catalogue adds 52,627 locations from OpenBeta's open
@@ -96,11 +98,16 @@ records are location-only; no route, grade, description or photo is imported. Mo
 ids come from OpenBeta rather than mountainproject.com. The cave catalogue adds
 72,892 mapped entrances from OpenStreetMap's `natural=cave_entrance` records
 (ODbL 1.0), read from Cave World Map's monthly extract and checked on 30
-November 2026. The sync groups them into 71,219 cave records when entrances share
-a Wikipedia/Wikidata item or a name within 2 km; 1,244 records have more than one
-entrance. 51,974 entrances are named and 64,900 carry an exact OSM element link;
-the rest link to an OSM name search rather than a guessed id. Each cave page
-lists its entrances and the outbound OSM, Wikipedia, Wikidata, website, operator,
+November 2026. The sync groups them into 71,219 source records when entrances
+share a Wikipedia/Wikidata item or a name within 2 km; 1,244 records have more
+than one entrance. 51,974 entrances are named and 64,900 carry an exact OSM
+element link. The 7,992 extract "core" records without an OSM id are held back
+by the audit as no-stable-identity rather than given a guessed id. A
+deterministic audit publishes 42,920 entrances in 41,585 records across 176
+countries: 1,295 records carry destination evidence and 40,290 have a credible
+cave identity. 29,634 records (29,972 entrances) are suppressed but retained
+with their source evidence. Each cave page lists its entrances, its automated
+audit label and the outbound OSM, Wikipedia, Wikidata, website, operator,
 opening hours, phone, address and wheelchair data where the source records them.
 The layer is a cave index, not a cave survey or access guide: it carries no
 length, depth, difficulty, access status or safety claim, and an entrance on the

@@ -272,7 +272,8 @@ export default function DataPage() {
         <section className="data-card">
           <p className="eyebrow">Caves</p>
           <h2>
-            {CAVES_META.systems.toLocaleString("en-US")} mapped caves.
+            {CAVES_META.publishedSystems.toLocaleString("en-US")} audited cave
+            records.
           </h2>
           <p>
             The cave layer is generated from OpenStreetMap&apos;s{" "}
@@ -284,27 +285,34 @@ export default function DataPage() {
             >
               Cave World Map&apos;s monthly extract
             </a>{" "}
-            and published under {CAVES_META.license}. It holds{" "}
+            and published under {CAVES_META.license}. The raw snapshot holds{" "}
             {CAVES_META.count.toLocaleString("en-US")} entrances across{" "}
             {CAVES_META.countries} countries, grouped into{" "}
-            {CAVES_META.systems.toLocaleString("en-US")} cave records;{" "}
-            {CAVES_META.named.toLocaleString("en-US")} entrances are named and{" "}
-            {CAVES_META.withOsmId.toLocaleString("en-US")} carry an exact OSM
-            element link. The rest keep the entrance name and location and link
-            to an OSM name search rather than guessing an id.
+            {CAVES_META.systems.toLocaleString("en-US")} source records. A
+            deterministic audit publishes {CAVES_META.publishedCount.toLocaleString("en-US")}{" "}
+            entrances in{" "}
+            {CAVES_META.publishedSystems.toLocaleString("en-US")} records across{" "}
+            {CAVES_META.publishedCountries} countries:{" "}
+            {CAVES_META.verifiedDestinations.toLocaleString("en-US")} carry
+            destination evidence and{" "}
+            {CAVES_META.verifiedCaves.toLocaleString("en-US")} have a credible
+            cave identity without destination evidence. Unnamed, generic,
+            no-stable-id, duplicate-coordinate, uncertain-group and sensitive
+            records stay in the source shards but are not published.
           </p>
           <p>
             Entrances share a cave record when they share a Wikipedia or
             Wikidata item, or a name within 2 km in the same country;{" "}
-            {CAVES_META.multiEntrance.toLocaleString("en-US")} records have more
-            than one mapped entrance. The grouping is derived, not a survey.
-            This is a cave index, not a route list: it does not carry access
-            status, difficulty, length, depth, photographs or interior
+            {CAVES_META.multiEntrance.toLocaleString("en-US")} source records
+            have more than one mapped entrance. The grouping is derived, not a
+            survey. This is a cave index, not a route list: it does not carry
+            access status, difficulty, length, depth, photographs or interior
             descriptions. Website, operator, opening hours, phone, address and
-            wheelchair appear only when OpenStreetMap tags them. An entrance on
-            OpenStreetMap is not permission to enter: caves can be gated,
-            protected, seasonally closed or dangerous. Check the land manager
-            and go with trained cavers.
+            wheelchair appear only when OpenStreetMap tags them. Audit labels
+            are automated evidence triage, not human field verification or a
+            safety claim. An entrance on OpenStreetMap is not permission to
+            enter: caves can be gated, protected, seasonally closed or
+            dangerous. Check the land manager and go with trained cavers.
           </p>
           <div className="form-actions">
             <Link to="/caves" className="button">
@@ -388,9 +396,10 @@ export default function DataPage() {
             from OpenBeta,{" "}
             {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
             of them with a direct Mountain Project area link, and{" "}
-            {CAVES_META.systems.toLocaleString("en-US")} mapped caves holding{" "}
-            {CAVES_META.count.toLocaleString("en-US")} entrances from
-            OpenStreetMap. The build still does not contain a global peak
+            {CAVES_META.publishedSystems.toLocaleString("en-US")} audited cave
+            records holding{" "}
+            {CAVES_META.publishedCount.toLocaleString("en-US")} published
+            entrances from OpenStreetMap. The build still does not contain a global peak
             catalogue or complete route databases for bouldering, ice and
             mixed, scrambling or cave trips; the cave layer is a mapped-cave
             index, not a route or access inventory. Those enter when a

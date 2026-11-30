@@ -1,0 +1,968 @@
+{
+  "generatedAt": "2026-11-30",
+  "auditVersion": 1,
+  "source": "OpenStreetMap via Cave World Map",
+  "sourceUrl": "https://caveworldmap.com",
+  "license": "ODbL 1.0",
+  "raw": {
+    "entrances": 72892,
+    "systems": 71219,
+    "countries": 214,
+    "named": 51974,
+    "withOsmId": 64900,
+    "withLinks": 64900,
+    "withDirectData": 2744,
+    "multiEntrance": 1244
+  },
+  "classes": {
+    "verified_destination": {
+      "systems": 1295,
+      "entrances": 1321
+    },
+    "verified_cave": {
+      "systems": 40290,
+      "entrances": 41599
+    },
+    "needs_review": {
+      "systems": 7565,
+      "entrances": 7763
+    },
+    "duplicate": {
+      "systems": 0,
+      "entrances": 0
+    },
+    "invalid": {
+      "systems": 22054,
+      "entrances": 22192
+    },
+    "sensitive": {
+      "systems": 15,
+      "entrances": 17
+    }
+  },
+  "published": {
+    "systems": 41585,
+    "entrances": 42920,
+    "countries": 176
+  },
+  "suppressed": {
+    "systems": 29634,
+    "entrances": 29972
+  },
+  "examples": {
+    "verified_destination": [
+      {
+        "systemKey": "n3443155872",
+        "name": "Nagy-Tölgyesoromi víznyelőbarlang",
+        "country": "Hungary",
+        "entrances": 1,
+        "reason": "Specific name, stable source identity, external reference and visitor-oriented source data.",
+        "classification": "verified_destination",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "n3446586720",
+        "name": "Kolozs-hegyi Agyagpala-barlang",
+        "country": "Hungary",
+        "entrances": 1,
+        "reason": "Specific name, stable source identity, external reference and visitor-oriented source data.",
+        "classification": "verified_destination",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "n3447340288",
+        "name": "Peskő-katlani-víznyelőbarlang",
+        "country": "Hungary",
+        "entrances": 1,
+        "reason": "Specific name, stable source identity, external reference and visitor-oriented source data.",
+        "classification": "verified_destination",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "n3459862592",
+        "name": "Cseszneki-sziklaodú",
+        "country": "Hungary",
+        "entrances": 1,
+        "reason": "Specific name, stable source identity, external reference and visitor-oriented source data.",
+        "classification": "verified_destination",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "n3465235584",
+        "name": "Róka-hegyi Poros-barlang",
+        "country": "Hungary",
+        "entrances": 1,
+        "reason": "Specific name, stable source identity, external reference and visitor-oriented source data.",
+        "classification": "verified_destination",
+        "spreadKm": 0
+      }
+    ],
+    "verified_cave": [
+      {
+        "systemKey": "n2939795332",
+        "name": "Hladomorna",
+        "country": "Czechia",
+        "entrances": 2,
+        "reason": "Specific name and a stable OSM element id, without destination evidence.",
+        "classification": "verified_cave",
+        "spreadKm": 0.07
+      },
+      {
+        "systemKey": "n7385628622",
+        "name": "Grotta Lauro",
+        "country": "Slovenia",
+        "entrances": 2,
+        "reason": "Specific name and a stable OSM element id, without destination evidence.",
+        "classification": "verified_cave",
+        "spreadKm": 0.02
+      },
+      {
+        "systemKey": "n7372892620",
+        "name": "Grotta sul Monte Ermada",
+        "country": "Italy",
+        "entrances": 2,
+        "reason": "Specific name and a stable OSM element id, without destination evidence.",
+        "classification": "verified_cave",
+        "spreadKm": 0.3
+      },
+      {
+        "systemKey": "n9967972960",
+        "name": "Cueva de la Marmolina",
+        "country": "Argentina",
+        "entrances": 1,
+        "reason": "Specific name and a stable OSM element id, without destination evidence.",
+        "classification": "verified_cave",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "n12207397216",
+        "name": "Gruta de la Virgen de Fátima",
+        "country": "Argentina",
+        "entrances": 1,
+        "reason": "Specific name and a stable OSM element id, without destination evidence.",
+        "classification": "verified_cave",
+        "spreadKm": 0
+      }
+    ],
+    "needs_review": [
+      {
+        "systemKey": "hf83a2a803cfc",
+        "name": "FMSF HILLS",
+        "country": "Bangladesh",
+        "entrances": 1,
+        "reason": "No OSM element id or external reference to support a stable identity.",
+        "classification": "needs_review",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "hfb9d74807754",
+        "name": "Gruta Nossa Senhora de Fátima",
+        "country": "East Timor",
+        "entrances": 1,
+        "reason": "No OSM element id or external reference to support a stable identity.",
+        "classification": "needs_review",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "h755a3180942b",
+        "name": "Bird cave",
+        "country": "Federated States of Micronesia",
+        "entrances": 1,
+        "reason": "No OSM element id or external reference to support a stable identity.",
+        "classification": "needs_review",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "ha5759a00f605",
+        "name": "Two Sister's Cave",
+        "country": "Jamaica",
+        "entrances": 1,
+        "reason": "No OSM element id or external reference to support a stable identity.",
+        "classification": "needs_review",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "hbc7d9a80141d",
+        "name": "Preacher’s Cave",
+        "country": "The Bahamas",
+        "entrances": 1,
+        "reason": "No OSM element id or external reference to support a stable identity.",
+        "classification": "needs_review",
+        "spreadKm": 0
+      }
+    ],
+    "duplicate": [],
+    "invalid": [
+      {
+        "systemKey": "h69d2f9c0b40e",
+        "name": "INICIO DE TUNEL R1",
+        "country": "Guatemala",
+        "entrances": 1,
+        "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
+        "classification": "invalid",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "hc40f3fe06c9d",
+        "name": "Cave 24",
+        "country": "Kenya",
+        "entrances": 1,
+        "reason": "The name is a generic cave term, not a distinct identity.",
+        "classification": "invalid",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "hd5620120de5f",
+        "name": "Cave 22",
+        "country": "Kenya",
+        "entrances": 1,
+        "reason": "The name is a generic cave term, not a distinct identity.",
+        "classification": "invalid",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "h581222604180",
+        "name": "Carrière Lanaye supérieure",
+        "country": "Netherlands",
+        "entrances": 1,
+        "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
+        "classification": "invalid",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "h94dbed2080b5",
+        "name": "Cave 24",
+        "country": "India",
+        "entrances": 1,
+        "reason": "The name is a generic cave term, not a distinct identity.",
+        "classification": "invalid",
+        "spreadKm": 0
+      }
+    ],
+    "sensitive": [
+      {
+        "systemKey": "n9139449857",
+        "name": "Špehovka",
+        "country": "Slovenia",
+        "entrances": 1,
+        "reason": "Source describes archaeological sensitivity.",
+        "classification": "sensitive",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "n13047767274",
+        "name": "Tomolol Cave and Sacred Tomb",
+        "country": "Indonesia",
+        "entrances": 1,
+        "reason": "Source describes cultural or sacred sensitivity.",
+        "classification": "sensitive",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "n1456107725",
+        "name": "Cova Polida",
+        "country": "Spain",
+        "entrances": 1,
+        "reason": "Source describes the cave as closed.",
+        "classification": "sensitive",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "n9139424911",
+        "name": "Pilanca",
+        "country": "Slovenia",
+        "entrances": 1,
+        "reason": "Source describes archaeological sensitivity.",
+        "classification": "sensitive",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "n4119692176",
+        "name": "Cenote Aktunak",
+        "country": "Mexico",
+        "entrances": 1,
+        "reason": "Source describes private access.",
+        "classification": "sensitive",
+        "spreadKm": 0
+      }
+    ]
+  },
+  "problems": {
+    "noStableIdentity": {
+      "systems": 7488,
+      "entrances": 7665,
+      "examples": [
+        {
+          "systemKey": "hf83a2a803cfc",
+          "name": "FMSF HILLS",
+          "country": "Bangladesh",
+          "entrances": 1,
+          "reason": "No OSM element id or external reference to support a stable identity.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "hfb9d74807754",
+          "name": "Gruta Nossa Senhora de Fátima",
+          "country": "East Timor",
+          "entrances": 1,
+          "reason": "No OSM element id or external reference to support a stable identity.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "h755a3180942b",
+          "name": "Bird cave",
+          "country": "Federated States of Micronesia",
+          "entrances": 1,
+          "reason": "No OSM element id or external reference to support a stable identity.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "ha5759a00f605",
+          "name": "Two Sister's Cave",
+          "country": "Jamaica",
+          "entrances": 1,
+          "reason": "No OSM element id or external reference to support a stable identity.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "hbc7d9a80141d",
+          "name": "Preacher’s Cave",
+          "country": "The Bahamas",
+          "entrances": 1,
+          "reason": "No OSM element id or external reference to support a stable identity.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "h84d4d1a0a28b",
+          "name": "Twin Caves #2",
+          "country": "Belize",
+          "entrances": 1,
+          "reason": "No OSM element id or external reference to support a stable identity.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "h53693ce09423",
+          "name": "Las Cuevas",
+          "country": "Ecuador",
+          "entrances": 1,
+          "reason": "No OSM element id or external reference to support a stable identity.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "h822d9a60334e",
+          "name": "神風洞 Kamikaze Grottos",
+          "country": "Hong Kong S.A.R.",
+          "entrances": 1,
+          "reason": "No OSM element id or external reference to support a stable identity.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        }
+      ]
+    },
+    "nonCave": {
+      "systems": 311,
+      "entrances": 371,
+      "examples": [
+        {
+          "systemKey": "h69d2f9c0b40e",
+          "name": "INICIO DE TUNEL R1",
+          "country": "Guatemala",
+          "entrances": 1,
+          "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "h581222604180",
+          "name": "Carrière Lanaye supérieure",
+          "country": "Netherlands",
+          "entrances": 1,
+          "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n7887190880",
+          "name": "Boca mina - Mina del Tajo",
+          "country": "Honduras",
+          "entrances": 1,
+          "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n4564271168",
+          "name": "Ventana de las Brujas",
+          "country": "Spain",
+          "entrances": 1,
+          "reason": "Source says this is not a cave.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n7571965248",
+          "name": "Kubia I",
+          "country": "Spain",
+          "entrances": 1,
+          "reason": "Source says this is not a cave.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n4340605760",
+          "name": "Galleria drenante Acicastello",
+          "country": "Italy",
+          "entrances": 1,
+          "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n4362391968",
+          "name": "Terza galleria",
+          "country": "Italy",
+          "entrances": 1,
+          "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n5043357472",
+          "name": "Ancienne mine de Rodier",
+          "country": "France",
+          "entrances": 1,
+          "reason": "Source describes a former mine or quarry.",
+          "classification": "invalid",
+          "spreadKm": 0
+        }
+      ]
+    },
+    "generic": {
+      "systems": 828,
+      "entrances": 898,
+      "examples": [
+        {
+          "systemKey": "hc40f3fe06c9d",
+          "name": "Cave 24",
+          "country": "Kenya",
+          "entrances": 1,
+          "reason": "The name is a generic cave term, not a distinct identity.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "hd5620120de5f",
+          "name": "Cave 22",
+          "country": "Kenya",
+          "entrances": 1,
+          "reason": "The name is a generic cave term, not a distinct identity.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "h94dbed2080b5",
+          "name": "Cave 24",
+          "country": "India",
+          "entrances": 1,
+          "reason": "The name is a generic cave term, not a distinct identity.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "hd4a6c600db60",
+          "name": "Cueva",
+          "country": "France",
+          "entrances": 1,
+          "reason": "The name is a generic cave term, not a distinct identity.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n10929371617",
+          "name": "Baume",
+          "country": "France",
+          "entrances": 3,
+          "reason": "The name is a generic cave term, not a distinct identity.",
+          "classification": "invalid",
+          "spreadKm": 0.88
+        },
+        {
+          "systemKey": "n14170065664",
+          "name": "Gruta",
+          "country": "Brazil",
+          "entrances": 1,
+          "reason": "The name is a generic cave term, not a distinct identity.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n14170085440",
+          "name": "Gruta",
+          "country": "Brazil",
+          "entrances": 1,
+          "reason": "The name is a generic cave term, not a distinct identity.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n4715998528",
+          "name": "Cueva",
+          "country": "Puerto Rico",
+          "entrances": 1,
+          "reason": "The name is a generic cave term, not a distinct identity.",
+          "classification": "invalid",
+          "spreadKm": 0
+        }
+      ]
+    },
+    "uncertainGrouping": {
+      "systems": 4,
+      "entrances": 23,
+      "examples": [
+        {
+          "systemKey": "n12527292704",
+          "name": "Gruta Los Tayos",
+          "country": "Ecuador",
+          "entrances": 13,
+          "reason": "Name-only grouping spans 6.5 km; entrance membership is uncertain.",
+          "classification": "needs_review",
+          "spreadKm": 6.5
+        },
+        {
+          "systemKey": "n7347139282",
+          "name": "Caverna presso Aurisina",
+          "country": "Italy",
+          "entrances": 3,
+          "reason": "Name-only grouping spans 2.0 km; entrance membership is uncertain.",
+          "classification": "needs_review",
+          "spreadKm": 2.02
+        },
+        {
+          "systemKey": "n14078240754",
+          "name": "Grotta 1a di Monte Civitelle",
+          "country": "Italy",
+          "entrances": 3,
+          "reason": "Name-only grouping spans 2.1 km; entrance membership is uncertain.",
+          "classification": "needs_review",
+          "spreadKm": 2.12
+        },
+        {
+          "systemKey": "n11955110072",
+          "name": "Baume bâtie",
+          "country": "France",
+          "entrances": 4,
+          "reason": "Name-only grouping spans 2.8 km; entrance membership is uncertain.",
+          "classification": "needs_review",
+          "spreadKm": 2.82
+        }
+      ]
+    },
+    "coLocated": {
+      "systems": 72,
+      "entrances": 73,
+      "examples": [
+        {
+          "systemKey": "n11076398944",
+          "name": "Copva de la Llengua Cércal",
+          "country": "Spain",
+          "entrances": 1,
+          "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n6357009376",
+          "name": "Encletxa de ses Pedres I",
+          "country": "Spain",
+          "entrances": 1,
+          "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n11307578112",
+          "name": "Grotta m2 di Cala Corfù",
+          "country": "Italy",
+          "entrances": 1,
+          "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n11076398945",
+          "name": "Cova Cigarrera",
+          "country": "Spain",
+          "entrances": 1,
+          "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n12670800801",
+          "name": "Oriu de Cauria",
+          "country": "France",
+          "entrances": 1,
+          "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n4935677386",
+          "name": "Buca pl43",
+          "country": "Italy",
+          "entrances": 1,
+          "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n13254276522",
+          "name": "Buca pl47",
+          "country": "Italy",
+          "entrances": 1,
+          "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n7073912939",
+          "name": "Junction Sink",
+          "country": "Jamaica",
+          "entrances": 1,
+          "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
+          "classification": "needs_review",
+          "spreadKm": 0
+        }
+      ]
+    },
+    "unnamed": {
+      "systems": 20915,
+      "entrances": 20923,
+      "examples": [
+        {
+          "systemKey": "n5425568896",
+          "name": "Unnamed cave",
+          "country": "Argentina",
+          "entrances": 1,
+          "reason": "No usable cave name.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n12244789408",
+          "name": "Unnamed cave",
+          "country": "Chile",
+          "entrances": 1,
+          "reason": "No usable cave name.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n13422187328",
+          "name": "Unnamed cave",
+          "country": "Chile",
+          "entrances": 1,
+          "reason": "No usable cave name.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n1104893952",
+          "name": "Unnamed cave",
+          "country": "South Africa",
+          "entrances": 1,
+          "reason": "No usable cave name.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n13068400832",
+          "name": "Unnamed cave",
+          "country": "Australia",
+          "entrances": 1,
+          "reason": "No usable cave name.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n1123061440",
+          "name": "Unnamed cave",
+          "country": "New Zealand",
+          "entrances": 1,
+          "reason": "No usable cave name.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n1123061472",
+          "name": "Unnamed cave",
+          "country": "New Zealand",
+          "entrances": 1,
+          "reason": "No usable cave name.",
+          "classification": "invalid",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n3979347744",
+          "name": "Unnamed cave",
+          "country": "Australia",
+          "entrances": 1,
+          "reason": "No usable cave name.",
+          "classification": "invalid",
+          "spreadKm": 0
+        }
+      ]
+    },
+    "sensitive": {
+      "systems": 15,
+      "entrances": 17,
+      "examples": [
+        {
+          "systemKey": "n9139449857",
+          "name": "Špehovka",
+          "country": "Slovenia",
+          "entrances": 1,
+          "reason": "Source describes archaeological sensitivity.",
+          "classification": "sensitive",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n13047767274",
+          "name": "Tomolol Cave and Sacred Tomb",
+          "country": "Indonesia",
+          "entrances": 1,
+          "reason": "Source describes cultural or sacred sensitivity.",
+          "classification": "sensitive",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n1456107725",
+          "name": "Cova Polida",
+          "country": "Spain",
+          "entrances": 1,
+          "reason": "Source describes the cave as closed.",
+          "classification": "sensitive",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n9139424911",
+          "name": "Pilanca",
+          "country": "Slovenia",
+          "entrances": 1,
+          "reason": "Source describes archaeological sensitivity.",
+          "classification": "sensitive",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n4119692176",
+          "name": "Cenote Aktunak",
+          "country": "Mexico",
+          "entrances": 1,
+          "reason": "Source describes private access.",
+          "classification": "sensitive",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n4757214322",
+          "name": "Kajak Cave",
+          "country": "Laos",
+          "entrances": 1,
+          "reason": "Source describes the cave as closed.",
+          "classification": "sensitive",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n1248932066",
+          "name": "Heimensteinhöhle",
+          "country": "Germany",
+          "entrances": 1,
+          "reason": "Source describes the cave as closed.",
+          "classification": "sensitive",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n6388626676",
+          "name": "Bendethra Cave",
+          "country": "Australia",
+          "entrances": 1,
+          "reason": "Source describes the cave as closed.",
+          "classification": "sensitive",
+          "spreadKm": 0
+        }
+      ]
+    },
+    "wideGrouping": {
+      "systems": 1,
+      "entrances": 2,
+      "examples": [
+        {
+          "systemKey": "n9650227490",
+          "name": "Ватутинки",
+          "country": "Russia",
+          "entrances": 2,
+          "reason": "Grouped entrances span 12.0 km; the group is too wide to treat as one cave without review.",
+          "classification": "needs_review",
+          "spreadKm": 12.02
+        }
+      ]
+    }
+  },
+  "grouping": {
+    "nameOnlyOver2km": [
+      {
+        "systemKey": "n12527292704",
+        "name": "Gruta Los Tayos",
+        "country": "Ecuador",
+        "entrances": 13,
+        "reason": "Name-only grouping spans 6.5 km; entrance membership is uncertain.",
+        "classification": "needs_review",
+        "spreadKm": 6.5
+      },
+      {
+        "systemKey": "n11426122709",
+        "name": "převis",
+        "country": "Czechia",
+        "entrances": 11,
+        "reason": "The name is a generic cave term, not a distinct identity.",
+        "classification": "invalid",
+        "spreadKm": 5.96
+      },
+      {
+        "systemKey": "n13824552804",
+        "name": "Aven",
+        "country": "France",
+        "entrances": 4,
+        "reason": "The name is a generic cave term, not a distinct identity.",
+        "classification": "invalid",
+        "spreadKm": 4.28
+      },
+      {
+        "systemKey": "n7887163090",
+        "name": "Boca mina",
+        "country": "Honduras",
+        "entrances": 14,
+        "reason": "The name is a generic cave term, not a distinct identity.",
+        "classification": "invalid",
+        "spreadKm": 4.19
+      },
+      {
+        "systemKey": "n10599939432",
+        "name": "Galleria WW1",
+        "country": "Italy",
+        "entrances": 28,
+        "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
+        "classification": "invalid",
+        "spreadKm": 3.3
+      },
+      {
+        "systemKey": "n13954659252",
+        "name": "Aven",
+        "country": "France",
+        "entrances": 5,
+        "reason": "The name is a generic cave term, not a distinct identity.",
+        "classification": "invalid",
+        "spreadKm": 2.85
+      },
+      {
+        "systemKey": "n11955110072",
+        "name": "Baume bâtie",
+        "country": "France",
+        "entrances": 4,
+        "reason": "Name-only grouping spans 2.8 km; entrance membership is uncertain.",
+        "classification": "needs_review",
+        "spreadKm": 2.82
+      },
+      {
+        "systemKey": "n10185349009",
+        "name": "Baume",
+        "country": "France",
+        "entrances": 5,
+        "reason": "The name is a generic cave term, not a distinct identity.",
+        "classification": "invalid",
+        "spreadKm": 2.73
+      },
+      {
+        "systemKey": "n10649797176",
+        "name": "Sima",
+        "country": "Spain",
+        "entrances": 3,
+        "reason": "The name is a generic cave term, not a distinct identity.",
+        "classification": "invalid",
+        "spreadKm": 2.13
+      },
+      {
+        "systemKey": "n14078240754",
+        "name": "Grotta 1a di Monte Civitelle",
+        "country": "Italy",
+        "entrances": 3,
+        "reason": "Name-only grouping spans 2.1 km; entrance membership is uncertain.",
+        "classification": "needs_review",
+        "spreadKm": 2.12
+      },
+      {
+        "systemKey": "n12232864338",
+        "name": "převis",
+        "country": "Czechia",
+        "entrances": 3,
+        "reason": "The name is a generic cave term, not a distinct identity.",
+        "classification": "invalid",
+        "spreadKm": 2.09
+      },
+      {
+        "systemKey": "n7347139282",
+        "name": "Caverna presso Aurisina",
+        "country": "Italy",
+        "entrances": 3,
+        "reason": "Name-only grouping spans 2.0 km; entrance membership is uncertain.",
+        "classification": "needs_review",
+        "spreadKm": 2.02
+      }
+    ],
+    "nameOnlyOver2kmCount": 12,
+    "sharedReferenceOver2km": [
+      {
+        "systemKey": "n9650227490",
+        "name": "Ватутинки",
+        "country": "Russia",
+        "entrances": 2,
+        "reason": "Grouped entrances span 12.0 km; the group is too wide to treat as one cave without review.",
+        "classification": "needs_review",
+        "spreadKm": 12.02
+      },
+      {
+        "systemKey": "n12953758950",
+        "name": "كهف الهوتة",
+        "country": "Oman",
+        "entrances": 2,
+        "reason": "Specific name and a stable OSM element id, without destination evidence.",
+        "classification": "verified_cave",
+        "spreadKm": 2.73
+      },
+      {
+        "systemKey": "n11421780380",
+        "name": "Вериовкин иҳаԥы",
+        "country": "Georgia",
+        "entrances": 2,
+        "reason": "Specific name and a stable OSM element id, without destination evidence.",
+        "classification": "verified_cave",
+        "spreadKm": 2.02
+      }
+    ],
+    "sharedReferenceOver2kmCount": 3
+  },
+  "limitations": [
+    "OSM element existence was not re-queried against the live API; ids and facts are from the monthly Cave World Map extract.",
+    "External links were checked for URL form by the sync, not fetched or verified for content or breakage.",
+    "The extract has no access, protection or closure fields, so sensitivity is classified only from explicit source text.",
+    "Multiple links on one record are not independent confirmations; the source is largely one OSM element per entrance.",
+    "Cave World Map core records without an OSM id or external reference are suppressed as needing review.",
+    "The classification is automated evidence triage, not a human field verification or a safety/access claim."
+  ]
+}

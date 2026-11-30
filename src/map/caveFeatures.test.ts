@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Cave, CaveSystem } from "../lib/caves";
+import { buildCaveSystems, type Cave, type CaveSystem } from "../lib/caves";
 import { buildCaveFeatures } from "./caveFeatures";
 
 function entrance(overrides: Partial<Cave> = {}): Cave {
@@ -33,6 +33,9 @@ function entrance(overrides: Partial<Cave> = {}): Cave {
     systemBuckets: [0],
     systemName: "Eisensteinhöhle",
     searchText: "eisensteinhöhle austria",
+    auditClass: "verified_cave",
+    auditLabel: "Credible cave identity",
+    published: true,
     ...overrides,
   };
 }
@@ -50,11 +53,29 @@ function caveSystem(overrides: Partial<CaveSystem> = {}): CaveSystem {
     primary,
     entrances: [primary],
     searchText: "eisensteinhöhle austria",
+    auditClass: "verified_cave",
+    auditLabel: "Credible cave identity",
     ...overrides,
   };
 }
 
 describe("cave globe features", () => {
+  it("does not build a public system from an audit-suppressed entrance", () => {
+    const published = entrance();
+    const suppressed = entrance({
+      slug: "hidden-n999999",
+      key: "n999999",
+      name: "Hidden cave",
+      systemKey: "n999999",
+      systemName: "Hidden cave",
+      auditClass: "needs_review",
+      auditLabel: "Needs review",
+      published: false,
+    });
+    expect(buildCaveSystems([published, suppressed])).toHaveLength(1);
+    expect(buildCaveSystems([published, suppressed])[0].key).toBe("n123456");
+  });
+
   it("uses lon, lat order and keeps the cave slug and entrance count", () => {
     const [feature] = buildCaveFeatures([caveSystem()]);
     expect(feature.type).toBe("Feature");

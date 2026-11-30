@@ -30,7 +30,7 @@ jobs:
       - name: Refresh the cave catalogue
         run: |
           npm run sync:caves 2>&1 | tee /tmp/sync-caves.log
-          grep -E "^(Wrote|Grouped|New:)" /tmp/sync-caves.log >> "$GITHUB_STEP_SUMMARY" || true
+          grep -E "^(Wrote|Grouped|Audit|New:)" /tmp/sync-caves.log >> "$GITHUB_STEP_SUMMARY" || true
       - name: Validate the refreshed catalogue
         run: npm test
       - name: Commit new or changed caves

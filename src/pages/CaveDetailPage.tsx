@@ -109,6 +109,14 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
         }
       />
 
+      <p className="page-footnote cave-audit-note">
+        <strong>Audit: {system.auditLabel.toLowerCase()}.</strong> This is a
+        deterministic source-evidence classification, not a field check, a
+        permission to enter or a safety claim. The cave page is published only
+        because its record passed the audit; access and conditions still need
+        checking with the land manager.
+      </p>
+
       <NearYou lat={system.lat} lon={system.lon} />
 
       <section className="data-card" aria-labelledby="cave-facts-title">
@@ -362,8 +370,8 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
                 {CAVES_META.license}
                 <br />
                 <small>
-                  {CAVES_META.count.toLocaleString("en-US")} entrances ·{" "}
-                  {CAVES_META.countries} countries
+                  {CAVES_META.publishedCount.toLocaleString("en-US")} published
+                  entrances · {CAVES_META.publishedCountries} countries
                 </small>
               </td>
             </tr>
@@ -373,10 +381,11 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
           Terrane stores the entrance name, country, coordinates, OSM element
           id, visitor tags and outbound links only. It does not copy the cave
           interior, a survey, a route or a photo. Entrances are grouped into
-          {` ${CAVES_META.systems.toLocaleString("en-US")} `}
-          cave records by a shared open-map identity; OpenStreetMap is
+          {` ${CAVES_META.publishedSystems.toLocaleString("en-US")} `}
+          audited cave records by a shared open-map identity; OpenStreetMap is
           community-mapped, so an unmapped cave is not evidence that none
-          exists.
+          exists. Suppressed source records remain available internally for
+          review.
         </p>
       </section>
     </div>
@@ -440,7 +449,7 @@ export default function CaveDetailPage() {
             No cave <span className="display-italic">record.</span>
           </>
         }
-        description={`“${slug}” is not one of the ${CAVES_META.systems.toLocaleString("en-US")} mapped caves.`}
+        description={`“${slug}” is not one of the ${CAVES_META.publishedSystems.toLocaleString("en-US")} audited cave records.`}
       />
       <Link to="/caves" className="text-link">
         Back to caves <span aria-hidden="true">→</span>

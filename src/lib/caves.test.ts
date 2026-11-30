@@ -32,6 +32,7 @@ type RawCave = [
   systemKey: string,
   systemBuckets: number[],
   systemName: string,
+  auditCode: number,
 ];
 
 const directory = path.join(process.cwd(), "data", "caves");
@@ -69,7 +70,7 @@ describe("cave entrance catalogue", () => {
     expect(
       firstProblems((row) => {
         const [name, key, country, lat, lon, , , altNames] = row;
-        if (row.length !== 22) return `${key}: wrong field count`;
+        if (row.length !== 23) return `${key}: wrong field count`;
         if (typeof name !== "string") return `${key}: bad name`;
         if (!/^(?:[nwr]\d+|h[0-9a-f]{12})$/.test(key)) return `${key}: bad key`;
         if (!country || country.trim() !== country) {
@@ -82,6 +83,9 @@ describe("cave entrance catalogue", () => {
           return `${key}: bad longitude`;
         }
         if (!Array.isArray(altNames)) return `${key}: bad alternative names`;
+        if (!Number.isInteger(row[22]) || row[22] < 0 || row[22] > 5) {
+          return `${key}: bad audit code`;
+        }
         return null;
       }),
     ).toEqual([]);
@@ -130,6 +134,9 @@ describe("cave entrance catalogue", () => {
       if (!systemName || systemName !== primary[21]) {
         problems.push(`${key}: cave name mismatch`);
       }
+      if (row[22] !== primary[22]) {
+        problems.push(`${key}: audit code mismatch`);
+      }
       if (!Array.isArray(bucketsForCave) || !bucketsForCave.length) {
         problems.push(`${key}: no member shards`);
       }
@@ -153,6 +160,53 @@ describe("cave entrance catalogue", () => {
     expect(
       [...systems.values()].filter((members) => members.length > 1).length,
     ).toBe(CAVES_META.multiEntrance);
+  });
+
+  it("matches every audit class and publishes only admitted records", () => {
+    const systems = new Map<string, RawCave[]>();
+    for (const row of rows) {
+      const group = systems.get(row[19]);
+      if (group) group.push(row);
+      else systems.set(row[19], [row]);
+    }
+    const byCode = new Map<number, RawCave[]>();
+    for (const members of systems.values()) {
+      const code = members[0][22];
+      const group = byCode.get(code);
+      if (group) group.push(members[0]);
+      else byCode.set(code, [members[0]]);
+    }
+    const count = (code: number) => byCode.get(code)?.length ?? 0;
+    expect(count(0)).toBe(CAVES_META.verifiedDestinations);
+    expect(count(1)).toBe(CAVES_META.verifiedCaves);
+    expect(count(2)).toBe(CAVES_META.needsReview);
+    expect(count(3)).toBe(CAVES_META.duplicateCaves);
+    expect(count(4)).toBe(CAVES_META.invalidCaves);
+    expect(count(5)).toBe(CAVES_META.sensitiveCaves);
+
+    const publishedRows = rows.filter((row) => row[22] === 0 || row[22] === 1);
+    const publishedSystems = new Set(publishedRows.map((row) => row[19]));
+    expect(publishedRows).toHaveLength(CAVES_META.publishedCount);
+    expect(publishedSystems.size).toBe(CAVES_META.publishedSystems);
+    expect(new Set(publishedRows.map((row) => row[2])).size).toBe(
+      CAVES_META.publishedCountries,
+    );
+    expect(CAVES_META.publishedCount).toBeLessThan(CAVES_META.count);
+
+    const publishedByIdentity = new Map<string, boolean>();
+    for (const row of publishedRows) {
+      const stableIdentity =
+        (row[11] !== null && row[12] !== null) || row[8] || row[9] || row[10];
+      publishedByIdentity.set(
+        row[19],
+        Boolean(publishedByIdentity.get(row[19]) || stableIdentity),
+      );
+      expect(row[0].trim(), `${row[1]}: published without a name`).not.toBe("");
+      expect(row[0].trim().toLowerCase()).not.toBe("unnamed cave");
+    }
+    expect(
+      [...publishedByIdentity].filter(([, stable]) => !stable).map(([key]) => key),
+    ).toEqual([]);
   });
 
   it("counts the named, linked and visitor-data records the page advertises", () => {

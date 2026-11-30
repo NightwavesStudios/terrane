@@ -12,6 +12,7 @@
     "build:worker": "node scripts/build-worker.mjs",
     "sync:spots": "node scripts/sync-climbing-spots.mjs",
     "sync:caves": "node scripts/sync-caves.mjs",
+    "audit:caves": "node scripts/audit-caves.mjs",
     "test": "vitest run",
     "preview": "vite preview"
   },

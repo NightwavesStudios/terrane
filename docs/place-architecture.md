@@ -202,4 +202,6 @@ not fill it with unreviewed POIs.
 - Human review is a named person in the record, not an automated claim.
 
 The staging and review implementation is described in
-[candidate-pipeline.md](candidate-pipeline.md).
+[candidate-pipeline.md](candidate-pipeline.md). The existing cave catalogue's
+separate audit and publication classification is in
+[cave-audit.md](cave-audit.md).

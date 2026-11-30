@@ -209,7 +209,7 @@ export default function PlacesPage({
         }
         description={
           isCaves
-            ? `${count(CAVES_META.systems)} cave records holding ${count(CAVES_META.count)} mapped entrances across ${CAVES_META.countries} countries from OpenStreetMap, ${count(CAVES_META.withOsmId)} with an exact OSM element link.`
+            ? `${count(CAVES_META.publishedSystems)} audited cave records holding ${count(CAVES_META.publishedCount)} published entrances across ${CAVES_META.publishedCountries} countries from OpenStreetMap. Audit labels are automated evidence triage, not a field check.`
             : `${count(CLIMBING_SPOTS_META.count)} climbing spots across ${CLIMBING_SPOTS_META.countries} countries, with ${count(CLIMBING_SPOTS_META.mountainProjectLinked)} linked straight to Mountain Project, plus ${count(PEAKS.length)} sourced summits.`
         }
         aside={
@@ -217,10 +217,10 @@ export default function PlacesPage({
             <span className="status-card__label">Coverage</span>
             {isCaves ? (
               <>
-                <strong>{count(CAVES_META.systems)} caves</strong>
+                <strong>{count(CAVES_META.publishedSystems)} caves</strong>
                 <span>
-                  {count(CAVES_META.count)} entrances ·{" "}
-                  {count(CAVES_META.withOsmId)} exact OSM links ·{" "}
+                  {count(CAVES_META.publishedCount)} published entrances ·{" "}
+                  {CAVES_META.publishedCountries} countries ·{" "}
                   {CAVES_META.license}
                 </span>
               </>
@@ -255,7 +255,7 @@ export default function PlacesPage({
             aria-pressed={tab === "caves"}
             onClick={() => selectTab("caves")}
           >
-            Caves <small>{count(CAVES_META.systems)}</small>
+            Caves <small>{count(CAVES_META.publishedSystems)}</small>
           </button>
           <button
             type="button"
@@ -283,7 +283,7 @@ export default function PlacesPage({
           <section className="data-card" aria-labelledby="cave-search-title">
             <p className="eyebrow">Find a cave</p>
             <h2 id="cave-search-title">
-              Search {count(CAVES_META.systems)} cave records.
+              Search {count(CAVES_META.publishedSystems)} cave records.
             </h2>
             <div className="place-filters">
               <label className="form-field">
@@ -349,8 +349,9 @@ export default function PlacesPage({
               <p className="eyebrow">Loading</p>
               <h2>Reading the world&apos;s caves.</h2>
               <p>
-                {count(CAVES_META.count)} entrances are arriving as compressed
-                shards. The browser keeps the result for this session.
+                {count(CAVES_META.publishedCount)} audited entrances are
+                arriving as compressed shards. The browser keeps the result for
+                this session.
               </p>
             </section>
           ) : null}

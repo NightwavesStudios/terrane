@@ -330,19 +330,35 @@ database; the app credits OpenStreetMap and the extract.
 The snapshot checked on 30 November 2026 holds 72,892 unique entrances across
 214 countries. 51,974 are named; 64,900 carry an exact OSM element id and link to
 that element. The remaining 7,992 records come from the extract's "core" set,
-which publishes no OSM id; their pages link to an OSM name search rather than a
-guessed element. 3,300 records publish a website, Wikipedia article or Wikidata
-item, and 2,744 carry at least one visitor tag from the list above.
+which publishes no OSM id; the audit holds them back as no-stable-identity
+rather than giving them a guessed element or a public page. 3,299 records
+publish a website, Wikipedia article or Wikidata item, and 2,744 carry at least
+one visitor tag from the list above.
 
-Entrances are grouped into 71,219 cave records. Two entrances join the same cave
-when they share a Wikipedia article or a Wikidata item, or when their
+Entrances are grouped into 71,219 source records. Two entrances join the same
+cave when they share a Wikipedia article or a Wikidata item, or when their
 accent-free, qualifier-free names match within 2 km in the same country. Generic
 names such as "Cave" never group by name alone. The entity is derived: it
 records that the entrances are the same known cave, not that the passages
-connect. 1,244 cave records have more than one mapped entrance. Each cave keeps
-its `/caves/:slug` page with the entrance list; an old entrance URL for a member
-redirects to the cave page. Search covers every entrance name and alternative
-name.
+connect. 1,244 source records have more than one mapped entrance. Each published
+cave keeps its `/caves/:slug` page with the entrance list; an old entrance URL
+for a member redirects to the cave page. Search covers every published entrance
+name and alternative name.
+
+### Existing cave audit
+
+The 30 November 2026 audit classified every grouped source record with the same
+rules in `scripts/cave-audit-rules.mjs`. It publishes only records with a usable
+specific name and a stable OSM id or external reference, excluding
+non-cave evidence, uncertain groups and sensitive records. The public result is
+41,585 records from 42,920 entrances across 176 countries: 1,295 records have
+destination evidence and 40,290 have a credible cave identity without it.
+29,634 records (29,972 entrances) are suppressed but retained in the shards with
+their audit code, source fields and review reason; they are not searchable or
+mapped. The raw snapshot remains 72,892 entrances in 214 countries. Full counts,
+examples, grouping problems and limitations are in [the cave audit](cave-audit.md)
+and `data/cave-audit-report.json`. The labels are automated evidence triage, not
+human verification or an access/safety claim.
 
 The catalogue is a cave index, not a cave survey or access guide. It does not
 import length, depth, difficulty, access status, photographs or interior
@@ -395,7 +411,7 @@ promotion never deletes the original submission.
 - Twenty-three complete peak lists, 1,475 unique peaks, 1,764 peak-list memberships. No global peak inventory is included in this build.
 - One editorial route list: Tensleep Canyon, 12 routes across 12 normalized walls, sourced from the USFS Bighorn climbing inventory and checked 30 November 2026. This is a curated selection, not a complete Tensleep route inventory.
 - 52,627 climbing spots from OpenBeta: 38,701 with a direct Mountain Project area id and 13,926 with a Mountain Project name search. 47,465 carry OpenBeta discipline totals (trad, sport, bouldering, ice, mixed, alpine, aid, top rope, snow or deep-water solo). 38 countries, CC0 1.0, checked 30 November 2026. Location facts only: name, parent/child hierarchy, coordinates, source key and aggregate style counts; no routes, grades, descriptions or photos. Mountain Project's published 83,635 areas mean the direct ids cover 46% of its area count, not all of it.
-- 72,892 cave entrances from OpenStreetMap's natural=cave_entrance records, read from Cave World Map's monthly extract. 214 countries, ODbL 1.0, checked 30 November 2026. 51,974 named, 64,900 with an exact OSM element id; the rest link to an OSM name search. Grouped into 71,219 cave records; 1,244 have more than one mapped entrance and 2,744 carry a visitor tag. Cave facts and outbound links only: no length, depth, difficulty, access status, safety claim, photograph or interior description.
+- 72,892 cave entrances from OpenStreetMap's natural=cave_entrance records, read from Cave World Map's monthly extract. 214 countries, ODbL 1.0, checked 30 November 2026. 51,974 named, 64,900 with an exact OSM element id; the 7,992 core records without an OSM id are held back as no-stable-identity. Grouped into 71,219 source records; 1,244 have more than one mapped entrance and 2,744 carry a visitor tag. The audit publishes 42,920 entrances in 41,585 records across 176 countries; 29,634 records are retained but suppressed as invalid, generic, no-stable-id, uncertain-grouping, co-located, duplicate or sensitive. Cave facts and outbound links only: no length, depth, difficulty, access status, safety claim, photograph or interior description.
 - Moderated place contributions are CC0 1.0. They are pending until a moderator approves them; approved records keep their public source URL and review date.
 - Place source freshness is computed from the checked date: current within six months, re-check due at six to twelve months, stale after a year, unchecked when no date exists. Promotion to verified requires a separate official source.
 - The Tensleep place uses the official USFS Tensleep Project Area boundary. No Mountain Project content is used for it. The spot catalogue stores only names, hierarchy, coordinates and MP area ids, and links out to Mountain Project; no MP descriptions, routes or photos are copied.
