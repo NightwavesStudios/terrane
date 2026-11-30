@@ -12,9 +12,8 @@ interface NavItem {
 
 const items: NavItem[] = [
   { to: "/", label: "Explore", icon: "compass" },
-  { to: "/peaks", label: "Peaks", icon: "peak" },
-  { to: "/crags", label: "Crags", icon: "crag" },
-  { to: "/lists", label: "Lists", icon: "list" },
+  { to: "/catalogue", label: "Catalogue", icon: "peak" },
+  { to: "/lists", label: "Peak lists", icon: "list" },
   { to: "/progress", label: "Progress", icon: "progress" },
 ];
 
@@ -33,7 +32,7 @@ export default function PrimaryNav() {
   const { pathname } = useLocation();
   const accountHref = profile ? "/settings" : "/signin?mode=signin";
   const onSignIn = pathname === "/signin";
-  const showLogCta = !/^\/(log|signin|lists\/|peaks\/|places\/)/.test(pathname);
+  const showLogCta = !/^\/(log|signin|lists\/|peaks\/)/.test(pathname);
 
   return (
     <>
@@ -84,13 +83,9 @@ export default function PrimaryNav() {
           <Icon name="compass" size={20} />
           <span>Explore</span>
         </NavLink>
-        <NavLink to="/peaks" className={linkClass}>
+        <NavLink to="/catalogue" className={linkClass}>
           <Icon name="peak" size={20} />
-          <span>Peaks</span>
-        </NavLink>
-        <NavLink to="/crags" className={linkClass}>
-          <Icon name="crag" size={20} />
-          <span>Crags</span>
+          <span>Catalogue</span>
         </NavLink>
         <NavLink
           to="/log"
@@ -103,7 +98,7 @@ export default function PrimaryNav() {
         </NavLink>
         <NavLink to="/lists" className={linkClass}>
           <Icon name="list" size={20} />
-          <span>Lists</span>
+          <span>Peak lists</span>
         </NavLink>
         <NavLink to="/progress" className={linkClass}>
           <Icon name="progress" size={20} />

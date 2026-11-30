@@ -8,7 +8,6 @@ import {
   type GeoJSONSource,
   type IControl,
 } from "maplibre-gl";
-import type { Place } from "../types/catalogue";
 import type { Peak } from "../types/geography";
 import type { Units } from "../lib/format";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
@@ -24,7 +23,6 @@ import {
   type GeoBounds,
 } from "../lib/camera";
 import { buildPeakFeatures } from "../map/peakFeatures";
-import { buildPlaceFeatures } from "../map/placeFeatures";
 import { createStyle, peakLabelField } from "../map/style";
 
 setWorkerUrl(maplibreWorkerUrl);
@@ -192,26 +190,21 @@ class ResetControl implements IControl {
 
 interface Props {
   peaks?: Peak[];
-  places?: Place[];
   units?: Units;
   onSelect?: (slug: string) => void;
   onOpenPeak?: (slug: string) => void;
-  onOpenPlace?: (slug: string) => void;
 }
 
 export default function MapGlobe({
   peaks = [],
-  places = [],
   units = "imperial",
   onSelect,
   onOpenPeak,
-  onOpenPlace,
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
   const onOpenPeakRef = useRef(onOpenPeak);
-  const onOpenPlaceRef = useRef(onOpenPlace);
   const unitsRef = useRef(units);
   unitsRef.current = units;
   const [failed, setFailed] = useState(false);
@@ -224,10 +217,6 @@ export default function MapGlobe({
   useEffect(() => {
     onOpenPeakRef.current = onOpenPeak;
   }, [onOpenPeak]);
-
-  useEffect(() => {
-    onOpenPlaceRef.current = onOpenPlace;
-  }, [onOpenPlace]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -373,72 +362,6 @@ export default function MapGlobe({
           "text-halo-width": 1.2,
           "text-halo-blur": 0.5,
           "text-opacity": ["interpolate", ["linear"], ["zoom"], 9.5, 0, 10.5, 0.85],
-        },
-      });
-    }
-
-    function addPlaceLayers(liveMap: MapLibreMap) {
-      const features = buildPlaceFeatures(places);
-
-      liveMap.addSource("places", {
-        type: "geojson",
-        data: { type: "FeatureCollection", features },
-      });
-
-      liveMap.addLayer({
-        id: "place-halo",
-        type: "circle",
-        source: "places",
-        paint: {
-          "circle-color": "rgba(228, 181, 111, 0.16)",
-          "circle-radius": 11,
-          "circle-blur": 0.45,
-        },
-      });
-
-      liveMap.addLayer({
-        id: "place-points",
-        type: "circle",
-        source: "places",
-        paint: {
-          "circle-color": "#e4b56f",
-          "circle-radius": 5,
-          "circle-stroke-width": 1.2,
-          "circle-stroke-color": "#05070c",
-        },
-      });
-
-      liveMap.addLayer({
-        id: "place-hit",
-        type: "circle",
-        source: "places",
-        paint: {
-          "circle-color": "rgba(5, 7, 12, 0.01)",
-          "circle-radius": 16,
-        },
-      });
-
-      liveMap.addLayer({
-        id: "place-labels",
-        type: "symbol",
-        source: "places",
-        minzoom: 8.5,
-        layout: {
-          "text-field": ["get", "name"],
-          "text-font": ["Noto Sans Regular"],
-          "text-size": ["interpolate", ["linear"], ["zoom"], 8.5, 9, 14, 10.5],
-          "text-anchor": "top",
-          "text-offset": [0, 0.7],
-          "text-max-width": 8,
-          "text-padding": 5,
-          "text-optional": true,
-        },
-        paint: {
-          "text-color": "#f0d3a0",
-          "text-halo-color": "#04070c",
-          "text-halo-width": 1.2,
-          "text-halo-blur": 0.5,
-          "text-opacity": ["interpolate", ["linear"], ["zoom"], 8.5, 0, 9.5, 0.9],
         },
       });
     }
@@ -598,19 +521,6 @@ export default function MapGlobe({
           return;
         }
 
-        /* A marker wins over its own label inside the forgiving hit area;
-           labels still open the full page when clicked away from a marker. */
-        const place = liveMap.queryRenderedFeatures(event.point, {
-          layers: ["place-hit", "place-labels"],
-        })[0];
-        if (place) {
-          const placeSlug = place.properties?.slug as string | undefined;
-          if (placeSlug) {
-            onOpenPlaceRef.current?.(placeSlug);
-            return;
-          }
-        }
-
         const label = liveMap.queryRenderedFeatures(event.point, {
           layers: ["peak-labels"],
         })[0];
@@ -630,8 +540,6 @@ export default function MapGlobe({
         "peak-clusters",
         "peak-hit",
         "peak-labels",
-        "place-hit",
-        "place-labels",
       ]) {
         liveMap.on("mouseenter", layer, () => {
           liveMap.getCanvas().style.cursor = "pointer";
@@ -727,7 +635,6 @@ export default function MapGlobe({
         applyTerrain(liveMap);
         try {
           addPeakLayers(liveMap);
-          addPlaceLayers(liveMap);
           addInteractions(liveMap);
         } catch (error) {
           console.error("Terrane map layers", error);
@@ -770,7 +677,7 @@ export default function MapGlobe({
         stage?.removeAttribute("data-map");
       };
     }
-  }, [retryKey, peaks, places]);
+  }, [retryKey, peaks]);
 
   return (
     <div className="globe">

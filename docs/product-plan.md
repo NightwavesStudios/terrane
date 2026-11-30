@@ -42,7 +42,7 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 | **Settings** | Passkey account, display name, units, sync status, local-record import, export and account deletion. |
 | **Accounts** | WebAuthn passkeys plus a one-time recovery key; D1-backed profiles, revisioned records and sessions. |
 
-Release checks: `npm test` (142 tests at this phase; 157 after the catalogue and crag/place pilot) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
+Release checks: `npm test` (155 tests) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
 
 ## Product rules
 
@@ -61,10 +61,11 @@ style describes what the climber did, and a custom climb names an objective the
 catalogue does not carry. Neither is promoted into the sourced catalogue, and
 neither changes list membership or completion.
 
-A future non-summit catalogue record — a crag, boulder area or cave — needs the
-same bar as every published list: a real named place, one live source, access
-facts, coordinates and an explicit rule for what belongs. Until then the
-catalogue stays summits-only rather than becoming a POI dump.
+A future non-summit catalogue objective — a rock route, boulder problem, ice
+line, scramble or cave trip — needs the same bar as every published list: a real
+named objective, one live source, access facts, coordinates and an explicit rule
+for what belongs. Until then the catalogue stays summits-only rather than
+becoming a POI dump.
 
 ## Architecture
 
@@ -107,7 +108,7 @@ No analytics collection is configured. The next validation round should answer:
 
 ## Not now
 
-Global atlas ingestion, a global non-summit catalogue beyond the first 46-place crag pilot, lists beyond the twenty-three published here, public profiles, social features, routes or conditions, photos, GPX, offline maps, custom-list building, paid tiers, native apps and the full badge backlog.
+Global atlas ingestion, a global non-summit catalogue, lists beyond the twenty-three published here, public profiles, social features, routes or conditions, photos, GPX, offline maps, custom-list building, paid tiers, native apps and the full badge backlog.
 
 These are not rejected forever. They are deferred until the current record is validated.
 
@@ -119,7 +120,7 @@ The next step is a scope conversation, not a committed roadmap. The questions ar
 2. Give Vercel a real backend, or reduce it to an explicitly static mirror?
 3. Run the real-device passkey and 10-user validation now, or finish more interface work first?
 4. What did the first cohort actually ask for that the current twenty-three lists and record do not provide?
-5. What sourced climbing content comes next — crags, boulder areas or caves — and under what admission bar?
+5. What sourced climbing objectives come next — rock routes, boulder problems, ice lines or cave trips — and under what admission bar?
 
 Until those are answered, do not add a new product surface.
 

@@ -5,17 +5,35 @@ import FilterChips from "../components/FilterChips";
 import PageHeader from "../components/PageHeader";
 import PeakTable from "../components/PeakTable";
 import SearchField from "../components/SearchField";
-import { LISTS, PEAKS, listShortName, peakListLabel } from "../data/catalogue";
+import {
+  CATALOGUE,
+  LISTS,
+  PEAKS,
+  listShortName,
+  peakListLabel,
+} from "../data/catalogue";
+import { objectiveKindLabel } from "../lib/disciplines";
 import { useRecord } from "../state/RecordContext";
+import type { ObjectiveKind } from "../types/catalogue";
 
 const listFilters = LISTS.map((list) => ({ id: list.id, label: listShortName(list) }));
 const filters = ["All peaks", ...listFilters.map((item) => item.label), "Climbed", "Remaining"];
 
-export default function PeaksPage() {
+export default function CataloguePage() {
   const { completedSlugs, profile, units } = useRecord();
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState("All peaks");
   const [sort, setSort] = useState("elevation");
+
+  /* A type tab is a count of sourced objectives, not a promise. Empty kinds are
+     never rendered, so the catalogue cannot claim a discipline it cannot show. */
+  const types = useMemo(() => {
+    const counts = new Map<ObjectiveKind, number>();
+    for (const objective of CATALOGUE.objectives) {
+      counts.set(objective.kind, (counts.get(objective.kind) ?? 0) + 1);
+    }
+    return [...counts.entries()].map(([kind, count]) => ({ kind, count }));
+  }, []);
 
   const peaks = useMemo(() => {
     const term = query.trim().toLowerCase();
@@ -42,18 +60,37 @@ export default function PeaksPage() {
   return (
     <div className="content-page">
       <PageHeader
-        eyebrow="Peak index"
+        eyebrow="Catalogue"
         title={
           <>
-            Every <span className="display-italic">summit.</span>
+            Every sourced <span className="display-italic">objective.</span>
           </>
         }
         description={`${PEAKS.length} unique peaks across ${LISTS.length} complete lists. Search by name, range or list.`}
       />
 
-      <section className="catalog-toolbar" aria-label="Peak discovery controls">
+      <section className="catalogue-kinds" aria-label="Catalogue types">
+        <div className="catalogue-kinds__row">
+          <span className="eyebrow">Types</span>
+          {types.map((type) => (
+            <span className="type-tab type-tab--active" key={type.kind}>
+              {objectiveKindLabel(type.kind)}
+              <small>{type.count.toLocaleString("en-US")}</small>
+            </span>
+          ))}
+        </div>
+        <p className="catalogue-kinds__note">
+          Only summit objectives have sourced records so far. Rock,
+          bouldering, ice and mixed, scrambling and caving enter this catalogue
+          when each objective can cite a published source; a discipline filter
+          appears with the first tagged record.{" "}
+          <Link to="/about/data">Data and sources</Link>.
+        </p>
+      </section>
+
+      <section className="catalog-toolbar" aria-label="Catalogue discovery controls">
         <SearchField
-          label="Search peaks"
+          label="Search the catalogue"
           placeholder="Search a peak, range or list"
           hint="Try “Munros” or “Presidential.”"
           onChange={setQuery}

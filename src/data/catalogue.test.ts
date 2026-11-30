@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Peak } from "../types/geography";
+import type { Place } from "../types/catalogue";
 import {
   buildCatalogue,
   CATALOGUE,
@@ -10,11 +11,9 @@ import {
   getPlace,
   LISTS,
   PEAKS,
-  PLACES,
   type ListSeed,
 } from "./catalogue";
 import { LIST_SEEDS } from "./lists";
-import { PLACE_SEEDS } from "./places";
 
 const metadata = {
   id: "test-list",
@@ -123,36 +122,23 @@ describe("generalised catalogue", () => {
     }
   });
 
-  it("adds the sourced non-peak places without touching peak identities", () => {
-    expect(PLACES).toHaveLength(PLACE_SEEDS.length);
-    expect(PLACES).toHaveLength(46);
-    expect(PLACES.every((place) => place.kind !== "peak")).toBe(true);
-    expect(getPlace("rumney")?.kind).toBe("crag");
+  it("publishes summit places only until non-peak objectives are sourced", () => {
+    for (const place of CATALOGUE.places) expect(place.kind).toBe("peak");
+    expect(getPlace("rumney")).toBeUndefined();
     expect(getPeak("rumney")).toBeUndefined();
-
-    const peakSlugs = new Set(PEAKS.map((peak) => peak.slug));
-    for (const place of PLACES) {
-      expect(peakSlugs.has(place.slug), place.slug).toBe(false);
-      expect(place.sources.length, place.slug).toBeGreaterThan(0);
-      expect(place.facts?.climbs, place.slug).toBeGreaterThan(0);
-      for (const source of place.sources) {
-        expect(source.sourceUrl).not.toBe("");
-        expect(source.license).toBe("CC0-1.0");
-        expect(source.verifiedAt).toBe("2026-11-29");
-      }
-      if (place.parentSlug) {
-        expect(getPlace(place.parentSlug), place.slug).toBeDefined();
-      }
-    }
   });
 
   it("drops a non-peak place whose slug collides with a peak", () => {
-    const catalogue = buildCatalogue(
-      [alpha],
-      [],
-      [{ ...PLACE_SEEDS[0], slug: "alpha" }],
-    );
+    const crag: Place = {
+      slug: "alpha",
+      name: "Alpha crag",
+      kind: "crag",
+      disciplines: [],
+      sources: [{ sourceUrl: "https://example.com/alpha" }],
+    };
+    const catalogue = buildCatalogue([alpha], [], [crag]);
     expect(catalogue.places.map((place) => place.slug)).toEqual(["alpha"]);
+    expect(catalogue.places[0].kind).toBe("peak");
   });
 
   it("keeps the first peak when a slug is duplicated", () => {

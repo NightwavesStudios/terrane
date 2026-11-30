@@ -7,7 +7,6 @@ import type {
 } from "../types/catalogue";
 import type { Peak } from "../types/geography";
 import { LIST_SEEDS, type MountainList } from "./lists";
-import { PLACE_SEEDS } from "./places";
 
 /** A published list as membership input: metadata plus ordered objective slugs. */
 export interface ListSeed extends Omit<MountainList, "peaks"> {
@@ -218,17 +217,13 @@ export function catalogueFromSeeds(
   return buildCatalogue(peaks, lists, additionalPlaces);
 }
 
-export const CATALOGUE: Catalogue = catalogueFromSeeds(LIST_SEEDS, PLACE_SEEDS);
+export const CATALOGUE: Catalogue = catalogueFromSeeds(LIST_SEEDS);
 
 /** Peak-shaped projection of the catalogue, kept for existing consumers. */
 export const PEAKS: Peak[] = CATALOGUE.objectives.flatMap((objective) =>
   objective.peak ? [objective.peak] : [],
 );
 export const LISTS: CatalogueList[] = CATALOGUE.lists;
-/** Non-peak places, in seed order, for the crag/place index and map. */
-export const PLACES: Place[] = CATALOGUE.places.filter(
-  (place) => place.kind !== "peak",
-);
 
 export const PEAKS_BY_SLUG = new Map(PEAKS.map((peak) => [peak.slug, peak]));
 export const OBJECTIVE_BY_SLUG = new Map(

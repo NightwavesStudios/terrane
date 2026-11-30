@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
-import { LISTS, PLACES } from "../data/catalogue";
+import { LISTS } from "../data/catalogue";
+import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 
 export default function DataPage() {
   return (
@@ -171,25 +172,32 @@ export default function DataPage() {
         </section>
 
         <section className="data-card">
-          <p className="eyebrow">Crag &amp; place pilot</p>
-          <h2>{PLACES.length} sourced non-peak places.</h2>
+          <p className="eyebrow">Climbing disciplines</p>
+          <h2>Summits now; the rest when sourced.</h2>
           <p>
-            The crag index adds crags, boulder areas and climbing regions in
-            New Hampshire, the Gunks and the Red River Gorge. Every record links
-            to its OpenBeta area page and keeps the OpenBeta recorded-climb
-            count and discipline tags. OpenBeta publishes this climbing data
-            under CC0-1.0.
+            The catalogue holds summit objectives only. A discipline describes
+            an objective; it is not a separate catalogue or tab. These are the
+            families Terrane will publish into:
           </p>
+          <ul className="discipline-families">
+            {DISCIPLINE_FAMILIES.map((family) => (
+              <li key={family.id}>
+                <strong>{family.label}</strong>
+                <span>{family.disciplines.map(disciplineLabel).join(" · ")}</span>
+              </li>
+            ))}
+          </ul>
           <p>
-            These are sourced climbing areas, not a facility layer: no parking,
-            campsites, huts, trailheads or route descriptions are included, and
-            none of these records joins a peak list. The counts are OpenBeta
-            aggregates and describe recorded climbs, not access rights or
-            conditions. Check the land manager before climbing.
+            A type tab or discipline filter appears in the catalogue only when a
+            sourced objective carries it, so no empty Ice or Cave section is
+            published. The private log already records a style for every climb
+            and accepts custom climbs such as boulder problems, crag routes and
+            cave trips. Those entries stay personal: they are not catalogue
+            facts and do not change peak-list progress.
           </p>
           <div className="form-actions">
-            <Link to="/crags" className="button">
-              Open the crag index
+            <Link to="/catalogue" className="button">
+              Open the catalogue
             </Link>
           </div>
         </section>
@@ -198,24 +206,18 @@ export default function DataPage() {
           <p className="eyebrow">Current boundary</p>
           <h2>What is not here yet.</h2>
           <p>
-            This build contains {LISTS.length} complete lists, from the NH 48
-            and the 282 Munros to the New England 67, New England Hundred
+            This build contains {LISTS.length} complete peak lists, from the NH
+            48 and the 282 Munros to the New England 67, New England Hundred
             Highest, Northeast 115, Georgia 4,000, California 14ers, the 50
             state highpoints, the UIAA Alpine 4000ers, the 14
             eight-thousanders, both Seven Summits and both Seven Second
             Summits definitions, the 222 Corbetts, the 89 Donalds, the 214
-            Wainwrights, the 34 Furths and the 231 Grahams, plus the first{" "}
-            {PLACES.length}-place crag pilot in New Hampshire, the Gunks and the
-            Red River Gorge. It does not contain a global peak catalogue or a
-            global non-summit climbing catalogue. Other regions and climbing
+            Wainwrights, the 34 Furths and the 231 Grahams. It does not contain
+            a global peak catalogue or any sourced non-summit objectives: rock
+            routes, boulder problems, ice and mixed lines, scrambles and cave
+            trips have no catalogue records yet. Other regions and climbing
             venues need the same curation, licensing and provenance before they
             are published.
-          </p>
-          <p>
-            Your private log can record a climbing style and custom
-            non-catalogue climbs such as boulder problems, crag routes or cave
-            trips. Those are personal record entries: they do not become sourced
-            catalogue facts and do not change list progress.
           </p>
           <p>
             Signed-in records are stored in Terrane's D1 account database and

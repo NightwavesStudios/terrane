@@ -248,29 +248,29 @@ This compares the supplied brief with what the repository actually contains, ver
 
 | Area | Current state |
 |---|---|
-| Catalogue | **1,475** unique summit records, **23** publisher lists, **1,764** list memberships, plus **46** sourced non-peak places |
-| Mapping | **1,461** peaks with coordinates; **14** deliberately omitted from the globe; **46** crag/place points |
+| Catalogue | **1,475** unique summit objectives, **23** publisher lists, **1,764** list memberships; no non-summit records published |
+| Mapping | **1,461** peaks with coordinates; **14** deliberately omitted from the globe; no non-peak layer |
 | Peak record | `slug`, name, elevation, optional prominence, free-text `range`/`location`, coordinates, highpoint flag, list ids and ranks, source URLs — no `kind`, place, discipline or objective type |
 | Lists | Publisher, edition, version, rules, licence, region; versioned `ListStart` and immutable `ListCompletion` snapshots |
 | Activity record | `Trip` with `peaks: { slug, outcome }[]`, one `ClimbStyle`, optional private `customClimbs`, date precision, notes, source |
 | Server validation | Zod; unknown peak slugs and unknown lists are rejected; record JSON capped at 900,000 characters |
-| Places / objectives | **46** sourced OpenBeta places in New Hampshire, the Gunks and the Red River Gorge; `/crags` and `/places/:slug` are live; no public non-summit objective pages yet |
+| Places / objectives | Peak places and summit objectives only. The 46-record OpenBeta place pilot was removed on 30 November 2026; no public non-summit objective pages exist |
 | Saved objectives / collections / goals | **None** — only the 23 publisher lists can be started |
 | Photos | **None** — no upload, storage or display path |
-| Surfaces | `/`, `/peaks`, `/peaks/:slug`, `/crags`, `/places/:slug`, `/lists`, `/lists/:slug`, `/log`, `/progress`, `/import`, `/settings`, `/signin`, `/about/data` |
-| Navigation | Explore, Peaks, Crags, Lists, Progress; mobile adds Log |
+| Surfaces | `/`, `/catalogue`, `/peaks`, `/peaks/:slug`, `/lists`, `/lists/:slug`, `/log`, `/progress`, `/import`, `/settings`, `/signin`, `/about/data` |
+| Navigation | Explore, Catalogue, Peak lists, Progress; mobile adds Log |
 | Accounts | WebAuthn passkeys, recovery key, D1-backed revisioned records |
-| Tests | **157** tests across **26** files (the 142/24 baseline plus catalogue, place-map, crag-page and wiring tests) |
+| Tests | **155** tests across **25** files (the baseline plus catalogue, map-feature, list-route and wiring tests) |
 
 ### 2.2 Brief → build
 
 | Supplied requirement | Shipped state | Gap |
 |---|---|---|
 | Global discovery and personal adventure platform | Product and docs describe a private, list-aware climbing record; `docs/product-plan.md` v4.2 says the phase is “deliberately not a global peak directory”. | Positioning and discovery surfaces beyond peaks. |
-| Places, objectives and activities as three concepts | Places and summit objectives exist; 46 non-peak places are live. `Trip` remains the activity, with peak slugs plus private custom climbs. | Public non-summit objectives and objective attachment on activities. |
-| Multiple disciplines per place or objective | Non-peak places carry sourced OpenBeta discipline tags; trip style remains personal record data. | Objective-level disciplines and a broader taxonomy across all place kinds. |
-| A curated catalogue with admission rules | 1,475 summit-list records plus 46 sourced crag/place records in three regions. | A reviewed pilot beyond these regions, then objective records. |
-| Provenance: source, licence, verification date, confidence per imported record | Crag/place records carry source URL, CC0-1.0 licence and verification date; confidence is not yet set. Peak records keep their existing source URLs. | Confidence review and the same four fields on every future objective. |
+| Places, objectives and activities as three concepts | Peak places and summit objectives exist; no non-peak places are published. `Trip` remains the activity, with peak slugs plus private custom climbs. | Sourced non-summit objectives and objective attachment on activities. |
+| Multiple disciplines per place or objective | No objective carries a sourced discipline tag yet; trip style remains personal record data. | Objective-level discipline tags and a sourced non-summit catalogue. |
+| A curated catalogue with admission rules | 1,475 summit-list records only. | Reviewed non-peak objectives under the same admission bar. |
+| Provenance: source, licence, verification date, confidence per imported record | Peak records keep their existing source URLs; no non-peak records are published. | Confidence review and the same four fields on every future objective. |
 | Published, personal and custom collections; saved objectives; goals | Only the 23 publisher lists exist, and only “start list” is stored. | Saved-objective, collection and goal types, storage and UI. |
 | One activity, multiple objectives | Trips hold peak slugs with outcomes and one style; custom climbs are private. | Attachment of catalogue objectives of any kind. |
 | Photos in the record | No media path. | Upload, storage, privacy and display. |
@@ -366,7 +366,7 @@ The brief recommends Explore, Discover, Collections and My Record. Proposal:
 - extend Discover with discipline and location filters;
 - add place/objective layers with zoom-dependent visibility and clustering.
 
-`/crags` and `/places/:slug` are implemented for the first crag pilot. Broader discipline/location filters, objective pages and the full Explore/Discover/Collections navigation remain.
+`/catalogue` is the unified objective index; `/peaks` keeps working and `/peaks/:slug` stays canonical. The `/crags` and `/places/:slug` pilot routes were removed on 30 November 2026. Broader discipline/location filters, non-summit objective pages and the full Explore/Discover/Collections navigation remain.
 
 ### 3.8 Curated pilot catalogue
 
@@ -399,9 +399,9 @@ The brief supplies the risks and the judgement (“discover, save, pursue, recor
 | 1. Audit architecture, database, catalogue, URLs | Complete — baseline artifact and Part 2 |
 | 2. Design the place/objective/activity model | Complete — model types, projection and tests |
 | 3. Preserve and migrate peaks and lists | Complete — peaks, lists and memberships are served from the catalogue; every slug and membership is preserved and persisted record shapes are unchanged |
-| 4. Build a small curated catalogue | First pilot complete — 46 sourced OpenBeta places in New Hampshire, the Gunks and Red River Gorge |
-| 5. Adapt globe, search, filters, map layers | Partial — crag layer, Discover results and crag-index filters are live; broader map adaptation remains |
-| 6. Build place and objective pages | Partial — `/crags` and `/places/:slug` are live; non-summit objective pages are not built |
+| 4. Build a small curated catalogue | Attempted, then retired — the 46-place OpenBeta pilot was removed on 30 November 2026; no non-peak records are published |
+| 5. Adapt globe, search, filters, map layers | Not started beyond the summit map — the crag layer and crag-index filters were removed with the pilot |
+| 6. Build place and objective pages | Not started — the pilot pages were removed; `/catalogue` indexes summit objectives only |
 | 7. Generalise collections | Not started |
 | 8. Generalise logging and My Record | Not started |
 | 9. Test, optimise, refine | Not started; the existing suite plus the new model tests passes |
@@ -440,7 +440,7 @@ The brief settles the concepts; these are the implementation and scope choices t
 
 The missing remainder of the brief is no longer a blocker: the complete brief arrived on 29 November 2026. What remains is product judgement.
 
-1. **D8 — next pilot scope.** The first pilot is 46 OpenBeta places in New Hampshire, the Gunks and Red River Gorge. Which regions and objectives come next is still open.
+1. **D8 — next pilot scope.** The 46-place OpenBeta pilot was retired on 30 November 2026. Which regions and sourced objectives come next is still open.
 2. **D3 — discipline scope.** Which of the proposed tags the first catalogue actually covers, and whether any subtypes are added.
 3. **D5 — photos.** Whether photo support is in the first validated build or a later phase, and which storage is acceptable.
 4. **D7 — badges.** Whether to freeze the 10 launch marks as recommended.

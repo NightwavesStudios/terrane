@@ -11,13 +11,13 @@ export default function ListsPage() {
   return (
     <div className="content-page">
       <PageHeader
-        eyebrow="Lists"
+        eyebrow="Peak lists"
         title={
           <>
-            The <span className="display-italic">lists.</span>
+            The peak <span className="display-italic">lists.</span>
           </>
         }
-        description={`${LISTS.length} complete publisher lists. Start anywhere, take your time.`}
+        description={`${LISTS.length} complete publisher peak lists. Start anywhere, take your time.`}
         aside={
           <div className="status-card">
             <span className="status-card__label">Your record</span>

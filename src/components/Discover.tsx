@@ -6,16 +6,10 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { LISTS, PEAKS, PLACES, peakListLabel } from "../data/catalogue";
+import { LISTS, PEAKS, peakListLabel } from "../data/catalogue";
 import { formatElevation } from "../lib/format";
-import {
-  disciplineLabel,
-  placeGroup,
-  placeKindLabel,
-} from "../lib/places";
 import { useRecord } from "../state/RecordContext";
 import type { Peak } from "../types/geography";
-import type { Place } from "../types/catalogue";
 import Icon from "./Icon";
 
 const listSearchTerms = [
@@ -32,23 +26,6 @@ function matchingPeaks(term: string): Peak[] {
   ).slice(0, 8);
 }
 
-function matchingPlaces(term: string): Place[] {
-  const query = term.trim().toLowerCase();
-  if (!query) return [];
-  return PLACES.filter((place) =>
-    [
-      place.name,
-      place.summary,
-      place.region,
-      placeGroup(place),
-      placeKindLabel(place.kind),
-      ...place.disciplines.map(disciplineLabel),
-    ]
-      .filter(Boolean)
-      .some((value) => value!.toLowerCase().includes(query)),
-  ).slice(0, 8);
-}
-
 const featured = [
   ...new Map(
     LISTS.map((list) => list.peaks[0])
@@ -56,10 +33,6 @@ const featured = [
       .map((peak) => [peak.slug, peak]),
   ).values(),
 ];
-
-const featuredPlaces = ["the-gunks", "red-river-gorge", "rumney"]
-  .map((slug) => PLACES.find((place) => place.slug === slug))
-  .filter((place): place is Place => Boolean(place));
 
 export default function Discover() {
   const [open, setOpen] = useState(false);
@@ -71,7 +44,6 @@ export default function Discover() {
   const navigate = useNavigate();
   const { units } = useRecord();
   const results = matchingPeaks(term);
-  const placeResults = matchingPlaces(term);
 
   useEffect(() => {
     if (!open) return;
@@ -121,11 +93,6 @@ export default function Discover() {
     navigate(`/peaks/${peak.slug}`);
   }
 
-  function goToPlace(place: Place) {
-    setOpen(false);
-    navigate(`/places/${place.slug}`);
-  }
-
   function trapFocus(event: ReactKeyboardEvent<HTMLElement>) {
     if (event.key !== "Tab" || !dialogRef.current) return;
     const focusable = Array.from(
@@ -151,14 +118,10 @@ export default function Discover() {
       goToPeak(results[0]);
       return;
     }
-    if (placeResults[0]) {
-      goToPlace(placeResults[0]);
-      return;
-    }
     setMessage(
       term.trim()
-        ? `No peak or crag matches “${term.trim()}”. Try a name, range, list or discipline.`
-        : "Search by peak, crag, range, list or discipline.",
+        ? `No peak matches “${term.trim()}”. Try a name, range or list.`
+        : "Search by peak, range or list.",
     );
   }
 
@@ -217,8 +180,8 @@ export default function Discover() {
                     setTerm(event.target.value);
                     setMessage("");
                   }}
-                  placeholder="Search a peak, crag, range or list"
-                  aria-label="Search peaks, crags, ranges and lists"
+                  placeholder="Search a peak, range or list"
+                  aria-label="Search peaks, ranges and lists"
                   spellCheck={false}
                   autoComplete="off"
                 />
@@ -259,60 +222,14 @@ export default function Discover() {
                       </Link>
                     ))}
                   </div>
-                  <p className="discover-kicker">Crags &amp; places</p>
-                  <div className="discover-results">
-                    {featuredPlaces.map((place) => (
-                      <button
-                        type="button"
-                        key={place.slug}
-                        className="discover-result"
-                        onClick={() => goToPlace(place)}
-                      >
-                        <span>
-                          <strong>{place.name}</strong>
-                          <small>
-                            {placeKindLabel(place.kind)} · {placeGroup(place)}
-                          </small>
-                        </span>
-                        <Icon name="arrow" size={16} />
-                      </button>
-                    ))}
-                  </div>
                   <p className="discover-kicker">A few high places</p>
                 </>
               ) : null}
 
-              {term.trim() && !results.length && !placeResults.length && !message ? (
+              {term.trim() && !results.length && !message ? (
                 <p className="discover-empty">
-                  No indexed peak or crag matches that search.
+                  No indexed peak matches that search.
                 </p>
-              ) : null}
-
-              {placeResults.length ? (
-                <>
-                  <p className="discover-kicker">Crags &amp; places</p>
-                  <div className="discover-results">
-                    {placeResults.map((place) => (
-                      <button
-                        type="button"
-                        key={place.slug}
-                        className="discover-result"
-                        onClick={() => goToPlace(place)}
-                      >
-                        <span>
-                          <strong>{place.name}</strong>
-                          <small>
-                            {placeKindLabel(place.kind)} · {placeGroup(place)}{" "}
-                            {place.disciplines.length
-                              ? `· ${place.disciplines.map(disciplineLabel).join(" · ")}`
-                              : ""}
-                          </small>
-                        </span>
-                        <Icon name="arrow" size={16} />
-                      </button>
-                    ))}
-                  </div>
-                </>
               ) : null}
 
               {results.length ? (
@@ -363,7 +280,7 @@ export default function Discover() {
 
             <div className="discover-foot">
               <span>
-                {PEAKS.length} peaks · {PLACES.length} crags · {LISTS.length} lists
+                {PEAKS.length} peaks · {LISTS.length} peak lists
               </span>
               <span className="discover-keys">
                 <kbd>esc</kbd> close
