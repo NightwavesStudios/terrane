@@ -128,6 +128,17 @@ describe("D1Repository", () => {
     expect((await repo.listApprovedPlaces()).map((item) => item.slug)).toContain(
       "d1-review-crag",
     );
+
+    const promoted = await repo.promoteApprovedPlace(
+      "d1-review-crag",
+      created,
+      "https://example.gov/d1-review-crag",
+    );
+    expect(promoted).toMatchObject({
+      coverage: "verified",
+      promotionSourceUrl: "https://example.gov/d1-review-crag",
+    });
+    expect(promoted?.verifiedAt).toBeDefined();
   });
 
   it("updates the profile and deletes both tables for the account", async () => {

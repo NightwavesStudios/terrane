@@ -10,6 +10,7 @@ import {
 } from "../data/catalogue";
 import { fetchApprovedPlace } from "../lib/api";
 import { disciplineLabel } from "../lib/disciplines";
+import { freshnessFor, freshnessLabel } from "../lib/freshness";
 import { useRecord } from "../state/RecordContext";
 import type { Place, PlaceCoverage } from "../types/catalogue";
 
@@ -248,12 +249,11 @@ export default function PlaceDetailPage() {
                 <td data-label="Kind">{source.kind ?? "Source"}</td>
                 <td data-label="Licence">
                   {source.license ?? "Licence not stated"}
-                  {source.verifiedAt ? (
-                    <>
-                      <br />
-                      <small>Checked {source.verifiedAt}</small>
-                    </>
-                  ) : null}
+                  <br />
+                  <small>
+                    {source.verifiedAt ? `Checked ${source.verifiedAt} · ` : ""}
+                    {freshnessLabel(freshnessFor(source.verifiedAt))}
+                  </small>
                 </td>
               </tr>
             ))}

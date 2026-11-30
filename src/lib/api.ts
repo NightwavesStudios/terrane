@@ -156,7 +156,7 @@ function approvedPlace(place: ApprovedPlace): Place {
     lat: place.lat,
     lon: place.lon,
     disciplines: [],
-    coverage: "community",
+    coverage: place.coverage,
     summary: place.notes,
     sources: [
       {
@@ -166,8 +166,34 @@ function approvedPlace(place: ApprovedPlace): Place {
         license: "CC0-1.0",
         verifiedAt: place.reviewedAt?.slice(0, 10),
       },
+      ...(place.promotionSourceUrl
+        ? [
+            {
+              sourceUrl: place.promotionSourceUrl,
+              label: "Official promotion source",
+              kind: "official" as const,
+              verifiedAt: place.verifiedAt?.slice(0, 10),
+            },
+          ]
+        : []),
     ],
   };
+}
+
+export async function fetchApprovedPlaceRecords(): Promise<ApprovedPlace[]> {
+  const result = await request<{ places: ApprovedPlace[] }>("/api/community/places");
+  return result.places;
+}
+
+export async function promoteApprovedPlace(
+  slug: string,
+  sourceUrl: string,
+): Promise<ApprovedPlace> {
+  const result = await request<{ place: ApprovedPlace }>(
+    `/api/community/places/${encodeURIComponent(slug)}/promote`,
+    { method: "POST", body: JSON.stringify({ sourceUrl }) },
+  );
+  return result.place;
 }
 
 export async function fetchApprovedPlaces(): Promise<Place[]> {

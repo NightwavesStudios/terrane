@@ -131,6 +131,8 @@ const reviewBody = z.object({
   note: z.string().trim().max(1_000).optional(),
 });
 
+const promotionBody = z.object({ sourceUrl: httpsUrl });
+
 const EXISTING_PLACE_SLUGS = new Set(PLACES.map((place) => place.slug));
 
 export function createApp({
@@ -575,6 +577,34 @@ export function createApp({
   app.get("/api/community/places/:slug", async (c) => {
     const place = await repo.getApprovedPlace(c.req.param("slug"));
     if (!place) return problem(404, "Place not found", "No approved place has that slug.");
+    return c.json({ place });
+  });
+
+  app.post("/api/community/places/:slug/promote", async (c) => {
+    const user = await currentUser(c);
+    if (!user) return problem(401, "Sign in required", "Sign in to promote a place.");
+    const profile = await loadProfile(user);
+    if (!isModerator(profile)) {
+      return problem(403, "Moderator required", "This account cannot promote places.");
+    }
+    let body: unknown;
+    try {
+      body = await c.req.json();
+    } catch {
+      return problem(400, "Invalid request", "Expected a JSON body.");
+    }
+    const parsed = promotionBody.safeParse(body);
+    if (!parsed.success) {
+      return problem(400, "Invalid promotion", "Add an official https source.");
+    }
+    const place = await repo.promoteApprovedPlace(
+      c.req.param("slug"),
+      profile,
+      parsed.data.sourceUrl,
+    );
+    if (!place) {
+      return problem(404, "Place not found", "Only an approved place can be promoted.");
+    }
     return c.json({ place });
   });
 

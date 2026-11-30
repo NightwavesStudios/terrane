@@ -2,11 +2,13 @@ import { useEffect, useState } from "react";
 import { Link, Navigate } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import {
+  fetchApprovedPlaceRecords,
   fetchModerationQueue,
+  promoteApprovedPlace,
   reviewContribution,
 } from "../lib/api";
 import { useRecord } from "../state/RecordContext";
-import type { Contribution } from "../types/contribution";
+import type { ApprovedPlace, Contribution } from "../types/contribution";
 
 function placeLabel(contribution: Contribution): string {
   if (contribution.kind === "place") return contribution.name ?? "Unnamed place";
@@ -16,8 +18,11 @@ function placeLabel(contribution: Contribution): string {
 export default function ModerationPage() {
   const { profile, hydrated, isModerator } = useRecord();
   const [queue, setQueue] = useState<Contribution[]>([]);
+  const [approved, setApproved] = useState<ApprovedPlace[]>([]);
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState<string | null>(null);
+  const [promotionBusy, setPromotionBusy] = useState<string | null>(null);
+  const [promotionSources, setPromotionSources] = useState<Record<string, string>>({});
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
 
@@ -28,9 +33,11 @@ export default function ModerationPage() {
     }
     let cancelled = false;
     setLoading(true);
-    fetchModerationQueue()
-      .then((contributions) => {
-        if (!cancelled) setQueue(contributions);
+    Promise.all([fetchModerationQueue(), fetchApprovedPlaceRecords()])
+      .then(([contributions, places]) => {
+        if (cancelled) return;
+        setQueue(contributions);
+        setApproved(places);
       })
       .catch((caught) => {
         if (!cancelled)
@@ -49,6 +56,28 @@ export default function ModerationPage() {
     return <Navigate to={`/signin?returnTo=${encodeURIComponent("/moderation")}`} replace />;
   }
 
+  async function promote(slug: string) {
+    const sourceUrl = promotionSources[slug]?.trim() ?? "";
+    if (!sourceUrl) {
+      setError("Add an official https source before promoting.");
+      return;
+    }
+    setPromotionBusy(slug);
+    setMessage("");
+    setError("");
+    try {
+      const place = await promoteApprovedPlace(slug, sourceUrl);
+      setApproved((current) =>
+        current.map((item) => (item.slug === slug ? place : item)),
+      );
+      setMessage(`${place.name} is now verified.`);
+    } catch (caught) {
+      setError(caught instanceof Error ? caught.message : "The promotion was not saved.");
+    } finally {
+      setPromotionBusy(null);
+    }
+  }
+
   async function review(id: string, status: "approved" | "rejected") {
     setBusy(id);
     setMessage("");
@@ -56,6 +85,13 @@ export default function ModerationPage() {
     try {
       await reviewContribution(id, status);
       setQueue((current) => current.filter((item) => item.id !== id));
+      if (status === "approved") {
+        try {
+          setApproved(await fetchApprovedPlaceRecords());
+        } catch {
+          // The approval succeeded; the promotion list can refresh next visit.
+        }
+      }
       setMessage(status === "approved" ? "Approved and published." : "Rejected.");
     } catch (caught) {
       setError(caught instanceof Error ? caught.message : "The review was not saved.");
@@ -169,6 +205,81 @@ export default function ModerationPage() {
           <p>Approved places appear in the place index immediately.</p>
         </section>
       )}
+
+      {approved.length ? (
+        <section className="data-card" aria-labelledby="promotion-title">
+          <p className="eyebrow">Promotion</p>
+          <h2 id="promotion-title">Approved community places.</h2>
+          <p>
+            A community place can be promoted to verified only when a moderator
+            adds an official source. Promotion does not erase the contributor
+            source or the original review date.
+          </p>
+          <div className="list-index">
+            {approved.map((place) => (
+              <article className="data-card" key={place.slug}>
+                <p className="eyebrow">
+                  {place.coverage === "verified" ? "Verified" : "Community"} ·{" "}
+                  {place.slug}
+                </p>
+                <h3>{place.name}</h3>
+                <p>
+                  {place.region ?? "Region not given"} · {place.lat}, {place.lon}
+                </p>
+                <p>
+                  <a href={place.sourceUrl} target="_blank" rel="noreferrer">
+                    Contributor source
+                  </a>
+                  {place.promotionSourceUrl ? (
+                    <>
+                      {" · "}
+                      <a
+                        href={place.promotionSourceUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        Official source
+                      </a>
+                    </>
+                  ) : null}
+                </p>
+                {place.coverage === "verified" ? (
+                  <p className="page-footnote">
+                    Verified{place.verifiedAt ? ` · ${place.verifiedAt.slice(0, 10)}` : ""}
+                  </p>
+                ) : (
+                  <>
+                    <label className="form-field">
+                      <span>Official source URL</span>
+                      <input
+                        type="url"
+                        value={promotionSources[place.slug] ?? ""}
+                        onChange={(event) =>
+                          setPromotionSources((current) => ({
+                            ...current,
+                            [place.slug]: event.target.value,
+                          }))
+                        }
+                        placeholder="https://"
+                      />
+                    </label>
+                    <div className="form-actions">
+                      <button
+                        type="button"
+                        className="button"
+                        onClick={() => void promote(place.slug)}
+                        disabled={promotionBusy !== null}
+                      >
+                        {promotionBusy === place.slug ? "Promoting…" : "Promote to verified"}
+                      </button>
+                    </div>
+                  </>
+                )}
+              </article>
+            ))}
+          </div>
+        </section>
+      ) : null}
     </div>
   );
 }

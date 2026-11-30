@@ -46,4 +46,8 @@ export interface ApprovedPlace {
   sourceUrl: string;
   notes: string;
   reviewedAt?: string;
+  coverage: "community" | "verified";
+  /** Official source added when a moderator promotes the place. */
+  promotionSourceUrl?: string;
+  verifiedAt?: string;
 }

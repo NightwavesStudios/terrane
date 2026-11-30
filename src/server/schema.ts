@@ -70,6 +70,12 @@ const SCHEMA = [
   "CREATE INDEX IF NOT EXISTS contributions_status ON contributions(status)",
   "CREATE INDEX IF NOT EXISTS contributions_author ON contributions(author_id)",
   "CREATE UNIQUE INDEX IF NOT EXISTS contributions_approved_slug ON contributions(slug) WHERE slug IS NOT NULL AND status = 'approved'",
+  `CREATE TABLE IF NOT EXISTS place_promotions (
+    slug TEXT PRIMARY KEY,
+    source_url TEXT NOT NULL,
+    reviewer_id TEXT NOT NULL,
+    promoted_at TEXT NOT NULL
+  )`,
 ];
 
 const ready = new WeakMap<object, Promise<void>>();

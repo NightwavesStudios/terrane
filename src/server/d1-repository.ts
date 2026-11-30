@@ -48,6 +48,8 @@ interface ContributionRow {
   reviewed_at: string | null;
   reviewer_id: string | null;
   review_note: string | null;
+  promotion_source_url?: string | null;
+  promoted_at?: string | null;
 }
 
 function asContribution(row: ContributionRow): Contribution {
@@ -83,11 +85,17 @@ function asApprovedPlace(row: ContributionRow): ApprovedPlace {
     sourceUrl: row.source_url,
     notes: row.notes,
     reviewedAt: row.reviewed_at ?? undefined,
+    coverage: row.promoted_at ? "verified" : "community",
+    promotionSourceUrl: row.promotion_source_url ?? undefined,
+    verifiedAt: row.promoted_at ?? row.reviewed_at ?? undefined,
   };
 }
 
 const CONTRIBUTION_COLUMNS =
   "id, author_id, author_name, kind, status, target_slug, slug, name, region, lat, lon, source_url, notes, license, created_at, reviewed_at, reviewer_id, review_note";
+const APPROVED_PLACE_COLUMNS = `${CONTRIBUTION_COLUMNS.split(",")
+  .map((column) => `c.${column.trim()}`)
+  .join(", ")}, p.source_url AS promotion_source_url, p.promoted_at`;
 
 function units(value: string): Profile["units"] {
   return value === "metric" ? "metric" : "imperial";
@@ -305,7 +313,7 @@ export class D1Repository implements Repository {
     await ensureSchema(this.db);
     const result = await this.db
       .prepare(
-        `SELECT ${CONTRIBUTION_COLUMNS} FROM contributions WHERE status = 'approved' AND kind = 'place' ORDER BY name ASC`,
+        `SELECT ${APPROVED_PLACE_COLUMNS} FROM contributions c LEFT JOIN place_promotions p ON p.slug = c.slug WHERE c.status = 'approved' AND c.kind = 'place' ORDER BY c.name ASC`,
       )
       .all<ContributionRow>();
     return (result.results ?? []).map(asApprovedPlace);
@@ -315,10 +323,27 @@ export class D1Repository implements Repository {
     await ensureSchema(this.db);
     const row = await this.db
       .prepare(
-        `SELECT ${CONTRIBUTION_COLUMNS} FROM contributions WHERE status = 'approved' AND kind = 'place' AND slug = ?`,
+        `SELECT ${APPROVED_PLACE_COLUMNS} FROM contributions c LEFT JOIN place_promotions p ON p.slug = c.slug WHERE c.status = 'approved' AND c.kind = 'place' AND c.slug = ?`,
       )
       .bind(slug)
       .first<ContributionRow>();
     return row ? asApprovedPlace(row) : null;
+  }
+
+  async promoteApprovedPlace(
+    slug: string,
+    reviewer: Profile,
+    sourceUrl: string,
+  ): Promise<ApprovedPlace | null> {
+    await ensureSchema(this.db);
+    const existing = await this.getApprovedPlace(slug);
+    if (!existing) return null;
+    await this.db
+      .prepare(
+        "INSERT INTO place_promotions (slug, source_url, reviewer_id, promoted_at) VALUES (?, ?, ?, ?) ON CONFLICT(slug) DO UPDATE SET source_url = excluded.source_url, reviewer_id = excluded.reviewer_id, promoted_at = excluded.promoted_at",
+      )
+      .bind(slug, sourceUrl, reviewer.id, new Date().toISOString())
+      .run();
+    return this.getApprovedPlace(slug);
   }
 }

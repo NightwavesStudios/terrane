@@ -51,6 +51,11 @@ export interface Repository {
   ): Promise<Contribution | null>;
   listApprovedPlaces(): Promise<ApprovedPlace[]>;
   getApprovedPlace(slug: string): Promise<ApprovedPlace | null>;
+  promoteApprovedPlace(
+    slug: string,
+    reviewer: Profile,
+    sourceUrl: string,
+  ): Promise<ApprovedPlace | null>;
 }
 
 export function emptyRecord(profile: Profile): RecordState {

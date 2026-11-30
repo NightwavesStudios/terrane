@@ -273,12 +273,41 @@ describe("record API", () => {
     const publicPlace = await call("/api/community/places/review-crag", {}, null);
     expect(publicPlace.status).toBe(200);
     expect(await publicPlace.json()).toMatchObject({
-      place: { slug: "review-crag", name: "Review Crag", region: "Test Range" },
+      place: {
+        slug: "review-crag",
+        name: "Review Crag",
+        region: "Test Range",
+        coverage: "community",
+      },
     });
 
     const publicList = await call("/api/community/places", {}, null);
     const listBody = (await publicList.json()) as { places: { slug: string }[] };
     expect(listBody.places.map((place) => place.slug)).toContain("review-crag");
+
+    const forbiddenPromotion = await call(
+      "/api/community/places/review-crag/promote",
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ sourceUrl: "https://example.gov/review-crag" }),
+      },
+      "account-user-b",
+    );
+    expect(forbiddenPromotion.status).toBe(403);
+
+    const promoted = await call("/api/community/places/review-crag/promote", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ sourceUrl: "https://example.gov/review-crag" }),
+    });
+    expect(promoted.status).toBe(200);
+    expect(await promoted.json()).toMatchObject({
+      place: {
+        coverage: "verified",
+        promotionSourceUrl: "https://example.gov/review-crag",
+      },
+    });
   });
 
   it("updates the account profile and deletes the account record", async () => {

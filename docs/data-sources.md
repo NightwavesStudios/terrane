@@ -1,6 +1,6 @@
 # Terrane data sources
 
-The catalogue is deliberately small and complete. A list publishes only when every member peak has an identity, a point and a visible source. Fields not supported by a source remain unknown.
+The publisher catalogue is deliberately complete per list. A list publishes only when every member peak has an identity, a point and a visible source. The community place layer is explicitly not complete: it contains named OSM elements only, and absence is not evidence that no climbing exists. Fields not supported by a source remain unknown.
 
 ## New Hampshire 48
 
@@ -276,6 +276,19 @@ adds it to `/places`; rejection publishes nothing. No exact location is accepted
 for a sensitive site, and a contribution never becomes a route list or a claim
 that an area is complete.
 
+## Freshness and promotion
+
+Every place source carries a checked date when one is known. The UI marks a
+source “Current” within six months, “Re-check due” from six to twelve months and
+“Stale” after a year. A peak source without a checked date is “Unchecked”; the
+catalogue does not invent a date to fill the gap. Freshness flags do not change
+the source record or silently refresh it.
+
+An approved community place stays community coverage until a moderator adds an
+official source at `/moderation`. The promotion is stored separately in
+`place_promotions`; the contributor source and review date remain visible. A
+promotion never deletes the original submission.
+
 ## Checked dates and limits
 
 - Seed retrieval: November 2026.
@@ -283,6 +296,7 @@ that an area is complete.
 - One editorial route list: Tensleep Canyon, 12 routes across 12 normalized walls, sourced from the USFS Bighorn climbing inventory and checked 30 November 2026. This is a curated selection, not a complete Tensleep route inventory.
 - 778 named community places from OpenStreetMap: 385 crags, 35 areas and 358 boulders with names and coordinates. Unnamed elements are omitted; coverage varies by region. ODbL 1.0, checked 30 November 2026.
 - Moderated place contributions are CC0 1.0. They are pending until a moderator approves them; approved records keep their public source URL and review date.
+- Place source freshness is computed from the checked date: current within six months, re-check due at six to twelve months, stale after a year, unchecked when no date exists. Promotion to verified requires a separate official source.
 - The Tensleep place uses the official USFS Tensleep Project Area boundary. No Mountain Project content is used.
 - The 46-record OpenBeta crag/place pilot was removed on 30 November 2026.
 - Climb styles and custom climbs are personal record data, not sourced catalogue facts.

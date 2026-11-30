@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import { LISTS, PLACES } from "../data/catalogue";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
+import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
 
 export default function DataPage() {
   const peakListCount = LISTS.filter((list) => list.subject === "peak").length;
@@ -9,6 +10,14 @@ export default function DataPage() {
   const communityPlaces = PLACES.filter(
     (place) => place.coverage === "community",
   ).length;
+  const placeSources = PLACES.flatMap((place) => place.sources);
+  const freshness = placeSources.reduce<Record<Freshness, number>>(
+    (counts, source) => {
+      counts[freshnessFor(source.verifiedAt)] += 1;
+      return counts;
+    },
+    { current: 0, aging: 0, stale: 0, unknown: 0 },
+  );
 
   return (
     <div className="content-page">
@@ -242,6 +251,27 @@ export default function DataPage() {
               Open the places
             </Link>
           </div>
+        </section>
+
+        <section className="data-card">
+          <p className="eyebrow">Freshness</p>
+          <h2>{freshness.current} current place sources.</h2>
+          <p>
+            A checked date records the last time a person looked at the source;
+            it is not a permanent guarantee. Place sources older than six months
+            are marked “Re-check due”, and older than a year “Stale”. Nothing is
+            silently refreshed.
+          </p>
+          <dl className="peak-facts">
+            {(
+              ["current", "aging", "stale", "unknown"] as const
+            ).map((value) => (
+              <div key={value}>
+                <dt>{freshnessLabel(value)}</dt>
+                <dd>{freshness[value]}</dd>
+              </div>
+            ))}
+          </dl>
         </section>
 
         <section className="data-card">

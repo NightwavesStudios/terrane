@@ -254,13 +254,13 @@ This compares the supplied brief with what the repository actually contains, upd
 | Lists | Publisher, edition, version, rules, licence, region; versioned `ListStart` and immutable `ListCompletion` snapshots; peak and route subjects |
 | Activity record | `Trip` with `peaks: { slug, outcome }[]`, sourced `objectives: { slug, outcome }[]`, one `ClimbStyle`, optional private `customClimbs`, date precision, notes, source |
 | Server validation | Zod; unknown peak slugs, unknown route objectives and unknown lists are rejected; record JSON capped at 900,000 characters |
-| Places / objectives | Peak places and summit objectives; one verified Tensleep Canyon place with 12 sourced route objectives; 778 named community crags, areas and boulders from OpenStreetMap under ODbL; moderated CC0 place submissions. The 46-record OpenBeta place pilot remains removed |
-| Saved objectives / collections / goals | Private user lists of catalogue peaks and routes exist; publisher lists remain the only progress-bearing lists. Goals are not implemented |
+| Places / objectives | Peak places and summit objectives; one verified Tensleep Canyon place with 12 sourced route objectives; 778 named community crags, areas and boulders from OpenStreetMap under ODbL; moderated CC0 place submissions; freshness flags and moderator promotion with an official source. The 46-record OpenBeta place pilot remains removed |
+| Saved objectives / collections / goals | Private user lists of catalogue peaks and routes exist; publisher lists remain the only progress-bearing lists. Goals and reviewed public user lists are not implemented |
 | Photos | **None** — no upload, storage or display path |
 | Surfaces | `/`, `/catalogue`, `/peaks`, `/peaks/:slug`, `/places`, `/places/:slug`, `/moderation`, `/collections`, `/lists`, `/lists/:slug`, `/log`, `/progress`, `/import`, `/settings`, `/signin`, `/about/data` |
 | Navigation | Explore, Catalogue, Places, Lists, Progress; mobile keeps five destinations and adds Log; moderators reach the queue from Settings |
 | Accounts | WebAuthn passkeys, recovery key, D1-backed revisioned records; moderated CC0 place contributions |
-| Tests | **179** tests across **27** files (the baseline plus catalogue, route-list, place-layer, contribution, collection and wiring tests) |
+| Tests | **183** tests across **28** files (the baseline plus catalogue, route-list, place-layer, contribution, collection, freshness and wiring tests) |
 
 ### 2.2 Brief → build
 
@@ -270,7 +270,7 @@ This compares the supplied brief with what the repository actually contains, upd
 | Places, objectives and activities as three concepts | Peak places, one verified Tensleep place, 778 community OSM places and 12 route objectives exist. `Trip` attaches peaks and sourced route objectives. | More sourced places and non-peak lists. |
 | Multiple disciplines per place or objective | Tensleep routes carry sourced sport/trad tags; OSM places keep only explicitly tagged disciplines; trip style remains personal record data. | More objective-level discipline tags across areas. |
 | A curated catalogue with admission rules | 1,475 summit-list records, one 12-route editorial list and a named-only OSM place layer. | Reviewed non-peak lists under the same admission bar. |
-| Provenance: source, licence, verification date, confidence per imported record | Peak records keep source URLs; Tensleep and OSM places carry source URLs, licence and checked date; contributions need an https source and CC0. | Confidence review across future lists. |
+| Provenance: source, licence, verification date, confidence per imported record | Peak records keep source URLs; Tensleep and OSM places carry source URLs, licence and checked date; contributions need an https source and CC0; freshness flags surface aging records and promotion adds an official source. | Confidence review across future lists. |
 | Published, personal and custom collections; saved objectives; goals | The 23 peak lists, one route list and private user lists of catalogue objectives exist. Goals and public user lists are not implemented. | Goal types and reviewed public collections. |
 | One activity, multiple objectives | Trips hold peak slugs and sourced route objectives with outcomes. | Attachment of objectives from more lists. |
 | Photos in the record | No media path. | Upload, storage, privacy and display. |

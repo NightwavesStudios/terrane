@@ -26,6 +26,10 @@ function clone<T>(value: T): T {
 export class MemoryRepository implements Repository {
   private readonly users = new Map<string, Stored>();
   private readonly contributions = new Map<string, Contribution>();
+  private readonly promotions = new Map<
+    string,
+    { sourceUrl: string; reviewerId: string; promotedAt: string }
+  >();
 
   async getProfile(userId: string): Promise<Profile | null> {
     const stored = this.users.get(userId);
@@ -142,33 +146,8 @@ export class MemoryRepository implements Repository {
     return clone(contribution);
   }
 
-  async listApprovedPlaces(): Promise<ApprovedPlace[]> {
-    return [...this.contributions.values()]
-      .filter(
-        (contribution) =>
-          contribution.status === "approved" && contribution.kind === "place",
-      )
-      .sort((a, b) => a.name!.localeCompare(b.name!))
-      .map((contribution) => ({
-        slug: contribution.slug!,
-        name: contribution.name!,
-        region: contribution.region,
-        lat: contribution.lat!,
-        lon: contribution.lon!,
-        sourceUrl: contribution.sourceUrl,
-        notes: contribution.notes,
-        reviewedAt: contribution.reviewedAt,
-      }));
-  }
-
-  async getApprovedPlace(slug: string): Promise<ApprovedPlace | null> {
-    const contribution = [...this.contributions.values()].find(
-      (candidate) =>
-        candidate.status === "approved" &&
-        candidate.kind === "place" &&
-        candidate.slug === slug,
-    );
-    if (!contribution) return null;
+  private approvedPlace(contribution: Contribution): ApprovedPlace {
+    const promotion = this.promotions.get(contribution.slug!);
     return {
       slug: contribution.slug!,
       name: contribution.name!,
@@ -178,6 +157,49 @@ export class MemoryRepository implements Repository {
       sourceUrl: contribution.sourceUrl,
       notes: contribution.notes,
       reviewedAt: contribution.reviewedAt,
+      coverage: promotion ? "verified" : "community",
+      promotionSourceUrl: promotion?.sourceUrl,
+      verifiedAt: promotion?.promotedAt ?? contribution.reviewedAt,
     };
+  }
+
+  async listApprovedPlaces(): Promise<ApprovedPlace[]> {
+    return [...this.contributions.values()]
+      .filter(
+        (contribution) =>
+          contribution.status === "approved" && contribution.kind === "place",
+      )
+      .sort((a, b) => a.name!.localeCompare(b.name!))
+      .map((contribution) => this.approvedPlace(contribution));
+  }
+
+  async getApprovedPlace(slug: string): Promise<ApprovedPlace | null> {
+    const contribution = [...this.contributions.values()].find(
+      (candidate) =>
+        candidate.status === "approved" &&
+        candidate.kind === "place" &&
+        candidate.slug === slug,
+    );
+    return contribution ? this.approvedPlace(contribution) : null;
+  }
+
+  async promoteApprovedPlace(
+    slug: string,
+    reviewer: Profile,
+    sourceUrl: string,
+  ): Promise<ApprovedPlace | null> {
+    const contribution = [...this.contributions.values()].find(
+      (candidate) =>
+        candidate.status === "approved" &&
+        candidate.kind === "place" &&
+        candidate.slug === slug,
+    );
+    if (!contribution) return null;
+    this.promotions.set(slug, {
+      sourceUrl,
+      reviewerId: reviewer.id,
+      promotedAt: new Date().toISOString(),
+    });
+    return this.approvedPlace(contribution);
   }
 }
