@@ -140,21 +140,10 @@ export const PUBLICATION_STATUSES = [
 
 export type PublicationStatus = (typeof PUBLICATION_STATUSES)[number];
 
-/**
- * `human` requires a per-record review. `source_audit` accepts an official
- * register only with a named source owner, a published audit report and a
- * sampled review; it is not a claim of field verification.
- */
-export const PLACE_REVIEW_MODES = ["human", "source_audit"] as const;
-export type PlaceReviewMode = (typeof PLACE_REVIEW_MODES)[number];
-
 export interface PlacePublication {
   status: PublicationStatus;
   approvedBy?: string;
   approvedAt?: string;
-  reviewMode?: PlaceReviewMode;
-  auditReportId?: string;
-  sampleSize?: number;
   reason?: string;
 }
 

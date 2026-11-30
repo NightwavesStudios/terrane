@@ -12,7 +12,6 @@ interface NavItem {
 
 const items: NavItem[] = [
   { to: "/", label: "Explore", icon: "compass" },
-  { to: "/discover", label: "Discover", icon: "search" },
   { to: "/places", label: "Places", icon: "pin" },
   { to: "/lists", label: "Lists", icon: "list" },
   { to: "/collections", label: "Saved", icon: "star" },
@@ -34,6 +33,11 @@ export default function PrimaryNav() {
   const accountHref = profile ? "/settings" : "/signin?mode=signin";
   const onSignIn = pathname === "/signin";
   const onCaves = pathname === "/caves" || pathname.startsWith("/caves/");
+  const onPlacesSurface =
+    onCaves ||
+    pathname === "/catalogue" ||
+    pathname === "/peaks" ||
+    pathname.startsWith("/peaks/");
   const showLogCta = !/^\/(log|signin|lists\/|peaks\/|places\/|caves(?:\/|$))/.test(
     pathname,
   );
@@ -54,7 +58,7 @@ export default function PrimaryNav() {
               end={item.to === "/"}
               className={({ isActive }) =>
                 linkClass({
-                  isActive: isActive || (item.to === "/places" && onCaves),
+                  isActive: isActive || (item.to === "/places" && onPlacesSurface),
                 })
               }
             >
@@ -91,14 +95,10 @@ export default function PrimaryNav() {
           <Icon name="compass" size={20} />
           <span>Explore</span>
         </NavLink>
-        <NavLink to="/discover" className={linkClass}>
-          <Icon name="search" size={20} />
-          <span>Discover</span>
-        </NavLink>
         <NavLink
           to="/places"
           className={({ isActive }) =>
-            linkClass({ isActive: isActive || onCaves })
+            linkClass({ isActive: isActive || onPlacesSurface })
           }
         >
           <Icon name="pin" size={20} />

@@ -20,7 +20,6 @@ const apiListener = getRequestListener(api.fetch);
 const CATALOGUE_DIRS = [
   { route: "climbing-spots", directory: path.resolve("data/climbing-spots") },
   { route: "caves", directory: path.resolve("data/caves") },
-  { route: "experiences", directory: path.resolve("data/experiences") },
 ];
 
 /**

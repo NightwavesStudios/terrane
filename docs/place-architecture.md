@@ -154,12 +154,9 @@ new discovery record cannot be published without a named reviewer, a
 non-disputed verification level and at least one checked source. The validation
 is enforced by `validatePlace()` and `canTransitionPublication()`.
 
-Publication has two review modes. `human` (the default for community places)
-requires a named per-record reviewer and `humanReviewed: true`. `source_audit`
-is for a named official register: it requires a named source owner, a published
-audit report id and a sample of at least 25 records, and it does not claim
-per-record human review or field verification. The experience layer uses the
-same split; see [experience architecture](experience-architecture.md).
+Publication requires a named per-record reviewer and `humanReviewed: true`.
+The record must also carry a non-disputed verification level and at least one
+checked source.
 
 Existing catalogues keep their prior publication decisions during this phase;
 the cave audit separately applies its own evidence classification and

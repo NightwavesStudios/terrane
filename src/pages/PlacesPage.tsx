@@ -4,7 +4,7 @@ import ContributionForm from "../components/ContributionForm";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import SummitCatalogue from "../components/SummitCatalogue";
-import { PEAKS } from "../data/catalogue";
+import { LISTS, PEAKS } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
@@ -22,6 +22,10 @@ import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
 
 const PAGE_SIZE = 60;
+const PEAK_LIST_COUNT = LISTS.filter((list) => list.subject === "peak").length;
+const MAPPED_PEAKS = PEAKS.filter(
+  (peak) => typeof peak.lat === "number" && typeof peak.lon === "number",
+).length;
 type CatalogueTab = "spots" | "caves" | "summits";
 
 function count(value: number): string {
@@ -191,6 +195,7 @@ export default function PlacesPage({
   }
 
   const isCaves = tab === "caves";
+  const isSummits = tab === "summits";
 
   return (
     <div className="content-page">
@@ -201,6 +206,10 @@ export default function PlacesPage({
             <>
               Every mapped <span className="display-italic">cave.</span>
             </>
+          ) : isSummits ? (
+            <>
+              Every sourced <span className="display-italic">summit.</span>
+            </>
           ) : (
             <>
               Every climbing <span className="display-italic">place.</span>
@@ -210,7 +219,9 @@ export default function PlacesPage({
         description={
           isCaves
             ? `${count(CAVES_META.publishedSystems)} audited cave records holding ${count(CAVES_META.publishedCount)} published entrances across ${CAVES_META.publishedCountries} countries from OpenStreetMap. Audit labels are automated evidence triage, not a field check.`
-            : `${count(CLIMBING_SPOTS_META.count)} climbing spots across ${CLIMBING_SPOTS_META.countries} countries, with ${count(CLIMBING_SPOTS_META.mountainProjectLinked)} linked straight to Mountain Project, plus ${count(PEAKS.length)} sourced summits.`
+            : isSummits
+              ? `${count(PEAKS.length)} sourced summits across ${PEAK_LIST_COUNT} complete publisher lists, with per-list membership and progress. ${count(PEAKS.length - MAPPED_PEAKS)} have no coordinates and stay off the globe.`
+              : `${count(CLIMBING_SPOTS_META.count)} climbing spots across ${CLIMBING_SPOTS_META.countries} countries, with ${count(CLIMBING_SPOTS_META.mountainProjectLinked)} linked straight to Mountain Project, plus ${count(PEAKS.length)} sourced summits.`
         }
         aside={
           <div className="status-card">
@@ -222,6 +233,15 @@ export default function PlacesPage({
                   {count(CAVES_META.publishedCount)} published entrances ·{" "}
                   {CAVES_META.publishedCountries} countries ·{" "}
                   {CAVES_META.license}
+                </span>
+              </>
+            ) : isSummits ? (
+              <>
+                <strong>{count(PEAKS.length)} summits</strong>
+                <span>
+                  {count(MAPPED_PEAKS)} mapped on the globe ·{" "}
+                  {count(PEAKS.length - MAPPED_PEAKS)} without coordinates ·{" "}
+                  {PEAK_LIST_COUNT} peak lists
                 </span>
               </>
             ) : (

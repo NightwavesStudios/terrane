@@ -9,7 +9,7 @@ export default function NotFoundPage() {
         icon="compass"
         eyebrow="404 / Off the map"
         title="That trail isn't on the map."
-        description="The page you asked for does not exist in this foundation."
+        description="The page you asked for does not exist."
       >
         <Link to="/" className="text-link">
           Return to Explore <Icon name="arrow" size={16} />

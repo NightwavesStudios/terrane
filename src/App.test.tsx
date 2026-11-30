@@ -74,7 +74,8 @@ describe("App", () => {
     expect(home).not.toContain("/crags");
 
     const catalogue = renderAt("/catalogue");
-    expect(catalogue).toContain("Every climbing");
+    expect(catalogue).toContain("Every sourced");
+    expect(catalogue).toContain("1,475 sourced summits");
     expect(catalogue).toContain("Summits");
     expect(catalogue).toContain("Climbing spots");
     expect(catalogue).not.toContain("Rumney");
@@ -126,7 +127,9 @@ describe("App", () => {
       expect(html, list.id).toContain(`All ${list.objectives.length} ${unit}`);
       if (list.subject === "route") {
         expect(html, list.id).toContain(list.objectives[0].name);
-        expect(html, list.id).toContain(`/discover/route/${list.objectives[0].slug}`);
+        expect(html, list.id).toContain(
+          `/places/${list.objectives[0].placeSlug}`,
+        );
       } else {
         expect(html, list.id).toContain(`/peaks/${list.peaks[0].slug}`);
       }
@@ -152,7 +155,7 @@ describe("App", () => {
     expect(listHtml).toContain("All 12 routes");
     expect(listHtml).toContain("Testify");
     expect(listHtml).toContain("5.10c");
-    expect(listHtml).toContain("/discover/route/tensleep-canyon--rage-rocks-testify");
+    expect(listHtml).toContain("/places/tensleep-canyon");
     expect(listHtml).toContain("USFS Bighorn climbing inventory");
 
     const placeHtml = renderAt("/places/tensleep-canyon");
@@ -160,17 +163,6 @@ describe("App", () => {
     expect(placeHtml).toContain("Verified place");
     expect(placeHtml).toContain("Tensleep Project Area boundary");
     expect(placeHtml).toContain("Tensleep Canyon: Editor");
-  });
-
-  it("renders a route objective detail page from its discovery link", () => {
-    const html = renderAt(
-      "/discover/route/tensleep-canyon--hitch-hikers-guide-black-dog",
-    );
-
-    expect(html).toContain("Black Dog.");
-    expect(html).toContain("5.10c on Hitch Hikers Guide.");
-    expect(html).toContain('href="/places/tensleep-canyon"');
-    expect(html).toContain("USFS Bighorn climbing inventory");
   });
 
   it("renders the local-record surface and all list sources", () => {

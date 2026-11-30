@@ -3,15 +3,13 @@
 A quiet record of climbing: a blue-hour globe, 52,627 climbing spots linked to
 Mountain Project where the open index has an id, 42,920 audited cave entrances
 in 41,585 published cave records from a 72,892-entrance source snapshot,
-3,755 published experiences promoted from those places, twenty-three complete
-peak lists, one sourced editorial route list, a private climbing journal, a
-passport of marks and a portable archive. The globe is the way in; the record
-is still the through-line.
+twenty-three complete peak lists, one sourced editorial route list, a private
+climbing journal, a passport of marks and a portable archive. The globe is the
+way in; the record is still the through-line.
 
 ## Sections
 
-- **Explore** — the interactive globe, Discover search and the combined catalogue. Mountains, crags and caves each have their own layer toggle, so the globe can be read one subject at a time. Clicking a summit, climbing spot or cave flies the camera to it and opens a preview with a link to its page; the peak label still opens the summit page directly. A browser location control drops a "You" marker with its accuracy circle on the globe and shows straight-line distances on spot, cave and peak pages, catalogue rows, Discover results and summit tables. Once a location fix exists, Discover's Near me toggle lists the closest crags and peaks and sorts search results by distance; it is session-only and never uploaded. The home globe also carries a compact discovery panel with source-checked experiences; it asks for location only to order them by straight-line distance. A save control on spot, cave, place and peak pages adds the location to a private list, creating "Want to go" on the first save.
-- **Discover** — `/discover` is the experience-first index: what to go and do, separated from the supporting place catalogue. It publishes 3,755 records promoted from existing data: 1,461 summit objectives, 987 root climbing destinations (areas, crags and boulder areas), 1,295 cave visits and 12 Tensleep route objectives. A nested crag stays a component of its parent area; a mapped entrance without destination evidence stays geography. Filters are by activity, and distance bands (near, local, day, worth the trip) use straight-line kilometres, not drive time. Every published card passed the source-audit gate; no popularity, rating or field-verification signal is used. [Experience architecture](docs/experience-architecture.md).
+- **Explore** — the interactive globe, Discover search and the combined catalogue. Mountains, crags and caves each have their own layer toggle, so the globe can be read one subject at a time. Clicking a summit, climbing spot or cave flies the camera to it and opens a preview with a link to its page; the peak label still opens the summit page directly. A browser location control drops a "You" marker with its accuracy circle on the globe and shows straight-line distances on spot, cave and peak pages, catalogue rows, Discover results and summit tables. Once a location fix exists, Discover's Near me toggle lists the closest crags and peaks and sorts search results by distance; it is session-only and never uploaded. A save control on spot, cave, place and peak pages adds the location to a private list, creating "Want to go" on the first save.
 - **Catalogue / Places** — one surface with three tabs. **Climbing spots** holds 52,627 locations from OpenBeta's worldwide index, 38,701 of them directly linked to their Mountain Project area, and 47,465 carry OpenBeta's discipline totals so a row says Trad, Sport, Boulder, Ice, Mixed, Alpine, Aid or Top rope instead of a generic climbing label; the spots are also zoom-tiered clustered layers on the globe and searchable in Discover; browsing starts at the 1,044 published roots, a spot page has country-to-crag breadcrumbs and its direct sub-areas, and search still checks every leaf record. [Hierarchy notes](docs/climbing-hierarchy.md). **Caves** holds 41,585 audited cave records built from 42,920 published OpenStreetMap entrances across 176 countries; the full source snapshot is 72,892 entrances in 214 countries, and the audit suppresses unnamed, generic, non-cave, no-stable-id, uncertain-grouping, co-located and sensitive records while retaining their evidence. A cave page lists its mapped entrances, its audit label and the website, operator, opening hours, phone, address and wheelchair tags the source publishes; the caves are an optional clustered globe layer searchable in Discover. [Audit notes](docs/cave-audit.md). **Summits** holds 1,475 sourced summit objectives with search, list filters, sorting and detail pages. A spot page is a location, not a route inventory. Signed-in climbers can submit a sourced place under CC0; a moderator reviews it before publication. Source dates are shown and flagged when they age, and a moderator can promote an approved community place only by adding an official source.
 - **Lists** — the NH 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46, Catskill 3500, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams, each with explicit start, rules, edition and progress. The Tensleep Canyon editorial route list adds twelve USFS-sourced routes across twelve walls. Five Terrane discovery collections cover sport climbing, bouldering, trad, ice and mixed, and show caves; they are shortlists for browsing, not progress lists.
 - **Saved** — private lists of catalogue peaks and routes plus saved climbing spots, caves and places, synced with the account; they never change publisher-list progress. A signed-in climber creates and edits them at `/collections`, which is the Saved tab.
@@ -137,15 +135,9 @@ npx tsc -b
 npm run build
 npm run sync:spots
 npm run sync:caves
-npm run build:experiences
 npm run discover:mountains
 node scripts/check-data-freshness.mjs
 ```
-
-`npm run build:experiences` regenerates `data/experiences/0.json`, the audit
-report and `src/data/experiencesMeta.ts` from the existing place records without
-network access. It validates every promoted record against the experience
-publication gate before writing the index.
 
 `npm run sync:spots` refreshes `data/climbing-spots` from OpenBeta; the daily
 GitHub workflow runs it, validates the rebuilt catalogue with the full test
@@ -170,7 +162,6 @@ its chunk size.
 
 ## Documentation
 
-- [Experience architecture](docs/experience-architecture.md) — the Place → Experience → Itinerary layers, promotion rules, publication gate and discovery ranking.
 - [Product direction](docs/product-direction.md) — current direction, gap against the shipped build and the ordered rebuild plan.
 - [Product plan](docs/product-plan.md) — phase record of the shipped list-and-record build, its goals, gates and decisions.
 - [Runbook](docs/runbook.md) — deployment, storage, account recovery, data changes and verification.

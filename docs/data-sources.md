@@ -417,34 +417,6 @@ adds it to `/places`; rejection publishes nothing. No exact location is accepted
 for a sensitive site, and a contribution never becomes a route list or a claim
 that an area is complete.
 
-## Experience promotion (derived index)
-
-The experience index is not another source and adds no import. It is a
-deterministic projection of the climbing, peak, cave and Tensleep route records
-above, built by `npm run build:experiences`:
-
-| Source records | Promoted experiences | Supporting or unqualified | Rule |
-|---|---:|---:|---|
-| 52,627 climbing spots | 987 | 51,640 | Root area with style or child evidence; root crag or boulder area. Nested records stay components of their parent. Test-area records are rejected. |
-| 1,475 list peaks | 1,461 | 14 | Coordinate present. The approach is not claimed. |
-| 71,219 cave source records | 1,295 | 69,924 | Audit code 0 and at least one visitor-facing signal. |
-| 12 Tensleep routes | 12 | 0 | Named route at a published wall; the line is not invented. |
-| **125,333** | **3,755** | **121,578** | |
-
-The build writes `data/experiences/0.json`, a compact discovery index, and
-`data/experience-audit-report.json`, which records the per-source closure,
-reasons, type and activity counts and a 30-record sample. It builds a full
-`Experience` for every promoted record and calls `validateExperience()` before
-writing anything. A failure stops the build. All generated records are in
-`source_audit` review mode: named source owner, published audit report,
-25-record sample, no per-record human review and no field-verification claim.
-
-The index adds no facts. Summit country is `Unknown` where the source has no
-country; cave records use the source country; route points use the Tensleep
-place coordinate. Geometry, entrances and full source fields remain on the
-canonical place page. See
-[experience architecture](experience-architecture.md).
-
 ## Freshness and promotion
 
 Every place source carries a checked date when one is known. The UI marks a

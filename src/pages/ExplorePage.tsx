@@ -9,7 +9,6 @@ import {
 } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import Discover from "../components/Discover";
-import DiscoveryPanel from "../components/DiscoveryPanel";
 import Icon from "../components/Icon";
 import { LISTS, PEAKS, getPeak, peakListLabel } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
@@ -237,8 +236,6 @@ export default function ExplorePage() {
           </span>
         </button>
       </div>
-
-      {!selected && !focus ? <DiscoveryPanel /> : null}
 
       <div
         className="explore-meta"

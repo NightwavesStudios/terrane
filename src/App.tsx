@@ -3,7 +3,6 @@ import AppShell from "./components/AppShell";
 import CaveDetailPage from "./pages/CaveDetailPage";
 import CollectionsPage from "./pages/CollectionsPage";
 import DataPage from "./pages/DataPage";
-import DiscoverPage from "./pages/DiscoverPage";
 import ExplorePage from "./pages/ExplorePage";
 import ImportPage from "./pages/ImportPage";
 import ListDetailPage from "./pages/ListDetailPage";
@@ -15,7 +14,6 @@ import PeakDetailPage from "./pages/PeakDetailPage";
 import PlaceDetailPage from "./pages/PlaceDetailPage";
 import PlacesPage from "./pages/PlacesPage";
 import ProgressPage from "./pages/ProgressPage";
-import RouteDetailPage from "./pages/RouteDetailPage";
 import SettingsPage from "./pages/SettingsPage";
 import SignInPage from "./pages/SignInPage";
 import { LocationProvider } from "./state/LocationContext";
@@ -28,8 +26,6 @@ export function AppRoutes() {
         <Routes>
         <Route element={<AppShell />}>
           <Route index element={<ExplorePage />} />
-          <Route path="discover" element={<DiscoverPage />} />
-          <Route path="discover/route/:slug" element={<RouteDetailPage />} />
           {/* One catalogue surface. The old peak entry points open its summit tab. */}
           <Route path="catalogue" element={<PlacesPage initialTab="summits" />} />
           <Route path="peaks" element={<PlacesPage initialTab="summits" />} />

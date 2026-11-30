@@ -260,36 +260,12 @@ export function validatePlace(place: PlaceEntity): PlaceValidationIssue[] {
   }
 
   if (place.publication.status === "published") {
-    const reviewMode = place.publication.reviewMode ?? "human";
-    if (reviewMode === "human" && !place.verification.humanReviewed) {
+    if (!place.verification.humanReviewed) {
       issues.push({
         code: "publication_requires_review",
         field: "verification.humanReviewed",
         message: "A new discovery record cannot be published without human review.",
       });
-    }
-    if (reviewMode === "source_audit") {
-      if (!place.publication.approvedBy?.trim()) {
-        issues.push({
-          code: "publication_requires_source_owner",
-          field: "publication.approvedBy",
-          message: "A source-audited publication needs a named source owner.",
-        });
-      }
-      if (!place.publication.auditReportId?.trim()) {
-        issues.push({
-          code: "publication_requires_audit_report",
-          field: "publication.auditReportId",
-          message: "A source-audited publication needs a published audit report id.",
-        });
-      }
-      if ((place.publication.sampleSize ?? 0) < 25) {
-        issues.push({
-          code: "publication_requires_sample",
-          field: "publication.sampleSize",
-          message: "A source-audited publication needs at least a 25-record sample.",
-        });
-      }
     }
     if (
       place.verification.level === "unverified" ||
