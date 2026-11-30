@@ -20,9 +20,9 @@ import { createServer } from "vite";
 const QUERY = `SELECT ?item ?itemLabel ?coord
   (MAX(?promM) AS ?prom)
   (MAX(?elevM) AS ?elev)
-  (SAMPLE(?countryLabel) AS ?country)
-  (SAMPLE(?countryCode) AS ?cc)
-  (SAMPLE(?article) AS ?article)
+  (MIN(?countryLabel) AS ?country)
+  (MIN(?countryCode) AS ?cc)
+  (MIN(STR(?article)) AS ?article)
 WHERE {
   ?item wdt:P31/wdt:P279* wd:Q8502 ; wdt:P625 ?coord .
   ?item p:P2660 ?promStmt .

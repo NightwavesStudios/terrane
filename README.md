@@ -112,7 +112,7 @@ opening hours, phone, address and wheelchair data where the source records them.
 The layer is a cave index, not a cave survey or access guide: it carries no
 length, depth, difficulty, access status or safety claim, and an entrance on the
 map is not permission to enter. The separate mountain discovery pass stages 350
-Wikidata-derived candidates across 121 countries for human review and publishes
+Wikidata-derived candidates across 120 countries for human review and publishes
 **0**; they are not part of the public summit catalogue, search or globe. See
 [mountain discovery](docs/mountain-discovery.md). Rock, bouldering, ice and mixed,
 scrambling and cave trips remain disciplines of an objective, not separate route
@@ -168,3 +168,4 @@ its chunk size.
 - [Runbook](docs/runbook.md) — deployment, storage, account recovery, data changes and verification.
 - [Data sources](docs/data-sources.md) — list provenance, licences and CSV format.
 - [Mountain discovery](docs/mountain-discovery.md) — Wikidata source assessment, qualification rules and the private review queue.
+- [Future discipline ingestion](docs/discipline-ingestion.md) — source, admission and pilot contracts for future climbing disciplines; no records imported.

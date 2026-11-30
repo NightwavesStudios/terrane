@@ -181,8 +181,10 @@ These are contracts for a later import, not imports:
    stale facts and re-verification.
 
 No camping, trail, scrambling, natural-landmark or water source is approved by
-this document. The next phase builds the staging and review machinery; it does
-not fill it with unreviewed POIs.
+this document. The staging and review machinery now exists; it does not fill
+itself with unreviewed POIs. Future discipline imports must also meet the
+source, admission and pilot contracts in
+[discipline-ingestion.md](discipline-ingestion.md).
 
 ## Relationship to existing data
 

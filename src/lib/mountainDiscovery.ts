@@ -130,6 +130,51 @@ function validCoordinate(lat: number, lon: number): boolean {
   );
 }
 
+/**
+ * Deterministic choice between repeated rows for one QID. Prefer a record
+ * whose coordinate can be used, then the stronger claim, then the lower
+ * coordinate and lexical country/article. Without the final tie-break a
+ * SPARQL result order could select a different border country or coordinate on
+ * each run.
+ */
+function strongerRecord(
+  record: MountainRecord,
+  previous: MountainRecord,
+): boolean {
+  const recordHasCoordinate = validCoordinate(record.lat, record.lon);
+  const previousHasCoordinate = validCoordinate(previous.lat, previous.lon);
+  if (recordHasCoordinate !== previousHasCoordinate) return recordHasCoordinate;
+  const recordProminence = Number.isFinite(record.prominenceM)
+    ? record.prominenceM
+    : -Infinity;
+  const previousProminence = Number.isFinite(previous.prominenceM)
+    ? previous.prominenceM
+    : -Infinity;
+  if (recordProminence !== previousProminence) {
+    return recordProminence > previousProminence;
+  }
+  const recordElevation = Number.isFinite(record.elevationM)
+    ? record.elevationM
+    : -Infinity;
+  const previousElevation = Number.isFinite(previous.elevationM)
+    ? previous.elevationM
+    : -Infinity;
+  if (recordElevation !== previousElevation) {
+    return recordElevation > previousElevation;
+  }
+  if (Boolean(record.article) !== Boolean(previous.article)) {
+    return Boolean(record.article);
+  }
+  const key = (entry: MountainRecord) =>
+    [
+      entry.lat.toFixed(7),
+      entry.lon.toFixed(7),
+      entry.country,
+      entry.article ?? "",
+    ].join("|");
+  return key(record) < key(previous);
+}
+
 /** Ranking aid only. It is not a publication decision. */
 export function mountainSignificance(candidate: MountainRecord): number {
   return (
@@ -312,15 +357,7 @@ export function qualifyMountainRecords(
       continue;
     }
     rejected.duplicateQid += 1;
-    if (
-      record.prominenceM > previous.prominenceM ||
-      (record.prominenceM === previous.prominenceM &&
-        record.elevationM > previous.elevationM) ||
-      (record.prominenceM === previous.prominenceM &&
-        record.elevationM === previous.elevationM &&
-        Boolean(record.article) &&
-        !previous.article)
-    ) {
+    if (strongerRecord(record, previous)) {
       byQid.set(record.qid, record);
     }
   }

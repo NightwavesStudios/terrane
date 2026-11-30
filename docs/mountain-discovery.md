@@ -19,11 +19,11 @@ prominence of at least 1,000 m:
 | Records after physical-identity dedupe | 1,491 |
 | Existing peak identities excluded | 78 |
 | Candidates in the review shortlist | 350 |
-| Countries represented in the shortlist | 121 |
+| Countries represented in the shortlist | 120 |
 | Published candidates | **0** |
 
-The shortlist has 281 high-priority and 69 medium-priority candidates. The
-highest-ranked examples are Pico Cristóbal Colón (Colombia), Namcha Barwa
+The shortlist has 280 high-priority, 69 medium-priority and one low-priority
+candidate. The highest-ranked examples are Pico Cristóbal Colón (Colombia), Namcha Barwa
 (China), Jengish Chokusu (Kyrgyzstan), Terich Mir (Pakistan) and Chimborazo
 (Ecuador). These are discovery leads, not verified destination records.
 
@@ -103,8 +103,13 @@ peak identity is never rewritten.
 
 Remaining candidates are deduplicated by normalized name, country and a 0.02°
 (roughly 2 km) coordinate bucket. The strongest record is kept and the merged
-QIDs are retained on the record. The qualification pass also collapses repeated rows for one QID, keeping the
-strongest prominence/elevation claim.
+QIDs are retained on the record. The qualification pass also collapses repeated
+rows for one QID, keeping the strongest prominence/elevation claim. Equal claims
+are tie-broken deterministically by coordinate and then lexical country/article,
+so a SPARQL result order cannot silently change the output. The query uses
+`MIN`, not `SAMPLE`, for the country and article aggregates; border countries
+are therefore selected by a stable lexical rule, not by whichever row arrived
+first.
 
 ## Shortlist selection
 
@@ -146,8 +151,10 @@ npm run discover:mountains
 node scripts/discover-mountains.mjs --input /path/to/wikidata-mountains.json
 ```
 
-The live query took about 56 seconds on 30 November 2026 and is bounded to 3,000
-rows. It uses a descriptive User-Agent and retries transient failures. The
+The live query took 22 seconds in the final 30 November 2026 pass (a cached
+repeat took under 2 seconds) and is bounded to 3,000 rows. Two consecutive live
+runs produced identical output hashes. It uses a descriptive User-Agent and
+retries transient failures. The
 script reads the existing peak catalogue through Vite's SSR loader so the
 published identities are the same ones the app uses; it does not maintain a
 second copy.
@@ -162,9 +169,9 @@ second copy.
 - A Wikipedia article is not independent confirmation when it shares the same
   Wikidata item lineage. The candidate checks report this as one independent
   source, not two.
-- Country is taken from one `P17` statement; border summits can be assigned one
-  country only. Antarctica is excluded because the model requires a country and
-  these items have no country statement.
+- Country is taken from a deterministic lexical choice among `P17` statements;
+  border summits can be assigned one country only. Antarctica is excluded
+  because the model requires a country and these items have no country statement.
 - No access, closure, protection, cultural sensitivity or landowner check was
   made.
 - No candidate was published. The 350 rows are a review queue, not public

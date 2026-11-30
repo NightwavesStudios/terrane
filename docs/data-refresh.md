@@ -109,6 +109,7 @@ Review them at least quarterly and whenever a publisher announces an edition:
 npm run sync:spots             # OpenBeta
 npm run sync:caves             # Cave World Map / OpenStreetMap + audit codes
 npm run audit:caves            # Re-audit the existing shards without fetching
+npm run discover:mountains     # Private Wikidata mountain review queue; publishes nothing
 node scripts/check-data-freshness.mjs
 npm test
 ```

@@ -118,6 +118,19 @@ describe("mountain discovery", () => {
     expect(result.rejected.duplicateQid).toBe(1);
   });
 
+  it("breaks equal QID facts deterministically instead of taking result order", () => {
+    const result = qualifyMountainRecords(
+      [
+        record({ qid: "Q1", lat: 46.6, lon: 8.6 }),
+        record({ qid: "Q1", lat: 46.4, lon: 8.4 }),
+      ],
+      [],
+    );
+    expect(result.qualified).toHaveLength(1);
+    expect(result.qualified[0]?.lat).toBe(46.4);
+    expect(result.qualified[0]?.lon).toBe(8.4);
+  });
+
   it("rejects an existing canonical identity", () => {
     const existing = peak({
       slug: "existing-peak",

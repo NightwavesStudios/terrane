@@ -215,7 +215,7 @@ All 14 members are present. Everest and K2 reuse their existing catalogue record
 This is deliberately not a new public peak list. The query is bounded to
 mountains with a recorded prominence of at least 1,000 m and a valid coordinate,
 elevation and country. It returned 1,797 rows, 1,491 records passed qualification
-and 78 existing peak identities were excluded. A 350-record shortlist across 121
+and 78 existing peak identities were excluded. A 350-record shortlist across 120
 countries is written to `data/mountain-candidates.json` for human review; **zero
 candidates were published**. The candidate pipeline remains the only publication
 path and requires a named moderator to approve and then publish in two actions.
@@ -225,7 +225,9 @@ prominence/elevation pairs, and matches existing identities by canonical slug,
 name distance and proximity. Wikidata is a discovery index, not a survey: its
 prominence and elevation can be unsourced, stale or incomplete. Antarctica items
 without a country statement are currently outside the qualification rule. See
-[mountain discovery](mountain-discovery.md) for the full rules and limitations.
+[mountain discovery](mountain-discovery.md) for the full rules and limitations, and
+[future discipline ingestion](discipline-ingestion.md) for the source and
+admission contracts that apply before any further climbing catalogue is added.
 
 ## Non-peak disciplines
 
