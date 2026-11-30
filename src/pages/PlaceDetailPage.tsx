@@ -5,16 +5,18 @@ import Icon from "../components/Icon";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
 import SaveButton from "../components/SaveButton";
+import SpotBreadcrumbs from "../components/SpotBreadcrumbs";
 import { getListsForPlace, getPlace, listShortName } from "../data/catalogue";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { fetchApprovedPlace } from "../lib/api";
 import {
   climbingSpotKeyFromSlug,
   loadClimbingSpot,
-  loadClimbingSpotByKey,
   loadClimbingSpotChildren,
+  loadClimbingSpotTrail,
   spotDisciplineDetail,
   spotDisciplineSummary,
+  spotRoleLabel,
   type ClimbingSpot,
 } from "../lib/climbingSpots";
 import { disciplineLabel } from "../lib/disciplines";
@@ -230,7 +232,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
       : "Not recorded";
   const kindLabel = SPOT_KIND_LABELS[spot.kind];
   const [family, setFamily] = useState<{
-    parent: ClimbingSpot | null;
+    trail: ClimbingSpot[];
     children: ClimbingSpot[];
   } | null>(null);
 
@@ -238,32 +240,49 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
     let cancelled = false;
     setFamily(null);
     Promise.all([
-      spot.parentKey
-        ? loadClimbingSpotByKey(spot.parentKey)
-        : Promise.resolve(undefined),
+      loadClimbingSpotTrail(spot),
       loadClimbingSpotChildren(spot),
     ])
-      .then(([parent, children]) => {
-        if (!cancelled) setFamily({ parent: parent ?? null, children });
+      .then(([trail, children]) => {
+        if (!cancelled) setFamily({ trail, children });
       })
       .catch(() => {
-        if (!cancelled) setFamily({ parent: null, children: [] });
+        if (!cancelled) setFamily({ trail: [], children: [] });
       });
     return () => {
       cancelled = true;
     };
   }, [spot]);
 
+  const orderedChildren = family
+    ? [...family.children].sort((left, right) => {
+        const order = { area: 0, crag: 1, boulder_area: 2 } as const;
+        return (
+          order[left.kind] - order[right.kind] ||
+          left.name.localeCompare(right.name)
+        );
+      })
+    : [];
+  const childrenByKind = family?.children.reduce(
+    (counts, child) => {
+      counts[child.kind] += 1;
+      return counts;
+    },
+    { area: 0, crag: 0, boulder_area: 0 },
+  );
+
   return (
     <div className="content-page content-page--detail">
-      <Link to="/places" className="back-link">
-        <Icon name="arrow" size={15} /> Back to places
+      <Link to="/places?tab=spots" className="back-link">
+        <Icon name="arrow" size={15} /> Back to climbing places
       </Link>
+
+      {family ? <SpotBreadcrumbs spot={spot} trail={family.trail} /> : null}
 
       <PageHeader
         eyebrow={`Places / ${kindLabel}`}
         title={<>{spot.name}.</>}
-        description={`${spot.region ? `${spot.region}, ` : ""}${spot.country}. A climbing location in the OpenBeta index.`}
+        description={`${spot.region ? `${spot.region}, ` : ""}${spot.country}. A climbing location in the OpenBeta hierarchy.`}
         actions={
           <SaveButton
             target={{ kind: "spot", slug: spot.slug, name: spot.name }}
@@ -284,19 +303,6 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
 
       <NearYou lat={spot.lat} lon={spot.lon} />
 
-      {family?.parent ? (
-        <p className="detail-copy spot-parent">
-          Part of{" "}
-          <Link
-            to={`/places/${family.parent.slug}`}
-            className="text-link"
-          >
-            {family.parent.name}
-          </Link>
-          .
-        </p>
-      ) : null}
-
       <section className="data-card" aria-labelledby="spot-facts-title">
         <p className="eyebrow">Location</p>
         <h2 id="spot-facts-title">Where it is.</h2>
@@ -312,6 +318,14 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           <div>
             <dt>Type</dt>
             <dd>{kindLabel[0].toUpperCase() + kindLabel.slice(1)}</dd>
+          </div>
+          <div>
+            <dt>Hierarchy</dt>
+            <dd>
+              {family
+                ? spotRoleLabel(spot, { children: family.children.length })
+                : "Reading the source hierarchy"}
+            </dd>
           </div>
           <div>
             <dt>Disciplines</dt>
@@ -359,19 +373,46 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           {family === null
             ? "Reading sub-areas."
             : family.children.length
-              ? `${family.children.length} ${
-                  family.children.length === 1 ? "sub-area" : "sub-areas"
-                }.`
+              ? `${family.children.length} direct ${
+                  family.children.length === 1 ? "record" : "records"
+                } in the source hierarchy.`
               : "No sub-areas recorded."}
         </h2>
         <p>
-          Sub-areas keep their own place page and stay in the same catalogue
-          search; only top-level spots appear on the globe. This open index may
-          not list every wall, sector or boulder group at this spot.
+          These are the records OpenBeta declares directly beneath this spot.
+          Each keeps its own page and stays in the same catalogue search. The
+          globe adds areas at regional zooms and leaf crags at a local zoom; it
+          never invents a level that the source does not publish.
         </p>
-        {family === null ? null : family.children.length ? (
+        {childrenByKind ? (
+          <p className="spot-child-counts">
+            {childrenByKind.area
+              ? `${childrenByKind.area} ${
+                  childrenByKind.area === 1 ? "area" : "areas"
+                }`
+              : ""}
+            {childrenByKind.area &&
+            (childrenByKind.crag || childrenByKind.boulder_area)
+              ? " · "
+              : ""}
+            {childrenByKind.crag
+              ? `${childrenByKind.crag} ${
+                  childrenByKind.crag === 1 ? "crag" : "crags"
+                }`
+              : ""}
+            {childrenByKind.crag && childrenByKind.boulder_area ? " · " : ""}
+            {childrenByKind.boulder_area
+              ? `${childrenByKind.boulder_area} ${
+                  childrenByKind.boulder_area === 1
+                    ? "bouldering area"
+                    : "bouldering areas"
+                }`
+              : ""}
+          </p>
+        ) : null}
+        {family === null ? null : orderedChildren.length ? (
           <div className="spot-children">
-            {family.children.map((child) => (
+            {orderedChildren.map((child) => (
               <Link
                 to={`/places/${child.slug}`}
                 className="spot-child"
@@ -379,7 +420,10 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
               >
                 <div>
                   <p className="eyebrow">
-                    {SPOT_KIND_LABELS[child.kind]} · {child.country}
+                    {spotRoleLabel(child, {
+                      children: child.childBuckets.length,
+                    })}{" "}
+                    · {child.country}
                   </p>
                   <h2>{child.name}</h2>
                   <p>
@@ -390,7 +434,13 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
                   </p>
                 </div>
                 <span className="spot-child__meta">
-                  {child.mountainProjectId ? "MP linked" : "OpenBeta only"}
+                  {child.childBuckets.length
+                    ? `${child.childBuckets.length} child shard${
+                        child.childBuckets.length === 1 ? "" : "s"
+                      }`
+                    : child.mountainProjectId
+                      ? "MP linked"
+                      : "OpenBeta only"}
                   <br />
                   <small>
                     {child.lat !== null && child.lon !== null
@@ -408,6 +458,16 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
             evidence that none exist.
           </p>
         )}
+        <p className="page-footnote">
+          The discipline counts above are OpenBeta&apos;s aggregate for this
+          record. Where OpenBeta rolls climbs up from descendant areas, the
+          total includes those descendants; it is not a route count for this
+          exact wall.{" "}
+          <Link to="/places?tab=spots" className="text-link">
+            Browse top-level climbing areas
+          </Link>
+          .
+        </p>
       </section>
 
       <section className="data-card" aria-labelledby="spot-source-title">

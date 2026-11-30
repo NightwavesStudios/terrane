@@ -20,7 +20,8 @@ describe("App", () => {
     expect(html).toContain("Explore");
     expect(html).toContain("Places");
     expect(html).toContain("Lists");
-    expect(html).toContain("Progress");
+    expect(html).toContain("Saved");
+    expect(html).not.toContain('href="/progress"');
     expect(html).toContain("1475 unique peaks across 23 complete peak lists");
     expect(html).not.toContain('href="/crags"');
     expect(html).toContain('href="/places"');
@@ -31,6 +32,16 @@ describe("App", () => {
     expect(html).toContain("Mount Marcy");
     expect(html).toContain("K2");
     expect(html).toContain("Mont Blanc");
+  });
+
+  it("offers cross-discipline collections above the publisher lists", () => {
+    const html = renderAt("/lists");
+
+    expect(html).toContain("More than peak bagging.");
+    expect(html).toContain("Sport crags to start with");
+    expect(html).toContain("Show caves to start with");
+    expect(html).toContain('href="/places/kalymnos-obefcc68afad61"');
+    expect(html).toContain('href="/caves/postojna-cave-n6618776334"');
   });
 
   it("serves peak pages and list memberships from the generalised catalogue", () => {

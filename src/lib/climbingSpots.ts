@@ -10,6 +10,12 @@ import { slugify } from "./slugify";
  */
 export type ClimbingSpotKind = "area" | "crag" | "boulder_area";
 
+export const SPOT_KIND_LABELS: Record<ClimbingSpotKind, string> = {
+  area: "Area",
+  crag: "Crag",
+  boulder_area: "Bouldering area",
+};
+
 /** The styles OpenBeta aggregates from the climbs recorded under an area. */
 export const SPOT_DISCIPLINE_LABELS = {
   trad: "Trad",
@@ -267,6 +273,148 @@ export function spotDisciplineDetail(spot: ClimbingSpot): string {
         `${SPOT_DISCIPLINE_LABELS[discipline.id]} ${discipline.count.toLocaleString("en-US")}`,
     )
     .join(" · ");
+}
+
+export interface SpotHierarchyStats {
+  /** Direct children in the published OpenBeta hierarchy. */
+  children: number;
+  /** Every published descendant, at any depth. */
+  descendants: number;
+  /** Steps from the published root. A root is depth 0. */
+  depth: number;
+}
+
+/**
+ * Count the published hierarchy without inventing missing levels.
+ *
+ * OpenBeta is a parent/child graph with no country or state records. Depth is
+ * measured from the top record it actually publishes, not from an assumed
+ * administrative level. Cycles are treated as a broken edge rather than
+ * followed.
+ */
+export function buildSpotHierarchyStats(
+  spots: ClimbingSpot[],
+): Map<string, SpotHierarchyStats> {
+  const byKey = new Map(spots.map((spot) => [spot.key, spot]));
+  const children = new Map<string, string[]>();
+  for (const spot of spots) {
+    if (!spot.parentKey) continue;
+    const siblings = children.get(spot.parentKey);
+    if (siblings) siblings.push(spot.key);
+    else children.set(spot.parentKey, [spot.key]);
+  }
+
+  const depths = new Map<string, number>();
+  function depthOf(key: string, visiting: Set<string>): number {
+    const cached = depths.get(key);
+    if (cached !== undefined) return cached;
+    const spot = byKey.get(key);
+    if (!spot?.parentKey || !byKey.has(spot.parentKey) || visiting.has(key)) {
+      depths.set(key, 0);
+      return 0;
+    }
+    visiting.add(key);
+    const depth = 1 + depthOf(spot.parentKey, visiting);
+    visiting.delete(key);
+    depths.set(key, depth);
+    return depth;
+  }
+
+  const descendants = new Map<string, number>();
+  function countDescendants(key: string, visiting: Set<string>): number {
+    const cached = descendants.get(key);
+    if (cached !== undefined) return cached;
+    if (visiting.has(key)) return 0;
+    visiting.add(key);
+    let total = 0;
+    for (const child of children.get(key) ?? []) {
+      total += 1 + countDescendants(child, visiting);
+    }
+    visiting.delete(key);
+    descendants.set(key, total);
+    return total;
+  }
+
+  const stats = new Map<string, SpotHierarchyStats>();
+  for (const spot of spots) {
+    stats.set(spot.key, {
+      children: children.get(spot.key)?.length ?? 0,
+      descendants: countDescendants(spot.key, new Set()),
+      depth: depthOf(spot.key, new Set()),
+    });
+  }
+  return stats;
+}
+
+export type SpotRole =
+  | "regional_area"
+  | "climbing_area"
+  | "crag"
+  | "crag_group"
+  | "bouldering_area"
+  | "destination";
+
+export const SPOT_ROLE_LABELS: Record<SpotRole, string> = {
+  regional_area: "Regional climbing area",
+  climbing_area: "Climbing area",
+  crag: "Crag",
+  crag_group: "Crag group",
+  bouldering_area: "Bouldering area",
+  destination: "Climbing destination",
+};
+
+/**
+ * A display role derived from source kind and hierarchy position. It is not a
+ * claim that OpenBeta classifies the place this way: a root area with children
+ * is a regional climbable area, a leaf area is a destination-level record.
+ */
+export function spotRoleLabel(
+  spot: ClimbingSpot,
+  stats?: Pick<SpotHierarchyStats, "children">,
+): string {
+  if (spot.kind === "boulder_area") return SPOT_ROLE_LABELS.bouldering_area;
+  if (spot.kind === "crag") {
+    return stats?.children
+      ? SPOT_ROLE_LABELS.crag_group
+      : SPOT_ROLE_LABELS.crag;
+  }
+  if (!spot.parentKey && stats?.children) {
+    return SPOT_ROLE_LABELS.regional_area;
+  }
+  if (stats?.children) return SPOT_ROLE_LABELS.climbing_area;
+  return SPOT_ROLE_LABELS.destination;
+}
+
+/** The OpenBeta region label split into its published breadcrumb segments. */
+export function spotRegionParts(spot: ClimbingSpot): string[] {
+  return spot.region
+    .split("›")
+    .map((part) => part.trim())
+    .filter(Boolean);
+}
+
+/**
+ * Every published ancestor, root first, ending at the direct parent.
+ *
+ * Only declared parent keys are followed. A missing ancestor stops the trail;
+ * no country or administrative level is invented to fill the gap.
+ */
+export async function loadClimbingSpotTrail(
+  spot: ClimbingSpot,
+): Promise<ClimbingSpot[]> {
+  const trail: ClimbingSpot[] = [];
+  const seen = new Set<string>([spot.key]);
+  let parentKey = spot.parentKey;
+
+  while (parentKey && !seen.has(parentKey) && trail.length < 16) {
+    const parent = await loadClimbingSpotByKey(parentKey);
+    if (!parent) break;
+    seen.add(parent.key);
+    trail.unshift(parent);
+    parentKey = parent.parentKey;
+  }
+
+  return trail;
 }
 
 /**

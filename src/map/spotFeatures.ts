@@ -1,4 +1,37 @@
-import type { ClimbingSpot } from "../lib/climbingSpots";
+import {
+  buildSpotHierarchyStats,
+  spotRoleLabel,
+  type ClimbingSpot,
+} from "../lib/climbingSpots";
+
+/**
+ * Rendering tiers keep the globe selective without deleting records.
+ *
+ * OpenBeta publishes 52,627 spots but only 1,044 of them are roots. The roots
+ * carry the broad geography; sub-areas arrive as the camera closes in, and a
+ * leaf crag or boulder only appears at a local zoom. Every record remains in
+ * the catalogue and in search regardless of its tier.
+ */
+export type SpotMapTier =
+  | "major"
+  | "regional"
+  | "local"
+  | "subarea"
+  | "detail";
+
+export interface SpotMapTierConfig {
+  id: SpotMapTier;
+  minZoom: number;
+  clusterMaxZoom: number;
+}
+
+export const SPOT_MAP_TIERS = [
+  { id: "major", minZoom: 0, clusterMaxZoom: 8 },
+  { id: "regional", minZoom: 4, clusterMaxZoom: 8 },
+  { id: "local", minZoom: 6, clusterMaxZoom: 8 },
+  { id: "subarea", minZoom: 8, clusterMaxZoom: 10 },
+  { id: "detail", minZoom: 10, clusterMaxZoom: 12 },
+] as const satisfies readonly SpotMapTierConfig[];
 
 export interface SpotFeature {
   type: "Feature";
@@ -7,6 +40,12 @@ export interface SpotFeature {
     name: string;
     kind: ClimbingSpot["kind"];
     country: string;
+    tier: SpotMapTier;
+    minZoom: number;
+    isRoot: boolean;
+    children: number;
+    descendants: number;
+    role: string;
   };
   geometry: {
     type: "Point";
@@ -14,28 +53,91 @@ export interface SpotFeature {
   };
 }
 
+function tierConfig(tier: SpotMapTier): SpotMapTierConfig {
+  return SPOT_MAP_TIERS.find((entry) => entry.id === tier) as SpotMapTierConfig;
+}
+
 /**
- * One globe feature per top-level spot. Sub-spots stay on their parent's page,
- * so the world map shows climbing areas rather than every crag and boulder.
- * The slug is the stable identity; a spot without coordinates is left off.
+ * One globe feature per published spot, grouped into zoom tiers.
+ *
+ * Roots are ranked by how many descendants they contain. Leaf records are only
+ * in the close-zoom tier. When two roots publish the exact same coordinate, the
+ * less significant one is held until the close-zoom tier so the broad map does
+ * not draw two identical markers. Both records remain searchable and keep
+ * their own pages.
  */
 export function buildSpotFeatures(spots: ClimbingSpot[]): SpotFeature[] {
+  const stats = buildSpotHierarchyStats(spots);
+  const duplicateRoots = new Set<string>();
+
+  const roots = spots
+    .filter((spot) => spot.parentKey === null)
+    .sort((left, right) => {
+      const a = stats.get(left.key);
+      const b = stats.get(right.key);
+      return (
+        (b?.descendants ?? 0) - (a?.descendants ?? 0) ||
+        (b?.children ?? 0) - (a?.children ?? 0) ||
+        left.name.localeCompare(right.name) ||
+        left.key.localeCompare(right.key)
+      );
+    });
+
+  const seenCoordinates = new Set<string>();
+  for (const root of roots) {
+    if (root.lat === null || root.lon === null) continue;
+    const coordinate = `${root.lat},${root.lon}`;
+    if (seenCoordinates.has(coordinate)) duplicateRoots.add(root.key);
+    else seenCoordinates.add(coordinate);
+  }
+
   return spots
     .filter(
       (spot) =>
-        spot.parentKey === null && spot.lat !== null && spot.lon !== null,
+        spot.lat !== null &&
+        spot.lon !== null &&
+        Number.isFinite(spot.lat) &&
+        Number.isFinite(spot.lon),
     )
-    .map((spot) => ({
-      type: "Feature" as const,
-      properties: {
-        slug: spot.slug,
-        name: spot.name,
-        kind: spot.kind,
-        country: spot.country,
-      },
-      geometry: {
-        type: "Point" as const,
-        coordinates: [spot.lon as number, spot.lat as number],
-      },
-    }));
+    .map((spot) => {
+      const hierarchy = stats.get(spot.key);
+      const descendants = hierarchy?.descendants ?? 0;
+      const children = hierarchy?.children ?? 0;
+      let tier: SpotMapTier;
+
+      if (duplicateRoots.has(spot.key)) {
+        tier = "detail";
+      } else if (spot.parentKey === null) {
+        tier =
+          descendants >= 20
+            ? "major"
+            : descendants >= 5
+              ? "regional"
+              : "local";
+      } else if (children > 0) {
+        tier = "subarea";
+      } else {
+        tier = "detail";
+      }
+
+      return {
+        type: "Feature" as const,
+        properties: {
+          slug: spot.slug,
+          name: spot.name,
+          kind: spot.kind,
+          country: spot.country,
+          tier,
+          minZoom: tierConfig(tier).minZoom,
+          isRoot: spot.parentKey === null,
+          children,
+          descendants,
+          role: spotRoleLabel(spot, hierarchy),
+        },
+        geometry: {
+          type: "Point" as const,
+          coordinates: [spot.lon as number, spot.lat as number],
+        },
+      };
+    });
 }

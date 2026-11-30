@@ -113,7 +113,7 @@ export default function CollectionsPage() {
   return (
     <div className="content-page">
       <PageHeader
-        eyebrow="Collections"
+        eyebrow="Saved"
         title={
           <>
             Your private <span className="display-italic">lists.</span>
@@ -308,7 +308,9 @@ export default function CollectionsPage() {
 
       <p className="page-footnote">
         Private lists are part of your exported record. Publisher lists keep
-        their own rules and progress. <Link to="/lists">Browse publisher lists</Link>.
+        their own rules and progress.{" "}
+        <Link to="/lists">Browse discovery collections and publisher lists</Link>{" "}
+        · <Link to="/progress">Peak-bagging progress</Link>.
       </p>
     </div>
   );

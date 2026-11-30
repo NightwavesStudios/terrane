@@ -950,6 +950,108 @@ body {
   margin: 0;
 }
 
+/* ── discipline discovery collections ─────────────────────── */
+
+.discipline-lists {
+  margin: 2px 0 42px;
+}
+
+.discipline-lists__head {
+  margin-bottom: 16px;
+}
+
+.discipline-lists__head h2 {
+  margin: 4px 0 8px;
+  color: var(--paper);
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}
+
+.discipline-lists__head p:not(.eyebrow) {
+  max-width: 640px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.discipline-lists__head--publisher {
+  margin: 0 0 4px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.discipline-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.discipline-card {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(12, 17, 23, 0.4);
+}
+
+.discipline-card h3 {
+  margin: 6px 0 8px;
+  color: var(--paper);
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}
+
+.discipline-card > p:not(.eyebrow) {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.65;
+}
+
+.discipline-card__places {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.discipline-place {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--paper-dim);
+  font-size: 11.5px;
+  transition: border-color 0.16s ease, color 0.16s ease;
+}
+
+.discipline-place:hover {
+  border-color: rgba(124, 224, 192, 0.45);
+  color: var(--paper);
+}
+
+.discipline-place small {
+  color: var(--faint);
+  font: 8px var(--mono);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 700px) {
+  .discipline-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .discipline-card {
+    padding: 18px;
+  }
+}
+
 .list-index {
   margin-top: 28px;
   border-top: 1px solid var(--line);
@@ -4112,8 +4214,59 @@ body {
 }
 
 /* ── climbing spot hierarchy ─────────────────────────────── */
+.spot-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: baseline;
+  margin: 0 0 20px;
+  color: var(--paper-dim);
+  font: 10px/1.5 var(--mono);
+  letter-spacing: 0.03em;
+}
+
+.spot-breadcrumbs a {
+  color: var(--paper-dim);
+  text-decoration: none;
+}
+
+.spot-breadcrumbs a:hover,
+.spot-breadcrumbs a:focus-visible {
+  color: var(--mint);
+}
+
+.spot-breadcrumbs [aria-current="page"] {
+  color: var(--paper);
+}
+
+.spot-breadcrumbs__part {
+  display: inline-flex;
+  gap: 5px;
+  align-items: baseline;
+}
+
+.spot-breadcrumbs__sep {
+  color: var(--muted);
+}
+
 .spot-parent {
   margin: 0 0 22px;
+}
+
+.spot-child-counts {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font: 10px var(--mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.hierarchy-scope {
+  margin-top: 16px;
+}
+
+.hierarchy-scope + .catalogue-kinds__note {
+  margin-top: 8px;
 }
 
 .spot-children {

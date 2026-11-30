@@ -10,20 +10,16 @@ import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
 import {
+  buildSpotHierarchyStats,
   loadClimbingSpots,
   spotDisciplineSummary,
+  spotRoleLabel,
   type ClimbingSpot,
 } from "../lib/climbingSpots";
 import { formatAccuracy, formatDistance } from "../lib/format";
 import { distanceKm } from "../lib/geo";
 import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
-
-const KIND_LABELS = {
-  area: "Area",
-  crag: "Crag",
-  boulder_area: "Bouldering area",
-} as const;
 
 const PAGE_SIZE = 60;
 type CatalogueTab = "spots" | "caves" | "summits";
@@ -53,6 +49,7 @@ export default function PlacesPage({
   const [error, setError] = useState("");
   const [query, setQuery] = useState("");
   const [country, setCountry] = useState("all");
+  const [scope, setScope] = useState<"top" | "all">("top");
   const [visible, setVisible] = useState(PAGE_SIZE);
   const deferredQuery = useDeferredValue(query);
 
@@ -124,7 +121,7 @@ export default function PlacesPage({
 
   useEffect(() => {
     setVisible(PAGE_SIZE);
-  }, [deferredQuery, country, tab]);
+  }, [deferredQuery, country, scope, tab]);
 
   useEffect(() => {
     setCaveVisible(PAGE_SIZE);
@@ -141,14 +138,31 @@ export default function PlacesPage({
     );
   }, [spots]);
 
+  const hierarchy = useMemo(
+    () => buildSpotHierarchyStats(spots ?? []),
+    [spots],
+  );
+  const spotsByKey = useMemo(
+    () => new Map((spots ?? []).map((spot) => [spot.key, spot])),
+    [spots],
+  );
+  const rootCount = useMemo(
+    () => (spots ?? []).filter((spot) => spot.parentKey === null).length,
+    [spots],
+  );
+
   const filtered = useMemo(() => {
     if (!spots) return [] as ClimbingSpot[];
     const needle = deferredQuery.trim().toLowerCase();
     return spots.filter((spot) => {
       if (country !== "all" && spot.country !== country) return false;
+      /* A search always checks every record, including sub-areas. Browsing
+         without a query starts at the published roots instead of flattening
+         52,000 records into one alphabetical wall. */
+      if (!needle && scope === "top" && spot.parentKey !== null) return false;
       return !needle || spot.searchText.includes(needle);
     });
-  }, [spots, country, deferredQuery]);
+  }, [spots, country, deferredQuery, scope]);
 
   const caveCountries = useMemo(() => {
     if (!caves) return [] as [string, number][];
@@ -421,10 +435,34 @@ export default function PlacesPage({
       ) : (
         <>
           <section className="data-card" aria-labelledby="spot-search-title">
-            <p className="eyebrow">Find a spot</p>
+            <p className="eyebrow">Browse the hierarchy</p>
             <h2 id="spot-search-title">
               Search {count(CLIMBING_SPOTS_META.count)} climbing spots.
             </h2>
+            <div className="catalogue-kinds__row hierarchy-scope">
+              <span className="eyebrow">Start at</span>
+              <button
+                type="button"
+                className={`type-tab${scope === "top" ? " type-tab--active" : ""}`}
+                aria-pressed={scope === "top"}
+                onClick={() => setScope("top")}
+              >
+                Top-level areas <small>{spots ? count(rootCount) : "…"}</small>
+              </button>
+              <button
+                type="button"
+                className={`type-tab${scope === "all" ? " type-tab--active" : ""}`}
+                aria-pressed={scope === "all"}
+                onClick={() => setScope("all")}
+              >
+                All records <small>{spots ? count(spots.length) : "…"}</small>
+              </button>
+            </div>
+            <p className="catalogue-kinds__note">
+              The hierarchy starts at the {count(rootCount)} records with no
+              published parent, then follows their child areas. A name search
+              still checks every descendant, so a sub-area is never hidden.
+            </p>
             <div className="place-filters">
               <label className="form-field">
                 <span>Name or region</span>
@@ -452,7 +490,13 @@ export default function PlacesPage({
             </div>
             <p className="page-footnote">
               {spots
-                ? `${count(filtered.length)} of ${count(spots.length)} spots.`
+                ? deferredQuery.trim()
+                  ? `${count(filtered.length)} matching spots across the full catalogue.`
+                  : `${count(filtered.length)} ${
+                      scope === "top"
+                        ? "top-level areas"
+                        : "records"
+                    } shown.`
                 : "Loading the spot index…"}{" "}
               {location
                 ? `Distances are straight-line from your current location${accuracy ? ` (${accuracy})` : ""}.`
@@ -501,6 +545,10 @@ export default function PlacesPage({
               <div className="list-index">
                 {filtered.slice(0, visible).map((spot) => {
                   const away = awayFor(spot.lat, spot.lon);
+                  const stats = hierarchy.get(spot.key);
+                  const parent = spot.parentKey
+                    ? spotsByKey.get(spot.parentKey)
+                    : undefined;
                   return (
                   <Link
                     to={`/places/${spot.slug}`}
@@ -509,12 +557,13 @@ export default function PlacesPage({
                   >
                     <div className="list-index__main">
                       <p className="eyebrow">
-                        {KIND_LABELS[spot.kind]} ·{" "}
+                        {spotRoleLabel(spot, stats)} ·{" "}
                         {spotDisciplineSummary(spot, 2) || "Style not recorded"}{" "}
                         · {spot.country}
                       </p>
                       <h2>{spot.name}</h2>
                       <p>
+                        {parent ? `Part of ${parent.name} · ` : ""}
                         {spot.region ||
                           (spot.lat !== null && spot.lon !== null
                             ? `${spot.lat.toFixed(3)}, ${spot.lon.toFixed(3)}`
@@ -524,7 +573,11 @@ export default function PlacesPage({
                     </div>
                     <div className="list-index__progress">
                       <span className="list-index__meta">
-                        {spot.mountainProjectId ? "MP area" : "OpenBeta"}
+                        {stats?.descendants
+                          ? `${count(stats.descendants)} sub-areas`
+                          : spot.mountainProjectId
+                            ? "MP area"
+                            : "OpenBeta"}
                         {away ? ` · ${away} away` : ""}
                       </span>
                       <small>
@@ -556,7 +609,12 @@ export default function PlacesPage({
             <section className="data-card">
               <p className="eyebrow">No match</p>
               <h2>No climbing spot matches that search.</h2>
-              <p>Try a country, a region or a shorter name.</p>
+              <p>
+                Try a country, a region or a shorter name.{" "}
+                {scope === "top" && !deferredQuery.trim()
+                  ? "This country may publish only sub-areas; switch to all records."
+                  : ""}
+              </p>
             </section>
           ) : null}
 

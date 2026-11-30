@@ -285,9 +285,23 @@ direct ids therefore cover 46% of Mountain Project's area count, not all of it;
 the rest is not in OpenBeta's open index. No completeness is claimed.
 
 Each spot also carries a parent key and the shards that hold its direct children.
-A crag page links to its parent and lists its sub-areas; every sub-area keeps its
-own `/places/:slug` page and stays in the catalogue search. A country or US state
-parent is not published, so a top-level crag can correctly have no parent page.
+The 30 November 2026 audit found 52,627 records: 10,026 areas, 41,199 crags and
+1,402 boulder areas. 51,583 records have a parent, 1,044 are published roots, and
+there are no missing parents or cycles; depth from a root runs 0 to 8. 696 roots
+have children and 348 do not. A country or US state parent is not published, so
+a top-level crag can correctly have no parent page; 299 crags and six boulder
+areas are roots for that reason and are not re-parented.
+
+Spot pages show a country → published ancestors → current breadcrumb and list
+their direct children by source kind. `/places` starts at the roots and has an
+all-records toggle; a name search always checks every descendant. The globe
+renders roots at world and country zooms, sub-area hubs from zoom 8 and leaf
+records from zoom 10, in separate clustered sources. No point is moved or
+deleted, and exact-coordinate duplicate roots are held until the close zoom.
+The audit, role labels and limits are in
+[climbing-hierarchy.md](climbing-hierarchy.md). A display role such as
+“Regional climbing area” is derived from source kind and child count, not an
+official OpenBeta classification.
 
 Mountain Project's terms prohibit crawling its site, and its content is
 copyrighted. Terrane does not fetch or scrape mountainproject.com and does not
@@ -337,6 +351,19 @@ entrance on OpenStreetMap is not permission to enter: caves can be gated,
 protected, seasonally closed or dangerous. The UI says so on the cave page, and
 the source carries no access field to filter on. OSM is community-mapped, so an
 unmapped cave is not evidence that none exists.
+
+`.github/workflows/sync-caves.yml` refreshes this snapshot weekly, and the full
+test suite must pass before it commits.
+
+## Refresh schedule
+
+The two open indexes are refreshed by scheduled GitHub workflows. Climbing spots
+run daily; caves run weekly because the upstream extract is monthly. Each run
+validates the complete rebuilt snapshot with the test suite before committing,
+and a failed run opens a GitHub issue instead of replacing the catalogue. A
+daily freshness check alarms if either generated date stops advancing. The full
+schedule, failure handling and manual publisher-list review are in the
+[Data refresh plan](data-refresh.md).
 
 ## Moderated contributions
 

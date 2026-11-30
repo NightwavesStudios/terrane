@@ -14,7 +14,7 @@ const items: NavItem[] = [
   { to: "/", label: "Explore", icon: "compass" },
   { to: "/places", label: "Places", icon: "pin" },
   { to: "/lists", label: "Lists", icon: "list" },
-  { to: "/progress", label: "Progress", icon: "progress" },
+  { to: "/collections", label: "Saved", icon: "star" },
 ];
 
 function linkClass({ isActive }: { isActive: boolean }) {
@@ -112,9 +112,9 @@ export default function PrimaryNav() {
           <Icon name="list" size={20} />
           <span>Lists</span>
         </NavLink>
-        <NavLink to="/progress" className={linkClass}>
-          <Icon name="progress" size={20} />
-          <span>Progress</span>
+        <NavLink to="/collections" className={linkClass}>
+          <Icon name="star" size={20} />
+          <span>Saved</span>
         </NavLink>
       </nav>
     </>

@@ -27,7 +27,7 @@ import {
 } from "../lib/camera";
 import { buildCaveFeatures } from "../map/caveFeatures";
 import { buildPeakFeatures } from "../map/peakFeatures";
-import { buildSpotFeatures } from "../map/spotFeatures";
+import { buildSpotFeatures, SPOT_MAP_TIERS } from "../map/spotFeatures";
 import { createStyle, peakLabelField } from "../map/style";
 import { buildUserLocationFeatures } from "../map/userLocation";
 
@@ -71,12 +71,12 @@ const PEAK_LAYERS = [
   "peak-labels",
 ] as const;
 
-const SPOT_LAYERS = [
-  "spot-clusters",
-  "spot-cluster-count",
-  "spot-points",
-  "spot-hit",
-] as const;
+const SPOT_LAYERS = SPOT_MAP_TIERS.flatMap((tier) => [
+  `spot-clusters-${tier.id}`,
+  `spot-cluster-count-${tier.id}`,
+  `spot-points-${tier.id}`,
+  `spot-hit-${tier.id}`,
+]);
 
 const CAVE_LAYERS = [
   "cave-clusters",
@@ -188,120 +188,137 @@ function ensureUserLocationLayers(
 }
 
 /**
- * Add the climbing spot source once. Only top-level areas become features, so
- * sub-spots stay on their parent's page; the layers sit below the summit layers
- * so a crag never covers a named peak. Clustering keeps them cheap at world and
- * regional zooms; an unclustered point opens its place page.
+ * Add the climbing spot sources in zoom tiers. Roots carry the world and
+ * country views, sub-area hubs arrive at a regional zoom, and leaf crags wait
+ * for a local zoom. Each tier is a separate clustered source so a cluster
+ * count never includes records the layer is not yet showing. All 52,627
+ * records remain searchable; the tiers change rendering, not publication.
  */
 function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
-  const data = {
-    type: "FeatureCollection" as const,
-    features: buildSpotFeatures(spots),
-  };
-  const existing = map.getSource("spots") as GeoJSONSource | undefined;
-  if (existing) {
-    existing.setData(data);
-    return;
-  }
-
-  map.addSource("spots", {
-    type: "geojson",
-    data,
-    cluster: true,
-    clusterMaxZoom: 8,
-    clusterRadius: 38,
-  });
-
+  if (!spots.length) return;
+  const features = buildSpotFeatures(spots);
   const before = map.getLayer("peak-clusters") ? "peak-clusters" : undefined;
 
-  map.addLayer(
-    {
-      id: "spot-clusters",
-      type: "circle",
-      source: "spots",
-      filter: ["has", "point_count"],
-      paint: {
-        "circle-color": [
-          "step",
-          ["get", "point_count"],
-          "#7fb8a3",
-          50,
-          "#9acbb8",
-          200,
-          "#c4e3d5",
-        ],
-        "circle-radius": [
-          "step",
-          ["get", "point_count"],
-          10,
-          50,
-          13,
-          200,
-          17,
-        ],
-        "circle-stroke-width": 1,
-        "circle-stroke-color": "rgba(196, 227, 213, 0.45)",
-        "circle-opacity": 0.9,
-      },
-    },
-    before,
-  );
+  for (const tier of SPOT_MAP_TIERS) {
+    const sourceId = `spots-${tier.id}`;
+    const data = {
+      type: "FeatureCollection" as const,
+      features: features.filter(
+        (feature) => feature.properties.tier === tier.id,
+      ),
+    };
+    const existing = map.getSource(sourceId) as GeoJSONSource | undefined;
+    if (existing) {
+      existing.setData(data);
+      continue;
+    }
 
-  map.addLayer(
-    {
-      id: "spot-cluster-count",
-      type: "symbol",
-      source: "spots",
-      filter: ["has", "point_count"],
-      layout: {
-        "text-field": ["get", "point_count_abbreviated"],
-        "text-font": ["Noto Sans Bold"],
-        "text-size": 9,
-        "text-allow-overlap": true,
-      },
-      paint: { "text-color": "#05070c" },
-    },
-    before,
-  );
-
-  map.addLayer(
-    {
-      id: "spot-points",
-      type: "circle",
-      source: "spots",
-      filter: ["!", ["has", "point_count"]],
-      paint: {
-        "circle-color": "#84c7ad",
-        "circle-radius": 3.4,
-        "circle-stroke-width": 0.8,
-        "circle-stroke-color": "#05070c",
-        "circle-opacity": 0.92,
-      },
-    },
-    before,
-  );
-
-  map.addLayer(
-    {
-      id: "spot-hit",
-      type: "circle",
-      source: "spots",
-      filter: ["!", ["has", "point_count"]],
-      paint: {
-        "circle-color": "rgba(5, 7, 12, 0.01)",
-        "circle-radius": 10,
-      },
-    },
-    before,
-  );
-
-  for (const layer of ["spot-clusters", "spot-hit"] as const) {
-    map.on("mouseenter", layer, () => {
-      map.getCanvas().style.cursor = "pointer";
+    map.addSource(sourceId, {
+      type: "geojson",
+      data,
+      cluster: true,
+      clusterMaxZoom: tier.clusterMaxZoom,
+      clusterRadius: tier.id === "detail" ? 26 : 38,
     });
-    map.on("mouseleave", layer, () => {
-      map.getCanvas().style.cursor = "";
-    });
+
+    const clusterLayer = `spot-clusters-${tier.id}`;
+    const countLayer = `spot-cluster-count-${tier.id}`;
+    const pointLayer = `spot-points-${tier.id}`;
+    const hitLayer = `spot-hit-${tier.id}`;
+
+    map.addLayer(
+      {
+        id: clusterLayer,
+        type: "circle",
+        source: sourceId,
+        minzoom: tier.minZoom,
+        filter: ["has", "point_count"],
+        paint: {
+          "circle-color": [
+            "step",
+            ["get", "point_count"],
+            "#7fb8a3",
+            50,
+            "#9acbb8",
+            200,
+            "#c4e3d5",
+          ],
+          "circle-radius": [
+            "step",
+            ["get", "point_count"],
+            10,
+            50,
+            13,
+            200,
+            17,
+          ],
+          "circle-stroke-width": 1,
+          "circle-stroke-color": "rgba(196, 227, 213, 0.45)",
+          "circle-opacity": 0.9,
+        },
+      },
+      before,
+    );
+
+    map.addLayer(
+      {
+        id: countLayer,
+        type: "symbol",
+        source: sourceId,
+        minzoom: tier.minZoom,
+        filter: ["has", "point_count"],
+        layout: {
+          "text-field": ["get", "point_count_abbreviated"],
+          "text-font": ["Noto Sans Bold"],
+          "text-size": 9,
+          "text-allow-overlap": true,
+        },
+        paint: { "text-color": "#05070c" },
+      },
+      before,
+    );
+
+    map.addLayer(
+      {
+        id: pointLayer,
+        type: "circle",
+        source: sourceId,
+        minzoom: tier.minZoom,
+        filter: ["!", ["has", "point_count"]],
+        paint: {
+          "circle-color": "#84c7ad",
+          "circle-radius": tier.id === "detail" ? 2.4 : 3.4,
+          "circle-stroke-width": 0.8,
+          "circle-stroke-color": "#05070c",
+          "circle-opacity": 0.92,
+        },
+      },
+      before,
+    );
+
+    map.addLayer(
+      {
+        id: hitLayer,
+        type: "circle",
+        source: sourceId,
+        minzoom: tier.minZoom,
+        filter: ["!", ["has", "point_count"]],
+        paint: {
+          "circle-color": "rgba(5, 7, 12, 0.01)",
+          "circle-radius": 10,
+        },
+      },
+      before,
+    );
+
+    for (const layer of [clusterLayer, hitLayer]) {
+      map.on("mouseenter", layer, () => {
+        map.getCanvas().style.cursor = "pointer";
+      });
+      map.on("mouseleave", layer, () => {
+        map.getCanvas().style.cursor = "";
+      });
+    }
   }
 }
 
@@ -1065,39 +1082,43 @@ export default function MapGlobe({
           return;
         }
 
-        if (liveMap.getLayer("spot-clusters")) {
+        for (const tier of SPOT_MAP_TIERS) {
+          const clusterLayer = `spot-clusters-${tier.id}`;
+          if (!liveMap.getLayer(clusterLayer)) continue;
           const spotCluster = liveMap.queryRenderedFeatures(event.point, {
-            layers: ["spot-clusters"],
+            layers: [clusterLayer],
           })[0];
-          if (spotCluster) {
-            const source = liveMap.getSource("spots") as
-              | GeoJSONSource
-              | undefined;
-            const clusterId = Number(spotCluster.properties?.cluster_id);
-            const clusterCoordinates = (
-              spotCluster.geometry as { coordinates: [number, number] }
-            ).coordinates;
-            if (source && Number.isFinite(clusterId)) {
-              void source
-                .getClusterExpansionZoom(clusterId)
-                .then((zoom) => {
-                  liveMap.easeTo({
-                    center: clusterCoordinates,
-                    zoom: Math.min(zoom, 15),
-                    duration: 500,
-                  });
-                })
-                .catch(() => {
-                  // A stale cluster id only means the view moved first.
+          if (!spotCluster) continue;
+
+          const source = liveMap.getSource(`spots-${tier.id}`) as
+            | GeoJSONSource
+            | undefined;
+          const clusterId = Number(spotCluster.properties?.cluster_id);
+          const clusterCoordinates = (
+            spotCluster.geometry as { coordinates: [number, number] }
+          ).coordinates;
+          if (source && Number.isFinite(clusterId)) {
+            void source
+              .getClusterExpansionZoom(clusterId)
+              .then((zoom) => {
+                liveMap.easeTo({
+                  center: clusterCoordinates,
+                  zoom: Math.min(zoom, 15),
+                  duration: 500,
                 });
-            }
-            return;
+              })
+              .catch(() => {
+                // A stale cluster id only means the view moved first.
+              });
           }
+          return;
         }
 
-        if (liveMap.getLayer("spot-hit")) {
+        for (const tier of SPOT_MAP_TIERS) {
+          const hitLayer = `spot-hit-${tier.id}`;
+          if (!liveMap.getLayer(hitLayer)) continue;
           const spotHit = liveMap.queryRenderedFeatures(event.point, {
-            layers: ["spot-hit"],
+            layers: [hitLayer],
           })[0];
           const spotSlug = spotHit?.properties?.slug as string | undefined;
           const spotCoordinates = (

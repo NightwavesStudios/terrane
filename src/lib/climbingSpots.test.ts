@@ -4,10 +4,13 @@ import { describe, expect, it } from "vitest";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import {
   bucketForKey,
+  buildSpotHierarchyStats,
   climbingSpotKeyFromSlug,
   climbingSpotSlug,
   mountainProjectUrl,
   spotDisciplineSummary,
+  spotRegionParts,
+  spotRoleLabel,
   SPOT_DISCIPLINE_LABELS,
   type ClimbingSpot,
 } from "./climbingSpots";
@@ -244,6 +247,70 @@ describe("climbing spot catalogue", () => {
     for (const child of children) {
       expect(parent[8]).toContain(bucketForKey(child[1]));
     }
+  });
+
+  it("counts the published hierarchy without inventing a level", () => {
+    const root = {
+      key: "root",
+      name: "Root",
+      parentKey: null,
+      kind: "area",
+      childBuckets: [0],
+    } as ClimbingSpot;
+    const child = {
+      key: "child",
+      name: "Child",
+      parentKey: "root",
+      kind: "crag",
+      childBuckets: [0],
+    } as ClimbingSpot;
+    const grandchild = {
+      key: "grandchild",
+      name: "Grandchild",
+      parentKey: "child",
+      kind: "boulder_area",
+      childBuckets: [],
+    } as unknown as ClimbingSpot;
+    const stats = buildSpotHierarchyStats([root, child, grandchild]);
+    expect(stats.get("root")).toEqual({
+      children: 1,
+      descendants: 2,
+      depth: 0,
+    });
+    expect(stats.get("child")).toEqual({
+      children: 1,
+      descendants: 1,
+      depth: 1,
+    });
+    expect(stats.get("grandchild")).toEqual({
+      children: 0,
+      descendants: 0,
+      depth: 2,
+    });
+  });
+
+  it("distinguishes regional areas, crag groups and destinations", () => {
+    const regional = { kind: "area", parentKey: null } as ClimbingSpot;
+    const area = { kind: "area", parentKey: "root" } as ClimbingSpot;
+    const destination = { kind: "area", parentKey: "root" } as ClimbingSpot;
+    const crag = { kind: "crag", parentKey: "root" } as ClimbingSpot;
+    const group = { kind: "crag", parentKey: "root" } as ClimbingSpot;
+    const boulders = { kind: "boulder_area", parentKey: "root" } as ClimbingSpot;
+    expect(spotRoleLabel(regional, { children: 3 })).toBe(
+      "Regional climbing area",
+    );
+    expect(spotRoleLabel(area, { children: 2 })).toBe("Climbing area");
+    expect(spotRoleLabel(destination)).toBe("Climbing destination");
+    expect(spotRoleLabel(crag)).toBe("Crag");
+    expect(spotRoleLabel(group, { children: 1 })).toBe("Crag group");
+    expect(spotRoleLabel(boulders)).toBe("Bouldering area");
+  });
+
+  it("splits the source region breadcrumb without dropping an empty path", () => {
+    expect(
+      spotRegionParts({ region: "Colorado › Boulder › Flatirons › North" } as ClimbingSpot),
+    ).toEqual(["Colorado", "Boulder", "Flatirons", "North"]);
+    expect(spotRegionParts({ region: "" } as ClimbingSpot)).toEqual([]);
   });
 
   it("keeps known places and excludes the country node", () => {

@@ -1,0 +1,115 @@
+# Data refresh plan
+
+Terrane has two machine-readable open sources and a set of editioned publisher
+lists. The refresh plan keeps the open indexes current, makes every new record
+visible in a commit, and fails loudly when a feed stops landing.
+
+## Sources and schedule
+
+| Catalogue | Source | Upstream cadence | GitHub schedule | Workflow |
+|---|---|---|---|---|
+| Climbing spots | OpenBeta GraphQL API | Continuous | Daily, 04:17 UTC | `.github/workflows/sync-climbing-spots.yml` |
+| Cave entrances | OpenStreetMap via Cave World Map | Monthly static extract | Weekly, Sunday 04:47 UTC | `.github/workflows/sync-caves.yml` |
+| Peak and route lists | Publisher editions (AMC, SMC, 14ers.com, DoBIH, clubs, Wikipedia) | Edition-based; no consistent machine feed | Manual review each edition and at least quarterly | None |
+| Source freshness alarm | Both generated meta files | — | Daily, 06:07 UTC | `.github/workflows/data-health.yml` |
+
+The cave snapshot is refreshed weekly because its upstream file is monthly: a
+weekly pass catches a new extract within days without downloading 13 MB of
+GeoJSON every day. The climbing spot sync runs daily because OpenBeta changes
+continuously.
+
+## What a sync run does
+
+1. Fetches the complete source snapshot. Both scripts refuse to write a partial
+   or shrunken catalogue: climbing spots must exceed 35,000 records and cave
+   entrances 60,000, with minimums for countries, named entrances, OSM ids and
+   multi-entrance cave records.
+2. Rebuilds every shard and the generated meta file. The added/removed tally is
+   printed as `New: … Removed: …` and written to the workflow's run summary.
+3. Runs the **full test suite** before anything is committed. The suite checks
+   shard counts against the generated meta, unique keys and slugs, field shapes,
+   coordinate ranges, hierarchy, cave grouping, curated collection links and the
+   app wiring.
+4. Commits only when the tests pass, rebases on the current `main`, and pushes.
+   A failed fetch, validation or push leaves the previous catalogue in place.
+
+Pushes made with the workflow's `GITHUB_TOKEN` do not trigger another workflow
+run. That is why the sync itself runs the full suite before pushing rather than
+relying on CI to run afterwards.
+
+## How new records surface
+
+- Every added or removed record appears in the sync commit diff.
+- The run summary reports the new and removed counts plus the new total.
+- The curated discovery collections are tested against the generated
+  catalogues. If OpenBeta or OSM removes one of those places, the validation
+  step fails and the catalogue is not committed until the collection is
+  corrected.
+- If a source keeps working but the sync cannot commit, the failure issue stays
+  open with the failed run link.
+
+There is no silent content review: a bot decides only whether the source data is
+structurally valid. A suspiciously large change should be read in the commit
+diff before the next release. The scripts are run with
+`workflow_dispatch` when a manual refresh is needed.
+
+## Failure alarms
+
+Each sync job opens or updates a GitHub issue on failure (title
+`Data refresh failed: <workflow>`) and closes it automatically after a
+successful run. That covers an API outage, a failed validation and a rejected
+push.
+
+`scripts/check-data-freshness.mjs` is the second net. It runs daily and fails if
+the climbing snapshot is more than three days old or the cave snapshot is more
+than 45 days old (both configurable in the script), or if a snapshot count is
+missing or zero. The job opens or updates `Data refresh stalled` and closes it
+when the dates are fresh again. This catches the case where the source is fine
+but the scheduled workflow has silently stopped running, for example after
+GitHub disables a schedule on an inactive repository.
+
+Scheduled workflows run only from the default branch. The workflow files must
+be on `main` before the schedules take effect; a manual **Run workflow** works as
+soon as they are on `main` too.
+
+## Handling an alarm
+
+1. Open the linked Actions run and read the failing step. A source HTTP error is
+   usually transient; re-run the job once.
+2. If validation failed after a successful fetch, run the sync locally and read
+   the new/removed output and `git diff`. Do not weaken a test to make the sync
+   pass; fix the data, the collection or the documented expectation.
+3. If the freshness check is stale but the sync runs are green, confirm the
+   schedule is enabled and the generated date actually changed. GitHub disables
+   scheduled workflows after long repository inactivity.
+4. Close the issue only after a green run; the workflows do it automatically.
+
+## Publisher lists
+
+The 23 peak and route lists are membership data, not feeds. There is no single
+licensed machine-readable source for the club rosters: the SMC, AMC, 14ers.com,
+Catskill 3500 Club and state highpoint pages are HTML and change by edition.
+Their checked dates are shown in the app and turn from current to re-check due
+to stale after a year.
+
+Review them at least quarterly and whenever a publisher announces an edition:
+
+1. Re-check membership, rules and edition on the publisher page.
+2. Update the seed, `docs/data-sources.md` and the verified date.
+3. Run `npm test`; list contract tests fail on count, duplicate slug or missing
+   provenance.
+4. For a DoBIH-backed list, compare the version in the source note against the
+   current DoBIH download. A future automation could ingest the DoBIH CSV, but
+   membership still needs the publisher's roster.
+
+## Commands
+
+```bash
+npm run sync:spots             # OpenBeta
+npm run sync:caves             # Cave World Map / OpenStreetMap
+node scripts/check-data-freshness.mjs
+npm test
+```
+
+Local runs write the same shards and meta files as CI; commit only after the
+suite passes.

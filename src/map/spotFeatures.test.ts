@@ -29,6 +29,7 @@ describe("climbing spot globe features", () => {
     expect(feature.geometry.coordinates).toEqual([-115.25, 48.5]);
     expect(feature.properties.slug).toBe("griffin-falls-105923472");
     expect(feature.properties.kind).toBe("crag");
+    expect(feature.properties.tier).toBe("local");
   });
 
   it("leaves a spot without coordinates off the globe", () => {
@@ -37,12 +38,115 @@ describe("climbing spot globe features", () => {
     ).toEqual([]);
   });
 
-  it("keeps sub-spots off the globe so only top-level areas show", () => {
-    expect(
-      buildSpotFeatures([
-        spot(),
-        spot({ key: "ob000000000002", name: "The Slab", parentKey: "105923472" }),
-      ]).map((feature) => feature.properties.name),
-    ).toEqual(["Griffin Falls"]);
+  it("promotes roots with many descendants and holds leaf crags for local zoom", () => {
+    const root = spot({
+      key: "root",
+      slug: "big-area-root",
+      name: "Big Area",
+      kind: "area",
+      childBuckets: [0],
+    });
+    const children = Array.from({ length: 20 }, (_, index) =>
+      spot({
+        key: `child-${index}`,
+        slug: `child-${index}`,
+        name: `Child ${index}`,
+        kind: "crag",
+        parentKey: "root",
+        lat: 47 + index / 100,
+        lon: -116,
+      }),
+    );
+    const features = buildSpotFeatures([root, ...children]);
+    const rootFeature = features.find(
+      (feature) => feature.properties.slug === "big-area-root",
+    );
+    const childFeature = features.find(
+      (feature) => feature.properties.slug === "child-0",
+    );
+    expect(rootFeature?.properties.tier).toBe("major");
+    expect(rootFeature?.properties.minZoom).toBe(0);
+    expect(rootFeature?.properties.descendants).toBe(20);
+    expect(childFeature?.properties.tier).toBe("detail");
+    expect(childFeature?.properties.minZoom).toBe(10);
+  });
+
+  it("adds a sub-area hub at a regional zoom but keeps its page and search", () => {
+    const root = spot({ key: "root", slug: "root", name: "Root", kind: "area" });
+    const hub = spot({
+      key: "hub",
+      slug: "hub",
+      name: "Hub",
+      kind: "area",
+      parentKey: "root",
+      childBuckets: [0],
+      lat: 48.6,
+    });
+    const leaf = spot({
+      key: "leaf",
+      slug: "leaf",
+      name: "Leaf",
+      kind: "crag",
+      parentKey: "hub",
+      lat: 48.7,
+    });
+    const features = buildSpotFeatures([root, hub, leaf]);
+    const bySlug = new Map(
+      features.map((feature) => [feature.properties.slug, feature]),
+    );
+    expect(bySlug.get("hub")?.properties.tier).toBe("subarea");
+    expect(bySlug.get("hub")?.properties.minZoom).toBe(8);
+    expect(bySlug.get("leaf")?.properties.tier).toBe("detail");
+    expect(bySlug.get("leaf")?.properties.minZoom).toBe(10);
+  });
+
+  it("holds a duplicate root coordinate until the close-zoom tier", () => {
+    const first = spot({
+      key: "first",
+      slug: "first",
+      name: "First",
+      kind: "area",
+      lat: 40,
+      lon: -105,
+    });
+    const second = spot({
+      key: "second",
+      slug: "second",
+      name: "Second",
+      kind: "crag",
+      lat: 40,
+      lon: -105,
+    });
+    const features = buildSpotFeatures([first, second]);
+    const tiers = features
+      .map((feature) => [feature.properties.slug, feature.properties.tier])
+      .sort();
+    expect(tiers).toEqual([
+      ["first", "local"],
+      ["second", "detail"],
+    ]);
+  });
+
+  it("labels hierarchy roles without claiming an official taxonomy", () => {
+    const root = spot({
+      key: "root",
+      slug: "root",
+      name: "Root",
+      kind: "area",
+      childBuckets: [0],
+    });
+    const child = spot({
+      key: "child",
+      slug: "child",
+      name: "Child",
+      kind: "crag",
+      parentKey: "root",
+    });
+    const features = buildSpotFeatures([root, child]);
+    const bySlug = new Map(
+      features.map((feature) => [feature.properties.slug, feature]),
+    );
+    expect(bySlug.get("root")?.properties.role).toBe("Regional climbing area");
+    expect(bySlug.get("child")?.properties.role).toBe("Crag");
   });
 });
