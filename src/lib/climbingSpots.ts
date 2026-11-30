@@ -1,0 +1,173 @@
+import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
+import { slugify } from "./slugify";
+
+/**
+ * A climbing location from the generated OpenBeta snapshot.
+ *
+ * This is a place, not a route inventory: the record carries the name, the
+ * hierarchy, coordinates and the stable source key. Mountain Project content is
+ * never stored; a numeric key only builds the outbound area URL.
+ */
+export type ClimbingSpotKind = "area" | "crag" | "boulder_area";
+
+export interface ClimbingSpot {
+  slug: string;
+  name: string;
+  key: string;
+  country: string;
+  region: string;
+  lat: number | null;
+  lon: number | null;
+  kind: ClimbingSpotKind;
+  mountainProjectId: string | null;
+  mountainProjectUrl: string;
+  /** Lower-case name, region and country for the client-side filter. */
+  searchText: string;
+}
+
+type SpotKindCode = "a" | "c" | "b";
+type RawSpot = [
+  name: string,
+  key: string,
+  country: string,
+  region: string,
+  lat: number | null,
+  lon: number | null,
+  kind: SpotKindCode,
+];
+
+const DATA_ROOT = "/data/climbing-spots";
+const KIND_BY_CODE: Record<SpotKindCode, ClimbingSpotKind> = {
+  a: "area",
+  c: "crag",
+  b: "boulder_area",
+};
+const collator = new Intl.Collator("en", { sensitivity: "base" });
+
+/** A URL-safe identity. The key keeps repeated place names from colliding. */
+export function climbingSpotSlug(name: string, key: string): string {
+  return `${slugify(name)}-${key}`;
+}
+
+/** Parse the stable key back out of a spot URL, or null for another page. */
+export function climbingSpotKeyFromSlug(slug: string): string | null {
+  const separator = slug.lastIndexOf("-");
+  if (separator < 0) return null;
+  const key = slug.slice(separator + 1);
+  return /^(?:\d+|ob[0-9a-f]{12})$/.test(key) ? key : null;
+}
+
+/** Which generated shard holds this key. Mirrors the importer's bucket rule. */
+export function bucketForKey(key: string): number {
+  const { bucketCount } = CLIMBING_SPOTS_META;
+  if (/^\d+$/.test(key)) return Number(key) % bucketCount;
+  return Number.parseInt(key.slice(2, 10), 16) % bucketCount;
+}
+
+/**
+ * Mountain Project link for a spot.
+ *
+ * A numeric key is a Mountain Project area id, so it opens that exact area.
+ * OpenBeta areas without an id fall back to a name search; no page is guessed.
+ */
+export function mountainProjectUrl(name: string, key: string): string {
+  return /^\d+$/.test(key)
+    ? `https://www.mountainproject.com/area/${key}`
+    : `https://www.mountainproject.com/search?q=${encodeURIComponent(name)}`;
+}
+
+function toSpot(row: RawSpot): ClimbingSpot {
+  const [name, key, country, region, lat, lon, kindCode] = row;
+  return {
+    slug: climbingSpotSlug(name, key),
+    name,
+    key,
+    country,
+    region,
+    lat,
+    lon,
+    kind: KIND_BY_CODE[kindCode],
+    mountainProjectId: /^\d+$/.test(key) ? key : null,
+    mountainProjectUrl: mountainProjectUrl(name, key),
+    searchText: `${name} ${region} ${country}`.toLowerCase(),
+  };
+}
+
+const bucketCache = new Map<number, Promise<RawSpot[]>>();
+
+function loadBucket(bucket: number): Promise<RawSpot[]> {
+  const cached = bucketCache.get(bucket);
+  if (cached) return cached;
+
+  const pending = (async () => {
+    const response = await fetch(`${DATA_ROOT}/${bucket}.json.gz`);
+    if (!response.ok) {
+      throw new Error(
+        `The climbing spot index returned HTTP ${response.status}.`,
+      );
+    }
+    const compressed = await response.arrayBuffer();
+    const bytes = new Uint8Array(compressed);
+    let text: string;
+
+    /* Some static hosts add Content-Encoding: gzip for a .gz asset, which
+       transparently decompresses it before fetch sees the bytes. Sniff the
+       gzip magic so the client works with either behaviour. */
+    if (bytes[0] === 0x1f && bytes[1] === 0x8b) {
+      if (typeof DecompressionStream === "undefined") {
+        throw new Error(
+          "This browser cannot decompress the climbing spot catalogue.",
+        );
+      }
+      const stream = new Blob([compressed])
+        .stream()
+        .pipeThrough(new DecompressionStream("gzip"));
+      text = await new Response(stream).text();
+    } else {
+      text = new TextDecoder().decode(bytes);
+    }
+
+    return JSON.parse(text) as RawSpot[];
+  })();
+
+  bucketCache.set(bucket, pending);
+  pending.catch(() => bucketCache.delete(bucket));
+  return pending;
+}
+
+let allSpots: Promise<ClimbingSpot[]> | null = null;
+
+/** Load all 32 shards once and keep the merged, name-sorted result. */
+export function loadClimbingSpots(): Promise<ClimbingSpot[]> {
+  if (allSpots) return allSpots;
+
+  allSpots = Promise.all(
+    Array.from({ length: CLIMBING_SPOTS_META.bucketCount }, (_, bucket) =>
+      loadBucket(bucket),
+    ),
+  )
+    .then((buckets) =>
+      buckets
+        .flat()
+        .map(toSpot)
+        .sort((a, b) => collator.compare(a.name, b.name)),
+    )
+    .catch((error: unknown) => {
+      allSpots = null;
+      throw error;
+    });
+
+  return allSpots;
+}
+
+/** Load one shard for a direct spot page rather than the whole catalogue. */
+export async function loadClimbingSpot(
+  slug: string,
+): Promise<ClimbingSpot | undefined> {
+  const key = climbingSpotKeyFromSlug(slug);
+  if (!key) return undefined;
+
+  const rows = await loadBucket(bucketForKey(key));
+  const row = rows.find((candidate) => candidate[1] === key);
+  return row ? toSpot(row) : undefined;
+}
