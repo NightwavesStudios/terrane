@@ -800,6 +800,18 @@ body {
 
 /* ── lists index ──────────────────────────────────────────── */
 
+.place-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 18px 0 8px;
+}
+
+.place-filters .form-field {
+  flex: 1 1 220px;
+  margin: 0;
+}
+
 .list-index {
   margin-top: 28px;
   border-top: 1px solid var(--line);

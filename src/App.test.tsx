@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter } from "react-router-dom";
 import { AppRoutes } from "./App";
-import { getObjective, LISTS } from "./data/catalogue";
+import { getObjective, LISTS, PLACES } from "./data/catalogue";
 
 function renderAt(path: string) {
   return renderToStaticMarkup(
@@ -22,7 +22,7 @@ describe("App", () => {
     expect(html).toContain("Progress");
     expect(html).toContain("1475 unique peaks across 23 complete peak lists");
     expect(html).not.toContain('href="/crags"');
-    expect(html).not.toContain('href="/places');
+    expect(html).toContain('href="/places"');
     expect(html).toContain("Mount Elbert");
     expect(html).toContain("14,438 ft");
     expect(html).toContain("Mount Washington");
@@ -55,11 +55,11 @@ describe("App", () => {
     }
   });
 
-  it("removes the crag pilot and publishes sourced objectives only", () => {
+  it("removes the crag pilot and publishes sourced places", () => {
     const home = renderAt("/");
     expect(home).toContain("/catalogue");
     expect(home).not.toContain("/crags");
-    expect(home).not.toContain("/places");
+    expect(home).toContain("/places");
 
     const catalogue = renderAt("/catalogue");
     expect(catalogue).toContain("Every sourced");
@@ -115,6 +115,20 @@ describe("App", () => {
         expect(html, list.id).toContain(`/peaks/${list.peaks[0].slug}`);
       }
     }
+  });
+
+  it("renders the community place index and an OSM place page", () => {
+    const index = renderAt("/places");
+    expect(index).toContain("The climbing");
+    expect(index).toContain("OpenStreetMap contributors");
+
+    const place = PLACES.find((candidate) => candidate.coverage === "community");
+    expect(place).toBeDefined();
+    const html = renderAt(`/places/${place!.slug}`);
+    expect(html).toContain(place!.name);
+    expect(html).toContain("Community place");
+    expect(html).toContain("OpenStreetMap");
+    expect(html).toContain("ODbL 1.0");
   });
 
   it("renders the Tensleep route list and its place source hub", () => {

@@ -251,11 +251,26 @@ The separate Terrane POI cells remain unsuitable as a catalogue: they are
 facility-scale, repeat across sources and carry no per-record description,
 access note or licence. Raw POIs are not rendered on the globe.
 
+## OpenStreetMap community place layer
+
+Named `climbing=crag`, `climbing=area` and `climbing=boulder` elements come from
+OpenStreetMap through the Overpass query in
+`scripts/import-osm-places.mjs`. The import keeps only elements with a name and a
+coordinate, stores the element URL as the source, and marks every record
+`coverage: "community"`. A boulder becomes a `boulder_area`; no route is imported.
+Unnamed elements are omitted, so absence is not evidence that no climbing exists.
+
+OpenStreetMap data is © OpenStreetMap contributors and available under ODbL 1.0.
+The generated place records keep that licence and a checked date. They are not
+official boundaries and not a completeness claim. Re-run `npm run import:osm` to
+refresh the snapshot; review the diff before publishing it.
+
 ## Checked dates and limits
 
 - Seed retrieval: November 2026.
 - Twenty-three complete peak lists, 1,475 unique peaks, 1,764 peak-list memberships. No global peak inventory is included in this build.
 - One editorial route list: Tensleep Canyon, 12 routes across 12 normalized walls, sourced from the USFS Bighorn climbing inventory and checked 30 November 2026. This is a curated selection, not a complete Tensleep route inventory.
+- 778 named community places from OpenStreetMap: 385 crags, 35 areas and 358 boulders with names and coordinates. Unnamed elements are omitted; coverage varies by region. ODbL 1.0, checked 30 November 2026.
 - The Tensleep place uses the official USFS Tensleep Project Area boundary. No Mountain Project content is used.
 - The 46-record OpenBeta crag/place pilot was removed on 30 November 2026.
 - Climb styles and custom climbs are personal record data, not sourced catalogue facts.

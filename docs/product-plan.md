@@ -2,6 +2,7 @@
 
 - **Status:** phase record · v4.2 · 29 November 2026
 - **Positioning superseded:** [Product direction](./product-direction.md) (v2.0, 29 November 2026). Terrane is now a global discovery and personal adventure platform for climbing; this file remains the record of the shipped list-and-record phase.
+- **Phase note (30 November 2026):** the sourced catalogue now includes a community OpenStreetMap place layer and a Tensleep route list. This v4.2 file remains the record of the earlier list-and-record phase; see [Product direction](./product-direction.md) for the current model.
 - **Supersedes:** v3.0 and its phased global-atlas roadmap
 - **North star:** people trust Terrane with their real climbing history and return to keep it current.
 
@@ -35,6 +36,7 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 |---|---|
 | **Explore** | Blue-hour MapLibre globe with the summit layer, Discover search and catalogue entry points. |
 | **Peaks** | 1,475 unique sourced summits across twenty-three complete lists, with search, filters, sorting and detail pages. |
+| **Places** | 779 place pages: one verified USFS area and 778 named OpenStreetMap crags, areas and boulders under ODbL; places are not route inventories. |
 | **Lists** | NH 48, Colorado 14ers (58 named), Munros (282), Adirondack 46, Catskill 33, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams. Publisher, edition, rules and shared memberships stay visible. |
 | **Log** | Quick log, historical backfill, edit and delete, with a climbing style, custom non-catalogue climbs and day/month/year precision. |
 | **Progress** | Started-list rings, current-list focus, days out, climbing styles, completions, annual recap, ten launch marks and JSON/CSV export. |
@@ -42,7 +44,7 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 | **Settings** | Passkey account, display name, units, sync status, local-record import, export and account deletion. |
 | **Accounts** | WebAuthn passkeys plus a one-time recovery key; D1-backed profiles, revisioned records and sessions. |
 
-Release checks: `npm test` (167 tests) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
+Release checks: `npm test` (173 tests) and `npm run build` pass. The deployed preview browser pass covers account creation, persistence, recovery, deletion and 320/390/desktop layouts.
 
 ## Product rules
 

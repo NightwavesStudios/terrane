@@ -2,7 +2,7 @@ import { lazy, Suspense, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
-import { LISTS, PEAKS, getPeak, peakListLabel } from "../data/catalogue";
+import { LISTS, PEAKS, PLACES, getPeak, peakListLabel } from "../data/catalogue";
 import { formatElevation } from "../lib/format";
 import { useRecord } from "../state/RecordContext";
 
@@ -39,7 +39,7 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${LISTS.filter((list) => list.subject === "peak").length} peak lists and ${PEAKS.length} peaks`}
+        aria-label={`${LISTS.filter((list) => list.subject === "peak").length} peak lists, ${PEAKS.length} peaks and ${PLACES.length} places`}
       >
         <Link to="/lists">
           <strong>{LISTS.filter((list) => list.subject === "peak").length}</strong>{" "}
@@ -48,6 +48,10 @@ export default function ExplorePage() {
         <span aria-hidden="true">/</span>
         <Link to="/catalogue">
           <strong>{PEAKS.length}</strong> peaks
+        </Link>
+        <span aria-hidden="true">/</span>
+        <Link to="/places">
+          <strong>{PLACES.length}</strong> places
         </Link>
       </div>
 

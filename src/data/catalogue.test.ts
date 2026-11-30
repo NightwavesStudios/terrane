@@ -143,6 +143,19 @@ describe("generalised catalogue", () => {
     }
   });
 
+  it("publishes community OSM places without shadowing a peak", () => {
+    const community = CATALOGUE.places.filter(
+      (place) => place.coverage === "community",
+    );
+    const peakSlugs = new Set(PEAKS.map((peak) => peak.slug));
+    expect(community.length).toBeGreaterThan(700);
+    for (const place of community) {
+      expect(peakSlugs.has(place.slug), place.slug).toBe(false);
+      expect(place.sources[0].license, place.slug).toBe("ODbL 1.0");
+      expect(getPlace(place.slug)?.name, place.slug).toBe(place.name);
+    }
+  });
+
   it("publishes the sourced Tensleep place and route list without a peak projection", () => {
     expect(getPlace("tensleep-canyon")).toMatchObject({
       kind: TENSLEEP_PLACE.kind,

@@ -41,8 +41,8 @@ export default function PlaceDetailPage() {
           }
           description={`“${slug}” is not a published place.`}
         />
-        <Link to="/lists" className="text-link">
-          Back to lists <span aria-hidden="true">→</span>
+        <Link to="/places" className="text-link">
+          Back to places <span aria-hidden="true">→</span>
         </Link>
       </div>
     );
@@ -60,8 +60,8 @@ export default function PlaceDetailPage() {
 
   return (
     <div className="content-page content-page--detail">
-      <Link to="/lists" className="back-link">
-        <Icon name="arrow" size={15} /> Back to lists
+      <Link to="/places" className="back-link">
+        <Icon name="arrow" size={15} /> Back to places
       </Link>
 
       <PageHeader

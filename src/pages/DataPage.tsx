@@ -1,11 +1,14 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
-import { LISTS } from "../data/catalogue";
+import { LISTS, PLACES } from "../data/catalogue";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 
 export default function DataPage() {
   const peakListCount = LISTS.filter((list) => list.subject === "peak").length;
   const routeListCount = LISTS.filter((list) => list.subject === "route").length;
+  const communityPlaces = PLACES.filter(
+    (place) => place.coverage === "community",
+  ).length;
 
   return (
     <div className="content-page">
@@ -16,7 +19,7 @@ export default function DataPage() {
             Data &amp; <span className="display-italic">sources.</span>
           </>
         }
-        description="Where every list, height and coordinate came from."
+        description="Where every list, place, height and coordinate came from."
       />
 
       <div className="data-layout">
@@ -210,6 +213,38 @@ export default function DataPage() {
         </section>
 
         <section className="data-card">
+          <p className="eyebrow">Community place layer</p>
+          <h2>{communityPlaces} named OpenStreetMap places.</h2>
+          <p>
+            OpenStreetMap contributors map crags, climbing areas and boulders
+            under the Open Database Licence. This build imports the named
+            elements that carry a coordinate; unnamed elements and elements
+            without a coordinate are deliberately omitted. A place page says
+            where something is. It does not claim that every route there is
+            present, and no route is imported from OpenStreetMap.
+          </p>
+          <p>
+            The layer was checked on 30 November 2026. It is community-mapped,
+            so coverage varies by region and the absence of a place is not
+            evidence that no climbing exists. Data © OpenStreetMap contributors,
+            available under the{" "}
+            <a
+              href="https://www.openstreetmap.org/copyright"
+              target="_blank"
+              rel="noreferrer"
+            >
+              ODbL 1.0
+            </a>
+            .
+          </p>
+          <div className="form-actions">
+            <Link to="/places" className="button">
+              Open the places
+            </Link>
+          </div>
+        </section>
+
+        <section className="data-card">
           <p className="eyebrow">Current boundary</p>
           <h2>What is not here yet.</h2>
           <p>
@@ -223,11 +258,12 @@ export default function DataPage() {
             {routeListCount} editorial route list: Tensleep Canyon: Editor&apos;s
             Selection, twelve routes drawn from the USFS Bighorn climbing
             inventory. A route list is a curated selection, not a complete area
-            inventory. The build does not contain a global peak catalogue or
-            complete route databases for bouldering, ice and mixed, scrambling
-            or caves; those enter when a sourced list exists. Other regions and
-            venues need the same curation, licensing and provenance before they
-            are published.
+            inventory. A global community place layer of {communityPlaces}{" "}
+            OpenStreetMap records now sits behind those lists. The build still
+            does not contain a global peak catalogue or complete route databases
+            for bouldering, ice and mixed, scrambling or caves; those enter when
+            a sourced list exists. Other regions and venues need the same
+            curation, licensing and provenance before they are published.
           </p>
           <p>
             Signed-in records are stored in Terrane's D1 account database and
