@@ -1,4 +1,10 @@
 import type { RecordData } from "../types/account";
+import type {
+  ApprovedPlace,
+  Contribution,
+  ContributionInput,
+  ContributionStatus,
+} from "../types/contribution";
 import type { Profile, RecordState } from "../types/record";
 
 export interface RecordSnapshot {
@@ -31,6 +37,20 @@ export interface Repository {
     patch: { displayName?: string; units?: Profile["units"] },
   ): Promise<Profile>;
   deleteAccount(userId: string): Promise<void>;
+  createContribution(
+    profile: Profile,
+    input: ContributionInput,
+  ): Promise<Contribution>;
+  listContributions(userId: string): Promise<Contribution[]>;
+  listPendingContributions(): Promise<Contribution[]>;
+  reviewContribution(
+    id: string,
+    reviewer: Profile,
+    status: Exclude<ContributionStatus, "pending">,
+    note?: string,
+  ): Promise<Contribution | null>;
+  listApprovedPlaces(): Promise<ApprovedPlace[]>;
+  getApprovedPlace(slug: string): Promise<ApprovedPlace | null>;
 }
 
 export function emptyRecord(profile: Profile): RecordState {

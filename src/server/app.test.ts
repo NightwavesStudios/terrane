@@ -61,6 +61,7 @@ describe("record API", () => {
     app = createApp({
       repo,
       appOrigin: ORIGIN,
+      moderatorEmails: "avery@example.com",
       getUser: async (request) => {
         const id = request.headers.get("x-test-user");
         if (!id) return null;
@@ -180,6 +181,104 @@ describe("record API", () => {
     expect(body.profile.displayName).toBe("Blair");
     expect(body.revision).toBe(0);
     expect(body.record.trips).toEqual([]);
+  });
+
+  it("accepts a sourced place contribution but keeps it pending", async () => {
+    const anonymous = await call(
+      "/api/contributions",
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({}),
+      },
+      null,
+    );
+    expect(anonymous.status).toBe(401);
+
+    const submitted = await call("/api/contributions", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        kind: "place",
+        name: "Review Crag",
+        region: "Test Range",
+        lat: 44.1,
+        lon: -107.2,
+        sourceUrl: "https://example.com/review-crag",
+        notes: "A named crag with a public access note.",
+        license: "CC0-1.0",
+      }),
+    });
+    expect(submitted.status).toBe(201);
+    const body = (await submitted.json()) as {
+      contribution: { id: string; status: string; slug: string; authorName: string };
+    };
+    expect(body.contribution.status).toBe("pending");
+    expect(body.contribution.slug).toBe("review-crag");
+    expect(body.contribution.authorName).toBe("Avery Stone");
+
+    const mine = await call("/api/contributions/mine");
+    const mineBody = (await mine.json()) as {
+      contributions: { id: string; status: string }[];
+    };
+    expect(mineBody.contributions.map((item) => item.id)).toContain(
+      body.contribution.id,
+    );
+    expect(mineBody.contributions[0].status).toBe("pending");
+
+    const duplicate = await call("/api/contributions", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        kind: "place",
+        name: "Review Crag",
+        lat: 44.1,
+        lon: -107.2,
+        sourceUrl: "https://example.com/review-crag",
+        notes: "A second submission for the same place.",
+        license: "CC0-1.0",
+      }),
+    });
+    expect(duplicate.status).toBe(409);
+  });
+
+  it("requires a moderator and publishes an approved place", async () => {
+    const forbidden = await call(
+      "/api/contributions/moderation",
+      {},
+      "account-user-b",
+    );
+    expect(forbidden.status).toBe(403);
+
+    const queue = await call("/api/contributions/moderation");
+    expect(queue.status).toBe(200);
+    const queueBody = (await queue.json()) as {
+      contributions: { id: string; slug: string }[];
+    };
+    const contribution = queueBody.contributions.find(
+      (item) => item.slug === "review-crag",
+    );
+    expect(contribution).toBeDefined();
+
+    const approved = await call(`/api/contributions/${contribution!.id}/review`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ status: "approved", note: "Sourced and named." }),
+    });
+    expect(approved.status).toBe(200);
+    expect(await approved.json()).toMatchObject({
+      contribution: { status: "approved", reviewNote: "Sourced and named." },
+    });
+
+    const publicPlace = await call("/api/community/places/review-crag", {}, null);
+    expect(publicPlace.status).toBe(200);
+    expect(await publicPlace.json()).toMatchObject({
+      place: { slug: "review-crag", name: "Review Crag", region: "Test Range" },
+    });
+
+    const publicList = await call("/api/community/places", {}, null);
+    const listBody = (await publicList.json()) as { places: { slug: string }[] };
+    expect(listBody.places.map((place) => place.slug)).toContain("review-crag");
   });
 
   it("updates the account profile and deletes the account record", async () => {

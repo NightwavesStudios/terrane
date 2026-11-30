@@ -7,4 +7,5 @@ export interface AccountSession {
   profile: RecordState["profile"];
   record: RecordState;
   revision: number;
+  moderator?: boolean;
 }

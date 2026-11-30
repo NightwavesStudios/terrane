@@ -1,4 +1,6 @@
+import { useEffect, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
+import ContributionForm from "../components/ContributionForm";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import {
@@ -6,9 +8,10 @@ import {
   getPlace,
   listShortName,
 } from "../data/catalogue";
+import { fetchApprovedPlace } from "../lib/api";
 import { disciplineLabel } from "../lib/disciplines";
 import { useRecord } from "../state/RecordContext";
-import type { PlaceCoverage } from "../types/catalogue";
+import type { Place, PlaceCoverage } from "../types/catalogue";
 
 const COVERAGE_LABELS: Record<PlaceCoverage, string> = {
   verified: "Verified place",
@@ -26,10 +29,55 @@ const COVERAGE_NOTES: Record<PlaceCoverage, string> = {
 
 export default function PlaceDetailPage() {
   const { slug = "" } = useParams();
-  const place = getPlace(slug);
+  const staticPlace = getPlace(slug);
+  const [remotePlace, setRemotePlace] = useState<Place | null>(null);
+  const [lookup, setLookup] = useState<"idle" | "loading" | "missing">(
+    staticPlace ? "idle" : "loading",
+  );
   const { profile, progressFor } = useRecord();
 
+  useEffect(() => {
+    if (staticPlace) {
+      setRemotePlace(null);
+      setLookup("idle");
+      return;
+    }
+
+    let cancelled = false;
+    setLookup("loading");
+    fetchApprovedPlace(slug)
+      .then((place) => {
+        if (cancelled) return;
+        setRemotePlace(place);
+        setLookup(place ? "idle" : "missing");
+      })
+      .catch(() => {
+        if (!cancelled) setLookup("missing");
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [slug, staticPlace]);
+
+  const place = staticPlace ?? remotePlace;
+
   if (!place) {
+    if (lookup === "loading") {
+      return (
+        <div className="content-page" aria-busy="true">
+          <PageHeader
+            eyebrow="Places / Loading"
+            title={
+              <>
+                Reading the place <span className="display-italic">record.</span>
+              </>
+            }
+            description={`Looking up “${slug}”.`}
+          />
+        </div>
+      );
+    }
+
     return (
       <div className="content-page">
         <PageHeader
@@ -216,6 +264,12 @@ export default function PlaceDetailPage() {
           the checked date.
         </p>
       </section>
+
+      <ContributionForm
+        mode="correction"
+        targetSlug={place.slug}
+        targetName={place.name}
+      />
     </div>
   );
 }

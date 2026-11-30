@@ -800,6 +800,21 @@ body {
 
 /* ── lists index ──────────────────────────────────────────── */
 
+.checkbox-field {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 16px 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.checkbox-field input {
+  margin-top: 3px;
+  accent-color: var(--accent);
+}
+
 .place-filters {
   display: flex;
   flex-wrap: wrap;

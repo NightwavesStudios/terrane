@@ -12,7 +12,7 @@ npm run build
 
 Node 20+ is required. Vite serves the SPA; MapLibre loads the blue-hour OpenFreeMap style and Mapzen terrarium terrain. The map can take several seconds to render on first load.
 
-The local Vite server has no D1 binding. Guest browsing, the catalogue and the record UI work, but `/api/me` is signed out and account creation returns 503. Exercise account flows on the deployed Site preview.
+The local Vite server has no D1 binding. Guest browsing, the catalogue and the record UI work, but `/api/me` is signed out and account creation returns 503. Exercise account flows on the deployed Site preview. Set `TERRANE_MODERATOR_EMAILS` in the local shell to test the moderation queue; the deployed Worker reads `MODERATOR_EMAILS`.
 
 ## Deployment
 
@@ -41,11 +41,12 @@ Do not test account flows on the Vercel URL. Verify `/`, `/progress`, `/lists/nh
 - **D1 `webauthn_credentials`** — credential id, public key, counter, transports and backup flags. Private keys never leave the authenticator.
 - **D1 `webauthn_flows`** — single-use registration/authentication challenges, five-minute expiry.
 - **D1 `recovery_keys`** — SHA-256 hash of the one-time recovery key; the plaintext is shown once.
+- **D1 `contributions`** — moderated CC0 place submissions, corrections and access notes. Pending rows are private to their author and the moderator queue; approved place rows are public through `/api/community/places`.
 - **`localStorage` `terrane.record.v1`** — guest record and pre-account record. It is not uploaded unless the user chooses Import from Settings or Progress.
 - **`localStorage` `terrane.units.v1`** — guest elevation-unit preference (`imperial` or `metric`). Signed-in accounts keep the same choice on the profile.
 - No third-party analytics, pixel, email provider or PII collection is configured.
 
-Signing out deletes the D1 session; it does not delete the record. Delete account removes the profile, record, sessions, passkeys, recovery key and pending WebAuthn flows.
+Signing out deletes the D1 session; it does not delete the record. Delete account removes the profile, record, own contributions, sessions, passkeys, recovery key and pending WebAuthn flows.
 
 ## Accounts and recovery
 
@@ -60,6 +61,7 @@ Signing out deletes the D1 session; it does not delete the record. Delete accoun
 2. Keep the publisher, edition, version, rules and source URL explicit.
 3. Update `docs/data-sources.md`.
 4. Add or update a contract test. A list fail must fail on count, duplicate slug or missing provenance.
+5. For a new community place, submit it through `/places` and approve it at `/moderation`; do not edit the generated OSM snapshot by hand.
 5. Run tests, typecheck and build before shipping.
 
 A trip may carry an optional `style` and custom non-catalogue climbs. These are additive JSON fields: records written before styles read as summit and need no D1 migration. Custom climbs count in the personal log, never in list progress or sourced catalogue facts.
@@ -74,9 +76,9 @@ Settings → Import CSV. Use the in-app template or the format in `docs/data-sou
 
 ## Verification
 
-Last checked 29 November 2026:
+Last checked 30 November 2026:
 
-- `npm test` — 173 tests across 27 files, including every published list route, the catalogue and route-list projection, the Tensleep source-integrity checks, the OpenStreetMap place-layer integrity checks, the place-page wiring, the shared-membership and map-feature contracts, the climb-style and custom-climb record contract, the all-member cluster-fit camera behaviour, the D1 repository and the passkey account API against Miniflare D1.
+- `npm test` — 176 tests across 27 files, including every published list route, the catalogue and route-list projection, the Tensleep source-integrity checks, the OpenStreetMap place-layer integrity checks, the place-page wiring, the contribution and moderation API, the shared-membership and map-feature contracts, the climb-style and custom-climb record contract, the all-member cluster-fit camera behaviour, the D1 repository and the passkey account API against Miniflare D1.
 - `npm run build` — SPA and Worker bundle succeed; the only warning is the existing MapLibre chunk size.
 - Deployed preview browser pass (28 November) — fresh passkey account at 320 px, empty record, saved NH 48 climb, reload persistence, sign-out, passkey sign-in with the same credential, recovery-key sign-in in a separate context, and account deletion. Layout checks at 320, 390 and 1440 px showed no horizontal overflow; `Discover` and the compact account header remained intact.
 - The WebAuthn browser pass used a software authenticator producing valid attestations and assertions; the server verified them with `@simplewebauthn/server`. This is not a real Face ID/Touch ID hardware test.

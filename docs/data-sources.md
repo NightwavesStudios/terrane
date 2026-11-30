@@ -265,12 +265,24 @@ The generated place records keep that licence and a checked date. They are not
 official boundaries and not a completeness claim. Re-run `npm run import:osm` to
 refresh the snapshot; review the diff before publishing it.
 
+## Moderated contributions
+
+Signed-in climbers can submit a new place, a correction or an access note. A
+submission needs a public https source, a written note and an explicit CC0 1.0
+dedication; it is stored in D1 as `pending` and is not public. A moderator whose
+account email is listed in `MODERATOR_EMAILS` reviews the queue at
+`/moderation`. Approval of a new place publishes a `community` place page and
+adds it to `/places`; rejection publishes nothing. No exact location is accepted
+for a sensitive site, and a contribution never becomes a route list or a claim
+that an area is complete.
+
 ## Checked dates and limits
 
 - Seed retrieval: November 2026.
 - Twenty-three complete peak lists, 1,475 unique peaks, 1,764 peak-list memberships. No global peak inventory is included in this build.
 - One editorial route list: Tensleep Canyon, 12 routes across 12 normalized walls, sourced from the USFS Bighorn climbing inventory and checked 30 November 2026. This is a curated selection, not a complete Tensleep route inventory.
 - 778 named community places from OpenStreetMap: 385 crags, 35 areas and 358 boulders with names and coordinates. Unnamed elements are omitted; coverage varies by region. ODbL 1.0, checked 30 November 2026.
+- Moderated place contributions are CC0 1.0. They are pending until a moderator approves them; approved records keep their public source URL and review date.
 - The Tensleep place uses the official USFS Tensleep Project Area boundary. No Mountain Project content is used.
 - The 46-record OpenBeta crag/place pilot was removed on 30 November 2026.
 - Climb styles and custom climbs are personal record data, not sourced catalogue facts.

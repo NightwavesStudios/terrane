@@ -1,4 +1,10 @@
 import type { RecordData } from "../types/account";
+import type {
+  ApprovedPlace,
+  Contribution,
+  ContributionInput,
+  ContributionStatus,
+} from "../types/contribution";
 import type { Profile, RecordState } from "../types/record";
 import {
   RevisionConflict,
@@ -19,6 +25,7 @@ function clone<T>(value: T): T {
 
 export class MemoryRepository implements Repository {
   private readonly users = new Map<string, Stored>();
+  private readonly contributions = new Map<string, Contribution>();
 
   async getProfile(userId: string): Promise<Profile | null> {
     const stored = this.users.get(userId);
@@ -76,5 +83,101 @@ export class MemoryRepository implements Repository {
 
   async deleteAccount(userId: string): Promise<void> {
     this.users.delete(userId);
+    for (const [id, contribution] of this.contributions) {
+      if (contribution.authorId === userId) this.contributions.delete(id);
+    }
+  }
+
+  async createContribution(
+    profile: Profile,
+    input: ContributionInput,
+  ): Promise<Contribution> {
+    const contribution: Contribution = {
+      ...clone(input),
+      id: crypto.randomUUID(),
+      authorId: profile.id,
+      authorName: profile.displayName,
+      status: "pending",
+      createdAt: new Date().toISOString(),
+    };
+    this.contributions.set(contribution.id, contribution);
+    return clone(contribution);
+  }
+
+  async listContributions(userId: string): Promise<Contribution[]> {
+    return [...this.contributions.values()]
+      .filter((contribution) => contribution.authorId === userId)
+      .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+      .map(clone);
+  }
+
+  async listPendingContributions(): Promise<Contribution[]> {
+    return [...this.contributions.values()]
+      .filter((contribution) => contribution.status === "pending")
+      .sort((a, b) => a.createdAt.localeCompare(b.createdAt))
+      .map(clone);
+  }
+
+  async reviewContribution(
+    id: string,
+    reviewer: Profile,
+    status: Exclude<ContributionStatus, "pending">,
+    note?: string,
+  ): Promise<Contribution | null> {
+    const contribution = this.contributions.get(id);
+    if (!contribution || contribution.status !== "pending") return null;
+    if (status === "approved" && contribution.kind === "place" && contribution.slug) {
+      const duplicate = [...this.contributions.values()].some(
+        (candidate) =>
+          candidate.id !== id &&
+          candidate.status === "approved" &&
+          candidate.slug === contribution.slug,
+      );
+      if (duplicate) return null;
+    }
+    contribution.status = status;
+    contribution.reviewedAt = new Date().toISOString();
+    contribution.reviewerId = reviewer.id;
+    contribution.reviewNote = note;
+    return clone(contribution);
+  }
+
+  async listApprovedPlaces(): Promise<ApprovedPlace[]> {
+    return [...this.contributions.values()]
+      .filter(
+        (contribution) =>
+          contribution.status === "approved" && contribution.kind === "place",
+      )
+      .sort((a, b) => a.name!.localeCompare(b.name!))
+      .map((contribution) => ({
+        slug: contribution.slug!,
+        name: contribution.name!,
+        region: contribution.region,
+        lat: contribution.lat!,
+        lon: contribution.lon!,
+        sourceUrl: contribution.sourceUrl,
+        notes: contribution.notes,
+        reviewedAt: contribution.reviewedAt,
+      }));
+  }
+
+  async getApprovedPlace(slug: string): Promise<ApprovedPlace | null> {
+    const contribution = [...this.contributions.values()].find(
+      (candidate) =>
+        candidate.status === "approved" &&
+        candidate.kind === "place" &&
+        candidate.slug === slug,
+    );
+    if (!contribution) return null;
+    return {
+      slug: contribution.slug!,
+      name: contribution.name!,
+      region: contribution.region,
+      lat: contribution.lat!,
+      lon: contribution.lon!,
+      sourceUrl: contribution.sourceUrl,
+      notes: contribution.notes,
+      reviewedAt: contribution.reviewedAt,
+    };
   }
 }

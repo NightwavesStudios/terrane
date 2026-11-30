@@ -7,6 +7,12 @@ import {
   type RegistrationResponseJSON,
 } from "@simplewebauthn/browser";
 import type { RecordData, AccountSession } from "../types/account";
+import type { Place } from "../types/catalogue";
+import type {
+  ApprovedPlace,
+  Contribution,
+  ContributionInput,
+} from "../types/contribution";
 import type { Profile } from "../types/record";
 
 export class ApiError extends Error {
@@ -139,6 +145,85 @@ export async function addPasskey(): Promise<void> {
     method: "POST",
     body: JSON.stringify({ response }),
   });
+}
+
+function approvedPlace(place: ApprovedPlace): Place {
+  return {
+    slug: place.slug,
+    name: place.name,
+    kind: "crag",
+    region: place.region,
+    lat: place.lat,
+    lon: place.lon,
+    disciplines: [],
+    coverage: "community",
+    summary: place.notes,
+    sources: [
+      {
+        sourceUrl: place.sourceUrl,
+        label: "Contributor source",
+        kind: "community",
+        license: "CC0-1.0",
+        verifiedAt: place.reviewedAt?.slice(0, 10),
+      },
+    ],
+  };
+}
+
+export async function fetchApprovedPlaces(): Promise<Place[]> {
+  const result = await request<{ places: ApprovedPlace[] }>("/api/community/places");
+  return result.places.map(approvedPlace);
+}
+
+export async function fetchApprovedPlace(slug: string): Promise<Place | null> {
+  try {
+    const result = await request<{ place: ApprovedPlace }>(
+      `/api/community/places/${encodeURIComponent(slug)}`,
+    );
+    return approvedPlace(result.place);
+  } catch (error) {
+    if (error instanceof ApiError && error.status === 404) return null;
+    throw error;
+  }
+}
+
+export async function submitContribution(
+  input: ContributionInput,
+): Promise<Contribution> {
+  const result = await request<{ contribution: Contribution }>("/api/contributions", {
+    method: "POST",
+    body: JSON.stringify(input),
+  });
+  return result.contribution;
+}
+
+export async function fetchMyContributions(): Promise<Contribution[]> {
+  const result = await request<{ contributions: Contribution[] }>(
+    "/api/contributions/mine",
+  );
+  return result.contributions;
+}
+
+export async function fetchModerationQueue(): Promise<Contribution[]> {
+  const result = await request<{ contributions: Contribution[] }>(
+    "/api/contributions/moderation",
+  );
+  return result.contributions;
+}
+
+export async function reviewContribution(
+  id: string,
+  status: "approved" | "rejected",
+  note?: string,
+): Promise<Contribution> {
+  const result = await request<{ contribution: Contribution }>(
+    `/api/contributions/${encodeURIComponent(id)}/review`,
+    {
+      method: "POST",
+      body: JSON.stringify({ status, note }),
+    },
+  );
+  return result.contribution;
 }
 
 export async function rotateRecoveryKey(): Promise<string> {

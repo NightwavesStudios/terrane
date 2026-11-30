@@ -1,10 +1,12 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import ContributionForm from "../components/ContributionForm";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import { PLACES } from "../data/catalogue";
+import { fetchApprovedPlaces } from "../lib/api";
 import { disciplineLabel } from "../lib/disciplines";
-import type { PlaceCoverage } from "../types/catalogue";
+import type { Place, PlaceCoverage } from "../types/catalogue";
 
 const COVERAGE_LABELS: Record<PlaceCoverage, string> = {
   verified: "Verified",
@@ -18,24 +20,40 @@ type CoverageFilter = "all" | PlaceCoverage;
 export default function PlacesPage() {
   const [query, setQuery] = useState("");
   const [coverage, setCoverage] = useState<CoverageFilter>("all");
+  const [approved, setApproved] = useState<Place[]>([]);
 
-  const verifiedCount = PLACES.filter(
+  useEffect(() => {
+    let cancelled = false;
+    fetchApprovedPlaces()
+      .then((places) => {
+        if (!cancelled) setApproved(places);
+      })
+      .catch(() => {
+        // The static place layer still works when the API is unavailable.
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const allPlaces = useMemo(() => [...PLACES, ...approved], [approved]);
+  const verifiedCount = allPlaces.filter(
     (place) => place.coverage === "verified",
   ).length;
-  const communityCount = PLACES.filter(
+  const communityCount = allPlaces.filter(
     (place) => place.coverage === "community",
   ).length;
 
   const filtered = useMemo(() => {
     const needle = query.trim().toLowerCase();
-    return PLACES.filter((place) => {
+    return allPlaces.filter((place) => {
       if (coverage !== "all" && place.coverage !== coverage) return false;
       if (!needle) return true;
       return `${place.name} ${place.region ?? ""} ${place.kind}`
         .toLowerCase()
         .includes(needle);
     });
-  }, [coverage, query]);
+  }, [allPlaces, coverage, query]);
 
   return (
     <div className="content-page">
@@ -46,7 +64,7 @@ export default function PlacesPage() {
             The climbing <span className="display-italic">places.</span>
           </>
         }
-        description={`${PLACES.length} published places. A place page is not a route inventory; routes appear only when a sourced list covers them.`}
+        description={`${allPlaces.length} published places. A place page is not a route inventory; routes appear only when a sourced list covers them.`}
         aside={
           <div className="status-card">
             <span className="status-card__label">Coverage</span>
@@ -86,11 +104,13 @@ export default function PlacesPage() {
           </label>
         </div>
         <p className="page-footnote">
-          {filtered.length} of {PLACES.length} places. Community places come from
-          OpenStreetMap contributors under ODbL 1.0; they are not official
-          boundaries and not a completeness claim.
+          {filtered.length} of {allPlaces.length} places. Community places come
+          from OpenStreetMap contributors or approved contributors; they are not
+          official boundaries and not a completeness claim.
         </p>
       </section>
+
+      <ContributionForm mode="place" />
 
       {filtered.length ? (
         <div className="list-index">

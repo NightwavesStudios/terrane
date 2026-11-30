@@ -15,6 +15,7 @@ export default function SettingsPage() {
     listCompletions,
     trips,
     hydrated,
+    isModerator,
     syncState,
     syncError,
     localRecord,
@@ -309,6 +310,22 @@ export default function SettingsPage() {
               </button>
             </div>
           </section>
+
+          {isModerator ? (
+            <section className="settings-block">
+              <p className="eyebrow">Moderation</p>
+              <h2>Review contributions.</h2>
+              <p>
+                Approve sourced places and corrections. Nothing becomes public
+                until it is approved.
+              </p>
+              <div className="form-actions">
+                <Link to="/moderation" className="button">
+                  Open the queue
+                </Link>
+              </div>
+            </section>
+          ) : null}
 
           <section className="settings-block settings-block--danger">
             <p className="eyebrow">Leaving / erasing</p>

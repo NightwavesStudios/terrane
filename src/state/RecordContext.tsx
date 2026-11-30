@@ -55,6 +55,7 @@ interface RecordContextValue {
   trips: Trip[];
   hydrated: boolean;
   mode: Mode;
+  isModerator: boolean;
   syncState: SyncState;
   syncError: string;
   localRecord: RecordState | null;
@@ -171,6 +172,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
   const [state, setState] = useState<RecordState>(EMPTY);
   const [localUnits, setLocalUnits] = useState<Units>(readUnitsPreference);
   const [mode, setMode] = useState<Mode>("guest");
+  const [isModerator, setIsModerator] = useState(false);
   const [hydrated, setHydrated] = useState(false);
   const [syncState, setSyncState] = useState<SyncState>("idle");
   const [syncError, setSyncError] = useState("");
@@ -214,14 +216,17 @@ export function RecordProvider({ children }: { children: ReactNode }) {
           storeUnitsPreference(account.record.profile.units);
         }
         setMode("account");
+        setIsModerator(account.moderator === true);
         setSyncState("saved");
       } catch (error) {
         if (cancelled) return;
         if (error instanceof ApiError && (error.status === 401 || error.status === 404)) {
           setMode("guest");
+          setIsModerator(false);
           setState(EMPTY);
         } else {
           setMode("guest");
+          setIsModerator(false);
           setState(EMPTY);
           setSyncState("error");
           setSyncError(
@@ -564,6 +569,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       trips: state.trips,
       hydrated,
       mode,
+      isModerator,
       syncState,
       syncError,
       localRecord,
@@ -595,6 +601,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       state.trips,
       hydrated,
       mode,
+      isModerator,
       syncState,
       syncError,
       localRecord,

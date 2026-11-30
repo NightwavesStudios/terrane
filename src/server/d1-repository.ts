@@ -1,4 +1,11 @@
 import type { RecordData } from "../types/account";
+import type {
+  ApprovedPlace,
+  Contribution,
+  ContributionInput,
+  ContributionKind,
+  ContributionStatus,
+} from "../types/contribution";
 import type { Profile, RecordState } from "../types/record";
 import type { D1Database } from "./d1";
 import {
@@ -21,6 +28,66 @@ interface RecordRow {
   revision: number;
   data: string;
 }
+
+interface ContributionRow {
+  id: string;
+  author_id: string;
+  author_name: string;
+  kind: string;
+  status: string;
+  target_slug: string | null;
+  slug: string | null;
+  name: string | null;
+  region: string | null;
+  lat: number | null;
+  lon: number | null;
+  source_url: string;
+  notes: string;
+  license: string;
+  created_at: string;
+  reviewed_at: string | null;
+  reviewer_id: string | null;
+  review_note: string | null;
+}
+
+function asContribution(row: ContributionRow): Contribution {
+  return {
+    id: row.id,
+    authorId: row.author_id,
+    authorName: row.author_name,
+    kind: row.kind as ContributionKind,
+    status: row.status as ContributionStatus,
+    targetSlug: row.target_slug ?? undefined,
+    slug: row.slug ?? undefined,
+    name: row.name ?? undefined,
+    region: row.region ?? undefined,
+    lat: row.lat === null ? undefined : Number(row.lat),
+    lon: row.lon === null ? undefined : Number(row.lon),
+    sourceUrl: row.source_url,
+    notes: row.notes,
+    license: "CC0-1.0",
+    createdAt: row.created_at,
+    reviewedAt: row.reviewed_at ?? undefined,
+    reviewerId: row.reviewer_id ?? undefined,
+    reviewNote: row.review_note ?? undefined,
+  };
+}
+
+function asApprovedPlace(row: ContributionRow): ApprovedPlace {
+  return {
+    slug: row.slug!,
+    name: row.name!,
+    region: row.region ?? undefined,
+    lat: Number(row.lat),
+    lon: Number(row.lon),
+    sourceUrl: row.source_url,
+    notes: row.notes,
+    reviewedAt: row.reviewed_at ?? undefined,
+  };
+}
+
+const CONTRIBUTION_COLUMNS =
+  "id, author_id, author_name, kind, status, target_slug, slug, name, region, lat, lon, source_url, notes, license, created_at, reviewed_at, reviewer_id, review_note";
 
 function units(value: string): Profile["units"] {
   return value === "metric" ? "metric" : "imperial";
@@ -156,7 +223,102 @@ export class D1Repository implements Repository {
     await ensureSchema(this.db);
     await this.db.batch([
       this.db.prepare("DELETE FROM user_records WHERE user_id = ?").bind(userId),
+      this.db.prepare("DELETE FROM contributions WHERE author_id = ?").bind(userId),
       this.db.prepare("DELETE FROM profiles WHERE user_id = ?").bind(userId),
     ]);
+  }
+
+  async createContribution(
+    profile: Profile,
+    input: ContributionInput,
+  ): Promise<Contribution> {
+    await ensureSchema(this.db);
+    const id = crypto.randomUUID();
+    const createdAt = new Date().toISOString();
+    await this.db
+      .prepare(
+        "INSERT INTO contributions (id, author_id, author_name, kind, status, target_slug, slug, name, region, lat, lon, source_url, notes, license, created_at) VALUES (?, ?, ?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+      )
+      .bind(
+        id,
+        profile.id,
+        profile.displayName,
+        input.kind,
+        input.targetSlug ?? null,
+        input.slug ?? null,
+        input.name ?? null,
+        input.region ?? null,
+        input.lat ?? null,
+        input.lon ?? null,
+        input.sourceUrl,
+        input.notes,
+        input.license,
+        createdAt,
+      )
+      .run();
+    const row = await this.db
+      .prepare(`SELECT ${CONTRIBUTION_COLUMNS} FROM contributions WHERE id = ?`)
+      .bind(id)
+      .first<ContributionRow>();
+    if (!row) throw new Error("Could not create contribution.");
+    return asContribution(row);
+  }
+
+  async listContributions(userId: string): Promise<Contribution[]> {
+    await ensureSchema(this.db);
+    const result = await this.db
+      .prepare(
+        `SELECT ${CONTRIBUTION_COLUMNS} FROM contributions WHERE author_id = ? ORDER BY created_at DESC`,
+      )
+      .bind(userId)
+      .all<ContributionRow>();
+    return (result.results ?? []).map(asContribution);
+  }
+
+  async listPendingContributions(): Promise<Contribution[]> {
+    await ensureSchema(this.db);
+    const result = await this.db
+      .prepare(
+        `SELECT ${CONTRIBUTION_COLUMNS} FROM contributions WHERE status = 'pending' ORDER BY created_at ASC`,
+      )
+      .all<ContributionRow>();
+    return (result.results ?? []).map(asContribution);
+  }
+
+  async reviewContribution(
+    id: string,
+    reviewer: Profile,
+    status: Exclude<ContributionStatus, "pending">,
+    note?: string,
+  ): Promise<Contribution | null> {
+    await ensureSchema(this.db);
+    const row = await this.db
+      .prepare(
+        `UPDATE contributions SET status = ?, reviewed_at = ?, reviewer_id = ?, review_note = ? WHERE id = ? AND status = 'pending' RETURNING ${CONTRIBUTION_COLUMNS}`,
+      )
+      .bind(status, new Date().toISOString(), reviewer.id, note ?? null, id)
+      .first<ContributionRow>();
+    return row ? asContribution(row) : null;
+  }
+
+  async listApprovedPlaces(): Promise<ApprovedPlace[]> {
+    await ensureSchema(this.db);
+    const result = await this.db
+      .prepare(
+        `SELECT ${CONTRIBUTION_COLUMNS} FROM contributions WHERE status = 'approved' AND kind = 'place' ORDER BY name ASC`,
+      )
+      .all<ContributionRow>();
+    return (result.results ?? []).map(asApprovedPlace);
+  }
+
+  async getApprovedPlace(slug: string): Promise<ApprovedPlace | null> {
+    await ensureSchema(this.db);
+    const row = await this.db
+      .prepare(
+        `SELECT ${CONTRIBUTION_COLUMNS} FROM contributions WHERE status = 'approved' AND kind = 'place' AND slug = ?`,
+      )
+      .bind(slug)
+      .first<ContributionRow>();
+    return row ? asApprovedPlace(row) : null;
   }
 }

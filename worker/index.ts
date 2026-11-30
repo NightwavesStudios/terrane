@@ -11,6 +11,7 @@ export interface Env {
   DB: D1Database;
   ASSETS: Assets;
   APP_ORIGIN: string;
+  MODERATOR_EMAILS?: string;
 }
 
 interface Runtime {
@@ -30,6 +31,7 @@ function setup(env: Env): Runtime {
     repo,
     auth,
     appOrigin: env.APP_ORIGIN,
+    moderatorEmails: env.MODERATOR_EMAILS ?? "",
   });
 
   const handler = async (request: Request, innerEnv: Env) => {

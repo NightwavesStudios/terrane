@@ -2,6 +2,8 @@ import { Hono, type Context } from "hono";
 import { deleteCookie, getCookie, setCookie } from "hono/cookie";
 import { z } from "zod";
 import type { RecordData } from "../types/account";
+import { PLACES } from "../data/catalogue";
+import { slugify } from "../lib/slugify";
 import type { Profile } from "../types/record";
 import {
   AuthError,
@@ -23,6 +25,10 @@ export interface AppOptions {
   repo: Repository;
   appOrigin: string;
   auth?: PasskeyAuth | null;
+  /** Comma-separated account emails allowed to review contributions. */
+  moderatorEmails?: string;
+  /** Test seam for route-level moderator checks. */
+  isModerator?: (profile: Profile) => boolean;
   /** Test seam for route-level account isolation tests. */
   getUser?: (request: Request) => Promise<Profile | null>;
 }
@@ -79,10 +85,76 @@ const recoveryBody = z.object({
   code: z.string().min(1).max(200),
 });
 
-export function createApp({ repo, appOrigin, auth = null, getUser }: AppOptions) {
+const httpsUrl = z.string().trim().max(500).refine((value) => {
+  try {
+    return new URL(value).protocol === "https:";
+  } catch {
+    return false;
+  }
+}, "Enter an https source URL.");
+
+const contributionBody = z
+  .object({
+    kind: z.enum(["place", "correction", "access"]),
+    targetSlug: z.string().trim().min(1).max(160).optional(),
+    name: z.string().trim().min(1).max(120).optional(),
+    region: z.string().trim().max(160).optional(),
+    lat: z.number().min(-90).max(90).optional(),
+    lon: z.number().min(-180).max(180).optional(),
+    sourceUrl: httpsUrl,
+    notes: z.string().trim().min(10).max(2_000),
+    license: z.literal("CC0-1.0"),
+  })
+  .superRefine((value, ctx) => {
+    if (value.kind === "place") {
+      if (!value.name) {
+        ctx.addIssue({ code: "custom", path: ["name"], message: "Name the place." });
+      }
+      if (value.lat === undefined || value.lon === undefined) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["lat"],
+          message: "Add the place coordinates.",
+        });
+      }
+    } else if (!value.targetSlug) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["targetSlug"],
+        message: "Choose the place this note is about.",
+      });
+    }
+  });
+
+const reviewBody = z.object({
+  status: z.enum(["approved", "rejected"]),
+  note: z.string().trim().max(1_000).optional(),
+});
+
+const EXISTING_PLACE_SLUGS = new Set(PLACES.map((place) => place.slug));
+
+export function createApp({
+  repo,
+  appOrigin,
+  auth = null,
+  moderatorEmails = "",
+  isModerator: moderatorCheck,
+  getUser,
+}: AppOptions) {
   const app = new Hono<{ Variables: AppVariables }>();
   const origin = appOrigin.replace(/\/$/, "");
   const secure = origin.startsWith("https://");
+  const moderators = new Set(
+    moderatorEmails
+      .split(",")
+      .map((email) => email.trim().toLowerCase())
+      .filter(Boolean),
+  );
+
+  function isModerator(profile: Profile): boolean {
+    if (moderatorCheck) return moderatorCheck(profile);
+    return Boolean(profile.email) && moderators.has(profile.email.toLowerCase());
+  }
 
   async function currentUser(c: AppContext): Promise<Profile | null> {
     if (getUser) return getUser(c.req.raw);
@@ -260,7 +332,25 @@ export function createApp({ repo, appOrigin, auth = null, getUser }: AppOptions)
   app.get("/api/me", async (c) => {
     const user = await loadProfile(c.get("user"));
     const snapshot = await repo.getRecord(user);
-    return c.json(snapshot);
+    return c.json({ ...snapshot, moderator: isModerator(user) });
+  });
+
+  app.use("/api/contributions", async (c, next) => {
+    const user = await currentUser(c);
+    if (!user) {
+      return problem(401, "Sign in required", "Sign in with a passkey to contribute.");
+    }
+    c.set("user", user);
+    await next();
+  });
+
+  app.use("/api/contributions/*", async (c, next) => {
+    const user = await currentUser(c);
+    if (!user) {
+      return problem(401, "Sign in required", "Sign in with a passkey to contribute.");
+    }
+    c.set("user", user);
+    await next();
   });
 
   app.patch("/api/me", async (c) => {
@@ -378,6 +468,114 @@ export function createApp({ repo, appOrigin, auth = null, getUser }: AppOptions)
     } catch (error) {
       return authError(c, error);
     }
+  });
+
+  app.post("/api/contributions", async (c) => {
+    let body: unknown;
+    try {
+      body = await c.req.json();
+    } catch {
+      return problem(400, "Invalid request", "Expected a JSON body.");
+    }
+    const parsed = contributionBody.safeParse(body);
+    if (!parsed.success) {
+      return problem(
+        400,
+        "Invalid contribution",
+        parsed.error.issues[0]?.message ?? "Check the contribution fields.",
+      );
+    }
+
+    const user = await loadProfile(c.get("user"));
+    let slug: string | undefined;
+    if (parsed.data.kind === "place") {
+      slug = slugify(parsed.data.name!);
+      if (EXISTING_PLACE_SLUGS.has(slug) || (await repo.getApprovedPlace(slug))) {
+        return problem(
+          409,
+          "Place already exists",
+          "That place already has a page. Submit a correction instead.",
+        );
+      }
+      const pending = await repo.listPendingContributions();
+      if (pending.some((contribution) => contribution.slug === slug)) {
+        return problem(
+          409,
+          "Place already submitted",
+          "A contribution for that place is already waiting for review.",
+        );
+      }
+    } else {
+      const target =
+        PLACES.find((place) => place.slug === parsed.data.targetSlug) ??
+        (await repo.getApprovedPlace(parsed.data.targetSlug!));
+      if (!target) {
+        return problem(404, "Place not found", "That place is not published.");
+      }
+    }
+
+    const contribution = await repo.createContribution(user, {
+      ...parsed.data,
+      slug,
+    });
+    return c.json({ contribution }, 201);
+  });
+
+  app.get("/api/contributions/mine", async (c) => {
+    const user = await loadProfile(c.get("user"));
+    return c.json({ contributions: await repo.listContributions(user.id) });
+  });
+
+  app.get("/api/contributions/moderation", async (c) => {
+    const user = await loadProfile(c.get("user"));
+    if (!isModerator(user)) {
+      return problem(403, "Moderator required", "This account cannot review contributions.");
+    }
+    return c.json({ contributions: await repo.listPendingContributions() });
+  });
+
+  app.post("/api/contributions/:id/review", async (c) => {
+    const user = await loadProfile(c.get("user"));
+    if (!isModerator(user)) {
+      return problem(403, "Moderator required", "This account cannot review contributions.");
+    }
+    let body: unknown;
+    try {
+      body = await c.req.json();
+    } catch {
+      return problem(400, "Invalid request", "Expected a JSON body.");
+    }
+    const parsed = reviewBody.safeParse(body);
+    if (!parsed.success) {
+      return problem(400, "Invalid review", "Choose approve or reject.");
+    }
+    try {
+      const contribution = await repo.reviewContribution(
+        c.req.param("id"),
+        user,
+        parsed.data.status,
+        parsed.data.note,
+      );
+      if (!contribution) {
+        return problem(409, "Already reviewed", "This contribution is no longer pending.");
+      }
+      return c.json({ contribution });
+    } catch (error) {
+      if (error instanceof Error && /unique|constraint/i.test(error.message)) {
+        return problem(409, "Place already exists", "Another approved place uses that name.");
+      }
+      throw error;
+    }
+  });
+
+  app.get("/api/community/places", async (c) =>
+    c.json({ places: await repo.listApprovedPlaces() }),
+  );
+
+  app.get("/api/community/places/:slug", async (c) => {
+    const place = await repo.getApprovedPlace(c.req.param("slug"));
+    if (!place) return problem(404, "Place not found", "No approved place has that slug.");
+    return c.json({ place });
   });
 
   app.delete("/api/me", async (c) => {

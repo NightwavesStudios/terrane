@@ -47,6 +47,29 @@ const SCHEMA = [
     code_hash TEXT NOT NULL UNIQUE,
     created_at TEXT NOT NULL
   )`,
+  `CREATE TABLE IF NOT EXISTS contributions (
+    id TEXT PRIMARY KEY,
+    author_id TEXT NOT NULL,
+    author_name TEXT NOT NULL,
+    kind TEXT NOT NULL,
+    status TEXT NOT NULL DEFAULT 'pending',
+    target_slug TEXT,
+    slug TEXT,
+    name TEXT,
+    region TEXT,
+    lat REAL,
+    lon REAL,
+    source_url TEXT NOT NULL,
+    notes TEXT NOT NULL,
+    license TEXT NOT NULL,
+    created_at TEXT NOT NULL,
+    reviewed_at TEXT,
+    reviewer_id TEXT,
+    review_note TEXT
+  )`,
+  "CREATE INDEX IF NOT EXISTS contributions_status ON contributions(status)",
+  "CREATE INDEX IF NOT EXISTS contributions_author ON contributions(author_id)",
+  "CREATE UNIQUE INDEX IF NOT EXISTS contributions_approved_slug ON contributions(slug) WHERE slug IS NOT NULL AND status = 'approved'",
 ];
 
 const ready = new WeakMap<object, Promise<void>>();

@@ -11,6 +11,7 @@ const api = createApp({
   // for passkey account flows; this server exists for API and UI smoke tests.
   auth: null,
   appOrigin,
+  moderatorEmails: process.env.TERRANE_MODERATOR_EMAILS ?? "",
 });
 const apiListener = getRequestListener(api.fetch);
 

@@ -90,6 +90,46 @@ describe("D1Repository", () => {
     expect(loaded.record.trips).toHaveLength(1);
   });
 
+  it("stores, reviews and publishes a contribution in D1", async () => {
+    const created = (await repo.getProfile(profile.id))!;
+    const contribution = await repo.createContribution(created, {
+      kind: "place",
+      slug: "d1-review-crag",
+      name: "D1 Review Crag",
+      region: "Test Range",
+      lat: 44.1,
+      lon: -107.2,
+      sourceUrl: "https://example.com/d1-review-crag",
+      notes: "A sourced test crag for the D1 contribution path.",
+      license: "CC0-1.0",
+    });
+    expect(contribution.status).toBe("pending");
+
+    const pending = await repo.listPendingContributions();
+    expect(pending.map((item) => item.id)).toContain(contribution.id);
+
+    const approved = await repo.reviewContribution(
+      contribution.id,
+      created,
+      "approved",
+      "Reviewed in the test.",
+    );
+    expect(approved).toMatchObject({
+      status: "approved",
+      reviewNote: "Reviewed in the test.",
+    });
+
+    const place = await repo.getApprovedPlace("d1-review-crag");
+    expect(place).toMatchObject({
+      slug: "d1-review-crag",
+      name: "D1 Review Crag",
+      region: "Test Range",
+    });
+    expect((await repo.listApprovedPlaces()).map((item) => item.slug)).toContain(
+      "d1-review-crag",
+    );
+  });
+
   it("updates the profile and deletes both tables for the account", async () => {
     const updated = await repo.updateProfile(profile.id, {
       displayName: "Avery Updated",

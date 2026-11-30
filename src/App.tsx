@@ -7,6 +7,7 @@ import ImportPage from "./pages/ImportPage";
 import ListDetailPage from "./pages/ListDetailPage";
 import ListsPage from "./pages/ListsPage";
 import LogPage from "./pages/LogPage";
+import ModerationPage from "./pages/ModerationPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import PeakDetailPage from "./pages/PeakDetailPage";
 import PlaceDetailPage from "./pages/PlaceDetailPage";
@@ -27,6 +28,7 @@ export function AppRoutes() {
           <Route path="peaks/:slug" element={<PeakDetailPage />} />
           <Route path="places" element={<PlacesPage />} />
           <Route path="places/:slug" element={<PlaceDetailPage />} />
+          <Route path="moderation" element={<ModerationPage />} />
           <Route path="lists" element={<ListsPage />} />
           <Route path="lists/:slug" element={<ListDetailPage />} />
           <Route path="log" element={<LogPage />} />
