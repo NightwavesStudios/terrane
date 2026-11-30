@@ -1,6 +1,6 @@
 # Terrane data sources
 
-The publisher catalogue is deliberately complete per list. A list publishes only when every member peak has an identity, a point and a visible source. The community place layer is explicitly not complete: it contains named OSM elements only, and absence is not evidence that no climbing exists. Fields not supported by a source remain unknown.
+The publisher catalogue is deliberately complete per list. A list publishes only when every member peak has an identity, a point and a visible source. The climbing spot layer is explicitly not complete: it is one open index, its coverage varies by country, and absence is not evidence that no climbing exists. Fields not supported by a source remain unknown.
 
 ## New Hampshire 48
 
@@ -206,10 +206,9 @@ All 14 members are present. Everest and K2 reuse their existing catalogue record
 
 ## Non-peak disciplines
 
-The 46-record OpenBeta crag/place pilot shipped on 29 November 2026 and was
-removed from the product on 30 November 2026. Its seeds, `/crags` index,
-`/places/:slug` pages and globe layer are no longer part of the build, and no
-replacement non-peak records are published.
+The 46-record OpenBeta crag pilot shipped on 29 November 2026 was replaced on
+30 November 2026 by the full OpenBeta-derived climbing spot catalogue. The
+`/crags` index remains retired; spots live under `/places`.
 
 A climbing discipline is a property of a sourced objective, not a catalogue of
 its own. The vocabulary is:
@@ -251,19 +250,33 @@ The separate Terrane POI cells remain unsuitable as a catalogue: they are
 facility-scale, repeat across sources and carry no per-record description,
 access note or licence. Raw POIs are not rendered on the globe.
 
-## OpenStreetMap community place layer
+## Climbing spot catalogue
 
-Named `climbing=crag`, `climbing=area` and `climbing=boulder` elements come from
-OpenStreetMap through the Overpass query in
-`scripts/import-osm-places.mjs`. The import keeps only elements with a name and a
-coordinate, stores the element URL as the source, and marks every record
-`coverage: "community"`. A boulder becomes a `boulder_area`; no route is imported.
-Unnamed elements are omitted, so absence is not evidence that no climbing exists.
+Every published spot comes from [OpenBeta](https://openbeta.io), whose climbing
+data is published under CC0 1.0. The sync in `scripts/sync-climbing-spots.mjs`
+reads OpenBeta's public GraphQL API, keeps the area name, hierarchy, coordinates
+and source key, and writes diffable shards under `data/climbing-spots` plus
+`src/data/climbingSpotsMeta.ts`. The GitHub workflow
+`.github/workflows/sync-climbing-spots.yml` runs it each day and commits any new
+or changed records.
 
-OpenStreetMap data is © OpenStreetMap contributors and available under ODbL 1.0.
-The generated place records keep that licence and a checked date. They are not
-official boundaries and not a completeness claim. Re-run `npm run import:osm` to
-refresh the snapshot; review the diff before publishing it.
+38,701 records carry a Mountain Project area id. Those pages link directly to
+`https://www.mountainproject.com/area/<id>`. The remaining 13,926 records have no
+MP id in the open index; their pages link to a Mountain Project search for the
+name rather than guessing a URL. The catalogue covers 38 countries, with heavy
+US coverage and much thinner international coverage. It is not a complete
+inventory of every climbing location on earth, and absence is not evidence that
+no climbing exists.
+
+Mountain Project's terms prohibit crawling its site, and its content is
+copyrighted. Terrane does not fetch or scrape mountainproject.com and does not
+store MP route names, grades, descriptions or photos. The MP area id is a fact
+obtained from OpenBeta's open dataset; the link is outbound only.
+
+The data is location-only. No route is imported, no grade is published, and a
+spot page never claims that its route list is complete. Re-run
+`npm run sync:spots` to refresh the snapshot; the script refuses to overwrite a
+catalogue that has shrunk below 35,000 records.
 
 ## Moderated contributions
 
@@ -294,11 +307,11 @@ promotion never deletes the original submission.
 - Seed retrieval: November 2026.
 - Twenty-three complete peak lists, 1,475 unique peaks, 1,764 peak-list memberships. No global peak inventory is included in this build.
 - One editorial route list: Tensleep Canyon, 12 routes across 12 normalized walls, sourced from the USFS Bighorn climbing inventory and checked 30 November 2026. This is a curated selection, not a complete Tensleep route inventory.
-- 778 named community places from OpenStreetMap: 385 crags, 35 areas and 358 boulders with names and coordinates. Unnamed elements are omitted; coverage varies by region. ODbL 1.0, checked 30 November 2026.
+- 52,627 climbing spots from OpenBeta: 38,701 with a direct Mountain Project area id and 13,926 with a Mountain Project name search. 38 countries, CC0 1.0, checked 30 November 2026. Location facts only; no routes, grades, descriptions or photos.
 - Moderated place contributions are CC0 1.0. They are pending until a moderator approves them; approved records keep their public source URL and review date.
 - Place source freshness is computed from the checked date: current within six months, re-check due at six to twelve months, stale after a year, unchecked when no date exists. Promotion to verified requires a separate official source.
-- The Tensleep place uses the official USFS Tensleep Project Area boundary. No Mountain Project content is used.
-- The 46-record OpenBeta crag/place pilot was removed on 30 November 2026.
+- The Tensleep place uses the official USFS Tensleep Project Area boundary. No Mountain Project content is used for it. The spot catalogue stores only names, hierarchy, coordinates and MP area ids, and links out to Mountain Project; no MP descriptions, routes or photos are copied.
+- The 46-record OpenBeta crag pilot was replaced by the full climbing spot catalogue on 30 November 2026.
 - Climb styles and custom climbs are personal record data, not sourced catalogue facts.
 - No elevation is invented for an unknown field. No peak is added to complete a count.
 - Terrane summaries are its own words; publisher names, editions and links are attributed.

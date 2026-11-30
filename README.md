@@ -1,15 +1,15 @@
 # Terrane
 
-A quiet record of climbing: a blue-hour globe, twenty-three complete peak
-lists, one sourced editorial route list, a community place layer, a private
-climbing journal, a passport of marks and a portable archive.
-The globe is the way in; the record is still the through-line.
+A quiet record of climbing: a blue-hour globe, 52,627 climbing spots linked to
+Mountain Project where the open index has an id, twenty-three complete peak
+lists, one sourced editorial route list, a private climbing journal, a passport
+of marks and a portable archive. The globe is the way in; the record is still
+the through-line.
 
 ## Sections
 
-- **Explore** — the interactive globe, Discover search and the sourced catalogue.
-- **Catalogue** — 1,475 sourced summit objectives with search, list filters, sorting and detail pages. Non-summit routes are published only through curated lists, not as an exhaustive area inventory.
-- **Places** — 779 place pages: one verified USFS area and 778 named OpenStreetMap crags, areas and boulders under ODbL. A place page is not a route inventory. Signed-in climbers can submit a sourced place, correction or access note under CC0; a moderator reviews it before publication. Source dates are shown and flagged when they age, and a moderator can promote an approved community place only by adding an official source.
+- **Explore** — the interactive globe, Discover search and the combined catalogue.
+- **Catalogue / Places** — one surface with two tabs. **Climbing spots** holds 52,627 locations from OpenBeta's worldwide index, 38,701 of them directly linked to their Mountain Project area; **Summits** holds 1,475 sourced summit objectives with search, list filters, sorting and detail pages. A spot page is a location, not a route inventory. Signed-in climbers can submit a sourced place under CC0; a moderator reviews it before publication. Source dates are shown and flagged when they age, and a moderator can promote an approved community place only by adding an official source.
 - **Lists** — the NH 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46, Catskill 3500, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams, each with explicit start, rules, edition and progress. The Tensleep Canyon editorial route list adds twelve USFS-sourced routes across twelve walls. Private collections let a signed-in climber group any catalogue peaks or routes without changing publisher progress.
 - **Progress** — started-list rings, days out, climbing styles, ten launch marks, annual recaps, list completions and JSON/CSV export.
 - **Log** — quick log, history backfill, edit and delete, with a climbing style, custom non-catalogue climbs and date precision preserved.
@@ -73,17 +73,19 @@ with the Wainwrights; the 231 Grahams share 23 lowland records with the Donalds.
 All five use DoBIH v18.5 facts under CC BY 4.0. The Colorado 58/53/54 prominence
 distinction, the Catskill 2021 revision and each continent variant are stated
 rather than hidden. The catalogue has 1,475 peak objectives, one editorial route
-list and 779 place pages. Tensleep Canyon adds twelve routes drawn from the USFS
+list and 52,627 climbing spot locations. Tensleep Canyon adds twelve routes drawn from the USFS
 Bighorn climbing inventory and placed on a verified USFS project-area page. A
 route list is a curated selection, not a claim that every route at the area is
-present. The community place layer adds 778 named crags, climbing areas and
-boulders from OpenStreetMap contributors under ODbL 1.0, checked on 30 November
-2026; unnamed elements are omitted, coverage varies by region, and no route is
-imported from OSM. Rock, bouldering, ice and mixed, scrambling and caving remain
+present. The climbing spot catalogue adds 52,627 locations from OpenBeta's open
+index (CC0 1.0), checked on 30 November 2026: 38,701 carry a Mountain Project
+area id and link straight to that area, while the rest link to a Mountain
+Project name search. The records are location-only; no route, grade, description
+or photo is imported. Mountain Project's terms prohibit crawling its site, so the
+ids come from OpenBeta rather than mountainproject.com. Rock, bouldering, ice and mixed, scrambling and caving remain
 disciplines of an objective, not separate catalogues; they appear only when a
-sourced list exists, so no empty discipline tab is published. The 46-place OpenBeta crag pilot shipped on 29 November 2026
-and was removed on 30 November 2026; its records, map layer and detail pages are
-no longer in the build. Your private log can also add a climbing style and
+sourced list exists, so no empty discipline tab is published. The earlier
+46-record OpenBeta pilot was replaced by the full 52,627-record spot catalogue on
+30 November 2026. Your private log can also add a climbing style and
 custom non-catalogue climbs such as boulder problems, crag routes or cave trips;
 those are personal record entries, not sourced facts and not list progress. See [docs/data-sources.md](docs/data-sources.md)
 and the in-app `/about/data` page.
@@ -96,9 +98,12 @@ npm run dev -- --host 0.0.0.0 --port 3001 --strictPort
 npm test
 npx tsc -b
 npm run build
+npm run sync:spots
 ```
 
-`npm run build` typechecks, builds the SPA and bundles the Sites Worker into
+`npm run sync:spots` refreshes `data/climbing-spots` from OpenBeta; the daily
+GitHub workflow runs it and commits the changed shards. `npm run build`
+typechecks, builds the SPA and bundles the Sites Worker into
 `dist-worker/index.js`; `freebuff.deploy.json` is the deploy manifest. The
 client-only `npm run dev` keeps guest browsing but has no D1 binding, so account
 flows are exercised on the deployed Site preview.
