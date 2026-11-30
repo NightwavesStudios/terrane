@@ -12,7 +12,6 @@ interface NavItem {
 
 const items: NavItem[] = [
   { to: "/", label: "Explore", icon: "compass" },
-  { to: "/catalogue", label: "Catalogue", icon: "peak" },
   { to: "/places", label: "Places", icon: "pin" },
   { to: "/lists", label: "Lists", icon: "list" },
   { to: "/progress", label: "Progress", icon: "progress" },
@@ -84,9 +83,9 @@ export default function PrimaryNav() {
           <Icon name="compass" size={20} />
           <span>Explore</span>
         </NavLink>
-        <NavLink to="/catalogue" className={linkClass}>
-          <Icon name="peak" size={20} />
-          <span>Catalogue</span>
+        <NavLink to="/places" className={linkClass}>
+          <Icon name="pin" size={20} />
+          <span>Places</span>
         </NavLink>
         <NavLink
           to="/log"

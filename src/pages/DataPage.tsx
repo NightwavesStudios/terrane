@@ -1,15 +1,13 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import { LISTS, PLACES } from "../data/catalogue";
+import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
 
 export default function DataPage() {
   const peakListCount = LISTS.filter((list) => list.subject === "peak").length;
   const routeListCount = LISTS.filter((list) => list.subject === "route").length;
-  const communityPlaces = PLACES.filter(
-    (place) => place.coverage === "community",
-  ).length;
   const placeSources = PLACES.flatMap((place) => place.sources);
   const freshness = placeSources.reduce<Record<Freshness, number>>(
     (counts, source) => {
@@ -192,11 +190,12 @@ export default function DataPage() {
 
         <section className="data-card">
           <p className="eyebrow">Climbing disciplines</p>
-          <h2>Summits plus one sourced rock list.</h2>
+          <h2>Summits, spots and one sourced rock list.</h2>
           <p>
-            The catalogue holds summit objectives and one editorial rock route
-            list. A discipline describes an objective; it is not a separate
-            catalogue or tab. These are the families Terrane publishes into:
+            The catalogue holds summit objectives, a location-only climbing spot
+            index and one editorial rock route list. A discipline describes an
+            objective; it is not a separate catalogue or tab. These are the
+            families Terrane publishes into:
           </p>
           <ul className="discipline-families">
             {DISCIPLINE_FAMILIES.map((family) => (
@@ -215,40 +214,42 @@ export default function DataPage() {
             facts and do not change peak-list progress.
           </p>
           <div className="form-actions">
-            <Link to="/catalogue" className="button">
+            <Link to="/places" className="button">
               Open the catalogue
             </Link>
           </div>
         </section>
 
         <section className="data-card">
-          <p className="eyebrow">Community place layer</p>
-          <h2>{communityPlaces} named OpenStreetMap places.</h2>
+          <p className="eyebrow">Climbing spots</p>
+          <h2>
+            {CLIMBING_SPOTS_META.count.toLocaleString("en-US")} climbing
+            locations.
+          </h2>
           <p>
-            OpenStreetMap contributors map crags, climbing areas and boulders
-            under the Open Database Licence. This build imports the named
-            elements that carry a coordinate; unnamed elements and elements
-            without a coordinate are deliberately omitted. A place page says
-            where something is. It does not claim that every route there is
-            present, and no route is imported from OpenStreetMap.
+            The spot catalogue is generated from{" "}
+            <a href={CLIMBING_SPOTS_META.sourceUrl} target="_blank" rel="noreferrer">
+              {CLIMBING_SPOTS_META.source}
+            </a>
+            , whose climbing data is published under {CLIMBING_SPOTS_META.license}.
+            Every record keeps the place name, hierarchy, coordinates and a
+            source key.{" "}
+            {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
+            records carry a Mountain Project area id and link straight to that
+            area; the rest link to a Mountain Project search for the name. The
+            catalogue covers {CLIMBING_SPOTS_META.countries} countries and is
+            refreshed by a daily GitHub workflow.
           </p>
           <p>
-            The layer was checked on 30 November 2026. It is community-mapped,
-            so coverage varies by region and the absence of a place is not
-            evidence that no climbing exists. Data © OpenStreetMap contributors,
-            available under the{" "}
-            <a
-              href="https://www.openstreetmap.org/copyright"
-              target="_blank"
-              rel="noreferrer"
-            >
-              ODbL 1.0
-            </a>
-            .
+            Mountain Project&apos;s terms prohibit crawling its site. Terrane
+            does not fetch or scrape mountainproject.com; the area id comes from
+            OpenBeta&apos;s open dataset. The layer is location-only: no route,
+            grade, description or photo is imported, and no route coverage is
+            claimed.
           </p>
           <div className="form-actions">
             <Link to="/places" className="button">
-              Open the places
+              Open the climbing spots
             </Link>
           </div>
         </section>
@@ -288,8 +289,11 @@ export default function DataPage() {
             {routeListCount} editorial route list: Tensleep Canyon: Editor&apos;s
             Selection, twelve routes drawn from the USFS Bighorn climbing
             inventory. A route list is a curated selection, not a complete area
-            inventory. A global community place layer of {communityPlaces}{" "}
-            OpenStreetMap records now sits behind those lists. The build still
+            inventory. The combined catalogue also adds{" "}
+            {CLIMBING_SPOTS_META.count.toLocaleString("en-US")} climbing spots
+            from OpenBeta,{" "}
+            {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
+            of them with a direct Mountain Project area link. The build still
             does not contain a global peak catalogue or complete route databases
             for bouldering, ice and mixed, scrambling or caves; those enter when
             a sourced list exists. Other regions and venues need the same

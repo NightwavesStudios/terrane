@@ -2,7 +2,8 @@ import { lazy, Suspense, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
-import { LISTS, PEAKS, PLACES, getPeak, peakListLabel } from "../data/catalogue";
+import { LISTS, PEAKS, getPeak, peakListLabel } from "../data/catalogue";
+import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { formatElevation } from "../lib/format";
 import { useRecord } from "../state/RecordContext";
 
@@ -39,19 +40,20 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${LISTS.filter((list) => list.subject === "peak").length} peak lists, ${PEAKS.length} peaks and ${PLACES.length} places`}
+        aria-label={`${LISTS.filter((list) => list.subject === "peak").length} peak lists, ${PEAKS.length} peaks and ${CLIMBING_SPOTS_META.count} climbing spots`}
       >
         <Link to="/lists">
           <strong>{LISTS.filter((list) => list.subject === "peak").length}</strong>{" "}
           peak lists
         </Link>
         <span aria-hidden="true">/</span>
-        <Link to="/catalogue">
+        <Link to="/places?tab=summits">
           <strong>{PEAKS.length}</strong> peaks
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/places">
-          <strong>{PLACES.length}</strong> places
+          <strong>{CLIMBING_SPOTS_META.count.toLocaleString("en-US")}</strong>{" "}
+          climbing spots
         </Link>
       </div>
 

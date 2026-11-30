@@ -2,7 +2,8 @@ import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter } from "react-router-dom";
 import { AppRoutes } from "./App";
-import { getObjective, LISTS, PLACES } from "./data/catalogue";
+import { getObjective, LISTS } from "./data/catalogue";
+import { CLIMBING_SPOTS_META } from "./data/climbingSpotsMeta";
 
 function renderAt(path: string) {
   return renderToStaticMarkup(
@@ -13,11 +14,11 @@ function renderAt(path: string) {
 }
 
 describe("App", () => {
-  it("renders the five-destination shell and the 1,475-peak catalogue", () => {
+  it("renders the five-destination shell and the merged catalogue", () => {
     const html = renderAt("/catalogue");
 
     expect(html).toContain("Explore");
-    expect(html).toContain("Catalogue");
+    expect(html).toContain("Places");
     expect(html).toContain("Lists");
     expect(html).toContain("Progress");
     expect(html).toContain("1475 unique peaks across 23 complete peak lists");
@@ -55,26 +56,30 @@ describe("App", () => {
     }
   });
 
-  it("removes the crag pilot and publishes sourced places", () => {
+  it("publishes the combined climbing catalogue", () => {
     const home = renderAt("/");
-    expect(home).toContain("/catalogue");
-    expect(home).not.toContain("/crags");
     expect(home).toContain("/places");
+    expect(home).not.toContain("/catalogue");
+    expect(home).not.toContain("/crags");
 
     const catalogue = renderAt("/catalogue");
-    expect(catalogue).toContain("Every sourced");
+    expect(catalogue).toContain("Every climbing");
     expect(catalogue).toContain("Summits");
+    expect(catalogue).toContain("Climbing spots");
     expect(catalogue).not.toContain("Rumney");
 
     const legacyPeaks = renderAt("/peaks");
-    expect(legacyPeaks).toContain("1475 unique peaks across 23 complete peak lists");
+    expect(legacyPeaks).toContain(
+      "1475 unique peaks across 23 complete peak lists",
+    );
 
     const retired = renderAt("/crags");
     expect(retired).toContain("404 / Off the map");
     expect(retired).not.toContain("Rumney");
 
     const data = renderAt("/about/data");
-    expect(data).not.toContain("OpenBeta");
+    expect(data).toContain("OpenBeta");
+    expect(data).toContain("Mountain Project");
     expect(data).not.toContain("crag pilot");
     expect(data).toContain("Ice &amp; mixed");
   });
@@ -117,18 +122,17 @@ describe("App", () => {
     }
   });
 
-  it("renders the community place index and an OSM place page", () => {
+  it("renders the combined places index and a climbing spot lookup", () => {
     const index = renderAt("/places");
-    expect(index).toContain("The climbing");
-    expect(index).toContain("OpenStreetMap contributors");
+    expect(index).toContain("Every climbing");
+    expect(index).toContain("Mountain Project");
+    expect(index).toContain(
+      CLIMBING_SPOTS_META.count.toLocaleString("en-US"),
+    );
 
-    const place = PLACES.find((candidate) => candidate.coverage === "community");
-    expect(place).toBeDefined();
-    const html = renderAt(`/places/${place!.slug}`);
-    expect(html).toContain(place!.name);
-    expect(html).toContain("Community place");
-    expect(html).toContain("OpenStreetMap");
-    expect(html).toContain("ODbL 1.0");
+    const lookup = renderAt("/places/griffin-falls-105923472");
+    expect(lookup).toContain("Places / Loading");
+    expect(lookup).toContain("griffin-falls-105923472");
   });
 
   it("renders the Tensleep route list and its place source hub", () => {

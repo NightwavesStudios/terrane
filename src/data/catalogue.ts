@@ -8,7 +8,6 @@ import type {
 } from "../types/catalogue";
 import type { Peak } from "../types/geography";
 import { LIST_SEEDS, type MountainList } from "./lists";
-import { OSM_PLACES } from "./osmPlaces";
 import {
   TENSLEEP_LIST,
   TENSLEEP_PLACE,
@@ -293,7 +292,7 @@ export function catalogueFromSeeds(
 export const CATALOGUE: Catalogue = buildUnifiedCatalogue({
   peaks: buildPeakCatalogue(LIST_SEEDS),
   lists: peakListSeeds(LIST_SEEDS),
-  places: [TENSLEEP_PLACE, ...OSM_PLACES],
+  places: [TENSLEEP_PLACE],
   objectives: TENSLEEP_ROUTES,
   routeLists: [TENSLEEP_LIST],
 });
@@ -306,7 +305,7 @@ export const ROUTE_OBJECTIVES: Objective[] = CATALOGUE.objectives.filter(
   (objective) => objective.kind !== "summit",
 );
 export const LISTS: CatalogueList[] = CATALOGUE.lists;
-/** Published non-peak places, including the verified and community layers. */
+/** Published verified non-peak places; the global spot layer is loaded separately. */
 export const PLACES: Place[] = CATALOGUE.places.filter(
   (place) => place.kind !== "peak",
 );

@@ -1,6 +1,5 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import AppShell from "./components/AppShell";
-import CataloguePage from "./pages/CataloguePage";
 import CollectionsPage from "./pages/CollectionsPage";
 import DataPage from "./pages/DataPage";
 import ExplorePage from "./pages/ExplorePage";
@@ -24,8 +23,9 @@ export function AppRoutes() {
       <Routes>
         <Route element={<AppShell />}>
           <Route index element={<ExplorePage />} />
-          <Route path="catalogue" element={<CataloguePage />} />
-          <Route path="peaks" element={<CataloguePage />} />
+          {/* One catalogue surface. The old peak entry points open its summit tab. */}
+          <Route path="catalogue" element={<PlacesPage initialTab="summits" />} />
+          <Route path="peaks" element={<PlacesPage initialTab="summits" />} />
           <Route path="peaks/:slug" element={<PeakDetailPage />} />
           <Route path="places" element={<PlacesPage />} />
           <Route path="places/:slug" element={<PlaceDetailPage />} />

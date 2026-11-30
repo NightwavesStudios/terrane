@@ -77,7 +77,7 @@ export default function PeakDetailPage() {
           }
           description={`“${slug}” is not one of the ${PEAKS.length} indexed peaks.`}
         />
-        <Link to="/peaks" className="text-link">
+        <Link to="/places?tab=summits" className="text-link">
           Back to all peaks <span aria-hidden="true">→</span>
         </Link>
       </div>
@@ -114,7 +114,7 @@ export default function PeakDetailPage() {
 
   return (
     <div className="content-page content-page--detail">
-      <Link to="/peaks" className="back-link">
+      <Link to="/places?tab=summits" className="back-link">
         <Icon name="arrow" size={15} /> Back to peaks
       </Link>
 
