@@ -62,7 +62,7 @@ Signing out deletes the D1 session; it does not delete the record. Delete accoun
 2. Keep the publisher, edition, version, rules and source URL explicit.
 3. Update `docs/data-sources.md`.
 4. Add or update a contract test. A list fail must fail on count, duplicate slug or missing provenance.
-5. For a new community place, submit it through `/places` and approve it at `/moderation`; do not edit the generated OpenBeta shards by hand. Run `npm run sync:spots` (or the daily workflow) to refresh them.
+5. For a new community place, submit it through `/places` and approve it at `/moderation`; do not edit the generated OpenBeta or cave shards by hand. Run `npm run sync:spots` (or the daily workflow) to refresh the climbing spots, and `npm run sync:caves` to refresh the OpenStreetMap-derived cave entrances. The cave sync refuses to replace the catalogue below 60,000 entrances.
 5. Run tests, typecheck and build before shipping.
 
 A trip may carry an optional `style` and custom non-catalogue climbs. These are additive JSON fields: records written before styles read as summit and need no D1 migration. Custom climbs count in the personal log, never in list progress or sourced catalogue facts.
@@ -79,14 +79,14 @@ Settings → Import CSV. Use the in-app template or the format in `docs/data-sou
 
 Last checked 30 November 2026:
 
-- `npm test` — 189 tests across 29 files, including every published list route, the catalogue and route-list projection, the Tensleep source-integrity checks, the 52,627-row climbing-spot integrity, hierarchy and slug checks, the globe spot-feature contract, the combined places/summits wiring, the contribution and moderation API, private collection merge and schema checks, source freshness thresholds, promotion API and D1 checks, the shared-membership and map-feature contracts, the climb-style and custom-climb record contract, the all-member cluster-fit camera behaviour, the D1 repository and the passkey account API against Miniflare D1.
+- `npm test` — 200 tests across 32 files, including every published list route, the catalogue and route-list projection, the Tensleep source-integrity checks, the 52,627-row climbing-spot integrity, hierarchy and slug checks, the 72,892-row cave integrity and slug checks, the page-less mountain-area index, the globe spot and cave feature contracts, the combined places/summits/caves wiring, the contribution and moderation API, private collection merge and schema checks, source freshness thresholds, promotion API and D1 checks, the shared-membership and map-feature contracts, the climb-style and custom-climb record contract, the all-member cluster-fit camera behaviour, the D1 repository and the passkey account API against Miniflare D1.
 - `npm run build` — SPA and Worker bundle succeed; the only warning is the existing MapLibre chunk size.
 - Deployed preview browser pass (28 November) — fresh passkey account at 320 px, empty record, saved NH 48 climb, reload persistence, sign-out, passkey sign-in with the same credential, recovery-key sign-in in a separate context, and account deletion. Layout checks at 320, 390 and 1440 px showed no horizontal overflow; `Discover` and the compact account header remained intact.
 - The WebAuthn browser pass used a software authenticator producing valid attestations and assertions; the server verified them with `@simplewebauthn/server`. This is not a real Face ID/Touch ID hardware test.
 
 Vercel static mirror checked on the same date:
 
-- `/`, `/progress`, `/lists/nh48`, `/peaks/mount-washington`, `/settings` and `/about/data` returned `200 text/html`; browser reloads rendered the app rather than Vercel's 404.
+- `/`, `/progress`, `/lists/nh48`, `/peaks/mount-washington`, `/settings`, `/caves`, `/caves/:slug` and `/about/data` returned `200 text/html`; browser reloads rendered the app rather than Vercel's 404.
 - `/api/me` remained `404 text/plain`, confirming the API exclusion.
 
 Not present or not run:

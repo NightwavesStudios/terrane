@@ -1,6 +1,6 @@
 # Terrane data sources
 
-The publisher catalogue is deliberately complete per list. A list publishes only when every member peak has an identity, a point and a visible source. The climbing spot layer is explicitly not complete: it is one open index, its coverage varies by country, and absence is not evidence that no climbing exists. Fields not supported by a source remain unknown.
+The publisher catalogue is deliberately complete per list. A list publishes only when every member peak has an identity, a point and a visible source. The climbing spot and cave entrance layers are explicitly not complete: they are open indexes, coverage varies by country, and absence is not evidence that no climbing or cave exists. Fields not supported by a source remain unknown.
 
 ## New Hampshire 48
 
@@ -223,12 +223,14 @@ its own. The vocabulary is:
 
 The catalogue publishes a type tab or discipline filter only once a sourced
 objective carries it. Summit objectives exist without sourced discipline tags,
-so the catalogue shows the Summits type and no discipline filter. Rock routes,
-boulder problems, ice and mixed lines, scrambles and cave trips need the same
-admission bar as a published list — a real named objective, one live source,
-access facts, coordinates and an explicit rule for what belongs — before they
-are added. The private log can record those styles now, but personal entries are
-not catalogue facts.
+so the catalogue shows the Summits type and no discipline filter. The cave tab is
+a mapped-entrance index, not a cave-trip list: it has coordinates, an entrance
+name where one exists and outbound source links, but no route, grade, access
+status or interior description. Rock routes, boulder problems, ice and mixed
+lines, scrambles and cave trips still need the same admission bar as a published
+list — a real named objective, one live source, access facts, coordinates and an
+explicit rule for what belongs — before they are added. The private log can
+record those styles now, but personal entries are not catalogue facts.
 
 ## Retired White Mountains discovery pilot
 
@@ -288,6 +290,33 @@ spot page never claims that its route list is complete. Re-run
 `npm run sync:spots` to refresh the snapshot; the script refuses to overwrite a
 catalogue that has shrunk below 35,000 records.
 
+## Cave entrance catalogue
+
+Every cave record is an OpenStreetMap `natural=cave_entrance` feature. The sync
+in `scripts/sync-caves.mjs` reads Cave World Map's monthly static OSM extract
+(`points.core.geojson`, `points.rest.geojson` and `points.rest.1.geojson`),
+deduplicates by OSM element and position, keeps the entrance name, country,
+coordinates, OSM element id and the published website, Wikipedia and Wikidata
+tags, and writes diffable shards under `data/caves` plus
+`src/data/cavesMeta.ts`. The upstream data is ODbL 1.0. The extract is a mirror
+of OpenStreetMap, not a separate cave database; the app credits OpenStreetMap
+and the extract.
+
+The snapshot checked on 30 November 2026 holds 72,892 unique entrances across
+214 countries. 51,974 are named; 64,900 carry an exact OSM element id and link to
+that element. The remaining 7,992 records come from the extract's "core" set,
+which publishes no OSM id; their pages link to an OSM name search rather than a
+guessed element. 3,300 records publish a website, Wikipedia article or Wikidata
+item. Every entrance keeps its own `/caves/:slug` page and is searchable by name,
+alternative name or country.
+
+The catalogue is an entrance index, not a cave survey or access guide. It does
+not import length, depth, difficulty, opening hours, access status, photographs
+or interior descriptions. An entrance on OpenStreetMap is not permission to
+enter: caves can be gated, protected, seasonally closed or dangerous. The UI says
+so on the cave page, and the source carries no access field to filter on. OSM is
+community-mapped, so an unmapped cave is not evidence that none exists.
+
 ## Moderated contributions
 
 Signed-in climbers can submit a new place, a correction or an access note. A
@@ -318,6 +347,7 @@ promotion never deletes the original submission.
 - Twenty-three complete peak lists, 1,475 unique peaks, 1,764 peak-list memberships. No global peak inventory is included in this build.
 - One editorial route list: Tensleep Canyon, 12 routes across 12 normalized walls, sourced from the USFS Bighorn climbing inventory and checked 30 November 2026. This is a curated selection, not a complete Tensleep route inventory.
 - 52,627 climbing spots from OpenBeta: 38,701 with a direct Mountain Project area id and 13,926 with a Mountain Project name search. 38 countries, CC0 1.0, checked 30 November 2026. Location facts only: name, parent/child hierarchy, coordinates and source key; no routes, grades, descriptions or photos. Mountain Project's published 83,635 areas mean the direct ids cover 46% of its area count, not all of it.
+- 72,892 cave entrances from OpenStreetMap's natural=cave_entrance records, read from Cave World Map's monthly extract. 214 countries, ODbL 1.0, checked 30 November 2026. 51,974 named, 64,900 with an exact OSM element id; the rest link to an OSM name search. Entrance facts and outbound links only: no length, depth, difficulty, access status, safety claim, photograph or interior description.
 - Moderated place contributions are CC0 1.0. They are pending until a moderator approves them; approved records keep their public source URL and review date.
 - Place source freshness is computed from the checked date: current within six months, re-check due at six to twelve months, stale after a year, unchecked when no date exists. Promotion to verified requires a separate official source.
 - The Tensleep place uses the official USFS Tensleep Project Area boundary. No Mountain Project content is used for it. The spot catalogue stores only names, hierarchy, coordinates and MP area ids, and links out to Mountain Project; no MP descriptions, routes or photos are copied.

@@ -17,25 +17,38 @@ const api = createApp({
   moderatorEmails: process.env.TERRANE_MODERATOR_EMAILS ?? "",
 });
 const apiListener = getRequestListener(api.fetch);
-const SPOT_DIR = path.resolve("data/climbing-spots");
+const CATALOGUE_DIRS = [
+  { route: "climbing-spots", directory: path.resolve("data/climbing-spots") },
+  { route: "caves", directory: path.resolve("data/caves") },
+];
 
 /**
- * The spot catalogue is 7 MB of text but 2 MB gzipped. Keep the diffable text
- * in the repository and serve compressed shards in development and production.
+ * The catalogues are text in the repository and compressed shards in the app.
+ * The spot index alone is 8 MB of text but 2 MB gzipped; the cave layer adds
+ * 8 MB of text and is loaded only when its tab, layer or search is used. Keep
+ * the diffable text in git and serve compressed shards in development and
+ * production.
  */
-function climbingSpotData(): Plugin {
+function gzippedCatalogues(): Plugin {
   return {
-    name: "terrane-climbing-spots",
+    name: "terrane-gzipped-catalogues",
     configureServer(server) {
       server.middlewares.use((request, response, next) => {
-        const match = /^\/data\/climbing-spots\/(\d+)\.json\.gz(?:\?.*)?$/.exec(
+        const match = /^\/data\/([a-z-]+)\/(\d+)\.json\.gz(?:\?.*)?$/.exec(
           request.url ?? "",
         );
         if (!match) {
           next();
           return;
         }
-        readFile(path.join(SPOT_DIR, `${match[1]}.json`))
+        const catalogue = CATALOGUE_DIRS.find(
+          (entry) => entry.route === match[1],
+        );
+        if (!catalogue) {
+          next();
+          return;
+        }
+        readFile(path.join(catalogue.directory, `${match[2]}.json`))
           .then((raw) => {
             response.statusCode = 200;
             response.setHeader("content-type", "application/gzip");
@@ -49,14 +62,16 @@ function climbingSpotData(): Plugin {
       });
     },
     async generateBundle() {
-      for (const file of await readdir(SPOT_DIR)) {
-        if (!/^\d+\.json$/.test(file)) continue;
-        const raw = await readFile(path.join(SPOT_DIR, file));
-        this.emitFile({
-          type: "asset",
-          fileName: `data/climbing-spots/${file}.gz`,
-          source: gzipSync(raw, { level: 9 }),
-        });
+      for (const catalogue of CATALOGUE_DIRS) {
+        for (const file of await readdir(catalogue.directory)) {
+          if (!/^\d+\.json$/.test(file)) continue;
+          const raw = await readFile(path.join(catalogue.directory, file));
+          this.emitFile({
+            type: "asset",
+            fileName: `data/${catalogue.route}/${file}.gz`,
+            source: gzipSync(raw, { level: 9 }),
+          });
+        }
       }
     },
   };
@@ -65,7 +80,7 @@ function climbingSpotData(): Plugin {
 export default defineConfig({
   plugins: [
     react(),
-    climbingSpotData(),
+    gzippedCatalogues(),
     {
       name: "terrane-api",
       configureServer(server) {

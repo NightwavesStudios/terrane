@@ -8,6 +8,7 @@ import {
   type GeoJSONSource,
   type IControl,
 } from "maplibre-gl";
+import type { Cave } from "../lib/caves";
 import type { ClimbingSpot } from "../lib/climbingSpots";
 import type { Peak } from "../types/geography";
 import type { Units } from "../lib/format";
@@ -23,6 +24,7 @@ import {
   worldZoom,
   type GeoBounds,
 } from "../lib/camera";
+import { buildCaveFeatures } from "../map/caveFeatures";
 import { buildPeakFeatures } from "../map/peakFeatures";
 import { buildSpotFeatures } from "../map/spotFeatures";
 import { createStyle, peakLabelField } from "../map/style";
@@ -63,6 +65,13 @@ const SPOT_LAYERS = [
   "spot-cluster-count",
   "spot-points",
   "spot-hit",
+] as const;
+
+const CAVE_LAYERS = [
+  "cave-clusters",
+  "cave-cluster-count",
+  "cave-points",
+  "cave-hit",
 ] as const;
 
 /**
@@ -173,6 +182,130 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
   );
 
   for (const layer of ["spot-clusters", "spot-hit"] as const) {
+    map.on("mouseenter", layer, () => {
+      map.getCanvas().style.cursor = "pointer";
+    });
+    map.on("mouseleave", layer, () => {
+      map.getCanvas().style.cursor = "";
+    });
+  }
+}
+
+/**
+ * Add the cave entrance source once, below the climbing spots and summits.
+ * Caves are off by default and only load when the layer, the cave catalogue or
+ * Discover asks for them, so the opening globe is not paying for 73k extra
+ * points. The cluster count keeps the layer readable at world zooms; an
+ * unclustered entrance opens its cave page.
+ */
+function ensureCaveLayers(map: MapLibreMap, caves: Cave[]) {
+  if (!caves.length) return;
+  const data = {
+    type: "FeatureCollection" as const,
+    features: buildCaveFeatures(caves),
+  };
+  const existing = map.getSource("caves") as GeoJSONSource | undefined;
+  if (existing) {
+    existing.setData(data);
+    return;
+  }
+
+  map.addSource("caves", {
+    type: "geojson",
+    data,
+    cluster: true,
+    clusterMaxZoom: 9,
+    clusterRadius: 34,
+  });
+
+  const before = map.getLayer("spot-clusters")
+    ? "spot-clusters"
+    : map.getLayer("peak-clusters")
+      ? "peak-clusters"
+      : undefined;
+
+  map.addLayer(
+    {
+      id: "cave-clusters",
+      type: "circle",
+      source: "caves",
+      filter: ["has", "point_count"],
+      paint: {
+        "circle-color": [
+          "step",
+          ["get", "point_count"],
+          "#8f7fc4",
+          50,
+          "#b3a2e0",
+          200,
+          "#d8cdf6",
+        ],
+        "circle-radius": [
+          "step",
+          ["get", "point_count"],
+          8,
+          50,
+          11,
+          200,
+          14,
+        ],
+        "circle-stroke-width": 1,
+        "circle-stroke-color": "rgba(216, 205, 246, 0.45)",
+        "circle-opacity": 0.9,
+      },
+    },
+    before,
+  );
+
+  map.addLayer(
+    {
+      id: "cave-cluster-count",
+      type: "symbol",
+      source: "caves",
+      filter: ["has", "point_count"],
+      layout: {
+        "text-field": ["get", "point_count_abbreviated"],
+        "text-font": ["Noto Sans Bold"],
+        "text-size": 8,
+        "text-allow-overlap": true,
+      },
+      paint: { "text-color": "#0a0710" },
+    },
+    before,
+  );
+
+  map.addLayer(
+    {
+      id: "cave-points",
+      type: "circle",
+      source: "caves",
+      filter: ["!", ["has", "point_count"]],
+      paint: {
+        "circle-color": "#b9a7e6",
+        "circle-radius": 2,
+        "circle-stroke-width": 0.7,
+        "circle-stroke-color": "#05070c",
+        "circle-opacity": 0.92,
+      },
+    },
+    before,
+  );
+
+  map.addLayer(
+    {
+      id: "cave-hit",
+      type: "circle",
+      source: "caves",
+      filter: ["!", ["has", "point_count"]],
+      paint: {
+        "circle-color": "rgba(5, 7, 12, 0.01)",
+        "circle-radius": 10,
+      },
+    },
+    before,
+  );
+
+  for (const layer of ["cave-clusters", "cave-hit"] as const) {
     map.on("mouseenter", layer, () => {
       map.getCanvas().style.cursor = "pointer";
     });
@@ -314,30 +447,44 @@ class ResetControl implements IControl {
   }
 }
 
+interface GlobeFocus {
+  bounds: GeoBounds;
+  token: number;
+}
+
 interface Props {
   peaks?: Peak[];
   spots?: ClimbingSpot[];
+  caves?: Cave[];
   showSpots?: boolean;
+  showCaves?: boolean;
+  focus?: GlobeFocus | null;
   units?: Units;
   onSelect?: (slug: string) => void;
   onOpenPeak?: (slug: string) => void;
   onOpenSpot?: (slug: string) => void;
+  onOpenCave?: (slug: string) => void;
 }
 
 export default function MapGlobe({
   peaks = [],
   spots = [],
+  caves = [],
   showSpots = true,
+  showCaves = false,
+  focus = null,
   units = "imperial",
   onSelect,
   onOpenPeak,
   onOpenSpot,
+  onOpenCave,
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
   const onOpenPeakRef = useRef(onOpenPeak);
   const onOpenSpotRef = useRef(onOpenSpot);
+  const onOpenCaveRef = useRef(onOpenCave);
   const unitsRef = useRef(units);
   unitsRef.current = units;
   const [failed, setFailed] = useState(false);
@@ -355,6 +502,10 @@ export default function MapGlobe({
   useEffect(() => {
     onOpenSpotRef.current = onOpenSpot;
   }, [onOpenSpot]);
+
+  useEffect(() => {
+    onOpenCaveRef.current = onOpenCave;
+  }, [onOpenCave]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -388,7 +539,61 @@ export default function MapGlobe({
         );
       }
     }
-  }, [mapReady, showSpots]);
+  }, [mapReady, showSpots, spots]);
+
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady || !caves.length) return;
+    try {
+      ensureCaveLayers(liveMap, caves);
+    } catch (error) {
+      if (import.meta.env.DEV) console.error("Terrane cave layers", error);
+    }
+  }, [mapReady, caves]);
+
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
+    for (const layer of CAVE_LAYERS) {
+      if (liveMap.getLayer(layer)) {
+        liveMap.setLayoutProperty(
+          layer,
+          "visibility",
+          showCaves ? "visible" : "none",
+        );
+      }
+    }
+  }, [mapReady, showCaves, caves]);
+
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady || !focus) return;
+    const width = liveMap.getCanvas().clientWidth;
+    const fitted = fitCameraForBounds(
+      liveMap,
+      focus.bounds,
+      collectionPadding(width),
+    );
+    const center = fitted?.center ?? boundsCenter(focus.bounds);
+    const zoom = Math.max(0.7, Math.min(9, fitted?.zoom ?? 5));
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    liveMap.stop();
+    if (reducedMotion) {
+      liveMap.jumpTo({ center, zoom, bearing: 0, pitch: 0 });
+      return;
+    }
+    liveMap.flyTo({
+      center,
+      zoom,
+      bearing: 0,
+      pitch: 0,
+      curve: 1.25,
+      duration: 1200,
+      essential: true,
+    });
+  }, [mapReady, focus]);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -735,7 +940,48 @@ export default function MapGlobe({
             layers: ["spot-hit"],
           })[0];
           const spotSlug = spotHit?.properties?.slug as string | undefined;
-          if (spotSlug) onOpenSpotRef.current?.(spotSlug);
+          if (spotSlug) {
+            onOpenSpotRef.current?.(spotSlug);
+            return;
+          }
+        }
+
+        if (liveMap.getLayer("cave-clusters")) {
+          const caveCluster = liveMap.queryRenderedFeatures(event.point, {
+            layers: ["cave-clusters"],
+          })[0];
+          if (caveCluster) {
+            const source = liveMap.getSource("caves") as
+              | GeoJSONSource
+              | undefined;
+            const clusterId = Number(caveCluster.properties?.cluster_id);
+            const coordinates = (
+              caveCluster.geometry as { coordinates: [number, number] }
+            ).coordinates;
+            if (source && Number.isFinite(clusterId)) {
+              void source
+                .getClusterExpansionZoom(clusterId)
+                .then((zoom) => {
+                  liveMap.easeTo({
+                    center: coordinates,
+                    zoom: Math.min(zoom, 15),
+                    duration: 500,
+                  });
+                })
+                .catch(() => {
+                  // A stale cluster id only means the view moved first.
+                });
+            }
+            return;
+          }
+        }
+
+        if (liveMap.getLayer("cave-hit")) {
+          const caveHit = liveMap.queryRenderedFeatures(event.point, {
+            layers: ["cave-hit"],
+          })[0];
+          const caveSlug = caveHit?.properties?.slug as string | undefined;
+          if (caveSlug) onOpenCaveRef.current?.(caveSlug);
         }
       });
 

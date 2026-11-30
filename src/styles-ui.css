@@ -3915,3 +3915,28 @@ body {
   font: 9px var(--mono);
   letter-spacing: 0.04em;
 }
+
+/* ── cave entrances ───────────────────────────────────────── */
+.cave-toggle[aria-pressed="true"] {
+  border-color: rgba(203, 188, 243, 0.42);
+  color: #e9e2fa;
+}
+
+.cave-toggle[aria-pressed="true"] .spot-toggle__count {
+  color: #cbbcf3;
+}
+
+.explore-meta {
+  flex-wrap: wrap;
+  max-width: min(620px, calc(100% - 60px));
+  row-gap: 4px;
+}
+
+@media (max-width: 700px) {
+  .explore-meta {
+    left: 16px;
+    right: 16px;
+    max-width: none;
+    font-size: 8px;
+  }
+}

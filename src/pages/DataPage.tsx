@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import { LISTS, PLACES } from "../data/catalogue";
+import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
@@ -260,6 +261,44 @@ export default function DataPage() {
         </section>
 
         <section className="data-card">
+          <p className="eyebrow">Cave entrances</p>
+          <h2>
+            {CAVES_META.count.toLocaleString("en-US")} mapped entrances.
+          </h2>
+          <p>
+            The cave layer is generated from OpenStreetMap&apos;s{" "}
+            <code>natural=cave_entrance</code> records, read from{" "}
+            <a
+              href={CAVES_META.sourceUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Cave World Map&apos;s monthly extract
+            </a>{" "}
+            and published under {CAVES_META.license}. It holds{" "}
+            {CAVES_META.count.toLocaleString("en-US")} entrances across{" "}
+            {CAVES_META.countries} countries;{" "}
+            {CAVES_META.named.toLocaleString("en-US")} are named and{" "}
+            {CAVES_META.withOsmId.toLocaleString("en-US")} carry an exact OSM
+            element link. The rest keep the entrance name and location and link
+            to an OSM name search rather than guessing an id.
+          </p>
+          <p>
+            This is an entrance index, not a cave survey or a route list. It
+            does not carry access, opening hours, difficulty, length, depth,
+            photographs or interior descriptions. An entrance on OpenStreetMap
+            is not permission to enter: caves can be gated, protected,
+            seasonally closed or dangerous. Check the land manager and go with
+            trained cavers.
+          </p>
+          <div className="form-actions">
+            <Link to="/caves" className="button">
+              Open the cave entrances
+            </Link>
+          </div>
+        </section>
+
+        <section className="data-card">
           <p className="eyebrow">Coverage check</p>
           <h2>
             {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
@@ -333,10 +372,13 @@ export default function DataPage() {
             {CLIMBING_SPOTS_META.count.toLocaleString("en-US")} climbing spots
             from OpenBeta,{" "}
             {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
-            of them with a direct Mountain Project area link. The build still
-            does not contain a global peak catalogue or complete route databases
-            for bouldering, ice and mixed, scrambling or caves; those enter when
-            a sourced list exists. Other regions and venues need the same
+            of them with a direct Mountain Project area link, and{" "}
+            {CAVES_META.count.toLocaleString("en-US")} mapped cave entrances
+            from OpenStreetMap. The build still does not contain a global peak
+            catalogue or complete route databases for bouldering, ice and
+            mixed, scrambling or cave trips; the cave layer is an
+            entrance index, not a route or access inventory. Those enter when a
+            sourced list exists. Other regions and venues need the same
             curation, licensing and provenance before they are published.
           </p>
           <p>

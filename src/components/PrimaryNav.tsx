@@ -32,7 +32,10 @@ export default function PrimaryNav() {
   const { pathname } = useLocation();
   const accountHref = profile ? "/settings" : "/signin?mode=signin";
   const onSignIn = pathname === "/signin";
-  const showLogCta = !/^\/(log|signin|lists\/|peaks\/|places\/)/.test(pathname);
+  const onCaves = pathname === "/caves" || pathname.startsWith("/caves/");
+  const showLogCta = !/^\/(log|signin|lists\/|peaks\/|places\/|caves(?:\/|$))/.test(
+    pathname,
+  );
 
   return (
     <>
@@ -48,7 +51,11 @@ export default function PrimaryNav() {
               key={item.to}
               to={item.to}
               end={item.to === "/"}
-              className={linkClass}
+              className={({ isActive }) =>
+                linkClass({
+                  isActive: isActive || (item.to === "/places" && onCaves),
+                })
+              }
             >
               {item.label}
             </NavLink>
@@ -83,7 +90,12 @@ export default function PrimaryNav() {
           <Icon name="compass" size={20} />
           <span>Explore</span>
         </NavLink>
-        <NavLink to="/places" className={linkClass}>
+        <NavLink
+          to="/places"
+          className={({ isActive }) =>
+            linkClass({ isActive: isActive || onCaves })
+          }
+        >
           <Icon name="pin" size={20} />
           <span>Places</span>
         </NavLink>

@@ -1,5 +1,6 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import AppShell from "./components/AppShell";
+import CaveDetailPage from "./pages/CaveDetailPage";
 import CollectionsPage from "./pages/CollectionsPage";
 import DataPage from "./pages/DataPage";
 import ExplorePage from "./pages/ExplorePage";
@@ -29,6 +30,8 @@ export function AppRoutes() {
           <Route path="peaks/:slug" element={<PeakDetailPage />} />
           <Route path="places" element={<PlacesPage />} />
           <Route path="places/:slug" element={<PlaceDetailPage />} />
+          <Route path="caves" element={<PlacesPage initialTab="caves" />} />
+          <Route path="caves/:slug" element={<CaveDetailPage />} />
           <Route path="moderation" element={<ModerationPage />} />
           <Route path="collections" element={<CollectionsPage />} />
           <Route path="lists" element={<ListsPage />} />
