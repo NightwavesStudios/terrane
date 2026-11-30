@@ -1,0 +1,39 @@
+name: Sync climbing spots
+
+on:
+  schedule:
+    # Daily at 04:17 UTC, before the morning CI run.
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-climbing-spots
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: refresh the OpenBeta catalogue
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Refresh the spot catalogue
+        run: node scripts/sync-climbing-spots.mjs
+      - name: Commit new or changed spots
+        run: |
+          git config user.name "terrane-sync"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/climbing-spots src/data/climbingSpotsMeta.ts
+          if git diff --cached --quiet; then
+            echo "No catalogue changes."
+            exit 0
+          fi
+          git commit -m "Sync climbing spots from OpenBeta"
+          git push
