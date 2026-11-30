@@ -11,7 +11,8 @@ export interface ClimbStyleMeta {
 /**
  * The styles a climb can take. This is a record of what the climber did, not a
  * sourced claim about a mountain: the same summit can be a walk, a scramble or
- * a mountaineering day. The catalogue itself stays summit-only.
+ * a mountaineering day. The sourced catalogue is summit objectives plus one
+ * editorial route list; trip style remains personal record data.
  */
 export const CLIMB_STYLES: ClimbStyleMeta[] = [
   {

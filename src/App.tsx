@@ -9,6 +9,7 @@ import ListsPage from "./pages/ListsPage";
 import LogPage from "./pages/LogPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import PeakDetailPage from "./pages/PeakDetailPage";
+import PlaceDetailPage from "./pages/PlaceDetailPage";
 import ProgressPage from "./pages/ProgressPage";
 import SettingsPage from "./pages/SettingsPage";
 import SignInPage from "./pages/SignInPage";
@@ -23,6 +24,7 @@ export function AppRoutes() {
           <Route path="catalogue" element={<CataloguePage />} />
           <Route path="peaks" element={<CataloguePage />} />
           <Route path="peaks/:slug" element={<PeakDetailPage />} />
+          <Route path="places/:slug" element={<PlaceDetailPage />} />
           <Route path="lists" element={<ListsPage />} />
           <Route path="lists/:slug" element={<ListDetailPage />} />
           <Route path="log" element={<LogPage />} />

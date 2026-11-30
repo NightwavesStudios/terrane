@@ -16,7 +16,8 @@ import { objectiveKindLabel } from "../lib/disciplines";
 import { useRecord } from "../state/RecordContext";
 import type { ObjectiveKind } from "../types/catalogue";
 
-const listFilters = LISTS.map((list) => ({ id: list.id, label: listShortName(list) }));
+const peakLists = LISTS.filter((list) => list.subject === "peak");
+const listFilters = peakLists.map((list) => ({ id: list.id, label: listShortName(list) }));
 const filters = ["All peaks", ...listFilters.map((item) => item.label), "Climbed", "Remaining"];
 
 export default function CataloguePage() {
@@ -30,6 +31,7 @@ export default function CataloguePage() {
   const types = useMemo(() => {
     const counts = new Map<ObjectiveKind, number>();
     for (const objective of CATALOGUE.objectives) {
+      if (objective.kind !== "summit") continue;
       counts.set(objective.kind, (counts.get(objective.kind) ?? 0) + 1);
     }
     return [...counts.entries()].map(([kind, count]) => ({ kind, count }));
@@ -66,7 +68,7 @@ export default function CataloguePage() {
             Every sourced <span className="display-italic">objective.</span>
           </>
         }
-        description={`${PEAKS.length} unique peaks across ${LISTS.length} complete lists. Search by name, range or list.`}
+        description={`${PEAKS.length} unique peaks across ${peakLists.length} complete peak lists. Search by name, range or list.`}
       />
 
       <section className="catalogue-kinds" aria-label="Catalogue types">
@@ -80,10 +82,10 @@ export default function CataloguePage() {
           ))}
         </div>
         <p className="catalogue-kinds__note">
-          Only summit objectives have sourced records so far. Rock,
-          bouldering, ice and mixed, scrambling and caving enter this catalogue
-          when each objective can cite a published source; a discipline filter
-          appears with the first tagged record.{" "}
+          This page is the summit catalogue. Rock routes are published through
+          curated lists, not as an exhaustive area inventory; bouldering, ice
+          and mixed, scrambling and caving enter when each objective can cite a
+          published source.{" "}
           <Link to="/about/data">Data and sources</Link>.
         </p>
       </section>

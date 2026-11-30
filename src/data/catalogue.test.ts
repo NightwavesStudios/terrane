@@ -14,6 +14,11 @@ import {
   type ListSeed,
 } from "./catalogue";
 import { LIST_SEEDS } from "./lists";
+import {
+  TENSLEEP_LIST,
+  TENSLEEP_PLACE,
+  TENSLEEP_ROUTES,
+} from "./tensleep";
 
 const metadata = {
   id: "test-list",
@@ -41,13 +46,15 @@ function peakPlaces() {
 
 describe("generalised catalogue", () => {
   it("projects every peak to one peak place and one summit objective", () => {
+    const summitObjectives = CATALOGUE.objectives.filter(
+      (objective) => objective.kind === "summit",
+    );
     expect(peakPlaces()).toHaveLength(1475);
-    expect(CATALOGUE.objectives).toHaveLength(1475);
+    expect(summitObjectives).toHaveLength(1475);
     expect(peakPlaces()).toHaveLength(PEAKS.length);
-    expect(CATALOGUE.objectives).toHaveLength(PEAKS.length);
+    expect(summitObjectives).toHaveLength(PEAKS.length);
     for (const place of peakPlaces()) expect(place.kind).toBe("peak");
-    for (const objective of CATALOGUE.objectives) {
-      expect(objective.kind).toBe("summit");
+    for (const objective of summitObjectives) {
       expect(objective.placeSlug).toBe(objective.slug);
       expect(objective.peak).toBeDefined();
     }
@@ -56,9 +63,12 @@ describe("generalised catalogue", () => {
   it("keeps every peak slug as the place, objective and peak identity", () => {
     const peakSlugs = PEAKS.map((peak) => peak.slug).sort();
     expect(peakPlaces().map((place) => place.slug).sort()).toEqual(peakSlugs);
-    expect(CATALOGUE.objectives.map((objective) => objective.slug).sort()).toEqual(
-      peakSlugs,
-    );
+    expect(
+      CATALOGUE.objectives
+        .filter((objective) => objective.kind === "summit")
+        .map((objective) => objective.slug)
+        .sort(),
+    ).toEqual(peakSlugs);
     expect(getPeak("mount-washington")?.name).toBe("Mount Washington");
     expect(getPlace("mount-washington")?.name).toBe("Mount Washington");
     expect(getObjective("mount-washington")?.name).toBe("Mount Washington");
@@ -67,9 +77,10 @@ describe("generalised catalogue", () => {
     expect(getObjective("no-such-objective")).toBeUndefined();
   });
 
-  it("keeps all 23 lists and all 1,764 memberships in seed order", () => {
-    expect(CATALOGUE.lists).toHaveLength(23);
+  it("keeps all 23 peak lists and adds the Tensleep route list", () => {
+    expect(CATALOGUE.lists).toHaveLength(24);
     expect(LISTS).toBe(CATALOGUE.lists);
+    expect(LISTS.filter((list) => list.subject === "peak")).toHaveLength(23);
 
     let memberships = 0;
     for (const seedList of LIST_SEEDS) {
@@ -87,6 +98,14 @@ describe("generalised catalogue", () => {
       memberships += list?.peaks.length ?? 0;
     }
     expect(memberships).toBe(1764);
+
+    const tensleep = getList(TENSLEEP_LIST.slug);
+    expect(tensleep).toMatchObject({
+      subject: "route",
+      objectiveSlugs: TENSLEEP_LIST.objectiveSlugs,
+    });
+    expect(tensleep?.objectives).toHaveLength(12);
+    expect(tensleep?.peaks).toEqual([]);
   });
 
   it("reads peak membership from the lists, not a denormalised peak field", () => {
@@ -111,7 +130,9 @@ describe("generalised catalogue", () => {
 
   it("does not invent peak disciplines, licences, verification dates or confidence", () => {
     for (const place of peakPlaces()) expect(place.disciplines).toEqual([]);
-    for (const objective of CATALOGUE.objectives) {
+    for (const objective of CATALOGUE.objectives.filter(
+      (item) => item.kind === "summit",
+    )) {
       expect(objective.disciplines).toEqual([]);
       for (const source of objective.sources) {
         expect(source.sourceUrl).not.toBe("");
@@ -122,8 +143,18 @@ describe("generalised catalogue", () => {
     }
   });
 
-  it("publishes summit places only until non-peak objectives are sourced", () => {
-    for (const place of CATALOGUE.places) expect(place.kind).toBe("peak");
+  it("publishes the sourced Tensleep place and route list without a peak projection", () => {
+    expect(getPlace("tensleep-canyon")).toMatchObject({
+      kind: TENSLEEP_PLACE.kind,
+      coverage: "verified",
+    });
+    expect(getPeak("tensleep-canyon")).toBeUndefined();
+    for (const objective of TENSLEEP_ROUTES) {
+      expect(getObjective(objective.slug)).toMatchObject({
+        kind: "route",
+        placeSlug: "tensleep-canyon",
+      });
+    }
     expect(getPlace("rumney")).toBeUndefined();
     expect(getPeak("rumney")).toBeUndefined();
   });
@@ -134,6 +165,7 @@ describe("generalised catalogue", () => {
       name: "Alpha crag",
       kind: "crag",
       disciplines: [],
+      coverage: "community",
       sources: [{ sourceUrl: "https://example.com/alpha" }],
     };
     const catalogue = buildCatalogue([alpha], [], [crag]);

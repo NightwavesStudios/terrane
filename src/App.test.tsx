@@ -18,9 +18,9 @@ describe("App", () => {
 
     expect(html).toContain("Explore");
     expect(html).toContain("Catalogue");
-    expect(html).toContain("Peak lists");
+    expect(html).toContain("Lists");
     expect(html).toContain("Progress");
-    expect(html).toContain("1475 unique peaks across 23 complete lists");
+    expect(html).toContain("1475 unique peaks across 23 complete peak lists");
     expect(html).not.toContain('href="/crags"');
     expect(html).not.toContain('href="/places');
     expect(html).toContain("Mount Elbert");
@@ -67,7 +67,7 @@ describe("App", () => {
     expect(catalogue).not.toContain("Rumney");
 
     const legacyPeaks = renderAt("/peaks");
-    expect(legacyPeaks).toContain("1475 unique peaks across 23 complete lists");
+    expect(legacyPeaks).toContain("1475 unique peaks across 23 complete peak lists");
 
     const retired = renderAt("/crags");
     expect(retired).toContain("404 / Off the map");
@@ -102,12 +102,35 @@ describe("App", () => {
   it("renders every published list with its complete membership", () => {
     for (const list of LISTS) {
       const html = renderAt(`/lists/${list.slug}`);
-      const first = list.peaks[0];
+      const unit = list.subject === "route" ? "routes" : "peaks";
 
-      expect(html, list.id).toContain(list.title);
-      expect(html, list.id).toContain(`All ${list.peaks.length} peaks`);
-      expect(html, list.id).toContain(`/peaks/${first.slug}`);
+      expect(html, list.id).toContain(
+        list.subject === "route" ? "Tensleep Canyon: Editor" : list.title,
+      );
+      expect(html, list.id).toContain(`All ${list.objectives.length} ${unit}`);
+      if (list.subject === "route") {
+        expect(html, list.id).toContain(list.objectives[0].name);
+        expect(html, list.id).toContain(`/places/${list.objectives[0].placeSlug}`);
+      } else {
+        expect(html, list.id).toContain(`/peaks/${list.peaks[0].slug}`);
+      }
     }
+  });
+
+  it("renders the Tensleep route list and its place source hub", () => {
+    const listHtml = renderAt("/lists/tensleep-editorial");
+    expect(listHtml).toContain("Tensleep Canyon: Editor");
+    expect(listHtml).toContain("All 12 routes");
+    expect(listHtml).toContain("Testify");
+    expect(listHtml).toContain("5.10c");
+    expect(listHtml).toContain("/places/tensleep-canyon");
+    expect(listHtml).toContain("USFS Bighorn climbing inventory");
+
+    const placeHtml = renderAt("/places/tensleep-canyon");
+    expect(placeHtml).toContain("Tensleep Canyon");
+    expect(placeHtml).toContain("Verified place");
+    expect(placeHtml).toContain("Tensleep Project Area boundary");
+    expect(placeHtml).toContain("Tensleep Canyon: Editor");
   });
 
   it("renders the local-record surface and all list sources", () => {

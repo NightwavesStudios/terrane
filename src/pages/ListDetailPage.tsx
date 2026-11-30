@@ -4,7 +4,8 @@ import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import PeakTable from "../components/PeakTable";
 import ProgressRing from "../components/ProgressRing";
-import { getList, PEAKS } from "../data/catalogue";
+import RouteTable from "../components/RouteTable";
+import { getList } from "../data/catalogue";
 import { listVersionChange } from "../lib/listVersion";
 import { useRecord } from "../state/RecordContext";
 
@@ -21,7 +22,6 @@ export default function ListDetailPage() {
     listCompletions,
     startList,
     progressFor,
-    completedSlugs,
   } = useRecord();
   const started = list ? startedLists.includes(list.id) : false;
   const wantsStart = params.get("start") === "1";
@@ -52,13 +52,19 @@ export default function ListDetailPage() {
     );
   }
 
+  const isRoute = list.subject === "route";
+  const unit = isRoute ? "route" : "peak";
+  const unitPlural = isRoute ? "routes" : "peaks";
+  const memberCount = list.objectives.length;
   const returnTo = `/lists/${list.slug}?start=1`;
   const signIn = `/signin?returnTo=${encodeURIComponent(returnTo)}`;
   const displayCompleted = started ? progress?.completed ?? 0 : 0;
-  const displayRemaining = started ? progress?.remaining ?? list.peaks.length : list.peaks.length;
+  const displayRemaining = started ? progress?.remaining ?? memberCount : memberCount;
   const versionChange = listVersionChange(list, listStarts[list.id]);
   const completion = listCompletions.find((item) => item.listId === list.id);
-  const peakNames = new Map(PEAKS.map((peak) => [peak.slug, peak.name]));
+  const memberNames = new Map(
+    list.objectives.map((objective) => [objective.slug, objective.name]),
+  );
 
   function start() {
     if (!profile) {
@@ -81,13 +87,15 @@ export default function ListDetailPage() {
           {started ? (
             <ProgressRing
               completed={displayCompleted}
-              total={list.peaks.length}
-              label="peaks"
+              total={memberCount}
+              label={unitPlural}
             />
           ) : (
             <div className="start-mark start-mark--small" aria-label="List not started">
               <span>Not started</span>
-              <small>{list.peaks.length} peaks</small>
+              <small>
+                {memberCount} {unitPlural}
+              </small>
             </div>
           )}
         </div>
@@ -97,8 +105,8 @@ export default function ListDetailPage() {
             {completion
               ? "Complete."
               : started
-                ? `${displayRemaining} ${displayRemaining === 1 ? "peak" : "peaks"} to go.`
-                : `${list.peaks.length} peaks, one list.`}
+                ? `${displayRemaining} ${displayRemaining === 1 ? unit : unitPlural} to go.`
+                : `${memberCount} ${unitPlural}, one list.`}
           </h2>
           <div className="list-summary__actions">
             {started ? (
@@ -125,9 +133,7 @@ export default function ListDetailPage() {
             ✓
           </span>
           <div>
-            <p className="eyebrow">
-              Complete · {completion.edition}
-            </p>
+            <p className="eyebrow">Complete · {completion.edition}</p>
             <h2>{list.title} finished.</h2>
             <p>
               Recorded{" "}
@@ -152,12 +158,18 @@ export default function ListDetailPage() {
           </p>
           {versionChange.added.length ? (
             <p>
-              New peaks: {versionChange.added.map((slug) => peakNames.get(slug) ?? slug).join(", ")}
+              New {unitPlural}:{" "}
+              {versionChange.added
+                .map((slug) => memberNames.get(slug) ?? slug)
+                .join(", ")}
             </p>
           ) : null}
           {versionChange.removed.length ? (
             <p>
-              Removed peaks: {versionChange.removed.map((slug) => peakNames.get(slug) ?? slug).join(", ")}
+              Removed {unitPlural}:{" "}
+              {versionChange.removed
+                .map((slug) => memberNames.get(slug) ?? slug)
+                .join(", ")}
             </p>
           ) : null}
         </section>
@@ -189,7 +201,9 @@ export default function ListDetailPage() {
         <div className="panel-heading">
           <div>
             <p className="eyebrow">The list</p>
-            <h2 id="list-peaks-title">All {list.peaks.length} peaks</h2>
+            <h2 id="list-peaks-title">
+              All {memberCount} {unitPlural}
+            </h2>
           </div>
           <span className="panel-heading__meta">
             {started
@@ -197,11 +211,19 @@ export default function ListDetailPage() {
               : "Not started"}
           </span>
         </div>
-        <PeakTable
-          peaks={list.peaks}
-          completed={started ? completedSlugs : new Set()}
-          units={units}
-        />
+        {isRoute ? (
+          <RouteTable
+            objectives={list.objectives}
+            completed={started ? progress?.completedSlugs ?? new Set() : new Set()}
+            listId={list.id}
+          />
+        ) : (
+          <PeakTable
+            peaks={list.peaks}
+            completed={started ? progress?.completedSlugs ?? new Set() : new Set()}
+            units={units}
+          />
+        )}
       </section>
 
       <p className="page-footnote">

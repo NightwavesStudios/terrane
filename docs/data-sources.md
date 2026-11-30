@@ -237,6 +237,16 @@ The 47-record non-peak pilot — 29 points, 3 routes and 15 areas — shipped on
 29 November 2026 and was removed from the product the same day. Its records,
 sources and map layer are no longer part of the build.
 
+## Tensleep route list
+
+The first sourced non-peak release is a place-first route list, not an area
+inventory. The place boundary is the USFS Tensleep Project Area feature service;
+the twelve routes are selected from the USFS Bighorn climbing inventory by
+explicit rules: one route per normalized wall, sport or trad only, no recorded
+raptor or sensitive-plant note, and names and grades exactly as recorded. Each
+route cites the inventory query by `globalid`. Mountain Project is not a source.
+The list is editorial and does not claim that every Tensleep route is present.
+
 The separate Terrane POI cells remain unsuitable as a catalogue: they are
 facility-scale, repeat across sources and carry no per-record description,
 access note or licence. Raw POIs are not rendered on the globe.
@@ -244,8 +254,10 @@ access note or licence. Raw POIs are not rendered on the globe.
 ## Checked dates and limits
 
 - Seed retrieval: November 2026.
-- Twenty-three complete lists, 1,475 unique peaks, 1,764 list memberships. No global peak inventory is included in this build.
-- No non-summit catalogue records are published. The 46-record OpenBeta crag/place pilot was removed on 30 November 2026.
+- Twenty-three complete peak lists, 1,475 unique peaks, 1,764 peak-list memberships. No global peak inventory is included in this build.
+- One editorial route list: Tensleep Canyon, 12 routes across 12 normalized walls, sourced from the USFS Bighorn climbing inventory and checked 30 November 2026. This is a curated selection, not a complete Tensleep route inventory.
+- The Tensleep place uses the official USFS Tensleep Project Area boundary. No Mountain Project content is used.
+- The 46-record OpenBeta crag/place pilot was removed on 30 November 2026.
 - Climb styles and custom climbs are personal record data, not sourced catalogue facts.
 - No elevation is invented for an unknown field. No peak is added to complete a count.
 - Terrane summaries are its own words; publisher names, editions and links are attributed.

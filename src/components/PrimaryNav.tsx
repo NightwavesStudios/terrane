@@ -13,7 +13,7 @@ interface NavItem {
 const items: NavItem[] = [
   { to: "/", label: "Explore", icon: "compass" },
   { to: "/catalogue", label: "Catalogue", icon: "peak" },
-  { to: "/lists", label: "Peak lists", icon: "list" },
+  { to: "/lists", label: "Lists", icon: "list" },
   { to: "/progress", label: "Progress", icon: "progress" },
 ];
 
@@ -98,7 +98,7 @@ export default function PrimaryNav() {
         </NavLink>
         <NavLink to="/lists" className={linkClass}>
           <Icon name="list" size={20} />
-          <span>Peak lists</span>
+          <span>Lists</span>
         </NavLink>
         <NavLink to="/progress" className={linkClass}>
           <Icon name="progress" size={20} />

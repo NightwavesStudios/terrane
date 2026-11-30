@@ -39,6 +39,16 @@ export const PLACE_KINDS = [
 
 export type PlaceKind = (typeof PLACE_KINDS)[number];
 
+/** How far a place record itself is verified, not how complete its routes are. */
+export const PLACE_COVERAGES = [
+  "verified",
+  "community",
+  "stub",
+  "restricted",
+] as const;
+
+export type PlaceCoverage = (typeof PLACE_COVERAGES)[number];
+
 export const OBJECTIVE_KINDS = [
   "summit",
   "scramble",
@@ -51,8 +61,18 @@ export type ObjectiveKind = (typeof OBJECTIVE_KINDS)[number];
 
 export type Confidence = "high" | "medium" | "low";
 
+export type ProvenanceKind =
+  | "official"
+  | "community"
+  | "guidebook"
+  | "access"
+  | "map";
+
 export interface Provenance {
   sourceUrl: string;
+  /** A short human label for the place source hub. */
+  label?: string;
+  kind?: ProvenanceKind;
   license?: string;
   /** ISO date of the last verification, when one has been made. */
   verifiedAt?: string;
@@ -72,6 +92,8 @@ export interface Place {
   bbox?: [number, number, number, number];
   /** Empty means unknown, not "no climbing". */
   disciplines: Discipline[];
+  /** How the place record is sourced; routes are covered separately by lists. */
+  coverage: PlaceCoverage;
   summary?: string;
   /** Sourced, displayable facts such as a recorded climb count. */
   facts?: Record<string, string | number>;
@@ -86,6 +108,10 @@ export interface Objective {
   /** Empty means unknown, not "no climbing". */
   disciplines: Discipline[];
   elevationM?: number;
+  /** YDS grade, when the source records one. */
+  grade?: string;
+  pitchCount?: number;
+  lengthM?: number;
   /** The sourced peak record, present when this is a summit objective. */
   peak?: Peak;
   facts?: Record<string, string | number>;
@@ -111,12 +137,20 @@ export interface MountainListMetadata {
 }
 
 export interface CatalogueList extends MountainListMetadata {
+  /** Peak lists and route lists share progress, editions and snapshots. */
+  subject: "peak" | "route";
   /** Ordered membership: the list's source of truth. */
   objectiveSlugs: string[];
   /** Objectives in membership order, derived from objectiveSlugs. */
   objectives: Objective[];
-  /** Peak-shaped view in membership order, derived from objectives. */
+  /** Peak-shaped view in membership order; empty for route lists. */
   peaks: Peak[];
+}
+
+/** Input for a curated route list. Membership is ordered objective slugs. */
+export interface RouteListSeed extends MountainListMetadata {
+  subject: "route";
+  objectiveSlugs: string[];
 }
 
 export interface Catalogue {

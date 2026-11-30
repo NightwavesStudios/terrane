@@ -242,37 +242,37 @@ The biggest risks:
 
 ## Part 2 — Sourced gap analysis (assistant-authored audit)
 
-This compares the supplied brief with what the repository actually contains, verified against source on 29 November 2026. It is not supplied direction.
+This compares the supplied brief with what the repository actually contains, updated for the 30 November 2026 place-first pass; earlier facts were verified on 29 November 2026. It is not supplied direction.
 
 ### 2.1 Verified facts
 
 | Area | Current state |
 |---|---|
-| Catalogue | **1,475** unique summit objectives, **23** publisher lists, **1,764** list memberships; no non-summit records published |
-| Mapping | **1,461** peaks with coordinates; **14** deliberately omitted from the globe; no non-peak layer |
+| Catalogue | **1,475** summit objectives, **23** peak lists, **1,764** peak-list memberships, plus **12** route objectives on one editorial route list |
+| Mapping | **1,461** peaks with coordinates; **14** deliberately omitted from the globe; one Tensleep place page, no route map layer |
 | Peak record | `slug`, name, elevation, optional prominence, free-text `range`/`location`, coordinates, highpoint flag, list ids and ranks, source URLs — no `kind`, place, discipline or objective type |
-| Lists | Publisher, edition, version, rules, licence, region; versioned `ListStart` and immutable `ListCompletion` snapshots |
-| Activity record | `Trip` with `peaks: { slug, outcome }[]`, one `ClimbStyle`, optional private `customClimbs`, date precision, notes, source |
-| Server validation | Zod; unknown peak slugs and unknown lists are rejected; record JSON capped at 900,000 characters |
-| Places / objectives | Peak places and summit objectives only. The 46-record OpenBeta place pilot was removed on 30 November 2026; no public non-summit objective pages exist |
-| Saved objectives / collections / goals | **None** — only the 23 publisher lists can be started |
+| Lists | Publisher, edition, version, rules, licence, region; versioned `ListStart` and immutable `ListCompletion` snapshots; peak and route subjects |
+| Activity record | `Trip` with `peaks: { slug, outcome }[]`, sourced `objectives: { slug, outcome }[]`, one `ClimbStyle`, optional private `customClimbs`, date precision, notes, source |
+| Server validation | Zod; unknown peak slugs, unknown route objectives and unknown lists are rejected; record JSON capped at 900,000 characters |
+| Places / objectives | Peak places and summit objectives; one verified Tensleep Canyon place with 12 sourced route objectives. The 46-record OpenBeta place pilot remains removed |
+| Saved objectives / collections / goals | **None** — the 23 peak lists and one route list can be started |
 | Photos | **None** — no upload, storage or display path |
-| Surfaces | `/`, `/catalogue`, `/peaks`, `/peaks/:slug`, `/lists`, `/lists/:slug`, `/log`, `/progress`, `/import`, `/settings`, `/signin`, `/about/data` |
-| Navigation | Explore, Catalogue, Peak lists, Progress; mobile adds Log |
+| Surfaces | `/`, `/catalogue`, `/peaks`, `/peaks/:slug`, `/places/:slug`, `/lists`, `/lists/:slug`, `/log`, `/progress`, `/import`, `/settings`, `/signin`, `/about/data` |
+| Navigation | Explore, Catalogue, Lists, Progress; mobile adds Log |
 | Accounts | WebAuthn passkeys, recovery key, D1-backed revisioned records |
-| Tests | **155** tests across **25** files (the baseline plus catalogue, map-feature, list-route and wiring tests) |
+| Tests | **167** tests across **26** files (the baseline plus catalogue, route-list, place-page and wiring tests) |
 
 ### 2.2 Brief → build
 
 | Supplied requirement | Shipped state | Gap |
 |---|---|---|
 | Global discovery and personal adventure platform | Product and docs describe a private, list-aware climbing record; `docs/product-plan.md` v4.2 says the phase is “deliberately not a global peak directory”. | Positioning and discovery surfaces beyond peaks. |
-| Places, objectives and activities as three concepts | Peak places and summit objectives exist; no non-peak places are published. `Trip` remains the activity, with peak slugs plus private custom climbs. | Sourced non-summit objectives and objective attachment on activities. |
-| Multiple disciplines per place or objective | No objective carries a sourced discipline tag yet; trip style remains personal record data. | Objective-level discipline tags and a sourced non-summit catalogue. |
-| A curated catalogue with admission rules | 1,475 summit-list records only. | Reviewed non-peak objectives under the same admission bar. |
-| Provenance: source, licence, verification date, confidence per imported record | Peak records keep their existing source URLs; no non-peak records are published. | Confidence review and the same four fields on every future objective. |
-| Published, personal and custom collections; saved objectives; goals | Only the 23 publisher lists exist, and only “start list” is stored. | Saved-objective, collection and goal types, storage and UI. |
-| One activity, multiple objectives | Trips hold peak slugs with outcomes and one style; custom climbs are private. | Attachment of catalogue objectives of any kind. |
+| Places, objectives and activities as three concepts | Peak places, one verified Tensleep place and 12 route objectives exist. `Trip` attaches peaks and sourced route objectives. | More sourced places and non-peak lists. |
+| Multiple disciplines per place or objective | Tensleep routes carry sourced sport/trad tags; trip style remains personal record data. | More objective-level discipline tags across areas. |
+| A curated catalogue with admission rules | 1,475 summit-list records plus one 12-route editorial list. | Reviewed non-peak lists under the same admission bar. |
+| Provenance: source, licence, verification date, confidence per imported record | Peak records keep source URLs; the Tensleep place and routes carry official source URLs, licence and checked date. | Confidence review across future lists. |
+| Published, personal and custom collections; saved objectives; goals | The 23 peak lists and one route list exist; only “start list” is stored. | Saved-objective, collection and goal types, storage and UI. |
+| One activity, multiple objectives | Trips hold peak slugs and sourced route objectives with outcomes. | Attachment of objectives from more lists. |
 | Photos in the record | No media path. | Upload, storage, privacy and display. |
 | Progress across disciplines; custom objectives | Progress is peak/list-centric; custom climbs count toward climbs and attempts but not list progress. | Cross-discipline record views and generalised objectives. |
 | Preserve accounts, peaks, notes, list associations, completions, exports, badges | Already true; D1 records and snapshots are intact. | Nothing to fix; this becomes a migration constraint. |
@@ -362,11 +362,11 @@ The brief recommends Explore, Discover, Collections and My Record. Proposal:
 - keep the existing routes working; change navigation labels where needed rather than break links;
 - keep `/peaks/:slug` canonical for peak places and their summit objective;
 - add `/places/:slug` for non-peak places only, avoiding a duplicate page for every peak;
-- add objective pages for non-summit objectives;
+- add objective pages for non-summit objectives beyond the list-row/place-page view;
 - extend Discover with discipline and location filters;
 - add place/objective layers with zoom-dependent visibility and clustering.
 
-`/catalogue` is the unified objective index; `/peaks` keeps working and `/peaks/:slug` stays canonical. The `/crags` and `/places/:slug` pilot routes were removed on 30 November 2026. Broader discipline/location filters, non-summit objective pages and the full Explore/Discover/Collections navigation remain.
+`/catalogue` is the summit index; `/peaks` keeps working and `/peaks/:slug` stays canonical. `/places/:slug` returned on 30 November 2026 for sourced non-peak places, starting with Tensleep Canyon. Broader discipline/location filters, standalone non-summit objective pages and the full Explore/Discover/Collections navigation remain.
 
 ### 3.8 Curated pilot catalogue
 
@@ -410,7 +410,7 @@ The brief supplies the risks and the judgement (“discover, save, pursue, recor
 
 - **Added** `src/types/catalogue.ts` — the model and list metadata types.
 - **Rewrote** `src/data/lists.ts` — now raw `LIST_SEEDS` only; no runtime lookups or peak builders.
-- **Expanded** `src/data/catalogue.ts` — builds `CATALOGUE` (places, objectives and 23 lists), derives `PEAKS` and `LISTS`, and owns every peak, list and membership lookup. Each list view carries that list's own rank for shared peaks.
+- **Expanded** `src/data/catalogue.ts` — builds `CATALOGUE` (places, objectives, 23 peak lists and one route list), derives `PEAKS`, `ROUTE_OBJECTIVES` and `LISTS`, and owns every peak, list and membership lookup. Each list view carries that list's own rank for shared peaks.
 - **Updated** every consumer — pages, search, the globe source, progress, completions, export, import, badges, record state and the server record schema — to import from `../data/catalogue`.
 - **Added** 10 catalogue tests (projection, ordering, per-list ranks, missing/duplicate/empty memberships, listIds consistency) and a peak-page/list-page wiring test.
 - **Unchanged:** routes, page behaviour, map and navigation, record schema, D1, import/export format and the bundled list data.
@@ -458,5 +458,5 @@ D4 and D6 are implementation choices the assistant can settle if asked to contin
 - `docs/product-plan.md` v4.2 remains the record of the shipped list-and-record phase and is marked as superseded for positioning by this file.
 - The supplied direction conflicts with v4.2's “deliberately not a global peak directory” positioning. That conflict is a fact about the two documents.
 - The preservation requirements are supplied: peak lists and their version/history, accounts, peak records, dates, notes, list associations, completion history, exports and badges must survive migration. The catalogue wiring in Part 3 is built to honour them.
-- The assistant would add these engineering constraints: keep all 1,475 peak slugs and `/peaks/:slug`; keep list progress summit-only; do not rewrite existing D1 records; keep JSON export complete and CSV documented; keep records private by default; keep passkey-first accounts; adapt the globe rather than replace it.
+- The assistant would add these engineering constraints: keep all 1,475 peak slugs and `/peaks/:slug`; keep peak-list progress summit-only and route-list progress on sent/repeat; do not rewrite existing D1 records; keep JSON export complete and CSV documented; keep records private by default; keep passkey-first accounts; adapt the globe rather than replace it.
 - The retired White Mountains pilot is not restored. The brief explicitly rejects a facilities/POI directory; the replacement is a curated catalogue under the admission rules above.

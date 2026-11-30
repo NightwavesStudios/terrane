@@ -39,10 +39,11 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${LISTS.length} peak lists and ${PEAKS.length} peaks`}
+        aria-label={`${LISTS.filter((list) => list.subject === "peak").length} peak lists and ${PEAKS.length} peaks`}
       >
         <Link to="/lists">
-          <strong>{LISTS.length}</strong> peak lists
+          <strong>{LISTS.filter((list) => list.subject === "peak").length}</strong>{" "}
+          peak lists
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/catalogue">

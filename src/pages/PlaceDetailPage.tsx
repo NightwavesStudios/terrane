@@ -1,0 +1,221 @@
+import { Link, Navigate, useParams } from "react-router-dom";
+import Icon from "../components/Icon";
+import PageHeader from "../components/PageHeader";
+import {
+  getListsForPlace,
+  getPlace,
+  listShortName,
+} from "../data/catalogue";
+import { disciplineLabel } from "../lib/disciplines";
+import { useRecord } from "../state/RecordContext";
+import type { PlaceCoverage } from "../types/catalogue";
+
+const COVERAGE_LABELS: Record<PlaceCoverage, string> = {
+  verified: "Verified place",
+  community: "Community place",
+  stub: "Place only",
+  restricted: "Location restricted",
+};
+
+const COVERAGE_NOTES: Record<PlaceCoverage, string> = {
+  verified: "The place identity and boundary come from an official source.",
+  community: "Imported or contributed; not an official boundary.",
+  stub: "The place exists, but no route list has been sourced yet.",
+  restricted: "Exact location is withheld for a sensitive site.",
+};
+
+export default function PlaceDetailPage() {
+  const { slug = "" } = useParams();
+  const place = getPlace(slug);
+  const { profile, progressFor } = useRecord();
+
+  if (!place) {
+    return (
+      <div className="content-page">
+        <PageHeader
+          eyebrow="Places / Not found"
+          title={
+            <>
+              No place <span className="display-italic">record.</span>
+            </>
+          }
+          description={`“${slug}” is not a published place.`}
+        />
+        <Link to="/lists" className="text-link">
+          Back to lists <span aria-hidden="true">→</span>
+        </Link>
+      </div>
+    );
+  }
+
+  if (place.kind === "peak") {
+    return <Navigate to={`/peaks/${place.slug}`} replace />;
+  }
+
+  const lists = getListsForPlace(place.slug);
+  const coordinates =
+    typeof place.lat === "number" && typeof place.lon === "number"
+      ? `${place.lat.toFixed(4)}, ${place.lon.toFixed(4)}`
+      : "Unknown";
+
+  return (
+    <div className="content-page content-page--detail">
+      <Link to="/lists" className="back-link">
+        <Icon name="arrow" size={15} /> Back to lists
+      </Link>
+
+      <PageHeader
+        eyebrow={`Places / ${place.kind.replace("_", " ")}`}
+        title={<>{place.name}.</>}
+        description={place.summary}
+        aside={
+          <div className="status-card">
+            <span className="status-card__label">Coverage</span>
+            <strong>{COVERAGE_LABELS[place.coverage]}</strong>
+            <span>{COVERAGE_NOTES[place.coverage]}</span>
+          </div>
+        }
+      />
+
+      <section className="data-card" aria-labelledby="place-facts-title">
+        <p className="eyebrow">Place</p>
+        <h2 id="place-facts-title">What is known.</h2>
+        <dl className="peak-facts">
+          <div>
+            <dt>Region</dt>
+            <dd>{place.region ?? "Unknown"}</dd>
+          </div>
+          <div>
+            <dt>Coordinates</dt>
+            <dd>{coordinates}</dd>
+          </div>
+          <div>
+            <dt>Disciplines</dt>
+            <dd>
+              {place.disciplines.length
+                ? place.disciplines.map(disciplineLabel).join(" · ")
+                : "Unknown"}
+            </dd>
+          </div>
+          <div>
+            <dt>Coverage</dt>
+            <dd>{COVERAGE_LABELS[place.coverage]}</dd>
+          </div>
+        </dl>
+        {place.facts && Object.keys(place.facts).length ? (
+          <p className="detail-copy">
+            {Object.entries(place.facts)
+              .map(([key, value]) => `${key}: ${value}`)
+              .join(" · ")}
+          </p>
+        ) : null}
+      </section>
+
+      <section className="data-card" aria-labelledby="place-lists-title">
+        <p className="eyebrow">Lists</p>
+        <h2 id="place-lists-title">
+          {lists.length
+            ? `${lists.length} curated ${lists.length === 1 ? "list" : "lists"}.`
+            : "No route list yet."}
+        </h2>
+        <p>
+          Routes are published through lists, not as a claim that every route at
+          this place is present. Each list states its own selection rules.
+        </p>
+        {lists.length ? (
+          <div className="list-index">
+            {lists.map((list) => {
+              const progress = progressFor(list.id);
+              const unit = list.subject === "route" ? "routes" : "peaks";
+              return (
+                <Link
+                  to={`/lists/${list.slug}`}
+                  className="list-index__row"
+                  key={list.id}
+                >
+                  <div className="list-index__main">
+                    <p className="eyebrow">
+                      {list.publisher} · {list.edition}
+                    </p>
+                    <h2>{list.title}</h2>
+                    <p>{list.description}</p>
+                    <span className="list-index__meta">
+                      {list.objectives.length} {unit} ·{" "}
+                      {progress.started
+                        ? `${progress.completed} climbed`
+                        : profile
+                          ? "Not started"
+                          : "Open to browse"}
+                    </span>
+                  </div>
+                  <div className="list-index__progress">
+                    <span className="list-index__value">
+                      {progress.started ? `${progress.percent}%` : "—"}
+                    </span>
+                    <span className="list-index__meter" aria-hidden="true">
+                      <i
+                        style={{
+                          width: `${progress.started ? progress.percent : 0}%`,
+                        }}
+                      />
+                    </span>
+                    <small>{listShortName(list)}</small>
+                  </div>
+                  <Icon name="arrow" size={18} />
+                </Link>
+              );
+            })}
+          </div>
+        ) : (
+          <p className="detail-copy">
+            No sourced list covers this place yet. A place page can exist without
+            claiming route coverage.
+          </p>
+        )}
+      </section>
+
+      <section className="data-card" aria-labelledby="place-sources-title">
+        <p className="eyebrow">Sources</p>
+        <h2 id="place-sources-title">Where this comes from.</h2>
+        <table className="source-table">
+          <thead>
+            <tr>
+              <th scope="col">Source</th>
+              <th scope="col">Kind</th>
+              <th scope="col">Licence / checked</th>
+            </tr>
+          </thead>
+          <tbody>
+            {place.sources.map((source) => (
+              <tr key={source.sourceUrl}>
+                <th scope="row">
+                  <a
+                    href={source.sourceUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    {source.label ?? source.sourceUrl}
+                  </a>
+                </th>
+                <td data-label="Kind">{source.kind ?? "Source"}</td>
+                <td data-label="Licence">
+                  {source.license ?? "Licence not stated"}
+                  {source.verifiedAt ? (
+                    <>
+                      <br />
+                      <small>Checked {source.verifiedAt}</small>
+                    </>
+                  ) : null}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p className="page-footnote">
+          Terrane is not the official record. External sources may change after
+          the checked date.
+        </p>
+      </section>
+    </div>
+  );
+}

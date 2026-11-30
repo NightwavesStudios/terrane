@@ -32,7 +32,63 @@ function record(trips: unknown[]) {
   };
 }
 
+const routeTrip = {
+  ...trip,
+  id: "trip-route-1",
+  title: "Tensleep",
+  style: "rock" as const,
+  customClimbs: [],
+  objectives: [
+    {
+      slug: "tensleep-canyon--rage-rocks-testify",
+      outcome: "sent" as const,
+    },
+  ],
+};
+
 describe("record schema", () => {
+  it("accepts a sourced route objective as the only climb", () => {
+    expect(() => parseRecordData(record([routeTrip]))).not.toThrow();
+  });
+
+  it("rejects an unknown, duplicate or invalid route outcome", () => {
+    expect(() =>
+      parseRecordData(
+        record([
+          {
+            ...routeTrip,
+            objectives: [{ slug: "not-a-route", outcome: "sent" }],
+          },
+        ]),
+      ),
+    ).toThrow(/Unknown route objective/);
+
+    expect(() =>
+      parseRecordData(
+        record([
+          {
+            ...routeTrip,
+            objectives: [
+              { slug: routeTrip.objectives[0].slug, outcome: "sent" },
+              { slug: routeTrip.objectives[0].slug, outcome: "repeat" },
+            ],
+          },
+        ]),
+      ),
+    ).toThrow(/only once/);
+
+    expect(() =>
+      parseRecordData(
+        record([
+          {
+            ...routeTrip,
+            objectives: [{ slug: routeTrip.objectives[0].slug, outcome: "summit" }],
+          },
+        ]),
+      ),
+    ).toThrow();
+  });
+
   it("accepts a custom non-peak climb as the only objective", () => {
     expect(() => parseRecordData(record([trip]))).not.toThrow();
   });

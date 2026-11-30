@@ -1,14 +1,15 @@
 # Terrane
 
 A quiet record of climbing: a blue-hour globe, twenty-three complete peak
-lists, a private climbing journal, a passport of marks and a portable archive.
+lists, one sourced editorial route list, a private climbing journal, a passport
+of marks and a portable archive.
 The globe is the way in; the record is still the through-line.
 
 ## Sections
 
 - **Explore** — the interactive globe, Discover search and the sourced catalogue.
-- **Catalogue** — 1,475 sourced summit objectives with search, list filters, sorting and detail pages. Non-summit disciplines appear only when a sourced objective carries them.
-- **Peak lists** — the NH 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46, Catskill 3500, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams, each with explicit start, rules, edition and progress.
+- **Catalogue** — 1,475 sourced summit objectives with search, list filters, sorting and detail pages. Non-summit routes are published only through curated lists, not as an exhaustive area inventory.
+- **Lists** — the NH 48, 58 named Colorado 14ers, 282 Munros, Adirondack 46, Catskill 3500, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams, each with explicit start, rules, edition and progress. The Tensleep Canyon editorial route list adds twelve USFS-sourced routes across twelve walls.
 - **Progress** — started-list rings, days out, climbing styles, ten launch marks, annual recaps, list completions and JSON/CSV export.
 - **Log** — quick log, history backfill, edit and delete, with a climbing style, custom non-catalogue climbs and date precision preserved.
 - **Import** — documented CSV import with unmatched-row reporting and duplicate merge/keep/skip review.
@@ -65,15 +66,17 @@ Furths add the SMC's 3,000 ft mountains outside Scotland and share four records
 with the Wainwrights; the 231 Grahams share 23 lowland records with the Donalds.
 All five use DoBIH v18.5 facts under CC BY 4.0. The Colorado 58/53/54 prominence
 distinction, the Catskill 2021 revision and each continent variant are stated
-rather than hidden. The catalogue is summit-only: 1,475 peaks. Rock, bouldering, ice and mixed,
-scrambling and caving are disciplines of an objective, not separate catalogues;
-they appear in the catalogue only when a sourced objective carries them, so no
-empty discipline tab is published. The 46-place OpenBeta crag pilot shipped on
-29 November 2026 and was removed on 30 November 2026; its records, map layer and
-detail pages are no longer in the build. Your private log can also add a
-climbing style and custom non-catalogue climbs such as boulder problems, crag
-routes or cave trips; those are personal record entries, not sourced facts and
-not list progress. See [docs/data-sources.md](docs/data-sources.md)
+rather than hidden. The catalogue has 1,475 peak objectives and one editorial route list: Tensleep
+Canyon, twelve routes drawn from the USFS Bighorn climbing inventory and placed
+on a verified USFS project-area page. A route list is a curated selection, not a
+claim that every route at the area is present. Rock, bouldering, ice and mixed,
+scrambling and caving remain disciplines of an objective, not separate
+catalogues; they appear only when a sourced list exists, so no empty discipline
+tab is published. The 46-place OpenBeta crag pilot shipped on 29 November 2026
+and was removed on 30 November 2026; its records, map layer and detail pages are
+no longer in the build. Your private log can also add a climbing style and
+custom non-catalogue climbs such as boulder problems, crag routes or cave trips;
+those are personal record entries, not sourced facts and not list progress. See [docs/data-sources.md](docs/data-sources.md)
 and the in-app `/about/data` page.
 
 ## Commands

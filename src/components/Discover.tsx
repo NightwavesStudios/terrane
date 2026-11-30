@@ -280,7 +280,8 @@ export default function Discover() {
 
             <div className="discover-foot">
               <span>
-                {PEAKS.length} peaks · {LISTS.length} peak lists
+                {PEAKS.length} peaks ·{" "}
+                {LISTS.filter((list) => list.subject === "peak").length} peak lists
               </span>
               <span className="discover-keys">
                 <kbd>esc</kbd> close

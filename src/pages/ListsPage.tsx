@@ -11,13 +11,13 @@ export default function ListsPage() {
   return (
     <div className="content-page">
       <PageHeader
-        eyebrow="Peak lists"
+        eyebrow="Lists"
         title={
           <>
-            The peak <span className="display-italic">lists.</span>
+            The climbing <span className="display-italic">lists.</span>
           </>
         }
-        description={`${LISTS.length} complete publisher peak lists. Start anywhere, take your time.`}
+        description={`${LISTS.length} sourced lists, peak and route. Start anywhere, take your time.`}
         aside={
           <div className="status-card">
             <span className="status-card__label">Your record</span>
@@ -41,7 +41,8 @@ export default function ListsPage() {
                 <h2>{list.title}</h2>
                 <p>{list.description}</p>
                 <span className="list-index__meta">
-                  {list.peaks.length} peaks ·{" "}
+                  {list.objectives.length}{" "}
+                  {list.subject === "route" ? "routes" : "peaks"} ·{" "}
                   {progress.started
                     ? `${progress.completed} climbed`
                     : profile
@@ -60,7 +61,9 @@ export default function ListsPage() {
                 <small>
                   {progress.started
                     ? `${progress.completed} of ${progress.total}`
-                    : `${list.peaks.length} peaks`}
+                    : `${list.objectives.length} ${
+                        list.subject === "route" ? "routes" : "peaks"
+                      }`}
                 </small>
               </div>
 

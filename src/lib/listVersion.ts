@@ -25,8 +25,8 @@ export function listVersionChange(list: CatalogueList, start?: ListStart): ListV
     };
   }
 
-  const current = new Set(list.peaks.map((peak) => peak.slug));
-  const original = new Set(start.peakSlugs);
+  const current = new Set(list.objectives.map((objective) => objective.slug));
+  const original = new Set(start.memberSlugs ?? start.peakSlugs);
   const added = [...current].filter((slug) => !original.has(slug));
   const removed = [...original].filter((slug) => !current.has(slug));
 

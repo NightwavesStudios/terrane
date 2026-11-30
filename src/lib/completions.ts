@@ -28,23 +28,44 @@ export function missingCompletions(
     const key = `${list.id}:${listVersion}`;
     if (existingKeys.has(key)) continue;
 
-    const snapshotSlugs = new Set(start?.peakSlugs ?? list.peaks.map((peak) => peak.slug));
-    const evidenceTrip = [...trips]
-      .map((trip) => ({
-        trip,
-        matches: trip.peaks.filter(
-          (peak) => peak.outcome === "summit" && snapshotSlugs.has(peak.slug),
-        ).length,
-      }))
-      .filter((candidate) => candidate.matches > 0)
-      .sort((a, b) => b.matches - a.matches)[0]?.trip;
+    const memberSlugs =
+      start?.memberSlugs ??
+      start?.peakSlugs ??
+      list.objectives.map((objective) => objective.slug);
+    const snapshotSlugs = new Set(memberSlugs);
+    const evidenceTrip =
+      list.subject === "route"
+        ? [...trips]
+            .map((trip) => ({
+              trip,
+              matches: (trip.objectives ?? []).filter(
+                (objective) =>
+                  (objective.outcome === "sent" ||
+                    objective.outcome === "repeat") &&
+                  snapshotSlugs.has(objective.slug),
+              ).length,
+            }))
+            .filter((candidate) => candidate.matches > 0)
+            .sort((a, b) => b.matches - a.matches)[0]?.trip
+        : [...trips]
+            .map((trip) => ({
+              trip,
+              matches: trip.peaks.filter(
+                (peak) =>
+                  peak.outcome === "summit" && snapshotSlugs.has(peak.slug),
+              ).length,
+            }))
+            .filter((candidate) => candidate.matches > 0)
+            .sort((a, b) => b.matches - a.matches)[0]?.trip;
+
     missing.push({
       id: `completion_${list.id}_${listVersion}`,
       listId: list.id,
       listVersion,
       edition: start?.edition ?? list.edition,
       completedAt: now,
-      peakSlugs: start?.peakSlugs ?? list.peaks.map((peak) => peak.slug),
+      peakSlugs: list.subject === "route" ? [] : memberSlugs,
+      memberSlugs,
       evidenceTripId: evidenceTrip?.id,
     });
     existingKeys.add(key);

@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  completedRouteSlugs,
   dateForPrecision,
   dateInputForPrecision,
   formatTripDate,
@@ -10,6 +11,7 @@ import {
   summitSlugs,
   tripPeakNames,
 } from "./progress";
+import { TENSLEEP_LIST } from "../data/tensleep";
 import type { Trip } from "../types/record";
 
 function trip(overrides: Partial<Trip> = {}): Trip {
@@ -55,6 +57,31 @@ describe("record progress", () => {
     const colorado = listProgress(trips, [], "co14ers");
     expect(colorado.total).toBe(58);
     expect(colorado.completed).toBe(0);
+  });
+
+  it("completes route-list members on a send or repeat, not an attempt", () => {
+    const [first, second] = TENSLEEP_LIST.objectiveSlugs;
+    const routeTrip = trip({
+      id: "route-trip",
+      peaks: [],
+      objectives: [
+        { slug: first, outcome: "sent" },
+        { slug: second, outcome: "attempt" },
+      ],
+    });
+
+    expect([...completedRouteSlugs([routeTrip])]).toEqual([first]);
+    const progress = listProgress(
+      [routeTrip],
+      [TENSLEEP_LIST.id],
+      TENSLEEP_LIST.id,
+    );
+    expect(progress.total).toBe(12);
+    expect(progress.completed).toBe(1);
+    expect(progress.remaining).toBe(11);
+    expect(progress.started).toBe(true);
+    expect(statsFor([routeTrip]).climbs).toBe(2);
+    expect(statsFor([routeTrip]).attempts).toBe(1);
   });
 
   it("preserves date precision in display and input values", () => {

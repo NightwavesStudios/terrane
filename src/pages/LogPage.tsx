@@ -9,14 +9,16 @@ import {
   climbSuccessLabel,
   tripStyle,
 } from "../data/climbStyles";
-import { getList, PEAKS } from "../data/catalogue";
+import { getList, getObjective, PEAKS } from "../data/catalogue";
 import { dateForPrecision, dateInputForPrecision } from "../lib/progress";
 import { useRecord } from "../state/RecordContext";
+import type { Objective } from "../types/catalogue";
 import type { Peak } from "../types/geography";
 import type {
   ClimbStyle,
   DatePrecision,
   PeakOutcome,
+  RouteOutcome,
   Trip,
   TripSource,
 } from "../types/record";
@@ -36,8 +38,11 @@ function safeReturnTo(value: string | null): string {
 interface FormProps {
   editing?: Trip;
   initialPeak?: string;
+  initialObjective?: string;
   mode: TripSource;
   listPeaks: Peak[];
+  listObjectives: Objective[];
+  routeList: boolean;
   returnTo: string;
 }
 
@@ -46,13 +51,29 @@ interface DraftCustomClimb {
   area: string;
 }
 
-function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps) {
+function LogForm({
+  editing,
+  initialPeak,
+  initialObjective,
+  mode,
+  listPeaks,
+  listObjectives,
+  routeList,
+  returnTo,
+}: FormProps) {
   const navigate = useNavigate();
   const { addTrip, updateTrip, deleteTrip } = useRecord();
   const [selected, setSelected] = useState<string[]>(() => {
     if (editing) return editing.peaks.map((peak) => peak.slug);
     return initialPeak && listPeaks.some((peak) => peak.slug === initialPeak)
       ? [initialPeak]
+      : [];
+  });
+  const [selectedObjectives, setSelectedObjectives] = useState<string[]>(() => {
+    if (editing) return (editing.objectives ?? []).map((objective) => objective.slug);
+    return initialObjective &&
+      listObjectives.some((objective) => objective.slug === initialObjective)
+      ? [initialObjective]
       : [];
   });
   const [customClimbs, setCustomClimbs] = useState<DraftCustomClimb[]>(
@@ -65,13 +86,17 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
   const [customName, setCustomName] = useState("");
   const [customArea, setCustomArea] = useState("");
   const [style, setStyle] = useState<ClimbStyle>(
-    editing ? tripStyle(editing) : DEFAULT_CLIMB_STYLE,
+    editing ? tripStyle(editing) : routeList ? "rock" : DEFAULT_CLIMB_STYLE,
   );
   const [picker, setPicker] = useState("");
+  const [objectivePicker, setObjectivePicker] = useState("");
   const [precision, setPrecision] = useState<DatePrecision>(editing?.precision ?? "day");
   const [date, setDate] = useState(editing?.date ?? today());
   const [outcome, setOutcome] = useState<PeakOutcome>(
     editing?.peaks[0]?.outcome ?? editing?.customClimbs?.[0]?.outcome ?? "summit",
+  );
+  const [routeOutcome, setRouteOutcome] = useState<RouteOutcome>(
+    editing?.objectives?.[0]?.outcome ?? "sent",
   );
   const [title, setTitle] = useState(editing?.title ?? "");
   const [notes, setNotes] = useState(editing?.notes ?? "");
@@ -79,11 +104,17 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
   const [error, setError] = useState("");
   const [confirmingDelete, setConfirmingDelete] = useState(false);
   const source: TripSource = editing?.source ?? mode;
-  const selectedCount = selected.length + customClimbs.length;
+  const selectedCount =
+    selected.length + selectedObjectives.length + customClimbs.length;
   const outcomeOptions: { value: PeakOutcome; label: string }[] = [
     { value: "summit", label: climbSuccessLabel(style) },
     { value: "attempt", label: "Attempt" },
     { value: "traverse", label: "Traverse" },
+  ];
+  const routeOutcomeOptions: { value: RouteOutcome; label: string }[] = [
+    { value: "sent", label: "Sent" },
+    { value: "attempt", label: "Attempt" },
+    { value: "repeat", label: "Repeat" },
   ];
 
   function addPeak(slug: string) {
@@ -95,6 +126,17 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
 
   function removePeak(slug: string) {
     setSelected((current) => current.filter((item) => item !== slug));
+  }
+
+  function addObjective(slug: string) {
+    if (!slug || selectedObjectives.includes(slug)) return;
+    setSelectedObjectives((current) => [...current, slug]);
+    setObjectivePicker("");
+    setError("");
+  }
+
+  function removeObjective(slug: string) {
+    setSelectedObjectives((current) => current.filter((item) => item !== slug));
   }
 
   function addCustomClimb() {
@@ -132,6 +174,10 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
       notes,
       peakSlugs: selected,
       outcome,
+      objectives: selectedObjectives.map((slug) => ({
+        slug,
+        outcome: routeOutcome,
+      })),
       style,
       customClimbs: customClimbs.map((climb) => ({
         name: climb.name,
@@ -170,6 +216,9 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
   }
 
   const available = listPeaks.filter((peak) => !selected.includes(peak.slug));
+  const availableObjectives = listObjectives.filter(
+    (objective) => !selectedObjectives.includes(objective.slug),
+  );
 
   return (
     <div className="log-page">
@@ -185,7 +234,7 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
             <h2>Climb</h2>
             <span className="form-hint">{selectedCount} selected</span>
           </div>
-          {selected.length || customClimbs.length ? (
+          {selected.length || selectedObjectives.length || customClimbs.length ? (
             <div className="selected-peaks">
               {selected.map((slug) => {
                 const peak = listPeaks.find((item) => item.slug === slug);
@@ -196,6 +245,21 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
                       type="button"
                       onClick={() => removePeak(slug)}
                       aria-label={`Remove ${peak?.name ?? slug}`}
+                    >
+                      ×
+                    </button>
+                  </span>
+                );
+              })}
+              {selectedObjectives.map((slug) => {
+                const objective = listObjectives.find((item) => item.slug === slug);
+                return (
+                  <span className="selected-peak" key={slug}>
+                    {objective?.name ?? slug}
+                    <button
+                      type="button"
+                      onClick={() => removeObjective(slug)}
+                      aria-label={`Remove ${objective?.name ?? slug}`}
                     >
                       ×
                     </button>
@@ -217,21 +281,41 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
               ))}
             </div>
           ) : null}
-          <label className="form-field">
-            <span>Add a summit</span>
-            <select
-              value={picker}
-              onChange={(event) => addPeak(event.target.value)}
-              aria-label="Add a summit"
-            >
-              <option value="">Choose a peak</option>
-              {available.map((peak) => (
-                <option value={peak.slug} key={peak.slug}>
-                  {peak.name} · {peak.range}
-                </option>
-              ))}
-            </select>
-          </label>
+          {routeList ? (
+            <label className="form-field">
+              <span>Add a route</span>
+              <select
+                value={objectivePicker}
+                onChange={(event) => addObjective(event.target.value)}
+                aria-label="Add a route"
+              >
+                <option value="">Choose a route</option>
+                {availableObjectives.map((objective) => (
+                  <option value={objective.slug} key={objective.slug}>
+                    {objective.name}
+                    {objective.grade ? ` · ${objective.grade}` : ""}
+                    {objective.facts?.wall ? ` · ${objective.facts.wall}` : ""}
+                  </option>
+                ))}
+              </select>
+            </label>
+          ) : (
+            <label className="form-field">
+              <span>Add a summit</span>
+              <select
+                value={picker}
+                onChange={(event) => addPeak(event.target.value)}
+                aria-label="Add a summit"
+              >
+                <option value="">Choose a peak</option>
+                {available.map((peak) => (
+                  <option value={peak.slug} key={peak.slug}>
+                    {peak.name} · {peak.range}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
 
           <label className="form-field">
             <span>Style</span>
@@ -336,19 +420,35 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
 
           <div className="outcome-field">
             <span>Outcome</span>
-            <div className="segmented" role="group" aria-label="Outcome">
-              {outcomeOptions.map((item) => (
-                <button
-                  key={item.value}
-                  type="button"
-                  className={outcome === item.value ? "is-active" : ""}
-                  aria-pressed={outcome === item.value}
-                  onClick={() => setOutcome(item.value)}
-                >
-                  {item.label}
-                </button>
-              ))}
-            </div>
+            {routeList ? (
+              <div className="segmented" role="group" aria-label="Route outcome">
+                {routeOutcomeOptions.map((item) => (
+                  <button
+                    key={item.value}
+                    type="button"
+                    className={routeOutcome === item.value ? "is-active" : ""}
+                    aria-pressed={routeOutcome === item.value}
+                    onClick={() => setRouteOutcome(item.value)}
+                  >
+                    {item.label}
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <div className="segmented" role="group" aria-label="Outcome">
+                {outcomeOptions.map((item) => (
+                  <button
+                    key={item.value}
+                    type="button"
+                    className={outcome === item.value ? "is-active" : ""}
+                    aria-pressed={outcome === item.value}
+                    onClick={() => setOutcome(item.value)}
+                  >
+                    {item.label}
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
         </section>
 
@@ -367,11 +467,17 @@ function LogForm({ editing, initialPeak, mode, listPeaks, returnTo }: FormProps)
               value={title}
               onChange={(event) => setTitle(event.target.value)}
               placeholder={
-                selected.length > 1
-                  ? "A ridge day"
+                selected.length > 1 || selectedObjectives.length > 1
+                  ? "A climbing day"
                   : selected.length === 1
                     ? `Climbing ${listPeaks.find((peak) => peak.slug === selected[0])?.name ?? "a summit"}`
-                    : "Climbing day"
+                    : selectedObjectives.length === 1
+                      ? `Climbing ${
+                          listObjectives.find(
+                            (objective) => objective.slug === selectedObjectives[0],
+                          )?.name ?? "a route"
+                        }`
+                      : "Climbing day"
               }
             />
           </label>
@@ -440,7 +546,16 @@ export default function LogPage() {
   const listId = params.get("list") ?? undefined;
   const list = listId ? getList(listId) : undefined;
   const listPeaks = list?.peaks ?? PEAKS;
+  const routeList =
+    list?.subject === "route" || Boolean(editing?.objectives?.length);
+  const listObjectives = list?.subject === "route"
+    ? list.objectives
+    : (editing?.objectives ?? []).flatMap((objective) => {
+        const found = getObjective(objective.slug);
+        return found ? [found] : [];
+      });
   const initialPeak = params.get("peak") ?? undefined;
+  const initialObjective = params.get("objective") ?? undefined;
   const returnTo = safeReturnTo(
     params.get("returnTo") ??
       (list ? `/lists/${list.slug}` : "/progress"),
@@ -477,11 +592,17 @@ export default function LogPage() {
       />
 
       <LogForm
-        key={editing?.id ?? `${initialPeak ?? "new"}-${mode}-${listId ?? "all"}`}
+        key={
+          editing?.id ??
+          `${initialPeak ?? "new"}-${initialObjective ?? "none"}-${mode}-${listId ?? "all"}`
+        }
         editing={editing}
         initialPeak={initialPeak}
+        initialObjective={initialObjective}
         mode={mode}
         listPeaks={listPeaks}
+        listObjectives={listObjectives}
+        routeList={routeList}
         returnTo={returnTo}
       />
     </div>

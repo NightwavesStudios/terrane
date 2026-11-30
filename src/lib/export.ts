@@ -1,5 +1,5 @@
 import { climbStyleLabel, tripStyle } from "../data/climbStyles";
-import { LISTS, PEAKS } from "../data/catalogue";
+import { LISTS, OBJECTIVE_NAMES, PEAKS } from "../data/catalogue";
 import { NH48_LIST } from "../data/nh48";
 import { formatTripDate, listProgress } from "./progress";
 import type { RecordState } from "../types/record";
@@ -36,6 +36,8 @@ export function buildExport(state: RecordState) {
         edition: list.edition,
         version: list.version,
         sourceUrl: list.sourceUrl,
+        subject: list.subject,
+        totalMembers: list.objectives.length,
         totalPeaks: list.peaks.length,
         completed: listState.completed,
         remaining: listState.remaining,
@@ -67,6 +69,11 @@ export function buildExport(state: RecordState) {
         slug: peak.slug,
         name: PEAKS.find((candidate) => candidate.slug === peak.slug)?.name ?? peak.slug,
         outcome: peak.outcome,
+      })),
+      objectives: (trip.objectives ?? []).map((objective) => ({
+        slug: objective.slug,
+        name: OBJECTIVE_NAMES.get(objective.slug) ?? objective.slug,
+        outcome: objective.outcome,
       })),
     })),
   };

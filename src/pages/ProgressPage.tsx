@@ -6,11 +6,11 @@ import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import ProgressRing from "../components/ProgressRing";
 import { CLIMB_STYLES, climbStyleLabel, tripStyle } from "../data/climbStyles";
-import { LISTS } from "../data/catalogue";
+import { LISTS, OBJECTIVE_NAMES } from "../data/catalogue";
 import { exportCsv, exportJson } from "../lib/export";
 import { formatTripDate, tripPeakNames } from "../lib/progress";
 import { recapForYear, recapYears } from "../lib/recap";
-import { PEAK_NAMES, useRecord } from "../state/RecordContext";
+import { useRecord } from "../state/RecordContext";
 
 export default function ProgressPage() {
   const {
@@ -90,7 +90,7 @@ export default function ProgressPage() {
           <ProgressRing
             completed={focusProgress.completed}
             total={focusProgress.total}
-            label="peaks"
+            label={focusList.subject === "route" ? "routes" : "peaks"}
           />
           <div className="record-focus__copy">
             <p className="eyebrow">Current list</p>
@@ -98,7 +98,13 @@ export default function ProgressPage() {
             <p>
               {focusProgress.remaining
                 ? `${focusProgress.remaining} ${
-                    focusProgress.remaining === 1 ? "peak" : "peaks"
+                    focusList.subject === "route"
+                      ? focusProgress.remaining === 1
+                        ? "route"
+                        : "routes"
+                      : focusProgress.remaining === 1
+                        ? "peak"
+                        : "peaks"
                   } to go`
                 : "Complete"}
             </p>
@@ -212,7 +218,8 @@ export default function ProgressPage() {
                 <span className="progress-row__name">
                   <strong>{list.title}</strong>
                   <small>
-                    {list.publisher} · {list.peaks.length} peaks
+                    {list.publisher} · {list.objectives.length}{" "}
+                    {list.subject === "route" ? "routes" : "peaks"}
                   </small>
                 </span>
                 <span className="progress-row__meter" aria-hidden="true">
@@ -239,14 +246,17 @@ export default function ProgressPage() {
           {trips.length ? (
             <div className="trip-table">
               {trips.slice(0, 6).map((trip) => {
-                const climbCount = trip.peaks.length + (trip.customClimbs?.length ?? 0);
+                const climbCount =
+                  trip.peaks.length +
+                  (trip.objectives?.length ?? 0) +
+                  (trip.customClimbs?.length ?? 0);
                 return (
                   <Link to={`/log?trip=${trip.id}`} className="trip-table__row" key={trip.id}>
                     <span className="trip-table__date">{formatTripDate(trip)}</span>
                     <span className="trip-table__main">
                       <strong>{trip.title}</strong>
                       <small>
-                        {tripPeakNames(trip, PEAK_NAMES)} · {climbStyleLabel(tripStyle(trip))}
+                        {tripPeakNames(trip, OBJECTIVE_NAMES)} · {climbStyleLabel(tripStyle(trip))}
                       </small>
                     </span>
                     <span className="trip-table__count">

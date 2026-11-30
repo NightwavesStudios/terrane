@@ -1,10 +1,19 @@
 import { z } from "zod";
-import { LISTS, PEAKS } from "../data/catalogue";
+import { CATALOGUE, LISTS, PEAKS } from "../data/catalogue";
 import type { RecordData } from "../types/account";
 
 const LIST_IDS = new Set(LISTS.map((list) => list.id));
 const PEAK_SLUGS = new Set(PEAKS.map((peak) => peak.slug));
+const OBJECTIVE_SLUGS = new Set(
+  CATALOGUE.objectives.map((objective) => objective.slug),
+);
+const ROUTE_SLUGS = new Set(
+  CATALOGUE.objectives
+    .filter((objective) => objective.kind !== "summit")
+    .map((objective) => objective.slug),
+);
 const OUTCOMES = new Set(["summit", "attempt", "traverse"]);
+const ROUTE_OUTCOMES = new Set(["sent", "attempt", "repeat"]);
 const PRECISIONS = new Set(["day", "month", "year"]);
 const CLIMB_STYLES = [
   "summit",
@@ -24,6 +33,11 @@ const peakSchema = z.object({
   outcome: z.enum(["summit", "attempt", "traverse"]),
 });
 
+const objectiveSchema = z.object({
+  slug: z.string().min(1).max(160),
+  outcome: z.enum(["sent", "attempt", "repeat"]),
+});
+
 const customClimbSchema = z.object({
   id: z.string().min(1).max(120),
   name: z.string().min(1).max(160),
@@ -39,6 +53,7 @@ const tripSchema = z.object({
   source: z.enum(["manual", "backfill"]),
   notes: z.string().max(20_000),
   peaks: z.array(peakSchema).max(25),
+  objectives: z.array(objectiveSchema).max(25).optional(),
   style: z.enum(CLIMB_STYLES).optional(),
   customClimbs: z.array(customClimbSchema).max(25).optional(),
   createdAt: z.string().regex(ISO),
@@ -49,6 +64,7 @@ const listStartSchema = z.object({
   version: z.string().min(1).max(80),
   edition: z.string().min(1).max(120),
   peakSlugs: z.array(z.string().min(1).max(160)).max(500),
+  memberSlugs: z.array(z.string().min(1).max(160)).max(500).optional(),
   startedAt: z.string().regex(ISO),
 });
 
@@ -66,6 +82,7 @@ const completionSchema = z.object({
   edition: z.string().min(1).max(120),
   completedAt: z.string().regex(ISO),
   peakSlugs: z.array(z.string().min(1).max(160)).max(500),
+  memberSlugs: z.array(z.string().min(1).max(160)).max(500).optional(),
   evidenceTripId: z.string().min(1).max(120).optional(),
 });
 
@@ -104,7 +121,11 @@ export const recordDataSchema = z
         });
       }
 
-      if (!trip.peaks.length && !(trip.customClimbs?.length ?? 0)) {
+      if (
+        !trip.peaks.length &&
+        !(trip.customClimbs?.length ?? 0) &&
+        !(trip.objectives?.length ?? 0)
+      ) {
         ctx.addIssue({
           code: "custom",
           path: ["trips", index],
@@ -142,6 +163,25 @@ export const recordDataSchema = z
         }
         seenPeaks.add(peak.slug);
       }
+
+      const seenObjectives = new Set<string>();
+      for (const [objectiveIndex, objective] of (trip.objectives ?? []).entries()) {
+        if (!ROUTE_SLUGS.has(objective.slug)) {
+          ctx.addIssue({
+            code: "custom",
+            path: ["trips", index, "objectives", objectiveIndex, "slug"],
+            message: `Unknown route objective: ${objective.slug}`,
+          });
+        }
+        if (seenObjectives.has(objective.slug)) {
+          ctx.addIssue({
+            code: "custom",
+            path: ["trips", index, "objectives", objectiveIndex, "slug"],
+            message: "A route can appear only once in a trip.",
+          });
+        }
+        seenObjectives.add(objective.slug);
+      }
     }
 
     for (const listId of record.startedLists) {
@@ -171,6 +211,15 @@ export const recordDataSchema = z
           });
         }
       }
+      for (const slug of start.memberSlugs ?? []) {
+        if (!OBJECTIVE_SLUGS.has(slug)) {
+          ctx.addIssue({
+            code: "custom",
+            path: ["listStarts", listId, "memberSlugs"],
+            message: `Unknown objective: ${slug}`,
+          });
+        }
+      }
     }
 
     for (const completion of record.listCompletions) {
@@ -180,6 +229,15 @@ export const recordDataSchema = z
           path: ["listCompletions", completion.listId],
           message: `Unknown list: ${completion.listId}`,
         });
+      }
+      for (const slug of completion.memberSlugs ?? []) {
+        if (!OBJECTIVE_SLUGS.has(slug)) {
+          ctx.addIssue({
+            code: "custom",
+            path: ["listCompletions", completion.listId, "memberSlugs"],
+            message: `Unknown objective: ${slug}`,
+          });
+        }
       }
     }
 
@@ -202,4 +260,8 @@ export function isKnownOutcome(value: string): boolean {
 
 export function isKnownPrecision(value: string): boolean {
   return PRECISIONS.has(value);
+}
+
+export function isKnownRouteOutcome(value: string): boolean {
+  return ROUTE_OUTCOMES.has(value);
 }

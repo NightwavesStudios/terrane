@@ -4,6 +4,9 @@ import { LISTS } from "../data/catalogue";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 
 export default function DataPage() {
+  const peakListCount = LISTS.filter((list) => list.subject === "peak").length;
+  const routeListCount = LISTS.filter((list) => list.subject === "route").length;
+
   return (
     <div className="content-page">
       <PageHeader
@@ -18,13 +21,13 @@ export default function DataPage() {
 
       <div className="data-layout">
         <section className="data-card">
-          <p className="eyebrow">The complete lists</p>
+          <p className="eyebrow">The published lists</p>
           <h2>{LISTS.length} lists, distinct rule sets.</h2>
           <table className="source-table">
             <thead>
               <tr>
                 <th scope="col">List</th>
-                <th scope="col">Peaks</th>
+                <th scope="col">Members</th>
                 <th scope="col">Publisher / edition</th>
                 <th scope="col">Rule note</th>
               </tr>
@@ -34,8 +37,12 @@ export default function DataPage() {
                 <tr key={list.id}>
                   <th scope="row">
                     <Link to={`/lists/${list.slug}`}>{list.title}</Link>
+                    <br />
+                    <small>
+                      {list.subject === "route" ? "Route list" : "Peak list"}
+                    </small>
                   </th>
-                  <td data-label="Peaks">{list.peaks.length}</td>
+                  <td data-label="Members">{list.objectives.length}</td>
                   <td data-label="Publisher">
                     <a href={list.sourceUrl} target="_blank" rel="noreferrer">
                       {list.publisher}
@@ -173,11 +180,11 @@ export default function DataPage() {
 
         <section className="data-card">
           <p className="eyebrow">Climbing disciplines</p>
-          <h2>Summits now; the rest when sourced.</h2>
+          <h2>Summits plus one sourced rock list.</h2>
           <p>
-            The catalogue holds summit objectives only. A discipline describes
-            an objective; it is not a separate catalogue or tab. These are the
-            families Terrane will publish into:
+            The catalogue holds summit objectives and one editorial rock route
+            list. A discipline describes an objective; it is not a separate
+            catalogue or tab. These are the families Terrane publishes into:
           </p>
           <ul className="discipline-families">
             {DISCIPLINE_FAMILIES.map((family) => (
@@ -206,16 +213,19 @@ export default function DataPage() {
           <p className="eyebrow">Current boundary</p>
           <h2>What is not here yet.</h2>
           <p>
-            This build contains {LISTS.length} complete peak lists, from the NH
+            This build contains {peakListCount} complete peak lists, from the NH
             48 and the 282 Munros to the New England 67, New England Hundred
             Highest, Northeast 115, Georgia 4,000, California 14ers, the 50
             state highpoints, the UIAA Alpine 4000ers, the 14
             eight-thousanders, both Seven Summits and both Seven Second
             Summits definitions, the 222 Corbetts, the 89 Donalds, the 214
-            Wainwrights, the 34 Furths and the 231 Grahams. It does not contain
-            a global peak catalogue or any sourced non-summit objectives: rock
-            routes, boulder problems, ice and mixed lines, scrambles and cave
-            trips have no catalogue records yet. Other regions and climbing
+            Wainwrights, the 34 Furths and the 231 Grahams. It also contains{" "}
+            {routeListCount} editorial route list: Tensleep Canyon: Editor&apos;s
+            Selection, twelve routes drawn from the USFS Bighorn climbing
+            inventory. A route list is a curated selection, not a complete area
+            inventory. The build does not contain a global peak catalogue or
+            complete route databases for bouldering, ice and mixed, scrambling
+            or caves; those enter when a sourced list exists. Other regions and
             venues need the same curation, licensing and provenance before they
             are published.
           </p>

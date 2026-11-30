@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
+import { getList } from "../data/catalogue";
 import { NH48_PEAKS } from "../data/nh48";
+import { TENSLEEP_LIST } from "../data/tensleep";
 import { missingCompletions } from "./completions";
 import type { ListStart, Trip } from "../types/record";
 
@@ -40,6 +42,41 @@ describe("list completions", () => {
       evidenceTripId: "all",
     });
     expect(completions[0].peakSlugs).toHaveLength(48);
+  });
+
+  it("snapshots a route list with its full membership", () => {
+    const list = getList(TENSLEEP_LIST.slug)!;
+    const routeStart: ListStart = {
+      version: list.version,
+      edition: list.edition,
+      peakSlugs: [],
+      memberSlugs: [...list.objectiveSlugs],
+      startedAt: "2026-01-01T00:00:00.000Z",
+    };
+    const routeTrip: Trip = {
+      ...all,
+      id: "route-all",
+      peaks: [],
+      objectives: list.objectiveSlugs.map((slug) => ({
+        slug,
+        outcome: "sent" as const,
+      })),
+    };
+
+    const completions = missingCompletions(
+      [routeTrip],
+      [list.id],
+      { [list.id]: routeStart },
+      [],
+      "2026-09-02T00:00:00.000Z",
+    );
+    expect(completions).toHaveLength(1);
+    expect(completions[0]).toMatchObject({
+      listId: list.id,
+      peakSlugs: [],
+      evidenceTripId: "route-all",
+    });
+    expect(completions[0].memberSlugs).toHaveLength(12);
   });
 
   it("is idempotent for the same list version", () => {

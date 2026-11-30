@@ -29,17 +29,36 @@ export function summitSlugs(trips: Trip[]): Set<string> {
   return slugs;
 }
 
+/** A route completes on a send or a repeat; an attempt does not. */
+export function completedRouteSlugs(trips: Trip[]): Set<string> {
+  const slugs = new Set<string>();
+  for (const trip of trips) {
+    for (const objective of trip.objectives ?? []) {
+      if (objective.outcome === "sent" || objective.outcome === "repeat") {
+        slugs.add(objective.slug);
+      }
+    }
+  }
+  return slugs;
+}
+
 export function listProgress(
   trips: Trip[],
   startedLists: string[],
   listId: string = NH48_LIST.id,
   listPeaks: Peak[] = getList(listId)?.peaks ?? [],
 ): ListProgress {
-  const total = listPeaks.length;
-  const climbed = summitSlugs(trips);
+  const list = getList(listId);
+  const subject = list?.subject ?? "peak";
+  const memberSlugs = list?.objectives.length
+    ? list.objectives.map((objective) => objective.slug)
+    : listPeaks.map((peak) => peak.slug);
+  const climbed =
+    subject === "route" ? completedRouteSlugs(trips) : summitSlugs(trips);
   const completedSlugs = new Set(
-    listPeaks.filter((peak) => climbed.has(peak.slug)).map((peak) => peak.slug),
+    memberSlugs.filter((slug) => climbed.has(slug)),
   );
+  const total = memberSlugs.length;
   const completed = completedSlugs.size;
 
   return {
@@ -70,6 +89,9 @@ export function tripPeakLabels(peaks: TripPeak[]): string[] {
 export function tripPeakNames(trip: Trip, names: Map<string, string>): string {
   const labels = [
     ...trip.peaks.map((peak) => names.get(peak.slug) ?? peak.slug),
+    ...(trip.objectives ?? []).map(
+      (objective) => names.get(objective.slug) ?? objective.slug,
+    ),
     ...(trip.customClimbs ?? []).map((climb) => climb.name),
   ];
   if (labels.length === 0) return "No climbs";
@@ -109,13 +131,20 @@ export function dateInputForPrecision(
 export function statsFor(trips: Trip[]) {
   const climbed = summitSlugs(trips);
   const customClimbs = trips.flatMap((trip) => trip.customClimbs ?? []);
+  const routeObjectives = trips.flatMap((trip) => trip.objectives ?? []);
   const climbs = trips.reduce(
-    (total, trip) => total + trip.peaks.length + (trip.customClimbs?.length ?? 0),
+    (total, trip) =>
+      total +
+      trip.peaks.length +
+      (trip.customClimbs?.length ?? 0) +
+      (trip.objectives?.length ?? 0),
     0,
   );
-  const attempts = [...trips.flatMap((trip) => trip.peaks), ...customClimbs].filter(
-    (climb) => climb.outcome === "attempt",
-  ).length;
+  const attempts = [
+    ...trips.flatMap((trip) => trip.peaks),
+    ...customClimbs,
+    ...routeObjectives,
+  ].filter((climb) => climb.outcome === "attempt").length;
   const winter = trips.filter((trip) => {
     const month = Number(trip.date.slice(5, 7));
     return month === 12 || month === 1 || month === 2 || month === 3;

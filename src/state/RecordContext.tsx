@@ -138,6 +138,9 @@ function tripFrom(input: NewTripInput, existing?: Trip): Trip {
       outcome: climb.outcome,
     }))
     .filter((climb) => climb.name.length > 0);
+  const objectives = (input.objectives ?? []).filter(
+    (objective) => objective.slug.length > 0,
+  );
 
   return {
     id: existing?.id ?? newId(),
@@ -149,6 +152,7 @@ function tripFrom(input: NewTripInput, existing?: Trip): Trip {
     peaks: input.peaks?.length
       ? input.peaks
       : input.peakSlugs.map((slug) => ({ slug, outcome: input.outcome })),
+    objectives: objectives.length ? objectives : undefined,
     style: input.style ?? DEFAULT_CLIMB_STYLE,
     customClimbs: customClimbs.length ? customClimbs : undefined,
     createdAt: existing?.createdAt ?? now,
@@ -364,6 +368,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
               version: list.version,
               edition: list.edition,
               peakSlugs: list.peaks.map((peak) => peak.slug),
+              memberSlugs: list.objectives.map((objective) => objective.slug),
               startedAt: new Date().toISOString(),
             },
           },

@@ -4,11 +4,17 @@ import type {
   Objective,
   Place,
   Provenance,
+  RouteListSeed,
 } from "../types/catalogue";
 import type { Peak } from "../types/geography";
 import { LIST_SEEDS, type MountainList } from "./lists";
+import {
+  TENSLEEP_LIST,
+  TENSLEEP_PLACE,
+  TENSLEEP_ROUTES,
+} from "./tensleep";
 
-/** A published list as membership input: metadata plus ordered objective slugs. */
+/** A published peak list as membership input: metadata plus ordered peak slugs. */
 export interface ListSeed extends Omit<MountainList, "peaks"> {
   peakSlugs: string[];
 }
@@ -90,6 +96,7 @@ function placeFor(peak: Peak): Place {
     lat: peak.lat,
     lon: peak.lon,
     disciplines: [],
+    coverage: "verified",
     summary: peak.description,
     sources: provenanceFor(peak),
   };
@@ -138,7 +145,7 @@ function listMetadata(seed: ListSeed): Omit<ListSeed, "peakSlugs"> {
 }
 
 /**
- * Build the catalogue from a peak pool and ordered list memberships.
+ * Build the peak catalogue from a peak pool and ordered list memberships.
  *
  * Peaks are deduplicated by slug, first occurrence wins. Every list is built
  * from its `peakSlugs`; a missing objective is dropped, a duplicate is ignored
@@ -190,6 +197,7 @@ export function buildCatalogue(
 
     return {
       ...listMetadata(seed),
+      subject: "peak",
       objectiveSlugs,
       objectives: listObjectives,
       peaks: listPeaks,
@@ -199,13 +207,67 @@ export function buildCatalogue(
   return { places: [...peakPlaces, ...extraPlaces], objectives, lists: catalogueLists };
 }
 
-/** Build the runtime catalogue from the raw publisher-list seeds. */
-export function catalogueFromSeeds(
-  seeds: readonly MountainList[],
-  additionalPlaces: readonly Place[] = [],
-): Catalogue {
-  const peaks = buildPeakCatalogue(seeds);
-  const lists: ListSeed[] = seeds.map((seed) => {
+export interface UnifiedCatalogueInput {
+  peaks: readonly Peak[];
+  lists: readonly ListSeed[];
+  places?: readonly Place[];
+  objectives?: readonly Objective[];
+  routeLists?: readonly RouteListSeed[];
+}
+
+/**
+ * Build the complete catalogue: peak lists first, then sourced non-peak
+ * objectives and their curated lists. Route lists never receive a peak-shaped
+ * projection; their membership is objective slugs, and progress is per subject.
+ */
+export function buildUnifiedCatalogue(input: UnifiedCatalogueInput): Catalogue {
+  const base = buildCatalogue(input.peaks, input.lists, input.places);
+  const placeSlugs = new Set(base.places.map((place) => place.slug));
+  const objectives = [...base.objectives];
+  const objectiveBySlug = new Map(
+    objectives.map((objective) => [objective.slug, objective]),
+  );
+
+  for (const objective of input.objectives ?? []) {
+    if (!objective.slug || objectiveBySlug.has(objective.slug)) continue;
+    if (!objective.placeSlug || !placeSlugs.has(objective.placeSlug)) continue;
+    objectiveBySlug.set(objective.slug, objective);
+    objectives.push(objective);
+  }
+
+  const routeObjectiveSlugs = new Set(
+    objectives
+      .filter((objective) => objective.kind !== "summit")
+      .map((objective) => objective.slug),
+  );
+
+  const routeLists: CatalogueList[] = (input.routeLists ?? []).map((seed) => {
+    const objectiveSlugs = resolveObjectiveSlugs(
+      seed.objectiveSlugs,
+      objectiveBySlug,
+    ).filter((slug) => routeObjectiveSlugs.has(slug));
+    const listObjectives = objectiveSlugs.map(
+      (slug) => objectiveBySlug.get(slug) as Objective,
+    );
+
+    return {
+      ...seed,
+      subject: "route",
+      objectiveSlugs,
+      objectives: listObjectives,
+      peaks: [],
+    };
+  });
+
+  return {
+    places: base.places,
+    objectives,
+    lists: [...base.lists, ...routeLists],
+  };
+}
+
+function peakListSeeds(seeds: readonly MountainList[]): ListSeed[] {
+  return seeds.map((seed) => {
     const metadata: Partial<MountainList> = { ...seed };
     delete metadata.peaks;
     return {
@@ -213,15 +275,34 @@ export function catalogueFromSeeds(
       peakSlugs: seed.peaks.map((peak) => peak.slug),
     };
   });
-
-  return buildCatalogue(peaks, lists, additionalPlaces);
 }
 
-export const CATALOGUE: Catalogue = catalogueFromSeeds(LIST_SEEDS);
+/** Build the runtime catalogue from the raw publisher-list seeds. */
+export function catalogueFromSeeds(
+  seeds: readonly MountainList[],
+  additionalPlaces: readonly Place[] = [],
+): Catalogue {
+  return buildCatalogue(
+    buildPeakCatalogue(seeds),
+    peakListSeeds(seeds),
+    additionalPlaces,
+  );
+}
+
+export const CATALOGUE: Catalogue = buildUnifiedCatalogue({
+  peaks: buildPeakCatalogue(LIST_SEEDS),
+  lists: peakListSeeds(LIST_SEEDS),
+  places: [TENSLEEP_PLACE],
+  objectives: TENSLEEP_ROUTES,
+  routeLists: [TENSLEEP_LIST],
+});
 
 /** Peak-shaped projection of the catalogue, kept for existing consumers. */
 export const PEAKS: Peak[] = CATALOGUE.objectives.flatMap((objective) =>
   objective.peak ? [objective.peak] : [],
+);
+export const ROUTE_OBJECTIVES: Objective[] = CATALOGUE.objectives.filter(
+  (objective) => objective.kind !== "summit",
 );
 export const LISTS: CatalogueList[] = CATALOGUE.lists;
 
@@ -234,6 +315,9 @@ export const PLACE_BY_SLUG = new Map(
 );
 export const LIST_BY_ID = new Map(LISTS.map((list) => [list.id, list]));
 export const LIST_BY_SLUG = new Map(LISTS.map((list) => [list.slug, list]));
+export const OBJECTIVE_NAMES = new Map(
+  CATALOGUE.objectives.map((objective) => [objective.slug, objective.name]),
+);
 
 export function getPeak(slug: string): Peak | undefined {
   return OBJECTIVE_BY_SLUG.get(slug)?.peak;
@@ -253,7 +337,21 @@ export function getList(slug: string): CatalogueList | undefined {
 
 /** Membership is read from the lists, not from a peak's denormalised listIds. */
 export function getListForPeak(peak: Peak): CatalogueList[] {
-  return LISTS.filter((list) => list.objectiveSlugs.includes(peak.slug));
+  return LISTS.filter(
+    (list) => list.subject === "peak" && list.objectiveSlugs.includes(peak.slug),
+  );
+}
+
+export function getListsForPlace(placeSlug: string): CatalogueList[] {
+  return LISTS.filter((list) =>
+    list.objectives.some((objective) => objective.placeSlug === placeSlug),
+  );
+}
+
+export function getObjectivesForPlace(placeSlug: string): Objective[] {
+  return CATALOGUE.objectives.filter(
+    (objective) => objective.placeSlug === placeSlug,
+  );
 }
 
 export function listShortName(

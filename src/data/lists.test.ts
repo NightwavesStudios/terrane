@@ -53,8 +53,10 @@ import {
 import { WAINWRIGHTS_LIST, WAINWRIGHTS_PEAKS } from "./wainwrights";
 
 describe("complete list registry", () => {
-  it("has all twenty-three complete lists", () => {
-    expect(LISTS.map((list) => list.id)).toEqual([
+  it("has all twenty-three complete peak lists plus the Tensleep route list", () => {
+    expect(
+      LISTS.filter((list) => list.subject === "peak").map((list) => list.id),
+    ).toEqual([
       "nh48",
       "co14ers",
       "munros",
@@ -78,6 +80,9 @@ describe("complete list registry", () => {
       "furths",
       "grahams",
       "volcanic-seven",
+    ]);
+    expect(LISTS.filter((list) => list.subject === "route").map((list) => list.id)).toEqual([
+      "tensleep-editorial",
     ]);
     expect(NH48_LIST.peaks).toHaveLength(48);
     expect(CO14ERS_LIST.peaks).toHaveLength(58);
@@ -717,13 +722,21 @@ describe("complete list registry", () => {
   });
 
   it("keeps every list membership unique and resolvable in the catalogue", () => {
-    expect(LISTS).toHaveLength(23);
+    expect(LISTS).toHaveLength(24);
     expect(new Set(LISTS.map((list) => list.id)).size).toBe(LISTS.length);
     expect(new Set(LISTS.map((list) => list.slug)).size).toBe(LISTS.length);
 
     for (const list of LISTS) {
-      const slugs = list.peaks.map((peak) => peak.slug);
-      expect(new Set(slugs).size, list.id).toBe(list.peaks.length);
+      const slugs = list.objectives.map((objective) => objective.slug);
+      expect(new Set(slugs).size, list.id).toBe(list.objectives.length);
+
+      if (list.subject === "route") {
+        expect(list.peaks).toEqual([]);
+        for (const entry of list.objectives) {
+          expect(getPeak(entry.slug), `${list.id}:${entry.slug}`).toBeUndefined();
+        }
+        continue;
+      }
 
       for (const entry of list.peaks) {
         const record = getPeak(entry.slug);
