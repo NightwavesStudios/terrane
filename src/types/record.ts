@@ -70,6 +70,16 @@ export interface Trip {
   updatedAt: string;
 }
 
+export interface UserList {
+  id: string;
+  title: string;
+  description?: string;
+  /** Ordered catalogue objective slugs, peak or route. */
+  objectiveSlugs: string[];
+  createdAt: string;
+  updatedAt: string;
+}
+
 export interface RecordState {
   profile: Profile | null;
   startedLists: string[];
@@ -79,6 +89,8 @@ export interface RecordState {
   badges?: BadgeAward[];
   /** Immutable completion snapshots, one per list edition. */
   listCompletions?: ListCompletion[];
+  /** Private collections of catalogue objectives; never publisher lists. */
+  userLists?: UserList[];
   trips: Trip[];
 }
 

@@ -295,6 +295,20 @@ export default function SettingsPage() {
           </section>
 
           <section className="settings-block">
+            <p className="eyebrow">Collections</p>
+            <h2>Your private lists.</h2>
+            <p>
+              Build a private wishlist of peaks and route objectives. It travels
+              with your exported record and never changes publisher progress.
+            </p>
+            <div className="form-actions">
+              <Link to="/collections" className="button">
+                Open collections
+              </Link>
+            </div>
+          </section>
+
+          <section className="settings-block">
             <p className="eyebrow">Portable record</p>
             <h2>Take it with you.</h2>
             <p>Export every trip, including source, precision and peak outcome. No lock-in.</p>

@@ -27,6 +27,13 @@ export function buildExport(state: RecordState) {
     listStarts: state.listStarts,
     badges: state.badges ?? [],
     completions: state.listCompletions ?? [],
+    userLists: (state.userLists ?? []).map((list) => ({
+      ...list,
+      members: list.objectiveSlugs.map((slug) => ({
+        slug,
+        name: OBJECTIVE_NAMES.get(slug) ?? slug,
+      })),
+    })),
     lists: LISTS.map((list) => {
       const listState = listProgress(state.trips, state.startedLists, list.id);
       return {

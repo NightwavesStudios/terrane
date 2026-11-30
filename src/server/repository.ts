@@ -60,6 +60,7 @@ export function emptyRecord(profile: Profile): RecordState {
     listStarts: {},
     badges: [],
     listCompletions: [],
+    userLists: [],
     trips: [],
   };
 }

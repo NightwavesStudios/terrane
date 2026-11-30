@@ -64,6 +64,37 @@ describe("mergeRecords", () => {
     expect(mergeRecords(cloud, local).trips).toHaveLength(1);
   });
 
+  it("merges private user lists by id and keeps the newer copy", () => {
+    const cloud = record({
+      userLists: [
+        {
+          id: "wishlist",
+          title: "Cloud title",
+          objectiveSlugs: ["mount-washington"],
+          createdAt: "2026-01-01T00:00:00.000Z",
+          updatedAt: "2026-01-01T00:00:00.000Z",
+        },
+      ],
+    });
+    const local = record({
+      profile: null,
+      userLists: [
+        {
+          id: "wishlist",
+          title: "Local title",
+          objectiveSlugs: ["mount-adams"],
+          createdAt: "2026-01-01T00:00:00.000Z",
+          updatedAt: "2026-02-01T00:00:00.000Z",
+        },
+      ],
+    });
+
+    const merged = mergeRecords(cloud, local);
+    expect(merged.userLists).toHaveLength(1);
+    expect(merged.userLists?.[0].title).toBe("Local title");
+    expect(merged.userLists?.[0].objectiveSlugs).toEqual(["mount-adams"]);
+  });
+
   it("strips profile from the server payload", () => {
     expect(recordData(record())).not.toHaveProperty("profile");
   });

@@ -74,7 +74,9 @@ export default function ListsPage() {
       </div>
 
       <p className="page-footnote">
-        Each list keeps its publisher&apos;s edition and rules. <Link to="/about/data">Data and sources</Link>.
+        Each list keeps its publisher&apos;s edition and rules.{" "}
+        <Link to="/collections">Your private lists</Link> ·{" "}
+        <Link to="/about/data">Data and sources</Link>.
       </p>
     </div>
   );

@@ -101,6 +101,52 @@ describe("record schema", () => {
     ).toThrow(/at least one climb/);
   });
 
+  it("accepts a private user list of known objectives", () => {
+    expect(() =>
+      parseRecordData({
+        ...record([]),
+        userLists: [
+          {
+            id: "wishlist",
+            title: "Wyoming summer",
+            objectiveSlugs: [
+              "mount-washington",
+              "tensleep-canyon--rage-rocks-testify",
+            ],
+            createdAt: "2026-06-01T12:00:00.000Z",
+            updatedAt: "2026-06-01T12:00:00.000Z",
+          },
+        ],
+      }),
+    ).not.toThrow();
+  });
+
+  it("rejects unknown and duplicate user-list objectives", () => {
+    const base = {
+      id: "wishlist",
+      title: "Wyoming summer",
+      createdAt: "2026-06-01T12:00:00.000Z",
+      updatedAt: "2026-06-01T12:00:00.000Z",
+    };
+    expect(() =>
+      parseRecordData({
+        ...record([]),
+        userLists: [{ ...base, objectiveSlugs: ["not-an-objective"] }],
+      }),
+    ).toThrow(/Unknown objective/);
+    expect(() =>
+      parseRecordData({
+        ...record([]),
+        userLists: [
+          {
+            ...base,
+            objectiveSlugs: ["mount-washington", "mount-washington"],
+          },
+        ],
+      }),
+    ).toThrow(/only once/);
+  });
+
   it("rejects an unknown style but keeps old records without one", () => {
     expect(() =>
       parseRecordData(record([{ ...trip, style: "underwater" }])),

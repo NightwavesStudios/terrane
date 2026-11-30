@@ -27,6 +27,7 @@ import type {
   RecordState,
   Trip,
   TripPeak,
+  UserList,
 } from "../types/record";
 
 const STORAGE_KEY = "terrane.record.v1";
@@ -38,6 +39,7 @@ const EMPTY: RecordState = {
   listStarts: {},
   badges: [],
   listCompletions: [],
+  userLists: [],
   trips: [],
 };
 
@@ -51,6 +53,7 @@ interface RecordContextValue {
   listStarts: Record<string, ListStart>;
   badges: BadgeAward[];
   listCompletions: ListCompletion[];
+  userLists: UserList[];
   badgeFacts: ReturnType<typeof buildFacts>;
   trips: Trip[];
   hydrated: boolean;
@@ -72,6 +75,16 @@ interface RecordContextValue {
   mergeTripPeaks: (id: string, peaks: TripPeak[]) => void;
   updateTrip: (id: string, input: NewTripInput) => void;
   deleteTrip: (id: string) => void;
+  createUserList: (
+    title: string,
+    objectiveSlugs: string[],
+    description?: string,
+  ) => UserList | undefined;
+  updateUserList: (
+    id: string,
+    patch: { title?: string; description?: string; objectiveSlugs?: string[] },
+  ) => void;
+  deleteUserList: (id: string) => void;
   deleteRecord: () => Promise<void>;
   importLocalRecord: () => Promise<void>;
   retrySync: () => void;
@@ -99,6 +112,7 @@ function readStored(): RecordState {
         parsed.listStarts && typeof parsed.listStarts === "object" ? parsed.listStarts : {},
       badges: Array.isArray(parsed.badges) ? parsed.badges : [],
       listCompletions: Array.isArray(parsed.listCompletions) ? parsed.listCompletions : [],
+      userLists: Array.isArray(parsed.userLists) ? parsed.userLists : [],
       trips: Array.isArray(parsed.trips) ? parsed.trips : [],
     };
   } catch {
@@ -449,6 +463,69 @@ export function RecordProvider({ children }: { children: ReactNode }) {
     [markDirty],
   );
 
+  const createUserList = useCallback(
+    (title: string, objectiveSlugs: string[], description?: string) => {
+      if (!stateRef.current.profile) return undefined;
+      const now = new Date().toISOString();
+      const list: UserList = {
+        id: newId(),
+        title: title.trim(),
+        description: description?.trim() || undefined,
+        objectiveSlugs: [...new Set(objectiveSlugs)],
+        createdAt: now,
+        updatedAt: now,
+      };
+      setState((current) => ({
+        ...current,
+        userLists: [...(current.userLists ?? []), list],
+      }));
+      markDirty();
+      return list;
+    },
+    [markDirty],
+  );
+
+  const updateUserList = useCallback(
+    (
+      id: string,
+      patch: { title?: string; description?: string; objectiveSlugs?: string[] },
+    ) => {
+      setState((current) => ({
+        ...current,
+        userLists: (current.userLists ?? []).map((list) =>
+          list.id === id
+            ? {
+                ...list,
+                title: patch.title?.trim() || list.title,
+                description:
+                  patch.description === undefined
+                    ? list.description
+                    : patch.description.trim() || undefined,
+                objectiveSlugs:
+                  patch.objectiveSlugs === undefined
+                    ? list.objectiveSlugs
+                    : [...new Set(patch.objectiveSlugs)],
+                updatedAt: new Date().toISOString(),
+              }
+            : list,
+        ),
+      }));
+      markDirty();
+    },
+    [markDirty],
+  );
+
+  const deleteUserList = useCallback(
+    (id: string) => {
+      setState((current) => ({
+        ...current,
+        userLists: (current.userLists ?? []).filter((list) => list.id !== id),
+      }));
+      markDirty();
+    },
+    [markDirty],
+  );
+
   const deleteRecord = useCallback(async () => {
     if (modeRef.current === "account") {
       await deleteAccount();
@@ -565,6 +642,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       listStarts: state.listStarts,
       badges,
       listCompletions,
+      userLists: state.userLists ?? [],
       badgeFacts,
       trips: state.trips,
       hydrated,
@@ -586,6 +664,9 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       mergeTripPeaks,
       updateTrip,
       deleteTrip,
+      createUserList,
+      updateUserList,
+      deleteUserList,
       deleteRecord,
       importLocalRecord,
       retrySync,
@@ -597,6 +678,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       state.listStarts,
       badges,
       listCompletions,
+      state.userLists ?? [],
       badgeFacts,
       state.trips,
       hydrated,
@@ -618,6 +700,9 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       mergeTripPeaks,
       updateTrip,
       deleteTrip,
+      createUserList,
+      updateUserList,
+      deleteUserList,
       deleteRecord,
       importLocalRecord,
       retrySync,

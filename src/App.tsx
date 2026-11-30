@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import AppShell from "./components/AppShell";
 import CataloguePage from "./pages/CataloguePage";
+import CollectionsPage from "./pages/CollectionsPage";
 import DataPage from "./pages/DataPage";
 import ExplorePage from "./pages/ExplorePage";
 import ImportPage from "./pages/ImportPage";
@@ -29,6 +30,7 @@ export function AppRoutes() {
           <Route path="places" element={<PlacesPage />} />
           <Route path="places/:slug" element={<PlaceDetailPage />} />
           <Route path="moderation" element={<ModerationPage />} />
+          <Route path="collections" element={<CollectionsPage />} />
           <Route path="lists" element={<ListsPage />} />
           <Route path="lists/:slug" element={<ListDetailPage />} />
           <Route path="log" element={<LogPage />} />

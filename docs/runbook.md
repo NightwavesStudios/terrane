@@ -36,7 +36,7 @@ Do not test account flows on the Vercel URL. Verify `/`, `/progress`, `/lists/nh
 ## What is stored
 
 - **D1 `profiles`** — user id, display name, optional email label, units and creation time.
-- **D1 `user_records`** — one validated JSON record per user and an integer revision. The API uses a compare-and-swap on the revision; a stale write returns 409 with the current record.
+- **D1 `user_records`** — one validated JSON record per user and an integer revision, including private user lists. The API uses a compare-and-swap on the revision; a stale write returns 409 with the current record.
 - **D1 `sessions`** — SHA-256 hashes of 32-byte session tokens, expiry and user id. The raw token is only in the `terrane_session` cookie (`HttpOnly`, `Secure`, `SameSite=Lax`, 30 days).
 - **D1 `webauthn_credentials`** — credential id, public key, counter, transports and backup flags. Private keys never leave the authenticator.
 - **D1 `webauthn_flows`** — single-use registration/authentication challenges, five-minute expiry.
@@ -78,7 +78,7 @@ Settings → Import CSV. Use the in-app template or the format in `docs/data-sou
 
 Last checked 30 November 2026:
 
-- `npm test` — 176 tests across 27 files, including every published list route, the catalogue and route-list projection, the Tensleep source-integrity checks, the OpenStreetMap place-layer integrity checks, the place-page wiring, the contribution and moderation API, the shared-membership and map-feature contracts, the climb-style and custom-climb record contract, the all-member cluster-fit camera behaviour, the D1 repository and the passkey account API against Miniflare D1.
+- `npm test` — 179 tests across 27 files, including every published list route, the catalogue and route-list projection, the Tensleep source-integrity checks, the OpenStreetMap place-layer integrity checks, the place-page wiring, the contribution and moderation API, private collection merge and schema checks, the shared-membership and map-feature contracts, the climb-style and custom-climb record contract, the all-member cluster-fit camera behaviour, the D1 repository and the passkey account API against Miniflare D1.
 - `npm run build` — SPA and Worker bundle succeed; the only warning is the existing MapLibre chunk size.
 - Deployed preview browser pass (28 November) — fresh passkey account at 320 px, empty record, saved NH 48 climb, reload persistence, sign-out, passkey sign-in with the same credential, recovery-key sign-in in a separate context, and account deletion. Layout checks at 320, 390 and 1440 px showed no horizontal overflow; `Discover` and the compact account header remained intact.
 - The WebAuthn browser pass used a software authenticator producing valid attestations and assertions; the server verified them with `@simplewebauthn/server`. This is not a real Face ID/Touch ID hardware test.

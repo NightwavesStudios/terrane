@@ -75,6 +75,15 @@ const badgeSchema = z.object({
   sourceTripId: z.string().min(1).max(120).optional(),
 });
 
+const userListSchema = z.object({
+  id: z.string().min(1).max(120),
+  title: z.string().trim().min(1).max(120),
+  description: z.string().max(500).optional(),
+  objectiveSlugs: z.array(z.string().min(1).max(160)).max(200),
+  createdAt: z.string().regex(ISO),
+  updatedAt: z.string().regex(ISO),
+});
+
 const completionSchema = z.object({
   id: z.string().min(1).max(120),
   listId: z.string().min(1).max(80),
@@ -92,6 +101,7 @@ export const recordDataSchema = z
     listStarts: z.record(z.string(), listStartSchema),
     badges: z.array(badgeSchema).max(40),
     listCompletions: z.array(completionSchema).max(20),
+    userLists: z.array(userListSchema).max(50).optional(),
     trips: z.array(tripSchema).max(500),
   })
   .superRefine((record, ctx) => {
@@ -238,6 +248,36 @@ export const recordDataSchema = z
             message: `Unknown objective: ${slug}`,
           });
         }
+      }
+    }
+
+    const seenUserLists = new Set<string>();
+    for (const [listIndex, list] of (record.userLists ?? []).entries()) {
+      if (seenUserLists.has(list.id)) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["userLists", listIndex, "id"],
+          message: "User list ids must be unique.",
+        });
+      }
+      seenUserLists.add(list.id);
+      const seenMembers = new Set<string>();
+      for (const [memberIndex, slug] of list.objectiveSlugs.entries()) {
+        if (!OBJECTIVE_SLUGS.has(slug)) {
+          ctx.addIssue({
+            code: "custom",
+            path: ["userLists", listIndex, "objectiveSlugs", memberIndex],
+            message: `Unknown objective: ${slug}`,
+          });
+        }
+        if (seenMembers.has(slug)) {
+          ctx.addIssue({
+            code: "custom",
+            path: ["userLists", listIndex, "objectiveSlugs", memberIndex],
+            message: "An objective can appear only once in a user list.",
+          });
+        }
+        seenMembers.add(slug);
       }
     }
 

@@ -277,7 +277,9 @@ export default function DataPage() {
           <p>
             Account data is separate from the sourced catalogue and is never
             mixed into the open peak layer. The peak index remains bundled and
-            auditable while the atlas is gated.
+            auditable while the atlas is gated. Private collections and their
+            objectives are personal record data; they never change publisher-list
+            progress or become sourced facts.
           </p>
           <div className="form-actions">
             <Link to="/progress" className="button">

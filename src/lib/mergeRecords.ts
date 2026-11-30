@@ -1,4 +1,10 @@
-import type { BadgeAward, ListCompletion, RecordState, Trip } from "../types/record";
+import type {
+  BadgeAward,
+  ListCompletion,
+  RecordState,
+  Trip,
+  UserList,
+} from "../types/record";
 
 function uniqueBy<T>(items: T[], key: (item: T) => string): T[] {
   const seen = new Set<string>();
@@ -28,7 +34,17 @@ export function mergeRecords(base: RecordState, incoming: RecordState): RecordSt
       [...(base.listCompletions ?? []), ...(incoming.listCompletions ?? [])],
       (completion) => `${completion.listId}:${completion.listVersion}`,
     ),
+    userLists: mergeUserLists(base.userLists ?? [], incoming.userLists ?? []),
   };
+}
+
+function mergeUserLists(base: UserList[], incoming: UserList[]): UserList[] {
+  const byId = new Map<string, UserList>();
+  for (const list of [...base, ...incoming]) {
+    const existing = byId.get(list.id);
+    if (!existing || list.updatedAt > existing.updatedAt) byId.set(list.id, list);
+  }
+  return [...byId.values()];
 }
 
 export function recordData(record: RecordState): Omit<RecordState, "profile"> {
@@ -37,6 +53,7 @@ export function recordData(record: RecordState): Omit<RecordState, "profile"> {
     listStarts: record.listStarts,
     badges: record.badges ?? [],
     listCompletions: record.listCompletions ?? [],
+    userLists: record.userLists ?? [],
     trips: record.trips,
   };
 }
