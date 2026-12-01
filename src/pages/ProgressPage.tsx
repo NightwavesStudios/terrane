@@ -50,12 +50,12 @@ export default function ProgressPage() {
               Your first <span className="display-italic">ascent</span> starts here.
             </>
           }
-          description="One summit is enough to begin a record. Sign in with a passkey to keep it across devices."
+          description="Sign in with a passkey to keep a record across devices."
         />
         <EmptyState
           eyebrow="No record yet"
           title="Start with one summit."
-          description="Start a list or log a climb. Your account keeps the record private and in sync."
+          description="Ascents, attempts and notes stay private."
         >
           <Link
             to={`/signin?returnTo=${encodeURIComponent("/lists/nh48?start=1")}`}
@@ -80,9 +80,7 @@ export default function ProgressPage() {
             Your <span className="display-italic">record.</span>
           </>
         }
-        description={`${profile.displayName} · ${stats.trips} ${
-          stats.trips === 1 ? "trip" : "trips"
-        } · ${startedCount} of ${LISTS.length} lists started`}
+        description={profile.displayName}
       />
 
       {focusList && focusProgress ? (
@@ -278,7 +276,6 @@ export default function ProgressPage() {
           <section className="side-card">
             <p className="eyebrow">Portable</p>
             <h2>Export</h2>
-            <p>JSON or CSV.</p>
             <div className="side-actions">
               <button type="button" className="button" onClick={() => exportJson(record)}>
                 JSON

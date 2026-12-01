@@ -21,7 +21,7 @@ export default function ListsPage() {
             The climbing <span className="display-italic">lists.</span>
           </>
         }
-        description={`${LISTS.length} publisher lists and ${DISCIPLINE_LISTS.length} Terrane discovery collections across sport, bouldering, trad, ice and caves.`}
+        description={`${LISTS.length} publisher lists and ${DISCIPLINE_LISTS.length} Terrane discovery collections.`}
         aside={
           <div className="status-card">
             <span className="status-card__label">Your record</span>
@@ -38,8 +38,8 @@ export default function ListsPage() {
           <p className="eyebrow">Across the disciplines</p>
           <h2 id="discipline-lists-title">More than peak bagging.</h2>
           <p>
-            Entry points into the rest of the catalogue. These are Terrane
-            discovery collections, not publisher progress lists.
+            Shortlists for browsing the rest of the catalogue. They are not
+            publisher progress lists.
           </p>
         </div>
         <div className="discipline-grid">
@@ -69,8 +69,7 @@ export default function ListsPage() {
         <p className="eyebrow">Publisher lists</p>
         <h2>Sourced peak and route lists.</h2>
         <p>
-          Every publisher list keeps its edition, rules and progress. They stay
-          the only progress-bearing lists.
+          Every publisher list keeps its edition, rules and progress.
         </p>
       </div>
 
@@ -86,10 +85,8 @@ export default function ListsPage() {
                 <h2>{list.title}</h2>
                 <p>{list.description}</p>
                 <span className="list-index__meta">
-                  {list.objectives.length}{" "}
-                  {list.subject === "route" ? "routes" : "peaks"} ·{" "}
                   {progress.started
-                    ? `${progress.completed} climbed`
+                    ? "In progress"
                     : profile
                       ? "Not started"
                       : "Open to browse"}
@@ -106,9 +103,7 @@ export default function ListsPage() {
                 <small>
                   {progress.started
                     ? `${progress.completed} of ${progress.total}`
-                    : `${list.objectives.length} ${
-                        list.subject === "route" ? "routes" : "peaks"
-                      }`}
+                    : null}
                 </small>
               </div>
 
@@ -119,9 +114,7 @@ export default function ListsPage() {
       </div>
 
       <p className="page-footnote">
-        Each publisher list keeps its edition and rules. Discovery collections
-        are Terrane selections from the open index, not rankings.{" "}
-        <Link to="/collections">Your saved lists</Link> ·{" "}
+        <Link to="/collections">Saved lists</Link> ·{" "}
         <Link to="/about/data">Data and sources</Link>.
       </p>
     </div>

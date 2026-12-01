@@ -21,7 +21,7 @@ export const MUNROS_LIST = {
   description:
     "The 282 Scottish Munros, with DoBIH v18 heights, drops, coordinates and SMC regions.",
   rules:
-    "282 Munros. The Scottish Mountaineering Club maintains the list. Heights, drops, coordinates and regions are from DoBIH v18; Terrane is not the official record.",
+    "282 Munros. The Scottish Mountaineering Club maintains the list. Heights, drops, coordinates and regions are from DoBIH v18.",
   peaks: [
   {
     slug: "ben-nevis-beinn-nibheis",

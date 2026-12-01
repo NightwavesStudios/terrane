@@ -470,7 +470,7 @@ export const FURTHS_LIST = {
   description:
     "The 34 Furths: 3,000 ft mountains outside Scotland on the Scottish Mountaineering Club's list, including Snowdon, Scafell Pike and Carrauntoohil. Heights, drops, coordinates and regions come from DoBIH v18.5.",
   rules:
-    "34 Furths. The Scottish Mountaineering Club maintains the list of 3,000 ft mountains outside Scotland. DoBIH v18.5 supplies heights, drops, coordinates and regions. Terrane is not the official record.",
+    "34 Furths. The Scottish Mountaineering Club maintains the list of 3,000 ft mountains outside Scotland. DoBIH v18.5 supplies heights, drops, coordinates and regions.",
   shortName: "Furths",
   region: "England, Wales and Ireland",
   searchTerms: ["furths", "snowdon", "welsh 3000", "irish 3000"],

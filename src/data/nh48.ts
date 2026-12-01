@@ -21,7 +21,7 @@ export const NH48_LIST = {
   description:
     "The 48 New Hampshire peaks above 4,000 feet, published by the Appalachian Mountain Club.",
   rules:
-    "Summit all 48 required peaks. Self-reported history counts; the list belongs to the publisher, not Terrane.",
+    "Summit all 48 required peaks. Self-reported history counts.",
   peaks: [
   {
     "slug": "bondcliff",

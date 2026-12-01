@@ -116,15 +116,15 @@ export default function CollectionsPage() {
         eyebrow="Saved"
         title={
           <>
-            Your private <span className="display-italic">lists.</span>
+            Your <span className="display-italic">lists.</span>
           </>
         }
-        description="A private wishlist or plan of catalogue objectives, climbing spots, caves and places. User lists never change publisher-list progress and are never public."
+        description="A wishlist or plan drawn from catalogue objectives, climbing spots, caves and places."
         aside={
           <div className="status-card">
-            <span className="status-card__label">Your lists</span>
+            <span className="status-card__label">Lists</span>
             <strong>{userLists.length}</strong>
-            <span>Private to this account</span>
+            <span>Only you can open them</span>
           </div>
         }
       />
@@ -201,11 +201,11 @@ export default function CollectionsPage() {
                 );
               })}
             </div>
-          ) : (
+          ) : userLists.length ? (
             <p className="page-footnote">
               No objectives selected. A list can be empty and filled later.
             </p>
-          )}
+          ) : null}
           {message ? (
             <p className="form-success" role="status">
               {message}
@@ -238,7 +238,7 @@ export default function CollectionsPage() {
             return (
               <article className="data-card" key={list.id}>
                 <p className="eyebrow">
-                  Private · {done} of {list.objectiveSlugs.length} climbed
+                  {done} of {list.objectiveSlugs.length} climbed
                   {list.locations?.length
                     ? ` · ${list.locations.length} saved`
                     : ""}
@@ -298,7 +298,7 @@ export default function CollectionsPage() {
       ) : (
         <section className="data-card">
           <p className="eyebrow">Nothing yet</p>
-          <h2>Build the first private list.</h2>
+          <h2>Build the first list.</h2>
           <p>
             Search for a peak or route above, or save a climbing spot, cave or
             place from its page, and give the collection a title.
@@ -307,8 +307,7 @@ export default function CollectionsPage() {
       )}
 
       <p className="page-footnote">
-        Private lists are part of your exported record. Publisher lists keep
-        their own rules and progress.{" "}
+        These lists are part of your exported record.{" "}
         <Link to="/lists">Browse discovery collections and publisher lists</Link>{" "}
         · <Link to="/progress">Peak-bagging progress</Link>.
       </p>

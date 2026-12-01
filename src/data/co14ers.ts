@@ -22,7 +22,7 @@ export const CO14ERS_LIST = {
   description:
     "The 58 named Colorado summits above 14,000 feet, with NGS 2024 elevations and 14ers.com coordinates and ranges.",
   rules:
-    "58 named summits. 53 clear 300 feet of prominence; the Colorado Mountain Club recognises 54 for completion. Terrane shows the named list and does not claim an official finisher status.",
+    "58 named summits. 53 clear 300 feet of prominence; the Colorado Mountain Club recognises 54 for completion.",
   peaks: [
   {
     slug: "mount-elbert",

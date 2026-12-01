@@ -3031,7 +3031,7 @@ export const GRAHAMS_LIST = {
   description:
     "The 231 Scottish Grahams: hills between 600 m and 762 m with at least 150 m of drop. Membership follows the Scottish Mountaineering Club and Alan Dawson's 2022 list; heights, drops, coordinates and regions come from DoBIH v18.5.",
   rules:
-    "231 Grahams. The Scottish Mountaineering Club uses Alan Dawson's official list; the 2022 revision took the total from 219 to 231. DoBIH v18.5 supplies heights, drops, coordinates and regions. Terrane is not the official record.",
+    "231 Grahams. The Scottish Mountaineering Club uses Alan Dawson's official list; the 2022 revision took the total from 219 to 231. DoBIH v18.5 supplies heights, drops, coordinates and regions.",
   shortName: "Grahams",
   region: "Scotland, United Kingdom",
   searchTerms: ["grahams", "scotland", "600m", "alan dawson"],

@@ -18,7 +18,7 @@ export const CATSKILL3500_LIST = {
   sourceUrl: "https://www.catskill3500club.org/peaks",
   elevationSourceUrl: "https://www.catskillhiker.net/Catskill35/peak_list.shtml",
   description: "The 33 public Catskill peaks on the current 3500 Club list, with elevations and coordinates.",
-  rules: "33 current required peaks. The Club also requires winter repeats of Slide, Blackhead, Balsam and Panther for membership. Graham and Doubletop are closed and not on the current list. Terrane is not the official record.",
+  rules: "33 current required peaks. The Club also requires winter repeats of Slide, Blackhead, Balsam and Panther for membership. Graham and Doubletop are closed and not on the current list.",
   location: "New York, United States",
   peaks: [
   {

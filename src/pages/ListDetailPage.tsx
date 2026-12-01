@@ -93,9 +93,6 @@ export default function ListDetailPage() {
           ) : (
             <div className="start-mark start-mark--small" aria-label="List not started">
               <span>Not started</span>
-              <small>
-                {memberCount} {unitPlural}
-              </small>
             </div>
           )}
         </div>
@@ -106,7 +103,7 @@ export default function ListDetailPage() {
               ? "Complete."
               : started
                 ? `${displayRemaining} ${displayRemaining === 1 ? unit : unitPlural} to go.`
-                : `${memberCount} ${unitPlural}, one list.`}
+                : "Ready when you are."}
           </h2>
           <div className="list-summary__actions">
             {started ? (
@@ -191,7 +188,7 @@ export default function ListDetailPage() {
               <a href={list.sourceUrl} target="_blank" rel="noreferrer">
                 {list.publisher} · {list.edition}
               </a>
-              . Terrane is not the official record.
+              .
             </p>
           </div>
         </div>
@@ -205,11 +202,12 @@ export default function ListDetailPage() {
               All {memberCount} {unitPlural}
             </h2>
           </div>
-          <span className="panel-heading__meta">
-            {started
-              ? `${progress?.completed ?? 0} climbed · ${progress?.remaining ?? 0} remaining`
-              : "Not started"}
-          </span>
+          {started ? (
+            <span className="panel-heading__meta">
+              {progress?.completed ?? 0} climbed · {progress?.remaining ?? 0}{" "}
+              remaining
+            </span>
+          ) : null}
         </div>
         {isRoute ? (
           <RouteTable
@@ -227,7 +225,8 @@ export default function ListDetailPage() {
       </section>
 
       <p className="page-footnote">
-        Terrane does not grant membership or a finisher number.
+        Terrane is not the official record and does not grant membership or a
+        finisher number.
         {!profile ? (
           <>
             {" "}

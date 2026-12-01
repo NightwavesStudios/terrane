@@ -1,0 +1,289 @@
+# Completing places and lists
+
+Status: **plan only** · 1 December 2026. This document adds no record, list,
+source or import. It sets the order of work for making the catalogue complete
+against explicit sources, and for saying plainly what is still absent.
+
+## What "everything" means
+
+"All the places" cannot mean every named feature on Earth. The brief excludes a
+generic outdoor POI directory, and no open source is complete. Three meanings are
+possible:
+
+1. **Every record in every approved source is published.** This is achievable
+   for one source at a time, but the sources themselves are partial.
+2. **Every place kind in the taxonomy has a public layer.** This requires new
+   sources, licences and review, and conflicts with the brief's anti-POI rule for
+   trails, camping, water and landmarks.
+3. **Every published record has a page, a source and a visible coverage gap.**
+   This is the product promise worth making.
+
+The recommended target is a combination of 1 and 3: finish the approved layers,
+give every published record a useful page, and publish a coverage ledger that
+states what is absent. Do not claim worldwide completeness, and do not measure
+success by raw record count.
+
+## Current inventory
+
+| Layer | Published | Coverage | Known gap |
+|---|---:|---|---|
+| Summit objectives | 1,475 | 23 complete publisher lists, 1,764 memberships, 1,461 mapped | No global peak catalogue; 14 peaks intentionally unmapped; 350 review-queue candidates unpublished |
+| Climbing spots | 52,627 | OpenBeta, 38 countries, 1,044 top-level areas, 47,465 with discipline totals | 38,701 direct Mountain Project links (46% of its 83,635 areas); location-only, no routes; 5,162 records have no recorded style |
+| Caves | 41,585 records | 42,920 published entrances from a 72,892-entrance snapshot, 176 countries | 29,634 source records suppressed by audit; no survey, access, length or depth |
+| Route objectives | 12 | One editorial Tensleep list from a USFS inventory | No route catalogue for any other area or discipline |
+| Verified non-peak places | 1 | Tensleep Canyon | Tensleep is the only reviewed non-peak place page |
+| Discovery collections | 5 | Sport, bouldering, trad/big wall, ice/mixed, show caves | Six examples each; not coverage, not progress |
+| Personal saved lists | User-created | Catalogue objectives plus saved spots, caves and places | No public lists, goals or custom objectives |
+
+Counts are from `src/data/*Meta.ts`, `src/data/catalogue.ts` and the 30 November
+2026 audit. They must be regenerated from the same source, not copied into new
+copy by hand.
+
+## Source options for the gaps
+
+| Gap | Candidate source | What it can fill | What it cannot settle |
+|---|---|---|---|
+| Summits outside the publisher lists | Wikidata, GeoNames, USGS GNIS, national surveys | Identity, coordinates, elevation, prominence for review | A source statement is not access, route quality or a complete global list |
+| Climbing areas missing from OpenBeta | OpenStreetMap climbing features, land-manager inventories, licensed guidebooks | Additional crags, boulders, approach and access facts | No complete global tree; OSM is sparse; Mountain Project is outbound-only |
+| Cave records | Cave World Map / OSM, national cave registries with reuse permission | Entrances, names, visitor tags, identity | Survey, length, depth, difficulty, access and safety |
+| Routes and objectives | USFS/BLM/NPS inventories, licensed guidebooks or publisher data | Named routes, grades, area and sometimes geometry | No bulk licence from a guidebook; no Mountain Project extraction |
+| Trails, camping, water, landmarks | OSM and land-manager data | Access facts attached to a climbing place | Not a general POI layer; the brief excludes it |
+
+Every candidate source still passes the source-evaluation gate in
+`docs/discipline-ingestion.md` before any record is staged.
+
+## Definition of done
+
+**A place is finished when all of these are true:**
+
+- a stable canonical identity, with aliases kept on the same record;
+- source, licence, checked date and confidence;
+- a valid geometry appropriate to its kind, or an explicit unknown;
+- a parent or relationship where the source publishes one;
+- source-supported disciplines, never guessed from the name;
+- an access and sensitivity decision, including suppression where needed;
+- a page that says something useful without invented facts;
+- search and map behaviour that does not clutter or overclaim;
+- a freshness state and a review owner.
+
+A page that only repeats a name, a coordinate and a source link is not finished.
+An empty tab, map layer or category is not created to make the taxonomy look
+complete.
+
+**A list is finished when all of these are true:**
+
+- a named publisher, edition, version and stable source URL;
+- complete membership, ordered with the publisher's own ranks;
+- rules that state inclusion, variants and exclusions;
+- a licence or attribution decision for the membership;
+- every member resolves to a published objective;
+- defined progress semantics (summit, route, cave trip, or browse-only);
+- a version snapshot so a publisher change cannot rewrite a user's start;
+- a clear distinction from editorial and personal lists.
+
+## Workstream A — finish the layers that already exist
+
+### A1. Summits and the review queue
+
+The 350 Wikidata-derived candidates are a private review queue, not a second
+catalogue. Publish in small reviewed batches, not one import.
+
+1. Add a coverage ledger of published peaks by country and list, and the share
+   with coordinates, prominence and a checked source.
+2. Review 25–50 candidates at a time. Each needs an independent supporting source
+   for identity and location, an access/sensitivity check and a named reviewer.
+3. Prioritise countries with no published summit and gaps that a complete
+   publisher list would fill, rather than prominence alone.
+4. Do not auto-publish remainder rows. A rejected candidate keeps its evidence.
+5. Add range/area pages only where a source defines a real boundary; a range that
+   only exists as a label stays a map focus, not a page.
+
+Exit: every published summit has a page and current source; the queue count and
+rejection reasons are visible in the ledger; no candidate is public before
+review.
+
+### A2. Climbing spots
+
+This is the largest published layer and the one with the most quality debt.
+
+1. Fix the hierarchy: every child points to a published parent; no cycles; no
+   orphan roots; all 1,044 roots open.
+2. Audit direct links: 38,701 Mountain Project ids are the ceiling of the open
+   index, not a target to inflate. Broken or mismatched links are corrected or
+   downgraded to a name search.
+3. Normalise names and regions without inventing translations. Keep the
+   source-published spelling, including leading punctuation.
+4. Treat discipline totals as OpenBeta aggregates, never as route counts.
+5. Evaluate route-level OpenBeta data only after a fresh licence and identity
+   check. The current sync deliberately stores locations and aggregates.
+6. Do not import the remaining 54% of Mountain Project's tree by scraping. A
+   spot enters only when an open source publishes it.
+
+Exit: no broken parent links, every spot page has a source and hierarchy, and the
+Data page states the OpenBeta ceiling honestly.
+
+### A3. Caves
+
+1. Keep the 29,634 suppressed records suppressed unless new evidence changes the
+   classification. Do not publish volume to close a count.
+2. Review suppressed records by reason, starting with no-stable-id and
+   uncertain-grouping, where an independent source can resolve identity.
+3. Keep entrance grouping derived and labelled as such; never claim a surveyed
+   connection.
+4. Do not add length, depth, difficulty or access facts without a source.
+5. Sensitive sites stay suppressed or coarse; an exact point is never published
+   to make a map look fuller.
+
+Exit: every published cave has a stable identity, at least one entrance and an
+audit label; suppression counts and reasons appear in the ledger.
+
+### A4. Route objectives
+
+1. Keep the Tensleep list as the reference implementation: one place, one
+   licensed inventory, twelve reviewed routes.
+2. Select the next route source from a land-manager or licensed inventory, not a
+   guidebook scrape and not Mountain Project.
+3. Require route identity, grade and grade system, parent area, geometry or a
+   source-published location, and a licence that permits reuse.
+4. Pilot 10–20 routes in one area before widening. A route page or row must say
+   what the source records and nothing more.
+5. Keep route progress separate from summit progress.
+
+Exit: at least one non-Tensleep route pilot is either published with a complete
+source or explicitly rejected with the reason recorded.
+
+## Workstream B — add place kinds only where climbing connects
+
+The shared taxonomy already describes trails, camping, water and natural
+landmarks. A type is not an admission decision. Recommended order:
+
+| Kind | Recommendation | Required before a pilot |
+|---|---|---|
+| Scrambling and alpine objectives | **First candidate.** Closest to the existing product and brief. | Official route list or licensed guidebook; named objective, line or summit endpoint, access source, reviewer |
+| Bouldering problems | **Second candidate, but defer until a licensed problem-level source exists.** | Stable problem identity, grade and system, parent area, geometry; no "every boulder" import |
+| Ice and mixed routes | **Defer the route catalogue.** Keep area tags and editorial collections. | Seasonal route identity, defensible line, grade, no conditions promise |
+| Trails, camping, water, natural landmarks | **Do not add general layers.** Represent an approach trail, campsite or water source as an access fact on an existing place page. | A climbing objective that needs it, a source and an access decision |
+
+A future pilot follows `docs/discipline-ingestion.md`: source evaluation, staging,
+identity, geometry, relationships, disciplines, access/sensitivity, automated
+checks, human review, publication, monitoring. No direct candidate-to-published
+edge.
+
+## Workstream C — more lists
+
+### C1. Publisher lists
+
+Screen candidates against a fixed admission bar before doing any data work:
+
+- a named publisher with a stable URL;
+- a complete, ordered membership for a stated edition;
+- explicit rules for variants, replacements and exclusions;
+- a licence or permission that allows the membership to be stored;
+- every member resolvable to a published objective, or a plan to publish the
+  missing objective first;
+- progress semantics that fit summit or route outcomes.
+
+Candidate families to evaluate, not commitments: more regional peak lists,
+country highpoints, Sierra/Cascade/Appalachian lists not yet covered, UK and
+Irish lists beyond the current set, and scrambling or alpine challenges. A list
+is not added just because its members already exist; the rules and edition must
+be sourceable.
+
+Exit per list: source review, membership import, version snapshot, tests, Data
+page entry and a progress definition.
+
+### C2. Discipline and editorial collections
+
+The five discovery collections are the model for browse-only lists. Expand them
+by coverage, not by count:
+
+- at least one collection per published discipline;
+- each collection spans more than one country and more than one source area;
+- every entry resolves to a published spot, cave or peak;
+- each has a stated selection rule and a reviewed date;
+- no ranking, no "best of" claim and no auto-generated ordering.
+
+### C3. Personal lists and goals
+
+The brief requires personal collections, goals and custom objectives. Today only
+private saved lists exist.
+
+1. Add an optional target date or goal state to a personal list.
+2. Allow custom objectives that stay private and never enter the catalogue.
+3. Keep public user lists out until moderation and privacy rules are designed.
+4. Preserve publisher-list progress as a separate concept.
+
+### C4. Experiences
+
+The hand-curated layer is planned separately in
+[experiences-plan.md](experiences-plan.md). It consumes published records; it
+does not add places or lists.
+
+## Prioritisation
+
+Score each candidate on:
+
+1. **Coverage gap** — a discipline or region a climber cannot currently discover.
+2. **Source quality** — stable identity, licence, geometry and update cadence.
+3. **Review cost** — records per reviewer-hour, ambiguity and sensitivity.
+4. **Product fit** — a genuine climbing objective, not a generic POI.
+5. **Demand evidence** — searches, saved lists, user requests.
+
+Do not prioritise by raw record count. A 20-route licensed pilot that is correct
+is worth more than 20,000 unreviewed points.
+
+## Delivery phases and exit criteria
+
+| Phase | Work | Exit |
+|---|---|---|
+| 0. Ledger | Counts by kind, source, country, mapped share, review state and known gaps on `/about/data` | The page states the current boundary without repeating the whole catalogue |
+| 1. Quality | Fix spot hierarchy and links; verify cave suppression labels; confirm every published record has a page | No broken parents or dead pages; tests pass |
+| 2. Summit review | Publish reviewed batches from the 350-candidate queue | Each batch has named reviewers and independent sources; queue counts update |
+| 3. First new kind | Scrambling or alpine route pilot, 25–50 records | Published subset or a recorded rejection; no direct-to-published shortcut |
+| 4. Route list | One licensed route inventory beyond Tensleep | 10–20 routes with grades and a list definition |
+| 5. List expansion | One or two publisher lists and broader discovery collections | Complete membership, version snapshot, progress |
+| 6. Personal lists | Goals, custom objectives, private-only behaviour | Export/import preserved; no public leakage |
+| 7. Experiences | Three editorial pages from existing records | Admission tests and manual review pass |
+
+Phases can overlap only where they do not share a source decision. Do not start a
+new import while the previous layer's pages or ledger are incomplete.
+
+## Guardrails
+
+- No Mountain Project scraping or copied descriptions, photos, topos or comments.
+- No invented coordinates, elevations, access status or descriptions.
+- No auto-publication from a discovery source.
+- No empty tab, layer or category created from the taxonomy.
+- No global completeness claim; the ledger states the gap.
+- Sensitive records stay suppressed or coarse.
+- No operational promises about access, weather, permits or conditions.
+- Keep every existing peak slug, list membership, record and completion.
+
+## Metrics
+
+- Published records by kind, country and discipline.
+- Share with source, licence, checked date and confidence.
+- Share with a page, search entry and correct map behaviour.
+- Mapped share and deliberate omissions.
+- Broken source links and unresolved identities.
+- Publisher lists with complete membership and version snapshots.
+- Saves, logs and list starts per layer, used as demand evidence, not as a
+  completeness score.
+
+## Immediate next actions
+
+1. Build the coverage ledger from the existing meta files and the catalogue.
+2. Run the spot hierarchy/link quality pass.
+3. Review the first 25 mountain candidates with independent sources.
+4. Screen one publisher list and one licensed route inventory.
+5. Publish the experiences plan decisions before writing any experience code.
+
+## Decisions still needed
+
+- Whether general trails, camping, water and natural-landmark layers are in scope
+  at all. The recommendation is no; use them as access facts.
+- Which discipline gets the first new-kind pilot: scrambling or bouldering.
+- Whether country highpoints or another specific publisher list is the next list.
+- Who reviews summit candidates and route inventories, and at what batch size.
+- Whether public user lists and goals are part of this phase or a later one.
+- The licence budget for guidebook or land-manager route data.

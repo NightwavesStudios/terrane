@@ -99,10 +99,6 @@ function PlaceRecord({ place }: { place: Place }) {
                 : "Unknown"}
             </dd>
           </div>
-          <div>
-            <dt>Coverage</dt>
-            <dd>{COVERAGE_LABELS[place.coverage]}</dd>
-          </div>
         </dl>
         {place.facts && Object.keys(place.facts).length ? (
           <p className="detail-copy">
@@ -121,14 +117,12 @@ function PlaceRecord({ place }: { place: Place }) {
             : "No route list yet."}
         </h2>
         <p>
-          Routes are published through lists, not as a claim that every route at
-          this place is present. Each list states its own selection rules.
+          Routes are published through lists, each with its own selection rules.
         </p>
         {lists.length ? (
           <div className="list-index">
             {lists.map((list) => {
               const progress = progressFor(list.id);
-              const unit = list.subject === "route" ? "routes" : "peaks";
               return (
                 <Link
                   to={`/lists/${list.slug}`}
@@ -142,7 +136,6 @@ function PlaceRecord({ place }: { place: Place }) {
                     <h2>{list.title}</h2>
                     <p>{list.description}</p>
                     <span className="list-index__meta">
-                      {list.objectives.length} {unit} ·{" "}
                       {progress.started
                         ? `${progress.completed} climbed`
                         : profile
@@ -168,12 +161,7 @@ function PlaceRecord({ place }: { place: Place }) {
               );
             })}
           </div>
-        ) : (
-          <p className="detail-copy">
-            No sourced list covers this place yet. A place page can exist without
-            claiming route coverage.
-          </p>
-        )}
+        ) : null}
       </section>
 
       <section className="data-card" aria-labelledby="place-sources-title">
@@ -282,23 +270,13 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
       <PageHeader
         eyebrow={`Places / ${kindLabel}`}
         title={<>{spot.name}.</>}
-        description={`${spot.region ? `${spot.region}, ` : ""}${spot.country}. A climbing location in the OpenBeta hierarchy.`}
+        description="A climbing location in the OpenBeta hierarchy."
         actions={
           <SaveButton
             target={{ kind: "spot", slug: spot.slug, name: spot.name }}
           />
         }
-        aside={
-          <div className="status-card">
-            <span className="status-card__label">Mountain Project</span>
-            <strong>{direct ? "Direct area link" : "Search link"}</strong>
-            <span>
-              {direct
-                ? "OpenBeta publishes the Mountain Project area id for this spot."
-                : "OpenBeta has no Mountain Project area id for this spot."}
-            </span>
-          </div>
-        }
+
       />
 
       <NearYou lat={spot.lat} lon={spot.lon} />
@@ -354,15 +332,11 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
             All climbing spots
           </Link>
         </div>
-        <p className="page-footnote">
-          {direct
-            ? "The Mountain Project link opens the area id recorded by OpenBeta. It is an outbound link; no Mountain Project page is copied into Terrane."
-            : "No Mountain Project area id is published for this record, so the link opens a Mountain Project search for the spot's name rather than guessing a page."}
-        </p>
         {spot.disciplines.length ? (
           <p className="page-footnote">
-            Discipline labels and counts come from OpenBeta&apos;s aggregate
-            for this area, including every climb recorded under its sub-areas.
+            Discipline labels and counts come from OpenBeta&apos;s aggregate for
+            this area, including descendant areas; they are not a route count for
+            this wall.
           </p>
         ) : null}
       </section>
@@ -459,10 +433,6 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           </p>
         )}
         <p className="page-footnote">
-          The discipline counts above are OpenBeta&apos;s aggregate for this
-          record. Where OpenBeta rolls climbs up from descendant areas, the
-          total includes those descendants; it is not a route count for this
-          exact wall.{" "}
           <Link to="/places?tab=spots" className="text-link">
             Browse top-level climbing areas
           </Link>
@@ -509,9 +479,8 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         <p className="page-footnote">
           Terrane stores the spot name, hierarchy, coordinates and source key
           only. Mountain Project descriptions, routes, grades and photos are not
-          copied, and no route coverage is claimed. Mountain Project's terms
-          prohibit crawling its site; the area id comes from OpenBeta&apos;s open
-          dataset.
+          copied. Mountain Project's terms prohibit crawling its site; the area
+          id comes from OpenBeta&apos;s open dataset.
         </p>
       </section>
     </div>

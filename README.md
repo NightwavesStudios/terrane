@@ -168,3 +168,5 @@ its chunk size.
 - [Data sources](docs/data-sources.md) — list provenance, licences and CSV format.
 - [Mountain discovery](docs/mountain-discovery.md) — Wikidata source assessment, qualification rules and the private review queue.
 - [Future discipline ingestion](docs/discipline-ingestion.md) — source, admission and pilot contracts for future climbing disciplines; no records imported.
+- [Experiences plan](docs/experiences-plan.md) — hand-curated editorial itineraries through published records; admission rules and no generated index.
+- [Coverage plan](docs/coverage-plan.md) — the order of work for completing places and lists, with the current inventory and coverage ledger.

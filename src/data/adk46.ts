@@ -18,7 +18,7 @@ export const ADK46_LIST = {
   sourceUrl: "https://adk46er.org/peaks/",
   elevationSourceUrl: "https://en.wikipedia.org/wiki/Adirondack_High_Peaks",
   description: "The 46 Adirondack High Peaks, from Mount Marcy to Couchsachraga, with sourced heights, prominence and coordinates.",
-  rules: "46 High Peaks. The Adirondack 46ers maintain the membership tradition; heights, prominence and coordinates are attributed to Wikipedia and the club list. Terrane is not the official record.",
+  rules: "46 High Peaks. The Adirondack 46ers maintain the membership tradition; heights, prominence and coordinates are attributed to Wikipedia and the club list.",
   license: "Wikipedia data CC BY-SA 4.0",
   location: "New York, United States",
   peaks: [

@@ -84,37 +84,18 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
       </Link>
 
       <PageHeader
-        eyebrow={`Caves / ${entrances.length > 1 ? "Cave system" : "Cave"}`}
+        eyebrow={entrances.length > 1 ? "Caves / Cave system" : "Caves"}
         title={<>{system.name}.</>}
-        description={`${system.country}. ${
-          entrances.length === 1
-            ? "One mapped entrance"
-            : `${entrances.length} mapped entrances`
-        } in OpenStreetMap.`}
         actions={
           <SaveButton
             target={{ kind: "cave", slug: system.slug, name: system.name }}
           />
         }
-        aside={
-          <div className="status-card">
-            <span className="status-card__label">Source</span>
-            <strong>OpenStreetMap</strong>
-            <span>
-              {primary.osmUrl
-                ? "The primary entrance carries an exact OSM element link."
-                : "The primary entrance has no OSM element id; the link opens a name search."}
-            </span>
-          </div>
-        }
       />
 
       <p className="page-footnote cave-audit-note">
-        <strong>Audit: {system.auditLabel.toLowerCase()}.</strong> This is a
-        deterministic source-evidence classification, not a field check, a
-        permission to enter or a safety claim. The cave page is published only
-        because its record passed the audit; access and conditions still need
-        checking with the land manager.
+        <strong>Audit: {system.auditLabel.toLowerCase()}.</strong> A deterministic
+        source-evidence classification, not a field check.
       </p>
 
       <NearYou lat={system.lat} lon={system.lon} />
@@ -190,8 +171,7 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
           <p className="detail-copy">{description}</p>
         ) : (
           <p className="detail-copy">
-            The open record carries no description for this cave. It does not
-            carry a survey, route description, photo or interior detail.
+            The open record carries no description for this cave.
           </p>
         )}
         {visitorFields.length ? (
@@ -205,9 +185,8 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
           </dl>
         ) : (
           <p className="page-footnote">
-            This record carries no website, operator, opening hours, phone,
-            address or wheelchair tag. Those fields stay unknown rather than
-            invented.
+            No website, operator, opening hours, phone, address or wheelchair
+            tag is recorded.
           </p>
         )}
         <div className="form-actions">
@@ -254,21 +233,18 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
           ) : null}
         </div>
         <p className="page-footnote">
-          Visitor tags come from OpenStreetMap and may be outdated. A website or
-          phone number is not an access permit. Outbound links are supplied by
-          the open record; Terrane does not copy the destination&apos;s content.
+          Visitor tags may be outdated; check with the operator before relying
+          on them.
         </p>
       </section>
 
       <section className="data-card" aria-labelledby="cave-entrances-title">
         <p className="eyebrow">Entrances</p>
-        <h2 id="cave-entrances-title">
-          {entrances.length} mapped {entranceWord}.
-        </h2>
+        <h2 id="cave-entrances-title">Mapped {entranceWord}.</h2>
         <p>
           {entrances.length > 1
             ? "These entrances share a Wikipedia/Wikidata item, or a name within 2 km. The grouping is derived from the open map; it does not prove the passages connect."
-            : "This cave has one mapped entrance in the OpenStreetMap snapshot. An unmapped entrance is not evidence that none exists."}
+            : "An unmapped entrance is not evidence that none exists."}
         </p>
         <div className="spot-children">
           {entrances.map((cave, index) => (
@@ -318,8 +294,8 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
           protections, and go with trained cavers and the right equipment.
         </p>
         <p className="detail-copy">
-          The snapshot does not publish a full access status or a difficulty
-          grade. Those fields remain unknown rather than invented.
+          The snapshot does not publish a difficulty grade or a full survey.
+          Those fields remain unknown rather than invented.
         </p>
       </section>
 
@@ -380,12 +356,8 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
         <p className="page-footnote">
           Terrane stores the entrance name, country, coordinates, OSM element
           id, visitor tags and outbound links only. It does not copy the cave
-          interior, a survey, a route or a photo. Entrances are grouped into
-          {` ${CAVES_META.publishedSystems.toLocaleString("en-US")} `}
-          audited cave records by a shared open-map identity; OpenStreetMap is
-          community-mapped, so an unmapped cave is not evidence that none
-          exists. Suppressed source records remain available internally for
-          review.
+          interior, a survey, a route or a photo. Suppressed source records
+          remain available internally for review.
         </p>
       </section>
     </div>

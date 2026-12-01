@@ -138,7 +138,7 @@ export default function SettingsPage() {
             Record <span className="display-italic">settings.</span>
           </>
         }
-        description="Profile, sync, export and the account copy."
+        description="Profile, sync, export and security."
         aside={
           <div className="status-card">
             <span className="status-card__label">Storage</span>
@@ -217,7 +217,7 @@ export default function SettingsPage() {
                 ? "Saving the latest change…"
                 : syncState === "error"
                   ? "A change has not reached the server yet."
-                  : "Every trip and list change is saved to your account."}
+                  : "Every trip and list change is saved."}
             </p>
             {syncError ? (
               <p className="form-error" role="alert">
@@ -296,10 +296,10 @@ export default function SettingsPage() {
 
           <section className="settings-block">
             <p className="eyebrow">Collections</p>
-            <h2>Your private lists.</h2>
+            <h2>Saved lists.</h2>
             <p>
-              Build a private wishlist of peaks and route objectives. It travels
-              with your exported record and never changes publisher progress.
+              Build a wishlist of peaks and route objectives. It travels with
+              your exported record and never changes publisher progress.
             </p>
             <div className="form-actions">
               <Link to="/collections" className="button">

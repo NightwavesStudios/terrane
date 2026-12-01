@@ -22,7 +22,7 @@ describe("App", () => {
     expect(html).toContain("Lists");
     expect(html).toContain("Saved");
     expect(html).not.toContain('href="/progress"');
-    expect(html).toContain("1475 unique peaks across 23 complete peak lists");
+    expect(html).toContain("1,475 sourced summits from 23 complete publisher lists");
     expect(html).not.toContain('href="/crags"');
     expect(html).toContain('href="/places"');
     expect(html).toContain("Mount Elbert");
@@ -82,7 +82,7 @@ describe("App", () => {
 
     const legacyPeaks = renderAt("/peaks");
     expect(legacyPeaks).toContain(
-      "1475 unique peaks across 23 complete peak lists",
+      "1,475 sourced summits from 23 complete publisher lists",
     );
 
     const retired = renderAt("/crags");

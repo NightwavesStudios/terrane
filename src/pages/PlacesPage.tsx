@@ -196,6 +196,14 @@ export default function PlacesPage({
 
   const isCaves = tab === "caves";
   const isSummits = tab === "summits";
+  const showCaveNote =
+    !caves ||
+    Boolean(location || locationError) ||
+    caveFiltered.length !== caves.length;
+  const showSpotNote =
+    !spots ||
+    Boolean(location || locationError || deferredQuery.trim()) ||
+    country !== "all";
 
   return (
     <div className="content-page">
@@ -218,10 +226,10 @@ export default function PlacesPage({
         }
         description={
           isCaves
-            ? `${count(CAVES_META.publishedSystems)} audited cave records holding ${count(CAVES_META.publishedCount)} published entrances across ${CAVES_META.publishedCountries} countries from OpenStreetMap. Audit labels are automated evidence triage, not a field check.`
+            ? "Audited cave records built from OpenStreetMap entrances. An audit label is evidence triage, not a field check."
             : isSummits
-              ? `${count(PEAKS.length)} sourced summits across ${PEAK_LIST_COUNT} complete publisher lists, with per-list membership and progress. ${count(PEAKS.length - MAPPED_PEAKS)} have no coordinates and stay off the globe.`
-              : `${count(CLIMBING_SPOTS_META.count)} climbing spots across ${CLIMBING_SPOTS_META.countries} countries, with ${count(CLIMBING_SPOTS_META.mountainProjectLinked)} linked straight to Mountain Project, plus ${count(PEAKS.length)} sourced summits.`
+              ? `${count(PEAKS.length)} sourced summits from ${PEAK_LIST_COUNT} complete publisher lists, with per-list membership and progress.`
+              : "Location-only climbing areas from OpenBeta's worldwide index."
         }
         aside={
           <div className="status-card">
@@ -237,12 +245,8 @@ export default function PlacesPage({
               </>
             ) : isSummits ? (
               <>
-                <strong>{count(PEAKS.length)} summits</strong>
-                <span>
-                  {count(MAPPED_PEAKS)} mapped on the globe ·{" "}
-                  {count(PEAKS.length - MAPPED_PEAKS)} without coordinates ·{" "}
-                  {PEAK_LIST_COUNT} peak lists
-                </span>
+                <strong>{count(MAPPED_PEAKS)} mapped</strong>
+                <span>{count(PEAKS.length - MAPPED_PEAKS)} without coordinates</span>
               </>
             ) : (
               <>
@@ -288,10 +292,10 @@ export default function PlacesPage({
         </div>
         <p className="catalogue-kinds__note">
           {tab === "summits"
-            ? "Sourced summits from complete publisher lists, with per-list membership and progress."
+            ? "One summit is one record, shared across lists with separate ranks."
             : isCaves
-              ? "Cave records built from natural=cave_entrance in the OpenStreetMap snapshot. Entrances are grouped by a shared Wikipedia/Wikidata item or a shared name within 2 km; each cave page lists its entrances. No access, safety or interior claim."
-              : "Location-only climbing areas from OpenBeta's worldwide index, labelled with the styles OpenBeta records where it has them. Mountain Project links are direct where the open record carries an area id; no route is imported."}{" "}
+              ? "Entrances are grouped by a shared Wikipedia/Wikidata item or a name within 2 km."
+              : "Mountain Project links are direct where OpenBeta carries an area id; no route, grade or description is imported."}{" "}
           <Link to="/about/data">Data and sources</Link>.
         </p>
       </section>
@@ -302,9 +306,7 @@ export default function PlacesPage({
         <>
           <section className="data-card" aria-labelledby="cave-search-title">
             <p className="eyebrow">Find a cave</p>
-            <h2 id="cave-search-title">
-              Search {count(CAVES_META.publishedSystems)} cave records.
-            </h2>
+            <h2 id="cave-search-title">Search the cave index.</h2>
             <div className="place-filters">
               <label className="form-field">
                 <span>Name, country or another name</span>
@@ -330,30 +332,31 @@ export default function PlacesPage({
                 </select>
               </label>
             </div>
-            <p className="page-footnote">
-              {caves
-                ? `${count(caveFiltered.length)} of ${count(caves.length)} cave records.`
-                : "Loading the cave index…"}{" "}
-              {location
-                ? `Distances are straight-line from your current location${accuracy ? ` (${accuracy})` : ""}.`
-                : null}{" "}
-              {!location ? (
-                <>
-                  <button
-                    type="button"
-                    className="text-link"
-                    onClick={locate}
-                    disabled={status === "locating"}
-                  >
-                    {status === "locating" ? "Locating…" : "Use my location"}
-                  </button>{" "}
-                  to show how far each cave is.{" "}
-                </>
-              ) : null}
-              {locationError ? `${locationError} ` : ""}
-              Each record is a cave, not a cave survey; its mapped entrances are
-              listed on the page.
-            </p>
+            {showCaveNote ? (
+              <p className="page-footnote">
+                {caveFiltered.length !== (caves?.length ?? 0)
+                  ? `${count(caveFiltered.length)} of ${count(caves?.length ?? 0)} cave records.`
+                  : !caves
+                    ? "Loading the cave index…"
+                    : null}{" "}
+                {location
+                  ? `Distances are straight-line from your current location${accuracy ? ` (${accuracy})` : ""}.`
+                  : null}{" "}
+                {!location ? (
+                  <>
+                    <button
+                      type="button"
+                      className="text-link"
+                      onClick={locate}
+                      disabled={status === "locating"}
+                    >
+                      {status === "locating" ? "Locating…" : "Use my location"}
+                    </button>{" "}
+                  </>
+                ) : null}
+                {locationError ? `${locationError} ` : ""}
+              </p>
+            ) : null}
           </section>
 
           {caveError ? (
@@ -393,7 +396,7 @@ export default function PlacesPage({
                       <p>
                         {cave.elevationM !== null
                           ? `${cave.elevationM.toLocaleString("en-US")} m`
-                          : `${cave.lat.toFixed(4)}, ${cave.lon.toFixed(4)}`}
+                          : "Elevation not recorded"}
                         {cave.primary.altNames.length
                           ? ` · also ${cave.primary.altNames[0]}`
                           : ""}
@@ -447,19 +450,15 @@ export default function PlacesPage({
           ) : null}
 
           <p className="page-footnote">
-            An entrance on OpenStreetMap is not permission to enter. Caves can
-            be gated, closed, protected or dangerous; check access and go with
-            trained cavers.{" "}
-            <Link to="/about/data">Data and sources</Link>.
+            An OSM entrance is not permission to enter. Check access and go with
+            trained cavers.
           </p>
         </>
       ) : (
         <>
           <section className="data-card" aria-labelledby="spot-search-title">
             <p className="eyebrow">Browse the hierarchy</p>
-            <h2 id="spot-search-title">
-              Search {count(CLIMBING_SPOTS_META.count)} climbing spots.
-            </h2>
+            <h2 id="spot-search-title">Search the climbing index.</h2>
             <div className="catalogue-kinds__row hierarchy-scope">
               <span className="eyebrow">Start at</span>
               <button
@@ -480,9 +479,9 @@ export default function PlacesPage({
               </button>
             </div>
             <p className="catalogue-kinds__note">
-              The hierarchy starts at the {count(rootCount)} records with no
-              published parent, then follows their child areas. A name search
-              still checks every descendant, so a sub-area is never hidden.
+              Browsing starts at records with no published parent, then follows
+              their child areas. A name search still checks every descendant, so
+              a sub-area is never hidden.
             </p>
             <div className="place-filters">
               <label className="form-field">
@@ -509,36 +508,31 @@ export default function PlacesPage({
                 </select>
               </label>
             </div>
-            <p className="page-footnote">
-              {spots
-                ? deferredQuery.trim()
-                  ? `${count(filtered.length)} matching spots across the full catalogue.`
-                  : `${count(filtered.length)} ${
-                      scope === "top"
-                        ? "top-level areas"
-                        : "records"
-                    } shown.`
-                : "Loading the spot index…"}{" "}
-              {location
-                ? `Distances are straight-line from your current location${accuracy ? ` (${accuracy})` : ""}.`
-                : null}{" "}
-              {!location ? (
-                <>
-                  <button
-                    type="button"
-                    className="text-link"
-                    onClick={locate}
-                    disabled={status === "locating"}
-                  >
-                    {status === "locating" ? "Locating…" : "Use my location"}
-                  </button>{" "}
-                  to show how far each spot is.{" "}
-                </>
-              ) : null}
-              {locationError ? `${locationError} ` : ""}
-              Locations only: no routes, grades or descriptions are imported;
-              style labels are OpenBeta&apos;s aggregate counts.
-            </p>
+            {showSpotNote ? (
+              <p className="page-footnote">
+                {deferredQuery.trim() || country !== "all"
+                  ? `${count(filtered.length)} matching spots.`
+                  : !spots
+                    ? "Loading the spot index…"
+                    : null}{" "}
+                {location
+                  ? `Distances are straight-line from your current location${accuracy ? ` (${accuracy})` : ""}.`
+                  : null}{" "}
+                {!location ? (
+                  <>
+                    <button
+                      type="button"
+                      className="text-link"
+                      onClick={locate}
+                      disabled={status === "locating"}
+                    >
+                      {status === "locating" ? "Locating…" : "Use my location"}
+                    </button>{" "}
+                  </>
+                ) : null}
+                {locationError ? `${locationError} ` : ""}
+              </p>
+            ) : null}
           </section>
 
           {error ? (
@@ -585,12 +579,8 @@ export default function PlacesPage({
                       <h2>{spot.name}</h2>
                       <p>
                         {parent ? `Part of ${parent.name} · ` : ""}
-                        {spot.region ||
-                          (spot.lat !== null && spot.lon !== null
-                            ? `${spot.lat.toFixed(3)}, ${spot.lon.toFixed(3)}`
-                            : "Location recorded without a region.")}
+                        {spot.region || "Region not recorded"}
                       </p>
-                      <span className="list-index__meta">{spot.country}</span>
                     </div>
                     <div className="list-index__progress">
                       <span className="list-index__meta">
@@ -641,10 +631,6 @@ export default function PlacesPage({
 
           <ContributionForm mode="place" />
 
-          <p className="page-footnote">
-            Every spot links to its source.{" "}
-            <Link to="/about/data">Data and sources</Link>.
-          </p>
         </>
       )}
     </div>

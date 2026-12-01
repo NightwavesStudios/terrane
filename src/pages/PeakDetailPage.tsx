@@ -133,10 +133,6 @@ export default function PeakDetailPage() {
               ) : null}
             </p>
             <h1>{peak.name}</h1>
-            <p className="peak-hero__lede">
-              {formatElevation(peak.elevationM, units, peak.elevationFt)}
-              {peak.range ? ` · ${peak.range}` : null}
-            </p>
           </div>
 
           <div className="peak-hero__aside">
@@ -160,11 +156,6 @@ export default function PeakDetailPage() {
                 </Link>
               ) : null}
             </div>
-            {!profile ? (
-              <p className="peak-hero__note">
-                Sign in to save this climb to your private record.
-              </p>
-            ) : null}
           </div>
         </header>
 
@@ -196,11 +187,9 @@ export default function PeakDetailPage() {
             <section className="peak-section">
               <div className="peak-section__head">
                 <h2>Your record</h2>
-                <span>
-                  {peakTrips.length
-                    ? `${peakTrips.length} recorded`
-                    : "No climbs yet"}
-                </span>
+                {peakTrips.length ? (
+                  <span>{peakTrips.length} recorded</span>
+                ) : null}
               </div>
               {peakTrips.length ? (
                 <div className="trip-list">
@@ -230,8 +219,7 @@ export default function PeakDetailPage() {
                 </div>
               ) : (
                 <p className="detail-copy">
-                  No climb recorded yet. Your ascents, attempts and notes will
-                  appear here.
+                  Ascents, attempts and notes will appear here.
                 </p>
               )}
             </section>
@@ -310,11 +298,6 @@ export default function PeakDetailPage() {
                 </p>
               ) : null}
               <div className="peak-sources__links">
-                {sourceHref ? (
-                  <a href={sourceHref} target="_blank" rel="noreferrer">
-                    Peak record <span aria-hidden="true">↗</span>
-                  </a>
-                ) : null}
                 {peak.elevationSourceUrl ? (
                   <a
                     href={peak.elevationSourceUrl}
@@ -322,11 +305,6 @@ export default function PeakDetailPage() {
                     rel="noreferrer"
                   >
                     Elevation source <span aria-hidden="true">↗</span>
-                  </a>
-                ) : null}
-                {peak.osmUrl ? (
-                  <a href={peak.osmUrl} target="_blank" rel="noreferrer">
-                    OpenStreetMap <span aria-hidden="true">↗</span>
                   </a>
                 ) : null}
                 {primaryList ? (

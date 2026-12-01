@@ -407,7 +407,7 @@ function LogForm({
               </select>
             </label>
             <label className="form-field">
-              <span>When</span>
+              <span>Date</span>
               {precision === "day" ? (
                 <input
                   type="date"

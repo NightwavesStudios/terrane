@@ -118,7 +118,7 @@ export const VOLCANIC_SEVEN_LIST = {
   description:
     "The highest volcano on each of the seven continents, from Ojos del Salado to Mount Sidley. The Volcanic Seven is a recognised challenge; Terrane uses the published table and reuses Kilimanjaro, Mount Elbrus and Ojos del Salado where they already exist.",
   rules:
-    "Climb the highest volcano on each of the seven continents. The roster follows the Volcanic Seven Summits table: Ojos del Salado, Kilimanjaro, Mount Elbrus, Pico de Orizaba, Damavand, Mount Giluwe and Mount Sidley. Terrane is not the official record.",
+    "Climb the highest volcano on each of the seven continents. The roster follows the Volcanic Seven Summits table: Ojos del Salado, Kilimanjaro, Mount Elbrus, Pico de Orizaba, Damavand, Mount Giluwe and Mount Sidley.",
   shortName: "Volcanic Seven",
   region: "Seven continents",
   searchTerms: [

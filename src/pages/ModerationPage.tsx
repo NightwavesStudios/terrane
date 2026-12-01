@@ -411,9 +411,7 @@ export default function ModerationPage() {
           </div>
         ) : (
           <p className="detail-copy">
-            No candidates are staged. Discovery scripts write candidates here
-            first; nothing enters a public catalogue from this queue without
-            approval and a separate publish step.
+            No candidates are staged. Discovery scripts write them here first.
           </p>
         )}
       </section>

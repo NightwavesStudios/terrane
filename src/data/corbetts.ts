@@ -2907,7 +2907,7 @@ export const CORBETTS_LIST = {
   elevationSourceUrl: "https://www.hill-bagging.co.uk/dobih/downloads",
   license: "DoBIH data CC BY 4.0",
   description: "The 222 Scottish Corbetts: hills between 2,500 ft and 3,000 ft with at least 500 ft of drop. Membership follows the Scottish Mountaineering Club; heights, drops, coordinates and regions come from DoBIH v18.5.",
-  rules: "222 Corbetts. The Scottish Mountaineering Club maintains the list; DoBIH v18.5 supplies heights, drops, coordinates and regions. Terrane is not the official record.",
+  rules: "222 Corbetts. The Scottish Mountaineering Club maintains the list; DoBIH v18.5 supplies heights, drops, coordinates and regions.",
   shortName: "Corbetts",
   region: "Scotland, United Kingdom",
   searchTerms: [

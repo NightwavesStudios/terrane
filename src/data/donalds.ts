@@ -1179,7 +1179,7 @@ export const DONALDS_LIST = {
   elevationSourceUrl: "https://www.hill-bagging.co.uk/dobih/downloads",
   license: "DoBIH data CC BY 4.0",
   description: "The 89 Donalds: hills in the Scottish Lowlands at or above 2,000 ft. Membership follows the Scottish Mountaineering Club; heights, drops, coordinates and regions come from DoBIH v18.5.",
-  rules: "89 Donalds. The Scottish Mountaineering Club maintains the list; DoBIH v18.5 supplies heights, drops, coordinates and regions. Donald Tops are not included. Terrane is not the official record.",
+  rules: "89 Donalds. The Scottish Mountaineering Club maintains the list; DoBIH v18.5 supplies heights, drops, coordinates and regions. Donald Tops are not included.",
   shortName: "Donalds",
   region: "Scottish Lowlands, United Kingdom",
   searchTerms: [

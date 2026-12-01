@@ -108,10 +108,6 @@ export default function SummitCatalogue() {
         </EmptyState>
       )}
 
-      <p className="page-footnote">
-        {PEAKS.length} unique peaks across {peakLists.length} complete peak
-        lists. Search by name, range or list.
-      </p>
     </>
   );
 }

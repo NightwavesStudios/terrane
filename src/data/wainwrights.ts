@@ -2804,7 +2804,7 @@ export const WAINWRIGHTS_LIST = {
   elevationSourceUrl: "https://www.hill-bagging.co.uk/dobih/downloads",
   license: "DoBIH data CC BY 4.0",
   description: "The 214 fells in Alfred Wainwright's seven-volume Pictorial Guide to the Lakeland Fells. Membership follows Wainwright's guide; heights, drops, coordinates and areas come from DoBIH v18.5.",
-  rules: "214 Wainwrights, the fells described across the seven volumes of Wainwright's Pictorial Guide to the Lakeland Fells. Wainwright's guide supplies membership; DoBIH v18.5 supplies heights, drops, coordinates and regions. Terrane is not the official record.",
+  rules: "214 Wainwrights, the fells described across the seven volumes of Wainwright's Pictorial Guide to the Lakeland Fells. Wainwright's guide supplies membership; DoBIH v18.5 supplies heights, drops, coordinates and regions.",
   shortName: "Wainwrights",
   region: "Lake District, England",
   searchTerms: [

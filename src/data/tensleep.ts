@@ -65,7 +65,7 @@ export const TENSLEEP_PLACE: Place = {
   disciplines: ["sport", "trad"],
   coverage: "verified",
   summary:
-    "A canyon climbing area in the Bighorn National Forest, Wyoming. The USFS climbing inventory records routes and user-created trails here; this catalogue publishes a sourced editorial selection, not a complete route inventory.",
+    "A canyon climbing area with routes and user-created trails recorded in the USFS climbing inventory.",
   facts: { "USFS project acres": 26394 },
   sources: [
     {

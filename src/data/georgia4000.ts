@@ -477,7 +477,7 @@ export const GEORGIA_4000_LIST = {
   description:
     "The 32 Georgia summits at or above 4,000 feet with at least 120 feet of clean prominence, published by the Georgia Appalachian Trail Club.",
   rules:
-    "Summit all 32 Georgia 4,000 Challenge peaks. Membership and elevations belong to GATC; Terrane is not the official finisher record.",
+    "Summit all 32 Georgia 4,000 Challenge peaks. Membership and elevations belong to GATC.",
   shortName: "GA 4000",
   region: "Georgia, United States",
   searchTerms: ["georgia", "north georgia", "appalachian trail", "blue ridge"],
