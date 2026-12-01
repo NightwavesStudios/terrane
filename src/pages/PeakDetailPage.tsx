@@ -2,6 +2,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
+import PlanBlock from "../components/PlanBlock";
 import SaveButton from "../components/SaveButton";
 import { climbStyleLabel, tripStyle } from "../data/climbStyles";
 import {
@@ -12,6 +13,7 @@ import {
 } from "../data/catalogue";
 import type { CatalogueList } from "../types/catalogue";
 import { formatElevation } from "../lib/format";
+import { areaForPeak } from "../lib/peakAreas";
 import { formatTripDate, getPeakTrips } from "../lib/progress";
 import { PEAK_NAMES, useRecord } from "../state/RecordContext";
 
@@ -87,6 +89,7 @@ export default function PeakDetailPage() {
   }
 
   const lists = getListForPeak(peak);
+  const area = areaForPeak(peak);
   const primaryList = lists[0];
   const primaryRank = peakRankInList(peak, primaryList?.id);
   const climbed = completedSlugs.has(peak.slug);
@@ -98,6 +101,7 @@ export default function PeakDetailPage() {
     : `/signin?returnTo=${encodeURIComponent(logTarget)}`;
   const status = climbed ? "Climbed" : attempted ? "Attempted" : "Not climbed";
   const sourceHref = peak.sourceUrl ?? primaryList?.sourceUrl;
+  const mountainProjectHref = `https://www.mountainproject.com/search?q=${encodeURIComponent(peak.name)}`;
   const coordinates =
     typeof peak.lat === "number" && typeof peak.lon === "number"
       ? `${peak.lat.toFixed(4)}, ${peak.lon.toFixed(4)}`
@@ -174,7 +178,17 @@ export default function PeakDetailPage() {
           </div>
           <div>
             <dt>Range</dt>
-            <dd>{peak.range ?? "Unknown"}</dd>
+            <dd>
+              {peak.range ? (
+                area ? (
+                  <Link to={`/areas/${area.slug}`}>{peak.range}</Link>
+                ) : (
+                  peak.range
+                )
+              ) : (
+                "Unknown"
+              )}
+            </dd>
           </div>
           <div>
             <dt>Coordinates</dt>
@@ -266,6 +280,26 @@ export default function PeakDetailPage() {
           </div>
 
           <aside className="peak-body__aside">
+            <PlanBlock
+              title="Plan the climb."
+              links={[
+                {
+                  label: "Search Mountain Project",
+                  href: mountainProjectHref,
+                  note: "Route and approach detail, held off-site",
+                },
+                ...(peak.osmUrl
+                  ? [
+                      {
+                        label: "Open on OpenStreetMap",
+                        href: peak.osmUrl,
+                        note: "The mapped summit location",
+                      },
+                    ]
+                  : []),
+              ]}
+              note="Terrane records the summit, its facts, its lists and your own ascents. Route grades, beta, access and conditions stay with the source."
+            />
             <section
               className="peak-sources"
               aria-labelledby="peak-sources-title"

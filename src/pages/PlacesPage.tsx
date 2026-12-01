@@ -291,11 +291,16 @@ export default function PlacesPage({
           </button>
         </div>
         <p className="catalogue-kinds__note">
-          {tab === "summits"
-            ? "One summit is one record, shared across lists with separate ranks."
-            : isCaves
-              ? "Entrances are grouped by a shared Wikipedia/Wikidata item or a name within 2 km."
-              : "Mountain Project links are direct where OpenBeta carries an area id; no route, grade or description is imported."}{" "}
+          {tab === "summits" ? (
+            <>
+              One summit is one record, shared across lists with separate ranks.{" "}
+              <Link to="/areas">Browse by area</Link>.
+            </>
+          ) : isCaves ? (
+            "Entrances are grouped by a shared Wikipedia/Wikidata item or a name within 2 km."
+          ) : (
+            "Mountain Project links are direct where OpenBeta carries an area id; no route, grade or description is imported."
+          )}{" "}
           <Link to="/about/data">Data and sources</Link>.
         </p>
       </section>

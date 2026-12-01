@@ -3,6 +3,7 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
+import PlanBlock from "../components/PlanBlock";
 import SaveButton from "../components/SaveButton";
 import { CAVES_META } from "../data/cavesMeta";
 import {
@@ -137,23 +138,26 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
             </div>
           ) : null}
         </dl>
-        <div className="form-actions">
-          <a
-            href={osmHref}
-            target="_blank"
-            rel="noreferrer"
-            className="button button--bright"
-          >
-            {primary.osmUrl ? "Open on OpenStreetMap" : "Search OpenStreetMap"}{" "}
-            <span aria-hidden="true">↗</span>
-          </a>
-          <a href={mapHref} target="_blank" rel="noreferrer" className="button">
-            Open the map
-          </a>
-          <Link to="/caves" className="button">
-            All caves
-          </Link>
-        </div>
+        <PlanBlock
+          title="Check the entrance."
+          links={[
+            {
+              label: primary.osmUrl
+                ? "Open on OpenStreetMap"
+                : "Search OpenStreetMap",
+              href: osmHref,
+              note: primary.osmUrl
+                ? "The exact source element"
+                : "Name search; the snapshot published no element id",
+            },
+            {
+              label: "Open the area on OpenStreetMap",
+              href: mapHref,
+              note: "The mapped entrance location",
+            },
+          ]}
+          note="An entrance on the map is not permission to enter. Terrane publishes no access status; check the land manager and go with trained cavers."
+        />
         {!primary.osmUrl ? (
           <p className="page-footnote">
             This entrance comes from the same OpenStreetMap-derived extract, but

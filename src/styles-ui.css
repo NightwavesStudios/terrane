@@ -4381,3 +4381,238 @@ body {
     max-width: 230px;
   }
 }
+
+/* ── catalogue areas ──────────────────────────────────────── */
+
+.area-index {
+  margin-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.area-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 110px 18px;
+  gap: 18px;
+  align-items: center;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--paper-dim);
+  text-decoration: none;
+}
+
+.area-row:hover strong,
+.area-row:focus-visible strong {
+  color: var(--mint);
+}
+
+.area-row strong {
+  display: block;
+  color: var(--paper);
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.area-row small {
+  display: block;
+  margin-top: 3px;
+  color: var(--faint);
+  font: 8.5px var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.area-row__count {
+  color: var(--muted);
+  font: 10px var(--mono);
+  text-align: right;
+}
+
+.area-row > svg {
+  color: var(--mint);
+  opacity: 0.72;
+}
+
+.area-peaks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 32px;
+  margin-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.area-peak {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--paper);
+  text-decoration: none;
+}
+
+.area-peak strong {
+  display: block;
+  overflow: hidden;
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.area-peak small {
+  display: block;
+  margin-top: 3px;
+  overflow: hidden;
+  color: var(--muted);
+  font: 9px var(--mono);
+  letter-spacing: 0.02em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.area-peak > svg {
+  flex: none;
+  color: var(--mint);
+  opacity: 0.72;
+}
+
+.area-peak:hover strong,
+.area-peak:focus-visible strong {
+  color: var(--mint);
+}
+
+.peak-facts dd a {
+  color: var(--mint);
+}
+
+/* ── plan block ───────────────────────────────────────────── */
+
+.plan-block {
+  margin-bottom: 26px;
+}
+
+.plan-block__note {
+  max-width: 640px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.65;
+}
+
+.plan-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.plan-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--paper);
+  text-decoration: none;
+  transition: border-color 0.16s ease, background 0.16s ease;
+}
+
+.plan-link:hover,
+.plan-link:focus-visible {
+  border-color: var(--line-strong);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.plan-link strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+.plan-link small {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font: 9px/1.5 var(--mono);
+  letter-spacing: 0.02em;
+}
+
+.plan-link > svg {
+  flex: none;
+  color: var(--mint);
+  opacity: 0.75;
+}
+
+/* ── discover area rows ───────────────────────────────────── */
+
+.discover-result--area {
+  padding: 0;
+  gap: 0;
+}
+
+.discover-result__main {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  min-height: 56px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 9px 10px;
+  color: var(--paper);
+  text-decoration: none;
+}
+
+.discover-result__main > span {
+  min-width: 0;
+}
+
+.discover-result__main svg {
+  flex: none;
+  color: var(--mint);
+  opacity: 0.78;
+}
+
+.discover-result__globe {
+  display: flex;
+  width: 38px;
+  height: 38px;
+  margin-right: 4px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--mint);
+  cursor: pointer;
+}
+
+.discover-result__globe:hover,
+.discover-result__globe:focus-visible {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.045);
+}
+
+@media (max-width: 760px) {
+  .area-peaks {
+    grid-template-columns: 1fr;
+  }
+
+  .area-row {
+    grid-template-columns: minmax(0, 1fr) 80px 16px;
+  }
+
+  .plan-links {
+    grid-template-columns: 1fr;
+  }
+}

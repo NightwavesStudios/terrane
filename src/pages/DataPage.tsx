@@ -1,11 +1,12 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
-import { LISTS, PLACES } from "../data/catalogue";
+import { LISTS, PEAKS, PLACES } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
+import { PEAK_AREAS } from "../lib/peakAreas";
 
 export default function DataPage() {
   const mountainProjectCoverage = Math.round(
@@ -20,6 +21,29 @@ export default function DataPage() {
     },
     { current: 0, aging: 0, stale: 0, unknown: 0 },
   );
+  const coverage = PEAKS.reduce(
+    (tally, peak) => {
+      if (typeof peak.lat === "number" && typeof peak.lon === "number") {
+        tally.coordinates += 1;
+      }
+      if (peak.prominenceM !== undefined) tally.prominence += 1;
+      if (peak.range?.trim()) tally.range += 1;
+      if (peak.sourceUrl) tally.source += 1;
+      if (peak.osmUrl) tally.osm += 1;
+      return tally;
+    },
+    { coordinates: 0, prominence: 0, range: 0, source: 0, osm: 0 },
+  );
+  const areaPeaks = PEAK_AREAS.reduce((total, area) => total + area.count, 0);
+  const peakShare = (count: number) =>
+    `${Math.round((count / PEAKS.length) * 100)}%`;
+  const coverageRows: [string, number][] = [
+    ["With coordinates", coverage.coordinates],
+    ["With prominence", coverage.prominence],
+    ["With a recorded range", coverage.range],
+    ["With a source link", coverage.source],
+    ["With an OpenStreetMap link", coverage.osm],
+  ];
 
   return (
     <div className="content-page">
@@ -79,6 +103,50 @@ export default function DataPage() {
             Terrane is not the official record for any publisher list;
             membership and rules belong to the publisher.
           </p>
+        </section>
+
+        <section className="data-card">
+          <p className="eyebrow">Summit coverage</p>
+          <h2>
+            {PEAKS.length.toLocaleString("en-US")} summit objectives,{" "}
+            {PEAK_AREAS.length} catalogue areas.
+          </h2>
+          <p>
+            Every summit record is a membership of a publisher list. There is no
+            independent global peak layer: a summit that no published list
+            includes is not in the catalogue.
+          </p>
+          <table className="source-table">
+            <thead>
+              <tr>
+                <th scope="col">Measure</th>
+                <th scope="col">Peaks</th>
+                <th scope="col">Share</th>
+              </tr>
+            </thead>
+            <tbody>
+              {coverageRows.map(([label, count]) => (
+                <tr key={label}>
+                  <th scope="row">{label}</th>
+                  <td data-label="Peaks">
+                    {count.toLocaleString("en-US")}
+                  </td>
+                  <td data-label="Share">{peakShare(count)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p>
+            {areaPeaks.toLocaleString("en-US")} peaks share a range name with at
+            least one other mapped peak, so they have an area page; a
+            single-peak range name has none. Area names are the range values the
+            sources record, not surveyed boundaries.
+          </p>
+          <div className="form-actions">
+            <Link to="/areas" className="button">
+              Browse the areas
+            </Link>
+          </div>
         </section>
 
         <section className="data-card">

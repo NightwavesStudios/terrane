@@ -2,8 +2,9 @@ import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter } from "react-router-dom";
 import { AppRoutes } from "./App";
-import { getObjective, LISTS } from "./data/catalogue";
+import { getObjective, LISTS, PEAKS } from "./data/catalogue";
 import { CLIMBING_SPOTS_META } from "./data/climbingSpotsMeta";
+import { PEAK_AREAS } from "./lib/peakAreas";
 
 function renderAt(path: string) {
   return renderToStaticMarkup(
@@ -78,6 +79,34 @@ describe("App", () => {
     for (const slug of memberships.slice(0, 3)) {
       expect(listHtml).toContain(`/peaks/${slug}`);
     }
+  });
+
+  it("builds area pages from recorded range names", () => {
+    const area = PEAK_AREAS.find((candidate) => candidate.name === "Cairngorms");
+    expect(area).toBeDefined();
+
+    const index = renderAt("/areas");
+    expect(index).toContain("Cairngorms");
+    expect(index).toContain(`href="/areas/${area!.slug}"`);
+
+    const member = PEAKS.find((peak) => peak.range?.trim() === "Cairngorms");
+    expect(member).toBeDefined();
+
+    const page = renderAt(`/areas/${area!.slug}`);
+    expect(page).toContain(member!.name);
+    expect(page).toContain("not a surveyed or administrative boundary");
+    expect(page).toContain("Search Mountain Project");
+
+    const peakPage = renderAt(`/peaks/${member!.slug}`);
+    expect(peakPage).toContain(`href="/areas/${area!.slug}"`);
+    expect(peakPage).toContain("Plan the climb.");
+
+    const data = renderAt("/about/data");
+    expect(data).toContain("catalogue areas");
+    expect(data).toContain("no independent global peak layer");
+
+    const missing = renderAt("/areas/not-an-area");
+    expect(missing).toContain("No area");
   });
 
   it("publishes the combined climbing catalogue", () => {

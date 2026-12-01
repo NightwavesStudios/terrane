@@ -95,8 +95,10 @@ catalogue. Publish in small reviewed batches, not one import.
 3. Prioritise countries with no published summit and gaps that a complete
    publisher list would fill, rather than prominence alone.
 4. Do not auto-publish remainder rows. A rejected candidate keeps its evidence.
-5. Add range/area pages only where a source defines a real boundary; a range that
-   only exists as a label stays a map focus, not a page.
+5. Keep range/area pages derived from recorded range names. A page groups the
+   peaks whose source records the same name; its extent is member coordinates,
+   never a surveyed boundary, and a name with fewer than two mapped peaks has no
+   page.
 
 Exit: every published summit has a page and current source; the queue count and
 rejection reasons are visible in the ledger; no candidate is public before

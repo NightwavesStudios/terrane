@@ -4,6 +4,7 @@ import ContributionForm from "../components/ContributionForm";
 import Icon from "../components/Icon";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
+import PlanBlock from "../components/PlanBlock";
 import SaveButton from "../components/SaveButton";
 import SpotBreadcrumbs from "../components/SpotBreadcrumbs";
 import { getListsForPlace, getPlace, listShortName } from "../data/catalogue";
@@ -318,20 +319,30 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
             <dd>{coordinates}</dd>
           </div>
         </dl>
-        <div className="form-actions">
-          <a
-            href={spot.mountainProjectUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="button button--bright"
-          >
-            {direct ? "Open on Mountain Project" : "Search Mountain Project"}{" "}
-            <span aria-hidden="true">↗</span>
-          </a>
-          <Link to="/places" className="button">
-            All climbing spots
-          </Link>
-        </div>
+        <PlanBlock
+          title="Plan a session."
+          links={[
+            {
+              label: direct
+                ? "Open on Mountain Project"
+                : "Search Mountain Project",
+              href: spot.mountainProjectUrl,
+              note: direct
+                ? "This area's Mountain Project page"
+                : "Name search; no area id in the open index",
+            },
+            ...(spot.lat !== null && spot.lon !== null
+              ? [
+                  {
+                    label: "Open the area on OpenStreetMap",
+                    href: `https://www.openstreetmap.org/#map=14/${spot.lat}/${spot.lon}`,
+                    note: "Mapped location from OpenBeta",
+                  },
+                ]
+              : []),
+          ]}
+          note="Terrane holds the location and the source's discipline totals. Route detail, grades and access stay off-site."
+        />
         {spot.disciplines.length ? (
           <p className="page-footnote">
             Discipline labels and counts come from OpenBeta&apos;s aggregate for

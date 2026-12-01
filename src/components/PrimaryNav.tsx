@@ -36,6 +36,8 @@ export default function PrimaryNav() {
   const onPlacesSurface =
     onCaves ||
     pathname === "/catalogue" ||
+    pathname === "/areas" ||
+    pathname.startsWith("/areas/") ||
     pathname === "/peaks" ||
     pathname.startsWith("/peaks/");
   const showLogCta = !/^\/(log|signin|lists\/|peaks\/|places\/|caves(?:\/|$))/.test(

@@ -24,15 +24,19 @@ import {
   spotPoint,
   type Nearby,
 } from "../lib/nearby";
-import { matchingPeakAreas, type PeakArea } from "../lib/peakAreas";
+import { PEAK_AREAS, matchingPeakAreas, type PeakArea } from "../lib/peakAreas";
 import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
 import type { Peak } from "../types/geography";
 import Icon from "./Icon";
 
-const listSearchTerms = [
-  ...new Set(LISTS.flatMap((list) => [list.region, ...(list.searchTerms ?? [])]).filter(Boolean)),
-];
+/** Region and search terms per list, so a peak only matches its own lists. */
+const LIST_TERMS = new Map(
+  LISTS.map((list) => [
+    list.id,
+    [list.region, ...(list.searchTerms ?? [])].filter(Boolean),
+  ]),
+);
 
 const SPOT_KIND_LABELS = {
   area: "Area",
@@ -75,11 +79,14 @@ function matchingCaves(
 function matchingPeaks(term: string): Peak[] {
   const query = term.trim().toLowerCase();
   if (!query) return [];
-  return PEAKS.filter((peak) =>
-    [peak.name, peak.range, peakListLabel(peak), ...listSearchTerms]
+  return PEAKS.filter((peak) => {
+    const listTerms = (peak.listIds ?? []).flatMap(
+      (id) => LIST_TERMS.get(id) ?? [],
+    );
+    return [peak.name, peak.range, peakListLabel(peak), ...listTerms]
       .filter(Boolean)
-      .some((value) => value!.toLowerCase().includes(query)),
-  );
+      .some((value) => value!.toLowerCase().includes(query));
+  });
 }
 
 const featured = [
@@ -294,8 +301,9 @@ export default function Discover({
       return;
     }
     const area = matchingPeakAreas(term)[0];
-    if (area && onLocate) {
-      locateArea(area);
+    if (area) {
+      setOpen(false);
+      navigate(`/areas/${area.slug}`);
       return;
     }
     setMessage(
@@ -588,20 +596,31 @@ export default function Discover({
                   <p className="discover-kicker">Mountain ranges</p>
                   <div className="discover-results">
                     {areaResults.map((area) => (
-                      <button
-                        type="button"
+                      <div
                         key={area.name}
-                        className="discover-result"
-                        onClick={() => locateArea(area)}
+                        className="discover-result discover-result--area"
                       >
-                        <span>
-                          <strong>{area.name}</strong>
-                          <small>
-                            {area.count} peaks · no page, zoom in
-                          </small>
-                        </span>
-                        <Icon name="compass" size={16} />
-                      </button>
+                        <Link
+                          to={`/areas/${area.slug}`}
+                          className="discover-result__main"
+                          onClick={() => setOpen(false)}
+                        >
+                          <span>
+                            <strong>{area.name}</strong>
+                            <small>{area.count} peaks · catalogue area</small>
+                          </span>
+                          <Icon name="arrow" size={16} />
+                        </Link>
+                        <button
+                          type="button"
+                          className="discover-result__globe"
+                          onClick={() => locateArea(area)}
+                          aria-label={`Show ${area.name} on the globe`}
+                          title="Show on the globe"
+                        >
+                          <Icon name="compass" size={16} />
+                        </button>
+                      </div>
                     ))}
                   </div>
                 </>
@@ -709,7 +728,8 @@ export default function Discover({
                 {caves === null
                   ? "loading caves"
                   : `${caves.length.toLocaleString("en-US")} caves`}{" "}
-                · {LISTS.filter((list) => list.subject === "peak").length} peak
+                · {PEAK_AREAS.length} areas ·{" "}
+                {LISTS.filter((list) => list.subject === "peak").length} peak
                 lists
               </span>
               <span className="discover-keys">
