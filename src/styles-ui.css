@@ -953,34 +953,11 @@ body {
 /* ── discipline discovery collections ─────────────────────── */
 
 .discipline-lists {
-  margin: 2px 0 42px;
+  margin: 26px 0 42px;
 }
 
-.discipline-lists__head {
-  margin-bottom: 16px;
-}
-
-.discipline-lists__head h2 {
-  margin: 4px 0 8px;
-  color: var(--paper);
-  font-family: var(--serif);
-  font-size: 28px;
-  font-weight: 400;
-  letter-spacing: -0.03em;
-}
-
-.discipline-lists__head p:not(.eyebrow) {
-  max-width: 640px;
-  margin: 0;
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.65;
-}
-
-.discipline-lists__head--publisher {
-  margin: 0 0 4px;
-  padding-top: 28px;
-  border-top: 1px solid var(--line);
+.discipline-grid + .lists-panel {
+  margin-top: 30px;
 }
 
 .discipline-grid {
@@ -4158,6 +4135,7 @@ body {
   padding: 6px 12px;
   border: 1px solid var(--line);
   border-radius: 999px;
+  background: transparent;
   color: var(--paper-dim);
   font: 9.5px/1.4 var(--mono);
   letter-spacing: 0.09em;

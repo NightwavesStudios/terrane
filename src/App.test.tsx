@@ -34,14 +34,27 @@ describe("App", () => {
     expect(html).toContain("Mont Blanc");
   });
 
-  it("offers cross-discipline collections above the publisher lists", () => {
-    const html = renderAt("/lists");
+  it("groups lists into a tab per discipline", () => {
+    const summits = renderAt("/lists");
 
-    expect(html).toContain("More than peak bagging.");
-    expect(html).toContain("Sport crags to start with");
-    expect(html).toContain("Show caves to start with");
-    expect(html).toContain('href="/places/kalymnos-obefcc68afad61"');
-    expect(html).toContain('href="/caves/postojna-cave-n6618776334"');
+    expect(summits).toContain("Alpine &amp; scrambling");
+    expect(summits).toContain(">Bouldering</button>");
+    expect(summits).toContain(">Caving</button>");
+    expect(summits).toContain("Publisher lists");
+    expect(summits).toContain('href="/lists/nh48"');
+    expect(summits).not.toContain("More than peak bagging.");
+    expect(summits).not.toContain("Sport crags to start with");
+
+    const rock = renderAt("/lists?tab=rock");
+    expect(rock).toContain("Sport crags to start with");
+    expect(rock).toContain("Trad and big-wall crags");
+    expect(rock).toContain('href="/places/kalymnos-obefcc68afad61"');
+    expect(rock).toContain('href="/lists/tensleep-editorial"');
+    expect(rock).not.toContain('href="/lists/nh48"');
+
+    const caving = renderAt("/lists?tab=caving");
+    expect(caving).toContain("Show caves to start with");
+    expect(caving).toContain('href="/caves/postojna-cave-n6618776334"');
   });
 
   it("serves peak pages and list memberships from the generalised catalogue", () => {

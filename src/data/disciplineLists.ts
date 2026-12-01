@@ -7,6 +7,8 @@
  * Every slug is checked against the generated catalogue in
  * `disciplineLists.test.ts`, so a renamed or missing record fails the suite.
  */
+import type { DisciplineFamily } from "../lib/disciplines";
+
 export interface DisciplinePlace {
   kind: "spot" | "cave";
   /** Spot slug (`name-key`) or cave system slug (`system-name-key`). */
@@ -17,6 +19,8 @@ export interface DisciplinePlace {
 
 export interface DisciplineList {
   id: string;
+  /** The discipline family this shortlist is filed under on /lists. */
+  family: DisciplineFamily["id"];
   title: string;
   /** The discipline shown above the title. */
   discipline: string;
@@ -27,6 +31,7 @@ export interface DisciplineList {
 export const DISCIPLINE_LISTS: DisciplineList[] = [
   {
     id: "sport-starters",
+    family: "rock",
     title: "Sport crags to start with",
     discipline: "Sport climbing",
     description:
@@ -72,6 +77,7 @@ export const DISCIPLINE_LISTS: DisciplineList[] = [
   },
   {
     id: "bouldering-destinations",
+    family: "bouldering",
     title: "Bouldering destinations",
     discipline: "Bouldering",
     description:
@@ -117,6 +123,7 @@ export const DISCIPLINE_LISTS: DisciplineList[] = [
   },
   {
     id: "trad-big-wall",
+    family: "rock",
     title: "Trad and big-wall crags",
     discipline: "Trad & big wall",
     description:
@@ -162,6 +169,7 @@ export const DISCIPLINE_LISTS: DisciplineList[] = [
   },
   {
     id: "ice-mixed",
+    family: "ice",
     title: "Ice and mixed venues",
     discipline: "Ice & mixed",
     description:
@@ -207,6 +215,7 @@ export const DISCIPLINE_LISTS: DisciplineList[] = [
   },
   {
     id: "show-caves",
+    family: "caving",
     title: "Show caves to start with",
     discipline: "Caving",
     description:
