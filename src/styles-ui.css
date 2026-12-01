@@ -950,85 +950,6 @@ body {
   margin: 0;
 }
 
-/* ── discipline discovery collections ─────────────────────── */
-
-.discipline-lists {
-  margin: 26px 0 42px;
-}
-
-.discipline-grid + .lists-panel {
-  margin-top: 30px;
-}
-
-.discipline-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-}
-
-.discipline-card {
-  padding: 20px;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: rgba(12, 17, 23, 0.4);
-}
-
-.discipline-card h3 {
-  margin: 6px 0 8px;
-  color: var(--paper);
-  font-family: var(--serif);
-  font-size: 24px;
-  font-weight: 400;
-  letter-spacing: -0.03em;
-}
-
-.discipline-card > p:not(.eyebrow) {
-  margin: 0 0 14px;
-  color: var(--muted);
-  font-size: 12.5px;
-  line-height: 1.65;
-}
-
-.discipline-card__places {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.discipline-place {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 6px;
-  padding: 6px 10px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  color: var(--paper-dim);
-  font-size: 11.5px;
-  transition: border-color 0.16s ease, color 0.16s ease;
-}
-
-.discipline-place:hover {
-  border-color: rgba(124, 224, 192, 0.45);
-  color: var(--paper);
-}
-
-.discipline-place small {
-  color: var(--faint);
-  font: 8px var(--mono);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-
-@media (max-width: 700px) {
-  .discipline-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .discipline-card {
-    padding: 18px;
-  }
-}
-
 .list-index {
   margin-top: 28px;
   border-top: 1px solid var(--line);
@@ -1047,6 +968,10 @@ body {
 
 .list-index__row:hover {
   background: rgba(124, 224, 192, 0.025);
+}
+
+.list-index__row--browse {
+  grid-template-columns: minmax(0, 1fr) 22px;
 }
 
 .list-index__main h2 {

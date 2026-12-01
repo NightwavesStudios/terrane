@@ -308,7 +308,7 @@ export default function CollectionsPage() {
 
       <p className="page-footnote">
         These lists are part of your exported record.{" "}
-        <Link to="/lists">Browse discovery collections and publisher lists</Link>{" "}
+        <Link to="/lists">Browse publisher lists</Link>{" "}
         · <Link to="/progress">Peak-bagging progress</Link>.
       </p>
     </div>

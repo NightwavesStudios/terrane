@@ -36,19 +36,17 @@ list. An experience is a starting point, not a guidebook.
 | Surface | What it is | Progress | Generated? |
 |---|---|---|---|
 | Publisher lists | Complete, versioned publisher lists (23 peak, 1 route) | Yes, per list | No; sourced membership |
-| Terrane discovery collections | Five shortlists for browsing climbing spots and caves | No | No; hand-selected entries |
 | Saved lists | Private user wishlists | Personal only | No |
 | **Experiences** | **Signed editorial itineraries through existing records** | **No** | **No** |
 
-Experiences sit beside the discovery collections, not above them. A publisher
-list answers "how much of this list have I done"; a discovery collection answers
-"what is in this discipline"; an experience answers "where could I start, and
-why these places together".
+An experience sits beside the publisher lists, not above them. A publisher list
+answers "how much of this list have I done"; an experience answers "where could
+I start, and why these places together".
 
 ## Data model
 
-The first version is a typed seed module, in the same spirit as
-`src/data/disciplineLists.ts`. There is no database table, admin UI or API.
+The first version is a typed seed module, like the catalogue seeds. There is no
+database table, admin UI or API.
 
 ```ts
 interface ExperienceEntry {
@@ -132,7 +130,7 @@ their note and a link to the peak, place, cave or route list. The page carries:
 
 - the standfirst and editor/reviewed date;
 - the entries, with source-backed facts only;
-- related publisher lists or discovery collections, where one exists;
+- related publisher lists, where one exists;
 - a single caveat line linking to the record's access and source information.
 
 The main navigation stays at five destinations. The first links come from the
@@ -144,10 +142,10 @@ must not turn into a generated feed.
 Three experiences, each with three to five entries drawn from records that are
 already published:
 
-1. **Sport climbing:** Kalymnos and nearby OpenBeta areas, using the existing
-   `sport-starters` shortlist as the entry pool.
-2. **Caving:** three show caves from the existing `show-caves` collection, with
-   the access caveat kept at the record level.
+1. **Sport climbing:** Kalymnos and nearby OpenBeta areas, drawn from the
+   published spot records.
+2. **Caving:** three show caves drawn from the published cave records, with the
+   access caveat kept at the record level.
 3. **Sourced routes:** Tensleep Canyon, using the existing verified place and
    selected routes from the twelve-route editorial list.
 
@@ -161,7 +159,8 @@ published. The pilot is deliberately three pages, not thirty.
    editor and reviewed date.
 2. **Index and detail pages.** Add the two routes and components, reusing the
    existing row, header and footnote patterns. No new map, feed or API.
-3. **Cross-links.** Link from Lists and from the parent place pages of entries.
+3. **Cross-links.** Link from the place pages of entries and from any related
+   publisher list.
 4. **Search.** Add experiences to Discover only after the pages exist; results
    are authored matches, not a recommendation engine.
 5. **Review tooling.** Only if the set grows beyond what a seed file and a code

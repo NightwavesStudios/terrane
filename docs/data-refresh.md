@@ -42,10 +42,6 @@ relying on CI to run afterwards.
 
 - Every added or removed record appears in the sync commit diff.
 - The run summary reports the new and removed counts plus the new total.
-- The curated discovery collections are tested against the generated
-  catalogues. If OpenBeta or OSM removes one of those places, the validation
-  step fails and the catalogue is not committed until the collection is
-  corrected.
 - If a source keeps working but the sync cannot commit, the failure issue stays
   open with the failed run link.
 

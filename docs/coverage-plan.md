@@ -194,16 +194,17 @@ be sourceable.
 Exit per list: source review, membership import, version snapshot, tests, Data
 page entry and a progress definition.
 
-### C2. Discipline and editorial collections
+### C2. Discipline browsing
 
-The five discovery collections are the model for browse-only lists. Expand them
-by coverage, not by count:
+The five hand-picked discovery collections were removed on 1 December 2026.
+They duplicated Discover's job and were the only reason `/lists` needed
+discipline tabs. Discipline browsing belongs on Places, where every climbing
+spot already carries its OpenBeta discipline totals; the next step there is a
+discipline filter, not a second collection surface.
 
-- at least one collection per published discipline;
-- each collection spans more than one country and more than one source area;
-- every entry resolves to a published spot, cave or peak;
-- each has a stated selection rule and a reviewed date;
-- no ranking, no "best of" claim and no auto-generated ordering.
+If editorial collections return, they need a surface of their own, a stated
+selection rule and a reviewed date, with every entry resolving to a published
+record. No ranking and no "best of" claim.
 
 ### C3. Personal lists and goals
 
@@ -243,7 +244,7 @@ is worth more than 20,000 unreviewed points.
 | 2. Summit review | Publish reviewed batches from the 350-candidate queue | Each batch has named reviewers and independent sources; queue counts update |
 | 3. First new kind | Scrambling or alpine route pilot, 25–50 records | Published subset or a recorded rejection; no direct-to-published shortcut |
 | 4. Route list | One licensed route inventory beyond Tensleep | 10–20 routes with grades and a list definition |
-| 5. List expansion | One or two publisher lists and broader discovery collections | Complete membership, version snapshot, progress |
+| 5. List expansion | One or two publisher lists | Complete membership, version snapshot, progress |
 | 6. Personal lists | Goals, custom objectives, private-only behaviour | Export/import preserved; no public leakage |
 | 7. Experiences | Three editorial pages from existing records | Admission tests and manual review pass |
 
