@@ -90,10 +90,15 @@ export default function ExplorePage() {
     });
   }
 
-  const rootSpotCount =
+  /* Whole-degree source points and 0,0 are not placed on the globe, so the
+     layer count shows what is actually mapped rather than every record. */
+  const mappedRootCount =
     spots === null
       ? null
-      : spots.filter((spot) => spot.parentKey === null).length;
+      : spots.filter(
+          (spot) =>
+            spot.parentKey === null && spot.coordinateQuality === "mapped",
+        ).length;
   const spotsBySlug = useMemo(
     () => new Map((spots ?? []).map((spot) => [spot.slug, spot])),
     [spots],
@@ -124,7 +129,7 @@ export default function ExplorePage() {
   return (
     <section
       className="home"
-      aria-label="Terrane globe, mountains, crags and caves"
+      aria-label="Terrane globe, summits, climbing areas and caves"
     >
       <Suspense fallback={<div className="globe" aria-hidden="true" />}>
         <Globe
@@ -197,7 +202,7 @@ export default function ExplorePage() {
         >
           <Icon name="peak" size={15} />
           <span className="search-open-label">
-            {showPeaks ? "Mountains on" : "Mountains off"}
+            {showPeaks ? "Summits on" : "Summits off"}
           </span>
           <span className="spot-toggle__count">
             {PEAKS.length.toLocaleString("en-US")}
@@ -208,15 +213,16 @@ export default function ExplorePage() {
           className="search-open spot-toggle"
           aria-pressed={showSpots}
           onClick={() => setShowSpots((current) => !current)}
+          title="Top-level climbing areas with a usable source coordinate"
         >
           <Icon name="crag" size={15} />
           <span className="search-open-label">
-            {showSpots ? "Crags on" : "Crags off"}
+            {showSpots ? "Climbing areas on" : "Climbing areas off"}
           </span>
           <span className="spot-toggle__count">
-            {rootSpotCount === null
+            {mappedRootCount === null
               ? "…"
-              : rootSpotCount.toLocaleString("en-US")}
+              : mappedRootCount.toLocaleString("en-US")}
           </span>
         </button>
         <button
@@ -239,7 +245,7 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${PEAKS.length.toLocaleString("en-US")} summits, ${CLIMBING_SPOTS_META.count} climbing spots and ${CAVES_META.publishedSystems} caves`}
+        aria-label={`${PEAKS.length.toLocaleString("en-US")} summits, ${CLIMBING_SPOTS_META.count} climbing areas and ${CAVES_META.publishedSystems} caves`}
       >
         <Link to="/peaks">
           <strong>{PEAKS.length.toLocaleString("en-US")}</strong> summits
@@ -247,7 +253,7 @@ export default function ExplorePage() {
         <span aria-hidden="true">/</span>
         <Link to="/places">
           <strong>{CLIMBING_SPOTS_META.count.toLocaleString("en-US")}</strong>{" "}
-          climbing spots
+          climbing areas
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/caves">
@@ -304,7 +310,9 @@ export default function ExplorePage() {
             {[
               spotDisciplineSummary(selectedSpot, 2) || "Style not recorded",
               selectedSpot.region,
-              awayFrom(selectedSpot.lat, selectedSpot.lon),
+              selectedSpot.coordinateQuality === "mapped"
+                ? awayFrom(selectedSpot.lat, selectedSpot.lon)
+                : "",
             ]
               .filter(Boolean)
               .join(" · ")}

@@ -1,6 +1,6 @@
 # Terrane data sources
 
-The publisher catalogue is deliberately complete per list. A list publishes only when every member peak has an identity, a point and a visible source. The climbing spot and cave layers are explicitly not complete: they are open indexes, coverage varies by country, and absence is not evidence that no climbing or cave exists. Fields not supported by a source remain unknown.
+The publisher catalogue is deliberately complete per list. A list publishes only when every member peak has an identity, a point and a visible source. The climbing area and cave layers are explicitly not complete: they are open indexes, coverage varies by country, and absence is not evidence that no climbing or cave exists. Fields not supported by a source remain unknown.
 
 ## New Hampshire 48
 
@@ -232,8 +232,8 @@ admission contracts that apply before any further climbing catalogue is added.
 ## Non-peak disciplines
 
 The 46-record OpenBeta crag pilot shipped on 29 November 2026 was replaced on
-30 November 2026 by the full OpenBeta-derived climbing spot catalogue. The
-`/crags` index remains retired; spots live under `/places`.
+30 November 2026 by the full OpenBeta-derived climbing area catalogue. The
+`/crags` index remains retired; climbing areas live under `/places`.
 
 A climbing discipline is a property of a sourced objective, not a catalogue of
 its own. The vocabulary is:
@@ -338,7 +338,7 @@ store MP route names, grades, descriptions or photos. The MP area id is a fact
 obtained from OpenBeta's open dataset; the link is outbound only.
 
 The data is location-only. No route is imported, no grade is published, and a
-spot page never claims that its route list is complete; a discipline total is a
+climbing area page never claims that its route list is complete; a discipline total is a
 count of recorded climbs, not a route inventory. Re-run
 `npm run sync:spots` to refresh the snapshot; the script refuses to overwrite a
 catalogue that has shrunk below 35,000 records.
@@ -439,13 +439,13 @@ promotion never deletes the original submission.
 - Seed retrieval: November 2026.
 - Twenty-three complete peak lists, 1,475 unique peaks, 1,764 peak-list memberships. No global peak inventory is included in this build. A separate 350-record mountain discovery shortlist is a private review queue and publishes no places.
 - One editorial route list: Tensleep Canyon, 12 routes across 12 normalized walls, sourced from the USFS Bighorn climbing inventory and checked 30 November 2026. This is a curated selection, not a complete Tensleep route inventory.
-- 52,627 climbing spots from OpenBeta: 38,701 with a direct Mountain Project area id and 13,926 with a Mountain Project name search. 47,465 carry OpenBeta discipline totals (trad, sport, bouldering, ice, mixed, alpine, aid, top rope, snow or deep-water solo). 38 countries, CC0 1.0, checked 30 November 2026. Location facts only: name, parent/child hierarchy, coordinates, source key and aggregate style counts; no routes, grades, descriptions or photos. Mountain Project's published 83,635 areas mean the direct ids cover 46% of its area count, not all of it.
+- 52,627 climbing area records from OpenBeta (the source calls them areas): 38,701 with a direct Mountain Project area id and 13,926 with a Mountain Project name search. 47,465 carry OpenBeta discipline totals (trad, sport, bouldering, ice, mixed, alpine, aid, top rope, snow or deep-water solo). 38 countries, CC0 1.0, checked 1 December 2026. Location facts only: name, parent/child hierarchy, coordinates, source key and aggregate style counts; no routes, grades, descriptions or photos. Coordinates are classified rather than trusted blindly: 52,226 are usable, 398 are whole-degree source defaults and 3 are 0,0 placeholders. The 401 unusable points stay in the catalogue but are not placed on the globe, used for distance or given an OpenStreetMap link. 141 records carry no region and 5,162 carry no style. Country labels are shown under common English names; the source string stays in the snapshot. Mountain Project's published 83,635 areas mean the direct ids cover 46% of its area count, not all of it.
 - 72,892 cave entrances from OpenStreetMap's natural=cave_entrance records, read from Cave World Map's monthly extract. 214 countries, ODbL 1.0, checked 30 November 2026. 51,974 named, 64,900 with an exact OSM element id; the 7,992 core records without an OSM id are held back as no-stable-identity. Grouped into 71,219 source records; 1,244 have more than one mapped entrance and 2,744 carry a visitor tag. The audit publishes 42,920 entrances in 41,585 records across 176 countries; 29,634 records are retained but suppressed as invalid, generic, no-stable-id, uncertain-grouping, co-located, duplicate or sensitive. Cave facts and outbound links only: no length, depth, difficulty, access status, safety claim, photograph or interior description.
 - Moderated place contributions are CC0 1.0. They are pending until a moderator approves them; approved records keep their public source URL and review date.
 - Mountain discovery candidates are a private Wikidata-derived review queue, not published places. The source is CC0 1.0; no candidate is searchable or public until a human approves and publishes it through the candidate pipeline.
 - Place source freshness is computed from the checked date: current within six months, re-check due at six to twelve months, stale after a year, unchecked when no date exists. Promotion to verified requires a separate official source.
-- The Tensleep place uses the official USFS Tensleep Project Area boundary. No Mountain Project content is used for it. The spot catalogue stores only names, hierarchy, coordinates and MP area ids, and links out to Mountain Project; no MP descriptions, routes or photos are copied.
-- The 46-record OpenBeta crag pilot was replaced by the full climbing spot catalogue on 30 November 2026.
+- The Tensleep place uses the official USFS Tensleep Project Area boundary. No Mountain Project content is used for it. The climbing area catalogue stores only names, hierarchy, coordinates and MP area ids, and links out to Mountain Project; no MP descriptions, routes or photos are copied.
+- The 46-record OpenBeta crag pilot was replaced by the full climbing area catalogue on 30 November 2026.
 - Climb styles and custom climbs are personal record data, not sourced catalogue facts.
 - No elevation is invented for an unknown field. No peak is added to complete a count.
 - Terrane summaries are its own words; publisher names, editions and links are attributed.

@@ -20,23 +20,16 @@ export default function AreasPage() {
   return (
     <div className="content-page">
       <PageHeader
-        eyebrow="Catalogue / Areas"
+        eyebrow="Places / Mountain ranges"
         title={
           <>
-            Every catalogue <span className="display-italic">area.</span>
+            Mountain <span className="display-italic">ranges.</span>
           </>
         }
-        description={`${PEAK_AREAS.length} range names recorded by the summit sources, grouping ${peakCount.toLocaleString("en-US")} peaks. The grouping is derived; no name is a surveyed boundary.`}
-        aside={
-          <div className="status-card">
-            <span className="status-card__label">Grouping</span>
-            <strong>{PEAK_AREAS.length} areas</strong>
-            <span>Source range names only · no invented boundary</span>
-          </div>
-        }
+        description={`${PEAK_AREAS.length} source range names grouping ${peakCount.toLocaleString("en-US")} summits. A label from the sources, not a surveyed boundary.`}
       />
 
-      <section className="data-card" aria-label="Area index">
+      <section className="data-card" aria-label="Range index">
         <label className="form-field">
           <span>Search the range names</span>
           <input
@@ -46,11 +39,6 @@ export default function AreasPage() {
             placeholder="Try Cairngorms, Sawatch or Lake District"
           />
         </label>
-        <p className="page-footnote">
-          Some names are publisher section headings, kept as published. A peak
-          whose source records no range has no area page.
-        </p>
-
         {areas.length ? (
           <div className="area-index">
             {areas.map((area) => (
@@ -76,12 +64,13 @@ export default function AreasPage() {
           </div>
         ) : (
           <p className="detail-copy">
-            No catalogue area matches “{query.trim()}”.
+            No mountain range matches “{query.trim()}”.
           </p>
         )}
       </section>
 
       <p className="page-footnote">
+        Some names are publisher section headings, kept as published.{" "}
         <Link to="/places?tab=summits" className="text-link">
           Browse the summits
         </Link>{" "}

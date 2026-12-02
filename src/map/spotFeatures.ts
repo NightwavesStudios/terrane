@@ -1,5 +1,6 @@
 import {
   buildSpotHierarchyStats,
+  coordinateQualityOf,
   spotRoleLabel,
   type ClimbingSpot,
 } from "../lib/climbingSpots";
@@ -85,20 +86,17 @@ export function buildSpotFeatures(spots: ClimbingSpot[]): SpotFeature[] {
 
   const seenCoordinates = new Set<string>();
   for (const root of roots) {
-    if (root.lat === null || root.lon === null) continue;
+    if (coordinateQualityOf(root.lat, root.lon) !== "mapped") continue;
     const coordinate = `${root.lat},${root.lon}`;
     if (seenCoordinates.has(coordinate)) duplicateRoots.add(root.key);
     else seenCoordinates.add(coordinate);
   }
 
+  /* A whole-degree point is a regional default and 0,0 is a missing value;
+     neither is precise enough to place on the globe. The records stay in the
+     catalogue and in search. */
   return spots
-    .filter(
-      (spot) =>
-        spot.lat !== null &&
-        spot.lon !== null &&
-        Number.isFinite(spot.lat) &&
-        Number.isFinite(spot.lon),
-    )
+    .filter((spot) => coordinateQualityOf(spot.lat, spot.lon) === "mapped")
     .map((spot) => {
       const hierarchy = stats.get(spot.key);
       const descendants = hierarchy?.descendants ?? 0;

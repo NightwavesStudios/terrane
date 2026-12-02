@@ -73,16 +73,16 @@ export default function PeakDetailPage() {
     return (
       <div className="content-page">
         <PageHeader
-          eyebrow="Peaks / Not found"
+          eyebrow="Summits / Not found"
           title={
             <>
-              No peak <span className="display-italic">record.</span>
+              No summit <span className="display-italic">record.</span>
             </>
           }
-          description={`“${slug}” is not one of the ${PEAKS.length} indexed peaks.`}
+          description={`“${slug}” is not one of the ${PEAKS.length} indexed summits.`}
         />
         <Link to="/places?tab=summits" className="text-link">
-          Back to all peaks <span aria-hidden="true">→</span>
+          Back to all summits <span aria-hidden="true">→</span>
         </Link>
       </div>
     );
@@ -121,7 +121,7 @@ export default function PeakDetailPage() {
   return (
     <div className="content-page content-page--detail">
       <Link to="/places?tab=summits" className="back-link">
-        <Icon name="arrow" size={15} /> Back to peaks
+        <Icon name="arrow" size={15} /> Back to summits
       </Link>
 
       <article className="peak-detail">

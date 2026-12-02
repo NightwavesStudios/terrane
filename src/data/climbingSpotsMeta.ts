@@ -8,8 +8,16 @@
 export const CLIMBING_SPOTS_META = {
   generatedAt: "2026-12-01",
   count: 52627,
+  roots: 1044,
   mountainProjectLinked: 38701,
   withDisciplines: 47465,
+  withRegion: 52486,
+  /* A whole-degree source point is a regional default, not a surveyed crag;
+     0,0 is treated as missing. The records stay in the catalogue, but neither
+     class is used for distance or globe placement. */
+  mappedCoordinates: 52226,
+  coarseCoordinates: 398,
+  missingCoordinates: 3,
   countries: 38,
   bucketCount: 32,
   source: "OpenBeta",

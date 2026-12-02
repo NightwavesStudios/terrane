@@ -309,11 +309,11 @@ export default function Discover({
     setMessage(
       term.trim()
         ? spots === null
-          ? "The climbing spot index is still loading. Try again in a moment."
+          ? "The climbing area index is still loading. Try again in a moment."
           : caves === null
             ? "The cave index is still loading. Try again in a moment."
-            : `No peak, crag, cave or range matches “${term.trim()}”. Try a name, range or list.`
-        : "Search by peak, crag, cave, range or list.",
+            : `No summit, climbing area, cave or range matches “${term.trim()}”. Try a name, range or list.`
+        : "Search by summit, climbing area, cave, range or list.",
     );
   }
 
@@ -372,8 +372,8 @@ export default function Discover({
                     setTerm(event.target.value);
                     setMessage("");
                   }}
-                  placeholder="Search a peak, crag, cave, range or list"
-                  aria-label="Search peaks, crags, caves, ranges and lists"
+                  placeholder="Search a summit, area, cave, range or list"
+                  aria-label="Search summits, climbing areas, caves, ranges and lists"
                   spellCheck={false}
                   autoComplete="off"
                 />
@@ -409,7 +409,7 @@ export default function Discover({
                 disabled={status === "locating"}
                 title={
                   location
-                    ? "Sort spots, peaks and caves by distance from you"
+                    ? "Sort climbing areas, summits and caves by distance from you"
                     : "Use this browser's location for this session only"
                 }
               >
@@ -427,7 +427,7 @@ export default function Discover({
                         status === "unavailable" ||
                         status === "error"
                       ? "Location is unavailable"
-                      : "Turn on location for nearby crags"}
+                      : "Turn on location for nearby climbing areas"}
               </span>
             </div>
 
@@ -463,11 +463,11 @@ export default function Discover({
                   ) : (
                     <p className="discover-empty">
                       {spots === null
-                        ? "Loading the crag index…"
-                        : "No mapped climbing spot has coordinates nearby."}
+                        ? "Loading the climbing area index…"
+                        : "No mapped climbing area has usable coordinates nearby."}
                     </p>
                   )}
-                  <p className="discover-kicker">Closest peaks</p>
+                  <p className="discover-kicker">Closest summits</p>
                   <div className="discover-results">
                     {nearbyPeaks.map(({ item: peak, km }) => (
                       <button
@@ -527,7 +527,7 @@ export default function Discover({
               !areaResults.length &&
               !message ? (
                 <p className="discover-empty">
-                  No indexed peak, crag, cave or range matches that search.
+                  No indexed summit, climbing area, cave or range matches that search.
                 </p>
               ) : null}
 
@@ -540,14 +540,14 @@ export default function Discover({
               (spots === null || caves === null) ? (
                 <p className="discover-empty">
                   {spots === null
-                    ? "Loading the climbing spot index…"
+                    ? "Loading the climbing area index…"
                     : "Loading the cave index…"}
                 </p>
               ) : null}
 
               {results.length ? (
                 <>
-                  <p className="discover-kicker">Peaks</p>
+                  <p className="discover-kicker">Summits</p>
                   <div className="discover-results">
                     {results.map((peak) => (
                       <button
@@ -607,7 +607,7 @@ export default function Discover({
                         >
                           <span>
                             <strong>{area.name}</strong>
-                            <small>{area.count} peaks · catalogue area</small>
+                            <small>{area.count} peaks · mountain range</small>
                           </span>
                           <Icon name="arrow" size={16} />
                         </Link>
@@ -628,7 +628,7 @@ export default function Discover({
 
               {spotResults.length ? (
                 <>
-                  <p className="discover-kicker">Climbing spots</p>
+                  <p className="discover-kicker">Climbing areas</p>
                   <div className="discover-results">
                     {spotResults.map((spot) => (
                       <button
@@ -645,7 +645,9 @@ export default function Discover({
                               "Style not recorded"}{" "}
                             · {spot.country}
                             {spot.region ? ` · ${spot.region}` : ""}
-                            {awayLabel(spot.lat, spot.lon)}
+                            {spot.coordinateQuality === "mapped"
+                              ? awayLabel(spot.lat, spot.lon)
+                              : ""}
                           </small>
                         </span>
                         <Icon name="arrow" size={16} />
@@ -693,7 +695,7 @@ export default function Discover({
                     className="discover-list"
                     onClick={() => setOpen(false)}
                   >
-                    <span>All climbing spots</span>
+                    <span>All climbing areas</span>
                     <small>
                       {spots === null
                         ? "Loading the index"

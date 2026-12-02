@@ -1,6 +1,6 @@
 # Terrane
 
-A quiet record of climbing: a blue-hour globe, 52,627 climbing spots linked to
+A quiet record of climbing: a blue-hour globe, 52,627 climbing areas linked to
 Mountain Project where the open index has an id, 42,920 audited cave entrances
 in 41,585 published cave records from a 72,892-entrance source snapshot,
 twenty-three complete peak lists, one sourced editorial route list, a private
@@ -9,9 +9,9 @@ way in; the record is still the through-line.
 
 ## Sections
 
-- **Explore** — the interactive globe, Discover search and the combined catalogue. Mountains, crags and caves each have their own layer toggle, so the globe can be read one subject at a time. Clicking a summit, climbing spot or cave flies the camera to it and opens a preview with a link to its page; the peak label still opens the summit page directly. A browser location control drops a "You" marker with its accuracy circle on the globe and shows straight-line distances on spot, cave and peak pages, catalogue rows, Discover results and summit tables. Once a location fix exists, Discover's Near me toggle lists the closest crags and peaks and sorts search results by distance; it is session-only and never uploaded. A save control on spot, cave, place and peak pages adds the location to a private list, creating "Want to go" on the first save.
-- **Catalogue / Places** — one surface with three tabs. **Climbing spots** holds 52,627 locations from OpenBeta's worldwide index, 38,701 of them directly linked to their Mountain Project area, and 47,465 carry OpenBeta's discipline totals so a row says Trad, Sport, Boulder, Ice, Mixed, Alpine, Aid or Top rope instead of a generic climbing label; the spots are also zoom-tiered clustered layers on the globe and searchable in Discover; browsing starts at the 1,044 published roots, a style filter narrows the current search, country or hierarchy scope using those OpenBeta totals, a spot page has country-to-crag breadcrumbs and its direct sub-areas, and search still checks every leaf record. [Hierarchy notes](docs/climbing-hierarchy.md). **Caves** holds 41,585 audited cave records built from 42,920 published OpenStreetMap entrances across 176 countries; the full source snapshot is 72,892 entrances in 214 countries, and the audit suppresses unnamed, generic, non-cave, no-stable-id, uncertain-grouping, co-located and sensitive records while retaining their evidence. A cave page lists its mapped entrances, its audit label and the website, operator, opening hours, phone, address and wheelchair tags the source publishes; the caves are an optional clustered globe layer searchable in Discover. [Audit notes](docs/cave-audit.md). **Summits** holds 1,475 sourced summit objectives with search, list filters, sorting and detail pages; the range name each source records groups them into 154 area pages at `/areas`, whose extent is the member coordinates and never a surveyed boundary. A spot page is a location, not a route inventory. Signed-in climbers can submit a sourced place under CC0; a moderator reviews it before publication. Source dates are shown and flagged when they age, and a moderator can promote an approved community place only by adding an official source.
-- **Saved** — private lists of catalogue peaks and routes plus saved climbing spots, caves and places, synced with the account; they never change publisher-list progress. A signed-in climber creates and edits them at `/collections`, which is the Saved tab.
+- **Explore** — the interactive globe, Discover search and the combined catalogue. Summits, climbing areas and caves each have their own layer toggle, so the globe can be read one subject at a time. Clicking a summit, climbing area or cave flies the camera to it and opens a preview with a link to its page; the summit label still opens the summit page directly. A browser location control drops a "You" marker with its accuracy circle on the globe and shows straight-line distances on climbing area, cave and summit pages, catalogue rows, Discover results and summit tables. Once a location fix exists, Discover's Near me toggle lists the closest climbing areas and summits and sorts search results by distance; it is session-only and never uploaded. A save control on climbing area, cave, place and summit pages adds the location to a private list, creating "Want to go" on the first save.
+- **Places** — one index with three record kinds. **Climbing areas** holds 52,627 locations from OpenBeta's worldwide index, 38,701 of them directly linked to their Mountain Project area, and 47,465 carry OpenBeta's discipline totals so a row says Trad, Sport, Boulder, Ice, Mixed, Alpine, Aid or Top rope instead of a generic climbing label; the areas are also zoom-tiered clustered layers on the globe and searchable in Discover; browsing starts at the 1,044 published roots, the result line states how many are shown of the filtered set and the tab states the full index count, a style filter narrows the current search, country or hierarchy scope using those OpenBeta totals, a climbing area page has country-to-area breadcrumbs and its direct sub-areas, and search still checks every leaf record. 398 records publish only a whole-degree coordinate and 3 publish 0,0; they keep their pages but are not placed on the globe, used for distance or given an OpenStreetMap link. [Hierarchy notes](docs/climbing-hierarchy.md). **Caves** holds 41,585 audited cave records built from 42,920 published OpenStreetMap entrances across 176 countries; the full source snapshot is 72,892 entrances in 214 countries, and the audit suppresses unnamed, generic, non-cave, no-stable-id, uncertain-grouping, co-located and sensitive records while retaining their evidence. A cave page lists its mapped entrances, its audit label and the website, operator, opening hours, phone, address and wheelchair tags the source publishes; the caves are an optional clustered globe layer searchable in Discover. [Audit notes](docs/cave-audit.md). **Summits** holds 1,475 sourced summit objectives with search, list filters, sorting and detail pages; the range name each source records groups them into 154 mountain-range pages at `/areas`, whose extent is the member coordinates and never a surveyed boundary. A climbing area page is a location, not a route inventory. Signed-in climbers can submit a sourced place under CC0; a moderator reviews it before publication. Source dates are shown and flagged when they age, and a moderator can promote an approved community place only by adding an official source.
+- **Saved** — private lists of catalogue peaks and routes plus saved climbing areas, caves and places, synced with the account; they never change publisher-list progress. A signed-in climber creates and edits them at `/collections`, which is the Saved tab.
 - **Progress** — started-list rings, days out, climbing styles, ten launch marks, annual recaps, list completions and JSON/CSV export. Every publisher list keeps its own record page at `/lists/:slug`; the old `/lists` index redirects to `/progress`, which is the home of peak- and route-list progress.
 - **Log** — quick log, history backfill, edit and delete, with a climbing style, custom non-catalogue climbs and date precision preserved.
 - **Import** — documented CSV import with unmatched-row reporting and duplicate merge/keep/skip review.
@@ -78,20 +78,23 @@ with the Wainwrights; the 231 Grahams share 23 lowland records with the Donalds.
 All five use DoBIH v18.5 facts under CC BY 4.0. The Colorado 58/53/54 prominence
 distinction, the Catskill 2021 revision and each continent variant are stated
 rather than hidden. The catalogue has 1,475 peak objectives, one editorial route
-list, 52,627 climbing spot locations and 42,920 published cave entrances in
+list, 52,627 climbing area locations and 42,920 published cave entrances in
 41,585 audited cave records (from a 72,892-entrance source snapshot).
 Tensleep Canyon adds twelve routes drawn from the USFS
 Bighorn climbing inventory and placed on a verified USFS project-area page. A
 route list is a curated selection, not a claim that every route at the area is
-present. The climbing spot catalogue adds 52,627 locations from OpenBeta's open
-index (CC0 1.0), checked on 30 November 2026: 38,701 carry a Mountain Project
+present. The climbing area catalogue adds 52,627 locations from OpenBeta's open
+index (CC0 1.0), checked 1 December 2026: 38,701 carry a Mountain Project
 area id and link straight to that area, while the rest link to a Mountain
 Project name search. Mountain Project's own about page reports 83,635 areas,
 so those direct ids cover 46% of its area count; the rest is not in OpenBeta's
-open index and is not claimed here. Each spot also carries its parent link, so a
-crag page lists its direct sub-areas. OpenBeta's discipline aggregate is kept
-too: 47,465 spots name at least one of trad, sport, bouldering, ice, mixed,
-alpine, aid or top rope, while the rest say the style is not recorded. The
+open index and is not claimed here. Each climbing area also carries its parent link,
+so an area page lists its direct sub-areas. OpenBeta's discipline aggregate is kept
+too: 47,465 records name at least one of trad, sport, bouldering, ice, mixed,
+alpine, aid or top rope, while the rest say the style is not recorded. 141
+records carry no region. Coordinates are classified rather than trusted blindly:
+398 records publish a whole-degree point such as 54, -2 and 3 publish 0,0, so
+they keep their pages but are not placed on the globe or measured from. The
 records are location-only; no route, grade, description or photo is imported. Mountain Project's terms prohibit crawling its site, so the
 ids come from OpenBeta rather than mountainproject.com. The cave catalogue adds
 72,892 mapped entrances from OpenStreetMap's `natural=cave_entrance` records
@@ -116,8 +119,8 @@ Wikidata-derived candidates across 120 countries for human review and publishes
 scrambling and cave trips remain disciplines of an objective, not separate route
 catalogues; those appear only when a sourced list exists, so no empty discipline
 tab is published. The earlier
-46-record OpenBeta pilot was replaced by the full 52,627-record spot catalogue on
-30 November 2026. Your private log can also add a climbing style — Summit,
+46-record OpenBeta pilot was replaced by the full 52,627-record climbing area
+catalogue on 30 November 2026. Your private log can also add a climbing style — Summit,
 Scramble, Mountaineering, Trad, Sport, Multipitch, Big wall, Boulder, Ice, Mixed
 or Cave — and custom non-catalogue climbs such as boulder problems, crag routes
 or cave trips;

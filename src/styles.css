@@ -480,49 +480,6 @@ button:not(:disabled) {
   border-color: rgba(141, 214, 191, 0.62);
 }
 
-.filter-chips {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin-top: 20px;
-}
-
-.filter-chips__label {
-  flex: none;
-  color: var(--muted);
-  font: 8.5px var(--mono);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.filter-chips__row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.chip {
-  padding: 7px 12px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: transparent;
-  color: var(--paper-dim);
-  font: 10px var(--mono);
-  letter-spacing: 0.04em;
-  transition: border-color 0.18s ease, color 0.18s ease, background 0.18s ease;
-}
-
-.chip:hover {
-  border-color: var(--line-strong);
-  color: var(--paper);
-}
-
-.chip--active {
-  border-color: rgba(141, 214, 191, 0.46);
-  background: var(--mint-soft);
-  color: var(--mint);
-}
-
 .toolbar-notice {
   min-height: 20px;
   margin: 14px 0 0;
@@ -650,6 +607,14 @@ button:not(:disabled) {
 .text-link:hover {
   gap: 12px;
   border-color: var(--mint);
+}
+
+button.text-link {
+  padding: 0 0 3px;
+  border: 0;
+  border-bottom: 1px solid rgba(141, 214, 191, 0.5);
+  background: transparent;
+  cursor: pointer;
 }
 
 .list-anatomy {
@@ -1633,31 +1598,6 @@ button:not(:disabled) {
     background-position:
       calc(100% - 16px) 21px,
       calc(100% - 11px) 21px;
-  }
-
-  .filter-chips {
-    display: block;
-    margin-top: 18px;
-  }
-
-  .filter-chips__label {
-    display: block;
-    margin-bottom: 9px;
-  }
-
-  .filter-chips__row {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    padding-bottom: 3px;
-    scrollbar-width: none;
-  }
-
-  .filter-chips__row::-webkit-scrollbar {
-    display: none;
-  }
-
-  .chip {
-    flex: none;
   }
 
   .results-meta {

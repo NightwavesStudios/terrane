@@ -1,5 +1,5 @@
 import type { CaveSystem } from "./caves";
-import type { ClimbingSpot } from "./climbingSpots";
+import { coordinateQualityOf, type ClimbingSpot } from "./climbingSpots";
 import { distanceKm } from "./geo";
 import type { Peak } from "../types/geography";
 
@@ -94,7 +94,11 @@ export function peakPoint(peak: Peak) {
 }
 
 export function spotPoint(spot: ClimbingSpot) {
-  return { lat: spot.lat, lon: spot.lon };
+  /* A whole-degree source point or 0,0 would put a crag hundreds of kilometres
+     from where it is, so it is not a usable distance reference. */
+  return coordinateQualityOf(spot.lat, spot.lon) === "mapped"
+    ? { lat: spot.lat as number, lon: spot.lon as number }
+    : null;
 }
 
 export function cavePoint(cave: CaveSystem) {

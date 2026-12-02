@@ -35,6 +35,8 @@ export default function DataPage() {
     { coordinates: 0, prominence: 0, range: 0, source: 0, osm: 0 },
   );
   const areaPeaks = PEAK_AREAS.reduce((total, area) => total + area.count, 0);
+  const noRegion = CLIMBING_SPOTS_META.count - CLIMBING_SPOTS_META.withRegion;
+  const noStyle = CLIMBING_SPOTS_META.count - CLIMBING_SPOTS_META.withDisciplines;
   const peakShare = (count: number) =>
     `${Math.round((count / PEAKS.length) * 100)}%`;
   const coverageRows: [string, number][] = [
@@ -58,6 +60,66 @@ export default function DataPage() {
       />
 
       <div className="data-layout">
+        <section className="data-card" aria-labelledby="catalogue-overview">
+          <p className="eyebrow">What is in the catalogue</p>
+          <h2 id="catalogue-overview">Three record kinds, three sources.</h2>
+          <table className="source-table">
+            <thead>
+              <tr>
+                <th scope="col">Kind</th>
+                <th scope="col">Records</th>
+                <th scope="col">Source</th>
+                <th scope="col">What it is</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">
+                  <Link to="/places?tab=spots">Climbing areas</Link>
+                </th>
+                <td data-label="Records">
+                  {CLIMBING_SPOTS_META.count.toLocaleString("en-US")}
+                </td>
+                <td data-label="Source">OpenBeta · CC0 1.0</td>
+                <td data-label="What it is">
+                  Location-only records, browsed from{" "}
+                  {CLIMBING_SPOTS_META.roots.toLocaleString("en-US")} top-level
+                  areas
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <Link to="/caves">Caves</Link>
+                </th>
+                <td data-label="Records">
+                  {CAVES_META.publishedSystems.toLocaleString("en-US")}
+                </td>
+                <td data-label="Source">OpenStreetMap · ODbL 1.0</td>
+                <td data-label="What it is">
+                  Audited entrances grouped into cave records
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <Link to="/places?tab=summits">Summits</Link>
+                </th>
+                <td data-label="Records">
+                  {PEAKS.length.toLocaleString("en-US")}
+                </td>
+                <td data-label="Source">Publisher lists</td>
+                <td data-label="What it is">
+                  Sourced objectives; one record per summit
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p className="page-footnote">
+            A climbing area is a location, not a route list. A cave record is an
+            entrance index, not a survey. A summit is a list objective, not a
+            global peak layer.
+          </p>
+        </section>
+
         <section className="data-card">
           <p className="eyebrow">The published lists</p>
           <h2>{LISTS.length} lists, distinct rule sets.</h2>
@@ -109,12 +171,12 @@ export default function DataPage() {
           <p className="eyebrow">Summit coverage</p>
           <h2>
             {PEAKS.length.toLocaleString("en-US")} summit objectives,{" "}
-            {PEAK_AREAS.length} catalogue areas.
+            {PEAK_AREAS.length} mountain ranges.
           </h2>
           <p>
-            Every summit record is a membership of a publisher list. There is no
-            independent global peak layer: a summit that no published list
-            includes is not in the catalogue.
+            Every summit is a membership of a publisher list; there is no
+            independent global peak layer. A summit no published list includes
+            is not in the catalogue.
           </p>
           <table className="source-table">
             <thead>
@@ -137,14 +199,13 @@ export default function DataPage() {
             </tbody>
           </table>
           <p>
-            {areaPeaks.toLocaleString("en-US")} peaks share a range name with at
-            least one other mapped peak, so they have an area page; a
-            single-peak range name has none. Area names are the range values the
-            sources record, not surveyed boundaries.
+            {areaPeaks.toLocaleString("en-US")} summits share a range name with
+            another summit and have a range page. Names are source values, not
+            surveyed boundaries.
           </p>
           <div className="form-actions">
             <Link to="/areas" className="button">
-              Browse the areas
+              Browse the ranges
             </Link>
           </div>
         </section>
@@ -211,19 +272,18 @@ export default function DataPage() {
             </tbody>
           </table>
           <p>
-            Each peak page links its source. For the UIAA sub-summits whose
-            parent article is the only published coordinate, the coordinate is
-            used once for the parent record and the other sub-summits are
-            deliberately left unmapped rather than placed on the same point.
+            Each peak page links its source. Sub-summits whose only published
+            coordinate belongs to a parent article are left unmapped rather than
+            stacked on one point.
           </p>
         </section>
 
         <section className="data-card">
           <p className="eyebrow">Climbing disciplines</p>
-          <h2>Summits, spots, caves and one rock list.</h2>
+          <h2>Summits, climbing areas, caves and one rock list.</h2>
           <p>
-            The catalogue holds summit objectives, a location-only climbing spot
-            index, audited cave records and one editorial rock route list.
+            The catalogue holds summits, a location-only climbing index,
+            audited caves and one editorial rock route list.
           </p>
           <ul className="discipline-families">
             {DISCIPLINE_FAMILIES.map((family) => (
@@ -234,11 +294,9 @@ export default function DataPage() {
             ))}
           </ul>
           <p>
-            A discipline appears only where the catalogue has sourced records
-            for it. The private log records a style for every climb and accepts
-            custom climbs such as boulder problems, crag routes and cave trips;
-            those entries are personal, not catalogue facts, and do not change
-            peak-list progress.
+            A discipline appears only where sourced records exist. Private log
+            styles are personal: they never change catalogue facts or peak-list
+            progress.
           </p>
           <div className="form-actions">
             <Link to="/places" className="button">
@@ -248,40 +306,36 @@ export default function DataPage() {
         </section>
 
         <section className="data-card">
-          <p className="eyebrow">Climbing spots</p>
+          <p className="eyebrow">Climbing areas</p>
           <h2>
             {CLIMBING_SPOTS_META.count.toLocaleString("en-US")} climbing
             locations.
           </h2>
           <p>
-            The spot catalogue is generated from{" "}
+            Generated from{" "}
             <a href={CLIMBING_SPOTS_META.sourceUrl} target="_blank" rel="noreferrer">
               {CLIMBING_SPOTS_META.source}
             </a>
-            , whose climbing data is published under {CLIMBING_SPOTS_META.license}.
-            Every record keeps the place name, hierarchy, coordinates, a source
-            key and OpenBeta&apos;s discipline totals. Records with a Mountain
-            Project area id link straight to that area; the rest link to a
-            search for the name. The catalogue covers {CLIMBING_SPOTS_META.countries}{" "}
-            countries and is refreshed by a daily GitHub workflow.
+            , published under {CLIMBING_SPOTS_META.license}. Every record keeps
+            its name, hierarchy, coordinates, source key and OpenBeta&apos;s
+            discipline totals;{" "}
+            {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
+            records with a Mountain Project area id link straight there. The
+            catalogue covers {CLIMBING_SPOTS_META.countries} countries and
+            refreshes daily.
           </p>
           <p>
-            OpenBeta aggregates the styles recorded under each area, so the
-            catalogue names what the climbing is instead of stopping at
-            &ldquo;climbing spot.&rdquo;{" "}
-            {CLIMBING_SPOTS_META.withDisciplines.toLocaleString("en-US")} records
-            carry at least one of trad, sport, bouldering, ice, mixed, alpine,
-            aid or top rope. The rest say the style is not recorded rather than
-            guessing it.
-          </p>
-          <p>
-            The layer is location-only: no route, grade, description or photo is
-            imported. mountainproject.com is never crawled; area ids come from
-            OpenBeta&apos;s open dataset.
+            The layer is location-only: no route, grade, description or photo,
+            and mountainproject.com is never crawled. Browsing starts at the{" "}
+            {CLIMBING_SPOTS_META.roots.toLocaleString("en-US")} published
+            top-level areas;{" "}
+            {CLIMBING_SPOTS_META.withDisciplines.toLocaleString("en-US")}{" "}
+            records carry a style, and the rest say it is not recorded rather
+            than guessing.
           </p>
           <div className="form-actions">
             <Link to="/places" className="button">
-              Open the climbing spots
+              Browse the climbing areas
             </Link>
           </div>
         </section>
@@ -293,41 +347,35 @@ export default function DataPage() {
             records.
           </h2>
           <p>
-            The cave layer is generated from OpenStreetMap&apos;s{" "}
-            <code>natural=cave_entrance</code> records, read from{" "}
+            Generated from OpenStreetMap&apos;s{" "}
+            <code>natural=cave_entrance</code> records via{" "}
             <a
               href={CAVES_META.sourceUrl}
               target="_blank"
               rel="noreferrer"
             >
               Cave World Map&apos;s monthly extract
-            </a>{" "}
-            and published under {CAVES_META.license}. The raw snapshot holds{" "}
-            {CAVES_META.count.toLocaleString("en-US")} entrances across{" "}
+            </a>
+            , published under {CAVES_META.license}. The snapshot holds{" "}
+            {CAVES_META.count.toLocaleString("en-US")} entrances in{" "}
             {CAVES_META.countries} countries, grouped into{" "}
-            {CAVES_META.systems.toLocaleString("en-US")} source records. A
-            deterministic audit publishes {CAVES_META.publishedCount.toLocaleString("en-US")}{" "}
-            entrances across {CAVES_META.publishedCountries} countries:{" "}
-            {CAVES_META.verifiedDestinations.toLocaleString("en-US")} carry
-            destination evidence and{" "}
-            {CAVES_META.verifiedCaves.toLocaleString("en-US")} have a credible
-            cave identity without destination evidence. Unnamed, generic,
-            no-stable-id, duplicate-coordinate, uncertain-group and sensitive
-            records stay in the source shards but are not published.
+            {CAVES_META.systems.toLocaleString("en-US")} source records.
           </p>
           <p>
-            Entrances share a cave record when they share a Wikipedia or
-            Wikidata item, or a name within 2 km in the same country;{" "}
-            {CAVES_META.multiEntrance.toLocaleString("en-US")} source records
-            have more than one mapped entrance. The grouping is derived, not a
-            survey. This is a cave index, not a route list: it does not carry
-            access status, difficulty, length, depth, photographs or interior
-            descriptions. Website, operator, opening hours, phone, address and
-            wheelchair appear only when OpenStreetMap tags them. Audit labels
-            are automated evidence triage, not human field verification or a
-            safety claim. An entrance on OpenStreetMap is not permission to
-            enter: caves can be gated, protected, seasonally closed or
-            dangerous. Check the land manager and go with trained cavers.
+            The audit publishes {CAVES_META.publishedCount.toLocaleString("en-US")}{" "}
+            entrances in {CAVES_META.publishedCountries} countries:{" "}
+            {CAVES_META.verifiedDestinations.toLocaleString("en-US")} with
+            destination evidence and{" "}
+            {CAVES_META.verifiedCaves.toLocaleString("en-US")} with a credible
+            cave identity. Unnamed, generic, duplicate, uncertain and sensitive
+            records stay in the source shards.
+          </p>
+          <p>
+            Entrances share a record by Wikipedia or Wikidata item, or by name
+            within 2 km in one country. This is an index, not a survey: no
+            access status, difficulty, length or depth. An OSM entrance is not
+            permission to enter; check the land manager and go with trained
+            cavers.
           </p>
           <div className="form-actions">
             <Link to="/caves" className="button">
@@ -359,8 +407,58 @@ export default function DataPage() {
             tree is not in the open dataset.
           </p>
           <p>
-            A spot enters only when an open source publishes it; the daily sync
-            cannot invent the missing ids.
+            A climbing area enters only when an open source publishes it; the
+            daily sync cannot invent the missing ids.
+          </p>
+        </section>
+
+        <section className="data-card" aria-labelledby="reliability-title">
+          <p className="eyebrow">Reliability</p>
+          <h2 id="reliability-title">Unknown stays unknown.</h2>
+          <p>
+            A record is kept when a field is missing; the catalogue marks the gap
+            instead of filling it. These are measured from the published climbing
+            area snapshot, not estimated.
+          </p>
+          <dl className="peak-facts">
+            <div>
+              <dt>Usable coordinates</dt>
+              <dd>
+                {CLIMBING_SPOTS_META.mappedCoordinates.toLocaleString("en-US")}{" "}
+                of {CLIMBING_SPOTS_META.count.toLocaleString("en-US")}
+              </dd>
+            </div>
+            <div>
+              <dt>Whole-degree coordinates</dt>
+              <dd>
+                {CLIMBING_SPOTS_META.coarseCoordinates.toLocaleString("en-US")}
+              </dd>
+            </div>
+            <div>
+              <dt>0,0 coordinates</dt>
+              <dd>
+                {CLIMBING_SPOTS_META.missingCoordinates.toLocaleString("en-US")}
+              </dd>
+            </div>
+            <div>
+              <dt>Without a region</dt>
+              <dd>{noRegion.toLocaleString("en-US")}</dd>
+            </div>
+            <div>
+              <dt>Without a style</dt>
+              <dd>{noStyle.toLocaleString("en-US")}</dd>
+            </div>
+          </dl>
+          <p>
+            Whole-degree points such as 54, -2 and 0,0 placeholders keep their
+            pages and hierarchy, but not a globe position, OSM link or distance.
+            Only the{" "}
+            {CLIMBING_SPOTS_META.mappedCoordinates.toLocaleString("en-US")}{" "}
+            records with a usable point drive distance and nearby results.
+          </p>
+          <p>
+            Country labels use common English names; the source value stays in
+            the snapshot. Repeated place names are not merged.
           </p>
         </section>
 

@@ -1,5 +1,6 @@
 import { CAVES_META } from "../data/cavesMeta";
 import { type CaveAuditKey, caveAuditClassForCode } from "./caveAudit";
+import { countryName } from "./countries";
 import { slugify } from "./slugify";
 
 /**
@@ -190,11 +191,12 @@ function toCave(row: RawCave): Cave {
     osmType === "node" || osmType === "way" || osmType === "relation"
       ? osmType
       : null;
+  const displayCountry = countryName(country);
   return {
     slug: caveSlug(name, key),
     name,
     key,
-    country,
+    country: displayCountry,
     lat,
     lon,
     elevationM,
@@ -218,7 +220,7 @@ function toCave(row: RawCave): Cave {
     systemKey,
     systemBuckets,
     systemName,
-    searchText: `${name} ${altNames.join(" ")} ${country}`.toLowerCase(),
+    searchText: `${name} ${altNames.join(" ")} ${displayCountry}`.toLowerCase(),
     auditClass: audit.key,
     auditLabel: audit.label,
     published: audit.published,

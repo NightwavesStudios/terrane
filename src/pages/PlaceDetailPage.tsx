@@ -15,6 +15,7 @@ import {
   loadClimbingSpot,
   loadClimbingSpotChildren,
   loadClimbingSpotTrail,
+  SPOT_COORDINATE_LABELS,
   spotDisciplineDetail,
   spotDisciplineSummary,
   spotRoleLabel,
@@ -215,10 +216,11 @@ function PlaceRecord({ place }: { place: Place }) {
 /** A generated, location-only climbing spot with an outbound Mountain link. */
 function SpotRecord({ spot }: { spot: ClimbingSpot }) {
   const direct = spot.mountainProjectId !== null;
+  const located = spot.coordinateQuality === "mapped";
   const coordinates =
-    spot.lat !== null && spot.lon !== null
+    located && spot.lat !== null && spot.lon !== null
       ? `${spot.lat.toFixed(5)}, ${spot.lon.toFixed(5)}`
-      : "Not recorded";
+      : SPOT_COORDINATE_LABELS[spot.coordinateQuality];
   const kindLabel = SPOT_KIND_LABELS[spot.kind];
   const [family, setFamily] = useState<{
     trail: ClimbingSpot[];
@@ -263,13 +265,13 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
   return (
     <div className="content-page content-page--detail">
       <Link to="/places?tab=spots" className="back-link">
-        <Icon name="arrow" size={15} /> Back to climbing places
+        <Icon name="arrow" size={15} /> Back to climbing areas
       </Link>
 
       {family ? <SpotBreadcrumbs spot={spot} trail={family.trail} /> : null}
 
       <PageHeader
-        eyebrow={`Places / ${kindLabel}`}
+        eyebrow={`Places / ${kindLabel[0].toUpperCase()}${kindLabel.slice(1)}`}
         title={<>{spot.name}.</>}
         description="A climbing location in the OpenBeta hierarchy."
         actions={
@@ -280,7 +282,10 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
 
       />
 
-      <NearYou lat={spot.lat} lon={spot.lon} />
+      <NearYou
+        lat={located ? spot.lat : null}
+        lon={located ? spot.lon : null}
+      />
 
       <section className="data-card" aria-labelledby="spot-facts-title">
         <p className="eyebrow">Location</p>
@@ -331,7 +336,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
                 ? "This area's Mountain Project page"
                 : "Name search; no area id in the open index",
             },
-            ...(spot.lat !== null && spot.lon !== null
+            ...(located && spot.lat !== null && spot.lon !== null
               ? [
                   {
                     label: "Open the area on OpenStreetMap",
@@ -348,6 +353,19 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
             Discipline labels and counts come from OpenBeta&apos;s aggregate for
             this area, including descendant areas; they are not a route count for
             this wall.
+          </p>
+        ) : null}
+        {spot.coordinateQuality === "coarse" ? (
+          <p className="page-footnote">
+            The source publishes only a whole-degree coordinate for this record
+            (for example 54, -2). It is kept as source evidence but not used for
+            distance, an OpenStreetMap link or the globe.
+          </p>
+        ) : spot.coordinateQuality === "missing" ? (
+          <p className="page-footnote">
+            The source publishes no usable coordinate for this record. It keeps
+            its page and hierarchy, but it is not placed on the globe and cannot
+            be measured from.
           </p>
         ) : null}
       </section>
@@ -488,10 +506,10 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           </tbody>
         </table>
         <p className="page-footnote">
-          Terrane stores the spot name, hierarchy, coordinates and source key
+          Terrane stores the place name, hierarchy, coordinates and source key
           only. Mountain Project descriptions, routes, grades and photos are not
-          copied. Mountain Project's terms prohibit crawling its site; the area
-          id comes from OpenBeta&apos;s open dataset.
+          copied. Mountain Project&apos;s terms prohibit crawling its site; the
+          area id comes from OpenBeta&apos;s open dataset.
         </p>
       </section>
     </div>
@@ -582,7 +600,7 @@ export default function PlaceDetailPage() {
             No place <span className="display-italic">record.</span>
           </>
         }
-        description={`“${slug}” is not a published place or climbing spot.`}
+        description={`“${slug}” is not a published place or climbing area.`}
       />
       <Link to="/places" className="text-link">
         Back to places <span aria-hidden="true">→</span>

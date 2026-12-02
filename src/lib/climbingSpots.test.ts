@@ -2,11 +2,14 @@ import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
+import { countryName } from "./countries";
 import {
   bucketForKey,
   buildSpotHierarchyStats,
+  cleanSourceName,
   climbingSpotKeyFromSlug,
   climbingSpotSlug,
+  coordinateQualityOf,
   countSpotsByDiscipline,
   mountainProjectUrl,
   spotDisciplineSummary,
@@ -153,6 +156,54 @@ describe("climbing spot catalogue", () => {
     expect(problems.slice(0, 5)).toEqual([]);
     expect(keys.size).toBe(rows.length);
     expect(slugs.size).toBe(rows.length);
+  });
+
+  it("reports the coordinate, region and hierarchy coverage the page shows", () => {
+    expect(rows.filter((row) => row[7] === null)).toHaveLength(
+      CLIMBING_SPOTS_META.roots,
+    );
+    expect(rows.filter((row) => row[3].trim()).length).toBe(
+      CLIMBING_SPOTS_META.withRegion,
+    );
+
+    const coordinates = { mapped: 0, coarse: 0, missing: 0 };
+    for (const row of rows) {
+      coordinates[coordinateQualityOf(row[4], row[5])] += 1;
+    }
+    expect(coordinates.mapped).toBe(CLIMBING_SPOTS_META.mappedCoordinates);
+    expect(coordinates.coarse).toBe(CLIMBING_SPOTS_META.coarseCoordinates);
+    expect(coordinates.missing).toBe(CLIMBING_SPOTS_META.missingCoordinates);
+    expect(
+      coordinates.mapped + coordinates.coarse + coordinates.missing,
+    ).toBe(CLIMBING_SPOTS_META.count);
+
+    /* A whole-degree point is a source default across the snapshot, not an
+       accident of one row; the page relies on this count. */
+    expect(coordinates.coarse).toBeGreaterThan(300);
+    expect(coordinates.missing).toBeLessThan(10);
+  });
+
+  it("classifies a source coordinate without inventing precision", () => {
+    expect(coordinateQualityOf(48.5, -115.25)).toBe("mapped");
+    expect(coordinateQualityOf(54, -2)).toBe("coarse");
+    expect(coordinateQualityOf(0, 0)).toBe("missing");
+    expect(coordinateQualityOf(null, 10)).toBe("missing");
+    expect(coordinateQualityOf(10, Number.NaN)).toBe("missing");
+  });
+
+  it("decodes source text and presents common country names", () => {
+    expect(cleanSourceName("Exit 34: Middle Fork &amp; Taylor River")).toBe(
+      "Exit 34: Middle Fork & Taylor River",
+    );
+    expect(cleanSourceName("  Two   spaces  ")).toBe("Two spaces");
+    expect(cleanSourceName("-Camden Hills")).toBe("Camden Hills");
+    expect(cleanSourceName("**Christmas Tree Pass Bouldering**")).toBe(
+      "Christmas Tree Pass Bouldering",
+    );
+    expect(cleanSourceName("7. Garfield Crag")).toBe("Garfield Crag");
+    expect(countryName("USA")).toBe("United States");
+    expect(countryName("Lao People's Democratic Republic")).toBe("Laos");
+    expect(countryName("Wales")).toBe("Wales");
   });
 
   it("counts the direct Mountain Project links the page advertises", () => {

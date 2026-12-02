@@ -1,6 +1,5 @@
 import { useMemo, useState } from "react";
 import EmptyState from "./EmptyState";
-import FilterChips from "./FilterChips";
 import PeakTable from "./PeakTable";
 import SearchField from "./SearchField";
 import { LISTS, PEAKS, listShortName, peakListLabel } from "../data/catalogue";
@@ -11,18 +10,12 @@ const listFilters = peakLists.map((list) => ({
   id: list.id,
   label: listShortName(list),
 }));
-const filters = [
-  "All peaks",
-  ...listFilters.map((item) => item.label),
-  "Climbed",
-  "Remaining",
-];
 
 /** The sourced summit layer, shown as a tab of the combined places catalogue. */
 export default function SummitCatalogue() {
   const { completedSlugs, profile, units } = useRecord();
   const [query, setQuery] = useState("");
-  const [filter, setFilter] = useState("All peaks");
+  const [filter, setFilter] = useState("all");
   const [sort, setSort] = useState("elevation");
 
   const peaks = useMemo(() => {
@@ -34,10 +27,10 @@ export default function SummitCatalogue() {
         (peak.range ?? "").toLowerCase().includes(term) ||
         peakListLabel(peak).toLowerCase().includes(term);
       if (!matches) return false;
-      const listFilter = listFilters.find((item) => item.label === filter);
+      if (filter === "climbed") return completedSlugs.has(peak.slug);
+      if (filter === "remaining") return !completedSlugs.has(peak.slug);
+      const listFilter = listFilters.find((item) => item.id === filter);
       if (listFilter) return peak.listIds?.includes(listFilter.id);
-      if (filter === "Climbed") return completedSlugs.has(peak.slug);
-      if (filter === "Remaining") return !completedSlugs.has(peak.slug);
       return true;
     });
 
@@ -58,11 +51,31 @@ export default function SummitCatalogue() {
       >
         <SearchField
           label="Search the summits"
-          placeholder="Search a peak, range or list"
-          hint="Try “Munros” or “Presidential.”"
+          placeholder="Search a summit, range or list"
           onChange={setQuery}
           onSubmit={setQuery}
         />
+
+        <label className="select-field">
+          <span>Filter</span>
+          <select
+            value={filter}
+            onChange={(event) => setFilter(event.target.value)}
+          >
+            <option value="all">All summits</option>
+            <optgroup label="Publisher lists">
+              {listFilters.map((item) => (
+                <option key={item.id} value={item.id}>
+                  {item.label}
+                </option>
+              ))}
+            </optgroup>
+            <optgroup label="Your record">
+              <option value="climbed">Climbed</option>
+              <option value="remaining">Remaining</option>
+            </optgroup>
+          </select>
+        </label>
 
         <label className="select-field">
           <span>Sort</span>
@@ -73,16 +86,11 @@ export default function SummitCatalogue() {
         </label>
       </section>
 
-      <FilterChips
-        label="Filter peaks"
-        items={filters}
-        active={filter}
-        onSelect={setFilter}
-      />
-
       <div className="results-meta">
         <span>
-          {peaks.length} {peaks.length === 1 ? "peak" : "peaks"}
+          Showing {peaks.length.toLocaleString("en-US")} of{" "}
+          {PEAKS.length.toLocaleString("en-US")}{" "}
+          {peaks.length === 1 ? "summit" : "summits"}
         </span>
         <span>{profile ? "Your record is private" : "Sign in to keep a record"}</span>
       </div>
@@ -91,7 +99,7 @@ export default function SummitCatalogue() {
         <PeakTable peaks={peaks} completed={completedSlugs} units={units} />
       ) : (
         <EmptyState
-          eyebrow="No matching peaks"
+          eyebrow="No matching summits"
           title="No summit matches that filter."
           description="Try another name, clear the search, or show the full catalogue."
         >
@@ -100,7 +108,7 @@ export default function SummitCatalogue() {
             className="text-link"
             onClick={() => {
               setQuery("");
-              setFilter("All peaks");
+              setFilter("all");
             }}
           >
             Show all {PEAKS.length} <span aria-hidden="true">→</span>

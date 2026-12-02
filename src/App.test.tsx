@@ -23,7 +23,7 @@ describe("App", () => {
     expect(html).toContain("Saved");
     expect(html).not.toContain('href="/lists"');
     expect(html).not.toContain('href="/progress"');
-    expect(html).toContain("1,475 sourced summits from 23 complete publisher lists");
+    expect(html).toContain("1,475 summits from 23 publisher lists");
     expect(html).not.toContain('href="/crags"');
     expect(html).toContain('href="/places"');
     expect(html).toContain("Mount Elbert");
@@ -85,11 +85,11 @@ describe("App", () => {
     expect(peakPage).toContain("Plan the climb.");
 
     const data = renderAt("/about/data");
-    expect(data).toContain("catalogue areas");
+    expect(data).toContain("mountain ranges");
     expect(data).toContain("no independent global peak layer");
 
     const missing = renderAt("/areas/not-an-area");
-    expect(missing).toContain("No area");
+    expect(missing).toContain("No range");
   });
 
   it("publishes the combined climbing catalogue", () => {
@@ -99,15 +99,15 @@ describe("App", () => {
     expect(home).not.toContain("/crags");
 
     const catalogue = renderAt("/catalogue");
-    expect(catalogue).toContain("Every sourced");
-    expect(catalogue).toContain("1,475 sourced summits");
+    expect(catalogue).toContain("three kinds of place");
+    expect(catalogue).toContain("1,475 summits from 23 publisher lists");
     expect(catalogue).toContain("Summits");
-    expect(catalogue).toContain("Climbing spots");
+    expect(catalogue).toContain("Climbing areas");
     expect(catalogue).not.toContain("Rumney");
 
     const legacyPeaks = renderAt("/peaks");
     expect(legacyPeaks).toContain(
-      "1,475 sourced summits from 23 complete publisher lists",
+      "1,475 summits from 23 publisher lists",
     );
 
     const retired = renderAt("/crags");
@@ -161,9 +161,9 @@ describe("App", () => {
     }
   });
 
-  it("renders the combined places index and a climbing spot lookup", () => {
+  it("renders the combined places index and a climbing area lookup", () => {
     const index = renderAt("/places");
-    expect(index).toContain("Every climbing");
+    expect(index).toContain("three kinds of place");
     expect(index).toContain("Mountain Project");
     expect(index).toContain("Style");
     expect(index).toContain("All countries");

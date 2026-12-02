@@ -20,16 +20,16 @@ export default function AreaDetailPage() {
     return (
       <div className="content-page">
         <PageHeader
-          eyebrow="Areas / Not found"
+          eyebrow="Ranges / Not found"
           title={
             <>
-              No area <span className="display-italic">record.</span>
+              No range <span className="display-italic">record.</span>
             </>
           }
-          description={`“${slug}” is not one of the catalogue areas. Areas need a recorded range name shared by at least two mapped peaks.`}
+          description={`“${slug}” is not one of the range names the summit sources record. A range needs a recorded name shared by at least two mapped summits.`}
         />
         <Link to="/areas" className="text-link">
-          Back to all areas <span aria-hidden="true">→</span>
+          Back to all ranges <span aria-hidden="true">→</span>
         </Link>
       </div>
     );
@@ -54,25 +54,25 @@ export default function AreaDetailPage() {
     });
   }
   planLinks.push({
-    label: "Open the area on OpenStreetMap",
+    label: "Open the centre on OpenStreetMap",
     href: `https://www.openstreetmap.org/#map=10/${area.center[1]}/${area.center[0]}`,
-    note: "Derived centre of the member peaks",
+    note: "Derived centre of the member summits",
   });
 
   return (
     <div className="content-page content-page--detail">
       <Link to="/areas" className="back-link">
-        <Icon name="arrow" size={15} /> Back to areas
+        <Icon name="arrow" size={15} /> Back to ranges
       </Link>
 
       <PageHeader
         eyebrow={
           isPublisherSection(area.name)
-            ? "Areas / Publisher section"
-            : "Areas / Recorded range"
+            ? "Ranges / Publisher section"
+            : "Ranges / Recorded range"
         }
         title={<>{area.name}.</>}
-        description={`${area.count} catalogue peaks are recorded under this name.`}
+        description={`${area.count} catalogue summits are recorded under this name.`}
         aside={
           <div className="status-card">
             <span className="status-card__label">Coverage</span>
@@ -85,8 +85,8 @@ export default function AreaDetailPage() {
         }
       />
 
-      <section className="data-card" aria-label="Area facts">
-        <p className="eyebrow">Area</p>
+      <section className="data-card" aria-label="Range facts">
+        <p className="eyebrow">Range</p>
         <h2>What the name covers.</h2>
         <dl className="peak-facts">
           <div>
@@ -107,7 +107,7 @@ export default function AreaDetailPage() {
           </div>
         </dl>
         <p className="page-footnote">
-          Membership is every peak whose source records “{area.name}” as its
+          Membership is every summit whose source records “{area.name}” as its
           range. The map link uses the extent of member coordinates, not a
           surveyed or administrative boundary.
         </p>
@@ -115,10 +115,10 @@ export default function AreaDetailPage() {
 
       <PlanBlock title="Plan a visit." links={planLinks} />
 
-      <section className="data-card" aria-label="Peaks in this area">
+      <section className="data-card" aria-label="Summits in this range">
         <div className="panel-heading">
           <div>
-            <p className="eyebrow">Peaks</p>
+            <p className="eyebrow">Summits</p>
             <h2>{area.count} in the catalogue.</h2>
           </div>
           <span className="panel-heading__meta">{area.mapped} mapped</span>

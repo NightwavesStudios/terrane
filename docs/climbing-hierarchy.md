@@ -57,6 +57,22 @@ published records, not duplicates to delete. The map holds the less significant
 record until a close zoom so broad views do not draw identical markers; both
 keep their pages and search entries.
 
+## Coordinate and label reliability
+
+The 30 November 2026 snapshot publishes 52,627 records. 52,226 carry a usable
+point. 398 carry a whole-degree coordinate such as `54, -2` — a regional source
+default, not a surveyed crag — and 3 carry `0, 0`. Those 401 records stay in the
+catalogue and keep their pages, but the app does not place them on the globe,
+use them for distance or offer an OpenStreetMap link. The derived classes are
+`mapped`, `coarse` and `missing`; they are inferred from the coordinate itself
+and are not a field check.
+
+Country labels are normalized for display (`USA` → United States, `Lao People's
+Democratic Republic` → Laos, `Czech Republic` → Czechia); the source value stays
+in the snapshot. 141 records (all roots) carry no region and 5,162 carry no
+style. Both remain unknown rather than guessed, and a repeated place name is
+not evidence of a duplicate record.
+
 ## Mapping to the proposed hierarchy
 
 | Proposed level | What Terrane uses | Limits |
@@ -80,10 +96,12 @@ classification.
 - Parent pages group direct children by source kind, show the count and link to
   each page. They state that the list is direct source records, not every wall or
   sector.
-- `/places` starts at the 1,044 top-level records. A toggle opens all 52,627
-  records. Search always checks every record, including leaf sub-areas, so
-  starting at the top does not hide them.
-- Rows show the derived role, the direct parent and the descendant count.
+- `/places` starts at the 1,044 top-level records. The result line states how
+  many records are shown of the filtered set; the Browse select opens all
+  52,627 records. Search always checks every record, including leaf sub-areas,
+  so starting at the top does not hide them.
+- Rows show the country and region (or direct parent), the recorded styles, the
+  descendant count and the distance when a location is known.
 - Discipline totals remain OpenBeta's aggregate. The page says when a total
   includes descendant climbs; it is not a route count for the exact wall.
 

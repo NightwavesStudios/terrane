@@ -7,7 +7,6 @@ import SummitCatalogue from "../components/SummitCatalogue";
 import { LISTS, PEAKS } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
-import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
 import {
   buildSpotHierarchyStats,
@@ -15,7 +14,7 @@ import {
   loadClimbingSpots,
   spotDisciplineSummary,
   spotHasDiscipline,
-  spotRoleLabel,
+  SPOT_COORDINATE_LABELS,
   SPOT_DISCIPLINES,
   SPOT_DISCIPLINE_LABELS,
   type ClimbingSpot,
@@ -28,9 +27,6 @@ import { useRecord } from "../state/RecordContext";
 
 const PAGE_SIZE = 60;
 const PEAK_LIST_COUNT = LISTS.filter((list) => list.subject === "peak").length;
-const MAPPED_PEAKS = PEAKS.filter(
-  (peak) => typeof peak.lat === "number" && typeof peak.lon === "number",
-).length;
 type CatalogueTab = "spots" | "caves" | "summits";
 
 function count(value: number): string {
@@ -40,7 +36,7 @@ function count(value: number): string {
 /**
  * The combined catalogue: worldwide climbing locations, mapped cave records
  * and the sourced summit layer on one surface. `/catalogue` and `/peaks` open
- * the summit tab; `/places` opens climbing spots and `/caves` opens entrances.
+ * the summit tab; `/places` opens climbing areas and `/caves` opens entrances.
  */
 export default function PlacesPage({
   initialTab = "spots",
@@ -86,12 +82,12 @@ export default function PlacesPage({
   }
 
   function spotStyleLabel(spot: ClimbingSpot): string {
-    if (discipline === "all") {
-      return spotDisciplineSummary(spot, 2) || "Style not recorded";
-    }
+    if (discipline === "all") return spotDisciplineSummary(spot, 2);
     const styleCount =
       spot.disciplines.find((entry) => entry.id === discipline)?.count ?? 0;
-    return `${SPOT_DISCIPLINE_LABELS[discipline]} ${count(styleCount)}`;
+    return `${SPOT_DISCIPLINE_LABELS[discipline]} · ${count(styleCount)} ${
+      styleCount === 1 ? "climb" : "climbs"
+    }`;
   }
 
   const accuracy = location ? formatAccuracy(location.accuracyM, units) : "";
@@ -108,7 +104,7 @@ export default function PlacesPage({
           setError(
             caught instanceof Error
               ? caught.message
-              : "The climbing spot index could not be loaded.",
+              : "The climbing area index could not be loaded.",
           );
         }
       });
@@ -146,16 +142,29 @@ export default function PlacesPage({
     setCaveVisible(PAGE_SIZE);
   }, [deferredCaveQuery, caveCountry, tab]);
 
+  /* Count the countries inside the current browse scope, search and style so
+     an option never advertises records the list cannot show. The selected
+     country is deliberately not applied here; the other options must keep
+     their counts while one is chosen. */
   const countries = useMemo(() => {
     if (!spots) return [] as [string, number][];
+    const needle = deferredQuery.trim().toLowerCase();
     const counts = new Map<string, number>();
     for (const spot of spots) {
+      if (!needle && scope === "top" && spot.parentKey !== null) continue;
+      if (needle && !spot.searchText.includes(needle)) continue;
+      if (discipline !== "all" && !spotHasDiscipline(spot, discipline)) {
+        continue;
+      }
       counts.set(spot.country, (counts.get(spot.country) ?? 0) + 1);
     }
+    /* Keep a selected country in the list even when the current style or
+       search has no record in it, so the control never shows a blank value. */
+    if (country !== "all" && !counts.has(country)) counts.set(country, 0);
     return [...counts.entries()].sort(
       (a, b) => b[1] - a[1] || a[0].localeCompare(b[0]),
     );
-  }, [spots]);
+  }, [spots, deferredQuery, scope, discipline, country]);
 
   const hierarchy = useMemo(
     () => buildSpotHierarchyStats(spots ?? []),
@@ -165,11 +174,6 @@ export default function PlacesPage({
     () => new Map((spots ?? []).map((spot) => [spot.key, spot])),
     [spots],
   );
-  const rootCount = useMemo(
-    () => (spots ?? []).filter((spot) => spot.parentKey === null).length,
-    [spots],
-  );
-
   const inScope = useMemo(() => {
     if (!spots) return [] as ClimbingSpot[];
     const needle = deferredQuery.trim().toLowerCase();
@@ -226,132 +230,108 @@ export default function PlacesPage({
 
   const isCaves = tab === "caves";
   const isSummits = tab === "summits";
-  const showCaveNote =
-    !caves ||
-    Boolean(location || locationError) ||
-    caveFiltered.length !== caves.length;
-  const filtersActive =
-    Boolean(deferredQuery.trim()) ||
-    country !== "all" ||
-    discipline !== "all";
-  const showSpotNote =
-    !spots || Boolean(location || locationError) || filtersActive;
+  /* The result line is always shown once the data arrives, so a filtered or
+     paged list never looks like the whole catalogue. */
+  const spotNoun = deferredQuery.trim()
+    ? "matches"
+    : scope === "all"
+      ? "records"
+      : country !== "all" || discipline !== "all"
+        ? "areas"
+        : "top-level areas";
+  const spotVisible = Math.min(visible, filtered.length);
+  const caveNoun = caveFiltered.length === 1 ? "cave record" : "cave records";
+  const distanceNote = (
+    <span className="results-meta__distance">
+      {location
+        ? `Distances are straight-line${accuracy ? ` (${accuracy})` : ""}.`
+        : ""}{" "}
+      {!location ? (
+        <button
+          type="button"
+          className="text-link"
+          onClick={locate}
+          disabled={status === "locating"}
+        >
+          {status === "locating" ? "Locating…" : "Use my location"}
+        </button>
+      ) : null}
+      {locationError ? ` ${locationError}` : ""}
+    </span>
+  );
 
   return (
     <div className="content-page">
       <PageHeader
-        eyebrow="Catalogue"
+        eyebrow="Places"
         title={
-          isCaves ? (
-            <>
-              Every mapped <span className="display-italic">cave.</span>
-            </>
-          ) : isSummits ? (
-            <>
-              Every sourced <span className="display-italic">summit.</span>
-            </>
-          ) : (
-            <>
-              Every climbing <span className="display-italic">place.</span>
-            </>
-          )
+          <>
+            Places<span className="display-italic">.</span>
+          </>
         }
-        description={
-          isCaves
-            ? "Audited cave records built from OpenStreetMap entrances. An audit label is evidence triage, not a field check."
-            : isSummits
-              ? `${count(PEAKS.length)} sourced summits from ${PEAK_LIST_COUNT} complete publisher lists, with per-list membership and progress.`
-              : "Location-only climbing areas from OpenBeta's worldwide index."
-        }
-        aside={
-          <div className="status-card">
-            <span className="status-card__label">Coverage</span>
-            {isCaves ? (
-              <>
-                <strong>{count(CAVES_META.publishedSystems)} caves</strong>
-                <span>
-                  {count(CAVES_META.publishedCount)} published entrances ·{" "}
-                  {CAVES_META.publishedCountries} countries ·{" "}
-                  {CAVES_META.license}
-                </span>
-              </>
-            ) : isSummits ? (
-              <>
-                <strong>{count(MAPPED_PEAKS)} mapped</strong>
-                <span>{count(PEAKS.length - MAPPED_PEAKS)} without coordinates</span>
-              </>
-            ) : (
-              <>
-                <strong>{count(CLIMBING_SPOTS_META.count)} spots</strong>
-                <span>
-                  {count(CLIMBING_SPOTS_META.mountainProjectLinked)} of{" "}
-                  {count(MOUNTAIN_PROJECT_STATS.areas)} Mountain Project areas
-                  direct-linked
-                </span>
-              </>
-            )}
-          </div>
-        }
+        description="Climbing areas, caves and summits: three kinds of place, each with its own source."
       />
 
-      <section className="catalogue-kinds" aria-label="Catalogue kind">
-        <div className="catalogue-kinds__row">
-          <span className="eyebrow">Show</span>
-          <button
-            type="button"
-            className={`type-tab${tab === "spots" ? " type-tab--active" : ""}`}
-            aria-pressed={tab === "spots"}
-            onClick={() => selectTab("spots")}
-          >
-            Climbing spots <small>{count(CLIMBING_SPOTS_META.count)}</small>
-          </button>
-          <button
-            type="button"
-            className={`type-tab${tab === "caves" ? " type-tab--active" : ""}`}
-            aria-pressed={tab === "caves"}
-            onClick={() => selectTab("caves")}
-          >
-            Caves <small>{count(CAVES_META.publishedSystems)}</small>
-          </button>
-          <button
-            type="button"
-            className={`type-tab${tab === "summits" ? " type-tab--active" : ""}`}
-            aria-pressed={tab === "summits"}
-            onClick={() => selectTab("summits")}
-          >
-            Summits <small>{count(PEAKS.length)}</small>
-          </button>
-        </div>
-        <p className="catalogue-kinds__note">
-          {tab === "summits" ? (
-            <>
-              One summit is one record, shared across lists with separate ranks.{" "}
-              <Link to="/areas">Browse by area</Link>.
-            </>
-          ) : isCaves ? (
-            "Entrances are grouped by a shared Wikipedia/Wikidata item or a name within 2 km."
-          ) : (
-            "Style filters use OpenBeta's recorded climb totals; one spot can carry several styles. Mountain Project links are direct where OpenBeta carries an area id; no route, grade or description is imported."
-          )}{" "}
-          <Link to="/about/data">Data and sources</Link>.
-        </p>
-      </section>
+      <nav className="place-tabs" aria-label="Kinds of place">
+        <button
+          type="button"
+          className={`place-tab${tab === "spots" ? " place-tab--active" : ""}`}
+          aria-current={tab === "spots" ? "page" : undefined}
+          onClick={() => selectTab("spots")}
+        >
+          Climbing areas <span>{count(CLIMBING_SPOTS_META.count)}</span>
+        </button>
+        <button
+          type="button"
+          className={`place-tab${tab === "caves" ? " place-tab--active" : ""}`}
+          aria-current={tab === "caves" ? "page" : undefined}
+          onClick={() => selectTab("caves")}
+        >
+          Caves <span>{count(CAVES_META.publishedSystems)}</span>
+        </button>
+        <button
+          type="button"
+          className={`place-tab${tab === "summits" ? " place-tab--active" : ""}`}
+          aria-current={tab === "summits" ? "page" : undefined}
+          onClick={() => selectTab("summits")}
+        >
+          Summits <span>{count(PEAKS.length)}</span>
+        </button>
+      </nav>
 
-      {tab === "summits" ? (
+      <p className="place-tabs__note">
+        {isSummits ? (
+          <>
+            {count(PEAKS.length)} summits from {PEAK_LIST_COUNT} publisher
+            lists, one record per summit.{" "}
+            <Link to="/areas">Browse by mountain range</Link>.
+          </>
+        ) : isCaves ? (
+          "Audited OpenStreetMap entrances, grouped into cave records."
+        ) : (
+          <>
+            OpenBeta location records;{" "}
+            {count(CLIMBING_SPOTS_META.mountainProjectLinked)} link to Mountain
+            Project.{" "}
+          </>
+        )}{" "}
+        <Link to="/about/data">Data and sources</Link>.
+      </p>
+
+      {isSummits ? (
         <SummitCatalogue />
       ) : isCaves ? (
         <>
-          <section className="data-card" aria-labelledby="cave-search-title">
-            <p className="eyebrow">Find a cave</p>
-            <h2 id="cave-search-title">Search the cave index.</h2>
+          <section className="place-controls" aria-label="Filter caves">
             <div className="place-filters">
               <label className="form-field">
-                <span>Name, country or another name</span>
+                <span>Search</span>
                 <input
                   type="search"
                   value={caveQuery}
                   onChange={(event) => setCaveQuery(event.target.value)}
-                  placeholder="Try Škocjan, Slovenia or a country"
+                  placeholder="Name or country"
+                  aria-label="Search caves by name or country"
                 />
               </label>
               <label className="form-field">
@@ -369,94 +349,67 @@ export default function PlacesPage({
                 </select>
               </label>
             </div>
-            {showCaveNote ? (
-              <p className="page-footnote">
-                {caveFiltered.length !== (caves?.length ?? 0)
-                  ? `${count(caveFiltered.length)} of ${count(caves?.length ?? 0)} cave records.`
-                  : !caves
-                    ? "Loading the cave index…"
-                    : null}{" "}
-                {location
-                  ? `Distances are straight-line from your current location${accuracy ? ` (${accuracy})` : ""}.`
-                  : null}{" "}
-                {!location ? (
-                  <>
-                    <button
-                      type="button"
-                      className="text-link"
-                      onClick={locate}
-                      disabled={status === "locating"}
-                    >
-                      {status === "locating" ? "Locating…" : "Use my location"}
-                    </button>{" "}
-                  </>
-                ) : null}
-                {locationError ? `${locationError} ` : ""}
-              </p>
+            {caves ? (
+              <div className="results-meta">
+                <span>
+                  Showing {count(Math.min(caveVisible, caveFiltered.length))} of{" "}
+                  {count(caveFiltered.length)} {caveNoun}
+                </span>
+                {distanceNote}
+              </div>
             ) : null}
           </section>
 
           {caveError ? (
-            <section className="data-card">
-              <p className="eyebrow">Unavailable</p>
-              <h2>The cave entrance index could not load.</h2>
-              <p>{caveError}</p>
-            </section>
+            <p className="place-status" role="alert">
+              The cave index could not load. {caveError}
+            </p>
           ) : null}
 
           {!caves && !caveError ? (
-            <section className="data-card" aria-busy="true">
-              <p className="eyebrow">Loading</p>
-              <h2>Reading the world&apos;s caves.</h2>
-              <p>
-                {count(CAVES_META.publishedCount)} audited entrances are
-                arriving as compressed shards. The browser keeps the result for
-                this session.
-              </p>
-            </section>
+            <p className="place-status">Loading the cave index…</p>
           ) : null}
 
           {caves && caveFiltered.length ? (
             <>
-              <div className="list-index">
+              <div className="list-index place-list">
                 {caveFiltered.slice(0, caveVisible).map((cave) => {
                   const away = awayFor(cave.lat, cave.lon);
+                  const meta = [
+                    cave.elevationM !== null
+                      ? `${cave.elevationM.toLocaleString("en-US")} m`
+                      : "",
+                    away ? `${away} away` : "",
+                  ]
+                    .filter(Boolean)
+                    .join(" · ");
                   return (
-                  <Link
-                    to={`/caves/${cave.slug}`}
-                    className="list-index__row"
-                    key={cave.key}
-                  >
-                    <div className="list-index__main">
-                      <p className="eyebrow">Cave · {cave.country}</p>
-                      <h2>{cave.name}</h2>
-                      <p>
-                        {cave.elevationM !== null
-                          ? `${cave.elevationM.toLocaleString("en-US")} m`
-                          : "Elevation not recorded"}
-                        {cave.primary.altNames.length
-                          ? ` · also ${cave.primary.altNames[0]}`
-                          : ""}
-                      </p>
-                      <span className="list-index__meta">
-                        {cave.entrances.length === 1
-                          ? "1 mapped entrance"
-                          : `${cave.entrances.length} mapped entrances`}
-                      </span>
-                    </div>
-                    <div className="list-index__progress">
-                      <span className="list-index__meta">
-                        {cave.primary.osmUrl
-                          ? "Exact OSM element"
-                          : "OSM name search"}
-                      </span>
-                      <small>
-                        {away ? `${away} away · ` : ""}
-                        {cave.lat.toFixed(3)}, {cave.lon.toFixed(3)}
-                      </small>
-                    </div>
-                    <Icon name="arrow" size={18} />
-                  </Link>
+                    <Link
+                      to={`/caves/${cave.slug}`}
+                      className="list-index__row"
+                      key={cave.key}
+                    >
+                      <div className="list-index__main">
+                        <h2>{cave.name}</h2>
+                        <p>
+                          {cave.country}
+                          {cave.primary.altNames.length
+                            ? ` · also ${cave.primary.altNames[0]}`
+                            : ""}
+                        </p>
+                      </div>
+                      <div className="list-index__progress">
+                        <span className="list-index__meta">
+                          {cave.entrances.length === 1
+                            ? "1 mapped entrance"
+                            : `${cave.entrances.length} mapped entrances`}
+                        </span>
+                        {meta ? (
+                          <small className="list-index__meta">{meta}</small>
+                        ) : null}
+                      </div>
+                      <Icon name="arrow" size={18} />
+                    </Link>
                   );
                 })}
               </div>
@@ -480,7 +433,6 @@ export default function PlacesPage({
 
           {caves && !caveFiltered.length ? (
             <section className="data-card">
-              <p className="eyebrow">No match</p>
               <h2>No cave matches that search.</h2>
               <p>Try a country, a region or a shorter name.</p>
             </section>
@@ -493,40 +445,16 @@ export default function PlacesPage({
         </>
       ) : (
         <>
-          <section className="data-card" aria-labelledby="spot-search-title">
-            <p className="eyebrow">Find a spot</p>
-            <h2 id="spot-search-title">Search the climbing index.</h2>
-            <div className="catalogue-kinds__row hierarchy-scope">
-              <span className="eyebrow">Start at</span>
-              <button
-                type="button"
-                className={`type-tab${scope === "top" ? " type-tab--active" : ""}`}
-                aria-pressed={scope === "top"}
-                onClick={() => setScope("top")}
-              >
-                Top-level areas <small>{spots ? count(rootCount) : "…"}</small>
-              </button>
-              <button
-                type="button"
-                className={`type-tab${scope === "all" ? " type-tab--active" : ""}`}
-                aria-pressed={scope === "all"}
-                onClick={() => setScope("all")}
-              >
-                All records <small>{spots ? count(spots.length) : "…"}</small>
-              </button>
-            </div>
-            <p className="catalogue-kinds__note">
-              Browse roots or every record. A name search still checks every
-              descendant, so a sub-area is never hidden.
-            </p>
+          <section className="place-controls" aria-label="Filter climbing areas">
             <div className="place-filters">
               <label className="form-field">
-                <span>Name or region</span>
+                <span>Search</span>
                 <input
                   type="search"
                   value={query}
                   onChange={(event) => setQuery(event.target.value)}
-                  placeholder="Try Yosemite, Kalymnos or Squamish"
+                  placeholder="Yosemite, Kalymnos or Squamish"
+                  aria-label="Search climbing areas by name or region"
                 />
               </label>
               <label className="form-field">
@@ -543,9 +471,22 @@ export default function PlacesPage({
                   ))}
                 </select>
               </label>
+              <label className="form-field">
+                <span>Browse</span>
+                <select
+                  value={scope}
+                  onChange={(event) =>
+                    setScope(event.target.value === "all" ? "all" : "top")
+                  }
+                >
+                  <option value="top">Top-level areas</option>
+                  <option value="all">All records</option>
+                </select>
+              </label>
             </div>
+
             <div
-              className="discipline-filter"
+              className="place-styles"
               role="group"
               aria-label="Filter by climbing style"
             >
@@ -573,96 +514,78 @@ export default function PlacesPage({
                 </button>
               ))}
             </div>
-            {showSpotNote ? (
-              <p className="page-footnote">
-                {spots
-                  ? `${count(filtered.length)} matching ${
-                      filtered.length === 1 ? "spot" : "spots"
-                    }.`
-                  : "Loading the spot index…"}{" "}
-                {location
-                  ? `Distances are straight-line from your current location${accuracy ? ` (${accuracy})` : ""}.`
-                  : null}{" "}
-                {!location ? (
-                  <>
-                    <button
-                      type="button"
-                      className="text-link"
-                      onClick={locate}
-                      disabled={status === "locating"}
-                    >
-                      {status === "locating" ? "Locating…" : "Use my location"}
-                    </button>{" "}
-                  </>
-                ) : null}
-                {locationError ? `${locationError} ` : ""}
-              </p>
+
+            {spots ? (
+              <div className="results-meta">
+                <span>
+                  Showing {count(spotVisible)} of {count(filtered.length)}{" "}
+                  {spotNoun}
+                </span>
+                {distanceNote}
+              </div>
             ) : null}
           </section>
 
           {error ? (
-            <section className="data-card">
-              <p className="eyebrow">Unavailable</p>
-              <h2>The spot index could not load.</h2>
-              <p>{error}</p>
-            </section>
+            <p className="place-status" role="alert">
+              The climbing area index could not load. {error}
+            </p>
           ) : null}
 
           {!spots && !error ? (
-            <section className="data-card" aria-busy="true">
-              <p className="eyebrow">Loading</p>
-              <h2>Reading the world&apos;s climbing spots.</h2>
-              <p>
-                {count(CLIMBING_SPOTS_META.count)} locations are arriving as
-                compressed shards. The first load is the largest; the browser
-                keeps the result for this session.
-              </p>
-            </section>
+            <p className="place-status">
+              Loading {count(CLIMBING_SPOTS_META.count)} climbing areas…
+            </p>
           ) : null}
 
           {spots && filtered.length ? (
             <>
-              <div className="list-index">
+              <div className="list-index place-list">
                 {filtered.slice(0, visible).map((spot) => {
-                  const away = awayFor(spot.lat, spot.lon);
+                  const located = spot.coordinateQuality === "mapped";
+                  const away = located ? awayFor(spot.lat, spot.lon) : null;
                   const stats = hierarchy.get(spot.key);
                   const parent = spot.parentKey
                     ? spotsByKey.get(spot.parentKey)
                     : undefined;
+                  const style = spotStyleLabel(spot);
+                  const facts = [
+                    stats?.descendants
+                      ? `${count(stats.descendants)} sub-areas`
+                      : "",
+                    away ? `${away} away` : "",
+                  ]
+                    .filter(Boolean)
+                    .join(" · ");
                   return (
-                  <Link
-                    to={`/places/${spot.slug}`}
-                    className="list-index__row"
-                    key={spot.key}
-                  >
-                    <div className="list-index__main">
-                      <p className="eyebrow">
-                        {spotRoleLabel(spot, stats)} · {spotStyleLabel(spot)}{" "}
-                        · {spot.country}
-                      </p>
-                      <h2>{spot.name}</h2>
-                      <p>
-                        {parent ? `Part of ${parent.name} · ` : ""}
-                        {spot.region || "Region not recorded"}
-                      </p>
-                    </div>
-                    <div className="list-index__progress">
-                      <span className="list-index__meta">
-                        {stats?.descendants
-                          ? `${count(stats.descendants)} sub-areas`
-                          : spot.mountainProjectId
-                            ? "MP area"
-                            : "OpenBeta"}
-                        {away ? ` · ${away} away` : ""}
-                      </span>
-                      <small>
-                        {spot.lat !== null && spot.lon !== null
-                          ? `${spot.lat.toFixed(3)}, ${spot.lon.toFixed(3)}`
-                          : "No coordinates"}
-                      </small>
-                    </div>
-                    <Icon name="arrow" size={18} />
-                  </Link>
+                    <Link
+                      to={`/places/${spot.slug}`}
+                      className="list-index__row"
+                      key={spot.key}
+                    >
+                      <div className="list-index__main">
+                        <h2>{spot.name}</h2>
+                        <p>
+                          {parent ? `Part of ${parent.name} · ` : ""}
+                          {spot.country}
+                          {spot.region ? ` · ${spot.region}` : ""}
+                        </p>
+                      </div>
+                      <div className="list-index__progress">
+                        {style ? (
+                          <span className="list-index__meta">{style}</span>
+                        ) : null}
+                        {facts ? (
+                          <span className="list-index__meta">{facts}</span>
+                        ) : null}
+                        {!located ? (
+                          <small>
+                            {SPOT_COORDINATE_LABELS[spot.coordinateQuality]}
+                          </small>
+                        ) : null}
+                      </div>
+                      <Icon name="arrow" size={18} />
+                    </Link>
                   );
                 })}
               </div>
@@ -682,17 +605,13 @@ export default function PlacesPage({
 
           {spots && !filtered.length ? (
             <section className="data-card">
-              <p className="eyebrow">No match</p>
-              <h2>No climbing spot matches these filters.</h2>
+              <h2>No climbing area matches these filters.</h2>
               <p>
-                Try a country, a region or a shorter name
-                {discipline !== "all"
-                  ? `, or clear the ${SPOT_DISCIPLINE_LABELS[discipline]} style`
-                  : ""}
-                .{" "}
+                Try a country, a shorter name or a different style
                 {scope === "top" && !deferredQuery.trim()
-                  ? "This country may publish only sub-areas; switch to all records."
+                  ? ", or browse all records to include sub-areas"
                   : ""}
+                .
               </p>
               <div className="form-actions">
                 <button
@@ -711,8 +630,10 @@ export default function PlacesPage({
             </section>
           ) : null}
 
-          <ContributionForm mode="place" />
-
+          <details className="place-contribute">
+            <summary>Add a missing place</summary>
+            <ContributionForm mode="place" />
+          </details>
         </>
       )}
     </div>

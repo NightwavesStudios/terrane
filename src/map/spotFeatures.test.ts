@@ -11,6 +11,7 @@ function spot(overrides: Partial<ClimbingSpot> = {}): ClimbingSpot {
     region: "Montana",
     lat: 48.5,
     lon: -115.25,
+    coordinateQuality: "mapped",
     kind: "crag",
     parentKey: null,
     childBuckets: [],
@@ -32,9 +33,15 @@ describe("climbing spot globe features", () => {
     expect(feature.properties.tier).toBe("local");
   });
 
-  it("leaves a spot without coordinates off the globe", () => {
+  it("leaves an unusable coordinate off the globe", () => {
     expect(
       buildSpotFeatures([spot({ key: "ob000000000001", lat: null, lon: null })]),
+    ).toEqual([]);
+    expect(
+      buildSpotFeatures([
+        spot({ key: "ob000000000002", lat: 0, lon: 0 }),
+        spot({ key: "ob000000000003", lat: 54, lon: -2 }),
+      ]),
     ).toEqual([]);
   });
 
@@ -53,8 +60,8 @@ describe("climbing spot globe features", () => {
         name: `Child ${index}`,
         kind: "crag",
         parentKey: "root",
-        lat: 47 + index / 100,
-        lon: -116,
+        lat: 47.1 + index / 100,
+        lon: -115.8,
       }),
     );
     const features = buildSpotFeatures([root, ...children]);
@@ -106,16 +113,16 @@ describe("climbing spot globe features", () => {
       slug: "first",
       name: "First",
       kind: "area",
-      lat: 40,
-      lon: -105,
+      lat: 40.1,
+      lon: -105.2,
     });
     const second = spot({
       key: "second",
       slug: "second",
       name: "Second",
       kind: "crag",
-      lat: 40,
-      lon: -105,
+      lat: 40.1,
+      lon: -105.2,
     });
     const features = buildSpotFeatures([first, second]);
     const tiers = features

@@ -28,7 +28,7 @@ success by raw record count.
 | Layer | Published | Coverage | Known gap |
 |---|---:|---|---|
 | Summit objectives | 1,475 | 23 complete publisher lists, 1,764 memberships, 1,461 mapped | No global peak catalogue; 14 peaks intentionally unmapped; 350 review-queue candidates unpublished |
-| Climbing spots | 52,627 | OpenBeta, 38 countries, 1,044 top-level areas, 47,465 with discipline totals | 38,701 direct Mountain Project links (46% of its 83,635 areas); location-only, no routes; 5,162 records have no recorded style |
+| Climbing areas | 52,627 | OpenBeta, 38 countries, 1,044 top-level areas, 47,465 with discipline totals | 38,701 direct Mountain Project links (46% of its 83,635 areas); location-only, no routes; 5,162 records have no recorded style; 398 whole-degree and 3 0,0 coordinates are treated as unlocated |
 | Caves | 41,585 records | 42,920 published entrances from a 72,892-entrance snapshot, 176 countries | 29,634 source records suppressed by audit; no survey, access, length or depth |
 | Route objectives | 12 | One editorial Tensleep list from a USFS inventory | No route catalogue for any other area or discipline |
 | Verified non-peak places | 1 | Tensleep Canyon | Tensleep is the only reviewed non-peak place page |
@@ -103,7 +103,7 @@ Exit: every published summit has a page and current source; the queue count and
 rejection reasons are visible in the ledger; no candidate is public before
 review.
 
-### A2. Climbing spots
+### A2. Climbing areas
 
 This is the largest published layer and the one with the most quality debt.
 
@@ -112,18 +112,25 @@ This is the largest published layer and the one with the most quality debt.
 2. Audit direct links: 38,701 Mountain Project ids are the ceiling of the open
    index, not a target to inflate. Broken or mismatched links are corrected or
    downgraded to a name search.
-3. Normalise names and regions without inventing translations. Keep the
-   source-published spelling, including leading punctuation.
-4. Treat discipline totals as OpenBeta aggregates, never as route counts. The
-   Places style filter counts spots, not climbs, and one spot can appear under
+3. Normalise names and regions without inventing translations. Decode source
+   entities, strip source numbering, list markers and Markdown emphasis from
+   display names, and present common English country names, but keep the source
+   value in the snapshot.
+4. Classify coordinates instead of trusting them. 398 whole-degree defaults and
+   3 0,0 placeholders are unlocated: keep the records, but do not plot them,
+   measure from them or offer an OpenStreetMap link until a source supplies a
+   real point.
+5. Treat discipline totals as OpenBeta aggregates, never as route counts. The
+   Places style filter counts areas, not climbs, and one area can appear under
    several styles.
-5. Evaluate route-level OpenBeta data only after a fresh licence and identity
+6. Evaluate route-level OpenBeta data only after a fresh licence and identity
    check. The current sync deliberately stores locations and aggregates.
-6. Do not import the remaining 54% of Mountain Project's tree by scraping. A
-   spot enters only when an open source publishes it.
+7. Do not import the remaining 54% of Mountain Project's tree by scraping. A
+   climbing area enters only when an open source publishes it.
 
-Exit: no broken parent links, every spot page has a source and hierarchy, and the
-Data page states the OpenBeta ceiling honestly.
+Exit: no broken parent links, every climbing area page has a source and
+hierarchy, unlocated records are labelled as such, and the Data page states the
+OpenBeta ceiling honestly.
 
 ### A3. Caves
 

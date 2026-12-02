@@ -1,4 +1,5 @@
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
+import { countryName } from "./countries";
 import { slugify } from "./slugify";
 
 /**
@@ -45,6 +46,39 @@ export interface SpotDisciplineCount {
   count: number;
 }
 
+/**
+ * How much the source coordinate can be trusted.
+ *
+ * `coarse` is a whole-degree point (54, -2): OpenBeta uses that shape as a
+ * regional default, so it is not a surveyed location. `missing` covers 0,0
+ * and absent coordinates. Both stay in the catalogue; neither is used for
+ * distance, map placement or an OpenStreetMap link.
+ */
+export type SpotCoordinateQuality = "mapped" | "coarse" | "missing";
+
+export const SPOT_COORDINATE_LABELS: Record<SpotCoordinateQuality, string> = {
+  mapped: "Mapped location",
+  coarse: "Approximate source location",
+  missing: "Location not published",
+};
+
+/** Classify a coordinate without inventing precision the source does not have. */
+export function coordinateQualityOf(
+  lat: number | null,
+  lon: number | null,
+): SpotCoordinateQuality {
+  if (
+    lat === null ||
+    lon === null ||
+    !Number.isFinite(lat) ||
+    !Number.isFinite(lon) ||
+    (lat === 0 && lon === 0)
+  ) {
+    return "missing";
+  }
+  return Number.isInteger(lat) && Number.isInteger(lon) ? "coarse" : "mapped";
+}
+
 export interface ClimbingSpot {
   slug: string;
   name: string;
@@ -53,6 +87,8 @@ export interface ClimbingSpot {
   region: string;
   lat: number | null;
   lon: number | null;
+  /** Whether the coordinate is precise enough to place or measure from. */
+  coordinateQuality: SpotCoordinateQuality;
   kind: ClimbingSpotKind;
   /** Parent spot key, or null when the parent is a country/state not published. */
   parentKey: string | null;
@@ -120,6 +156,29 @@ export function mountainProjectUrl(name: string, key: string): string {
     : `https://www.mountainproject.com/search?q=${encodeURIComponent(name)}`;
 }
 
+/** Decode the few HTML entities that survive in the source's place names. */
+export function cleanSourceName(value: string): string {
+  const decoded = value
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&nbsp;/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  /* OpenBeta keeps occasional Markdown emphasis, list markers and source
+     ordering in a name (`-Camden Hills`, `**Christmas Tree Pass Bouldering**`,
+     `7. Garfield Crag`). Strip them for the label only; the slug still comes
+     from the raw name, so existing links keep working. */
+  const cleaned = decoded
+    .replace(/^[-–—•*]+\s*|\s*[-–—•*]+$/g, "")
+    .replace(/^\d+\.\s+/, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  return cleaned || decoded;
+}
+
 function toSpot(row: RawSpot): ClimbingSpot {
   const [
     name,
@@ -133,14 +192,19 @@ function toSpot(row: RawSpot): ClimbingSpot {
     childBuckets,
     disciplines,
   ] = row;
+  /* Keep the URL derived from the source name so existing links keep working;
+     only the label shown on screen is decoded. */
+  const displayName = cleanSourceName(name);
+  const displayCountry = countryName(country);
   return {
     slug: climbingSpotSlug(name, key),
-    name,
+    name: displayName,
     key,
-    country,
+    country: displayCountry,
     region,
     lat,
     lon,
+    coordinateQuality: coordinateQualityOf(lat, lon),
     kind: KIND_BY_CODE[kindCode],
     parentKey,
     childBuckets,
@@ -161,7 +225,7 @@ function toSpot(row: RawSpot): ClimbingSpot {
       ),
     mountainProjectId: /^\d+$/.test(key) ? key : null,
     mountainProjectUrl: mountainProjectUrl(name, key),
-    searchText: `${name} ${region} ${country}`.toLowerCase(),
+    searchText: `${displayName} ${region} ${displayCountry}`.toLowerCase(),
   };
 }
 
@@ -175,7 +239,7 @@ function loadBucket(bucket: number): Promise<RawSpot[]> {
     const response = await fetch(`${DATA_ROOT}/${bucket}.json.gz`);
     if (!response.ok) {
       throw new Error(
-        `The climbing spot index returned HTTP ${response.status}.`,
+        `The climbing area index returned HTTP ${response.status}.`,
       );
     }
     const compressed = await response.arrayBuffer();
@@ -188,7 +252,7 @@ function loadBucket(bucket: number): Promise<RawSpot[]> {
     if (bytes[0] === 0x1f && bytes[1] === 0x8b) {
       if (typeof DecompressionStream === "undefined") {
         throw new Error(
-          "This browser cannot decompress the climbing spot catalogue.",
+          "This browser cannot decompress the climbing area catalogue.",
         );
       }
       const stream = new Blob([compressed])

@@ -16,7 +16,7 @@ export default function SpotBreadcrumbs({
     <nav className="spot-breadcrumbs" aria-label="Breadcrumb">
       <Link
         to={`/places?tab=spots&country=${encodeURIComponent(spot.country)}`}
-        title={`Browse climbing spots in ${spot.country}`}
+        title={`Browse climbing areas in ${spot.country}`}
       >
         {spot.country}
       </Link>
