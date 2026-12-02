@@ -1,4 +1,4 @@
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import AppShell from "./components/AppShell";
 import AreaDetailPage from "./pages/AreaDetailPage";
 import AreasPage from "./pages/AreasPage";
@@ -8,7 +8,6 @@ import DataPage from "./pages/DataPage";
 import ExplorePage from "./pages/ExplorePage";
 import ImportPage from "./pages/ImportPage";
 import ListDetailPage from "./pages/ListDetailPage";
-import ListsPage from "./pages/ListsPage";
 import LogPage from "./pages/LogPage";
 import ModerationPage from "./pages/ModerationPage";
 import NotFoundPage from "./pages/NotFoundPage";
@@ -40,7 +39,8 @@ export function AppRoutes() {
           <Route path="caves/:slug" element={<CaveDetailPage />} />
           <Route path="moderation" element={<ModerationPage />} />
           <Route path="collections" element={<CollectionsPage />} />
-          <Route path="lists" element={<ListsPage />} />
+          {/* The publisher-list index is retired; list records keep their pages. */}
+          <Route path="lists" element={<Navigate to="/progress" replace />} />
           <Route path="lists/:slug" element={<ListDetailPage />} />
           <Route path="log" element={<LogPage />} />
           <Route path="import" element={<ImportPage />} />

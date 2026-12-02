@@ -45,8 +45,8 @@ export default function ListDetailPage() {
           }
           description={`“${slug}” is not a published list. Only complete lists are shown.`}
         />
-        <Link to="/lists" className="text-link">
-          Back to lists <span aria-hidden="true">→</span>
+        <Link to="/progress" className="text-link">
+          Back to progress <span aria-hidden="true">→</span>
         </Link>
       </div>
     );
@@ -76,8 +76,8 @@ export default function ListDetailPage() {
 
   return (
     <div className="content-page content-page--detail">
-      <Link to="/lists" className="back-link">
-        <Icon name="arrow" size={15} /> Back to lists
+      <Link to="/progress" className="back-link">
+        <Icon name="arrow" size={15} /> Back to progress
       </Link>
 
       <PageHeader eyebrow={`Lists / ${list.publisher}`} title={<>{list.title}.</>} />

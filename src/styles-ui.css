@@ -950,6 +950,24 @@ body {
   margin: 0;
 }
 
+.discipline-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 0 2px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.discipline-filter .eyebrow {
+  margin: 0 6px 0 0;
+}
+
+.discipline-filter .type-tab {
+  white-space: nowrap;
+}
+
 .list-index {
   margin-top: 28px;
   border-top: 1px solid var(--line);
@@ -968,10 +986,6 @@ body {
 
 .list-index__row:hover {
   background: rgba(124, 224, 192, 0.025);
-}
-
-.list-index__row--browse {
-  grid-template-columns: minmax(0, 1fr) 22px;
 }
 
 .list-index__main h2 {

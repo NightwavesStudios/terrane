@@ -400,8 +400,8 @@ export default function DataPage() {
             <Link to="/progress" className="button">
               Your record
             </Link>
-            <Link to="/lists" className="button button--bright">
-              Open the lists
+            <Link to="/peaks" className="button button--bright">
+              Browse the summits
             </Link>
           </div>
         </section>

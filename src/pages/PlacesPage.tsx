@@ -11,10 +11,15 @@ import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
 import {
   buildSpotHierarchyStats,
+  countSpotsByDiscipline,
   loadClimbingSpots,
   spotDisciplineSummary,
+  spotHasDiscipline,
   spotRoleLabel,
+  SPOT_DISCIPLINES,
+  SPOT_DISCIPLINE_LABELS,
   type ClimbingSpot,
+  type SpotDiscipline,
 } from "../lib/climbingSpots";
 import { formatAccuracy, formatDistance } from "../lib/format";
 import { distanceKm } from "../lib/geo";
@@ -54,6 +59,7 @@ export default function PlacesPage({
   const [query, setQuery] = useState("");
   const [country, setCountry] = useState("all");
   const [scope, setScope] = useState<"top" | "all">("top");
+  const [discipline, setDiscipline] = useState<SpotDiscipline | "all">("all");
   const [visible, setVisible] = useState(PAGE_SIZE);
   const deferredQuery = useDeferredValue(query);
 
@@ -77,6 +83,15 @@ export default function PlacesPage({
       distanceKm(location.lat, location.lon, lat, lon),
       units,
     );
+  }
+
+  function spotStyleLabel(spot: ClimbingSpot): string {
+    if (discipline === "all") {
+      return spotDisciplineSummary(spot, 2) || "Style not recorded";
+    }
+    const styleCount =
+      spot.disciplines.find((entry) => entry.id === discipline)?.count ?? 0;
+    return `${SPOT_DISCIPLINE_LABELS[discipline]} ${count(styleCount)}`;
   }
 
   const accuracy = location ? formatAccuracy(location.accuracyM, units) : "";
@@ -125,7 +140,7 @@ export default function PlacesPage({
 
   useEffect(() => {
     setVisible(PAGE_SIZE);
-  }, [deferredQuery, country, scope, tab]);
+  }, [deferredQuery, country, scope, discipline, tab]);
 
   useEffect(() => {
     setCaveVisible(PAGE_SIZE);
@@ -155,7 +170,7 @@ export default function PlacesPage({
     [spots],
   );
 
-  const filtered = useMemo(() => {
+  const inScope = useMemo(() => {
     if (!spots) return [] as ClimbingSpot[];
     const needle = deferredQuery.trim().toLowerCase();
     return spots.filter((spot) => {
@@ -167,6 +182,21 @@ export default function PlacesPage({
       return !needle || spot.searchText.includes(needle);
     });
   }, [spots, country, deferredQuery, scope]);
+
+  /* Count the styles inside the current search, country and scope, so the
+     filter never advertises spots the list below cannot show. */
+  const disciplineCounts = useMemo(
+    () => countSpotsByDiscipline(inScope),
+    [inScope],
+  );
+
+  const filtered = useMemo(
+    () =>
+      discipline === "all"
+        ? inScope
+        : inScope.filter((spot) => spotHasDiscipline(spot, discipline)),
+    [inScope, discipline],
+  );
 
   const caveCountries = useMemo(() => {
     if (!caves) return [] as [string, number][];
@@ -200,10 +230,12 @@ export default function PlacesPage({
     !caves ||
     Boolean(location || locationError) ||
     caveFiltered.length !== caves.length;
+  const filtersActive =
+    Boolean(deferredQuery.trim()) ||
+    country !== "all" ||
+    discipline !== "all";
   const showSpotNote =
-    !spots ||
-    Boolean(location || locationError || deferredQuery.trim()) ||
-    country !== "all";
+    !spots || Boolean(location || locationError) || filtersActive;
 
   return (
     <div className="content-page">
@@ -299,7 +331,7 @@ export default function PlacesPage({
           ) : isCaves ? (
             "Entrances are grouped by a shared Wikipedia/Wikidata item or a name within 2 km."
           ) : (
-            "Mountain Project links are direct where OpenBeta carries an area id; no route, grade or description is imported."
+            "Style filters use OpenBeta's recorded climb totals; one spot can carry several styles. Mountain Project links are direct where OpenBeta carries an area id; no route, grade or description is imported."
           )}{" "}
           <Link to="/about/data">Data and sources</Link>.
         </p>
@@ -462,7 +494,7 @@ export default function PlacesPage({
       ) : (
         <>
           <section className="data-card" aria-labelledby="spot-search-title">
-            <p className="eyebrow">Browse the hierarchy</p>
+            <p className="eyebrow">Find a spot</p>
             <h2 id="spot-search-title">Search the climbing index.</h2>
             <div className="catalogue-kinds__row hierarchy-scope">
               <span className="eyebrow">Start at</span>
@@ -484,9 +516,8 @@ export default function PlacesPage({
               </button>
             </div>
             <p className="catalogue-kinds__note">
-              Browsing starts at records with no published parent, then follows
-              their child areas. A name search still checks every descendant, so
-              a sub-area is never hidden.
+              Browse roots or every record. A name search still checks every
+              descendant, so a sub-area is never hidden.
             </p>
             <div className="place-filters">
               <label className="form-field">
@@ -513,13 +544,42 @@ export default function PlacesPage({
                 </select>
               </label>
             </div>
+            <div
+              className="discipline-filter"
+              role="group"
+              aria-label="Filter by climbing style"
+            >
+              <span className="eyebrow">Style</span>
+              <button
+                type="button"
+                className={`type-tab${discipline === "all" ? " type-tab--active" : ""}`}
+                aria-pressed={discipline === "all"}
+                onClick={() => setDiscipline("all")}
+              >
+                All <small>{spots ? count(inScope.length) : "…"}</small>
+              </button>
+              {SPOT_DISCIPLINES.filter(
+                (id) => (disciplineCounts.get(id) ?? 0) > 0 || discipline === id,
+              ).map((id) => (
+                <button
+                  key={id}
+                  type="button"
+                  className={`type-tab${discipline === id ? " type-tab--active" : ""}`}
+                  aria-pressed={discipline === id}
+                  onClick={() => setDiscipline(id)}
+                >
+                  {SPOT_DISCIPLINE_LABELS[id]}{" "}
+                  <small>{count(disciplineCounts.get(id) ?? 0)}</small>
+                </button>
+              ))}
+            </div>
             {showSpotNote ? (
               <p className="page-footnote">
-                {deferredQuery.trim() || country !== "all"
-                  ? `${count(filtered.length)} matching spots.`
-                  : !spots
-                    ? "Loading the spot index…"
-                    : null}{" "}
+                {spots
+                  ? `${count(filtered.length)} matching ${
+                      filtered.length === 1 ? "spot" : "spots"
+                    }.`
+                  : "Loading the spot index…"}{" "}
                 {location
                   ? `Distances are straight-line from your current location${accuracy ? ` (${accuracy})` : ""}.`
                   : null}{" "}
@@ -577,8 +637,7 @@ export default function PlacesPage({
                   >
                     <div className="list-index__main">
                       <p className="eyebrow">
-                        {spotRoleLabel(spot, stats)} ·{" "}
-                        {spotDisciplineSummary(spot, 2) || "Style not recorded"}{" "}
+                        {spotRoleLabel(spot, stats)} · {spotStyleLabel(spot)}{" "}
                         · {spot.country}
                       </p>
                       <h2>{spot.name}</h2>
@@ -624,13 +683,31 @@ export default function PlacesPage({
           {spots && !filtered.length ? (
             <section className="data-card">
               <p className="eyebrow">No match</p>
-              <h2>No climbing spot matches that search.</h2>
+              <h2>No climbing spot matches these filters.</h2>
               <p>
-                Try a country, a region or a shorter name.{" "}
+                Try a country, a region or a shorter name
+                {discipline !== "all"
+                  ? `, or clear the ${SPOT_DISCIPLINE_LABELS[discipline]} style`
+                  : ""}
+                .{" "}
                 {scope === "top" && !deferredQuery.trim()
                   ? "This country may publish only sub-areas; switch to all records."
                   : ""}
               </p>
+              <div className="form-actions">
+                <button
+                  type="button"
+                  className="button"
+                  onClick={() => {
+                    setQuery("");
+                    setCountry("all");
+                    setDiscipline("all");
+                    setScope("top");
+                  }}
+                >
+                  Clear filters
+                </button>
+              </div>
             </section>
           ) : null}
 

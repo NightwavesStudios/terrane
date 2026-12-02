@@ -16,21 +16,29 @@ export const SPOT_KIND_LABELS: Record<ClimbingSpotKind, string> = {
   boulder_area: "Bouldering area",
 };
 
-/** The styles OpenBeta aggregates from the climbs recorded under an area. */
+/**
+ * The styles OpenBeta aggregates from the climbs recorded under an area, in the
+ * order the Places style filter presents them.
+ */
 export const SPOT_DISCIPLINE_LABELS = {
   trad: "Trad",
   sport: "Sport",
   bouldering: "Boulder",
-  deepwatersolo: "Deep water solo",
-  alpine: "Alpine",
-  snow: "Snow",
   ice: "Ice",
   mixed: "Mixed",
+  alpine: "Alpine",
   aid: "Aid",
   tr: "Top rope",
+  snow: "Snow",
+  deepwatersolo: "Deep water solo",
 } as const;
 
 export type SpotDiscipline = keyof typeof SPOT_DISCIPLINE_LABELS;
+
+/** Every style, in the labels' display order. */
+export const SPOT_DISCIPLINES = Object.keys(
+  SPOT_DISCIPLINE_LABELS,
+) as readonly SpotDiscipline[];
 
 export interface SpotDisciplineCount {
   id: SpotDiscipline;
@@ -263,6 +271,30 @@ export function spotDisciplineSummary(
     .slice(0, limit)
     .map((discipline) => SPOT_DISCIPLINE_LABELS[discipline.id])
     .join(" · ");
+}
+
+/** True when OpenBeta recorded at least one climb of this style under the spot. */
+export function spotHasDiscipline(
+  spot: ClimbingSpot,
+  discipline: SpotDiscipline,
+): boolean {
+  return spot.disciplines.some(
+    (entry) => entry.id === discipline && entry.count > 0,
+  );
+}
+
+/** How many spots carry each style, for a filter's option counts. */
+export function countSpotsByDiscipline(
+  spots: ClimbingSpot[],
+): Map<SpotDiscipline, number> {
+  const counts = new Map<SpotDiscipline, number>();
+  for (const spot of spots) {
+    for (const discipline of spot.disciplines) {
+      if (discipline.count <= 0) continue;
+      counts.set(discipline.id, (counts.get(discipline.id) ?? 0) + 1);
+    }
+  }
+  return counts;
 }
 
 /** The full style list with the recorded climb counts, for a place page. */

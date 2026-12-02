@@ -7,8 +7,10 @@ import {
   buildSpotHierarchyStats,
   climbingSpotKeyFromSlug,
   climbingSpotSlug,
+  countSpotsByDiscipline,
   mountainProjectUrl,
   spotDisciplineSummary,
+  spotHasDiscipline,
   spotRegionParts,
   spotRoleLabel,
   SPOT_DISCIPLINE_LABELS,
@@ -194,6 +196,28 @@ describe("climbing spot catalogue", () => {
     expect([...codes]).toEqual(
       expect.arrayContaining(["trad", "sport", "bouldering"]),
     );
+  });
+
+  it("filters and counts spots by their recorded style totals", () => {
+    const boulders = {
+      disciplines: [{ id: "bouldering", count: 40 }],
+    } as ClimbingSpot;
+    const mixed = {
+      disciplines: [
+        { id: "trad", count: 5 },
+        { id: "bouldering", count: 2 },
+      ],
+    } as ClimbingSpot;
+    const unrecorded = { disciplines: [] } as unknown as ClimbingSpot;
+
+    expect(spotHasDiscipline(boulders, "bouldering")).toBe(true);
+    expect(spotHasDiscipline(mixed, "bouldering")).toBe(true);
+    expect(spotHasDiscipline(mixed, "sport")).toBe(false);
+
+    const counts = countSpotsByDiscipline([boulders, mixed, unrecorded]);
+    expect(counts.get("bouldering")).toBe(2);
+    expect(counts.get("trad")).toBe(1);
+    expect(counts.get("sport")).toBeUndefined();
   });
 
   it("builds a direct area URL only from a published Mountain Project id", () => {

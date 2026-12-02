@@ -32,7 +32,6 @@ success by raw record count.
 | Caves | 41,585 records | 42,920 published entrances from a 72,892-entrance snapshot, 176 countries | 29,634 source records suppressed by audit; no survey, access, length or depth |
 | Route objectives | 12 | One editorial Tensleep list from a USFS inventory | No route catalogue for any other area or discipline |
 | Verified non-peak places | 1 | Tensleep Canyon | Tensleep is the only reviewed non-peak place page |
-| Discovery collections | 5 | Sport, bouldering, trad/big wall, ice/mixed, show caves | Six examples each; not coverage, not progress |
 | Personal saved lists | User-created | Catalogue objectives plus saved spots, caves and places | No public lists, goals or custom objectives |
 
 Counts are from `src/data/*Meta.ts`, `src/data/catalogue.ts` and the 30 November
@@ -115,7 +114,9 @@ This is the largest published layer and the one with the most quality debt.
    downgraded to a name search.
 3. Normalise names and regions without inventing translations. Keep the
    source-published spelling, including leading punctuation.
-4. Treat discipline totals as OpenBeta aggregates, never as route counts.
+4. Treat discipline totals as OpenBeta aggregates, never as route counts. The
+   Places style filter counts spots, not climbs, and one spot can appear under
+   several styles.
 5. Evaluate route-level OpenBeta data only after a fresh licence and identity
    check. The current sync deliberately stores locations and aggregates.
 6. Do not import the remaining 54% of Mountain Project's tree by scraping. A
@@ -198,9 +199,14 @@ page entry and a progress definition.
 
 The five hand-picked discovery collections were removed on 1 December 2026.
 They duplicated Discover's job and were the only reason `/lists` needed
-discipline tabs. Discipline browsing belongs on Places, where every climbing
-spot already carries its OpenBeta discipline totals; the next step there is a
-discipline filter, not a second collection surface.
+discipline tabs. Discipline browsing now lives on Places: the climbing-spot tab
+filters by the OpenBeta discipline totals each spot already carries, with the
+counts scoped to the current search, country and hierarchy view. The publisher
+list index was retired on 2 December 2026; each list record keeps its
+`/lists/:slug` page and the old `/lists` URL redirects to `/progress`.
+
+This is a filter over sourced location totals, not a second collection surface.
+The counts are spots, not climbs, and one spot can carry several styles.
 
 If editorial collections return, they need a surface of their own, a stated
 selection rule and a reviewed date, with every entry resolving to a published

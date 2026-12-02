@@ -247,9 +247,11 @@ its own. The vocabulary is:
 | Caving | cave |
 
 The catalogue publishes a type tab or discipline filter only once a sourced
-objective carries it. Summit objectives exist without sourced discipline tags,
-so the catalogue shows the Summits type and no discipline filter. The cave tab is
-a mapped-cave index, not a cave-trip list: it has coordinates, a cave name and
+layer carries the field. The climbing-spot tab filters by OpenBeta's recorded
+style totals; a spot appears under every style it records, and the count is
+spots, not climbs. Summit objectives exist without sourced discipline tags, so
+the Summits tab has no discipline filter. The cave tab is a mapped-cave index,
+not a cave-trip list: it has coordinates, a cave name and
 its mapped entrances where they exist, plus outbound source links, but no route,
 grade, access status or interior description. Rock routes, boulder problems, ice and mixed
 lines, scrambles and cave trips still need the same admission bar as a published
@@ -300,9 +302,11 @@ sync keeps those totals, so the catalogue names what the climbing is instead of
 stopping at a generic climbing-spot label. 47,465 records carry at least one of
 trad, sport, bouldering, ice, mixed, alpine, aid, top rope, snow or deep-water
 solo. The counts include every climb under an area's descendants, so a large
-area's label summarises its whole tree; the place page says so. The remaining
-5,162 records display "Style not recorded" rather than a guess. These are
-aggregate counts, not an imported route list.
+area's label summarises its whole tree; the place page says so. `/places` uses
+those totals as a style filter and scopes its option counts to the current
+search, country and hierarchy view. The remaining 5,162 records display "Style
+not recorded" rather than a guess. These are aggregate counts, not an imported
+route list.
 
 Mountain Project's own [about page](https://www.mountainproject.com/about)
 reports 83,635 areas and 365,540 routes, checked 30 November 2026. The 38,701

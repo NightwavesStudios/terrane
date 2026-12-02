@@ -10,7 +10,7 @@ import {
 import { Link, useNavigate } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
-import { LISTS, PEAKS, getPeak, peakListLabel } from "../data/catalogue";
+import { PEAKS, getPeak, peakListLabel } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
@@ -239,11 +239,10 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${LISTS.filter((list) => list.subject === "peak").length} peak lists, ${CLIMBING_SPOTS_META.count} climbing spots and ${CAVES_META.publishedSystems} caves`}
+        aria-label={`${PEAKS.length.toLocaleString("en-US")} summits, ${CLIMBING_SPOTS_META.count} climbing spots and ${CAVES_META.publishedSystems} caves`}
       >
-        <Link to="/lists">
-          <strong>{LISTS.filter((list) => list.subject === "peak").length}</strong>{" "}
-          peak lists
+        <Link to="/peaks">
+          <strong>{PEAKS.length.toLocaleString("en-US")}</strong> summits
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/places">

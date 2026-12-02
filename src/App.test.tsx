@@ -15,13 +15,13 @@ function renderAt(path: string) {
 }
 
 describe("App", () => {
-  it("renders the five-destination shell and the merged catalogue", () => {
+  it("renders the shell and the merged catalogue", () => {
     const html = renderAt("/catalogue");
 
     expect(html).toContain("Explore");
     expect(html).toContain("Places");
-    expect(html).toContain("Lists");
     expect(html).toContain("Saved");
+    expect(html).not.toContain('href="/lists"');
     expect(html).not.toContain('href="/progress"');
     expect(html).toContain("1,475 sourced summits from 23 complete publisher lists");
     expect(html).not.toContain('href="/crags"');
@@ -35,17 +35,10 @@ describe("App", () => {
     expect(html).toContain("Mont Blanc");
   });
 
-  it("lists every publisher list on one page", () => {
-    const html = renderAt("/lists");
-
-    expect(html.match(/href="\/lists\//g) ?? []).toHaveLength(LISTS.length);
-    expect(html).toContain('href="/lists/nh48"');
-    expect(html).toContain('href="/lists/tensleep-editorial"');
-    expect(html).toContain("48 peaks");
-    expect(html).toContain("12 routes");
-    expect(html).toContain("23 peak · 1 route");
-    expect(html).not.toContain("list-index__meter");
-    expect(html).not.toContain("Sport crags to start with");
+  it("retires the lists index but keeps each list's own page", () => {
+    const detail = renderAt("/lists/nh48");
+    expect(detail).not.toContain('href="/lists"');
+    expect(detail).toContain('href="/progress"');
   });
 
   it("serves peak pages and list memberships from the generalised catalogue", () => {
@@ -172,6 +165,8 @@ describe("App", () => {
     const index = renderAt("/places");
     expect(index).toContain("Every climbing");
     expect(index).toContain("Mountain Project");
+    expect(index).toContain("Style");
+    expect(index).toContain("All countries");
     expect(index).toContain(
       CLIMBING_SPOTS_META.count.toLocaleString("en-US"),
     );

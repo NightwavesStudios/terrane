@@ -133,9 +133,10 @@ their note and a link to the peak, place, cave or route list. The page carries:
 - related publisher lists, where one exists;
 - a single caveat line linking to the record's access and source information.
 
-The main navigation stays at five destinations. The first links come from the
-Lists page and the relevant place pages. Discover integration is a later step and
-must not turn into a generated feed.
+The main navigation is Explore, Places and Saved, with Log added on mobile. The
+first links come from peak, area and place pages, with publisher list records and
+progress alongside them. Discover integration is a later step and must not turn
+into a generated feed.
 
 ## Seed pilot
 
