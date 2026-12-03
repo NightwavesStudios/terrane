@@ -1,5 +1,51 @@
 import type { Peak } from "../types/geography";
 
+/**
+ * Rendering tiers for the globe, not a second catalogue.
+ *
+ * The catalogue's 1,475 summits come from publisher lists, most of them
+ * British or north-eastern US hills. Drawing every mapped summit at world
+ * zoom turns the globe into one island blob, so a summit's tier decides when
+ * it appears: the world view keeps the prominent mountains, the rest arrive
+ * as the camera closes in. Search, lists and pages are unaffected.
+ */
+export type PeakMapTier = "world" | "regional" | "local";
+
+export interface PeakMapTierConfig {
+  id: PeakMapTier;
+  minZoom: number;
+  clusterMaxZoom: number;
+}
+
+export const PEAK_MAP_TIERS = [
+  { id: "world", minZoom: 0, clusterMaxZoom: 5 },
+  { id: "regional", minZoom: 4, clusterMaxZoom: 6 },
+  { id: "local", minZoom: 7, clusterMaxZoom: 7 },
+] as const satisfies readonly PeakMapTierConfig[];
+
+/** Enough prominence to carry the world view on its own. */
+const WORLD_PROMINENCE_M = 600;
+/** A summit this high is shown even when the source omits its prominence. */
+const WORLD_ELEVATION_M = 4000;
+const REGIONAL_PROMINENCE_M = 300;
+
+/**
+ * Which zoom tier a summit belongs to.
+ *
+ * Prominence decides when it is recorded. Several high state highpoints have no
+ * prominence in the source, so elevation stands in rather than demoting, for
+ * example, Mount Rainier to the local tier. A summit with neither a recorded
+ * prominence nor a 4,000 m elevation waits for a regional zoom.
+ */
+export function peakMapTier(peak: Peak): PeakMapTier {
+  if (peak.prominenceM === undefined) {
+    return peak.elevationM >= WORLD_ELEVATION_M ? "world" : "local";
+  }
+  if (peak.prominenceM >= WORLD_PROMINENCE_M) return "world";
+  if (peak.prominenceM >= REGIONAL_PROMINENCE_M) return "regional";
+  return "local";
+}
+
 export interface PeakFeature {
   type: "Feature";
   properties: {
@@ -8,6 +54,7 @@ export interface PeakFeature {
     elevationM: number;
     elevationFt?: number;
     prominenceM?: number;
+    tier: PeakMapTier;
   };
   geometry: {
     type: "Point";
@@ -16,7 +63,7 @@ export interface PeakFeature {
 }
 
 /**
- * Build the globe's only peak source from the shared catalogue. A peak without
+ * Build the globe's peak sources from the shared catalogue. A peak without
  * coordinates is left off the map; a peak with several list memberships still
  * produces one feature because PEAKS is keyed by slug.
  */
@@ -33,6 +80,7 @@ export function buildPeakFeatures(peaks: Peak[]): PeakFeature[] {
         elevationM: peak.elevationM,
         elevationFt: peak.elevationFt,
         prominenceM: peak.prominenceM,
+        tier: peakMapTier(peak),
       },
       geometry: {
         type: "Point" as const,

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { PEAKS, getPeak } from "../data/catalogue";
-import { buildPeakFeatures } from "./peakFeatures";
+import { buildPeakFeatures, peakMapTier } from "./peakFeatures";
 
 describe("buildPeakFeatures", () => {
   it("creates one map feature for every mapped catalogue peak", () => {
@@ -33,6 +33,49 @@ describe("buildPeakFeatures", () => {
         features.filter((feature) => feature.properties.slug === slug),
       ).toHaveLength(1);
     }
+  });
+
+  it("tiers every mapped summit, keeping the notable ones at world zoom", () => {
+    const features = buildPeakFeatures(PEAKS);
+    const counts = new Map<string, number>();
+    for (const feature of features) {
+      const tier = feature.properties.tier;
+      counts.set(tier, (counts.get(tier) ?? 0) + 1);
+    }
+
+    /* No summit is lost to tiering. */
+    expect([...counts.values()].reduce((sum, n) => sum + n, 0)).toBe(
+      features.length,
+    );
+    /* The world view is selective, and the close view is the full tail. */
+    expect(counts.get("world")).toBeGreaterThan(0);
+    expect(counts.get("world")!).toBeLessThan(250);
+    expect(counts.get("local")!).toBeGreaterThan(counts.get("world")!);
+
+    /* A missing prominence field must not hide a 4,000 m summit. */
+    expect(getPeak("mount-rainier")?.prominenceM).toBeUndefined();
+    expect(
+      features.find((feature) => feature.properties.slug === "mount-rainier")
+        ?.properties.tier,
+    ).toBe("world");
+  });
+
+  it("classifies by prominence before elevation", () => {
+    const lowProminence = PEAKS.find(
+      (peak) =>
+        peak.prominenceM !== undefined &&
+        peak.prominenceM < 300 &&
+        peak.elevationM < 4000,
+    );
+    const midProminence = PEAKS.find(
+      (peak) =>
+        peak.prominenceM !== undefined &&
+        peak.prominenceM >= 300 &&
+        peak.prominenceM < 600,
+    );
+
+    expect(lowProminence && peakMapTier(lowProminence)).toBe("local");
+    expect(midProminence && peakMapTier(midProminence)).toBe("regional");
   });
 
   it("omits peaks without coordinates rather than placing a placeholder", () => {

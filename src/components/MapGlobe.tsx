@@ -26,7 +26,7 @@ import {
   type GeoBounds,
 } from "../lib/camera";
 import { buildCaveFeatures } from "../map/caveFeatures";
-import { buildPeakFeatures } from "../map/peakFeatures";
+import { buildPeakFeatures, PEAK_MAP_TIERS } from "../map/peakFeatures";
 import { buildSpotFeatures, SPOT_MAP_TIERS } from "../map/spotFeatures";
 import { createStyle, peakLabelField } from "../map/style";
 import { buildUserLocationFeatures } from "../map/userLocation";
@@ -57,19 +57,32 @@ function terrainExaggeration(zoom: number): number {
   return stops[stops.length - 1][1];
 }
 
+const PEAK_CLUSTER_LAYERS = PEAK_MAP_TIERS.map(
+  (tier) => `peak-clusters-${tier.id}`,
+);
+const PEAK_HIT_LAYERS = PEAK_MAP_TIERS.map((tier) => `peak-hit-${tier.id}`);
+const PEAK_LABEL_LAYERS = PEAK_MAP_TIERS.map(
+  (tier) => `peak-labels-${tier.id}`,
+);
+
 function applyPeakLabelUnits(map: MapLibreMap, units: Units) {
-  if (!map.getLayer("peak-labels")) return;
-  map.setLayoutProperty("peak-labels", "text-field", peakLabelField(units));
+  for (const layer of PEAK_LABEL_LAYERS) {
+    if (!map.getLayer(layer)) continue;
+    map.setLayoutProperty(layer, "text-field", peakLabelField(units));
+  }
 }
 
-const PEAK_LAYERS = [
-  "peak-clusters",
-  "peak-cluster-count",
-  "peak-point-halo",
-  "peak-points",
-  "peak-hit",
-  "peak-labels",
-] as const;
+const PEAK_LAYERS = PEAK_MAP_TIERS.flatMap((tier) => [
+  `peak-clusters-${tier.id}`,
+  `peak-cluster-count-${tier.id}`,
+  `peak-point-halo-${tier.id}`,
+  `peak-points-${tier.id}`,
+  `peak-hit-${tier.id}`,
+  `peak-labels-${tier.id}`,
+]);
+
+/** Anchors the spot and cave layers below the summit layers. */
+const FIRST_PEAK_LAYER = `peak-clusters-${PEAK_MAP_TIERS[0].id}`;
 
 const SPOT_LAYERS = SPOT_MAP_TIERS.flatMap((tier) => [
   `spot-clusters-${tier.id}`,
@@ -197,7 +210,9 @@ function ensureUserLocationLayers(
 function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
   if (!spots.length) return;
   const features = buildSpotFeatures(spots);
-  const before = map.getLayer("peak-clusters") ? "peak-clusters" : undefined;
+  const before = map.getLayer(FIRST_PEAK_LAYER)
+    ? FIRST_PEAK_LAYER
+    : undefined;
 
   for (const tier of SPOT_MAP_TIERS) {
     const sourceId = `spots-${tier.id}`;
@@ -351,8 +366,8 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
 
   const before = map.getLayer("spot-clusters")
     ? "spot-clusters"
-    : map.getLayer("peak-clusters")
-      ? "peak-clusters"
+    : map.getLayer(FIRST_PEAK_LAYER)
+      ? FIRST_PEAK_LAYER
       : undefined;
 
   map.addLayer(
@@ -784,126 +799,150 @@ export default function MapGlobe({
     function addPeakLayers(liveMap: MapLibreMap) {
       const features = buildPeakFeatures(peaks);
 
-      liveMap.addSource("peaks", {
-        type: "geojson",
-        data: { type: "FeatureCollection", features },
-        cluster: true,
-        /* Summit-group fits land near 8.5 at narrow width and 9.1 at desktop.
-           Keep the cutoff below both so a fitted dive reveals the summits
-           themselves rather than another cluster ring. */
-        clusterMaxZoom: 7,
-        clusterRadius: 34,
-      });
+      /* One source per tier: a cluster count must only count the records its
+         layer is allowed to draw, so a world-view ring never says 40 while the
+         other 39 are local hills that appear at zoom 7. */
+      for (const tier of PEAK_MAP_TIERS) {
+        const sourceId = `peaks-${tier.id}`;
+        liveMap.addSource(sourceId, {
+          type: "geojson",
+          data: {
+            type: "FeatureCollection",
+            features: features.filter(
+              (feature) => feature.properties.tier === tier.id,
+            ),
+          },
+          cluster: true,
+          /* Summit-group fits land near 8.5 at narrow width and 9.1 at
+             desktop. Keep every cutoff below both so a fitted dive reveals
+             the summits themselves rather than another cluster ring. */
+          clusterMaxZoom: tier.clusterMaxZoom,
+          clusterRadius: 34,
+        });
 
-      liveMap.addLayer({
-        id: "peak-clusters",
-        type: "circle",
-        source: "peaks",
-        filter: ["has", "point_count"],
-        paint: {
-          "circle-color": [
-            "step",
-            ["get", "point_count"],
-            "#d9c9a7",
-            10,
-            "#efdcb8",
-            40,
-            "#f7eeda",
-          ],
-          "circle-radius": [
-            "step",
-            ["get", "point_count"],
-            15,
-            10,
-            19,
-            40,
-            23,
-          ],
-          "circle-stroke-width": 1,
-          "circle-stroke-color": "rgba(247, 238, 218, 0.5)",
-          "circle-opacity": 0.94,
-        },
-      });
+        const clusterLayer = `peak-clusters-${tier.id}`;
+        const countLayer = `peak-cluster-count-${tier.id}`;
+        const haloLayer = `peak-point-halo-${tier.id}`;
+        const pointLayer = `peak-points-${tier.id}`;
+        const hitLayer = `peak-hit-${tier.id}`;
+        const labelLayer = `peak-labels-${tier.id}`;
 
-      liveMap.addLayer({
-        id: "peak-cluster-count",
-        type: "symbol",
-        source: "peaks",
-        filter: ["has", "point_count"],
-        layout: {
-          "text-field": ["get", "point_count_abbreviated"],
-          "text-font": ["Noto Sans Bold"],
-          "text-size": 10,
-          "text-allow-overlap": true,
-        },
-        paint: { "text-color": "#05070c" },
-      });
+        liveMap.addLayer({
+          id: clusterLayer,
+          type: "circle",
+          source: sourceId,
+          minzoom: tier.minZoom,
+          filter: ["has", "point_count"],
+          paint: {
+            "circle-color": [
+              "step",
+              ["get", "point_count"],
+              "#d9c9a7",
+              10,
+              "#efdcb8",
+              40,
+              "#f7eeda",
+            ],
+            "circle-radius": [
+              "step",
+              ["get", "point_count"],
+              15,
+              10,
+              19,
+              40,
+              23,
+            ],
+            "circle-stroke-width": 1,
+            "circle-stroke-color": "rgba(247, 238, 218, 0.5)",
+            "circle-opacity": 0.94,
+          },
+        });
 
-      liveMap.addLayer({
-        id: "peak-point-halo",
-        type: "circle",
-        source: "peaks",
-        filter: ["!", ["has", "point_count"]],
-        paint: {
-          "circle-color": "rgba(141, 214, 191, 0.16)",
-          "circle-radius": 10,
-          "circle-blur": 0.4,
-        },
-      });
+        liveMap.addLayer({
+          id: countLayer,
+          type: "symbol",
+          source: sourceId,
+          minzoom: tier.minZoom,
+          filter: ["has", "point_count"],
+          layout: {
+            "text-field": ["get", "point_count_abbreviated"],
+            "text-font": ["Noto Sans Bold"],
+            "text-size": 10,
+            "text-allow-overlap": true,
+          },
+          paint: { "text-color": "#05070c" },
+        });
 
-      liveMap.addLayer({
-        id: "peak-points",
-        type: "circle",
-        source: "peaks",
-        filter: ["!", ["has", "point_count"]],
-        paint: {
-          "circle-color": "#f7eeda",
-          "circle-radius": 4.5,
-          "circle-stroke-width": 1,
-          "circle-stroke-color": "#05070c",
-        },
-      });
+        liveMap.addLayer({
+          id: haloLayer,
+          type: "circle",
+          source: sourceId,
+          minzoom: tier.minZoom,
+          filter: ["!", ["has", "point_count"]],
+          paint: {
+            "circle-color": "rgba(141, 214, 191, 0.16)",
+            "circle-radius": 10,
+            "circle-blur": 0.4,
+          },
+        });
 
-      /* A summit marker is deliberately small, but the discovery target should
-         not be. This nearly transparent circle sits below the labels and gives
-         the pointer a 16 px hit radius around every unclustered peak. */
-      liveMap.addLayer({
-        id: "peak-hit",
-        type: "circle",
-        source: "peaks",
-        filter: ["!", ["has", "point_count"]],
-        paint: {
-          "circle-color": "rgba(5, 7, 12, 0.01)",
-          "circle-radius": 16,
-        },
-      });
+        liveMap.addLayer({
+          id: pointLayer,
+          type: "circle",
+          source: sourceId,
+          minzoom: tier.minZoom,
+          filter: ["!", ["has", "point_count"]],
+          paint: {
+            "circle-color": "#f7eeda",
+            "circle-radius": 4.5,
+            "circle-stroke-width": 1,
+            "circle-stroke-color": "#05070c",
+          },
+        });
 
-      liveMap.addLayer({
-        id: "peak-labels",
-        type: "symbol",
-        source: "peaks",
-        filter: ["!", ["has", "point_count"]],
-        minzoom: 9.5,
-        layout: {
-          "text-field": peakLabelField(unitsRef.current),
-          "text-font": ["Noto Sans Regular"],
-          "text-size": ["interpolate", ["linear"], ["zoom"], 9.5, 9.5, 14, 11],
-          "text-letter-spacing": 0.02,
-          "text-anchor": "top",
-          "text-offset": [0, 0.55],
-          "text-max-width": 8,
-          "text-padding": 5,
-          "text-optional": true,
-          "symbol-sort-key": ["-", ["coalesce", ["get", "prominenceM"], 0]],
-        },
-        paint: {
-          "text-color": "#d7e5ee",
-          "text-halo-color": "#04070c",
-          "text-halo-width": 1.2,
-          "text-halo-blur": 0.5,
-          "text-opacity": ["interpolate", ["linear"], ["zoom"], 9.5, 0, 10.5, 0.85],
-        },
-      });
+        /* A summit marker is deliberately small, but the discovery target
+           should not be. This nearly transparent circle sits below the labels
+           and gives the pointer a 16 px hit radius around every unclustered
+           peak. */
+        liveMap.addLayer({
+          id: hitLayer,
+          type: "circle",
+          source: sourceId,
+          minzoom: tier.minZoom,
+          filter: ["!", ["has", "point_count"]],
+          paint: {
+            "circle-color": "rgba(5, 7, 12, 0.01)",
+            "circle-radius": 16,
+          },
+        });
+
+        liveMap.addLayer({
+          id: labelLayer,
+          type: "symbol",
+          source: sourceId,
+          filter: ["!", ["has", "point_count"]],
+          minzoom: 9.5,
+          layout: {
+            "text-field": peakLabelField(unitsRef.current),
+            "text-font": ["Noto Sans Regular"],
+            "text-size": ["interpolate", ["linear"], ["zoom"], 9.5, 9.5, 14, 11],
+            "text-letter-spacing": 0.02,
+            "text-anchor": "top",
+            "text-offset": [0, 0.55],
+            "text-max-width": 8,
+            "text-padding": 5,
+            "text-optional": true,
+            "symbol-sort-key": ["-", ["coalesce", ["get", "prominenceM"], 0]],
+          },
+          paint: {
+            "text-color": "#d7e5ee",
+            "text-halo-color": "#04070c",
+            "text-halo-width": 1.2,
+            "text-halo-blur": 0.5,
+            "text-opacity": ["interpolate", ["linear"], ["zoom"], 9.5, 0, 10.5, 0.85],
+          },
+        });
+      }
     }
 
     function addInteractions(liveMap: MapLibreMap) {
@@ -1030,14 +1069,20 @@ export default function MapGlobe({
       }
 
       liveMap.on("click", (event) => {
-        const peakCluster = liveMap.queryRenderedFeatures(event.point, {
-          layers: ["peak-clusters"],
-        })[0];
-        if (peakCluster) {
-          const source = liveMap.getSource("peaks") as
+        for (const tier of PEAK_MAP_TIERS) {
+          const clusterLayer = `peak-clusters-${tier.id}`;
+          if (!liveMap.getLayer(clusterLayer)) continue;
+          const peakCluster = liveMap.queryRenderedFeatures(event.point, {
+            layers: [clusterLayer],
+          })[0];
+          if (!peakCluster) continue;
+
+          const source = liveMap.getSource(`peaks-${tier.id}`) as
             | GeoJSONSource
             | undefined;
-          const clusterId = peakCluster.properties?.cluster_id as number | undefined;
+          const clusterId = peakCluster.properties?.cluster_id as
+            | number
+            | undefined;
           const coordinates = (
             peakCluster.geometry as { coordinates: [number, number] }
           ).coordinates;
@@ -1051,10 +1096,14 @@ export default function MapGlobe({
           return;
         }
 
-        const hit = liveMap.queryRenderedFeatures(event.point, {
-          layers: ["peak-hit"],
-        })[0];
-        if (hit) {
+        for (const tier of PEAK_MAP_TIERS) {
+          const hitLayer = `peak-hit-${tier.id}`;
+          if (!liveMap.getLayer(hitLayer)) continue;
+          const hit = liveMap.queryRenderedFeatures(event.point, {
+            layers: [hitLayer],
+          })[0];
+          if (!hit) continue;
+
           const coordinates = (
             hit.geometry as { coordinates?: [number, number] } | undefined
           )?.coordinates;
@@ -1066,10 +1115,14 @@ export default function MapGlobe({
           return;
         }
 
-        const label = liveMap.queryRenderedFeatures(event.point, {
-          layers: ["peak-labels"],
-        })[0];
-        if (label) {
+        for (const tier of PEAK_MAP_TIERS) {
+          const labelLayer = `peak-labels-${tier.id}`;
+          if (!liveMap.getLayer(labelLayer)) continue;
+          const label = liveMap.queryRenderedFeatures(event.point, {
+            layers: [labelLayer],
+          })[0];
+          if (!label) continue;
+
           const labelSlug = label.properties?.slug as string | undefined;
           const labelCoordinates = (
             label.geometry as { coordinates?: [number, number] } | undefined
@@ -1173,9 +1226,9 @@ export default function MapGlobe({
       });
 
       for (const layer of [
-        "peak-clusters",
-        "peak-hit",
-        "peak-labels",
+        ...PEAK_CLUSTER_LAYERS,
+        ...PEAK_HIT_LAYERS,
+        ...PEAK_LABEL_LAYERS,
       ]) {
         liveMap.on("mouseenter", layer, () => {
           liveMap.getCanvas().style.cursor = "pointer";
