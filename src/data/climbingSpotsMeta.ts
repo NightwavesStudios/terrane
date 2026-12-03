@@ -6,7 +6,7 @@
  * Mountain Project link or search, and OpenBeta's discipline totals.
  */
 export const CLIMBING_SPOTS_META = {
-  generatedAt: "2026-12-01",
+  generatedAt: "2026-12-03",
   count: 52627,
   roots: 1044,
   mountainProjectLinked: 38701,
