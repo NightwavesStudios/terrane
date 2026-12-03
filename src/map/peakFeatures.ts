@@ -23,8 +23,12 @@ export const PEAK_MAP_TIERS = [
   { id: "local", minZoom: 7, clusterMaxZoom: 7 },
 ] as const satisfies readonly PeakMapTierConfig[];
 
-/** Enough prominence to carry the world view on its own. */
-const WORLD_PROMINENCE_M = 600;
+/**
+ * Enough prominence to carry the world view. A 600 m cut still left the
+ * British hill lists as the largest cluster on the globe, so the world view
+ * uses a major-mountain bar instead; the same summits arrive at country zoom.
+ */
+const WORLD_PROMINENCE_M = 1000;
 /** A summit this high is shown even when the source omits its prominence. */
 const WORLD_ELEVATION_M = 4000;
 const REGIONAL_PROMINENCE_M = 300;
