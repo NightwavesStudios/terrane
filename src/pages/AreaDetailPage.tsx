@@ -1,7 +1,7 @@
+import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
-import PlanBlock, { type PlanLink } from "../components/PlanBlock";
 import { LIST_BY_ID, listShortName, peakListLabel } from "../data/catalogue";
 import { formatElevation } from "../lib/format";
 import {
@@ -11,10 +11,17 @@ import {
 } from "../lib/peakAreas";
 import { useRecord } from "../state/RecordContext";
 
+const MEMBER_PAGE = 24;
+
 export default function AreaDetailPage() {
   const { slug = "" } = useParams();
   const { units } = useRecord();
   const area = PEAK_AREA_BY_SLUG.get(slug);
+  const [visible, setVisible] = useState(MEMBER_PAGE);
+
+  useEffect(() => {
+    setVisible(MEMBER_PAGE);
+  }, [slug]);
 
   if (!area) {
     return (
@@ -38,26 +45,13 @@ export default function AreaDetailPage() {
   const members = peaksInArea(area).sort(
     (a, b) => b.elevationM - a.elevationM,
   );
+  const shown = members.slice(0, visible);
   const highest = members[0];
   const lists = [
     ...new Set(members.flatMap((peak) => peak.listIds ?? [])),
   ]
     .map((id) => LIST_BY_ID.get(id))
     .filter((list) => list !== undefined);
-
-  const planLinks: PlanLink[] = [];
-  if (!isPublisherSection(area.name)) {
-    planLinks.push({
-      label: "Search Mountain Project",
-      href: `https://www.mountainproject.com/search?q=${encodeURIComponent(area.name)}`,
-      note: "Area search only; Terrane stores no route data",
-    });
-  }
-  planLinks.push({
-    label: "Open the centre on OpenStreetMap",
-    href: `https://www.openstreetmap.org/#map=10/${area.center[1]}/${area.center[0]}`,
-    note: "Derived centre of the member summits",
-  });
 
   return (
     <div className="content-page content-page--detail">
@@ -73,58 +67,36 @@ export default function AreaDetailPage() {
         }
         title={<>{area.name}.</>}
         description={`${area.count} catalogue summits are recorded under this name.`}
-        aside={
-          <div className="status-card">
-            <span className="status-card__label">Coverage</span>
-            <strong>{area.count} peaks</strong>
-            <span>
-              {area.mapped} mapped · {lists.length}{" "}
-              {lists.length === 1 ? "list" : "lists"}
-            </span>
-          </div>
-        }
       />
 
-      <section className="data-card" aria-label="Range facts">
-        <p className="eyebrow">Range</p>
-        <h2>What the name covers.</h2>
-        <dl className="peak-facts">
-          <div>
-            <dt>Peaks</dt>
-            <dd>{area.count}</dd>
-          </div>
-          <div>
-            <dt>Mapped</dt>
-            <dd>{area.mapped}</dd>
-          </div>
-          <div>
-            <dt>Highest</dt>
-            <dd>{highest?.name ?? "Unknown"}</dd>
-          </div>
-          <div>
-            <dt>Lists</dt>
-            <dd>{lists.length}</dd>
-          </div>
-        </dl>
-        <p className="page-footnote">
-          Membership is every summit whose source records “{area.name}” as its
-          range. The map link uses the extent of member coordinates, not a
-          surveyed or administrative boundary.
-        </p>
-      </section>
+      <dl className="peak-facts" aria-label={`${area.name} facts`}>
+        <div>
+          <dt>Summits</dt>
+          <dd>{area.count}</dd>
+        </div>
+        <div>
+          <dt>Mapped</dt>
+          <dd>{area.mapped}</dd>
+        </div>
+        <div>
+          <dt>Highest</dt>
+          <dd>{highest?.name ?? "Unknown"}</dd>
+        </div>
+        <div>
+          <dt>Lists</dt>
+          <dd>{lists.length}</dd>
+        </div>
+      </dl>
 
-      <PlanBlock title="Plan a visit." links={planLinks} />
-
-      <section className="data-card" aria-label="Summits in this range">
-        <div className="panel-heading">
-          <div>
-            <p className="eyebrow">Summits</p>
-            <h2>{area.count} in the catalogue.</h2>
-          </div>
-          <span className="panel-heading__meta">{area.mapped} mapped</span>
+      <section
+        className="peak-section peak-section--lead"
+        aria-labelledby="range-summits-title"
+      >
+        <div className="peak-section__head">
+          <h2 id="range-summits-title">Summits</h2>
         </div>
         <div className="area-peaks">
-          {members.map((peak) => (
+          {shown.map((peak) => (
             <Link
               key={peak.slug}
               to={`/peaks/${peak.slug}`}
@@ -145,24 +117,66 @@ export default function AreaDetailPage() {
             </Link>
           ))}
         </div>
+        {members.length > visible ? (
+          <div className="form-actions">
+            <button
+              type="button"
+              className="button"
+              onClick={() => setVisible((count) => count + MEMBER_PAGE)}
+            >
+              Show {Math.min(MEMBER_PAGE, members.length - visible)} more
+            </button>
+          </div>
+        ) : null}
       </section>
 
       {lists.length ? (
-        <section className="data-card" aria-label="Lists holding these peaks">
-          <p className="eyebrow">Lists</p>
-          <h2>
-            {lists.length} publisher {lists.length === 1 ? "list holds" : "lists hold"}{" "}
-            these peaks.
-          </h2>
-          <div className="form-actions">
+        <section className="peak-section" aria-labelledby="range-lists-title">
+          <div className="peak-section__head">
+            <h2 id="range-lists-title">Lists</h2>
+            <span>
+              {lists.length} {lists.length === 1 ? "list" : "lists"}
+            </span>
+          </div>
+          <div className="peak-sources__links">
             {lists.map((list) => (
-              <Link key={list.id} to={`/lists/${list.slug}`} className="button">
-                {listShortName(list)}
+              <Link key={list.id} to={`/lists/${list.slug}`}>
+                {listShortName(list)} <span aria-hidden="true">→</span>
               </Link>
             ))}
           </div>
         </section>
       ) : null}
+
+      <section className="peak-section" aria-label="Outside Terrane">
+        <div className="peak-section__head">
+          <h2>Outside Terrane</h2>
+        </div>
+        <div className="peak-sources__links">
+          {!isPublisherSection(area.name) ? (
+            <a
+              href={`https://www.mountainproject.com/search?q=${encodeURIComponent(area.name)}`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Search Mountain Project <span aria-hidden="true">↗</span>
+            </a>
+          ) : null}
+          <a
+            href={`https://www.openstreetmap.org/#map=10/${area.center[1]}/${area.center[0]}`}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Open the centre on OpenStreetMap{" "}
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <p className="page-footnote">
+          Membership is every summit whose source records “{area.name}” as its
+          range. The centre is the midpoint of the member summits, not a
+          surveyed or administrative boundary. Terrane holds no route data.
+        </p>
+      </section>
     </div>
   );
 }
