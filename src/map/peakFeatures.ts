@@ -3,11 +3,13 @@ import type { Peak } from "../types/geography";
 /**
  * Rendering tiers for the globe, not a second catalogue.
  *
- * The catalogue's 1,475 summits come from publisher lists, most of them
- * British or north-eastern US hills. Drawing every mapped summit at world
- * zoom turns the globe into one island blob, so a summit's tier decides when
- * it appears: the world view keeps the prominent mountains, the rest arrive
- * as the camera closes in. Search, lists and pages are unaffected.
+ * The catalogue mixes publisher-list objectives with a global Wikidata
+ * index. Most British and north-eastern US hills have low prominence, while
+ * the global layer adds thousands of mountains worldwide. Drawing every
+ * mapped summit at world zoom would still bury the globe in one blob, so a
+ * summit's tier decides when it appears: the world view keeps the prominent
+ * mountains, the rest arrive as the camera closes in. Search, lists and pages
+ * are unaffected.
  */
 export type PeakMapTier = "world" | "regional" | "local";
 

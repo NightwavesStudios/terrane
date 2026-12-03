@@ -12,6 +12,7 @@ import {
   peakRankInList,
 } from "../data/catalogue";
 import type { CatalogueList } from "../types/catalogue";
+import { ascentStyleLabel } from "../lib/ascent";
 import { formatElevation } from "../lib/format";
 import { areaForPeak } from "../lib/peakAreas";
 import { formatTripDate, getPeakTrips } from "../lib/progress";
@@ -101,6 +102,7 @@ export default function PeakDetailPage() {
     : `/signin?returnTo=${encodeURIComponent(logTarget)}`;
   const status = climbed ? "Climbed" : attempted ? "Attempted" : "Not climbed";
   const sourceHref = peak.sourceUrl ?? primaryList?.sourceUrl;
+  const sourceName = primaryList ? sourceLabel(primaryList.id) : "Wikidata item";
   const mountainProjectHref = `https://www.mountainproject.com/search?q=${encodeURIComponent(peak.name)}`;
   const coordinates =
     typeof peak.lat === "number" && typeof peak.lon === "number"
@@ -128,7 +130,7 @@ export default function PeakDetailPage() {
         <header className="peak-hero">
           <div className="peak-hero__intro">
             <p className="eyebrow">
-              {primaryList?.title ?? "Catalogue"}
+              {primaryList?.title ?? "Global summit index"}
               {typeof primaryRank === "number" ? (
                 <>
                   {" "}
@@ -174,6 +176,16 @@ export default function PeakDetailPage() {
             <dt>Prominence</dt>
             <dd>
               {formatElevation(peak.prominenceM, units, peak.prominenceFt)}
+            </dd>
+          </div>
+          <div>
+            <dt>Standard route</dt>
+            <dd>
+              {peak.ascent
+                ? ascentStyleLabel(peak.ascent)
+                : peak.ascentLabel
+                  ? "Not classified"
+                  : "Not recorded"}
             </dd>
           </div>
           <div>
@@ -241,10 +253,20 @@ export default function PeakDetailPage() {
             <section className="peak-section">
               <div className="peak-section__head">
                 <h2>Lists</h2>
-                <span>
-                  {lists.length} {lists.length === 1 ? "list" : "lists"}
-                </span>
+                {lists.length ? (
+                  <span>
+                    {lists.length} {lists.length === 1 ? "list" : "lists"}
+                  </span>
+                ) : (
+                  <span>Global index</span>
+                )}
               </div>
+              {!lists.length ? (
+                <p className="detail-copy">
+                  No publisher list includes this summit. It comes from the
+                  global Wikidata summit index.
+                </p>
+              ) : null}
               <div className="peak-list-rows">
                 {lists.map((list) => {
                   const listState = progressFor(list.id);
@@ -310,10 +332,10 @@ export default function PeakDetailPage() {
                 Peak facts from{" "}
                 {sourceHref ? (
                   <a href={sourceHref} target="_blank" rel="noreferrer">
-                    {sourceLabel(primaryList?.id)}
+                    {sourceName}
                   </a>
                 ) : (
-                  sourceLabel(primaryList?.id)
+                  sourceName
                 )}
                 {peak.osmUrl ? (
                   <>
@@ -324,11 +346,21 @@ export default function PeakDetailPage() {
                     </a>
                   </>
                 ) : null}
-                . Checked 28 November 2026.
+                {primaryList
+                  ? ". Checked 28 November 2026."
+                  : ". Read 3 December 2026; Wikidata is community data, not a survey."}
               </p>
               {peak.prominenceM === undefined ? (
                 <p className="peak-sources__note">
                   Prominence is not supplied by the source.
+                </p>
+              ) : null}
+              {peak.ascentLabel ? (
+                <p className="peak-sources__note">
+                  Standard route:{" "}
+                  {peak.ascent ? ascentStyleLabel(peak.ascent) : "not classified"}{" "}
+                  — “{peak.ascentLabel}”. The source records the easiest route; it
+                  is not a grade or a conditions report.
                 </p>
               ) : null}
               <div className="peak-sources__links">
@@ -348,6 +380,15 @@ export default function PeakDetailPage() {
                     rel="noreferrer"
                   >
                     List publisher <span aria-hidden="true">↗</span>
+                  </a>
+                ) : null}
+                {peak.ascentSourceUrl ? (
+                  <a
+                    href={peak.ascentSourceUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Standard route source <span aria-hidden="true">↗</span>
                   </a>
                 ) : null}
               </div>

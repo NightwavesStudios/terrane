@@ -14,6 +14,7 @@ import {
   type ListSeed,
 } from "./catalogue";
 import { LIST_SEEDS } from "./lists";
+import { WORLD_SUMMIT_PEAKS } from "./worldSummits";
 import {
   TENSLEEP_LIST,
   TENSLEEP_PLACE,
@@ -37,6 +38,8 @@ function seed(peakSlugs: string[], overrides: Partial<ListSeed> = {}): ListSeed 
   return { ...metadata, peakSlugs, ...overrides };
 }
 
+const TOTAL_PEAKS = 1475 + WORLD_SUMMIT_PEAKS.length;
+
 const alpha: Peak = { slug: "alpha", name: "Alpha", elevationM: 1000 };
 const beta: Peak = { slug: "beta", name: "Beta", elevationM: 2000 };
 
@@ -49,8 +52,8 @@ describe("generalised catalogue", () => {
     const summitObjectives = CATALOGUE.objectives.filter(
       (objective) => objective.kind === "summit",
     );
-    expect(peakPlaces()).toHaveLength(1475);
-    expect(summitObjectives).toHaveLength(1475);
+    expect(peakPlaces()).toHaveLength(TOTAL_PEAKS);
+    expect(summitObjectives).toHaveLength(TOTAL_PEAKS);
     expect(peakPlaces()).toHaveLength(PEAKS.length);
     expect(summitObjectives).toHaveLength(PEAKS.length);
     for (const place of peakPlaces()) expect(place.kind).toBe("peak");

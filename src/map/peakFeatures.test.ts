@@ -7,7 +7,12 @@ describe("buildPeakFeatures", () => {
     const features = buildPeakFeatures(PEAKS);
     const slugs = features.map((feature) => feature.properties.slug);
 
-    expect(features).toHaveLength(1461);
+    expect(features).toHaveLength(
+      PEAKS.filter(
+        (peak) =>
+          typeof peak.lat === "number" && typeof peak.lon === "number",
+      ).length,
+    );
     expect(new Set(slugs).size).toBe(features.length);
     expect(new Set(slugs)).toEqual(
       new Set(
@@ -49,8 +54,9 @@ describe("buildPeakFeatures", () => {
     );
     /* The world view is selective, and the close view is the full tail. */
     expect(counts.get("world")).toBeGreaterThan(0);
-    expect(counts.get("world")!).toBeLessThan(250);
-    expect(counts.get("local")!).toBeGreaterThan(counts.get("world")!);
+    expect(counts.get("regional")).toBeGreaterThan(0);
+    expect(counts.get("local")).toBeGreaterThan(0);
+    expect(counts.get("world")!).toBeLessThan(features.length / 2);
 
     /* A missing prominence field must not hide a 4,000 m summit. */
     expect(getPeak("mount-rainier")?.prominenceM).toBeUndefined();

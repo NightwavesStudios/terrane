@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-import { peakListLabel } from "../data/catalogue";
+import { peakContextLabel } from "../data/catalogue";
+import { ascentStyleLabel } from "../lib/ascent";
 import { formatDistance, formatElevation, type Units } from "../lib/format";
 import { distanceKm } from "../lib/geo";
 import { useUserLocation } from "../state/LocationContext";
@@ -27,7 +28,7 @@ export default function PeakTable({ peaks, completed, units, limit, label = "Pea
         <span role="columnheader">Elevation</span>
         <span role="columnheader">Record</span>
       </div>
-      {rows.map((peak) => {
+      {rows.map((peak, index) => {
         const climbed = completed.has(peak.slug);
         const away =
           location &&
@@ -46,13 +47,18 @@ export default function PeakTable({ peaks, completed, units, limit, label = "Pea
             role="row"
           >
             <span className="peak-row__rank" role="cell">
-              {peak.rank}
+              {peak.rank ?? index + 1}
             </span>
             <span className="peak-row__name" role="cell">
               {peak.name}
               <small>
-                {peakListLabel(peak)}
-                {away ? ` · ${away} away` : ""}
+                {[
+                  ascentStyleLabel(peak.ascent),
+                  peakContextLabel(peak),
+                  away ? `${away} away` : "",
+                ]
+                  .filter(Boolean)
+                  .join(" · ")}
               </small>
             </span>
             <span className="peak-row__range" role="cell">

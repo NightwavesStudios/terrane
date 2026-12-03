@@ -51,6 +51,7 @@ import {
   VOLCANIC_SEVEN_PEAKS,
 } from "./volcanicSeven";
 import { WAINWRIGHTS_LIST, WAINWRIGHTS_PEAKS } from "./wainwrights";
+import { WORLD_SUMMIT_PEAKS } from "./worldSummits";
 
 describe("complete list registry", () => {
   it("has all twenty-three complete peak lists plus the Tensleep route list", () => {
@@ -123,15 +124,15 @@ describe("complete list registry", () => {
     expect(GRAHAMS_PEAKS).toHaveLength(231);
     expect(VOLCANIC_SEVEN_LIST.peaks).toHaveLength(7);
     expect(VOLCANIC_SEVEN_PEAKS).toHaveLength(7);
-    expect(PEAKS).toHaveLength(1475);
+    expect(PEAKS).toHaveLength(1475 + WORLD_SUMMIT_PEAKS.length);
     expect(
       LISTS.reduce((total, list) => total + list.peaks.length, 0),
     ).toBe(1764);
   });
 
-  it("keeps peak identity unique across all 1,475 entries", () => {
-    expect(PEAKS).toHaveLength(1475);
-    expect(new Set(PEAKS.map((peak) => peak.slug)).size).toBe(1475);
+  it("keeps peak identity unique across every entry", () => {
+    expect(PEAKS).toHaveLength(1475 + WORLD_SUMMIT_PEAKS.length);
+    expect(new Set(PEAKS.map((peak) => peak.slug)).size).toBe(PEAKS.length);
     expect(getPeak("mount-marcy")?.listIds).toEqual([
       "adk46",
       "northeast115",

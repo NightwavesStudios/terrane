@@ -27,7 +27,7 @@ success by raw record count.
 
 | Layer | Published | Coverage | Known gap |
 |---|---:|---|---|
-| Summit objectives | 1,475 | 23 complete publisher lists, 1,764 memberships, 1,461 mapped | No global peak catalogue; 14 peaks intentionally unmapped; 350 review-queue candidates unpublished |
+| Summit objectives | 6,328 | 23 complete publisher lists plus a 4,853-record Wikidata index, 1,764 list memberships, 6,314 mapped | No complete global peak catalogue (300 m prominence floor); 14 list peaks intentionally unmapped; 350 review-queue candidates unpublished |
 | Climbing areas | 52,627 | OpenBeta, 38 countries, 1,044 top-level areas, 47,465 with discipline totals | 38,701 direct Mountain Project links (46% of its 83,635 areas); location-only, no routes; 5,162 records have no recorded style; 398 whole-degree and 3 0,0 coordinates are treated as unlocated |
 | Caves | 41,585 records | 42,920 published entrances from a 72,892-entrance snapshot, 176 countries | 29,634 source records suppressed by audit; no survey, access, length or depth |
 | Route objectives | 12 | One editorial Tensleep list from a USFS inventory | No route catalogue for any other area or discipline |
@@ -84,8 +84,10 @@ complete.
 
 ### A1. Summits and the review queue
 
-The 350 Wikidata-derived candidates are a private review queue, not a second
-catalogue. Publish in small reviewed batches, not one import.
+The 350 Wikidata-derived candidates remain a private review queue for
+destination-level records. The separate global summit index publishes
+source-stated identity facts directly; see [world-summits.md](world-summits.md).
+Publish reviewed destinations in small batches, not one import.
 
 1. Add a coverage ledger of published peaks by country and list, and the share
    with coordinates, prominence and a checked source.
@@ -268,7 +270,7 @@ new import while the previous layer's pages or ledger are incomplete.
 
 - No Mountain Project scraping or copied descriptions, photos, topos or comments.
 - No invented coordinates, elevations, access status or descriptions.
-- No auto-publication from a discovery source.
+- No auto-publication of a reviewed destination from a discovery source. The global summit index publishes source-stated identity facts with a source link; it makes no access or route claim.
 - No empty tab, layer or category created from the taxonomy.
 - No global completeness claim; the ledger states the gap.
 - Sensitive records stay suppressed or coarse.

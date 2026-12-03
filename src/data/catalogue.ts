@@ -8,6 +8,7 @@ import type {
 } from "../types/catalogue";
 import type { Peak } from "../types/geography";
 import { LIST_SEEDS, type MountainList } from "./lists";
+import { WORLD_SUMMIT_PEAKS } from "./worldSummits";
 import {
   TENSLEEP_LIST,
   TENSLEEP_PLACE,
@@ -290,7 +291,9 @@ export function catalogueFromSeeds(
 }
 
 export const CATALOGUE: Catalogue = buildUnifiedCatalogue({
-  peaks: buildPeakCatalogue(LIST_SEEDS),
+  // Publisher-list objectives first, so an existing identity always wins, then
+  // the global index of mountains no list covers.
+  peaks: [...buildPeakCatalogue(LIST_SEEDS), ...WORLD_SUMMIT_PEAKS],
   lists: peakListSeeds(LIST_SEEDS),
   places: [TENSLEEP_PLACE],
   objectives: TENSLEEP_ROUTES,
@@ -375,4 +378,9 @@ export function peakListLabel(peak: Peak): string {
   return getListForPeak(peak)
     .map((list) => listShortName(list))
     .join(" · ");
+}
+
+/** A short provenance label for a summit row, list membership or not. */
+export function peakContextLabel(peak: Peak): string {
+  return peakListLabel(peak) || "Global summit index";
 }

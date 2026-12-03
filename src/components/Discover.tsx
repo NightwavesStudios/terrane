@@ -8,7 +8,8 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { LISTS, PEAKS, peakListLabel } from "../data/catalogue";
+import { LISTS, PEAKS, peakContextLabel, peakListLabel } from "../data/catalogue";
+import { ascentStyleLabel } from "../lib/ascent";
 import type { CaveSystem } from "../lib/caves";
 import {
   spotDisciplineSummary,
@@ -83,7 +84,14 @@ function matchingPeaks(term: string): Peak[] {
     const listTerms = (peak.listIds ?? []).flatMap(
       (id) => LIST_TERMS.get(id) ?? [],
     );
-    return [peak.name, peak.range, peakListLabel(peak), ...listTerms]
+    return [
+      peak.name,
+      peak.range,
+      peak.location,
+      peakListLabel(peak),
+      ascentStyleLabel(peak.ascent),
+      ...listTerms,
+    ]
       .filter(Boolean)
       .some((value) => value!.toLowerCase().includes(query));
   });
@@ -479,7 +487,10 @@ export default function Discover({
                         <span>
                           <strong>{peak.name}</strong>
                           <small>
-                            {peakListLabel(peak)} ·{" "}
+                            {[ascentStyleLabel(peak.ascent), peakContextLabel(peak)]
+                              .filter(Boolean)
+                              .join(" · ")}{" "}
+                            ·{" "}
                             {formatElevation(
                               peak.elevationM,
                               units,
@@ -559,7 +570,14 @@ export default function Discover({
                         <span>
                           <strong>{peak.name}</strong>
                           <small>
-                            {peakListLabel(peak)} · {peak.range} ·{" "}
+                            {[
+                              ascentStyleLabel(peak.ascent),
+                              peakContextLabel(peak),
+                              peak.range,
+                            ]
+                              .filter(Boolean)
+                              .join(" · ")}{" "}
+                            ·{" "}
                             {formatElevation(peak.elevationM, units, peak.elevationFt)}
                             {awayLabel(peak.lat, peak.lon)}
                           </small>
@@ -581,7 +599,13 @@ export default function Discover({
                       <span>
                         <strong>{peak.name}</strong>
                         <small>
-                          {peakListLabel(peak)} ·{" "}
+                          {[
+                            ascentStyleLabel(peak.ascent),
+                            peakContextLabel(peak),
+                          ]
+                            .filter(Boolean)
+                            .join(" · ")}{" "}
+                          ·{" "}
                           {formatElevation(peak.elevationM, units, peak.elevationFt)}
                         </small>
                       </span>

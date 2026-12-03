@@ -169,6 +169,12 @@ body {
   padding-bottom: 26px;
 }
 
+/* The Places header pairs a tall photograph with short copy; both start at
+   the same edge instead of dropping the copy to the photo's baseline. */
+.page-header--photo {
+  align-items: start;
+}
+
 .page-header h1,
 .peak-detail h1 {
   max-width: 760px;
@@ -4199,6 +4205,63 @@ body {
 .place-tabs__note a {
   color: var(--paper-dim);
 }
+
+/* The credited photograph for the active Places tab. */
+.source-photo {
+  width: 340px;
+  max-width: 100%;
+  margin: 0;
+}
+
+.source-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: var(--ink-2);
+  filter: saturate(0.92);
+}
+
+.source-photo figcaption {
+  display: grid;
+  gap: 3px;
+  padding-top: 8px;
+  color: var(--muted);
+  font: 9px/1.5 var(--mono);
+  letter-spacing: 0.04em;
+}
+
+.source-photo__caption {
+  color: var(--paper-dim);
+  font-size: 10px;
+  letter-spacing: 0.02em;
+}
+
+.source-photo a {
+  color: var(--muted);
+  text-decoration: underline;
+  text-decoration-color: rgba(196, 154, 105, 0.4);
+  text-underline-offset: 2px;
+}
+
+.source-photo a:hover,
+.source-photo a:focus-visible {
+  color: var(--paper);
+}
+
+@media (max-width: 900px) {
+  .source-photo {
+    width: 100%;
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 520px) {
+  .source-photo {
+    max-width: none;
+  }
+}
+
 
 .discipline-families {
   display: grid;

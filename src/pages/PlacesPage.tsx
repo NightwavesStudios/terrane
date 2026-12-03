@@ -3,10 +3,13 @@ import { Link, useSearchParams } from "react-router-dom";
 import ContributionForm from "../components/ContributionForm";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
+import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import SummitCatalogue from "../components/SummitCatalogue";
 import { LISTS, PEAKS } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
+import { PLACES_TAB_PHOTOS, type PlacesTab } from "../data/tabPhotos";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
+import { WORLD_SUMMITS_META } from "../data/worldSummits";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
 import {
   buildSpotHierarchyStats,
@@ -27,7 +30,7 @@ import { useRecord } from "../state/RecordContext";
 
 const PAGE_SIZE = 60;
 const PEAK_LIST_COUNT = LISTS.filter((list) => list.subject === "peak").length;
-type CatalogueTab = "spots" | "caves" | "summits";
+type CatalogueTab = PlacesTab;
 
 function count(value: number): string {
   return value.toLocaleString("en-US");
@@ -270,6 +273,10 @@ export default function PlacesPage({
           </>
         }
         description="Climbing areas, caves and summits: three kinds of place, each with its own source."
+        className="page-header--photo"
+        aside={
+          <SourcePhotoFigure key={tab} photo={PLACES_TAB_PHOTOS[tab]} />
+        }
       />
 
       <nav className="place-tabs" aria-label="Kinds of place">
@@ -302,8 +309,9 @@ export default function PlacesPage({
       <p className="place-tabs__note">
         {isSummits ? (
           <>
-            {count(PEAKS.length)} summits from {PEAK_LIST_COUNT} publisher
-            lists, one record per summit.{" "}
+            {count(PEAKS.length)} summits: {PEAK_LIST_COUNT} publisher lists and
+            a global Wikidata index of {count(WORLD_SUMMITS_META.count)}{" "}
+            mountains, one record per summit.{" "}
             <Link to="/areas">Browse by mountain range</Link>.
           </>
         ) : isCaves ? (

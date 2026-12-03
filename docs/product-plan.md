@@ -3,6 +3,7 @@
 - **Status:** phase record · v4.2 · 29 November 2026
 - **Positioning superseded:** [Product direction](./product-direction.md) (v2.0, 29 November 2026). Terrane is now a global discovery and personal adventure platform for climbing; this file remains the record of the shipped list-and-record phase.
 - **Phase note (30 November 2026):** the sourced catalogue now includes a community OpenStreetMap place layer and a Tensleep route list. This v4.2 file remains the record of the earlier list-and-record phase; see [Product direction](./product-direction.md) for the current model.
+- **Phase note (3 December 2026):** the catalogue now includes a 4,853-record global summit index from Wikidata, so the "deliberately not a global peak directory" line below describes the retired v4.2 phase. See [world-summits.md](./world-summits.md).
 - **Supersedes:** v3.0 and its phased global-atlas roadmap
 - **North star:** people trust Terrane with their real climbing history and return to keep it current.
 
@@ -35,7 +36,7 @@ The curious visitor can use the globe and catalogue without an account. Guest br
 | Surface | Current state |
 |---|---|
 | **Explore** | Blue-hour MapLibre globe with independent mountain, crag and cave layer toggles, Discover search with nearest-first results and nearby crag and peak suggestions once location is on, and catalogue entry points. |
-| **Peaks** | 1,475 unique sourced summits across twenty-three complete lists, with search, filters, sorting and detail pages. |
+| **Peaks** | 1,475 unique sourced summits across twenty-three complete lists, with search, filters, sorting and detail pages (the current catalogue adds a 4,853-record global index). |
 | **Places** | 779 place pages: one verified USFS area and 778 named OpenStreetMap crags, areas and boulders under ODbL; moderated CC0 place submissions; places are not route inventories. |
 | **Saved** | Private user lists of catalogue peaks and routes plus saved climbing spots, caves and places, synced with the record; they never change publisher-list progress. The Saved tab opens this page, which is public to browse only after signing in. |
 | **Lists** | The page carries the publisher lists: NH 48, Colorado 14ers (58 named), Munros (282), Adirondack 46, Catskill 33, New England 67, New England Hundred Highest, Northeast 115, Georgia 4,000, California 14ers, the 50 state highpoints, the UIAA Alpine 4000ers, the 14 eight-thousanders, both Seven Summits and both Seven Second Summits definitions, the Volcanic Seven, the 222 Corbetts, the 89 Donalds, the 214 Wainwrights, the 34 Furths and the 231 Grahams. Publisher, edition, rules and shared memberships stay visible. |

@@ -4,6 +4,7 @@ import { LISTS, PEAKS, PLACES } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
+import { WORLD_SUMMITS_META } from "../data/worldSummits";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
 import { PEAK_AREAS } from "../lib/peakAreas";
@@ -30,9 +31,10 @@ export default function DataPage() {
       if (peak.range?.trim()) tally.range += 1;
       if (peak.sourceUrl) tally.source += 1;
       if (peak.osmUrl) tally.osm += 1;
+      if (peak.ascent) tally.ascent += 1;
       return tally;
     },
-    { coordinates: 0, prominence: 0, range: 0, source: 0, osm: 0 },
+    { coordinates: 0, prominence: 0, range: 0, source: 0, osm: 0, ascent: 0 },
   );
   const areaPeaks = PEAK_AREAS.reduce((total, area) => total + area.count, 0);
   const noRegion = CLIMBING_SPOTS_META.count - CLIMBING_SPOTS_META.withRegion;
@@ -45,7 +47,15 @@ export default function DataPage() {
     ["With a recorded range", coverage.range],
     ["With a source link", coverage.source],
     ["With an OpenStreetMap link", coverage.osm],
+    ["With a sourced standard route", coverage.ascent],
   ];
+  const worldCheckedAt = new Date(
+    WORLD_SUMMITS_META.checkedAt,
+  ).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
 
   return (
     <div className="content-page">
@@ -106,17 +116,17 @@ export default function DataPage() {
                 <td data-label="Records">
                   {PEAKS.length.toLocaleString("en-US")}
                 </td>
-                <td data-label="Source">Publisher lists</td>
+                <td data-label="Source">Publisher lists · Wikidata</td>
                 <td data-label="What it is">
-                  Sourced objectives; one record per summit
+                  List objectives plus a global summit index
                 </td>
               </tr>
             </tbody>
           </table>
           <p className="page-footnote">
             A climbing area is a location, not a route list. A cave record is an
-            entrance index, not a survey. A summit is a list objective, not a
-            global peak layer.
+            entrance index, not a survey. A summit is a sourced objective; the
+            global index is an index, not a complete world catalogue.
           </p>
         </section>
 
@@ -174,9 +184,12 @@ export default function DataPage() {
             {PEAK_AREAS.length} mountain ranges.
           </h2>
           <p>
-            Every summit is a membership of a publisher list; there is no
-            independent global peak layer. A summit no published list includes
-            is not in the catalogue.
+            Every summit has a named source. Publisher-list objectives come
+            from complete lists; the remaining{" "}
+            {WORLD_SUMMITS_META.count.toLocaleString("en-US")} come from a global
+            Wikidata index of mountains with at least{" "}
+            {WORLD_SUMMITS_META.minimumProminenceM} m of recorded prominence.
+            The index adds reach, not access or route verification.
           </p>
           <table className="source-table">
             <thead>
@@ -199,6 +212,13 @@ export default function DataPage() {
             </tbody>
           </table>
           <p>
+            Standard-route labels are the source&apos;s own easiest-route
+            description, classified as hike, scramble or mountaineering.{" "}
+            {WORLD_SUMMITS_META.withAscent.toLocaleString("en-US")} of the
+            global index records carry one; the rest stay unclassified because
+            the source is blank or ambiguous.
+          </p>
+          <p>
             {areaPeaks.toLocaleString("en-US")} summits share a range name with
             another summit and have a range page. Names are source values, not
             surveyed boundaries.
@@ -208,6 +228,46 @@ export default function DataPage() {
               Browse the ranges
             </Link>
           </div>
+        </section>
+
+        <section className="data-card">
+          <p className="eyebrow">Global summit index</p>
+          <h2>
+            {WORLD_SUMMITS_META.count.toLocaleString("en-US")} mountains beyond
+            the lists.
+          </h2>
+          <p>
+            Generated from{" "}
+            <a
+              href={WORLD_SUMMITS_META.sourceUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Wikidata
+            </a>{" "}
+            under {WORLD_SUMMITS_META.license}: every mountain with a recorded
+            prominence of at least {WORLD_SUMMITS_META.minimumProminenceM} m, a
+            coordinate, an elevation and a country, across{" "}
+            {WORLD_SUMMITS_META.countries} countries and{" "}
+            {WORLD_SUMMITS_META.ranges} recorded ranges. Published-list
+            identities are excluded first, so one summit never has two records.
+          </p>
+          <p>
+            {WORLD_SUMMITS_META.withRoute.toLocaleString("en-US")} records keep
+            the English Wikipedia easiest-route description;{" "}
+            {WORLD_SUMMITS_META.withAscent.toLocaleString("en-US")} are
+            classified ({WORLD_SUMMITS_META.routes.hike} hike,{" "}
+            {WORLD_SUMMITS_META.routes.scramble} scramble,{" "}
+            {WORLD_SUMMITS_META.routes.mountaineering} mountaineering). A blank
+            field stays unknown. Read {worldCheckedAt}.
+          </p>
+          <p>
+            This is an index, not a survey: no access, closure, permit,
+            protection or cultural-sensitivity check was made, and elevation
+            and prominence are community values rather than surveyed heights.
+            Antarctica is absent because the published model requires a country
+            statement and the source items do not carry one.
+          </p>
         </section>
 
         <section className="data-card">
@@ -487,12 +547,13 @@ export default function DataPage() {
           <p className="eyebrow">Current boundary</p>
           <h2>What is not here yet.</h2>
           <p>
-            This build does not yet contain a global peak catalogue or complete
-            route databases for bouldering, ice and mixed, scrambling or cave
-            trips. It also has no sourced layers for trails, camping, water or
-            natural landmarks. Those enter only when a source, licence, identity
-            and review path exist. The counts above describe what is published
-            now, not worldwide completeness.
+            The global summit index is not a complete peak catalogue: it is
+            bounded at {WORLD_SUMMITS_META.minimumProminenceM} m of recorded
+            prominence, so lower hills and badly tagged peaks are absent. The
+            build also has no complete route databases for bouldering, ice and
+            mixed, scrambling or cave trips, and no sourced layers for trails,
+            camping, water or natural landmarks. The counts above describe what
+            is published now, not worldwide completeness.
           </p>
           <div className="form-actions">
             <Link to="/progress" className="button">

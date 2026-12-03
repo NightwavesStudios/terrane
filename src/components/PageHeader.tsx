@@ -6,11 +6,12 @@ interface Props {
   description?: string;
   aside?: ReactNode;
   actions?: ReactNode;
+  className?: string;
 }
 
-export default function PageHeader({ eyebrow, title, description, aside, actions }: Props) {
+export default function PageHeader({ eyebrow, title, description, aside, actions, className }: Props) {
   return (
-    <header className="page-header">
+    <header className={`page-header${className ? ` ${className}` : ""}`}>
       <div className="page-header__main">
         <p className="eyebrow">{eyebrow}</p>
         <h1>{title}</h1>

@@ -1,10 +1,12 @@
 # Global mountain discovery
 
-The mountain layer already has 1,475 published summit objectives from complete
-publisher lists. This phase adds a **review queue**, not a second peak catalogue.
-It asks which additional mountains are significant enough to investigate, checks
-that they are not already published under another identity, and records the
-evidence and limitations of each suggestion. It publishes nothing.
+At the time of this pass the mountain layer had 1,475 published summit
+objectives from complete publisher lists. This phase added a **review queue**,
+not a second peak catalogue. It asks which additional mountains are significant
+enough to investigate, checks that they are not already published under another
+identity, and records the evidence and limitations of each suggestion. It
+publishes nothing. (The broader global summit index shipped separately on
+3 December 2026; see [world-summits.md](world-summits.md).)
 
 ## Result
 

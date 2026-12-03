@@ -4,7 +4,10 @@ import { MemoryRouter } from "react-router-dom";
 import { AppRoutes } from "./App";
 import { getObjective, LISTS, PEAKS } from "./data/catalogue";
 import { CLIMBING_SPOTS_META } from "./data/climbingSpotsMeta";
+import { WORLD_SUMMITS_META } from "./data/worldSummits";
 import { PEAK_AREAS } from "./lib/peakAreas";
+
+const SUMMIT_NOTE = `${PEAKS.length.toLocaleString("en-US")} summits: 23 publisher lists and a global Wikidata index of ${WORLD_SUMMITS_META.count.toLocaleString("en-US")} mountains`;
 
 function renderAt(path: string) {
   return renderToStaticMarkup(
@@ -23,16 +26,12 @@ describe("App", () => {
     expect(html).toContain("Saved");
     expect(html).not.toContain('href="/lists"');
     expect(html).not.toContain('href="/progress"');
-    expect(html).toContain("1,475 summits from 23 publisher lists");
+    expect(html).toContain(SUMMIT_NOTE);
     expect(html).not.toContain('href="/crags"');
     expect(html).toContain('href="/places"');
-    expect(html).toContain("Mount Elbert");
-    expect(html).toContain("14,438 ft");
-    expect(html).toContain("Mount Washington");
-    expect(html).toContain("Ben Nevis");
-    expect(html).toContain("Mount Marcy");
+    expect(html).toContain("Mount Everest");
     expect(html).toContain("K2");
-    expect(html).toContain("Mont Blanc");
+    expect(html).toContain("Global summit index");
   });
 
   it("retires the lists index but keeps each list's own page", () => {
@@ -86,7 +85,8 @@ describe("App", () => {
 
     const data = renderAt("/about/data");
     expect(data).toContain("mountain ranges");
-    expect(data).toContain("no independent global peak layer");
+    expect(data).toContain("global Wikidata index of mountains");
+    expect(data).toContain("mountains beyond");
 
     const missing = renderAt("/areas/not-an-area");
     expect(missing).toContain("No range");
@@ -100,15 +100,16 @@ describe("App", () => {
 
     const catalogue = renderAt("/catalogue");
     expect(catalogue).toContain("three kinds of place");
-    expect(catalogue).toContain("1,475 summits from 23 publisher lists");
+    expect(catalogue).toContain(SUMMIT_NOTE);
     expect(catalogue).toContain("Summits");
     expect(catalogue).toContain("Climbing areas");
+    expect(catalogue).toContain("The Matterhorn, Valais Alps");
+    expect(catalogue).toContain("Liridon");
+    expect(catalogue).toContain("CC BY-SA 4.0");
     expect(catalogue).not.toContain("Rumney");
 
     const legacyPeaks = renderAt("/peaks");
-    expect(legacyPeaks).toContain(
-      "1,475 summits from 23 publisher lists",
-    );
+    expect(legacyPeaks).toContain(SUMMIT_NOTE);
 
     const retired = renderAt("/crags");
     expect(retired).toContain("404 / Off the map");
@@ -170,6 +171,16 @@ describe("App", () => {
     expect(index).toContain(
       CLIMBING_SPOTS_META.count.toLocaleString("en-US"),
     );
+    expect(index).toContain("Yosemite Valley, California");
+    expect(index).toContain("CC BY 2.0");
+    expect(index).toContain(
+      "commons.wikimedia.org/wiki/File:Climbing_in_Yosemite_Valley_-_01.jpg",
+    );
+
+    const caves = renderAt("/caves");
+    expect(caves).toContain("Hang Son Doong, Vietnam");
+    expect(caves).toContain("Dave Bunnell");
+    expect(caves).toContain("CC BY-SA 4.0");
 
     const lookup = renderAt("/places/griffin-falls-105923472");
     expect(lookup).toContain("Places / Loading");
