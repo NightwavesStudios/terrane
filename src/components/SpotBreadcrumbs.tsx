@@ -14,12 +14,18 @@ export default function SpotBreadcrumbs({
 }) {
   return (
     <nav className="spot-breadcrumbs" aria-label="Breadcrumb">
-      <Link
-        to={`/places?tab=spots&country=${encodeURIComponent(spot.country)}`}
-        title={`Browse climbing areas in ${spot.country}`}
-      >
-        {spot.country}
-      </Link>
+      <Link to="/places?tab=spots">Climbing areas</Link>
+      <span className="spot-breadcrumbs__part">
+        <span className="spot-breadcrumbs__sep" aria-hidden="true">
+          ›
+        </span>
+        <Link
+          to={`/places?tab=spots&country=${encodeURIComponent(spot.country)}`}
+          title={`Browse climbing areas in ${spot.country}`}
+        >
+          {spot.country}
+        </Link>
+      </span>
       {trail.map((ancestor) => (
         <span className="spot-breadcrumbs__part" key={ancestor.key}>
           <span className="spot-breadcrumbs__sep" aria-hidden="true">

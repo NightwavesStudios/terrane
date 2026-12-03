@@ -4,7 +4,6 @@ import ContributionForm from "../components/ContributionForm";
 import Icon from "../components/Icon";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
-import PlanBlock from "../components/PlanBlock";
 import SaveButton from "../components/SaveButton";
 import SpotBreadcrumbs from "../components/SpotBreadcrumbs";
 import { getListsForPlace, getPlace, listShortName } from "../data/catalogue";
@@ -20,6 +19,7 @@ import {
   spotDisciplineSummary,
   spotRoleLabel,
   type ClimbingSpot,
+  type ClimbingSpotKind,
 } from "../lib/climbingSpots";
 import { disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel } from "../lib/freshness";
@@ -213,6 +213,31 @@ function PlaceRecord({ place }: { place: Place }) {
   );
 }
 
+const CHILD_PAGE = 24;
+
+/** Destinations first, then the areas that only exist to contain them. */
+const CHILD_KIND_ORDER: ClimbingSpotKind[] = ["crag", "boulder_area", "area"];
+
+const CHILD_KIND_LABELS: Record<ClimbingSpotKind, string> = {
+  crag: "Crags",
+  boulder_area: "Bouldering areas",
+  area: "Areas",
+};
+
+/** The role label without the repeated "climbing" in a list of areas. */
+function shortSpotRole(child: ClimbingSpot): string {
+  const role = spotRoleLabel(child, {
+    children: child.childBuckets.length,
+  });
+  return role === "Climbing area"
+    ? "Area"
+    : role === "Regional climbing area"
+      ? "Regional area"
+      : role === "Climbing destination"
+        ? "Destination"
+        : role;
+}
+
 /** A generated, location-only climbing spot with an outbound Mountain link. */
 function SpotRecord({ spot }: { spot: ClimbingSpot }) {
   const direct = spot.mountainProjectId !== null;
@@ -226,6 +251,9 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
     trail: ClimbingSpot[];
     children: ClimbingSpot[];
   } | null>(null);
+  const [visibleChildren, setVisibleChildren] = useState<
+    Record<ClimbingSpotKind, number>
+  >({ crag: CHILD_PAGE, boulder_area: CHILD_PAGE, area: CHILD_PAGE });
 
   useEffect(() => {
     let cancelled = false;
@@ -245,41 +273,37 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
     };
   }, [spot]);
 
+  useEffect(() => {
+    setVisibleChildren({
+      crag: CHILD_PAGE,
+      boulder_area: CHILD_PAGE,
+      area: CHILD_PAGE,
+    });
+  }, [spot]);
+
   const orderedChildren = family
-    ? [...family.children].sort((left, right) => {
-        const order = { area: 0, crag: 1, boulder_area: 2 } as const;
-        return (
-          order[left.kind] - order[right.kind] ||
-          left.name.localeCompare(right.name)
-        );
-      })
+    ? [...family.children].sort((left, right) =>
+        left.name.localeCompare(right.name),
+      )
     : [];
-  const childrenByKind = family?.children.reduce(
-    (counts, child) => {
-      counts[child.kind] += 1;
-      return counts;
-    },
-    { area: 0, crag: 0, boulder_area: 0 },
-  );
+  const childGroups = CHILD_KIND_ORDER.map((kind) => ({
+    kind,
+    label: CHILD_KIND_LABELS[kind],
+    children: orderedChildren.filter((child) => child.kind === kind),
+  })).filter((group) => group.children.length > 0);
 
   return (
     <div className="content-page content-page--detail">
-      <Link to="/places?tab=spots" className="back-link">
-        <Icon name="arrow" size={15} /> Back to climbing areas
-      </Link>
-
-      {family ? <SpotBreadcrumbs spot={spot} trail={family.trail} /> : null}
+      <SpotBreadcrumbs spot={spot} trail={family?.trail ?? []} />
 
       <PageHeader
         eyebrow={`Places / ${kindLabel[0].toUpperCase()}${kindLabel.slice(1)}`}
         title={<>{spot.name}.</>}
-        description="A climbing location in the OpenBeta hierarchy."
         actions={
           <SaveButton
             target={{ kind: "spot", slug: spot.slug, name: spot.name }}
           />
         }
-
       />
 
       <NearYou
@@ -287,229 +311,165 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         lon={located ? spot.lon : null}
       />
 
-      <section className="data-card" aria-labelledby="spot-facts-title">
-        <p className="eyebrow">Location</p>
-        <h2 id="spot-facts-title">Where it is.</h2>
-        <dl className="peak-facts">
-          <div>
-            <dt>Country</dt>
-            <dd>{spot.country}</dd>
-          </div>
-          <div>
-            <dt>Region</dt>
-            <dd>{spot.region || "Not recorded"}</dd>
-          </div>
-          <div>
-            <dt>Type</dt>
-            <dd>{kindLabel[0].toUpperCase() + kindLabel.slice(1)}</dd>
-          </div>
-          <div>
-            <dt>Hierarchy</dt>
-            <dd>
-              {family
-                ? spotRoleLabel(spot, { children: family.children.length })
-                : "Reading the source hierarchy"}
-            </dd>
-          </div>
-          <div>
-            <dt>Disciplines</dt>
-            <dd>
-              {spot.disciplines.length
-                ? spotDisciplineDetail(spot)
-                : "Not recorded"}
-            </dd>
-          </div>
-          <div>
-            <dt>Coordinates</dt>
-            <dd>{coordinates}</dd>
-          </div>
-        </dl>
-        <PlanBlock
-          title="Plan a session."
-          links={[
-            {
-              label: direct
-                ? "Open on Mountain Project"
-                : "Search Mountain Project",
-              href: spot.mountainProjectUrl,
-              note: direct
-                ? "This area's Mountain Project page"
-                : "Name search; no area id in the open index",
-            },
-            ...(located && spot.lat !== null && spot.lon !== null
-              ? [
-                  {
-                    label: "Open the area on OpenStreetMap",
-                    href: `https://www.openstreetmap.org/#map=14/${spot.lat}/${spot.lon}`,
-                    note: "Mapped location from OpenBeta",
-                  },
-                ]
-              : []),
-          ]}
-          note="Terrane holds the location and the source's discipline totals. Route detail, grades and access stay off-site."
-        />
-        {spot.disciplines.length ? (
-          <p className="page-footnote">
-            Discipline labels and counts come from OpenBeta&apos;s aggregate for
-            this area, including descendant areas; they are not a route count for
-            this wall.
-          </p>
-        ) : null}
-        {spot.coordinateQuality === "coarse" ? (
-          <p className="page-footnote">
-            The source publishes only a whole-degree coordinate for this record
-            (for example 54, -2). It is kept as source evidence but not used for
-            distance, an OpenStreetMap link or the globe.
-          </p>
-        ) : spot.coordinateQuality === "missing" ? (
-          <p className="page-footnote">
-            The source publishes no usable coordinate for this record. It keeps
-            its page and hierarchy, but it is not placed on the globe and cannot
-            be measured from.
-          </p>
-        ) : null}
-      </section>
+      <dl className="spot-facts">
+        <div>
+          <dt>Country</dt>
+          <dd>{spot.country}</dd>
+        </div>
+        <div>
+          <dt>Region</dt>
+          <dd>{spot.region || "Not recorded"}</dd>
+        </div>
+        <div>
+          <dt>Climbing</dt>
+          <dd>
+            {spot.disciplines.length
+              ? spotDisciplineDetail(spot)
+              : "No style totals"}
+          </dd>
+        </div>
+        <div>
+          <dt>Coordinates</dt>
+          <dd className="spot-facts__mono">{coordinates}</dd>
+        </div>
+      </dl>
 
-      <section className="data-card" aria-labelledby="spot-children-title">
-        <p className="eyebrow">Hierarchy</p>
-        <h2 id="spot-children-title">
-          {family === null
-            ? "Reading sub-areas."
-            : family.children.length
-              ? `${family.children.length} direct ${
-                  family.children.length === 1 ? "record" : "records"
-                } in the source hierarchy.`
-              : "No sub-areas recorded."}
-        </h2>
-        <p>
-          These are the records OpenBeta declares directly beneath this spot.
-          Each keeps its own page and stays in the same catalogue search. The
-          globe adds areas at regional zooms and leaf crags at a local zoom; it
-          never invents a level that the source does not publish.
+      {spot.disciplines.length ? (
+        <p className="spot-note">
+          Totals include descendant areas, so they are not route counts for
+          this record.
         </p>
-        {childrenByKind ? (
-          <p className="spot-child-counts">
-            {childrenByKind.area
-              ? `${childrenByKind.area} ${
-                  childrenByKind.area === 1 ? "area" : "areas"
-                }`
-              : ""}
-            {childrenByKind.area &&
-            (childrenByKind.crag || childrenByKind.boulder_area)
-              ? " · "
-              : ""}
-            {childrenByKind.crag
-              ? `${childrenByKind.crag} ${
-                  childrenByKind.crag === 1 ? "crag" : "crags"
-                }`
-              : ""}
-            {childrenByKind.crag && childrenByKind.boulder_area ? " · " : ""}
-            {childrenByKind.boulder_area
-              ? `${childrenByKind.boulder_area} ${
-                  childrenByKind.boulder_area === 1
-                    ? "bouldering area"
-                    : "bouldering areas"
-                }`
-              : ""}
+      ) : null}
+      {spot.coordinateQuality === "coarse" ? (
+        <p className="spot-note">
+          OpenBeta publishes only a whole-degree point here (for example 54,
+          -2), so it is kept as source evidence but not used for distance, the
+          globe or an OpenStreetMap link.
+        </p>
+      ) : spot.coordinateQuality === "missing" ? (
+        <p className="spot-note">
+          OpenBeta publishes no usable coordinate here. The record keeps its
+          page and place in the hierarchy but cannot be placed or measured
+          from.
+        </p>
+      ) : null}
+
+      <section className="spot-section" aria-labelledby="spot-children-title">
+        <div className="spot-section__head">
+          <h2 id="spot-children-title">Sub-areas</h2>
+          <span>
+            {family === null
+              ? "Reading source"
+              : `${orderedChildren.length.toLocaleString("en-US")} direct`}
+          </span>
+        </div>
+
+        {family === null ? (
+          <p className="spot-section__status">Reading the source hierarchy…</p>
+        ) : null}
+
+        {family && !orderedChildren.length ? (
+          <p className="spot-section__status">
+            OpenBeta records no sub-areas here. That is not evidence that none
+            exist.
           </p>
         ) : null}
-        {family === null ? null : orderedChildren.length ? (
-          <div className="spot-children">
-            {orderedChildren.map((child) => (
-              <Link
-                to={`/places/${child.slug}`}
-                className="spot-child"
-                key={child.key}
-              >
-                <div>
-                  <p className="eyebrow">
-                    {spotRoleLabel(child, {
-                      children: child.childBuckets.length,
-                    })}{" "}
-                    · {child.country}
-                  </p>
-                  <h2>{child.name}</h2>
-                  <p>
-                    {spotDisciplineSummary(child)
-                      ? `${spotDisciplineSummary(child)} · `
-                      : ""}
-                    {child.region}
-                  </p>
+
+        {childGroups.map((group) => {
+          const visible = visibleChildren[group.kind];
+          const shown = group.children.slice(0, visible);
+          return (
+            <div className="spot-group" key={group.kind}>
+              <div className="spot-group__head">
+                <h3>{group.label}</h3>
+                <span>{group.children.length.toLocaleString("en-US")}</span>
+              </div>
+              <div className="spot-list">
+                {shown.map((child) => (
+                  <Link
+                    to={`/places/${child.slug}`}
+                    className="spot-list__row"
+                    key={child.key}
+                  >
+                    <div className="spot-list__main">
+                      <h4>{child.name}</h4>
+                      <p>
+                        {shortSpotRole(child)}
+                        {" · "}
+                        {spotDisciplineSummary(child) || "No style totals"}
+                      </p>
+                    </div>
+                    <Icon name="arrow" size={16} />
+                  </Link>
+                ))}
+              </div>
+              {group.children.length > visible ? (
+                <div className="form-actions">
+                  <button
+                    type="button"
+                    className="button"
+                    onClick={() =>
+                      setVisibleChildren((counts) => ({
+                        ...counts,
+                        [group.kind]: counts[group.kind] + CHILD_PAGE,
+                      }))
+                    }
+                  >
+                    Show {Math.min(CHILD_PAGE, group.children.length - visible)}{" "}
+                    more {group.label.toLowerCase()}
+                  </button>
                 </div>
-                <span className="spot-child__meta">
-                  {child.childBuckets.length
-                    ? `${child.childBuckets.length} child shard${
-                        child.childBuckets.length === 1 ? "" : "s"
-                      }`
-                    : child.mountainProjectId
-                      ? "MP linked"
-                      : "OpenBeta only"}
-                  <br />
-                  <small>
-                    {child.lat !== null && child.lon !== null
-                      ? `${child.lat.toFixed(3)}, ${child.lon.toFixed(3)}`
-                      : "No coordinates"}
-                  </small>
-                </span>
-                <Icon name="arrow" size={18} />
-              </Link>
-            ))}
-          </div>
-        ) : (
-          <p className="detail-copy">
-            The open index records no sub-areas under this spot. That is not
-            evidence that none exist.
-          </p>
-        )}
-        <p className="page-footnote">
-          <Link to="/places?tab=spots" className="text-link">
-            Browse top-level climbing areas
-          </Link>
-          .
-        </p>
+              ) : null}
+            </div>
+          );
+        })}
       </section>
 
-      <section className="data-card" aria-labelledby="spot-source-title">
-        <p className="eyebrow">Source</p>
-        <h2 id="spot-source-title">Where this comes from.</h2>
-        <table className="source-table">
-          <thead>
-            <tr>
-              <th scope="col">Source</th>
-              <th scope="col">Kind</th>
-              <th scope="col">Licence / checked</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">
-                <a
-                  href={CLIMBING_SPOTS_META.sourceUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  {CLIMBING_SPOTS_META.source}
-                </a>
-              </th>
-              <td data-label="Kind">Community catalogue</td>
-              <td data-label="Licence">
-                {CLIMBING_SPOTS_META.license}
-                <br />
-                <small>
-                  Checked {CLIMBING_SPOTS_META.generatedAt} ·{" "}
-                  {freshnessLabel(
-                    freshnessFor(CLIMBING_SPOTS_META.generatedAt),
-                  )}
-                </small>
-              </td>
-            </tr>
-          </tbody>
-        </table>
+      <section className="spot-section" aria-labelledby="spot-source-title">
+        <div className="spot-section__head">
+          <h2 id="spot-source-title">Source</h2>
+          <span>Checked {CLIMBING_SPOTS_META.generatedAt}</span>
+        </div>
+        <p className="spot-source__line">
+          <a
+            href={CLIMBING_SPOTS_META.sourceUrl}
+            target="_blank"
+            rel="noreferrer"
+          >
+            {CLIMBING_SPOTS_META.source}
+          </a>
+          {" · "}community catalogue{" · "}
+          {CLIMBING_SPOTS_META.license}
+        </p>
+        <div className="spot-links">
+          <a
+            href={spot.mountainProjectUrl}
+            target="_blank"
+            rel="noreferrer"
+            title={
+              direct
+                ? "This area's Mountain Project page"
+                : "Name search; no area id in the open index"
+            }
+          >
+            {direct ? "Open on Mountain Project" : "Search Mountain Project"}
+            <Icon name="arrow" size={14} />
+          </a>
+          {located && spot.lat !== null && spot.lon !== null ? (
+            <a
+              href={`https://www.openstreetmap.org/#map=14/${spot.lat}/${spot.lon}`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Open on OpenStreetMap
+              <Icon name="arrow" size={14} />
+            </a>
+          ) : null}
+        </div>
         <p className="page-footnote">
-          Terrane stores the place name, hierarchy, coordinates and source key
-          only. Mountain Project descriptions, routes, grades and photos are not
-          copied. Mountain Project&apos;s terms prohibit crawling its site; the
-          area id comes from OpenBeta&apos;s open dataset.
+          Terrane stores the name, hierarchy, coordinates and source key only.
+          Mountain Project routes, grades, descriptions and photos stay on
+          Mountain Project.
         </p>
       </section>
     </div>
