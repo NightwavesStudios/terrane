@@ -1,9 +1,11 @@
+import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
 import PlanBlock from "../components/PlanBlock";
 import SaveButton from "../components/SaveButton";
+import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import { climbStyleLabel, tripStyle } from "../data/climbStyles";
 import {
   getListForPeak,
@@ -15,8 +17,10 @@ import type { CatalogueList } from "../types/catalogue";
 import { ascentStyleLabel } from "../lib/ascent";
 import { formatElevation } from "../lib/format";
 import { areaForPeak } from "../lib/peakAreas";
+import { loadPlacePhoto } from "../lib/placePhoto";
 import { formatTripDate, getPeakTrips } from "../lib/progress";
 import { PEAK_NAMES, useRecord } from "../state/RecordContext";
+import type { SourcePhoto } from "../types/photos";
 
 function sourceLabel(listId: string | undefined): string {
   switch (listId) {
@@ -69,6 +73,19 @@ export default function PeakDetailPage() {
   const navigate = useNavigate();
   const { profile, units, progressFor, trips, completedSlugs, startList } =
     useRecord();
+  const [photo, setPhoto] = useState<SourcePhoto | null>(null);
+
+  // The photo index is its own chunk, so it arrives after the facts do.
+  useEffect(() => {
+    let active = true;
+    setPhoto(null);
+    loadPlacePhoto(slug).then((next) => {
+      if (active) setPhoto(next);
+    });
+    return () => {
+      active = false;
+    };
+  }, [slug]);
 
   if (!peak) {
     return (
@@ -164,6 +181,12 @@ export default function PeakDetailPage() {
             </div>
           </div>
         </header>
+
+        {photo ? (
+          <div className="peak-photo">
+            <SourcePhotoFigure photo={photo} variant="banner" />
+          </div>
+        ) : null}
 
         <NearYou lat={peak.lat} lon={peak.lon} />
 

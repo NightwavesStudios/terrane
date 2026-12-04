@@ -1,3 +1,5 @@
+import type { SourcePhoto } from "../types/photos";
+
 /**
  * Editorial photographs for the three Places tabs.
  *
@@ -7,17 +9,7 @@
  * and the file page. These are place photographs, not claims about access,
  * conditions or a route.
  */
-export type SourcePhoto = {
-  src: string;
-  width: number;
-  height: number;
-  alt: string;
-  caption: string;
-  credit: string;
-  licence: string;
-  licenceUrl: string;
-  filePage: string;
-};
+export type { SourcePhoto };
 
 export type PlacesTab = "spots" | "caves" | "summits";
 

@@ -1,18 +1,29 @@
 import { useState } from "react";
-import type { SourcePhoto } from "../data/tabPhotos";
+import type { SourcePhoto } from "../types/photos";
 
 /**
  * A Commons photograph with the credit the licence requires. The caption names
  * the place; the credit line links the author's file page and the licence.
  * A failed image hides the figure rather than leaving a broken frame.
  */
-export default function SourcePhotoFigure({ photo }: { photo: SourcePhoto }) {
+export default function SourcePhotoFigure({
+  photo,
+  variant = "aside",
+}: {
+  photo: SourcePhoto;
+  /** "banner" fills the page column; "aside" sits in a header's right column. */
+  variant?: "aside" | "banner";
+}) {
   const [failed, setFailed] = useState(false);
 
   if (failed) return null;
 
   return (
-    <figure className="source-photo">
+    <figure
+      className={
+        variant === "banner" ? "source-photo source-photo--banner" : "source-photo"
+      }
+    >
       <img
         src={photo.src}
         width={photo.width}

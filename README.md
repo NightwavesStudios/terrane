@@ -137,6 +137,7 @@ npx tsc -b
 npm run build
 npm run sync:spots
 npm run sync:caves
+npm run sync:photos
 npm run discover:mountains
 node scripts/check-data-freshness.mjs
 ```
@@ -148,7 +149,12 @@ from the monthly OpenStreetMap-derived cave extract; the Sunday workflow does th
 same, and the script refuses to replace the catalogue below 60,000 entrances or
 60,000 cave records. A daily freshness check fails if the generated dates stop
 advancing. The schedule, alarms and manual publisher-list review are in
-[docs/data-refresh.md](docs/data-refresh.md). `npm run discover:mountains` runs
+[docs/data-refresh.md](docs/data-refresh.md). `npm run sync:photos` resolves a credited Wikimedia Commons photograph for every
+summit the source illustrates — the Wikidata image (P18), or the image of a
+Wikipedia article confirmed by coordinate and elevation — and writes the
+sharded `src/data/placePhotos` modules; no file is mirrored, so images are
+served from Wikimedia's thumbnail hosts and each credit links the Commons file
+page. `npm run discover:mountains` runs
 the bounded Wikidata discovery query, writes a private review shortlist and a
 report, and deliberately publishes nothing; see
 [mountain discovery](docs/mountain-discovery.md). `npm run build`

@@ -4249,6 +4249,29 @@ body {
   color: var(--paper);
 }
 
+/* The summit page opens on a wide photograph when the source has one; the
+   crop is the only edit, and the credit stays under it. */
+.peak-photo {
+  margin: 24px 0 2px;
+}
+
+.source-photo--banner {
+  width: 100%;
+}
+
+.source-photo--banner img {
+  aspect-ratio: 16 / 7;
+  max-height: 460px;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+@media (max-width: 760px) {
+  .source-photo--banner img {
+    aspect-ratio: 4 / 3;
+  }
+}
+
 @media (max-width: 900px) {
   .source-photo {
     width: 100%;
