@@ -29,13 +29,13 @@ success by raw record count.
 |---|---:|---|---|
 | Summit objectives | 6,328 | 23 complete publisher lists plus a 4,853-record Wikidata index, 1,764 list memberships, 6,314 mapped | No complete global peak catalogue (300 m prominence floor); 14 list peaks intentionally unmapped; 350 review-queue candidates unpublished |
 | Climbing areas | 52,627 | OpenBeta, 38 countries, 1,044 top-level areas, 47,465 with discipline totals | 38,701 direct Mountain Project links (46% of its 83,635 areas); location-only, no routes; 5,162 records have no recorded style; 398 whole-degree and 3 0,0 coordinates are treated as unlocated |
-| Caves | 41,585 records | 42,920 published entrances from a 72,892-entrance snapshot, 176 countries | 29,634 source records suppressed by audit; no survey, access, length or depth |
+| Caves | 502 records | 554 entrances across 57 countries; 503 records (556 entrances) have public-access evidence | 70,776 records suppressed, mostly for no access evidence; no survey, length or depth |
 | Route objectives | 12 | One editorial Tensleep list from a USFS inventory | No route catalogue for any other area or discipline |
 | Verified non-peak places | 1 | Tensleep Canyon | Tensleep is the only reviewed non-peak place page |
 | Personal saved lists | User-created | Catalogue objectives plus saved spots, caves and places | No public lists, goals or custom objectives |
 
-Counts are from `src/data/*Meta.ts`, `src/data/catalogue.ts` and the 30 November
-2026 audit. They must be regenerated from the same source, not copied into new
+Counts are from `src/data/*Meta.ts`, `src/data/catalogue.ts` and the 4 December
+2026 cave audit. They must be regenerated from the same source, not copied into new
 copy by hand.
 
 ## Source options for the gaps
@@ -136,9 +136,9 @@ OpenBeta ceiling honestly.
 
 ### A3. Caves
 
-1. Keep the 29,634 suppressed records suppressed unless new evidence changes the
-   classification. Do not publish volume to close a count.
-2. Review suppressed records by reason, starting with no-stable-id and
+1. Keep records suppressed unless **both** identity and public-access evidence
+   change. A mapped entrance or a nearby show cave is not access evidence.
+2. Review identity-suppressed records by reason, starting with no-stable-id and
    uncertain-grouping, where an independent source can resolve identity.
 3. Keep entrance grouping derived and labelled as such; never claim a surveyed
    connection.
@@ -146,8 +146,8 @@ OpenBeta ceiling honestly.
 5. Sensitive sites stay suppressed or coarse; an exact point is never published
    to make a map look fuller.
 
-Exit: every published cave has a stable identity, at least one entrance and an
-audit label; suppression counts and reasons appear in the ledger.
+Exit: every published cave has a stable identity, at least one entrance and
+public-access evidence; suppression counts and reasons appear in the ledger.
 
 ### A4. Route objectives
 

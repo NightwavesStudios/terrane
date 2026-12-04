@@ -5,6 +5,7 @@ import Icon from "../components/Icon";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
 import SaveButton from "../components/SaveButton";
+import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import SpotBreadcrumbs from "../components/SpotBreadcrumbs";
 import { getListsForPlace, getPlace, listShortName } from "../data/catalogue";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
@@ -23,7 +24,9 @@ import {
 } from "../lib/climbingSpots";
 import { disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel } from "../lib/freshness";
+import { loadClimbingSpotPhoto } from "../lib/placePhoto";
 import { useRecord } from "../state/RecordContext";
+import type { SourcePhoto } from "../types/photos";
 import type { Place, PlaceCoverage } from "../types/catalogue";
 
 const COVERAGE_LABELS: Record<PlaceCoverage, string> = {
@@ -247,10 +250,22 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
       ? `${spot.lat.toFixed(5)}, ${spot.lon.toFixed(5)}`
       : SPOT_COORDINATE_LABELS[spot.coordinateQuality];
   const kindLabel = SPOT_KIND_LABELS[spot.kind];
+  const [photo, setPhoto] = useState<SourcePhoto | null>(null);
   const [family, setFamily] = useState<{
     trail: ClimbingSpot[];
     children: ClimbingSpot[];
   } | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    setPhoto(null);
+    loadClimbingSpotPhoto(spot.key).then((next) => {
+      if (!cancelled) setPhoto(next);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [spot.key]);
   const [visibleChildren, setVisibleChildren] = useState<
     Record<ClimbingSpotKind, number>
   >({ crag: CHILD_PAGE, boulder_area: CHILD_PAGE, area: CHILD_PAGE });
@@ -305,6 +320,8 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           />
         }
       />
+
+      {photo ? <SourcePhotoFigure photo={photo} variant="banner" /> : null}
 
       <NearYou
         lat={located ? spot.lat : null}
@@ -469,7 +486,9 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         <p className="page-footnote">
           Terrane stores the name, hierarchy, coordinates and source key only.
           Mountain Project routes, grades, descriptions and photos stay on
-          Mountain Project.
+          Mountain Project. A header photograph comes from Wikimedia Commons,
+          with its author and licence, only when the spot's exact article title
+          matched its mapped coordinate.
         </p>
       </section>
     </div>

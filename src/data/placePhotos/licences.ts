@@ -17,6 +17,7 @@ const LICENCES: readonly (readonly [string, string])[] = [
   ["CC BY-SA 2.0 fr", "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"],
   ["CC BY-SA 2.1 au", "https://creativecommons.org/licenses/by-sa/2.1/au/deed.en"],
   ["CC BY-SA 2.5", "https://creativecommons.org/licenses/by-sa/2.5"],
+  ["CC BY-SA 2.5 ca", "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en"],
   ["CC BY-SA 2.5 es", "https://creativecommons.org/licenses/by-sa/2.5/es/deed.en"],
   ["CC BY-SA 2.5 nl", "https://creativecommons.org/licenses/by-sa/2.5/nl/deed.en"],
   ["CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0"],

@@ -250,10 +250,10 @@ The catalogue publishes a type tab or discipline filter only once a sourced
 layer carries the field. The climbing-spot tab filters by OpenBeta's recorded
 style totals; a spot appears under every style it records, and the count is
 spots, not climbs. Summit objectives exist without sourced discipline tags, so
-the Summits tab has no discipline filter. The cave tab is a mapped-cave index,
-not a cave-trip list: it has coordinates, a cave name and
-its mapped entrances where they exist, plus outbound source links, but no route,
-grade, access status or interior description. Rock routes, boulder problems, ice and mixed
+the Summits tab has no discipline filter. The cave tab is a public-access cave
+index, not a cave-trip list: it has coordinates, a cave name, its mapped
+entrances where they exist, the source evidence for public access and outbound
+source links, but no route, grade or interior description. Rock routes, boulder problems, ice and mixed
 lines, scrambles and cave trips still need the same admission bar as a published
 list — a real named objective, one live source, access facts, coordinates and an
 explicit rule for what belongs — before they are added. The private log can
@@ -345,7 +345,11 @@ catalogue that has shrunk below 35,000 records.
 
 ## Cave entrance catalogue
 
-Every cave record is built from OpenStreetMap `natural=cave_entrance` features.
+Cave records are built from OpenStreetMap `natural=cave_entrance` features, and
+admission also requires public-access evidence from Wikidata.
+
+### OpenStreetMap entrances
+
 The sync in `scripts/sync-caves.mjs` reads Cave World Map's monthly static OSM
 extract (`points.core.geojson`, `points.rest.geojson` and
 `points.rest.1.geojson`), deduplicates by OSM element and position, keeps the
@@ -356,13 +360,11 @@ shards under `data/caves` plus `src/data/cavesMeta.ts`. The upstream data is
 ODbL 1.0. The extract is a mirror of OpenStreetMap, not a separate cave
 database; the app credits OpenStreetMap and the extract.
 
-The snapshot checked on 30 November 2026 holds 72,892 unique entrances across
+The OSM snapshot checked on 30 November 2026 holds 72,892 unique entrances across
 214 countries. 51,974 are named; 64,900 carry an exact OSM element id and link to
-that element. The remaining 7,992 records come from the extract's "core" set,
-which publishes no OSM id; the audit holds them back as no-stable-identity
-rather than giving them a guessed element or a public page. 3,299 records
-publish a website, Wikipedia article or Wikidata item, and 2,744 carry at least
-one visitor tag from the list above.
+that element. The remaining records come from the extract's "core" set, which
+publishes no OSM id. 3,299 records publish a website, Wikipedia article or
+Wikidata item, and 2,744 carry at least one visitor tag from the list above.
 
 Entrances are grouped into 71,219 source records. Two entrances join the same
 cave when they share a Wikipedia article or a Wikidata item, or when their
@@ -374,31 +376,52 @@ cave keeps its `/caves/:slug` page with the entrance list; an old entrance URL
 for a member redirects to the cave page. Search covers every published entrance
 name and alternative name.
 
-### Existing cave audit
+### Public-access audit
 
-The 30 November 2026 audit classified every grouped source record with the same
-rules in `scripts/cave-audit-rules.mjs`. It publishes only records with a usable
-specific name and a stable OSM id or external reference, excluding
-non-cave evidence, uncertain groups and sensitive records. The public result is
-41,585 records from 42,920 entrances across 176 countries: 1,295 records have
-destination evidence and 40,290 have a credible cave identity without it.
-29,634 records (29,972 entrances) are suppressed but retained in the shards with
-their audit code, source fields and review reason; they are not searchable or
-mapped. The raw snapshot remains 72,892 entrances in 214 countries. Full counts,
-examples, grouping problems and limitations are in [the cave audit](cave-audit.md)
-and `data/cave-audit-report.json`. The labels are automated evidence triage, not
-human verification or an access/safety claim.
+The audit answers two questions in `scripts/cave-audit-rules.mjs` and
+`scripts/cave-access-rules.mjs`: is this a specific, stably identified cave, and
+does a source say it is open to the public? A record is public only when both
+answers are yes.
 
-The catalogue is a cave index, not a cave survey or access guide. It does not
-import length, depth, difficulty, access status, photographs or interior
-descriptions; visitor tags appear only where OpenStreetMap carries them. An
-entrance on OpenStreetMap is not permission to enter: caves can be gated,
-protected, seasonally closed or dangerous. The UI says so on the cave page, and
-the source carries no access field to filter on. OSM is community-mapped, so an
-unmapped cave is not evidence that none exists.
+`data/cave-access.json` is a Wikidata snapshot of the `show cave` class
+(Q2232001: a cave "managed by an organization and made accessible to the general
+public, usually for an entrance fee"), CC0 1.0, checked 4 December 2026. It holds
+547 show caves with a coordinate. The build matches them to OSM entrances by
+the same Wikidata item, by a label or alias in any language within 2 km, or by
+an entrance within 100 m. 435 link to an existing record, 59 are added as their
+own record because the OSM extract has no entrance within 2 km, 38 remain
+unresolved at 100 m–2 km and are not merged on a guess, and 8 park, reserve,
+cemetery or memorial items are excluded. The 59 additions carry the Wikidata
+item and a name-and-position hash instead of an OSM element id.
 
-`.github/workflows/sync-caves.yml` refreshes this snapshot weekly, and the full
-test suite must pass before it commits.
+The public result is **502 cave records, 554 entrances, 57 countries**. The
+identity side has 1,306 destination-evidence records and 40,602 credible cave
+identities, of which 39 and 463 respectively are public; 7,317 need review,
+22,038 are invalid and 15 are sensitive. On access, 503 records (556 entrances)
+are open, 70,767 (72,386) have no access evidence and 8 (9) are explicitly
+closed or restricted. One open record is suppressed because its name is not a
+cave. 307 public records were matched by name, 164 by Wikidata item and 23 by
+coordinate.
+
+Opening hours, a wheelchair tag, a website or a nearby entrance are **not**
+access evidence: all four appear on wild caves in this extract. Explicit
+visitor text is: show cave, tourist cave, open to the public, public or guided
+tours, free entry, entrance fee, ticket office, visitor centre, illuminated
+cave or installed walkways. Negated phrases such as `Tourist Cave: No` are
+ignored, and an explicit closure or restriction (locked, private, permit,
+closed to the public) overrides a show-cave class.
+
+The catalogue is a public-access cave index, not a cave survey or an opening
+check. It does not import length, depth, difficulty, access conditions or
+interior descriptions; visitor tags appear only where OpenStreetMap carries
+them. Access evidence can be stale: a show cave can close for bats, weather,
+maintenance or land-management reasons. The UI says so on the cave page. OSM is
+community-mapped, so an unmapped cave is not evidence that none exists. Full
+counts, the 38 unresolved items and the limitations are in
+[the cave audit](cave-audit.md) and `data/cave-audit-report.json`.
+
+`.github/workflows/sync-caves.yml` refreshes the OSM catalogue and the Wikidata
+access snapshot weekly, and the full test suite must pass before it commits.
 
 ## Refresh schedule
 
@@ -439,11 +462,11 @@ promotion never deletes the original submission.
 - Seed retrieval: November 2026.
 - Twenty-three complete peak lists, 1,475 unique peaks, 1,764 peak-list memberships.
 - A global summit index of 4,853 Wikidata mountains with at least 300 m of recorded prominence, 146 countries, CC0 1.0, checked 3 December 2026. It brings the catalogue to 6,328 summit objectives, 6,314 of them mapped. 1,228 records keep the English Wikipedia easiest-route description and 965 are classified (370 hike, 228 scramble, 367 mountaineering); a blank field stays unknown. See [world-summits.md](world-summits.md). A separate 350-record mountain discovery shortlist is a private review queue and publishes no places.
-- A credited Wikimedia Commons photograph on every summit page the source illustrates: 4,372 of 6,328 records, checked 4 December 2026. The image is the one Wikidata records for the summit (`P18`), or the image of the English Wikipedia article a list names, or — where an article title matches the peak's name — the item confirmed by a coordinate within 25 km and an elevation within 400 m (164 name matches were rejected on that check, and 1,419 items record no image, so those pages carry no photograph rather than a nearby or generic one). Author, licence and file page come from Commons; 39 licences are in use, mostly CC BY-SA 3.0, CC BY-SA 4.0 and public domain. Images stay on Wikimedia's thumbnail hosts and are not mirrored; the credit links the file page wherever a photograph appears.
+- A credited Wikimedia Commons photograph on 4,585 of 6,328 summit pages, checked 4 December 2026. The image is the one Wikidata records for the summit (`P18`) — or, when the verified item has no P18, the lead image of its English Wikipedia article, accepted only if Commons carries the file and the file's title or description names the summit — or the image of the English Wikipedia article a list names, or — where an article title matches the peak's name — the item confirmed by a coordinate within 25 km and an elevation within 400 m. 213 photographs come from the article lead-image tier, and 43 lead images were rejected because the file names a range, a map or another subject rather than the peak; 164 name matches were rejected on the coordinate check and 1,163 items record no image or illustrated article, so those pages carry no photograph rather than a nearby or generic one. Author, licence and file page come from Commons, with the free-text Artist field cleaned of file names, talk-page links and permission boilerplate; 40 licences are in use, mostly CC BY-SA 3.0, CC BY-SA 4.0 and public domain. Images stay on Wikimedia's thumbnail hosts and are not mirrored; the credit links the file page wherever a photograph appears.
 - Three editorial Places-tab photographs from Wikimedia Commons, stored under `public/photos/` with their author and licence: Liridon's “Matterhorn, March 2019 (01)” (CC BY-SA 4.0), Dave Bunnell's “Son Doong Cave DB (3)” (CC BY-SA 4.0) and tpuyol's “Climbing in Yosemite Valley - 01” (CC BY 2.0), checked 3 December 2026. They are place photography, not evidence of access, conditions or a route. There is no upload path or user-photo storage.
 - One editorial route list: Tensleep Canyon, 12 routes across 12 normalized walls, sourced from the USFS Bighorn climbing inventory and checked 30 November 2026. This is a curated selection, not a complete Tensleep route inventory.
-- 52,627 climbing area records from OpenBeta (the source calls them areas): 38,701 with a direct Mountain Project area id and 13,926 with a Mountain Project name search. 47,465 carry OpenBeta discipline totals (trad, sport, bouldering, ice, mixed, alpine, aid, top rope, snow or deep-water solo). 38 countries, CC0 1.0, checked 1 December 2026. Location facts only: name, parent/child hierarchy, coordinates, source key and aggregate style counts; no routes, grades, descriptions or photos. Coordinates are classified rather than trusted blindly: 52,226 are usable, 398 are whole-degree source defaults and 3 are 0,0 placeholders. The 401 unusable points stay in the catalogue but are not placed on the globe, used for distance or given an OpenStreetMap link. 141 records carry no region and 5,162 carry no style. Country labels are shown under common English names; the source string stays in the snapshot. Mountain Project's published 83,635 areas mean the direct ids cover 46% of its area count, not all of it.
-- 72,892 cave entrances from OpenStreetMap's natural=cave_entrance records, read from Cave World Map's monthly extract. 214 countries, ODbL 1.0, checked 30 November 2026. 51,974 named, 64,900 with an exact OSM element id; the 7,992 core records without an OSM id are held back as no-stable-identity. Grouped into 71,219 source records; 1,244 have more than one mapped entrance and 2,744 carry a visitor tag. The audit publishes 42,920 entrances in 41,585 records across 176 countries; 29,634 records are retained but suppressed as invalid, generic, no-stable-id, uncertain-grouping, co-located, duplicate or sensitive. Cave facts and outbound links only: no length, depth, difficulty, access status, safety claim, photograph or interior description.
+- 52,627 climbing area records from OpenBeta (the source calls them areas): 38,701 with a direct Mountain Project area id and 13,926 with a Mountain Project name search. 47,465 carry OpenBeta discipline totals (trad, sport, bouldering, ice, mixed, alpine, aid, top rope, snow or deep-water solo). 38 countries, CC0 1.0, checked 1 December 2026. Location facts only: name, parent/child hierarchy, coordinates, source key and aggregate style counts; no routes, grades or descriptions. 726 spots carry a Commons photograph from their own exact Wikipedia title, accepted only when the item's coordinate is within 2 km and its type is not a settlement (9,038 spots had an exact title; 8,091 were too far away, 24 were settlements and 197 had no image); the rest stay text-only rather than use a nearby or parent-area stand-in. Coordinates are classified rather than trusted blindly: 52,226 are usable, 398 are whole-degree source defaults and 3 are 0,0 placeholders. The 401 unusable points stay in the catalogue but are not placed on the globe, used for distance or given an OpenStreetMap link. 141 records carry no region and 5,162 carry no style. Country labels are shown under common English names; the source string stays in the snapshot. Mountain Project's published 83,635 areas mean the direct ids cover 46% of its area count, not all of it.
+- 72,892 OpenStreetMap cave entrances from natural=cave_entrance records, read from Cave World Map's monthly extract. 214 countries, ODbL 1.0, checked 30 November 2026. 51,974 named, 64,900 with an exact OSM element id; the core records without an OSM id stay in the source shards. Grouped into 71,219 source records; 1,244 have more than one mapped entrance and 2,744 carry a visitor tag. A separate Wikidata show-cave snapshot (P31 = Q2232001, CC0 1.0, 547 items checked 4 December 2026) supplies public-access evidence and 59 missing records, producing 72,951 rows in 71,278 records. The audit publishes 502 records and 554 entrances across 57 countries: 39 have destination evidence and 463 a credible cave identity. 503 records (556 entrances) are access-open, 70,767 have no access evidence and 8 are explicitly closed. 435 show caves link to an OSM record, 59 are added, 38 remain unresolved and 8 park, reserve, cemetery or memorial items are excluded. Cave facts and outbound links only: no length, depth, difficulty, interior description or safety claim. 418 of the 502 public pages carry a Commons photograph from the exact Wikidata item or Wikipedia article the record names; 77 identified public records have no image, and no nearby or parent cave photograph stands in.
 - Moderated place contributions are CC0 1.0. They are pending until a moderator approves them; approved records keep their public source URL and review date.
 - Mountain discovery candidates are a private Wikidata-derived review queue, not published places. The source is CC0 1.0; no candidate is searchable or public until a human approves and publishes it through the candidate pipeline.
 - Place source freshness is computed from the checked date: current within six months, re-check due at six to twelve months, stale after a year, unchecked when no date exists. Promotion to verified requires a separate official source.

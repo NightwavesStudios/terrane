@@ -12,10 +12,13 @@
     "build:worker": "node scripts/build-worker.mjs",
     "sync:spots": "node scripts/sync-climbing-spots.mjs",
     "sync:caves": "node scripts/sync-caves.mjs",
+    "sync:cave-access": "node scripts/sync-cave-access.mjs",
     "audit:caves": "node scripts/audit-caves.mjs",
     "discover:mountains": "node scripts/discover-mountains.mjs",
     "sync:summits": "node scripts/sync-world-summits.mjs",
     "sync:photos": "node scripts/sync-place-photos.mjs",
+    "sync:cave-photos": "node scripts/sync-cave-photos.mjs",
+    "sync:climbing-photos": "node scripts/sync-climbing-photos.mjs",
     "test": "vitest run",
     "preview": "vite preview"
   },

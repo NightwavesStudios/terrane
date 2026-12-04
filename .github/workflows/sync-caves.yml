@@ -27,6 +27,8 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - name: Refresh the Wikidata show-cave access snapshot
+        run: npm run sync:cave-access
       - name: Refresh the cave catalogue
         run: |
           npm run sync:caves 2>&1 | tee /tmp/sync-caves.log
@@ -37,7 +39,7 @@ jobs:
         run: |
           git config user.name "terrane-sync"
           git config user.email "actions@users.noreply.github.com"
-          git add data/caves src/data/cavesMeta.ts
+          git add data/caves data/cave-access.json src/data/cavesMeta.ts
           if git diff --cached --quiet; then
             echo "No catalogue changes."
             exit 0

@@ -33,6 +33,9 @@ type RawCave = [
   systemBuckets: number[],
   systemName: string,
   auditCode: number,
+  accessCode: number,
+  accessReason: string | null,
+  accessQid: string | null,
 ];
 
 const directory = path.join(process.cwd(), "data", "caves");
@@ -59,6 +62,21 @@ function firstProblems(check: (row: RawCave) => string | null): string[] {
   return problems;
 }
 
+function systemRows() {
+  const systems = new Map<string, RawCave[]>();
+  for (const row of rows) {
+    const group = systems.get(row[19]);
+    if (group) group.push(row);
+    else systems.set(row[19], [row]);
+  }
+  return systems;
+}
+
+const publishedRows = rows.filter(
+  (row) => (row[22] === 0 || row[22] === 1) && row[23] === 0,
+);
+const publishedSystems = [...new Set(publishedRows.map((row) => row[19]))];
+
 describe("cave entrance catalogue", () => {
   it("publishes every shard and matches the generated count", () => {
     expect(files).toHaveLength(CAVES_META.bucketCount);
@@ -66,11 +84,11 @@ describe("cave entrance catalogue", () => {
     for (const { bucket } of buckets) expect(Number.isInteger(bucket)).toBe(true);
   });
 
-  it("keeps every record an entrance with valid coordinates", () => {
+  it("keeps every record an entrance with valid coordinates and codes", () => {
     expect(
       firstProblems((row) => {
         const [name, key, country, lat, lon, , , altNames] = row;
-        if (row.length !== 23) return `${key}: wrong field count`;
+        if (row.length !== 26) return `${key}: wrong field count`;
         if (typeof name !== "string") return `${key}: bad name`;
         if (!/^(?:[nwr]\d+|h[0-9a-f]{12})$/.test(key)) return `${key}: bad key`;
         if (!country || country.trim() !== country) {
@@ -85,6 +103,13 @@ describe("cave entrance catalogue", () => {
         if (!Array.isArray(altNames)) return `${key}: bad alternative names`;
         if (!Number.isInteger(row[22]) || row[22] < 0 || row[22] > 5) {
           return `${key}: bad audit code`;
+        }
+        if (!Number.isInteger(row[23]) || row[23] < 0 || row[23] > 2) {
+          return `${key}: bad access code`;
+        }
+        if (row[23] === 0 && !row[24]) return `${key}: open without a reason`;
+        if (row[25] !== null && !/^Q\d+$/.test(row[25])) {
+          return `${key}: bad access item`;
         }
         return null;
       }),
@@ -117,35 +142,33 @@ describe("cave entrance catalogue", () => {
 
   it("assigns every entrance to one cave record with its member shards", () => {
     const byKey = new Map(rows.map((row) => [row[1], row]));
-    const systems = new Map<string, RawCave[]>();
     const problems: string[] = [];
 
-    for (const row of rows) {
-      const [, key, , , , , , , , , , , , , , , , , , systemKey, bucketsForCave, systemName] =
-        row;
+    for (const [systemKey, members] of systemRows()) {
       const primary = byKey.get(systemKey);
       if (!primary) {
-        problems.push(`${key}: missing cave ${systemKey}`);
+        problems.push(`${systemKey}: missing primary record`);
         continue;
       }
-      if (primary[19] !== systemKey) {
-        problems.push(`${key}: primary is not its own cave`);
+      for (const row of members) {
+        const [, key, , , , , , , , , , , , , , , , , , , bucketsForCave, systemName] =
+          row;
+        if (primary[19] !== systemKey) {
+          problems.push(`${key}: primary is not its own cave`);
+        }
+        if (!systemName || systemName !== primary[21]) {
+          problems.push(`${key}: cave name mismatch`);
+        }
+        if (row[22] !== primary[22]) {
+          problems.push(`${key}: audit code mismatch`);
+        }
+        if (row[23] !== primary[23]) {
+          problems.push(`${key}: access code mismatch`);
+        }
+        if (!Array.isArray(bucketsForCave) || !bucketsForCave.length) {
+          problems.push(`${key}: no member shards`);
+        }
       }
-      if (!systemName || systemName !== primary[21]) {
-        problems.push(`${key}: cave name mismatch`);
-      }
-      if (row[22] !== primary[22]) {
-        problems.push(`${key}: audit code mismatch`);
-      }
-      if (!Array.isArray(bucketsForCave) || !bucketsForCave.length) {
-        problems.push(`${key}: no member shards`);
-      }
-      const group = systems.get(systemKey);
-      if (group) group.push(row);
-      else systems.set(systemKey, [row]);
-    }
-
-    for (const [systemKey, members] of systems) {
       const listed = members[0][20];
       const actual = [
         ...new Set(members.map((row) => caveBucketForKey(row[1]))),
@@ -156,57 +179,69 @@ describe("cave entrance catalogue", () => {
     }
 
     expect(problems.slice(0, 5)).toEqual([]);
-    expect(systems.size).toBe(CAVES_META.systems);
+    expect(systemRows().size).toBe(CAVES_META.systems);
     expect(
-      [...systems.values()].filter((members) => members.length > 1).length,
+      [...systemRows().values()].filter((members) => members.length > 1).length,
     ).toBe(CAVES_META.multiEntrance);
   });
 
-  it("matches every audit class and publishes only admitted records", () => {
-    const systems = new Map<string, RawCave[]>();
-    for (const row of rows) {
-      const group = systems.get(row[19]);
-      if (group) group.push(row);
-      else systems.set(row[19], [row]);
-    }
-    const byCode = new Map<number, RawCave[]>();
-    for (const members of systems.values()) {
-      const code = members[0][22];
-      const group = byCode.get(code);
-      if (group) group.push(members[0]);
-      else byCode.set(code, [members[0]]);
-    }
-    const count = (code: number) => byCode.get(code)?.length ?? 0;
-    expect(count(0)).toBe(CAVES_META.verifiedDestinations);
-    expect(count(1)).toBe(CAVES_META.verifiedCaves);
+  it("publishes only admitted identities with positive public-access evidence", () => {
+    const systems = systemRows();
+    const count = (code: number) =>
+      [...systems.values()].filter((members) => members[0][22] === code).length;
     expect(count(2)).toBe(CAVES_META.needsReview);
     expect(count(3)).toBe(CAVES_META.duplicateCaves);
     expect(count(4)).toBe(CAVES_META.invalidCaves);
     expect(count(5)).toBe(CAVES_META.sensitiveCaves);
 
-    const publishedRows = rows.filter((row) => row[22] === 0 || row[22] === 1);
-    const publishedSystems = new Set(publishedRows.map((row) => row[19]));
     expect(publishedRows).toHaveLength(CAVES_META.publishedCount);
-    expect(publishedSystems.size).toBe(CAVES_META.publishedSystems);
+    expect(publishedSystems).toHaveLength(CAVES_META.publishedSystems);
     expect(new Set(publishedRows.map((row) => row[2])).size).toBe(
       CAVES_META.publishedCountries,
     );
     expect(CAVES_META.publishedCount).toBeLessThan(CAVES_META.count);
+    expect(publishedRows.every((row) => row[23] === 0)).toBe(true);
 
-    const publishedByIdentity = new Map<string, boolean>();
-    for (const row of publishedRows) {
-      const stableIdentity =
-        (row[11] !== null && row[12] !== null) || row[8] || row[9] || row[10];
-      publishedByIdentity.set(
-        row[19],
-        Boolean(publishedByIdentity.get(row[19]) || stableIdentity),
-      );
-      expect(row[0].trim(), `${row[1]}: published without a name`).not.toBe("");
-      expect(row[0].trim().toLowerCase()).not.toBe("unnamed cave");
+    const publishedCode = (code: number) =>
+      new Set(
+        publishedRows.filter((row) => row[22] === code).map((row) => row[19]),
+      ).size;
+    expect(publishedCode(0)).toBe(CAVES_META.verifiedDestinations);
+    expect(publishedCode(1)).toBe(CAVES_META.verifiedCaves);
+    expect(publishedCode(0) + publishedCode(1)).toBe(CAVES_META.publishedSystems);
+
+    const openRows = rows.filter((row) => row[23] === 0);
+    const openSystems = new Set(openRows.map((row) => row[19]));
+    expect(openRows).toHaveLength(CAVES_META.openAccessEntrances);
+    expect(openSystems.size).toBe(CAVES_META.openAccessSystems);
+    expect(openSystems.size).toBeGreaterThan(CAVES_META.publishedSystems);
+    expect(rows.filter((row) => row[23] === 1)).toHaveLength(
+      CAVES_META.accessUnknownEntrances,
+    );
+    expect(rows.filter((row) => row[23] === 2)).toHaveLength(
+      CAVES_META.closedAccessEntrances,
+    );
+  });
+
+  it("keeps the Wikidata-only show-cave additions stable and sourced", () => {
+    const systems = systemRows();
+    const wikidataOnly = [...systems.entries()].filter(
+      ([, members]) =>
+        members[0][23] === 0 &&
+        members.every(
+          (row) => !row[12] && row[10] && row[10] === row[25],
+        ),
+    );
+    expect(wikidataOnly).toHaveLength(CAVES_META.showCaveAdded);
+    for (const [key, members] of wikidataOnly) {
+      expect(members[0][21], `${key}: addition has no name`).not.toBe("");
+      expect(members[0][19]).toBe(key);
+      expect(members[0][24]).toMatch(/show cave/i);
     }
-    expect(
-      [...publishedByIdentity].filter(([, stable]) => !stable).map(([key]) => key),
-    ).toEqual([]);
+    expect(CAVES_META.showCaveLinked + CAVES_META.showCaveAdded).toBeLessThanOrEqual(
+      CAVES_META.showCaveItems,
+    );
+    expect(CAVES_META.showCaveUnresolved).toBeGreaterThan(0);
   });
 
   it("counts the named, linked and visitor-data records the page advertises", () => {

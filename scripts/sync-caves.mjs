@@ -30,6 +30,7 @@ import {
   isGenericCaveName,
   summarizeCaveAudit,
 } from "./cave-audit-rules.mjs";
+import { ACCESS_VERSION, applyCaveAccess } from "./cave-access-rules.mjs";
 import { renderCaveMeta } from "./cave-meta.mjs";
 
 const SOURCES = [
@@ -44,7 +45,8 @@ const MIN_EXPECTED_CAVES = 60_000;
 const MIN_EXPECTED_COUNTRIES = 150;
 const MIN_EXPECTED_SYSTEMS = 60_000;
 const MIN_EXPECTED_MULTI_ENTRANCE = 800;
-const MIN_EXPECTED_PUBLISHED = 35_000;
+const MIN_EXPECTED_PUBLISHED = 400;
+const ACCESS_FILE = "data/cave-access.json";
 
 async function fetchSource(url) {
   let lastError;
@@ -457,7 +459,6 @@ function buildCaves(features) {
 
   const caves = [...mergedByKey.values()];
   const systems = assignCaveSystems(caves);
-  applyCaveAudit(caves, systems);
   return { caves, skipped, systems };
 }
 
@@ -483,8 +484,10 @@ function applyCaveAudit(caves, systems) {
   for (const [systemKey, group] of groups) {
     const first = group[0];
     const coordinate = `${first.lat.toFixed(5)}|${first.lon.toFixed(5)}`;
+    const system = systemByKey.get(systemKey);
     const result = classifyCaveGroup(group, {
       coLocated: (coordinates.get(coordinate)?.size ?? 0) > 1,
+      showCaveQid: system?.showCaveQid,
     });
     const audit = auditClassForCode(result.code);
     for (const cave of group) {
@@ -492,7 +495,6 @@ function applyCaveAudit(caves, systems) {
       cave.auditKey = audit.key;
       cave.auditReason = result.reason;
     }
-    const system = systemByKey.get(systemKey);
     if (system) {
       system.auditCode = result.code;
       system.auditKey = audit.key;
@@ -527,6 +529,26 @@ async function main() {
 
   const all = featureSets.flat();
   const { caves, skipped, systems } = buildCaves(all);
+
+  let accessSnapshot;
+  try {
+    accessSnapshot = JSON.parse(await readFile(ACCESS_FILE, "utf8"));
+  } catch (error) {
+    throw new Error(
+      `Cannot read ${ACCESS_FILE}; run npm run sync:cave-access first (${error.message}).`,
+    );
+  }
+  if (!Array.isArray(accessSnapshot.records)) {
+    throw new Error(`${ACCESS_FILE}: no show-cave records`);
+  }
+  const access = applyCaveAccess({
+    caves,
+    systems,
+    snapshot: accessSnapshot,
+    bucketOf,
+    allowAdditions: true,
+  });
+  applyCaveAudit(caves, systems);
 
   const countries = new Set(caves.map((cave) => cave.country));
   const named = caves.filter((cave) => cave.name).length;
@@ -580,7 +602,7 @@ async function main() {
   }
   if (auditSummary.publishedSystems < MIN_EXPECTED_PUBLISHED) {
     throw new Error(
-      `Only ${auditSummary.publishedSystems} cave records pass the audit; refusing to replace the catalogue (minimum ${MIN_EXPECTED_PUBLISHED}).`,
+      `Only ${auditSummary.publishedSystems} cave records are openly accessible and pass the audit; refusing to replace the catalogue (minimum ${MIN_EXPECTED_PUBLISHED}).`,
     );
   }
 
@@ -602,6 +624,9 @@ async function main() {
     }
     if (!Number.isInteger(cave.auditCode) || cave.auditCode < 0 || cave.auditCode > 5) {
       throw new Error(`${cave.key}: missing audit classification`);
+    }
+    if (!Number.isInteger(cave.accessCode) || cave.accessCode < 0 || cave.accessCode > 2) {
+      throw new Error(`${cave.key}: missing access classification`);
     }
   }
 
@@ -636,6 +661,9 @@ async function main() {
       cave.systemBuckets,
       cave.systemName,
       cave.auditCode,
+      cave.accessCode,
+      cave.accessReason ?? null,
+      cave.accessQid ?? null,
     ]);
   }
 
@@ -666,6 +694,16 @@ async function main() {
       publishedSystems: auditSummary.publishedSystems,
       publishedCountries: auditSummary.publishedCountries,
       classes: auditSummary.classes,
+      publishedClasses: auditSummary.publishedClasses,
+      access: auditSummary.access,
+      accessVersion: ACCESS_VERSION,
+      showCaveItems: accessSnapshot.counts?.records ?? accessSnapshot.records.length,
+      showCaveLinked: access.stats.linkedSystems,
+      showCaveAdded: access.stats.additions,
+      showCaveUnresolved: access.stats.unresolved,
+      showCaveExcludedNonCave: access.stats.excludedNonCave,
+      showCaveRenamed: access.stats.renamedSystems,
+      accessCheckedAt: accessSnapshot.generatedAt ?? generatedAt,
       auditVersion: AUDIT_VERSION,
       bucketCount: BUCKET_COUNT,
     }),
@@ -679,7 +717,10 @@ async function main() {
     `Grouped them into ${systems.length} cave records; ${multiEntrance} have more than one mapped entrance.`,
   );
   console.log(
-    `Audit published ${auditSummary.publishedSystems} cave records (${auditSummary.publishedEntrances} entrances, ${auditSummary.publishedCountries} countries); ${systems.length - auditSummary.publishedSystems} records are suppressed for review.`,
+    `Access: ${auditSummary.access.open.systems} open, ${auditSummary.access.unknown.systems} unknown, ${auditSummary.access.closed.systems} closed; show caves ${access.stats.linkedSystems} linked, ${access.stats.additions} added, ${access.stats.unresolved} unresolved.`,
+  );
+  console.log(
+    `Published ${auditSummary.publishedSystems} openly accessible cave records (${auditSummary.publishedEntrances} entrances, ${auditSummary.publishedCountries} countries); ${systems.length - auditSummary.publishedSystems} records are suppressed for review.`,
   );
   console.log(`New: ${added}. Removed: ${removed}.`);
   console.log(

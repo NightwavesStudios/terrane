@@ -1,53 +1,932 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-04",
   "auditVersion": 1,
+  "accessVersion": 1,
   "source": "OpenStreetMap via Cave World Map",
   "sourceUrl": "https://caveworldmap.com",
   "license": "ODbL 1.0",
+  "accessSource": {
+    "source": "Wikidata",
+    "sourceUrl": "https://www.wikidata.org/",
+    "license": "CC0 1.0",
+    "item": "Q2232001",
+    "description": "Cave managed by an organization and made accessible to the general public, usually for an entrance fee.",
+    "checkedAt": "2026-12-04",
+    "records": 547
+  },
   "raw": {
-    "entrances": 72892,
-    "systems": 71219,
-    "countries": 214,
-    "named": 51974,
+    "entrances": 72951,
+    "systems": 71278,
+    "countries": 217,
+    "named": 52033,
     "withOsmId": 64900,
-    "withLinks": 64900,
+    "withLinks": 64959,
     "withDirectData": 2744,
     "multiEntrance": 1244
   },
   "classes": {
     "verified_destination": {
-      "systems": 1295,
-      "entrances": 1321
+      "systems": 1306,
+      "entrances": 1336
     },
     "verified_cave": {
-      "systems": 40290,
-      "entrances": 41599
+      "systems": 40602,
+      "entrances": 41918
     },
     "needs_review": {
-      "systems": 7565,
-      "entrances": 7763
+      "systems": 7317,
+      "entrances": 7505
     },
     "duplicate": {
       "systems": 0,
       "entrances": 0
     },
     "invalid": {
-      "systems": 22054,
-      "entrances": 22192
+      "systems": 22038,
+      "entrances": 22175
     },
     "sensitive": {
       "systems": 15,
       "entrances": 17
     }
   },
+  "access": {
+    "classes": {
+      "open": {
+        "systems": 503,
+        "entrances": 556
+      },
+      "unknown": {
+        "systems": 70767,
+        "entrances": 72386
+      },
+      "closed": {
+        "systems": 8,
+        "entrances": 9
+      }
+    },
+    "publishedClasses": {
+      "verified_destination": {
+        "systems": 39,
+        "entrances": 51
+      },
+      "verified_cave": {
+        "systems": 463,
+        "entrances": 503
+      }
+    },
+    "showCaves": {
+      "records": 547,
+      "linked": 435,
+      "added": 59,
+      "unresolved": 38,
+      "excludedNonCave": 8,
+      "renamed": 0
+    },
+    "evidence": {
+      "name": 307,
+      "coordinate": 23,
+      "wikidata": 164
+    },
+    "examples": {
+      "open": [
+        {
+          "systemKey": "h9a612e00b90c",
+          "name": "Dobšinská ľadová jaskyňa",
+          "country": "Slovakia",
+          "entrances": 1,
+          "reason": "Specific name and a matched Wikidata show-cave item, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "open",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "h60a0c1c08087",
+          "name": "Smocza Jama",
+          "country": "Poland",
+          "entrances": 1,
+          "reason": "Specific name and a matched Wikidata show-cave item, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "open",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "h179882a0b765",
+          "name": "Mercer Caverns",
+          "country": "United States of America",
+          "entrances": 1,
+          "reason": "Specific name and a matched Wikidata show-cave item, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "open",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "hb5cf718029b3",
+          "name": "Entrée de la grotte de la Verna",
+          "country": "France",
+          "entrances": 1,
+          "reason": "Specific name and a matched Wikidata show-cave item, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "open",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n4480576512",
+          "name": "Metro Cave",
+          "country": "New Zealand",
+          "entrances": 2,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "open",
+          "spreadKm": 0.57
+        },
+        {
+          "systemKey": "n4395956192",
+          "name": "Pha Kuang Cave",
+          "country": "Laos",
+          "entrances": 1,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "open",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n10223562464",
+          "name": "Kartchner Caverns",
+          "country": "United States of America",
+          "entrances": 2,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "open",
+          "spreadKm": 0.16
+        },
+        {
+          "systemKey": "n3416431872",
+          "name": "Great Onyx Cave",
+          "country": "United States of America",
+          "entrances": 1,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "open",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n1653517593",
+          "name": "Höllgrotten",
+          "country": "Switzerland",
+          "entrances": 5,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "open",
+          "spreadKm": 0.1
+        },
+        {
+          "systemKey": "n7713020864",
+          "name": "Grotte de la Devèze",
+          "country": "France",
+          "entrances": 1,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "open",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n5252813152",
+          "name": "Wemyss Caves",
+          "country": "United Kingdom",
+          "entrances": 1,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "open",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n9868791680",
+          "name": "İncirliin Cave",
+          "country": "Turkey",
+          "entrances": 1,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "open",
+          "spreadKm": 0
+        }
+      ],
+      "closed": [
+        {
+          "systemKey": "n4446765377",
+          "name": "Junction Cave",
+          "country": "United States of America",
+          "entrances": 1,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "closed",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n4308555851",
+          "name": "Grotte Diaclase",
+          "country": "Luxembourg",
+          "entrances": 2,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "closed",
+          "spreadKm": 0.02
+        },
+        {
+          "systemKey": "n388312557",
+          "name": "Falkenhöhle",
+          "country": "Germany",
+          "entrances": 1,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "closed",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n12110292816",
+          "name": "Gua Gunung Runtuh",
+          "country": "Malaysia",
+          "entrances": 1,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "closed",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n7552134354",
+          "name": "Spring Cave",
+          "country": "United States of America",
+          "entrances": 1,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "closed",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n765932754",
+          "name": "Enges Loch",
+          "country": "Germany",
+          "entrances": 1,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "closed",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n693165083",
+          "name": "Räuberhöhle",
+          "country": "Germany",
+          "entrances": 1,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "closed",
+          "spreadKm": 0
+        },
+        {
+          "systemKey": "n10816467843",
+          "name": "Bat cave",
+          "country": "Estonia",
+          "entrances": 1,
+          "reason": "Specific name and a stable OSM element id, without destination evidence.",
+          "classification": "verified_cave",
+          "access": "closed",
+          "spreadKm": 0
+        }
+      ]
+    },
+    "unresolved": [
+      {
+        "qid": "Q2091650",
+        "name": "Viengxay caves",
+        "country": "Laos",
+        "nearestM": 108,
+        "nearestSystem": "Cave Entrace"
+      },
+      {
+        "qid": "Q7504475",
+        "name": "Shuanglong Cave",
+        "country": "People's Republic of China",
+        "nearestM": 128,
+        "nearestSystem": "冰壶洞"
+      },
+      {
+        "qid": "Q6549953",
+        "name": "Sangshekanan Cave",
+        "country": "Iran",
+        "nearestM": 157,
+        "nearestSystem": "غار سنگ اِشکن"
+      },
+      {
+        "qid": "Q10856113",
+        "name": "Natural Bridge Caverns",
+        "country": "United States",
+        "nearestM": 170,
+        "nearestSystem": "Hidden Wonders"
+      },
+      {
+        "qid": "Q4088007",
+        "name": "Blanche Cave",
+        "country": "Australia",
+        "nearestM": 180,
+        "nearestSystem": "Bat Cave"
+      },
+      {
+        "qid": "Q136463967",
+        "name": "Speedwell Mine and Cavern",
+        "country": "United Kingdom",
+        "nearestM": 180,
+        "nearestSystem": "Suicide Cave"
+      },
+      {
+        "qid": "Q7575701",
+        "name": "Speedwell Cavern",
+        "country": "United Kingdom",
+        "nearestM": 185,
+        "nearestSystem": "Suicide Cave"
+      },
+      {
+        "qid": "Q17098053",
+        "name": "Cherney Maribel Caves County Park",
+        "country": "United States",
+        "nearestM": 200,
+        "nearestSystem": "New Hope Cave"
+      },
+      {
+        "qid": "Q12285499",
+        "name": "Cave of Angitis",
+        "country": "Greece",
+        "nearestM": 256,
+        "nearestSystem": "Σπήλαιο Μααρά"
+      },
+      {
+        "qid": "Q6817931",
+        "name": "Meramec State Park",
+        "country": "United States",
+        "nearestM": 288,
+        "nearestSystem": "Unnamed cave"
+      },
+      {
+        "qid": "Q739118",
+        "name": "Marble Arch Caves",
+        "country": "United Kingdom",
+        "nearestM": 301,
+        "nearestSystem": "Lower Cradle Hole"
+      },
+      {
+        "qid": "Q1187702",
+        "name": "Oregon Caves National Monument and Preserve",
+        "country": "United States",
+        "nearestM": 305,
+        "nearestSystem": "Unnamed cave"
+      },
+      {
+        "qid": "Q5249601",
+        "name": "Decorah Ice Cave State Preserve",
+        "country": "United States",
+        "nearestM": 316,
+        "nearestSystem": "Ice Cave"
+      },
+      {
+        "qid": "Q67226986",
+        "name": "Dunbar Cave",
+        "country": "United States",
+        "nearestM": 333,
+        "nearestSystem": "Unnamed cave"
+      },
+      {
+        "qid": "Q778747",
+        "name": "Horse Cave",
+        "country": "United States",
+        "nearestM": 339,
+        "nearestSystem": "Hidden River Cave"
+      },
+      {
+        "qid": "Q5149110",
+        "name": "Colossal Cave",
+        "country": "United States",
+        "nearestM": 393,
+        "nearestSystem": "Unnamed cave"
+      },
+      {
+        "qid": "Q6754342",
+        "name": "Maquoketa Caves State Park",
+        "country": "United States",
+        "nearestM": 402,
+        "nearestSystem": "Middle Dancehall Cave Entrance"
+      },
+      {
+        "qid": "Q3364043",
+        "name": "Florida Caverns State Park",
+        "country": "United States",
+        "nearestM": 415,
+        "nearestSystem": "Unnamed cave"
+      },
+      {
+        "qid": "Q5047138",
+        "name": "Carter Caves State Resort Park",
+        "country": "United States",
+        "nearestM": 419,
+        "nearestSystem": "X-Cave"
+      },
+      {
+        "qid": "Q3433942",
+        "name": "Rivière souterraine de Labouiche",
+        "country": "France",
+        "nearestM": 420,
+        "nearestSystem": "Grotte de Fajal"
+      },
+      {
+        "qid": "Q131782451",
+        "name": "Sachsensteinhöhle",
+        "country": "Germany",
+        "nearestM": 453,
+        "nearestSystem": "Unnamed cave"
+      },
+      {
+        "qid": "Q12905663",
+        "name": "Vrelo Cave",
+        "country": "North Macedonia",
+        "nearestM": 509,
+        "nearestSystem": "Пештера Врело"
+      },
+      {
+        "qid": "Q807294",
+        "name": "Caves of Barać",
+        "country": "Croatia",
+        "nearestM": 557,
+        "nearestSystem": "Donja Baraćeva špilja"
+      },
+      {
+        "qid": "Q7457139",
+        "name": "Seven-Star Cave",
+        "country": "People's Republic of China",
+        "nearestM": 561,
+        "nearestSystem": "七星岩"
+      },
+      {
+        "qid": "Q7714247",
+        "name": "Well of Souls",
+        "country": "Israel",
+        "nearestM": 627,
+        "nearestSystem": "Zedekiah's Cave"
+      },
+      {
+        "qid": "Q581818",
+        "name": "Le Régourdou",
+        "country": "France",
+        "nearestM": 666,
+        "nearestSystem": "Grotte de Lascaux"
+      },
+      {
+        "qid": "Q12737940",
+        "name": "Farcu Cave",
+        "country": "Romania",
+        "nearestM": 756,
+        "nearestSystem": "Peștera cu cristale Farcu"
+      },
+      {
+        "qid": "Q6537205",
+        "name": "Lewis and Clark Caverns",
+        "country": "United States",
+        "nearestM": 826,
+        "nearestSystem": "Cavern Entrance"
+      },
+      {
+        "qid": "Q5101060",
+        "name": "Chinhoyi Caves",
+        "country": "Zimbabwe",
+        "nearestM": 850,
+        "nearestSystem": "Unnamed cave"
+      },
+      {
+        "qid": "Q1312046",
+        "name": "Niedaltdorfer Tropfsteinhöhle",
+        "country": "Germany",
+        "nearestM": 870,
+        "nearestSystem": "Unnamed cave"
+      },
+      {
+        "qid": "Q639485",
+        "name": "Blanchard Springs Caverns",
+        "country": "United States",
+        "nearestM": 1029,
+        "nearestSystem": "Unnamed cave"
+      },
+      {
+        "qid": "Q7306648",
+        "name": "Reed Flute Cave",
+        "country": "People's Republic of China",
+        "nearestM": 1198,
+        "nearestSystem": "芦笛岩"
+      },
+      {
+        "qid": "Q6169507",
+        "name": "Cuatro Puertas",
+        "country": "Spain",
+        "nearestM": 1259,
+        "nearestSystem": "Cueva Montaña del Gallego"
+      },
+      {
+        "qid": "Q3117252",
+        "name": "Grottes de Cravanche",
+        "country": "France",
+        "nearestM": 1310,
+        "nearestSystem": "Unnamed cave"
+      },
+      {
+        "qid": "Q814069",
+        "name": "Beer Quarry Caves",
+        "country": "United Kingdom",
+        "nearestM": 1390,
+        "nearestSystem": "Unnamed cave"
+      },
+      {
+        "qid": "Q68544228",
+        "name": "Blue Grotto",
+        "country": "Greece",
+        "nearestM": 1724,
+        "nearestSystem": "Σπηλιά του Παραστά"
+      },
+      {
+        "qid": "Q1884722",
+        "name": "Magura Cave",
+        "country": "Bulgaria",
+        "nearestM": 1767,
+        "nearestSystem": "Магурата"
+      },
+      {
+        "qid": "Q5250695",
+        "name": "Deer Cave",
+        "country": "Indonesia",
+        "nearestM": 1820,
+        "nearestSystem": "Gua Benarat"
+      }
+    ],
+    "additions": [
+      {
+        "key": "hc23076609cc1",
+        "name": "Sitting Bull Crystal Caverns",
+        "country": "United States",
+        "qid": "Q7532064"
+      },
+      {
+        "key": "h9f93006aaacd",
+        "name": "Yongcheon Cave",
+        "country": "South Korea",
+        "qid": "Q12608774"
+      },
+      {
+        "key": "hfe2d41aada68",
+        "name": "Grottes de la Balme",
+        "country": "France",
+        "qid": "Q24933507"
+      },
+      {
+        "key": "h69101c6a9eae",
+        "name": "Caves of Caiplie",
+        "country": "United Kingdom",
+        "qid": "Q5055105"
+      },
+      {
+        "key": "hcb1c180aba56",
+        "name": "Spook Cave",
+        "country": "United States",
+        "qid": "Q7579082"
+      },
+      {
+        "key": "h659bc1aa1dd9",
+        "name": "Wonder Cave",
+        "country": "United States",
+        "qid": "Q8031739"
+      },
+      {
+        "key": "hc7ac4f2b7f70",
+        "name": "Crystal Cave",
+        "country": "United States",
+        "qid": "Q5191155"
+      },
+      {
+        "key": "h0b2d528b158d",
+        "name": "Howe Caverns",
+        "country": "United States",
+        "qid": "Q5921537"
+      },
+      {
+        "key": "h70c2bd6c8805",
+        "name": "Bridal Cave",
+        "country": "United States",
+        "qid": "Q4966074"
+      },
+      {
+        "key": "h757bcd8c4b85",
+        "name": "Grand Canyon Caverns",
+        "country": "United States",
+        "qid": "Q5594346"
+      },
+      {
+        "key": "ha1f284ac629d",
+        "name": "King Phillip's Cave",
+        "country": "United States",
+        "qid": "Q6411951"
+      },
+      {
+        "key": "hefb73a8d39c2",
+        "name": "Boyue Cave",
+        "country": "People's Republic of China",
+        "qid": "Q30086026"
+      },
+      {
+        "key": "h45b42d8dcad5",
+        "name": "Lost World Caverns",
+        "country": "United States",
+        "qid": "Q6684310"
+      },
+      {
+        "key": "hb247c7ee93e3",
+        "name": "Amboni Caves",
+        "country": "Tanzania",
+        "qid": "Q4741674"
+      },
+      {
+        "key": "h5418a8efdb05",
+        "name": "Peștera Meziad",
+        "country": "Romania",
+        "qid": "Q975836"
+      },
+      {
+        "key": "h04b8ff508b8d",
+        "name": "Mystic Caverns and Crystal Dome",
+        "country": "United States",
+        "qid": "Q16895579"
+      },
+      {
+        "key": "hdf656b503dbc",
+        "name": "Clearwell Caves",
+        "country": "United Kingdom",
+        "qid": "Q5130971"
+      },
+      {
+        "key": "h137819926d32",
+        "name": "Kyūsendō",
+        "country": "Japan",
+        "qid": "Q11573505"
+      },
+      {
+        "key": "h4bbdf032bf70",
+        "name": "Cave of the Winds",
+        "country": "United States",
+        "qid": "Q5054965"
+      },
+      {
+        "key": "h47edf4120d00",
+        "name": "Sorbas' Caves",
+        "country": "Spain",
+        "qid": "Q5192646"
+      },
+      {
+        "key": "h6938d0d20a59",
+        "name": "Onyx Cave",
+        "country": "United States",
+        "qid": "Q7095191"
+      },
+      {
+        "key": "h32814932b9ed",
+        "name": "Taiji Cave",
+        "country": "People's Republic of China",
+        "qid": "Q7675997"
+      },
+      {
+        "key": "hfe1751b2c556",
+        "name": "Zane Shawnee Caverns",
+        "country": "United States",
+        "qid": "Q8066115"
+      },
+      {
+        "key": "h14608793a43c",
+        "name": "Bluff Dweller's Cave",
+        "country": "United States",
+        "qid": "Q4930647"
+      },
+      {
+        "key": "hbbaa2f736aba",
+        "name": "Fantastic Caverns",
+        "country": "United States",
+        "qid": "Q5434180"
+      },
+      {
+        "key": "h402d1d93f24d",
+        "name": "Seneca Caverns",
+        "country": "United States",
+        "qid": "Q7450277"
+      },
+      {
+        "key": "hc3146213c491",
+        "name": "Kents Cavern",
+        "country": "United Kingdom",
+        "qid": "Q835378"
+      },
+      {
+        "key": "h3be280c2306f",
+        "name": "Binghu Cave",
+        "country": "People's Republic of China",
+        "qid": "Q4914262"
+      },
+      {
+        "key": "h7d55c0421fa8",
+        "name": "Talking Rocks Cavern",
+        "country": "United States",
+        "qid": "Q7679841"
+      },
+      {
+        "key": "h7f7cc55534f1",
+        "name": "Cueva del Tesoro",
+        "country": "Spain",
+        "qid": "Q110620445"
+      },
+      {
+        "key": "haa3f8c15d445",
+        "name": "Jewel Cave",
+        "country": "United States",
+        "qid": "Q11725941"
+      },
+      {
+        "key": "hc1eca135f053",
+        "name": "Lake Shasta Caverns",
+        "country": "United States",
+        "qid": "Q2101566"
+      },
+      {
+        "key": "h4a8afb55c89d",
+        "name": "Mitchelstown Cave",
+        "country": "Ireland",
+        "qid": "Q6881498"
+      },
+      {
+        "key": "h4e8382956179",
+        "name": "Phnom Sorsia",
+        "country": "Cambodia",
+        "qid": "Q7186581"
+      },
+      {
+        "key": "hd55034170bbd",
+        "name": "Marienglashöhle cave",
+        "country": "Germany",
+        "qid": "Q1897695"
+      },
+      {
+        "key": "h24340537fbe5",
+        "name": "Erçek Cave",
+        "country": "Turkey",
+        "qid": "Q24915639"
+      },
+      {
+        "key": "h9138bf982bc8",
+        "name": "Gökgöl Cave",
+        "country": "Turkey",
+        "qid": "Q5626477"
+      },
+      {
+        "key": "h8372f939444f",
+        "name": "Cave of Psychros",
+        "country": "Greece",
+        "qid": "Q68545467"
+      },
+      {
+        "key": "h44cd16dae0e3",
+        "name": "Mystery Cave",
+        "country": "United States",
+        "qid": "Q123241449"
+      },
+      {
+        "key": "h83257c9b1cf1",
+        "name": "Laurel Caverns",
+        "country": "United States",
+        "qid": "Q10555053"
+      },
+      {
+        "key": "h745bd11b0949",
+        "name": "Bull Shoals Caverns",
+        "country": "United States",
+        "qid": "Q23074168"
+      },
+      {
+        "key": "h392215bc2a20",
+        "name": "Macaque Cave",
+        "country": "People's Republic of China",
+        "qid": "Q6722533"
+      },
+      {
+        "key": "h35c6ae1c5b32",
+        "name": "Marvel Cave",
+        "country": "United States",
+        "qid": "Q6778143"
+      },
+      {
+        "key": "h9e03d85de6e2",
+        "name": "Huanglong Cave",
+        "country": "People's Republic of China",
+        "qid": "Q5925989"
+      },
+      {
+        "key": "h707943dd6c4a",
+        "name": "Lost River Cave",
+        "country": "United States",
+        "qid": "Q6684214"
+      },
+      {
+        "key": "heb1272a3d87f",
+        "name": "Cosmic Cavern",
+        "country": "United States",
+        "qid": "Q5174049"
+      },
+      {
+        "key": "hb9ac7743adcb",
+        "name": "Old Spanish Treasure Cave",
+        "country": "United States",
+        "qid": "Q5843291"
+      },
+      {
+        "key": "h65572ec3df57",
+        "name": "Macahambus Cave",
+        "country": "Philippines",
+        "qid": "Q6722440"
+      },
+      {
+        "key": "h410675a49af8",
+        "name": "Dupnisa Cave",
+        "country": "Turkey",
+        "qid": "Q3658667"
+      },
+      {
+        "key": "hf61b0ee53276",
+        "name": "Callao Cave",
+        "country": "Philippines",
+        "qid": "Q5021779"
+      },
+      {
+        "key": "ha64505a6b559",
+        "name": "Billa Surgam Caves",
+        "country": "India",
+        "qid": "Q132195412"
+      },
+      {
+        "key": "he49a6f864c9e",
+        "name": "Shanjuan Cave",
+        "country": "People's Republic of China",
+        "qid": "Q7488660"
+      },
+      {
+        "key": "h21b75a073017",
+        "name": "Kotumsar Cave",
+        "country": "India",
+        "qid": "Q24908612"
+      },
+      {
+        "key": "hc01a58276e57",
+        "name": "Bell Witch Cave",
+        "country": "United States",
+        "qid": "Q4883297"
+      },
+      {
+        "key": "hd409a1c86cf1",
+        "name": "Krásnohorská Cave",
+        "country": "Slovakia",
+        "qid": "Q285306"
+      },
+      {
+        "key": "h523824682fb0",
+        "name": "Majestic Caverns",
+        "country": "United States",
+        "qid": "Q5244095"
+      },
+      {
+        "key": "h5f2c77288bff",
+        "name": "Yilong Cave",
+        "country": "People's Republic of China",
+        "qid": "Q8053614"
+      },
+      {
+        "key": "h6bc0d529a911",
+        "name": "Current River Cavern",
+        "country": "United States",
+        "qid": "Q5195080"
+      },
+      {
+        "key": "ha530e149ea3d",
+        "name": "Patal Bhuvaneshwar",
+        "country": "India",
+        "qid": "Q7144196"
+      }
+    ]
+  },
   "published": {
-    "systems": 41585,
-    "entrances": 42920,
-    "countries": 176
+    "systems": 502,
+    "entrances": 554,
+    "countries": 57
   },
   "suppressed": {
-    "systems": 29634,
-    "entrances": 29972
+    "systems": 70776,
+    "entrances": 72397
   },
   "examples": {
     "verified_destination": [
@@ -58,6 +937,7 @@
         "entrances": 1,
         "reason": "Specific name, stable source identity, external reference and visitor-oriented source data.",
         "classification": "verified_destination",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -67,6 +947,7 @@
         "entrances": 1,
         "reason": "Specific name, stable source identity, external reference and visitor-oriented source data.",
         "classification": "verified_destination",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -76,6 +957,7 @@
         "entrances": 1,
         "reason": "Specific name, stable source identity, external reference and visitor-oriented source data.",
         "classification": "verified_destination",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -85,6 +967,7 @@
         "entrances": 1,
         "reason": "Specific name, stable source identity, external reference and visitor-oriented source data.",
         "classification": "verified_destination",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -94,10 +977,21 @@
         "entrances": 1,
         "reason": "Specific name, stable source identity, external reference and visitor-oriented source data.",
         "classification": "verified_destination",
+        "access": "unknown",
         "spreadKm": 0
       }
     ],
     "verified_cave": [
+      {
+        "systemKey": "h9a612e00b90c",
+        "name": "Dobšinská ľadová jaskyňa",
+        "country": "Slovakia",
+        "entrances": 1,
+        "reason": "Specific name and a matched Wikidata show-cave item, without destination evidence.",
+        "classification": "verified_cave",
+        "access": "open",
+        "spreadKm": 0
+      },
       {
         "systemKey": "n2939795332",
         "name": "Hladomorna",
@@ -105,7 +999,28 @@
         "entrances": 2,
         "reason": "Specific name and a stable OSM element id, without destination evidence.",
         "classification": "verified_cave",
+        "access": "unknown",
         "spreadKm": 0.07
+      },
+      {
+        "systemKey": "h60a0c1c08087",
+        "name": "Smocza Jama",
+        "country": "Poland",
+        "entrances": 1,
+        "reason": "Specific name and a matched Wikidata show-cave item, without destination evidence.",
+        "classification": "verified_cave",
+        "access": "open",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "h179882a0b765",
+        "name": "Mercer Caverns",
+        "country": "United States of America",
+        "entrances": 1,
+        "reason": "Specific name and a matched Wikidata show-cave item, without destination evidence.",
+        "classification": "verified_cave",
+        "access": "open",
+        "spreadKm": 0
       },
       {
         "systemKey": "n7385628622",
@@ -114,34 +1029,8 @@
         "entrances": 2,
         "reason": "Specific name and a stable OSM element id, without destination evidence.",
         "classification": "verified_cave",
+        "access": "unknown",
         "spreadKm": 0.02
-      },
-      {
-        "systemKey": "n7372892620",
-        "name": "Grotta sul Monte Ermada",
-        "country": "Italy",
-        "entrances": 2,
-        "reason": "Specific name and a stable OSM element id, without destination evidence.",
-        "classification": "verified_cave",
-        "spreadKm": 0.3
-      },
-      {
-        "systemKey": "n9967972960",
-        "name": "Cueva de la Marmolina",
-        "country": "Argentina",
-        "entrances": 1,
-        "reason": "Specific name and a stable OSM element id, without destination evidence.",
-        "classification": "verified_cave",
-        "spreadKm": 0
-      },
-      {
-        "systemKey": "n12207397216",
-        "name": "Gruta de la Virgen de Fátima",
-        "country": "Argentina",
-        "entrances": 1,
-        "reason": "Specific name and a stable OSM element id, without destination evidence.",
-        "classification": "verified_cave",
-        "spreadKm": 0
       }
     ],
     "needs_review": [
@@ -152,6 +1041,7 @@
         "entrances": 1,
         "reason": "No OSM element id or external reference to support a stable identity.",
         "classification": "needs_review",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -161,6 +1051,7 @@
         "entrances": 1,
         "reason": "No OSM element id or external reference to support a stable identity.",
         "classification": "needs_review",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -170,6 +1061,7 @@
         "entrances": 1,
         "reason": "No OSM element id or external reference to support a stable identity.",
         "classification": "needs_review",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -179,6 +1071,7 @@
         "entrances": 1,
         "reason": "No OSM element id or external reference to support a stable identity.",
         "classification": "needs_review",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -188,6 +1081,7 @@
         "entrances": 1,
         "reason": "No OSM element id or external reference to support a stable identity.",
         "classification": "needs_review",
+        "access": "unknown",
         "spreadKm": 0
       }
     ],
@@ -200,6 +1094,7 @@
         "entrances": 1,
         "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
         "classification": "invalid",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -209,6 +1104,7 @@
         "entrances": 1,
         "reason": "The name is a generic cave term, not a distinct identity.",
         "classification": "invalid",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -218,6 +1114,7 @@
         "entrances": 1,
         "reason": "The name is a generic cave term, not a distinct identity.",
         "classification": "invalid",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -227,6 +1124,7 @@
         "entrances": 1,
         "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
         "classification": "invalid",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -236,6 +1134,7 @@
         "entrances": 1,
         "reason": "The name is a generic cave term, not a distinct identity.",
         "classification": "invalid",
+        "access": "unknown",
         "spreadKm": 0
       }
     ],
@@ -247,6 +1146,7 @@
         "entrances": 1,
         "reason": "Source describes archaeological sensitivity.",
         "classification": "sensitive",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -256,6 +1156,7 @@
         "entrances": 1,
         "reason": "Source describes cultural or sacred sensitivity.",
         "classification": "sensitive",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -265,6 +1166,7 @@
         "entrances": 1,
         "reason": "Source describes the cave as closed.",
         "classification": "sensitive",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -274,6 +1176,7 @@
         "entrances": 1,
         "reason": "Source describes archaeological sensitivity.",
         "classification": "sensitive",
+        "access": "unknown",
         "spreadKm": 0
       },
       {
@@ -283,14 +1186,15 @@
         "entrances": 1,
         "reason": "Source describes private access.",
         "classification": "sensitive",
+        "access": "unknown",
         "spreadKm": 0
       }
     ]
   },
   "problems": {
     "noStableIdentity": {
-      "systems": 7488,
-      "entrances": 7665,
+      "systems": 7241,
+      "entrances": 7408,
       "examples": [
         {
           "systemKey": "hf83a2a803cfc",
@@ -299,6 +1203,7 @@
           "entrances": 1,
           "reason": "No OSM element id or external reference to support a stable identity.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -308,6 +1213,7 @@
           "entrances": 1,
           "reason": "No OSM element id or external reference to support a stable identity.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -317,6 +1223,7 @@
           "entrances": 1,
           "reason": "No OSM element id or external reference to support a stable identity.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -326,6 +1233,7 @@
           "entrances": 1,
           "reason": "No OSM element id or external reference to support a stable identity.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -335,6 +1243,7 @@
           "entrances": 1,
           "reason": "No OSM element id or external reference to support a stable identity.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -344,6 +1253,7 @@
           "entrances": 1,
           "reason": "No OSM element id or external reference to support a stable identity.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -353,6 +1263,7 @@
           "entrances": 1,
           "reason": "No OSM element id or external reference to support a stable identity.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -362,6 +1273,7 @@
           "entrances": 1,
           "reason": "No OSM element id or external reference to support a stable identity.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         }
       ]
@@ -377,6 +1289,7 @@
           "entrances": 1,
           "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -386,6 +1299,7 @@
           "entrances": 1,
           "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -395,6 +1309,7 @@
           "entrances": 1,
           "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -404,6 +1319,7 @@
           "entrances": 1,
           "reason": "Source says this is not a cave.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -413,6 +1329,7 @@
           "entrances": 1,
           "reason": "Source says this is not a cave.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -422,6 +1339,7 @@
           "entrances": 1,
           "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -431,6 +1349,7 @@
           "entrances": 1,
           "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -440,6 +1359,7 @@
           "entrances": 1,
           "reason": "Source describes a former mine or quarry.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         }
       ]
@@ -455,6 +1375,7 @@
           "entrances": 1,
           "reason": "The name is a generic cave term, not a distinct identity.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -464,6 +1385,7 @@
           "entrances": 1,
           "reason": "The name is a generic cave term, not a distinct identity.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -473,6 +1395,7 @@
           "entrances": 1,
           "reason": "The name is a generic cave term, not a distinct identity.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -482,6 +1405,7 @@
           "entrances": 1,
           "reason": "The name is a generic cave term, not a distinct identity.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -491,6 +1415,7 @@
           "entrances": 3,
           "reason": "The name is a generic cave term, not a distinct identity.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0.88
         },
         {
@@ -500,6 +1425,7 @@
           "entrances": 1,
           "reason": "The name is a generic cave term, not a distinct identity.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -509,6 +1435,7 @@
           "entrances": 1,
           "reason": "The name is a generic cave term, not a distinct identity.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -518,6 +1445,7 @@
           "entrances": 1,
           "reason": "The name is a generic cave term, not a distinct identity.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         }
       ]
@@ -533,6 +1461,7 @@
           "entrances": 13,
           "reason": "Name-only grouping spans 6.5 km; entrance membership is uncertain.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 6.5
         },
         {
@@ -542,6 +1471,7 @@
           "entrances": 3,
           "reason": "Name-only grouping spans 2.0 km; entrance membership is uncertain.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 2.02
         },
         {
@@ -551,6 +1481,7 @@
           "entrances": 3,
           "reason": "Name-only grouping spans 2.1 km; entrance membership is uncertain.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 2.12
         },
         {
@@ -560,13 +1491,14 @@
           "entrances": 4,
           "reason": "Name-only grouping spans 2.8 km; entrance membership is uncertain.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 2.82
         }
       ]
     },
     "coLocated": {
-      "systems": 72,
-      "entrances": 73,
+      "systems": 71,
+      "entrances": 72,
       "examples": [
         {
           "systemKey": "n11076398944",
@@ -575,6 +1507,7 @@
           "entrances": 1,
           "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -584,6 +1517,7 @@
           "entrances": 1,
           "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -593,6 +1527,7 @@
           "entrances": 1,
           "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -602,6 +1537,7 @@
           "entrances": 1,
           "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -611,6 +1547,7 @@
           "entrances": 1,
           "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -620,6 +1557,7 @@
           "entrances": 1,
           "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -629,6 +1567,7 @@
           "entrances": 1,
           "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -638,13 +1577,14 @@
           "entrances": 1,
           "reason": "Shares an exact coordinate with another named cave record; identity is unresolved.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 0
         }
       ]
     },
     "unnamed": {
-      "systems": 20915,
-      "entrances": 20923,
+      "systems": 20899,
+      "entrances": 20906,
       "examples": [
         {
           "systemKey": "n5425568896",
@@ -653,6 +1593,7 @@
           "entrances": 1,
           "reason": "No usable cave name.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -662,6 +1603,7 @@
           "entrances": 1,
           "reason": "No usable cave name.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -671,6 +1613,7 @@
           "entrances": 1,
           "reason": "No usable cave name.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -680,6 +1623,7 @@
           "entrances": 1,
           "reason": "No usable cave name.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -689,6 +1633,7 @@
           "entrances": 1,
           "reason": "No usable cave name.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -698,6 +1643,7 @@
           "entrances": 1,
           "reason": "No usable cave name.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -707,6 +1653,7 @@
           "entrances": 1,
           "reason": "No usable cave name.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -716,6 +1663,7 @@
           "entrances": 1,
           "reason": "No usable cave name.",
           "classification": "invalid",
+          "access": "unknown",
           "spreadKm": 0
         }
       ]
@@ -731,6 +1679,7 @@
           "entrances": 1,
           "reason": "Source describes archaeological sensitivity.",
           "classification": "sensitive",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -740,6 +1689,7 @@
           "entrances": 1,
           "reason": "Source describes cultural or sacred sensitivity.",
           "classification": "sensitive",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -749,6 +1699,7 @@
           "entrances": 1,
           "reason": "Source describes the cave as closed.",
           "classification": "sensitive",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -758,6 +1709,7 @@
           "entrances": 1,
           "reason": "Source describes archaeological sensitivity.",
           "classification": "sensitive",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -767,6 +1719,7 @@
           "entrances": 1,
           "reason": "Source describes private access.",
           "classification": "sensitive",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -776,6 +1729,7 @@
           "entrances": 1,
           "reason": "Source describes the cave as closed.",
           "classification": "sensitive",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -785,6 +1739,7 @@
           "entrances": 1,
           "reason": "Source describes the cave as closed.",
           "classification": "sensitive",
+          "access": "unknown",
           "spreadKm": 0
         },
         {
@@ -794,6 +1749,7 @@
           "entrances": 1,
           "reason": "Source describes the cave as closed.",
           "classification": "sensitive",
+          "access": "unknown",
           "spreadKm": 0
         }
       ]
@@ -809,6 +1765,7 @@
           "entrances": 2,
           "reason": "Grouped entrances span 12.0 km; the group is too wide to treat as one cave without review.",
           "classification": "needs_review",
+          "access": "unknown",
           "spreadKm": 12.02
         }
       ]
@@ -823,6 +1780,7 @@
         "entrances": 13,
         "reason": "Name-only grouping spans 6.5 km; entrance membership is uncertain.",
         "classification": "needs_review",
+        "access": "unknown",
         "spreadKm": 6.5
       },
       {
@@ -832,6 +1790,7 @@
         "entrances": 11,
         "reason": "The name is a generic cave term, not a distinct identity.",
         "classification": "invalid",
+        "access": "unknown",
         "spreadKm": 5.96
       },
       {
@@ -841,6 +1800,7 @@
         "entrances": 4,
         "reason": "The name is a generic cave term, not a distinct identity.",
         "classification": "invalid",
+        "access": "unknown",
         "spreadKm": 4.28
       },
       {
@@ -850,6 +1810,7 @@
         "entrances": 14,
         "reason": "The name is a generic cave term, not a distinct identity.",
         "classification": "invalid",
+        "access": "unknown",
         "spreadKm": 4.19
       },
       {
@@ -859,6 +1820,7 @@
         "entrances": 28,
         "reason": "Name identifies a mine, quarry, tunnel or gallery rather than a cave.",
         "classification": "invalid",
+        "access": "unknown",
         "spreadKm": 3.3
       },
       {
@@ -868,6 +1830,7 @@
         "entrances": 5,
         "reason": "The name is a generic cave term, not a distinct identity.",
         "classification": "invalid",
+        "access": "unknown",
         "spreadKm": 2.85
       },
       {
@@ -877,6 +1840,7 @@
         "entrances": 4,
         "reason": "Name-only grouping spans 2.8 km; entrance membership is uncertain.",
         "classification": "needs_review",
+        "access": "unknown",
         "spreadKm": 2.82
       },
       {
@@ -886,6 +1850,7 @@
         "entrances": 5,
         "reason": "The name is a generic cave term, not a distinct identity.",
         "classification": "invalid",
+        "access": "unknown",
         "spreadKm": 2.73
       },
       {
@@ -895,6 +1860,7 @@
         "entrances": 3,
         "reason": "The name is a generic cave term, not a distinct identity.",
         "classification": "invalid",
+        "access": "unknown",
         "spreadKm": 2.13
       },
       {
@@ -904,6 +1870,7 @@
         "entrances": 3,
         "reason": "Name-only grouping spans 2.1 km; entrance membership is uncertain.",
         "classification": "needs_review",
+        "access": "unknown",
         "spreadKm": 2.12
       },
       {
@@ -913,6 +1880,7 @@
         "entrances": 3,
         "reason": "The name is a generic cave term, not a distinct identity.",
         "classification": "invalid",
+        "access": "unknown",
         "spreadKm": 2.09
       },
       {
@@ -922,6 +1890,7 @@
         "entrances": 3,
         "reason": "Name-only grouping spans 2.0 km; entrance membership is uncertain.",
         "classification": "needs_review",
+        "access": "unknown",
         "spreadKm": 2.02
       }
     ],
@@ -934,6 +1903,7 @@
         "entrances": 2,
         "reason": "Grouped entrances span 12.0 km; the group is too wide to treat as one cave without review.",
         "classification": "needs_review",
+        "access": "unknown",
         "spreadKm": 12.02
       },
       {
@@ -943,6 +1913,7 @@
         "entrances": 2,
         "reason": "Specific name and a stable OSM element id, without destination evidence.",
         "classification": "verified_cave",
+        "access": "unknown",
         "spreadKm": 2.73
       },
       {
@@ -952,6 +1923,7 @@
         "entrances": 2,
         "reason": "Specific name and a stable OSM element id, without destination evidence.",
         "classification": "verified_cave",
+        "access": "unknown",
         "spreadKm": 2.02
       }
     ],
@@ -960,9 +1932,10 @@
   "limitations": [
     "OSM element existence was not re-queried against the live API; ids and facts are from the monthly Cave World Map extract.",
     "External links were checked for URL form by the sync, not fetched or verified for content or breakage.",
-    "The extract has no access, protection or closure fields, so sensitivity is classified only from explicit source text.",
-    "Multiple links on one record are not independent confirmations; the source is largely one OSM element per entrance.",
-    "Cave World Map core records without an OSM id or external reference are suppressed as needing review.",
-    "The classification is automated evidence triage, not a human field verification or a safety/access claim."
+    "The OSM extract has no access, protection or closure fields, and opening_hours, wheelchair and website tags are not treated as access evidence.",
+    "Public access is derived from Wikidata's show-cave class and explicit source text; it is not a current opening-hours check, a booking or a field visit.",
+    "A show cave is matched by Wikidata item, by a name or alias within 2 km, or by an entrance within 100 m. Show caves 100 m–2 km from an entrance are listed as unresolved rather than merged on a guess.",
+    "Suppressed records remain in the shards, so the raw catalogue still includes wild caves; only access-open, identity-admitted records load publicly.",
+    "The classification is automated evidence triage, not a human field verification or a safety claim."
   ]
 }

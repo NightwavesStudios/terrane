@@ -315,7 +315,7 @@ export default function PlacesPage({
             <Link to="/areas">Browse by mountain range</Link>.
           </>
         ) : isCaves ? (
-          "Audited OpenStreetMap entrances, grouped into cave records."
+          "Caves with sourced public access, grouped into entrance records."
         ) : (
           <>
             OpenBeta location records;{" "}
@@ -447,8 +447,8 @@ export default function PlacesPage({
           ) : null}
 
           <p className="page-footnote">
-            An OSM entrance is not permission to enter. Check access and go with
-            trained cavers.
+            Public-access evidence is not a booking or a current opening check.
+            Confirm with the operator and go with trained cavers.
           </p>
         </>
       ) : (

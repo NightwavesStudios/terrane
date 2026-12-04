@@ -331,7 +331,9 @@ export function classifyCaveGroup(records, options = {}) {
     .join(" ");
   const spreadKm = caveGroupSpreadKm(records);
   const osm = records.some(hasOsmId);
-  const reference = records.some(hasReference);
+  /* A matched Wikidata show-cave item is an external reference even when the
+     OSM extract published no element id and the row carried no link. */
+  const reference = records.some(hasReference) || Boolean(options.showCaveQid);
   const visitor = records.some(hasVisitorData);
   const sharedReference = hasSharedReference(records);
   const nameOnlyGroup = records.length > 1 && !sharedReference;
@@ -397,7 +399,7 @@ export function classifyCaveGroup(records, options = {}) {
       `Name-only grouping spans ${spreadKm.toFixed(1)} km; entrance membership is uncertain.`,
     );
   }
-  if (options.coLocated) {
+  if (options.coLocated && !options.showCaveQid) {
     return result(
       2,
       "Shares an exact coordinate with another named cave record; identity is unresolved.",
@@ -413,7 +415,9 @@ export function classifyCaveGroup(records, options = {}) {
     1,
     osm
       ? "Specific name and a stable OSM element id, without destination evidence."
-      : "Specific name and an external reference, without destination evidence.",
+      : options.showCaveQid
+        ? "Specific name and a matched Wikidata show-cave item, without destination evidence."
+        : "Specific name and an external reference, without destination evidence.",
   );
 }
 
@@ -425,6 +429,11 @@ export function summarizeCaveAudit(caves, systems) {
       { systems: 0, entrances: 0 },
     ]),
   );
+  const accessCounts = {
+    open: { systems: 0, entrances: 0 },
+    unknown: { systems: 0, entrances: 0 },
+    closed: { systems: 0, entrances: 0 },
+  };
   const systemClass = new Map(
     systems.map((system) => [system.key, system.auditKey]),
   );
@@ -436,24 +445,52 @@ export function summarizeCaveAudit(caves, systems) {
     const key = auditClassForCode(cave.auditCode).key;
     const entry = classCounts.get(key);
     entry.entrances += 1;
+    const access = accessCounts[cave.accessKey];
+    if (access) access.entrances += 1;
   }
-  for (const [key, auditKey] of systemClass) {
-    const entry = classCounts.get(auditKey);
+  for (const system of systems) {
+    const entry = classCounts.get(system.auditKey);
     if (entry) entry.systems += 1;
     else {
       // Defensive: an unknown system class is treated as invalid.
       classCounts.get("invalid").systems += 1;
     }
+    const access = accessCounts[system.accessKey];
+    if (access) access.systems += 1;
   }
 
-  const published = caves.filter((cave) => isPublishedAuditCode(cave.auditCode));
+  /* Public means both an admitted identity and positive public-access
+     evidence. Suppressed rows keep their identity class for review. */
+  const published = caves.filter(
+    (cave) => isPublishedAuditCode(cave.auditCode) && cave.accessKey === "open",
+  );
   const publishedSystemKeys = new Set(published.map((cave) => cave.systemKey));
   const publishedCountries = new Set(published.map((cave) => cave.country));
   const countries = new Set(caves.map((cave) => cave.country));
 
+  const publishedClassCounts = new Map(
+    [0, 1].map((code) => [
+      auditClassForCode(code).key,
+      { systems: 0, entrances: 0 },
+    ]),
+  );
+  for (const cave of published) {
+    const entry = publishedClassCounts.get(auditClassForCode(cave.auditCode).key);
+    if (entry) entry.entrances += 1;
+  }
+  for (const system of systems) {
+    if (system.accessKey !== "open") continue;
+    const entry = publishedClassCounts.get(system.auditKey);
+    if (entry) entry.systems += 1;
+  }
+
   return {
     classes: Object.fromEntries(
       [...classCounts.entries()].map(([key, value]) => [key, value]),
+    ),
+    access: accessCounts,
+    publishedClasses: Object.fromEntries(
+      [...publishedClassCounts.entries()].map(([key, value]) => [key, value]),
     ),
     rawSystems: systems.length,
     rawEntrances: caves.length,
@@ -464,3 +501,4 @@ export function summarizeCaveAudit(caves, systems) {
     systemEntrances,
   };
 }
+

@@ -8,7 +8,7 @@ this phase.
 The existing layers stay as they are:
 
 - 52,627 OpenBeta climbing-spot locations, including discipline aggregates;
-- 41,585 audited cave records from 42,920 published entrances;
+- 502 public-access cave records from 554 entrances;
 - 1,475 publisher-list objectives, a 4,853-record global summit index and 23 publisher lists;
 - 12 editorial Tensleep route objectives;
 - 350 mountain discovery candidates awaiting human review, with **0 published**.
@@ -34,7 +34,7 @@ scraped or copied. External links are allowed; bulk extraction is not.
 | Ice and mixed | Ice/mixed-tagged OpenBeta areas; six editorial examples; no route catalogue | Land-manager inventories, licensed guidebooks, operator/publisher pages | Seasonal routes change; the product must not promise live conditions, and a route needs a defensible line/point and grade |
 | Scrambling | Scramble is one of the source-stated ascent labels on global summit records; no separate scramble objective layer | Official route lists, national park/land-manager inventories, licensed guidebooks | **Deferred under this mission:** do not add scrambling POIs. A future pilot needs a named objective, a route line or summit, access facts and a source; not every OSM path |
 | Alpine and mountaineering objectives | 6,328 peaks (1,475 publisher-list, 4,853 global index) plus the 350-record review queue; no route catalogue | Existing peak sources plus licensed route/guidebook sources | Route objectives are distinct from the summit; a mountain page is not a route inventory |
-| Caving | 41,585 audited cave records; entrance pages and source tags | Cave World Map/OSM, show-cave operators, national registries with reuse permission | Sensitive access and exact-location risk; a mapped entrance is not permission, a cave trip objective needs a separate source and review |
+| Caving | 502 public-access cave records; entrance pages and source tags | Cave World Map/OSM, show-cave operators, national registries with reuse permission | Sensitive access and exact-location risk; a mapped entrance is not permission, a cave trip objective needs a separate source and review |
 | Hiking, camping, water, natural landmarks | Taxonomy only; no public import | None under this mission | **Out of scope.** The product brief excludes a generic facilities/POI directory |
 
 The existence of a type in `src/data/placeTaxonomy.ts` does not make it a public

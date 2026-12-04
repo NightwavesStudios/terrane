@@ -35,6 +35,10 @@ function entrance(overrides: Partial<Cave> = {}): Cave {
     searchText: "eisensteinhöhle austria",
     auditClass: "verified_cave",
     auditLabel: "Credible cave identity",
+    accessClass: "open",
+    accessLabel: "Open to the public",
+    accessReason: "Open to the public: its Wikidata item is classed as a show cave.",
+    accessQid: "Q123",
     published: true,
     ...overrides,
   };
@@ -55,6 +59,10 @@ function caveSystem(overrides: Partial<CaveSystem> = {}): CaveSystem {
     searchText: "eisensteinhöhle austria",
     auditClass: "verified_cave",
     auditLabel: "Credible cave identity",
+    accessClass: "open",
+    accessLabel: "Open to the public",
+    accessReason: "Open to the public: its Wikidata item is classed as a show cave.",
+    accessQid: "Q123",
     ...overrides,
   };
 }

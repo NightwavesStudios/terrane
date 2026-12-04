@@ -5,6 +5,7 @@ import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
 import PlanBlock from "../components/PlanBlock";
 import SaveButton from "../components/SaveButton";
+import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import { CAVES_META } from "../data/cavesMeta";
 import {
   loadCaveSystem,
@@ -14,7 +15,9 @@ import {
 } from "../lib/caves";
 import { formatElevation } from "../lib/format";
 import { freshnessFor, freshnessLabel } from "../lib/freshness";
+import { loadCavePhoto } from "../lib/placePhoto";
 import { useRecord } from "../state/RecordContext";
+import type { SourcePhoto } from "../types/photos";
 
 function firstValue<T>(
   caves: Cave[],
@@ -39,7 +42,11 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
   const wikipediaHref =
     firstValue(entrances, (cave) => cave.wikipediaUrl) ??
     wikipediaSearchUrl(system.name);
-  const wikidataHref = firstValue(entrances, (cave) => cave.wikidataUrl);
+  const wikidataHref =
+    firstValue(entrances, (cave) => cave.wikidataUrl) ??
+    (system.accessQid
+      ? `https://www.wikidata.org/wiki/${system.accessQid}`
+      : null);
   const website = firstValue(entrances, (cave) => cave.website);
   const operator = firstValue(entrances, (cave) => cave.operator);
   const openingHours = firstValue(entrances, (cave) => cave.openingHours);
@@ -51,6 +58,18 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
   const altNames = [
     ...new Set(entrances.flatMap((cave) => cave.altNames)),
   ];
+
+  const [photo, setPhoto] = useState<SourcePhoto | null>(null);
+  useEffect(() => {
+    let cancelled = false;
+    setPhoto(null);
+    loadCavePhoto(system.key).then((next) => {
+      if (!cancelled) setPhoto(next);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [system.key]);
 
   const elevations = entrances
     .map((cave) => cave.elevationM)
@@ -78,6 +97,13 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
   }
   if (capacity !== null) visitorFields.push(["Capacity", String(capacity)]);
 
+  const accessReason =
+    system.accessClass === "open"
+      ? system.accessReason
+          .replace(/^Open to the public:\s*/i, "")
+          .replace(/^./, (c) => c.toUpperCase())
+      : system.accessReason;
+
   return (
     <div className="content-page content-page--detail">
       <Link to="/caves" className="back-link">
@@ -95,9 +121,12 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
       />
 
       <p className="page-footnote cave-audit-note">
-        <strong>Audit: {system.auditLabel.toLowerCase()}.</strong> A deterministic
-        source-evidence classification, not a field check.
+        <strong>{system.accessLabel}.</strong> {accessReason} Identity:{" "}
+        {system.auditLabel.toLowerCase()}. A deterministic source-evidence
+        classification, not a booking or a field check.
       </p>
+
+      {photo ? <SourcePhotoFigure photo={photo} variant="banner" /> : null}
 
       <NearYou lat={system.lat} lon={system.lon} />
 
@@ -112,6 +141,10 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
           <div>
             <dt>Coordinates</dt>
             <dd className="peak-facts__coordinates">{coordinates}</dd>
+          </div>
+          <div>
+            <dt>Access</dt>
+            <dd>{system.accessLabel}</dd>
           </div>
           <div>
             <dt>Elevation</dt>
@@ -156,12 +189,12 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
               note: "The mapped entrance location",
             },
           ]}
-          note="An entrance on the map is not permission to enter. Terrane publishes no access status; check the land manager and go with trained cavers."
+          note="An entrance on the map is not permission to enter. The access label records source evidence, not a current opening check; check the land manager and go with trained cavers."
         />
         {!primary.osmUrl ? (
           <p className="page-footnote">
-            This entrance comes from the same OpenStreetMap-derived extract, but
-            its OSM element id was not published in the snapshot. The search
+            This record has no OSM element id in the snapshot: it comes from the
+            extract&apos;s core set or from a Wikidata show-cave item. The search
             link asks OpenStreetMap for the recorded name; it does not guess an
             element.
           </p>
@@ -290,16 +323,19 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
 
       <section className="data-card" aria-labelledby="cave-access-title">
         <p className="eyebrow">Access and safety</p>
-        <h2 id="cave-access-title">An entrance is not a welcome mat.</h2>
+        <h2 id="cave-access-title">Evidence, not a welcome mat.</h2>
         <p className="detail-copy">
-          Caving is dangerous and access is often regulated. This page records
-          that an entrance is mapped; it does not mean the cave is open, safe or
-          legally accessible. Check the land manager, seasonal closures and bat
-          protections, and go with trained cavers and the right equipment.
+          Terrane publishes this cave because a source describes public access:
+          a Wikidata show-cave item, or explicit visitor text in the
+          OpenStreetMap record. That is evidence, not a current opening check, a
+          booking or permission to enter.
         </p>
         <p className="detail-copy">
-          The snapshot does not publish a difficulty grade or a full survey.
-          Those fields remain unknown rather than invented.
+          Caves close for bats, weather, maintenance and land-management
+          reasons. Check the operator&apos;s current opening times and the land
+          manager before travelling, and go with trained cavers and the right
+          equipment. The snapshot does not publish a difficulty grade or a full
+          survey; those fields remain unknown rather than invented.
         </p>
       </section>
 
@@ -355,13 +391,36 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
                 </small>
               </td>
             </tr>
+            {system.accessQid ? (
+              <tr>
+                <th scope="row">
+                  <a
+                    href={`https://www.wikidata.org/wiki/${system.accessQid}`}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Wikidata show cave {system.accessQid}
+                  </a>
+                </th>
+                <td data-label="Kind">Open-data item</td>
+                <td data-label="Licence">
+                  CC0 1.0
+                  <br />
+                  <small>Checked {CAVES_META.accessCheckedAt}</small>
+                </td>
+              </tr>
+            ) : null}
           </tbody>
         </table>
         <p className="page-footnote">
           Terrane stores the entrance name, country, coordinates, OSM element
           id, visitor tags and outbound links only. It does not copy the cave
-          interior, a survey, a route or a photo. Suppressed source records
-          remain available internally for review.
+          interior, a survey or a route. Public access comes from Wikidata&apos;s
+          show-cave class or explicit source text, not from opening hours or a
+          nearby entrance. Where the record names a Wikidata item or Wikipedia
+          article with a Commons photograph, the page shows it with the author
+          and licence. Suppressed source records remain available internally for
+          review.
         </p>
       </section>
     </div>
@@ -425,7 +484,7 @@ export default function CaveDetailPage() {
             No cave <span className="display-italic">record.</span>
           </>
         }
-        description={`“${slug}” is not one of the ${CAVES_META.publishedSystems.toLocaleString("en-US")} audited cave records.`}
+        description={`“${slug}” is not one of the ${CAVES_META.publishedSystems.toLocaleString("en-US")} public-access cave records.`}
       />
       <Link to="/caves" className="text-link">
         Back to caves <span aria-hidden="true">→</span>

@@ -1,5 +1,10 @@
 import { CAVES_META } from "../data/cavesMeta";
-import { type CaveAuditKey, caveAuditClassForCode } from "./caveAudit";
+import {
+  type CaveAccessKey,
+  type CaveAuditKey,
+  caveAccessClassForCode,
+  caveAuditClassForCode,
+} from "./caveAudit";
 import { countryName } from "./countries";
 import { slugify } from "./slugify";
 
@@ -47,6 +52,11 @@ export interface Cave {
   /** Deterministic audit classification stored in the generated shard. */
   auditClass: CaveAuditKey;
   auditLabel: string;
+  /** Public-access evidence; only `open` records load publicly. */
+  accessClass: CaveAccessKey;
+  accessLabel: string;
+  accessReason: string;
+  accessQid: string | null;
   /** False records stay in the shard as audit evidence but never load publicly. */
   published: boolean;
 }
@@ -72,6 +82,10 @@ export interface CaveSystem {
   searchText: string;
   auditClass: CaveAuditKey;
   auditLabel: string;
+  accessClass: CaveAccessKey;
+  accessLabel: string;
+  accessReason: string;
+  accessQid: string | null;
 }
 
 export interface CaveSystemPage {
@@ -103,6 +117,9 @@ type RawCave = [
   systemBuckets: number[],
   systemName: string,
   auditCode: number,
+  accessCode: number,
+  accessReason: string | null,
+  accessQid: string | null,
 ];
 
 const DATA_ROOT = "/data/caves";
@@ -185,8 +202,12 @@ function toCave(row: RawCave): Cave {
     systemBuckets,
     systemName,
     auditCode,
+    accessCode,
+    accessReason,
+    accessQid,
   ] = row;
   const audit = caveAuditClassForCode(auditCode);
+  const access = caveAccessClassForCode(accessCode);
   const type =
     osmType === "node" || osmType === "way" || osmType === "relation"
       ? osmType
@@ -223,7 +244,11 @@ function toCave(row: RawCave): Cave {
     searchText: `${name} ${altNames.join(" ")} ${displayCountry}`.toLowerCase(),
     auditClass: audit.key,
     auditLabel: audit.label,
-    published: audit.published,
+    accessClass: access.key,
+    accessLabel: access.label,
+    accessReason: accessReason ?? access.label,
+    accessQid,
+    published: audit.published && access.published,
   };
 }
 
@@ -302,6 +327,10 @@ function toSystem(key: string, members: Cave[]): CaveSystem {
     searchText,
     auditClass: primary.auditClass,
     auditLabel: primary.auditLabel,
+    accessClass: primary.accessClass,
+    accessLabel: primary.accessLabel,
+    accessReason: primary.accessReason,
+    accessQid: primary.accessQid,
   };
 }
 

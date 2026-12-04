@@ -104,9 +104,9 @@ export default function DataPage() {
                 <td data-label="Records">
                   {CAVES_META.publishedSystems.toLocaleString("en-US")}
                 </td>
-                <td data-label="Source">OpenStreetMap · ODbL 1.0</td>
+                <td data-label="Source">OpenStreetMap · Wikidata</td>
                 <td data-label="What it is">
-                  Audited entrances grouped into cave records
+                  Public-access caves, grouped from mapped entrances
                 </td>
               </tr>
               <tr>
@@ -124,9 +124,10 @@ export default function DataPage() {
             </tbody>
           </table>
           <p className="page-footnote">
-            A climbing area is a location, not a route list. A cave record is an
-            entrance index, not a survey. A summit is a sourced objective; the
-            global index is an index, not a complete world catalogue.
+            A climbing area is a location, not a route list. A cave record is a
+            public-access cave, not a survey or an opening-hours check. A summit
+            is a sourced objective; the global index is an index, not a complete
+            world catalogue.
           </p>
         </section>
 
@@ -343,7 +344,7 @@ export default function DataPage() {
           <h2>Summits, climbing areas, caves and one rock list.</h2>
           <p>
             The catalogue holds summits, a location-only climbing index,
-            audited caves and one editorial rock route list.
+            public-access caves and one editorial rock route list.
           </p>
           <ul className="discipline-families">
             {DISCIPLINE_FAMILIES.map((family) => (
@@ -385,8 +386,12 @@ export default function DataPage() {
             refreshes daily.
           </p>
           <p>
-            The layer is location-only: no route, grade, description or photo,
-            and mountainproject.com is never crawled. Browsing starts at the{" "}
+            The layer is location-only: no route, grade or description, and
+            mountainproject.com is never crawled or copied. A header photograph
+            comes from Wikimedia Commons only when the spot&apos;s exact article
+            title matches its mapped coordinate within 2 km; the rest stay
+            text-only rather than use a nearby or parent-area image. Browsing
+            starts at the{" "}
             {CLIMBING_SPOTS_META.roots.toLocaleString("en-US")} published
             top-level areas;{" "}
             {CLIMBING_SPOTS_META.withDisciplines.toLocaleString("en-US")}{" "}
@@ -403,8 +408,8 @@ export default function DataPage() {
         <section className="data-card">
           <p className="eyebrow">Caves</p>
           <h2>
-            {CAVES_META.publishedSystems.toLocaleString("en-US")} audited cave
-            records.
+            {CAVES_META.publishedSystems.toLocaleString("en-US")} caves open to
+            the public.
           </h2>
           <p>
             Generated from OpenStreetMap&apos;s{" "}
@@ -419,23 +424,33 @@ export default function DataPage() {
             , published under {CAVES_META.license}. The snapshot holds{" "}
             {CAVES_META.count.toLocaleString("en-US")} entrances in{" "}
             {CAVES_META.countries} countries, grouped into{" "}
-            {CAVES_META.systems.toLocaleString("en-US")} source records.
+            {CAVES_META.systems.toLocaleString("en-US")} source records. Public
+            access is checked against Wikidata&apos;s show-cave class and explicit
+            visitor text, under CC0 1.0, checked {CAVES_META.accessCheckedAt}.
           </p>
           <p>
             The audit publishes {CAVES_META.publishedCount.toLocaleString("en-US")}{" "}
-            entrances in {CAVES_META.publishedCountries} countries:{" "}
+            entrances in {CAVES_META.publishedSystems.toLocaleString("en-US")}{" "}
+            records across {CAVES_META.publishedCountries} countries:{" "}
             {CAVES_META.verifiedDestinations.toLocaleString("en-US")} with
             destination evidence and{" "}
             {CAVES_META.verifiedCaves.toLocaleString("en-US")} with a credible
-            cave identity. Unnamed, generic, duplicate, uncertain and sensitive
-            records stay in the source shards.
+            cave identity. {CAVES_META.showCaveLinked.toLocaleString("en-US")}{" "}
+            show caves match an existing entrance;{" "}
+            {CAVES_META.showCaveAdded.toLocaleString("en-US")} were added from
+            Wikidata because the OSM extract had no entrance within 2 km, and{" "}
+            {CAVES_META.showCaveUnresolved.toLocaleString("en-US")} stay
+            unresolved rather than merged with a nearby cave.
           </p>
           <p>
             Entrances share a record by Wikipedia or Wikidata item, or by name
             within 2 km in one country. This is an index, not a survey: no
-            access status, difficulty, length or depth. An OSM entrance is not
-            permission to enter; check the land manager and go with trained
-            cavers.
+            difficulty, length or depth, and no claim that a show cave is open
+            today. Access evidence is not a booking or permission to enter;
+            check the operator and the land manager, and go with trained cavers.
+            Where the record names a Wikidata item or Wikipedia article with a
+            Commons photograph, the page shows it with the author and licence; a
+            record without one stays text-only.
           </p>
           <div className="form-actions">
             <Link to="/caves" className="button">
