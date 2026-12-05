@@ -28,17 +28,24 @@ export function AppRoutes() {
         <Routes>
         <Route element={<AppShell />}>
           <Route index element={<ExplorePage />} />
+          <Route path="explore" element={<ExplorePage />} />
           {/* One catalogue surface. The old peak entry points open its summit tab. */}
           <Route path="catalogue" element={<PlacesPage initialTab="summits" />} />
           <Route path="peaks" element={<PlacesPage initialTab="summits" />} />
           <Route path="peaks/:slug" element={<PeakDetailPage />} />
           <Route path="areas" element={<AreasPage />} />
           <Route path="areas/:slug" element={<AreaDetailPage />} />
-          <Route path="places" element={<PlacesPage />} />
+          <Route path="climbing" element={<PlacesPage key="climbing" initialTab="spots" />} />
+          <Route path="summits" element={<PlacesPage key="summits" initialTab="summits" />} />
+          <Route path="places" element={<PlacesPage key="places" />} />
           <Route path="places/:slug" element={<PlaceDetailPage />} />
-          <Route path="activities" element={<PlacesPage initialTab="activities" />} />
+          <Route path="activities" element={<PlacesPage key="activities" initialTab="water" />} />
+          <Route path="activities/water" element={<PlacesPage key="water" initialTab="water" />} />
+          <Route path="activities/trail" element={<PlacesPage key="trail" initialTab="trail" />} />
+          <Route path="activities/wheels" element={<PlacesPage key="wheels" initialTab="wheels" />} />
+          <Route path="activities/vertical" element={<PlacesPage key="vertical" initialTab="vertical" />} />
           <Route path="activities/:slug" element={<ActivityDetailPage />} />
-          <Route path="caves" element={<PlacesPage initialTab="caves" />} />
+          <Route path="caves" element={<PlacesPage key="caves" initialTab="caves" />} />
           <Route path="caves/:slug" element={<CaveDetailPage />} />
           <Route path="moderation" element={<ModerationPage />} />
           <Route path="collections" element={<CollectionsPage />} />

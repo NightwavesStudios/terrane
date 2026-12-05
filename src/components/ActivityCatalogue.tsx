@@ -2,13 +2,15 @@ import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import {
   ACTIVITY_COUNTS,
+  ACTIVITY_GROUP_COUNTS,
   ACTIVITY_META,
-  ACTIVITY_PLACES,
-  ACTIVITY_PLACES_BY_ACTIVITY,
+  activityGroupLabel,
   activityPlaceSearchText,
   activityPlaceSummary,
+  loadActivityGroup,
+  type ActivityGroupData,
 } from "../data/activityPlaces";
-import { ACTIVITY_DEFINITIONS, type ActivityId } from "../types/activity";
+import { ACTIVITY_DEFINITIONS, type ActivityGroupId, type ActivityId } from "../types/activity";
 
 const PAGE_SIZE = 60;
 
@@ -16,42 +18,92 @@ function count(value: number): string {
   return value.toLocaleString("en-US");
 }
 
-/** The curated activity layer: places, not tours, facilities or route guides. */
-export default function ActivityCatalogue() {
+/** One Places category: sourced places, not tours, facilities or route guides. */
+export default function ActivityCatalogue({ group }: { group: ActivityGroupId }) {
   const [query, setQuery] = useState("");
   const [activity, setActivity] = useState<ActivityId | "all">("all");
   const [country, setCountry] = useState("all");
   const [visible, setVisible] = useState(PAGE_SIZE);
+  const [loaded, setLoaded] = useState<ActivityGroupData | null>(null);
+  const [loadError, setLoadError] = useState("");
+  const [attempt, setAttempt] = useState(0);
   const deferredQuery = useDeferredValue(query);
+  const groupActivities = ACTIVITY_DEFINITIONS.filter((definition) => definition.group === group);
+
+  useEffect(() => {
+    let cancelled = false;
+    setLoaded(null);
+    setLoadError("");
+    loadActivityGroup(group)
+      .then((data) => {
+        if (!cancelled) setLoaded(data);
+      })
+      .catch((error: unknown) => {
+        if (!cancelled) {
+          setLoadError(
+            error instanceof Error
+              ? error.message
+              : `The ${activityGroupLabel(group)} places could not load.`,
+          );
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [attempt, group]);
+
+  useEffect(() => {
+    setVisible(PAGE_SIZE);
+    setActivity("all");
+    setCountry("all");
+  }, [group]);
 
   useEffect(() => {
     setVisible(PAGE_SIZE);
   }, [deferredQuery, activity, country]);
 
+  const groupPlaces = loaded?.places ?? [];
+  const groupActivityCounts = useMemo(() => {
+    const counts = new Map<ActivityId, number>();
+    for (const place of groupPlaces) {
+      for (const id of place.activities) {
+        counts.set(id, (counts.get(id) ?? 0) + 1);
+      }
+    }
+    return counts;
+  }, [groupPlaces]);
+
   const countries = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const place of ACTIVITY_PLACES) {
+    for (const place of groupPlaces) {
       counts.set(place.country, (counts.get(place.country) ?? 0) + 1);
     }
     return [...counts.entries()].sort(
       (left, right) => right[1] - left[1] || left[0].localeCompare(right[0]),
     );
-  }, []);
+  }, [groupPlaces]);
 
   const filtered = useMemo(() => {
     const needle = deferredQuery.trim().toLowerCase();
-    const pool = activity === "all" ? ACTIVITY_PLACES : ACTIVITY_PLACES_BY_ACTIVITY.get(activity) ?? [];
+    const pool = activity === "all"
+      ? groupPlaces
+      : groupPlaces.filter((place) => place.activities.includes(activity));
     return pool
       .filter((place) => {
         if (country !== "all" && place.country !== country) return false;
         return !needle || activityPlaceSearchText(place).includes(needle);
       })
-      .sort((left, right) => left.name.localeCompare(right.name));
-  }, [activity, country, deferredQuery]);
+      .sort((left, right) => {
+        const curated =
+          Number(loaded?.curatedSlugs.has(right.slug) ?? false) -
+          Number(loaded?.curatedSlugs.has(left.slug) ?? false);
+        return curated || left.name.localeCompare(right.name);
+      });
+  }, [activity, country, deferredQuery, groupPlaces, loaded?.curatedSlugs]);
 
   return (
     <>
-      <section className="place-controls" aria-label="Filter activities">
+      <section className="place-controls" aria-label={`Filter ${activityGroupLabel(group)}`}>
         <div className="place-filters">
           <label className="form-field">
             <span>Search</span>
@@ -59,8 +111,8 @@ export default function ActivityCatalogue() {
               type="search"
               value={query}
               onChange={(event) => setQuery(event.target.value)}
-              placeholder="Kayaking, Dolomites, a river or a trail"
-              aria-label="Search activity places by name, country or activity"
+              placeholder={`Search ${activityGroupLabel(group).toLowerCase()}, a country, a river or a trail`}
+              aria-label={`Search ${activityGroupLabel(group)} places by name, country or activity`}
             />
           </label>
           <label className="form-field">
@@ -68,6 +120,7 @@ export default function ActivityCatalogue() {
             <select
               value={country}
               onChange={(event) => setCountry(event.target.value)}
+              disabled={!loaded}
             >
               <option value="all">All countries</option>
               {countries.map(([name, total]) => (
@@ -79,7 +132,7 @@ export default function ActivityCatalogue() {
           </label>
         </div>
 
-        <div className="place-styles" role="group" aria-label="Filter by activity">
+        <div className="place-styles" role="group" aria-label={`Filter ${activityGroupLabel(group)} by activity`}>
           <span className="eyebrow">Activity</span>
           <button
             type="button"
@@ -87,9 +140,9 @@ export default function ActivityCatalogue() {
             aria-pressed={activity === "all"}
             onClick={() => setActivity("all")}
           >
-            All <small>{count(ACTIVITY_PLACES.length)}</small>
+            All <small>{count(loaded ? groupPlaces.length : ACTIVITY_GROUP_COUNTS[group])}</small>
           </button>
-          {ACTIVITY_DEFINITIONS.map((definition) => (
+          {groupActivities.map((definition) => (
             <button
               key={definition.id}
               type="button"
@@ -97,25 +150,49 @@ export default function ActivityCatalogue() {
               aria-pressed={activity === definition.id}
               onClick={() => setActivity(definition.id)}
             >
-              {definition.label} <small>{count(ACTIVITY_COUNTS[definition.id])}</small>
+              {definition.label}{" "}
+              <small>{count(groupActivityCounts.get(definition.id) ?? ACTIVITY_COUNTS[definition.id])}</small>
             </button>
           ))}
         </div>
 
         <div className="results-meta">
           <span>
-            Showing {count(Math.min(visible, filtered.length))} of {count(filtered.length)}{" "}
-            {filtered.length === 1 ? "curated place" : "curated places"}
+            {loaded
+              ? `Showing ${count(Math.min(visible, filtered.length))} of ${count(filtered.length)} ${activityGroupLabel(group).toLowerCase()} places`
+              : `Loading ${count(ACTIVITY_GROUP_COUNTS[group])} ${activityGroupLabel(group).toLowerCase()} places…`}
           </span>
           <span>
-            {count(ACTIVITY_META.activities)} activities ·{" "}
+            {count(ACTIVITY_GROUP_COUNTS[group])} in this category ·{" "}
             {count(ACTIVITY_META.countries)} countries · checked{" "}
             {ACTIVITY_META.checkedAt}
           </span>
         </div>
       </section>
 
-      {filtered.length ? (
+      {loadError ? (
+        <section className="data-card" role="alert">
+          <h2>The {activityGroupLabel(group).toLowerCase()} places could not load.</h2>
+          <p>{loadError}</p>
+          <div className="form-actions">
+            <button
+              type="button"
+              className="button"
+              onClick={() => setAttempt((current) => current + 1)}
+            >
+              Try again
+            </button>
+          </div>
+        </section>
+      ) : null}
+
+      {!loaded && !loadError ? (
+        <p className="place-status" role="status">
+          Loading the {activityGroupLabel(group).toLowerCase()} index…
+        </p>
+      ) : null}
+
+      {loaded && filtered.length ? (
         <>
           <div className="list-index place-list">
             {filtered.slice(0, visible).map((place) => (
@@ -152,10 +229,12 @@ export default function ActivityCatalogue() {
             </div>
           ) : null}
         </>
-      ) : (
+      ) : null}
+
+      {loaded && !filtered.length ? (
         <section className="data-card">
-          <h2>No activity place matches that search.</h2>
-          <p>Try another activity, country or a shorter name.</p>
+          <h2>No {activityGroupLabel(group).toLowerCase()} place matches that search.</h2>
+          <p>Try another activity in this category, a country or a shorter name.</p>
           <div className="form-actions">
             <button
               type="button"
@@ -170,7 +249,7 @@ export default function ActivityCatalogue() {
             </button>
           </div>
         </section>
-      )}
+      ) : null}
 
       <p className="page-footnote">
         Source-verified destinations, not a complete world inventory. Every

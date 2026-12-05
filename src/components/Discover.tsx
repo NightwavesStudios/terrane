@@ -715,7 +715,7 @@ export default function Discover({
               {!term.trim() ? (
                 <div className="discover-lists">
                   <Link
-                    to="/places"
+                    to="/climbing"
                     className="discover-list"
                     onClick={() => setOpen(false)}
                   >

@@ -4171,6 +4171,7 @@ body {
   margin-bottom: -1px;
   padding: 9px 0 12px;
   border: 0;
+  text-decoration: none;
   border-bottom: 1px solid transparent;
   background: transparent;
   color: var(--muted);
@@ -4724,6 +4725,15 @@ body {
 }
 
 /* ── cave entrances ───────────────────────────────────────── */
+.activity-toggle[aria-pressed="true"] {
+  border-color: rgba(139, 201, 165, 0.42);
+  color: #d7f0e2;
+}
+
+.activity-toggle[aria-pressed="true"] .spot-toggle__count {
+  color: #9bcbb9;
+}
+
 .cave-toggle[aria-pressed="true"] {
   border-color: rgba(203, 188, 243, 0.42);
   color: #e9e2fa;
@@ -4997,4 +5007,94 @@ body {
   .plan-links {
     grid-template-columns: 1fr;
   }
+}
+
+/* ── activity category legend and load states ─────────────── */
+.activity-legend {
+  width: min(248px, calc(100vw - 44px));
+  padding: 10px;
+  display: grid;
+  gap: 2px;
+  border: 1px solid rgba(237, 239, 245, 0.14);
+  border-radius: 14px;
+  background: rgba(5, 9, 15, 0.82);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+}
+
+.activity-legend .eyebrow {
+  padding: 1px 8px 6px;
+  font-size: 8px;
+}
+
+.activity-legend__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  color: rgba(237, 239, 245, 0.66);
+  font: 500 10px var(--body);
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.activity-legend__item:hover,
+.activity-legend__item.is-active {
+  color: #f0f5f9;
+  background: rgba(237, 239, 245, 0.08);
+}
+
+.activity-legend__item.is-active {
+  box-shadow: inset 0 0 0 1px rgba(237, 239, 245, 0.1);
+}
+
+.activity-legend__item small {
+  margin-left: auto;
+  color: rgba(237, 239, 245, 0.45);
+  font: 9px var(--mono);
+}
+
+.activity-legend__dot,
+.activity-legend__all {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #b8cbd8;
+}
+
+.activity-legend__all {
+  background: conic-gradient(#5cb7d8 0 25%, #8bc9a5 25% 50%, #d8b567 50% 75%, #db8f6d 75%);
+}
+
+.activity-legend__item--climbing .activity-legend__dot { background: #84c7ad; }
+.activity-legend__item--caves .activity-legend__dot { background: #b9a7e6; }
+.activity-legend__item--summits .activity-legend__dot { background: #efdcb8; }
+.activity-legend__item--water .activity-legend__dot { background: #5cb7d8; }
+.activity-legend__item--trail .activity-legend__dot { background: #8bc9a5; }
+.activity-legend__item--wheels .activity-legend__dot { background: #d8b567; }
+.activity-legend__item--vertical .activity-legend__dot { background: #db8f6d; }
+
+.map-data-status {
+  max-width: 270px;
+  margin: 0;
+  padding: 9px 12px;
+  border: 1px solid rgba(237, 239, 245, 0.14);
+  border-radius: 12px;
+  background: rgba(5, 9, 15, 0.88);
+  color: var(--muted);
+  font: 9px/1.55 var(--mono);
+  backdrop-filter: blur(14px);
+}
+
+.map-data-status--error {
+  border-color: rgba(241, 167, 167, 0.32);
+  color: #f1c4c4;
+}
+
+.place-status {
+  margin: 0;
+  padding: 28px 0;
+  color: var(--muted);
+  font: 10px/1.6 var(--mono);
 }

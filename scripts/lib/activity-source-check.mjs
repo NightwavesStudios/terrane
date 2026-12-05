@@ -24,10 +24,70 @@ const ACTIVITY_PATTERNS = {
 
 const OSM_TAG = {
   "via-ferrata": (tags) => tags.highway === "via_ferrata",
+  whitewater: (tags) =>
+    tags.waterway === "rapids" ||
+    /^(?:[1-6](?:[+-])?|~|x|yes|true|rapids?|whitewater)$/i.test(
+      String(tags.whitewater ?? "").trim(),
+    ),
+  kayaking: (tags) => tags.route === "canoe",
+  surfing: (tags) => tags.sport === "surfing",
+  hiking: (tags) => tags.route === "foot" || tags.route === "hiking",
+  backpacking: (tags) => tags.route === "foot" || tags.route === "hiking",
+  snowshoeing: (tags) => tags.route === "snowshoe",
   "mountain-biking": (tags) => tags.route === "mtb",
-  hiking: (tags) => tags.route === "hiking",
   cycling: (tags) => tags.route === "bicycle",
+  tubing: (tags) => tags.sport === "tubing",
 };
+
+const FACILITY_TAGS = new Set([
+  "amenity",
+  "building",
+  "shop",
+  "office",
+  "craft",
+  "harbour",
+  "marina",
+]);
+const FACILITY_LEISURE = new Set([
+  "marina",
+  "slipway",
+  "water_park",
+  "sports_centre",
+  "swimming_pool",
+  "beach_resort",
+]);
+const NON_OPERATIONAL = [
+  "proposed",
+  "construction",
+  "abandoned",
+  "disused",
+  "razed",
+  "demolished",
+  "removed",
+];
+
+function rejectedOsmTags(tags) {
+  for (const key of FACILITY_TAGS) {
+    if (tags[key]) return `facility tag ${key}=${tags[key]}`;
+  }
+  if (FACILITY_LEISURE.has(tags.leisure ?? "")) {
+    return `facility leisure=${tags.leisure}`;
+  }
+  if (tags.man_made === "water_tower") return "water tower";
+  if (tags.waterway === "slipway") return "slipway";
+  for (const key of NON_OPERATIONAL) {
+    if (tags[key] && !/^(no|false)$/i.test(tags[key])) {
+      return `non-operational ${key}=${tags[key]}`;
+    }
+  }
+  if (tags.highway === "construction" || tags.route === "construction") {
+    return "construction route";
+  }
+  if (/^(proposed|construction|abandoned|disused)$/i.test(tags.status ?? "")) {
+    return `non-operational status=${tags.status}`;
+  }
+  return null;
+}
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -200,14 +260,14 @@ async function fetchOsm(entries) {
   const byType = { node: [], way: [], relation: [] };
   for (const entry of entries) byType[entry.type].push(entry);
   for (const [type, list] of Object.entries(byType)) {
-    for (let i = 0; i < list.length; i += 50) {
-      const chunk = list.slice(i, i + 50);
+    for (let i = 0; i < list.length; i += 500) {
+      const chunk = list.slice(i, i + 500);
       const url = `https://api.openstreetmap.org/api/0.6/${type}s?${type}s=${chunk.map((entry) => entry.id).join(",")}`;
       const response = await request(url);
       if (!response.ok) throw new Error(`OSM API returned ${response.status}`);
       const elements = parseOsmElements(await response.text());
       for (const entry of chunk) result.set(entry.key, elements.get(entry.key) ?? null);
-      await sleep(300);
+      await sleep(120);
     }
   }
   return result;
@@ -299,8 +359,19 @@ export async function checkActivitySources(places) {
       issues.push({ slug: entry.place.slug, field: "sources", message: `OSM element did not resolve: ${entry.key}` });
       continue;
     }
-    if (!OSM_TAG[entry.place.activities[0]]?.(tags)) {
-      issues.push({ slug: entry.place.slug, field: "sources", message: `OSM element does not carry ${entry.place.activities[0]} tags: ${entry.key}` });
+    const rejected = rejectedOsmTags(tags);
+    if (rejected) {
+      issues.push({ slug: entry.place.slug, field: "sources", message: `OSM element is a ${rejected}: ${entry.key}` });
+    }
+    const missingActivities = entry.place.activities.filter(
+      (activity) => !OSM_TAG[activity]?.(tags),
+    );
+    if (missingActivities.length) {
+      issues.push({
+        slug: entry.place.slug,
+        field: "sources",
+        message: `OSM element does not carry ${missingActivities.join(", ")} tags: ${entry.key}`,
+      });
     }
     if (!tags.name || normalize(tags.name) !== normalize(entry.place.name)) {
       issues.push({ slug: entry.place.slug, field: "sources", message: `OSM name mismatch: expected “${entry.place.name}”, got “${tags.name ?? "none"}”` });

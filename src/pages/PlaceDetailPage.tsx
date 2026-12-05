@@ -318,7 +318,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
       <SpotBreadcrumbs spot={spot} trail={family?.trail ?? []} />
 
       <PageHeader
-        eyebrow={`Places / ${kindLabel[0].toUpperCase()}${kindLabel.slice(1)}`}
+        eyebrow={`Climbing areas / ${kindLabel[0].toUpperCase()}${kindLabel.slice(1)}`}
         title={<>{spot.name}.</>}
         actions={
           <SaveButton
@@ -610,7 +610,7 @@ export default function PlaceDetailPage() {
     return (
       <div className="content-page" aria-busy="true">
         <PageHeader
-          eyebrow="Places / Loading"
+          eyebrow="Climbing areas / Loading"
           title={
             <>
               Reading the place <span className="display-italic">record.</span>
@@ -625,7 +625,7 @@ export default function PlaceDetailPage() {
   return (
     <div className="content-page">
       <PageHeader
-        eyebrow="Places / Not found"
+        eyebrow="Climbing areas / Not found"
         title={
           <>
             No place <span className="display-italic">record.</span>
@@ -633,8 +633,8 @@ export default function PlaceDetailPage() {
         }
         description={`“${slug}” is not a published place or climbing area.`}
       />
-      <Link to="/places" className="text-link">
-        Back to places <span aria-hidden="true">→</span>
+      <Link to="/climbing" className="text-link">
+        Back to climbing areas <span aria-hidden="true">→</span>
       </Link>
     </div>
   );

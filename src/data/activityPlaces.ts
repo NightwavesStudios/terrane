@@ -1,4 +1,4 @@
-import raw from "../../data/activity-places.json";
+import metaRaw from "../../data/activity-meta.json";
 import {
   ACTIVITY_DEFINITIONS,
   ACTIVITY_GROUP_DEFINITIONS,
@@ -8,26 +8,48 @@ import {
   type ActivityPlaceCollection,
 } from "../types/activity";
 
-const collection = raw as ActivityPlaceCollection;
+interface ActivityMetaFile {
+  version: number;
+  checkedAt: string;
+  count: number;
+  curatedCount: number;
+  generatedCount: number;
+  countries: number;
+  activityCount: number;
+  groupCounts: Record<ActivityGroupId, number>;
+  activityCounts: Record<ActivityId, number>;
+  primaryActivityCounts: Record<ActivityId, number>;
+  curatedSlugsByGroup: Record<ActivityGroupId, string[]>;
+}
+
+export interface ActivityGroupData {
+  checkedAt: string;
+  places: ActivityPlace[];
+  curatedSlugs: Set<string>;
+}
+
+const meta = metaRaw as ActivityMetaFile;
+const ACTIVITY_BASE = `${import.meta.env.BASE_URL}data/activity`;
 
 /**
- * A curated launch layer, not a global inventory.
- *
- * Every record names a real public place, one or more activities, a source and
- * a checked date. Coordinates locate the destination; they are not a route
- * line, trailhead survey or access guarantee. The layer contains no lodging,
- * rental desk, tour product or other facility.
+ * The catalogue's metadata, kept out of the generated payloads so a category
+ * tab can name itself and show its count before the 4 MB category bundle
+ * arrives. The full records are loaded by `loadActivityGroup`.
  */
-export const ACTIVITY_PLACES: readonly ActivityPlace[] = collection.places;
+export const ACTIVITY_META = {
+  checkedAt: meta.checkedAt,
+  count: meta.count,
+  curatedCount: meta.curatedCount,
+  generatedCount: meta.generatedCount,
+  countries: meta.countries,
+  activities: meta.activityCount,
+} as const;
 
 export const ACTIVITY_GROUPS = ACTIVITY_GROUP_DEFINITIONS;
 
-export const ACTIVITY_META = {
-  checkedAt: collection.checkedAt,
-  count: ACTIVITY_PLACES.length,
-  countries: new Set(ACTIVITY_PLACES.map((place) => place.country)).size,
-  activities: ACTIVITY_DEFINITIONS.length,
-} as const;
+export const ACTIVITY_GROUP_COUNTS = meta.groupCounts;
+export const ACTIVITY_COUNTS = meta.activityCounts;
+export const ACTIVITY_PRIMARY_COUNTS = meta.primaryActivityCounts;
 
 export const ACTIVITY_LABELS: Record<ActivityId, string> = Object.fromEntries(
   ACTIVITY_DEFINITIONS.map((activity) => [activity.id, activity.label]),
@@ -37,16 +59,17 @@ export const ACTIVITY_BY_ID = new Map(
   ACTIVITY_DEFINITIONS.map((activity) => [activity.id, activity]),
 );
 
-export const ACTIVITY_PLACES_BY_SLUG = new Map(
-  ACTIVITY_PLACES.map((place) => [place.slug, place]),
-);
-
 export function activityLabel(id: ActivityId): string {
   return ACTIVITY_LABELS[id] ?? id;
 }
 
 export function activityGroupLabel(id: ActivityGroupId): string {
-  return ACTIVITY_GROUPS.find((group) => group.id === id)?.label ?? id;
+  return ACTIVITY_GROUP_DEFINITIONS.find((group) => group.id === id)?.label ?? id;
+}
+
+export function activityGroupOf(place: ActivityPlace): ActivityGroupId {
+  const primary = place.activities[0];
+  return ACTIVITY_DEFINITIONS.find((activity) => activity.id === primary)?.group ?? "trail";
 }
 
 export function activityPlaceSearchText(place: ActivityPlace): string {
@@ -61,29 +84,62 @@ export function activityPlaceSearchText(place: ActivityPlace): string {
     .toLowerCase();
 }
 
-export const ACTIVITY_PLACES_BY_ACTIVITY = new Map<ActivityId, ActivityPlace[]>(
-  ACTIVITY_DEFINITIONS.map((activity) => [
-    activity.id,
-    ACTIVITY_PLACES.filter((place) => place.activities.includes(activity.id)),
-  ]),
-);
-
-export const ACTIVITY_COUNTS: Record<ActivityId, number> = Object.fromEntries(
-  ACTIVITY_DEFINITIONS.map((activity) => [
-    activity.id,
-    ACTIVITY_PLACES_BY_ACTIVITY.get(activity.id)?.length ?? 0,
-  ]),
-) as Record<ActivityId, number>;
-
-export function activityPlacesFor(id: ActivityId | "all"): readonly ActivityPlace[] {
-  return id === "all" ? ACTIVITY_PLACES : (ACTIVITY_PLACES_BY_ACTIVITY.get(id) ?? []);
-}
-
-export function getActivityPlace(slug: string): ActivityPlace | undefined {
-  return ACTIVITY_PLACES_BY_SLUG.get(slug);
-}
-
 /** Primary activity first, then any other labels, for a compact row. */
 export function activityPlaceSummary(place: ActivityPlace): string {
   return place.activities.map(activityLabel).join(" · ");
+}
+
+const groupCache = new Map<ActivityGroupId, Promise<ActivityGroupData>>();
+let indexPromise: Promise<Record<string, ActivityGroupId>> | null = null;
+
+async function fetchJson<T>(url: string): Promise<T> {
+  const response = await fetch(url, { headers: { accept: "application/json" } });
+  if (!response.ok) {
+    throw new Error(`Activity data returned ${response.status}.`);
+  }
+  return (await response.json()) as T;
+}
+
+/** Load one category only. The generated and curated records are already merged. */
+export function loadActivityGroup(group: ActivityGroupId): Promise<ActivityGroupData> {
+  const cached = groupCache.get(group);
+  if (cached) return cached;
+
+  const request = fetchJson<ActivityPlaceCollection>(
+    `${ACTIVITY_BASE}/${group}.json`,
+  ).then((collection) => {
+    if (!Array.isArray(collection.places)) {
+      throw new Error(`The ${activityGroupLabel(group)} data is malformed.`);
+    }
+    return {
+      checkedAt: collection.checkedAt,
+      places: collection.places,
+      curatedSlugs: new Set(meta.curatedSlugsByGroup[group] ?? []),
+    };
+  });
+
+  groupCache.set(group, request);
+  request.catch(() => groupCache.delete(group));
+  return request;
+}
+
+/** Resolve a detail route without loading every category. */
+export async function loadActivityPlace(
+  slug: string,
+): Promise<ActivityPlace | undefined> {
+  if (!indexPromise) {
+    indexPromise = fetchJson<{ groups: Record<string, ActivityGroupId> }>(
+      `${ACTIVITY_BASE}/index.json`,
+    )
+      .then((payload) => payload.groups)
+      .catch((error: unknown) => {
+        indexPromise = null;
+        throw error;
+      });
+  }
+  const index = await indexPromise;
+  const group = index[slug];
+  if (!group) return undefined;
+  const data = await loadActivityGroup(group);
+  return data.places.find((place) => place.slug === slug);
 }

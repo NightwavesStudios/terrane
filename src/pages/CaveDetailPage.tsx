@@ -106,9 +106,13 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
 
   return (
     <div className="content-page content-page--detail">
-      <Link to="/caves" className="back-link">
-        <Icon name="arrow" size={15} /> Back to caves
-      </Link>
+      <nav className="spot-breadcrumbs" aria-label="Breadcrumb">
+        <Link to="/caves">Caves</Link>
+        <span className="spot-breadcrumbs__part">
+          <span className="spot-breadcrumbs__sep" aria-hidden="true">›</span>
+          <span aria-current="page">{system.name}</span>
+        </span>
+      </nav>
 
       <PageHeader
         eyebrow={entrances.length > 1 ? "Caves / Cave system" : "Caves"}

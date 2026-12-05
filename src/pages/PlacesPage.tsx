@@ -9,7 +9,8 @@ import SummitCatalogue from "../components/SummitCatalogue";
 import { LISTS, PEAKS } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { PLACES_TAB_PHOTOS, type PlacesTab } from "../data/tabPhotos";
-import { ACTIVITY_META } from "../data/activityPlaces";
+import { ACTIVITY_GROUP_COUNTS, ACTIVITY_META } from "../data/activityPlaces";
+import { ACTIVITY_GROUP_DEFINITIONS, type ActivityGroupId } from "../types/activity";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { WORLD_SUMMITS_META } from "../data/worldSummits";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
@@ -35,6 +36,16 @@ import { useRecord } from "../state/RecordContext";
 const PAGE_SIZE = 60;
 const PEAK_LIST_COUNT = LISTS.filter((list) => list.subject === "peak").length;
 type CatalogueTab = PlacesTab;
+
+const TAB_PATHS: Record<CatalogueTab, string> = {
+  spots: "/climbing",
+  caves: "/caves",
+  summits: "/summits",
+  water: "/activities/water",
+  trail: "/activities/trail",
+  wheels: "/activities/wheels",
+  vertical: "/activities/vertical",
+};
 
 function count(value: number): string {
   return value.toLocaleString("en-US");
@@ -63,7 +74,10 @@ export default function PlacesPage({
     requested === "summits" ||
     requested === "spots" ||
     requested === "caves" ||
-    requested === "activities"
+    requested === "water" ||
+    requested === "trail" ||
+    requested === "wheels" ||
+    requested === "vertical"
       ? requested
       : initialTab;
 
@@ -79,6 +93,11 @@ export default function PlacesPage({
   >(() => evidenceFromParam(requestedEvidence));
   const [visible, setVisible] = useState(PAGE_SIZE);
   const deferredQuery = useDeferredValue(query);
+
+  useEffect(() => {
+    const requestedCountry = params.get("country");
+    if (tab === "spots" && requestedCountry) setCountry(requestedCountry);
+  }, [params, tab]);
 
   const [caves, setCaves] = useState<CaveSystem[] | null>(null);
   const [caveError, setCaveError] = useState("");
@@ -274,12 +293,6 @@ export default function PlacesPage({
     });
   }, [caves, caveCountry, deferredCaveQuery]);
 
-  function selectTab(next: CatalogueTab) {
-    const nextParams = new URLSearchParams(params);
-    nextParams.set("tab", next);
-    setParams(nextParams, { replace: true });
-  }
-
   function selectVerification(next: SpotVerification | "all") {
     setVerification(next);
     const nextParams = new URLSearchParams(params);
@@ -293,7 +306,27 @@ export default function PlacesPage({
 
   const isCaves = tab === "caves";
   const isSummits = tab === "summits";
-  const isActivities = tab === "activities";
+  const isActivityGroup =
+    tab === "water" || tab === "trail" || tab === "wheels" || tab === "vertical";
+  const activityGroup: ActivityGroupId | null = isActivityGroup ? tab : null;
+  const activityGroupDefinition = ACTIVITY_GROUP_DEFINITIONS.find(
+    (group) => group.id === activityGroup,
+  );
+  const categoryTitle = activityGroupDefinition
+    ? activityGroupDefinition.label
+    : isCaves
+      ? "Caves"
+      : isSummits
+        ? "Summits"
+        : "Climbing areas";
+  const categoryDescription = activityGroupDefinition
+    ? activityGroupDefinition.summary
+    : isCaves
+      ? "Public-access cave systems with mapped entrances and access evidence."
+      : isSummits
+        ? "Publisher-list peaks and the global summit index, one record per summit."
+        : "OpenBeta climbing areas, from verified areas to source-only records.";
+  const tabPhoto = PLACES_TAB_PHOTOS[tab];
   /* The result line is always shown once the data arrives, so a filtered or
      paged list never looks like the whole catalogue. */
   const spotNoun = deferredQuery.trim()
@@ -336,49 +369,48 @@ export default function PlacesPage({
         eyebrow="Places"
         title={
           <>
-            Places<span className="display-italic">.</span>
+            {categoryTitle}<span className="display-italic">.</span>
           </>
         }
-        description="Climbing areas, caves, summits and curated outdoor activities: four kinds of place, each with its own source."
+        description={categoryDescription}
         className="page-header--photo"
         aside={
-          <SourcePhotoFigure key={tab} photo={PLACES_TAB_PHOTOS[tab]} />
+          tabPhoto ? <SourcePhotoFigure key={tab} photo={tabPhoto} /> : undefined
         }
       />
 
       <nav className="place-tabs" aria-label="Kinds of place">
-        <button
-          type="button"
+        <Link
+          to={TAB_PATHS.spots}
           className={`place-tab${tab === "spots" ? " place-tab--active" : ""}`}
           aria-current={tab === "spots" ? "page" : undefined}
-          onClick={() => selectTab("spots")}
         >
           Climbing areas <span>{count(CLIMBING_SPOTS_META.count)}</span>
-        </button>
-        <button
-          type="button"
+        </Link>
+        <Link
+          to={TAB_PATHS.caves}
           className={`place-tab${tab === "caves" ? " place-tab--active" : ""}`}
           aria-current={tab === "caves" ? "page" : undefined}
-          onClick={() => selectTab("caves")}
         >
           Caves <span>{count(CAVES_META.publishedSystems)}</span>
-        </button>
-        <button
-          type="button"
+        </Link>
+        <Link
+          to={TAB_PATHS.summits}
           className={`place-tab${tab === "summits" ? " place-tab--active" : ""}`}
           aria-current={tab === "summits" ? "page" : undefined}
-          onClick={() => selectTab("summits")}
         >
           Summits <span>{count(PEAKS.length)}</span>
-        </button>
-        <button
-          type="button"
-          className={`place-tab${tab === "activities" ? " place-tab--active" : ""}`}
-          aria-current={tab === "activities" ? "page" : undefined}
-          onClick={() => selectTab("activities")}
-        >
-          Activities <span>{count(ACTIVITY_META.count)}</span>
-        </button>
+        </Link>
+        {ACTIVITY_GROUP_DEFINITIONS.map((group) => (
+          <Link
+            key={group.id}
+            to={TAB_PATHS[group.id]}
+            className={`place-tab${tab === group.id ? " place-tab--active" : ""}`}
+            aria-current={tab === group.id ? "page" : undefined}
+          >
+            {group.label} <span>{count(ACTIVITY_GROUP_COUNTS[group.id])}</span>
+          </Link>
+        ))}
       </nav>
 
       <p className="place-tabs__note">
@@ -387,19 +419,26 @@ export default function PlacesPage({
             {count(PEAKS.length)} summits: {PEAK_LIST_COUNT} publisher lists and
             a global Wikidata index of {count(WORLD_SUMMITS_META.count)}{" "}
             mountains, one record per summit.{" "}
-            <Link to="/areas">Browse by mountain range</Link>.
+            <Link to="/areas">Browse by mountain range</Link>.{" "}
+            <Link to="/explore?category=summits">View summits on the globe</Link>.
           </>
-        ) : isActivities ? (
+        ) : activityGroup ? (
           <>
-            {count(ACTIVITY_META.count)} source-verified places across{" "}
-            {count(ACTIVITY_META.activities)} activities in{" "}
-            {count(ACTIVITY_META.countries)} countries; every primary source
-            resolves and mentions its activity. Via ferratas are also climbing,
-            and long trails can be hiking and backpacking at once. Existing
-            climbing, caving and summit records remain on their tabs.
+            {count(ACTIVITY_GROUP_COUNTS[activityGroup])} source-verified{" "}
+            {ACTIVITY_GROUP_DEFINITIONS.find((group) => group.id === activityGroup)?.label.toLowerCase()}{" "}
+            places in {count(ACTIVITY_META.countries)} countries; every primary
+            source resolves and mentions its activity. A place can belong to
+            several activities in its category, and via ferratas stay separate
+            from climbing areas.{" "}
+            <Link to={`/explore?category=${activityGroup}`}>
+              View {ACTIVITY_GROUP_DEFINITIONS.find((group) => group.id === activityGroup)?.label.toLowerCase()} on the globe
+            </Link>.
           </>
         ) : isCaves ? (
-          "Caves with sourced public access, grouped into entrance records."
+          <>
+            Caves with sourced public access, grouped into entrance records.{" "}
+            <Link to="/explore?category=caves">View caves on the globe</Link>.{" "}
+          </>
         ) : (
           <>
             OpenBeta climbing-area records;{" "}
@@ -408,6 +447,9 @@ export default function PlacesPage({
             {count(CLIMBING_SPOTS_META.sourceOnly)} source-only;{" "}
             {count(CLIMBING_SPOTS_META.mountainProjectLinked)} link to Mountain
             Project.{" "}
+            <Link to="/explore?category=climbing">
+              View climbing areas on the globe
+            </Link>.{" "}
           </>
         )}{" "}
         <Link to="/about/data">Data and sources</Link>.
@@ -415,8 +457,8 @@ export default function PlacesPage({
 
       {isSummits ? (
         <SummitCatalogue />
-      ) : isActivities ? (
-        <ActivityCatalogue />
+      ) : activityGroup ? (
+        <ActivityCatalogue key={activityGroup} group={activityGroup} />
       ) : isCaves ? (
         <>
           <section className="place-controls" aria-label="Filter caves">

@@ -8,7 +8,7 @@ import {
 /**
  * Rendering tiers keep the globe selective without deleting records.
  *
- * OpenBeta supplies 52,627 source records; 52,485 are published and 1,037 of
+ * OpenBeta supplies 52,627 source records; 52,464 are published and 1,018 of
  * those are roots. The roots
  * carry the broad geography; sub-areas arrive as the camera closes in, and a
  * leaf crag or boulder only appears at a local zoom. Every record remains in

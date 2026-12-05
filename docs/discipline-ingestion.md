@@ -1,18 +1,18 @@
 # Future discipline ingestion
 
 Status: 5 December 2026. This contract now has a shipped first application: a
-source-verified activity layer of 1,142 places across 10 activities. It is still a
+source-verified activity layer of 13,144 places across 10 activities. It is still a
 preparation contract for further climbing and activity expansion, not a bulk
 import. It describes how a future discipline can earn a small, sourced
 catalogue without turning Terrane into a generic outdoor POI directory.
 
 The existing layers stay as they are:
 
-- 52,485 published OpenBeta climbing-spot locations from 52,627 source records, including discipline aggregates; 628 independently verified, 47,377 with a recorded climb, 4,926 source-only and 142 withheld by admission;
+- 52,464 published OpenBeta climbing-spot locations from 52,627 source records, including discipline aggregates; 628 independently verified, 47,366 with a recorded climb, 4,916 source-only and 163 withheld by admission;
 - 502 public-access cave records from 554 entrances;
 - 1,475 publisher-list objectives, a 4,853-record global summit index and 23 publisher lists;
 - 12 editorial Tensleep route objectives;
-- 1,142 source-verified activity places across kayaking, whitewater, tubing, surfing, hiking, backpacking, snowshoeing, mountain biking, cycling and via ferrata, in 73 countries, each with a named source, checked date and access caveat;
+- 13,144 source-verified activity places across kayaking, whitewater, tubing, surfing, hiking, backpacking, snowshoeing, mountain biking, cycling and via ferrata, in 121 countries, each with a named source, checked date and access caveat: 1,141 hand-reviewed records plus 12,003 OpenStreetMap records;
 - 350 mountain discovery candidates awaiting human review, with **0 published**.
 
 ## Non-negotiable scope
@@ -33,13 +33,13 @@ scraped or copied. External links are allowed; bulk extraction is not.
 
 | Discipline | Public state now | Next source to evaluate | Main blocker before a pilot |
 |---|---|---|---|
-| Rock climbing (trad, sport, multipitch, big wall) | 52,485 location-only spots (628 verified, 4,926 source-only; 142 withheld by admission); 12 sourced Tensleep routes; no route inventory | OpenBeta area data, USFS/BLM route inventories, licensed guidebook or land-manager data | A licensed route-level source with stable route identity, grade and geometry; the current OpenBeta sync intentionally stores areas, not routes |
+| Rock climbing (trad, sport, multipitch, big wall) | 52,464 location-only spots (628 verified, 4,916 source-only; 163 withheld by admission); 12 sourced Tensleep routes; no route inventory | OpenBeta area data, USFS/BLM route inventories, licensed guidebook or land-manager data | A licensed route-level source with stable route identity, grade and geometry; the current OpenBeta sync intentionally stores areas, not routes |
 | Bouldering | Bouldering-tagged OpenBeta areas; six editorial destination examples; no problem catalogue | OpenBeta area data, land-manager bouldering inventories, licensed guidebooks | Problem-level identity and grade source; do not turn every named boulder into a record |
 | Ice and mixed | Ice/mixed-tagged OpenBeta areas; six editorial examples; no route catalogue | Land-manager inventories, licensed guidebooks, operator/publisher pages | Seasonal routes change; the product must not promise live conditions, and a route needs a defensible line/point and grade |
 | Scrambling | Scramble is one of the source-stated ascent labels on global summit records; no separate scramble objective layer | Official route lists, national park/land-manager inventories, licensed guidebooks | **Deferred under this mission:** do not add scrambling POIs. A future pilot needs a named objective, a route line or summit, access facts and a source; not every OSM path |
 | Alpine and mountaineering objectives | 6,328 peaks (1,475 publisher-list, 4,853 global index) plus the 350-record review queue; no route catalogue | Existing peak sources plus licensed route/guidebook sources | Route objectives are distinct from the summit; a mountain page is not a route inventory |
 | Caving | 502 public-access cave records; entrance pages and source tags | Cave World Map/OSM, show-cave operators, national registries with reuse permission | Sensitive access and exact-location risk; a mapped entrance is not permission, a cave trip objective needs a separate source and review |
-| Hiking, backpacking, snowshoeing, paddling, surfing, cycling, mountain biking, via ferrata | 1,142 source-verified activity places across 10 activities and 73 countries; 2 official-page, 869 Wikipedia and 271 OSM-element sources, checked 5 December 2026 | The next reviewed regional batch per activity; see [activities.md](activities.md) | Curated verified set, no global completeness; destination points, no route lines or grades; no live conditions, permits, prices or booking; access caveats are not legal checks |
+| Hiking, backpacking, snowshoeing, paddling, surfing, cycling, mountain biking, via ferrata | 13,144 source-verified activity places across 10 activities and 121 countries; 1,141 curated records plus 12,003 generated OpenStreetMap records, checked 5 December 2026 | The next curated layer per activity and category; see [activities.md](activities.md) | Sourced base, no global completeness; destination points, no route lines or grades; no live conditions, permits, prices or booking; access caveats are not legal checks |
 | Camping and natural landmarks | Taxonomy only; no public import | Separate source and licence review; no import approved | **Still out of scope for this pass.** The product brief excludes a generic facilities/POI directory; a campsite or waterfall needs its own admission rule |
 
 The existence of a type in `src/data/placeTaxonomy.ts` does not make it a public
@@ -48,7 +48,7 @@ useful, a map layer that is not clutter, and a named owner for review.
 
 ## Activity expansion: via ferratas, kayaking and water sports
 
-The 1,142-place activity layer is shipped; further activity imports are still
+The 13,144-place activity layer is shipped; further activity imports are still
 gated. A water or route feature is not an activity by itself: a lake, beach, car
 park or put-in is only a location. A record qualifies when the source identifies
 a specific, doable activity (a via ferrata route, a named paddling reach, a
@@ -185,10 +185,11 @@ copied description.
 
 ## Current status
 
-The climbing verification tier is shipped (628 verified of 52,485 published, from
-52,627 source records, 5 December 2026; 142 withheld by admission). The curated
-activity layer is shipped too: 1,142 places across 10 activities and 73 countries,
-each source-verified with a checked date and access caveat. No route-level source has
+The climbing verification tier is shipped (628 verified of 52,464 published, from
+52,627 source records, 5 December 2026; 163 withheld by admission). The curated
+activity layer is shipped too: 13,144 places across 10 activities and 121 countries,
+each source-verified with a checked date and access caveat; 1,141 are hand-reviewed
+and 12,003 are generated from named OpenStreetMap features. No route-level source has
 been approved for rock routes, bouldering problems, ice/mixed routes or cave
 trips, and no bulk activity import is approved. The activity layer is not a
 future-discipline queue; it is a small destination catalogue. The mountain

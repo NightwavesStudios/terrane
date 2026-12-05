@@ -10,6 +10,7 @@ import {
 } from "maplibre-gl";
 import type { CaveSystem } from "../lib/caves";
 import type { ClimbingSpot } from "../lib/climbingSpots";
+import type { ActivityGroupId, ActivityPlace } from "../types/activity";
 import type { Peak } from "../types/geography";
 import type { UserLocation } from "../types/location";
 import type { Units } from "../lib/format";
@@ -25,6 +26,7 @@ import {
   worldZoom,
   type GeoBounds,
 } from "../lib/camera";
+import { buildActivityFeatures } from "../map/activityFeatures";
 import { buildCaveFeatures } from "../map/caveFeatures";
 import { buildPeakFeatures, PEAK_MAP_TIERS } from "../map/peakFeatures";
 import { buildSpotFeatures, SPOT_MAP_TIERS } from "../map/spotFeatures";
@@ -97,6 +99,52 @@ const CAVE_LAYERS = [
   "cave-points",
   "cave-hit",
 ] as const;
+
+const ACTIVITY_GROUP_IDS = ["water", "trail", "wheels", "vertical"] as const satisfies readonly ActivityGroupId[];
+
+const ACTIVITY_STYLES: Record<
+  ActivityGroupId,
+  { point: string; cluster: string; clusterLarge: string; clusterHalo: string }
+> = {
+  water: {
+    point: "#5cb7d8",
+    cluster: "#3e8fa8",
+    clusterLarge: "#8cc9d8",
+    clusterHalo: "rgba(92, 183, 216, 0.45)",
+  },
+  trail: {
+    point: "#8bc9a5",
+    cluster: "#568f73",
+    clusterLarge: "#a8d8b8",
+    clusterHalo: "rgba(139, 201, 165, 0.45)",
+  },
+  wheels: {
+    point: "#d8b567",
+    cluster: "#9a7838",
+    clusterLarge: "#e3c98e",
+    clusterHalo: "rgba(216, 181, 103, 0.45)",
+  },
+  vertical: {
+    point: "#db8f6d",
+    cluster: "#a85f42",
+    clusterLarge: "#e9ae90",
+    clusterHalo: "rgba(219, 143, 109, 0.45)",
+  },
+};
+
+function activityLayerIds(group: ActivityGroupId) {
+  return {
+    clusters: `activity-${group}-clusters`,
+    clusterCount: `activity-${group}-cluster-count`,
+    points: `activity-${group}-points`,
+    hit: `activity-${group}-hit`,
+    labels: `activity-${group}-labels`,
+  } as const;
+}
+
+const ACTIVITY_LAYERS = ACTIVITY_GROUP_IDS.flatMap((group) =>
+  Object.values(activityLayerIds(group)),
+);
 
 const USER_LOCATION_LAYERS = [
   "user-location-accuracy",
@@ -462,6 +510,150 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
   }
 }
 
+/**
+ * One map source for water sports, trails, wheels and via ferratas. Every point
+ * is a sourced place record; the category colour makes the split readable and
+ * a cluster expands rather than hiding a dense region behind one dot.
+ */
+function ensureActivityLayers(
+  map: MapLibreMap,
+  group: ActivityGroupId,
+  activities: readonly ActivityPlace[],
+) {
+  const ids = activityLayerIds(group);
+  const sourceId = `activity-${group}`;
+  const style = ACTIVITY_STYLES[group];
+  const data = {
+    type: "FeatureCollection" as const,
+    features: buildActivityFeatures(activities),
+  };
+  const existing = map.getSource(sourceId) as GeoJSONSource | undefined;
+  if (existing) {
+    existing.setData(data);
+    return;
+  }
+  if (!activities.length) return;
+
+  map.addSource(sourceId, {
+    type: "geojson",
+    data,
+    cluster: true,
+    clusterMaxZoom: 9,
+    clusterRadius: 34,
+  });
+
+  /* Activity clusters sit above the summit clusters at low zoom. The summit
+     clusters are deliberately larger, and otherwise swallow the category
+     colours before a category filter is applied. */
+  const before = undefined;
+
+  map.addLayer(
+    {
+      id: ids.clusters,
+      type: "circle",
+      source: sourceId,
+      filter: ["has", "point_count"],
+      paint: {
+        "circle-color": [
+          "step",
+          ["get", "point_count"],
+          style.cluster,
+          50,
+          style.clusterLarge,
+        ],
+        "circle-radius": ["step", ["get", "point_count"], 9, 50, 12, 200, 15],
+        "circle-stroke-width": 1,
+        "circle-stroke-color": style.clusterHalo,
+        "circle-opacity": 0.9,
+      },
+    },
+    before,
+  );
+
+  map.addLayer(
+    {
+      id: ids.clusterCount,
+      type: "symbol",
+      source: sourceId,
+      filter: ["has", "point_count"],
+      layout: {
+        "text-field": ["get", "point_count_abbreviated"],
+        "text-font": ["Noto Sans Bold"],
+        "text-size": 8,
+        "text-allow-overlap": true,
+      },
+      paint: { "text-color": "#05070c" },
+    },
+    before,
+  );
+
+  map.addLayer(
+    {
+      id: ids.points,
+      type: "circle",
+      source: sourceId,
+      filter: ["!", ["has", "point_count"]],
+      paint: {
+        "circle-color": style.point,
+        "circle-radius": 3.4,
+        "circle-stroke-width": 0.8,
+        "circle-stroke-color": "#05070c",
+        "circle-opacity": 0.94,
+      },
+    },
+    before,
+  );
+
+  map.addLayer(
+    {
+      id: ids.hit,
+      type: "circle",
+      source: sourceId,
+      filter: ["!", ["has", "point_count"]],
+      paint: {
+        "circle-color": "rgba(5, 7, 12, 0.01)",
+        "circle-radius": 11,
+      },
+    },
+    before,
+  );
+
+  map.addLayer(
+    {
+      id: ids.labels,
+      type: "symbol",
+      source: sourceId,
+      minzoom: 8,
+      filter: ["!", ["has", "point_count"]],
+      layout: {
+        "text-field": ["get", "name"],
+        "text-font": ["Noto Sans Regular"],
+        "text-size": ["interpolate", ["linear"], ["zoom"], 8, 9, 13, 11],
+        "text-anchor": "top",
+        "text-offset": [0, 0.45],
+        "text-max-width": 9,
+        "text-padding": 5,
+        "text-optional": true,
+      },
+      paint: {
+        "text-color": "#d9e7ee",
+        "text-halo-color": "#04070c",
+        "text-halo-width": 1.1,
+      },
+    },
+    before,
+  );
+
+  for (const layer of [ids.clusters, ids.hit]) {
+    map.on("mouseenter", layer, () => {
+      map.getCanvas().style.cursor = "pointer";
+    });
+    map.on("mouseleave", layer, () => {
+      map.getCanvas().style.cursor = "";
+    });
+  }
+}
+
 interface FitPadding {
   top: number;
   right: number;
@@ -603,13 +795,16 @@ interface Props {
   peaks?: Peak[];
   spots?: ClimbingSpot[];
   caves?: CaveSystem[];
+  activities?: Partial<Record<ActivityGroupId, readonly ActivityPlace[]>>;
+  activeActivityGroups?: readonly ActivityGroupId[];
   showPeaks?: boolean;
   showSpots?: boolean;
   showCaves?: boolean;
+  showActivities?: boolean;
   focus?: GlobeFocus | null;
   location?: UserLocation | null;
   units?: Units;
-  onSelect?: (kind: "peak" | "spot" | "cave", slug: string) => void;
+  onSelect?: (kind: "peak" | "spot" | "cave" | "activity", slug: string) => void;
   onOpenPeak?: (slug: string) => void;
 }
 
@@ -617,9 +812,12 @@ export default function MapGlobe({
   peaks = [],
   spots = [],
   caves = [],
+  activities = {},
+  activeActivityGroups = ACTIVITY_GROUP_IDS,
   showPeaks = true,
   showSpots = true,
   showCaves = false,
+  showActivities = true,
   focus = null,
   location = null,
   units = "imperial",
@@ -705,6 +903,18 @@ export default function MapGlobe({
   useEffect(() => {
     const liveMap = mapRef.current;
     if (!liveMap || !mapReady) return;
+    for (const group of ACTIVITY_GROUP_IDS) {
+      try {
+        ensureActivityLayers(liveMap, group, activities[group] ?? []);
+      } catch (error) {
+        if (import.meta.env.DEV) console.error(`Terrane ${group} activity layers`, error);
+      }
+    }
+  }, [mapReady, activities]);
+
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
     for (const layer of CAVE_LAYERS) {
       if (liveMap.getLayer(layer)) {
         liveMap.setLayoutProperty(
@@ -715,6 +925,22 @@ export default function MapGlobe({
       }
     }
   }, [mapReady, showCaves, caves]);
+
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
+    const visibleGroups = new Set(activeActivityGroups);
+    for (const group of ACTIVITY_GROUP_IDS) {
+      for (const layer of Object.values(activityLayerIds(group))) {
+        if (!liveMap.getLayer(layer)) continue;
+        liveMap.setLayoutProperty(
+          layer,
+          "visibility",
+          showActivities && visibleGroups.has(group) ? "visible" : "none",
+        );
+      }
+    }
+  }, [mapReady, showActivities, activeActivityGroups, activities]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -948,7 +1174,7 @@ export default function MapGlobe({
 
     function addInteractions(liveMap: MapLibreMap) {
       function selectLocation(
-        kind: "peak" | "spot" | "cave",
+        kind: "peak" | "spot" | "cave" | "activity",
         slug: string | undefined,
         coordinates: [number, number] | undefined,
       ) {
@@ -1184,6 +1410,53 @@ export default function MapGlobe({
           }
         }
 
+        for (const group of ACTIVITY_GROUP_IDS) {
+          const ids = activityLayerIds(group);
+          if (liveMap.getLayer(ids.clusters)) {
+            const activityCluster = liveMap.queryRenderedFeatures(event.point, {
+              layers: [ids.clusters],
+            })[0];
+            if (activityCluster) {
+              const source = liveMap.getSource(`activity-${group}`) as
+                | GeoJSONSource
+                | undefined;
+              const clusterId = Number(activityCluster.properties?.cluster_id);
+              const coordinates = (
+                activityCluster.geometry as { coordinates: [number, number] }
+              ).coordinates;
+              if (source && Number.isFinite(clusterId)) {
+                void source
+                  .getClusterExpansionZoom(clusterId)
+                  .then((zoom) => {
+                    liveMap.easeTo({
+                      center: coordinates,
+                      zoom: Math.min(zoom, 15),
+                      duration: 500,
+                    });
+                  })
+                  .catch(() => {
+                    // A stale cluster id only means the view moved first.
+                  });
+              }
+              return;
+            }
+          }
+
+          if (liveMap.getLayer(ids.hit)) {
+            const activityHit = liveMap.queryRenderedFeatures(event.point, {
+              layers: [ids.hit],
+            })[0];
+            const activitySlug = activityHit?.properties?.slug as string | undefined;
+            const activityCoordinates = (
+              activityHit?.geometry as { coordinates?: [number, number] } | undefined
+            )?.coordinates;
+            if (activitySlug) {
+              selectLocation("activity", activitySlug, activityCoordinates);
+              return;
+            }
+          }
+        }
+
         if (liveMap.getLayer("cave-clusters")) {
           const caveCluster = liveMap.queryRenderedFeatures(event.point, {
             layers: ["cave-clusters"],
@@ -1230,6 +1503,7 @@ export default function MapGlobe({
         ...PEAK_CLUSTER_LAYERS,
         ...PEAK_HIT_LAYERS,
         ...PEAK_LABEL_LAYERS,
+        ...ACTIVITY_LAYERS,
       ]) {
         liveMap.on("mouseenter", layer, () => {
           liveMap.getCanvas().style.cursor = "pointer";

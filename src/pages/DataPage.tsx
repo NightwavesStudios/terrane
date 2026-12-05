@@ -87,7 +87,7 @@ export default function DataPage() {
             <tbody>
               <tr>
                 <th scope="row">
-                  <Link to="/places?tab=spots">Climbing areas</Link>
+                  <Link to="/climbing">Climbing areas</Link>
                 </th>
                 <td data-label="Records">
                   {CLIMBING_SPOTS_META.count.toLocaleString("en-US")}
@@ -113,7 +113,7 @@ export default function DataPage() {
               </tr>
               <tr>
                 <th scope="row">
-                  <Link to="/places?tab=summits">Summits</Link>
+                  <Link to="/summits">Summits</Link>
                 </th>
                 <td data-label="Records">
                   {PEAKS.length.toLocaleString("en-US")}
@@ -125,7 +125,7 @@ export default function DataPage() {
               </tr>
               <tr>
                 <th scope="row">
-                  <Link to="/activities">Activity places</Link>
+                  <Link to="/activities/water">Outdoor places</Link>
                 </th>
                 <td data-label="Records">
                   {ACTIVITY_META.count.toLocaleString("en-US")}
@@ -134,14 +134,15 @@ export default function DataPage() {
                   Verified public sources · checked {ACTIVITY_META.checkedAt}
                 </td>
                 <td data-label="What it is">
-                  Hiking, backpacking, snowshoeing, paddling, whitewater,
-                  tubing, surfing, cycling, mountain biking and via ferratas
+                  Water sports, trails, wheels and via ferratas: paddling,
+                  whitewater, tubing, surfing, hiking, backpacking,
+                  snowshoeing, cycling, mountain biking and via ferratas
                 </td>
               </tr>
             </tbody>
           </table>
           <p className="page-footnote">
-            Activity coverage, as memberships:{" "}
+            Outdoor place coverage, as memberships:{" "}
             {ACTIVITY_DEFINITIONS.map(
               (activity) =>
                 `${activity.label} ${ACTIVITY_COUNTS[activity.id].toLocaleString("en-US")}`,
@@ -386,7 +387,7 @@ export default function DataPage() {
             progress.
           </p>
           <div className="form-actions">
-            <Link to="/places" className="button">
+            <Link to="/climbing" className="button">
               Open the catalogue
             </Link>
           </div>
@@ -448,7 +449,7 @@ export default function DataPage() {
             than guessing.
           </p>
           <div className="form-actions">
-            <Link to="/places" className="button">
+            <Link to="/climbing" className="button">
               Browse the climbing areas
             </Link>
           </div>
@@ -627,8 +628,10 @@ export default function DataPage() {
             The global summit index is not a complete peak catalogue: it is
             bounded at {WORLD_SUMMITS_META.minimumProminenceM} m of recorded
             prominence, so lower hills and badly tagged peaks are absent. The
-            activity layer is a curated launch set, not a complete world
-            inventory of every trail, river or break. The build still has no
+            activity layer combines {ACTIVITY_META.curatedCount.toLocaleString("en-US")}{" "}
+            hand-reviewed records with {ACTIVITY_META.generatedCount.toLocaleString("en-US")}{" "}
+            OpenStreetMap records, and is still not a complete world inventory
+            of every trail, river or break. The build still has no
             complete route databases for bouldering, ice and mixed, scrambling
             or cave trips, and no sourced camping or natural-landmark layers.
             The counts above describe what is published now, not worldwide
@@ -638,7 +641,7 @@ export default function DataPage() {
             <Link to="/progress" className="button">
               Your record
             </Link>
-            <Link to="/peaks" className="button button--bright">
+            <Link to="/summits" className="button button--bright">
               Browse the summits
             </Link>
           </div>

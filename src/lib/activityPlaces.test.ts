@@ -1,29 +1,71 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import {
   ACTIVITY_COUNTS,
+  ACTIVITY_GROUP_COUNTS,
   ACTIVITY_META,
-  ACTIVITY_PLACES,
-  ACTIVITY_PLACES_BY_ACTIVITY,
+  activityGroupOf,
   activityPlaceSearchText,
 } from "../data/activityPlaces";
-import { ACTIVITY_DEFINITIONS, type ActivityId } from "../types/activity";
+import {
+  ACTIVITY_DEFINITIONS,
+  ACTIVITY_GROUPS,
+  type ActivityGroupId,
+  type ActivityId,
+  type ActivityPlace,
+  type ActivityPlaceCollection,
+} from "../types/activity";
 
 const ACTIVITY_IDS = new Set(ACTIVITY_DEFINITIONS.map((activity) => activity.id));
+const ACTIVITY_GROUP_IDS = ACTIVITY_GROUPS;
+const GROUP_DATA = Object.fromEntries(
+  ACTIVITY_GROUP_IDS.map((group) => [
+    group,
+    JSON.parse(
+      readFileSync(`public/data/activity/${group}.json`, "utf8"),
+    ) as ActivityPlaceCollection,
+  ]),
+) as Record<ActivityGroupId, ActivityPlaceCollection>;
+const ACTIVITY_PLACES = ACTIVITY_GROUP_IDS.flatMap(
+  (group) => GROUP_DATA[group].places,
+);
+const ACTIVITY_PLACES_BY_GROUP = new Map(
+  ACTIVITY_GROUP_IDS.map((group) => [group, GROUP_DATA[group].places]),
+);
+const ACTIVITY_PLACES_BY_ACTIVITY = new Map<ActivityId, ActivityPlace[]>(
+  ACTIVITY_DEFINITIONS.map((activity) => [
+    activity.id,
+    ACTIVITY_PLACES.filter((place) => place.activities.includes(activity.id)),
+  ]),
+);
 const FACILITY_WORDS =
   /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor centre)\b/i;
 
-describe("curated activity places", () => {
+describe("activity places", () => {
   it("publishes every wanted activity with a substantial verified set", () => {
     expect(ACTIVITY_PLACES).toHaveLength(ACTIVITY_META.count);
-    expect(ACTIVITY_META.count).toBeGreaterThanOrEqual(900);
-    expect(ACTIVITY_META.countries).toBeGreaterThanOrEqual(50);
+    expect(ACTIVITY_META.count).toBeGreaterThanOrEqual(10_000);
+    expect(ACTIVITY_META.countries).toBeGreaterThanOrEqual(100);
+    expect(ACTIVITY_META.generatedCount).toBeGreaterThan(0);
+    expect(ACTIVITY_GROUP_COUNTS.water).toBeGreaterThan(1_000);
+    expect(ACTIVITY_GROUP_COUNTS.trail).toBeGreaterThan(200);
+    expect(ACTIVITY_GROUP_COUNTS.wheels).toBeGreaterThan(1_000);
+    expect(ACTIVITY_GROUP_COUNTS.vertical).toBeGreaterThan(1_000);
+    for (const group of ACTIVITY_GROUP_IDS) {
+      expect(ACTIVITY_PLACES_BY_GROUP.get(group), group).toHaveLength(
+        ACTIVITY_GROUP_COUNTS[group],
+      );
+      for (const place of GROUP_DATA[group].places) {
+        expect(activityGroupOf(place), place.slug).toBe(group);
+      }
+    }
     expect(ACTIVITY_META.activities).toBe(10);
     for (const activity of ACTIVITY_DEFINITIONS) {
       expect(ACTIVITY_COUNTS[activity.id], activity.id).toBeGreaterThanOrEqual(40);
       expect(
         ACTIVITY_PLACES_BY_ACTIVITY.get(activity.id)?.length,
         activity.id,
-      ).toBeGreaterThanOrEqual(40);
+      ).toBe(ACTIVITY_COUNTS[activity.id]);
       expect(
         ACTIVITY_PLACES.filter((place) => place.activities[0] === activity.id),
         `${activity.id} primary records`,

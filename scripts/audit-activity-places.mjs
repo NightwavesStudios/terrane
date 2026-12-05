@@ -1,17 +1,19 @@
 #!/usr/bin/env node
 /**
- * Audit the curated activity layer.
+ * Audit the activity layer: hand-curated records plus the sourced OpenStreetMap
+ * expansion.
  *
  * This is deliberately not a bulk importer. It checks that every published
  * activity record has an identity, a coordinate, an activity, a public source,
  * a checked date and an access caveat, and that no facility/tour-product name
- * slipped into the layer. It is safe to run after a curation change.
+ * slipped into either file. Set SKIP_SOURCE_CHECK=1 for a fast structure-only
+ * pass while editing.
  */
 import { readFileSync } from "node:fs";
 import process from "node:process";
 import { checkActivitySources } from "./lib/activity-source-check.mjs";
 
-const FILE = "data/activity-places.json";
+const FILES = ["data/activity-places.json", "data/activity-osm-places.json"];
 const ACTIVITIES = [
   "kayaking",
   "whitewater",
@@ -39,7 +41,27 @@ const ACTIVITY_GROUPS = {
 };
 const FACILITY_WORDS =
   /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor centre|water ?park|theme park|amusement|bikepark|bike park|hut|haus|inn)\b/i;
-const CLOSURE_WORDS = /\b(closed|closure|private|no access|no climbing)\b/i;
+const CLOSURE_WORDS = /\b(closed|closure|private property|no access|no climbing|keep out)\b/i;
+const NUMERIC_NAME = /^(?:\d+(?:[.,]\d+)?|\d+(?:[-\s]\d+)*)$/;
+
+function normalizedName(value) {
+  return String(value ?? "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+function nameVariants(value) {
+  const normalized = normalizedName(value);
+  const withoutParenthetical = normalized.replace(/\s*\([^)]*\)\s*$/g, "").trim();
+  const withoutTrailingType = withoutParenthetical
+    .replace(/\b(?:beach|trail|route|river|falls|park|creek|lake|mountain|peak)$/g, "")
+    .trim();
+  return new Set([normalized, withoutParenthetical, withoutTrailingType].filter(Boolean));
+}
 
 const issues = [];
 const counts = Object.fromEntries(ACTIVITIES.map((id) => [id, 0]));
@@ -54,13 +76,28 @@ function flag(slug, field, message) {
   issues.push({ slug: slug || "(unknown)", field, message });
 }
 
-const raw = JSON.parse(readFileSync(FILE, "utf8"));
-if (raw.version !== 1) flag("", "version", "The activity file version must be 1.");
-if (!Array.isArray(raw.places) || raw.places.length === 0) {
-  flag("", "places", "The activity file has no places.");
+const files = FILES.map((file) => ({ file, data: JSON.parse(readFileSync(file, "utf8")) }));
+const curatedPlaces = files[0].data.places ?? [];
+const curatedSlugs = new Set(curatedPlaces.map((place) => place.slug));
+const curatedUrls = new Set(
+  curatedPlaces.flatMap((place) => (place.sources ?? []).map((source) => source.url)),
+);
+const curatedNames = new Set(
+  curatedPlaces.flatMap((place) =>
+    [...nameVariants(place.name)].map(
+      (name) => `${name}|${normalizedName(place.country)}`,
+    ),
+  ),
+);
+for (const { file, data } of files) {
+  if (data.version !== 1) flag("", "version", `${file} version must be 1.`);
+  if (!Array.isArray(data.places) || data.places.length === 0) {
+    flag("", "places", `${file} has no places.`);
+  }
 }
+const raw = { places: files.flatMap(({ data }) => data.places ?? []) };
 
-for (const place of raw.places ?? []) {
+for (const place of raw.places) {
   const slug = typeof place.slug === "string" ? place.slug : "";
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
     flag(slug, "slug", "Slug must be lower-case words separated by hyphens.");
@@ -80,6 +117,22 @@ for (const place of raw.places ?? []) {
   }
   if (CLOSURE_WORDS.test(name)) {
     flag(slug, "name", "Closure/private name in a published activity place.");
+  }
+  if (NUMERIC_NAME.test(name) || !/\p{L}/u.test(name)) {
+    flag(slug, "name", "A numeric-only name is not a discoverable place.");
+  }
+  if (!curatedSlugs.has(slug)) {
+    const sourceUrls = (place.sources ?? []).map((source) => source.url);
+    if (sourceUrls.some((url) => curatedUrls.has(url))) {
+      flag(slug, "sources", "Generated record reuses a curated source URL.");
+    }
+    if (
+      [...nameVariants(name)].some((variant) =>
+        curatedNames.has(`${variant}|${normalizedName(place.country)}`),
+      )
+    ) {
+      flag(slug, "name", "Generated record duplicates a curated name and country.");
+    }
   }
 
   if (typeof place.country !== "string" || !place.country.trim()) {
@@ -163,35 +216,41 @@ if (issues.length) {
   }
   process.exitCode = 1;
 } else {
-  const { issues: sourceIssues, stats } = await checkActivitySources(raw.places);
-  if (sourceIssues.length) {
-    console.error(`Activity source audit flagged ${sourceIssues.length} issue(s):`);
-    for (const issue of sourceIssues) {
-      console.error(`- ${issue.slug} [${issue.field}] ${issue.message}`);
-    }
-    process.exitCode = 1;
+  if (process.env.SKIP_SOURCE_CHECK === "1") {
+    console.log(
+      `Structure-only pass: ${raw.places.length} activity places, ${countries.size} countries, 0 flagged. Source checks skipped.`,
+    );
   } else {
-    const activityList = ACTIVITIES.map(
-      (id) => `${id} ${counts[id]}`,
-    ).join(", ");
-    console.log(
-      `Audited ${raw.places.length} curated activity places in ${countries.size} countries: ${raw.places.length} valid, 0 flagged.`,
-    );
-    console.log(`Activities: ${activityList}.`);
-    console.log(
-      `Primary: ${ACTIVITIES.map((id) => `${id} ${primaryCounts[id]}`).join(", ")}.`,
-    );
-    console.log(
-      `Groups: ${GROUPS.map((id) => `${id} ${groups[id]}`).join(", ")}. Sources: ${sourceKinds.official} official, ${sourceKinds.reference} reference, ${sourceKinds.map} map.`,
-    );
-    console.log(
-      `Source check: ${stats.wikiTitles} Wikipedia pages, ${stats.osmElements} OpenStreetMap elements and ${stats.officialPages} official pages resolved; every primary source mentions its primary activity.`,
-    );
-    console.log(
-      "No facility/tour names, closure names, duplicate identities, missing sources or 0,0 points were found.",
-    );
-    console.log(
-      "This audit checks curation and identity fields, not legal access, route conditions or current closures.",
-    );
+    const { issues: sourceIssues, stats } = await checkActivitySources(raw.places);
+    if (sourceIssues.length) {
+      console.error(`Activity source audit flagged ${sourceIssues.length} issue(s):`);
+      for (const issue of sourceIssues) {
+        console.error(`- ${issue.slug} [${issue.field}] ${issue.message}`);
+      }
+      process.exitCode = 1;
+    } else {
+      const activityList = ACTIVITIES.map(
+        (id) => `${id} ${counts[id]}`,
+      ).join(", ");
+      console.log(
+        `Audited ${raw.places.length} activity places in ${countries.size} countries: ${raw.places.length} valid, 0 flagged.`,
+      );
+      console.log(`Activities: ${activityList}.`);
+      console.log(
+        `Primary: ${ACTIVITIES.map((id) => `${id} ${primaryCounts[id]}`).join(", ")}.`,
+      );
+      console.log(
+        `Groups: ${GROUPS.map((id) => `${id} ${groups[id]}`).join(", ")}. Sources: ${sourceKinds.official} official, ${sourceKinds.reference} reference, ${sourceKinds.map} map.`,
+      );
+      console.log(
+        `Source check: ${stats.wikiTitles} Wikipedia pages, ${stats.osmElements} OpenStreetMap elements and ${stats.officialPages} official pages resolved; every primary source mentions its primary activity and every OSM element carries all of its listed activity tags.`,
+      );
+      console.log(
+        "No facility/tour names, closure names, duplicate identities, missing sources or 0,0 points were found.",
+      );
+      console.log(
+        "This audit checks curation and identity fields, not legal access, route conditions or current closures.",
+      );
+    }
   }
 }

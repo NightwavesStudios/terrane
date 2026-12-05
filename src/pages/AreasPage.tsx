@@ -71,7 +71,7 @@ export default function AreasPage() {
 
       <p className="page-footnote">
         Some names are publisher section headings, kept as published.{" "}
-        <Link to="/places?tab=summits" className="text-link">
+        <Link to="/summits" className="text-link">
           Browse the summits
         </Link>{" "}
         ·{" "}

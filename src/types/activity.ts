@@ -25,12 +25,12 @@ export interface ActivityGroupDefinition {
 export const ACTIVITY_GROUP_DEFINITIONS: readonly ActivityGroupDefinition[] = [
   {
     id: "water",
-    label: "Water",
+    label: "Water sports",
     summary: "Paddling, whitewater, tubing and surfing destinations.",
   },
   {
     id: "trail",
-    label: "Trail",
+    label: "Trails",
     summary: "Hiking, backpacking and snowshoe routes and destinations.",
   },
   {
@@ -40,8 +40,8 @@ export const ACTIVITY_GROUP_DEFINITIONS: readonly ActivityGroupDefinition[] = [
   },
   {
     id: "vertical",
-    label: "Vertical",
-    summary: "Via ferratas: protected climbing routes, kept separate from crags.",
+    label: "Via ferrata",
+    summary: "Protected climbing routes with fixed cables and ladders, kept separate from crags.",
   },
 ] as const;
 
@@ -114,6 +114,10 @@ export const ACTIVITY_DEFINITIONS = [
 }[];
 
 export type ActivityId = (typeof ACTIVITY_DEFINITIONS)[number]["id"];
+
+export function activityGroupFor(activity: ActivityId): ActivityGroupId {
+  return ACTIVITY_DEFINITIONS.find((definition) => definition.id === activity)?.group ?? "trail";
+}
 
 export type ActivitySourceKind = "official" | "reference" | "map";
 

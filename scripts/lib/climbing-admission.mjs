@@ -20,10 +20,10 @@
  */
 import { buildActivityIndex } from "./climbing-activity.mjs";
 
-export const ADMISSION_VERSION = 1;
+export const ADMISSION_VERSION = 2;
 
 export const ADMISSION_RULE_TEXT =
-  "A published climbing record is admitted only when it is a real climbing place or a hierarchy container with a published climbing child, has no known closure/private-land/no-access rule, and is not a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous names and activity-unknown rows are reported, not silently admitted or deleted.";
+  "A published climbing record is admitted only when it is a real climbing place or a hierarchy container with a published climbing child, has no known closure/private-land/no-access rule, is not an obvious test/placeholder source row, and is not a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous names and activity-unknown rows are reported, not silently admitted or deleted.";
 
 const ACTIVITY_TERM_RE =
   /\b(boulder|boulders|boulderfield|bouldering|rock|rocks|wall|walls|cliff|cliffs|crag|crags|bluff|bluffs|slab|slabs|pinnacle|pinnacles|spire|spires|dome|domes|tor|tors|peak|peaks|mountain|mountains|buttress|arete|gully|chimney|corner|face|ledge|overhang|roof|fin|needle|tower|block|stone|outcrop|quarry|canyon|gorge|valley|ridge|escarpment|headland|mesa|butte|summit|formation|ice|glacier|cave|falls|routes?|problems?|traverse|dihedral|offwidth|crack|sector|cirque|trs?|climbs?|blocs?)\b/i;
@@ -88,6 +88,15 @@ const AMBIGUOUS_FACILITY_RULES = [
   { kind: "guide", re: /\bguides?\b/i },
   { kind: "shop", re: /\b(?:shop|store)\b/i },
 ];
+
+/* OpenBeta carries a few editorial test rows. These are not places a person can
+   visit, so they must not reach a public catalogue under a plausible name. */
+const PLACEHOLDER_NAME_RE = /\bplaceholder\b/i;
+const SYNTHETIC_REGION_RE = /^\s*Test Area\b/i;
+
+function isSyntheticSourceRow(row) {
+  return PLACEHOLDER_NAME_RE.test(row[0] ?? "") || SYNTHETIC_REGION_RE.test(row[3] ?? "");
+}
 
 const ACCESS_REVIEW_RULES = [
   { label: "trespass", re: /\btrespass(?:ing)?\b/i },
@@ -222,8 +231,32 @@ export function classifyClimbingAdmission(rows, verifiedKeys = []) {
   }
   for (const key of directClosure.keys()) blockDescendants(key);
 
+  /* Test/placeholder rows are excluded as a separate admission class so a
+     source-quality block is not misreported as a real closure. */
+  const syntheticBlocked = new Map();
+  for (const row of sourceRows) {
+    if (!isSyntheticSourceRow(row)) continue;
+    syntheticBlocked.set(row[1], {
+      reason: "synthetic_source_record",
+      detail: PLACEHOLDER_NAME_RE.test(row[0] ?? "")
+        ? "placeholder_name"
+        : "test_area_region",
+    });
+  }
+  function blockSyntheticDescendants(key) {
+    for (const child of children.get(key) ?? []) {
+      if (syntheticBlocked.has(child)) continue;
+      syntheticBlocked.set(child, {
+        reason: "synthetic_source_record",
+        detail: "a parent is an editorial test/placeholder record",
+      });
+      blockSyntheticDescendants(child);
+    }
+  }
+  for (const key of [...syntheticBlocked.keys()]) blockSyntheticDescendants(key);
+
   const afterClosureRows = sourceRows.filter(
-    (row) => !closureBlocked.has(row[1]),
+    (row) => !closureBlocked.has(row[1]) && !syntheticBlocked.has(row[1]),
   );
   const afterClosureActivity = buildActivityIndex(
     afterClosureRows,
@@ -237,7 +270,7 @@ export function classifyClimbingAdmission(rows, verifiedKeys = []) {
   const ambiguousLeaves = [];
   const reparentedParentByKey = new Map();
   for (const row of sourceRows) {
-    if (closureBlocked.has(row[1])) continue;
+    if (closureBlocked.has(row[1]) || syntheticBlocked.has(row[1])) continue;
     const classified = classifyAdmissionName(row[0]);
     if (!classified) continue;
     const key = row[1];
@@ -305,7 +338,11 @@ export function classifyClimbingAdmission(rows, verifiedKeys = []) {
     }
   }
 
-  const blocked = new Map([...closureBlocked, ...facilityBlocked]);
+  const blocked = new Map([
+    ...closureBlocked,
+    ...syntheticBlocked,
+    ...facilityBlocked,
+  ]);
   const publishedRows = sourceRows.filter((row) => !blocked.has(row[1]));
   const activity = buildActivityIndex(publishedRows, verifiedKeys);
 
@@ -342,6 +379,7 @@ export function classifyClimbingAdmission(rows, verifiedKeys = []) {
     checked: sourceRows.length,
     blocked,
     closureBlocked,
+    syntheticBlocked,
     facilityBlocked,
     directClosure,
     inheritedClosure: inherited,

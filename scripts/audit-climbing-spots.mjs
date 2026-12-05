@@ -8,7 +8,7 @@
  * Usage:
  *   node scripts/audit-climbing-spots.mjs
  */
-import { readFile, readdir } from "node:fs/promises";
+import { readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
 import {
@@ -50,6 +50,41 @@ async function main() {
 
   await writeClimbingOutputs(result);
   const { counts, report } = result;
+  /* The verification snapshot supplies the independent identity set; its
+     catalogue totals must follow an admission change so the checked snapshot
+     and the generated shards cannot disagree. */
+  verification.counts = {
+    ...verification.counts,
+    published: counts.published,
+    verified: counts.verified,
+    recorded: counts.recorded,
+    activityContainers: counts.activityContainers,
+    sourceOnly: counts.sourceOnly,
+    blocked: counts.suppressed,
+  };
+  await writeFile(
+    VERIFICATION,
+    `${JSON.stringify(verification, null, 2)}\n`,
+  );
+  const verificationReport = "data/climbing-verification-report.json";
+  try {
+    const report = JSON.parse(await readFile(verificationReport, "utf8"));
+    report.counts = {
+      ...report.counts,
+      published: counts.published,
+      verified: counts.verified,
+      recorded: counts.recorded,
+      activityContainers: counts.activityContainers,
+      sourceOnly: counts.sourceOnly,
+      blocked: counts.suppressed,
+    };
+    await writeFile(
+      verificationReport,
+      `${JSON.stringify(report, null, 2)}\n`,
+    );
+  } catch {
+    /* A first sync may not have written the human-readable report yet. */
+  }
   const admission = report.admission;
   console.log(
     `Audited ${counts.total.toLocaleString("en-US")} source rows: ` +

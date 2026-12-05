@@ -3,15 +3,16 @@
   "source": "OpenBeta + English Wikipedia/Wikidata + admission audit",
   "method": "Every source row is classified. Published rows must be a real climbing place or a hierarchy container with a published climbing child; known closure/private/no-access and facility/tour-product rows are blocked; source-only rows stay published with the activity gap stated. Verified requires an exact article title, a Wikidata point within 2 km, a non-settlement item and a climbing-area or climbable-landform category. Recorded means OpenBeta aggregates at least one climb under the area or a descendant.",
   "admission": {
-    "version": 1,
-    "rules": "A published climbing record is admitted only when it is a real climbing place or a hierarchy container with a published climbing child, has no known closure/private-land/no-access rule, and is not a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous names and activity-unknown rows are reported, not silently admitted or deleted.",
+    "version": 2,
+    "rules": "A published climbing record is admitted only when it is a real climbing place or a hierarchy container with a published climbing child, has no known closure/private-land/no-access rule, is not an obvious test/placeholder source row, and is not a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous names and activity-unknown rows are reported, not silently admitted or deleted.",
     "checked": 52627,
-    "published": 52485,
-    "blocked": 142,
+    "published": 52464,
+    "blocked": 163,
     "blockedByReason": {
       "known_closure_or_no_access": 68,
       "parent_known_closure_or_no_access": 51,
-      "facility_or_tour_product": 23
+      "facility_or_tour_product": 23,
+      "synthetic_source_record": 21
     },
     "facilityOrTourBlocked": 23,
     "knownClosureOrNoAccessBlocked": 119,
@@ -23,16 +24,17 @@
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 12,
     "accessWordingReview": 11,
-    "activityUnresolved": 4926,
+    "activityUnresolved": 4916,
     "activityUnresolvedByReason": {
       "facility_like_name_without_activity": 12,
-      "source_only_no_activity": 4914
+      "source_only_no_activity": 4904
     },
     "samples": {
       "blockedByReason": {
         "known_closure_or_no_access": 68,
         "parent_known_closure_or_no_access": 51,
-        "facility_or_tour_product": 23
+        "facility_or_tour_product": 23,
+        "synthetic_source_record": 21
       },
       "facilityLeaves": [
         {
@@ -347,10 +349,10 @@
         }
       ],
       "activityUnresolved": {
-        "count": 4926,
+        "count": 4916,
         "byReason": {
           "facility_like_name_without_activity": 12,
-          "source_only_no_activity": 4914
+          "source_only_no_activity": 4904
         },
         "samples": [
           {
@@ -485,27 +487,27 @@
   },
   "counts": {
     "total": 52627,
-    "published": 52485,
+    "published": 52464,
     "verified": 628,
-    "recorded": 47377,
+    "recorded": 47366,
     "activityContainers": 182,
-    "sourceOnly": 4926,
-    "suppressed": 142,
-    "admissionBlocked": 142,
+    "sourceOnly": 4916,
+    "suppressed": 163,
+    "admissionBlocked": 163,
     "facilityBlocked": 23,
     "facilityContainersBlocked": 5,
     "reparentedChildren": 0,
     "closureBlocked": 119,
-    "activityUnresolved": 4926,
+    "activityUnresolved": 4916,
     "facilityContainersRetained": 119,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 12,
     "accessWordingReview": 11,
-    "roots": 1037,
-    "mountainProjectLinked": 38610,
-    "withDisciplines": 47374,
-    "withRegion": 52344,
-    "mappedCoordinates": 52085,
+    "roots": 1018,
+    "mountainProjectLinked": 38608,
+    "withDisciplines": 47363,
+    "withRegion": 52323,
+    "mappedCoordinates": 52064,
     "coarseCoordinates": 397,
     "missingCoordinates": 3,
     "countries": 38
@@ -524,7 +526,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 4926,
+      "activityUnresolvedPublished": 4916,
       "facilityContainersRetained": 119,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
@@ -546,21 +548,22 @@
   },
   "publishedClasses": {
     "verified": 628,
-    "recorded": 47377,
+    "recorded": 47366,
     "activityContainers": 182,
-    "sourceOnly": 4926,
-    "activityUnresolved": 4926,
-    "blocked": 142,
+    "sourceOnly": 4916,
+    "activityUnresolved": 4916,
+    "blocked": 163,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records stay listed with the gap stated. Blocked records stay in the shards with code 0 and have no public page."
   },
   "suppressed": {
     "reasons": {
       "known_closure_or_no_access": 68,
       "parent_known_closure_or_no_access": 51,
-      "facility_or_tour_product": 23
+      "facility_or_tour_product": 23,
+      "synthetic_source_record": 21
     },
     "byCountry": {
-      "USA": 104,
+      "USA": 125,
       "Canada": 37,
       "South Africa": 1
     },
@@ -686,6 +689,14 @@
         "detail": "a parent is explicitly closed, private or no-access"
       },
       {
+        "key": "105869162",
+        "name": "BSF (placeholder)",
+        "country": "USA",
+        "parentKey": null,
+        "reason": "synthetic_source_record",
+        "detail": "placeholder_name"
+      },
+      {
         "key": "113285418",
         "name": "Turn Table Boulders (closed)",
         "country": "USA",
@@ -724,6 +735,14 @@
         "parentKey": "ob26db3f94c8a2",
         "reason": "facility_or_tour_product",
         "detail": "trailhead"
+      },
+      {
+        "key": "ob1a0cd38b4db0",
+        "name": "Ice wall",
+        "country": "USA",
+        "parentKey": null,
+        "reason": "synthetic_source_record",
+        "detail": "test_area_region"
       },
       {
         "key": "obb58e90cb8090",
@@ -838,6 +857,14 @@
         "detail": "a parent is explicitly closed, private or no-access"
       },
       {
+        "key": "ob4f17a42da0a9",
+        "name": "Golden Crag",
+        "country": "USA",
+        "parentKey": null,
+        "reason": "synthetic_source_record",
+        "detail": "test_area_region"
+      },
+      {
         "key": "ob60cd720d574e",
         "name": "Pistol",
         "country": "USA",
@@ -860,30 +887,6 @@
         "parentKey": "ob464eb2611f56",
         "reason": "parent_known_closure_or_no_access",
         "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "107292686",
-        "name": "Jug Wall - CLOSED TO CLIMBING!!",
-        "country": "USA",
-        "parentKey": "obbe4169e82db5",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
-      },
-      {
-        "key": "107402094",
-        "name": "Private Property - do not use",
-        "country": "USA",
-        "parentKey": "obc066c18745c3",
-        "reason": "known_closure_or_no_access",
-        "detail": "private_property"
-      },
-      {
-        "key": "119154830",
-        "name": "Pine Cliff (no climbing)",
-        "country": "USA",
-        "parentKey": "ob171d8ad7d93d",
-        "reason": "known_closure_or_no_access",
-        "detail": "no_climbing"
       }
     ]
   },

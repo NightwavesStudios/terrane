@@ -78,6 +78,21 @@ function gzippedCatalogues(): Plugin {
 }
 
 export default defineConfig({
+  build: {
+    /* The globe engine is a lazy 1.1 MB chunk (303 kB gzip): MapLibre has no
+       smaller split, and it is requested only after the initial route paints.
+       The remaining chunks are under this ceiling. */
+    chunkSizeWarningLimit: 1_200,
+    rolldownOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes("node_modules/maplibre-gl")) return "maplibre";
+          if (id.includes("/src/data/worldSummits")) return "world-summits";
+          return undefined;
+        },
+      },
+    },
+  },
   plugins: [
     react(),
     gzippedCatalogues(),

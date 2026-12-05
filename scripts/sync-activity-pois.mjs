@@ -1,0 +1,654 @@
+#!/usr/bin/env node
+/**
+ * Build the sourced, map-ready activity POI expansion.
+ *
+ * Sources:
+ * - OpenStreetMap activity features and route relations, queried through
+ *   Overpass. Every accepted record keeps its OSM element URL as its primary
+ *   source, so the weekly activity audit can re-fetch and re-check the tag.
+ * - Natural Earth 1:50m country and 1:10m admin-1 boundaries, used only to
+ *   assign country and region labels. Natural Earth is public domain.
+ *
+ * The output is a separate file from data/activity-places.json. Hand-reviewed
+ * records remain authoritative; generated records are skipped when their name
+ * and country already exist in the curated file.
+ *
+ * Output:
+ *   data/activity-osm-places.json
+ *   data/activity-meta.json
+ *   public/data/activity/*.json
+ *   artifacts/activity-osm-report.json
+ */
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import { mkdirSync, readFileSync, renameSync, writeFileSync, existsSync } from "node:fs";
+import path from "node:path";
+
+const DATA_FILE = "data/activity-places.json";
+const OUTPUT_FILE = "data/activity-osm-places.json";
+const REPORT_FILE = path.join("artifacts", "activity-osm-report.json");
+const CACHE_DIR = path.join("/tmp", "terrane-activity-pois");
+const TODAY = new Date().toISOString().slice(0, 10);
+const OVERPASS_ENDPOINTS = [
+  "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+  "https://overpass-api.de/api/interpreter",
+];
+const COUNTRY_BOUNDARIES =
+  "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson";
+const ADMIN1_BOUNDARIES =
+  "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_1_states_provinces.geojson";
+
+const ACTIVITY_ORDER = [
+  "whitewater",
+  "kayaking",
+  "tubing",
+  "surfing",
+  "hiking",
+  "backpacking",
+  "snowshoeing",
+  "mountain-biking",
+  "cycling",
+  "via-ferrata",
+];
+
+const SOURCES = [
+  { id: "via-ferrata", activity: "via-ferrata", query: 'nwr["highway"="via_ferrata"]["name"];' },
+  { id: "whitewater", activity: "whitewater", query: 'nwr["whitewater"]["name"];' },
+  { id: "rapids", activity: "whitewater", query: 'nwr["waterway"="rapids"]["name"];' },
+  { id: "surfing", activity: "surfing", query: 'nwr["sport"="surfing"]["name"];' },
+  { id: "canoe", activity: "kayaking", query: 'relation["route"="canoe"]["name"];' },
+  { id: "hiking", activity: "hiking", query: 'relation["route"="foot"]["network"~"^(iwn|nwn)$"]["name"];' },
+  { id: "cycling", activity: "cycling", query: 'relation["route"="bicycle"]["network"~"^(icn|ncn)$"]["name"];' },
+  { id: "mountain-biking", activity: "mountain-biking", query: 'relation["route"="mtb"]["network"~"^(iwn|nwn|icn|ncn|rcn|rwn)$"]["name"];' },
+  { id: "snowshoeing", activity: "snowshoeing", query: 'relation["route"="snowshoe"]["name"];' },
+  { id: "tubing", activity: "tubing", query: 'nwr["sport"="tubing"]["name"];' },
+];
+
+const COUNTRY_ALIASES = {
+  "United States of America": "United States",
+  "Russian Federation": "Russia",
+  "Czechia": "Czechia",
+  "Republic of Serbia": "Serbia",
+  "Bosnia and Herzegovina": "Bosnia and Herzegovina",
+  "North Macedonia": "North Macedonia",
+  "United Republic of Tanzania": "Tanzania",
+  "Democratic Republic of the Congo": "DR Congo",
+  "Republic of the Congo": "Congo",
+  "Côte d'Ivoire": "Ivory Coast",
+  "eSwatini": "Eswatini",
+};
+
+const GENERIC_NAME =
+  /^(via ferrata|klettersteig|ferrata|rapids?|waterfall|falls|river|trail|route|cycle route|bike route|mountain bike route|snowshoe route|canoe route)$/i;
+const FACILITY_NAME =
+  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor cent(?:er|re)|water ?park|theme park|amusement|bikepark|bike park|surf\s*(?:club|school|shop|camp|hub)|kletterwald|hochseilgarten|seilpark|adventure park|hut|haus|inn)\b/i;
+const SURF_FACILITY = /(surf\s*(?:club|school|shop|camp|hub)|surfshop|windsurfclub|surf\s*(?:and\s*)?supply)/i;
+const LOW_SIGNAL_NAME =
+  /^(?:\d+(?:[.,]\d+)?|\d+(?:st|nd|rd|th)|\d+(?:[-\s]\d+)*)$|^\d+(?:[.,]\d+)?\s*(?:m|metres?|meters?|ft|feet|foot)\b|^\d+(?:-[а-яa-z]+)?\s*(?:порог|ступень|rapid|rapids|slenkstukas|porog)/i;
+const NON_PLACE_NAME =
+  /(^_|^\s*\[\s*(?:revisar|todo|check)|revisar|\b(?:proposed|projet|project|planned|planning|geplant|construction|under construction|en cours de construction|baustelle|temporary|closed|umleitung|omleiding|detour|deviation|alternate route)\b)/i;
+const ACCESS_POINT_NAME =
+  /\b(einsetzstelle|ausstieg|einstieg|boat ramp|slipway|put-?in|take-?out|parking|access point)\b/i;
+const FACILITY_TAGS = new Set([
+  "amenity",
+  "building",
+  "shop",
+  "office",
+  "craft",
+  "harbour",
+  "marina",
+]);
+const FACILITY_LEISURE = new Set([
+  "marina",
+  "slipway",
+  "water_park",
+  "sports_centre",
+  "swimming_pool",
+  "beach_resort",
+]);
+const NON_OPERATIONAL = [
+  "proposed",
+  "construction",
+  "abandoned",
+  "disused",
+  "razed",
+  "demolished",
+  "removed",
+];
+
+function normalizedName(value) {
+  return clean(value)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+/** Name variants used only for duplicate detection against curated records. */
+function nameVariants(value) {
+  const normalized = normalizedName(value);
+  const withoutParenthetical = normalized
+    .replace(/\s*\([^)]*\)\s*$/g, "")
+    .trim();
+  const withoutTrailingType = withoutParenthetical
+    .replace(/\b(?:beach|trail|route|river|falls|park|creek|lake|mountain|peak)$/g, "")
+    .trim();
+  return new Set([normalized, withoutParenthetical, withoutTrailingType].filter(Boolean));
+}
+
+function rejectedTags(tags) {
+  for (const key of FACILITY_TAGS) {
+    if (tags[key]) return `facility tag ${key}=${tags[key]}`;
+  }
+  if (FACILITY_LEISURE.has(clean(tags.leisure))) return `facility leisure=${tags.leisure}`;
+  if (clean(tags.man_made) === "water_tower") return "water tower";
+  if (clean(tags.waterway) === "slipway") return "slipway";
+  for (const key of NON_OPERATIONAL) {
+    if (tags[key] && !/^(no|false)$/i.test(clean(tags[key]))) {
+      return `non-operational ${key}=${tags[key]}`;
+    }
+  }
+  if (clean(tags.highway) === "construction" || clean(tags.route) === "construction") {
+    return "construction route";
+  }
+  if (/^(proposed|construction|abandoned|disused)$/i.test(clean(tags.status))) {
+    return `non-operational status=${tags.status}`;
+  }
+  return null;
+}
+
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+function cachePath(name) {
+  return path.join(CACHE_DIR, name);
+}
+
+async function downloadJson(url, cacheName, timeoutMs = 180000) {
+  mkdirSync(CACHE_DIR, { recursive: true });
+  const cached = cachePath(cacheName);
+  if (existsSync(cached)) return JSON.parse(readFileSync(cached, "utf8"));
+  let lastError;
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
+    try {
+      const response = await fetch(url, {
+        headers: {
+          "user-agent": "Terrane/0.1 (activity POI coverage; OSM/Natural Earth)",
+          accept: "application/json, application/geo+json",
+        },
+        signal: AbortSignal.timeout(timeoutMs),
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+      writeFileSync(cached, JSON.stringify(data));
+      return data;
+    } catch (error) {
+      lastError = error;
+      console.warn(`Source failed (${attempt}/3): ${url} — ${error.message}`);
+      await sleep(attempt * 3000);
+    }
+  }
+  throw lastError;
+}
+
+async function overpass(sourceId, query) {
+  const cached = cachePath(`osm-${sourceId}-${TODAY}.json`);
+  if (existsSync(cached)) {
+    const payload = JSON.parse(readFileSync(cached, "utf8"));
+    if (Array.isArray(payload.elements)) return payload.elements;
+  }
+  const data = `[out:json][timeout:120];${query} out center tags;`;
+  let lastError;
+  for (const endpoint of OVERPASS_ENDPOINTS) {
+    for (let attempt = 1; attempt <= 2; attempt += 1) {
+      try {
+        const response = await fetch(endpoint, {
+          method: "POST",
+          headers: {
+            "user-agent": "Terrane/0.1 (activity POI coverage; OpenStreetMap ODbL)",
+            "content-type": "application/x-www-form-urlencoded",
+            accept: "application/json",
+          },
+          body: new URLSearchParams({ data }),
+          signal: AbortSignal.timeout(120000),
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const payload = await response.json();
+        if (!Array.isArray(payload.elements)) throw new Error("missing elements");
+        mkdirSync(CACHE_DIR, { recursive: true });
+        writeFileSync(cached, JSON.stringify(payload));
+        return payload.elements;
+      } catch (error) {
+        lastError = error;
+        console.warn(`Overpass ${endpoint} failed (${attempt}/2): ${error.message}`);
+        await sleep(attempt * 4000);
+      }
+    }
+  }
+  throw lastError;
+}
+
+function clean(value) {
+  return typeof value === "string" ? value.replace(/\s+/g, " ").trim() : "";
+}
+
+function slugify(value) {
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 80)
+    .replace(/-+$/g, "");
+}
+
+function pointInRing(point, ring) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i, i += 1) {
+    const [xi, yi] = ring[i];
+    const [xj, yj] = ring[j];
+    if (
+      (yi > point[1]) !== (yj > point[1]) &&
+      point[0] < ((xj - xi) * (point[1] - yi)) / (yj - yi) + xi
+    ) {
+      inside = !inside;
+    }
+  }
+  return inside;
+}
+
+function pointInPolygon(point, rings) {
+  if (!rings.length || !pointInRing(point, rings[0])) return false;
+  for (let i = 1; i < rings.length; i += 1) {
+    if (pointInRing(point, rings[i])) return false;
+  }
+  return true;
+}
+
+function geometryContains(point, geometry) {
+  if (geometry.type === "Polygon") return pointInPolygon(point, geometry.coordinates);
+  if (geometry.type === "MultiPolygon") {
+    return geometry.coordinates.some((rings) => pointInPolygon(point, rings));
+  }
+  return false;
+}
+
+function featureBox(feature) {
+  if (Array.isArray(feature.bbox) && feature.bbox.length === 4) {
+    const [minX, minY, maxX, maxY] = feature.bbox;
+    return { minX, minY, maxX, maxY };
+  }
+  let minX = Infinity;
+  let minY = Infinity;
+  let maxX = -Infinity;
+  let maxY = -Infinity;
+  const visit = (coords) => {
+    if (typeof coords[0] === "number") {
+      minX = Math.min(minX, coords[0]);
+      maxX = Math.max(maxX, coords[0]);
+      minY = Math.min(minY, coords[1]);
+      maxY = Math.max(maxY, coords[1]);
+      return;
+    }
+    for (const child of coords) visit(child);
+  };
+  visit(feature.geometry.coordinates);
+  return { minX, minY, maxX, maxY };
+}
+
+function prepareBoundary(feature) {
+  return {
+    name: clean(feature.properties?.ADMIN || feature.properties?.admin || feature.properties?.NAME || feature.properties?.name),
+    admin: clean(feature.properties?.admin),
+    region: clean(feature.properties?.name || feature.properties?.NAME_1 || feature.properties?.NAME),
+    box: featureBox(feature),
+    geometry: feature.geometry,
+  };
+}
+
+function findBoundary(point, boundaries) {
+  for (const boundary of boundaries) {
+    const { minX, minY, maxX, maxY } = boundary.box;
+    if (point[0] < minX || point[0] > maxX || point[1] < minY || point[1] > maxY) continue;
+    if (geometryContains(point, boundary.geometry)) return boundary;
+  }
+  return null;
+}
+
+function countryName(raw) {
+  return COUNTRY_ALIASES[raw] || clean(raw);
+}
+
+function coordinateOf(element) {
+  if (element.type === "node" && Number.isFinite(element.lat) && Number.isFinite(element.lon)) {
+    return [element.lon, element.lat];
+  }
+  const center = element.center;
+  if (center && Number.isFinite(center.lat) && Number.isFinite(center.lon)) {
+    return [center.lon, center.lat];
+  }
+  return null;
+}
+
+function sourceUrl(element) {
+  return `https://www.openstreetmap.org/${element.type}/${element.id}`;
+}
+
+function activityTags(activity, tags) {
+  switch (activity) {
+    case "via-ferrata":
+      return tags.highway === "via_ferrata";
+    case "whitewater": {
+      const value = clean(tags.whitewater).toLowerCase();
+      return (
+        tags.waterway === "rapids" ||
+        /^(?:[1-6](?:[+-])?|~|x|yes|true|rapids?|whitewater)$/.test(value)
+      );
+    }
+    case "kayaking":
+      return tags.route === "canoe";
+    case "surfing":
+      return tags.sport === "surfing";
+    case "hiking":
+    case "backpacking":
+      return tags.route === "foot" || tags.route === "hiking";
+    case "snowshoeing":
+      return tags.route === "snowshoe";
+    case "mountain-biking":
+      return tags.route === "mtb";
+    case "cycling":
+      return tags.route === "bicycle";
+    case "tubing":
+      return tags.sport === "tubing";
+    default:
+      return false;
+  }
+}
+
+function activitySummary(activity, region, country) {
+  const where = region && region !== "Mapped route" ? `${region}, ${country}` : country;
+  switch (activity) {
+    case "via-ferrata":
+      return `A named protected climbing route in ${where}, mapped with fixed cables, ladders or rungs in OpenStreetMap.`;
+    case "whitewater":
+      return `A named whitewater river feature in ${where}, mapped with a whitewater or rapids tag in OpenStreetMap.`;
+    case "surfing":
+      return `A named surfing location in ${where}, mapped with a surfing tag in OpenStreetMap.`;
+    case "kayaking":
+      return `A named canoe route in ${where}, mapped as a route relation in OpenStreetMap.`;
+    case "hiking":
+      return `A named long-distance walking route in ${where}, mapped as a national or international foot route in OpenStreetMap.`;
+    case "backpacking":
+      return `A named long-distance walking route in ${where}, mapped as a national or international foot route in OpenStreetMap.`;
+    case "snowshoeing":
+      return `A named snowshoe route in ${where}, mapped as a snowshoe route in OpenStreetMap.`;
+    case "mountain-biking":
+      return `A named mountain-bike route in ${where}, mapped as a national, regional or local MTB route in OpenStreetMap.`;
+    case "cycling":
+      return `A named long-distance cycle route in ${where}, mapped as a national or international bicycle route in OpenStreetMap.`;
+    case "tubing":
+      return `A named river-tubing location in ${where}, mapped with a tubing tag in OpenStreetMap.`;
+    default:
+      return `A named outdoor activity place in ${where}.`;
+  }
+}
+
+function activityAccess(activity) {
+  switch (activity) {
+    case "via-ferrata":
+      return "Via-ferrata equipment and experience are required. Check access, closures, current conditions and the route grade with a current guide; a mapped line is not a safety check.";
+    case "whitewater":
+      return "Check water levels, grade, access and downstream conditions before launching. A mapped feature is not a route guide or a safety rating.";
+    case "surfing":
+      return "Check access, local rules, tides and current surf conditions. A mapped surf location is not a break guide or a safety rating.";
+    case "kayaking":
+      return "Check water levels, access, portages and current conditions. A mapped canoe route is not a route guide or an access guarantee.";
+    case "hiking":
+      return "Check trail access, closures and current conditions with the land manager or a current guide. A mapped route is not a route guide.";
+    case "backpacking":
+      return "Check permits, campsites, water, access and current conditions before an overnight trip. A mapped route is not a route guide.";
+    case "snowshoeing":
+      return "Check snow cover, avalanche exposure, access and current conditions. A mapped route is not a winter safety rating.";
+    case "mountain-biking":
+      return "Check trail access, closures, trail difficulty and current conditions. A mapped MTB route is not a grade or safety rating.";
+    case "cycling":
+      return "Check route access, surface, closures and current conditions. A mapped cycle route is not a turn-by-turn guide.";
+    case "tubing":
+      return "Check flow, access, local rules and whether the stretch is currently open for tubing. A mapped feature is not an operator or a safety check.";
+    default:
+      return "Check access and current conditions before travelling. A mapped place is not a booking or an access guarantee.";
+  }
+}
+
+async function main() {
+  const curated = JSON.parse(readFileSync(DATA_FILE, "utf8"));
+  const curatedPlaces = Array.isArray(curated.places) ? curated.places : [];
+  const curatedNames = new Set(
+    curatedPlaces.flatMap((place) =>
+      [...nameVariants(place.name)].map(
+        (name) => `${name}|${normalizedName(place.country)}`,
+      ),
+    ),
+  );
+  const curatedSources = new Set(
+    curatedPlaces.flatMap((place) => (place.sources ?? []).map((source) => source.url)),
+  );
+
+  console.log("Loading Natural Earth boundaries…");
+  const [countryGeo, admin1Geo] = await Promise.all([
+    downloadJson(COUNTRY_BOUNDARIES, `countries-${TODAY}.geojson`),
+    downloadJson(ADMIN1_BOUNDARIES, `admin1-${TODAY}.geojson`),
+  ]);
+  const countries = countryGeo.features.map(prepareBoundary).filter((entry) => entry.name);
+  const admin1All = admin1Geo.features.map(prepareBoundary).filter((entry) => entry.region);
+  const admin1ByCountry = new Map();
+  for (const admin of admin1All) {
+    const list = admin1ByCountry.get(admin.admin) ?? [];
+    list.push(admin);
+    admin1ByCountry.set(admin.admin, list);
+  }
+
+  const raw = [];
+  const sourceStats = {};
+  let skippedExisting = 0;
+  const requested = new Set(
+    (process.env.ACTIVITY_POI_SOURCES ?? "")
+      .split(",")
+      .map((id) => id.trim())
+      .filter(Boolean),
+  );
+  for (const source of SOURCES) {
+    if (requested.size && !requested.has(source.id)) continue;
+    console.log(`Harvesting ${source.id}…`);
+    const elements = await overpass(source.id, source.query);
+    sourceStats[source.id] = { elements: elements.length, accepted: 0 };
+    let accepted = 0;
+    for (const element of elements) {
+      const tags = element.tags ?? {};
+      const name = clean(tags.name || tags["name:en"]);
+      const coordinate = coordinateOf(element);
+      if (!name || !coordinate || (coordinate[0] === 0 && coordinate[1] === 0)) continue;
+      if (name.length < 3 || !/\p{L}{2}/u.test(name)) continue;
+      if (GENERIC_NAME.test(name) || FACILITY_NAME.test(name)) continue;
+      if (NON_PLACE_NAME.test(name) || LOW_SIGNAL_NAME.test(name)) continue;
+      if (source.activity === "whitewater" && ACCESS_POINT_NAME.test(name)) continue;
+      if (source.activity === "surfing" && SURF_FACILITY.test(name)) continue;
+      if (["sports_centre", "water_park", "fitness_centre"].includes(clean(tags.leisure))) continue;
+      if (rejectedTags(tags)) continue;
+      if (!activityTags(source.activity, tags)) continue;
+      if (/^(no|private)$/i.test(clean(tags.access))) continue;
+      if (/^(yes|true)$/i.test(clean(tags.disused)) || /^(yes|true)$/i.test(clean(tags.abandoned))) continue;
+      const url = sourceUrl(element);
+      if (curatedSources.has(url)) {
+        skippedExisting += 1;
+        continue;
+      }
+      const countryBoundary = findBoundary(coordinate, countries);
+      if (!countryBoundary) continue;
+      const country = countryName(countryBoundary.name);
+      const normalizedCountry = normalizedName(country);
+      if (
+        [...nameVariants(name)].some((variant) =>
+          curatedNames.has(`${variant}|${normalizedCountry}`),
+        )
+      ) {
+        skippedExisting += 1;
+        continue;
+      }
+      const adminInCountry = admin1ByCountry.get(countryBoundary.name) ?? [];
+      const regionBoundary = findBoundary(coordinate, adminInCountry);
+      const region = regionBoundary?.region || "Mapped route";
+      raw.push({
+        name,
+        country,
+        region,
+        activity: source.activity,
+        coordinate,
+        tags,
+        element,
+        url,
+        sourceId: source.id,
+      });
+      accepted += 1;
+    }
+    sourceStats[source.id].accepted = accepted;
+    await sleep(800);
+  }
+
+  if (requested.size) {
+    console.log(`Cached ${requested.size} requested source(s); run without ACTIVITY_POI_SOURCES to build the output.`);
+    return;
+  }
+
+  /* One destination per normalized name and country. Different OSM elements
+     with the same name in one country are frequently unrelated features: a
+     ski run called "Black Run", a river rapid called "Rhein", or two separate
+     cycle segments. Never union their activities or replace their source.
+     Multiple activity tags are accepted only when they come from the same OSM
+     element (or the same route relation), which keeps the primary URL honest. */
+  const merged = new Map();
+  let skippedDuplicateElements = 0;
+  for (const entry of raw) {
+    const key = `${normalizedName(entry.name)}|${normalizedName(entry.country)}`;
+    const current = merged.get(key);
+    if (!current) {
+      merged.set(key, {
+        ...entry,
+        activities: [...new Set([
+          entry.activity,
+          ...(entry.activity === "hiking" ? ["backpacking"] : []),
+        ])],
+        sourceElements: [entry.url],
+      });
+      continue;
+    }
+    if (current.url !== entry.url) {
+      skippedDuplicateElements += 1;
+      continue;
+    }
+    if (!current.activities.includes(entry.activity)) current.activities.push(entry.activity);
+    if (entry.activity === "hiking" && !current.activities.includes("backpacking")) {
+      current.activities.push("backpacking");
+    }
+    if (
+      ACTIVITY_ORDER.indexOf(entry.activity) < ACTIVITY_ORDER.indexOf(current.activity)
+    ) {
+      current.activity = entry.activity;
+      current.element = entry.element;
+      current.tags = entry.tags;
+      current.region = entry.region;
+      current.coordinate = entry.coordinate;
+    }
+  }
+
+  const usedSlugs = new Set(curatedPlaces.map((place) => place.slug));
+  const places = [];
+  for (const entry of [...merged.values()].sort((a, b) => a.name.localeCompare(b.name) || a.country.localeCompare(b.country))) {
+    entry.activities.sort((a, b) => ACTIVITY_ORDER.indexOf(a) - ACTIVITY_ORDER.indexOf(b));
+    const primary = entry.activities[0];
+    let slug = slugify(entry.name) || `activity-${createHash("sha1").update(entry.url).digest("hex").slice(0, 10)}`;
+    if (usedSlugs.has(slug)) {
+      slug = `${slug}-${slugify(entry.country)}`;
+    }
+    let suffix = 2;
+    const base = slug;
+    while (usedSlugs.has(slug)) {
+      slug = `${base}-${suffix}`;
+      suffix += 1;
+    }
+    usedSlugs.add(slug);
+    places.push({
+      slug,
+      name: entry.name,
+      activities: entry.activities,
+      country: entry.country,
+      region: entry.region,
+      lat: Math.round(entry.coordinate[1] * 100000) / 100000,
+      lon: Math.round(entry.coordinate[0] * 100000) / 100000,
+      summary: activitySummary(primary, entry.region, entry.country),
+      access: activityAccess(primary),
+      checkedAt: TODAY,
+      sources: [{
+        label: "OpenStreetMap",
+        url: entry.url,
+        license: "ODbL 1.0",
+        kind: "map",
+      }],
+      osm: {
+        type: entry.element.type,
+        id: entry.element.id,
+        sourceId: entry.sourceId,
+        sourceElements: entry.sourceElements.length,
+      },
+    });
+  }
+
+  const output = {
+    version: 1,
+    checkedAt: TODAY,
+    generator: "scripts/sync-activity-pois.mjs",
+    attribution: "OpenStreetMap contributors (ODbL 1.0); country and region labels use Natural Earth (public domain).",
+    places,
+  };
+  const report = {
+    version: 1,
+    generatedAt: new Date().toISOString(),
+    curatedPlaces: curatedPlaces.length,
+    generatedPlaces: places.length,
+    sources: sourceStats,
+    byActivity: Object.fromEntries(
+      ACTIVITY_ORDER.map((id) => [id, places.filter((place) => place.activities.includes(id)).length]),
+    ),
+    byPrimaryActivity: Object.fromEntries(
+      ACTIVITY_ORDER.map((id) => [id, places.filter((place) => place.activities[0] === id).length]),
+    ),
+    countries: new Set(places.map((place) => place.country)).size,
+    mergedElements: raw.length,
+    skippedDuplicateElements,
+    skippedExisting,
+  };
+  mkdirSync(CACHE_DIR, { recursive: true });
+  mkdirSync(path.dirname(OUTPUT_FILE), { recursive: true });
+  mkdirSync(path.dirname(REPORT_FILE), { recursive: true });
+  const tmp = `${OUTPUT_FILE}.tmp`;
+  writeFileSync(tmp, `${JSON.stringify(output, null, 2)}\n`);
+  renameSync(tmp, OUTPUT_FILE);
+  writeFileSync(REPORT_FILE, `${JSON.stringify(report, null, 2)}\n`);
+  console.log(`Wrote ${places.length} generated activity places to ${OUTPUT_FILE}.`);
+  console.log(`Countries: ${report.countries}; raw elements: ${raw.length}; ${Object.entries(report.byActivity).map(([id, count]) => `${id} ${count}`).join(", ")}.`);
+  console.log(`Report: ${REPORT_FILE}`);
+  /* Rebuild the on-demand category bundles with the curated records as well. */
+  execFileSync(process.execPath, ["scripts/build-activity-bundles.mjs"], {
+    stdio: "inherit",
+  });
+}
+
+try {
+  await main();
+} catch (error) {
+  console.error(`Activity POI sync failed: ${error.message}`);
+  process.exitCode = 1;
+}

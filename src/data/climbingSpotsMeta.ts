@@ -5,35 +5,35 @@
  * OpenBeta publishes its climbing data under CC0 1.0. Each record keeps the
  * place name, hierarchy, coordinates, source key and discipline totals.
  *
- * 52,485 of 52,627 source records are published.
+ * 52,464 of 52,627 source records are published.
  * 628 are independently verified by an exact English Wikipedia article,
  * a Wikidata point within 2 km and a climbing-area or climbable-landform
- * category. 47,377 carry recorded-climb evidence; 4,926 are
- * source-only and say so. 142 are blocked by the admission audit
+ * category. 47,366 carry recorded-climb evidence; 4,916 are
+ * source-only and say so. 163 are blocked by the admission audit
  * (known closure/private/no-access, facility/tour product, or unusable) and
  * remain in the shards with audit code 0.
  */
 export const CLIMBING_SPOTS_META = {
   generatedAt: "2026-12-05",
-  count: 52485,
+  count: 52464,
   sourceCount: 52627,
   verified: 628,
-  recorded: 47377,
+  recorded: 47366,
   activityContainers: 182,
-  sourceOnly: 4926,
-  suppressed: 142,
-  admissionBlocked: 142,
+  sourceOnly: 4916,
+  suppressed: 163,
+  admissionBlocked: 163,
   facilityBlocked: 23,
   closureBlocked: 119,
-  activityUnresolved: 4926,
-  roots: 1037,
-  mountainProjectLinked: 38610,
-  withDisciplines: 47374,
-  withRegion: 52344,
+  activityUnresolved: 4916,
+  roots: 1018,
+  mountainProjectLinked: 38608,
+  withDisciplines: 47363,
+  withRegion: 52323,
   /* A whole-degree source point is a regional default, not a surveyed crag;
      0,0 is treated as missing. The records stay in the catalogue, but neither
      class is used for distance or globe placement. */
-  mappedCoordinates: 52085,
+  mappedCoordinates: 52064,
   coarseCoordinates: 397,
   missingCoordinates: 3,
   countries: 38,
@@ -48,5 +48,5 @@ export const CLIMBING_SPOTS_META = {
   verificationMethod:
     "Exact English Wikipedia title, Wikidata point within 2 km, non-settlement item, and a climbing-area or climbable-landform category. Verification is identity evidence, not a recorded-climb or access claim.",
   admissionMethod:
-    "A published climbing record is admitted only when it is a real climbing place or a hierarchy container with a published climbing child, has no known closure/private-land/no-access rule, and is not a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous names and activity-unknown rows are reported, not silently admitted or deleted.",
+    "A published climbing record is admitted only when it is a real climbing place or a hierarchy container with a published climbing child, has no known closure/private-land/no-access rule, is not an obvious test/placeholder source row, and is not a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous names and activity-unknown rows are reported, not silently admitted or deleted.",
 } as const;

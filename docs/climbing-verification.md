@@ -13,26 +13,26 @@ made.
 | Fact | Count |
 |---|---:|
 | Source records checked | 52,627 |
-| Published after admission | 52,485 |
+| Published after admission | 52,464 |
 | Blocked by admission: known closure/private/no-access | 119 |
 | Blocked by admission: facility or tour product | 23 |
 | Independently verified by English Wikipedia/Wikidata | 628 |
-| With a recorded climb under the area or a descendant | 47,377 |
-| Source-only: no recorded climb and no independent identity | 4,926 |
+| With a recorded climb under the area or a descendant | 47,366 |
+| Source-only: no recorded climb and no independent identity | 4,916 |
 | Containers: activity only through a recorded or verified child | 182 |
-| Activity status not established, reported and left source-only | 4,926 |
+| Activity status not established, reported and left source-only | 4,916 |
 | Countries | 38 |
-| Mapped / whole-degree / 0,0 coordinates | 52,085 / 397 / 3 |
+| Mapped / whole-degree / 0,0 coordinates | 52,064 / 397 / 3 |
 | Records with a credited Commons photograph | 480 |
 
 The labels overlap where they describe different questions. A verified record
-may also have a recorded climb; `47,377 recorded` includes those. The evidence
+may also have a recorded climb; `47,366 recorded` includes those. The evidence
 filter uses **Verified**, **Recorded climbs** and **Source only**. Of the 182
 containers, 162 are verified and 20 are code-1 rows with activity only through a
-sub-area; those 20 say so on their page. Admission withheld 142 records: 119
+sub-area; those 20 say so on their page. Admission withheld 163 records: 119
 with a known closure/private/no-access rule (68 named directly, 51 blocked
 because an ancestor is closed) and 23 facility or tour-product records (18
-facility leaves and 5 empty facility containers). The 142 stay in the source
+facility leaves and 5 empty facility containers) and 21 editorial test/placeholder rows. The 163 stay in the source
 shards with audit code 0 and have no public page.
 
 ## What "verified" means
@@ -78,11 +78,10 @@ turned a data-completeness gap into a false claim that those countries have no
 climbing.
 
 So the audit does not delete a real place because a total is missing. It says
-**Source only** and leaves the record searchable and page-addressable. The 142
-admission-blocked rows are withheld for a different reason: a known closure,
+**Source only** and leaves the record searchable and page-addressable. The 163 admission-blocked rows are withheld for a different reason: a known closure,
 private-land or no-access rule, or a facility/tour product. They remain in the
 source shards with audit code 0, not deleted, so the decision stays auditable.
-A record whose activity status is unknown (all 4,926 source-only rows) stays
+A record whose activity status is unknown (all 4,916 source-only rows) stays
 published and is reported separately rather than silently treated as verified
 or quietly deleted. Five empty facility containers were blocked and their
 published source-only descendants were reparented to the nearest published
@@ -99,7 +98,7 @@ inherits the rule instead of needing a one-off cleanup.
 
 On the 5 December 2026 data it reports:
 
-- **52,627 checked, 52,485 published, 142 blocked.**
+- **52,627 checked, 52,464 published, 163 blocked.**
 - 119 blocked for a known closure, private-land or no-access rule (68 named
   directly, 51 inherited from an ancestor).
 - 23 blocked as a facility or tour product: 18 lodging/parking/trailhead/
@@ -109,7 +108,7 @@ On the 5 December 2026 data it reports:
   because those rows are already stable.
 - **0 facility/tour and 0 closure/private/no-access rows still published**, and
   0 published rows with a blocked parent.
-- 4,926 activity-unresolved rows remain published source-only and are reported,
+- 4,916 activity-unresolved rows remain published source-only and are reported,
   not treated as verified or deleted. 12 facility-like names without activity
   are in this group; 11 access-word names need a human source review.
 - 119 facility-named containers with recorded or verified activity are retained
@@ -133,9 +132,9 @@ access audit: unknown access is not permission.
 
 The snapshot's counts also carry the same `published`, `recorded`,
 `activityContainers` and `sourceOnly` totals the audit writes, so the Data page
-can be checked against one file. Current totals are 52,485 published, 628
-verified, 47,377 with a recorded climb, 182 activity containers, 4,926
-source-only and 142 blocked. `data/climbing-verification-report.json`
+can be checked against one file. Current totals are 52,464 published, 628
+verified, 47,366 with a recorded climb, 182 activity containers, 4,916
+source-only and 163 blocked. `data/climbing-verification-report.json`
 records the pass: 52,225 mapped records scanned, 44,667 distinct names, 9,038
 exact title hits, 925 candidates within 2 km of a non-settlement item, and 628
 accepted by category (71 climbing-area, 557 landform). The verified set is concentrated where English
@@ -201,7 +200,7 @@ titles, the mapped-point rule, the hierarchy and the style counts.
 ## Future activity layers
 
 The same evidence rule is the gate for via ferratas, kayaking, water sports and
-any later activity. The 1,142-place source-verified activity layer is now
+any later activity. The 1,141-place source-verified activity layer is now
 published (10 activities, 73 countries, checked 5 December 2026); it applies
 the same source rule at destination scale and is not a bulk import. A POI must be a real, doable activity
 with a stable identity, a usable geometry, a source and an independent check. It
@@ -219,7 +218,7 @@ before any import:
 | Water sports | Club, national governing-body and operator registers | Activity identity and location | Mostly proprietary; no live conditions or safety promise |
 | Scrambling | Official route lists and land-manager inventories | Named objectives and endpoints | Deferred; not every OSM path is an objective |
 
-The 1,142-place activity layer was assembled from named Wikipedia, OSM and
+The 1,141-place activity layer was assembled from named Wikipedia, OSM and
 official sources with automated source verification and explicit quality
 filters: each record names its source, has a checked date and an access caveat,
 and passes the online `npm run audit:activities` check. Further expansion still needs a source-evaluation

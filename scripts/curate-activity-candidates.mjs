@@ -19,6 +19,7 @@ import {
 } from "./lib/activity-source-check.mjs";
 
 const DATA_FILE = "data/activity-places.json";
+const GENERATED_FILE = "data/activity-osm-places.json";
 const REPORT_FILE = path.join("artifacts", "activity-curation-report.json");
 const LIMIT = Math.max(1, Math.min(50, Number(process.env.ACTIVITY_CURATION_LIMIT ?? 30)));
 const TODAY = new Date().toISOString().slice(0, 10);
@@ -45,6 +46,15 @@ const NON_PLACE_DESCRIPTION =
 const FACILITY_TITLE =
   /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor cent(?:er|re)|water ?park|theme park|amusement|bikepark|bike park|trail cent(?:er|re)|ski (?:area|hill|club|and bike)|nordic ski|hut|haus|inn)\b/i;
 const EDITORIAL_TITLE = /\b(list of|outline of|index of|history of|geography of)\b/i;
+
+function normalize(value) {
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
 
 function canonicalWikipediaTitle(url) {
   const match = /^https:\/\/en\.wikipedia\.org\/wiki\/([^#?]+)/.exec(url ?? "");
@@ -82,7 +92,12 @@ async function search(activity) {
 async function main() {
   const curated = JSON.parse(readFileSync(DATA_FILE, "utf8"));
   if (!Array.isArray(curated.places)) throw new Error("activity-places.json has no places array");
+  const generated = JSON.parse(readFileSync(GENERATED_FILE, "utf8"));
+  if (!Array.isArray(generated.places)) throw new Error("activity-osm-places.json has no places array");
   const curatedCount = curated.places.length;
+  const generatedNames = new Set(
+    generated.places.map((place) => normalize(String(place.name ?? ""))),
+  );
   const curatedTitles = new Set();
   for (const place of curated.places) {
     for (const source of place.sources ?? []) {
@@ -113,7 +128,7 @@ async function main() {
       if (seen.has(identityKey)) continue;
       seen.add(identityKey);
 
-      if (curatedTitles.has(canonical)) {
+      if (curatedTitles.has(canonical) || generatedNames.has(normalize(title))) {
         skippedExisting.push({ name: title, activity: activity.id, sourceUrl });
         continue;
       }

@@ -34,6 +34,8 @@ export default function PrimaryNav() {
   const onCaves = pathname === "/caves" || pathname.startsWith("/caves/");
   const onPlacesSurface =
     onCaves ||
+    pathname === "/climbing" ||
+    pathname === "/summits" ||
     pathname === "/catalogue" ||
     pathname === "/areas" ||
     pathname.startsWith("/areas/") ||

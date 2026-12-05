@@ -2,7 +2,7 @@
 
 Status: **plan only** · 1 December 2026, updated 5 December 2026. This document
 adds no record, list, source or import; a separate source-verified activity
-layer of 1,142 places shipped on 5 December. It sets the order of work for making the catalogue
+layer of 13,144 places shipped on 5 December: 1,141 hand-reviewed records plus 12,003 OpenStreetMap records. It sets the order of work for making the catalogue
 complete against explicit sources, and for saying plainly what is still absent.
 
 ## What "everything" means
@@ -29,9 +29,9 @@ success by raw record count.
 | Layer | Published | Coverage | Known gap |
 |---|---:|---|---|
 | Summit objectives | 6,328 | 23 complete publisher lists plus a 4,853-record Wikidata index, 1,764 list memberships, 6,314 mapped | No complete global peak catalogue (300 m prominence floor); 14 list peaks intentionally unmapped; 350 review-queue candidates unpublished |
-| Climbing areas | 52,485 | OpenBeta, 38 countries, 1,037 published roots, 47,374 with discipline totals; 628 independently verified; 47,377 with a recorded climb; 182 activity containers; 52,627 source records checked | 142 source records withheld by admission (119 closure/private/no-access, 23 facility/tour); 38,610 direct Mountain Project links (46% of its 83,635 areas); location-only, no routes; 4,926 source-only records have no recorded climb; 5,111 have no recorded style; 397 whole-degree and 3 0,0 coordinates are treated as unlocated |
+| Climbing areas | 52,464 | OpenBeta, 38 countries, 1,018 published roots, 47,363 with discipline totals; 628 independently verified; 47,366 with a recorded climb; 182 activity containers; 52,627 source records checked | 163 source records withheld by admission (119 closure/private/no-access, 23 facility/tour and 21 test/placeholder); 38,608 direct Mountain Project links (46% of its 83,635 areas); location-only, no routes; 4,916 source-only records have no recorded climb; 5,101 have no recorded style; 397 whole-degree and 3 0,0 coordinates are treated as unlocated |
 | Caves | 502 records | 554 entrances across 57 countries; 503 records (556 entrances) have public-access evidence | 70,776 records suppressed, mostly for no access evidence; no survey, length or depth |
-| Activity places | 1,142 | 10 activities in 4 groups, 73 countries; 1,169 activity memberships; 869 Wikipedia, 2 official-page and 271 OSM-element sources | Curated verified set, not a world inventory; destination-level points, no route lines or grades; no camping or natural-landmark layer; no live conditions, booking or legal-access check |
+| Activity places | 13,144 | 10 activities in 4 categories, 121 countries; 13,401 activity memberships; 1,141 curated records (869 Wikipedia, 2 official-page and 271 OSM-element sources) plus 12,003 OpenStreetMap records | Sourced base, not a world inventory; destination-level points, no route lines or grades; no camping or natural-landmark layer; no live conditions, booking or legal-access check |
 | Route objectives | 12 | One editorial Tensleep list from a USFS inventory | No route catalogue for any other area or discipline |
 | Verified non-peak places | 1 | Tensleep Canyon | Tensleep is the only reviewed non-peak place page |
 | Personal saved lists | User-created | Catalogue objectives plus saved spots, caves and places | No public lists, goals or custom objectives |
@@ -49,7 +49,7 @@ source, not copied into new copy by hand.
 | Climbing areas missing from OpenBeta | OpenStreetMap climbing features, land-manager inventories, licensed guidebooks | Additional crags, boulders, approach and access facts | No complete global tree; OSM is sparse; Mountain Project is outbound-only |
 | Cave records | Cave World Map / OSM, national cave registries with reuse permission | Entrances, names, visitor tags, identity | Survey, length, depth, difficulty, access and safety |
 | Routes and objectives | USFS/BLM/NPS inventories, licensed guidebooks or publisher data | Named routes, grades, area and sometimes geometry | No bulk licence from a guidebook; no Mountain Project extraction |
-| Activity places: trails, water, wheels, via ferrata | Wikipedia, official trail/river pages and named OSM ways (the 1,142-place layer already uses these) | Curated destination identity, coordinates, an activity tag, an access caveat | Curated verified set, no claim of global coverage; source URLs are identity evidence, not route beta, permits or conditions |
+| Activity places: trails, water, wheels, via ferrata | Named OpenStreetMap features and route relations, plus Wikipedia and official pages for hand-reviewed records | Destination identity, coordinates, activity tags and an access caveat at scale | Sourced base, no claim of global coverage; source URLs are identity evidence, not route beta, permits or conditions |
 | Camping and natural landmarks | OSM and land-manager data | Access facts attached to a climbing place | Still excluded from the public catalogue; no source approved and no generic POI layer |
 
 Every candidate source still passes the source-evaluation gate in
@@ -137,8 +137,8 @@ review.
 This is the largest published layer and the one with the most quality debt.
 
 1. Fix the hierarchy: every child points to a published parent; no cycles; no
-   orphan roots; all 1,037 roots open.
-2. Audit direct links: 38,610 published Mountain Project ids are the ceiling of
+   orphan roots; all 1,018 roots open.
+2. Audit direct links: 38,608 published Mountain Project ids are the ceiling of
    the open index, not a target to inflate. Broken or mismatched links are
    corrected or downgraded to a name search.
 3. Normalise names and regions without inventing translations. Decode source
@@ -159,9 +159,9 @@ This is the largest published layer and the one with the most quality debt.
    records: OpenBeta's climb aggregates are uneven, and deleting an area because
    its total is missing would make a data gap look like an absence of climbing.
    Recheck the verified set and the next 1,500 mapped keys weekly. Done for all
-   52,627 source records on 5 December 2026: 52,485 published, 628 verified,
-   47,377 with a recorded climb, 182 activity containers, 4,926 source-only and
-   142 withheld by admission. Run `npm run audit:climbing-spots` after every
+   52,627 source records on 5 December 2026: 52,464 published, 628 verified,
+   47,366 with a recorded climb, 182 activity containers, 4,916 source-only and
+   163 withheld by admission. Run `npm run audit:climbing-spots` after every
    import. See [climbing-verification.md](climbing-verification.md).
 7. Evaluate route-level OpenBeta data only after a fresh licence and identity
    check. The current sync deliberately stores locations and aggregates.
@@ -332,7 +332,7 @@ new import while the previous layer's pages or ledger are incomplete.
 2. Run the spot hierarchy/link quality pass.
 3. Review the first 25 mountain candidates with independent sources.
 4. Screen one publisher list and one licensed route inventory.
-5. Review the next regional activity batch per activity; keep the 1,142-place layer stable until a source passes the same online gate.
+5. Review the next regional activity batch per activity against the generated base; keep the curated additions stable until a source passes the same online gate.
 6. Publish the experiences plan decisions before writing any experience code.
 
 ## Decisions still needed
