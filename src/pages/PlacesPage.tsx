@@ -1,5 +1,6 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
+import ActivityCatalogue from "../components/ActivityCatalogue";
 import ContributionForm from "../components/ContributionForm";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
@@ -8,6 +9,7 @@ import SummitCatalogue from "../components/SummitCatalogue";
 import { LISTS, PEAKS } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { PLACES_TAB_PHOTOS, type PlacesTab } from "../data/tabPhotos";
+import { ACTIVITY_META } from "../data/activityPlaces";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { WORLD_SUMMITS_META } from "../data/worldSummits";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
@@ -20,8 +22,10 @@ import {
   SPOT_COORDINATE_LABELS,
   SPOT_DISCIPLINES,
   SPOT_DISCIPLINE_LABELS,
+  SPOT_VERIFICATION_LABELS,
   type ClimbingSpot,
   type SpotDiscipline,
+  type SpotVerification,
 } from "../lib/climbingSpots";
 import { formatAccuracy, formatDistance } from "../lib/format";
 import { distanceKm } from "../lib/geo";
@@ -36,10 +40,17 @@ function count(value: number): string {
   return value.toLocaleString("en-US");
 }
 
+function evidenceFromParam(value: string | null): SpotVerification | "all" {
+  return value === "verified" || value === "recorded" || value === "source"
+    ? value
+    : "all";
+}
+
 /**
- * The combined catalogue: worldwide climbing locations, mapped cave records
- * and the sourced summit layer on one surface. `/catalogue` and `/peaks` open
- * the summit tab; `/places` opens climbing areas and `/caves` opens entrances.
+ * The combined catalogue: worldwide climbing locations, mapped cave records,
+ * the sourced summit layer and the curated activity layer on one surface.
+ * `/catalogue` and `/peaks` open the summit tab; `/places` opens climbing areas,
+ * `/caves` opens entrances and `/activities` opens the activity layer.
  */
 export default function PlacesPage({
   initialTab = "spots",
@@ -49,7 +60,10 @@ export default function PlacesPage({
   const [params, setParams] = useSearchParams();
   const requested = params.get("tab");
   const tab: CatalogueTab =
-    requested === "summits" || requested === "spots" || requested === "caves"
+    requested === "summits" ||
+    requested === "spots" ||
+    requested === "caves" ||
+    requested === "activities"
       ? requested
       : initialTab;
 
@@ -59,6 +73,10 @@ export default function PlacesPage({
   const [country, setCountry] = useState("all");
   const [scope, setScope] = useState<"top" | "all">("top");
   const [discipline, setDiscipline] = useState<SpotDiscipline | "all">("all");
+  const requestedEvidence = params.get("evidence");
+  const [verification, setVerification] = useState<
+    SpotVerification | "all"
+  >(() => evidenceFromParam(requestedEvidence));
   const [visible, setVisible] = useState(PAGE_SIZE);
   const deferredQuery = useDeferredValue(query);
 
@@ -139,7 +157,20 @@ export default function PlacesPage({
 
   useEffect(() => {
     setVisible(PAGE_SIZE);
-  }, [deferredQuery, country, scope, discipline, tab]);
+  }, [deferredQuery, country, scope, discipline, verification, tab]);
+
+  /* The evidence filter is linkable: a reload, a back/forward step or a shared
+     URL selects the same tier. Other filters stay session-local. An unknown
+     value falls back to All and is removed instead of staying in the URL. */
+  useEffect(() => {
+    const next = evidenceFromParam(requestedEvidence);
+    setVerification(next);
+    if (requestedEvidence !== null && next === "all") {
+      const nextParams = new URLSearchParams(params);
+      nextParams.delete("evidence");
+      setParams(nextParams, { replace: true });
+    }
+  }, [requestedEvidence]);
 
   useEffect(() => {
     setCaveVisible(PAGE_SIZE);
@@ -159,6 +190,15 @@ export default function PlacesPage({
       if (discipline !== "all" && !spotHasDiscipline(spot, discipline)) {
         continue;
       }
+      if (verification !== "all") {
+        if (
+          verification === "recorded"
+            ? !spot.hasRecordedClimbs
+            : spot.verification !== verification
+        ) {
+          continue;
+        }
+      }
       counts.set(spot.country, (counts.get(spot.country) ?? 0) + 1);
     }
     /* Keep a selected country in the list even when the current style or
@@ -167,7 +207,7 @@ export default function PlacesPage({
     return [...counts.entries()].sort(
       (a, b) => b[1] - a[1] || a[0].localeCompare(b[0]),
     );
-  }, [spots, deferredQuery, scope, discipline, country]);
+  }, [spots, deferredQuery, scope, discipline, verification, country]);
 
   const hierarchy = useMemo(
     () => buildSpotHierarchyStats(spots ?? []),
@@ -182,13 +222,22 @@ export default function PlacesPage({
     const needle = deferredQuery.trim().toLowerCase();
     return spots.filter((spot) => {
       if (country !== "all" && spot.country !== country) return false;
+      if (verification !== "all") {
+        if (
+          verification === "recorded"
+            ? !spot.hasRecordedClimbs
+            : spot.verification !== verification
+        ) {
+          return false;
+        }
+      }
       /* A search always checks every record, including sub-areas. Browsing
          without a query starts at the published roots instead of flattening
          52,000 records into one alphabetical wall. */
       if (!needle && scope === "top" && spot.parentKey !== null) return false;
       return !needle || spot.searchText.includes(needle);
     });
-  }, [spots, country, deferredQuery, scope]);
+  }, [spots, country, deferredQuery, scope, verification]);
 
   /* Count the styles inside the current search, country and scope, so the
      filter never advertises spots the list below cannot show. */
@@ -231,17 +280,35 @@ export default function PlacesPage({
     setParams(nextParams, { replace: true });
   }
 
+  function selectVerification(next: SpotVerification | "all") {
+    setVerification(next);
+    const nextParams = new URLSearchParams(params);
+    if (next === "all") {
+      nextParams.delete("evidence");
+    } else {
+      nextParams.set("evidence", next);
+    }
+    setParams(nextParams, { replace: true });
+  }
+
   const isCaves = tab === "caves";
   const isSummits = tab === "summits";
+  const isActivities = tab === "activities";
   /* The result line is always shown once the data arrives, so a filtered or
      paged list never looks like the whole catalogue. */
   const spotNoun = deferredQuery.trim()
     ? "matches"
-    : scope === "all"
-      ? "records"
-      : country !== "all" || discipline !== "all"
-        ? "areas"
-        : "top-level areas";
+    : verification === "verified"
+      ? "verified areas"
+      : verification === "source"
+        ? "source-only areas"
+        : verification === "recorded"
+          ? "areas with recorded climbs"
+          : scope === "all"
+          ? "records"
+          : country !== "all" || discipline !== "all"
+            ? "areas"
+            : "top-level areas";
   const spotVisible = Math.min(visible, filtered.length);
   const caveNoun = caveFiltered.length === 1 ? "cave record" : "cave records";
   const distanceNote = (
@@ -272,7 +339,7 @@ export default function PlacesPage({
             Places<span className="display-italic">.</span>
           </>
         }
-        description="Climbing areas, caves and summits: three kinds of place, each with its own source."
+        description="Climbing areas, caves, summits and curated outdoor activities: four kinds of place, each with its own source."
         className="page-header--photo"
         aside={
           <SourcePhotoFigure key={tab} photo={PLACES_TAB_PHOTOS[tab]} />
@@ -304,6 +371,14 @@ export default function PlacesPage({
         >
           Summits <span>{count(PEAKS.length)}</span>
         </button>
+        <button
+          type="button"
+          className={`place-tab${tab === "activities" ? " place-tab--active" : ""}`}
+          aria-current={tab === "activities" ? "page" : undefined}
+          onClick={() => selectTab("activities")}
+        >
+          Activities <span>{count(ACTIVITY_META.count)}</span>
+        </button>
       </nav>
 
       <p className="place-tabs__note">
@@ -314,11 +389,22 @@ export default function PlacesPage({
             mountains, one record per summit.{" "}
             <Link to="/areas">Browse by mountain range</Link>.
           </>
+        ) : isActivities ? (
+          <>
+            {count(ACTIVITY_META.count)} curated places across{" "}
+            {count(ACTIVITY_META.activities)} activities in{" "}
+            {count(ACTIVITY_META.countries)} countries; via ferratas are also
+            climbing, and long trails can be hiking and backpacking at once.{" "}
+            Existing climbing, caving and summit records remain on their tabs.
+          </>
         ) : isCaves ? (
           "Caves with sourced public access, grouped into entrance records."
         ) : (
           <>
-            OpenBeta location records;{" "}
+            OpenBeta climbing-area records;{" "}
+            {count(CLIMBING_SPOTS_META.verified)} independently verified,{" "}
+            {count(CLIMBING_SPOTS_META.recorded)} with recorded climbs,{" "}
+            {count(CLIMBING_SPOTS_META.sourceOnly)} source-only;{" "}
             {count(CLIMBING_SPOTS_META.mountainProjectLinked)} link to Mountain
             Project.{" "}
           </>
@@ -328,6 +414,8 @@ export default function PlacesPage({
 
       {isSummits ? (
         <SummitCatalogue />
+      ) : isActivities ? (
+        <ActivityCatalogue />
       ) : isCaves ? (
         <>
           <section className="place-controls" aria-label="Filter caves">
@@ -491,6 +579,30 @@ export default function PlacesPage({
                   <option value="all">All records</option>
                 </select>
               </label>
+              <label className="form-field">
+                <span>Evidence</span>
+                <select
+                  value={verification}
+                  onChange={(event) =>
+                    selectVerification(
+                      event.target.value === "all"
+                        ? "all"
+                        : (event.target.value as SpotVerification),
+                    )
+                  }
+                >
+                  <option value="all">All climbing areas</option>
+                  <option value="verified">
+                    Verified ({count(CLIMBING_SPOTS_META.verified)})
+                  </option>
+                  <option value="recorded">
+                    Recorded climbs ({count(CLIMBING_SPOTS_META.recorded)})
+                  </option>
+                  <option value="source">
+                    Source only ({count(CLIMBING_SPOTS_META.sourceOnly)})
+                  </option>
+                </select>
+              </label>
             </div>
 
             <div
@@ -580,6 +692,20 @@ export default function PlacesPage({
                         </p>
                       </div>
                       <div className="list-index__progress">
+                        {spot.verification === "verified" ? (
+                          <span className="spot-verified">
+                            <Icon name="check" size={12} />{" "}
+                            {SPOT_VERIFICATION_LABELS.verified}
+                          </span>
+                        ) : (
+                          <span className="list-index__meta">
+                            {spot.verification === "source"
+                              ? `${SPOT_VERIFICATION_LABELS.source} · no recorded climbs`
+                              : spot.hasRecordedClimbs
+                                ? SPOT_VERIFICATION_LABELS.recorded
+                                : "Activity in sub-areas"}
+                          </span>
+                        )}
                         {style ? (
                           <span className="list-index__meta">{style}</span>
                         ) : null}
@@ -629,6 +755,7 @@ export default function PlacesPage({
                     setQuery("");
                     setCountry("all");
                     setDiscipline("all");
+                    selectVerification("all");
                     setScope("top");
                   }}
                 >

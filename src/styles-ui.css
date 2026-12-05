@@ -1063,6 +1063,22 @@ body {
   text-transform: uppercase;
 }
 
+/* Evidence is the only claim a row makes beyond the source facts. */
+.spot-verified {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 9px;
+  color: var(--mint);
+  font: 8.5px var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.spot-verified svg {
+  flex: 0 0 auto;
+}
+
 .list-index__progress {
   display: grid;
   gap: 7px;
@@ -3757,6 +3773,21 @@ body {
   color: var(--faint);
   font: 8px/1.6 var(--mono);
   letter-spacing: 0.04em;
+}
+
+.activity-sources {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.activity-sources li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: baseline;
 }
 
 .peak-facts {

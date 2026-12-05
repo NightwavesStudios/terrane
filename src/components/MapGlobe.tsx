@@ -204,8 +204,9 @@ function ensureUserLocationLayers(
  * Add the climbing spot sources in zoom tiers. Roots carry the world and
  * country views, sub-area hubs arrive at a regional zoom, and leaf crags wait
  * for a local zoom. Each tier is a separate clustered source so a cluster
- * count never includes records the layer is not yet showing. All 52,627
- * records remain searchable; the tiers change rendering, not publication.
+ * count never includes records the layer is not yet showing. All 52,485
+ * published records remain searchable; the 142 blocked source rows have no
+ * public page. The tiers change rendering, not publication.
  */
 function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
   if (!spots.length) return;

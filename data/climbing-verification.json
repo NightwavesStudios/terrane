@@ -1,0 +1,4461 @@
+{
+  "generatedAt": "2026-12-05",
+  "checkedAt": "2026-12-05",
+  "source": "English Wikipedia and Wikidata",
+  "sourceUrl": "https://en.wikipedia.org/",
+  "license": "Wikipedia CC BY-SA 4.0; Wikidata CC0 1.0",
+  "resolution": {
+    "method": "exact English Wikipedia title, Wikidata coordinate within 2 km, non-settlement item, and a climbing-area or climbable-landform category",
+    "maxDistanceKm": 2,
+    "rules": {
+      "exactTitle": true,
+      "coordinateCheck": "Wikidata P625 within 2 km of the mapped OpenBeta point",
+      "excludedItemTypes": [
+        "Q515",
+        "Q3957",
+        "Q532",
+        "Q486972",
+        "Q15284",
+        "Q56061",
+        "Q28575",
+        "Q7275",
+        "Q6256",
+        "Q1549591",
+        "Q3266850"
+      ],
+      "acceptedCategories": [
+        "climbing, crag, bouldering or mountaineering",
+        "rock formation, cliff, mountain, massif, summit, valley, gorge, canyon, peak, landform, ridge, escarpment, headland, quarry, volcanic plug, butte, mesa, spire, dome, tor, boulder or crag"
+      ],
+      "recordedClimbsNote": "Recorded-climb evidence is a separate catalogue label. Verification says an independent source identifies the place, not that a climb is recorded or open."
+    },
+    "limits": "This is identity evidence, not access, route, condition or safety verification. A category and coordinate can be wrong; the checked date is shown."
+  },
+  "nextKey": null,
+  "counts": {
+    "spots": 52627,
+    "published": 52485,
+    "mapped": 52225,
+    "scannedKeys": 52225,
+    "checkedNames": 44667,
+    "titleHits": 9038,
+    "identityCandidates": 925,
+    "verified": 628,
+    "recorded": 47377,
+    "activityContainers": 182,
+    "sourceOnly": 4926,
+    "blocked": 142,
+    "checkedThisRun": 52225,
+    "newVerified": 0,
+    "droppedVerified": 0,
+    "byReason": {
+      "climbing_area_category": 71,
+      "landform_category": 557
+    },
+    "byCountry": {
+      "USA": 558,
+      "Canada": 57,
+      "New Zealand": 1,
+      "Spain": 4,
+      "United Kingdom": 8
+    }
+  },
+  "records": {
+    "105716850": {
+      "qid": "Q5050641",
+      "article": "Castleton Tower",
+      "distanceKm": 0.082,
+      "category": "Category:Climbing areas of Utah",
+      "reason": "climbing_area_category"
+    },
+    "105716871": {
+      "qid": "Q131314424",
+      "article": "Echo Tower",
+      "distanceKm": 0.018,
+      "category": "Category:Climbing areas of Utah",
+      "reason": "climbing_area_category"
+    },
+    "105716874": {
+      "qid": "Q130372718",
+      "article": "Cottontail Tower",
+      "distanceKm": 0.075,
+      "category": "Category:Climbing areas of Utah",
+      "reason": "climbing_area_category"
+    },
+    "105716988": {
+      "qid": "Q105038358",
+      "article": "Washer Woman",
+      "distanceKm": 0.065,
+      "category": "Category:Climbing areas of Utah",
+      "reason": "climbing_area_category"
+    },
+    "105716991": {
+      "qid": "Q30126563",
+      "article": "Monster Tower",
+      "distanceKm": 0.005,
+      "category": "Category:Climbing areas of Utah",
+      "reason": "climbing_area_category"
+    },
+    "105717000": {
+      "qid": "Q2563959",
+      "article": "Angels Landing",
+      "distanceKm": 0.012,
+      "category": "Category:Landforms of Washington County, Utah",
+      "reason": "landform_category"
+    },
+    "105717200": {
+      "qid": "Q2911861",
+      "article": "Bottleneck Peak",
+      "distanceKm": 1.067,
+      "category": "Category:Landforms of Emery County, Utah",
+      "reason": "landform_category"
+    },
+    "105732072": {
+      "qid": "Q794480",
+      "article": "Bridge Mountain (Nevada)",
+      "distanceKm": 1.085,
+      "category": "Category:Mountains of Clark County, Nevada",
+      "reason": "landform_category"
+    },
+    "105734417": {
+      "qid": "Q5505224",
+      "article": "Frog Woman Rock",
+      "distanceKm": 0.138,
+      "category": "Category:Landforms of Mendocino County, California",
+      "reason": "landform_category"
+    },
+    "105737110": {
+      "qid": "Q8520144",
+      "article": "Hollister Peak",
+      "distanceKm": 0.036,
+      "category": "Category:Landforms of San Luis Obispo County, California",
+      "reason": "landform_category"
+    },
+    "105737216": {
+      "qid": "Q2038580",
+      "article": "Morro Rock",
+      "distanceKm": 0.071,
+      "category": "Category:Landforms of San Luis Obispo County, California",
+      "reason": "landform_category"
+    },
+    "105739861": {
+      "qid": "Q7179791",
+      "article": "Pfeifferhorn",
+      "distanceKm": 1.658,
+      "category": "Category:Mountains of Salt Lake County, Utah",
+      "reason": "landform_category"
+    },
+    "105744829": {
+      "qid": "Q5642925",
+      "article": "Hallett Peak",
+      "distanceKm": 0.031,
+      "category": "Category:Mountains of Grand County, Colorado",
+      "reason": "landform_category"
+    },
+    "105744909": {
+      "qid": "Q106609842",
+      "article": "Sentinel Spire",
+      "distanceKm": 0.025,
+      "category": "Category:Climbing areas of Colorado",
+      "reason": "climbing_area_category"
+    },
+    "105745055": {
+      "qid": "Q8527843",
+      "article": "James Peak",
+      "distanceKm": 0.113,
+      "category": "Category:Mountains of Clear Creek County, Colorado",
+      "reason": "landform_category"
+    },
+    "105745307": {
+      "qid": "Q2122147",
+      "article": "Quandary Peak",
+      "distanceKm": 0.011,
+      "category": "Category:Mountains of Summit County, Colorado",
+      "reason": "landform_category"
+    },
+    "105745492": {
+      "qid": "Q106609753",
+      "article": "Grand View Spire",
+      "distanceKm": 0.009,
+      "category": "Category:Climbing areas of Colorado",
+      "reason": "climbing_area_category"
+    },
+    "105745495": {
+      "qid": "Q106390923",
+      "article": "Kissing Couple",
+      "distanceKm": 0.015,
+      "category": "Category:Climbing areas of Colorado",
+      "reason": "climbing_area_category"
+    },
+    "105745669": {
+      "qid": "Q8537019",
+      "article": "Ypsilon Mountain",
+      "distanceKm": 0,
+      "category": "Category:Mountains of Larimer County, Colorado",
+      "reason": "landform_category"
+    },
+    "105745921": {
+      "qid": "Q14685041",
+      "article": "Pacific Peak",
+      "distanceKm": 0,
+      "category": "Category:Mountains of Summit County, Colorado",
+      "reason": "landform_category"
+    },
+    "105745939": {
+      "qid": "Q495794",
+      "article": "Mount Sneffels",
+      "distanceKm": 0.068,
+      "category": "Category:Mountains of Ouray County, Colorado",
+      "reason": "landform_category"
+    },
+    "105745980": {
+      "qid": "Q7178362",
+      "article": "Petit Grepon",
+      "distanceKm": 0.001,
+      "category": "Category:Traditional climbing routes",
+      "reason": "climbing_area_category"
+    },
+    "105745995": {
+      "qid": "Q49008969",
+      "article": "Apache Peak",
+      "distanceKm": 0.01,
+      "category": "Category:Mountains of Boulder County, Colorado",
+      "reason": "landform_category"
+    },
+    "105746022": {
+      "qid": "Q49056461",
+      "article": "Navajo Peak",
+      "distanceKm": 0.057,
+      "category": "Category:Mountains of Boulder County, Colorado",
+      "reason": "landform_category"
+    },
+    "105746051": {
+      "qid": "Q20714939",
+      "article": "Powell Peak",
+      "distanceKm": 0.057,
+      "category": "Category:Mountains of Grand County, Colorado",
+      "reason": "landform_category"
+    },
+    "105746140": {
+      "qid": "Q14685144",
+      "article": "Vestal Peak",
+      "distanceKm": 0.629,
+      "category": "Category:Mountains of La Plata County, Colorado",
+      "reason": "landform_category"
+    },
+    "105746167": {
+      "qid": "Q49054866",
+      "article": "Mount Toll",
+      "distanceKm": 0.052,
+      "category": "Category:Mountains of Boulder County, Colorado",
+      "reason": "landform_category"
+    },
+    "105746221": {
+      "qid": "Q1400310",
+      "article": "Maroon Bells",
+      "distanceKm": 0,
+      "category": "Category:Mountains of Gunnison County, Colorado",
+      "reason": "landform_category"
+    },
+    "105746400": {
+      "qid": "Q670233",
+      "article": "Blanca Peak",
+      "distanceKm": 0.075,
+      "category": "Category:Mountains of Alamosa County, Colorado",
+      "reason": "landform_category"
+    },
+    "105746421": {
+      "qid": "Q6660500",
+      "article": "Lizard Head",
+      "distanceKm": 0.055,
+      "category": "Category:Mountains of Dolores County, Colorado",
+      "reason": "landform_category"
+    },
+    "105746545": {
+      "qid": "Q6924826",
+      "article": "Mount of the Holy Cross",
+      "distanceKm": 0.263,
+      "category": "Category:Mountains of Eagle County, Colorado",
+      "reason": "landform_category"
+    },
+    "105746826": {
+      "qid": "Q6671266",
+      "article": "Lone Eagle Peak",
+      "distanceKm": 0,
+      "category": "Category:Mountains of Grand County, Colorado",
+      "reason": "landform_category"
+    },
+    "105746838": {
+      "qid": "Q14684432",
+      "article": "Dallas Peak",
+      "distanceKm": 0.088,
+      "category": "Category:Mountains of Ouray County, Colorado",
+      "reason": "landform_category"
+    },
+    "105789681": {
+      "qid": "Q235539",
+      "article": "Mount Whitney",
+      "distanceKm": 0.036,
+      "category": "Category:Mountains of Inyo County, California",
+      "reason": "landform_category"
+    },
+    "105789896": {
+      "qid": "Q275662",
+      "article": "Mount Hood",
+      "distanceKm": 0.036,
+      "category": "Category:Landforms of Hood River County, Oregon",
+      "reason": "landform_category"
+    },
+    "105795588": {
+      "qid": "Q8022351",
+      "article": "Willow River State Park",
+      "distanceKm": 1.047,
+      "category": "Category:Climbing areas of Wisconsin",
+      "reason": "climbing_area_category"
+    },
+    "105803123": {
+      "qid": "Q2078034",
+      "article": "Grand Teton",
+      "distanceKm": 0.032,
+      "category": "Category:Mountains of Grand Teton National Park",
+      "reason": "landform_category"
+    },
+    "105803527": {
+      "qid": "Q5085916",
+      "article": "Charlotte Dome",
+      "distanceKm": 0.078,
+      "category": "Category:Climbing areas of California",
+      "reason": "climbing_area_category"
+    },
+    "105804110": {
+      "qid": "Q5048104",
+      "article": "Cascade Canyon",
+      "distanceKm": 1.288,
+      "category": "Category:Canyons and gorges of Grand Teton National Park",
+      "reason": "landform_category"
+    },
+    "105804277": {
+      "qid": "Q4327485",
+      "article": "North Palisade",
+      "distanceKm": 0.046,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "105804351": {
+      "qid": "Q7698508",
+      "article": "Temple Crag",
+      "distanceKm": 0.178,
+      "category": "Category:Mountains of Inyo County, California",
+      "reason": "landform_category"
+    },
+    "105806030": {
+      "qid": "Q65065691",
+      "article": "Colchuck Balanced Rock",
+      "distanceKm": 0.075,
+      "category": "Category:Climbing areas of Washington (state)",
+      "reason": "climbing_area_category"
+    },
+    "105808510": {
+      "qid": "Q49064328",
+      "article": "Prusik Peak",
+      "distanceKm": 0.07,
+      "category": "Category:Climbing areas of Washington (state)",
+      "reason": "climbing_area_category"
+    },
+    "105809043": {
+      "qid": "Q2412852",
+      "article": "Minarets (California)",
+      "distanceKm": 0.39,
+      "category": "Category:Mountains of Madera County, California",
+      "reason": "landform_category"
+    },
+    "105809137": {
+      "qid": "Q5178508",
+      "article": "Courthouse Butte",
+      "distanceKm": 0.046,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "105810175": {
+      "qid": "Q841110",
+      "article": "Mount Ritter",
+      "distanceKm": 0.088,
+      "category": "Category:Mountains of Madera County, California",
+      "reason": "landform_category"
+    },
+    "105814857": {
+      "qid": "Q7127581",
+      "article": "Palisade Head",
+      "distanceKm": 0.421,
+      "category": "Category:Climbing areas of Minnesota",
+      "reason": "climbing_area_category"
+    },
+    "105823389": {
+      "qid": "Q1546616",
+      "article": "Mount Moran",
+      "distanceKm": 0.044,
+      "category": "Category:Climbing areas of Wyoming",
+      "reason": "climbing_area_category"
+    },
+    "105833490": {
+      "qid": "Q6841259",
+      "article": "Middle Cathedral Rock",
+      "distanceKm": 0.108,
+      "category": "Category:Climbing areas of California",
+      "reason": "climbing_area_category"
+    },
+    "105835737": {
+      "qid": "Q23950159",
+      "article": "Stately Pleasure Dome",
+      "distanceKm": 0.35,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "105836325": {
+      "qid": "Q3299659",
+      "article": "Matterhorn Peak",
+      "distanceKm": 0.106,
+      "category": "Category:Mountains of Mono County, California",
+      "reason": "landform_category"
+    },
+    "105838845": {
+      "qid": "Q49059367",
+      "article": "Pagoda Mountain",
+      "distanceKm": 0.02,
+      "category": "Category:Mountains of Boulder County, Colorado",
+      "reason": "landform_category"
+    },
+    "105843608": {
+      "qid": "Q7694616",
+      "article": "Teewinot Mountain",
+      "distanceKm": 0.024,
+      "category": "Category:Mountains of Grand Teton National Park",
+      "reason": "landform_category"
+    },
+    "105848711": {
+      "qid": "Q8029762",
+      "article": "Wolfs Head",
+      "distanceKm": 0.093,
+      "category": "Category:Mountains of Fremont County, Wyoming",
+      "reason": "landform_category"
+    },
+    "105850721": {
+      "qid": "Q49062846",
+      "article": "Point Dume",
+      "distanceKm": 0.223,
+      "category": "Category:Climbing areas of California",
+      "reason": "climbing_area_category"
+    },
+    "105862941": {
+      "qid": "Q65078918",
+      "article": "Drug Dome",
+      "distanceKm": 0.045,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "105862997": {
+      "qid": "Q65118999",
+      "article": "Harlequin Dome",
+      "distanceKm": 0.113,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "105869141": {
+      "qid": "Q7827042",
+      "article": "Torrent Falls",
+      "distanceKm": 0.197,
+      "category": "Category:Landforms of Wolfe County, Kentucky",
+      "reason": "landform_category"
+    },
+    "105870869": {
+      "qid": "Q65118982",
+      "article": "Dozier Dome",
+      "distanceKm": 0.279,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "105877031": {
+      "qid": "Q194057",
+      "article": "Mount Rainier",
+      "distanceKm": 0.138,
+      "category": "Category:Mountains of Pierce County, Washington",
+      "reason": "landform_category"
+    },
+    "105877058": {
+      "qid": "Q1788022",
+      "article": "Mount Shuksan",
+      "distanceKm": 0.066,
+      "category": "Category:Mountains of Whatcom County, Washington",
+      "reason": "landform_category"
+    },
+    "105877061": {
+      "qid": "Q594387",
+      "article": "Mount Baker",
+      "distanceKm": 0.591,
+      "category": "Category:Mountains of Whatcom County, Washington",
+      "reason": "landform_category"
+    },
+    "105877134": {
+      "qid": "Q1529000",
+      "article": "Glacier Peak",
+      "distanceKm": 0.038,
+      "category": "Category:Landforms of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "105877613": {
+      "qid": "Q831100",
+      "article": "Mount Muir",
+      "distanceKm": 0.008,
+      "category": "Category:Mountains of Inyo County, California",
+      "reason": "landform_category"
+    },
+    "105878983": {
+      "qid": "Q7101760",
+      "article": "Organ Needle",
+      "distanceKm": 0.048,
+      "category": "Category:Landforms of Doña Ana County, New Mexico",
+      "reason": "landform_category"
+    },
+    "105879743": {
+      "qid": "Q16890838",
+      "article": "East Temple Peak",
+      "distanceKm": 0.043,
+      "category": "Category:Mountains of Sublette County, Wyoming",
+      "reason": "landform_category"
+    },
+    "105879746": {
+      "qid": "Q108085035",
+      "article": "Steeple Peak",
+      "distanceKm": 0.021,
+      "category": "Category:Mountains of Sublette County, Wyoming",
+      "reason": "landform_category"
+    },
+    "105880153": {
+      "qid": "Q49067025",
+      "article": "Red Arch Mountain",
+      "distanceKm": 0.038,
+      "category": "Category:Mountains of Utah",
+      "reason": "landform_category"
+    },
+    "105882766": {
+      "qid": "Q1493617",
+      "article": "Gannett Peak",
+      "distanceKm": 0.017,
+      "category": "Category:Mountains of Fremont County, Wyoming",
+      "reason": "landform_category"
+    },
+    "105899977": {
+      "qid": "Q23950161",
+      "article": "Tenaya Peak",
+      "distanceKm": 0.002,
+      "category": "Category:Mountains of Mariposa County, California",
+      "reason": "landform_category"
+    },
+    "105907527": {
+      "qid": "Q1146256",
+      "article": "The Flatirons",
+      "distanceKm": 0.167,
+      "category": "Category:Climbing areas of Colorado",
+      "reason": "climbing_area_category"
+    },
+    "105912152": {
+      "qid": "Q742576",
+      "article": "Lost Arrow Spire",
+      "distanceKm": 0.031,
+      "category": "Category:Big wall climbing routes",
+      "reason": "climbing_area_category"
+    },
+    "105914886": {
+      "qid": "Q7799118",
+      "article": "Thunderbolt Peak",
+      "distanceKm": 0.035,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "105914909": {
+      "qid": "Q14683160",
+      "article": "Lone Pine Peak",
+      "distanceKm": 0.087,
+      "category": "Category:Mountains of Inyo County, California",
+      "reason": "landform_category"
+    },
+    "105915335": {
+      "qid": "Q8525889",
+      "article": "Norman Clyde Peak",
+      "distanceKm": 0.004,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "105926064": {
+      "qid": "Q49064526",
+      "article": "Puppy Dome",
+      "distanceKm": 0.073,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "105927281": {
+      "qid": "Q6924658",
+      "article": "Mount Woodrow Wilson",
+      "distanceKm": 0.027,
+      "category": "Category:Mountains of Fremont County, Wyoming",
+      "reason": "landform_category"
+    },
+    "105927590": {
+      "qid": "Q4292810",
+      "article": "Middle Palisade",
+      "distanceKm": 0.169,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "105931022": {
+      "qid": "Q9371825",
+      "article": "Weavers Needle",
+      "distanceKm": 0.12,
+      "category": "Category:Landforms of Pinal County, Arizona",
+      "reason": "landform_category"
+    },
+    "105933112": {
+      "qid": "Q2060335",
+      "article": "Middle Teton",
+      "distanceKm": 0.027,
+      "category": "Category:Mountains of Grand Teton National Park",
+      "reason": "landform_category"
+    },
+    "105933117": {
+      "qid": "Q7568629",
+      "article": "South Teton",
+      "distanceKm": 0.036,
+      "category": "Category:Mountains of Grand Teton National Park",
+      "reason": "landform_category"
+    },
+    "105941309": {
+      "qid": "Q7694499",
+      "article": "Teepe Pillar",
+      "distanceKm": 0.036,
+      "category": "Category:Mountains of Grand Teton National Park",
+      "reason": "landform_category"
+    },
+    "105976870": {
+      "qid": "Q7752216",
+      "article": "The Moose's Tooth",
+      "distanceKm": 0.105,
+      "category": "Category:Mountains of Denali National Park and Preserve",
+      "reason": "landform_category"
+    },
+    "105982667": {
+      "qid": "Q3321784",
+      "article": "Mount Conness",
+      "distanceKm": 0.028,
+      "category": "Category:Mountains of Mono County, California",
+      "reason": "landform_category"
+    },
+    "105990863": {
+      "qid": "Q65079382",
+      "article": "North Whizz Dome",
+      "distanceKm": 0.858,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "105990889": {
+      "qid": "Q65079488",
+      "article": "South Whizz Dome",
+      "distanceKm": 0.666,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "105992981": {
+      "qid": "Q49009210",
+      "article": "Assembly Hall Peak",
+      "distanceKm": 0.035,
+      "category": "Category:Landforms of Emery County, Utah",
+      "reason": "landform_category"
+    },
+    "106001457": {
+      "qid": "Q6919846",
+      "article": "Mount Brewer",
+      "distanceKm": 0.036,
+      "category": "Category:Mountains of Kings Canyon National Park",
+      "reason": "landform_category"
+    },
+    "106003056": {
+      "qid": "Q49028672",
+      "article": "Feather Peak",
+      "distanceKm": 0.042,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "106008975": {
+      "qid": "Q17078422",
+      "article": "Matthes Crest",
+      "distanceKm": 0.578,
+      "category": "Category:Mountains of Mariposa County, California",
+      "reason": "landform_category"
+    },
+    "106011962": {
+      "qid": "Q49073525",
+      "article": "Shoshoni Peak",
+      "distanceKm": 0.007,
+      "category": "Category:Mountains of Boulder County, Colorado",
+      "reason": "landform_category"
+    },
+    "106015951": {
+      "qid": "Q5305455",
+      "article": "Dragontail Peak",
+      "distanceKm": 0.026,
+      "category": "Category:Mountains of Chelan County, Washington",
+      "reason": "landform_category"
+    },
+    "106016598": {
+      "qid": "Q6649033",
+      "article": "Little Bear Peak",
+      "distanceKm": 0.003,
+      "category": "Category:Mountains of Alamosa County, Colorado",
+      "reason": "landform_category"
+    },
+    "106042472": {
+      "qid": "Q65078063",
+      "article": "Doda Dome",
+      "distanceKm": 0.464,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "106057854": {
+      "qid": "Q5587893",
+      "article": "Gothics",
+      "distanceKm": 0.282,
+      "category": "Category:Adirondack High Peaks",
+      "reason": "landform_category"
+    },
+    "106074781": {
+      "qid": "Q104783380",
+      "article": "Paria Point",
+      "distanceKm": 0.575,
+      "category": "Category:Landforms of Washington County, Utah",
+      "reason": "landform_category"
+    },
+    "106097076": {
+      "qid": "Q6177118",
+      "article": "Jemez Falls",
+      "distanceKm": 1.717,
+      "category": "Category:Landforms of Sandoval County, New Mexico",
+      "reason": "landform_category"
+    },
+    "106107168": {
+      "qid": "Q5558410",
+      "article": "Giant Rock",
+      "distanceKm": 0.002,
+      "category": "Category:Landforms of San Bernardino County, California",
+      "reason": "landform_category"
+    },
+    "106113346": {
+      "qid": "Q5194697",
+      "article": "Curecanti Needle",
+      "distanceKm": 0.117,
+      "category": "Category:Landforms of Gunnison County, Colorado",
+      "reason": "landform_category"
+    },
+    "106121806": {
+      "qid": "Q49085791",
+      "article": "Twin Brothers",
+      "distanceKm": 0.031,
+      "category": "Category:Mountains of Utah",
+      "reason": "landform_category"
+    },
+    "106143389": {
+      "qid": "Q49029934",
+      "article": "Ford Butte",
+      "distanceKm": 0.011,
+      "category": "Category:Landforms of San Juan County, New Mexico",
+      "reason": "landform_category"
+    },
+    "106144331": {
+      "qid": "Q49055405",
+      "article": "Mountain of the Sun",
+      "distanceKm": 0.003,
+      "category": "Category:Mountains of Utah",
+      "reason": "landform_category"
+    },
+    "106148102": {
+      "qid": "Q49043152",
+      "article": "Lady Mountain",
+      "distanceKm": 0.042,
+      "category": "Category:Mountains of Utah",
+      "reason": "landform_category"
+    },
+    "106153892": {
+      "qid": "Q7049776",
+      "article": "Noonmark Mountain",
+      "distanceKm": 1.239,
+      "category": "Category:Mountains of Essex County, New York",
+      "reason": "landform_category"
+    },
+    "106169929": {
+      "qid": "Q6311758",
+      "article": "Junction Peak",
+      "distanceKm": 0.129,
+      "category": "Category:Mountains of Inyo County, California",
+      "reason": "landform_category"
+    },
+    "106201866": {
+      "qid": "Q665321",
+      "article": "Pikes Peak",
+      "distanceKm": 0.144,
+      "category": "Category:Mountains of El Paso County, Colorado",
+      "reason": "landform_category"
+    },
+    "106257506": {
+      "qid": "Q1074719",
+      "article": "Chiricahua National Park",
+      "distanceKm": 1.885,
+      "category": "Category:Chiricahua Mountains",
+      "reason": "landform_category"
+    },
+    "106264652": {
+      "qid": "Q3525937",
+      "article": "Three Fingered Jack",
+      "distanceKm": 0.136,
+      "category": "Category:Landforms of Jefferson County, Oregon",
+      "reason": "landform_category"
+    },
+    "106333751": {
+      "qid": "Q38831",
+      "article": "Zapata Falls",
+      "distanceKm": 0.011,
+      "category": "Category:Landforms of Alamosa County, Colorado",
+      "reason": "landform_category"
+    },
+    "106360302": {
+      "qid": "Q14715148",
+      "article": "West Rock Ridge State Park",
+      "distanceKm": 0.918,
+      "category": "Category:Climbing areas of Connecticut",
+      "reason": "climbing_area_category"
+    },
+    "106376988": {
+      "qid": "Q4312445",
+      "article": "Ninemile Canyon (Utah)",
+      "distanceKm": 0.179,
+      "category": "Category:Canyons and gorges of Utah",
+      "reason": "landform_category"
+    },
+    "106405250": {
+      "qid": "Q14682183",
+      "article": "Hedge Creek Falls",
+      "distanceKm": 0.186,
+      "category": "Category:Landforms of Siskiyou County, California",
+      "reason": "landform_category"
+    },
+    "106407108": {
+      "qid": "Q49017868",
+      "article": "Candlestick Tower",
+      "distanceKm": 0.063,
+      "category": "Category:Buttes of Utah",
+      "reason": "landform_category"
+    },
+    "106418560": {
+      "qid": "Q7661333",
+      "article": "Symmetry Spire",
+      "distanceKm": 0.059,
+      "category": "Category:Mountains of Grand Teton National Park",
+      "reason": "landform_category"
+    },
+    "106437382": {
+      "qid": "Q49009421",
+      "article": "Babcock Peak",
+      "distanceKm": 1.238,
+      "category": "Category:Mountains of La Plata County, Colorado",
+      "reason": "landform_category"
+    },
+    "106450578": {
+      "qid": "Q5467369",
+      "article": "Forbidden Peak",
+      "distanceKm": 0.072,
+      "category": "Category:Climbing areas of Washington (state)",
+      "reason": "climbing_area_category"
+    },
+    "106453163": {
+      "qid": "Q5457029",
+      "article": "Flagstaff Mountain (Boulder County, Colorado)",
+      "distanceKm": 1.284,
+      "category": "Category:Mountains of Boulder County, Colorado",
+      "reason": "landform_category"
+    },
+    "106454047": {
+      "qid": "Q49059457",
+      "article": "Paiute Peak",
+      "distanceKm": 0.035,
+      "category": "Category:Mountains of Boulder County, Colorado",
+      "reason": "landform_category"
+    },
+    "106464248": {
+      "qid": "Q748355",
+      "article": "Mount Shasta",
+      "distanceKm": 0.001,
+      "category": "Category:Mountains of Northern California",
+      "reason": "landform_category"
+    },
+    "106482003": {
+      "qid": "Q30124071",
+      "article": "Lexington Tower",
+      "distanceKm": 0.028,
+      "category": "Category:Climbing areas of Washington (state)",
+      "reason": "climbing_area_category"
+    },
+    "106493258": {
+      "qid": "Q35735577",
+      "article": "Columbine Peak",
+      "distanceKm": 0.013,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "106508649": {
+      "qid": "Q7208095",
+      "article": "Point Mugu",
+      "distanceKm": 0.066,
+      "category": "Category:Headlands of California",
+      "reason": "landform_category"
+    },
+    "106511077": {
+      "qid": "Q49057314",
+      "article": "North Guard",
+      "distanceKm": 0.016,
+      "category": "Category:Mountains of Kings Canyon National Park",
+      "reason": "landform_category"
+    },
+    "106520388": {
+      "qid": "Q7234910",
+      "article": "Pothole Dome",
+      "distanceKm": 0.071,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "106521163": {
+      "qid": "Q49077146",
+      "article": "Squaretop Mountain",
+      "distanceKm": 0.207,
+      "category": "Category:Mountains of Sublette County, Wyoming",
+      "reason": "landform_category"
+    },
+    "106537177": {
+      "qid": "Q4327485",
+      "article": "North Palisade",
+      "distanceKm": 0.243,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "106552569": {
+      "qid": "Q7497252",
+      "article": "Shinall Mountain",
+      "distanceKm": 1.416,
+      "category": "Category:Landforms of Pulaski County, Arkansas",
+      "reason": "landform_category"
+    },
+    "106579954": {
+      "qid": "Q6859996",
+      "article": "Mills Reservation",
+      "distanceKm": 0.108,
+      "category": "Category:Watchung Mountains",
+      "reason": "landform_category"
+    },
+    "106581102": {
+      "qid": "Q107599476",
+      "article": "Dunsinane Mountain",
+      "distanceKm": 0.125,
+      "category": "Category:Mountains of Hinsdale County, Colorado",
+      "reason": "landform_category"
+    },
+    "106583848": {
+      "qid": "Q6487569",
+      "article": "Lantern Hill",
+      "distanceKm": 0.158,
+      "category": "Category:Landforms of New London County, Connecticut",
+      "reason": "landform_category"
+    },
+    "106588453": {
+      "qid": "Q4327485",
+      "article": "North Palisade",
+      "distanceKm": 0.094,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "106620717": {
+      "qid": "Q49021370",
+      "article": "Colchuck Peak",
+      "distanceKm": 0.173,
+      "category": "Category:Mountains of Chelan County, Washington",
+      "reason": "landform_category"
+    },
+    "106637256": {
+      "qid": "Q37916",
+      "article": "Arethusa Falls",
+      "distanceKm": 0.546,
+      "category": "Category:Landforms of Carroll County, New Hampshire",
+      "reason": "landform_category"
+    },
+    "106675336": {
+      "qid": "Q241326",
+      "article": "Pusch Ridge",
+      "distanceKm": 0.296,
+      "category": "Category:Landforms of Pima County, Arizona",
+      "reason": "landform_category"
+    },
+    "106678881": {
+      "qid": "Q5135781",
+      "article": "Cloudveil Dome",
+      "distanceKm": 0.035,
+      "category": "Category:Mountains of Grand Teton National Park",
+      "reason": "landform_category"
+    },
+    "106705529": {
+      "qid": "Q1405920",
+      "article": "Red Slate Mountain",
+      "distanceKm": 0.005,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "106719980": {
+      "qid": "Q8524323",
+      "article": "Giant Mountain",
+      "distanceKm": 0.047,
+      "category": "Category:Adirondack High Peaks",
+      "reason": "landform_category"
+    },
+    "106842267": {
+      "qid": "Q35735048",
+      "article": "Cloudripper",
+      "distanceKm": 0.026,
+      "category": "Category:Mountains of Inyo County, California",
+      "reason": "landform_category"
+    },
+    "106867769": {
+      "qid": "Q49075191",
+      "article": "Snowdon Peak",
+      "distanceKm": 0.67,
+      "category": "Category:Mountains of San Juan County, Colorado",
+      "reason": "landform_category"
+    },
+    "106870413": {
+      "qid": "Q49038106",
+      "article": "Hurd Peak",
+      "distanceKm": 0.087,
+      "category": "Category:Mountains of Inyo County, California",
+      "reason": "landform_category"
+    },
+    "106879627": {
+      "qid": "Q7193310",
+      "article": "Pigeon Peak",
+      "distanceKm": 0.008,
+      "category": "Category:Mountains of La Plata County, Colorado",
+      "reason": "landform_category"
+    },
+    "106914655": {
+      "qid": "Q137877762",
+      "article": "Daggett Rock",
+      "distanceKm": 0.433,
+      "category": "Category:Landforms of Franklin County, Maine",
+      "reason": "landform_category"
+    },
+    "106926458": {
+      "qid": "Q1950458",
+      "article": "Mount Ellinor",
+      "distanceKm": 0.014,
+      "category": "Category:Mountains of Mason County, Washington",
+      "reason": "landform_category"
+    },
+    "106931341": {
+      "qid": "Q49057316",
+      "article": "North Guardian Angel",
+      "distanceKm": 0.057,
+      "category": "Category:Landforms of Washington County, Utah",
+      "reason": "landform_category"
+    },
+    "106982788": {
+      "qid": "Q4675",
+      "article": "Mount St. Helens",
+      "distanceKm": 0.446,
+      "category": "Category:Lava domes of the United States",
+      "reason": "landform_category"
+    },
+    "107065263": {
+      "qid": "Q48804057",
+      "article": "Provo Peak",
+      "distanceKm": 0.039,
+      "category": "Category:Mountains of Utah",
+      "reason": "landform_category"
+    },
+    "107075098": {
+      "qid": "Q49069487",
+      "article": "Ross Peak",
+      "distanceKm": 0.228,
+      "category": "Category:Mountains of Gallatin County, Montana",
+      "reason": "landform_category"
+    },
+    "107106613": {
+      "qid": "Q7414344",
+      "article": "San Jacinto Peak",
+      "distanceKm": 0.032,
+      "category": "Category:Mountains of Riverside County, California",
+      "reason": "landform_category"
+    },
+    "107119588": {
+      "qid": "Q7851192",
+      "article": "Tucumcari Mountain",
+      "distanceKm": 0.065,
+      "category": "Category:Landforms of Quay County, New Mexico",
+      "reason": "landform_category"
+    },
+    "107121272": {
+      "qid": "Q1367080",
+      "article": "Little Tahoma Peak",
+      "distanceKm": 0.025,
+      "category": "Category:Mountains of Pierce County, Washington",
+      "reason": "landform_category"
+    },
+    "107168909": {
+      "qid": "Q56280439",
+      "article": "Hokum Rock",
+      "distanceKm": 0.027,
+      "category": "Category:Mountains of Barnstable County, Massachusetts",
+      "reason": "landform_category"
+    },
+    "107235329": {
+      "qid": "Q1348966",
+      "article": "Mushroom Rock State Park",
+      "distanceKm": 0.067,
+      "category": "Category:Landforms of Ellsworth County, Kansas",
+      "reason": "landform_category"
+    },
+    "107265303": {
+      "qid": "Q16896315",
+      "article": "Overhanging Tower",
+      "distanceKm": 0.043,
+      "category": "Category:Mountains of Fremont County, Wyoming",
+      "reason": "landform_category"
+    },
+    "107277340": {
+      "qid": "Q106778525",
+      "article": "Picture Peak",
+      "distanceKm": 0.017,
+      "category": "Category:Mountains of Inyo County, California",
+      "reason": "landform_category"
+    },
+    "107413733": {
+      "qid": "Q49010688",
+      "article": "Barber Peak",
+      "distanceKm": 0.122,
+      "category": "Category:Landforms of San Juan County, New Mexico",
+      "reason": "landform_category"
+    },
+    "107425793": {
+      "qid": "Q2961925",
+      "article": "Checkerboard Mesa",
+      "distanceKm": 1.273,
+      "category": "Category:Landforms of Kane County, Utah",
+      "reason": "landform_category"
+    },
+    "107446455": {
+      "qid": "Q3364408",
+      "article": "San Gorgonio Mountain",
+      "distanceKm": 0.009,
+      "category": "Category:Mountains of San Bernardino County, California",
+      "reason": "landform_category"
+    },
+    "107464124": {
+      "qid": "Q37916",
+      "article": "Arethusa Falls",
+      "distanceKm": 0.599,
+      "category": "Category:Landforms of Carroll County, New Hampshire",
+      "reason": "landform_category"
+    },
+    "107506187": {
+      "qid": "Q5587893",
+      "article": "Gothics",
+      "distanceKm": 0.394,
+      "category": "Category:Adirondack High Peaks",
+      "reason": "landform_category"
+    },
+    "107522348": {
+      "qid": "Q130302384",
+      "article": "Lady in the Bathtub",
+      "distanceKm": 0.081,
+      "category": "Category:Buttes of Utah",
+      "reason": "landform_category"
+    },
+    "107554173": {
+      "qid": "Q14684297",
+      "article": "Arrow Peak",
+      "distanceKm": 0.575,
+      "category": "Category:Mountains of San Juan County, Colorado",
+      "reason": "landform_category"
+    },
+    "107630892": {
+      "qid": "Q8038240",
+      "article": "Wright Peak",
+      "distanceKm": 0.062,
+      "category": "Category:Adirondack High Peaks",
+      "reason": "landform_category"
+    },
+    "107686072": {
+      "qid": "Q65078647",
+      "article": "Dog Dome",
+      "distanceKm": 0.48,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "107782891": {
+      "qid": "Q5430083",
+      "article": "Fairchild Mountain",
+      "distanceKm": 0.015,
+      "category": "Category:Mountains of Larimer County, Colorado",
+      "reason": "landform_category"
+    },
+    "107801069": {
+      "qid": "Q108101961",
+      "article": "Bollinger Peak",
+      "distanceKm": 1.44,
+      "category": "Category:Mountains of Fremont County, Wyoming",
+      "reason": "landform_category"
+    },
+    "107807433": {
+      "qid": "Q4856923",
+      "article": "Banner Peak",
+      "distanceKm": 0.075,
+      "category": "Category:Mountains of Madera County, California",
+      "reason": "landform_category"
+    },
+    "107848148": {
+      "qid": "Q7399440",
+      "article": "Sahale Peak",
+      "distanceKm": 0.042,
+      "category": "Category:Mountains of Chelan County, Washington",
+      "reason": "landform_category"
+    },
+    "107880765": {
+      "qid": "Q43080892",
+      "article": "Tehipite Valley",
+      "distanceKm": 1.093,
+      "category": "Category:Canyons and gorges of California",
+      "reason": "landform_category"
+    },
+    "107894067": {
+      "qid": "Q6919778",
+      "article": "Mount Bond",
+      "distanceKm": 1.524,
+      "category": "Category:Mountains of Grafton County, New Hampshire",
+      "reason": "landform_category"
+    },
+    "107933665": {
+      "qid": "Q31565709",
+      "article": "Painters Bluff",
+      "distanceKm": 1.359,
+      "category": "Category:Cliffs of the United States",
+      "reason": "landform_category"
+    },
+    "107944548": {
+      "qid": "Q5250129",
+      "article": "Deep Creek Hot Springs",
+      "distanceKm": 0.009,
+      "category": "Category:San Bernardino Mountains",
+      "reason": "landform_category"
+    },
+    "108005738": {
+      "qid": "Q48969581",
+      "article": "Hungarian Falls",
+      "distanceKm": 0.462,
+      "category": "Category:Landforms of Houghton County, Michigan",
+      "reason": "landform_category"
+    },
+    "108207543": {
+      "qid": "Q65079258",
+      "article": "Hammer Dome",
+      "distanceKm": 0.682,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "108262233": {
+      "qid": "Q6921073",
+      "article": "Mount Harwood",
+      "distanceKm": 0.236,
+      "category": "Category:Mountains of San Bernardino County, California",
+      "reason": "landform_category"
+    },
+    "108309793": {
+      "qid": "Q658484",
+      "article": "Broken Top",
+      "distanceKm": 0.367,
+      "category": "Category:Mountains of Deschutes County, Oregon",
+      "reason": "landform_category"
+    },
+    "108310702": {
+      "qid": "Q1566089",
+      "article": "Three Sisters (Oregon)",
+      "distanceKm": 0.234,
+      "category": "Category:Mountains of Deschutes County, Oregon",
+      "reason": "landform_category"
+    },
+    "108312462": {
+      "qid": "Q6924164",
+      "article": "Mount Torment",
+      "distanceKm": 0.058,
+      "category": "Category:Mountains of Skagit County, Washington",
+      "reason": "landform_category"
+    },
+    "108338245": {
+      "qid": "Q85800685",
+      "article": "Sharkfin Tower",
+      "distanceKm": 0.133,
+      "category": "Category:Mountains of Skagit County, Washington",
+      "reason": "landform_category"
+    },
+    "108427891": {
+      "qid": "Q49049067",
+      "article": "Mears Peak",
+      "distanceKm": 0.246,
+      "category": "Category:Mountains of Ouray County, Colorado",
+      "reason": "landform_category"
+    },
+    "108439266": {
+      "qid": "Q110616",
+      "article": "Gladstone Peak",
+      "distanceKm": 0.265,
+      "category": "Category:Mountains of Dolores County, Colorado",
+      "reason": "landform_category"
+    },
+    "108439283": {
+      "qid": "Q8023165",
+      "article": "Wilson Peak",
+      "distanceKm": 0.035,
+      "category": "Category:Mountains of San Miguel County, Colorado",
+      "reason": "landform_category"
+    },
+    "108556295": {
+      "qid": "Q65119084",
+      "article": "Marmot Dome",
+      "distanceKm": 0.862,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "108599891": {
+      "qid": "Q7202480",
+      "article": "Platte Canyon",
+      "distanceKm": 0.458,
+      "category": "Category:Canyons and gorges of Colorado",
+      "reason": "landform_category"
+    },
+    "108706557": {
+      "qid": "Q3554948",
+      "article": "Vasquez Rocks",
+      "distanceKm": 1.056,
+      "category": "Category:Landforms of Los Angeles County, California",
+      "reason": "landform_category"
+    },
+    "108739779": {
+      "qid": "Q107723021",
+      "article": "Terra Tower",
+      "distanceKm": 0.171,
+      "category": "Category:Landforms of Mesa County, Colorado",
+      "reason": "landform_category"
+    },
+    "108751226": {
+      "qid": "Q38743",
+      "article": "Kaaterskill Falls",
+      "distanceKm": 0.039,
+      "category": "Category:Landforms of Greene County, New York",
+      "reason": "landform_category"
+    },
+    "108976929": {
+      "qid": "Q4833102",
+      "article": "Azure Mountain",
+      "distanceKm": 0.341,
+      "category": "Category:Mountains of Franklin County, New York",
+      "reason": "landform_category"
+    },
+    "109000697": {
+      "qid": "Q1576731",
+      "article": "Rooster Rock State Park",
+      "distanceKm": 1.154,
+      "category": "Category:Columbia River Gorge",
+      "reason": "landform_category"
+    },
+    "109088420": {
+      "qid": "Q16897690",
+      "article": "Gilpin Peak",
+      "distanceKm": 0.008,
+      "category": "Category:Mountains of Ouray County, Colorado",
+      "reason": "landform_category"
+    },
+    "109200260": {
+      "qid": "Q727246",
+      "article": "Buckner Mountain",
+      "distanceKm": 1.299,
+      "category": "Category:Mountains of Chelan County, Washington",
+      "reason": "landform_category"
+    },
+    "109205346": {
+      "qid": "Q1481220",
+      "article": "Mount Thielsen",
+      "distanceKm": 0.085,
+      "category": "Category:Landforms of Douglas County, Oregon",
+      "reason": "landform_category"
+    },
+    "109279385": {
+      "qid": "Q6924636",
+      "article": "Mount Wister",
+      "distanceKm": 0.023,
+      "category": "Category:Mountains of Grand Teton National Park",
+      "reason": "landform_category"
+    },
+    "109291078": {
+      "qid": "Q2906951",
+      "article": "Blood Mountain",
+      "distanceKm": 0.029,
+      "category": "Category:Mountains of Georgia (U.S. state)",
+      "reason": "landform_category"
+    },
+    "109326648": {
+      "qid": "Q29633868",
+      "article": "Cutthroat Peak",
+      "distanceKm": 0.023,
+      "category": "Category:Mountains of Chelan County, Washington",
+      "reason": "landform_category"
+    },
+    "109367363": {
+      "qid": "Q16952268",
+      "article": "Block Tower",
+      "distanceKm": 0.021,
+      "category": "Category:Mountains of Fremont County, Wyoming",
+      "reason": "landform_category"
+    },
+    "109449479": {
+      "qid": "Q5365433",
+      "article": "Ellingwood Point",
+      "distanceKm": 0.054,
+      "category": "Category:Mountains of Alamosa County, Colorado",
+      "reason": "landform_category"
+    },
+    "109463118": {
+      "qid": "Q137653185",
+      "article": "Hamilton Dome",
+      "distanceKm": 0.086,
+      "category": "Category:Mountains of Sequoia National Park",
+      "reason": "landform_category"
+    },
+    "109582795": {
+      "qid": "Q4906299",
+      "article": "Big Schloss",
+      "distanceKm": 0.101,
+      "category": "Category:Mountains of Hardy County, West Virginia",
+      "reason": "landform_category"
+    },
+    "109749052": {
+      "qid": "Q5094503",
+      "article": "Chewacla State Park",
+      "distanceKm": 0.585,
+      "category": "Category:Landforms of Lee County, Alabama",
+      "reason": "landform_category"
+    },
+    "109978542": {
+      "qid": "Q49008969",
+      "article": "Apache Peak",
+      "distanceKm": 0.358,
+      "category": "Category:Mountains of Boulder County, Colorado",
+      "reason": "landform_category"
+    },
+    "110019360": {
+      "qid": "Q20714939",
+      "article": "Powell Peak",
+      "distanceKm": 0.454,
+      "category": "Category:Mountains of Grand County, Colorado",
+      "reason": "landform_category"
+    },
+    "110058759": {
+      "qid": "Q49061909",
+      "article": "Pine Valley Peak",
+      "distanceKm": 0.025,
+      "category": "Category:Mountains of Utah",
+      "reason": "landform_category"
+    },
+    "110102229": {
+      "qid": "Q6671266",
+      "article": "Lone Eagle Peak",
+      "distanceKm": 0,
+      "category": "Category:Mountains of Grand County, Colorado",
+      "reason": "landform_category"
+    },
+    "110142122": {
+      "qid": "Q880130",
+      "article": "Black Buttes",
+      "distanceKm": 0.996,
+      "category": "Category:Landforms of Whatcom County, Washington",
+      "reason": "landform_category"
+    },
+    "110175004": {
+      "qid": "Q49043441",
+      "article": "Lane Peak",
+      "distanceKm": 0.023,
+      "category": "Category:Mountains of Lewis County, Washington",
+      "reason": "landform_category"
+    },
+    "110175054": {
+      "qid": "Q49047195",
+      "article": "Lundin Peak",
+      "distanceKm": 0.09,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "110208889": {
+      "qid": "Q49051784",
+      "article": "Mount Abbe",
+      "distanceKm": 1.479,
+      "category": "Category:Landforms of Hoonah–Angoon Census Area, Alaska",
+      "reason": "landform_category"
+    },
+    "110323649": {
+      "qid": "Q4850354",
+      "article": "Bald Rock Dome",
+      "distanceKm": 0.306,
+      "category": "Category:Butte County, California, geography stubs",
+      "reason": "landform_category"
+    },
+    "110554076": {
+      "qid": "Q49054845",
+      "article": "Mount Thomson",
+      "distanceKm": 0.086,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "110928196": {
+      "qid": "Q49038784",
+      "article": "Ingalls Peak",
+      "distanceKm": 0.111,
+      "category": "Category:Mountains of Chelan County, Washington",
+      "reason": "landform_category"
+    },
+    "110930775": {
+      "qid": "Q49073292",
+      "article": "Sherpa Peak",
+      "distanceKm": 0.056,
+      "category": "Category:Mountains of Chelan County, Washington",
+      "reason": "landform_category"
+    },
+    "110935877": {
+      "qid": "Q5945453",
+      "article": "Huntington Ravine",
+      "distanceKm": 0.41,
+      "category": "Category:Climbing areas of New Hampshire",
+      "reason": "climbing_area_category"
+    },
+    "110936239": {
+      "qid": "Q16984685",
+      "article": "Boars Tusk",
+      "distanceKm": 0.107,
+      "category": "Category:Buttes of Wyoming",
+      "reason": "landform_category"
+    },
+    "110948286": {
+      "qid": "Q49058287",
+      "article": "Ojibway Peak",
+      "distanceKm": 0.548,
+      "category": "Category:Mountains of Lincoln County, Montana",
+      "reason": "landform_category"
+    },
+    "110964144": {
+      "qid": "Q18391331",
+      "article": "Mount Woolsey",
+      "distanceKm": 0.014,
+      "category": "Category:Mountains of Big Horn County, Wyoming",
+      "reason": "landform_category"
+    },
+    "111011175": {
+      "qid": "Q6919218",
+      "article": "Mount Abbot",
+      "distanceKm": 0.013,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "111128457": {
+      "qid": "Q49011966",
+      "article": "Bellicose Peak",
+      "distanceKm": 0.02,
+      "category": "Category:Chugach Mountains",
+      "reason": "landform_category"
+    },
+    "111130491": {
+      "qid": "Q7923287",
+      "article": "Vesper Peak",
+      "distanceKm": 0.008,
+      "category": "Category:Mountains of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "111317289": {
+      "qid": "Q6175575",
+      "article": "Jefferson Rock",
+      "distanceKm": 0.007,
+      "category": "Category:Landforms of Jefferson County, West Virginia",
+      "reason": "landform_category"
+    },
+    "111533537": {
+      "qid": "Q7548046",
+      "article": "Snoqualmie Mountain",
+      "distanceKm": 0.144,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "111578662": {
+      "qid": "Q49027116",
+      "article": "East Vidette",
+      "distanceKm": 0.081,
+      "category": "Category:Mountains of Kings Canyon National Park",
+      "reason": "landform_category"
+    },
+    "111756622": {
+      "qid": "Q49024172",
+      "article": "Deertrap Mountain",
+      "distanceKm": 0.192,
+      "category": "Category:Mountains of Utah",
+      "reason": "landform_category"
+    },
+    "111766528": {
+      "qid": "Q49026772",
+      "article": "Eagle Scout Peak",
+      "distanceKm": 0.038,
+      "category": "Category:Mountains of Northern California",
+      "reason": "landform_category"
+    },
+    "111828597": {
+      "qid": "Q5015375",
+      "article": "Cabezon Peak",
+      "distanceKm": 0.103,
+      "category": "Category:Landforms of Sandoval County, New Mexico",
+      "reason": "landform_category"
+    },
+    "111834649": {
+      "qid": "Q1409370",
+      "article": "Upheaval Dome",
+      "distanceKm": 0.328,
+      "category": "Category:Landforms of San Juan County, Utah",
+      "reason": "landform_category"
+    },
+    "111840078": {
+      "qid": "Q37916",
+      "article": "Arethusa Falls",
+      "distanceKm": 0.595,
+      "category": "Category:Landforms of Carroll County, New Hampshire",
+      "reason": "landform_category"
+    },
+    "111888691": {
+      "qid": "Q5594810",
+      "article": "Grand Mogul",
+      "distanceKm": 0.025,
+      "category": "Category:Mountains of Custer County, Idaho",
+      "reason": "landform_category"
+    },
+    "111891047": {
+      "qid": "Q8536136",
+      "article": "Needle Rock Natural Area",
+      "distanceKm": 0.021,
+      "category": "Category:Mountains of Delta County, Colorado",
+      "reason": "landform_category"
+    },
+    "111998496": {
+      "qid": "Q14685119",
+      "article": "Teakettle Mountain",
+      "distanceKm": 0.021,
+      "category": "Category:Mountains of Ouray County, Colorado",
+      "reason": "landform_category"
+    },
+    "112032394": {
+      "qid": "Q14713941",
+      "article": "Whatcom Peak",
+      "distanceKm": 0.676,
+      "category": "Category:Mountains of Whatcom County, Washington",
+      "reason": "landform_category"
+    },
+    "112107131": {
+      "qid": "Q5602905",
+      "article": "Green Mountain Reservoir",
+      "distanceKm": 0.156,
+      "category": "Category:Lakes of Summit County, Colorado",
+      "reason": "landform_category"
+    },
+    "112157225": {
+      "qid": "Q49076529",
+      "article": "Split Thumb",
+      "distanceKm": 0.139,
+      "category": "Category:Mountains of Juneau, Alaska",
+      "reason": "landform_category"
+    },
+    "112158493": {
+      "qid": "Q16971639",
+      "article": "Blodgett Peak",
+      "distanceKm": 1.331,
+      "category": "Category:Mountains of El Paso County, Colorado",
+      "reason": "landform_category"
+    },
+    "112189848": {
+      "qid": "Q30148335",
+      "article": "Ruth Mountain",
+      "distanceKm": 0.414,
+      "category": "Category:Mountains of Whatcom County, Washington",
+      "reason": "landform_category"
+    },
+    "112214491": {
+      "qid": "Q8529328",
+      "article": "Snowshoe Peak",
+      "distanceKm": 0.013,
+      "category": "Category:Mountains of Lincoln County, Montana",
+      "reason": "landform_category"
+    },
+    "112267178": {
+      "qid": "Q5906589",
+      "article": "Horstmann Peak",
+      "distanceKm": 0.099,
+      "category": "Category:Mountains of Custer County, Idaho",
+      "reason": "landform_category"
+    },
+    "112356321": {
+      "qid": "Q49030415",
+      "article": "Franklin Butte",
+      "distanceKm": 1.087,
+      "category": "Category:Buttes of Utah",
+      "reason": "landform_category"
+    },
+    "112445830": {
+      "qid": "Q38081",
+      "article": "Crabtree Falls",
+      "distanceKm": 0.113,
+      "category": "Category:Landforms of Nelson County, Virginia",
+      "reason": "landform_category"
+    },
+    "112553799": {
+      "qid": "Q49051601",
+      "article": "Morning Star Peak",
+      "distanceKm": 0.679,
+      "category": "Category:Mountains of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "112561472": {
+      "qid": "Q6206844",
+      "article": "Jobs Peak",
+      "distanceKm": 0.018,
+      "category": "Category:Mountains of Alpine County, California",
+      "reason": "landform_category"
+    },
+    "112779155": {
+      "qid": "Q104864234",
+      "article": "Crazy Quilt Mesa",
+      "distanceKm": 1.327,
+      "category": "Category:Landforms of Kane County, Utah",
+      "reason": "landform_category"
+    },
+    "112793752": {
+      "qid": "Q7128680",
+      "article": "Palouse Falls",
+      "distanceKm": 0.295,
+      "category": "Category:Landforms of Franklin County, Washington",
+      "reason": "landform_category"
+    },
+    "112860901": {
+      "qid": "Q7622468",
+      "article": "Strawberry Peak",
+      "distanceKm": 0.366,
+      "category": "Category:Mountains of Los Angeles County, California",
+      "reason": "landform_category"
+    },
+    "112934789": {
+      "qid": "Q47496351",
+      "article": "Fletcher Peak",
+      "distanceKm": 0.352,
+      "category": "Category:Mountains of Mariposa County, California",
+      "reason": "landform_category"
+    },
+    "113138233": {
+      "qid": "Q7428704",
+      "article": "Sawtooth Peak",
+      "distanceKm": 0.024,
+      "category": "Category:Mountains of Northern California",
+      "reason": "landform_category"
+    },
+    "113157294": {
+      "qid": "Q65072550",
+      "article": "Radio Control Tower",
+      "distanceKm": 0.071,
+      "category": "Category:Mountains of Denali Borough, Alaska",
+      "reason": "landform_category"
+    },
+    "113277154": {
+      "qid": "Q49027189",
+      "article": "Echo Peaks",
+      "distanceKm": 0.071,
+      "category": "Category:Mountains of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "113352632": {
+      "qid": "Q49057840",
+      "article": "O'Malley Peak",
+      "distanceKm": 0.512,
+      "category": "Category:Mountains of Anchorage, Alaska",
+      "reason": "landform_category"
+    },
+    "113371177": {
+      "qid": "Q1862168",
+      "article": "Mount Dana",
+      "distanceKm": 0.007,
+      "category": "Category:Mountains of Mono County, California",
+      "reason": "landform_category"
+    },
+    "113520044": {
+      "qid": "Q121294732",
+      "article": "Beehive Peak",
+      "distanceKm": 0.014,
+      "category": "Category:Mountains of Madison County, Montana",
+      "reason": "landform_category"
+    },
+    "113588159": {
+      "qid": "Q5444462",
+      "article": "Fern Lake",
+      "distanceKm": 0.036,
+      "category": "Category:Lakes of Rocky Mountain National Park",
+      "reason": "landform_category"
+    },
+    "113676964": {
+      "qid": "Q49033209",
+      "article": "Graveyard Peak",
+      "distanceKm": 0.036,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "113689791": {
+      "qid": "Q3108318",
+      "article": "Glacier Point",
+      "distanceKm": 0.172,
+      "category": "Category:Cliffs of California",
+      "reason": "landform_category"
+    },
+    "113703368": {
+      "qid": "Q20311979",
+      "article": "Bad Rock Canyon",
+      "distanceKm": 0.404,
+      "category": "Category:Canyons and gorges of Montana",
+      "reason": "landform_category"
+    },
+    "113805413": {
+      "qid": "Q49059008",
+      "article": "Ostler Peak",
+      "distanceKm": 0.931,
+      "category": "Category:Features of the Uinta Mountains",
+      "reason": "landform_category"
+    },
+    "114023739": {
+      "qid": "Q6919868",
+      "article": "Mount Bross",
+      "distanceKm": 0.261,
+      "category": "Category:Mountains of Park County, Colorado",
+      "reason": "landform_category"
+    },
+    "114073687": {
+      "qid": "Q5460743",
+      "article": "Florence Peak (California)",
+      "distanceKm": 0.024,
+      "category": "Category:Mountains of Northern California",
+      "reason": "landform_category"
+    },
+    "114099294": {
+      "qid": "Q1585737",
+      "article": "Black Elk Peak",
+      "distanceKm": 0.801,
+      "category": "Category:Landforms of Pennington County, South Dakota",
+      "reason": "landform_category"
+    },
+    "114186811": {
+      "qid": "Q49052405",
+      "article": "Mount Dade",
+      "distanceKm": 0.066,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "114249551": {
+      "qid": "Q49075826",
+      "article": "South Guardian Angel",
+      "distanceKm": 0.069,
+      "category": "Category:Landforms of Washington County, Utah",
+      "reason": "landform_category"
+    },
+    "114278517": {
+      "qid": "Q105334206",
+      "article": "Tiki Tower",
+      "distanceKm": 0.003,
+      "category": "Category:Landforms of San Juan County, Utah",
+      "reason": "landform_category"
+    },
+    "114423617": {
+      "qid": "Q28873560",
+      "article": "Big Kangaroo",
+      "distanceKm": 0.077,
+      "category": "Category:Climbing areas of Washington (state)",
+      "reason": "climbing_area_category"
+    },
+    "114456460": {
+      "qid": "Q2208162",
+      "article": "Shiprock",
+      "distanceKm": 0.075,
+      "category": "Category:Landforms of San Juan County, New Mexico",
+      "reason": "landform_category"
+    },
+    "114506395": {
+      "qid": "Q6920265",
+      "article": "Mount Cotter",
+      "distanceKm": 0.029,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "114612355": {
+      "qid": "Q49060894",
+      "article": "Pettingell Peak",
+      "distanceKm": 0.046,
+      "category": "Category:Mountains of Clear Creek County, Colorado",
+      "reason": "landform_category"
+    },
+    "114795615": {
+      "qid": "Q4789668",
+      "article": "Argonaut Peak",
+      "distanceKm": 0.043,
+      "category": "Category:Mountains of Chelan County, Washington",
+      "reason": "landform_category"
+    },
+    "114947188": {
+      "qid": "Q110542859",
+      "article": "Daniels Park",
+      "distanceKm": 1.486,
+      "category": "Category:Denver Mountain Parks",
+      "reason": "landform_category"
+    },
+    "115160036": {
+      "qid": "Q49075210",
+      "article": "Snowking Mountain",
+      "distanceKm": 0.026,
+      "category": "Category:Mountains of Skagit County, Washington",
+      "reason": "landform_category"
+    },
+    "115406551": {
+      "qid": "Q5325247",
+      "article": "Eagle Rock Reservation",
+      "distanceKm": 0.771,
+      "category": "Category:Watchung Mountains",
+      "reason": "landform_category"
+    },
+    "115432830": {
+      "qid": "Q49068177",
+      "article": "Reids Peak",
+      "distanceKm": 0.253,
+      "category": "Category:Features of the Uinta Mountains",
+      "reason": "landform_category"
+    },
+    "116076413": {
+      "qid": "Q28056262",
+      "article": "Whitetail Peak",
+      "distanceKm": 0.015,
+      "category": "Category:Beartooth Mountains",
+      "reason": "landform_category"
+    },
+    "116129758": {
+      "qid": "Q49050770",
+      "article": "Mitten Rock",
+      "distanceKm": 0.084,
+      "category": "Category:Landforms of San Juan County, New Mexico",
+      "reason": "landform_category"
+    },
+    "116165176": {
+      "qid": "Q18168475",
+      "article": "Vogelsang Peak",
+      "distanceKm": 0.143,
+      "category": "Category:Mountains of Mariposa County, California",
+      "reason": "landform_category"
+    },
+    "116196997": {
+      "qid": "Q14713819",
+      "article": "Mesahchie Peak",
+      "distanceKm": 0.035,
+      "category": "Category:Mountains of Skagit County, Washington",
+      "reason": "landform_category"
+    },
+    "116652232": {
+      "qid": "Q767515",
+      "article": "Dome Peak",
+      "distanceKm": 0.365,
+      "category": "Category:Mountains of Skagit County, Washington",
+      "reason": "landform_category"
+    },
+    "117081999": {
+      "qid": "Q5531929",
+      "article": "General Grant Grove",
+      "distanceKm": 1.337,
+      "category": "Category:Kings Canyon National Park",
+      "reason": "landform_category"
+    },
+    "117096449": {
+      "qid": "Q49015939",
+      "article": "Bryant Peak",
+      "distanceKm": 0.04,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "117294515": {
+      "qid": "Q7851107",
+      "article": "Tuckerman Ravine",
+      "distanceKm": 0.165,
+      "category": "Category:Landforms of Coös County, New Hampshire",
+      "reason": "landform_category"
+    },
+    "117366562": {
+      "qid": "Q5176039",
+      "article": "Cougar Mountain",
+      "distanceKm": 1.354,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "117378558": {
+      "qid": "Q7225712",
+      "article": "Pollock Mountain",
+      "distanceKm": 0.371,
+      "category": "Category:Mountains of Flathead County, Montana",
+      "reason": "landform_category"
+    },
+    "117385903": {
+      "qid": "Q3549948",
+      "article": "Unicorn Peak",
+      "distanceKm": 0.136,
+      "category": "Category:Mountains of Lewis County, Washington",
+      "reason": "landform_category"
+    },
+    "117403074": {
+      "qid": "Q5664567",
+      "article": "Harrington Beach State Park",
+      "distanceKm": 0.387,
+      "category": "Category:Landforms of Ozaukee County, Wisconsin",
+      "reason": "landform_category"
+    },
+    "117523878": {
+      "qid": "Q3486736",
+      "article": "Sloan Peak",
+      "distanceKm": 0.016,
+      "category": "Category:Mountains of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "117525590": {
+      "qid": "Q35735117",
+      "article": "Clyde Spires",
+      "distanceKm": 0.176,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "117651125": {
+      "qid": "Q49028378",
+      "article": "Face Mountain",
+      "distanceKm": 0.143,
+      "category": "Category:Mountains of Alaska",
+      "reason": "landform_category"
+    },
+    "117665180": {
+      "qid": "Q7278818",
+      "article": "Rabun Bald",
+      "distanceKm": 0.645,
+      "category": "Category:Mountains of Georgia (U.S. state)",
+      "reason": "landform_category"
+    },
+    "117722016": {
+      "qid": "Q49072345",
+      "article": "Seven Gables",
+      "distanceKm": 0.026,
+      "category": "Category:Mountains of Fresno County, California",
+      "reason": "landform_category"
+    },
+    "117994516": {
+      "qid": "Q16950441",
+      "article": "Comet Mountain",
+      "distanceKm": 0.165,
+      "category": "Category:Mountains of Montana",
+      "reason": "landform_category"
+    },
+    "118250869": {
+      "qid": "Q4948023",
+      "article": "Boston Peak",
+      "distanceKm": 0.075,
+      "category": "Category:Mountains of Skagit County, Washington",
+      "reason": "landform_category"
+    },
+    "118254279": {
+      "qid": "Q27218644",
+      "article": "Simmons Peak",
+      "distanceKm": 0.296,
+      "category": "Category:Mountains of Madera County, California",
+      "reason": "landform_category"
+    },
+    "118610940": {
+      "qid": "Q2418028",
+      "article": "Bird Woman Falls",
+      "distanceKm": 0.042,
+      "category": "Category:Landforms of Flathead County, Montana",
+      "reason": "landform_category"
+    },
+    "118611883": {
+      "qid": "Q131412016",
+      "article": "Troublemint Peak",
+      "distanceKm": 0.011,
+      "category": "Category:Mountains of Matanuska-Susitna Borough, Alaska",
+      "reason": "landform_category"
+    },
+    "118691841": {
+      "qid": "Q49088935",
+      "article": "Wheeler Mountain",
+      "distanceKm": 1.11,
+      "category": "Category:Mountains of Lake County, Colorado",
+      "reason": "landform_category"
+    },
+    "118695615": {
+      "qid": "Q37747",
+      "article": "Laughing Whitefish Falls State Park",
+      "distanceKm": 0.959,
+      "category": "Category:Landforms of Alger County, Michigan",
+      "reason": "landform_category"
+    },
+    "118738133": {
+      "qid": "Q5184473",
+      "article": "Cresheim Creek",
+      "distanceKm": 0.728,
+      "category": "Category:Wissahickon Valley Park",
+      "reason": "landform_category"
+    },
+    "118759243": {
+      "qid": "Q6778691",
+      "article": "Mary's Rock",
+      "distanceKm": 0.052,
+      "category": "Category:Blue Ridge Mountains",
+      "reason": "landform_category"
+    },
+    "118773456": {
+      "qid": "Q16998940",
+      "article": "La Sierra Heights",
+      "distanceKm": 1.237,
+      "category": "Category:Mountains of Riverside County, California",
+      "reason": "landform_category"
+    },
+    "118786839": {
+      "qid": "Q6921188",
+      "article": "Mount Heyburn",
+      "distanceKm": 0.278,
+      "category": "Category:Mountains of Custer County, Idaho",
+      "reason": "landform_category"
+    },
+    "118798220": {
+      "qid": "Q5221003",
+      "article": "Dans Mountain",
+      "distanceKm": 0.052,
+      "category": "Category:Allegheny Mountains",
+      "reason": "landform_category"
+    },
+    "118880763": {
+      "qid": "Q1280075",
+      "article": "Ebright Azimuth",
+      "distanceKm": 0.041,
+      "category": "Category:Landforms of Delaware",
+      "reason": "landform_category"
+    },
+    "118881163": {
+      "qid": "Q7680164",
+      "article": "Tallman Mountain State Park",
+      "distanceKm": 0.585,
+      "category": "Category:Hudson Valley, New York, geography stubs",
+      "reason": "landform_category"
+    },
+    "119178630": {
+      "qid": "Q14713898",
+      "article": "Snowfield Peak",
+      "distanceKm": 0.051,
+      "category": "Category:Mountains of Skagit County, Washington",
+      "reason": "landform_category"
+    },
+    "119285745": {
+      "qid": "Q54874300",
+      "article": "B-7 Pillar",
+      "distanceKm": 0.053,
+      "category": "Category:Mountains of Glacier County, Montana",
+      "reason": "landform_category"
+    },
+    "119416895": {
+      "qid": "Q49084422",
+      "article": "Tower Butte",
+      "distanceKm": 0.246,
+      "category": "Category:Landforms of Coconino County, Arizona",
+      "reason": "landform_category"
+    },
+    "119513671": {
+      "qid": "Q49036106",
+      "article": "Hetch Hetchy Dome",
+      "distanceKm": 0.122,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "119569619": {
+      "qid": "Q49041192",
+      "article": "Kendall Peak",
+      "distanceKm": 0.021,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "119607150": {
+      "qid": "Q7918670",
+      "article": "Veiled Peak",
+      "distanceKm": 0.054,
+      "category": "Category:Mountains of Grand Teton National Park",
+      "reason": "landform_category"
+    },
+    "119738729": {
+      "qid": "Q6921199",
+      "article": "Mount Hinman",
+      "distanceKm": 0.249,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "119741589": {
+      "qid": "Q14713870",
+      "article": "Phantom Peak",
+      "distanceKm": 0.981,
+      "category": "Category:Mountains of Washington (state)",
+      "reason": "landform_category"
+    },
+    "119745946": {
+      "qid": "Q6520994",
+      "article": "Lemah Mountain",
+      "distanceKm": 0.332,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "119745979": {
+      "qid": "Q7113601",
+      "article": "Overcoat Peak",
+      "distanceKm": 0.009,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "119781957": {
+      "qid": "Q65065919",
+      "article": "Dorado Needle",
+      "distanceKm": 1.389,
+      "category": "Category:Mountains of Skagit County, Washington",
+      "reason": "landform_category"
+    },
+    "119810893": {
+      "qid": "Q49057621",
+      "article": "Northgate Peaks",
+      "distanceKm": 0.323,
+      "category": "Category:Landforms of Washington County, Utah",
+      "reason": "landform_category"
+    },
+    "120023558": {
+      "qid": "Q49020188",
+      "article": "Chikamin Peak",
+      "distanceKm": 0.619,
+      "category": "Category:Mountains of Kittitas County, Washington",
+      "reason": "landform_category"
+    },
+    "120154573": {
+      "qid": "Q49056266",
+      "article": "Nagunt Mesa",
+      "distanceKm": 0.823,
+      "category": "Category:Landforms of Washington County, Utah",
+      "reason": "landform_category"
+    },
+    "120202383": {
+      "qid": "Q49054004",
+      "article": "Mount Persis",
+      "distanceKm": 0.031,
+      "category": "Category:Mountains of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "120231853": {
+      "qid": "Q48772270",
+      "article": "Ghost Peak",
+      "distanceKm": 0.014,
+      "category": "Category:Mountains of Washington (state)",
+      "reason": "landform_category"
+    },
+    "120237182": {
+      "qid": "Q28873561",
+      "article": "Gunn Peak",
+      "distanceKm": 0.037,
+      "category": "Category:Mountains of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "120283600": {
+      "qid": "Q49060262",
+      "article": "Pawnee Peak",
+      "distanceKm": 0.03,
+      "category": "Category:Mountains of Boulder County, Colorado",
+      "reason": "landform_category"
+    },
+    "120286116": {
+      "qid": "Q34891090",
+      "article": "Pharaoh Mountain",
+      "distanceKm": 0.69,
+      "category": "Category:Mountains of Essex County, New York",
+      "reason": "landform_category"
+    },
+    "120288573": {
+      "qid": "Q5149790",
+      "article": "Columbia Peak",
+      "distanceKm": 0.003,
+      "category": "Category:Mountains of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "120288605": {
+      "qid": "Q6904750",
+      "article": "Monte Cristo Peak",
+      "distanceKm": 0.066,
+      "category": "Category:Mountains of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "120288621": {
+      "qid": "Q6450917",
+      "article": "Kyes Peak",
+      "distanceKm": 0.05,
+      "category": "Category:Mountains of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "120289341": {
+      "qid": "Q49024189",
+      "article": "Del Campo Peak",
+      "distanceKm": 0.018,
+      "category": "Category:Mountains of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "120322599": {
+      "qid": "Q49036136",
+      "article": "Hibox Mountain",
+      "distanceKm": 0.01,
+      "category": "Category:Mountains of Kittitas County, Washington",
+      "reason": "landform_category"
+    },
+    "120322624": {
+      "qid": "Q49083430",
+      "article": "Three Queens",
+      "distanceKm": 1.55,
+      "category": "Category:Mountains of Kittitas County, Washington",
+      "reason": "landform_category"
+    },
+    "120322673": {
+      "qid": "Q49012774",
+      "article": "Big Snow Mountain",
+      "distanceKm": 0.031,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "120383846": {
+      "qid": "Q49089213",
+      "article": "White Chuck Mountain",
+      "distanceKm": 0.135,
+      "category": "Category:Mountains of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "120386294": {
+      "qid": "Q49083957",
+      "article": "Tinkham Peak",
+      "distanceKm": 0.033,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "120386323": {
+      "qid": "Q49008431",
+      "article": "Abiel Peak",
+      "distanceKm": 1.583,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "120386442": {
+      "qid": "Q49040648",
+      "article": "Kaleetan Peak",
+      "distanceKm": 0.018,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "120392158": {
+      "qid": "Q49075204",
+      "article": "Snowgrass Mountain",
+      "distanceKm": 0.088,
+      "category": "Category:Mountains of Chelan County, Washington",
+      "reason": "landform_category"
+    },
+    "120392217": {
+      "qid": "Q49018344",
+      "article": "Cashmere Mountain",
+      "distanceKm": 0.035,
+      "category": "Category:Mountains of Chelan County, Washington",
+      "reason": "landform_category"
+    },
+    "120419544": {
+      "qid": "Q4929295",
+      "article": "Blue Job Mountain",
+      "distanceKm": 0.702,
+      "category": "Category:Mountains of New Hampshire",
+      "reason": "landform_category"
+    },
+    "120450573": {
+      "qid": "Q4320729",
+      "article": "Nicollet Island",
+      "distanceKm": 0.088,
+      "category": "Category:Landforms of Hennepin County, Minnesota",
+      "reason": "landform_category"
+    },
+    "120540005": {
+      "qid": "Q104869140",
+      "article": "Bridger Jack Butte",
+      "distanceKm": 0.221,
+      "category": "Category:Climbing areas of Utah",
+      "reason": "climbing_area_category"
+    },
+    "120736011": {
+      "qid": "Q49030910",
+      "article": "Galena Peak",
+      "distanceKm": 0.006,
+      "category": "Category:Mountains of Fremont County, Colorado",
+      "reason": "landform_category"
+    },
+    "120739040": {
+      "qid": "Q8525796",
+      "article": "Mount Wire",
+      "distanceKm": 0.066,
+      "category": "Category:Mountains of Salt Lake County, Utah",
+      "reason": "landform_category"
+    },
+    "120745740": {
+      "qid": "Q49076340",
+      "article": "Sperry Peak",
+      "distanceKm": 0.064,
+      "category": "Category:Mountains of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "120745746": {
+      "qid": "Q4905733",
+      "article": "Big Four Mountain",
+      "distanceKm": 0.051,
+      "category": "Category:Mountains of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "120749855": {
+      "qid": "Q65070196",
+      "article": "Early Morning Spire",
+      "distanceKm": 0.011,
+      "category": "Category:Mountains of Skagit County, Washington",
+      "reason": "landform_category"
+    },
+    "121017787": {
+      "qid": "Q15238659",
+      "article": "Klondike Peak",
+      "distanceKm": 0.107,
+      "category": "Category:Mountains of Sublette County, Wyoming",
+      "reason": "landform_category"
+    },
+    "121246988": {
+      "qid": "Q16844388",
+      "article": "Mount Bonneville",
+      "distanceKm": 0.104,
+      "category": "Category:Landforms of Fremont County, Wyoming",
+      "reason": "landform_category"
+    },
+    "121456475": {
+      "qid": "Q14714846",
+      "article": "Sunbeam Peak",
+      "distanceKm": 0.076,
+      "category": "Category:Mountains of Fremont County, Wyoming",
+      "reason": "landform_category"
+    },
+    "121535993": {
+      "qid": "Q4860205",
+      "article": "Bardon Peak",
+      "distanceKm": 0.97,
+      "category": "Category:Landforms of St. Louis County, Minnesota",
+      "reason": "landform_category"
+    },
+    "121859900": {
+      "qid": "Q4876567",
+      "article": "Bear Rocks Preserve",
+      "distanceKm": 0.756,
+      "category": "Category:Landforms of Grant County, West Virginia",
+      "reason": "landform_category"
+    },
+    "ob023b455b3d3e": {
+      "qid": "Q16902086",
+      "article": "Mount Tupper",
+      "distanceKm": 0.163,
+      "category": "Category:Selkirk Mountains",
+      "reason": "landform_category"
+    },
+    "ob0279e1382c7e": {
+      "qid": "Q22457126",
+      "article": "Ashlar Ridge",
+      "distanceKm": 1.546,
+      "category": "Category:Ridges of Alberta",
+      "reason": "landform_category"
+    },
+    "ob0297fdf59985": {
+      "qid": "Q5089003",
+      "article": "Chebucto Head",
+      "distanceKm": 0.139,
+      "category": "Category:Headlands of Nova Scotia",
+      "reason": "landform_category"
+    },
+    "ob02b5baecfd94": {
+      "qid": "Q22424732",
+      "article": "Crescent Spire",
+      "distanceKm": 0.619,
+      "category": "Category:British Columbia Interior mountain stubs",
+      "reason": "landform_category"
+    },
+    "ob053359568d8e": {
+      "qid": "Q1544340",
+      "article": "Mount Fairweather",
+      "distanceKm": 0.013,
+      "category": "Category:International mountains of North America",
+      "reason": "landform_category"
+    },
+    "ob07ae2e8b7a7b": {
+      "qid": "Q7978743",
+      "article": "Weber Canyon",
+      "distanceKm": 0.682,
+      "category": "Category:Canyons and gorges of Utah",
+      "reason": "landform_category"
+    },
+    "ob08353316b183": {
+      "qid": "Q6920559",
+      "article": "Mount Edith",
+      "distanceKm": 0.81,
+      "category": "Category:Mountains of Banff National Park",
+      "reason": "landform_category"
+    },
+    "ob0bd36e8881be": {
+      "qid": "Q937606",
+      "article": "Garden of the Gods",
+      "distanceKm": 0.761,
+      "category": "Category:Climbing areas of Colorado",
+      "reason": "climbing_area_category"
+    },
+    "ob0d4605a5282e": {
+      "qid": "Q6921414",
+      "article": "Mount Index",
+      "distanceKm": 0.163,
+      "category": "Category:Mountains of Snohomish County, Washington",
+      "reason": "landform_category"
+    },
+    "ob107514525e68": {
+      "qid": "Q5303837",
+      "article": "Doña Ana Mountains",
+      "distanceKm": 1.212,
+      "category": "Category:Mountain ranges of Doña Ana County, New Mexico",
+      "reason": "landform_category"
+    },
+    "ob109da74cda20": {
+      "qid": "Q5430808",
+      "article": "Fairview Dome",
+      "distanceKm": 0.04,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "ob14811cb4491d": {
+      "qid": "Q35736608",
+      "article": "Crystal Crag",
+      "distanceKm": 0.114,
+      "category": "Category:Mountains of Mono County, California",
+      "reason": "landform_category"
+    },
+    "ob16401aaa925d": {
+      "qid": "Q6921894",
+      "article": "Mount Louis",
+      "distanceKm": 0.05,
+      "category": "Category:Mountains of Banff National Park",
+      "reason": "landform_category"
+    },
+    "ob17c762f6f528": {
+      "qid": "Q34930011",
+      "article": "Starbuck Mountain",
+      "distanceKm": 0.549,
+      "category": "Category:Mountains of Hamilton County, New York",
+      "reason": "landform_category"
+    },
+    "ob19354f96cf28": {
+      "qid": "Q49048039",
+      "article": "Marsh Butte",
+      "distanceKm": 0.044,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "ob195ce5afbae4": {
+      "qid": "Q3322135",
+      "article": "Mount Tallac",
+      "distanceKm": 0.211,
+      "category": "Category:Mountains of El Dorado County, California",
+      "reason": "landform_category"
+    },
+    "ob1a9354b2955c": {
+      "qid": "Q7252773",
+      "article": "Provo Canyon",
+      "distanceKm": 1.104,
+      "category": "Category:Canyons and gorges of Utah",
+      "reason": "landform_category"
+    },
+    "ob1ac87fdf2a35": {
+      "qid": "Q5064985",
+      "article": "Cerro San Luis Obispo",
+      "distanceKm": 0.475,
+      "category": "Category:Mountains of San Luis Obispo County, California",
+      "reason": "landform_category"
+    },
+    "ob1adc8ebc8065": {
+      "qid": "Q49047228",
+      "article": "Lyell Butte",
+      "distanceKm": 0.087,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "ob1bc0827502c5": {
+      "qid": "Q49018108",
+      "article": "Cardenas Butte",
+      "distanceKm": 0.082,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "ob1c2d2acbc752": {
+      "qid": "Q1946396",
+      "article": "Montmorency Falls",
+      "distanceKm": 0.095,
+      "category": "Category:Landforms of Quebec City",
+      "reason": "landform_category"
+    },
+    "ob1c54d1110d1c": {
+      "qid": "Q7171362",
+      "article": "Peshastin Pinnacles State Park",
+      "distanceKm": 0.061,
+      "category": "Category:Climbing areas of Washington (state)",
+      "reason": "climbing_area_category"
+    },
+    "ob1d8496a1356c": {
+      "qid": "Q7208095",
+      "article": "Point Mugu",
+      "distanceKm": 0.036,
+      "category": "Category:Headlands of California",
+      "reason": "landform_category"
+    },
+    "ob1e5d5b18db65": {
+      "qid": "Q65078961",
+      "article": "West Cottage Dome",
+      "distanceKm": 0.539,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "ob1e6d401b1e3a": {
+      "qid": "Q5018623",
+      "article": "Calaveras Dome",
+      "distanceKm": 0.086,
+      "category": "Category:Climbing areas of California",
+      "reason": "climbing_area_category"
+    },
+    "ob1f026e295b0f": {
+      "qid": "Q5354108",
+      "article": "Eldorado Mountain",
+      "distanceKm": 0.727,
+      "category": "Category:Mountains of Boulder County, Colorado",
+      "reason": "landform_category"
+    },
+    "ob1f53a425baab": {
+      "qid": "Q5622815",
+      "article": "Guye Peak",
+      "distanceKm": 0.052,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "ob1fb357b45205": {
+      "qid": "Q65079814",
+      "article": "Lamb Dome",
+      "distanceKm": 0.772,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "ob1fe60d034329": {
+      "qid": "Q462568",
+      "article": "Castle Mountain",
+      "distanceKm": 0.537,
+      "category": "Category:Mountains of Banff National Park",
+      "reason": "landform_category"
+    },
+    "ob206a5585e92a": {
+      "qid": "Q6922673",
+      "article": "Mount Patterson",
+      "distanceKm": 1.313,
+      "category": "Category:Mountains of Banff National Park",
+      "reason": "landform_category"
+    },
+    "ob2236f2196a02": {
+      "qid": "Q5064871",
+      "article": "Cerro Cabrillo",
+      "distanceKm": 0.693,
+      "category": "Category:Mountains of San Luis Obispo County, California",
+      "reason": "landform_category"
+    },
+    "ob2261be46ee82": {
+      "qid": "Q4999589",
+      "article": "Burnaby Mountain",
+      "distanceKm": 1.634,
+      "category": "Category:Landforms of Vancouver",
+      "reason": "landform_category"
+    },
+    "ob232c85bfd249": {
+      "qid": "Q24192701",
+      "article": "Bill Williams Mountain",
+      "distanceKm": 0.406,
+      "category": "Category:Landforms of Coconino County, Arizona",
+      "reason": "landform_category"
+    },
+    "ob24420f645589": {
+      "qid": "Q8525406",
+      "article": "Whiteside Mountain",
+      "distanceKm": 0.164,
+      "category": "Category:Landforms of Jackson County, North Carolina",
+      "reason": "landform_category"
+    },
+    "ob2498cbb436bc": {
+      "qid": "Q7675648",
+      "article": "Tahquitz Peak",
+      "distanceKm": 0.879,
+      "category": "Category:Climbing areas of California",
+      "reason": "climbing_area_category"
+    },
+    "ob25332cc66736": {
+      "qid": "Q3565546",
+      "article": "Wallula Gap",
+      "distanceKm": 1.497,
+      "category": "Category:Landforms of Benton County, Washington",
+      "reason": "landform_category"
+    },
+    "ob25b59ea28b8f": {
+      "qid": "Q6747556",
+      "article": "Manchester Wall",
+      "distanceKm": 0.12,
+      "category": "Category:Climbing areas of the United States",
+      "reason": "climbing_area_category"
+    },
+    "ob2749969b251f": {
+      "qid": "Q665321",
+      "article": "Pikes Peak",
+      "distanceKm": 0.616,
+      "category": "Category:Mountains of El Paso County, Colorado",
+      "reason": "landform_category"
+    },
+    "ob27bc0bb74853": {
+      "qid": "Q49058997",
+      "article": "Osiris Temple",
+      "distanceKm": 0.053,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob27e9af3130e3": {
+      "qid": "Q770496",
+      "article": "Mount Saint Elias",
+      "distanceKm": 0,
+      "category": "Category:International mountains of North America",
+      "reason": "landform_category"
+    },
+    "ob286be36504d2": {
+      "qid": "Q6922385",
+      "article": "Mount Nemo Conservation Area",
+      "distanceKm": 0.752,
+      "category": "Category:Climbing areas of Canada",
+      "reason": "climbing_area_category"
+    },
+    "ob28f382d671d8": {
+      "qid": "Q7799981",
+      "article": "Ti Point",
+      "distanceKm": 1.381,
+      "category": "Category:Climbing areas of New Zealand",
+      "reason": "climbing_area_category"
+    },
+    "ob290e6ffc0b96": {
+      "qid": "Q49066501",
+      "article": "Rama Shrine",
+      "distanceKm": 0.008,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob295623d1cf7a": {
+      "qid": "Q49056819",
+      "article": "Newberry Butte",
+      "distanceKm": 0.005,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "ob297ab32e8463": {
+      "qid": "Q7536105",
+      "article": "Skofield Park",
+      "distanceKm": 0.125,
+      "category": "Category:Santa Ynez Mountains",
+      "reason": "landform_category"
+    },
+    "ob2a3025f1d3f8": {
+      "qid": "Q22437951",
+      "article": "Mount Indefatigable",
+      "distanceKm": 1.825,
+      "category": "Category:Spray Mountains",
+      "reason": "landform_category"
+    },
+    "ob2a40e704cca6": {
+      "qid": "Q14715688",
+      "article": "Lynn Woods Reservation",
+      "distanceKm": 0.753,
+      "category": "Category:Landforms of Essex County, Massachusetts",
+      "reason": "landform_category"
+    },
+    "ob2a830a112a68": {
+      "qid": "Q49084924",
+      "article": "Tritle Peak",
+      "distanceKm": 0.226,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob2e6b8b3a4c5f": {
+      "qid": "Q35732480",
+      "article": "Calabasas Peak",
+      "distanceKm": 0.588,
+      "category": "Category:Santa Monica Mountains",
+      "reason": "landform_category"
+    },
+    "ob3010381c4a95": {
+      "qid": "Q5639115",
+      "article": "Haihte Range",
+      "distanceKm": 1.803,
+      "category": "Category:British Columbia Coast mountain stubs",
+      "reason": "landform_category"
+    },
+    "ob304b78352714": {
+      "qid": "Q5053832",
+      "article": "Catoctin Mountain Park",
+      "distanceKm": 0.826,
+      "category": "Category:Blue Ridge Mountains",
+      "reason": "landform_category"
+    },
+    "ob3122728d177a": {
+      "qid": "Q1020512",
+      "article": "Margalef",
+      "distanceKm": 0.113,
+      "category": "Category:Climbing areas of Spain",
+      "reason": "climbing_area_category"
+    },
+    "ob31b49da1db6f": {
+      "qid": "Q49021941",
+      "article": "Cope Butte",
+      "distanceKm": 0.015,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "ob32bd215aa421": {
+      "qid": "Q7407019",
+      "article": "Sam's Throne",
+      "distanceKm": 0.884,
+      "category": "Category:Climbing areas of the United States",
+      "reason": "climbing_area_category"
+    },
+    "ob32f6cfc1bceb": {
+      "qid": "Q22456352",
+      "article": "Asgard Peak",
+      "distanceKm": 0.035,
+      "category": "Category:Selkirk Mountains",
+      "reason": "landform_category"
+    },
+    "ob33166676d3f5": {
+      "qid": "Q2296022",
+      "article": "Snow Canyon State Park",
+      "distanceKm": 1.151,
+      "category": "Category:Canyons and gorges of Utah",
+      "reason": "landform_category"
+    },
+    "ob33314241b66a": {
+      "qid": "Q2123213",
+      "article": "Quincy Quarries Reservation",
+      "distanceKm": 0.164,
+      "category": "Category:Climbing areas of Massachusetts",
+      "reason": "climbing_area_category"
+    },
+    "ob335bf72459f7": {
+      "qid": "Q5435437",
+      "article": "Farley Ledges",
+      "distanceKm": 0.342,
+      "category": "Category:Climbing areas of Massachusetts",
+      "reason": "climbing_area_category"
+    },
+    "ob353e66135f25": {
+      "qid": "Q49091489",
+      "article": "Zoroaster Temple",
+      "distanceKm": 0.062,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob373e6d941685": {
+      "qid": "Q2066231",
+      "article": "Pedernales Falls State Park",
+      "distanceKm": 0.619,
+      "category": "Category:Landforms of Blanco County, Texas",
+      "reason": "landform_category"
+    },
+    "ob388ad68a2db9": {
+      "qid": "Q1020512",
+      "article": "Margalef",
+      "distanceKm": 0.113,
+      "category": "Category:Climbing areas of Spain",
+      "reason": "climbing_area_category"
+    },
+    "ob38e57f45a4f4": {
+      "qid": "Q49040498",
+      "article": "Jupiter Temple",
+      "distanceKm": 0.003,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob3a71ad112b2a": {
+      "qid": "Q22350529",
+      "article": "Medlicott Dome",
+      "distanceKm": 0.508,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "ob3b208dbd11de": {
+      "qid": "Q7996736",
+      "article": "Whitney Portal, California",
+      "distanceKm": 0.897,
+      "category": "Category:Owens Valley",
+      "reason": "landform_category"
+    },
+    "ob3c3e1636119d": {
+      "qid": "Q49087694",
+      "article": "Warrior Peak",
+      "distanceKm": 0.039,
+      "category": "Category:Landforms of Olympic National Park",
+      "reason": "landform_category"
+    },
+    "ob3c91de8f84d1": {
+      "qid": "Q5491526",
+      "article": "Franklin Gorge",
+      "distanceKm": 0.303,
+      "category": "Category:Climbing areas of West Virginia",
+      "reason": "climbing_area_category"
+    },
+    "ob3d98344d558c": {
+      "qid": "Q4853484",
+      "article": "Bamford Edge",
+      "distanceKm": 0.143,
+      "category": "Category:Climbing areas of England",
+      "reason": "climbing_area_category"
+    },
+    "ob3e71cdf14700": {
+      "qid": "Q8024168",
+      "article": "Windgather Rocks",
+      "distanceKm": 0.081,
+      "category": "Category:Climbing areas of England",
+      "reason": "climbing_area_category"
+    },
+    "ob40dafee172f2": {
+      "qid": "Q1161258",
+      "article": "Mount Robson",
+      "distanceKm": 0.195,
+      "category": "Category:Rainbow Range (Rocky Mountains)",
+      "reason": "landform_category"
+    },
+    "ob41074c976854": {
+      "qid": "Q316040",
+      "article": "Horne Lake",
+      "distanceKm": 0.653,
+      "category": "Category:Alberni Valley",
+      "reason": "landform_category"
+    },
+    "ob417a6d0abb44": {
+      "qid": "Q49031245",
+      "article": "Geikie Peak",
+      "distanceKm": 0.055,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob421e7f1f690f": {
+      "qid": "Q2923491",
+      "article": "Bradley Mountain",
+      "distanceKm": 0.365,
+      "category": "Category:Climbing areas of Connecticut",
+      "reason": "climbing_area_category"
+    },
+    "ob43cc9cfccce4": {
+      "qid": "Q49056362",
+      "article": "Nankoweap Mesa",
+      "distanceKm": 0.153,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob44f79aae2f04": {
+      "qid": "Q49009364",
+      "article": "Awatubi Crest",
+      "distanceKm": 0.06,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob457ea2240d15": {
+      "qid": "Q2365527",
+      "article": "Hueco Tanks State Park and Historic Site",
+      "distanceKm": 0.156,
+      "category": "Category:Climbing areas of the United States",
+      "reason": "climbing_area_category"
+    },
+    "ob45cadcd0158a": {
+      "qid": "Q785665",
+      "article": "Mount Tamalpais",
+      "distanceKm": 0.773,
+      "category": "Category:Mountains of Marin County, California",
+      "reason": "landform_category"
+    },
+    "ob45d6d2f5376c": {
+      "qid": "Q6462147",
+      "article": "La Cumbre Peak",
+      "distanceKm": 0.164,
+      "category": "Category:Mountains of Santa Barbara County, California",
+      "reason": "landform_category"
+    },
+    "ob475c37be153e": {
+      "qid": "Q49696735",
+      "article": "Scorpion Ridge",
+      "distanceKm": 0.04,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob477e3cb9a23e": {
+      "qid": "Q8047019",
+      "article": "Yak Peak",
+      "distanceKm": 0.08,
+      "category": "Category:British Columbia Interior mountain stubs",
+      "reason": "landform_category"
+    },
+    "ob48310bc10146": {
+      "qid": "Q7548684",
+      "article": "Snowpatch Spire",
+      "distanceKm": 0.436,
+      "category": "Category:Columbia Valley",
+      "reason": "landform_category"
+    },
+    "ob4c5023ed16a0": {
+      "qid": "Q3321719",
+      "article": "Mount Bélair",
+      "distanceKm": 0.887,
+      "category": "Category:Landforms of Capitale-Nationale",
+      "reason": "landform_category"
+    },
+    "ob4d5effa69808": {
+      "qid": "Q18389542",
+      "article": "El Cajon Mountain",
+      "distanceKm": 1.491,
+      "category": "Category:Cuyamaca Mountains",
+      "reason": "landform_category"
+    },
+    "ob4dc909ff34b7": {
+      "qid": "Q5096362",
+      "article": "Chickies Ridge",
+      "distanceKm": 0.099,
+      "category": "Category:Climbing areas of Pennsylvania",
+      "reason": "climbing_area_category"
+    },
+    "ob4e05f1d001c8": {
+      "qid": "Q8033655",
+      "article": "Woody Gap",
+      "distanceKm": 1.171,
+      "category": "Category:Mountains on the Appalachian Trail",
+      "reason": "landform_category"
+    },
+    "ob4e9ae3612064": {
+      "qid": "Q4927311",
+      "article": "Blodgett Canyon",
+      "distanceKm": 0.391,
+      "category": "Category:Canyons and gorges of Montana",
+      "reason": "landform_category"
+    },
+    "ob4fcd2c6baf11": {
+      "qid": "Q7202483",
+      "article": "Platte Clove",
+      "distanceKm": 0.82,
+      "category": "Category:Landforms of Greene County, New York",
+      "reason": "landform_category"
+    },
+    "ob4ff6ea3ba71e": {
+      "qid": "Q3322111",
+      "article": "Mount Sir Donald",
+      "distanceKm": 0.105,
+      "category": "Category:British Columbia Interior mountain stubs",
+      "reason": "landform_category"
+    },
+    "ob4ff832aa55ef": {
+      "qid": "Q5194936",
+      "article": "Currahee Mountain",
+      "distanceKm": 0.167,
+      "category": "Category:Landforms of Stephens County, Georgia",
+      "reason": "landform_category"
+    },
+    "ob50c9b2ffa477": {
+      "qid": "Q1674262",
+      "article": "Isles of Shoals",
+      "distanceKm": 1.315,
+      "category": "Category:Landforms of Rockingham County, New Hampshire",
+      "reason": "landform_category"
+    },
+    "ob51acd6f2632c": {
+      "qid": "Q7355746",
+      "article": "Rocky Butte",
+      "distanceKm": 0.44,
+      "category": "Category:Buttes of Oregon",
+      "reason": "landform_category"
+    },
+    "ob526f0fd6f63c": {
+      "qid": "Q49086967",
+      "article": "Venus Temple",
+      "distanceKm": 0.04,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob52741492e512": {
+      "qid": "Q49017174",
+      "article": "Butchart Butte",
+      "distanceKm": 0.01,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "ob561736a4cec6": {
+      "qid": "Q6743519",
+      "article": "Maligne Canyon",
+      "distanceKm": 0.361,
+      "category": "Category:Canyons and gorges of Alberta",
+      "reason": "landform_category"
+    },
+    "ob5791a7571367": {
+      "qid": "Q582830",
+      "article": "Wilson Mountain Reservation",
+      "distanceKm": 0.242,
+      "category": "Category:Landforms of Norfolk County, Massachusetts",
+      "reason": "landform_category"
+    },
+    "ob57c59975e374": {
+      "qid": "Q2113165",
+      "article": "Donner Pass",
+      "distanceKm": 0.83,
+      "category": "Category:Landforms of Nevada County, California",
+      "reason": "landform_category"
+    },
+    "ob591e4a2f578f": {
+      "qid": "Q49025745",
+      "article": "Dox Castle",
+      "distanceKm": 0.071,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob5a71e7e74096": {
+      "qid": "Q3364021",
+      "article": "Big Basin Redwoods State Park",
+      "distanceKm": 1.959,
+      "category": "Category:Santa Cruz Mountains",
+      "reason": "landform_category"
+    },
+    "ob5abff9b773d0": {
+      "qid": "Q65079488",
+      "article": "South Whizz Dome",
+      "distanceKm": 0.755,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "ob5ca35ff2de5d": {
+      "qid": "Q5522638",
+      "article": "Gardom's Edge",
+      "distanceKm": 0.022,
+      "category": "Category:Mountains and hills of Derbyshire",
+      "reason": "landform_category"
+    },
+    "ob5d3c143682b9": {
+      "qid": "Q23016721",
+      "article": "Conejo Mountain",
+      "distanceKm": 1.678,
+      "category": "Category:Mountains of Southern California",
+      "reason": "landform_category"
+    },
+    "ob5da0e0758ec5": {
+      "qid": "Q2887490",
+      "article": "Los Angeles Basin",
+      "distanceKm": 1.794,
+      "category": "Category:Landforms of Los Angeles County, California",
+      "reason": "landform_category"
+    },
+    "ob5df566cf2af1": {
+      "qid": "Q6923053",
+      "article": "Mount Prindle",
+      "distanceKm": 1.766,
+      "category": "Category:Landforms of Yukon–Koyukuk Census Area, Alaska",
+      "reason": "landform_category"
+    },
+    "ob5ed751b7e9a0": {
+      "qid": "Q5741719",
+      "article": "Hermit Peak",
+      "distanceKm": 0.298,
+      "category": "Category:Landforms of San Miguel County, New Mexico",
+      "reason": "landform_category"
+    },
+    "ob5f2057e88f16": {
+      "qid": "Q7933985",
+      "article": "Virgin River Gorge",
+      "distanceKm": 1.015,
+      "category": "Category:Climbing areas of Utah",
+      "reason": "climbing_area_category"
+    },
+    "ob5f6b2f5b5061": {
+      "qid": "Q316442",
+      "article": "Berg Lake",
+      "distanceKm": 1.014,
+      "category": "Category:Robson Valley",
+      "reason": "landform_category"
+    },
+    "ob60b6918465b9": {
+      "qid": "Q49036893",
+      "article": "Holy Grail Temple",
+      "distanceKm": 0.005,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob60ff0a6b1499": {
+      "qid": "Q5200354",
+      "article": "Cypress Peak",
+      "distanceKm": 0.024,
+      "category": "Category:British Columbia Coast mountain stubs",
+      "reason": "landform_category"
+    },
+    "ob61342ed1d6ab": {
+      "qid": "Q8536101",
+      "article": "Mount Glory",
+      "distanceKm": 1.344,
+      "category": "Category:Mountains of Teton County, Wyoming",
+      "reason": "landform_category"
+    },
+    "ob63085d13a2a7": {
+      "qid": "Q7972122",
+      "article": "Washington Pass",
+      "distanceKm": 1.013,
+      "category": "Category:Mountain passes of Chelan County, Washington",
+      "reason": "landform_category"
+    },
+    "ob63c7f572dc8b": {
+      "qid": "Q7635349",
+      "article": "Suicide Rock",
+      "distanceKm": 0.113,
+      "category": "Category:Climbing areas of California",
+      "reason": "climbing_area_category"
+    },
+    "ob64811f2375aa": {
+      "qid": "Q49059037",
+      "article": "Otis Peak",
+      "distanceKm": 0.089,
+      "category": "Category:Mountains of Grand County, Colorado",
+      "reason": "landform_category"
+    },
+    "ob6574b8f3ea86": {
+      "qid": "Q49469917",
+      "article": "Paguekwash Point",
+      "distanceKm": 0.043,
+      "category": "Category:Cliffs of Arizona",
+      "reason": "landform_category"
+    },
+    "ob65ab8105a274": {
+      "qid": "Q5064983",
+      "article": "Cerro Romualdo",
+      "distanceKm": 0.009,
+      "category": "Category:Landforms of San Luis Obispo County, California",
+      "reason": "landform_category"
+    },
+    "ob666e588ff974": {
+      "qid": "Q49084467",
+      "article": "Tower of Set",
+      "distanceKm": 0.061,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "ob67f7a4eac75d": {
+      "qid": "Q49078469",
+      "article": "Stonewall Peak",
+      "distanceKm": 0.122,
+      "category": "Category:Mountains of San Diego County, California",
+      "reason": "landform_category"
+    },
+    "ob69111f5da88f": {
+      "qid": "Q22646311",
+      "article": "Gladsheim Peak",
+      "distanceKm": 0.679,
+      "category": "Category:Selkirk Mountains",
+      "reason": "landform_category"
+    },
+    "ob6a586ea57f76": {
+      "qid": "Q48808980",
+      "article": "Barnes Butte",
+      "distanceKm": 0.698,
+      "category": "Category:Buttes of Oregon",
+      "reason": "landform_category"
+    },
+    "ob6cc1dc2e97c4": {
+      "qid": "Q6521081",
+      "article": "Lembert Dome",
+      "distanceKm": 0.189,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "ob6d2dca564ef3": {
+      "qid": "Q5454847",
+      "article": "Fisher Towers",
+      "distanceKm": 0.279,
+      "category": "Category:Climbing areas of Utah",
+      "reason": "climbing_area_category"
+    },
+    "ob6d75f3c0fe63": {
+      "qid": "Q183027",
+      "article": "Mount Garibaldi",
+      "distanceKm": 0.95,
+      "category": "Category:Sacred mountains of Canada",
+      "reason": "landform_category"
+    },
+    "ob6ed6970398e0": {
+      "qid": "Q22954051",
+      "article": "Crescent Towers",
+      "distanceKm": 0.265,
+      "category": "Category:British Columbia Interior mountain stubs",
+      "reason": "landform_category"
+    },
+    "ob6f79b98c8601": {
+      "qid": "Q49469867",
+      "article": "Ochoa Point",
+      "distanceKm": 0.442,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob6fb835cc3899": {
+      "qid": "Q30595854",
+      "article": "North Bald Cap",
+      "distanceKm": 0.409,
+      "category": "Category:Mountains of Coös County, New Hampshire",
+      "reason": "landform_category"
+    },
+    "ob714fa523703c": {
+      "qid": "Q5043044",
+      "article": "Carlton Peak",
+      "distanceKm": 0.107,
+      "category": "Category:Climbing areas of Minnesota",
+      "reason": "climbing_area_category"
+    },
+    "ob733f682c817e": {
+      "qid": "Q49042469",
+      "article": "Krishna Shrine",
+      "distanceKm": 0.037,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob73ac6474ed26": {
+      "qid": "Q49037546",
+      "article": "Horus Temple",
+      "distanceKm": 0.009,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob73c2fefe4fb8": {
+      "qid": "Q8025133",
+      "article": "Wingaersheek Beach",
+      "distanceKm": 0.398,
+      "category": "Category:Landforms of Essex County, Massachusetts",
+      "reason": "landform_category"
+    },
+    "ob768b4652ec9c": {
+      "qid": "Q7084809",
+      "article": "Old Rag Mountain",
+      "distanceKm": 0.374,
+      "category": "Category:Blue Ridge Mountains",
+      "reason": "landform_category"
+    },
+    "ob76c0e35dfd9d": {
+      "qid": "Q49042705",
+      "article": "Kwagunt Butte",
+      "distanceKm": 0.001,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "ob787a6357fe86": {
+      "qid": "Q4915715",
+      "article": "Birchen Edge",
+      "distanceKm": 0.036,
+      "category": "Category:Climbing areas of England",
+      "reason": "climbing_area_category"
+    },
+    "ob79ac60e69170": {
+      "qid": "Q109941703",
+      "article": "Curbar Edge",
+      "distanceKm": 0.363,
+      "category": "Category:Climbing areas of England",
+      "reason": "climbing_area_category"
+    },
+    "ob79c1f59cc577": {
+      "qid": "Q5043044",
+      "article": "Carlton Peak",
+      "distanceKm": 0.07,
+      "category": "Category:Climbing areas of Minnesota",
+      "reason": "climbing_area_category"
+    },
+    "ob7a3bff8f9152": {
+      "qid": "Q49026252",
+      "article": "Dunn Butte",
+      "distanceKm": 0.075,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob7a613b4714b3": {
+      "qid": "Q49053121",
+      "article": "Mount Huethawali",
+      "distanceKm": 0.054,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob7c65f89eb2fa": {
+      "qid": "Q6858268",
+      "article": "Millcreek Canyon (Salt Lake County, Utah)",
+      "distanceKm": 1.847,
+      "category": "Category:Canyons and gorges of Salt Lake County, Utah",
+      "reason": "landform_category"
+    },
+    "ob7d7b05cfb652": {
+      "qid": "Q49089623",
+      "article": "Whites Butte",
+      "distanceKm": 0.046,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "ob7e33c7bc13bf": {
+      "qid": "Q49028177",
+      "article": "Escalante Butte",
+      "distanceKm": 0.064,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "ob7e3d9b66d785": {
+      "qid": "Q7269390",
+      "article": "Quartz Mountain",
+      "distanceKm": 1.259,
+      "category": "Category:Climbing areas of Oklahoma",
+      "reason": "climbing_area_category"
+    },
+    "ob7f0039c85255": {
+      "qid": "Q49047652",
+      "article": "Malgosa Crest",
+      "distanceKm": 0.009,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob7fea44a6af9d": {
+      "qid": "Q5354093",
+      "article": "Eldorado Canyon State Park",
+      "distanceKm": 0.439,
+      "category": "Category:Landforms of Boulder County, Colorado",
+      "reason": "landform_category"
+    },
+    "ob801824acfa5b": {
+      "qid": "Q2935217",
+      "article": "Camp Hale",
+      "distanceKm": 0.443,
+      "category": "Category:Mountain warfare training installations",
+      "reason": "landform_category"
+    },
+    "ob836b198f465c": {
+      "qid": "Q35732895",
+      "article": "Carson Peak",
+      "distanceKm": 0.463,
+      "category": "Category:Mountains of Mono County, California",
+      "reason": "landform_category"
+    },
+    "ob83c13c6919c3": {
+      "qid": "Q8525771",
+      "article": "Mount Rubidoux",
+      "distanceKm": 0.045,
+      "category": "Category:Climbing areas of California",
+      "reason": "climbing_area_category"
+    },
+    "ob8454ec540afd": {
+      "qid": "Q3321656",
+      "article": "Mount Alberta",
+      "distanceKm": 0.23,
+      "category": "Category:Mountains of Jasper National Park",
+      "reason": "landform_category"
+    },
+    "ob8497264b8f57": {
+      "qid": "Q493664",
+      "article": "Mount Temple (Alberta)",
+      "distanceKm": 0.094,
+      "category": "Category:Mountains of Banff National Park",
+      "reason": "landform_category"
+    },
+    "ob862993e0f381": {
+      "qid": "Q6921976",
+      "article": "Mount Major",
+      "distanceKm": 1.235,
+      "category": "Category:Mountains of Belknap County, New Hampshire",
+      "reason": "landform_category"
+    },
+    "ob8652d2e63fe9": {
+      "qid": "Q27108295",
+      "article": "Paulina Peak",
+      "distanceKm": 0.335,
+      "category": "Category:Lava domes of the United States",
+      "reason": "landform_category"
+    },
+    "ob86ad53f65502": {
+      "qid": "Q7754906",
+      "article": "The Old Settler",
+      "distanceKm": 0.158,
+      "category": "Category:British Columbia Coast mountain stubs",
+      "reason": "landform_category"
+    },
+    "ob86b7323a4817": {
+      "qid": "Q49047795",
+      "article": "Manu Temple",
+      "distanceKm": 0.055,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "ob87a670e5da4b": {
+      "qid": "Q49072733",
+      "article": "Sheba Temple",
+      "distanceKm": 0.087,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob89748a2ad33d": {
+      "qid": "Q7125000",
+      "article": "Painted Cave, California",
+      "distanceKm": 0.614,
+      "category": "Category:Santa Ynez Mountains",
+      "reason": "landform_category"
+    },
+    "ob8b3cb58ad50f": {
+      "qid": "Q7604894",
+      "article": "Slhanay",
+      "distanceKm": 0.418,
+      "category": "Category:British Columbia mountain stubs",
+      "reason": "landform_category"
+    },
+    "ob8d9f529905c9": {
+      "qid": "Q5595277",
+      "article": "Grandad Bluff",
+      "distanceKm": 0.382,
+      "category": "Category:Cliffs of Wisconsin",
+      "reason": "landform_category"
+    },
+    "ob8de1e915b45c": {
+      "qid": "Q572801",
+      "article": "Mount Washington",
+      "distanceKm": 0.339,
+      "category": "Category:Mountains on the Appalachian Trail",
+      "reason": "landform_category"
+    },
+    "ob8e726cb77943": {
+      "qid": "Q5088828",
+      "article": "Cheam Peak",
+      "distanceKm": 0.149,
+      "category": "Category:Mountains of the Lower Mainland",
+      "reason": "landform_category"
+    },
+    "ob8f267065fc1a": {
+      "qid": "Q7604891",
+      "article": "Stawamus Chief",
+      "distanceKm": 0.007,
+      "category": "Category:Climbing areas of British Columbia",
+      "reason": "climbing_area_category"
+    },
+    "ob91e0bcabe424": {
+      "qid": "Q5505247",
+      "article": "Froggatt Edge",
+      "distanceKm": 0.227,
+      "category": "Category:Climbing areas of England",
+      "reason": "climbing_area_category"
+    },
+    "ob925f26f7317f": {
+      "qid": "Q49080519",
+      "article": "Swilling Butte",
+      "distanceKm": 0.139,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "ob92a408b955d2": {
+      "qid": "Q7858299",
+      "article": "Twin Sisters Mountain",
+      "distanceKm": 0.312,
+      "category": "Category:Mountains of Whatcom County, Washington",
+      "reason": "landform_category"
+    },
+    "ob93c393dcb302": {
+      "qid": "Q6675329",
+      "article": "Looking Glass Rock",
+      "distanceKm": 0.41,
+      "category": "Category:Mountains of North Carolina",
+      "reason": "landform_category"
+    },
+    "ob94087ee796c1": {
+      "qid": "Q49083268",
+      "article": "Thor Temple",
+      "distanceKm": 0.001,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob94480c9829bb": {
+      "qid": "Q5063897",
+      "article": "Cerbat Mountains",
+      "distanceKm": 1.08,
+      "category": "Category:Mountain ranges of Arizona",
+      "reason": "landform_category"
+    },
+    "ob95736042544c": {
+      "qid": "Q5755042",
+      "article": "High Cliff State Park",
+      "distanceKm": 1.114,
+      "category": "Category:Niagara Escarpment",
+      "reason": "landform_category"
+    },
+    "ob95e605d6381c": {
+      "qid": "Q22043993",
+      "article": "Daff Dome",
+      "distanceKm": 0.222,
+      "category": "Category:Granite domes of Yosemite National Park",
+      "reason": "landform_category"
+    },
+    "ob97d950adb1b8": {
+      "qid": "Q6057075",
+      "article": "Interstate Park",
+      "distanceKm": 0.392,
+      "category": "Category:Climbing areas of Minnesota",
+      "reason": "climbing_area_category"
+    },
+    "ob97ff319f45f9": {
+      "qid": "Q3486619",
+      "article": "Sleeping Giant (Connecticut)",
+      "distanceKm": 0.233,
+      "category": "Category:Climbing areas of Connecticut",
+      "reason": "climbing_area_category"
+    },
+    "ob983ed5d1f952": {
+      "qid": "Q49085262",
+      "article": "Tuolumne Peak",
+      "distanceKm": 0.093,
+      "category": "Category:Mountains of Mariposa County, California",
+      "reason": "landform_category"
+    },
+    "ob99192d634ea6": {
+      "qid": "Q120306",
+      "article": "Mount Logan",
+      "distanceKm": 0.728,
+      "category": "Category:Saint Elias Mountains",
+      "reason": "landform_category"
+    },
+    "ob99fb03bbfdd8": {
+      "qid": "Q104476252",
+      "article": "Tower of Ra",
+      "distanceKm": 0.045,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob9a2f749973ee": {
+      "qid": "Q1333532",
+      "article": "Kitt Peak",
+      "distanceKm": 0.731,
+      "category": "Category:Landforms of Pima County, Arizona",
+      "reason": "landform_category"
+    },
+    "ob9a7d156c9ce0": {
+      "qid": "Q29633993",
+      "article": "Donner Peak",
+      "distanceKm": 0.03,
+      "category": "Category:Mountains of Northern California",
+      "reason": "landform_category"
+    },
+    "ob9a81fba0ded9": {
+      "qid": "Q6841637",
+      "article": "Middle Triple Peak",
+      "distanceKm": 0.004,
+      "category": "Category:Mountains of Matanuska-Susitna Borough, Alaska",
+      "reason": "landform_category"
+    },
+    "ob9aa278f0a71b": {
+      "qid": "Q6922203",
+      "article": "Mount Minsi",
+      "distanceKm": 0.613,
+      "category": "Category:Climbing areas of Pennsylvania",
+      "reason": "climbing_area_category"
+    },
+    "ob9bfe5c45b8a4": {
+      "qid": "Q49008985",
+      "article": "Apollo Temple",
+      "distanceKm": 0.096,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "ob9e4607892225": {
+      "qid": "Q5245698",
+      "article": "Deadman Summit",
+      "distanceKm": 0.331,
+      "category": "Category:Landforms of Mono County, California",
+      "reason": "landform_category"
+    },
+    "ob9ee48c65b09d": {
+      "qid": "Q7062532",
+      "article": "Notch Peak",
+      "distanceKm": 0.034,
+      "category": "Category:Cliffs of Utah",
+      "reason": "landform_category"
+    },
+    "ob9ef89b9ddb55": {
+      "qid": "Q6703432",
+      "article": "Lumpy Ridge",
+      "distanceKm": 0.915,
+      "category": "Category:Climbing areas of Colorado",
+      "reason": "climbing_area_category"
+    },
+    "ob9f1ac5f42e89": {
+      "qid": "Q2937122",
+      "article": "Cap Trinité",
+      "distanceKm": 1.695,
+      "category": "Category:Landforms of Saguenay–Lac-Saint-Jean",
+      "reason": "landform_category"
+    },
+    "oba12f84a4604e": {
+      "qid": "Q7811491",
+      "article": "Tobacco Root Mountains",
+      "distanceKm": 0.839,
+      "category": "Category:Landforms of Madison County, Montana",
+      "reason": "landform_category"
+    },
+    "oba13a40c3ac6d": {
+      "qid": "Q49023568",
+      "article": "Dana Butte",
+      "distanceKm": 0.002,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "oba23b66f5a035": {
+      "qid": "Q7209051",
+      "article": "Polar Sun Spire",
+      "distanceKm": 0.495,
+      "category": "Category:Canada mountain stubs",
+      "reason": "landform_category"
+    },
+    "oba291d1d88f03": {
+      "qid": "Q1476263",
+      "article": "Sandia Mountains",
+      "distanceKm": 1.264,
+      "category": "Category:Landforms of Bernalillo County, New Mexico",
+      "reason": "landform_category"
+    },
+    "oba2d429253536": {
+      "qid": "Q49057856",
+      "article": "O'Neill Butte",
+      "distanceKm": 0.014,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "oba5592158ff1d": {
+      "qid": "Q49016391",
+      "article": "Buddha Temple (Grand Canyon)",
+      "distanceKm": 0.003,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "oba55a8a218825": {
+      "qid": "Q1950371",
+      "article": "Baring Mountain",
+      "distanceKm": 0.026,
+      "category": "Category:Mountains of King County, Washington",
+      "reason": "landform_category"
+    },
+    "oba77bc595ca2a": {
+      "qid": "Q545926",
+      "article": "Aspotogan Peninsula",
+      "distanceKm": 1.249,
+      "category": "Category:Landforms of Lunenburg County, Nova Scotia",
+      "reason": "landform_category"
+    },
+    "oba7e7339ea4f2": {
+      "qid": "Q49024387",
+      "article": "Deva Temple",
+      "distanceKm": 0.004,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "oba7f86a430135": {
+      "qid": "Q5503178",
+      "article": "Fresno Dome",
+      "distanceKm": 0.086,
+      "category": "Category:Granite domes",
+      "reason": "landform_category"
+    },
+    "oba8f3f6bc17f9": {
+      "qid": "Q8054884",
+      "article": "Yonah Mountain",
+      "distanceKm": 0.228,
+      "category": "Category:Mountains of Georgia (U.S. state)",
+      "reason": "landform_category"
+    },
+    "oba915a1e31a97": {
+      "qid": "Q49015258",
+      "article": "Brady Peak",
+      "distanceKm": 0.033,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "obac9a7a336009": {
+      "qid": "Q6920757",
+      "article": "Mount Fifi",
+      "distanceKm": 0.136,
+      "category": "Category:Mountains of Banff National Park",
+      "reason": "landform_category"
+    },
+    "obadecc3099c54": {
+      "qid": "Q6521137",
+      "article": "Lemhi Range",
+      "distanceKm": 1.99,
+      "category": "Category:Landforms of Butte County, Idaho",
+      "reason": "landform_category"
+    },
+    "obae3942c890fd": {
+      "qid": "Q49021533",
+      "article": "Colter Butte",
+      "distanceKm": 0.068,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "obb0d73a8710a5": {
+      "qid": "Q7337013",
+      "article": "Rivelin Rocks",
+      "distanceKm": 0.071,
+      "category": "Category:Climbing areas of England",
+      "reason": "climbing_area_category"
+    },
+    "obb158fe849fbb": {
+      "qid": "Q49090965",
+      "article": "Woodson Mountain",
+      "distanceKm": 0.486,
+      "category": "Category:Mountains of San Diego County, California",
+      "reason": "landform_category"
+    },
+    "obb31df2e47c10": {
+      "qid": "Q4894009",
+      "article": "Bernasconi Hills",
+      "distanceKm": 1.622,
+      "category": "Category:Climbing areas of California",
+      "reason": "climbing_area_category"
+    },
+    "obb3c86b93b48e": {
+      "qid": "Q49037748",
+      "article": "Hubbell Butte",
+      "distanceKm": 0.025,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "obb3f50e6c4c6d": {
+      "qid": "Q5364252",
+      "article": "Elkhead Mountains",
+      "distanceKm": 0.11,
+      "category": "Category:Landforms of Moffat County, Colorado",
+      "reason": "landform_category"
+    },
+    "obb43570514ea8": {
+      "qid": "Q49091032",
+      "article": "Wotans Throne",
+      "distanceKm": 1.119,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "obb57696dc69c9": {
+      "qid": "Q49034372",
+      "article": "Gunther Castle",
+      "distanceKm": 0.047,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "obb6b14933f2fa": {
+      "qid": "Q5089003",
+      "article": "Chebucto Head",
+      "distanceKm": 0.094,
+      "category": "Category:Headlands of Nova Scotia",
+      "reason": "landform_category"
+    },
+    "obb76c1b26c99a": {
+      "qid": "Q1760736",
+      "article": "Mont Saint-Hilaire",
+      "distanceKm": 1.371,
+      "category": "Category:Landforms of Montérégie",
+      "reason": "landform_category"
+    },
+    "obbb63fca1c10e": {
+      "qid": "Q49073637",
+      "article": "Siegfried Pyre",
+      "distanceKm": 0.037,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "obbbd4515fb144": {
+      "qid": "Q4833102",
+      "article": "Azure Mountain",
+      "distanceKm": 0.325,
+      "category": "Category:Mountains of Franklin County, New York",
+      "reason": "landform_category"
+    },
+    "obbcd96790d94e": {
+      "qid": "Q8518702",
+      "article": "Horsetooth Mountain",
+      "distanceKm": 0.118,
+      "category": "Category:Mountains of Larimer County, Colorado",
+      "reason": "landform_category"
+    },
+    "obbcf8319d175e": {
+      "qid": "Q6081230",
+      "article": "Isis Temple",
+      "distanceKm": 0.062,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "obbd597e6c4452": {
+      "qid": "Q49086994",
+      "article": "Vesta Temple",
+      "distanceKm": 0.022,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "obbdead98fc128": {
+      "qid": "Q5025875",
+      "article": "Camelback Mountain",
+      "distanceKm": 0.814,
+      "category": "Category:Landforms of Maricopa County, Arizona",
+      "reason": "landform_category"
+    },
+    "obbe8865a9fdfa": {
+      "qid": "Q4919300",
+      "article": "Bixby State Preserve",
+      "distanceKm": 0.501,
+      "category": "Category:Landforms of Clayton County, Iowa",
+      "reason": "landform_category"
+    },
+    "obbeac9cb69fd5": {
+      "qid": "Q37751",
+      "article": "Fish Creek Falls",
+      "distanceKm": 1.094,
+      "category": "Category:Landforms of Routt County, Colorado",
+      "reason": "landform_category"
+    },
+    "obc12ff925ca28": {
+      "qid": "Q1093103",
+      "article": "Cirque of the Towers",
+      "distanceKm": 0.923,
+      "category": "Category:Landforms of Fremont County, Wyoming",
+      "reason": "landform_category"
+    },
+    "obc187bc637269": {
+      "qid": "Q49082494",
+      "article": "The Howlands Butte",
+      "distanceKm": 0.03,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "obc1f7968b9166": {
+      "qid": "Q2961636",
+      "article": "Chauncey Peak",
+      "distanceKm": 0.049,
+      "category": "Category:Landforms of New Haven County, Connecticut",
+      "reason": "landform_category"
+    },
+    "obc2ff22b56eb6": {
+      "qid": "Q22360381",
+      "article": "Eastpost Spire",
+      "distanceKm": 0.822,
+      "category": "Category:British Columbia Interior mountain stubs",
+      "reason": "landform_category"
+    },
+    "obc3381ae686d1": {
+      "qid": "Q6380250",
+      "article": "Kay Moor, West Virginia",
+      "distanceKm": 0.333,
+      "category": "Category:National Register of Historic Places in New River Gorge National Park and Preserve",
+      "reason": "landform_category"
+    },
+    "obc439a54ce51c": {
+      "qid": "Q7373682",
+      "article": "Royal Arches",
+      "distanceKm": 0.19,
+      "category": "Category:Climbing areas of California",
+      "reason": "climbing_area_category"
+    },
+    "obc448542646c6": {
+      "qid": "Q2041367",
+      "article": "Sitting Bull Falls",
+      "distanceKm": 0.011,
+      "category": "Category:Landforms of Eddy County, New Mexico",
+      "reason": "landform_category"
+    },
+    "obc4fed084059e": {
+      "qid": "Q7514124",
+      "article": "Silas Canyon",
+      "distanceKm": 0.33,
+      "category": "Category:Canyons and gorges of Wyoming",
+      "reason": "landform_category"
+    },
+    "obc5b61e7b7a73": {
+      "qid": "Q49030604",
+      "article": "Freya Castle",
+      "distanceKm": 0.004,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "obc6d4df2060bc": {
+      "qid": "Q49087414",
+      "article": "Wallace Butte",
+      "distanceKm": 0.053,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "obc729bc2336a2": {
+      "qid": "Q49063099",
+      "article": "Pollux Temple",
+      "distanceKm": 0.015,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "obc7955a8610a1": {
+      "qid": "Q5587275",
+      "article": "Goshen Pass",
+      "distanceKm": 1.481,
+      "category": "Category:Landforms of Rockbridge County, Virginia",
+      "reason": "landform_category"
+    },
+    "obc835372749ca": {
+      "qid": "Q22395107",
+      "article": "Morro Peak",
+      "distanceKm": 0.332,
+      "category": "Category:Mountains of Jasper National Park",
+      "reason": "landform_category"
+    },
+    "obc9615a43c16e": {
+      "qid": "Q25247890",
+      "article": "Lone Rock Point",
+      "distanceKm": 0.236,
+      "category": "Category:Landforms of Chittenden County, Vermont",
+      "reason": "landform_category"
+    },
+    "obc9fe6947c5fd": {
+      "qid": "Q1950718",
+      "article": "Mount Seymour",
+      "distanceKm": 0.036,
+      "category": "Category:North Shore Mountains",
+      "reason": "landform_category"
+    },
+    "obcaa6ac92a475": {
+      "qid": "Q1853477",
+      "article": "Mount Thor",
+      "distanceKm": 0.63,
+      "category": "Category:Cliffs of Canada",
+      "reason": "landform_category"
+    },
+    "obcb541ee99ac8": {
+      "qid": "Q6529125",
+      "article": "Les Agudes",
+      "distanceKm": 0.004,
+      "category": "Category:Mountains of Catalonia",
+      "reason": "landform_category"
+    },
+    "obcb7eb0d6907f": {
+      "qid": "Q2422073",
+      "article": "Blackwater Falls State Park",
+      "distanceKm": 0.795,
+      "category": "Category:Landforms of Tucker County, West Virginia",
+      "reason": "landform_category"
+    },
+    "obcb91109addf5": {
+      "qid": "Q22460099",
+      "article": "Outpost Peak",
+      "distanceKm": 0.406,
+      "category": "Category:Mountains of Jasper National Park",
+      "reason": "landform_category"
+    },
+    "obcba43ca530d4": {
+      "qid": "Q2941457",
+      "article": "Castle Crags",
+      "distanceKm": 1.138,
+      "category": "Category:Landforms of Shasta County, California",
+      "reason": "landform_category"
+    },
+    "obcf07772e9200": {
+      "qid": "Q7568001",
+      "article": "South Mountain Reservation",
+      "distanceKm": 0.209,
+      "category": "Category:Watchung Mountains",
+      "reason": "landform_category"
+    },
+    "obcf14436d534e": {
+      "qid": "Q280346",
+      "article": "El Chorro",
+      "distanceKm": 1.417,
+      "category": "Category:Climbing areas of Spain",
+      "reason": "climbing_area_category"
+    },
+    "obcf44522cc3de": {
+      "qid": "Q14874738",
+      "article": "Pendrell Sound",
+      "distanceKm": 1.551,
+      "category": "Category:Landforms of the Discovery Islands",
+      "reason": "landform_category"
+    },
+    "obcfc7147f403c": {
+      "qid": "Q22415962",
+      "article": "Mount Begbie",
+      "distanceKm": 0.175,
+      "category": "Category:Monashee Mountains",
+      "reason": "landform_category"
+    },
+    "obd0c65c35e7d1": {
+      "qid": "Q769327",
+      "article": "Mount Athabasca",
+      "distanceKm": 0.057,
+      "category": "Category:Mountains of Jasper National Park",
+      "reason": "landform_category"
+    },
+    "obd0ca78b6a3cb": {
+      "qid": "Q1146256",
+      "article": "The Flatirons",
+      "distanceKm": 1.473,
+      "category": "Category:Climbing areas of Colorado",
+      "reason": "climbing_area_category"
+    },
+    "obd1f739a54847": {
+      "qid": "Q7354478",
+      "article": "Rock House Reservation",
+      "distanceKm": 0.1,
+      "category": "Category:Landforms of Worcester County, Massachusetts",
+      "reason": "landform_category"
+    },
+    "obd55b74827c66": {
+      "qid": "Q8536581",
+      "article": "Newton Butte",
+      "distanceKm": 0.074,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "obd60bf957f630": {
+      "qid": "Q14682347",
+      "article": "Horse Flats",
+      "distanceKm": 0.533,
+      "category": "Category:Climbing areas of California",
+      "reason": "climbing_area_category"
+    },
+    "obd6f16dae97fa": {
+      "qid": "Q7378564",
+      "article": "Rugged Mountain",
+      "distanceKm": 1.242,
+      "category": "Category:British Columbia Coast mountain stubs",
+      "reason": "landform_category"
+    },
+    "obd7951a267932": {
+      "qid": "Q34930011",
+      "article": "Starbuck Mountain",
+      "distanceKm": 0.416,
+      "category": "Category:Mountains of Hamilton County, New York",
+      "reason": "landform_category"
+    },
+    "obd876dd9cc14d": {
+      "qid": "Q49037494",
+      "article": "Horseshoe Mesa",
+      "distanceKm": 0.079,
+      "category": "Category:Grand Canyon National Park",
+      "reason": "landform_category"
+    },
+    "obdbba7b4fce54": {
+      "qid": "Q4983160",
+      "article": "Buckhorn Mountain",
+      "distanceKm": 0.459,
+      "category": "Category:Mountains of Jefferson County, Washington",
+      "reason": "landform_category"
+    },
+    "obde2a21c08d19": {
+      "qid": "Q5686360",
+      "article": "Hayden Peak (Utah)",
+      "distanceKm": 0.506,
+      "category": "Category:Features of the Uinta Mountains",
+      "reason": "landform_category"
+    },
+    "obded0c9ea3849": {
+      "qid": "Q6990716",
+      "article": "Nelson Rocks",
+      "distanceKm": 0.072,
+      "category": "Category:Climbing areas of West Virginia",
+      "reason": "climbing_area_category"
+    },
+    "obe12e170782be": {
+      "qid": "Q7853288",
+      "article": "Tunnel Mountain",
+      "distanceKm": 0.182,
+      "category": "Category:Mountains of Banff National Park",
+      "reason": "landform_category"
+    },
+    "obe26389ce2ebd": {
+      "qid": "Q2113165",
+      "article": "Donner Pass",
+      "distanceKm": 0.913,
+      "category": "Category:Landforms of Nevada County, California",
+      "reason": "landform_category"
+    },
+    "obe37ee0532387": {
+      "qid": "Q6743398",
+      "article": "Malibu Creek State Park",
+      "distanceKm": 1.074,
+      "category": "Category:Santa Monica Mountains",
+      "reason": "landform_category"
+    },
+    "obe3e7bcd6abbd": {
+      "qid": "Q241326",
+      "article": "Pusch Ridge",
+      "distanceKm": 0.931,
+      "category": "Category:Landforms of Pima County, Arizona",
+      "reason": "landform_category"
+    },
+    "obe492e21d93ee": {
+      "qid": "Q49034273",
+      "article": "Guinevere Castle",
+      "distanceKm": 0.037,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "obe4ba11601b38": {
+      "qid": "Q8027704",
+      "article": "Wissahickon Valley Park",
+      "distanceKm": 0.146,
+      "category": "Category:Wissahickon Valley Park",
+      "reason": "landform_category"
+    },
+    "obe4bc4a9b16a2": {
+      "qid": "Q2591818",
+      "article": "Rib Mountain",
+      "distanceKm": 0.058,
+      "category": "Category:Landforms of Marathon County, Wisconsin",
+      "reason": "landform_category"
+    },
+    "obe54dd70d9c76": {
+      "qid": "Q5354112",
+      "article": "Eldorado Peak",
+      "distanceKm": 0.589,
+      "category": "Category:Mountains of Skagit County, Washington",
+      "reason": "landform_category"
+    },
+    "obe609b54f888d": {
+      "qid": "Q3553367",
+      "article": "Val-David",
+      "distanceKm": 1.403,
+      "category": "Category:Climbing areas of Quebec",
+      "reason": "climbing_area_category"
+    },
+    "obe6e806753a69": {
+      "qid": "Q14679166",
+      "article": "Horse Pens 40",
+      "distanceKm": 1.774,
+      "category": "Category:Climbing areas of Alabama",
+      "reason": "climbing_area_category"
+    },
+    "obe703cf95b069": {
+      "qid": "Q49018605",
+      "article": "Castor Temple",
+      "distanceKm": 0.003,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "obe73413ba915f": {
+      "qid": "Q49027489",
+      "article": "Elaine Castle",
+      "distanceKm": 0.046,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "obe75fdc39a143": {
+      "qid": "Q306201",
+      "article": "Devils Tower",
+      "distanceKm": 0.04,
+      "category": "Category:Climbing areas of Wyoming",
+      "reason": "climbing_area_category"
+    },
+    "obe792fe6680ae": {
+      "qid": "Q4986091",
+      "article": "Bugaboo Spire",
+      "distanceKm": 0.032,
+      "category": "Category:Columbia Valley",
+      "reason": "landform_category"
+    },
+    "obe919231cf219": {
+      "qid": "Q1854144",
+      "article": "Mount Asgard",
+      "distanceKm": 0.003,
+      "category": "Category:Mountains of Baffin Island",
+      "reason": "landform_category"
+    },
+    "obe93a25dd072c": {
+      "qid": "Q5558410",
+      "article": "Giant Rock",
+      "distanceKm": 1.243,
+      "category": "Category:Landforms of San Bernardino County, California",
+      "reason": "landform_category"
+    },
+    "obea1d28de94be": {
+      "qid": "Q7707546",
+      "article": "Texas Canyon",
+      "distanceKm": 1.14,
+      "category": "Category:Canyons and gorges of Arizona",
+      "reason": "landform_category"
+    },
+    "obea7f26885c64": {
+      "qid": "Q7995248",
+      "article": "White Range",
+      "distanceKm": 1.406,
+      "category": "Category:British Columbia Interior mountain stubs",
+      "reason": "landform_category"
+    },
+    "obef3cb1a497e0": {
+      "qid": "Q49020574",
+      "article": "Chuar Butte",
+      "distanceKm": 0.536,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "obf0d64de62b58": {
+      "qid": "Q49041643",
+      "article": "King Arthur Castle",
+      "distanceKm": 0.04,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "obf135dba5a298": {
+      "qid": "Q6781682",
+      "article": "Marys Peak",
+      "distanceKm": 0.973,
+      "category": "Category:Landforms of Benton County, Oregon",
+      "reason": "landform_category"
+    },
+    "obf1c8fcdcf27f": {
+      "qid": "Q7340815",
+      "article": "Robbers Cave State Park",
+      "distanceKm": 0.152,
+      "category": "Category:Landforms of Latimer County, Oklahoma",
+      "reason": "landform_category"
+    },
+    "obf49363690077": {
+      "qid": "Q5589609",
+      "article": "Governor Stable",
+      "distanceKm": 0.246,
+      "category": "Category:Climbing areas of Pennsylvania",
+      "reason": "climbing_area_category"
+    },
+    "obf4e01ec6a037": {
+      "qid": "Q6922471",
+      "article": "Mount Oberlin",
+      "distanceKm": 0.021,
+      "category": "Category:Mountains of Flathead County, Montana",
+      "reason": "landform_category"
+    },
+    "obf57dcf29b36a": {
+      "qid": "Q8557501",
+      "article": "Parleys Canyon",
+      "distanceKm": 0.607,
+      "category": "Category:Canyons and gorges of Salt Lake County, Utah",
+      "reason": "landform_category"
+    },
+    "obf75605289f74": {
+      "qid": "Q6685158",
+      "article": "Lotus Flower Tower",
+      "distanceKm": 0.133,
+      "category": "Category:Climbing areas of Canada",
+      "reason": "climbing_area_category"
+    },
+    "obf9bd25bdbfcd": {
+      "qid": "Q7193326",
+      "article": "Pigeon Spire",
+      "distanceKm": 0,
+      "category": "Category:British Columbia Interior mountain stubs",
+      "reason": "landform_category"
+    },
+    "obf9f1b0f6765f": {
+      "qid": "Q4691624",
+      "article": "Agawa Canyon",
+      "distanceKm": 0.02,
+      "category": "Category:Canyons and gorges of Ontario",
+      "reason": "landform_category"
+    },
+    "obfaab9c9cd9ba": {
+      "qid": "Q5754246",
+      "article": "Higger Tor",
+      "distanceKm": 0.024,
+      "category": "Category:Mountains and hills of the Peak District",
+      "reason": "landform_category"
+    },
+    "obfb2b421b555d": {
+      "qid": "Q49049195",
+      "article": "Mencius Temple",
+      "distanceKm": 0.032,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    },
+    "obfc38fbe381fb": {
+      "qid": "Q49028525",
+      "article": "Fan Island",
+      "distanceKm": 0.047,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "obfd4cfe65eea3": {
+      "qid": "Q5569458",
+      "article": "Glenwood Canyon",
+      "distanceKm": 0.999,
+      "category": "Category:Canyons and gorges of Colorado",
+      "reason": "landform_category"
+    },
+    "obfd8c8936353f": {
+      "qid": "Q49008664",
+      "article": "Alsap Butte",
+      "distanceKm": 0.001,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "obfda9a2748563": {
+      "qid": "Q3475741",
+      "article": "Pinecliffe, Colorado",
+      "distanceKm": 0.961,
+      "category": "Category:Unincorporated communities in Boulder County, Colorado",
+      "reason": "landform_category"
+    },
+    "obff9f6147cb82": {
+      "qid": "Q49041448",
+      "article": "Kibbey Butte",
+      "distanceKm": 0.056,
+      "category": "Category:Buttes of Arizona",
+      "reason": "landform_category"
+    },
+    "obffcd485ca9a3": {
+      "qid": "Q7127608",
+      "article": "Palisades State Park",
+      "distanceKm": 0.324,
+      "category": "Category:Climbing areas of South Dakota",
+      "reason": "climbing_area_category"
+    },
+    "obffd378cff2e7": {
+      "qid": "Q8536610",
+      "article": "Temple Butte",
+      "distanceKm": 0.104,
+      "category": "Category:Grand Canyon",
+      "reason": "landform_category"
+    }
+  }
+}

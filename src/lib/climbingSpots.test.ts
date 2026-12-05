@@ -31,6 +31,9 @@ type RawSpot = [
   parentKey: string | null,
   childBuckets: number[],
   disciplines: [code: string, count: number][],
+  auditCode: 2 | 1 | 3 | 0,
+  verifiedArticle: string | null,
+  hasRecorded: 0 | 1,
 ];
 
 const directory = path.join(process.cwd(), "data", "climbing-spots");
@@ -45,6 +48,8 @@ const buckets = files.map((file) => ({
   ) as RawSpot[],
 }));
 const rows = buckets.flatMap((entry) => entry.rows);
+const published = rows.filter((row) => row[10] !== 0);
+const verified = rows.filter((row) => row[10] === 2);
 
 /** Collect the first few failures so one assertion covers the whole snapshot. */
 function firstProblems(rowsToCheck: RawSpot[], check: (row: RawSpot) => string | null) {
@@ -62,7 +67,8 @@ function firstProblems(rowsToCheck: RawSpot[], check: (row: RawSpot) => string |
 describe("climbing spot catalogue", () => {
   it("publishes every shard and matches the generated count", () => {
     expect(files).toHaveLength(CLIMBING_SPOTS_META.bucketCount);
-    expect(rows).toHaveLength(CLIMBING_SPOTS_META.count);
+    expect(rows).toHaveLength(CLIMBING_SPOTS_META.sourceCount);
+    expect(published).toHaveLength(CLIMBING_SPOTS_META.count);
     for (const { bucket } of buckets) expect(Number.isInteger(bucket)).toBe(true);
   });
 
@@ -80,8 +86,11 @@ describe("climbing spot catalogue", () => {
           parentKey,
           childBuckets,
           disciplines,
+          auditCode,
+          verifiedArticle,
+          hasRecorded,
         ] = row;
-        if (row.length !== 10) return `${key}: wrong field count`;
+        if (row.length !== 13) return `${key}: wrong field count`;
         if (!name || name.trim() !== name) return `${key}: bad name`;
         if (!/^(?:\d+|ob[0-9a-f]{12})$/.test(key)) return `${key}: bad key`;
         if (!country) return `${key}: missing country`;
@@ -131,6 +140,21 @@ describe("climbing spot catalogue", () => {
         if (JSON.stringify(sorted) !== JSON.stringify(disciplines)) {
           return `${key}: disciplines are not count-sorted`;
         }
+        if (![2, 1, 3, 0].includes(auditCode)) {
+          return `${key}: unknown audit code`;
+        }
+        if (auditCode === 2 && typeof verifiedArticle !== "string") {
+          return `${key}: verified without an article`;
+        }
+        if (auditCode !== 2 && verifiedArticle !== null) {
+          return `${key}: article on a non-verified row`;
+        }
+        if (hasRecorded !== 0 && hasRecorded !== 1) {
+          return `${key}: invalid recorded flag`;
+        }
+        if (auditCode === 3 && hasRecorded !== 0) {
+          return `${key}: source-only row with a recorded climb`;
+        }
         return null;
       }),
     ).toEqual([]);
@@ -159,15 +183,15 @@ describe("climbing spot catalogue", () => {
   });
 
   it("reports the coordinate, region and hierarchy coverage the page shows", () => {
-    expect(rows.filter((row) => row[7] === null)).toHaveLength(
+    expect(published.filter((row) => row[7] === null)).toHaveLength(
       CLIMBING_SPOTS_META.roots,
     );
-    expect(rows.filter((row) => row[3].trim()).length).toBe(
+    expect(published.filter((row) => row[3].trim()).length).toBe(
       CLIMBING_SPOTS_META.withRegion,
     );
 
     const coordinates = { mapped: 0, coarse: 0, missing: 0 };
-    for (const row of rows) {
+    for (const row of published) {
       coordinates[coordinateQualityOf(row[4], row[5])] += 1;
     }
     expect(coordinates.mapped).toBe(CLIMBING_SPOTS_META.mappedCoordinates);
@@ -207,7 +231,7 @@ describe("climbing spot catalogue", () => {
   });
 
   it("counts the direct Mountain Project links the page advertises", () => {
-    const linked = rows.filter((row) => /^\d+$/.test(row[1]));
+    const linked = published.filter((row) => /^\d+$/.test(row[1]));
     expect(linked).toHaveLength(CLIMBING_SPOTS_META.mountainProjectLinked);
     expect(linked.length).toBeGreaterThan(30_000);
   });
@@ -237,7 +261,7 @@ describe("climbing spot catalogue", () => {
   });
 
   it("counts the sourced disciplines the catalogue labels", () => {
-    const withDisciplines = rows.filter((row) => row[9].length);
+    const withDisciplines = published.filter((row) => row[9].length);
     expect(withDisciplines).toHaveLength(CLIMBING_SPOTS_META.withDisciplines);
     expect(withDisciplines.length).toBeGreaterThan(45_000);
 
@@ -292,7 +316,7 @@ describe("climbing spot catalogue", () => {
     const byKey = new Map(rows.map((row) => [row[1], row]));
     const problems: string[] = [];
 
-    for (const row of rows) {
+    for (const row of published) {
       const key = row[1];
       const parentKey = row[7];
       if (!parentKey) continue;
@@ -321,6 +345,83 @@ describe("climbing spot catalogue", () => {
     expect(children.length).toBeGreaterThan(0);
     for (const child of children) {
       expect(parent[8]).toContain(bucketForKey(child[1]));
+    }
+  });
+
+  it("publishes verified, recorded and source-only evidence distinctly", () => {
+    expect(verified).toHaveLength(CLIMBING_SPOTS_META.verified);
+    expect(verified.length).toBeGreaterThan(500);
+    expect(published.filter((row) => row[12] === 1)).toHaveLength(
+      CLIMBING_SPOTS_META.recorded,
+    );
+    expect(rows.filter((row) => row[10] === 3)).toHaveLength(
+      CLIMBING_SPOTS_META.sourceOnly,
+    );
+    expect(rows.filter((row) => row[10] === 1)).toHaveLength(
+      CLIMBING_SPOTS_META.recorded +
+        CLIMBING_SPOTS_META.activityContainers -
+        CLIMBING_SPOTS_META.verified,
+    );
+
+    const snapshot = JSON.parse(
+      readFileSync(
+        path.join(process.cwd(), "data", "climbing-verification.json"),
+        "utf8",
+      ),
+    ) as {
+      records: Record<string, { article: string; qid: string }>;
+      counts: {
+        published: number;
+        verified: number;
+        recorded: number;
+        activityContainers: number;
+        sourceOnly: number;
+      };
+    };
+    expect(Object.keys(snapshot.records)).toHaveLength(
+      CLIMBING_SPOTS_META.verified,
+    );
+    expect(snapshot.counts).toMatchObject({
+      published: CLIMBING_SPOTS_META.count,
+      verified: CLIMBING_SPOTS_META.verified,
+      recorded: CLIMBING_SPOTS_META.recorded,
+      activityContainers: CLIMBING_SPOTS_META.activityContainers,
+      sourceOnly: CLIMBING_SPOTS_META.sourceOnly,
+    });
+
+    const admission = JSON.parse(
+      readFileSync(
+        path.join(process.cwd(), "data", "climbing-audit-report.json"),
+        "utf8",
+      ),
+    ) as {
+      admission: {
+        checked: number;
+        published: number;
+        blocked: number;
+        facilityOrTourPublished: number;
+        knownClosureOrNoAccessPublished: number;
+        activityUnresolved: number;
+      };
+    };
+    expect(admission.admission.checked).toBe(CLIMBING_SPOTS_META.sourceCount);
+    expect(admission.admission.published).toBe(CLIMBING_SPOTS_META.count);
+    expect(admission.admission.blocked).toBe(CLIMBING_SPOTS_META.suppressed);
+    expect(admission.admission.facilityOrTourPublished).toBe(0);
+    expect(admission.admission.knownClosureOrNoAccessPublished).toBe(0);
+    expect(admission.admission.activityUnresolved).toBe(
+      CLIMBING_SPOTS_META.activityUnresolved,
+    );
+
+    const byKey = new Map(rows.map((row) => [row[1], row]));
+    for (const [key, record] of Object.entries(snapshot.records)) {
+      const row = byKey.get(key);
+      expect(row, key).toBeDefined();
+      expect(row?.[10], key).toBe(2);
+      expect(row?.[11], key).toBe(record.article);
+      expect(coordinateQualityOf(row?.[4] ?? null, row?.[5] ?? null)).toBe(
+        "mapped",
+      );
     }
   });
 

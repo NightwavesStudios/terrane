@@ -20,6 +20,14 @@ const CHECKS = [
     maxAgeDays: 3,
   },
   {
+    name: "Climbing verification",
+    meta: "src/data/climbingSpotsMeta.ts",
+    source: "English Wikipedia and Wikidata",
+    maxAgeDays: 45,
+    field: "verifiedAt",
+    countField: "verified",
+  },
+  {
     name: "Caves",
     meta: "src/data/cavesMeta.ts",
     source: "Cave World Map (OpenStreetMap)",
@@ -39,8 +47,8 @@ let failed = false;
 
 for (const check of CHECKS) {
   const text = await readFile(check.meta, "utf8");
-  const generatedAt = field(text, "generatedAt");
-  const count = Number(field(text, "count"));
+  const generatedAt = field(text, check.field ?? "generatedAt");
+  const count = Number(field(text, check.countField ?? "count"));
   const generated = generatedAt
     ? Date.parse(`${generatedAt}T00:00:00.000Z`)
     : Number.NaN;

@@ -1,6 +1,6 @@
 # Terrane data sources
 
-The publisher catalogue is deliberately complete per list. A list publishes only when every member peak has an identity, a point and a visible source. The climbing area and cave layers are explicitly not complete: they are open indexes, coverage varies by country, and absence is not evidence that no climbing or cave exists. Fields not supported by a source remain unknown.
+The publisher catalogue is deliberately complete per list. A list publishes only when every member peak has an identity, a point and a visible source. The climbing area and cave layers are explicitly not complete: they are open indexes, coverage varies by country, and absence is not evidence that no climbing or cave exists. The activity layer is a curated launch set, not a complete inventory of trails, rivers, breaks or via ferratas; a place is added only after its identity, coordinate, source and access caveat are checked. Fields not supported by a source remain unknown.
 
 ## New Hampshire 48
 
@@ -289,24 +289,40 @@ source key and OpenBeta's discipline totals, and writes diffable shards under
 `.github/workflows/sync-climbing-spots.yml` runs it each day and commits any new
 or changed records.
 
-38,701 records carry a Mountain Project area id. Those pages link directly to
-`https://www.mountainproject.com/area/<id>`. The remaining 13,926 records have no
-MP id in the open index; their pages link to a Mountain Project search for the
-name rather than guessing a URL. The catalogue covers 38 countries, with heavy
+38,610 published records carry a Mountain Project area id (38,701 in the source
+before admission). Those pages link directly to
+`https://www.mountainproject.com/area/<id>`. The remaining source records have
+no MP id in the open index; their pages link to a Mountain Project search for
+the name rather than guessing a URL. The catalogue covers 38 countries, with heavy
 US coverage and much thinner international coverage. It is not a complete
 inventory of every climbing location on earth, and absence is not evidence that
 no climbing exists.
 
 OpenBeta also aggregates the styles of the climbs recorded under each area. The
 sync keeps those totals, so the catalogue names what the climbing is instead of
-stopping at a generic climbing-spot label. 47,465 records carry at least one of
-trad, sport, bouldering, ice, mixed, alpine, aid, top rope, snow or deep-water
-solo. The counts include every climb under an area's descendants, so a large
-area's label summarises its whole tree; the place page says so. `/places` uses
-those totals as a style filter and scopes its option counts to the current
-search, country and hierarchy view. The remaining 5,162 records display "Style
-not recorded" rather than a guess. These are aggregate counts, not an imported
-route list.
+stopping at a generic climbing-spot label. 47,374 published records carry at
+least one of trad, sport, bouldering, ice, mixed, alpine, aid, top rope, snow or
+deep-water solo. The counts include every climb under an area's descendants, so
+a large area's label summarises its whole tree; the place page says so.
+`/places` uses those totals as a style filter and scopes its option counts to
+the current search, country and hierarchy view. The remaining 5,111 published
+records display "Style not recorded" rather than a guess. 47,377 records have a
+recorded climb under the area or a descendant; 182 contain activity only in a
+sub-area; 4,926 have no recorded or verified activity at all and are labelled
+**Source only**. These are aggregate counts, not an imported route list.
+
+The 5 December 2026 verification pass adds a separate identity tier. 628 records
+are **Verified** when the cleaned name is the exact English Wikipedia title, the
+Wikidata item is within 2 km of the mapped point, the item is not a settlement,
+and the article is categorised as a climbing area or a climbable landform. This
+is evidence that the record is the thing its name says, not that it is legal,
+open, safe or currently accessible. A source-only record stays published
+because OpenBeta's climb aggregates are uneven between countries; deleting it
+would turn a data gap into a false claim that the crag does not exist. Admission
+withholds 142 records instead: 119 with a known closure/private/no-access rule
+and 23 facility or tour products. They stay in the shards with audit code 0 and
+have no public page. `npm run audit:climbing-spots` is the repeatable check; the
+snapshot and the weekly recheck are in [climbing-verification.md](climbing-verification.md).
 
 Mountain Project's own [about page](https://www.mountainproject.com/about)
 reports 83,635 areas and 365,540 routes, checked 30 November 2026. The 38,701
@@ -314,12 +330,16 @@ direct ids therefore cover 46% of Mountain Project's area count, not all of it;
 the rest is not in OpenBeta's open index. No completeness is claimed.
 
 Each spot also carries a parent key and the shards that hold its direct children.
-The 30 November 2026 audit found 52,627 records: 10,026 areas, 41,199 crags and
-1,402 boulder areas. 51,583 records have a parent, 1,044 are published roots, and
-there are no missing parents or cycles; depth from a root runs 0 to 8. 696 roots
-have children and 348 do not. A country or US state parent is not published, so
-a top-level crag can correctly have no parent page; 299 crags and six boulder
-areas are roots for that reason and are not re-parented.
+The 30 November 2026 hierarchy audit found 52,627 source records: 10,026 areas,
+41,199 crags and 1,402 boulder areas. Admission publishes 52,485 of them:
+10,004 areas, 41,081 crags and 1,400 boulder areas. 51,448 records have a
+parent, 1,037 are published roots, and there are no missing parents or cycles;
+depth from a root runs 0 to 8. 692 roots have children and 345 do not. The 5
+December 2026 evidence and admission pass publishes 628 verified, 47,377 with a
+recorded climb, 182 activity containers and 4,926 source-only, and withholds
+142. A country or US state parent is not published, so a top-level crag can
+correctly have no parent page; 295 crags and six boulder areas are roots for
+that reason and are not re-parented.
 
 Spot pages show a country → published ancestors → current breadcrumb and list
 their direct children by source kind. `/places` starts at the roots and has an
@@ -463,9 +483,11 @@ promotion never deletes the original submission.
 - Twenty-three complete peak lists, 1,475 unique peaks, 1,764 peak-list memberships.
 - A global summit index of 4,853 Wikidata mountains with at least 300 m of recorded prominence, 146 countries, CC0 1.0, checked 3 December 2026. It brings the catalogue to 6,328 summit objectives, 6,314 of them mapped. 1,228 records keep the English Wikipedia easiest-route description and 965 are classified (370 hike, 228 scramble, 367 mountaineering); a blank field stays unknown. See [world-summits.md](world-summits.md). A separate 350-record mountain discovery shortlist is a private review queue and publishes no places.
 - A credited Wikimedia Commons photograph on 4,585 of 6,328 summit pages, checked 4 December 2026. The image is the one Wikidata records for the summit (`P18`) — or, when the verified item has no P18, the lead image of its English Wikipedia article, accepted only if Commons carries the file and the file's title or description names the summit — or the image of the English Wikipedia article a list names, or — where an article title matches the peak's name — the item confirmed by a coordinate within 25 km and an elevation within 400 m. 213 photographs come from the article lead-image tier, and 43 lead images were rejected because the file names a range, a map or another subject rather than the peak; 164 name matches were rejected on the coordinate check and 1,163 items record no image or illustrated article, so those pages carry no photograph rather than a nearby or generic one. Author, licence and file page come from Commons, with the free-text Artist field cleaned of file names, talk-page links and permission boilerplate; 40 licences are in use, mostly CC BY-SA 3.0, CC BY-SA 4.0 and public domain. Images stay on Wikimedia's thumbnail hosts and are not mirrored; the credit links the file page wherever a photograph appears.
-- Three editorial Places-tab photographs from Wikimedia Commons, stored under `public/photos/` with their author and licence: Liridon's “Matterhorn, March 2019 (01)” (CC BY-SA 4.0), Dave Bunnell's “Son Doong Cave DB (3)” (CC BY-SA 4.0) and tpuyol's “Climbing in Yosemite Valley - 01” (CC BY 2.0), checked 3 December 2026. They are place photography, not evidence of access, conditions or a route. There is no upload path or user-photo storage.
+- Three editorial Places-tab photographs from Wikimedia Commons, stored under `public/photos/` with their author and licence: Liridon's “Matterhorn, March 2019 (01)” (CC BY-SA 4.0), Dave Bunnell's “Son Doong Cave DB (3)” (CC BY-SA 4.0) and tpuyol's “Climbing in Yosemite Valley - 01” (CC BY 2.0), checked 3 December 2026. The activity tab reuses the Yosemite photograph, so four tabs use three files. They are place photography, not evidence of access, conditions or a route. There is no upload path or user-photo storage.
+- 50 curated activity places across 10 activities and 17 countries, checked 5 December 2026. The activities are kayaking (14 memberships), whitewater (5), tubing (5), surfing (5), hiking (30), backpacking (9), snowshoeing (5), mountain biking (5), cycling (5) and via ferrata (5); 88 memberships cover 50 unique places because a trail or river can carry more than one activity. 39 records use an exact English Wikipedia article (CC BY-SA 4.0), 6 use an official public page (Whole Enchilada/BLM, Kingdom Trails, USFS McKenzie River Trail, Finale Outdoor Region, Danube Cycle Path and Loire à Vélo) and 5 use the named OpenStreetMap way for a via ferrata (ODbL 1.0). Every record has a country, region, non-zero destination coordinate, one-sentence summary, access caveat and checked date. `npm run audit:activities` rejects duplicate slugs/names, unknown activities, missing source fields, facility/tour names, closure/private names, 0,0 points and activities with fewer than four places. This is identity and discovery evidence only: no route line, grade, booking, price, live condition, safety rating or legal-access check. The coordinates locate destinations, not surveyed trailheads or put-ins.
 - One editorial route list: Tensleep Canyon, 12 routes across 12 normalized walls, sourced from the USFS Bighorn climbing inventory and checked 30 November 2026. This is a curated selection, not a complete Tensleep route inventory.
-- 52,627 climbing area records from OpenBeta (the source calls them areas): 38,701 with a direct Mountain Project area id and 13,926 with a Mountain Project name search. 47,465 carry OpenBeta discipline totals (trad, sport, bouldering, ice, mixed, alpine, aid, top rope, snow or deep-water solo). 38 countries, CC0 1.0, checked 1 December 2026. Location facts only: name, parent/child hierarchy, coordinates, source key and aggregate style counts; no routes, grades or descriptions. 726 spots carry a Commons photograph from their own exact Wikipedia title, accepted only when the item's coordinate is within 2 km and its type is not a settlement (9,038 spots had an exact title; 8,091 were too far away, 24 were settlements and 197 had no image); the rest stay text-only rather than use a nearby or parent-area stand-in. Coordinates are classified rather than trusted blindly: 52,226 are usable, 398 are whole-degree source defaults and 3 are 0,0 placeholders. The 401 unusable points stay in the catalogue but are not placed on the globe, used for distance or given an OpenStreetMap link. 141 records carry no region and 5,162 carry no style. Country labels are shown under common English names; the source string stays in the snapshot. Mountain Project's published 83,635 areas mean the direct ids cover 46% of its area count, not all of it.
+- 52,627 source records from OpenBeta (the source calls them areas); the admission audit publishes 52,485. 38,610 published records have a direct Mountain Project area id and 13,875 published records use a Mountain Project name search. 47,374 carry OpenBeta discipline totals (trad, sport, bouldering, ice, mixed, alpine, aid, top rope, snow or deep-water solo). 47,377 have a recorded climb somewhere under the area; 182 contain activity only in a sub-area; 4,926 are source-only; 142 are withheld (119 closure/private/no-access and 23 facility/tour). 38 countries, CC0 1.0, checked 5 December 2026. Location facts only: name, parent/child hierarchy, coordinates, source key and aggregate style counts; no routes, grades or descriptions. 480 verified spots carry a Commons photograph from their own exact Wikipedia title, accepted only when the item's coordinate is within 2 km and its type is not a settlement (9,038 spots had an exact title; 8,091 were too far away, 24 were settlements, 296 failed the verification rule and 147 had no image); the rest stay text-only rather than use a nearby or parent-area stand-in. Coordinates are classified rather than trusted blindly: 52,085 are usable, 397 are whole-degree source defaults and 3 are 0,0 placeholders. The 400 unusable points stay in the published catalogue but are not placed on the globe, used for distance or given an OpenStreetMap link. 141 records carry no region and 5,111 carry no style. Country labels are shown under common English names; the source string stays in the snapshot. Mountain Project's published 83,635 areas mean the direct ids cover 46% of its area count, not all of it.
+- 628 of the 52,485 published climbing records are independently verified against English Wikipedia and Wikidata: the cleaned name is the exact article title, the Wikidata item is within 2 km of the mapped point, the item is not a settlement, and the article is a climbing area or a climbable landform. 52,225 mapped records were scanned on 5 December 2026; 9,038 exact-title hits produced 925 identity candidates and 628 category matches (71 climbing-area and 557 landform). Wikipedia text is CC BY-SA 4.0 and Wikidata facts are CC0 1.0; the app stores the article title, QID, distance, matched category and checked date, and links out. Identity evidence only: no access, route, grade or condition claim. The repeatable admission check is `npm run audit:climbing-spots`; its report is `data/climbing-audit-report.json`. Weekly refresh, cursor and limits are in [climbing-verification.md](climbing-verification.md).
 - 72,892 OpenStreetMap cave entrances from natural=cave_entrance records, read from Cave World Map's monthly extract. 214 countries, ODbL 1.0, checked 30 November 2026. 51,974 named, 64,900 with an exact OSM element id; the core records without an OSM id stay in the source shards. Grouped into 71,219 source records; 1,244 have more than one mapped entrance and 2,744 carry a visitor tag. A separate Wikidata show-cave snapshot (P31 = Q2232001, CC0 1.0, 547 items checked 4 December 2026) supplies public-access evidence and 59 missing records, producing 72,951 rows in 71,278 records. The audit publishes 502 records and 554 entrances across 57 countries: 39 have destination evidence and 463 a credible cave identity. 503 records (556 entrances) are access-open, 70,767 have no access evidence and 8 are explicitly closed. 435 show caves link to an OSM record, 59 are added, 38 remain unresolved and 8 park, reserve, cemetery or memorial items are excluded. Cave facts and outbound links only: no length, depth, difficulty, interior description or safety claim. 418 of the 502 public pages carry a Commons photograph from the exact Wikidata item or Wikipedia article the record names; 77 identified public records have no image, and no nearby or parent cave photograph stands in.
 - Moderated place contributions are CC0 1.0. They are pending until a moderator approves them; approved records keep their public source URL and review date.
 - Mountain discovery candidates are a private Wikidata-derived review queue, not published places. The source is CC0 1.0; no candidate is searchable or public until a human approves and publishes it through the candidate pipeline.

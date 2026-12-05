@@ -13,7 +13,6 @@ const LICENCES: readonly (readonly [string, string])[] = [
   ["CC BY-SA 3.0 us", "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en"],
   ["CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0"],
   ["CC0", "http://creativecommons.org/publicdomain/zero/1.0/deed.en"],
-  ["Copyrighted free use", ""],
   ["No restrictions", "https://www.flickr.com/commons/usage/"],
   ["Public domain", ""],
 ];

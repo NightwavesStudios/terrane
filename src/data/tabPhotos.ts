@@ -11,7 +11,7 @@ import type { SourcePhoto } from "../types/photos";
  */
 export type { SourcePhoto };
 
-export type PlacesTab = "spots" | "caves" | "summits";
+export type PlacesTab = "spots" | "caves" | "summits" | "activities";
 
 export const PLACES_TAB_PHOTOS: Record<PlacesTab, SourcePhoto> = {
   spots: {
@@ -49,5 +49,17 @@ export const PLACES_TAB_PHOTOS: Record<PlacesTab, SourcePhoto> = {
     licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     filePage:
       "https://commons.wikimedia.org/wiki/File:Matterhorn,_March_2019_(01).jpg",
+  },
+  activities: {
+    src: "/photos/yosemite-climbing.jpg",
+    width: 1280,
+    height: 853,
+    alt: "A climber moving over granite in Yosemite Valley, with other climbers on the wall above.",
+    caption: "Yosemite Valley, California",
+    credit: "tpuyol",
+    licence: "CC BY 2.0",
+    licenceUrl: "https://creativecommons.org/licenses/by/2.0/",
+    filePage:
+      "https://commons.wikimedia.org/wiki/File:Climbing_in_Yosemite_Valley_-_01.jpg",
   },
 };

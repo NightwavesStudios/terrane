@@ -56,6 +56,35 @@ export interface SpotDisciplineCount {
  */
 export type SpotCoordinateQuality = "mapped" | "coarse" | "missing";
 
+/**
+ * How the catalogue row is evidenced.
+ *
+ * `verified` is an independent English Wikipedia/Wikidata identity; `recorded`
+ * covers a recorded climb or a container whose sub-area supplies activity
+ * (`hasRecordedClimbs` tells them apart); `source` means OpenBeta lists the
+ * area but records no climb total and no active sub-area. Source-only is never
+ * presented as verified.
+ */
+export type SpotVerification = "verified" | "recorded" | "source";
+
+export const SPOT_VERIFICATION_LABELS: Record<SpotVerification, string> = {
+  verified: "Verified",
+  recorded: "Recorded climbs",
+  source: "Source only",
+};
+
+export const SPOT_CONTAINER_NOTE =
+  "OpenBeta records no climb total on this area itself. It stays published because a recorded or verified sub-area is active; that is not a route count for this record.";
+
+export const SPOT_VERIFICATION_NOTES: Record<SpotVerification, string> = {
+  verified:
+    "An exact English Wikipedia article and its Wikidata point identify this place; that is identity evidence, not a booking, access or route check.",
+  recorded:
+    "OpenBeta aggregates at least one climb under this area or a descendant. The totals are not a route count for this record.",
+  source:
+    "OpenBeta lists this climbing area but records no climb total under it. It is published as source-only, not as verified; a missing total is not a claim that the area is closed or unclimbable.",
+};
+
 export const SPOT_COORDINATE_LABELS: Record<SpotCoordinateQuality, string> = {
   mapped: "Mapped location",
   coarse: "Approximate source location",
@@ -89,6 +118,14 @@ export interface ClimbingSpot {
   lon: number | null;
   /** Whether the coordinate is precise enough to place or measure from. */
   coordinateQuality: SpotCoordinateQuality;
+  /** Independent identity, recorded climbs, or source-only. */
+  verification: SpotVerification;
+  /** The exact English Wikipedia article for a verified record. */
+  verifiedArticle: string | null;
+  /** OpenBeta's aggregated climbs under the area; 0 is unknown, not “none”. */
+  climbTotal: number;
+  /** A recorded climb exists on this row or a descendant. */
+  hasRecordedClimbs: boolean;
   kind: ClimbingSpotKind;
   /** Parent spot key, or null when the parent is a country/state not published. */
   parentKey: string | null;
@@ -114,6 +151,9 @@ type RawSpot = [
   parentKey: string | null,
   childBuckets: number[],
   disciplines: [code: string, count: number][],
+  auditCode: 2 | 1 | 3 | 0,
+  verifiedArticle: string | null,
+  hasRecorded: 0 | 1,
 ];
 
 const DATA_ROOT = "/data/climbing-spots";
@@ -156,6 +196,14 @@ export function mountainProjectUrl(name: string, key: string): string {
     : `https://www.mountainproject.com/search?q=${encodeURIComponent(name)}`;
 }
 
+/** The exact English Wikipedia article a verified record was matched to. */
+export function verifiedArticleUrl(article: string | null): string | null {
+  if (!article) return null;
+  return `https://en.wikipedia.org/wiki/${encodeURIComponent(
+    article.replace(/ /g, "_"),
+  )}`;
+}
+
 /** Decode the few HTML entities that survive in the source's place names. */
 export function cleanSourceName(value: string): string {
   const decoded = value
@@ -191,11 +239,29 @@ function toSpot(row: RawSpot): ClimbingSpot {
     parentKey,
     childBuckets,
     disciplines,
+    auditCode,
+    verifiedArticle,
+    hasRecorded,
   ] = row;
   /* Keep the URL derived from the source name so existing links keep working;
      only the label shown on screen is decoded. */
   const displayName = cleanSourceName(name);
   const displayCountry = countryName(country);
+  const parsedDisciplines = disciplines
+    .filter(
+      ([code, total]) =>
+        code in SPOT_DISCIPLINE_LABELS &&
+        Number.isFinite(total) &&
+        total > 0,
+    )
+    .map(([code, total]) => ({
+      id: code as SpotDiscipline,
+      count: total,
+    }))
+    .sort(
+      (a, b) =>
+        b.count - a.count || a.id.localeCompare(b.id),
+    );
   return {
     slug: climbingSpotSlug(name, key),
     name: displayName,
@@ -205,24 +271,25 @@ function toSpot(row: RawSpot): ClimbingSpot {
     lat,
     lon,
     coordinateQuality: coordinateQualityOf(lat, lon),
+    verification:
+      auditCode === 2
+        ? "verified"
+        : auditCode === 3
+          ? "source"
+          : "recorded",
+    verifiedArticle:
+      auditCode === 2 && typeof verifiedArticle === "string"
+        ? verifiedArticle
+        : null,
+    climbTotal: parsedDisciplines.reduce(
+      (total, discipline) => total + discipline.count,
+      0,
+    ),
+    hasRecordedClimbs: hasRecorded === 1,
     kind: KIND_BY_CODE[kindCode],
     parentKey,
     childBuckets,
-    disciplines: disciplines
-      .filter(
-        ([code, total]) =>
-          code in SPOT_DISCIPLINE_LABELS &&
-          Number.isFinite(total) &&
-          total > 0,
-      )
-      .map(([code, total]) => ({
-        id: code as SpotDiscipline,
-        count: total,
-      }))
-      .sort(
-        (a, b) =>
-          b.count - a.count || a.id.localeCompare(b.id),
-      ),
+    disciplines: parsedDisciplines,
     mountainProjectId: /^\d+$/.test(key) ? key : null,
     mountainProjectUrl: mountainProjectUrl(name, key),
     searchText: `${displayName} ${region} ${displayCountry}`.toLowerCase(),
@@ -263,7 +330,11 @@ function loadBucket(bucket: number): Promise<RawSpot[]> {
       text = new TextDecoder().decode(bytes);
     }
 
-    return JSON.parse(text) as RawSpot[];
+    /* Suppressed rows stay in the shard for the audit, not for the app. An
+       unaudited shard has no code and is treated as publishable. */
+    return (JSON.parse(text) as RawSpot[]).filter(
+      (row) => row[10] !== 0,
+    );
   })();
 
   bucketCache.set(bucket, pending);

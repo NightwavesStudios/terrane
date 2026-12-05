@@ -1,0 +1,542 @@
+/**
+ * Offline audit for the climbing catalogue.
+ *
+ * The source is OpenBeta's climbing index, not a general map dump. A row with
+ * a stable key, a name and a place in the hierarchy is a climbing-area record,
+ * but it is not automatically publishable under the admission rule. The audit
+ * applies both the evidence labels and the admission check:
+ *
+ *   verified (2)    an independent Wikipedia/Wikidata identity in
+ *                   data/climbing-verification.json;
+ *   recorded (1)    OpenBeta records a climb under the area or a descendant,
+ *                   or the area contains a recorded or verified child;
+ *   source-only (3) an OpenBeta climbing-area record with no recorded climb
+ *                   total and no independent identity. It stays listed with
+ *                   the gap stated, never called verified;
+ *   blocked (0)     a row that is not admitted: a known closure, private-land
+ *                   prohibition or explicit no-access rule; a facility, lodging,
+ *                   rental, parking or tour product; or an unusable place with
+ *                   no name, no stable key or no location and no activity.
+ *
+ * Blocked rows remain in the shards with code 0. They are not deleted, so the
+ * source and the reason stay auditable. This is a source-level admission audit,
+ * not a field check or a legal-access determination.
+ *
+ * The audit never fetches. The verification snapshot is refreshed separately,
+ * and the OpenBeta sync re-fetches the source facts.
+ */
+import { mkdir, writeFile } from "node:fs/promises";
+import path from "node:path";
+import {
+  ADMISSION_RULE_TEXT,
+  ADMISSION_VERSION,
+  classifyClimbingAdmission,
+} from "./climbing-admission.mjs";
+import { isMappedCoordinate } from "./climbing-verification.mjs";
+
+export const BUCKET_COUNT = 32;
+const DATA_DIR = "data/climbing-spots";
+const META_FILE = "src/data/climbingSpotsMeta.ts";
+const REPORT_FILE = "data/climbing-audit-report.json";
+const KEY_RE = /^(?:\d+|ob[0-9a-f]{12})$/;
+
+export const AUDIT_CODE = {
+  verified: 2,
+  recorded: 1,
+  sourceOnly: 3,
+  suppressed: 0,
+};
+
+export const AUDIT_CLASS_LABELS = {
+  2: "Verified",
+  1: "Recorded climbs",
+  3: "Source only",
+  0: "Blocked",
+};
+
+export function bucketOf(key) {
+  if (/^\d+$/.test(key)) return Number(key) % BUCKET_COUNT;
+  return Number.parseInt(key.slice(2, 10), 16) % BUCKET_COUNT;
+}
+
+function keyOrder(left, right) {
+  const leftNumeric = /^\d+$/.test(left);
+  const rightNumeric = /^\d+$/.test(right);
+  if (leftNumeric && rightNumeric) return Number(left) - Number(right);
+  if (leftNumeric) return -1;
+  if (rightNumeric) return 1;
+  return left.localeCompare(right);
+}
+
+function coordinateClass(lat, lon) {
+  if (
+    lat === null ||
+    lon === null ||
+    !Number.isFinite(lat) ||
+    !Number.isFinite(lon) ||
+    (lat === 0 && lon === 0)
+  ) {
+    return "missing";
+  }
+  return Number.isInteger(lat) && Number.isInteger(lon) ? "coarse" : "mapped";
+}
+
+function countryOf(row) {
+  return row[2] || "Unknown";
+}
+
+function baseSuppressionReason(row, activity) {
+  const name = typeof row[0] === "string" ? row[0].trim() : "";
+  if (!name) return "no_name";
+  if (!KEY_RE.test(row[1])) return "no_key";
+  const childBuckets = Array.isArray(row[8]) ? row[8] : [];
+  if (
+    coordinateClass(row[4], row[5]) === "missing" &&
+    childBuckets.length === 0 &&
+    !activity.hasActivity(row[1])
+  ) {
+    return "no_location_or_children";
+  }
+  return null;
+}
+
+function blockReason(row, activity, admission) {
+  const base = baseSuppressionReason(row, activity);
+  if (base) return { reason: base, detail: null };
+  return admission.blocked.get(row[1]) ?? null;
+}
+
+const NON_BLOCKING_CHECKS = new Set([
+  "activityUnresolvedPublished",
+  "facilityContainersRetained",
+  "facilityContainersWithoutActivity",
+  "facilityContainersBlocked",
+  "reparentedChildren",
+  "unresolvedFacilityNames",
+  "accessWordingReview",
+  "verifiedBlocked",
+]);
+
+/**
+ * Apply the labels and admission rule to source rows (the first ten fields are
+ * read; an older audit's code and article fields are ignored and recomputed).
+ */
+export function auditClimbingRows(rows, verification, { today } = {}) {
+  const generatedAt = today ?? new Date().toISOString().slice(0, 10);
+  const records = verification?.records ?? {};
+  const verificationKeys = Object.keys(records);
+  const sourceRows = rows.map((row) => row.slice(0, 10));
+  const rowKeys = new Set(sourceRows.map((row) => row[1]));
+  const verifiedKeys = new Set(
+    verificationKeys.filter((key) => rowKeys.has(key)),
+  );
+  const admission = classifyClimbingAdmission(sourceRows, verifiedKeys);
+  const activity = admission.activity;
+  const publishedReparentedChildren = [...
+    admission.reparentedParentByKey.keys()
+  ].filter((key) => !admission.blocked.has(key)).length;
+  /* Facility containers with no activity are blocked; their source-only child
+     crags move to the container's parent instead of being orphaned or deleted. */
+  const outputSourceRows = sourceRows.map((row) => {
+    if (!admission.reparentedParentByKey.has(row[1])) return row;
+    const next = row.slice();
+    next[7] = admission.reparentedParentByKey.get(row[1]);
+    return next;
+  });
+  const outputByKey = new Map(outputSourceRows.map((row) => [row[1], row]));
+  for (const [childKey, parentKey] of admission.reparentedParentByKey) {
+    if (admission.blocked.has(childKey) || !parentKey) continue;
+    const parent = outputByKey.get(parentKey);
+    if (!parent) continue;
+    const bucket = bucketOf(childKey);
+    if (!Array.isArray(parent[8])) parent[8] = [];
+    if (!parent[8].includes(bucket)) {
+      parent[8].push(bucket);
+      parent[8].sort((left, right) => left - right);
+    }
+  }
+
+  const auditedRows = outputSourceRows.map((row) => {
+    const key = row[1];
+    const verified = verifiedKeys.has(key);
+    const active = activity.hasActivity(key);
+    const recorded = activity.hasRecorded(key);
+    const blocked = blockReason(row, activity, admission);
+    let code;
+    if (blocked) code = AUDIT_CODE.suppressed;
+    else if (verified) code = AUDIT_CODE.verified;
+    else if (active || recorded) code = AUDIT_CODE.recorded;
+    else code = AUDIT_CODE.sourceOnly;
+    return [
+      ...row,
+      code,
+      code === AUDIT_CODE.verified ? records[key]?.article ?? null : null,
+      recorded ? 1 : 0,
+    ];
+  });
+
+  const byKey = new Map(auditedRows.map((row) => [row[1], row]));
+  /* Rebuild every published parent's child-bucket list from the rows that are
+     actually published under it. This repairs stale buckets after a facility
+     container is removed and keeps the lazy child-shard loads correct. */
+  const childBucketsByParent = new Map();
+  for (const row of auditedRows) {
+    if (row[10] === 0 || !row[7]) continue;
+    const parent = byKey.get(row[7]);
+    if (!parent || parent[10] === 0) continue;
+    const buckets = childBucketsByParent.get(row[7]) ?? new Set();
+    buckets.add(bucketOf(row[1]));
+    childBucketsByParent.set(row[7], buckets);
+  }
+  for (const row of auditedRows) {
+    if (row[10] === 0) continue;
+    row[8] = [...(childBucketsByParent.get(row[1]) ?? [])].sort(
+      (left, right) => left - right,
+    );
+  }
+  const published = auditedRows.filter((row) => row[10] !== 0);
+  const verifiedRows = auditedRows.filter((row) => row[10] === 2);
+  const sourceOnlyRows = auditedRows.filter((row) => row[10] === 3);
+  const recordedRows = published.filter((row) => activity.hasRecorded(row[1]));
+  const activeWithoutRecorded = published.filter(
+    (row) => activity.hasActivity(row[1]) && !activity.hasRecorded(row[1]),
+  );
+  const coordinates = { mapped: 0, coarse: 0, missing: 0 };
+  for (const row of published) {
+    coordinates[coordinateClass(row[4], row[5])] += 1;
+  }
+
+  const publishedWithUnknownParent = published.filter((row) => {
+    const parentKey = row[7];
+    if (!parentKey) return false;
+    const parent = byKey.get(parentKey);
+    return !parent || parent[10] === 0;
+  });
+  const publishedWithoutName = published.filter(
+    (row) => !row[0] || !row[0].trim(),
+  );
+  const publishedWithoutKey = published.filter((row) => !KEY_RE.test(row[1]));
+  const verifiedNotPublished = published.filter(
+    (row) => verifiedKeys.has(row[1]) && row[10] !== 2,
+  );
+  const verifiedBlocked = sourceRows.filter(
+    (row) => verifiedKeys.has(row[1]) && admission.blocked.has(row[1]),
+  );
+  const unknownVerificationKeys = verificationKeys.filter(
+    (key) => !rowKeys.has(key),
+  );
+  const duplicateKeys = sourceRows.length - rowKeys.size;
+  const missingArticles = verifiedRows.filter((row) => !row[11]);
+  const unmappedVerified = verifiedRows.filter(
+    (row) => !isMappedCoordinate(row[4], row[5]),
+  );
+  const suppressedWithActivity = auditedRows.filter(
+    (row) =>
+      row[10] === 0 &&
+      baseSuppressionReason(row, activity) !== null &&
+      activity.hasActivity(row[1]),
+  );
+  const facilityOrTourPublished = published.filter((row) =>
+    admission.facilityBlocked.has(row[1]),
+  );
+  const knownClosurePublished = published.filter((row) =>
+    admission.closureBlocked.has(row[1]),
+  );
+
+  const suppressed = auditedRows.filter((row) => row[10] === 0);
+  const suppressionReasons = {};
+  for (const row of suppressed) {
+    const reason = blockReason(row, activity, admission)?.reason ?? "other";
+    suppressionReasons[reason] = (suppressionReasons[reason] ?? 0) + 1;
+  }
+  const byCountry = {};
+  for (const row of published) {
+    const country = countryOf(row);
+    byCountry[country] = (byCountry[country] ?? 0) + 1;
+  }
+  const suppressedByCountry = {};
+  for (const row of suppressed) {
+    const country = countryOf(row);
+    suppressedByCountry[country] = (suppressedByCountry[country] ?? 0) + 1;
+  }
+
+  const activityUnresolvedByReason = {};
+  for (const entry of admission.activityUnresolved) {
+    activityUnresolvedByReason[entry.reason] =
+      (activityUnresolvedByReason[entry.reason] ?? 0) + 1;
+  }
+
+  const counts = {
+    total: auditedRows.length,
+    published: published.length,
+    verified: verifiedRows.length,
+    recorded: recordedRows.length,
+    activityContainers: activeWithoutRecorded.length,
+    sourceOnly: sourceOnlyRows.length,
+    suppressed: suppressed.length,
+    admissionBlocked: admission.blocked.size,
+    facilityBlocked: admission.facilityBlocked.size,
+    facilityContainersBlocked: admission.blockedFacilityContainers.length,
+    reparentedChildren: publishedReparentedChildren,
+    closureBlocked: admission.closureBlocked.size,
+    activityUnresolved: admission.activityUnresolved.length,
+    facilityContainersRetained: admission.facilityContainers.length,
+    facilityContainersWithoutActivity:
+      admission.facilityContainersWithoutActivity.length,
+    unresolvedFacilityNames: admission.unresolvedFacilityNames.length,
+    accessWordingReview: admission.accessReview.length,
+    roots: published.filter((row) => row[7] === null).length,
+    mountainProjectLinked: published.filter((row) => /^\d+$/.test(row[1]))
+      .length,
+    withDisciplines: published.filter((row) => row[9].length > 0).length,
+    withRegion: published.filter((row) => row[3].trim()).length,
+    mappedCoordinates: coordinates.mapped,
+    coarseCoordinates: coordinates.coarse,
+    missingCoordinates: coordinates.missing,
+    countries: Object.keys(byCountry).length,
+  };
+
+  const checkCounts = {
+    publishedWithoutName: publishedWithoutName.length,
+    publishedWithoutKey: publishedWithoutKey.length,
+    publishedWithUnknownParent: publishedWithUnknownParent.length,
+    verifiedNotPublished: verifiedNotPublished.length,
+    unknownVerificationKeys: unknownVerificationKeys.length,
+    duplicateKeys,
+    missingArticles: missingArticles.length,
+    unmappedVerified: unmappedVerified.length,
+    suppressedWithActivity: suppressedWithActivity.length,
+    facilityOrTourPublished: facilityOrTourPublished.length,
+    knownClosureOrNoAccessPublished: knownClosurePublished.length,
+    activityUnresolvedPublished: admission.activityUnresolved.length,
+    facilityContainersRetained: admission.facilityContainers.length,
+    facilityContainersWithoutActivity:
+      admission.facilityContainersWithoutActivity.length,
+    facilityContainersBlocked: admission.blockedFacilityContainers.length,
+    reparentedChildren: publishedReparentedChildren,
+    unresolvedFacilityNames: admission.unresolvedFacilityNames.length,
+    accessWordingReview: admission.accessReview.length,
+    verifiedBlocked: verifiedBlocked.length,
+  };
+  const failed = Object.entries(checkCounts).filter(
+    ([check, value]) => value > 0 && !NON_BLOCKING_CHECKS.has(check),
+  );
+
+  const meta = `/**
+ * Generated by scripts/audit-climbing-spots.mjs and
+ * scripts/sync-climbing-spots.mjs. Do not edit by hand.
+ *
+ * OpenBeta publishes its climbing data under CC0 1.0. Each record keeps the
+ * place name, hierarchy, coordinates, source key and discipline totals.
+ *
+ * ${counts.published.toLocaleString("en-US")} of ${counts.total.toLocaleString("en-US")} source records are published.
+ * ${counts.verified.toLocaleString("en-US")} are independently verified by an exact English Wikipedia article,
+ * a Wikidata point within 2 km and a climbing-area or climbable-landform
+ * category. ${counts.recorded.toLocaleString("en-US")} carry recorded-climb evidence; ${counts.sourceOnly.toLocaleString("en-US")} are
+ * source-only and say so. ${counts.suppressed.toLocaleString("en-US")} are blocked by the admission audit
+ * (known closure/private/no-access, facility/tour product, or unusable) and
+ * remain in the shards with audit code 0.
+ */
+export const CLIMBING_SPOTS_META = {
+  generatedAt: ${JSON.stringify(generatedAt)},
+  count: ${counts.published},
+  sourceCount: ${counts.total},
+  verified: ${counts.verified},
+  recorded: ${counts.recorded},
+  activityContainers: ${counts.activityContainers},
+  sourceOnly: ${counts.sourceOnly},
+  suppressed: ${counts.suppressed},
+  admissionBlocked: ${counts.admissionBlocked},
+  facilityBlocked: ${counts.facilityBlocked},
+  closureBlocked: ${counts.closureBlocked},
+  activityUnresolved: ${counts.activityUnresolved},
+  roots: ${counts.roots},
+  mountainProjectLinked: ${counts.mountainProjectLinked},
+  withDisciplines: ${counts.withDisciplines},
+  withRegion: ${counts.withRegion},
+  /* A whole-degree source point is a regional default, not a surveyed crag;
+     0,0 is treated as missing. The records stay in the catalogue, but neither
+     class is used for distance or globe placement. */
+  mappedCoordinates: ${counts.mappedCoordinates},
+  coarseCoordinates: ${counts.coarseCoordinates},
+  missingCoordinates: ${counts.missingCoordinates},
+  countries: ${counts.countries},
+  bucketCount: ${BUCKET_COUNT},
+  source: "OpenBeta",
+  sourceUrl: "https://openbeta.io",
+  license: "CC0 1.0",
+  verifiedSource: "English Wikipedia and Wikidata",
+  verifiedSourceUrl: "https://en.wikipedia.org/",
+  verifiedLicense: "Wikipedia CC BY-SA 4.0; Wikidata CC0 1.0",
+  verifiedAt: ${JSON.stringify(verification?.generatedAt ?? null)},
+  verificationMethod:
+    "Exact English Wikipedia title, Wikidata point within 2 km, non-settlement item, and a climbing-area or climbable-landform category. Verification is identity evidence, not a recorded-climb or access claim.",
+  admissionMethod:
+    ${JSON.stringify(ADMISSION_RULE_TEXT)},
+} as const;
+`;
+
+  const admissionSamples = {
+    blockedByReason: suppressionReasons,
+    facilityLeaves: admission.facilityLeaves,
+    blockedFacilityContainers: admission.blockedFacilityContainers,
+    facilityContainersWithoutActivity:
+      admission.facilityContainersWithoutActivity,
+    unresolvedFacilityNames: admission.unresolvedFacilityNames,
+    accessWordingReview: admission.accessReview,
+    activityUnresolved: {
+      count: admission.activityUnresolved.length,
+      byReason: activityUnresolvedByReason,
+      samples: admission.activityUnresolved.slice(0, 20),
+      note: "These rows remain published as source-only with their activity gap stated. They are not counted as activity-verified.",
+    },
+  };
+
+  const report = {
+    generatedAt,
+    source: "OpenBeta + English Wikipedia/Wikidata + admission audit",
+    method:
+      "Every source row is classified. Published rows must be a real climbing place or a hierarchy container with a published climbing child; known closure/private/no-access and facility/tour-product rows are blocked; source-only rows stay published with the activity gap stated. Verified requires an exact article title, a Wikidata point within 2 km, a non-settlement item and a climbing-area or climbable-landform category. Recorded means OpenBeta aggregates at least one climb under the area or a descendant.",
+    admission: {
+      version: ADMISSION_VERSION,
+      rules: ADMISSION_RULE_TEXT,
+      checked: counts.total,
+      published: counts.published,
+      blocked: counts.suppressed,
+      blockedByReason: suppressionReasons,
+      facilityOrTourBlocked: counts.facilityBlocked,
+      knownClosureOrNoAccessBlocked: counts.closureBlocked,
+      facilityOrTourPublished: checkCounts.facilityOrTourPublished,
+      knownClosureOrNoAccessPublished:
+        checkCounts.knownClosureOrNoAccessPublished,
+      facilityContainersRetained: counts.facilityContainersRetained,
+      facilityContainersWithoutActivity:
+        counts.facilityContainersWithoutActivity,
+      facilityContainersBlocked: counts.facilityContainersBlocked,
+      reparentedChildren: counts.reparentedChildren,
+      unresolvedFacilityNames: counts.unresolvedFacilityNames,
+      accessWordingReview: counts.accessWordingReview,
+      activityUnresolved: counts.activityUnresolved,
+      activityUnresolvedByReason,
+      samples: admissionSamples,
+      limits: [
+        "The bulk OpenBeta layer is identity evidence, not a legal-access audit. A known closure or private-land rule is disqualifying when the source name states it; unknown access is not permission.",
+        "Blocked rows are retained in the shards with audit code 0, not deleted, so the source and reason stay auditable.",
+        "Facility-like names with recorded or verified activity are treated as climbing areas named after a facility, not as the facility. Ambiguous names with no activity are reported and stay source-only rather than being silently admitted or deleted.",
+      ],
+    },
+    counts,
+    checks: {
+      passed: failed.length === 0,
+      counts: checkCounts,
+      notes: [
+        "Every published row has a stable key and a non-empty name.",
+        "A published row never points at a blocked parent.",
+        "Every verification key resolves to a source row; no verification record floats.",
+        "A verified row has a mapped point and an English Wikipedia article title.",
+        "No source row key is duplicated.",
+        "No row with recorded or verified activity was suppressed for unusability.",
+        "No facility/tour-product or known closure/private/no-access row is published.",
+        "Activity-unresolved rows are reported separately and stay published source-only; they are not treated as verified activity.",
+      ],
+    },
+    publishedClasses: {
+      verified: counts.verified,
+      recorded: counts.recorded,
+      activityContainers: counts.activityContainers,
+      sourceOnly: counts.sourceOnly,
+      activityUnresolved: counts.activityUnresolved,
+      blocked: counts.suppressed,
+      note:
+        "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records stay listed with the gap stated. Blocked records stay in the shards with code 0 and have no public page.",
+    },
+    suppressed: {
+      reasons: suppressionReasons,
+      byCountry: Object.fromEntries(
+        Object.entries(suppressedByCountry).sort(
+          (left, right) => right[1] - left[1] || left[0].localeCompare(right[0]),
+        ),
+      ),
+      samples: suppressed.slice(0, 40).map((row) => ({
+        key: row[1],
+        name: row[0],
+        country: countryOf(row),
+        parentKey: row[7],
+        reason: blockReason(row, activity, admission)?.reason ?? "other",
+        detail: blockReason(row, activity, admission)?.detail ?? null,
+      })),
+    },
+    verified: {
+      byReason: verification?.counts?.byReason ?? {},
+      samples: verifiedRows.slice(0, 20).map((row) => ({
+        key: row[1],
+        name: row[0],
+        country: countryOf(row),
+        article: row[11],
+      })),
+      blocked: verifiedBlocked.map((row) => ({
+        key: row[1],
+        name: row[0],
+        country: countryOf(row),
+        reason: admission.blocked.get(row[1])?.reason ?? "other",
+      })),
+    },
+    sourceOnly: {
+      samples: sourceOnlyRows.slice(0, 20).map((row) => ({
+        key: row[1],
+        name: row[0],
+        country: countryOf(row),
+        parentKey: row[7],
+      })),
+    },
+    limits: [
+      "The audit is automated source triage, not a field check or a legal-access, route or safety claim.",
+      "A recorded climb is OpenBeta's aggregate, not a route count for the record itself.",
+      "OpenBeta's climb aggregates are uneven between countries; source-only rows stay listed rather than being deleted or called verified.",
+      "Blocked rows remain in the shards with code 0; they are not deleted.",
+      "Activity status is not established for every source-only row. Those rows are reported as activity-unresolved and carry the source-only label; they are not silently treated as valid.",
+    ],
+  };
+
+  return {
+    auditedRows,
+    counts,
+    checkCounts,
+    meta,
+    report,
+    failedChecks: failed,
+    admission,
+  };
+}
+
+function serialiseRows(rows) {
+  return (
+    "[\n" +
+    rows.map((row) => JSON.stringify(row)).join(",\n") +
+    (rows.length ? "\n" : "") +
+    "]\n"
+  );
+}
+
+/** Write the audited shards, the generated meta module and the report. */
+export async function writeClimbingOutputs({ auditedRows, meta, report }) {
+  const buckets = Array.from({ length: BUCKET_COUNT }, () => []);
+  for (const row of auditedRows) {
+    buckets[bucketOf(row[1])].push(row);
+  }
+
+  await mkdir(DATA_DIR, { recursive: true });
+  for (let index = 0; index < BUCKET_COUNT; index += 1) {
+    const rows = buckets[index].sort((left, right) =>
+      keyOrder(left[1], right[1]),
+    );
+    await writeFile(
+      path.join(DATA_DIR, `${index}.json`),
+      serialiseRows(rows),
+      "utf8",
+    );
+  }
+
+  await writeFile(META_FILE, meta, "utf8");
+  await writeFile(REPORT_FILE, `${JSON.stringify(report, null, 2)}\n`, "utf8");
+}

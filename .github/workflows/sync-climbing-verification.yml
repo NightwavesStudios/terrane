@@ -1,0 +1,74 @@
+name: Sync climbing verification
+
+on:
+  schedule:
+    # Monday at 04:37 UTC, after the daily OpenBeta sync has landed.
+    - cron: "37 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  # The same group as the daily OpenBeta sync, so the two never write shards
+  # at the same time.
+  group: sync-climbing
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: refresh the independent identity tier
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Refresh the verified snapshot
+        run: |
+          npm run sync:climbing-verification 2>&1 | tee /tmp/verify-spots.log
+          npm run audit:climbing-spots 2>&1 | tee -a /tmp/verify-spots.log
+          grep -E "^(Weekly|Full|Verified|Next|Wrote|Audited|Published)" /tmp/verify-spots.log >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Validate the refreshed catalogue
+        run: npm test
+      - name: Commit new or changed verification
+        run: |
+          git config user.name "terrane-sync"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/climbing-verification.json data/climbing-verification-report.json data/climbing-spots data/climbing-audit-report.json src/data/climbingSpotsMeta.ts
+          if git diff --cached --quiet; then
+            echo "No verification changes."
+            exit 0
+          fi
+          git commit -m "Refresh climbing verification"
+          git pull --rebase
+          git push
+      - name: Open or update a failure issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title="Data refresh failed: ${{ github.workflow }}"
+          body="The scheduled verification at ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} failed. The previous verified snapshot and catalogue remain in place until a run succeeds."
+          number=$(gh issue list --state open --limit 100 --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body "$body"
+          else
+            gh issue create --title "$title" --body "$body"
+          fi
+      - name: Close a recovered issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title="Data refresh failed: ${{ github.workflow }}"
+          number=$(gh issue list --state open --limit 100 --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
+          if [ -n "$number" ]; then
+            gh issue close "$number" --comment "Recovered in ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}."
+          fi

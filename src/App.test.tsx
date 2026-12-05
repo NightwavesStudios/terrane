@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter } from "react-router-dom";
 import { AppRoutes } from "./App";
+import { ACTIVITY_PLACES } from "./data/activityPlaces";
 import { getObjective, LISTS, PEAKS } from "./data/catalogue";
 import { CLIMBING_SPOTS_META } from "./data/climbingSpotsMeta";
 import { WORLD_SUMMITS_META } from "./data/worldSummits";
@@ -99,7 +100,7 @@ describe("App", () => {
     expect(home).not.toContain("/crags");
 
     const catalogue = renderAt("/catalogue");
-    expect(catalogue).toContain("three kinds of place");
+    expect(catalogue).toContain("four kinds of place");
     expect(catalogue).toContain(SUMMIT_NOTE);
     expect(catalogue).toContain("Summits");
     expect(catalogue).toContain("Climbing areas");
@@ -164,7 +165,7 @@ describe("App", () => {
 
   it("renders the combined places index and a climbing area lookup", () => {
     const index = renderAt("/places");
-    expect(index).toContain("three kinds of place");
+    expect(index).toContain("four kinds of place");
     expect(index).toContain("Mountain Project");
     expect(index).toContain("Style");
     expect(index).toContain("All countries");
@@ -185,6 +186,29 @@ describe("App", () => {
     const lookup = renderAt("/places/griffin-falls-105923472");
     expect(lookup).toContain("Places / Loading");
     expect(lookup).toContain("griffin-falls-105923472");
+  });
+
+  it("renders the curated activity places and their details", () => {
+    const index = renderAt("/activities");
+    expect(index).toContain("Activities");
+    expect(index).toContain("Kayaking");
+    expect(index).toContain("Via ferrata");
+    expect(index).toContain("Gauley River");
+    expect(index).toContain("checked 2026-12-05");
+    expect(index).toContain(
+      ACTIVITY_PLACES.length.toLocaleString("en-US"),
+    );
+
+    const detail = renderAt("/activities/gauley-river");
+    expect(detail).toContain("Gauley River");
+    expect(detail).toContain("Whitewater");
+    expect(detail).toContain("Wikipedia");
+    expect(detail).toContain("CC BY-SA 4.0");
+    expect(detail).toContain("Unknown access is not permission");
+
+    const data = renderAt("/about/data");
+    expect(data).toContain("Activity places");
+    expect(data).toContain("Curated public sources");
   });
 
   it("renders the Tensleep route list and its place source hub", () => {

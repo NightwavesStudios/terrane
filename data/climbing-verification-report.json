@@ -1,0 +1,174 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "English Wikipedia and Wikidata",
+  "method": "A verified record has a mapped point, an exact English Wikipedia title, a Wikidata item within 2 km that is not a settlement, and a climbing-area or climbable-landform category.",
+  "counts": {
+    "spots": 52627,
+    "published": 52485,
+    "mapped": 52225,
+    "scannedKeys": 52225,
+    "checkedNames": 44667,
+    "titleHits": 9038,
+    "identityCandidates": 925,
+    "verified": 628,
+    "recorded": 47377,
+    "activityContainers": 182,
+    "sourceOnly": 4926,
+    "blocked": 142,
+    "checkedThisRun": 52225,
+    "newVerified": 0,
+    "droppedVerified": 0,
+    "byReason": {
+      "climbing_area_category": 71,
+      "landform_category": 557
+    },
+    "byCountry": {
+      "USA": 558,
+      "Canada": 57,
+      "New Zealand": 1,
+      "Spain": 4,
+      "United Kingdom": 8
+    }
+  },
+  "reasonLabels": {
+    "climbing_area_category": "Wikipedia climbing-area category",
+    "landform_category": "Wikipedia landform category"
+  },
+  "coverage": {
+    "checkedThisRun": 52225,
+    "remainingMapped": 0,
+    "scanMode": "full",
+    "nextKey": null
+  },
+  "samples": {
+    "verified": [
+      {
+        "key": "105716850",
+        "name": "Castleton Tower",
+        "country": "USA",
+        "qid": "Q5050641",
+        "article": "Castleton Tower",
+        "distanceKm": 0.082,
+        "category": "Category:Climbing areas of Utah",
+        "reason": "climbing_area_category"
+      },
+      {
+        "key": "105716871",
+        "name": "Echo Tower",
+        "country": "USA",
+        "qid": "Q131314424",
+        "article": "Echo Tower",
+        "distanceKm": 0.018,
+        "category": "Category:Climbing areas of Utah",
+        "reason": "climbing_area_category"
+      },
+      {
+        "key": "105716874",
+        "name": "Cottontail Tower",
+        "country": "USA",
+        "qid": "Q130372718",
+        "article": "Cottontail Tower",
+        "distanceKm": 0.075,
+        "category": "Category:Climbing areas of Utah",
+        "reason": "climbing_area_category"
+      },
+      {
+        "key": "105716988",
+        "name": "Washer Woman",
+        "country": "USA",
+        "qid": "Q105038358",
+        "article": "Washer Woman",
+        "distanceKm": 0.065,
+        "category": "Category:Climbing areas of Utah",
+        "reason": "climbing_area_category"
+      },
+      {
+        "key": "105716991",
+        "name": "Monster Tower",
+        "country": "USA",
+        "qid": "Q30126563",
+        "article": "Monster Tower",
+        "distanceKm": 0.005,
+        "category": "Category:Climbing areas of Utah",
+        "reason": "climbing_area_category"
+      },
+      {
+        "key": "105717000",
+        "name": "Angel's Landing",
+        "country": "USA",
+        "qid": "Q2563959",
+        "article": "Angels Landing",
+        "distanceKm": 0.012,
+        "category": "Category:Landforms of Washington County, Utah",
+        "reason": "landform_category"
+      },
+      {
+        "key": "105717200",
+        "name": "Bottleneck Peak",
+        "country": "USA",
+        "qid": "Q2911861",
+        "article": "Bottleneck Peak",
+        "distanceKm": 1.067,
+        "category": "Category:Landforms of Emery County, Utah",
+        "reason": "landform_category"
+      },
+      {
+        "key": "105732072",
+        "name": "Bridge Mountain",
+        "country": "USA",
+        "qid": "Q794480",
+        "article": "Bridge Mountain (Nevada)",
+        "distanceKm": 1.085,
+        "category": "Category:Mountains of Clark County, Nevada",
+        "reason": "landform_category"
+      },
+      {
+        "key": "105734417",
+        "name": "Squaw Rock",
+        "country": "USA",
+        "qid": "Q5505224",
+        "article": "Frog Woman Rock",
+        "distanceKm": 0.138,
+        "category": "Category:Landforms of Mendocino County, California",
+        "reason": "landform_category"
+      },
+      {
+        "key": "105737110",
+        "name": "Hollister Peak",
+        "country": "USA",
+        "qid": "Q8520144",
+        "article": "Hollister Peak",
+        "distanceKm": 0.036,
+        "category": "Category:Landforms of San Luis Obispo County, California",
+        "reason": "landform_category"
+      },
+      {
+        "key": "105737216",
+        "name": "Morro Rock",
+        "country": "USA",
+        "qid": "Q2038580",
+        "article": "Morro Rock",
+        "distanceKm": 0.071,
+        "category": "Category:Landforms of San Luis Obispo County, California",
+        "reason": "landform_category"
+      },
+      {
+        "key": "105739861",
+        "name": "Pfeifferhorn",
+        "country": "USA",
+        "qid": "Q7179791",
+        "article": "Pfeifferhorn",
+        "distanceKm": 1.658,
+        "category": "Category:Mountains of Salt Lake County, Utah",
+        "reason": "landform_category"
+      }
+    ],
+    "dropped": []
+  },
+  "checks": [
+    "Every verified key exists in the climbing shards and has a mapped coordinate.",
+    "No verified record is a settlement or administrative item.",
+    "No verified record is more than 2 km from its article's Wikidata point.",
+    "A landform category is independent identity evidence; it does not require a recorded climb."
+  ]
+}

@@ -1,11 +1,14 @@
 # Shared place architecture
 
-Status: 30 November 2026. This is an architecture pass. **No camping, trail,
-scrambling, natural-landmark or water POI has been imported**, and no new public
-category or empty tab has been created. Existing peaks, climbing spots and caves
-keep their current loaders and pages. The contract lives in
-`src/types/place.ts`, the taxonomy in `src/data/placeTaxonomy.ts`, and the
-validation/publication rules in `src/lib/placeModel.ts`.
+Status: 5 December 2026. This is an architecture pass. A curated **activity
+layer** now publishes 50 destination records for trails, water, wheels and via
+ferrata, each with its own source and access caveat. **No camping, scrambling,
+natural-landmark or generic water POI has been imported**, and no empty category
+or tab has been created. Existing peaks, climbing spots and caves keep their
+current loaders and pages. The contract lives in `src/types/place.ts`, the
+taxonomy in `src/data/placeTaxonomy.ts`, and the validation/publication rules in
+`src/lib/placeModel.ts`; the curated activity projection lives separately in
+`src/types/activity.ts` and `src/data/activityPlaces.ts`.
 
 ## Why a new model
 
@@ -184,10 +187,12 @@ These are contracts for a later import, not imports:
 8. **Monitoring** — source changes, broken links, access changes, duplicates,
    stale facts and re-verification.
 
-No camping, trail, scrambling, natural-landmark or water source is approved by
-this document. The staging and review machinery now exists; it does not fill
-itself with unreviewed POIs. Future discipline imports must also meet the
-source, admission and pilot contracts in
+The curated activity layer (50 places, 10 activities, 17 countries) is published
+under its own admission audit; it is not a generic source approval. No camping,
+scrambling or natural-landmark source is approved by this document, and no
+unreviewed trail or water POI is published. The staging and review machinery now
+exists; it does not fill itself with unreviewed POIs. Future discipline imports
+must also meet the source, admission and pilot contracts in
 [discipline-ingestion.md](discipline-ingestion.md).
 
 ## Relationship to existing data
@@ -196,6 +201,9 @@ source, admission and pilot contracts in
   an eventual global mountain discovery layer, not a replacement.
 - OpenBeta spots remain the climbing hierarchy source.
 - Cave entrances remain OSM-derived; the audit classifies them separately.
+- Activity places are a curated projection over named public destinations, not a
+  bulk OSM import; a long trail can carry hiking and backpacking on one record,
+  and via ferrata is vertical but climbing-adjacent.
 - Community contributions continue through the existing moderation flow.
 
 ## Open limits

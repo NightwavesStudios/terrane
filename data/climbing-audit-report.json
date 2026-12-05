@@ -1,0 +1,1150 @@
+{
+  "generatedAt": "2026-12-05",
+  "source": "OpenBeta + English Wikipedia/Wikidata + admission audit",
+  "method": "Every source row is classified. Published rows must be a real climbing place or a hierarchy container with a published climbing child; known closure/private/no-access and facility/tour-product rows are blocked; source-only rows stay published with the activity gap stated. Verified requires an exact article title, a Wikidata point within 2 km, a non-settlement item and a climbing-area or climbable-landform category. Recorded means OpenBeta aggregates at least one climb under the area or a descendant.",
+  "admission": {
+    "version": 1,
+    "rules": "A published climbing record is admitted only when it is a real climbing place or a hierarchy container with a published climbing child, has no known closure/private-land/no-access rule, and is not a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous names and activity-unknown rows are reported, not silently admitted or deleted.",
+    "checked": 52627,
+    "published": 52485,
+    "blocked": 142,
+    "blockedByReason": {
+      "known_closure_or_no_access": 68,
+      "parent_known_closure_or_no_access": 51,
+      "facility_or_tour_product": 23
+    },
+    "facilityOrTourBlocked": 23,
+    "knownClosureOrNoAccessBlocked": 119,
+    "facilityOrTourPublished": 0,
+    "knownClosureOrNoAccessPublished": 0,
+    "facilityContainersRetained": 119,
+    "facilityContainersWithoutActivity": 0,
+    "facilityContainersBlocked": 5,
+    "reparentedChildren": 0,
+    "unresolvedFacilityNames": 12,
+    "accessWordingReview": 11,
+    "activityUnresolved": 4926,
+    "activityUnresolvedByReason": {
+      "facility_like_name_without_activity": 12,
+      "source_only_no_activity": 4914
+    },
+    "samples": {
+      "blockedByReason": {
+        "known_closure_or_no_access": 68,
+        "parent_known_closure_or_no_access": 51,
+        "facility_or_tour_product": 23
+      },
+      "facilityLeaves": [
+        {
+          "key": "118652705",
+          "name": "Lodge, The",
+          "kind": "lodging",
+          "country": "USA"
+        },
+        {
+          "key": "119860993",
+          "name": "Parking Lot Area",
+          "kind": "parking",
+          "country": "USA"
+        },
+        {
+          "key": "107699403",
+          "name": "Rental Crashpads, Bouldering Gear",
+          "kind": "rental",
+          "country": "USA"
+        },
+        {
+          "key": "112462123",
+          "name": "Round Pond Trailhead Area",
+          "kind": "trailhead",
+          "country": "USA"
+        },
+        {
+          "key": "113748012",
+          "name": "Mill Creek Guide Link",
+          "kind": "guide_link",
+          "country": "USA"
+        },
+        {
+          "key": "105791853",
+          "name": "Moraine Park/Fern Lake Trailhead",
+          "kind": "trailhead",
+          "country": "USA"
+        },
+        {
+          "key": "106518736",
+          "name": "Fish Creek picnic area",
+          "kind": "picnic",
+          "country": "USA"
+        },
+        {
+          "key": "114072564",
+          "name": "Peabody Parking Area",
+          "kind": "parking",
+          "country": "USA"
+        },
+        {
+          "key": "106096124",
+          "name": "McGraw Ranch Trailhead",
+          "kind": "trailhead",
+          "country": "USA"
+        },
+        {
+          "key": "106706685",
+          "name": "Sheep Creek Campground",
+          "kind": "campground",
+          "country": "USA"
+        },
+        {
+          "key": "121537565",
+          "name": "East Inlet Trailhead",
+          "kind": "trailhead",
+          "country": "USA"
+        },
+        {
+          "key": "obaa4f571d03e9",
+          "name": "Rampart Creek Hostel Campground",
+          "kind": "campground",
+          "country": "Canada"
+        },
+        {
+          "key": "106079139",
+          "name": "Sundance Ski Resort",
+          "kind": "resort",
+          "country": "USA"
+        },
+        {
+          "key": "117593827",
+          "name": "Dora Belle Picnic Site",
+          "kind": "picnic",
+          "country": "USA"
+        },
+        {
+          "key": "119403108",
+          "name": "Portal TH Parking, The",
+          "kind": "parking",
+          "country": "USA"
+        },
+        {
+          "key": "107126309",
+          "name": "-Camping",
+          "kind": "camping",
+          "country": "USA"
+        },
+        {
+          "key": "107293958",
+          "name": "Reservoir Parking Lot",
+          "kind": "parking",
+          "country": "USA"
+        },
+        {
+          "key": "107984041",
+          "name": "Spanish Creek Trailhead",
+          "kind": "trailhead",
+          "country": "USA"
+        }
+      ],
+      "blockedFacilityContainers": [
+        {
+          "key": "ob902167705505",
+          "name": "Upper Campground",
+          "kind": "campground",
+          "country": "South Africa",
+          "childCount": 0
+        },
+        {
+          "key": "ob00c7b8a25add",
+          "name": "Whitney Portal Family Campground",
+          "kind": "campground",
+          "country": "USA",
+          "childCount": 0
+        },
+        {
+          "key": "obbbfa65780e16",
+          "name": "Banning Road Parking Area",
+          "kind": "parking",
+          "country": "USA",
+          "childCount": 0
+        },
+        {
+          "key": "ob678bbc5c0fb2",
+          "name": "Moose Lodge, The",
+          "kind": "lodging",
+          "country": "USA",
+          "childCount": 0
+        },
+        {
+          "key": "obfb01629f0116",
+          "name": "Center Lake Campground",
+          "kind": "campground",
+          "country": "USA",
+          "childCount": 0
+        }
+      ],
+      "facilityContainersWithoutActivity": [],
+      "unresolvedFacilityNames": [
+        {
+          "key": "105889376",
+          "name": "Gun Club",
+          "kind": "club",
+          "country": "USA"
+        },
+        {
+          "key": "oba52e6d4ccd96",
+          "name": "Club Med",
+          "kind": "club",
+          "country": "Canada"
+        },
+        {
+          "key": "105747085",
+          "name": "Secret Stash/Cicle Area akaThe Club, The",
+          "kind": "club",
+          "country": "USA"
+        },
+        {
+          "key": "ob30b45370c962",
+          "name": "The Yacht Club",
+          "kind": "club",
+          "country": "New Zealand"
+        },
+        {
+          "key": "ob7b4e6a9497a3",
+          "name": "Shelter",
+          "kind": "shelter",
+          "country": "South Africa"
+        },
+        {
+          "key": "ob6cbd27b65c8c",
+          "name": "The Cocktail Bar",
+          "kind": "bar",
+          "country": "Canada"
+        },
+        {
+          "key": "107477175",
+          "name": "Animal Shelter, The",
+          "kind": "shelter",
+          "country": "USA"
+        },
+        {
+          "key": "ob08f92e9993fa",
+          "name": "Baba Cafe",
+          "kind": "cafe",
+          "country": "India"
+        },
+        {
+          "key": "ob416104df4a59",
+          "name": "Jungle Bar",
+          "kind": "bar",
+          "country": "South Africa"
+        },
+        {
+          "key": "105747044",
+          "name": "Racquet Club Area",
+          "kind": "club",
+          "country": "USA"
+        },
+        {
+          "key": "108457061",
+          "name": "Side Walk Cafe",
+          "kind": "cafe",
+          "country": "USA"
+        },
+        {
+          "key": "ob270e2009abcc",
+          "name": "Tour de France",
+          "kind": "tour",
+          "country": "South Africa"
+        }
+      ],
+      "accessWordingReview": [
+        {
+          "key": "119140225",
+          "name": "01. Illegal Alien Wall",
+          "country": "USA",
+          "labels": [
+            "illegal"
+          ]
+        },
+        {
+          "key": "119807201",
+          "name": "Trespass Tower",
+          "country": "USA",
+          "labels": [
+            "trespass"
+          ]
+        },
+        {
+          "key": "106149810",
+          "name": "Trespass Rock",
+          "country": "USA",
+          "labels": [
+            "trespass"
+          ]
+        },
+        {
+          "key": "107297522",
+          "name": "\"No Camping Here\"",
+          "country": "USA",
+          "labels": [
+            "no_camping"
+          ]
+        },
+        {
+          "key": "111774306",
+          "name": "1. No Trespassing",
+          "country": "USA",
+          "labels": [
+            "trespass"
+          ]
+        },
+        {
+          "key": "106004532",
+          "name": "Private Idaho",
+          "country": "USA",
+          "labels": [
+            "private_name"
+          ]
+        },
+        {
+          "key": "112928469",
+          "name": "Illegal Alien Boulder",
+          "country": "USA",
+          "labels": [
+            "illegal"
+          ]
+        },
+        {
+          "key": "106065590",
+          "name": "Private Pizza Wall",
+          "country": "USA",
+          "labels": [
+            "private_name"
+          ]
+        },
+        {
+          "key": "113139001",
+          "name": "Road Closure Crag",
+          "country": "USA",
+          "labels": [
+            "road_closure"
+          ]
+        },
+        {
+          "key": "105745573",
+          "name": "Private Idaho",
+          "country": "USA",
+          "labels": [
+            "private_name"
+          ]
+        },
+        {
+          "key": "105969993",
+          "name": "Private Idaho",
+          "country": "USA",
+          "labels": [
+            "private_name"
+          ]
+        }
+      ],
+      "activityUnresolved": {
+        "count": 4926,
+        "byReason": {
+          "facility_like_name_without_activity": 12,
+          "source_only_no_activity": 4914
+        },
+        "samples": [
+          {
+            "key": "105889376",
+            "name": "Gun Club",
+            "country": "USA",
+            "reason": "facility_like_name_without_activity"
+          },
+          {
+            "key": "105917312",
+            "name": "Scottish Gullies",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105956512",
+            "name": "Portal Pass",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105995040",
+            "name": "Cripple Creek Boulder",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "106101312",
+            "name": "Headbanger Wall",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "106224928",
+            "name": "Rattlesnake Mound South",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "106240672",
+            "name": "Ice Bouldering Area",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "106242240",
+            "name": "Scout Camp Climbing Area",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "106252320",
+            "name": "Elephant Butte",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "106515264",
+            "name": "7. Garfield Crag",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "106589120",
+            "name": "Lower Meadow Run",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "106627872",
+            "name": "Greystone Block",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "106647008",
+            "name": "Sweat Box Boulders",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "106664320",
+            "name": "Razors Edge Canyon",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "106916032",
+            "name": "Drill Hole",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "106960032",
+            "name": "Cliff's Left (Shawty's)",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "107076096",
+            "name": "Grizzly Grotto, The",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "107171008",
+            "name": "Tranquility Wall, The",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "107189632",
+            "name": "First Advisor",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "107193184",
+            "name": "Hole  1",
+            "country": "USA",
+            "reason": "source_only_no_activity"
+          }
+        ],
+        "note": "These rows remain published as source-only with their activity gap stated. They are not counted as activity-verified."
+      }
+    },
+    "limits": [
+      "The bulk OpenBeta layer is identity evidence, not a legal-access audit. A known closure or private-land rule is disqualifying when the source name states it; unknown access is not permission.",
+      "Blocked rows are retained in the shards with audit code 0, not deleted, so the source and reason stay auditable.",
+      "Facility-like names with recorded or verified activity are treated as climbing areas named after a facility, not as the facility. Ambiguous names with no activity are reported and stay source-only rather than being silently admitted or deleted."
+    ]
+  },
+  "counts": {
+    "total": 52627,
+    "published": 52485,
+    "verified": 628,
+    "recorded": 47377,
+    "activityContainers": 182,
+    "sourceOnly": 4926,
+    "suppressed": 142,
+    "admissionBlocked": 142,
+    "facilityBlocked": 23,
+    "facilityContainersBlocked": 5,
+    "reparentedChildren": 0,
+    "closureBlocked": 119,
+    "activityUnresolved": 4926,
+    "facilityContainersRetained": 119,
+    "facilityContainersWithoutActivity": 0,
+    "unresolvedFacilityNames": 12,
+    "accessWordingReview": 11,
+    "roots": 1037,
+    "mountainProjectLinked": 38610,
+    "withDisciplines": 47374,
+    "withRegion": 52344,
+    "mappedCoordinates": 52085,
+    "coarseCoordinates": 397,
+    "missingCoordinates": 3,
+    "countries": 38
+  },
+  "checks": {
+    "passed": true,
+    "counts": {
+      "publishedWithoutName": 0,
+      "publishedWithoutKey": 0,
+      "publishedWithUnknownParent": 0,
+      "verifiedNotPublished": 0,
+      "unknownVerificationKeys": 0,
+      "duplicateKeys": 0,
+      "missingArticles": 0,
+      "unmappedVerified": 0,
+      "suppressedWithActivity": 0,
+      "facilityOrTourPublished": 0,
+      "knownClosureOrNoAccessPublished": 0,
+      "activityUnresolvedPublished": 4926,
+      "facilityContainersRetained": 119,
+      "facilityContainersWithoutActivity": 0,
+      "facilityContainersBlocked": 5,
+      "reparentedChildren": 0,
+      "unresolvedFacilityNames": 12,
+      "accessWordingReview": 11,
+      "verifiedBlocked": 0
+    },
+    "notes": [
+      "Every published row has a stable key and a non-empty name.",
+      "A published row never points at a blocked parent.",
+      "Every verification key resolves to a source row; no verification record floats.",
+      "A verified row has a mapped point and an English Wikipedia article title.",
+      "No source row key is duplicated.",
+      "No row with recorded or verified activity was suppressed for unusability.",
+      "No facility/tour-product or known closure/private/no-access row is published.",
+      "Activity-unresolved rows are reported separately and stay published source-only; they are not treated as verified activity."
+    ]
+  },
+  "publishedClasses": {
+    "verified": 628,
+    "recorded": 47377,
+    "activityContainers": 182,
+    "sourceOnly": 4926,
+    "activityUnresolved": 4926,
+    "blocked": 142,
+    "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records stay listed with the gap stated. Blocked records stay in the shards with code 0 and have no public page."
+  },
+  "suppressed": {
+    "reasons": {
+      "known_closure_or_no_access": 68,
+      "parent_known_closure_or_no_access": 51,
+      "facility_or_tour_product": 23
+    },
+    "byCountry": {
+      "USA": 104,
+      "Canada": 37,
+      "South Africa": 1
+    },
+    "samples": [
+      {
+        "key": "106393216",
+        "name": "Thomaston Ice Climbing (closed)",
+        "country": "USA",
+        "parentKey": "ob7248f53603d9",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "106852064",
+        "name": "Area 51 (CLOSED)",
+        "country": "USA",
+        "parentKey": "ob37f6855cbf8e",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "107114464",
+        "name": "Ballard Park (closed)",
+        "country": "USA",
+        "parentKey": null,
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "114493184",
+        "name": "Mud Hueco (CLOSED)",
+        "country": "USA",
+        "parentKey": "ob37f6855cbf8e",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "ob63ef8cc00aa1",
+        "name": "Entre-deux [CLOSED]",
+        "country": "Canada",
+        "parentKey": "ob99120bd858b4",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "ob6c71ebc0cb18",
+        "name": "Kamloops Bouldering **AREA CLOSED**",
+        "country": "Canada",
+        "parentKey": "oba95d67a1417b",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "obc19e23203117",
+        "name": "Marge de crédit",
+        "country": "Canada",
+        "parentKey": "obf04ae525513b",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "106509857",
+        "name": "Gold Wall, The",
+        "country": "USA",
+        "parentKey": "ob72f2752d0034",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "107305953",
+        "name": "Tiger Blood (***AREA CLOSED***)",
+        "country": "USA",
+        "parentKey": "obe7659e06f7af",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "116192353",
+        "name": "Rock City",
+        "country": "USA",
+        "parentKey": "ob25caf484ec8e",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "118652705",
+        "name": "Lodge, The",
+        "country": "USA",
+        "parentKey": "obe917c140f9a3",
+        "reason": "facility_or_tour_product",
+        "detail": "lodging"
+      },
+      {
+        "key": "118699681",
+        "name": "Tombstone (Private area, permission needed)",
+        "country": "USA",
+        "parentKey": "ob6d78caec3eb4",
+        "reason": "known_closure_or_no_access",
+        "detail": "private_property"
+      },
+      {
+        "key": "119860993",
+        "name": "Parking Lot Area",
+        "country": "USA",
+        "parentKey": "obc18d74a97c33",
+        "reason": "facility_or_tour_product",
+        "detail": "parking"
+      },
+      {
+        "key": "ob464eb2611f56",
+        "name": "Silverbell Boulders - Closed to all",
+        "country": "USA",
+        "parentKey": "ob60a17255ca26",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "ob66df7ec19f8e",
+        "name": "The Rectory",
+        "country": "Canada",
+        "parentKey": "obd45957af3bdf",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "113285418",
+        "name": "Turn Table Boulders (closed)",
+        "country": "USA",
+        "parentKey": "ob8bb2b9136614",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "116214506",
+        "name": "Right Of Waterfall",
+        "country": "USA",
+        "parentKey": "ob60cd720d574e",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "106724523",
+        "name": "Pound (closed), The",
+        "country": "USA",
+        "parentKey": "obbb770bdd74d9",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "107699403",
+        "name": "Rental Crashpads, Bouldering Gear",
+        "country": "USA",
+        "parentKey": "obe2941974dd3c",
+        "reason": "facility_or_tour_product",
+        "detail": "rental"
+      },
+      {
+        "key": "112462123",
+        "name": "Round Pond Trailhead Area",
+        "country": "USA",
+        "parentKey": "ob26db3f94c8a2",
+        "reason": "facility_or_tour_product",
+        "detail": "trailhead"
+      },
+      {
+        "key": "obb58e90cb8090",
+        "name": "North ampitheatre (Jedi) [CLOSED]",
+        "country": "Canada",
+        "parentKey": "ob99120bd858b4",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "106917580",
+        "name": "Cave Rock (closed)",
+        "country": "USA",
+        "parentKey": "ob452c8467fe76",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "107119244",
+        "name": "Fort Wetherill State Park (closed)",
+        "country": "USA",
+        "parentKey": null,
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "110714348",
+        "name": "Quaking Aspen Wall",
+        "country": "USA",
+        "parentKey": "ob72f2752d0034",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "113748012",
+        "name": "Mill Creek Guide Link",
+        "country": "USA",
+        "parentKey": "ob4811a1c502b2",
+        "reason": "facility_or_tour_product",
+        "detail": "guide_link"
+      },
+      {
+        "key": "114010252",
+        "name": "Main Lucky Boy Bouldering (CLOSED)",
+        "country": "USA",
+        "parentKey": "ob91f4c7689102",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "120949292",
+        "name": "Virgin Cave Bouldering: CLOSED",
+        "country": "USA",
+        "parentKey": "ob4d2e4bea0a8e",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "ob6949184c4a77",
+        "name": "Swamp Buttress",
+        "country": "Canada",
+        "parentKey": "obd45957af3bdf",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "ob6a6e4cec116c",
+        "name": "East End of Rundle (EEOR) (Closed 2022)",
+        "country": "Canada",
+        "parentKey": "obc14bc2e9d3a8",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "obdbbd5c4c2d79",
+        "name": "Right side",
+        "country": "Canada",
+        "parentKey": "obf04ae525513b",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "105791853",
+        "name": "Moraine Park/Fern Lake Trailhead",
+        "country": "USA",
+        "parentKey": "ob093a76c50bf1",
+        "reason": "facility_or_tour_product",
+        "detail": "trailhead"
+      },
+      {
+        "key": "106291053",
+        "name": "Mini Cougar, The",
+        "country": "USA",
+        "parentKey": "ob0837088217c3",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "106838221",
+        "name": "Cornerstone, The",
+        "country": "USA",
+        "parentKey": "obca69d32480bf",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "116214477",
+        "name": "Left Of Waterfall",
+        "country": "USA",
+        "parentKey": "ob60cd720d574e",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "ob60cd720d574e",
+        "name": "Pistol",
+        "country": "USA",
+        "parentKey": "ob25caf484ec8e",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "ob72f2752d0034",
+        "name": "Tioga Cliff Area (aka Private Property)",
+        "country": "USA",
+        "parentKey": "ob02e65cb385a0",
+        "reason": "known_closure_or_no_access",
+        "detail": "private_property"
+      },
+      {
+        "key": "106663886",
+        "name": "Sharp Boulder",
+        "country": "USA",
+        "parentKey": "ob464eb2611f56",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "107292686",
+        "name": "Jug Wall - CLOSED TO CLIMBING!!",
+        "country": "USA",
+        "parentKey": "obbe4169e82db5",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "107402094",
+        "name": "Private Property - do not use",
+        "country": "USA",
+        "parentKey": "obc066c18745c3",
+        "reason": "known_closure_or_no_access",
+        "detail": "private_property"
+      },
+      {
+        "key": "119154830",
+        "name": "Pine Cliff (no climbing)",
+        "country": "USA",
+        "parentKey": "ob171d8ad7d93d",
+        "reason": "known_closure_or_no_access",
+        "detail": "no_climbing"
+      }
+    ]
+  },
+  "verified": {
+    "byReason": {
+      "climbing_area_category": 71,
+      "landform_category": 557
+    },
+    "samples": [
+      {
+        "key": "105737216",
+        "name": "Morro Rock",
+        "country": "USA",
+        "article": "Morro Rock"
+      },
+      {
+        "key": "105746400",
+        "name": "Blanca Peak",
+        "country": "USA",
+        "article": "Blanca Peak"
+      },
+      {
+        "key": "106107168",
+        "name": "Giant Rock",
+        "country": "USA",
+        "article": "Giant Rock"
+      },
+      {
+        "key": "106418560",
+        "name": "Symmetry Spire",
+        "country": "USA",
+        "article": "Symmetry Spire"
+      },
+      {
+        "key": "110019360",
+        "name": "Powell Peak",
+        "country": "USA",
+        "article": "Powell Peak"
+      },
+      {
+        "key": "111766528",
+        "name": "Eagle Scout Peak",
+        "country": "USA",
+        "article": "Eagle Scout Peak"
+      },
+      {
+        "key": "111998496",
+        "name": "Teakettle Mountain",
+        "country": "USA",
+        "article": "Teakettle Mountain"
+      },
+      {
+        "key": "112561472",
+        "name": "Jobs Peak",
+        "country": "USA",
+        "article": "Jobs Peak"
+      },
+      {
+        "key": "117722016",
+        "name": "Seven Gables",
+        "country": "USA",
+        "article": "Seven Gables"
+      },
+      {
+        "key": "120322624",
+        "name": "Three Queens",
+        "country": "USA",
+        "article": "Three Queens"
+      },
+      {
+        "key": "120739040",
+        "name": "Mount Wire",
+        "country": "USA",
+        "article": "Mount Wire"
+      },
+      {
+        "key": "ob6d75f3c0fe63",
+        "name": "Mount Garibaldi",
+        "country": "Canada",
+        "article": "Mount Garibaldi"
+      },
+      {
+        "key": "ob862993e0f381",
+        "name": "Mount Major",
+        "country": "USA",
+        "article": "Mount Major"
+      },
+      {
+        "key": "ob9a81fba0ded9",
+        "name": "Middle Triple Peak",
+        "country": "USA",
+        "article": "Middle Triple Peak"
+      },
+      {
+        "key": "obc6d4df2060bc",
+        "name": "Wallace Butte",
+        "country": "USA",
+        "article": "Wallace Butte"
+      },
+      {
+        "key": "obde2a21c08d19",
+        "name": "Hayden Peak",
+        "country": "USA",
+        "article": "Hayden Peak (Utah)"
+      },
+      {
+        "key": "obe4ba11601b38",
+        "name": "Wissahickon Valley Park",
+        "country": "USA",
+        "article": "Wissahickon Valley Park"
+      },
+      {
+        "key": "105745921",
+        "name": "Pacific Peak",
+        "country": "USA",
+        "article": "Pacific Peak"
+      },
+      {
+        "key": "105850721",
+        "name": "Point Dume",
+        "country": "USA",
+        "article": "Point Dume"
+      },
+      {
+        "key": "106678881",
+        "name": "Cloudveil Dome",
+        "country": "USA",
+        "article": "Cloudveil Dome"
+      }
+    ],
+    "blocked": []
+  },
+  "sourceOnly": {
+    "samples": [
+      {
+        "key": "105889376",
+        "name": "Gun Club",
+        "country": "USA",
+        "parentKey": "obf789d6e4ae39"
+      },
+      {
+        "key": "105917312",
+        "name": "Scottish Gullies",
+        "country": "USA",
+        "parentKey": "obf67a6a40c188"
+      },
+      {
+        "key": "105956512",
+        "name": "Portal Pass",
+        "country": "USA",
+        "parentKey": "ob0ab47c8b8d4d"
+      },
+      {
+        "key": "105995040",
+        "name": "Cripple Creek Boulder",
+        "country": "USA",
+        "parentKey": "obcb0525ea2e97"
+      },
+      {
+        "key": "106101312",
+        "name": "Headbanger Wall",
+        "country": "USA",
+        "parentKey": "oba07063a6860b"
+      },
+      {
+        "key": "106224928",
+        "name": "Rattlesnake Mound South",
+        "country": "USA",
+        "parentKey": "obd54fa27a52b3"
+      },
+      {
+        "key": "106240672",
+        "name": "Ice Bouldering Area",
+        "country": "USA",
+        "parentKey": "obf8f7dd05076b"
+      },
+      {
+        "key": "106242240",
+        "name": "Scout Camp Climbing Area",
+        "country": "USA",
+        "parentKey": "oba31a5328cc16"
+      },
+      {
+        "key": "106252320",
+        "name": "Elephant Butte",
+        "country": "USA",
+        "parentKey": "ob6cc0c3ef2ec2"
+      },
+      {
+        "key": "106515264",
+        "name": "7. Garfield Crag",
+        "country": "USA",
+        "parentKey": "ob0c83bf6ac5f6"
+      },
+      {
+        "key": "106589120",
+        "name": "Lower Meadow Run",
+        "country": "USA",
+        "parentKey": "obb2661cf87743"
+      },
+      {
+        "key": "106627872",
+        "name": "Greystone Block",
+        "country": "USA",
+        "parentKey": "obce04e16ecfbd"
+      },
+      {
+        "key": "106647008",
+        "name": "Sweat Box Boulders",
+        "country": "USA",
+        "parentKey": "obdace6ccd2a2f"
+      },
+      {
+        "key": "106664320",
+        "name": "Razors Edge Canyon",
+        "country": "USA",
+        "parentKey": "ob31674926fdcf"
+      },
+      {
+        "key": "106916032",
+        "name": "Drill Hole",
+        "country": "USA",
+        "parentKey": "ob9c1bf914aa31"
+      },
+      {
+        "key": "106960032",
+        "name": "Cliff's Left (Shawty's)",
+        "country": "USA",
+        "parentKey": "obaa4d8c05a80a"
+      },
+      {
+        "key": "107076096",
+        "name": "Grizzly Grotto, The",
+        "country": "USA",
+        "parentKey": "oba45a4216b7bb"
+      },
+      {
+        "key": "107171008",
+        "name": "Tranquility Wall, The",
+        "country": "USA",
+        "parentKey": "ob46aa87d38841"
+      },
+      {
+        "key": "107189632",
+        "name": "First Advisor",
+        "country": "USA",
+        "parentKey": "obee2fde9fb2c2"
+      },
+      {
+        "key": "107193184",
+        "name": "Hole  1",
+        "country": "USA",
+        "parentKey": "ob646a6074430d"
+      }
+    ]
+  },
+  "limits": [
+    "The audit is automated source triage, not a field check or a legal-access, route or safety claim.",
+    "A recorded climb is OpenBeta's aggregate, not a route count for the record itself.",
+    "OpenBeta's climb aggregates are uneven between countries; source-only rows stay listed rather than being deleted or called verified.",
+    "Blocked rows remain in the shards with code 0; they are not deleted.",
+    "Activity status is not established for every source-only row. Those rows are reported as activity-unresolved and carry the source-only label; they are not silently treated as valid."
+  ]
+}

@@ -8,7 +8,8 @@ import {
 /**
  * Rendering tiers keep the globe selective without deleting records.
  *
- * OpenBeta publishes 52,627 spots but only 1,044 of them are roots. The roots
+ * OpenBeta supplies 52,627 source records; 52,485 are published and 1,037 of
+ * those are roots. The roots
  * carry the broad geography; sub-areas arrive as the camera closes in, and a
  * leaf crag or boulder only appears at a local zoom. Every record remains in
  * the catalogue and in search regardless of its tier.

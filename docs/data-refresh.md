@@ -1,14 +1,16 @@
 # Data refresh plan
 
-Terrane has two machine-readable open sources and a set of editioned publisher
-lists. The refresh plan keeps the open indexes current, makes every new record
-visible in a commit, and fails loudly when a feed stops landing.
+Terrane has two machine-readable catalogue sources, one evidence source and a
+set of editioned publisher lists. The refresh plan keeps the open indexes
+current, makes every new record visible in a commit, and fails loudly when a
+feed stops landing.
 
 ## Sources and schedule
 
 | Catalogue | Source | Upstream cadence | GitHub schedule | Workflow |
 |---|---|---|---|---|
 | Climbing spots | OpenBeta GraphQL API | Continuous | Daily, 04:17 UTC | `.github/workflows/sync-climbing-spots.yml` |
+| Climbing verification | English Wikipedia + Wikidata | Continuous | Weekly, Monday 04:37 UTC | `.github/workflows/sync-climbing-verification.yml` |
 | Cave entrances | OpenStreetMap via Cave World Map | Monthly static extract | Weekly, Sunday 04:47 UTC | `.github/workflows/sync-caves.yml` |
 | Peak and route lists | Publisher editions (AMC, SMC, 14ers.com, DoBIH, clubs, Wikipedia) | Edition-based; no consistent machine feed | Manual review each edition and at least quarterly | None |
 | Source freshness alarm | Both generated meta files | — | Daily, 06:07 UTC | `.github/workflows/data-health.yml` |
@@ -16,21 +18,32 @@ visible in a commit, and fails loudly when a feed stops landing.
 The cave snapshot is refreshed weekly because its upstream file is monthly: a
 weekly pass catches a new extract within days without downloading 13 MB of
 GeoJSON every day. The climbing spot sync runs daily because OpenBeta changes
-continuously.
+continuously. The verification pass runs weekly in bounded batches: it rechecks
+the current verified set and walks the next 1,500 mapped catalogue keys from a
+stored cursor, then applies the audit. It refuses to write a snapshot below 300
+verified records, so a failed Wikimedia pass cannot silently erase the tier. Both climbing jobs share the
+`sync-climbing` concurrency group, so they never write the shards at once.
 
 ## What a sync run does
 
-1. Fetches the complete source snapshot. Both scripts refuse to write a partial
-   or shrunken catalogue: climbing spots must exceed 35,000 records and cave
-   entrances 60,000, with minimums for countries, named entrances, OSM ids,
-   multi-entrance cave records and 35,000 cave records passing the audit.
-2. Rebuilds every shard and the generated meta file. Cave rows also receive the
-   deterministic audit code; the added/removed tally is printed as
+1. Fetches the complete source snapshot. The two catalogue scripts refuse to
+   write a partial or shrunken catalogue: climbing spots must exceed 40,000
+   records with at least 300 verified, and cave entrances 60,000, with minimums
+   for countries, named entrances, OSM ids, multi-entrance cave records and
+   35,000 cave records passing the audit.
+2. Rebuilds every shard and the generated meta file. The admission classifier
+   runs over every source row first; known closure/private/no-access and
+   facility/tour rows get audit code 0 and are withheld. Remaining climbing
+   rows receive the evidence code from `data/climbing-verification.json` (2
+   verified, 1 recorded or container, 3 source-only); a verified key whose
+   source row disappeared is pruned from the snapshot before the audit is
+   written. `npm run audit:climbing-spots` runs the same check standalone. Cave
+   rows receive the deterministic audit code. The added/removed tally is printed as
    `New: … Removed: …` and written to the workflow's run summary.
 3. Runs the **full test suite** before anything is committed. The suite checks
    shard counts against the generated meta, unique keys and slugs, field shapes,
-   coordinate ranges, hierarchy, cave grouping and audit-class counts, curated
-   collection links and the app wiring.
+   coordinate ranges, hierarchy, climbing verification and audit counts, cave
+   grouping, curated collection links and the app wiring.
 4. Commits only when the tests pass, rebases on the current `main`, and pushes.
    A failed fetch, validation or push leaves the previous catalogue in place.
 
@@ -58,9 +71,9 @@ successful run. That covers an API outage, a failed validation and a rejected
 push.
 
 `scripts/check-data-freshness.mjs` is the second net. It runs daily and fails if
-the climbing snapshot is more than three days old or the cave snapshot is more
-than 45 days old (both configurable in the script), or if a snapshot count is
-missing or zero. The job opens or updates `Data refresh stalled` and closes it
+the climbing snapshot is more than three days old, the climbing verification
+snapshot more than 45 days old or the cave snapshot more than 45 days old (all
+configurable in the script), or if a snapshot count is missing or zero. The job opens or updates `Data refresh stalled` and closes it
 when the dates are fresh again. This catches the case where the source is fine
 but the scheduled workflow has silently stopped running, for example after
 GitHub disables a schedule on an inactive repository.

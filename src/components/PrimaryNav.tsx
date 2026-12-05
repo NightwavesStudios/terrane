@@ -38,7 +38,9 @@ export default function PrimaryNav() {
     pathname === "/areas" ||
     pathname.startsWith("/areas/") ||
     pathname === "/peaks" ||
-    pathname.startsWith("/peaks/");
+    pathname.startsWith("/peaks/") ||
+    pathname === "/activities" ||
+    pathname.startsWith("/activities/");
   const showLogCta = !/^\/(log|signin|lists\/|peaks\/|places\/|caves(?:\/|$))/.test(
     pathname,
   );

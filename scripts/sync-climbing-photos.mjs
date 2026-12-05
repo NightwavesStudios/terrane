@@ -38,6 +38,7 @@ const SNAPSHOT = "data/climbing-photos.json";
 const MODULE_DIR = "src/data/climbingPhotos";
 const SHARD_COUNT = 32;
 const CACHE_FILE = "artifacts/climbing-title-cache.json";
+const VERIFICATION_FILE = "data/climbing-verification.json";
 const MAX_DISTANCE_KM = 2;
 const CACHE_SAVE_EVERY = 20;
 
@@ -106,6 +107,16 @@ function captionFor(spot) {
 }
 
 async function main() {
+  let verification;
+  try {
+    verification = JSON.parse(await readFile(VERIFICATION_FILE, "utf8"));
+  } catch {
+    throw new Error(
+      `${VERIFICATION_FILE} is missing; run npm run sync:climbing-verification first.`,
+    );
+  }
+  const verifiedKeys = new Set(Object.keys(verification.records ?? {}));
+
   const spots = await loadSpots();
   const located = spots.filter(
     (spot) =>
@@ -155,7 +166,14 @@ async function main() {
   );
   const entities = await resolveEntities(qids);
 
-  const rejected = { noTitle: 0, coordinate: 0, settlement: 0, noImage: 0, image: 0 };
+  const rejected = {
+    noTitle: 0,
+    coordinate: 0,
+    settlement: 0,
+    unverified: 0,
+    noImage: 0,
+    image: 0,
+  };
   const chosen = [];
   for (const { spot, hit } of candidates) {
     const entity = entities.get(hit.qid);
@@ -175,6 +193,12 @@ async function main() {
       rejected.settlement += 1;
       continue;
     }
+    /* A photograph is shown only on a record that passed the catalogue's
+       identity rules. A same-named town, lake or building is not enough. */
+    if (!verifiedKeys.has(spot.key)) {
+      rejected.unverified += 1;
+      continue;
+    }
     if (!entity.images.length) {
       rejected.noImage += 1;
       continue;
@@ -182,7 +206,7 @@ async function main() {
     chosen.push({ spot, qid: hit.qid, entity, distance });
   }
   console.log(
-    `Accepted by coordinate and type: ${chosen.length} (rejected: ${JSON.stringify(rejected)}).`,
+    `Accepted by coordinate, type and verification: ${chosen.length} (rejected: ${JSON.stringify(rejected)}).`,
   );
 
   const imageNames = chosen.flatMap(({ entity }) => entity.images.slice(0, 3));
@@ -228,7 +252,8 @@ async function main() {
         source: "Wikimedia Commons",
         endpoint: COMMONS_API,
         resolution: {
-          method: "exact Wikipedia title, coordinate and type checked",
+          method:
+            "verified records only; exact Wikipedia title, coordinate and type checked",
           maxDistanceKm: MAX_DISTANCE_KM,
           rejectedTypes: [...SETTLEMENT_TYPES],
         },
@@ -256,8 +281,8 @@ async function main() {
     bucketFunctionName: "climbingPhotoBucket",
     loaderFunctionName: "climbingSpotPhotoFor",
     docComment:
-      "Photographs for climbing pages whose exact article title matched a " +
-      "mapped coordinate within two kilometres. Keyed by the OpenBeta spot key.",
+      "Photographs for verified climbing pages whose exact article title " +
+      "matched a mapped coordinate within two kilometres. Keyed by the OpenBeta spot key.",
     meta: {
       checkedAt: new Date().toISOString().slice(0, 10),
       source: "Wikimedia Commons",

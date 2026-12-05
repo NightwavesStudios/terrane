@@ -1,5 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import AppShell from "./components/AppShell";
+import ActivityDetailPage from "./pages/ActivityDetailPage";
 import AreaDetailPage from "./pages/AreaDetailPage";
 import AreasPage from "./pages/AreasPage";
 import CaveDetailPage from "./pages/CaveDetailPage";
@@ -35,6 +36,8 @@ export function AppRoutes() {
           <Route path="areas/:slug" element={<AreaDetailPage />} />
           <Route path="places" element={<PlacesPage />} />
           <Route path="places/:slug" element={<PlaceDetailPage />} />
+          <Route path="activities" element={<PlacesPage initialTab="activities" />} />
+          <Route path="activities/:slug" element={<ActivityDetailPage />} />
           <Route path="caves" element={<PlacesPage initialTab="caves" />} />
           <Route path="caves/:slug" element={<CaveDetailPage />} />
           <Route path="moderation" element={<ModerationPage />} />

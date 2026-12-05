@@ -18,7 +18,11 @@ discipline without inventing a new place, a route description or a ranking.
 
 Illustrative shapes, not commitments: a first sport week on Kalymnos, three
 show caves for a first visit, a Tensleep weekend built from the existing route
-list. An experience is a starting point, not a guidebook.
+list. The 628 independently verified climbing records are the preferred pool
+for climbing entries; a source-only record can appear only with its gap stated.
+The 50 curated activity places are a possible pool for hiking, paddling, cycling
+and via-ferrata itineraries, but no activity experience is published and none is
+generated from the layer. An experience is a starting point, not a guidebook.
 
 ## Non-goals
 
@@ -26,6 +30,9 @@ list. An experience is a starting point, not a guidebook.
 - No generated index, recommendation score, popularity order or "near me" feed.
 - No route beta, grades beyond a sourced objective, conditions, access status,
   fees or safety advice.
+- No booking requirement, price, availability, guided-tour packaging or
+  commercial inventory. An experience is a self-guided starting point; it must
+  not imply a guide, reservation or operator.
 - No completion tracking or list progress; experiences are not publisher lists.
 - No public profiles, comments, ratings or user-submitted experiences.
 - No map layer or primary navigation destination in the first version.
@@ -94,9 +101,18 @@ Hard rules, enforced by tests where possible:
 6. **Named accountability.** An editor and a reviewed date are required. A
    generated or anonymous selection is not publishable.
 7. **No operational promise.** Access, closures, conditions and safety are
-   linked to the record's caveat, never asserted by the experience.
+   linked to the record's caveat, never asserted by the experience. A known
+   closure or private/no-access rule disqualifies an entry; unknown access is
+   not permission.
 8. **Retire, do not rewrite.** If an entry is removed from the catalogue, the
    experience is retired or re-reviewed; history is not silently edited.
+9. **Prefer verified records.** A climbing entry comes from the 628-record
+   verified tier when one fits the theme. A source-only record is allowed only
+   when the note names its gap (OpenBeta records no climb total) and the
+   experience does not depend on a claim the record cannot support. A
+   self-guided outing is the default; no entry, note or link may depend on a
+   booking, guide, fee or rental to be meaningful. Verified identity is not
+   access, conditions or a booking.
 
 Editorial rules, reviewed by a person rather than a test:
 

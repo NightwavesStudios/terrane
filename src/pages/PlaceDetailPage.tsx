@@ -15,10 +15,14 @@ import {
   loadClimbingSpot,
   loadClimbingSpotChildren,
   loadClimbingSpotTrail,
+  SPOT_CONTAINER_NOTE,
   SPOT_COORDINATE_LABELS,
+  SPOT_VERIFICATION_LABELS,
+  SPOT_VERIFICATION_NOTES,
   spotDisciplineDetail,
   spotDisciplineSummary,
   spotRoleLabel,
+  verifiedArticleUrl,
   type ClimbingSpot,
   type ClimbingSpotKind,
 } from "../lib/climbingSpots";
@@ -245,6 +249,8 @@ function shortSpotRole(child: ClimbingSpot): string {
 function SpotRecord({ spot }: { spot: ClimbingSpot }) {
   const direct = spot.mountainProjectId !== null;
   const located = spot.coordinateQuality === "mapped";
+  const verified = spot.verification === "verified";
+  const articleUrl = verifiedArticleUrl(spot.verifiedArticle);
   const coordinates =
     located && spot.lat !== null && spot.lon !== null
       ? `${spot.lat.toFixed(5)}, ${spot.lon.toFixed(5)}`
@@ -349,9 +355,46 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           <dt>Coordinates</dt>
           <dd className="spot-facts__mono">{coordinates}</dd>
         </div>
+        <div>
+          <dt>Evidence</dt>
+          <dd>
+            {verified ? (
+              <>
+                {SPOT_VERIFICATION_LABELS.verified} ·{" "}
+                {articleUrl ? (
+                  <a href={articleUrl} target="_blank" rel="noreferrer">
+                    {spot.verifiedArticle}
+                  </a>
+                ) : (
+                  spot.verifiedArticle
+                )}
+              </>
+            ) : spot.verification === "recorded" ? (
+              spot.hasRecordedClimbs ? (
+                spot.climbTotal > 0 ? (
+                  <>
+                    {SPOT_VERIFICATION_LABELS.recorded} ·{" "}
+                    {spot.climbTotal.toLocaleString("en-US")} total
+                  </>
+                ) : (
+                  <>{SPOT_VERIFICATION_LABELS.recorded} · in a descendant area</>
+                )
+              ) : (
+                <>Activity in recorded or verified sub-areas</>
+              )
+            ) : (
+              <>{SPOT_VERIFICATION_LABELS.source} · no recorded climb total</>
+            )}
+          </dd>
+        </div>
       </dl>
 
-      {spot.disciplines.length ? (
+      <p className="spot-note">
+        {spot.verification === "recorded" && !spot.hasRecordedClimbs
+          ? SPOT_CONTAINER_NOTE
+          : SPOT_VERIFICATION_NOTES[spot.verification]}
+      </p>
+      {spot.climbTotal > 0 ? (
         <p className="spot-note">
           Totals include descendant areas, so they are not route counts for
           this record.
@@ -482,13 +525,22 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
               <Icon name="arrow" size={14} />
             </a>
           ) : null}
+          {articleUrl ? (
+            <a href={articleUrl} target="_blank" rel="noreferrer">
+              Wikipedia: {spot.verifiedArticle}
+              <Icon name="arrow" size={14} />
+            </a>
+          ) : null}
         </div>
         <p className="page-footnote">
           Terrane stores the name, hierarchy, coordinates and source key only.
           Mountain Project routes, grades, descriptions and photos stay on
-          Mountain Project. A header photograph comes from Wikimedia Commons,
-          with its author and licence, only when the spot's exact article title
-          matched its mapped coordinate.
+          Mountain Project. Verification means an exact English Wikipedia title
+          whose Wikidata item is within 2 km and whose categories identify a
+          climbing area or climbable landform; it is identity evidence, not an
+          access, route or safety check. A header photograph comes from
+          Wikimedia Commons, with its author and licence, only on a verified
+          record.
         </p>
       </section>
     </div>

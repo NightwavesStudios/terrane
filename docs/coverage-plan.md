@@ -1,8 +1,9 @@
 # Completing places and lists
 
-Status: **plan only** · 1 December 2026. This document adds no record, list,
-source or import. It sets the order of work for making the catalogue complete
-against explicit sources, and for saying plainly what is still absent.
+Status: **plan only** · 1 December 2026, updated 5 December 2026. This document
+adds no record, list, source or import; a separate curated activity layer of 50
+places shipped on 5 December. It sets the order of work for making the catalogue
+complete against explicit sources, and for saying plainly what is still absent.
 
 ## What "everything" means
 
@@ -12,9 +13,9 @@ possible:
 
 1. **Every record in every approved source is published.** This is achievable
    for one source at a time, but the sources themselves are partial.
-2. **Every place kind in the taxonomy has a public layer.** This requires new
-   sources, licences and review, and conflicts with the brief's anti-POI rule for
-   trails, camping, water and landmarks.
+2. **Every place kind in the taxonomy has a public layer.** Some activity kinds
+   now have a small curated layer, but a generic outdoor POI directory remains
+   out of scope; every new kind needs its own sources, licences and review.
 3. **Every published record has a page, a source and a visible coverage gap.**
    This is the product promise worth making.
 
@@ -28,15 +29,17 @@ success by raw record count.
 | Layer | Published | Coverage | Known gap |
 |---|---:|---|---|
 | Summit objectives | 6,328 | 23 complete publisher lists plus a 4,853-record Wikidata index, 1,764 list memberships, 6,314 mapped | No complete global peak catalogue (300 m prominence floor); 14 list peaks intentionally unmapped; 350 review-queue candidates unpublished |
-| Climbing areas | 52,627 | OpenBeta, 38 countries, 1,044 top-level areas, 47,465 with discipline totals | 38,701 direct Mountain Project links (46% of its 83,635 areas); location-only, no routes; 5,162 records have no recorded style; 398 whole-degree and 3 0,0 coordinates are treated as unlocated |
+| Climbing areas | 52,485 | OpenBeta, 38 countries, 1,037 published roots, 47,374 with discipline totals; 628 independently verified; 47,377 with a recorded climb; 182 activity containers; 52,627 source records checked | 142 source records withheld by admission (119 closure/private/no-access, 23 facility/tour); 38,610 direct Mountain Project links (46% of its 83,635 areas); location-only, no routes; 4,926 source-only records have no recorded climb; 5,111 have no recorded style; 397 whole-degree and 3 0,0 coordinates are treated as unlocated |
 | Caves | 502 records | 554 entrances across 57 countries; 503 records (556 entrances) have public-access evidence | 70,776 records suppressed, mostly for no access evidence; no survey, length or depth |
+| Activity places | 50 | 10 activities in 4 groups, 17 countries; 88 activity memberships; 39 Wikipedia, 6 official-page and 5 OSM-way sources | Curated launch set, not a world inventory; destination-level points, no route lines or grades; no camping or natural-landmark layer; no live conditions, booking or legal-access check |
 | Route objectives | 12 | One editorial Tensleep list from a USFS inventory | No route catalogue for any other area or discipline |
 | Verified non-peak places | 1 | Tensleep Canyon | Tensleep is the only reviewed non-peak place page |
 | Personal saved lists | User-created | Catalogue objectives plus saved spots, caves and places | No public lists, goals or custom objectives |
 
-Counts are from `src/data/*Meta.ts`, `src/data/catalogue.ts` and the 4 December
-2026 cave audit. They must be regenerated from the same source, not copied into new
-copy by hand.
+Counts are from `src/data/*Meta.ts`, `src/data/catalogue.ts`, the 5 December
+2026 climbing-verification and cave audits, and `data/activity-places.json`
+through `npm run audit:activities`. They must be regenerated from the same
+source, not copied into new copy by hand.
 
 ## Source options for the gaps
 
@@ -46,10 +49,34 @@ copy by hand.
 | Climbing areas missing from OpenBeta | OpenStreetMap climbing features, land-manager inventories, licensed guidebooks | Additional crags, boulders, approach and access facts | No complete global tree; OSM is sparse; Mountain Project is outbound-only |
 | Cave records | Cave World Map / OSM, national cave registries with reuse permission | Entrances, names, visitor tags, identity | Survey, length, depth, difficulty, access and safety |
 | Routes and objectives | USFS/BLM/NPS inventories, licensed guidebooks or publisher data | Named routes, grades, area and sometimes geometry | No bulk licence from a guidebook; no Mountain Project extraction |
-| Trails, camping, water, landmarks | OSM and land-manager data | Access facts attached to a climbing place | Not a general POI layer; the brief excludes it |
+| Activity places: trails, water, wheels, via ferrata | Wikipedia, official trail/river pages and named OSM ways (the 50-place layer already uses these) | Curated destination identity, coordinates, an activity tag, an access caveat | Launch set only; no claim of global coverage; source URLs are identity evidence, not route beta, permits or conditions |
+| Camping and natural landmarks | OSM and land-manager data | Access facts attached to a climbing place | Still excluded from the public catalogue; no source approved and no generic POI layer |
 
 Every candidate source still passes the source-evaluation gate in
-`docs/discipline-ingestion.md` before any record is staged.
+`docs/discipline-ingestion.md` before any record is staged. The shipped activity
+layer is the first application of that gate at a small scale: 50 hand-reviewed
+destinations, each with a named source, licence, checked date and access caveat.
+It publishes no unreviewed OSM rows and does not make the catalogue complete.
+
+## Definition of done for an activity place
+
+An activity place is finished when all of these are true:
+
+- a stable public destination identity, not a lodging, rental desk, tour
+  product, car park or other facility;
+- at least one activity from the shared vocabulary and a page that says what the
+  place is without inventing route beta, grades, prices or conditions;
+- a country, source-published region and non-zero destination coordinate;
+- a named source, licence, checked date and access caveat;
+- no known closure, private-land prohibition or explicit no-access rule;
+- a passing `npm run audit:activities` run and the normal test, typecheck and
+  build checks.
+
+A record can carry more than one activity. That does not make it two places or
+two pages. A trail system and its trailhead, or a river and its put-in, remain
+separate identities if both are published. An empty activity category, a generic
+beach or lake, or a facility with no activity of its own is not created just to
+make the taxonomy look complete.
 
 ## Definition of done
 
@@ -110,29 +137,40 @@ review.
 This is the largest published layer and the one with the most quality debt.
 
 1. Fix the hierarchy: every child points to a published parent; no cycles; no
-   orphan roots; all 1,044 roots open.
-2. Audit direct links: 38,701 Mountain Project ids are the ceiling of the open
-   index, not a target to inflate. Broken or mismatched links are corrected or
-   downgraded to a name search.
+   orphan roots; all 1,037 roots open.
+2. Audit direct links: 38,610 published Mountain Project ids are the ceiling of
+   the open index, not a target to inflate. Broken or mismatched links are
+   corrected or downgraded to a name search.
 3. Normalise names and regions without inventing translations. Decode source
    entities, strip source numbering, list markers and Markdown emphasis from
    display names, and present common English country names, but keep the source
    value in the snapshot.
-4. Classify coordinates instead of trusting them. 398 whole-degree defaults and
+4. Classify coordinates instead of trusting them. 397 whole-degree defaults and
    3 0,0 placeholders are unlocated: keep the records, but do not plot them,
    measure from them or offer an OpenStreetMap link until a source supplies a
    real point.
 5. Treat discipline totals as OpenBeta aggregates, never as route counts. The
    Places style filter counts areas, not climbs, and one area can appear under
    several styles.
-6. Evaluate route-level OpenBeta data only after a fresh licence and identity
+6. Label every row **Verified**, **Recorded climbs** or **Source only**. Verified
+   means the cleaned name is the exact English Wikipedia title, the Wikidata
+   item is within 2 km of the mapped point, the item is not a settlement, and
+   the article is a climbing area or a climbable landform. Keep source-only
+   records: OpenBeta's climb aggregates are uneven, and deleting an area because
+   its total is missing would make a data gap look like an absence of climbing.
+   Recheck the verified set and the next 1,500 mapped keys weekly. Done for all
+   52,627 source records on 5 December 2026: 52,485 published, 628 verified,
+   47,377 with a recorded climb, 182 activity containers, 4,926 source-only and
+   142 withheld by admission. Run `npm run audit:climbing-spots` after every
+   import. See [climbing-verification.md](climbing-verification.md).
+7. Evaluate route-level OpenBeta data only after a fresh licence and identity
    check. The current sync deliberately stores locations and aggregates.
-7. Do not import the remaining 54% of Mountain Project's tree by scraping. A
+8. Do not import the remaining 54% of Mountain Project's tree by scraping. A
    climbing area enters only when an open source publishes it.
 
 Exit: no broken parent links, every climbing area page has a source and
 hierarchy, unlocated records are labelled as such, and the Data page states the
-OpenBeta ceiling honestly.
+OpenBeta ceiling, the verified tier and the source-only gap honestly.
 
 ### A3. Caves
 
@@ -294,13 +332,16 @@ new import while the previous layer's pages or ledger are incomplete.
 2. Run the spot hierarchy/link quality pass.
 3. Review the first 25 mountain candidates with independent sources.
 4. Screen one publisher list and one licensed route inventory.
-5. Publish the experiences plan decisions before writing any experience code.
+5. Review the next regional activity batch per activity; keep the 50-place layer stable until a source passes the same gate.
+6. Publish the experiences plan decisions before writing any experience code.
 
 ## Decisions still needed
 
-- Whether general trails, camping, water and natural-landmark layers are in scope
-  at all. The recommendation is no; use them as access facts.
-- Which discipline gets the first new-kind pilot: scrambling or bouldering.
+- Trails, water, wheels and via ferrata now have a small curated layer; whether
+  to grow it region by region or keep it at 50 is a product decision. Camping and
+  natural-landmark layers remain out of scope. Use generic facilities as access
+  facts, not records.
+- Which discipline gets the first new route-level pilot: scrambling or bouldering.
 - Whether country highpoints or another specific publisher list is the next list.
 - Who reviews summit candidates and route inventories, and at what batch size.
 - Whether public user lists and goals are part of this phase or a later one.

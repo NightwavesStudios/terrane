@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
+import { ACTIVITY_META } from "../data/activityPlaces";
 import { LISTS, PEAKS, PLACES } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
@@ -72,7 +73,7 @@ export default function DataPage() {
       <div className="data-layout">
         <section className="data-card" aria-labelledby="catalogue-overview">
           <p className="eyebrow">What is in the catalogue</p>
-          <h2 id="catalogue-overview">Three record kinds, three sources.</h2>
+          <h2 id="catalogue-overview">Four record kinds, sourced separately.</h2>
           <table className="source-table">
             <thead>
               <tr>
@@ -121,13 +122,29 @@ export default function DataPage() {
                   List objectives plus a global summit index
                 </td>
               </tr>
+              <tr>
+                <th scope="row">
+                  <Link to="/activities">Activity places</Link>
+                </th>
+                <td data-label="Records">
+                  {ACTIVITY_META.count.toLocaleString("en-US")}
+                </td>
+                <td data-label="Source">
+                  Curated public sources · checked {ACTIVITY_META.checkedAt}
+                </td>
+                <td data-label="What it is">
+                  Hiking, backpacking, snowshoeing, paddling, whitewater,
+                  tubing, surfing, cycling, mountain biking and via ferratas
+                </td>
+              </tr>
             </tbody>
           </table>
           <p className="page-footnote">
             A climbing area is a location, not a route list. A cave record is a
             public-access cave, not a survey or an opening-hours check. A summit
             is a sourced objective; the global index is an index, not a complete
-            world catalogue.
+            world catalogue. An activity place is a curated destination with a
+            named source and access caveat, not a route guide or a tour.
           </p>
         </section>
 
@@ -386,11 +403,34 @@ export default function DataPage() {
             refreshes daily.
           </p>
           <p>
+            Every usable OpenBeta record that passes the admission audit is
+            published with an evidence label.{" "}
+            {CLIMBING_SPOTS_META.verified.toLocaleString("en-US")} records are
+            independently verified by an exact English Wikipedia article whose
+            Wikidata item is within 2 km and whose categories identify a
+            climbing area or a climbable landform.{" "}
+            {CLIMBING_SPOTS_META.recorded.toLocaleString("en-US")} have a
+            recorded climb under the area or a descendant;{" "}
+            {CLIMBING_SPOTS_META.activityContainers.toLocaleString("en-US")}{" "}
+            contain activity only in a sub-area.{" "}
+            {CLIMBING_SPOTS_META.sourceOnly.toLocaleString("en-US")} are
+            source-only: OpenBeta lists the area but records no climb total and
+            no active sub-area, so they are not called verified. They remain
+            published as real climbing areas; a missing climb total is not a
+            claim that the area is closed or unclimbable.{" "}
+            {CLIMBING_SPOTS_META.suppressed.toLocaleString("en-US")} source
+            records are withheld by the admission audit: known
+            closure/private/no-access and facility/tour-product records. They
+            stay in the source shards as audit code 0 with no public page, not
+            deleted. Verification is identity evidence, not a booking, access,
+            route or safety check.
+          </p>
+          <p>
             The layer is location-only: no route, grade or description, and
             mountainproject.com is never crawled or copied. A header photograph
-            comes from Wikimedia Commons only when the spot&apos;s exact article
-            title matches its mapped coordinate within 2 km; the rest stay
-            text-only rather than use a nearby or parent-area image. Browsing
+            comes from Wikimedia Commons only on a verified record, with its
+            author and licence; the rest stay text-only rather than use a
+            nearby or parent-area image. Browsing
             starts at the{" "}
             {CLIMBING_SPOTS_META.roots.toLocaleString("en-US")} published
             top-level areas;{" "}
@@ -523,6 +563,19 @@ export default function DataPage() {
               <dt>Without a style</dt>
               <dd>{noStyle.toLocaleString("en-US")}</dd>
             </div>
+            <div>
+              <dt>Independently verified</dt>
+              <dd>
+                {CLIMBING_SPOTS_META.verified.toLocaleString("en-US")}{" "}
+                of {CLIMBING_SPOTS_META.count.toLocaleString("en-US")}
+              </dd>
+            </div>
+            <div>
+              <dt>Source-only, no recorded climb</dt>
+              <dd>
+                {CLIMBING_SPOTS_META.sourceOnly.toLocaleString("en-US")}
+              </dd>
+            </div>
           </dl>
           <p>
             Whole-degree points such as 54, -2 and 0,0 placeholders keep their
@@ -565,10 +618,12 @@ export default function DataPage() {
             The global summit index is not a complete peak catalogue: it is
             bounded at {WORLD_SUMMITS_META.minimumProminenceM} m of recorded
             prominence, so lower hills and badly tagged peaks are absent. The
-            build also has no complete route databases for bouldering, ice and
-            mixed, scrambling or cave trips, and no sourced layers for trails,
-            camping, water or natural landmarks. The counts above describe what
-            is published now, not worldwide completeness.
+            activity layer is a curated launch set, not a complete world
+            inventory of every trail, river or break. The build still has no
+            complete route databases for bouldering, ice and mixed, scrambling
+            or cave trips, and no sourced camping or natural-landmark layers.
+            The counts above describe what is published now, not worldwide
+            completeness.
           </p>
           <div className="form-actions">
             <Link to="/progress" className="button">
