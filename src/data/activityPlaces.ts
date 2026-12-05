@@ -6,6 +6,7 @@ import {
   type ActivityId,
   type ActivityPlace,
   type ActivityPlaceCollection,
+  type ActivitySearchEntry,
 } from "../types/activity";
 
 interface ActivityMetaFile {
@@ -14,6 +15,7 @@ interface ActivityMetaFile {
   count: number;
   curatedCount: number;
   generatedCount: number;
+  quarantinedCount: number;
   countries: number;
   activityCount: number;
   groupCounts: Record<ActivityGroupId, number>;
@@ -42,6 +44,7 @@ export const ACTIVITY_META = {
   count: meta.count,
   curatedCount: meta.curatedCount,
   generatedCount: meta.generatedCount,
+  quarantinedCount: meta.quarantinedCount,
   countries: meta.countries,
   activities: meta.activityCount,
 } as const;
@@ -74,16 +77,32 @@ export function activityGroupOf(place: ActivityPlace): ActivityGroupId {
   return ACTIVITY_DEFINITIONS.find((activity) => activity.id === primary)?.group ?? "trail";
 }
 
+export function normalizeSearchText(value: string): string {
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
 export function activityPlaceSearchText(place: ActivityPlace): string {
-  return [
-    place.name,
-    place.country,
-    place.region,
-    place.summary,
-    ...place.activities.map(activityLabel),
-  ]
-    .join(" ")
-    .toLowerCase();
+  return normalizeSearchText(
+    [
+      place.name,
+      place.country,
+      place.region,
+      place.summary,
+      ...place.activities.map(activityLabel),
+    ].join(" "),
+  );
+}
+
+export function activitySearchEntryText(entry: ActivitySearchEntry): string {
+  return normalizeSearchText(
+    [entry.n, entry.c, entry.r, ...entry.a.map(activityLabel)].join(" "),
+  );
 }
 
 /** Primary activity first, then any other labels, for a compact row. */
@@ -93,6 +112,7 @@ export function activityPlaceSummary(place: ActivityPlace): string {
 
 const groupCache = new Map<ActivityGroupId, Promise<ActivityGroupData>>();
 let indexPromise: Promise<Record<string, ActivityGroupId>> | null = null;
+let searchPromise: Promise<ActivitySearchEntry[]> | null = null;
 
 async function fetchJson<T>(url: string): Promise<T> {
   const response = await fetch(url, { headers: { accept: "application/json" } });
@@ -123,6 +143,29 @@ export function loadActivityGroup(group: ActivityGroupId): Promise<ActivityGroup
   groupCache.set(group, request);
   request.catch(() => groupCache.delete(group));
   return request;
+}
+
+/**
+ * Load the compact cross-category index used by Discover. It carries only the
+ * fields a result row needs, so searching all activities does not fetch four
+ * multi-megabyte detail bundles.
+ */
+export function loadActivitySearch(): Promise<ActivitySearchEntry[]> {
+  if (searchPromise) return searchPromise;
+  searchPromise = fetchJson<{ version: number; places: ActivitySearchEntry[] }>(
+    `${ACTIVITY_BASE}/search.json`,
+  )
+    .then((payload) => {
+      if (!Array.isArray(payload.places)) {
+        throw new Error("The activity search index is malformed.");
+      }
+      return payload.places;
+    })
+    .catch((error: unknown) => {
+      searchPromise = null;
+      throw error;
+    });
+  return searchPromise;
 }
 
 /** Resolve a detail route without loading every category. */

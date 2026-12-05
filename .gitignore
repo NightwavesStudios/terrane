@@ -6,3 +6,6 @@ dist-worker
 .env
 .env.local
 artifacts
+
+# Generated per-record POI verdicts (~13 MB); the weekly workflow uploads them.
+data/poi-verification.json

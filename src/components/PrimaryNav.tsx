@@ -1,4 +1,4 @@
-import { NavLink, useLocation } from "react-router-dom";
+import { Link, NavLink, useLocation } from "react-router-dom";
 import Icon, { type IconName } from "./Icon";
 import Logo from "./Logo";
 import UnitsToggle from "./UnitsToggle";
@@ -70,6 +70,10 @@ export default function PrimaryNav() {
               {item.label}
             </NavLink>
           ))}
+          <Link to="/?search=1" className="nav-link nav-link--search">
+            <Icon name="search" size={14} />
+            <span>Search</span>
+          </Link>
         </nav>
 
         <div className="header-actions">
@@ -109,6 +113,10 @@ export default function PrimaryNav() {
           <Icon name="pin" size={20} />
           <span>Places</span>
         </NavLink>
+        <Link to="/?search=1" className="nav-link nav-link--search-mobile">
+          <Icon name="search" size={20} />
+          <span>Search</span>
+        </Link>
         <NavLink
           to="/log"
           className={({ isActive }) => `${linkClass({ isActive })} nav-link--log`}

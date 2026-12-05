@@ -9,6 +9,7 @@ import {
   activityPlaceSearchText,
   activityPlaceSummary,
   loadActivityGroup,
+  normalizeSearchText,
   type ActivityGroupData,
 } from "../data/activityPlaces";
 import { ACTIVITY_DEFINITIONS, type ActivityGroupId, type ActivityId } from "../types/activity";
@@ -85,7 +86,7 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
   }, [groupPlaces]);
 
   const filtered = useMemo(() => {
-    const needle = deferredQuery.trim().toLowerCase();
+    const needle = normalizeSearchText(deferredQuery);
     const pool = activity === "all"
       ? groupPlaces
       : groupPlaces.filter((place) => place.activities.includes(activity));
@@ -217,7 +218,7 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
                 <div className="list-index__progress">
                   <span className="list-index__meta">{activityPlaceSummary(place)}</span>
                   <span className="list-index__meta">
-                    {place.sources[0]?.label ?? "Source"}
+                    {place.links?.[0]?.label ?? "Source checked"}
                   </span>
                 </div>
                 <span aria-hidden="true">→</span>

@@ -4,12 +4,13 @@
   "method": "Every source row is classified. Published rows must be a real climbing place or a hierarchy container with a published climbing child; known closure/private/no-access and facility/tour-product rows are blocked; source-only rows stay published with the activity gap stated. Verified requires an exact article title, a Wikidata point within 2 km, a non-settlement item and a climbing-area or climbable-landform category. Recorded means OpenBeta aggregates at least one climb under the area or a descendant.",
   "admission": {
     "version": 2,
-    "rules": "A published climbing record is admitted only when it is a real climbing place or a hierarchy container with a published climbing child, has no known closure/private-land/no-access rule, is not an obvious test/placeholder source row, and is not a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous names and activity-unknown rows are reported, not silently admitted or deleted.",
+    "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
     "checked": 52627,
-    "published": 52464,
-    "blocked": 163,
+    "published": 51580,
+    "blocked": 1047,
     "blockedByReason": {
       "known_closure_or_no_access": 68,
+      "no_activity_evidence": 884,
       "parent_known_closure_or_no_access": 51,
       "facility_or_tour_product": 23,
       "synthetic_source_record": 21
@@ -18,20 +19,22 @@
     "knownClosureOrNoAccessBlocked": 119,
     "facilityOrTourPublished": 0,
     "knownClosureOrNoAccessPublished": 0,
+    "evidenceBlocked": 884,
     "facilityContainersRetained": 119,
     "facilityContainersWithoutActivity": 0,
     "facilityContainersBlocked": 5,
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 12,
     "accessWordingReview": 11,
-    "activityUnresolved": 4916,
+    "activityUnresolved": 4032,
     "activityUnresolvedByReason": {
-      "facility_like_name_without_activity": 12,
-      "source_only_no_activity": 4904
+      "facility_like_name_without_activity": 5,
+      "source_only_no_activity": 4027
     },
     "samples": {
       "blockedByReason": {
         "known_closure_or_no_access": 68,
+        "no_activity_evidence": 884,
         "parent_known_closure_or_no_access": 51,
         "facility_or_tour_product": 23,
         "synthetic_source_record": 21
@@ -351,8 +354,8 @@
       "activityUnresolved": {
         "count": 4916,
         "byReason": {
-          "facility_like_name_without_activity": 12,
-          "source_only_no_activity": 4904
+          "facility_like_name_without_activity": 5,
+          "source_only_no_activity": 4027
         },
         "samples": [
           {
@@ -482,35 +485,37 @@
     "limits": [
       "The bulk OpenBeta layer is identity evidence, not a legal-access audit. A known closure or private-land rule is disqualifying when the source name states it; unknown access is not permission.",
       "Blocked rows are retained in the shards with audit code 0, not deleted, so the source and reason stay auditable.",
+      "A source-only row with only a synthetic OpenBeta UUID has no directory identity or recorded activity and is blocked. A numeric Mountain Project key is retained as source-only directory evidence.",
       "Facility-like names with recorded or verified activity are treated as climbing areas named after a facility, not as the facility. Ambiguous names with no activity are reported and stay source-only rather than being silently admitted or deleted."
     ]
   },
   "counts": {
     "total": 52627,
-    "published": 52464,
+    "published": 51580,
     "verified": 628,
     "recorded": 47366,
     "activityContainers": 182,
-    "sourceOnly": 4916,
-    "suppressed": 163,
+    "sourceOnly": 4032,
+    "suppressed": 1047,
+    "evidenceBlocked": 884,
     "admissionBlocked": 163,
     "facilityBlocked": 23,
     "facilityContainersBlocked": 5,
     "reparentedChildren": 0,
     "closureBlocked": 119,
-    "activityUnresolved": 4916,
+    "activityUnresolved": 4032,
     "facilityContainersRetained": 119,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 12,
     "accessWordingReview": 11,
-    "roots": 1018,
+    "roots": 973,
     "mountainProjectLinked": 38608,
     "withDisciplines": 47363,
-    "withRegion": 52323,
-    "mappedCoordinates": 52064,
-    "coarseCoordinates": 397,
+    "withRegion": 51481,
+    "mappedCoordinates": 51355,
+    "coarseCoordinates": 222,
     "missingCoordinates": 3,
-    "countries": 38
+    "countries": 31
   },
   "checks": {
     "passed": true,
@@ -526,7 +531,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 4916,
+      "activityUnresolvedPublished": 4032,
       "facilityContainersRetained": 119,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
@@ -550,22 +555,55 @@
     "verified": 628,
     "recorded": 47366,
     "activityContainers": 182,
-    "sourceOnly": 4916,
-    "activityUnresolved": 4916,
-    "blocked": 163,
-    "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records stay listed with the gap stated. Blocked records stay in the shards with code 0 and have no public page."
+    "sourceOnly": 4032,
+    "activityUnresolved": 4032,
+    "blocked": 1047,
+    "evidenceBlocked": 884,
+    "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence, stay in the shards with code 0 and have no public page."
   },
   "suppressed": {
     "reasons": {
       "known_closure_or_no_access": 68,
+      "no_activity_evidence": 884,
       "parent_known_closure_or_no_access": 51,
       "facility_or_tour_product": 23,
       "synthetic_source_record": 21
     },
     "byCountry": {
-      "USA": 125,
-      "Canada": 37,
-      "South Africa": 1
+      "Canada": 381,
+      "USA": 271,
+      "South Africa": 106,
+      "New Zealand": 47,
+      "United Kingdom": 44,
+      "Spain": 38,
+      "Italy": 25,
+      "Greece": 24,
+      "Australia": 17,
+      "Germany": 15,
+      "Lao People's Democratic Republic": 12,
+      "Brazil": 8,
+      "India": 8,
+      "Mexico": 8,
+      "Norway": 6,
+      "Austria": 5,
+      "France": 4,
+      "Bolivia": 3,
+      "Hong Kong": 3,
+      "Switzerland": 3,
+      "Thailand": 3,
+      "People's Republic of China": 2,
+      "Sweden": 2,
+      "Vietnam": 2,
+      "Argentina": 1,
+      "Belgium": 1,
+      "Bhutan": 1,
+      "Chile": 1,
+      "Czech Republic": 1,
+      "Malaysia": 1,
+      "Nepal": 1,
+      "Pakistan": 1,
+      "Philippines": 1,
+      "Puerto Rico": 1
     },
     "samples": [
       {
@@ -601,12 +639,92 @@
         "detail": "closed"
       },
       {
+        "key": "ob1c4565e0a426",
+        "name": "The Strip",
+        "country": "Canada",
+        "parentKey": "ob52f21c0b0d58",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "ob254b4760fa7f",
+        "name": "Truster",
+        "country": "South Africa",
+        "parentKey": "obb2ef2368ffec",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "ob2a5f4ac0264d",
+        "name": "Ogwen Valley",
+        "country": "United Kingdom",
+        "parentKey": "obb8ecf30adc6c",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "ob2ae794a0a1de",
+        "name": "Pipe Wall",
+        "country": "Canada",
+        "parentKey": "ob850b9009870e",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "ob46b10440e0ab",
+        "name": "The Unbearable Lightness Bloc",
+        "country": "South Africa",
+        "parentKey": "obdcdf5afde4b2",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "ob4cf51640c5ed",
+        "name": "Roundabout",
+        "country": "South Africa",
+        "parentKey": "ob411a29acd78b",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "ob4f6e07e00d2f",
+        "name": "South Fork Wall",
+        "country": "USA",
+        "parentKey": "obbb4c1dc97021",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "ob59f49da0290a",
+        "name": "The Preamble",
+        "country": "New Zealand",
+        "parentKey": "ob237c071a616c",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "ob5d764920860c",
+        "name": "Love Galaxy",
+        "country": "South Africa",
+        "parentKey": "obb2ef2368ffec",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
         "key": "ob63ef8cc00aa1",
         "name": "Entre-deux [CLOSED]",
         "country": "Canada",
         "parentKey": "ob99120bd858b4",
         "reason": "known_closure_or_no_access",
         "detail": "closed"
+      },
+      {
+        "key": "ob684ba4c00216",
+        "name": "Lawrencefield",
+        "country": "United Kingdom",
+        "parentKey": "obab6e341ae0ea",
+        "reason": "no_activity_evidence",
+        "detail": null
       },
       {
         "key": "ob6c71ebc0cb18",
@@ -617,12 +735,100 @@
         "detail": "closed"
       },
       {
+        "key": "ob7ea68b002559",
+        "name": "Gilligan's Island",
+        "country": "Canada",
+        "parentKey": "obfbe1956f65c2",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "ob9429de004c57",
+        "name": "Bourke Point",
+        "country": "USA",
+        "parentKey": "ob7a56c9ff48ce",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "ob9866a5a05cc8",
+        "name": "Mount MacDonald (Roger’s Pass)",
+        "country": "Canada",
+        "parentKey": "ob41b778213cb2",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "oba753604042da",
+        "name": "New Sub-Area 2",
+        "country": "Canada",
+        "parentKey": "ob5afd28143ae0",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "oba8f6cea04bb6",
+        "name": "Pegasus Wall",
+        "country": "United Kingdom",
+        "parentKey": "ob5aaaeb0442aa",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "obb3fb87805ab9",
+        "name": "Blocco del muretto",
+        "country": "Italy",
+        "parentKey": "ob94da14eb3712",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
         "key": "obc19e23203117",
         "name": "Marge de crédit",
         "country": "Canada",
         "parentKey": "obf04ae525513b",
         "reason": "parent_known_closure_or_no_access",
         "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "obc3ead6604bed",
+        "name": "Lone Mountain",
+        "country": "USA",
+        "parentKey": "ob3e48e8ad0f13",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "obdaf0c760f938",
+        "name": "Laos For Beginners",
+        "country": "Lao People's Democratic Republic",
+        "parentKey": "ob6f3692cf49d6",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "obe1a4d2407dca",
+        "name": "University Wall",
+        "country": "Canada",
+        "parentKey": "ob5a1329cdee58",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "obfe04cb00b654",
+        "name": "Chad Wall",
+        "country": "New Zealand",
+        "parentKey": "ob237c071a616c",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "obfecac6e0005f",
+        "name": "Crow's Nest",
+        "country": "Canada",
+        "parentKey": "ob1604fa66bfdd",
+        "reason": "no_activity_evidence",
+        "detail": null
       },
       {
         "key": "106509857",
@@ -673,220 +879,52 @@
         "detail": "parking"
       },
       {
-        "key": "ob464eb2611f56",
-        "name": "Silverbell Boulders - Closed to all",
+        "key": "ob0883c2214234",
+        "name": "Equinox Crag",
         "country": "USA",
-        "parentKey": "ob60a17255ca26",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
+        "parentKey": "obf1e242108bb5",
+        "reason": "no_activity_evidence",
+        "detail": null
       },
       {
-        "key": "ob66df7ec19f8e",
-        "name": "The Rectory",
+        "key": "ob154278e10d3e",
+        "name": "Asquith Avenue",
+        "country": "New Zealand",
+        "parentKey": "obac3bb85f723a",
+        "reason": "no_activity_evidence",
+        "detail": null
+      },
+      {
+        "key": "ob1811448161d2",
+        "name": "Lower Bluffs",
         "country": "Canada",
-        "parentKey": "obd45957af3bdf",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
+        "parentKey": "ob515e81120788",
+        "reason": "no_activity_evidence",
+        "detail": null
       },
       {
-        "key": "105869162",
-        "name": "BSF (placeholder)",
-        "country": "USA",
-        "parentKey": null,
-        "reason": "synthetic_source_record",
-        "detail": "placeholder_name"
-      },
-      {
-        "key": "113285418",
-        "name": "Turn Table Boulders (closed)",
-        "country": "USA",
-        "parentKey": "ob8bb2b9136614",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
-      },
-      {
-        "key": "116214506",
-        "name": "Right Of Waterfall",
-        "country": "USA",
-        "parentKey": "ob60cd720d574e",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "106724523",
-        "name": "Pound (closed), The",
-        "country": "USA",
-        "parentKey": "obbb770bdd74d9",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
-      },
-      {
-        "key": "107699403",
-        "name": "Rental Crashpads, Bouldering Gear",
-        "country": "USA",
-        "parentKey": "obe2941974dd3c",
-        "reason": "facility_or_tour_product",
-        "detail": "rental"
-      },
-      {
-        "key": "112462123",
-        "name": "Round Pond Trailhead Area",
-        "country": "USA",
-        "parentKey": "ob26db3f94c8a2",
-        "reason": "facility_or_tour_product",
-        "detail": "trailhead"
-      },
-      {
-        "key": "ob1a0cd38b4db0",
-        "name": "Ice wall",
-        "country": "USA",
-        "parentKey": null,
-        "reason": "synthetic_source_record",
-        "detail": "test_area_region"
-      },
-      {
-        "key": "obb58e90cb8090",
-        "name": "North ampitheatre (Jedi) [CLOSED]",
+        "key": "ob1facf2e153c3",
+        "name": "Lowball Corner",
         "country": "Canada",
-        "parentKey": "ob99120bd858b4",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
+        "parentKey": "obd68de967469b",
+        "reason": "no_activity_evidence",
+        "detail": null
       },
       {
-        "key": "106917580",
-        "name": "Cave Rock (closed)",
-        "country": "USA",
-        "parentKey": "ob452c8467fe76",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
+        "key": "ob1fd18441f105",
+        "name": "Fourty Two",
+        "country": "South Africa",
+        "parentKey": "ob2e209e23d9ff",
+        "reason": "no_activity_evidence",
+        "detail": null
       },
       {
-        "key": "107119244",
-        "name": "Fort Wetherill State Park (closed)",
-        "country": "USA",
-        "parentKey": null,
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
-      },
-      {
-        "key": "110714348",
-        "name": "Quaking Aspen Wall",
-        "country": "USA",
-        "parentKey": "ob72f2752d0034",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "113748012",
-        "name": "Mill Creek Guide Link",
-        "country": "USA",
-        "parentKey": "ob4811a1c502b2",
-        "reason": "facility_or_tour_product",
-        "detail": "guide_link"
-      },
-      {
-        "key": "114010252",
-        "name": "Main Lucky Boy Bouldering (CLOSED)",
-        "country": "USA",
-        "parentKey": "ob91f4c7689102",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
-      },
-      {
-        "key": "120949292",
-        "name": "Virgin Cave Bouldering: CLOSED",
-        "country": "USA",
-        "parentKey": "ob4d2e4bea0a8e",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
-      },
-      {
-        "key": "ob6949184c4a77",
-        "name": "Swamp Buttress",
-        "country": "Canada",
-        "parentKey": "obd45957af3bdf",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "ob6a6e4cec116c",
-        "name": "East End of Rundle (EEOR) (Closed 2022)",
-        "country": "Canada",
-        "parentKey": "obc14bc2e9d3a8",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
-      },
-      {
-        "key": "obdbbd5c4c2d79",
-        "name": "Right side",
-        "country": "Canada",
-        "parentKey": "obf04ae525513b",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "105791853",
-        "name": "Moraine Park/Fern Lake Trailhead",
-        "country": "USA",
-        "parentKey": "ob093a76c50bf1",
-        "reason": "facility_or_tour_product",
-        "detail": "trailhead"
-      },
-      {
-        "key": "106291053",
-        "name": "Mini Cougar, The",
-        "country": "USA",
-        "parentKey": "ob0837088217c3",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "106838221",
-        "name": "Cornerstone, The",
-        "country": "USA",
-        "parentKey": "obca69d32480bf",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "116214477",
-        "name": "Left Of Waterfall",
-        "country": "USA",
-        "parentKey": "ob60cd720d574e",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "ob4f17a42da0a9",
-        "name": "Golden Crag",
-        "country": "USA",
-        "parentKey": null,
-        "reason": "synthetic_source_record",
-        "detail": "test_area_region"
-      },
-      {
-        "key": "ob60cd720d574e",
-        "name": "Pistol",
-        "country": "USA",
-        "parentKey": "ob25caf484ec8e",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "ob72f2752d0034",
-        "name": "Tioga Cliff Area (aka Private Property)",
-        "country": "USA",
-        "parentKey": "ob02e65cb385a0",
-        "reason": "known_closure_or_no_access",
-        "detail": "private_property"
-      },
-      {
-        "key": "106663886",
-        "name": "Sharp Boulder",
-        "country": "USA",
-        "parentKey": "ob464eb2611f56",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
+        "key": "ob2487bc21e8f4",
+        "name": "Believe it or not",
+        "country": "South Africa",
+        "parentKey": "ob15b9233ecde4",
+        "reason": "no_activity_evidence",
+        "detail": null
       }
     ]
   },
@@ -1141,13 +1179,135 @@
         "country": "USA",
         "parentKey": "ob646a6074430d"
       }
+    ],
+    "quarantinedWithoutDirectoryIdentity": [
+      {
+        "key": "ob1c4565e0a426",
+        "name": "The Strip",
+        "country": "Canada",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "ob254b4760fa7f",
+        "name": "Truster",
+        "country": "South Africa",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "ob2a5f4ac0264d",
+        "name": "Ogwen Valley",
+        "country": "United Kingdom",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "ob2ae794a0a1de",
+        "name": "Pipe Wall",
+        "country": "Canada",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "ob46b10440e0ab",
+        "name": "The Unbearable Lightness Bloc",
+        "country": "South Africa",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "ob4cf51640c5ed",
+        "name": "Roundabout",
+        "country": "South Africa",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "ob4f6e07e00d2f",
+        "name": "South Fork Wall",
+        "country": "USA",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "ob59f49da0290a",
+        "name": "The Preamble",
+        "country": "New Zealand",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "ob5d764920860c",
+        "name": "Love Galaxy",
+        "country": "South Africa",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "ob684ba4c00216",
+        "name": "Lawrencefield",
+        "country": "United Kingdom",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "ob7ea68b002559",
+        "name": "Gilligan's Island",
+        "country": "Canada",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "ob9429de004c57",
+        "name": "Bourke Point",
+        "country": "USA",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "ob9866a5a05cc8",
+        "name": "Mount MacDonald (Roger’s Pass)",
+        "country": "Canada",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "oba753604042da",
+        "name": "New Sub-Area 2",
+        "country": "Canada",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "oba8f6cea04bb6",
+        "name": "Pegasus Wall",
+        "country": "United Kingdom",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "obb3fb87805ab9",
+        "name": "Blocco del muretto",
+        "country": "Italy",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "obc3ead6604bed",
+        "name": "Lone Mountain",
+        "country": "USA",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "obdaf0c760f938",
+        "name": "Laos For Beginners",
+        "country": "Lao People's Democratic Republic",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "obe1a4d2407dca",
+        "name": "University Wall",
+        "country": "Canada",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "obfe04cb00b654",
+        "name": "Chad Wall",
+        "country": "New Zealand",
+        "reason": "no_activity_evidence"
+      }
     ]
   },
   "limits": [
     "The audit is automated source triage, not a field check or a legal-access, route or safety claim.",
     "A recorded climb is OpenBeta's aggregate, not a route count for the record itself.",
-    "OpenBeta's climb aggregates are uneven between countries; source-only rows stay listed rather than being deleted or called verified.",
+    "OpenBeta's climb aggregates are uneven between countries; source-only rows with a numeric Mountain Project id stay listed rather than being deleted or called verified.",
     "Blocked rows remain in the shards with code 0; they are not deleted.",
-    "Activity status is not established for every source-only row. Those rows are reported as activity-unresolved and carry the source-only label; they are not silently treated as valid."
+    "Activity status is not established for every directory-linked source-only row. Those rows are reported as activity-unresolved and carry the source-only label; they are not silently treated as valid. Synthetic UUID rows without directory or activity evidence are quarantined."
   ]
 }

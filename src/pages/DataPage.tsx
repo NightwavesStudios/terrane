@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import { ACTIVITY_COUNTS, ACTIVITY_META } from "../data/activityPlaces";
+import { ACTIVITY_PHOTOS_META } from "../data/activityPhotos";
 import { LISTS, PEAKS, PLACES } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
@@ -32,11 +33,10 @@ export default function DataPage() {
       if (peak.prominenceM !== undefined) tally.prominence += 1;
       if (peak.range?.trim()) tally.range += 1;
       if (peak.sourceUrl) tally.source += 1;
-      if (peak.osmUrl) tally.osm += 1;
       if (peak.ascent) tally.ascent += 1;
       return tally;
     },
-    { coordinates: 0, prominence: 0, range: 0, source: 0, osm: 0, ascent: 0 },
+    { coordinates: 0, prominence: 0, range: 0, source: 0, ascent: 0 },
   );
   const areaPeaks = PEAK_AREAS.reduce((total, area) => total + area.count, 0);
   const noRegion = CLIMBING_SPOTS_META.count - CLIMBING_SPOTS_META.withRegion;
@@ -48,7 +48,6 @@ export default function DataPage() {
     ["With prominence", coverage.prominence],
     ["With a recorded range", coverage.range],
     ["With a source link", coverage.source],
-    ["With an OpenStreetMap link", coverage.osm],
     ["With a sourced standard route", coverage.ascent],
   ];
   const worldCheckedAt = new Date(
@@ -154,8 +153,15 @@ export default function DataPage() {
             A climbing area is a location, not a route list. A cave record is a
             public-access cave, not a survey or an opening-hours check. A summit
             is a sourced objective; the global index is an index, not a complete
-            world catalogue. An activity place is a source-verified destination
+            world catalogue.             An activity place is a source-verified destination
             with a named source and access caveat, not a route guide or a tour.
+            Every activity record has at least one specialist, official or
+            encyclopaedia link for planning; the OpenStreetMap element is kept
+            for audit and is never the outbound destination. {" "}
+            {ACTIVITY_PHOTOS_META.count.toLocaleString("en-US")} activity
+            places carry a photograph of the place itself; the rest show a
+            credited, clearly labelled illustration of that activity. The global Search link searches all activity places,
+            summits, climbing areas, caves, ranges and lists.
           </p>
         </section>
 
@@ -425,23 +431,23 @@ export default function DataPage() {
             {CLIMBING_SPOTS_META.activityContainers.toLocaleString("en-US")}{" "}
             contain activity only in a sub-area.{" "}
             {CLIMBING_SPOTS_META.sourceOnly.toLocaleString("en-US")} are
-            source-only: OpenBeta lists the area but records no climb total and
-            no active sub-area, so they are not called verified. They remain
-            published as real climbing areas; a missing climb total is not a
-            claim that the area is closed or unclimbable.{" "}
+            source-only: a directly linked Mountain Project area or an active
+            hierarchy container, but OpenBeta records no climb total on the row
+            itself, so they are not called verified. A missing climb total is
+            not a claim that the area is closed or unclimbable.{" "}
             {CLIMBING_SPOTS_META.suppressed.toLocaleString("en-US")} source
-            records are withheld by the admission audit: known
-            closure/private/no-access and facility/tour-product records. They
-            stay in the source shards as audit code 0 with no public page, not
-            deleted. Verification is identity evidence, not a booking, access,
-            route or safety check.
+            records are quarantined: known closure/private/no-access,
+            facility/tour-product rows and synthetic source rows with no
+            directory or activity evidence. They stay in the source shards as
+            audit code 0 with no public page, not deleted. Verification is
+            identity evidence, not a booking, access, route or safety check.
           </p>
           <p>
             The layer is location-only: no route, grade or description, and
             mountainproject.com is never crawled or copied. A header photograph
             comes from Wikimedia Commons only on a verified record, with its
-            author and licence; the rest stay text-only rather than use a
-            nearby or parent-area image. Browsing
+            author and licence; the rest use a clearly labelled climbing-area
+            illustration rather than a nearby or parent-area image. Browsing
             starts at the{" "}
             {CLIMBING_SPOTS_META.roots.toLocaleString("en-US")} published
             top-level areas;{" "}
@@ -501,7 +507,7 @@ export default function DataPage() {
             check the operator and the land manager, and go with trained cavers.
             Where the record names a Wikidata item or Wikipedia article with a
             Commons photograph, the page shows it with the author and licence; a
-            record without one stays text-only.
+            record without one shows a clearly labelled cave illustration.
           </p>
           <div className="form-actions">
             <Link to="/caves" className="button">
@@ -590,7 +596,7 @@ export default function DataPage() {
           </dl>
           <p>
             Whole-degree points such as 54, -2 and 0,0 placeholders keep their
-            pages and hierarchy, but not a globe position, OSM link or distance.
+            pages and hierarchy, but not a globe position or distance.
             Only the{" "}
             {CLIMBING_SPOTS_META.mappedCoordinates.toLocaleString("en-US")}{" "}
             records with a usable point drive distance and nearby results.
@@ -631,7 +637,10 @@ export default function DataPage() {
             prominence, so lower hills and badly tagged peaks are absent. The
             activity layer combines {ACTIVITY_META.curatedCount.toLocaleString("en-US")}{" "}
             hand-reviewed records with {ACTIVITY_META.generatedCount.toLocaleString("en-US")}{" "}
-            OpenStreetMap records, and is still not a complete world inventory
+            OpenStreetMap records;{" "}
+            {ACTIVITY_META.quarantinedCount.toLocaleString("en-US")} generic-name
+            records are quarantined from search and listings. It is still not a
+            complete world inventory
             of every trail, river or break. The build still has no
             complete route databases for bouldering, ice and mixed, scrambling
             or cave trips, and no sourced camping or natural-landmark layers.

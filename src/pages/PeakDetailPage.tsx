@@ -17,7 +17,7 @@ import type { CatalogueList } from "../types/catalogue";
 import { ascentStyleLabel } from "../lib/ascent";
 import { formatElevation } from "../lib/format";
 import { areaForPeak } from "../lib/peakAreas";
-import { loadPlacePhoto } from "../lib/placePhoto";
+import { loadPlacePhoto, representativePlacePhoto } from "../lib/placePhoto";
 import { formatTripDate, getPeakTrips } from "../lib/progress";
 import { PEAK_NAMES, useRecord } from "../state/RecordContext";
 import type { SourcePhoto } from "../types/photos";
@@ -121,6 +121,7 @@ export default function PeakDetailPage() {
   const sourceHref = peak.sourceUrl ?? primaryList?.sourceUrl;
   const sourceName = primaryList ? sourceLabel(primaryList.id) : "Wikidata item";
   const mountainProjectHref = `https://www.mountainproject.com/search?q=${encodeURIComponent(peak.name)}`;
+  const displayPhoto = photo ?? representativePlacePhoto("summits");
   const coordinates =
     typeof peak.lat === "number" && typeof peak.lon === "number"
       ? `${peak.lat.toFixed(4)}, ${peak.lon.toFixed(4)}`
@@ -186,9 +187,9 @@ export default function PeakDetailPage() {
           </div>
         </header>
 
-        {photo ? (
+        {displayPhoto ? (
           <div className="peak-photo">
-            <SourcePhotoFigure photo={photo} variant="banner" />
+            <SourcePhotoFigure photo={displayPhoto} variant="banner" />
           </div>
         ) : null}
 
@@ -337,15 +338,6 @@ export default function PeakDetailPage() {
                   href: mountainProjectHref,
                   note: "Route and approach detail, held off-site",
                 },
-                ...(peak.osmUrl
-                  ? [
-                      {
-                        label: "Open on OpenStreetMap",
-                        href: peak.osmUrl,
-                        note: "The mapped summit location",
-                      },
-                    ]
-                  : []),
               ]}
               note="Terrane records the summit, its facts, its lists and your own ascents. Route grades, beta, access and conditions stay with the source."
             />
@@ -355,6 +347,12 @@ export default function PeakDetailPage() {
             >
               <p className="eyebrow">Sources</p>
               <h2 id="peak-sources-title">Where this comes from</h2>
+              <p className="peak-sources__note">
+                <strong>Verified summit record.</strong> The name, elevation,
+                prominence and coordinates come from a named publisher list or
+                Wikidata summit item; a missing coordinate stays unknown rather
+                than being invented.
+              </p>
               <p>
                 Peak facts from{" "}
                 {sourceHref ? (
@@ -364,15 +362,6 @@ export default function PeakDetailPage() {
                 ) : (
                   sourceName
                 )}
-                {peak.osmUrl ? (
-                  <>
-                    {" "}
-                    and{" "}
-                    <a href={peak.osmUrl} target="_blank" rel="noreferrer">
-                      OpenStreetMap
-                    </a>
-                  </>
-                ) : null}
                 {primaryList
                   ? ". Checked 28 November 2026."
                   : ". Read 3 December 2026; Wikidata is community data, not a survey."}

@@ -28,7 +28,7 @@ import {
 } from "../lib/climbingSpots";
 import { disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel } from "../lib/freshness";
-import { loadClimbingSpotPhoto } from "../lib/placePhoto";
+import { loadClimbingSpotPhoto, representativePlacePhoto } from "../lib/placePhoto";
 import { useRecord } from "../state/RecordContext";
 import type { SourcePhoto } from "../types/photos";
 import type { Place, PlaceCoverage } from "../types/catalogue";
@@ -85,6 +85,15 @@ function PlaceRecord({ place }: { place: Place }) {
           </div>
         }
       />
+
+      {representativePlacePhoto("spots") ? (
+        <div className="peak-photo">
+          <SourcePhotoFigure
+            photo={representativePlacePhoto("spots")!}
+            variant="banner"
+          />
+        </div>
+      ) : null}
 
       <NearYou lat={place.lat} lon={place.lon} />
 
@@ -312,6 +321,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
     label: CHILD_KIND_LABELS[kind],
     children: orderedChildren.filter((child) => child.kind === kind),
   })).filter((group) => group.children.length > 0);
+  const displayPhoto = photo ?? representativePlacePhoto("spots");
 
   return (
     <div className="content-page content-page--detail">
@@ -327,7 +337,9 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         }
       />
 
-      {photo ? <SourcePhotoFigure photo={photo} variant="banner" /> : null}
+      {displayPhoto ? (
+        <SourcePhotoFigure photo={displayPhoto} variant="banner" />
+      ) : null}
 
       <NearYou
         lat={located ? spot.lat : null}
@@ -403,8 +415,8 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
       {spot.coordinateQuality === "coarse" ? (
         <p className="spot-note">
           OpenBeta publishes only a whole-degree point here (for example 54,
-          -2), so it is kept as source evidence but not used for distance, the
-          globe or an OpenStreetMap link.
+          -2), so it is kept as source evidence but not used for distance or the
+          globe.
         </p>
       ) : spot.coordinateQuality === "missing" ? (
         <p className="spot-note">
@@ -515,16 +527,6 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
             {direct ? "Open on Mountain Project" : "Search Mountain Project"}
             <Icon name="arrow" size={14} />
           </a>
-          {located && spot.lat !== null && spot.lon !== null ? (
-            <a
-              href={`https://www.openstreetmap.org/#map=14/${spot.lat}/${spot.lon}`}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Open on OpenStreetMap
-              <Icon name="arrow" size={14} />
-            </a>
-          ) : null}
           {articleUrl ? (
             <a href={articleUrl} target="_blank" rel="noreferrer">
               Wikipedia: {spot.verifiedArticle}

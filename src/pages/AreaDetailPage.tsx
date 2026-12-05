@@ -2,8 +2,10 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
+import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import { LIST_BY_ID, listShortName, peakListLabel } from "../data/catalogue";
 import { formatElevation } from "../lib/format";
+import { representativePlacePhoto } from "../lib/placePhoto";
 import {
   PEAK_AREA_BY_SLUG,
   isPublisherSection,
@@ -68,6 +70,15 @@ export default function AreaDetailPage() {
         title={<>{area.name}.</>}
         description={`${area.count} catalogue summits are recorded under this name.`}
       />
+
+      {representativePlacePhoto("summits") ? (
+        <div className="peak-photo">
+          <SourcePhotoFigure
+            photo={representativePlacePhoto("summits")!}
+            variant="banner"
+          />
+        </div>
+      ) : null}
 
       <dl className="peak-facts" aria-label={`${area.name} facts`}>
         <div>
@@ -163,12 +174,13 @@ export default function AreaDetailPage() {
             </a>
           ) : null}
           <a
-            href={`https://www.openstreetmap.org/#map=10/${area.center[1]}/${area.center[0]}`}
+            href={`https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(
+              `${area.name} mountains`,
+            )}`}
             target="_blank"
             rel="noreferrer"
           >
-            Open the centre on OpenStreetMap{" "}
-            <span aria-hidden="true">↗</span>
+            Search Wikipedia <span aria-hidden="true">↗</span>
           </a>
         </div>
         <p className="page-footnote">

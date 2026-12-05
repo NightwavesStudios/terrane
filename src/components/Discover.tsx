@@ -9,6 +9,14 @@ import {
 } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { LISTS, PEAKS, peakContextLabel, peakListLabel } from "../data/catalogue";
+import {
+  ACTIVITY_GROUP_COUNTS,
+  activityLabel,
+  activitySearchEntryText,
+  loadActivitySearch,
+  normalizeSearchText,
+} from "../data/activityPlaces";
+import { ACTIVITY_GROUP_DEFINITIONS, type ActivitySearchEntry } from "../types/activity";
 import { ascentStyleLabel } from "../lib/ascent";
 import type { CaveSystem } from "../lib/caves";
 import {
@@ -77,6 +85,25 @@ function matchingCaves(
   return matches;
 }
 
+function matchingActivities(
+  term: string,
+  places: ActivitySearchEntry[] | null,
+  limit = 6,
+): ActivitySearchEntry[] {
+  const query = normalizeSearchText(term);
+  if (!query || !places) return [];
+  return places
+    .filter((place) => activitySearchEntryText(place).includes(query))
+    .sort((left, right) => {
+      const leftName = normalizeSearchText(left.n);
+      const rightName = normalizeSearchText(right.n);
+      const rank = (name: string) =>
+        name === query ? 0 : name.startsWith(query) ? 1 : 2;
+      return rank(leftName) - rank(rightName) || right.k - left.k || left.n.localeCompare(right.n);
+    })
+    .slice(0, limit);
+}
+
 function matchingPeaks(term: string): Peak[] {
   const query = term.trim().toLowerCase();
   if (!query) return [];
@@ -110,13 +137,19 @@ export default function Discover({
   caves = null,
   onRequestCaves,
   onLocate,
+  initialOpen = false,
+  onClose,
 }: {
   spots?: ClimbingSpot[] | null;
   caves?: CaveSystem[] | null;
   onRequestCaves?: () => void;
   onLocate?: (area: PeakArea) => void;
+  initialOpen?: boolean;
+  onClose?: () => void;
 }) {
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(initialOpen);
+  const [activityIndex, setActivityIndex] = useState<ActivitySearchEntry[] | null>(null);
+  const [activityError, setActivityError] = useState("");
   const [nearMe, setNearMe] = useState(true);
   const [term, setTerm] = useState("");
   const [message, setMessage] = useState("");
@@ -179,6 +212,17 @@ export default function Discover({
         : found;
     return ordered.slice(0, 4);
   }, [deferredTerm, nearActive, location]);
+  const activityResults = useMemo(() => {
+    const matches = matchingActivities(deferredTerm, activityIndex);
+    if (!nearActive || !location) return matches;
+    return nearestMatching(
+      location,
+      matches,
+      () => true,
+      (place) => ({ lat: place.lat, lon: place.lon }),
+      matches.length,
+    ).map((entry) => entry.item);
+  }, [deferredTerm, activityIndex, nearActive, location]);
   const nearbySpots = useMemo(() => {
     if (!nearActive || !location || !spots) return [] as Nearby<ClimbingSpot>[];
     return nearestMatching(location, spots, () => true, spotPoint, 6);
@@ -209,6 +253,28 @@ export default function Discover({
     if (!open || caves !== null || !term.trim()) return;
     onRequestCaves?.();
   }, [open, caves, term, onRequestCaves]);
+
+  useEffect(() => {
+    if (!open || activityIndex !== null) return;
+    let cancelled = false;
+    loadActivitySearch()
+      .then((places) => {
+        if (!cancelled) {
+          setActivityIndex(places);
+          setActivityError("");
+        }
+      })
+      .catch(() => {
+        if (!cancelled) setActivityError("The activity place index could not load.");
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [open, activityIndex]);
+
+  useEffect(() => {
+    if (initialOpen) setOpen(true);
+  }, [initialOpen]);
 
   useEffect(() => {
     if (!open) return;
@@ -250,6 +316,7 @@ export default function Discover({
   function close() {
     setOpen(false);
     setMessage("");
+    onClose?.();
     window.setTimeout(() => triggerRef.current?.focus(), 0);
   }
 
@@ -266,6 +333,11 @@ export default function Discover({
   function goToCave(cave: CaveSystem) {
     setOpen(false);
     navigate(`/caves/${cave.slug}`);
+  }
+
+  function goToActivity(place: ActivitySearchEntry) {
+    setOpen(false);
+    navigate(`/activities/${place.s}`);
   }
 
   function locateArea(area: PeakArea) {
@@ -308,6 +380,11 @@ export default function Discover({
       goToCave(cave);
       return;
     }
+    const activity = matchingActivities(term, activityIndex)[0];
+    if (activity) {
+      goToActivity(activity);
+      return;
+    }
     const area = matchingPeakAreas(term)[0];
     if (area) {
       setOpen(false);
@@ -320,8 +397,10 @@ export default function Discover({
           ? "The climbing area index is still loading. Try again in a moment."
           : caves === null
             ? "The cave index is still loading. Try again in a moment."
-            : `No summit, climbing area, cave or range matches “${term.trim()}”. Try a name, range or list.`
-        : "Search by summit, climbing area, cave, range or list.",
+            : activityIndex === null
+              ? "The activity place index is still loading. Try again in a moment."
+              : `No summit, climbing area, cave, activity place or range matches “${term.trim()}”. Try a name, activity, country or list.`
+        : "Search by summit, climbing area, cave, activity place, range or list.",
     );
   }
 
@@ -332,12 +411,13 @@ export default function Discover({
         type="button"
         className="search-open discover-open"
         onClick={() => setOpen((current) => !current)}
-        aria-label={open ? "Close Discover" : "Open Discover"}
+        aria-label={open ? "Close search" : "Search Terrane"}
         aria-expanded={open}
         aria-haspopup="dialog"
+        title="Search all places and lists (⌘K)"
       >
         <Icon name="search" size={16} />
-        <span className="search-open-label">Discover</span>
+        <span className="search-open-label">Search</span>
         <kbd>⌘K</kbd>
       </button>
 
@@ -358,13 +438,13 @@ export default function Discover({
           >
             <div className="discover-head">
               <span className="discover-title" id="discover-title">
-                Discover
+                Search Terrane
               </span>
               <button
                 type="button"
                 className="discover-close"
                 onClick={close}
-                aria-label="Close Discover"
+                aria-label="Close search"
               >
                 ×
               </button>
@@ -380,8 +460,8 @@ export default function Discover({
                     setTerm(event.target.value);
                     setMessage("");
                   }}
-                  placeholder="Search a summit, area, cave, range or list"
-                  aria-label="Search summits, climbing areas, caves, ranges and lists"
+                  placeholder="Search a summit, climbing area, cave, activity, range or list"
+                  aria-label="Search summits, climbing areas, caves, activity places, ranges and lists"
                   spellCheck={false}
                   autoComplete="off"
                 />
@@ -532,27 +612,37 @@ export default function Discover({
               {term.trim() &&
               spots !== null &&
               caves !== null &&
+              activityIndex !== null &&
               !results.length &&
               !spotResults.length &&
               !caveResults.length &&
+              !activityResults.length &&
               !areaResults.length &&
               !message ? (
                 <p className="discover-empty">
-                  No indexed summit, climbing area, cave or range matches that search.
+                  No indexed summit, climbing area, cave, activity place or range
+                  matches that search.
                 </p>
+              ) : null}
+
+              {activityError ? (
+                <p className="discover-empty">{activityError}</p>
               ) : null}
 
               {term.trim() &&
               !results.length &&
               !spotResults.length &&
               !caveResults.length &&
+              !activityResults.length &&
               !areaResults.length &&
               !message &&
-              (spots === null || caves === null) ? (
+              (spots === null || caves === null || activityIndex === null) ? (
                 <p className="discover-empty">
                   {spots === null
                     ? "Loading the climbing area index…"
-                    : "Loading the cave index…"}
+                    : caves === null
+                      ? "Loading the cave index…"
+                      : "Loading activity places…"}
                 </p>
               ) : null}
 
@@ -613,6 +703,32 @@ export default function Discover({
                     </button>
                   ))}
                 </div>
+              ) : null}
+
+              {activityResults.length ? (
+                <>
+                  <p className="discover-kicker">Activity places</p>
+                  <div className="discover-results">
+                    {activityResults.map((place) => (
+                      <button
+                        type="button"
+                        key={place.s}
+                        className="discover-result"
+                        onClick={() => goToActivity(place)}
+                      >
+                        <span>
+                          <strong>{place.n}</strong>
+                          <small>
+                            {place.a.map(activityLabel).join(" · ")} · {place.c}
+                            {place.r ? ` · ${place.r}` : ""}
+                            {awayLabel(place.lat, place.lon)}
+                          </small>
+                        </span>
+                        <Icon name="arrow" size={16} />
+                      </button>
+                    ))}
+                  </div>
+                </>
               ) : null}
 
               {areaResults.length ? (
@@ -740,6 +856,20 @@ export default function Discover({
                     </small>
                     <Icon name="arrow" size={15} />
                   </Link>
+                  {ACTIVITY_GROUP_DEFINITIONS.map((group) => (
+                    <Link
+                      key={group.id}
+                      to={`/activities/${group.id}`}
+                      className="discover-list"
+                      onClick={() => setOpen(false)}
+                    >
+                      <span>{group.label}</span>
+                      <small>
+                        {ACTIVITY_GROUP_COUNTS[group.id].toLocaleString("en-US")} places
+                      </small>
+                      <Icon name="arrow" size={15} />
+                    </Link>
+                  ))}
                 </div>
               ) : null}
             </div>
@@ -754,6 +884,10 @@ export default function Discover({
                 {caves === null
                   ? "loading caves"
                   : `${caves.length.toLocaleString("en-US")} caves`}{" "}
+                ·{" "}
+                {activityIndex === null
+                  ? "loading activity places"
+                  : `${activityIndex.length.toLocaleString("en-US")} activity places`}{" "}
                 · {PEAK_AREAS.length} areas ·{" "}
                 {LISTS.filter((list) => list.subject === "peak").length} peak
                 lists

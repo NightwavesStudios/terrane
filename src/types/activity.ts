@@ -140,6 +140,27 @@ export interface ActivitySource {
   kind: ActivitySourceKind;
 }
 
+export type ActivityLinkKind = "official" | "reference" | "guide";
+
+/** A real destination for a reader: the source's own page, an encyclopaedia
+ * entry, or the specialist guide for this activity. OpenStreetMap element
+ * URLs are audit evidence and are never exposed through this shape. */
+export interface ActivityLink {
+  label: string;
+  url: string;
+  kind: ActivityLinkKind;
+  note?: string;
+}
+
+export interface ActivityVerification {
+  status: "verified";
+  method: string;
+  reason: string;
+  source: string;
+  sourceUrl: string | null;
+  checkedAt: string;
+}
+
 export interface ActivityPlace {
   slug: string;
   name: string;
@@ -154,6 +175,24 @@ export interface ActivityPlace {
   access: string;
   checkedAt: string;
   sources: ActivitySource[];
+  /** Deterministic evidence verdict attached when the bundle is generated. */
+  verification?: ActivityVerification;
+  links?: ActivityLink[];
+  /** Source tags retained from OpenStreetMap: website, Wikipedia, Wikidata, image. */
+  external?: Record<string, string>;
+}
+
+/** One row of the cross-category Discover index. */
+export interface ActivitySearchEntry {
+  s: string;
+  n: string;
+  c: string;
+  r: string;
+  g: ActivityGroupId;
+  a: ActivityId[];
+  lat: number;
+  lon: number;
+  k: 0 | 1;
 }
 
 export interface ActivityPlaceCollection {

@@ -101,8 +101,9 @@ export default function ExplorePage() {
   const cavesRequested = useRef(false);
   const spotsRequested = useRef(false);
   const navigate = useNavigate();
-  const [searchParams] = useSearchParams();
+  const [searchParams, setSearchParams] = useSearchParams();
   const requestedCategory = searchParams.get("category");
+  const searchRequested = searchParams.has("search");
   const activeCategory = MAP_CATEGORY_IDS.find(
     (category) => category === requestedCategory,
   );
@@ -338,6 +339,13 @@ export default function ExplorePage() {
           caves={caves}
           onRequestCaves={requestCaves}
           onLocate={locateArea}
+          initialOpen={searchRequested}
+          onClose={() => {
+            if (!searchRequested) return;
+            const next = new URLSearchParams(searchParams);
+            next.delete("search");
+            setSearchParams(next, { replace: true });
+          }}
         />
         <button
           type="button"

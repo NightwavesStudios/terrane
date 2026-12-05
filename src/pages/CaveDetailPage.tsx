@@ -3,7 +3,7 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
-import PlanBlock from "../components/PlanBlock";
+import PlanBlock, { type PlanLink } from "../components/PlanBlock";
 import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import { CAVES_META } from "../data/cavesMeta";
@@ -15,7 +15,7 @@ import {
 } from "../lib/caves";
 import { formatElevation } from "../lib/format";
 import { freshnessFor, freshnessLabel } from "../lib/freshness";
-import { loadCavePhoto } from "../lib/placePhoto";
+import { loadCavePhoto, representativePlacePhoto } from "../lib/placePhoto";
 import { useRecord } from "../state/RecordContext";
 import type { SourcePhoto } from "../types/photos";
 
@@ -37,11 +37,10 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
   const entrances = system.entrances;
   const entranceWord = entrances.length === 1 ? "entrance" : "entrances";
   const coordinates = `${system.lat.toFixed(5)}, ${system.lon.toFixed(5)}`;
-  const osmHref = primary.osmUrl ?? primary.osmSearchUrl;
-  const mapHref = `https://www.openstreetmap.org/#map=15/${system.lat}/${system.lon}`;
   const wikipediaHref =
     firstValue(entrances, (cave) => cave.wikipediaUrl) ??
-    wikipediaSearchUrl(system.name);
+    wikipediaSearchUrl(system.name) ??
+    "https://en.wikipedia.org/";
   const wikidataHref =
     firstValue(entrances, (cave) => cave.wikidataUrl) ??
     (system.accessQid
@@ -70,6 +69,27 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
       cancelled = true;
     };
   }, [system.key]);
+  const displayPhoto = photo ?? representativePlacePhoto("caves");
+  const planLinks: PlanLink[] = [];
+  if (website) {
+    planLinks.push({
+      label: "Official website",
+      href: website,
+      note: "The operator's own page",
+    });
+  }
+  planLinks.push({
+    label: "Read on Wikipedia",
+    href: wikipediaHref,
+    note: "Background and context from the encyclopaedia",
+  });
+  if (wikidataHref) {
+    planLinks.push({
+      label: "Open on Wikidata",
+      href: wikidataHref,
+      note: "Structured facts and identifiers",
+    });
+  }
 
   const elevations = entrances
     .map((cave) => cave.elevationM)
@@ -125,12 +145,15 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
       />
 
       <p className="page-footnote cave-audit-note">
-        <strong>{system.accessLabel}.</strong> {accessReason} Identity:{" "}
-        {system.auditLabel.toLowerCase()}. A deterministic source-evidence
-        classification, not a booking or a field check.
+        <strong>Verified public-access cave · {system.accessLabel}.</strong>{" "}
+        {accessReason} Identity: {system.auditLabel.toLowerCase()}, from
+        OpenStreetMap via Cave World Map and Wikidata. A deterministic
+        source-evidence classification, not a booking or a field check.
       </p>
 
-      {photo ? <SourcePhotoFigure photo={photo} variant="banner" /> : null}
+      {displayPhoto ? (
+        <SourcePhotoFigure photo={displayPhoto} variant="banner" />
+      ) : null}
 
       <NearYou lat={system.lat} lon={system.lon} />
 
@@ -176,33 +199,10 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
           ) : null}
         </dl>
         <PlanBlock
-          title="Check the entrance."
-          links={[
-            {
-              label: primary.osmUrl
-                ? "Open on OpenStreetMap"
-                : "Search OpenStreetMap",
-              href: osmHref,
-              note: primary.osmUrl
-                ? "The exact source element"
-                : "Name search; the snapshot published no element id",
-            },
-            {
-              label: "Open the area on OpenStreetMap",
-              href: mapHref,
-              note: "The mapped entrance location",
-            },
-          ]}
+          title="Learn more and plan."
+          links={planLinks}
           note="An entrance on the map is not permission to enter. The access label records source evidence, not a current opening check; check the land manager and go with trained cavers."
         />
-        {!primary.osmUrl ? (
-          <p className="page-footnote">
-            This record has no OSM element id in the snapshot: it comes from the
-            extract&apos;s core set or from a Wikidata show-cave item. The search
-            link asks OpenStreetMap for the recorded name; it does not guess an
-            element.
-          </p>
-        ) : null}
       </section>
 
       <section className="data-card" aria-labelledby="cave-detail-title">
@@ -308,18 +308,18 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
                   ? cave.altNames.join(" · ")
                   : cave.country}
                 <br />
-                <small>
-                  {cave.osmUrl ? "Exact OSM element" : "OSM name search"}
-                </small>
+                <small>{cave.website ? "Official website" : "No direct link"}</small>
               </span>
-              <a
-                href={cave.osmUrl ?? cave.osmSearchUrl}
-                target="_blank"
-                rel="noreferrer"
-                aria-label={`Open ${cave.name || "entrance"} on OpenStreetMap`}
-              >
-                <Icon name="arrow" size={18} />
-              </a>
+              {cave.website ? (
+                <a
+                  href={cave.website}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Open the website for ${cave.name || "this entrance"}`}
+                >
+                  <Icon name="arrow" size={18} />
+                </a>
+              ) : null}
             </div>
           ))}
         </div>
@@ -356,15 +356,7 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
           </thead>
           <tbody>
             <tr>
-              <th scope="row">
-                <a
-                  href={CAVES_META.licenseUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  OpenStreetMap contributors
-                </a>
-              </th>
+              <th scope="row">OpenStreetMap contributors</th>
               <td data-label="Kind">Community map</td>
               <td data-label="Licence">
                 {CAVES_META.license}

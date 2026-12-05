@@ -52,7 +52,7 @@ export interface SpotDisciplineCount {
  * `coarse` is a whole-degree point (54, -2): OpenBeta uses that shape as a
  * regional default, so it is not a surveyed location. `missing` covers 0,0
  * and absent coordinates. Both stay in the catalogue; neither is used for
- * distance, map placement or an OpenStreetMap link.
+ * distance or map placement.
  */
 export type SpotCoordinateQuality = "mapped" | "coarse" | "missing";
 
@@ -82,7 +82,7 @@ export const SPOT_VERIFICATION_NOTES: Record<SpotVerification, string> = {
   recorded:
     "OpenBeta aggregates at least one climb under this area or a descendant. The totals are not a route count for this record.",
   source:
-    "OpenBeta lists this climbing area but records no climb total under it. It is published as source-only, not as verified; a missing total is not a claim that the area is closed or unclimbable.",
+    "This is a source-only OpenBeta climbing area with a numeric Mountain Project directory id, but no recorded climb total under it. It is published as directory evidence, not as verified; a missing total is not a claim that the area is closed or unclimbable.",
 };
 
 export const SPOT_COORDINATE_LABELS: Record<SpotCoordinateQuality, string> = {

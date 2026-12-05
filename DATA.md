@@ -32,11 +32,11 @@ counts, not estimates.
 | Publisher peak lists | 1,475 objectives in 23 lists | AMC, SMC, 14ers.com, clubs, DoBIH, Wikipedia lists | Varies; DoBIH CC BY 4.0, Wikipedia CC BY-SA 4.0 | Manual per edition, quarterly review | Membership and facts checked against the publisher; source link on every peak |
 | Global summit index | 4,853 summits | Wikidata | CC0 1.0 | Manual snapshot; re-check quarterly | Prominence ≥ 300 m, coordinate, elevation and country qualification; identity dedupe |
 | Summit catalogue | 6,328 objectives | Publisher lists + Wikidata | As above | Manual | 6,314 mapped; every record has a source |
-| Climbing areas | 52,464 records | OpenBeta GraphQL API | CC0 1.0 | Daily 04:17 UTC | Admission audit + Wikipedia/Wikidata identity tier |
+| Climbing areas | 51,580 records | OpenBeta GraphQL API | CC0 1.0 | Daily 04:17 UTC | Admission audit + Wikipedia/Wikidata identity tier |
 | Caves | 502 records / 554 entrances | OpenStreetMap via Cave World Map + Wikidata show caves | ODbL 1.0 / CC0 1.0 | Weekly Sunday 04:47 UTC | Deterministic identity audit + public-access evidence |
-| Activity places | 18,986 places | Curated Wikipedia/OSM/official pages + OpenStreetMap | CC BY-SA 4.0 / ODbL 1.0 | Weekly Sunday 05:17 UTC | Full online source re-fetch, structure audit, sampler |
+| Activity places | 18,976 places | Curated Wikipedia/OSM/official pages + OpenStreetMap | CC BY-SA 4.0 / ODbL 1.0 | Weekly Sunday 05:17 UTC | Full online source re-fetch, structure audit, sampler |
 | Tensleep routes | 12 routes | USFS Bighorn climbing inventory | Public-domain US government data | Manual | One route per wall; names/grades as recorded; source per route |
-| Place photographs | 5,486 credited images | Wikimedia Commons | 40 free licences | Manual snapshot | Exact item/article or titled lead image, coordinate-checked |
+| Place photographs | 6,154 credited images | Wikimedia Commons | Free licences | Manual snapshot | Exact item/article or titled lead image, coordinate-checked |
 | Mountain discovery queue | 0 published (350 candidates) | Wikidata | CC0 1.0 | Manual | Private review queue; two-step moderator approval |
 | Community places | User-submitted | Contributor public URL | CC0 1.0 | On moderation | Pending until a moderator approves |
 
@@ -112,32 +112,34 @@ be community-sourced or stale.
 | Photograph | Wikimedia Commons, exact Wikipedia title, coordinate within 2 km |
 
 **52,627 source records** checked 5 December 2026 (10,026 areas, 41,199 crags
-and 1,402 boulder-area rows); the admission audit publishes **52,464**, with
-1,018 published roots. The tiering:
+and 1,402 boulder-area rows); the admission audit publishes **51,580**, with
+973 published roots. The tiering:
 
 - **628 independently verified** (71 climbing-area categories, 557 landform
   categories) by an exact English Wikipedia title whose Wikidata item is within
   2 km and whose type is not a settlement.
 - **47,366 with a recorded climb** somewhere under the area or a descendant;
   **182** contain activity only in a sub-area.
-- **4,916 source-only**: OpenBeta lists the area but records no climb total and
-  no active sub-area. They stay published because a missing aggregate is a data
-  gap, not evidence that the crag does not exist.
-- **163 withheld** by admission: 119 known closure/private/no-access, 23
+- **4,032 source-only**: a numeric Mountain Project directory id or an active
+  hierarchy container with no climb total on the row itself. They stay published
+  because a missing aggregate is a data gap, not evidence that the crag does not
+  exist.
+- **1,047 quarantined**: 884 synthetic OpenBeta source rows with no directory
+  identity or activity evidence, 119 known closure/private/no-access, 23
   facility or tour products and 21 editorial test/placeholder rows. They remain
   in the shards with audit code 0 and have no public page.
 
 **38,608** records have a direct Mountain Project area id and link to
 `mountainproject.com/area/<id>`; the rest link to a name search rather than a
 guessed URL. Mountain Project's published 83,635 areas mean the direct ids cover
-46% of its area count, not all of it. The catalogue covers 38 countries, with
+46% of its area count, not all of it. The catalogue covers 31 countries, with
 heavy US coverage and thin international coverage.
 
-Coordinates are classified, not trusted blindly: **52,064 usable**, **397
+Coordinates are classified, not trusted blindly: **51,355 usable**, **222
 whole-degree source defaults**, **3 zero-coordinate placeholders**. The 400
-unusable points keep their pages and hierarchy but are not placed on the globe,
-used for distance or given an OSM link. **141** records have no region and
-**5,101** no recorded style; both stay blank rather than guessed. The layer is
+unusable points keep their pages and hierarchy but are not placed on the globe
+or used for distance. **141** records have no region and
+**4,217** no recorded style; both stay blank rather than guessed. The layer is
 location-only: no route, grade, description or beta is imported. Mountain
 Project's terms prohibit crawling, so no MP page content is copied.
 
@@ -188,31 +190,31 @@ Each record was read and written by a person. Names, coordinates and activity
 claims are tied to the cited page. Wikipedia text is not copied; the summary is
 Terrane's own sentence.
 
-### Generated OpenStreetMap records: 17,854
+### Generated OpenStreetMap records: 17,844
 
 | Activity | Group | OSM evidence | Members |
 |---|---|---|---:|
-| Kayaking | Water sports | `route=canoe` relations | 556 |
-| Whitewater | Water sports | `whitewater` tag or `waterway=rapids` | 3,566 |
+| Kayaking | Water sports | `route=canoe` relations | 555 |
+| Whitewater | Water sports | `whitewater` tag or `waterway=rapids` | 3,564 |
 | Tubing | Water sports | `sport=tubing` | 4 |
-| Surfing | Water sports | `sport=surfing` | 245 |
-| Scuba diving | Water sports | `sport=scuba_diving` | 1,201 |
+| Surfing | Water sports | `sport=surfing` | 244 |
+| Scuba diving | Water sports | `sport=scuba_diving` | 1,198 |
 | Hiking | Trails | `route=foot` or `route=hiking`, national/international network | 227 |
 | Backpacking | Trails | the same foot routes, for overnight travel | 227 |
 | Snowshoeing | Trails | `route=snowshoe` | 5 |
-| Horse riding | Trails | `route=horse` relations | 4,665 |
+| Horse riding | Trails | `route=horse` relations | 4,662 |
 | Mountain biking | Wheels | `route=mtb` | 2,152 |
 | Cycling | Wheels | `route=bicycle`, national/international network | 3,381 |
 | Via ferrata | Via ferrata | `highway=via_ferrata` | 1,855 |
 
 The table's last column counts generated memberships, not unique records: the
 227 foot routes carry both hiking and backpacking, so the column sums above
-17,854.
+17,844.
 
-**18,986 places** in **126 countries**: **1,132 curated + 17,854 generated**.
-The **19,244 activity memberships** exceed the place count because a trail can be
+**18,976 places** in **126 countries**: **1,132 curated + 17,844 generated**.
+The **19,234 activity memberships** exceed the place count because a trail can be
 hiking and backpacking, or a river can be kayaking and whitewater. Category
-counts: **Water sports 5,908**, **Trails 5,297**, **Wheels 5,784**, **Via
+counts: **Water sports 5,901**, **Trails 5,294**, **Wheels 5,784**, **Via
 ferrata 1,997**. Category filter labels are scoped to their category: Hiking
 shows 509 under Trails, plus 6 water-primary places and 4 wheels-primary places
 that also allow hiking, for the 519 global memberships in the table above.
@@ -243,9 +245,9 @@ The generator rejects:
 
 Scuba diving is filtered more strictly: `tourism` and `leisure` elements are
 excluded, so underwater artworks, dive shops, dive centres and pool training
-sites do not enter. The final scuba-diving set is **1,201** named dive sites.
+sites do not enter. The final scuba-diving set is **1,198** named dive sites.
 Horse riding likewise excludes riding schools and stables; the final set is
-**4,665** named `route=horse` routes. Both are first-class filters in the
+**4,662** named `route=horse` routes. Both are first-class filters in the
 running app, with their own counts, list results, detail pages and category map
 layer.
 
@@ -255,7 +257,7 @@ layer.
 facility/business names, malformed names, duplicate slugs and source URLs,
 same-name near-duplicates within 2 km, and country-polygon mismatches. Final
 published state: **0 facility/business names, 0 malformed names, 0 duplicates,
-0 near-duplicates and 0 country mismatches** across 18,986 records.
+0 near-duplicates and 0 country mismatches** across 18,976 records.
 
 The scan reports **56 off-shore or no-polygon points** separately. These are
 surf breaks, small islands, coastal features and river/lake points just outside
@@ -268,7 +270,7 @@ follows stored OSM element links and re-fetches the current tags. Final result:
 **300 sampled, 300 passed, 0 issues**, across all 12 activities, 60 countries and
 all six continents with records (Africa, Asia, Europe, North America, Oceania
 and South America). The full audit separately re-fetches every primary source:
-**18,986 valid, 0 flagged**, with 857 Wikipedia pages, 18,124 OSM elements and 2
+**18,976 valid, 0 flagged**, with 857 Wikipedia pages, 18,114 OSM elements and 2
 official pages resolved.
 
 Nine hand-reviewed records were removed in this pass: two nature centres whose
@@ -310,15 +312,23 @@ complete Tensleep inventory, and Mountain Project is not a source.
 | Summit pages | 4,585 | Wikidata `P18`, or the English Wikipedia lead image accepted only when Commons carries the file and its title/description names the summit; a named-article match needs a coordinate within 25 km and elevation within 400 m |
 | Cave pages | 418 | The exact Wikidata item or Wikipedia article the record names; no nearby or parent cave image |
 | Verified climbing pages | 480 | The exact Wikipedia title, Wikidata item within 2 km, not a settlement |
+| Activity pages | 671 | Wikimedia Commons image on a coordinate-bearing Wikidata item, non-settlement type, with a distinctive name token; direct OSM `image`/`wikimedia_commons` tags trusted |
+| Activity illustrations | 12 | Credited Commons photographs of each activity, stored in `public/photos/`, shown only when a place has no photograph of its own |
 | Category tabs | 3 | Editorial Commons photographs: Matterhorn (Liridon, CC BY-SA 4.0), Son Doong (Dave Bunnell, CC BY-SA 4.0), Yosemite climbing (tpuyol, CC BY 2.0) |
 
-All images stay on Wikimedia thumbnail hosts and are not mirrored. Credit,
-author, licence and the Commons file page appear wherever a photograph is shown.
+Place photographs stay on Wikimedia thumbnail hosts and are not mirrored. The
+twelve activity illustrations are the exception: they are stored under
+`public/photos/` so a page always has a credited image. Credit, author, licence
+and the Commons file page appear wherever a photograph is shown, and every
+illustration is labelled representative rather than a photograph of that place.
 Images are place photography, not access, route, condition or safety evidence.
 There is no user photo upload path. 213 summit photographs came from the article
 lead-image tier; 43 lead images were rejected because the file names a range, a
 map or another subject; 164 name matches were rejected on coordinates; 1,163
-items record no usable image.
+items record no usable image. The activity pass considered 2,390 candidates and
+rejected 500 on missing/nearby coordinates, 5 as settlements and 1,214 on image
+or identity checks; 671 places carry an actual photograph and the rest show the
+labelled activity illustration.
 
 ## Review queues (not published)
 
@@ -352,7 +362,7 @@ cave or activity snapshots are more than 45 days old.
 | Climbing spots | Daily 04:17 | `.github/workflows/sync-climbing-spots.yml` | `data/climbing-spots/*`, audit report, meta |
 | Climbing verification | Weekly Monday 04:37 | `.github/workflows/sync-climbing-verification.yml` | `data/climbing-verification*.json` |
 | Caves and show caves | Weekly Sunday 04:47 | `.github/workflows/sync-caves.yml` | `data/caves/*`, `data/cave-*.json`, meta |
-| Activity places | Weekly Sunday 05:17 | `.github/workflows/sync-activity-pois.yml` | `data/activity-osm-places.json`, `data/activity-meta.json`, `public/data/activity/*` |
+| Activity places | Weekly Sunday 05:17 | `.github/workflows/sync-activity-pois.yml` | `data/activity-osm-places.json`, `data/activity-photos.json`, `data/activity-meta.json`, `public/data/activity/*`, `src/data/activityPhotos/*` |
 | Activity curation | Weekly Monday 05:07 | `.github/workflows/activity-curation.yml` | Report artifact only |
 | Data health | Daily 06:07 | `.github/workflows/data-health.yml` | Issue on stale or missing snapshots |
 
@@ -437,9 +447,9 @@ npm run build
 | `data/cave-access.json` | Wikidata show-cave snapshot |
 | `data/cave-audit-report.json` | Identity and access audit output |
 | `data/activity-places.json` | 1,132 hand-reviewed activity places |
-| `data/activity-osm-places.json` | 17,854 generated OpenStreetMap activity places |
+| `data/activity-osm-places.json` | 17,844 generated OpenStreetMap activity places |
 | `data/activity-meta.json` | Counts and curated slugs used by the client |
 | `public/data/activity/*.json` | Lazy category bundles and slug index |
-| `data/place-photos.json`, `data/cave-photos.json`, `data/climbing-photos.json` | Photo credits and licence records |
+| `data/place-photos.json`, `data/cave-photos.json`, `data/climbing-photos.json`, `data/activity-photos.json` | Photo credits and licence records |
 | `data/mountain-candidates.json` | Private mountain review queue |
 | `src/data/tensleep.ts` | Twelve-route editorial list |

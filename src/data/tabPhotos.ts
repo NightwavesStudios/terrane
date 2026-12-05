@@ -45,6 +45,53 @@ export const PLACES_TAB_PHOTOS: Partial<Record<PlacesTab, SourcePhoto>> = {
     filePage:
       "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(3).jpg",
   },
+  water: {
+    src: "/photos/activity-water.jpg",
+    width: 1280,
+    height: 853,
+    alt: "A kayaker on the Nashua River in New Hampshire.",
+    caption: "Kayaking on the Nashua River, New Hampshire",
+    credit: "MarkBuckawicki",
+    licence: "CC0",
+    licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    filePage: "https://commons.wikimedia.org/wiki/File:River_Kayak.jpg",
+  },
+  trail: {
+    src: "/photos/activity-trail.jpg",
+    width: 1280,
+    height: 849,
+    alt: "A hiking trail crossing the bare slopes of Námafjall in Iceland.",
+    caption: "Hiking trail at Námafjall, Iceland",
+    credit: "Jakub Hałun",
+    licence: "CC BY 4.0",
+    licenceUrl: "https://creativecommons.org/licenses/by/4.0",
+    filePage:
+      "https://commons.wikimedia.org/wiki/File:Hiking_trail_at_N%C3%A1mafjall_Mountain,_Iceland,_20240716_1124_1330.jpg",
+  },
+  wheels: {
+    src: "/photos/activity-wheels.jpg",
+    width: 1280,
+    height: 853,
+    alt: "A mountain biker riding a trail in Mohican State Park, Ohio.",
+    caption: "Mountain biking in Mohican State Park, Ohio",
+    credit: "AMcDermot",
+    licence: "CC BY-SA 4.0",
+    licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    filePage:
+      "https://commons.wikimedia.org/wiki/File:MTB_cyclist_(Mohican_State_Park).jpg",
+  },
+  vertical: {
+    src: "/photos/activity-vertical.jpg",
+    width: 1280,
+    height: 960,
+    alt: "A via ferrata traversing a rock face above Lodalen, Norway.",
+    caption: "Via Ferrata Loen above Lodalen, Norway",
+    credit: "Ie-hjelle",
+    licence: "CC BY-SA 3.0",
+    licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    filePage:
+      "https://commons.wikimedia.org/wiki/File:Via_Ferrata_og_utsikt_mot_Lodalen.JPG",
+  },
   summits: {
     src: "/photos/matterhorn.jpg",
     width: 1280,

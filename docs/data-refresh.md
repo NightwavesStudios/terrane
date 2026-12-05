@@ -20,10 +20,15 @@ feed stops landing.
 The cave snapshot is refreshed weekly because its upstream file is monthly: a
 weekly pass catches a new extract within days without downloading 13 MB of
 GeoJSON every day. The activity layer is rebuilt weekly because Overpass and
-OpenStreetMap change continuously; the run publishes **18,986 activity places**,
-scans every record for facility names, duplicates, malformed names and country
-mismatches, samples 300 live OSM elements across every activity and continent,
-and re-fetches every primary source before it commits. The activity curation job
+OpenStreetMap change continuously; the run publishes **18,976 activity places**,
+rebuilds the cross-category `public/data/activity/search.json` index, refreshes
+the Commons photo index and its shards, scans every record for facility names,
+duplicates, malformed names and country mismatches, samples 300 live OSM
+elements across every activity and continent, and re-fetches every primary
+source before it commits. Its outbound links are rebuilt at the same time:
+official/Wikipedia/Wikidata links where tagged, otherwise the specialist guide
+for the activity. OpenStreetMap remains audit-only and is never the destination
+link. The activity curation job
 publishes nothing: it harvests and verifies review candidates and uploads the
 report. The climbing spot sync runs daily because OpenBeta changes
 continuously. The verification pass runs weekly in bounded batches: it rechecks
@@ -39,7 +44,8 @@ verified records, so a failed Wikimedia pass cannot silently erase the tier. Bot
    records with at least 300 verified, and cave entrances 60,000, with minimums
    for countries, named entrances, OSM ids, multi-entrance cave records and
    35,000 cave records passing the audit.
-2. Rebuilds every shard and the generated meta file. The admission classifier
+2. Rebuilds every shard and the generated meta file, then refreshes the activity
+   photo index. The admission classifier
    runs over every source row first; known closure/private/no-access and
    facility/tour rows get audit code 0 and are withheld. Remaining climbing
    rows receive the evidence code from `data/climbing-verification.json` (2

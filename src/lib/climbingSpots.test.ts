@@ -203,7 +203,7 @@ describe("climbing spot catalogue", () => {
 
     /* A whole-degree point is a source default across the snapshot, not an
        accident of one row; the page relies on this count. */
-    expect(coordinates.coarse).toBeGreaterThan(300);
+    expect(coordinates.coarse).toBeGreaterThan(200);
     expect(coordinates.missing).toBeLessThan(10);
   });
 

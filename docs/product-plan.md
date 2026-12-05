@@ -112,7 +112,7 @@ No analytics collection is configured. The next validation round should answer:
 
 ## Not now
 
-Global atlas ingestion, a global non-summit catalogue, lists beyond the twenty-three peak lists and one route list published here, public profiles, social features, routes or conditions, photos, GPX, offline maps, custom-list building, paid tiers, native apps and the full badge backlog.
+Global atlas ingestion, a global non-summit catalogue, lists beyond the twenty-three peak lists and one route list published here, public profiles, social features, routes or conditions, user photo uploads, GPX, offline maps, custom-list building, paid tiers, native apps and the full badge backlog.
 
 These are not rejected forever. They are deferred until the current record is validated.
 

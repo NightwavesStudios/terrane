@@ -15,4 +15,6 @@ export type SourcePhoto = {
   licence: string;
   licenceUrl: string;
   filePage: string;
+  /** A category illustration, not a photograph of this specific place. */
+  representative?: boolean;
 };

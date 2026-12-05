@@ -3,6 +3,8 @@ import { Link, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
+import PlanBlock from "../components/PlanBlock";
+import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import {
   activityGroupLabel,
   activityGroupOf,
@@ -10,7 +12,12 @@ import {
   activityPlaceSummary,
   loadActivityPlace,
 } from "../data/activityPlaces";
+import {
+  loadActivityPhoto,
+  representativeActivityPhoto,
+} from "../lib/placePhoto";
 import type { ActivityPlace } from "../types/activity";
+import type { SourcePhoto } from "../types/photos";
 
 /** One activity place: identity, source and access caveat. */
 export default function ActivityDetailPage() {
@@ -19,12 +26,17 @@ export default function ActivityDetailPage() {
   const [state, setState] = useState<"loading" | "ready" | "missing" | "error">("loading");
   const [error, setError] = useState("");
   const [attempt, setAttempt] = useState(0);
+  const [photo, setPhoto] = useState<SourcePhoto | null>(null);
 
   useEffect(() => {
     let cancelled = false;
     setState("loading");
     setError("");
     setPlace(null);
+    setPhoto(null);
+    loadActivityPhoto(slug).then((next) => {
+      if (!cancelled) setPhoto(next);
+    });
     loadActivityPlace(slug)
       .then((result) => {
         if (cancelled) return;
@@ -114,6 +126,7 @@ export default function ActivityDetailPage() {
   }
 
   const group = activityGroupOf(place);
+  const displayPhoto = photo ?? representativeActivityPhoto(place.activities[0]);
 
   return (
     <div className="content-page content-page--detail">
@@ -131,17 +144,44 @@ export default function ActivityDetailPage() {
         description={place.summary}
         aside={
           <div className="status-card">
-            <span className="status-card__label">Source checked</span>
-            <strong>{place.checkedAt}</strong>
+            <span className="status-card__label">Verification</span>
+            <strong>
+              {place.verification ? "Verified activity place" : "Source checked"}
+            </strong>
             <span>
-              {place.sources[0]?.label ?? "A named source"} ·{" "}
-              {place.sources[0]?.license ?? "See source"}
+              {place.verification?.source ?? place.sources[0]?.label ?? "A named source"}{" "}
+              · checked {place.checkedAt}
             </span>
           </div>
         }
       />
 
+      {displayPhoto ? (
+        <div className="peak-photo">
+          <SourcePhotoFigure photo={displayPhoto} variant="banner" />
+        </div>
+      ) : null}
+
       <NearYou lat={place.lat} lon={place.lon} />
+
+      <PlanBlock
+        title="Learn more and plan."
+        links={(place.links ?? []).map((link) => ({
+          label: link.label,
+          href: link.url,
+          note: link.note,
+        }))}
+        note="These are source, encyclopaedia and specialist-guide links. Terrane does not promise current access, conditions, prices or availability."
+      />
+
+      {place.verification ? (
+        <p className="page-footnote activity-verification-note">
+          <strong>Verified:</strong> {place.verification.source}. The record is a
+          specific, named place; a source supports both the feature and the
+          activity. This is evidence of identity, not a route guide, a legal
+          access check or a conditions report.
+        </p>
+      ) : null}
 
       <section className="data-card" aria-labelledby="activity-facts-title">
         <p className="eyebrow">Place</p>
@@ -182,19 +222,29 @@ export default function ActivityDetailPage() {
         <p className="eyebrow">Sources</p>
         <h2 id="activity-sources-title">Where this record comes from.</h2>
         <ul className="activity-sources">
-          {place.sources.map((source) => (
-            <li key={source.url}>
-              <a href={source.url} target="_blank" rel="noreferrer">
-                {source.label}
-              </a>{" "}
-              <span className="list-index__meta">{source.license}</span>
-            </li>
-          ))}
+          {place.sources.map((source) =>
+            source.kind === "map" ? (
+              <li key={source.url}>
+                <span>{source.label}</span>{" "}
+                <span className="list-index__meta">
+                  {source.license} · audit source, not an outbound destination
+                </span>
+              </li>
+            ) : (
+              <li key={source.url}>
+                <a href={source.url} target="_blank" rel="noreferrer">
+                  {source.label}
+                </a>{" "}
+                <span className="list-index__meta">{source.license}</span>
+              </li>
+            ),
+          )}
         </ul>
         <p className="page-footnote">
           The coordinate locates the destination; it is not a surveyed trailhead,
           put-in or route line. Check the managing agency or current guide before
-          travelling.
+          travelling. OpenStreetMap is used to audit a generated record but is
+          not offered as a place to plan the trip.
         </p>
       </section>
     </div>

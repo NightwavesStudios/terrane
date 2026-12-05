@@ -35,15 +35,24 @@ export default function SourcePhotoFigure({
       />
       <figcaption>
         <span className="source-photo__caption">{photo.caption}</span>
+        {photo.representative ? (
+          <span className="source-photo__representative">
+            Representative image for this activity or category, not this specific place.
+          </span>
+        ) : null}
         <span>
           {" "}Photo:{" "}
           <a href={photo.filePage} target="_blank" rel="noreferrer">
             {photo.credit}
           </a>
           {" · "}
-          <a href={photo.licenceUrl} target="_blank" rel="noreferrer">
-            {photo.licence}
-          </a>
+          {photo.licenceUrl ? (
+            <a href={photo.licenceUrl} target="_blank" rel="noreferrer">
+              {photo.licence}
+            </a>
+          ) : (
+            photo.licence
+          )}
           {" · Wikimedia Commons"}
         </span>
       </figcaption>

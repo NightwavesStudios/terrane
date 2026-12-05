@@ -355,6 +355,32 @@ function sourceUrl(element) {
   return `https://www.openstreetmap.org/${element.type}/${element.id}`;
 }
 
+/**
+ * Keep only the source tags that give a reader another real destination or a
+ * licensed image. The element URL remains the audit source; it is not a POI
+ * link and is never rendered as one.
+ */
+function externalFor(tags) {
+  const pick = (value) => {
+    const text = clean(value);
+    return text && !/^(no|none|false)$/i.test(text) ? text : null;
+  };
+  const website = [
+    pick(tags.website),
+    pick(tags["contact:website"]),
+    pick(tags.url),
+  ].find((value) => value && /^https?:\/\//i.test(value));
+  return Object.fromEntries(
+    Object.entries({
+      website: website ?? null,
+      wikipedia: pick(tags.wikipedia),
+      wikidata: pick(tags.wikidata),
+      image: pick(tags.image),
+      wikimedia_commons: pick(tags.wikimedia_commons),
+    }).filter(([, value]) => value),
+  );
+}
+
 function activityTags(activity, tags) {
   switch (activity) {
     case "via-ferrata":
@@ -659,6 +685,9 @@ async function main() {
         license: "ODbL 1.0",
         kind: "map",
       }],
+      ...(Object.keys(externalFor(entry.tags)).length
+        ? { external: externalFor(entry.tags) }
+        : {}),
       osm: {
         type: entry.element.type,
         id: entry.element.id,

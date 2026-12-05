@@ -10,13 +10,17 @@
  *                   data/climbing-verification.json;
  *   recorded (1)    OpenBeta records a climb under the area or a descendant,
  *                   or the area contains a recorded or verified child;
- *   source-only (3) an OpenBeta climbing-area record with no recorded climb
- *                   total and no independent identity. It stays listed with
- *                   the gap stated, never called verified;
+ *   source-only (3) a directory-linked OpenBeta climbing area (a numeric
+ *                   Mountain Project id) with no recorded climb total and no
+ *                   independent identity. It stays listed with the gap stated,
+ *                   never called verified;
  *   blocked (0)     a row that is not admitted: a known closure, private-land
  *                   prohibition or explicit no-access rule; a facility, lodging,
- *                   rental, parking or tour product; or an unusable place with
- *                   no name, no stable key or no location and no activity.
+ *                   rental, parking or tour product; an unusable place with no
+ *                   name, no stable key or no location and no activity; or a
+ *                   source-only row with only a synthetic OpenBeta UUID and no
+ *                   directory identity. That last class is a source feature,
+ *                   not evidence that a climbing place is doable.
  *
  * Blocked rows remain in the shards with code 0. They are not deleted, so the
  * source and the reason stay auditable. This is a source-level admission audit,
@@ -35,6 +39,8 @@ import {
 import { isMappedCoordinate } from "./climbing-verification.mjs";
 
 export const BUCKET_COUNT = 32;
+const DIRECTORY_KEY_RE = /^\d+$/;
+const SYNTHETIC_KEY_RE = /^ob[0-9a-f]{12}$/;
 const DATA_DIR = "data/climbing-spots";
 const META_FILE = "src/data/climbingSpotsMeta.ts";
 const REPORT_FILE = "data/climbing-audit-report.json";
@@ -100,10 +106,25 @@ function baseSuppressionReason(row, activity) {
   return null;
 }
 
-function blockReason(row, activity, admission) {
+function blockReason(row, activity, admission, parentKeysWithChildren) {
   const base = baseSuppressionReason(row, activity);
   if (base) return { reason: base, detail: null };
-  return admission.blocked.get(row[1]) ?? null;
+  const admitted = admission.blocked.get(row[1]);
+  if (admitted) return admitted;
+  /* A synthetic OpenBeta UUID is a source row, not a directory identity. If it
+     has no recorded climb and no active child, there is no evidence that this
+     is a climbing place people can visit, so it is quarantined. Numeric keys
+     keep their Mountain Project directory evidence and remain source-only. */
+  if (
+    SYNTHETIC_KEY_RE.test(row[1]) &&
+    !DIRECTORY_KEY_RE.test(row[1]) &&
+    !activity.hasActivity(row[1]) &&
+    !activity.hasRecorded(row[1]) &&
+    !parentKeysWithChildren.has(row[1])
+  ) {
+    return { reason: "no_activity_evidence", detail: null };
+  }
+  return null;
 }
 
 const NON_BLOCKING_CHECKS = new Set([
@@ -127,6 +148,11 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
   const verificationKeys = Object.keys(records);
   const sourceRows = rows.map((row) => row.slice(0, 10));
   const rowKeys = new Set(sourceRows.map((row) => row[1]));
+  /* Use the source parent links, not the rebuilt child-bucket lists, so a
+     second audit over its own shards reaches the same verdict. */
+  const parentKeysWithChildren = new Set(
+    sourceRows.map((row) => row[7]).filter(Boolean),
+  );
   const verifiedKeys = new Set(
     verificationKeys.filter((key) => rowKeys.has(key)),
   );
@@ -161,7 +187,12 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
     const verified = verifiedKeys.has(key);
     const active = activity.hasActivity(key);
     const recorded = activity.hasRecorded(key);
-    const blocked = blockReason(row, activity, admission);
+    const blocked = blockReason(
+      row,
+      activity,
+      admission,
+      parentKeysWithChildren,
+    );
     let code;
     if (blocked) code = AUDIT_CODE.suppressed;
     else if (verified) code = AUDIT_CODE.verified;
@@ -246,7 +277,9 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
   const suppressed = auditedRows.filter((row) => row[10] === 0);
   const suppressionReasons = {};
   for (const row of suppressed) {
-    const reason = blockReason(row, activity, admission)?.reason ?? "other";
+    const reason =
+      blockReason(row, activity, admission, parentKeysWithChildren)?.reason ??
+      "other";
     suppressionReasons[reason] = (suppressionReasons[reason] ?? 0) + 1;
   }
   const byCountry = {};
@@ -260,11 +293,20 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
     suppressedByCountry[country] = (suppressedByCountry[country] ?? 0) + 1;
   }
 
+  const publishedSourceOnlyKeys = new Set(
+    sourceOnlyRows.map((row) => row[1]),
+  );
   const activityUnresolvedByReason = {};
   for (const entry of admission.activityUnresolved) {
+    if (!publishedSourceOnlyKeys.has(entry.key)) continue;
     activityUnresolvedByReason[entry.reason] =
       (activityUnresolvedByReason[entry.reason] ?? 0) + 1;
   }
+  const evidenceBlocked = suppressed.filter(
+    (row) =>
+      blockReason(row, activity, admission, parentKeysWithChildren)?.reason ===
+      "no_activity_evidence",
+  );
 
   const counts = {
     total: auditedRows.length,
@@ -274,12 +316,13 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
     activityContainers: activeWithoutRecorded.length,
     sourceOnly: sourceOnlyRows.length,
     suppressed: suppressed.length,
+    evidenceBlocked: evidenceBlocked.length,
     admissionBlocked: admission.blocked.size,
     facilityBlocked: admission.facilityBlocked.size,
     facilityContainersBlocked: admission.blockedFacilityContainers.length,
     reparentedChildren: publishedReparentedChildren,
     closureBlocked: admission.closureBlocked.size,
-    activityUnresolved: admission.activityUnresolved.length,
+    activityUnresolved: sourceOnlyRows.length,
     facilityContainersRetained: admission.facilityContainers.length,
     facilityContainersWithoutActivity:
       admission.facilityContainersWithoutActivity.length,
@@ -308,7 +351,7 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
     suppressedWithActivity: suppressedWithActivity.length,
     facilityOrTourPublished: facilityOrTourPublished.length,
     knownClosureOrNoAccessPublished: knownClosurePublished.length,
-    activityUnresolvedPublished: admission.activityUnresolved.length,
+    activityUnresolvedPublished: sourceOnlyRows.length,
     facilityContainersRetained: admission.facilityContainers.length,
     facilityContainersWithoutActivity:
       admission.facilityContainersWithoutActivity.length,
@@ -334,8 +377,9 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
  * a Wikidata point within 2 km and a climbing-area or climbable-landform
  * category. ${counts.recorded.toLocaleString("en-US")} carry recorded-climb evidence; ${counts.sourceOnly.toLocaleString("en-US")} are
  * source-only and say so. ${counts.suppressed.toLocaleString("en-US")} are blocked by the admission audit
- * (known closure/private/no-access, facility/tour product, or unusable) and
- * remain in the shards with audit code 0.
+ * (known closure/private/no-access, facility/tour product, unusable, or a
+ * synthetic source row with no directory identity) and remain in the shards
+ * with audit code 0.
  */
 export const CLIMBING_SPOTS_META = {
   generatedAt: ${JSON.stringify(generatedAt)},
@@ -346,6 +390,7 @@ export const CLIMBING_SPOTS_META = {
   activityContainers: ${counts.activityContainers},
   sourceOnly: ${counts.sourceOnly},
   suppressed: ${counts.suppressed},
+  evidenceBlocked: ${counts.evidenceBlocked},
   admissionBlocked: ${counts.admissionBlocked},
   facilityBlocked: ${counts.facilityBlocked},
   closureBlocked: ${counts.closureBlocked},
@@ -407,8 +452,8 @@ export const CLIMBING_SPOTS_META = {
       facilityOrTourBlocked: counts.facilityBlocked,
       knownClosureOrNoAccessBlocked: counts.closureBlocked,
       facilityOrTourPublished: checkCounts.facilityOrTourPublished,
-      knownClosureOrNoAccessPublished:
-        checkCounts.knownClosureOrNoAccessPublished,
+            knownClosureOrNoAccessPublished: checkCounts.knownClosureOrNoAccessPublished,
+      evidenceBlocked: counts.evidenceBlocked,
       facilityContainersRetained: counts.facilityContainersRetained,
       facilityContainersWithoutActivity:
         counts.facilityContainersWithoutActivity,
@@ -418,10 +463,12 @@ export const CLIMBING_SPOTS_META = {
       accessWordingReview: counts.accessWordingReview,
       activityUnresolved: counts.activityUnresolved,
       activityUnresolvedByReason,
+      evidenceBlocked: counts.evidenceBlocked,
       samples: admissionSamples,
       limits: [
         "The bulk OpenBeta layer is identity evidence, not a legal-access audit. A known closure or private-land rule is disqualifying when the source name states it; unknown access is not permission.",
         "Blocked rows are retained in the shards with audit code 0, not deleted, so the source and reason stay auditable.",
+        "A source-only row with only a synthetic OpenBeta UUID has no directory identity or recorded activity and is blocked. A numeric Mountain Project key is retained as source-only directory evidence.",
         "Facility-like names with recorded or verified activity are treated as climbing areas named after a facility, not as the facility. Ambiguous names with no activity are reported and stay source-only rather than being silently admitted or deleted.",
       ],
     },
@@ -447,8 +494,9 @@ export const CLIMBING_SPOTS_META = {
       sourceOnly: counts.sourceOnly,
       activityUnresolved: counts.activityUnresolved,
       blocked: counts.suppressed,
+      evidenceBlocked: counts.evidenceBlocked,
       note:
-        "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records stay listed with the gap stated. Blocked records stay in the shards with code 0 and have no public page.",
+        "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence, stay in the shards with code 0 and have no public page.",
     },
     suppressed: {
       reasons: suppressionReasons,
@@ -462,8 +510,12 @@ export const CLIMBING_SPOTS_META = {
         name: row[0],
         country: countryOf(row),
         parentKey: row[7],
-        reason: blockReason(row, activity, admission)?.reason ?? "other",
-        detail: blockReason(row, activity, admission)?.detail ?? null,
+        reason:
+          blockReason(row, activity, admission, parentKeysWithChildren)
+            ?.reason ?? "other",
+        detail:
+          blockReason(row, activity, admission, parentKeysWithChildren)
+            ?.detail ?? null,
       })),
     },
     verified: {
@@ -488,13 +540,21 @@ export const CLIMBING_SPOTS_META = {
         country: countryOf(row),
         parentKey: row[7],
       })),
+      quarantinedWithoutDirectoryIdentity: evidenceBlocked
+        .slice(0, 20)
+        .map((row) => ({
+          key: row[1],
+          name: row[0],
+          country: countryOf(row),
+          reason: "no_activity_evidence",
+        })),
     },
     limits: [
       "The audit is automated source triage, not a field check or a legal-access, route or safety claim.",
       "A recorded climb is OpenBeta's aggregate, not a route count for the record itself.",
-      "OpenBeta's climb aggregates are uneven between countries; source-only rows stay listed rather than being deleted or called verified.",
+      "OpenBeta's climb aggregates are uneven between countries; source-only rows with a numeric Mountain Project id stay listed rather than being deleted or called verified.",
       "Blocked rows remain in the shards with code 0; they are not deleted.",
-      "Activity status is not established for every source-only row. Those rows are reported as activity-unresolved and carry the source-only label; they are not silently treated as valid.",
+      "Activity status is not established for every directory-linked source-only row. Those rows are reported as activity-unresolved and carry the source-only label; they are not silently treated as valid. Synthetic UUID rows without directory or activity evidence are quarantined.",
     ],
   };
 
