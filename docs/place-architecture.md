@@ -187,7 +187,7 @@ These are contracts for a later import, not imports:
 8. **Monitoring** — source changes, broken links, access changes, duplicates,
    stale facts and re-verification.
 
-The curated activity layer (50 places, 10 activities, 17 countries) is published
+The curated activity layer (1,142 source-verified places, 10 activities, 73 countries) is published
 under its own admission audit; it is not a generic source approval. No camping,
 scrambling or natural-landmark source is approved by this document, and no
 unreviewed trail or water POI is published. The staging and review machinery now

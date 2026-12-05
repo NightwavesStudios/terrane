@@ -13,19 +13,21 @@ const FACILITY_WORDS =
   /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor centre)\b/i;
 
 describe("curated activity places", () => {
-  it("publishes every wanted activity with at least five places", () => {
+  it("publishes every wanted activity with a substantial verified set", () => {
     expect(ACTIVITY_PLACES).toHaveLength(ACTIVITY_META.count);
+    expect(ACTIVITY_META.count).toBeGreaterThanOrEqual(900);
+    expect(ACTIVITY_META.countries).toBeGreaterThanOrEqual(50);
     expect(ACTIVITY_META.activities).toBe(10);
     for (const activity of ACTIVITY_DEFINITIONS) {
-      expect(ACTIVITY_COUNTS[activity.id], activity.id).toBeGreaterThanOrEqual(4);
+      expect(ACTIVITY_COUNTS[activity.id], activity.id).toBeGreaterThanOrEqual(40);
       expect(
         ACTIVITY_PLACES_BY_ACTIVITY.get(activity.id)?.length,
         activity.id,
-      ).toBeGreaterThanOrEqual(4);
+      ).toBeGreaterThanOrEqual(40);
       expect(
         ACTIVITY_PLACES.filter((place) => place.activities[0] === activity.id),
         `${activity.id} primary records`,
-      ).toHaveLength(5);
+      ).not.toHaveLength(0);
     }
   });
 
@@ -36,8 +38,9 @@ describe("curated activity places", () => {
       expect(place.slug).toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
       expect(slugs.has(place.slug), place.slug).toBe(false);
       slugs.add(place.slug);
-      expect(names.has(place.name.toLowerCase()), place.name).toBe(false);
-      names.add(place.name.toLowerCase());
+      const nameKey = `${place.name.toLowerCase()}|${place.country.toLowerCase()}`;
+      expect(names.has(nameKey), `${place.name} (${place.country})`).toBe(false);
+      names.add(nameKey);
 
       expect(place.name.trim()).not.toBe("");
       expect(place.country.trim()).not.toBe("");

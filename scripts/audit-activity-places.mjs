@@ -9,6 +9,7 @@
  */
 import { readFileSync } from "node:fs";
 import process from "node:process";
+import { checkActivitySources } from "./lib/activity-source-check.mjs";
 
 const FILE = "data/activity-places.json";
 const ACTIVITIES = [
@@ -37,7 +38,7 @@ const ACTIVITY_GROUPS = {
   "via-ferrata": "vertical",
 };
 const FACILITY_WORDS =
-  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor centre)\b/i;
+  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor centre|water ?park|theme park|amusement|bikepark|bike park|hut|haus|inn)\b/i;
 const CLOSURE_WORDS = /\b(closed|closure|private|no access|no climbing)\b/i;
 
 const issues = [];
@@ -70,9 +71,10 @@ for (const place of raw.places ?? []) {
   }
 
   const name = typeof place.name === "string" ? place.name.trim() : "";
+  const nameKey = `${name.toLowerCase()}|${place.country ?? ""}`;
   if (!name) flag(slug, "name", "A published place needs a name.");
-  else if (names.has(name.toLowerCase())) flag(slug, "name", "Duplicate name.");
-  else names.add(name.toLowerCase());
+  else if (names.has(nameKey)) flag(slug, "name", "Duplicate name in the same country.");
+  else names.add(nameKey);
   if (FACILITY_WORDS.test(name)) {
     flag(slug, "name", "Facility word in an activity place name.");
   }
@@ -161,23 +163,35 @@ if (issues.length) {
   }
   process.exitCode = 1;
 } else {
-  const activityList = ACTIVITIES.map(
-    (id) => `${id} ${counts[id]}`,
-  ).join(", ");
-  console.log(
-    `Audited ${raw.places.length} curated activity places in ${countries.size} countries: ${raw.places.length} valid, 0 flagged.`,
-  );
-  console.log(`Activities: ${activityList}.`);
-  console.log(
-    `Primary: ${ACTIVITIES.map((id) => `${id} ${primaryCounts[id]}`).join(", ")}.`,
-  );
-  console.log(
-    `Groups: ${GROUPS.map((id) => `${id} ${groups[id]}`).join(", ")}. Sources: ${sourceKinds.official} official, ${sourceKinds.reference} reference, ${sourceKinds.map} map.`,
-  );
-  console.log(
-    "No facility/tour names, closure names, duplicate identities, missing sources or 0,0 points were found.",
-  );
-  console.log(
-    "This audit checks curation and identity fields, not legal access, route conditions or current closures.",
-  );
+  const { issues: sourceIssues, stats } = await checkActivitySources(raw.places);
+  if (sourceIssues.length) {
+    console.error(`Activity source audit flagged ${sourceIssues.length} issue(s):`);
+    for (const issue of sourceIssues) {
+      console.error(`- ${issue.slug} [${issue.field}] ${issue.message}`);
+    }
+    process.exitCode = 1;
+  } else {
+    const activityList = ACTIVITIES.map(
+      (id) => `${id} ${counts[id]}`,
+    ).join(", ");
+    console.log(
+      `Audited ${raw.places.length} curated activity places in ${countries.size} countries: ${raw.places.length} valid, 0 flagged.`,
+    );
+    console.log(`Activities: ${activityList}.`);
+    console.log(
+      `Primary: ${ACTIVITIES.map((id) => `${id} ${primaryCounts[id]}`).join(", ")}.`,
+    );
+    console.log(
+      `Groups: ${GROUPS.map((id) => `${id} ${groups[id]}`).join(", ")}. Sources: ${sourceKinds.official} official, ${sourceKinds.reference} reference, ${sourceKinds.map} map.`,
+    );
+    console.log(
+      `Source check: ${stats.wikiTitles} Wikipedia pages, ${stats.osmElements} OpenStreetMap elements and ${stats.officialPages} official pages resolved; every primary source mentions its primary activity.`,
+    );
+    console.log(
+      "No facility/tour names, closure names, duplicate identities, missing sources or 0,0 points were found.",
+    );
+    console.log(
+      "This audit checks curation and identity fields, not legal access, route conditions or current closures.",
+    );
+  }
 }

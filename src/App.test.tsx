@@ -193,7 +193,7 @@ describe("App", () => {
     expect(index).toContain("Activities");
     expect(index).toContain("Kayaking");
     expect(index).toContain("Via ferrata");
-    expect(index).toContain("Gauley River");
+    expect(index).toContain("Abbeys Amble");
     expect(index).toContain("checked 2026-12-05");
     expect(index).toContain(
       ACTIVITY_PLACES.length.toLocaleString("en-US"),
@@ -208,7 +208,7 @@ describe("App", () => {
 
     const data = renderAt("/about/data");
     expect(data).toContain("Activity places");
-    expect(data).toContain("Curated public sources");
+    expect(data).toContain("Verified public sources");
   });
 
   it("renders the Tensleep route list and its place source hub", () => {

@@ -1,9 +1,10 @@
 # Activity places
 
-Status: **shipped 5 December 2026**. The catalogue now has a fourth public
-record kind beside climbing areas, caves and summits: **50 curated activity
-places across 10 activities and 17 countries**. This is a curated launch layer,
-not a claim to list every trail, river, break or via ferrata on earth.
+Status: **verified expansion shipped 5 December 2026**. The catalogue has a
+fourth public record kind beside climbing areas, caves and summits: **1,142
+source-verified activity places across 10 activities in 73 countries**. This is
+a curated, verified destination set, not a claim to list every trail, river,
+break or via ferrata on earth.
 
 The data is in `data/activity-places.json`; the typed loader is
 `src/data/activityPlaces.ts`. The Places surface adds an **Activities** tab at
@@ -28,9 +29,7 @@ Via ferratas sit in the **Vertical** group but are climbing-adjacent; the
 existing climbing areas remain a separate source and tab. A long trail can be
 both hiking and backpacking; a river can be both kayaking and whitewater. One
 place stays one record, with multiple activity tags. The first activity is the
-primary label on the detail page; every tag is a filter. Each of the ten
-activities has five primary records, and shared memberships take the total
-above fifty.
+primary label on the detail page; every tag is a filter.
 
 ## Current counts
 
@@ -38,34 +37,63 @@ above fifty.
 
 | Fact | Count |
 |---|---:|
-| Curated places | 50 |
-| Countries | 17 |
+| Curated places | 1,142 |
+| Countries | 73 |
 | Activities | 10 |
-| Activity memberships | 88 |
-| Kayaking | 14 |
-| Hiking | 30 |
-| Backpacking | 9 |
-| Whitewater | 5 |
-| Tubing | 5 |
-| Surfing | 5 |
-| Snowshoeing | 5 |
-| Mountain biking | 5 |
-| Cycling | 5 |
-| Via ferrata | 5 |
-| Official sources | 6 |
-| Reference sources | 40 |
-| Map sources | 5 |
+| Activity memberships | 1,169 |
+| Kayaking | 141 |
+| Whitewater | 98 |
+| Tubing | 48 |
+| Surfing | 59 |
+| Hiking | 293 |
+| Backpacking | 60 |
+| Snowshoeing | 71 |
+| Mountain biking | 92 |
+| Cycling | 165 |
+| Via ferrata | 142 |
+| Reference records (Wikipedia / Wikidata) | 869 |
+| Official-page records | 2 |
+| OpenStreetMap records | 271 |
 
-The membership total is larger than the place count because records can carry
-more than one activity.
+The membership total is larger than the place count because 27 records carry
+more than one activity. Primary tags sum to 1,142: kayaking 134, whitewater 98,
+tubing 48, surfing 59, hiking 276, backpacking 57, snowshoeing 71, mountain
+biking 92, cycling 165 and via ferrata 142.
+
+## What “verified” means here
+
+Every published record has a **primary source** that was re-fetched in the same
+audit run:
+
+- Wikipedia and Wikidata records are fetched in batches through the English
+  Wikipedia revisions API. The page must exist and its text must mention the
+  primary activity. The page title is removed before the keyword check so a
+  mountain called “Snowshoe Peak” cannot pass merely because its name contains
+  the activity word.
+- OpenStreetMap records are fetched in batches from the OSM element API. The
+  element must still exist, carry the expected activity tag (`highway=via_ferrata`,
+  `route=mtb`, `route=hiking` or `route=bicycle`) and carry a name matching the
+  record.
+- The two official pages are fetched over HTTP and must return a successful
+  response and mention the activity.
+
+Secondary sources are also checked for resolution, but the activity claim is
+tied to the primary source. The audit is online by default and fails the run if a
+source is missing, unresolvable, activity-mismatched or name-mismatched. It is
+not a static JSON check.
+
+The seed expansion was collected from Wikipedia search, Wikidata long-distance
+trail and cycle-route classes, and OpenStreetMap route relations. Candidates
+that failed source resolution, activity matching or the quality filters were
+dropped rather than published. The audit does not prove access, current
+conditions, permits, water levels, snow cover or route difficulty.
 
 ## Curation rules
 
 Every published activity place must have:
 
-1. a real public place or route identity, not a lodging, restaurant, rental
-   desk, parking area, visitor centre, campground, tour product or other
-   facility;
+1. a real public destination identity, not a lodging, restaurant, rental desk,
+   parking area, visitor centre, campground, tour product or other facility;
 2. at least one named activity from the ten-activity vocabulary;
 3. a country, source-published region and a non-zero destination coordinate;
 4. at least one public source with a licence and a checked date;
@@ -73,36 +101,51 @@ Every published activity place must have:
    rules with the managing agency or a current guide;
 6. no closure/private/no-access wording in the name.
 
-The automated audit checks those fields, duplicate slugs and names, unknown
-activity ids, 0,0 coordinates, empty summaries and source fields, and that each
-activity has at least four records. It is a curation check, not a legal-access
-or field check.
+The automated quality filters also remove water parks, theme parks, amusement
+rides, huts and other facilities that can otherwise match an activity keyword in
+passing. The structural audit checks duplicate slugs, duplicate names within the
+same country, unknown activity ids, 0,0 coordinates, empty summaries and source
+fields, facility/tour names and per-activity coverage. It then runs the network
+source check. It is a curation and source check, not a legal-access or field
+check.
 
 ```bash
 npm run audit:activities
-npm test
 ```
 
 ## Sources
 
-Most records use the exact English Wikipedia article for identity, under
-CC BY-SA 4.0 (39 records). The six records with an official page are:
+The 869 reference records use English Wikipedia articles under CC BY-SA 4.0
+(859 unique articles because some places share a source). The 271 OpenStreetMap
+records use the named OSM element under ODbL 1.0. Two records retain official
+pages: Finale Outdoor Region under its own site terms and Loire à Vélo under its
+own site terms. Every record also has a source-visible access caveat and a
+checked date of 5 December 2026.
 
-- Whole Enchilada — Bureau of Land Management;
-- Kingdom Trails — Kingdom Trails;
-- McKenzie River Trail — Willamette National Forest;
-- Finale Outdoor Region — Finale Outdoor Region;
-- Danube Cycle Path — Danube Cycle Path / Donauradweg;
-- Loire à Vélo — Loire à Vélo.
-
-The five via-ferrata records use the named OpenStreetMap way for the feature,
-under ODbL 1.0. Coordinates locate the destination; they are not a surveyed
-trailhead, put-in, route line or boundary.
+Coordinates locate the destination; they are not a surveyed trailhead, put-in,
+route line or boundary.
 
 The layer is **identity and discovery evidence**, not a booking, a guided-tour
 product, a route guide, a condition report or a legal-access audit. Permits,
 closures, land rules, water levels and snow can change after the checked date.
 Unknown access is not permission.
+
+## Verification corrections
+
+The old 50-record launch set was checked against this stricter source standard.
+Fifteen records were removed because their cited page did not actually mention
+the primary activity, their official page no longer exposed the activity claim,
+or their OSM element did not carry the expected tag:
+
+Allagash Wilderness Waterway, Kenai Fjords National Park, Milford Sound /
+Piopiotahi, Stockholm Archipelago, Apple River (Illinois), Snoqualmie River,
+Tour du Mont Blanc, Mount Jo, Whole Enchilada, Kingdom Trails, McKenzie River
+Trail, Whakarewarewa Forest, Danube Cycle Path, Via Ferrata delle Trincee and
+Via Ferrata degli Alleghesi.
+
+They were dropped rather than carried forward on assumption. Equivalent
+destinations that did pass the check were added from the wider set where
+available.
 
 ## Adding a place
 
@@ -131,23 +174,35 @@ Edit `data/activity-places.json`:
 }
 ```
 
-Then run `npm run audit:activities`, `npm test` and `npm run build`. A place with
-an uncertain identity, a missing source or a facility/tour name is rejected
-rather than guessed.
+Then run `npm run audit:activities`, `npm test`, `npx tsc -b` and
+`npm run build`. A place with an uncertain identity, a missing source, an
+activity the source does not mention or a facility/tour name is rejected rather
+than guessed.
+
+## Weekly check
+
+`npm run audit:activities` is the repeatable weekly check. It re-fetches the
+sources, checks the activity keywords and tags, reports counts per activity and
+fails on any unresolved or mismatched source. Source pages can change; a record
+that fails a later run must be repaired or removed, not silently retained.
+The collection scripts are intentionally outside the published build; the audit
+is the gate that keeps the published JSON honest.
 
 ## Limits and next steps
 
-- This is a hand-curated launch set. It does not cover every activity place, and
-  the activity counts are not a global inventory.
+- This is a curated verified set, not a complete world inventory. It does not
+  cover every activity place, and the activity counts are not a global inventory.
 - Each record is one identity. A trail system and its trailhead, a river and its
   put-in, or a surf break and its car park remain separate identities when they
   are published.
 - No user photo, operator, price, booking, live condition or safety rating is
   part of the layer.
-- A future import must pass a source evaluation first: licence, coverage,
+- A future import must pass the same source evaluation first: licence, coverage,
   identity quality, coordinate quality, update cadence and whether the source
-  describes destinations or only objects. Bulk OSM rows are not published just
-  because they exist.
+  describes a destination rather than only an object or a keyword.
 - The next useful expansion is a reviewed regional batch per activity, not a
   worldwide dump. Each batch should keep the same source, coordinate and access
-  fields and run through the audit.
+  fields and run through the online audit.
+- The 1,142 total is large enough to exercise search, activity filters, country
+  filters, pagination and detail pages at the intended scale; it is still a
+  starting point for curated **experiences**, not the finished product.

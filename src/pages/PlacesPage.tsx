@@ -391,11 +391,12 @@ export default function PlacesPage({
           </>
         ) : isActivities ? (
           <>
-            {count(ACTIVITY_META.count)} curated places across{" "}
+            {count(ACTIVITY_META.count)} source-verified places across{" "}
             {count(ACTIVITY_META.activities)} activities in{" "}
-            {count(ACTIVITY_META.countries)} countries; via ferratas are also
-            climbing, and long trails can be hiking and backpacking at once.{" "}
-            Existing climbing, caving and summit records remain on their tabs.
+            {count(ACTIVITY_META.countries)} countries; every primary source
+            resolves and mentions its activity. Via ferratas are also climbing,
+            and long trails can be hiking and backpacking at once. Existing
+            climbing, caving and summit records remain on their tabs.
           </>
         ) : isCaves ? (
           "Caves with sourced public access, grouped into entrance records."

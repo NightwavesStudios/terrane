@@ -173,9 +173,11 @@ export default function ActivityCatalogue() {
       )}
 
       <p className="page-footnote">
-        Curated destinations, not a complete world inventory. Each record names a
-        source and a checked date; access, permits and conditions can change.
-        These are not route guides and no record is a booking or a guided tour.
+        Source-verified destinations, not a complete world inventory. Every
+        primary source resolves and mentions the activity on this page; each
+        record still carries a checked date because access, permits and
+        conditions can change. These are not route guides and no record is a
+        booking or a guided tour.
       </p>
     </>
   );

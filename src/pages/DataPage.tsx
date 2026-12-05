@@ -1,12 +1,13 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
-import { ACTIVITY_META } from "../data/activityPlaces";
+import { ACTIVITY_COUNTS, ACTIVITY_META } from "../data/activityPlaces";
 import { LISTS, PEAKS, PLACES } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
 import { WORLD_SUMMITS_META } from "../data/worldSummits";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
+import { ACTIVITY_DEFINITIONS } from "../types/activity";
 import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
 import { PEAK_AREAS } from "../lib/peakAreas";
 
@@ -130,7 +131,7 @@ export default function DataPage() {
                   {ACTIVITY_META.count.toLocaleString("en-US")}
                 </td>
                 <td data-label="Source">
-                  Curated public sources · checked {ACTIVITY_META.checkedAt}
+                  Verified public sources · checked {ACTIVITY_META.checkedAt}
                 </td>
                 <td data-label="What it is">
                   Hiking, backpacking, snowshoeing, paddling, whitewater,
@@ -140,11 +141,19 @@ export default function DataPage() {
             </tbody>
           </table>
           <p className="page-footnote">
+            Activity coverage, as memberships:{" "}
+            {ACTIVITY_DEFINITIONS.map(
+              (activity) =>
+                `${activity.label} ${ACTIVITY_COUNTS[activity.id].toLocaleString("en-US")}`,
+            ).join(" · ")}
+            .
+          </p>
+          <p className="page-footnote">
             A climbing area is a location, not a route list. A cave record is a
             public-access cave, not a survey or an opening-hours check. A summit
             is a sourced objective; the global index is an index, not a complete
-            world catalogue. An activity place is a curated destination with a
-            named source and access caveat, not a route guide or a tour.
+            world catalogue. An activity place is a source-verified destination
+            with a named source and access caveat, not a route guide or a tour.
           </p>
         </section>
 

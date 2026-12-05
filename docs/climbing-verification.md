@@ -201,9 +201,9 @@ titles, the mapped-point rule, the hierarchy and the style counts.
 ## Future activity layers
 
 The same evidence rule is the gate for via ferratas, kayaking, water sports and
-any later activity. The first 50-place curated activity layer is now published
-(10 activities, 17 countries, checked 5 December 2026); it uses the same rule at
-a small scale and is not a bulk import. A POI must be a real, doable activity
+any later activity. The 1,142-place source-verified activity layer is now
+published (10 activities, 73 countries, checked 5 December 2026); it applies
+the same source rule at destination scale and is not a bulk import. A POI must be a real, doable activity
 with a stable identity, a usable geometry, a source and an independent check. It
 does not have to be bookable, guided, commercial or staffed; a self-guided
 route, reach or trail can qualify. Lodging, restaurants, rental desks, car parks
@@ -219,9 +219,10 @@ before any import:
 | Water sports | Club, national governing-body and operator registers | Activity identity and location | Mostly proprietary; no live conditions or safety promise |
 | Scrambling | Official route lists and land-manager inventories | Named objectives and endpoints | Deferred; not every OSM path is an objective |
 
-The 50-place activity layer was hand-reviewed rather than bulk-imported: each
-record names its source, has a checked date and an access caveat, and passes
-`npm run audit:activities`. Further expansion still needs a source-evaluation
+The 1,142-place activity layer was assembled from named Wikipedia, OSM and
+official sources with automated source verification and explicit quality
+filters: each record names its source, has a checked date and an access caveat,
+and passes the online `npm run audit:activities` check. Further expansion still needs a source-evaluation
 pass, a reviewed regional batch of 25–50 candidates and a page design that says
 something useful without inventing access or conditions. The verified climbing
 tier and the curated activity layer are possible pools for the first
