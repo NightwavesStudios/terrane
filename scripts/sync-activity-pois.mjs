@@ -21,6 +21,7 @@
  */
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
+import { activitySummary } from "./lib/activity-copy.mjs";
 import { facilityNameReason, malformedNameReason } from "./lib/activity-name-rules.mjs";
 import {
   importSkiRuns,
@@ -434,48 +435,6 @@ function activityTags(activity, tags) {
       return tags.sport === "tubing";
     default:
       return false;
-  }
-}
-
-function activitySummary(activity, region, country) {
-  const where = region && region !== "Countrywide" ? `${region}, ${country}` : country;
-  switch (activity) {
-    case "via-ferrata":
-      return `A named protected climbing route in ${where}, mapped with fixed cables, ladders or rungs in OpenStreetMap.`;
-    case "whitewater":
-      return `A named whitewater river feature in ${where}, mapped with a whitewater or rapids tag in OpenStreetMap.`;
-    case "surfing":
-      return `A named surfing location in ${where}, mapped with a surfing tag in OpenStreetMap.`;
-    case "scuba-diving":
-      return `A named dive site in ${where}, mapped with a scuba-diving tag in OpenStreetMap. Entry, depth and hazards appear only where the source records them.`;
-    case "kayaking":
-      return `A named canoe route in ${where}, mapped as a route relation in OpenStreetMap.`;
-    case "hiking":
-      return `A named long-distance walking route in ${where}, mapped as a national or international foot route in OpenStreetMap.`;
-    case "backpacking":
-      return `A named long-distance walking route in ${where}, mapped as a national or international foot route in OpenStreetMap.`;
-    case "alpine-skiing":
-      return `A named downhill ski run in ${where}, mapped as a piste in OpenStreetMap.`;
-    case "snowboarding":
-      return `A named snow park in ${where}, mapped as a snow park in OpenStreetMap.`;
-    case "ski-touring":
-      return `A named ski-touring route in ${where}, mapped as a ski tour in OpenStreetMap.`;
-    case "cross-country-skiing":
-      return `A named cross-country ski trail in ${where}, mapped as a Nordic piste in OpenStreetMap.`;
-    case "snowshoeing":
-      return `A named snowshoe route in ${where}, mapped as a snowshoe route in OpenStreetMap.`;
-    case "sledding":
-      return `A named sled run in ${where}, mapped with a sled piste tag in OpenStreetMap.`;
-    case "horse-riding":
-      return `A named horse-riding route in ${where}, mapped as a route relation in OpenStreetMap.`;
-    case "mountain-biking":
-      return `A named mountain-bike route in ${where}, mapped as a national, regional or local MTB route in OpenStreetMap.`;
-    case "cycling":
-      return `A named long-distance cycle route in ${where}, mapped as a national or international bicycle route in OpenStreetMap.`;
-    case "tubing":
-      return `A named river-tubing location in ${where}, mapped with a tubing tag in OpenStreetMap.`;
-    default:
-      return `A named outdoor activity place in ${where}.`;
   }
 }
 

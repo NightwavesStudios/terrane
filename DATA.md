@@ -66,9 +66,9 @@ guidebook or operator content is copied.
 | Publisher peak lists | 1,475 objectives in 23 lists | AMC, SMC, 14ers.com, clubs, DoBIH, Wikipedia lists | Varies; DoBIH CC BY 4.0, Wikipedia CC BY-SA 4.0 | Manual per edition, quarterly review | Membership and facts checked against the publisher; source link on every peak |
 | Global summit index | 4,853 summits | Wikidata | CC0 1.0 | Manual snapshot; re-check quarterly | Prominence ≥ 300 m, coordinate, elevation and country qualification; identity dedupe |
 | Summit catalogue | 6,328 objectives | Publisher lists + Wikidata | As above | Manual | 6,314 mapped; every record has a source |
-| Climbing areas | 51,580 records | OpenBeta GraphQL API | CC0 1.0 | Manual monthly/quarterly review | Admission audit + Wikipedia/Wikidata identity tier |
+| Climbing areas | 51,573 records | OpenBeta GraphQL API | CC0 1.0 | Manual monthly/quarterly review | Admission audit + Wikipedia/Wikidata identity tier |
 | Caves | 502 records / 554 entrances | OpenStreetMap via Cave World Map + Wikidata show caves | ODbL 1.0 / CC0 1.0 | Manual monthly/quarterly review | Deterministic identity audit + public-access evidence |
-| Activity places | 23,474 places | Curated Wikipedia/OSM/official pages + OpenStreetMap + OpenSkiData | CC BY-SA 4.0 / ODbL 1.0 | Manual; ski slice one-off | Full online source re-fetch, structure audit, sampler |
+| Activity places | 23,470 places | Curated Wikipedia/OSM/official pages + OpenStreetMap + OpenSkiData | CC BY-SA 4.0 / ODbL 1.0 | Manual; ski slice one-off | Full online source re-fetch, structure audit, sampler |
 | Tensleep routes | 12 routes | USFS Bighorn climbing inventory | Public-domain US government data | Manual | One route per wall; names/grades as recorded; source per route |
 | Place photographs | 6,154 credited images | Wikimedia Commons | Free licences | Manual snapshot | Exact item/article or titled lead image, coordinate-checked |
 | Mountain discovery queue | 0 published (350 candidates) | Wikidata | CC0 1.0 | Weekly curation; manual publication | Private review queue; two-step moderator approval |
@@ -146,22 +146,23 @@ be community-sourced or stale.
 | Photograph | Wikimedia Commons, exact Wikipedia title, coordinate within 2 km |
 
 **52,627 source records** checked 5 December 2026 (10,026 areas, 41,199 crags
-and 1,402 boulder-area rows); the admission audit publishes **51,580**, with
+and 1,402 boulder-area rows); the admission audit publishes **51,573**, with
 973 published roots. The tiering:
 
 - **628 independently verified** (71 climbing-area categories, 557 landform
   categories) by an exact English Wikipedia title whose Wikidata item is within
   2 km and whose type is not a settlement.
-- **47,366 with a recorded climb** somewhere under the area or a descendant;
+- **47,363 with a recorded climb** somewhere under the area or a descendant;
   **182** contain activity only in a sub-area.
-- **4,032 source-only**: a numeric Mountain Project directory id or an active
+- **4,028 source-only**: a numeric Mountain Project directory id or an active
   hierarchy container with no climb total on the row itself. They stay published
   because a missing aggregate is a data gap, not evidence that the crag does not
   exist.
-- **1,047 quarantined**: 884 synthetic OpenBeta source rows with no directory
+- **1,054 quarantined**: 884 synthetic OpenBeta source rows with no directory
   identity or activity evidence, 119 known closure/private/no-access, 23
-  facility or tour products and 21 editorial test/placeholder rows. They remain
-  in the shards with audit code 0 and have no public page.
+  facility or tour products, 21 editorial test rows and 7 records literally
+  named `Unknown`. They remain in the shards with audit code 0 and have no
+  public page.
 
 **38,608** records have a direct Mountain Project area id and link to
 `mountainproject.com/area/<id>`; the rest link to a name search rather than a
@@ -169,10 +170,10 @@ guessed URL. Mountain Project's published 83,635 areas mean the direct ids cover
 46% of its area count, not all of it. The catalogue covers 31 countries, with
 heavy US coverage and thin international coverage.
 
-Coordinates are classified, not trusted blindly: **51,355 usable**, **222
-whole-degree source defaults**, **3 zero-coordinate placeholders**. The 400
-unusable points keep their pages and hierarchy but are not placed on the globe
-or used for distance. **141** records have no region and
+Coordinates are classified, not trusted blindly: **51,348 mapped**, **222
+whole-degree source defaults**, **3 missing points**. The 225 unusable points
+keep their pages and hierarchy but are not placed on the globe or used for
+distance. **99** records have no region and
 **4,217** no recorded style; both stay blank rather than guessed. The layer is
 location-only: no route, grade, description or beta is imported. Mountain
 Project's terms prohibit crawling, so no MP page content is copied.
@@ -216,15 +217,17 @@ Two layers are merged into one place-first catalogue with a page at
 
 | Field | Source |
 |---|---|
-| Identity, coordinate, country, region, summary, access caveat | Editor, from the primary source and the linked record |
+| Identity, coordinate, country, region, summary, `editorial` flag, access caveat | Editor, from the primary source and the linked record |
 | Primary evidence | 860 English Wikipedia references (857 unique articles), 270 named OpenStreetMap elements and 2 official public pages |
 | Licence | Wikipedia CC BY-SA 4.0; OpenStreetMap ODbL 1.0; official pages under their own terms, linked only |
 
-Each record was read and written by a person. Names, coordinates and activity
-claims are tied to the cited page. Wikipedia text is not copied; the summary is
-Terrane's own sentence.
+Each record's identity, coordinate and activity claim was reviewed against the
+cited page. That does not make every description editorial: **47 records carry
+`editorial: true`** and a human-written summary. The other 1,085 hand-reviewed
+records still use a template-generated orientation sentence, so their pages
+label it as a source note. Wikipedia text is not copied.
 
-### Generated records: 22,342
+### Generated records: 22,338
 
 | Activity | Group | Evidence | Members |
 |---|---|---|---:|
@@ -250,7 +253,7 @@ The table's last column counts generated memberships, not unique records: the
 227 foot routes carry both hiking and backpacking, so the column sums above
 23,133.
 
-**23,474 places** in **130 countries**: **1,132 curated + 22,342 generated**.
+**23,470 places** in **130 countries**: **1,132 curated + 22,338 generated**.
 The **24,293 published activity memberships** exceed the place count because a
 trail can be hiking and backpacking, or a river can be kayaking and whitewater.
 Category counts: **Water sports 5,900**, **Trails 5,221**, **Snow sports 4,573**,
@@ -300,7 +303,7 @@ for facility/business names, malformed names, duplicate slugs and source URLs,
 same-name same-activity near-duplicates within 2 km, and country-polygon
 mismatches. Final published state: **0 facility/business names, 0 malformed
 names, 0 duplicates and 0 same-activity near-duplicates** across 23,496 source
-records (23,474 published; 22 quarantined). The scan reports 41
+records (23,470 published; 26 quarantined). The scan reports 41
 border-country labels and 60 off-shore points separately; neither is a duplicate
 identity.
 
@@ -428,6 +431,7 @@ edition and at least quarterly. The workflow map and runbooks are in
 # Activity layer
 npm run audit:activities        # structure + re-fetch every primary source online
 npm run verify:activities       # sceptical OSM sample across every activity
+npm run check:guidelines        # admission rules, aliases, nearby review queue
 npm run sync:activity-pois      # rebuild from OpenStreetMap + Natural Earth
 npm run sync:activity-bundles   # rebuild client bundles from existing JSON
 npm run curate:activities       # harvest review candidates; publishes nothing
@@ -497,7 +501,7 @@ npm run build
 | `data/cave-access.json` | Wikidata show-cave snapshot |
 | `data/cave-audit-report.json` | Identity and access audit output |
 | `data/activity-places.json` | 1,132 hand-reviewed activity places |
-| `data/activity-osm-places.json` | 22,342 generated activity places (OpenStreetMap; ski runs verified through OpenStreetMap against OpenSkiData) |
+| `data/activity-osm-places.json` | 22,338 generated activity places (OpenStreetMap; ski runs verified through OpenStreetMap against OpenSkiData) |
 | `data/activity-meta.json` | Counts and curated slugs used by the client |
 | `public/data/activity/*.json` | Lazy category bundles and slug index |
 | `data/place-photos.json`, `data/cave-photos.json`, `data/climbing-photos.json`, `data/activity-photos.json` | Photo credits and licence records |
@@ -509,7 +513,7 @@ npm run build
 These are the decisions that should drive the next data pass. They are listed
 here rather than spread across old plan documents.
 
-1. **Climbing volume vs confidence.** 51,580 locations are published, but only
+1. **Climbing volume vs confidence.** 51,573 locations are published, but only
    628 are independently verified. Is a large source-only layer acceptable when
    every row is labelled, or should the public layer be narrowed to stronger
    evidence? The current default is to publish the source index and reserve
@@ -518,7 +522,7 @@ here rather than spread across old plan documents.
    ids, 222 whole-degree coordinates and 3 zero placeholders remain. Which
    hierarchy/link defects should block publication rather than merely label a
    row?
-3. **Generated activity identity.** 22,342 records come from OSM tags; 1,132 are
+3. **Generated activity identity.** 22,338 records come from OSM tags; 1,132 are
    hand-reviewed. How much field checking is realistic, and should weekly
    curation grow the curated share or only replace broken generated rows?
 4. **Caves are mostly suppressed.** 70,776 cave systems have no public-access

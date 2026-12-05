@@ -15,10 +15,7 @@ import {
   loadClimbingSpot,
   loadClimbingSpotChildren,
   loadClimbingSpotTrail,
-  SPOT_CONTAINER_NOTE,
   SPOT_COORDINATE_LABELS,
-  SPOT_VERIFICATION_LABELS,
-  SPOT_VERIFICATION_NOTES,
   spotDisciplineDetail,
   spotDisciplineSummary,
   spotRoleLabel,
@@ -173,43 +170,35 @@ function PlaceRecord({ place }: { place: Place }) {
         ) : null}
       </section>
 
-      <section className="data-card" aria-labelledby="place-sources-title">
-        <p className="eyebrow">Sources</p>
-        <h2 id="place-sources-title">Where this comes from.</h2>
-        <table className="source-table">
-          <thead>
-            <tr>
-              <th scope="col">Source</th>
-              <th scope="col">Kind</th>
-              <th scope="col">Licence / checked</th>
-            </tr>
-          </thead>
-          <tbody>
+      <footer className="poi-source">
+        <div>
+          <p className="eyebrow">Sources</p>
+          <ul>
             {place.sources.map((source) => (
-              <tr key={source.sourceUrl}>
-                <th scope="row">
-                  <a href={source.sourceUrl} target="_blank" rel="noreferrer">
-                    {source.label ?? source.sourceUrl}
-                  </a>
-                </th>
-                <td data-label="Kind">{source.kind ?? "Source"}</td>
-                <td data-label="Licence">
+              <li key={source.sourceUrl}>
+                <a href={source.sourceUrl} target="_blank" rel="noreferrer">
+                  {source.label ?? source.sourceUrl}
+                </a>
+                <small>
                   {source.license ?? "Licence not stated"}
-                  <br />
-                  <small>
-                    {source.verifiedAt ? `Checked ${source.verifiedAt} · ` : ""}
-                    {freshnessLabel(freshnessFor(source.verifiedAt))}
-                  </small>
-                </td>
-              </tr>
+                  {source.verifiedAt
+                    ? ` · checked ${source.verifiedAt} · ${freshnessLabel(
+                        freshnessFor(source.verifiedAt),
+                      )}`
+                    : ""}
+                </small>
+              </li>
             ))}
-          </tbody>
-        </table>
-        <p className="page-footnote">
-          Terrane is not the official record. External sources may change after
-          the checked date.
-        </p>
-      </section>
+          </ul>
+        </div>
+        <div>
+          <p className="eyebrow">Note</p>
+          <p className="poi-source__note">
+            Terrane is not the official record. External sources may change
+            after the checked date.
+          </p>
+        </div>
+      </footer>
 
       <ContributionForm
         mode="correction"
@@ -249,12 +238,15 @@ function shortSpotRole(child: ClimbingSpot): string {
 function SpotRecord({ spot }: { spot: ClimbingSpot }) {
   const direct = spot.mountainProjectId !== null;
   const located = spot.coordinateQuality === "mapped";
-  const verified = spot.verification === "verified";
   const articleUrl = verifiedArticleUrl(spot.verifiedArticle);
   const coordinates =
     located && spot.lat !== null && spot.lon !== null
       ? `${spot.lat.toFixed(5)}, ${spot.lon.toFixed(5)}`
       : SPOT_COORDINATE_LABELS[spot.coordinateQuality];
+  const directionsHref =
+    located && spot.lat !== null && spot.lon !== null
+      ? `https://www.google.com/maps/dir/?api=1&destination=${spot.lat},${spot.lon}`
+      : null;
   const kindLabel = SPOT_KIND_LABELS[spot.kind];
   const [photo, setPhoto] = useState<SourcePhoto | null>(null);
   const [family, setFamily] = useState<{
@@ -330,7 +322,17 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
 
       {displayPhoto ? (
         <SourcePhotoFigure photo={displayPhoto} variant="banner" />
-      ) : null}
+      ) : (
+        <div className="poi-location-panel climb-location-panel" aria-label="Mapped location">
+          <span className="poi-location-panel__grid" aria-hidden="true" />
+          <span className="poi-location-panel__pin" aria-hidden="true">
+            <Icon name="pin" size={24} />
+          </span>
+          <span className="poi-location-panel__label">Mapped climbing area</span>
+          <strong>{coordinates}</strong>
+          <small>{spot.country}</small>
+        </div>
+      )}
 
       <NearYou
         lat={located ? spot.lat : null}
@@ -358,51 +360,36 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           <dt>Coordinates</dt>
           <dd className="spot-facts__mono">{coordinates}</dd>
         </div>
-        <div>
-          <dt>Evidence</dt>
-          <dd>
-            {verified ? (
-              <>
-                {SPOT_VERIFICATION_LABELS.verified} ·{" "}
-                {articleUrl ? (
-                  <a href={articleUrl} target="_blank" rel="noreferrer">
-                    {spot.verifiedArticle}
-                  </a>
-                ) : (
-                  spot.verifiedArticle
-                )}
-              </>
-            ) : spot.verification === "recorded" ? (
-              spot.hasRecordedClimbs ? (
-                spot.climbTotal > 0 ? (
-                  <>
-                    {SPOT_VERIFICATION_LABELS.recorded} ·{" "}
-                    {spot.climbTotal.toLocaleString("en-US")} total
-                  </>
-                ) : (
-                  <>{SPOT_VERIFICATION_LABELS.recorded} · in a descendant area</>
-                )
-              ) : (
-                <>Activity in recorded or verified sub-areas</>
-              )
-            ) : (
-              <>{SPOT_VERIFICATION_LABELS.source} · no recorded climb total</>
-            )}
-          </dd>
-        </div>
       </dl>
 
-      <p className="spot-note">
-        {spot.verification === "recorded" && !spot.hasRecordedClimbs
-          ? SPOT_CONTAINER_NOTE
-          : SPOT_VERIFICATION_NOTES[spot.verification]}
-      </p>
-      {spot.climbTotal > 0 ? (
-        <p className="spot-note">
-          Totals include descendant areas, so they are not route counts for
-          this record.
-        </p>
-      ) : null}
+      <div className="spot-links spot-links--actions">
+        <a
+          href={spot.mountainProjectUrl}
+          target="_blank"
+          rel="noreferrer"
+          title={
+            direct
+              ? "This area's Mountain Project page"
+              : "Name search; no area id in the open index"
+          }
+        >
+          {direct ? "Open on Mountain Project" : "Search Mountain Project"}
+          <Icon name="arrow" size={14} />
+        </a>
+        {articleUrl ? (
+          <a href={articleUrl} target="_blank" rel="noreferrer">
+            Wikipedia: {spot.verifiedArticle}
+            <Icon name="arrow" size={14} />
+          </a>
+        ) : null}
+        {directionsHref ? (
+          <a href={directionsHref} target="_blank" rel="noreferrer">
+            Get directions
+            <Icon name="arrow" size={14} />
+          </a>
+        ) : null}
+      </div>
+
       {spot.coordinateQuality === "coarse" ? (
         <p className="spot-note">
           OpenBeta publishes only a whole-degree point here (for example 54,
@@ -488,54 +475,25 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         })}
       </section>
 
-      <section className="spot-section" aria-labelledby="spot-source-title">
-        <div className="spot-section__head">
-          <h2 id="spot-source-title">Source</h2>
-          <span>Checked {CLIMBING_SPOTS_META.generatedAt}</span>
+      <footer className="poi-source">
+        <div>
+          <p className="eyebrow">Sources</p>
+          <p>
+            <a href={CLIMBING_SPOTS_META.sourceUrl} target="_blank" rel="noreferrer">
+              {CLIMBING_SPOTS_META.source}
+            </a>{" "}
+            · community catalogue · {CLIMBING_SPOTS_META.license}
+          </p>
         </div>
-        <p className="spot-source__line">
-          <a
-            href={CLIMBING_SPOTS_META.sourceUrl}
-            target="_blank"
-            rel="noreferrer"
-          >
-            {CLIMBING_SPOTS_META.source}
-          </a>
-          {" · "}community catalogue{" · "}
-          {CLIMBING_SPOTS_META.license}
-        </p>
-        <div className="spot-links">
-          <a
-            href={spot.mountainProjectUrl}
-            target="_blank"
-            rel="noreferrer"
-            title={
-              direct
-                ? "This area's Mountain Project page"
-                : "Name search; no area id in the open index"
-            }
-          >
-            {direct ? "Open on Mountain Project" : "Search Mountain Project"}
-            <Icon name="arrow" size={14} />
-          </a>
-          {articleUrl ? (
-            <a href={articleUrl} target="_blank" rel="noreferrer">
-              Wikipedia: {spot.verifiedArticle}
-              <Icon name="arrow" size={14} />
-            </a>
-          ) : null}
+        <div>
+          <p className="eyebrow">Checked</p>
+          <p>{CLIMBING_SPOTS_META.generatedAt} · OpenBeta hierarchy and activity totals</p>
+          <p className="poi-source__note">
+            Route grades, access and conditions stay with the linked source.
+            A mapped area is not a route guide or an access guarantee.
+          </p>
         </div>
-        <p className="page-footnote">
-          Terrane stores the name, hierarchy, coordinates and source key only.
-          Mountain Project routes, grades, descriptions and photos stay on
-          Mountain Project. Verification means an exact English Wikipedia title
-          whose Wikidata item is within 2 km and whose categories identify a
-          climbing area or climbable landform; it is identity evidence, not an
-          access, route or safety check. A header photograph comes from
-          Wikimedia Commons, with its author and licence, only on a verified
-          record.
-        </p>
-      </section>
+      </footer>
     </div>
   );
 }

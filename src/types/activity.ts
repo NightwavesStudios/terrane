@@ -207,6 +207,8 @@ export interface ActivityPlace {
   lat: number;
   lon: number;
   summary: string;
+  /** True when a person wrote the summary as an editorial place note. */
+  editorial?: boolean;
   /** What to check before travelling; never a promise of access or conditions. */
   access: string;
   checkedAt: string;

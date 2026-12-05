@@ -78,6 +78,9 @@ jobs:
           npm run verify:pois -- --fail-on-regression 2>&1 | tee /tmp/refresh-gate.log
           grep -E "^(  [0-9]|  (climbing|activities|caves|peaks|ranges):|  Activity quarantine:|  Regressions:)" /tmp/refresh-gate.log >> "$GITHUB_STEP_SUMMARY" || true
 
+      - name: Enforce the POI admission guidelines
+        run: npm run check:guidelines
+
       - name: Validate the app and tests
         run: |
           npm test

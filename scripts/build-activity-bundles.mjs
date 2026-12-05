@@ -14,6 +14,7 @@ import { mkdirSync, readFileSync, writeFileSync, renameSync } from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { buildActivityLinks } from "./lib/activity-links.mjs";
+import { activitySummary } from "./lib/activity-copy.mjs";
 import {
   activityVerdict,
   cleanActivityName,
@@ -56,6 +57,62 @@ export function buildActivityBundles() {
     return GROUP_OF[primary] ?? "trail";
   }
 
+  const LOCATION_QUALIFIER =
+    /\b(?:river|lake|see|reservoir|creek|falls|beach|bay|harbor|harbour|island|valley|gorge|canyon|park|forest|mountain|peak|range|glacier|fjord|sound|strait|peninsula|coast)\b/i;
+
+  function normalizeIdentity(value) {
+    return String(value ?? "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/['’]/g, "")
+      .replace(/[^\p{L}\p{N}]+/gu, " ")
+      .trim();
+  }
+
+  function nameParts(value) {
+    const raw = String(value ?? "").replace(/\s+/g, " ").trim();
+    const match = raw.match(/^(.*?)\s*\(([^)]*)\)\s*$/);
+    return {
+      base: normalizeIdentity(match ? match[1] : raw),
+      qualifier: match ? normalizeIdentity(match[2]) : "",
+    };
+  }
+
+  function distanceKm(left, right) {
+    const radians = (value) => (value * Math.PI) / 180;
+    const dLat = radians(right.lat - left.lat);
+    const dLon = radians(right.lon - left.lon);
+    const a =
+      Math.sin(dLat / 2) ** 2 +
+      Math.cos(radians(left.lat)) *
+        Math.cos(radians(right.lat)) *
+        Math.sin(dLon / 2) ** 2;
+    return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
+
+  /** Same identity, not merely a nearby feature with a shared activity. */
+  function isAliasDuplicate(left, right) {
+    if (normalizeIdentity(left.country) !== normalizeIdentity(right.country)) {
+      return false;
+    }
+    const shared = (left.activities ?? []).some((activity) =>
+      (right.activities ?? []).includes(activity),
+    );
+    if (!shared) return false;
+    const distance = distanceKm(left, right);
+    if (distance > 2) return false;
+    if (normalizeIdentity(left.name) === normalizeIdentity(right.name)) {
+      return true;
+    }
+    const a = nameParts(left.name);
+    const b = nameParts(right.name);
+    if (!a.base || a.base !== b.base) return false;
+    if (Boolean(a.qualifier) === Boolean(b.qualifier)) return false;
+    const qualified = a.qualifier ? a : b;
+    return LOCATION_QUALIFIER.test(qualified.qualifier);
+  }
+
   /* The published set is regenerated from evidence, never hand-edited. A
      quarantined record is dropped before it can reach a bundle, index or
      search payload; its verdict stays in the catalogue report. */
@@ -63,12 +120,50 @@ export function buildActivityBundles() {
     place.name = cleanActivityName(place.name);
     return { place, verdict: activityVerdict(place) };
   });
-  const published = evaluated.filter(
+  let published = evaluated.filter(
     (entry) => entry.verdict.status === "published",
   );
   const quarantined = evaluated.filter(
     (entry) => entry.verdict.status === "quarantined",
   );
+
+  /* One identity, one record. Curated records come first in `published`, so
+     they win an alias collision; a generated duplicate is retained only in
+     the audit quarantine list, never in a bundle, index or search payload. */
+  const canonical = [];
+  const identityIndex = new Map();
+  for (const entry of published) {
+    const place = entry.place;
+    const country = normalizeIdentity(place.country);
+    const name = normalizeIdentity(place.name);
+    const base = nameParts(place.name).base;
+    const keys = new Set();
+    for (const activity of place.activities ?? []) {
+      keys.add(`${country}|${name}|${activity}`);
+      if (base) keys.add(`${country}|${base}|${activity}`);
+    }
+    const duplicate = [...keys]
+      .flatMap((key) => identityIndex.get(key) ?? [])
+      .find((candidate) => isAliasDuplicate(candidate.place, place));
+    if (duplicate) {
+      quarantined.push({
+        place,
+        verdict: {
+          status: "quarantined",
+          reason: `duplicate_identity:${duplicate.place.slug}`,
+          evidence: null,
+        },
+      });
+    } else {
+      canonical.push(entry);
+      for (const key of keys) {
+        const list = identityIndex.get(key) ?? [];
+        list.push(entry);
+        identityIndex.set(key, list);
+      }
+    }
+  }
+  published = canonical;
   const allPlaces = published.map((entry) => entry.place);
   const curatedSlugs = new Set(curatedPlaces.map((place) => place.slug));
   const checkedAt =
@@ -77,6 +172,20 @@ export function buildActivityBundles() {
       : curated.checkedAt;
 
   for (const { place, verdict } of published) {
+    if (place.editorial === true) {
+      /* The source record carries explicit human-written copy. Do not
+         overwrite it, and keep the page's editorial badge honest. */
+      place.editorial = true;
+    } else {
+      /* Imported and template-generated rows get a factual place orientation,
+         not the old mapping sentence. The page labels it as a source note. */
+      delete place.editorial;
+      place.summary = activitySummary(
+        place.activities?.[0],
+        place.region,
+        place.country,
+      );
+    }
     place.verification = {
       status: "verified",
       method: verdict.evidence.method,

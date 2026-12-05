@@ -13,6 +13,7 @@ import { readFileSync } from "node:fs";
 import process from "node:process";
 import { checkActivitySources } from "./lib/activity-source-check.mjs";
 import { facilityNameReason } from "./lib/activity-name-rules.mjs";
+import { activityVerdict } from "./lib/poi-evidence.mjs";
 
 const FILES = ["data/activity-places.json", "data/activity-osm-places.json"];
 const ACTIVITIES = [
@@ -130,7 +131,12 @@ for (const place of raw.places) {
   else if (names.has(nameKey)) flag(slug, "name", "Duplicate name at the same location.");
   else names.add(nameKey);
   const facilityReason = facilityNameReason(name);
-  if (facilityReason) {
+  /* The bundle builder quarantines a facility name before publication. The
+     source audit should not fail on a record that is already excluded from
+     every public payload; that would block the manual refresh forever. */
+  const facilityIsQuarantined =
+    facilityReason && activityVerdict(place).reason === "facility_name";
+  if (facilityReason && !facilityIsQuarantined) {
     flag(slug, "name", `Facility/business name (${facilityReason}).`);
   }
   if (CLOSURE_WORDS.test(name)) {

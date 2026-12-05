@@ -221,7 +221,7 @@ describe("App", () => {
 
     const detail = renderAt("/activities/gauley-river");
     expect(detail).toContain("Loading this place.");
-    expect(detail).toContain("Loading the place record");
+    expect(detail).toContain("Fetching only the category this place belongs to.");
     expect(detail).not.toContain("Activities</dt>");
 
     const data = renderAt("/about/data");

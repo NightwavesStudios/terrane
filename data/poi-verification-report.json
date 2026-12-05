@@ -5,19 +5,20 @@
   "method": "Deterministic evidence gate over the source snapshots and generated audit shards. The activity bundles are regenerated from accepted records; climbing, cave and summit rules are evaluated over their audited rows. No source is fetched.",
   "totals": {
     "seen": 154411,
-    "published": 82566,
-    "quarantined": 71845
+    "published": 82555,
+    "quarantined": 71856
   },
   "categories": {
     "climbing": {
       "seen": 52627,
-      "published": 51580,
-      "quarantined": 1047,
+      "published": 51573,
+      "quarantined": 1054,
       "verified": 628,
-      "recorded": 47366,
-      "sourceOnly": 4032,
+      "recorded": 47363,
+      "sourceOnly": 4028,
       "reasons": {
         "climbing:known_closure_or_no_access": 68,
+        "climbing:blocked_by_source_rule": 7,
         "climbing:no_activity_evidence": 884,
         "climbing:parent_known_closure_or_no_access": 51,
         "climbing:facility_or_tour_product": 23,
@@ -26,14 +27,16 @@
     },
     "activities": {
       "seen": 23496,
-      "published": 23474,
-      "quarantined": 22,
+      "published": 23470,
+      "quarantined": 26,
       "curated": 1132,
-      "generated": 22342,
+      "generated": 22338,
       "countries": 130,
       "reasons": {
         "activity:generic_feature_name": 19,
-        "activity:generic_activity_name": 3
+        "activity:facility_name": 3,
+        "activity:generic_activity_name": 3,
+        "activity:duplicate_identity:scudders-falls": 1
       }
     },
     "caves": {
@@ -74,7 +77,10 @@
     "activity:generic_feature_name": 19,
     "cave:cave_sensitive": 15,
     "cave:cave_closed_or_restricted": 8,
-    "activity:generic_activity_name": 3
+    "climbing:blocked_by_source_rule": 7,
+    "activity:facility_name": 3,
+    "activity:generic_activity_name": 3,
+    "activity:duplicate_identity:scudders-falls": 1
   },
   "samples": {
     "published": [
@@ -146,13 +152,13 @@
     ]
   },
   "checks": {
-    "activityQuarantineChecked": 22,
-    "activityQuarantinedAbsentFromSearch": 22,
-    "activityQuarantinedAbsentFromBundles": 22,
-    "activityQuarantinedAbsentFromIndex": 22,
+    "activityQuarantineChecked": 26,
+    "activityQuarantinedAbsentFromSearch": 26,
+    "activityQuarantinedAbsentFromBundles": 26,
+    "activityQuarantinedAbsentFromIndex": 26,
     "activityQuarantineLeaks": 0,
     "climbingRowsInSourceShards": 52627,
-    "climbingQuarantinedRowsRetainedForAudit": 1047,
+    "climbingQuarantinedRowsRetainedForAudit": 1054,
     "climbingQuarantinedRowsInPublicShardSet": 0,
     "caveQuarantinedSystems": 70776,
     "peakQuarantinedObjectives": 0

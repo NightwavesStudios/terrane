@@ -3,7 +3,6 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
-import PlanBlock, { type PlanLink } from "../components/PlanBlock";
 import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import { CAVES_META } from "../data/cavesMeta";
@@ -14,7 +13,6 @@ import {
   type CaveSystemPage,
 } from "../lib/caves";
 import { formatElevation } from "../lib/format";
-import { freshnessFor, freshnessLabel } from "../lib/freshness";
 import { loadCavePhoto } from "../lib/placePhoto";
 import { useRecord } from "../state/RecordContext";
 import type { SourcePhoto } from "../types/photos";
@@ -33,7 +31,6 @@ function firstValue<T>(
 function CaveRecord({ page }: { page: CaveSystemPage }) {
   const { system } = page;
   const { units } = useRecord();
-  const primary = system.primary;
   const entrances = system.entrances;
   const entranceWord = entrances.length === 1 ? "entrance" : "entrances";
   const coordinates = `${system.lat.toFixed(5)}, ${system.lon.toFixed(5)}`;
@@ -70,26 +67,7 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
     };
   }, [system.key]);
   const displayPhoto = photo;
-  const planLinks: PlanLink[] = [];
-  if (website) {
-    planLinks.push({
-      label: "Official website",
-      href: website,
-      note: "The operator's own page",
-    });
-  }
-  planLinks.push({
-    label: "Read on Wikipedia",
-    href: wikipediaHref,
-    note: "Background and context from the encyclopaedia",
-  });
-  if (wikidataHref) {
-    planLinks.push({
-      label: "Open on Wikidata",
-      href: wikidataHref,
-      note: "Structured facts and identifiers",
-    });
-  }
+  const directionsHref = `https://www.google.com/maps/dir/?api=1&destination=${system.lat},${system.lon}`;
 
   const elevations = entrances
     .map((cave) => cave.elevationM)
@@ -117,13 +95,6 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
   }
   if (capacity !== null) visitorFields.push(["Capacity", String(capacity)]);
 
-  const accessReason =
-    system.accessClass === "open"
-      ? system.accessReason
-          .replace(/^Open to the public:\s*/i, "")
-          .replace(/^./, (c) => c.toUpperCase())
-      : system.accessReason;
-
   return (
     <div className="content-page content-page--detail">
       <nav className="spot-breadcrumbs" aria-label="Breadcrumb">
@@ -144,16 +115,19 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
         }
       />
 
-      <p className="page-footnote cave-audit-note">
-        <strong>Verified public-access cave · {system.accessLabel}.</strong>{" "}
-        {accessReason} Identity: {system.auditLabel.toLowerCase()}, from
-        OpenStreetMap via Cave World Map and Wikidata. A deterministic
-        source-evidence classification, not a booking or a field check.
-      </p>
-
       {displayPhoto ? (
         <SourcePhotoFigure photo={displayPhoto} variant="banner" />
-      ) : null}
+      ) : (
+        <div className="poi-location-panel cave-location-panel" aria-label="Mapped location">
+          <span className="poi-location-panel__grid" aria-hidden="true" />
+          <span className="poi-location-panel__pin" aria-hidden="true">
+            <Icon name="pin" size={24} />
+          </span>
+          <span className="poi-location-panel__label">Mapped entrance</span>
+          <strong>{coordinates}</strong>
+          <small>{system.country}</small>
+        </div>
+      )}
 
       <NearYou lat={system.lat} lon={system.lon} />
 
@@ -183,14 +157,6 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
               {entrances.length} mapped {entranceWord}
             </dd>
           </div>
-          <div>
-            <dt>Primary OSM element</dt>
-            <dd>
-              {primary.osmType && primary.osmId
-                ? `${primary.osmType} ${primary.osmId}`
-                : "Not published in this extract"}
-            </dd>
-          </div>
           {altNames.length ? (
             <div>
               <dt>Also known as</dt>
@@ -198,16 +164,11 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
             </div>
           ) : null}
         </dl>
-        <PlanBlock
-          title="Learn more and plan."
-          links={planLinks}
-          note="An entrance on the map is not permission to enter. The access label records source evidence, not a current opening check; check the land manager and go with trained cavers."
-        />
       </section>
 
       <section className="data-card" aria-labelledby="cave-detail-title">
-        <p className="eyebrow">Direct data</p>
-        <h2 id="cave-detail-title">What the record says.</h2>
+        <p className="eyebrow">The cave</p>
+        <h2 id="cave-detail-title">About this cave.</h2>
         {description ? (
           <p className="detail-copy">{description}</p>
         ) : (
@@ -272,10 +233,19 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
               Wikidata <span aria-hidden="true">↗</span>
             </a>
           ) : null}
+          <a
+            href={directionsHref}
+            target="_blank"
+            rel="noreferrer"
+            className="button"
+          >
+            Get directions <span aria-hidden="true">↗</span>
+          </a>
         </div>
         <p className="page-footnote">
-          Visitor tags may be outdated; check with the operator before relying
-          on them.
+          Visitor tags may be outdated. An entrance on the map is not permission
+          to enter; check the operator and land manager, and go with trained
+          cavers.
         </p>
       </section>
 
@@ -325,100 +295,37 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
         </div>
       </section>
 
-      <section className="data-card" aria-labelledby="cave-access-title">
-        <p className="eyebrow">Access and safety</p>
-        <h2 id="cave-access-title">Evidence, not a welcome mat.</h2>
-        <p className="detail-copy">
-          Terrane publishes this cave because a source describes public access:
-          a Wikidata show-cave item, or explicit visitor text in the
-          OpenStreetMap record. That is evidence, not a current opening check, a
-          booking or permission to enter.
-        </p>
-        <p className="detail-copy">
-          Caves close for bats, weather, maintenance and land-management
-          reasons. Check the operator&apos;s current opening times and the land
-          manager before travelling, and go with trained cavers and the right
-          equipment. The snapshot does not publish a difficulty grade or a full
-          survey; those fields remain unknown rather than invented.
-        </p>
-      </section>
-
-      <section className="data-card" aria-labelledby="cave-source-title">
-        <p className="eyebrow">Source</p>
-        <h2 id="cave-source-title">Where this comes from.</h2>
-        <table className="source-table">
-          <thead>
-            <tr>
-              <th scope="col">Source</th>
-              <th scope="col">Kind</th>
-              <th scope="col">Licence / checked</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">OpenStreetMap contributors</th>
-              <td data-label="Kind">Community map</td>
-              <td data-label="Licence">
-                {CAVES_META.license}
-                <br />
-                <small>
-                  Checked {CAVES_META.generatedAt} ·{" "}
-                  {freshnessLabel(freshnessFor(CAVES_META.generatedAt))}
-                </small>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">
+      <footer className="poi-source cave-source-footer">
+        <div>
+          <p className="eyebrow">Sources</p>
+          <p>
+            <a href={CAVES_META.sourceUrl} target="_blank" rel="noreferrer">
+              OpenStreetMap via Cave World Map
+            </a>{" "}
+            · {CAVES_META.license}
+            {system.accessQid ? (
+              <>
+                {" · "}
                 <a
-                  href={CAVES_META.sourceUrl}
+                  href={`https://www.wikidata.org/wiki/${system.accessQid}`}
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Cave World Map monthly extract
+                  Wikidata {system.accessQid}
                 </a>
-              </th>
-              <td data-label="Kind">OSM snapshot</td>
-              <td data-label="Licence">
-                {CAVES_META.license}
-                <br />
-                <small>
-                  {CAVES_META.publishedCount.toLocaleString("en-US")} published
-                  entrances · {CAVES_META.publishedCountries} countries
-                </small>
-              </td>
-            </tr>
-            {system.accessQid ? (
-              <tr>
-                <th scope="row">
-                  <a
-                    href={`https://www.wikidata.org/wiki/${system.accessQid}`}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    Wikidata show cave {system.accessQid}
-                  </a>
-                </th>
-                <td data-label="Kind">Open-data item</td>
-                <td data-label="Licence">
-                  CC0 1.0
-                  <br />
-                  <small>Checked {CAVES_META.accessCheckedAt}</small>
-                </td>
-              </tr>
+              </>
             ) : null}
-          </tbody>
-        </table>
-        <p className="page-footnote">
-          Terrane stores the entrance name, country, coordinates, OSM element
-          id, visitor tags and outbound links only. It does not copy the cave
-          interior, a survey or a route. Public access comes from Wikidata&apos;s
-          show-cave class or explicit source text, not from opening hours or a
-          nearby entrance. Where the record names a Wikidata item or Wikipedia
-          article with a Commons photograph, the page shows it with the author
-          and licence. Suppressed source records remain available internally for
-          review.
-        </p>
-      </section>
+          </p>
+        </div>
+        <div>
+          <p className="eyebrow">Checked</p>
+          <p>{CAVES_META.generatedAt} · public-access evidence: {system.accessLabel}</p>
+          <p className="poi-source__note">
+            An entrance on the map is not permission to enter. Access is
+            evidence from the source, not a current opening check or a booking.
+          </p>
+        </div>
+      </footer>
     </div>
   );
 }

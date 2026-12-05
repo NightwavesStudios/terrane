@@ -5,9 +5,9 @@ activities that connect to it. The catalogue is deliberately smaller and more
 defensible than a generic POI directory: every published record must be a real,
 specific place where the advertised activity can actually be done.
 
-Current catalogue: **82,566 published records** from **154,411 source records**.
-That is 51,580 climbing locations, 502 public-access cave systems, 6,328 summit
-objectives, 682 derived mountain ranges and 23,474 activity places. Counts,
+Current catalogue: **82,555 published records** from **154,411 source records**.
+That is 51,573 climbing locations, 502 public-access cave systems, 6,328 summit
+objectives, 682 derived mountain ranges and 23,470 activity places. Counts,
 sources and verification rules live in [DATA.md](DATA.md); this file explains
 what the product is for and what we deliberately do not build.
 
@@ -96,10 +96,10 @@ and summits.
 
 | Layer | Published | Status |
 |---|---:|---|
-| Climbing areas | 51,580 | OpenBeta locations; 628 independently verified, 47,366 with recorded climb evidence and 4,032 source-only. 1,047 quarantined. |
+| Climbing areas | 51,573 | OpenBeta locations; 628 independently verified, 47,363 with recorded climb evidence and 4,028 source-only. 1,054 quarantined. |
 | Caves | 502 systems / 554 entrances | 57 countries; deterministic identity plus public-access evidence. 70,776 systems suppressed, mostly for no access evidence. |
 | Summits | 6,328 | 23 publisher lists plus a 4,853-record Wikidata index; 682 derived ranges. |
-| Activity places | 23,474 | 17 activities, 130 countries; 1,132 curated and 22,342 generated records. |
+| Activity places | 23,470 | 17 activities, 130 countries; 1,132 hand-reviewed and 22,338 generated records, 47 with human-written area summaries. |
 | Tensleep routes | 12 | One sourced editorial route list; not a route catalogue. |
 
 The climbing layer is the clearest example of the intended compromise: publish
@@ -205,7 +205,7 @@ reasons, review throughput and whether people save and log what they discover.
 
 ## Open product decisions
 
-- How much of the 51,580-record OpenBeta layer should remain public while only
+- How much of the 51,573-record OpenBeta layer should remain public while only
   628 are independently verified?
 - Which next activity or discipline gets a reviewed pilot: scrambling, alpine
   routes, via ferrata coverage or a regional water layer?

@@ -12,15 +12,15 @@ the catalogue.
 
 ## Current catalogue
 
-**82,566 published records** from **154,411 source records**.
+**82,555 published records** from **154,411 source records**.
 
 | Layer | Published | What it is |
 |---|---:|---|
-| Climbing areas | 51,580 | OpenBeta locations with hierarchy, discipline totals and Mountain Project links where available; 628 independently verified, 47,366 with recorded climb evidence, 4,032 source-only. |
+| Climbing areas | 51,573 | OpenBeta locations with hierarchy, discipline totals and Mountain Project links where available; 628 independently verified, 47,363 with recorded climb evidence, 4,028 source-only. |
 | Caves | 502 systems / 554 entrances | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence. |
 | Summits | 6,328 | 23 publisher peak lists plus a 4,853-record Wikidata summit index; 682 derived mountain ranges. |
 | Mountain ranges | 682 | Derived browse groupings from sourced summits; not independent boundaries. |
-| Activity places | 23,474 | 17 activities in 130 countries: water sports, trails, snow sports, wheels and via ferrata. 1,132 curated and 22,342 generated records. |
+| Activity places | 23,470 | 17 activities in 130 countries: water sports, trails, snow sports, wheels and via ferrata. 1,132 hand-reviewed and 22,338 generated records; 47 have human-written area summaries. |
 | Route objectives | 12 | One editorial Tensleep Canyon list from a USFS inventory. |
 
 The remaining source records are quarantined with a reason; they are kept for
@@ -71,6 +71,12 @@ test accounts on the Sites preview.
 
 ## Documentation
 
+- [POI-GUIDELINES.md](POI-GUIDELINES.md) — the definitive admission test: what
+  makes the cut, what is a legal/access rejection, and how aliases and nearby
+  features are grouped without destroying distinct places.
+- [PAGE-GUIDELINES.md](PAGE-GUIDELINES.md) — the required page anatomy: image,
+  activity/location facts, human-written area copy, actions and a compact
+  source footer, with no provenance/access tabs.
 - [DATA.md](DATA.md) — every dataset, source, licence, field, verification rule,
   count, refresh cadence and known reliability question.
 - [PRODUCT.md](PRODUCT.md) — mission, place/objective/activity model, surfaces,

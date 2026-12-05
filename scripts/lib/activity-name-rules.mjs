@@ -19,9 +19,16 @@ const ACTIVITY_BUSINESS =
 const BUSINESS_END =
   /\b(?:club|school|academy|stables?|shop|store|outfitter|charter|guided tours|guide service)\s*$/i;
 
-/** Compound non-English facility names. */
+/** Compound non-English facility names, plus named rescue/retail sites. */
 const FACILITY_COMPOUND =
-  /(?:tauchsport|tauchclub|tauchschule|duikclub|plong[eé]e|escafandrisme|escafandrismo|reitverein|pferdeverein|reitschule|reitstall|pferdehof)/i;
+  /(?:tauchsport|tauchclub|tauchschule|tauchstation|duikclub|plong[eé]e|escafandrisme|escafandrismo|reitverein|pferdeverein|reitschule|reitstall|pferdehof|wasserwacht)/i;
+
+/**
+ * A retail or rescue label joined to an activity word without the usual
+ * "school/shop/centre" suffix. These are businesses, not destinations.
+ */
+const ACTIVITY_RETAIL =
+  /\b(?:surf|dive|tauch|kite|paddle|canoe|kayak|bike)\w*\s*(?:&|and)\s*(?:glisse|sport|sports|shop|store)\b/i;
 
 /** Wikidata item id used as a name instead of a place name. */
 const WIKIDATA_ID = /^Q\d+$/i;
@@ -36,6 +43,7 @@ export function facilityNameReason(name) {
   if (ACTIVITY_BUSINESS.test(value)) return "activity business name";
   if (BUSINESS_END.test(value)) return "business name";
   if (FACILITY_COMPOUND.test(value)) return "non-English facility name";
+  if (ACTIVITY_RETAIL.test(value)) return "activity retail or rescue name";
   return null;
 }
 

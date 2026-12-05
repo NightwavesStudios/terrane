@@ -6,38 +6,40 @@
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
     "checked": 52627,
-    "published": 51580,
-    "blocked": 1047,
+    "published": 51573,
+    "blocked": 1054,
     "blockedByReason": {
       "known_closure_or_no_access": 68,
-      "no_activity_evidence": 884,
+      "placeholder_name": 9,
+      "no_activity_evidence": 883,
       "parent_known_closure_or_no_access": 51,
       "facility_or_tour_product": 23,
-      "synthetic_source_record": 21
+      "synthetic_source_record": 20
     },
     "facilityOrTourBlocked": 23,
     "knownClosureOrNoAccessBlocked": 119,
     "facilityOrTourPublished": 0,
     "knownClosureOrNoAccessPublished": 0,
-    "evidenceBlocked": 884,
+    "evidenceBlocked": 883,
     "facilityContainersRetained": 119,
     "facilityContainersWithoutActivity": 0,
     "facilityContainersBlocked": 5,
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 12,
     "accessWordingReview": 11,
-    "activityUnresolved": 4032,
+    "activityUnresolved": 4028,
     "activityUnresolvedByReason": {
       "facility_like_name_without_activity": 5,
-      "source_only_no_activity": 4027
+      "source_only_no_activity": 4023
     },
     "samples": {
       "blockedByReason": {
         "known_closure_or_no_access": 68,
-        "no_activity_evidence": 884,
+        "placeholder_name": 9,
+        "no_activity_evidence": 883,
         "parent_known_closure_or_no_access": 51,
         "facility_or_tour_product": 23,
-        "synthetic_source_record": 21
+        "synthetic_source_record": 20
       },
       "facilityLeaves": [
         {
@@ -355,7 +357,7 @@
         "count": 4916,
         "byReason": {
           "facility_like_name_without_activity": 5,
-          "source_only_no_activity": 4027
+          "source_only_no_activity": 4023
         },
         "samples": [
           {
@@ -491,28 +493,28 @@
   },
   "counts": {
     "total": 52627,
-    "published": 51580,
+    "published": 51573,
     "verified": 628,
-    "recorded": 47366,
+    "recorded": 47363,
     "activityContainers": 182,
-    "sourceOnly": 4032,
-    "suppressed": 1047,
-    "evidenceBlocked": 884,
+    "sourceOnly": 4028,
+    "suppressed": 1054,
+    "evidenceBlocked": 883,
     "admissionBlocked": 163,
     "facilityBlocked": 23,
     "facilityContainersBlocked": 5,
     "reparentedChildren": 0,
     "closureBlocked": 119,
-    "activityUnresolved": 4032,
+    "activityUnresolved": 4028,
     "facilityContainersRetained": 119,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 12,
     "accessWordingReview": 11,
     "roots": 973,
-    "mountainProjectLinked": 38608,
-    "withDisciplines": 47363,
-    "withRegion": 51481,
-    "mappedCoordinates": 51355,
+    "mountainProjectLinked": 38601,
+    "withDisciplines": 47360,
+    "withRegion": 51474,
+    "mappedCoordinates": 51348,
     "coarseCoordinates": 222,
     "missingCoordinates": 3,
     "countries": 31
@@ -531,7 +533,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 4032,
+      "activityUnresolvedPublished": 4028,
       "facilityContainersRetained": 119,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
@@ -553,25 +555,26 @@
   },
   "publishedClasses": {
     "verified": 628,
-    "recorded": 47366,
+    "recorded": 47363,
     "activityContainers": 182,
-    "sourceOnly": 4032,
-    "activityUnresolved": 4032,
-    "blocked": 1047,
-    "evidenceBlocked": 884,
+    "sourceOnly": 4028,
+    "activityUnresolved": 4028,
+    "blocked": 1054,
+    "evidenceBlocked": 883,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence, stay in the shards with code 0 and have no public page."
   },
   "suppressed": {
     "reasons": {
       "known_closure_or_no_access": 68,
-      "no_activity_evidence": 884,
+      "placeholder_name": 9,
+      "no_activity_evidence": 883,
       "parent_known_closure_or_no_access": 51,
       "facility_or_tour_product": 23,
-      "synthetic_source_record": 21
+      "synthetic_source_record": 20
     },
     "byCountry": {
       "Canada": 381,
-      "USA": 271,
+      "USA": 278,
       "South Africa": 106,
       "New Zealand": 47,
       "United Kingdom": 44,
@@ -631,12 +634,28 @@
         "detail": "closed"
       },
       {
+        "key": "114391680",
+        "name": "Unknown",
+        "country": "USA",
+        "parentKey": "ob561a9be36e0b",
+        "reason": "placeholder_name",
+        "detail": null
+      },
+      {
         "key": "114493184",
         "name": "Mud Hueco (CLOSED)",
         "country": "USA",
         "parentKey": "ob37f6855cbf8e",
         "reason": "known_closure_or_no_access",
         "detail": "closed"
+      },
+      {
+        "key": "121877312",
+        "name": "Unknown",
+        "country": "USA",
+        "parentKey": "ob3445af906972",
+        "reason": "placeholder_name",
+        "detail": null
       },
       {
         "key": "ob1c4565e0a426",
@@ -907,22 +926,6 @@
         "name": "Lowball Corner",
         "country": "Canada",
         "parentKey": "obd68de967469b",
-        "reason": "no_activity_evidence",
-        "detail": null
-      },
-      {
-        "key": "ob1fd18441f105",
-        "name": "Fourty Two",
-        "country": "South Africa",
-        "parentKey": "ob2e209e23d9ff",
-        "reason": "no_activity_evidence",
-        "detail": null
-      },
-      {
-        "key": "ob2487bc21e8f4",
-        "name": "Believe it or not",
-        "country": "South Africa",
-        "parentKey": "ob15b9233ecde4",
         "reason": "no_activity_evidence",
         "detail": null
       }

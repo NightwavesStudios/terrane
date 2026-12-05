@@ -28,5 +28,7 @@ jobs:
       - run: npm ci
       - name: Apply the deterministic POI gate
         run: npm run verify:pois -- --fail-on-regression
+      - name: Enforce the POI admission guidelines
+        run: npm run check:guidelines
       - run: npm test
       - run: npm run build

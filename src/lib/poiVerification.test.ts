@@ -41,7 +41,7 @@ const report = JSON.parse(
   readFileSync(path.join(root, "data", "poi-verification-report.json"), "utf8"),
 ) as VerificationReport;
 const activityDir = path.join(root, "public", "data", "activity");
-const groups = ["water", "trail", "wheels", "vertical"] as const;
+const groups = ["water", "trail", "snow", "wheels", "vertical"] as const;
 const bundles = Object.fromEntries(
   groups.map((group) => [
     group,

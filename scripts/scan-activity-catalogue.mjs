@@ -27,6 +27,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { facilityNameReason, malformedNameReason } from "./lib/activity-name-rules.mjs";
+import { activityVerdict } from "./lib/poi-evidence.mjs";
 
 const CURATED_FILE = "data/activity-places.json";
 const GENERATED_FILE = "data/activity-osm-places.json";
@@ -182,7 +183,13 @@ for (const place of places) {
     findings.malformed.push({ slug, name, reason: malformed });
   } else {
     const facility = facilityNameReason(name);
-    if (facility) findings.facility.push({ slug, name, country, reason: facility });
+    /* Facility names already quarantined by the bundle gate are source rows,
+       not published POIs. Do not count them as a catalogue issue. */
+    const facilityIsQuarantined =
+      facility && activityVerdict(place).reason === "facility_name";
+    if (facility && !facilityIsQuarantined) {
+      findings.facility.push({ slug, name, country, reason: facility });
+    }
   }
 
   const pointKey = `${Math.round(Number(place.lat) * 100)}|${Math.round(Number(place.lon) * 100)}`;

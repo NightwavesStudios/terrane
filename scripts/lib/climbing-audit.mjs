@@ -91,9 +91,13 @@ function countryOf(row) {
   return row[2] || "Unknown";
 }
 
+const PLACEHOLDER_NAME =
+  /^(?:unknown|unnamed|no name|n\/a|na|tbd|test|placeholder|closed|construction)$/i;
+
 function baseSuppressionReason(row, activity) {
   const name = typeof row[0] === "string" ? row[0].trim() : "";
   if (!name) return "no_name";
+  if (PLACEHOLDER_NAME.test(name)) return "placeholder_name";
   if (!KEY_RE.test(row[1])) return "no_key";
   const childBuckets = Array.isArray(row[8]) ? row[8] : [];
   if (
@@ -261,12 +265,15 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
   const unmappedVerified = verifiedRows.filter(
     (row) => !isMappedCoordinate(row[4], row[5]),
   );
-  const suppressedWithActivity = auditedRows.filter(
-    (row) =>
+  const suppressedWithActivity = auditedRows.filter((row) => {
+    const reason = baseSuppressionReason(row, activity);
+    return (
       row[10] === 0 &&
-      baseSuppressionReason(row, activity) !== null &&
-      activity.hasActivity(row[1]),
-  );
+      reason !== null &&
+      reason !== "placeholder_name" &&
+      activity.hasActivity(row[1])
+    );
+  });
   const facilityOrTourPublished = published.filter((row) =>
     admission.facilityBlocked.has(row[1]),
   );

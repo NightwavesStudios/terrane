@@ -12,6 +12,8 @@
  * per-source audits for climbing, caves or summits.
  */
 
+import { facilityNameReason } from "./activity-name-rules.mjs";
+
 export const POI_EVIDENCE_VERSION = 1;
 
 /** OSM source identifiers that directly encode an activity, not a landform. */
@@ -319,6 +321,13 @@ export function activityVerdict(place) {
     return {
       status: "quarantined",
       reason: nameReason,
+      evidence: null,
+    };
+  }
+  if (facilityNameReason(name)) {
+    return {
+      status: "quarantined",
+      reason: "facility_name",
       evidence: null,
     };
   }

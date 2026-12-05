@@ -121,6 +121,7 @@ export default function PeakDetailPage() {
   const sourceHref = peak.sourceUrl ?? primaryList?.sourceUrl;
   const sourceName = primaryList ? sourceLabel(primaryList.id) : "Wikidata item";
   const mountainProjectHref = `https://www.mountainproject.com/search?q=${encodeURIComponent(peak.name)}`;
+  const directionsHref = `https://www.google.com/maps/dir/?api=1&destination=${peak.lat},${peak.lon}`;
   const displayPhoto = photo;
   const coordinates =
     typeof peak.lat === "number" && typeof peak.lon === "number"
@@ -338,87 +339,61 @@ export default function PeakDetailPage() {
                   href: mountainProjectHref,
                   note: "Route and approach detail, held off-site",
                 },
+                ...(typeof peak.lat === "number" && typeof peak.lon === "number"
+                  ? [
+                      {
+                        label: "Get directions",
+                        href: directionsHref,
+                        note: "Open the mapped summit point in maps",
+                      },
+                    ]
+                  : []),
               ]}
               note="Terrane records the summit, its facts, its lists and your own ascents. Route grades, beta, access and conditions stay with the source."
             />
-            <section
-              className="peak-sources"
-              aria-labelledby="peak-sources-title"
-            >
-              <p className="eyebrow">Sources</p>
-              <h2 id="peak-sources-title">Where this comes from</h2>
-              <p className="peak-sources__note">
-                <strong>Verified summit record.</strong> The name, elevation,
-                prominence and coordinates come from a named publisher list or
-                Wikidata summit item; a missing coordinate stays unknown rather
-                than being invented.
-              </p>
-              <p>
-                Peak facts from{" "}
-                {sourceHref ? (
-                  <a href={sourceHref} target="_blank" rel="noreferrer">
-                    {sourceName}
-                  </a>
-                ) : (
-                  sourceName
-                )}
-                {primaryList
-                  ? ". Checked 28 November 2026."
-                  : ". Read 3 December 2026; Wikidata is community data, not a survey."}
-              </p>
-              {peak.prominenceM === undefined ? (
-                <p className="peak-sources__note">
-                  Prominence is not supplied by the source.
-                </p>
-              ) : null}
-              {peak.ascentLabel ? (
-                <p className="peak-sources__note">
-                  Standard route:{" "}
-                  {peak.ascent ? ascentStyleLabel(peak.ascent) : "not classified"}{" "}
-                  — “{peak.ascentLabel}”. The source records the easiest route; it
-                  is not a grade or a conditions report.
-                </p>
-              ) : null}
-              <div className="peak-sources__links">
-                {peak.elevationSourceUrl ? (
-                  <a
-                    href={peak.elevationSourceUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    Elevation source <span aria-hidden="true">↗</span>
-                  </a>
-                ) : null}
-                {primaryList ? (
-                  <a
-                    href={primaryList.sourceUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    List publisher <span aria-hidden="true">↗</span>
-                  </a>
-                ) : null}
-                {peak.ascentSourceUrl ? (
-                  <a
-                    href={peak.ascentSourceUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    Standard route source <span aria-hidden="true">↗</span>
-                  </a>
-                ) : null}
-              </div>
-              {primaryList ? (
-                <p className="peak-sources__note">
-                  Membership follows {primaryList.publisher},{" "}
-                  {primaryList.edition}.
-                  {primaryList.license ? ` ${primaryList.license}.` : ""}{" "}
-                  Terrane is not the official record.
-                </p>
-              ) : null}
-            </section>
           </aside>
         </div>
+
+        <footer className="poi-source peak-source-footer">
+          <div>
+            <p className="eyebrow">Sources</p>
+            <p>
+              {sourceHref ? (
+                <a href={sourceHref} target="_blank" rel="noreferrer">
+                  {sourceName}
+                </a>
+              ) : (
+                sourceName
+              )}
+              {primaryList ? ` · ${primaryList.publisher}, ${primaryList.edition}` : " · Wikidata summit index"}
+              {primaryList?.license ? ` · ${primaryList.license}` : " · CC0 1.0"}
+            </p>
+            <div className="peak-sources__links">
+              {peak.elevationSourceUrl ? (
+                <a href={peak.elevationSourceUrl} target="_blank" rel="noreferrer">
+                  Elevation source ↗
+                </a>
+              ) : null}
+              {peak.ascentSourceUrl ? (
+                <a href={peak.ascentSourceUrl} target="_blank" rel="noreferrer">
+                  Route source ↗
+                </a>
+              ) : null}
+            </div>
+          </div>
+          <div>
+            <p className="eyebrow">Checked</p>
+            <p>
+              {primaryList
+                ? "28 November 2026 · publisher-list membership"
+                : "3 December 2026 · Wikidata is community data, not a survey"}
+            </p>
+            <p className="poi-source__note">
+              A summit record is not a route, an access check or a conditions
+              report. A missing prominence or coordinate stays unknown.
+            </p>
+          </div>
+        </footer>
       </article>
     </div>
   );
