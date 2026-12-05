@@ -34,7 +34,7 @@ counts, not estimates.
 | Summit catalogue | 6,328 objectives | Publisher lists + Wikidata | As above | Manual | 6,314 mapped; every record has a source |
 | Climbing areas | 52,464 records | OpenBeta GraphQL API | CC0 1.0 | Daily 04:17 UTC | Admission audit + Wikipedia/Wikidata identity tier |
 | Caves | 502 records / 554 entrances | OpenStreetMap via Cave World Map + Wikidata show caves | ODbL 1.0 / CC0 1.0 | Weekly Sunday 04:47 UTC | Deterministic identity audit + public-access evidence |
-| Activity places | 18,995 places | Curated Wikipedia/OSM/official pages + OpenStreetMap | CC BY-SA 4.0 / ODbL 1.0 | Weekly Sunday 05:17 UTC | Full online source re-fetch, structure audit, sampler |
+| Activity places | 18,986 places | Curated Wikipedia/OSM/official pages + OpenStreetMap | CC BY-SA 4.0 / ODbL 1.0 | Weekly Sunday 05:17 UTC | Full online source re-fetch, structure audit, sampler |
 | Tensleep routes | 12 routes | USFS Bighorn climbing inventory | Public-domain US government data | Manual | One route per wall; names/grades as recorded; source per route |
 | Place photographs | 5,486 credited images | Wikimedia Commons | 40 free licences | Manual snapshot | Exact item/article or titled lead image, coordinate-checked |
 | Mountain discovery queue | 0 published (350 candidates) | Wikidata | CC0 1.0 | Manual | Private review queue; two-step moderator approval |
@@ -176,12 +176,12 @@ weather, maintenance or land-management reasons.
 Two layers are merged into one place-first catalogue with a page at
 `/activities/:slug` and four category bundles.
 
-### Hand-reviewed records: 1,141
+### Hand-reviewed records: 1,132
 
 | Field | Source |
 |---|---|
 | Identity, coordinate, country, region, summary, access caveat | Editor, from the primary source and the linked record |
-| Primary evidence | 869 English Wikipedia articles (859 unique pages), 271 named OpenStreetMap elements and 2 official public pages |
+| Primary evidence | 860 English Wikipedia references (857 unique articles), 270 named OpenStreetMap elements and 2 official public pages |
 | Licence | Wikipedia CC BY-SA 4.0; OpenStreetMap ODbL 1.0; official pages under their own terms, linked only |
 
 Each record was read and written by a person. Names, coordinates and activity
@@ -193,27 +193,31 @@ Terrane's own sentence.
 | Activity | Group | OSM evidence | Members |
 |---|---|---|---:|
 | Kayaking | Water sports | `route=canoe` relations | 556 |
-| Whitewater | Water sports | `whitewater` tag or `waterway=rapids` | 3,564 |
+| Whitewater | Water sports | `whitewater` tag or `waterway=rapids` | 3,566 |
 | Tubing | Water sports | `sport=tubing` | 4 |
-| Surfing | Water sports | `sport=surfing` | 251 |
-| Scuba diving | Water sports | `sport=scuba_diving` | 1,192 |
+| Surfing | Water sports | `sport=surfing` | 245 |
+| Scuba diving | Water sports | `sport=scuba_diving` | 1,201 |
 | Hiking | Trails | `route=foot` or `route=hiking`, national/international network | 227 |
 | Backpacking | Trails | the same foot routes, for overnight travel | 227 |
 | Snowshoeing | Trails | `route=snowshoe` | 5 |
-| Horse riding | Trails | `route=horse` relations | 4,667 |
-| Mountain biking | Wheels | `route=mtb` | 2,154 |
+| Horse riding | Trails | `route=horse` relations | 4,665 |
+| Mountain biking | Wheels | `route=mtb` | 2,152 |
 | Cycling | Wheels | `route=bicycle`, national/international network | 3,381 |
-| Via ferrata | Via ferrata | `highway=via_ferrata` | 1,856 |
+| Via ferrata | Via ferrata | `highway=via_ferrata` | 1,855 |
 
 The table's last column counts generated memberships, not unique records: the
 227 foot routes carry both hiking and backpacking, so the column sums above
 17,854.
 
-**18,995 places** in **127 countries**: **1,141 curated + 17,854 generated**.
-The **19,252 activity memberships** exceed the place count because a trail can be
+**18,986 places** in **126 countries**: **1,132 curated + 17,854 generated**.
+The **19,244 activity memberships** exceed the place count because a trail can be
 hiking and backpacking, or a river can be kayaking and whitewater. Category
-counts: **Water sports 5,903**, **Trails 5,303**, **Wheels 5,791**, **Via
-ferrata 1,998**.
+counts: **Water sports 5,908**, **Trails 5,297**, **Wheels 5,784**, **Via
+ferrata 1,997**. Category filter labels are scoped to their category: Hiking
+shows 509 under Trails, plus 6 water-primary places and 4 wheels-primary places
+that also allow hiking, for the 519 global memberships in the table above.
+Where Natural Earth has no admin-1 polygon at a generated point, the region is
+labelled **Countrywide** rather than a route placeholder.
 
 Country and region labels use [Natural Earth](https://www.naturalearthdata.com/)
 1:50m country and 1:10m admin-1 boundaries (public domain). Natural Earth is a
@@ -224,23 +228,57 @@ The generator rejects:
 
 - facility tags (`amenity`, `building`, `shop`, `office`, `craft`, `harbour`,
   `marina`), facility leisure values, water towers and slipways;
-- names containing lodge, hotel, hostel, restaurant, café, parking, rental,
-  resort, campground, visitor centre, water park, theme park, bike park, hut,
-  inn, club, dive centre/school/shop, riding school/stable or their common
-  German, French and Dutch equivalents;
+- accommodation and activity-business names (lodge, hotel, hostel, resort,
+  campground, chalet, guest centre, surf/dive/kite/paddle school or shop,
+  riding school or stable, club, tours, guide service and their common German,
+  French and Dutch equivalents), using shared rules in
+  `scripts/lib/activity-name-rules.mjs`;
 - proposed, construction, abandoned, disused, razed, demolished and removed
   features;
-- access points, numeric-only names, route-code-only names, generic names and
-  editorial placeholders;
-- duplicate names in one country and duplicate curated source URLs;
+- access points, numeric-only names, route-code-only names, Wikidata ids
+  (`Q…`), generic names and editorial placeholders;
+- duplicate names in one country, and the same normalized name in the same
+  activity within 2 km (the duplicate sections of one feature or route);
 - points with no country polygon match or a 0,0 coordinate.
 
 Scuba diving is filtered more strictly: `tourism` and `leisure` elements are
 excluded, so underwater artworks, dive shops, dive centres and pool training
-sites do not enter. The 4,195 named `sport=scuba_diving` features in the source
-reduce to 1,192 dive sites after those rules and name/country dedupe. Horse
-riding likewise excludes riding schools and stables; 5,231 named `route=horse`
-relations reduce to 4,667 routes.
+sites do not enter. The final scuba-diving set is **1,201** named dive sites.
+Horse riding likewise excludes riding schools and stables; the final set is
+**4,665** named `route=horse` routes. Both are first-class filters in the
+running app, with their own counts, list results, detail pages and category map
+layer.
+
+### Catalogue-wide verification
+
+`node scripts/scan-activity-catalogue.mjs` scans every published record for
+facility/business names, malformed names, duplicate slugs and source URLs,
+same-name near-duplicates within 2 km, and country-polygon mismatches. Final
+published state: **0 facility/business names, 0 malformed names, 0 duplicates,
+0 near-duplicates and 0 country mismatches** across 18,986 records.
+
+The scan reports **56 off-shore or no-polygon points** separately. These are
+surf breaks, small islands, coastal features and river/lake points just outside
+Natural Earth's 1:50m land polygons. For every one, the nearest country matches
+the assigned country (maximum nearest distance 59.5 km), so they are documented
+coastal exceptions rather than unresolved mismatches.
+
+The independent live sample (`npm run verify:activities -- --target 300`)
+follows stored OSM element links and re-fetches the current tags. Final result:
+**300 sampled, 300 passed, 0 issues**, across all 12 activities, 60 countries and
+all six continents with records (Africa, Asia, Europe, North America, Oceania
+and South America). The full audit separately re-fetches every primary source:
+**18,986 valid, 0 flagged**, with 857 Wikipedia pages, 18,124 OSM elements and 2
+official pages resolved.
+
+Nine hand-reviewed records were removed in this pass: two nature centres whose
+names were facilities, six duplicate route records (`eurovelo-15-rhine-cycle-route`,
+`eurovelo-6-the-rivers-route`, `szczecin-lagoon-cycling-path`,
+`northwestern-path`, `vistula-river-cycling-route`, `west-coast-route`) and one
+cross-activity duplicate (`lake-louise-canada`, merged into `lake-louise`).
+Thirty-two records had country, region or summary corrections for border
+features and long-distance routes, and the Wikidata-id record `q4902980` became
+**Bibbulmun Track**. The exact list is in [activities.md](docs/activities.md).
 
 ### What the activity layer is not
 
@@ -398,7 +436,7 @@ npm run build
 | `data/caves/*.json` | Cave entrance shards; meta in `src/data/cavesMeta.ts` |
 | `data/cave-access.json` | Wikidata show-cave snapshot |
 | `data/cave-audit-report.json` | Identity and access audit output |
-| `data/activity-places.json` | 1,141 hand-reviewed activity places |
+| `data/activity-places.json` | 1,132 hand-reviewed activity places |
 | `data/activity-osm-places.json` | 17,854 generated OpenStreetMap activity places |
 | `data/activity-meta.json` | Counts and curated slugs used by the client |
 | `public/data/activity/*.json` | Lazy category bundles and slug index |

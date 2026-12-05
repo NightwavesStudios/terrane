@@ -30,6 +30,10 @@ jobs:
         run: |
           npm run sync:activity-pois 2>&1 | tee /tmp/sync-activity.log
           grep -E "^(Wrote|Countries)" /tmp/sync-activity.log >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Scan every published place
+        run: node scripts/scan-activity-catalogue.mjs
+      - name: Re-check 300 live OSM records
+        run: node scripts/verify-activity-sample.mjs --target 300
       - name: Re-fetch every published source
         run: npm run audit:activities
       - name: Validate the refreshed catalogue

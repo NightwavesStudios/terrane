@@ -20,9 +20,12 @@ feed stops landing.
 The cave snapshot is refreshed weekly because its upstream file is monthly: a
 weekly pass catches a new extract within days without downloading 13 MB of
 GeoJSON every day. The activity layer is rebuilt weekly because Overpass and
-OpenStreetMap change continuously; the run also re-fetches every primary source
-before it commits. The activity curation job publishes nothing: it harvests and
-verifies review candidates and uploads the report. The climbing spot sync runs daily because OpenBeta changes
+OpenStreetMap change continuously; the run publishes **18,986 activity places**,
+scans every record for facility names, duplicates, malformed names and country
+mismatches, samples 300 live OSM elements across every activity and continent,
+and re-fetches every primary source before it commits. The activity curation job
+publishes nothing: it harvests and verifies review candidates and uploads the
+report. The climbing spot sync runs daily because OpenBeta changes
 continuously. The verification pass runs weekly in bounded batches: it rechecks
 the current verified set and walks the next 1,500 mapped catalogue keys from a
 stored cursor, then applies the audit. It refuses to write a snapshot below 300
@@ -45,8 +48,9 @@ verified records, so a failed Wikimedia pass cannot silently erase the tier. Bot
    written. `npm run audit:climbing-spots` runs the same check standalone. Cave
    rows receive the deterministic audit code. The added/removed tally is printed as
    `New: … Removed: …` and written to the workflow's run summary.
-3. Runs the **full test suite** before anything is committed. The suite checks
-   shard counts against the generated meta, unique keys and slugs, field shapes,
+3. Runs the activity catalogue scan and the 300-record live sample, then the
+   **full test suite**, before anything is committed. The suite checks shard
+   counts against the generated meta, unique keys and slugs, field shapes,
    coordinate ranges, hierarchy, climbing verification and audit counts, cave
    grouping, curated collection links and the app wiring.
 4. Commits only when the tests pass, rebases on the current `main`, and pushes.
@@ -123,6 +127,8 @@ Review them at least quarterly and whenever a publisher announces an edition:
 npm run sync:spots             # OpenBeta
 npm run sync:caves             # Cave World Map / OpenStreetMap + audit codes
 npm run audit:caves            # Re-audit the existing shards without fetching
+node scripts/scan-activity-catalogue.mjs        # every activity place
+npm run verify:activities -- --target 300       # live OSM sample
 npm run discover:mountains     # Private Wikidata mountain review queue; publishes nothing
 node scripts/check-data-freshness.mjs
 npm test

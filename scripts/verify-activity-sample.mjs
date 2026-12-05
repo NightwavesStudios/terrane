@@ -1,20 +1,28 @@
 #!/usr/bin/env node
 /**
- * Sceptical spot-check for the generated activity catalogue.
+ * Sceptical, stratified live check for the activity catalogue.
  *
- * The full audit checks every source. This sampler is the second pair of eyes:
- * it picks records from every activity and several countries, follows the
- * stored OSM element link, fetches the element's current tags from the OSM API,
- * and proves that the tags are the activity the record claims — not a facility,
- * a proposed/construction placeholder, a numeric name or a curated duplicate.
+ * The full audit re-fetches every primary source. This sampler is the second
+ * pair of eyes: it selects at least one record for every activity and every
+ * continent that has records, fills to a target of 300, follows each stored
+ * OSM element link, fetches the element's current tags from the OSM API, and
+ * proves that the element still exists, still carries the claimed activity
+ * tag, still has the same name, and is not a facility, business, placeholder
+ * or non-operational feature.
  *
  * Usage:
  *   node scripts/verify-activity-sample.mjs
- *   node scripts/verify-activity-sample.mjs --per-activity 5 --verbose
+ *   node scripts/verify-activity-sample.mjs --target 400 --verbose
+ *   node scripts/verify-activity-sample.mjs --per-activity 5   # legacy shape
  */
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
+import path from "node:path";
+import { facilityNameReason, malformedNameReason } from "./lib/activity-name-rules.mjs";
 
-const GROUPS = ["water", "trail", "wheels", "vertical"];
+const CACHE_DIR = "/tmp/terrane-activity-pois";
+const COUNTRY_BOUNDARIES =
+  "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson";
+
 const ACTIVITIES = [
   "whitewater",
   "kayaking",
@@ -29,20 +37,6 @@ const ACTIVITIES = [
   "cycling",
   "via-ferrata",
 ];
-const ACTIVITY_GROUPS = {
-  kayaking: "water",
-  whitewater: "water",
-  tubing: "water",
-  surfing: "water",
-  "scuba-diving": "water",
-  hiking: "trail",
-  backpacking: "trail",
-  snowshoeing: "trail",
-  "horse-riding": "trail",
-  "mountain-biking": "wheels",
-  cycling: "wheels",
-  "via-ferrata": "vertical",
-};
 const OSM_TAG = {
   "via-ferrata": (tags) => tags.highway === "via_ferrata",
   whitewater: (tags) =>
@@ -61,10 +55,6 @@ const OSM_TAG = {
   cycling: (tags) => tags.route === "bicycle",
   tubing: (tags) => tags.sport === "tubing",
 };
-const FACILITY_NAME =
-  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor cent(?:er|re)|water ?park|theme park|amusement|bikepark|bike park|surf\s*(?:club|school|shop|camp|hub)|dive\s*(?:centre|center|school|shop|club|resort)|tauchschule|tauchsport|tauchclub|duikclub|plongée|plongee|escafandrisme|escafandrismo|riding\s*(?:school|centre|center|stable|club)|equestrian\s*cent(?:er|re)|reitschule|reitstall|pferdehof|reitverein|pferdeverein|kletterwald|hochseilgarten|seilpark|adventure park|hut|haus|inn|marina|slipway|boatyard)\b/i;
-const PLACEHOLDER_NAME =
-  /\b(proposed|project|planned|planning|construction|under construction|temporary|closed|detour|deviation|alternate route|revisar|todo)\b/i;
 const NON_OPERATIONAL = [
   "proposed",
   "construction",
@@ -74,14 +64,35 @@ const NON_OPERATIONAL = [
   "demolished",
   "removed",
 ];
+const COUNTRY_ALIASES = {
+  "United States of America": "United States",
+  "Russian Federation": "Russia",
+  "Republic of Serbia": "Serbia",
+  "United Republic of Tanzania": "Tanzania",
+  "Democratic Republic of the Congo": "DR Congo",
+  "Dem. Rep. Congo": "DR Congo",
+  "Republic of the Congo": "Congo",
+  "Côte d'Ivoire": "Ivory Coast",
+  eSwatini: "Eswatini",
+  Czechia: "Czechia",
+  "Czech Republic": "Czechia",
+  "People's Republic of China": "China",
+  "Hong Kong S.A.R.": "China",
+  "Puerto Rico": "United States",
+  "Bosnia and Herzegovina": "Bosnia and Herzegovina",
+  "North Macedonia": "North Macedonia",
+};
 
 const args = process.argv.slice(2);
-const perActivity = Math.max(
-  1,
-  Number(args[args.indexOf("--per-activity") + 1]) || 3,
-);
 const verbose = args.includes("--verbose");
-const UA = "TerraneCuration/1.0 (activity sample; contact: local)";
+const targetIndex = args.indexOf("--target");
+const perActivityIndex = args.indexOf("--per-activity");
+const requestedTarget = targetIndex >= 0 ? Number(args[targetIndex + 1]) : 300;
+const target = Math.max(250, Number.isFinite(requestedTarget) ? requestedTarget : 300);
+const perActivity = perActivityIndex >= 0
+  ? Math.max(1, Number(args[perActivityIndex + 1]) || 2)
+  : null;
+const UA = "TerraneCuration/1.0 (activity stratified sample; contact: local)";
 
 function normalize(value) {
   return String(value ?? "")
@@ -90,6 +101,10 @@ function normalize(value) {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
+}
+
+function countryName(value) {
+  return COUNTRY_ALIASES[value] || String(value ?? "").trim();
 }
 
 function decodeXml(value) {
@@ -116,7 +131,7 @@ function tagsForElement(xml, type, id) {
 function osmApiUrl(url) {
   const match =
     /^https:\/\/www\.openstreetmap\.org\/(node|way|relation)\/(\d+)$/.exec(
-      url,
+      url ?? "",
     );
   if (!match) return null;
   return {
@@ -124,79 +139,6 @@ function osmApiUrl(url) {
     id: match[2],
     api: `https://api.openstreetmap.org/api/0.6/${match[1]}/${match[2]}`,
   };
-}
-
-function sampleFor(activity, places) {
-  const candidates = places
-    .filter(
-      (place) =>
-        place.activities?.includes(activity) &&
-        place.sources?.[0]?.kind === "map" &&
-        osmApiUrl(place.sources[0].url ?? ""),
-    )
-    .sort((left, right) => left.slug.localeCompare(right.slug));
-  const chosen = [];
-  const countries = new Set();
-  for (const place of candidates) {
-    if (countries.has(place.country)) continue;
-    chosen.push(place);
-    countries.add(place.country);
-    if (chosen.length >= perActivity) break;
-  }
-  for (const place of candidates) {
-    if (chosen.includes(place)) continue;
-    chosen.push(place);
-    if (chosen.length >= perActivity) break;
-  }
-  return chosen;
-}
-
-function validateTags(place, tags, activity) {
-  const issues = [];
-  if (!OSM_TAG[activity]?.(tags)) {
-    issues.push(
-      `element does not carry ${activity} tags (${JSON.stringify(tags)})`,
-    );
-  }
-  if (normalize(tags.name) !== normalize(place.name)) {
-    issues.push(`name mismatch (record “${place.name}”, OSM “${tags.name ?? "none"}”)`);
-  }
-  if (!tags.name || !/\p{L}{2}/u.test(tags.name)) {
-    issues.push("OSM feature has no real name");
-  }
-  if (
-    FACILITY_NAME.test(place.name) ||
-    FACILITY_NAME.test(tags.name ?? "") ||
-    /(?:tauchsport|tauchclub|tauchschule|duikclub|plong[eé]e|escafandrisme|escafandrismo|reitverein|pferdeverein)/i.test(
-      place.name,
-    )
-  ) {
-    issues.push("facility word in name");
-  }
-  if (PLACEHOLDER_NAME.test(place.name) || PLACEHOLDER_NAME.test(tags.name ?? "")) {
-    issues.push("proposed/construction/closure word in name");
-  }
-  if (/^\d+$/.test(place.name.trim())) {
-    issues.push("numeric-only name");
-  }
-  for (const key of NON_OPERATIONAL) {
-    if (tags[key] && !/^(no|false)$/i.test(tags[key])) {
-      issues.push(`non-operational tag ${key}=${tags[key]}`);
-    }
-  }
-  if (tags.highway === "construction" || tags.route === "construction") {
-    issues.push("construction route");
-  }
-  if (tags.building || tags.shop || tags.amenity || tags.tourism || tags.office) {
-    issues.push("facility/indoor element");
-  }
-  if (/^(marina|slipway|water_park|sports_centre)$/.test(tags.leisure ?? "")) {
-    issues.push(`facility leisure=${tags.leisure}`);
-  }
-  if (tags.man_made === "water_tower" || tags.waterway === "slipway") {
-    issues.push(`facility ${tags.man_made ?? tags.waterway}`);
-  }
-  return issues;
 }
 
 async function fetchText(url, options = {}) {
@@ -209,52 +151,214 @@ async function fetchText(url, options = {}) {
   return response.text();
 }
 
+async function loadContinents() {
+  const cached = readdirSync(CACHE_DIR)
+    .filter((name) => /^countries-.*\.geojson$/.test(name))
+    .sort()
+    .pop();
+  let geo;
+  if (cached) {
+    geo = JSON.parse(readFileSync(path.join(CACHE_DIR, cached), "utf8"));
+  } else {
+    const response = await fetch(COUNTRY_BOUNDARIES, {
+      headers: { "user-agent": UA },
+    });
+    if (!response.ok) throw new Error(`country boundaries returned ${response.status}`);
+    geo = await response.json();
+  }
+  const map = new Map();
+  for (const feature of geo.features ?? []) {
+    const admin = feature.properties?.ADMIN || feature.properties?.name;
+    const continent = feature.properties?.CONTINENT || "Other";
+    if (admin) {
+      map.set(countryName(admin), continent);
+      map.set(String(admin), continent);
+    }
+  }
+  return map;
+}
+
+function validateTags(place, tags, activity) {
+  const issues = [];
+  if (!OSM_TAG[activity]?.(tags)) {
+    issues.push(`element does not carry ${activity} tags (${JSON.stringify(tags)})`);
+  }
+  if (normalize(tags.name) !== normalize(place.name)) {
+    issues.push(`name mismatch (record “${place.name}”, OSM “${tags.name ?? "none"}”)`);
+  }
+  const malformed =
+    malformedNameReason(place.name) || malformedNameReason(tags.name ?? "");
+  if (malformed) issues.push(`malformed name: ${malformed}`);
+  const facility =
+    facilityNameReason(place.name) || facilityNameReason(tags.name ?? "");
+  if (facility) issues.push(`facility name: ${facility}`);
+  for (const key of NON_OPERATIONAL) {
+    if (tags[key] && !/^(no|false)$/i.test(tags[key])) {
+      issues.push(`non-operational tag ${key}=${tags[key]}`);
+    }
+  }
+  if (tags.highway === "construction" || tags.route === "construction") {
+    issues.push("construction route");
+  }
+  if (tags.building || tags.shop || tags.office) {
+    issues.push("facility/indoor element");
+  }
+  if (
+    /^(restaurant|cafe|bar|pub|fast_food|food_court|parking|school|college|university|hotel|motel|hostel|guest_house|hospital|clinic|pharmacy|bank|atm|fuel|car_rental|boat_rental|bicycle_rental)$/.test(
+      tags.amenity ?? "",
+    )
+  ) {
+    issues.push(`facility amenity=${tags.amenity}`);
+  }
+  if (
+    /^(hotel|motel|hostel|guest_house|apartment|camp_site|caravan_site|resort|museum|zoo|theme_park|information)$/.test(
+      tags.tourism ?? "",
+    )
+  ) {
+    issues.push(`facility tourism=${tags.tourism}`);
+  }
+  if (/^(marina|slipway|water_park|sports_centre|horse_riding)$/.test(tags.leisure ?? "")) {
+    issues.push(`facility leisure=${tags.leisure}`);
+  }
+  if (tags.man_made === "water_tower" || tags.waterway === "slipway") {
+    issues.push(`facility ${tags.man_made ?? tags.waterway}`);
+  }
+  if (/^(no|private)$/i.test(String(tags.access ?? ""))) {
+    issues.push(`access=${tags.access}`);
+  }
+  return issues;
+}
+
+function continentOf(country) {
+  for (const part of String(country ?? "").split(/\s*\/\s*/)) {
+    const continent = continents.get(countryName(part));
+    if (continent) return continent;
+  }
+  return "Other";
+}
+
 const curated = JSON.parse(readFileSync("data/activity-places.json", "utf8"));
-const curatedSlugs = new Set((curated.places ?? []).map((place) => place.slug));
-const curatedUrls = new Set(
-  (curated.places ?? []).flatMap((place) =>
-    (place.sources ?? []).map((source) => source.url),
-  ),
-);
-const curatedNames = new Set(
-  (curated.places ?? []).flatMap((place) => [
-    `${normalize(place.name)}|${normalize(place.country)}`,
-    `${normalize(place.name.replace(/\s*\([^)]*\)\s*$/, ""))}|${normalize(place.country)}`,
-  ]),
-);
-const places = GROUPS.flatMap(
-  (group) =>
-    JSON.parse(readFileSync(`public/data/activity/${group}.json`, "utf8"))
-      .places ?? [],
+const generated = JSON.parse(readFileSync("data/activity-osm-places.json", "utf8"));
+const places = [...(curated.places ?? []), ...(generated.places ?? [])];
+const continents = await loadContinents();
+
+const candidates = places
+  .filter(
+    (place) =>
+      place.activities?.length &&
+      place.sources?.[0]?.kind === "map" &&
+      osmApiUrl(place.sources[0].url ?? ""),
+  )
+  .flatMap((place) =>
+    place.activities.map((activity) => ({
+      place,
+      activity,
+      continent: continentOf(place.country),
+      parsed: osmApiUrl(place.sources[0].url),
+    })),
+  )
+  .sort(
+    (left, right) =>
+      left.place.slug.localeCompare(right.place.slug) ||
+      left.activity.localeCompare(right.activity),
+  );
+
+if (!candidates.length) {
+  console.error("No OSM-primary activity records to sample.");
+  process.exit(1);
+}
+
+/* Build one bucket per activity and continent. Every non-empty bucket gets at
+   least one record, then two, then the remaining target is filled round-robin.
+   This makes the sample cover small categories and thin regions instead of
+   letting US horse routes dominate. */
+const buckets = new Map();
+for (const candidate of candidates) {
+  const key = `${candidate.activity}|${candidate.continent}`;
+  const list = buckets.get(key) ?? [];
+  list.push(candidate);
+  buckets.set(key, list);
+}
+const bucketList = [...buckets.entries()]
+  .map(([key, list]) => ({ key, list }))
+  .sort((left, right) => left.key.localeCompare(right.key));
+
+const selected = [];
+const selectedKeys = new Set();
+const keyOf = (candidate) => `${candidate.place.slug}|${candidate.activity}`;
+const perBucket = new Map();
+const limitFor = (key) => {
+  const bucket = bucketList.find((entry) => entry.key === key);
+  return perActivity ?? (bucket?.list.length ?? 0);
+};
+
+function takeFromBucket(bucket, count) {
+  let taken = 0;
+  for (const candidate of bucket.list) {
+    if (taken >= count) break;
+    if (selectedKeys.has(keyOf(candidate))) continue;
+    selected.push(candidate);
+    selectedKeys.add(keyOf(candidate));
+    taken += 1;
+  }
+  perBucket.set(bucket.key, (perBucket.get(bucket.key) ?? 0) + taken);
+  return taken;
+}
+
+const minimumPerBucket = perActivity ?? 1;
+for (const bucket of bucketList) {
+  takeFromBucket(bucket, Math.min(minimumPerBucket, limitFor(bucket.key)));
+}
+if (perActivity === null) {
+  let round = 2;
+  while (selected.length < target && round <= 12) {
+    let added = 0;
+    for (const bucket of bucketList) {
+      if (selected.length >= target) break;
+      if ((perBucket.get(bucket.key) ?? 0) >= round) continue;
+      added += takeFromBucket(bucket, 1);
+    }
+    if (!added) break;
+    round += 1;
+  }
+}
+
+/* Prefer countries that are not yet represented in the same activity, but keep
+   the deterministic slug order inside each bucket. */
+if (selected.length < target) {
+  for (const candidate of candidates) {
+    if (selected.length >= target) break;
+    if (selectedKeys.has(keyOf(candidate))) continue;
+    const already = selected.some(
+      (entry) =>
+        entry.activity === candidate.activity && entry.place.country === candidate.place.country,
+    );
+    if (already) continue;
+    selected.push(candidate);
+    selectedKeys.add(keyOf(candidate));
+  }
+}
+if (selected.length < target) {
+  for (const candidate of candidates) {
+    if (selected.length >= target) break;
+    if (selectedKeys.has(keyOf(candidate))) continue;
+    selected.push(candidate);
+    selectedKeys.add(keyOf(candidate));
+  }
+}
+
+selected.sort(
+  (left, right) =>
+    left.place.slug.localeCompare(right.place.slug) ||
+    left.activity.localeCompare(right.activity),
 );
 
-const samples = ACTIVITIES.flatMap((activity) =>
-  sampleFor(activity, places).map((place) => ({ activity, place })),
-);
 const issues = [];
 const verified = [];
-for (const { activity, place } of samples) {
-  const source = place.sources[0];
-  const parsed = osmApiUrl(source.url);
-  const urlKey = `${normalize(place.name)}|${normalize(place.country)}`;
-  if (
-    !curatedSlugs.has(place.slug) &&
-    (curatedUrls.has(source.url) ||
-      curatedNames.has(urlKey) ||
-      curatedNames.has(
-        `${normalize(place.name.replace(/\b(?:beach|trail|route|river|falls|park)$/i, ""))}|${normalize(place.country)}`,
-      ))
-  ) {
-    issues.push(`${place.slug}: duplicate of a curated place`);
-  }
-  if (!parsed) {
-    issues.push(`${place.slug}: not an OSM element URL (${source.url})`);
-    continue;
-  }
+for (const candidate of selected) {
+  const { place, activity, continent, parsed } = candidate;
   let tags;
   try {
-    // Follow the stored public element link as well as the API record.
-    await fetchText(source.url, { accept: "text/html" });
     tags = tagsForElement(
       await fetchText(parsed.api, { accept: "application/xml" }),
       parsed.type,
@@ -268,36 +372,43 @@ for (const { activity, place } of samples) {
     issues.push(`${place.slug}: OSM element not found (${parsed.type}/${parsed.id})`);
     continue;
   }
-      const tagIssues = validateTags(place, tags, activity);
+  const tagIssues = validateTags(place, tags, activity);
   if (tagIssues.length) {
     for (const issue of tagIssues) issues.push(`${place.slug}: ${issue}`);
   } else {
-    verified.push({ activity, place, tags, api: parsed.api });
-    console.log(
-      `PASS ${activity.padEnd(16)} ${place.name} (${place.country}) ${parsed.type}/${parsed.id} ${JSON.stringify(
-        Object.fromEntries(
-          Object.entries(tags).filter(([key]) =>
-            [
-              "highway",
-              "route",
-              "sport",
-              "whitewater",
-              "waterway",
-              "name",
-              "network",
-            ].includes(key),
-          ),
-        ),
-      )}`,
-    );
+    verified.push({ place, activity, continent, tags, api: parsed.api });
+    if (verbose) {
+      console.log(
+        `PASS ${activity.padEnd(15)} ${continent.padEnd(14)} ${place.name} (${place.country}) ${parsed.type}/${parsed.id}`,
+      );
+    }
   }
-  if (verbose) console.log(`  ${source.url}`);
-  await new Promise((resolve) => setTimeout(resolve, 250));
+  await new Promise((resolve) => setTimeout(resolve, 150));
 }
 
-console.log(
-  `\nSampled ${samples.length} records across ${new Set(samples.map((entry) => entry.activity)).size} activities and ${new Set(samples.map((entry) => entry.place.country)).size} countries; ${verified.length} passed and ${issues.length} issue(s) found.`,
+const activityCoverage = Object.fromEntries(
+  ACTIVITIES.map((activity) => [
+    activity,
+    {
+      sampled: selected.filter((entry) => entry.activity === activity).length,
+      passed: verified.filter((entry) => entry.activity === activity).length,
+    },
+  ]),
 );
+const continentCoverage = Object.fromEntries(
+  [...new Set(selected.map((entry) => entry.continent))]
+    .sort()
+    .map((continent) => [
+      continent,
+      selected.filter((entry) => entry.continent === continent).length,
+    ]),
+);
+
+console.log(
+  `\nSampled ${selected.length} live OSM records across ${new Set(selected.map((entry) => entry.activity)).size} activities, ${new Set(selected.map((entry) => entry.place.country)).size} countries and ${new Set(selected.map((entry) => entry.continent)).size} continents; ${verified.length} passed and ${issues.length} issue(s) found.`,
+);
+console.log("Activities:", JSON.stringify(activityCoverage));
+console.log("Continents:", JSON.stringify(continentCoverage));
 if (issues.length) {
   for (const issue of issues) console.error(`FAIL ${issue}`);
   process.exitCode = 1;

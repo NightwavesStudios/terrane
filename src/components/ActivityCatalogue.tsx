@@ -2,6 +2,7 @@ import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import {
   ACTIVITY_COUNTS,
+  ACTIVITY_GROUP_ACTIVITY_COUNTS,
   ACTIVITY_GROUP_COUNTS,
   ACTIVITY_META,
   activityGroupLabel,
@@ -151,7 +152,13 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
               onClick={() => setActivity(definition.id)}
             >
               {definition.label}{" "}
-              <small>{count(groupActivityCounts.get(definition.id) ?? ACTIVITY_COUNTS[definition.id])}</small>
+              <small>
+                {count(
+                  groupActivityCounts.get(definition.id) ??
+                    ACTIVITY_GROUP_ACTIVITY_COUNTS[group][definition.id] ??
+                    ACTIVITY_COUNTS[definition.id],
+                )}
+              </small>
             </button>
           ))}
         </div>

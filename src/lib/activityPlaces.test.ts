@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
+import { facilityNameReason } from "../../scripts/lib/activity-name-rules.mjs";
 import {
   ACTIVITY_COUNTS,
   ACTIVITY_GROUP_COUNTS,
@@ -38,8 +39,6 @@ const ACTIVITY_PLACES_BY_ACTIVITY = new Map<ActivityId, ActivityPlace[]>(
     ACTIVITY_PLACES.filter((place) => place.activities.includes(activity.id)),
   ]),
 );
-const FACILITY_WORDS =
-  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor centre|club|tauchsport|tauchclub|duikclub|plongée|plongee|escafandrisme|reitverein|pferdeverein)\b/i;
 
 describe("activity places", () => {
   it("publishes every wanted activity with a substantial verified set", () => {
@@ -113,7 +112,8 @@ describe("activity places", () => {
 
   it("keeps facilities and tour products out of the activity layer", () => {
     for (const place of ACTIVITY_PLACES) {
-      expect(FACILITY_WORDS.test(place.name), place.name).toBe(false);
+      const reason = facilityNameReason(place.name);
+      expect(reason, `${place.name}: ${reason}`).toBeNull();
     }
   });
 

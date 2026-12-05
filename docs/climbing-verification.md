@@ -200,7 +200,7 @@ titles, the mapped-point rule, the hierarchy and the style counts.
 ## Future activity layers
 
 The same evidence rule is the gate for via ferratas, kayaking, water sports and
-any later activity. The 1,141-place source-verified activity layer is now
+any later activity. The 1,132-place source-verified activity layer is now
 published (12 activities, 73 countries, checked 5 December 2026); it applies
 the same source rule at destination scale and is not a bulk import. A POI must be a real, doable activity
 with a stable identity, a usable geometry, a source and an independent check. It
@@ -218,7 +218,7 @@ before any import:
 | Water sports | Club, national governing-body and operator registers | Activity identity and location | Mostly proprietary; no live conditions or safety promise |
 | Scrambling | Official route lists and land-manager inventories | Named objectives and endpoints | Deferred; not every OSM path is an objective |
 
-The 1,141-place activity layer was assembled from named Wikipedia, OSM and
+The 1,132-place activity layer was assembled from named Wikipedia, OSM and
 official sources with automated source verification and explicit quality
 filters: each record names its source, has a checked date and an access caveat,
 and passes the online `npm run audit:activities` check. Further expansion still needs a source-evaluation

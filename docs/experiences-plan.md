@@ -20,7 +20,7 @@ Illustrative shapes, not commitments: a first sport week on Kalymnos, three
 show caves for a first visit, a Tensleep weekend built from the existing route
 list. The 628 independently verified climbing records are the preferred pool
 for climbing entries; a source-only record can appear only with its gap stated.
-The 18,995 source-verified activity places are a possible pool for hiking, paddling, cycling
+The 18,986 source-verified activity places are a possible pool for hiking, paddling, cycling
 and via-ferrata itineraries, but no activity experience is published and none is
 generated from the layer. An experience is a starting point, not a guidebook.
 

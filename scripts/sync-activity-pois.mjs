@@ -21,6 +21,7 @@
  */
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
+import { facilityNameReason, malformedNameReason } from "./lib/activity-name-rules.mjs";
 import { mkdirSync, readFileSync, renameSync, writeFileSync, existsSync } from "node:fs";
 import path from "node:path";
 
@@ -84,15 +85,11 @@ const COUNTRY_ALIASES = {
 
 const GENERIC_NAME =
   /^(via ferrata|klettersteig|ferrata|rapids?|waterfall|falls|river|trail|route|cycle route|bike route|mountain bike route|snowshoe route|canoe route)$/i;
-const FACILITY_NAME =
-  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor cent(?:er|re)|water ?park|theme park|amusement|bikepark|bike park|surf\s*(?:club|school|shop|camp|hub)|kletterwald|hochseilgarten|seilpark|adventure park|hut|haus|inn|club|tauchsport|tauchclub|duikclub|plongée|plongee|escafandrisme|escafandrismo|reitverein|pferdeverein)\b/i;
 const SURF_FACILITY = /(surf\s*(?:club|school|shop|camp|hub)|surfshop|windsurfclub|surf\s*(?:and\s*)?supply)/i;
 const DIVE_FACILITY =
   /(?:dive|diving|scuba|tauch)\s*(?:centre|center|school|shop|club|resort)|tauchschule/i;
 const RIDING_FACILITY =
   /(?:riding\s*(?:school|centre|center|stable|club)|equestrian\s*cent(?:er|re)|reitschule|reitstall|pferdehof)/i;
-const FACILITY_COMPOUND =
-  /(?:tauchsport|tauchclub|tauchschule|duikclub|plong[eé]e|escafandrisme|escafandrismo|reitverein|pferdeverein)/i;
 const LOW_SIGNAL_NAME =
   /^(?:\d+(?:[.,]\d+)?|\d+(?:st|nd|rd|th)|\d+(?:[-\s]\d+)*)$|^\d+(?:[.,]\d+)?\s*(?:m|metres?|meters?|ft|feet|foot)\b|^\d+(?:-[а-яa-z]+)?\s*(?:порог|ступень|rapid|rapids|slenkstukas|porog)/i;
 const NON_PLACE_NAME =
@@ -333,6 +330,16 @@ function countryName(raw) {
   return COUNTRY_ALIASES[raw] || clean(raw);
 }
 
+function distanceKm(left, right) {
+  const toRad = (value) => (value * Math.PI) / 180;
+  const dLat = toRad(right[1] - left[1]);
+  const dLon = toRad(right[0] - left[0]);
+  const a =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(toRad(left[1])) * Math.cos(toRad(right[1])) * Math.sin(dLon / 2) ** 2;
+  return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+}
+
 function coordinateOf(element) {
   if (element.type === "node" && Number.isFinite(element.lat) && Number.isFinite(element.lon)) {
     return [element.lon, element.lat];
@@ -384,7 +391,7 @@ function activityTags(activity, tags) {
 }
 
 function activitySummary(activity, region, country) {
-  const where = region && region !== "Mapped route" ? `${region}, ${country}` : country;
+  const where = region && region !== "Countrywide" ? `${region}, ${country}` : country;
   switch (activity) {
     case "via-ferrata":
       return `A named protected climbing route in ${where}, mapped with fixed cables, ladders or rungs in OpenStreetMap.`;
@@ -495,7 +502,8 @@ async function main() {
       const coordinate = coordinateOf(element);
       if (!name || !coordinate || (coordinate[0] === 0 && coordinate[1] === 0)) continue;
       if (name.length < 3 || !/\p{L}{2}/u.test(name)) continue;
-      if (GENERIC_NAME.test(name) || FACILITY_NAME.test(name) || FACILITY_COMPOUND.test(name)) continue;
+      if (malformedNameReason(name)) continue;
+      if (GENERIC_NAME.test(name) || facilityNameReason(name)) continue;
       if (NON_PLACE_NAME.test(name) || LOW_SIGNAL_NAME.test(name)) continue;
       if (source.activity === "whitewater" && ACCESS_POINT_NAME.test(name)) continue;
       if (source.activity === "surfing" && SURF_FACILITY.test(name)) continue;
@@ -527,7 +535,7 @@ async function main() {
       }
       const adminInCountry = admin1ByCountry.get(countryBoundary.name) ?? [];
       const regionBoundary = findBoundary(coordinate, adminInCountry);
-      const region = regionBoundary?.region || "Mapped route";
+      const region = regionBoundary?.region || "Countrywide";
       raw.push({
         name,
         country,
@@ -591,9 +599,36 @@ async function main() {
     }
   }
 
+  /* The same named feature is often mapped as several ways or relation
+     sections within a few hundred metres, and two neighbouring countries can
+     yield the same name on either side of a border. One destination per
+     normalized name, activity and 2 km cluster keeps the catalogue readable
+     without merging genuinely different numbered trails (which are usually
+     farther apart or have distinct names). */
+  const uniqueEntries = [];
+  const nearNameClusters = new Map();
+  let skippedNearDuplicates = 0;
+  for (const entry of [...merged.values()].sort((a, b) => a.name.localeCompare(b.name) || a.country.localeCompare(b.country))) {
+    const key = normalizedName(entry.name);
+    const cluster = nearNameClusters.get(key) ?? [];
+    if (
+      cluster.some(
+        (other) =>
+          other.activity === entry.activity &&
+          distanceKm(entry.coordinate, other.coordinate) <= 2,
+      )
+    ) {
+      skippedNearDuplicates += 1;
+      continue;
+    }
+    cluster.push(entry);
+    nearNameClusters.set(key, cluster);
+    uniqueEntries.push(entry);
+  }
+
   const usedSlugs = new Set(curatedPlaces.map((place) => place.slug));
   const places = [];
-  for (const entry of [...merged.values()].sort((a, b) => a.name.localeCompare(b.name) || a.country.localeCompare(b.country))) {
+  for (const entry of uniqueEntries) {
     entry.activities.sort((a, b) => ACTIVITY_ORDER.indexOf(a) - ACTIVITY_ORDER.indexOf(b));
     const primary = entry.activities[0];
     let slug = slugify(entry.name) || `activity-${createHash("sha1").update(entry.url).digest("hex").slice(0, 10)}`;
@@ -652,9 +687,17 @@ async function main() {
     byPrimaryActivity: Object.fromEntries(
       ACTIVITY_ORDER.map((id) => [id, places.filter((place) => place.activities[0] === id).length]),
     ),
-    countries: new Set(places.map((place) => place.country)).size,
+    countries: new Set(
+      places.flatMap((place) =>
+        String(place.country)
+          .split(/\s*\/\s*/)
+          .map((name) => name.trim())
+          .filter(Boolean),
+      ),
+    ).size,
     mergedElements: raw.length,
     skippedDuplicateElements,
+    skippedNearDuplicates,
     skippedExisting,
   };
   mkdirSync(CACHE_DIR, { recursive: true });

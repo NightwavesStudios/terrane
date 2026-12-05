@@ -2,8 +2,10 @@
 
 Status: **plan only** · 1 December 2026, updated 5 December 2026. This document
 adds no record, list, source or import; a separate source-verified activity
-layer of 18,995 places shipped on 5 December: 1,141 hand-reviewed records plus 17,854 OpenStreetMap records. It sets the order of work for making the catalogue
-complete against explicit sources, and for saying plainly what is still absent.
+layer of 18,986 places shipped on 5 December: 1,132 hand-reviewed records plus
+17,854 OpenStreetMap records across 12 activities. It sets the order of work for
+making the catalogue complete against explicit sources, and for saying plainly
+what is still absent.
 
 ## What "everything" means
 
@@ -31,7 +33,7 @@ success by raw record count.
 | Summit objectives | 6,328 | 23 complete publisher lists plus a 4,853-record Wikidata index, 1,764 list memberships, 6,314 mapped | No complete global peak catalogue (300 m prominence floor); 14 list peaks intentionally unmapped; 350 review-queue candidates unpublished |
 | Climbing areas | 52,464 | OpenBeta, 38 countries, 1,018 published roots, 47,363 with discipline totals; 628 independently verified; 47,366 with a recorded climb; 182 activity containers; 52,627 source records checked | 163 source records withheld by admission (119 closure/private/no-access, 23 facility/tour and 21 test/placeholder); 38,608 direct Mountain Project links (46% of its 83,635 areas); location-only, no routes; 4,916 source-only records have no recorded climb; 5,101 have no recorded style; 397 whole-degree and 3 0,0 coordinates are treated as unlocated |
 | Caves | 502 records | 554 entrances across 57 countries; 503 records (556 entrances) have public-access evidence | 70,776 records suppressed, mostly for no access evidence; no survey, length or depth |
-| Activity places | 18,995 | 12 activities in 4 categories, 127 countries; 19,252 activity memberships; 1,141 curated records (869 Wikipedia, 2 official-page and 271 OSM-element sources) plus 17,854 OpenStreetMap records | Sourced base, not a world inventory; destination-level points, no route lines or grades; no camping or natural-landmark layer; no live conditions, booking or legal-access check |
+| Activity places | 18,986 | 12 activities in 4 categories, 126 countries; 19,244 activity memberships; 1,132 curated records (860 Wikipedia, 2 official-page and 270 OSM-element sources) plus 17,854 OpenStreetMap records | Sourced base, not a world inventory; destination-level points, no route lines or grades; no camping or natural-landmark layer; no live conditions, booking or legal-access check |
 | Route objectives | 12 | One editorial Tensleep list from a USFS inventory | No route catalogue for any other area or discipline |
 | Verified non-peak places | 1 | Tensleep Canyon | Tensleep is the only reviewed non-peak place page |
 | Personal saved lists | User-created | Catalogue objectives plus saved spots, caves and places | No public lists, goals or custom objectives |
@@ -54,9 +56,10 @@ source, not copied into new copy by hand.
 
 Every candidate source still passes the source-evaluation gate in
 `docs/discipline-ingestion.md` before any record is staged. The shipped activity
-layer is the first application of that gate at a small scale: 50 hand-reviewed
-destinations, each with a named source, licence, checked date and access caveat.
-It publishes no unreviewed OSM rows and does not make the catalogue complete.
+layer is the first application of that gate at scale: 1,132 hand-reviewed
+destinations plus 17,854 generated OSM records, each with a named source,
+licence, checked date and access caveat. It publishes no unreviewed OSM rows and
+does not make the catalogue complete.
 
 ## Definition of done for an activity place
 
@@ -337,10 +340,10 @@ new import while the previous layer's pages or ledger are incomplete.
 
 ## Decisions still needed
 
-- Trails, water, wheels and via ferrata now have a small curated layer; whether
-  to grow it region by region or keep it at 50 is a product decision. Camping and
-  natural-landmark layers remain out of scope. Use generic facilities as access
-  facts, not records.
+- Trails, water, wheels and via ferrata now have a 1,132-record curated layer
+  plus a generated base; whether to grow it region by region is a product
+  decision. Camping and natural-landmark layers remain out of scope. Use generic
+  facilities as access facts, not records.
 - Which discipline gets the first new route-level pilot: scrambling or bouldering.
 - Whether country highpoints or another specific publisher list is the next list.
 - Who reviews summit candidates and route inventories, and at what batch size.

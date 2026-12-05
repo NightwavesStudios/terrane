@@ -17,6 +17,7 @@ interface ActivityMetaFile {
   countries: number;
   activityCount: number;
   groupCounts: Record<ActivityGroupId, number>;
+  groupActivityCounts: Record<ActivityGroupId, Partial<Record<ActivityId, number>>>;
   activityCounts: Record<ActivityId, number>;
   primaryActivityCounts: Record<ActivityId, number>;
   curatedSlugsByGroup: Record<ActivityGroupId, string[]>;
@@ -48,6 +49,7 @@ export const ACTIVITY_META = {
 export const ACTIVITY_GROUPS = ACTIVITY_GROUP_DEFINITIONS;
 
 export const ACTIVITY_GROUP_COUNTS = meta.groupCounts;
+export const ACTIVITY_GROUP_ACTIVITY_COUNTS = meta.groupActivityCounts;
 export const ACTIVITY_COUNTS = meta.activityCounts;
 export const ACTIVITY_PRIMARY_COUNTS = meta.primaryActivityCounts;
 

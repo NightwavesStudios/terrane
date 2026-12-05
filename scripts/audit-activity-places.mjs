@@ -12,6 +12,7 @@
 import { readFileSync } from "node:fs";
 import process from "node:process";
 import { checkActivitySources } from "./lib/activity-source-check.mjs";
+import { facilityNameReason } from "./lib/activity-name-rules.mjs";
 
 const FILES = ["data/activity-places.json", "data/activity-osm-places.json"];
 const ACTIVITIES = [
@@ -43,8 +44,6 @@ const ACTIVITY_GROUPS = {
   cycling: "wheels",
   "via-ferrata": "vertical",
 };
-const FACILITY_WORDS =
-  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor centre|water ?park|theme park|amusement|bikepark|bike park|hut|haus|inn|club|tauchsport|tauchclub|duikclub|plongée|plongee|escafandrisme|escafandrismo|reitverein|pferdeverein)\b/i;
 const CLOSURE_WORDS = /\b(closed|closure|private property|no access|no climbing|keep out)\b/i;
 const NUMERIC_NAME = /^(?:\d+(?:[.,]\d+)?|\d+(?:[-\s]\d+)*)$/;
 
@@ -112,12 +111,13 @@ for (const place of raw.places) {
   }
 
   const name = typeof place.name === "string" ? place.name.trim() : "";
-  const nameKey = `${name.toLowerCase()}|${place.country ?? ""}`;
+  const nameKey = `${normalizedName(name)}|${normalizedName(place.country)}`;
   if (!name) flag(slug, "name", "A published place needs a name.");
   else if (names.has(nameKey)) flag(slug, "name", "Duplicate name in the same country.");
   else names.add(nameKey);
-  if (FACILITY_WORDS.test(name)) {
-    flag(slug, "name", "Facility word in an activity place name.");
+  const facilityReason = facilityNameReason(name);
+  if (facilityReason) {
+    flag(slug, "name", `Facility/business name (${facilityReason}).`);
   }
   if (CLOSURE_WORDS.test(name)) {
     flag(slug, "name", "Closure/private name in a published activity place.");
@@ -142,7 +142,9 @@ for (const place of raw.places) {
   if (typeof place.country !== "string" || !place.country.trim()) {
     flag(slug, "country", "A country is required.");
   } else {
-    countries.add(place.country.trim());
+    for (const name of place.country.split(/\s*\/\s*/)) {
+      if (name.trim()) countries.add(name.trim());
+    }
   }
   if (typeof place.region !== "string" || !place.region.trim()) {
     flag(slug, "region", "A source region is required.");

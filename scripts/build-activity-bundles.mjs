@@ -91,13 +91,23 @@ const primaryActivities = Object.fromEntries(
   Object.keys(GROUP_OF).map((activity) => [activity, 0]),
 );
 const groupCounts = Object.fromEntries(GROUP_IDS.map((id) => [id, groups[id].length]));
+const groupActivityCounts = Object.fromEntries(
+  GROUP_IDS.map((id) => [
+    id,
+    Object.fromEntries(Object.keys(GROUP_OF).map((activity) => [activity, 0])),
+  ]),
+);
 const curatedSlugsByGroup = Object.fromEntries(GROUP_IDS.map((id) => [id, []]));
 for (const place of curatedPlaces) {
   curatedSlugsByGroup[groupFor(place)].push(place.slug);
 }
 for (const place of allPlaces) {
+  const group = groupFor(place);
   for (const activity of place.activities ?? []) {
     if (activity in activities) activities[activity] += 1;
+    if (activity in groupActivityCounts[group]) {
+      groupActivityCounts[group][activity] += 1;
+    }
   }
   if (place.activities?.[0] in primaryActivities) {
     primaryActivities[place.activities[0]] += 1;
@@ -110,9 +120,17 @@ const meta = {
   count: allPlaces.length,
   curatedCount: curatedPlaces.length,
   generatedCount: generatedPlaces.length,
-  countries: new Set(allPlaces.map((place) => place.country)).size,
+  countries: new Set(
+    allPlaces.flatMap((place) =>
+      String(place.country)
+        .split(/\s*\/\s*/)
+        .map((name) => name.trim())
+        .filter(Boolean),
+    ),
+  ).size,
   activityCount: Object.keys(activities).length,
   groupCounts,
+  groupActivityCounts,
   activityCounts: activities,
   primaryActivityCounts: primaryActivities,
   curatedSlugsByGroup,
