@@ -187,7 +187,7 @@ These are contracts for a later import, not imports:
 8. **Monitoring** — source changes, broken links, access changes, duplicates,
    stale facts and re-verification.
 
-The activity layer (13,144 source-verified places, 10 activities, 121 countries; 1,141 curated plus 12,003 OpenStreetMap) is published
+The activity layer (18,995 source-verified places, 12 activities, 127 countries; 1,141 curated plus 17,854 OpenStreetMap) is published
 under its own admission audit; it is not a generic source approval. No camping,
 scrambling or natural-landmark source is approved by this document, and no
 unreviewed trail or water POI is published. The staging and review machinery now

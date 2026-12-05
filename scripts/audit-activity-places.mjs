@@ -19,9 +19,11 @@ const ACTIVITIES = [
   "whitewater",
   "tubing",
   "surfing",
+  "scuba-diving",
   "hiking",
   "backpacking",
   "snowshoeing",
+  "horse-riding",
   "mountain-biking",
   "cycling",
   "via-ferrata",
@@ -32,15 +34,17 @@ const ACTIVITY_GROUPS = {
   whitewater: "water",
   tubing: "water",
   surfing: "water",
+  "scuba-diving": "water",
   hiking: "trail",
   backpacking: "trail",
   snowshoeing: "trail",
+  "horse-riding": "trail",
   "mountain-biking": "wheels",
   cycling: "wheels",
   "via-ferrata": "vertical",
 };
 const FACILITY_WORDS =
-  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor centre|water ?park|theme park|amusement|bikepark|bike park|hut|haus|inn)\b/i;
+  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor centre|water ?park|theme park|amusement|bikepark|bike park|hut|haus|inn|club|tauchsport|tauchclub|duikclub|plongée|plongee|escafandrisme|escafandrismo|reitverein|pferdeverein)\b/i;
 const CLOSURE_WORDS = /\b(closed|closure|private property|no access|no climbing|keep out)\b/i;
 const NUMERIC_NAME = /^(?:\d+(?:[.,]\d+)?|\d+(?:[-\s]\d+)*)$/;
 

@@ -1,0 +1,73 @@
+name: Sync activity places
+
+on:
+  schedule:
+    # Weekly, Sunday at 05:17 UTC, before the Monday curation run.
+    - cron: "17 5 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: sync-activity
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: refresh the OpenStreetMap activity layer
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Refresh the activity catalogue
+        run: |
+          npm run sync:activity-pois 2>&1 | tee /tmp/sync-activity.log
+          grep -E "^(Wrote|Countries)" /tmp/sync-activity.log >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Re-fetch every published source
+        run: npm run audit:activities
+      - name: Validate the refreshed catalogue
+        run: npm test
+      - name: Commit new or changed activity places
+        run: |
+          git config user.name "terrane-sync"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/activity-osm-places.json data/activity-meta.json public/data/activity
+          if git diff --cached --quiet; then
+            echo "No activity changes."
+            exit 0
+          fi
+          git commit -m "Sync activity places from OpenStreetMap"
+          git pull --rebase
+          git push
+      - name: Open or update a failure issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title="Data refresh failed: ${{ github.workflow }}"
+          body="The scheduled refresh at ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} failed. The previous activity catalogue remains in place until a run succeeds."
+          number=$(gh issue list --state open --limit 100 --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body "$body"
+          else
+            gh issue create --title "$title" --body "$body"
+          fi
+      - name: Close a recovered issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title="Data refresh failed: ${{ github.workflow }}"
+          number=$(gh issue list --state open --limit 100 --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
+          if [ -n "$number" ]; then
+            gh issue close "$number" --comment "Recovered in ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}."
+          fi

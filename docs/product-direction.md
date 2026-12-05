@@ -7,9 +7,9 @@
 > **Source note.** The brief first reached this project truncated mid-sentence in §2.3. The complete *Product Direction & Development Brief* was supplied on 29 November 2026 and is reproduced in Part 1. Part 2 is the assistant's sourced audit. Part 3 is the assistant's technical design: the brief asks for a generalised place, objective and activity model (§8, step 2) but does not prescribe its implementation, URL strategy, taxonomy, storage or phasing. Part 4 separates what the brief settles from what still needs the product owner.
 >
 > **5 December 2026 update.** A curated activity layer now ships beside the
-> climbing, cave and summit records: 13,144 source-verified places across
+> climbing, cave and summit records: 18,995 source-verified places across
 > kayaking, whitewater, tubing, surfing, hiking, backpacking, snowshoeing,
-> mountain biking, cycling and via ferrata, in 121 countries. Water sports,
+> mountain biking, cycling and via ferrata, in 127 countries. Water sports,
 > Trails, Wheels and Via ferrata are first-class Places categories. It is a
 > sourced base, not a complete world inventory; see [activities.md](activities.md). The counts in Part 2 are
 > otherwise the 29 November baseline and are superseded by the README and
@@ -257,7 +257,7 @@ This compares the supplied brief with what the repository actually contains, upd
 
 | Area | Current state |
 |---|---|
-| Catalogue | **6,328** summit objectives (**1,475** publisher-list objectives plus **4,853** global summit-index records), **23** peak lists, **1,764** peak-list memberships, **12** route objectives on one editorial route list, **52,464** published climbing spot locations from **52,627** source records (**628** independently verified, **47,366** with a recorded climb, **182** activity containers and **4,916** source-only; **163** withheld by admission), **502** public-access cave records from **554** entrances (raw catalogue: **71,278** records / **72,951** rows) and **13,144** source-verified activity places (10 activities, 121 countries; 5 December 2026) |
+| Catalogue | **6,328** summit objectives (**1,475** publisher-list objectives plus **4,853** global summit-index records), **23** peak lists, **1,764** peak-list memberships, **12** route objectives on one editorial route list, **52,464** published climbing spot locations from **52,627** source records (**628** independently verified, **47,366** with a recorded climb, **182** activity containers and **4,916** source-only; **163** withheld by admission), **502** public-access cave records from **554** entrances (raw catalogue: **71,278** records / **72,951** rows) and **18,995** source-verified activity places (12 activities, 127 countries; 5 December 2026) |
 | Mapping | **6,314** peaks with coordinates in three prominence tiers (**1,545** at the world view, **3,800** from regional zoom, **969** from local zoom), so the globe opens on the prominent mountains rather than one British/US blob; **14** deliberately omitted from the globe; every summit stays searchable and listed; one verified Tensleep place; five zoom-tiered clustered climbing sources covering all **52,464** published spots from **1,018** roots; an optional clustered **502**-cave layer; one combined outdoor-places layer for water sports, trails, wheels and via ferratas; no route map layer |
 | Peak record | `slug`, name, elevation, optional prominence, free-text `range`/`location`, coordinates, highpoint flag, list ids and ranks, source URLs, and an optional sourced ascent (`ascent`, `ascentLabel`, `ascentSourceUrl`) — no `kind`, place, discipline or objective type |
 | Lists | Publisher, edition, version, rules, licence, region; versioned `ListStart` and immutable `ListCompletion` snapshots; peak and route subjects |
@@ -276,7 +276,7 @@ This compares the supplied brief with what the repository actually contains, upd
 | Supplied requirement | Shipped state | Gap |
 |---|---|---|
 | Global discovery and personal adventure platform | Product and docs describe a private, list-aware climbing record; `docs/product-plan.md` v4.2 says the phase is “deliberately not a global peak directory”. | Positioning and discovery surfaces beyond peaks. |
-| Places, objectives and activities as three concepts | Peak places, one verified Tensleep place, 52,464 published OpenBeta climbing spots (628 independently verified), 502 public-access cave records (554 entrances; 71,278 source records), 13,144 source-verified activity places and 12 route objectives exist. `Trip` attaches peaks and sourced route objectives. | More sourced places and non-peak lists; activity places are not yet attachable to a trip. |
+| Places, objectives and activities as three concepts | Peak places, one verified Tensleep place, 52,464 published OpenBeta climbing spots (628 independently verified), 502 public-access cave records (554 entrances; 71,278 source records), 18,995 source-verified activity places and 12 route objectives exist. `Trip` attaches peaks and sourced route objectives. | More sourced places and non-peak lists; activity places are not yet attachable to a trip. |
 | Multiple disciplines per place or objective | Tensleep routes carry sourced sport/trad tags; OSM places keep only explicitly tagged disciplines; trip style remains personal record data. | More objective-level discipline tags across areas. |
 | A curated catalogue with admission rules | 1,475 publisher-list summit records, a 4,853-record global index, one 12-route editorial list and a named-only OSM place layer. | Reviewed non-peak lists under the same admission bar. |
 | Provenance: source, licence, verification date, confidence per imported record | Peak records keep source URLs; Tensleep and OSM places carry source URLs, licence and checked date; contributions need an https source and CC0; freshness flags surface aging records and promotion adds an official source. | Confidence review across future lists. |

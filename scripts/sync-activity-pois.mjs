@@ -43,9 +43,11 @@ const ACTIVITY_ORDER = [
   "kayaking",
   "tubing",
   "surfing",
+  "scuba-diving",
   "hiking",
   "backpacking",
   "snowshoeing",
+  "horse-riding",
   "mountain-biking",
   "cycling",
   "via-ferrata",
@@ -56,11 +58,13 @@ const SOURCES = [
   { id: "whitewater", activity: "whitewater", query: 'nwr["whitewater"]["name"];' },
   { id: "rapids", activity: "whitewater", query: 'nwr["waterway"="rapids"]["name"];' },
   { id: "surfing", activity: "surfing", query: 'nwr["sport"="surfing"]["name"];' },
+  { id: "scuba-diving", activity: "scuba-diving", query: 'nwr["sport"="scuba_diving"]["name"];' },
   { id: "canoe", activity: "kayaking", query: 'relation["route"="canoe"]["name"];' },
   { id: "hiking", activity: "hiking", query: 'relation["route"="foot"]["network"~"^(iwn|nwn)$"]["name"];' },
   { id: "cycling", activity: "cycling", query: 'relation["route"="bicycle"]["network"~"^(icn|ncn)$"]["name"];' },
   { id: "mountain-biking", activity: "mountain-biking", query: 'relation["route"="mtb"]["network"~"^(iwn|nwn|icn|ncn|rcn|rwn)$"]["name"];' },
   { id: "snowshoeing", activity: "snowshoeing", query: 'relation["route"="snowshoe"]["name"];' },
+  { id: "horse-riding", activity: "horse-riding", query: 'relation["route"="horse"]["name"];' },
   { id: "tubing", activity: "tubing", query: 'nwr["sport"="tubing"]["name"];' },
 ];
 
@@ -81,8 +85,14 @@ const COUNTRY_ALIASES = {
 const GENERIC_NAME =
   /^(via ferrata|klettersteig|ferrata|rapids?|waterfall|falls|river|trail|route|cycle route|bike route|mountain bike route|snowshoe route|canoe route)$/i;
 const FACILITY_NAME =
-  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor cent(?:er|re)|water ?park|theme park|amusement|bikepark|bike park|surf\s*(?:club|school|shop|camp|hub)|kletterwald|hochseilgarten|seilpark|adventure park|hut|haus|inn)\b/i;
+  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor cent(?:er|re)|water ?park|theme park|amusement|bikepark|bike park|surf\s*(?:club|school|shop|camp|hub)|kletterwald|hochseilgarten|seilpark|adventure park|hut|haus|inn|club|tauchsport|tauchclub|duikclub|plongée|plongee|escafandrisme|escafandrismo|reitverein|pferdeverein)\b/i;
 const SURF_FACILITY = /(surf\s*(?:club|school|shop|camp|hub)|surfshop|windsurfclub|surf\s*(?:and\s*)?supply)/i;
+const DIVE_FACILITY =
+  /(?:dive|diving|scuba|tauch)\s*(?:centre|center|school|shop|club|resort)|tauchschule/i;
+const RIDING_FACILITY =
+  /(?:riding\s*(?:school|centre|center|stable|club)|equestrian\s*cent(?:er|re)|reitschule|reitstall|pferdehof)/i;
+const FACILITY_COMPOUND =
+  /(?:tauchsport|tauchclub|tauchschule|duikclub|plong[eé]e|escafandrisme|escafandrismo|reitverein|pferdeverein)/i;
 const LOW_SIGNAL_NAME =
   /^(?:\d+(?:[.,]\d+)?|\d+(?:st|nd|rd|th)|\d+(?:[-\s]\d+)*)$|^\d+(?:[.,]\d+)?\s*(?:m|metres?|meters?|ft|feet|foot)\b|^\d+(?:-[а-яa-z]+)?\s*(?:порог|ступень|rapid|rapids|slenkstukas|porog)/i;
 const NON_PLACE_NAME =
@@ -105,6 +115,7 @@ const FACILITY_LEISURE = new Set([
   "sports_centre",
   "swimming_pool",
   "beach_resort",
+  "horse_riding",
 ]);
 const NON_OPERATIONAL = [
   "proposed",
@@ -352,11 +363,15 @@ function activityTags(activity, tags) {
       return tags.route === "canoe";
     case "surfing":
       return tags.sport === "surfing";
+    case "scuba-diving":
+      return tags.sport === "scuba_diving";
     case "hiking":
     case "backpacking":
       return tags.route === "foot" || tags.route === "hiking";
     case "snowshoeing":
       return tags.route === "snowshoe";
+    case "horse-riding":
+      return tags.route === "horse";
     case "mountain-biking":
       return tags.route === "mtb";
     case "cycling":
@@ -377,6 +392,8 @@ function activitySummary(activity, region, country) {
       return `A named whitewater river feature in ${where}, mapped with a whitewater or rapids tag in OpenStreetMap.`;
     case "surfing":
       return `A named surfing location in ${where}, mapped with a surfing tag in OpenStreetMap.`;
+    case "scuba-diving":
+      return `A named dive site in ${where}, mapped with a scuba-diving tag in OpenStreetMap. Entry, depth and hazards appear only where the source records them.`;
     case "kayaking":
       return `A named canoe route in ${where}, mapped as a route relation in OpenStreetMap.`;
     case "hiking":
@@ -385,6 +402,8 @@ function activitySummary(activity, region, country) {
       return `A named long-distance walking route in ${where}, mapped as a national or international foot route in OpenStreetMap.`;
     case "snowshoeing":
       return `A named snowshoe route in ${where}, mapped as a snowshoe route in OpenStreetMap.`;
+    case "horse-riding":
+      return `A named horse-riding route in ${where}, mapped as a route relation in OpenStreetMap.`;
     case "mountain-biking":
       return `A named mountain-bike route in ${where}, mapped as a national, regional or local MTB route in OpenStreetMap.`;
     case "cycling":
@@ -404,6 +423,8 @@ function activityAccess(activity) {
       return "Check water levels, grade, access and downstream conditions before launching. A mapped feature is not a route guide or a safety rating.";
     case "surfing":
       return "Check access, local rules, tides and current surf conditions. A mapped surf location is not a break guide or a safety rating.";
+    case "scuba-diving":
+      return "Dive within your certification and training. Check access, entry, depth, currents, hazards and local rules; a mapped dive site is not a dive plan or a safety rating.";
     case "kayaking":
       return "Check water levels, access, portages and current conditions. A mapped canoe route is not a route guide or an access guarantee.";
     case "hiking":
@@ -412,6 +433,8 @@ function activityAccess(activity) {
       return "Check permits, campsites, water, access and current conditions before an overnight trip. A mapped route is not a route guide.";
     case "snowshoeing":
       return "Check snow cover, avalanche exposure, access and current conditions. A mapped route is not a winter safety rating.";
+    case "horse-riding":
+      return "Check bridleway access, gates, permits, ground conditions and local rules. A mapped route is not a riding guide or an access guarantee.";
     case "mountain-biking":
       return "Check trail access, closures, trail difficulty and current conditions. A mapped MTB route is not a grade or safety rating.";
     case "cycling":
@@ -472,10 +495,14 @@ async function main() {
       const coordinate = coordinateOf(element);
       if (!name || !coordinate || (coordinate[0] === 0 && coordinate[1] === 0)) continue;
       if (name.length < 3 || !/\p{L}{2}/u.test(name)) continue;
-      if (GENERIC_NAME.test(name) || FACILITY_NAME.test(name)) continue;
+      if (GENERIC_NAME.test(name) || FACILITY_NAME.test(name) || FACILITY_COMPOUND.test(name)) continue;
       if (NON_PLACE_NAME.test(name) || LOW_SIGNAL_NAME.test(name)) continue;
       if (source.activity === "whitewater" && ACCESS_POINT_NAME.test(name)) continue;
       if (source.activity === "surfing" && SURF_FACILITY.test(name)) continue;
+      if (source.activity === "scuba-diving" && DIVE_FACILITY.test(name)) continue;
+      if (source.activity === "horse-riding" && RIDING_FACILITY.test(name)) continue;
+      if (source.activity === "scuba-diving" && (tags.tourism || tags.leisure)) continue;
+      if (source.activity === "scuba-diving" && ACCESS_POINT_NAME.test(name)) continue;
       if (["sports_centre", "water_park", "fitness_centre"].includes(clean(tags.leisure))) continue;
       if (rejectedTags(tags)) continue;
       if (!activityTags(source.activity, tags)) continue;

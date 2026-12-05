@@ -1,7 +1,7 @@
 # Data refresh plan
 
-Terrane has two machine-readable catalogue sources, one evidence source and a
-set of editioned publisher lists. The refresh plan keeps the open indexes
+Terrane has several machine-readable catalogue sources, two evidence sources
+and a set of editioned publisher lists. The refresh plan keeps the open indexes
 current, makes every new record visible in a commit, and fails loudly when a
 feed stops landing.
 
@@ -12,12 +12,17 @@ feed stops landing.
 | Climbing spots | OpenBeta GraphQL API | Continuous | Daily, 04:17 UTC | `.github/workflows/sync-climbing-spots.yml` |
 | Climbing verification | English Wikipedia + Wikidata | Continuous | Weekly, Monday 04:37 UTC | `.github/workflows/sync-climbing-verification.yml` |
 | Cave entrances | OpenStreetMap via Cave World Map | Monthly static extract | Weekly, Sunday 04:47 UTC | `.github/workflows/sync-caves.yml` |
+| Activity places | OpenStreetMap features and route relations via Overpass | Continuous | Weekly, Sunday 05:17 UTC | `.github/workflows/sync-activity-pois.yml` |
+| Activity curation | English Wikipedia search and the live source gate | Continuous | Weekly, Monday 05:07 UTC | `.github/workflows/activity-curation.yml` |
 | Peak and route lists | Publisher editions (AMC, SMC, 14ers.com, DoBIH, clubs, Wikipedia) | Edition-based; no consistent machine feed | Manual review each edition and at least quarterly | None |
 | Source freshness alarm | Both generated meta files | — | Daily, 06:07 UTC | `.github/workflows/data-health.yml` |
 
 The cave snapshot is refreshed weekly because its upstream file is monthly: a
 weekly pass catches a new extract within days without downloading 13 MB of
-GeoJSON every day. The climbing spot sync runs daily because OpenBeta changes
+GeoJSON every day. The activity layer is rebuilt weekly because Overpass and
+OpenStreetMap change continuously; the run also re-fetches every primary source
+before it commits. The activity curation job publishes nothing: it harvests and
+verifies review candidates and uploads the report. The climbing spot sync runs daily because OpenBeta changes
 continuously. The verification pass runs weekly in bounded batches: it rechecks
 the current verified set and walks the next 1,500 mapped catalogue keys from a
 stored cursor, then applies the audit. It refuses to write a snapshot below 300
@@ -26,7 +31,7 @@ verified records, so a failed Wikimedia pass cannot silently erase the tier. Bot
 
 ## What a sync run does
 
-1. Fetches the complete source snapshot. The two catalogue scripts refuse to
+1. Fetches the complete source snapshot. The catalogue scripts refuse to
    write a partial or shrunken catalogue: climbing spots must exceed 40,000
    records with at least 300 verified, and cave entrances 60,000, with minimums
    for countries, named entrances, OSM ids, multi-entrance cave records and

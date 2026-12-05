@@ -26,12 +26,12 @@ export const ACTIVITY_GROUP_DEFINITIONS: readonly ActivityGroupDefinition[] = [
   {
     id: "water",
     label: "Water sports",
-    summary: "Paddling, whitewater, tubing and surfing destinations.",
+    summary: "Paddling, whitewater, tubing, surfing and dive destinations.",
   },
   {
     id: "trail",
     label: "Trails",
-    summary: "Hiking, backpacking and snowshoe routes and destinations.",
+    summary: "Hiking, backpacking, snowshoe and horse-riding routes.",
   },
   {
     id: "wheels",
@@ -71,6 +71,12 @@ export const ACTIVITY_DEFINITIONS = [
     summary: "Named surf breaks and surf reserves.",
   },
   {
+    id: "scuba-diving",
+    label: "Scuba diving",
+    group: "water",
+    summary: "Named dive sites, wrecks and reefs with mapped entry or depth where the source records them.",
+  },
+  {
     id: "hiking",
     label: "Hiking",
     group: "trail",
@@ -87,6 +93,12 @@ export const ACTIVITY_DEFINITIONS = [
     label: "Snowshoeing",
     group: "trail",
     summary: "Winter walking routes and snow-covered trail destinations.",
+  },
+  {
+    id: "horse-riding",
+    label: "Horse riding",
+    group: "trail",
+    summary: "Named bridleways and long-distance riding routes.",
   },
   {
     id: "mountain-biking",

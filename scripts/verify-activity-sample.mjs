@@ -20,9 +20,11 @@ const ACTIVITIES = [
   "kayaking",
   "tubing",
   "surfing",
+  "scuba-diving",
   "hiking",
   "backpacking",
   "snowshoeing",
+  "horse-riding",
   "mountain-biking",
   "cycling",
   "via-ferrata",
@@ -32,9 +34,11 @@ const ACTIVITY_GROUPS = {
   whitewater: "water",
   tubing: "water",
   surfing: "water",
+  "scuba-diving": "water",
   hiking: "trail",
   backpacking: "trail",
   snowshoeing: "trail",
+  "horse-riding": "trail",
   "mountain-biking": "wheels",
   cycling: "wheels",
   "via-ferrata": "vertical",
@@ -48,15 +52,17 @@ const OSM_TAG = {
     ),
   kayaking: (tags) => tags.route === "canoe",
   surfing: (tags) => tags.sport === "surfing",
+  "scuba-diving": (tags) => tags.sport === "scuba_diving",
   hiking: (tags) => tags.route === "foot" || tags.route === "hiking",
   backpacking: (tags) => tags.route === "foot" || tags.route === "hiking",
   snowshoeing: (tags) => tags.route === "snowshoe",
+  "horse-riding": (tags) => tags.route === "horse",
   "mountain-biking": (tags) => tags.route === "mtb",
   cycling: (tags) => tags.route === "bicycle",
   tubing: (tags) => tags.sport === "tubing",
 };
 const FACILITY_NAME =
-  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor cent(?:er|re)|water ?park|theme park|amusement|bikepark|bike park|surf\s*(?:club|school|shop|camp|hub)|kletterwald|hochseilgarten|seilpark|adventure park|hut|haus|inn|marina|slipway|boatyard)\b/i;
+  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor cent(?:er|re)|water ?park|theme park|amusement|bikepark|bike park|surf\s*(?:club|school|shop|camp|hub)|dive\s*(?:centre|center|school|shop|club|resort)|tauchschule|tauchsport|tauchclub|duikclub|plongée|plongee|escafandrisme|escafandrismo|riding\s*(?:school|centre|center|stable|club)|equestrian\s*cent(?:er|re)|reitschule|reitstall|pferdehof|reitverein|pferdeverein|kletterwald|hochseilgarten|seilpark|adventure park|hut|haus|inn|marina|slipway|boatyard)\b/i;
 const PLACEHOLDER_NAME =
   /\b(proposed|project|planned|planning|construction|under construction|temporary|closed|detour|deviation|alternate route|revisar|todo)\b/i;
 const NON_OPERATIONAL = [
@@ -158,7 +164,13 @@ function validateTags(place, tags, activity) {
   if (!tags.name || !/\p{L}{2}/u.test(tags.name)) {
     issues.push("OSM feature has no real name");
   }
-  if (FACILITY_NAME.test(place.name) || FACILITY_NAME.test(tags.name ?? "")) {
+  if (
+    FACILITY_NAME.test(place.name) ||
+    FACILITY_NAME.test(tags.name ?? "") ||
+    /(?:tauchsport|tauchclub|tauchschule|duikclub|plong[eé]e|escafandrisme|escafandrismo|reitverein|pferdeverein)/i.test(
+      place.name,
+    )
+  ) {
     issues.push("facility word in name");
   }
   if (PLACEHOLDER_NAME.test(place.name) || PLACEHOLDER_NAME.test(tags.name ?? "")) {

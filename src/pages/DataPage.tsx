@@ -135,8 +135,9 @@ export default function DataPage() {
                 </td>
                 <td data-label="What it is">
                   Water sports, trails, wheels and via ferratas: paddling,
-                  whitewater, tubing, surfing, hiking, backpacking,
-                  snowshoeing, cycling, mountain biking and via ferratas
+                  whitewater, tubing, surfing, scuba diving, hiking,
+                  backpacking, snowshoeing, horse riding, cycling, mountain
+                  biking and via ferratas
                 </td>
               </tr>
             </tbody>

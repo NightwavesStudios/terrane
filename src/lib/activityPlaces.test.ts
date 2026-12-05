@@ -39,7 +39,7 @@ const ACTIVITY_PLACES_BY_ACTIVITY = new Map<ActivityId, ActivityPlace[]>(
   ]),
 );
 const FACILITY_WORDS =
-  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor centre)\b/i;
+  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor centre|club|tauchsport|tauchclub|duikclub|plongée|plongee|escafandrisme|reitverein|pferdeverein)\b/i;
 
 describe("activity places", () => {
   it("publishes every wanted activity with a substantial verified set", () => {
@@ -59,7 +59,7 @@ describe("activity places", () => {
         expect(activityGroupOf(place), place.slug).toBe(group);
       }
     }
-    expect(ACTIVITY_META.activities).toBe(10);
+    expect(ACTIVITY_META.activities).toBe(ACTIVITY_DEFINITIONS.length);
     for (const activity of ACTIVITY_DEFINITIONS) {
       expect(ACTIVITY_COUNTS[activity.id], activity.id).toBeGreaterThanOrEqual(40);
       expect(

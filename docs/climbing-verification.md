@@ -201,7 +201,7 @@ titles, the mapped-point rule, the hierarchy and the style counts.
 
 The same evidence rule is the gate for via ferratas, kayaking, water sports and
 any later activity. The 1,141-place source-verified activity layer is now
-published (10 activities, 73 countries, checked 5 December 2026); it applies
+published (12 activities, 73 countries, checked 5 December 2026); it applies
 the same source rule at destination scale and is not a bulk import. A POI must be a real, doable activity
 with a stable identity, a usable geometry, a source and an independent check. It
 does not have to be bookable, guided, commercial or staffed; a self-guided

@@ -29,22 +29,24 @@ const ACTIVITIES = [
   { id: "whitewater", label: "Whitewater", query: "whitewater rafting" },
   { id: "tubing", label: "Tubing", query: "river tubing" },
   { id: "surfing", label: "Surfing", query: "surf break" },
+  { id: "scuba-diving", label: "Scuba diving", query: "dive site" },
   { id: "hiking", label: "Hiking", query: "hiking trail" },
   { id: "backpacking", label: "Backpacking", query: "backpacking trail" },
   { id: "snowshoeing", label: "Snowshoeing", query: "snowshoe trail" },
+  { id: "horse-riding", label: "Horse riding", query: "bridleway" },
   { id: "mountain-biking", label: "Mountain biking", query: "mountain bike trail" },
   { id: "cycling", label: "Cycling", query: "cycle route" },
   { id: "via-ferrata", label: "Via ferrata", query: "via ferrata" },
 ];
 
 const GENERIC_TITLE =
-  /^(kayaking|kayak|whitewater|white water|tubing|surfing|surf|hiking|hike|backpacking|snowshoeing|mountain biking|mountain bike|cycling|cycle|via ferrata)\b/i;
+  /^(kayaking|kayak|whitewater|white water|tubing|surfing|surf|scuba diving|scuba|dive site|diving site|hiking|hike|backpacking|snowshoeing|horse riding|horse|bridleway|riding route|equestrian|mountain biking|mountain bike|cycling|cycle|via ferrata)\b/i;
 const SETTLEMENT_DESCRIPTION =
   /^(city|town|township|village|municipality|county|district|province|census-designated place|unincorporated community|human settlement|neighbourhood|neighborhood|suburb)\b/i;
 const NON_PLACE_DESCRIPTION =
   /\b(list of|film|album|song|book|company|organisation|organization|club|resort|hotel|hostel|restaurant|cafe|café|library|museum|university|school|airport|railway station|church|building|sports venue|venue|stadium|arena|ski area|ski hill|tourist attraction|government institute|institute|walkway|boardwalk)\b/i;
 const FACILITY_TITLE =
-  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor cent(?:er|re)|water ?park|theme park|amusement|bikepark|bike park|trail cent(?:er|re)|ski (?:area|hill|club|and bike)|nordic ski|hut|haus|inn)\b/i;
+  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor cent(?:er|re)|water ?park|theme park|amusement|bikepark|bike park|trail cent(?:er|re)|ski (?:area|hill|club|and bike)|nordic ski|dive\s*(?:centre|center|school|shop|club|resort)|riding\s*(?:school|centre|center|stable|club)|equestrian\s*cent(?:er|re)|hut|haus|inn)\b/i;
 const EDITORIAL_TITLE = /\b(list of|outline of|index of|history of|geography of)\b/i;
 
 function normalize(value) {
