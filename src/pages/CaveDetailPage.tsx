@@ -15,7 +15,7 @@ import {
 } from "../lib/caves";
 import { formatElevation } from "../lib/format";
 import { freshnessFor, freshnessLabel } from "../lib/freshness";
-import { loadCavePhoto, representativePlacePhoto } from "../lib/placePhoto";
+import { loadCavePhoto } from "../lib/placePhoto";
 import { useRecord } from "../state/RecordContext";
 import type { SourcePhoto } from "../types/photos";
 
@@ -69,7 +69,7 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
       cancelled = true;
     };
   }, [system.key]);
-  const displayPhoto = photo ?? representativePlacePhoto("caves");
+  const displayPhoto = photo;
   const planLinks: PlanLink[] = [];
   if (website) {
     planLinks.push({

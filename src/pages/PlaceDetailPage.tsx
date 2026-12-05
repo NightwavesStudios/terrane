@@ -28,7 +28,7 @@ import {
 } from "../lib/climbingSpots";
 import { disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel } from "../lib/freshness";
-import { loadClimbingSpotPhoto, representativePlacePhoto } from "../lib/placePhoto";
+import { loadClimbingSpotPhoto } from "../lib/placePhoto";
 import { useRecord } from "../state/RecordContext";
 import type { SourcePhoto } from "../types/photos";
 import type { Place, PlaceCoverage } from "../types/catalogue";
@@ -85,15 +85,6 @@ function PlaceRecord({ place }: { place: Place }) {
           </div>
         }
       />
-
-      {representativePlacePhoto("spots") ? (
-        <div className="peak-photo">
-          <SourcePhotoFigure
-            photo={representativePlacePhoto("spots")!}
-            variant="banner"
-          />
-        </div>
-      ) : null}
 
       <NearYou lat={place.lat} lon={place.lon} />
 
@@ -321,7 +312,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
     label: CHILD_KIND_LABELS[kind],
     children: orderedChildren.filter((child) => child.kind === kind),
   })).filter((group) => group.children.length > 0);
-  const displayPhoto = photo ?? representativePlacePhoto("spots");
+  const displayPhoto = photo;
 
   return (
     <div className="content-page content-page--detail">

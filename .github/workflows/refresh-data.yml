@@ -1,0 +1,124 @@
+name: Refresh data (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      dataset:
+        description: "Catalogue to refresh. This fetches live sources and commits the result after tests."
+        required: true
+        type: choice
+        default: climbing
+        options:
+          - climbing
+          - climbing-verification
+          - caves
+          - activities
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: data-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: refresh ${{ inputs.dataset }} and validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      DATASET: ${{ inputs.dataset }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+
+      - name: Refresh climbing spots
+        if: inputs.dataset == 'climbing'
+        run: |
+          set -o pipefail
+          npm run sync:spots 2>&1 | tee /tmp/refresh.log
+          npm run audit:climbing-spots 2>&1 | tee -a /tmp/refresh.log
+          grep -E "^(Wrote|Hierarchy|Disciplines|Audited|Published|New:)" /tmp/refresh.log >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Refresh climbing verification
+        if: inputs.dataset == 'climbing-verification'
+        run: |
+          set -o pipefail
+          npm run sync:climbing-verification 2>&1 | tee /tmp/refresh.log
+          npm run audit:climbing-spots 2>&1 | tee -a /tmp/refresh.log
+          grep -E "^(Weekly|Full|Verified|Next|Wrote|Audited|Published)" /tmp/refresh.log >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Refresh caves and show-cave access
+        if: inputs.dataset == 'caves'
+        run: |
+          set -o pipefail
+          npm run sync:cave-access 2>&1 | tee /tmp/refresh.log
+          npm run sync:caves 2>&1 | tee -a /tmp/refresh.log
+          grep -E "^(Wrote|Grouped|Audit|New:)" /tmp/refresh.log >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Refresh activity places
+        if: inputs.dataset == 'activities'
+        run: |
+          set -o pipefail
+          npm run sync:activity-pois 2>&1 | tee /tmp/refresh.log
+          node scripts/scan-activity-catalogue.mjs 2>&1 | tee -a /tmp/refresh.log
+          npm run audit:activities 2>&1 | tee -a /tmp/refresh.log
+          npm run verify:activities -- --target 300 2>&1 | tee -a /tmp/refresh.log
+          npm run sync:activity-photos 2>&1 | tee -a /tmp/refresh.log
+          grep -E "^(Wrote|Countries|Audited|PASS|Sampled|Passed|Issues)" /tmp/refresh.log >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Apply the catalogue-wide gate
+        run: |
+          set -o pipefail
+          npm run verify:pois -- --fail-on-regression 2>&1 | tee /tmp/refresh-gate.log
+          grep -E "^(  [0-9]|  (climbing|activities|caves|peaks|ranges):|  Activity quarantine:|  Regressions:)" /tmp/refresh-gate.log >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Validate the app and tests
+        run: |
+          npm test
+          npm run build
+
+      - name: Commit the refreshed snapshot
+        run: |
+          git config user.name "terrane-sync"
+          git config user.email "actions@users.noreply.github.com"
+          git add data public/data src/data
+          if git diff --cached --quiet; then
+            echo "No changes for ${DATASET}."
+            exit 0
+          fi
+          git commit -m "Refresh ${DATASET} catalogue"
+          git pull --rebase
+          git push
+
+      - name: Open or update a failure issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title="Data refresh failed: ${DATASET}"
+          body="The manual ${DATASET} refresh at ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} failed. The previous published snapshot remains in place. Inspect the failed step and the source; do not weaken the verification gate to make it pass."
+          number=$(gh issue list --state open --limit 100 --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body "$body"
+          else
+            gh issue create --title "$title" --body "$body"
+          fi
+
+      - name: Close a recovered issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title="Data refresh failed: ${DATASET}"
+          number=$(gh issue list --state open --limit 100 --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
+          if [ -n "$number" ]; then
+            gh issue close "$number" --comment "Recovered in ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}."
+          fi

@@ -42,6 +42,7 @@ export function AppRoutes() {
           <Route path="activities" element={<PlacesPage key="activities" initialTab="water" />} />
           <Route path="activities/water" element={<PlacesPage key="water" initialTab="water" />} />
           <Route path="activities/trail" element={<PlacesPage key="trail" initialTab="trail" />} />
+          <Route path="activities/snow" element={<PlacesPage key="snow" initialTab="snow" />} />
           <Route path="activities/wheels" element={<PlacesPage key="wheels" initialTab="wheels" />} />
           <Route path="activities/vertical" element={<PlacesPage key="vertical" initialTab="vertical" />} />
           <Route path="activities/:slug" element={<ActivityDetailPage />} />

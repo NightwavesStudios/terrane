@@ -12,10 +12,7 @@ import {
   activityPlaceSummary,
   loadActivityPlace,
 } from "../data/activityPlaces";
-import {
-  loadActivityPhoto,
-  representativeActivityPhoto,
-} from "../lib/placePhoto";
+import { loadActivityPhoto } from "../lib/placePhoto";
 import type { ActivityPlace } from "../types/activity";
 import type { SourcePhoto } from "../types/photos";
 
@@ -126,7 +123,7 @@ export default function ActivityDetailPage() {
   }
 
   const group = activityGroupOf(place);
-  const displayPhoto = photo ?? representativeActivityPhoto(place.activities[0]);
+  const displayPhoto = photo;
 
   return (
     <div className="content-page content-page--detail">

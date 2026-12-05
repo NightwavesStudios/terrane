@@ -354,7 +354,7 @@ function checkAbsence(quarantined, acceptedSlugs) {
   const search = readJson(ACTIVITY_SEARCH);
   const index = readJson(ACTIVITY_INDEX);
   const bundles = {};
-  for (const group of ["water", "trail", "wheels", "vertical"]) {
+  for (const group of ["water", "trail", "snow", "wheels", "vertical"]) {
     bundles[group] = readJson(path.join(ACTIVITY_BUNDLE_DIR, `${group}.json`));
   }
   const searchSlugs = new Set(search.places.map((place) => place.s));
@@ -392,7 +392,13 @@ function previousTotals() {
   try {
     return readJson(VERDICTS_FILE).totals ?? null;
   } catch {
-    return null;
+    // The verdict file is git-ignored. CI compares against the last committed
+    // report, so a fresh checkout still catches a published-count drop.
+    try {
+      return readJson(REPORT_FILE).totals ?? null;
+    } catch {
+      return null;
+    }
   }
 }
 

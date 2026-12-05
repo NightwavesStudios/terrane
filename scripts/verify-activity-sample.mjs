@@ -18,6 +18,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { facilityNameReason, malformedNameReason } from "./lib/activity-name-rules.mjs";
+import { cleanActivityName } from "./lib/poi-evidence.mjs";
 
 const CACHE_DIR = "/tmp/terrane-activity-pois";
 const COUNTRY_BOUNDARIES =
@@ -31,6 +32,10 @@ const ACTIVITIES = [
   "scuba-diving",
   "hiking",
   "backpacking",
+  "alpine-skiing",
+  "snowboarding",
+  "ski-touring",
+  "cross-country-skiing",
   "snowshoeing",
   "horse-riding",
   "mountain-biking",
@@ -50,6 +55,10 @@ const OSM_TAG = {
   hiking: (tags) => tags.route === "foot" || tags.route === "hiking",
   backpacking: (tags) => tags.route === "foot" || tags.route === "hiking",
   snowshoeing: (tags) => tags.route === "snowshoe",
+  "alpine-skiing": (tags) => tags["piste:type"] === "downhill",
+  snowboarding: (tags) => tags["piste:type"] === "snow_park",
+  "ski-touring": (tags) => tags["piste:type"] === "skitour" || tags.route === "ski",
+  "cross-country-skiing": (tags) => tags["piste:type"] === "nordic",
   "horse-riding": (tags) => tags.route === "horse",
   "mountain-biking": (tags) => tags.route === "mtb",
   cycling: (tags) => tags.route === "bicycle",
@@ -183,7 +192,10 @@ function validateTags(place, tags, activity) {
   if (!OSM_TAG[activity]?.(tags)) {
     issues.push(`element does not carry ${activity} tags (${JSON.stringify(tags)})`);
   }
-  if (normalize(tags.name) !== normalize(place.name)) {
+  if (
+    normalize(cleanActivityName(tags.name)) !==
+    normalize(cleanActivityName(place.name))
+  ) {
     issues.push(`name mismatch (record “${place.name}”, OSM “${tags.name ?? "none"}”)`);
   }
   const malformed =

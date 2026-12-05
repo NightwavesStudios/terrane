@@ -10,6 +10,7 @@
 export const ACTIVITY_GROUPS = [
   "water",
   "trail",
+  "snow",
   "wheels",
   "vertical",
 ] as const;
@@ -31,7 +32,12 @@ export const ACTIVITY_GROUP_DEFINITIONS: readonly ActivityGroupDefinition[] = [
   {
     id: "trail",
     label: "Trails",
-    summary: "Hiking, backpacking, snowshoe and horse-riding routes.",
+    summary: "Hiking, backpacking and horse-riding routes.",
+  },
+  {
+    id: "snow",
+    label: "Snow sports",
+    summary: "Alpine and cross-country skiing, snowboarding, ski touring, snowshoeing and sledding.",
   },
   {
     id: "wheels",
@@ -89,16 +95,46 @@ export const ACTIVITY_DEFINITIONS = [
     summary: "Multi-day routes and wilderness areas for overnight travel.",
   },
   {
-    id: "snowshoeing",
-    label: "Snowshoeing",
-    group: "trail",
-    summary: "Winter walking routes and snow-covered trail destinations.",
-  },
-  {
     id: "horse-riding",
     label: "Horse riding",
     group: "trail",
     summary: "Named bridleways and long-distance riding routes.",
+  },
+  {
+    id: "alpine-skiing",
+    label: "Alpine skiing",
+    group: "snow",
+    summary: "Named downhill pistes and ski runs in lift-served and backcountry areas.",
+  },
+  {
+    id: "snowboarding",
+    label: "Snowboarding",
+    group: "snow",
+    summary: "Named snow parks, terrain parks and boardercross features.",
+  },
+  {
+    id: "ski-touring",
+    label: "Ski touring",
+    group: "snow",
+    summary: "Named ski-touring routes and backcountry ski lines.",
+  },
+  {
+    id: "cross-country-skiing",
+    label: "Cross-country skiing",
+    group: "snow",
+    summary: "Named Nordic pistes and groomed cross-country trail systems.",
+  },
+  {
+    id: "snowshoeing",
+    label: "Snowshoeing",
+    group: "snow",
+    summary: "Winter walking routes and snow-covered trail destinations.",
+  },
+  {
+    id: "sledding",
+    label: "Sledding",
+    group: "snow",
+    summary: "Named sled and toboggan runs.",
   },
   {
     id: "mountain-biking",

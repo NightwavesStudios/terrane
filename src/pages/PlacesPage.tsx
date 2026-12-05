@@ -43,6 +43,7 @@ const TAB_PATHS: Record<CatalogueTab, string> = {
   summits: "/summits",
   water: "/activities/water",
   trail: "/activities/trail",
+  snow: "/activities/snow",
   wheels: "/activities/wheels",
   vertical: "/activities/vertical",
 };
@@ -76,6 +77,7 @@ export default function PlacesPage({
     requested === "caves" ||
     requested === "water" ||
     requested === "trail" ||
+    requested === "snow" ||
     requested === "wheels" ||
     requested === "vertical"
       ? requested
@@ -307,7 +309,11 @@ export default function PlacesPage({
   const isCaves = tab === "caves";
   const isSummits = tab === "summits";
   const isActivityGroup =
-    tab === "water" || tab === "trail" || tab === "wheels" || tab === "vertical";
+    tab === "water" ||
+    tab === "trail" ||
+    tab === "snow" ||
+    tab === "wheels" ||
+    tab === "vertical";
   const activityGroup: ActivityGroupId | null = isActivityGroup ? tab : null;
   const activityGroupDefinition = ACTIVITY_GROUP_DEFINITIONS.find(
     (group) => group.id === activityGroup,

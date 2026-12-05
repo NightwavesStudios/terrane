@@ -1,23 +1,22 @@
-name: Verify POI catalogue
+name: Weekly data quality
 
 on:
   schedule:
-    # Sunday after the 05:17 activity sync. Keep the gate weekly so newly
-    # collected generic names or lost evidence cannot stay published silently.
-    - cron: "47 6 * * 0"
+    # Weekly over committed data. Source refreshes are deliberate manual runs.
+    - cron: "17 6 * * 1"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   issues: write
 
 concurrency:
-  group: verify-pois
+  group: data-quality
   cancel-in-progress: false
 
 jobs:
-  verify:
-    name: verify published POIs and quarantine drift
+  quality:
+    name: audit the published catalogue and its freshness
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -27,13 +26,20 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - name: Re-run the climbing evidence audit
+      - name: Check snapshot ages
+        run: node scripts/check-data-freshness.mjs
+      - name: Re-run the climbing admission audit
         run: npm run audit:climbing-spots
-      - name: Verify the whole catalogue
+      - name: Scan every activity source record
+        run: node scripts/scan-activity-catalogue.mjs
+      - name: Apply the deterministic POI gate
         run: |
+          set -o pipefail
           npm run verify:pois -- --fail-on-regression 2>&1 | tee /tmp/poi-verification.log
           grep -E "^(  [0-9]|  (climbing|activities|caves|peaks|ranges):|  Activity quarantine:|  Published spot checks:|  Regressions:)" /tmp/poi-verification.log >> "$GITHUB_STEP_SUMMARY" || true
-      - name: Upload the per-record verdicts
+      - name: Validate the published app
+        run: npm test
+      - name: Upload verification evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -41,29 +47,17 @@ jobs:
           path: |
             data/poi-verification.json
             data/poi-verification-report.json
-          if-no-files-found: error
-      - name: Validate the published bundles
-        run: npm test
-      - name: Commit the verification report and regenerated activity bundles
-        run: |
-          git config user.name "terrane-sync"
-          git config user.email "actions@users.noreply.github.com"
-          git add data/poi-verification-report.json data/activity-meta.json public/data/activity data/climbing-spots data/climbing-verification.json data/climbing-verification-report.json data/climbing-audit-report.json src/data/climbingSpotsMeta.ts
-          if git diff --cached --quiet; then
-            echo "No published activity or report changes."
-            exit 0
-          fi
-          git commit -m "Verify published POIs and quarantine drift"
-          git pull --rebase
-          git push
+            data/climbing-audit-report.json
+          if-no-files-found: warn
+          retention-days: 30
       - name: Open or update a failure issue
         if: failure()
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          title="Data refresh failed: ${{ github.workflow }}"
-          body="The weekly POI verification at ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} failed. A published-count drop, a quarantine rise or a validation failure needs review; the previous report remains in place."
+          title="Data quality failed"
+          body="The weekly data-quality gate at ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} failed. A published-count drop, quarantine rise, stale snapshot or validation failure needs review. Nothing was committed."
           number=$(gh issue list --state open --limit 100 --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
           if [ -n "$number" ]; then
             gh issue comment "$number" --body "$body"
@@ -76,7 +70,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          title="Data refresh failed: ${{ github.workflow }}"
+          title="Data quality failed"
           number=$(gh issue list --state open --limit 100 --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
           if [ -n "$number" ]; then
             gh issue close "$number" --comment "Recovered in ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}."

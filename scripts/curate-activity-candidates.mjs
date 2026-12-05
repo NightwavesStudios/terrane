@@ -32,7 +32,12 @@ const ACTIVITIES = [
   { id: "scuba-diving", label: "Scuba diving", query: "dive site" },
   { id: "hiking", label: "Hiking", query: "hiking trail" },
   { id: "backpacking", label: "Backpacking", query: "backpacking trail" },
+  { id: "alpine-skiing", label: "Alpine skiing", query: "alpine ski run" },
+  { id: "snowboarding", label: "Snowboarding", query: "snow park" },
+  { id: "ski-touring", label: "Ski touring", query: "ski touring route" },
+  { id: "cross-country-skiing", label: "Cross-country skiing", query: "cross-country ski trail" },
   { id: "snowshoeing", label: "Snowshoeing", query: "snowshoe trail" },
+  { id: "sledding", label: "Sledding", query: "sledding hill" },
   { id: "horse-riding", label: "Horse riding", query: "bridleway" },
   { id: "mountain-biking", label: "Mountain biking", query: "mountain bike trail" },
   { id: "cycling", label: "Cycling", query: "cycle route" },
@@ -40,7 +45,7 @@ const ACTIVITIES = [
 ];
 
 const GENERIC_TITLE =
-  /^(kayaking|kayak|whitewater|white water|tubing|surfing|surf|scuba diving|scuba|dive site|diving site|hiking|hike|backpacking|snowshoeing|horse riding|horse|bridleway|riding route|equestrian|mountain biking|mountain bike|cycling|cycle|via ferrata)\b/i;
+  /^(kayaking|kayak|whitewater|white water|tubing|surfing|surf|scuba diving|scuba|dive site|diving site|hiking|hike|backpacking|alpine skiing|alpine ski|downhill ski|snowboarding|snowboard|snow park|ski touring|skitour|backcountry ski|cross-country ski|nordic ski|snowshoeing|horse riding|horse|bridleway|riding route|equestrian|mountain biking|mountain bike|cycling|cycle|via ferrata)\b/i;
 const SETTLEMENT_DESCRIPTION =
   /^(city|town|township|village|municipality|county|district|province|census-designated place|unincorporated community|human settlement|neighbourhood|neighborhood|suburb)\b/i;
 const NON_PLACE_DESCRIPTION =

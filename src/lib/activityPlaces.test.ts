@@ -79,7 +79,9 @@ describe("activity places", () => {
       expect(place.slug).toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
       expect(slugs.has(place.slug), place.slug).toBe(false);
       slugs.add(place.slug);
-      const nameKey = `${place.name.toLowerCase()}|${place.country.toLowerCase()}`;
+      /* Same-named runs and trails are distinct when they are in different
+         places; only a name at the same coordinate is a duplicate identity. */
+      const nameKey = `${place.name.toLowerCase()}|${place.country.toLowerCase()}|${Math.round(place.lat * 100)}|${Math.round(place.lon * 100)}`;
       expect(names.has(nameKey), `${place.name} (${place.country})`).toBe(false);
       names.add(nameKey);
 

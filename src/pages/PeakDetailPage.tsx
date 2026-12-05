@@ -17,7 +17,7 @@ import type { CatalogueList } from "../types/catalogue";
 import { ascentStyleLabel } from "../lib/ascent";
 import { formatElevation } from "../lib/format";
 import { areaForPeak } from "../lib/peakAreas";
-import { loadPlacePhoto, representativePlacePhoto } from "../lib/placePhoto";
+import { loadPlacePhoto } from "../lib/placePhoto";
 import { formatTripDate, getPeakTrips } from "../lib/progress";
 import { PEAK_NAMES, useRecord } from "../state/RecordContext";
 import type { SourcePhoto } from "../types/photos";
@@ -121,7 +121,7 @@ export default function PeakDetailPage() {
   const sourceHref = peak.sourceUrl ?? primaryList?.sourceUrl;
   const sourceName = primaryList ? sourceLabel(primaryList.id) : "Wikidata item";
   const mountainProjectHref = `https://www.mountainproject.com/search?q=${encodeURIComponent(peak.name)}`;
-  const displayPhoto = photo ?? representativePlacePhoto("summits");
+  const displayPhoto = photo;
   const coordinates =
     typeof peak.lat === "number" && typeof peak.lon === "number"
       ? `${peak.lat.toFixed(4)}, ${peak.lon.toFixed(4)}`

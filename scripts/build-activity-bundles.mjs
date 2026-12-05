@@ -23,7 +23,7 @@ const CURATED_FILE = "data/activity-places.json";
 const GENERATED_FILE = "data/activity-osm-places.json";
 const OUTPUT_DIR = path.join("public", "data", "activity");
 const META_FILE = path.join("data", "activity-meta.json");
-const GROUP_IDS = ["water", "trail", "wheels", "vertical"];
+const GROUP_IDS = ["water", "trail", "snow", "wheels", "vertical"];
 const GROUP_OF = {
   kayaking: "water",
   whitewater: "water",
@@ -32,7 +32,12 @@ const GROUP_OF = {
   "scuba-diving": "water",
   hiking: "trail",
   backpacking: "trail",
-  snowshoeing: "trail",
+  "alpine-skiing": "snow",
+  snowboarding: "snow",
+  "ski-touring": "snow",
+  "cross-country-skiing": "snow",
+  snowshoeing: "snow",
+  sledding: "snow",
   "horse-riding": "trail",
   "mountain-biking": "wheels",
   cycling: "wheels",

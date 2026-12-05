@@ -4,9 +4,9 @@
   "rulesVersion": 1,
   "method": "Deterministic evidence gate over the source snapshots and generated audit shards. The activity bundles are regenerated from accepted records; climbing, cave and summit rules are evaluated over their audited rows. No source is fetched.",
   "totals": {
-    "seen": 149901,
-    "published": 78068,
-    "quarantined": 71833
+    "seen": 154411,
+    "published": 82566,
+    "quarantined": 71845
   },
   "categories": {
     "climbing": {
@@ -25,15 +25,15 @@
       }
     },
     "activities": {
-      "seen": 18986,
-      "published": 18976,
-      "quarantined": 10,
+      "seen": 23496,
+      "published": 23474,
+      "quarantined": 22,
       "curated": 1132,
-      "generated": 17844,
-      "countries": 126,
+      "generated": 22342,
+      "countries": 130,
       "reasons": {
-        "activity:generic_activity_name": 3,
-        "activity:generic_feature_name": 7
+        "activity:generic_feature_name": 19,
+        "activity:generic_activity_name": 3
       }
     },
     "caves": {
@@ -71,9 +71,9 @@
     "climbing:parent_known_closure_or_no_access": 51,
     "climbing:facility_or_tour_product": 23,
     "climbing:synthetic_source_record": 21,
+    "activity:generic_feature_name": 19,
     "cave:cave_sensitive": 15,
     "cave:cave_closed_or_restricted": 8,
-    "activity:generic_feature_name": 7,
     "activity:generic_activity_name": 3
   },
   "samples": {
@@ -146,10 +146,10 @@
     ]
   },
   "checks": {
-    "activityQuarantineChecked": 10,
-    "activityQuarantinedAbsentFromSearch": 10,
-    "activityQuarantinedAbsentFromBundles": 10,
-    "activityQuarantinedAbsentFromIndex": 10,
+    "activityQuarantineChecked": 22,
+    "activityQuarantinedAbsentFromSearch": 22,
+    "activityQuarantinedAbsentFromBundles": 22,
+    "activityQuarantinedAbsentFromIndex": 22,
     "activityQuarantineLeaks": 0,
     "climbingRowsInSourceShards": 52627,
     "climbingQuarantinedRowsRetainedForAudit": 1047,

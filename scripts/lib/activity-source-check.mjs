@@ -7,6 +7,8 @@
  * carries the activity it is tagged with. The check is deliberately run by
  * `npm run audit:activities`, not by the unit test suite.
  */
+import { cleanActivityName } from "./poi-evidence.mjs";
+
 const UA = "TerraneCuration/1.0 (activity audit; contact: local)";
 
 const ACTIVITY_PATTERNS = {
@@ -18,6 +20,11 @@ const ACTIVITY_PATTERNS = {
   hiking: /\b(hik(?:e|ing)|trail|walk(?:ing)?)\b/i,
   backpacking: /\bbackpack/i,
   snowshoeing: /\bsnowshoe/i,
+  sledding: /\bsled(?:ding)?\b/i,
+  "alpine-skiing": /\b(?:alpine|downhill|ski(?:ing)?|piste)\b/i,
+  snowboarding: /\b(?:snowboard|snow park|terrain park|halfpipe)\b/i,
+  "ski-touring": /\b(?:ski tour|skitour|ski touring|backcountry ski)\b/i,
+  "cross-country-skiing": /\b(?:cross[- ]country|nordic|xc ski)\b/i,
   "horse-riding": /\b(?:horse|riding|bridleway|equestrian)\b/i,
   "mountain-biking": /\b(mountain[- ]?bik|mtb)\b/i,
   cycling: /\b(cycl(?:e|ing|ist)|bicycle|bike|v[eé]lo)\b/i,
@@ -37,6 +44,11 @@ const OSM_TAG = {
   hiking: (tags) => tags.route === "foot" || tags.route === "hiking",
   backpacking: (tags) => tags.route === "foot" || tags.route === "hiking",
   snowshoeing: (tags) => tags.route === "snowshoe",
+  sledding: (tags) => tags["piste:type"] === "sled",
+  "alpine-skiing": (tags) => tags["piste:type"] === "downhill",
+  snowboarding: (tags) => tags["piste:type"] === "snow_park",
+  "ski-touring": (tags) => tags["piste:type"] === "skitour" || tags.route === "ski",
+  "cross-country-skiing": (tags) => tags["piste:type"] === "nordic",
   "horse-riding": (tags) => tags.route === "horse",
   "mountain-biking": (tags) => tags.route === "mtb",
   cycling: (tags) => tags.route === "bicycle",
@@ -377,7 +389,10 @@ export async function checkActivitySources(places) {
         message: `OSM element does not carry ${missingActivities.join(", ")} tags: ${entry.key}`,
       });
     }
-    if (!tags.name || normalize(tags.name) !== normalize(entry.place.name)) {
+    if (
+      !tags.name ||
+      normalize(cleanActivityName(tags.name)) !== normalize(cleanActivityName(entry.place.name))
+    ) {
       issues.push({ slug: entry.place.slug, field: "sources", message: `OSM name mismatch: expected “${entry.place.name}”, got “${tags.name ?? "none"}”` });
     }
   }

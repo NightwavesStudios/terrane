@@ -29,6 +29,11 @@ export const OSM_ACTIVITY_SOURCES = {
   canoe: "kayaking",
   tubing: "tubing",
   snowshoeing: "snowshoeing",
+  sledding: "sledding",
+  "ski-downhill": "alpine-skiing",
+  "ski-snow-park": "snowboarding",
+  "ski-tour": "ski-touring",
+  "ski-nordic": "cross-country-skiing",
 };
 
 export const ACTIVITY_IDS = new Set([
@@ -41,6 +46,11 @@ const MAPPED_ROUTE_ACTIVITIES = new Set([
   "hiking",
   "backpacking",
   "snowshoeing",
+  "sledding",
+  "alpine-skiing",
+  "snowboarding",
+  "ski-touring",
+  "cross-country-skiing",
   "horse-riding",
   "mountain-biking",
   "cycling",
@@ -79,6 +89,39 @@ const GENERIC_NAMES = new Set(
     "mountain bike route",
     "kayak route",
     "paddle route",
+    "ski run",
+    "ski slope",
+    "ski trail",
+    "ski piste",
+    "piste de ski",
+    "ski de fond",
+    "langlauf",
+    "nordic trail",
+    "nordic piste",
+    "snow park",
+    "snowpark",
+    "terrain park",
+    "fun park",
+    "family park",
+    "kids park",
+    "half pipe",
+    "halfpipe",
+    "boarder cross",
+    "boardercross",
+    "downhill",
+    "downhill run",
+    "piste",
+    "run",
+    "connection",
+    "sled run",
+    "sledding run",
+    "sled hill",
+    "sledding hill",
+    "sled area",
+    "sledding area",
+    "sledge area",
+    "toboggan run",
+    "toboggan hill",
     "canoe route",
     "via ferrata",
     "horse trail",
@@ -117,13 +160,17 @@ const GENERIC_NAMES = new Set(
 );
 
 const NUMBERED_GENERIC =
-  /^(?:dive|diving|surf|surfing|climb|climbing|hike|hiking|mtb|mountain bike|kayak|paddle|canoe|horse|riding|via ferrata)\s+(?:site|spot|zone|area|route|trail|path|track)\s*(?:#|no|nr|number)?\s*\d*$/;
+  /^(?:dive|diving|surf|surfing|climb|climbing|hike|hiking|mtb|mountain bike|kayak|paddle|canoe|horse|riding|via ferrata|ski|nordic|snowboard)\s+(?:site|spot|zone|area|route|trail|path|track|run|piste|slope|park)\s*(?:#|no|nr|number)?\s*\d*$/;
 
 /** OSM contributors sometimes leave the activity key at the front of a name. */
 export function cleanActivityName(name) {
   return String(name ?? "")
     .replace(
       /^(scuba_diving|mountain_biking|horse_riding|via_ferrata)\s+(?=[A-Za-z0-9])/i,
+      "",
+    )
+    .replace(
+      /^(?:ski\s?tour|skitour|ski de randonn[eé]e|esqu[ií] de monta[nñ]a|skialp|skibergsteigen|ski touring|backcountry ski)\s*[:\-–]\s*/i,
       "",
     )
     .replace(/\s+/g, " ")
@@ -151,6 +198,9 @@ export function genericActivityNameReason(name) {
   if (!normalized) return "empty_name";
   if (GENERIC_NAMES.has(normalized)) return "generic_feature_name";
   if (NUMBERED_GENERIC.test(normalized)) return "generic_activity_name";
+  if (/^\d+(?:[.,]\d+)?\s*(?:km|mi)\s+(?:loop|circuit|trail|route)$/i.test(normalized)) {
+    return "generic_activity_name";
+  }
   return null;
 }
 

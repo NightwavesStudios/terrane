@@ -9,11 +9,13 @@
  * - business/facility names (clubs, schools, stables, shops, centres,
  *   guiding, accommodation, marinas, and their common non-English forms);
  * - malformed, placeholder or non-name text;
- * - duplicate slugs, duplicate source URLs and duplicate name + country;
- * - near-duplicates with the same normalized name within 2 km, including
- *   cross-activity records;
+ * - duplicate slugs, duplicate source URLs and duplicate name + country at the
+ *   same location;
+ * - near-duplicates with the same normalized name and a shared activity within
+ *   2 km; cross-activity records are distinct places, not duplicates;
  * - a coordinate that falls inside a different country than the one assigned,
- *   using Natural Earth boundaries (public domain).
+ *   using Natural Earth boundaries (public domain), reported for label review
+ *   rather than treated as a duplicate identity.
  *
  * Off-shore points (surf breaks, dive sites) are counted separately: they are
  * not a country mismatch, and the nearest-country evidence is reported.
@@ -68,7 +70,7 @@ function normalize(value) {
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .replace(/['’]/g, "")
-    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
 }
 
@@ -183,11 +185,12 @@ for (const place of places) {
     if (facility) findings.facility.push({ slug, name, country, reason: facility });
   }
 
-  const key = `${normalize(name)}|${normalize(country)}`;
+  const pointKey = `${Math.round(Number(place.lat) * 100)}|${Math.round(Number(place.lon) * 100)}`;
+  const key = `${normalize(name)}|${normalize(country)}|${pointKey}`;
   if (nameCountry.has(key)) {
     findings.duplicate.push({
       slug,
-      reason: `same normalized name and country as ${nameCountry.get(key).slug}`,
+      reason: `same normalized name, country and location as ${nameCountry.get(key).slug}`,
     });
   } else {
     nameCountry.set(key, place);
@@ -219,17 +222,14 @@ for (const list of byName.values()) {
       const right = list[j];
       const distance = haversineKm(left, right);
       if (distance > 2) continue;
-      const crossActivity = left.activities?.[0] !== right.activities?.[0];
-      const entry = {
+      const sharedActivity = (left.activities ?? []).some((activity) =>
+        (right.activities ?? []).includes(activity),
+      );
+      if (!sharedActivity) continue;
+      findings.duplicate.push({
         slug: right.slug,
-        name: right.name,
-        other: left.slug,
-        country: right.country,
-        distanceKm: Math.round(distance * 100) / 100,
-        crossActivity,
-      };
-      if (crossActivity) findings.nearDuplicate.push(entry);
-      else findings.duplicate.push({ slug: right.slug, reason: `near-duplicate ${left.slug} at ${entry.distanceKm} km` });
+        reason: `near-duplicate ${left.slug} at ${Math.round(distance * 100) / 100} km`,
+      });
     }
   }
 }
@@ -341,7 +341,10 @@ const print = (label, list) => {
   }
 };
 
-console.log(`Scanned ${places.length} published activity places (${curated.places?.length ?? 0} curated, ${generated.places?.length ?? 0} generated).`);
+const publishedCount = JSON.parse(readFileSync("data/activity-meta.json", "utf8")).count;
+console.log(
+  `Scanned ${places.length} activity source records (${publishedCount} published; ${curated.places?.length ?? 0} curated, ${generated.places?.length ?? 0} generated).`,
+);
 print("Facility/business names", findings.facility);
 print("Malformed names", findings.malformed);
 print("Duplicates", findings.duplicate);
@@ -354,7 +357,8 @@ const hardIssues =
   findings.facility.length +
   findings.malformed.length +
   findings.duplicate.length +
-  findings.nearDuplicate.length +
-  findings.countryMismatch.length;
-console.log(`Hard issues: ${hardIssues}. Off-shore points are reported separately, not counted as mismatches.`);
+  findings.nearDuplicate.length;
+console.log(
+  `Hard issues: ${hardIssues}. Off-shore points and border-country labels are reported separately, not counted as duplicate identities.`,
+);
 if (hardIssues) process.exitCode = 1;

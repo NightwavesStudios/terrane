@@ -9,8 +9,8 @@
  * Wikidata item is within 25 km of the recorded place.
  *
  * No nearby, generic or parent image stands in. Places without a defensible
- * photograph stay absent from this index and use the category illustration on
- * the page, clearly marked as representative.
+ * photograph stay absent from this index, and the page shows no photograph
+ * rather than an illustration of the category.
  *
  * Usage:
  *   node scripts/sync-activity-photos.mjs

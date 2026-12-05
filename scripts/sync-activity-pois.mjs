@@ -22,6 +22,11 @@
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { facilityNameReason, malformedNameReason } from "./lib/activity-name-rules.mjs";
+import {
+  importSkiRuns,
+  SKI_ACTIVITY_IDS,
+  SKI_SOURCE_IDS,
+} from "./lib/openski-runs.mjs";
 import { mkdirSync, readFileSync, renameSync, writeFileSync, existsSync } from "node:fs";
 import path from "node:path";
 
@@ -47,7 +52,12 @@ const ACTIVITY_ORDER = [
   "scuba-diving",
   "hiking",
   "backpacking",
+  "alpine-skiing",
+  "snowboarding",
+  "ski-touring",
+  "cross-country-skiing",
   "snowshoeing",
+  "sledding",
   "horse-riding",
   "mountain-biking",
   "cycling",
@@ -65,6 +75,7 @@ const SOURCES = [
   { id: "cycling", activity: "cycling", query: 'relation["route"="bicycle"]["network"~"^(icn|ncn)$"]["name"];' },
   { id: "mountain-biking", activity: "mountain-biking", query: 'relation["route"="mtb"]["network"~"^(iwn|nwn|icn|ncn|rcn|rwn)$"]["name"];' },
   { id: "snowshoeing", activity: "snowshoeing", query: 'relation["route"="snowshoe"]["name"];' },
+  { id: "sledding", activity: "sledding", query: 'nwr["piste:type"="sled"]["name"];' },
   { id: "horse-riding", activity: "horse-riding", query: 'relation["route"="horse"]["name"];' },
   { id: "tubing", activity: "tubing", query: 'nwr["sport"="tubing"]["name"];' },
 ];
@@ -84,7 +95,7 @@ const COUNTRY_ALIASES = {
 };
 
 const GENERIC_NAME =
-  /^(via ferrata|klettersteig|ferrata|rapids?|waterfall|falls|river|trail|route|cycle route|bike route|mountain bike route|snowshoe route|canoe route)$/i;
+  /^(via ferrata|klettersteig|ferrata|rapids?|waterfall|falls|river|trail|route|cycle route|bike route|mountain bike route|snowshoe route|canoe route|sled run|sledding run|sled hill|sledding hill|sled area|sledding area|sledge area|toboggan run|toboggan hill|ski run|ski slope|ski trail|nordic trail|nordic piste|snow park|snowpark|terrain park|half ?pipe|boarder ?cross|downhill|downhill run|piste|slope|blue run|red run|black run|green run|connection)$/i;
 const SURF_FACILITY = /(surf\s*(?:club|school|shop|camp|hub)|surfshop|windsurfclub|surf\s*(?:and\s*)?supply)/i;
 const DIVE_FACILITY =
   /(?:dive|diving|scuba|tauch)\s*(?:centre|center|school|shop|club|resort)|tauchschule/i;
@@ -401,8 +412,18 @@ function activityTags(activity, tags) {
     case "hiking":
     case "backpacking":
       return tags.route === "foot" || tags.route === "hiking";
+    case "alpine-skiing":
+      return clean(tags["piste:type"]) === "downhill";
+    case "snowboarding":
+      return clean(tags["piste:type"]) === "snow_park";
+    case "ski-touring":
+      return clean(tags["piste:type"]) === "skitour" || tags.route === "ski";
+    case "cross-country-skiing":
+      return clean(tags["piste:type"]) === "nordic";
     case "snowshoeing":
       return tags.route === "snowshoe";
+    case "sledding":
+      return clean(tags["piste:type"]) === "sled";
     case "horse-riding":
       return tags.route === "horse";
     case "mountain-biking":
@@ -433,8 +454,18 @@ function activitySummary(activity, region, country) {
       return `A named long-distance walking route in ${where}, mapped as a national or international foot route in OpenStreetMap.`;
     case "backpacking":
       return `A named long-distance walking route in ${where}, mapped as a national or international foot route in OpenStreetMap.`;
+    case "alpine-skiing":
+      return `A named downhill ski run in ${where}, mapped as a piste in OpenStreetMap.`;
+    case "snowboarding":
+      return `A named snow park in ${where}, mapped as a snow park in OpenStreetMap.`;
+    case "ski-touring":
+      return `A named ski-touring route in ${where}, mapped as a ski tour in OpenStreetMap.`;
+    case "cross-country-skiing":
+      return `A named cross-country ski trail in ${where}, mapped as a Nordic piste in OpenStreetMap.`;
     case "snowshoeing":
       return `A named snowshoe route in ${where}, mapped as a snowshoe route in OpenStreetMap.`;
+    case "sledding":
+      return `A named sled run in ${where}, mapped with a sled piste tag in OpenStreetMap.`;
     case "horse-riding":
       return `A named horse-riding route in ${where}, mapped as a route relation in OpenStreetMap.`;
     case "mountain-biking":
@@ -464,8 +495,18 @@ function activityAccess(activity) {
       return "Check trail access, closures and current conditions with the land manager or a current guide. A mapped route is not a route guide.";
     case "backpacking":
       return "Check permits, campsites, water, access and current conditions before an overnight trip. A mapped route is not a route guide.";
+    case "alpine-skiing":
+      return "Ski within your ability and check lift operation, snow cover, avalanche forecast, closures and access rules. A mapped piste is not a condition report or a safety rating.";
+    case "snowboarding":
+      return "Check that the park is open, which features are built, the helmet and park rules, and the current snow and avalanche conditions. A mapped park is not a feature list or a safety rating.";
+    case "ski-touring":
+      return "Ski touring requires avalanche training, equipment and route judgement. Check the snowpack, forecast, access, closures and the current route with a qualified guide; a mapped ski tour is not a route guide or a safety rating.";
+    case "cross-country-skiing":
+      return "Check trail fees, grooming, snow cover, access and closures with the trail operator or land manager. A mapped Nordic trail is not a grooming report or a safety rating.";
     case "snowshoeing":
       return "Check snow cover, avalanche exposure, access and current conditions. A mapped route is not a winter safety rating.";
+    case "sledding":
+      return "Check snow cover, access, local rules and whether the run is open. A mapped run is not an operator check.";
     case "horse-riding":
       return "Check bridleway access, gates, permits, ground conditions and local rules. A mapped route is not a riding guide or an access guarantee.";
     case "mountain-biking":
@@ -515,6 +556,22 @@ async function main() {
       .split(",")
       .map((id) => id.trim())
       .filter(Boolean),
+  );
+
+  /* A narrowed run fetches only the requested sources and appends them to the
+     published generated file, so adding a category never re-fetches the rest. */
+  const hasOutput = existsSync(OUTPUT_FILE);
+  const existing = hasOutput ? JSON.parse(readFileSync(OUTPUT_FILE, "utf8")) : null;
+  const existingPlaces = Array.isArray(existing?.places) ? existing.places : [];
+  const extending = requested.size > 0 && hasOutput;
+  const previousPlaces = extending ? existingPlaces : [];
+  const skiRequested = [...requested].some((id) => SKI_SOURCE_IDS.has(id));
+  const previousNames = new Set(
+    previousPlaces.flatMap((place) =>
+      [...nameVariants(place.name)].map(
+        (name) => `${name}|${normalizedName(place.country)}`,
+      ),
+    ),
   );
   for (const source of SOURCES) {
     if (requested.size && !requested.has(source.id)) continue;
@@ -579,11 +636,6 @@ async function main() {
     await sleep(800);
   }
 
-  if (requested.size) {
-    console.log(`Cached ${requested.size} requested source(s); run without ACTIVITY_POI_SOURCES to build the output.`);
-    return;
-  }
-
   /* One destination per normalized name and country. Different OSM elements
      with the same name in one country are frequently unrelated features: a
      ski run called "Black Run", a river rapid called "Rhein", or two separate
@@ -634,7 +686,23 @@ async function main() {
   const uniqueEntries = [];
   const nearNameClusters = new Map();
   let skippedNearDuplicates = 0;
+  for (const place of previousPlaces) {
+    for (const activity of place.activities ?? []) {
+      const key = normalizedName(place.name);
+      const cluster = nearNameClusters.get(key) ?? [];
+      cluster.push({ activity, coordinate: [place.lon, place.lat] });
+      nearNameClusters.set(key, cluster);
+    }
+  }
   for (const entry of [...merged.values()].sort((a, b) => a.name.localeCompare(b.name) || a.country.localeCompare(b.country))) {
+    if (
+      previousNames.has(
+        `${normalizedName(entry.name)}|${normalizedName(entry.country)}`,
+      )
+    ) {
+      skippedExisting += 1;
+      continue;
+    }
     const key = normalizedName(entry.name);
     const cluster = nearNameClusters.get(key) ?? [];
     if (
@@ -652,7 +720,10 @@ async function main() {
     uniqueEntries.push(entry);
   }
 
-  const usedSlugs = new Set(curatedPlaces.map((place) => place.slug));
+  const usedSlugs = new Set([
+    ...curatedPlaces.map((place) => place.slug),
+    ...previousPlaces.map((place) => place.slug),
+  ]);
   const places = [];
   for (const entry of uniqueEntries) {
     entry.activities.sort((a, b) => ACTIVITY_ORDER.indexOf(a) - ACTIVITY_ORDER.indexOf(b));
@@ -697,18 +768,44 @@ async function main() {
     });
   }
 
+  const fetchedPlaces = places.length;
+  let skiStats = null;
+  if (skiRequested) {
+    console.log("Importing verified ski runs from OpenSkiData…");
+    const ski = await importSkiRuns({
+      existingPlaces,
+      curatedPlaces,
+      usedSlugs,
+      checkedAt: TODAY,
+    });
+    places.push(...ski.places);
+    skiStats = ski.stats;
+  } else if (!extending) {
+    /* A full rebuild still has to preserve the local OpenSkiData slice, which
+       is not an Overpass source and therefore was not re-fetched. */
+    const preservedSki = existingPlaces.filter((place) =>
+      SKI_ACTIVITY_IDS.includes(place.activities?.[0]),
+    );
+    places.push(...preservedSki);
+  }
+  if (extending) places.push(...previousPlaces);
   const output = {
     version: 1,
     checkedAt: TODAY,
     generator: "scripts/sync-activity-pois.mjs",
-    attribution: "OpenStreetMap contributors (ODbL 1.0); country and region labels use Natural Earth (public domain).",
+    attribution:
+      "OpenStreetMap contributors (ODbL 1.0); OpenSkiData/OpenSkiMap (ODbL 1.0); country and region labels use Natural Earth (public domain).",
     places,
   };
   const report = {
     version: 1,
     generatedAt: new Date().toISOString(),
     curatedPlaces: curatedPlaces.length,
-    generatedPlaces: places.length,
+    generatedPlaces: fetchedPlaces,
+    skiPlaces: skiStats?.selected ?? 0,
+    skis: skiStats,
+    previousPlaces: previousPlaces.length,
+    totalGeneratedPlaces: places.length,
     sources: sourceStats,
     byActivity: Object.fromEntries(
       ACTIVITY_ORDER.map((id) => [id, places.filter((place) => place.activities.includes(id)).length]),

@@ -2,10 +2,8 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
-import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import { LIST_BY_ID, listShortName, peakListLabel } from "../data/catalogue";
 import { formatElevation } from "../lib/format";
-import { representativePlacePhoto } from "../lib/placePhoto";
 import {
   PEAK_AREA_BY_SLUG,
   isPublisherSection,
@@ -70,15 +68,6 @@ export default function AreaDetailPage() {
         title={<>{area.name}.</>}
         description={`${area.count} catalogue summits are recorded under this name.`}
       />
-
-      {representativePlacePhoto("summits") ? (
-        <div className="peak-photo">
-          <SourcePhotoFigure
-            photo={representativePlacePhoto("summits")!}
-            variant="banner"
-          />
-        </div>
-      ) : null}
 
       <dl className="peak-facts" aria-label={`${area.name} facts`}>
         <div>

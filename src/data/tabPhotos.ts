@@ -1,7 +1,7 @@
 import type { SourcePhoto } from "../types/photos";
 
 /**
- * Editorial photographs for the three Places tabs.
+ * Editorial photographs for the Places tabs.
  *
  * Each file is a 1280 px Wikimedia Commons thumbnail stored in
  * `public/photos/`. The author, licence and file page are the ones Commons
@@ -17,6 +17,7 @@ export type PlacesTab =
   | "summits"
   | "water"
   | "trail"
+  | "snow"
   | "wheels"
   | "vertical";
 
@@ -67,6 +68,18 @@ export const PLACES_TAB_PHOTOS: Partial<Record<PlacesTab, SourcePhoto>> = {
     licenceUrl: "https://creativecommons.org/licenses/by/4.0",
     filePage:
       "https://commons.wikimedia.org/wiki/File:Hiking_trail_at_N%C3%A1mafjall_Mountain,_Iceland,_20240716_1124_1330.jpg",
+  },
+  snow: {
+    src: "/photos/activity-snowshoeing.jpg",
+    width: 1280,
+    height: 855,
+    alt: "Snowshoe hikers at Winterfest in Denali National Park.",
+    caption: "Snowshoeing in Denali National Park, Alaska",
+    credit: "Denali National Park and Preserve",
+    licence: "Public domain",
+    licenceUrl: "",
+    filePage:
+      "https://commons.wikimedia.org/wiki/File:Snowshoe_Hikers_(8529625850).jpg",
   },
   wheels: {
     src: "/photos/activity-wheels.jpg",

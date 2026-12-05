@@ -100,7 +100,13 @@ const CAVE_LAYERS = [
   "cave-hit",
 ] as const;
 
-const ACTIVITY_GROUP_IDS = ["water", "trail", "wheels", "vertical"] as const satisfies readonly ActivityGroupId[];
+const ACTIVITY_GROUP_IDS = [
+  "water",
+  "trail",
+  "snow",
+  "wheels",
+  "vertical",
+] as const satisfies readonly ActivityGroupId[];
 
 const ACTIVITY_STYLES: Record<
   ActivityGroupId,
@@ -117,6 +123,12 @@ const ACTIVITY_STYLES: Record<
     cluster: "#568f73",
     clusterLarge: "#a8d8b8",
     clusterHalo: "rgba(139, 201, 165, 0.45)",
+  },
+  snow: {
+    point: "#a9c7e6",
+    cluster: "#5d7fa6",
+    clusterLarge: "#c6dcf0",
+    clusterHalo: "rgba(169, 199, 230, 0.45)",
   },
   wheels: {
     point: "#d8b567",

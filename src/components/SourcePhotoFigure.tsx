@@ -35,11 +35,6 @@ export default function SourcePhotoFigure({
       />
       <figcaption>
         <span className="source-photo__caption">{photo.caption}</span>
-        {photo.representative ? (
-          <span className="source-photo__representative">
-            Representative image for this activity or category, not this specific place.
-          </span>
-        ) : null}
         <span>
           {" "}Photo:{" "}
           <a href={photo.filePage} target="_blank" rel="noreferrer">

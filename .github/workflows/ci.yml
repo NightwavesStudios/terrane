@@ -16,9 +16,9 @@ concurrency:
 
 jobs:
   check:
-    name: build and test
+    name: build, test and verify catalogue
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -26,5 +26,7 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - run: npm run build
+      - name: Apply the deterministic POI gate
+        run: npm run verify:pois -- --fail-on-regression
       - run: npm test
+      - run: npm run build

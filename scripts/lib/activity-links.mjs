@@ -30,6 +30,31 @@ const GUIDES = {
     url: (name) => WEB_SEARCH("https://www.hikingproject.com/search?q=", name),
     note: "Winter route maps and reports on Hiking Project",
   },
+  sledding: {
+    label: "Search Wikipedia",
+    url: (name) => WIKIPEDIA_SEARCH(name),
+    note: "An encyclopaedia search; a dedicated article may not exist",
+  },
+  "alpine-skiing": {
+    label: "Search Skimap.org",
+    url: (name) => WEB_SEARCH("https://www.skimap.org/search?q=", name),
+    note: "Ski-area and trail maps on Skimap.org",
+  },
+  snowboarding: {
+    label: "Explore Snowpark.com",
+    url: () => "https://www.snowpark.com/",
+    note: "A snow-park and terrain-park directory",
+  },
+  "ski-touring": {
+    label: "Search Skitour",
+    url: (name) => WEB_SEARCH("https://skitour.fr/topos/recherche?search=", name),
+    note: "Ski-touring routes and reports on Skitour",
+  },
+  "cross-country-skiing": {
+    label: "Find a Nordic center",
+    url: () => "https://www.xcski.org/",
+    note: "The Cross Country Ski Areas Association directory",
+  },
   "mountain-biking": {
     label: "Search MTB Project",
     url: (name) => WEB_SEARCH("https://www.mtbproject.com/search?q=", name),
@@ -135,7 +160,7 @@ function sourceOfficialUrl(sources) {
   return null;
 }
 
-/** A maximum of four links keeps the plan block readable on a phone. */
+/** A maximum of five links keeps the plan block readable on a phone. */
 export function buildActivityLinks(place) {
   const external = place.external ?? {};
   const links = [];
@@ -158,6 +183,36 @@ export function buildActivityLinks(place) {
       kind: "official",
       note: "The operator or source's own page",
     });
+  }
+
+  /* OpenSkiMap's object page is the exact run or park record, not a generic
+     search. It is a specialist database link and is kept separate from the
+     OpenStreetMap audit URL. */
+  const openskimap = (place.sources ?? []).find((source) =>
+    /^https:\/\/openskimap\.org\/\?obj=[0-9a-f]+$/i.test(source?.url ?? ""),
+  );
+  if (openskimap) {
+    add({
+      label: "Open this run on OpenSkiMap",
+      url: webUrl(openskimap.url),
+      kind: "reference",
+      note: "The run, lift and ski-area record from OpenSkiMap",
+    });
+  }
+
+  /* A place can carry two activities (for example a Nordic trail also used
+     for ski touring), so each activity's specialist guide is offered before
+     the general reference links. */
+  for (const activity of [...new Set(place.activities ?? [])]) {
+    const guide = GUIDES[activity];
+    if (guide) {
+      add({
+        label: guide.label,
+        url: guide.url(place.name),
+        kind: "guide",
+        note: guide.note,
+      });
+    }
   }
 
   const wikipedia =
@@ -184,17 +239,6 @@ export function buildActivityLinks(place) {
     });
   }
 
-  const activity = place.activities?.[0];
-  const guide = GUIDES[activity];
-  if (guide) {
-    add({
-      label: guide.label,
-      url: guide.url(place.name),
-      kind: "guide",
-      note: guide.note,
-    });
-  }
-
   if (!links.length) {
     add({
       label: "Search Wikipedia",
@@ -204,5 +248,5 @@ export function buildActivityLinks(place) {
     });
   }
 
-  return links.slice(0, 4);
+  return links.slice(0, 5);
 }

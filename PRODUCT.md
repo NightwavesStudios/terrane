@@ -1,0 +1,219 @@
+# Terrane product direction
+
+Terrane is a global discovery and personal record for climbing and the outdoor
+activities that connect to it. The catalogue is deliberately smaller and more
+defensible than a generic POI directory: every published record must be a real,
+specific place where the advertised activity can actually be done.
+
+Current catalogue: **82,566 published records** from **154,411 source records**.
+That is 51,580 climbing locations, 502 public-access cave systems, 6,328 summit
+objectives, 682 derived mountain ranges and 23,474 activity places. Counts,
+sources and verification rules live in [DATA.md](DATA.md); this file explains
+what the product is for and what we deliberately do not build.
+
+## The core loop
+
+1. **Discover** a place or objective worth pursuing.
+2. **Organise** it into saved lists and goals.
+3. **Record** the experience, including private notes and custom climbs.
+
+The globe is the way in; the record is the through-line. A place page should
+answer “what is this, where is it, what can I do there, and where did that claim
+come from?” It should not pretend to be a route guide, a conditions report or a
+booking engine.
+
+## Product rules
+
+- **Verified base first.** A raw map feature is not enough. Identity, a usable
+  coordinate, an activity claim and a named source are the minimum. Records that
+  fail are quarantined, not deleted, so the decision is reproducible.
+- **No generic outdoor directory.** No parking, lodges, rental desks, shops,
+  tour products, campsites or unnamed rocks. A facility can be an access fact on
+  a place page; it is not a place record.
+- **Points are destinations, not surveyed trailheads.** Coordinates locate the
+  place. They are not a route line, a put-in, a parking spot or a safety claim.
+- **Unknown stays unknown.** Never invent elevation, prominence, access,
+  difficulty, opening status or a description to make a page look complete.
+- **One place, one page.** A trail system and its trailhead are separate places;
+  a peak and its summit objective are one canonical page.
+- **Multiple activities per place.** A long trail can be hiking and backpacking;
+  a river can be kayaking and whitewater. Categories are filters, not a forced
+  single label.
+- **OpenStreetMap is audit evidence, not the outbound guide.** The OSM element
+  stays in the record for re-checking; the page links a specialist, official or
+  encyclopaedic destination instead.
+- **No fallback photography.** A place with no source-stated photograph shows no
+  photograph. Category-tab photographs are editorial and never substitute for a
+  place image.
+- **Human publication gate.** Automated collection may stage, check and rank
+  candidates. It never publishes them. A named moderator approves a candidate
+  and then publishes it in a separate action.
+
+## Three related concepts
+
+### Place
+
+A geographical destination: a mountain range, massif, valley, climbing area,
+crag, bouldering area, cave system, lake, river, trail system or ski area.
+Identity is a stable slug; aliases stay on the same record. A place carries a
+country, region, point or explicit unknown, a parent where the source publishes
+one, and source-linked facts.
+
+### Objective
+
+A specific thing a person pursues: a summit, a route, a boulder problem or a
+cave trip. Every peak is projected as a summit objective but keeps one canonical
+`/peaks/:slug` page. Objectives inherit a parent place and carry only facts the
+source publishes.
+
+### Activity
+
+What a person actually did. The existing `Trip` record is the activity layer: it
+can attach peaks and sourced route objectives, a climbing style, date precision,
+notes and private custom climbs. Existing records, dates, list associations and
+exports must survive any future schema change.
+
+## Shipped surfaces
+
+- `/` — globe, Discover search and nearby suggestions.
+- `/climbing` — climbing areas with style, evidence, country and hierarchy filters.
+- `/summits` — sourced summit objectives and publisher-list filters.
+- `/caves` — 502 public-access cave records with entrance and access evidence.
+- `/activities/water`, `/activities/trail`, `/activities/snow`,
+  `/activities/wheels`, `/activities/vertical` — the five outdoor-place
+  categories.
+- `/places/:slug`, `/peaks/:slug`, `/caves/:slug`, `/activities/:slug` — place,
+  summit, cave and activity detail pages.
+- `/collections` — private saved lists; `/progress` and `/log` — personal record;
+  `/import` and `/settings` — data portability and account controls.
+- `/about/data` — the public data summary; `/moderation` — the review queue.
+
+There is no generic “Activities” tab. Water sports, Trails, Snow sports, Wheels
+and Via ferrata are first-class Places categories beside climbing areas, caves
+and summits.
+
+## Current coverage, honestly
+
+| Layer | Published | Status |
+|---|---:|---|
+| Climbing areas | 51,580 | OpenBeta locations; 628 independently verified, 47,366 with recorded climb evidence and 4,032 source-only. 1,047 quarantined. |
+| Caves | 502 systems / 554 entrances | 57 countries; deterministic identity plus public-access evidence. 70,776 systems suppressed, mostly for no access evidence. |
+| Summits | 6,328 | 23 publisher lists plus a 4,853-record Wikidata index; 682 derived ranges. |
+| Activity places | 23,474 | 17 activities, 130 countries; 1,132 curated and 22,342 generated records. |
+| Tensleep routes | 12 | One sourced editorial route list; not a route catalogue. |
+
+The climbing layer is the clearest example of the intended compromise: publish
+the broad source index so discovery is useful, label source-only records plainly,
+and reserve “verified” for the smaller independently checked tier. The goal is
+not 50,000 unverified claims dressed as facts; it is a useful base with an
+explicit confidence ladder.
+
+## Candidate and publication pipeline
+
+The discovery pipeline is separate from the public catalogue.
+
+1. **Collect** candidates from an approved source. Record the source URL,
+   licence, coordinate, country and any source-stated activity.
+2. **Normalise** names, coordinates and identity. Reject generic names,
+   facilities, settlements and malformed rows.
+3. **Check** the live source and require evidence that the place and activity
+   exist. A candidate that cannot resolve its source stays rejected.
+4. **Deduplicate** against published records and other candidates using stable
+   identity, name and distance. Same-named features in different places are not
+   duplicates.
+5. **Stage** the survivor privately with checks, score and lineage. Nothing is
+   searchable or public.
+6. **Review** by a named moderator. The reviewer sees the evidence, the checks
+   and the rejection history.
+7. **Approve**, then **publish** in a separate action. The public projection is
+   rebuilt from accepted rows; the candidate retains its audit trail.
+
+The weekly curation workflow runs steps 1–5 and uploads a report. It never
+publishes. The manual refresh workflow is the only path that changes a committed
+source snapshot, and it still runs the full audits and tests before committing.
+
+## Experiences
+
+Experiences are curated routes through published places: a weekend of climbs, a
+trail-and-water day, a cave trip or a multi-day objective. They are not a new
+place layer and they never invent access or conditions.
+
+An experience needs:
+
+- a stated theme and a real sequence of published records;
+- a named curator and a reviewed date;
+- source links for every factual claim;
+- a clear distinction between editorial suggestion and verified place data;
+- a “check current access and conditions” warning;
+- no generated pages, no auto-published itineraries and no ranking claims.
+
+The first pilot should be three hand-written experiences using existing records.
+Do not build an experience index, recommendation engine or booking flow until the
+place catalogue and review queue are trustworthy enough to support it.
+
+## Future disciplines and activities
+
+Via ferratas, kayaking and water sports already ship as activity categories.
+The same admission contract applies to any future layer:
+
+- approved source and licence;
+- specific identity, not a feature class;
+- usable coordinate or explicit unknown;
+- source-supported disciplines and activity;
+- access and sensitivity decision;
+- one-sentence description that is Terrane’s own text;
+- at least one non-OSM outbound planning link;
+- a page, a search entry and a map behaviour that do not overclaim;
+- a reviewer and a freshness state.
+
+Scrambling and alpine objectives are the closest next climbing additions. A
+route-level catalogue is deferred until a licensed inventory exists; Mountain
+Project is linked, never scraped. Camping, natural landmarks and general
+facilities stay out unless they are a sourced access fact on an existing place.
+
+## Architecture
+
+- React + TypeScript SPA, Vite, MapLibre.
+- Peak and list data are compiled from `src/data/catalogue.ts`.
+- Climbing, cave, summit-index and activity snapshots are generated JSON
+  shards; the client loads only the published set.
+- D1 stores accounts, private records, contributions, candidate staging and
+  published community places. Passkeys are the account primitive.
+- The public catalogue and the private record are separate: saving or logging a
+  place never changes publisher-list progress or public data.
+
+The full source and field map is in [DATA.md](DATA.md); deployment and account
+operations are in [OPERATIONS.md](OPERATIONS.md).
+
+## Priorities
+
+1. **Trust the published base.** Fix broken hierarchy and source links, keep
+   quarantines out of search and bundles, and make every count reproducible.
+2. **Improve the verified tier without hiding the source-only tier.** Grow the
+   628 independently verified climbing records and the curated activity set;
+   do not relabel an OpenBeta row as verified.
+3. **Make weekly curation useful.** Review the candidate artifacts, accept a
+   small number by hand and record why the rest were rejected.
+4. **Complete the place pages.** Every published record needs a useful page,
+   source links and a visible confidence label.
+5. **Then experiences.** Curate a few real itineraries from published records
+   before adding any generated experience surface.
+
+Do not measure progress by raw record count alone. Measure published records
+with a page and source, the verified share, broken-source rate, quarantine
+reasons, review throughput and whether people save and log what they discover.
+
+## Open product decisions
+
+- How much of the 51,580-record OpenBeta layer should remain public while only
+  628 are independently verified?
+- Which next activity or discipline gets a reviewed pilot: scrambling, alpine
+  routes, via ferrata coverage or a regional water layer?
+- Who reviews weekly activity and mountain candidates, and at what batch size?
+- Should public user lists and goals ship before experiences, or remain private?
+- Which source and licence budget is acceptable for route-level data?
+- Is production published before a cross-discipline validation cohort uses it?
+
+These are owner decisions. The implementation defaults in this repository are
+the conservative ones: publish sourced identity, label confidence, quarantine
+failure and keep the human gate.

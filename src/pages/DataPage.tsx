@@ -133,10 +133,11 @@ export default function DataPage() {
                   Verified public sources · checked {ACTIVITY_META.checkedAt}
                 </td>
                 <td data-label="What it is">
-                  Water sports, trails, wheels and via ferratas: paddling,
-                  whitewater, tubing, surfing, scuba diving, hiking,
-                  backpacking, snowshoeing, horse riding, cycling, mountain
-                  biking and via ferratas
+                  Water sports, trails, snow sports, wheels and via ferratas:
+                  paddling, whitewater, tubing, surfing, scuba diving, hiking,
+                  backpacking, alpine skiing, snowboarding, ski touring,
+                  cross-country skiing, snowshoeing, sledding, horse riding,
+                  cycling, mountain biking and via ferratas
                 </td>
               </tr>
             </tbody>
@@ -159,8 +160,8 @@ export default function DataPage() {
             encyclopaedia link for planning; the OpenStreetMap element is kept
             for audit and is never the outbound destination. {" "}
             {ACTIVITY_PHOTOS_META.count.toLocaleString("en-US")} activity
-            places carry a photograph of the place itself; the rest show a
-            credited, clearly labelled illustration of that activity. The global Search link searches all activity places,
+            places carry a photograph of the place itself; the rest show no
+            image rather than a category illustration. The global Search link searches all activity places,
             summits, climbing areas, caves, ranges and lists.
           </p>
         </section>

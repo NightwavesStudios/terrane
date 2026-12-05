@@ -210,6 +210,15 @@ describe("App", () => {
       ACTIVITY_GROUP_COUNTS.water.toLocaleString("en-US"),
     );
 
+    const snow = renderAt("/activities/snow");
+    expect(snow).toContain("<h1>Snow sports");
+    expect(snow).toContain("Alpine skiing");
+    expect(snow).toContain("Snowboarding");
+    expect(snow).toContain("Ski touring");
+    expect(snow).toContain("Cross-country skiing");
+    expect(snow).toContain("Snowshoeing");
+    expect(snow).toContain("Sledding");
+
     const detail = renderAt("/activities/gauley-river");
     expect(detail).toContain("Loading this place.");
     expect(detail).toContain("Loading the place record");

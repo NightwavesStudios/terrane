@@ -23,13 +23,18 @@ const ACTIVITIES = [
   "scuba-diving",
   "hiking",
   "backpacking",
+  "alpine-skiing",
+  "snowboarding",
+  "ski-touring",
+  "cross-country-skiing",
   "snowshoeing",
+  "sledding",
   "horse-riding",
   "mountain-biking",
   "cycling",
   "via-ferrata",
 ];
-const GROUPS = ["water", "trail", "wheels", "vertical"];
+const GROUPS = ["water", "trail", "snow", "wheels", "vertical"];
 const ACTIVITY_GROUPS = {
   kayaking: "water",
   whitewater: "water",
@@ -38,7 +43,12 @@ const ACTIVITY_GROUPS = {
   "scuba-diving": "water",
   hiking: "trail",
   backpacking: "trail",
-  snowshoeing: "trail",
+  "alpine-skiing": "snow",
+  snowboarding: "snow",
+  "ski-touring": "snow",
+  "cross-country-skiing": "snow",
+  snowshoeing: "snow",
+  sledding: "snow",
   "horse-riding": "trail",
   "mountain-biking": "wheels",
   cycling: "wheels",
@@ -53,7 +63,7 @@ function normalizedName(value) {
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .replace(/['’]/g, "")
-    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
 }
 
@@ -111,9 +121,13 @@ for (const place of raw.places) {
   }
 
   const name = typeof place.name === "string" ? place.name.trim() : "";
-  const nameKey = `${normalizedName(name)}|${normalizedName(place.country)}`;
+  /* Distinct runs and trails can share a name in one country ("Blue Run",
+     "Riverside Trail"); a duplicate identity must also be at the same place.
+     Two decimal places is roughly a 1 km cell. */
+  const pointKey = `${Math.round(Number(place.lat) * 100)}|${Math.round(Number(place.lon) * 100)}`;
+  const nameKey = `${normalizedName(name)}|${normalizedName(place.country)}|${pointKey}`;
   if (!name) flag(slug, "name", "A published place needs a name.");
-  else if (names.has(nameKey)) flag(slug, "name", "Duplicate name in the same country.");
+  else if (names.has(nameKey)) flag(slug, "name", "Duplicate name at the same location.");
   else names.add(nameKey);
   const facilityReason = facilityNameReason(name);
   if (facilityReason) {
