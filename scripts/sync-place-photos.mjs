@@ -265,14 +265,22 @@ export async function placePhotoFor(
 /** Rebuild the modules from the saved snapshot without touching the network. */
 async function fromCache() {
   const raw = JSON.parse(await readFile(DATA_FILE, "utf8"));
-  const photos = (raw.records ?? []).map((photo) => ({
-    ...photo,
-    thumbnailUrl: canonicalThumbUrl(photo.thumbnailUrl),
-    alt: altFrom((photo.alt ?? "").replace(/\s+\)/g, ")"), photo.caption),
-    // Credits in the first snapshot kept the raw Artist field; re-clean them
-    // so a cache rebuild fixes the pages without a network pass.
-    credit: cleanCredit(photo.credit),
-  }));
+  const photos = (raw.records ?? [])
+    /* Older snapshots could keep a PDF, map or video because imageinfo was
+       not MIME-checked. Those are not page photographs: drop them on every
+       cache rebuild instead of rendering a broken <img>. */
+    .filter((photo) =>
+      /\.(?:jpe?g|png|gif|webp|avif|tiff?)$/i.test(photo.title ?? "") &&
+      !/\b(?:basemap|locator|diagram|logo|chart)\b/i.test(photo.title ?? ""),
+    )
+    .map((photo) => ({
+      ...photo,
+      thumbnailUrl: canonicalThumbUrl(photo.thumbnailUrl),
+      alt: altFrom((photo.alt ?? "").replace(/\s+\)/g, ")"), photo.caption),
+      // Credits in the first snapshot kept the raw Artist field; re-clean them
+      // so a cache rebuild fixes the pages without a network pass.
+      credit: cleanCredit(photo.credit),
+    }));
   const candidateCount = raw.counts?.candidatePeaks ?? photos.length;
   // The first network run could keep a thumbnail host that is not canonical;
   // rewriting the snapshot keeps the provenance file usable on its own.

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
+import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
 import SaveButton from "../components/SaveButton";
@@ -8,7 +9,6 @@ import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import { CAVES_META } from "../data/cavesMeta";
 import {
   loadCaveSystem,
-  wikipediaSearchUrl,
   type Cave,
   type CaveSystemPage,
 } from "../lib/caves";
@@ -34,10 +34,7 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
   const entrances = system.entrances;
   const entranceWord = entrances.length === 1 ? "entrance" : "entrances";
   const coordinates = `${system.lat.toFixed(5)}, ${system.lon.toFixed(5)}`;
-  const wikipediaHref =
-    firstValue(entrances, (cave) => cave.wikipediaUrl) ??
-    wikipediaSearchUrl(system.name) ??
-    "https://en.wikipedia.org/";
+  const wikipediaHref = firstValue(entrances, (cave) => cave.wikipediaUrl);
   const wikidataHref =
     firstValue(entrances, (cave) => cave.wikidataUrl) ??
     (system.accessQid
@@ -107,7 +104,7 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
 
       <PageHeader
         eyebrow={entrances.length > 1 ? "Caves / Cave system" : "Caves"}
-        title={<>{system.name}.</>}
+        title={system.name}
         actions={
           <SaveButton
             target={{ kind: "cave", slug: system.slug, name: system.name }}
@@ -118,26 +115,31 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
       {displayPhoto ? (
         <SourcePhotoFigure photo={displayPhoto} variant="banner" />
       ) : (
-        <div className="poi-location-panel cave-location-panel" aria-label="Mapped location">
-          <span className="poi-location-panel__grid" aria-hidden="true" />
-          <span className="poi-location-panel__pin" aria-hidden="true">
-            <Icon name="pin" size={24} />
-          </span>
-          <span className="poi-location-panel__label">Mapped entrance</span>
-          <strong>{coordinates}</strong>
-          <small>{system.country}</small>
-        </div>
+        <LocationMap
+          lat={system.lat}
+          lon={system.lon}
+          label={system.name}
+          caption={`Mapped cave entrance · ${system.country}`}
+        />
       )}
 
       <NearYou lat={system.lat} lon={system.lon} />
 
       <section className="data-card" aria-labelledby="cave-facts-title">
         <p className="eyebrow">Cave record</p>
-        <h2 id="cave-facts-title">Where it is.</h2>
+        <h2 id="cave-facts-title">Where it is</h2>
         <dl className="peak-facts">
+          <div>
+            <dt>Activity</dt>
+            <dd>Caving</dd>
+          </div>
           <div>
             <dt>Country</dt>
             <dd>{system.country}</dd>
+          </div>
+          <div>
+            <dt>Region</dt>
+            <dd>Not recorded</dd>
           </div>
           <div>
             <dt>Coordinates</dt>
@@ -168,14 +170,18 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
 
       <section className="data-card" aria-labelledby="cave-detail-title">
         <p className="eyebrow">The cave</p>
-        <h2 id="cave-detail-title">About this cave.</h2>
-        {description ? (
-          <p className="detail-copy">{description}</p>
-        ) : (
-          <p className="detail-copy">
-            The open record carries no description for this cave.
-          </p>
-        )}
+        <div className="poi-section-head">
+          <h2 id="cave-detail-title">About this cave</h2>
+          <span className="poi-badge poi-badge--quiet">Source note</span>
+        </div>
+        <p className="detail-copy">
+          {description ??
+            `A cave system in ${system.country} with ${entrances.length} mapped ${entranceWord}. The source records its access as “${system.accessLabel}”. No editor has written a local description for this cave yet.`}
+        </p>
+        <p className="poi-about__pending">
+          This is a source-derived note, not human editorial. Visitor tags and
+          access can change; confirm with the operator or land manager.
+        </p>
         {visitorFields.length ? (
           <dl className="peak-facts">
             {visitorFields.map(([label, value]) => (
@@ -217,10 +223,7 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
               rel="noreferrer"
               className="button"
             >
-              {firstValue(entrances, (cave) => cave.wikipediaUrl)
-                ? "Wikipedia article"
-                : "Search Wikipedia"}{" "}
-              <span aria-hidden="true">↗</span>
+              Wikipedia article <span aria-hidden="true">↗</span>
             </a>
           ) : null}
           {wikidataHref ? (
@@ -251,7 +254,7 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
 
       <section className="data-card" aria-labelledby="cave-entrances-title">
         <p className="eyebrow">Entrances</p>
-        <h2 id="cave-entrances-title">Mapped {entranceWord}.</h2>
+        <h2 id="cave-entrances-title">Mapped {entranceWord}</h2>
         <p>
           {entrances.length > 1
             ? "These entrances share a Wikipedia/Wikidata item, or a name within 2 km. The grouping is derived from the open map; it does not prove the passages connect."

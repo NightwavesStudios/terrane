@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
+import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import {
@@ -169,9 +170,9 @@ export default function ActivityDetailPage() {
   const group = activityGroupOf(place);
   const actions = pageActions(place);
   const activities = place.activities.map(activityLabel);
-  const location = place.region
-    ? `${place.region}, ${place.country}`
-    : place.country;
+  const region =
+    place.region && place.region !== "Countrywide" ? place.region : null;
+  const location = region ? `${region}, ${place.country}` : place.country;
   const coordinates = `${place.lat.toFixed(5)}, ${place.lon.toFixed(5)}`;
 
   return (
@@ -210,15 +211,12 @@ export default function ActivityDetailPage() {
           {photo ? (
             <SourcePhotoFigure photo={photo} variant="banner" />
           ) : (
-            <div className="poi-location-panel" aria-label="Mapped location">
-              <span className="poi-location-panel__grid" aria-hidden="true" />
-              <span className="poi-location-panel__pin" aria-hidden="true">
-                <Icon name="pin" size={24} />
-              </span>
-              <span className="poi-location-panel__label">Mapped location</span>
-              <strong>{coordinates}</strong>
-              <small>{location}</small>
-            </div>
+            <LocationMap
+              lat={place.lat}
+              lon={place.lon}
+              label={place.name}
+              caption={location}
+            />
           )}
         </div>
       </header>
@@ -234,7 +232,7 @@ export default function ActivityDetailPage() {
         </div>
         <div>
           <dt>Region</dt>
-          <dd>{place.region || "Not recorded"}</dd>
+          <dd>{region ?? "Not recorded"}</dd>
         </div>
         <div>
           <dt>Coordinates</dt>

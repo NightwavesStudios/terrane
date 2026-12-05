@@ -139,6 +139,7 @@ they time out.
 - `node scripts/scan-activity-catalogue.mjs`;
 - `npm run verify:pois -- --fail-on-regression`;
 - `npm run check:guidelines`;
+- `npm run check:photos`;
 - `npm test`.
 
 It uploads the verification and audit reports and opens one **Data quality
@@ -176,6 +177,7 @@ npm test
 npm run build
 npm run verify:pois -- --fail-on-regression
 npm run check:guidelines
+npm run check:photos
 node scripts/scan-activity-catalogue.mjs
 node scripts/check-data-freshness.mjs
 npm run audit:activities                 # live source re-fetch; manual/slow

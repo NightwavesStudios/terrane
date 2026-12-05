@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
+import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
 import PlanBlock from "../components/PlanBlock";
@@ -21,6 +22,58 @@ import { loadPlacePhoto } from "../lib/placePhoto";
 import { formatTripDate, getPeakTrips } from "../lib/progress";
 import { PEAK_NAMES, useRecord } from "../state/RecordContext";
 import type { SourcePhoto } from "../types/photos";
+
+function splitLocation(location: string | undefined): {
+  country: string;
+  region: string;
+} {
+  if (!location) return { country: "Not recorded", region: "Not recorded" };
+  if (/\s\/\s/.test(location)) {
+    return { country: location, region: "Not recorded" };
+  }
+  const parts = location
+    .split(",")
+    .map((part) => part.trim())
+    .filter(Boolean);
+  if (parts.length === 1) {
+    return { country: parts[0], region: "Not recorded" };
+  }
+  return {
+    country: parts[parts.length - 1],
+    region: parts.slice(0, -1).join(", "),
+  };
+}
+
+function summitAbout(
+  peak: {
+    name: string;
+    elevationM: number;
+    elevationFt?: number;
+    range?: string;
+  },
+  country: string,
+  region: string,
+  listCount: number,
+  units: "metric" | "imperial",
+): string {
+  const elevation = formatElevation(
+    peak.elevationM,
+    units,
+    peak.elevationFt,
+  );
+  const countryLabel =
+    country === "United States" ? "the United States" : country;
+  const where = [region !== "Not recorded" ? region : null, countryLabel]
+    .filter((value): value is string => Boolean(value && value !== "Not recorded"))
+    .join(", ");
+  const range = peak.range ? ` in the ${peak.range}` : "";
+  const lists =
+    listCount === 0
+      ? "It is indexed in the global summit catalogue."
+      : `It appears on ${listCount} publisher ${listCount === 1 ? "list" : "lists"} in this catalogue.`;
+  const article = /^(?:8|11|18)/.test(elevation) ? "an" : "a";
+  return `${peak.name} is ${article} ${elevation} summit${range}${where ? `${peak.range ? "," : " in"} ${where}` : ""}. ${lists} This is a source-derived orientation, not a guide to the route, access or conditions.`;
+}
 
 function sourceLabel(listId: string | undefined): string {
   switch (listId) {
@@ -120,13 +173,16 @@ export default function PeakDetailPage() {
   const status = climbed ? "Climbed" : attempted ? "Attempted" : "Not climbed";
   const sourceHref = peak.sourceUrl ?? primaryList?.sourceUrl;
   const sourceName = primaryList ? sourceLabel(primaryList.id) : "Wikidata item";
-  const mountainProjectHref = `https://www.mountainproject.com/search?q=${encodeURIComponent(peak.name)}`;
   const directionsHref = `https://www.google.com/maps/dir/?api=1&destination=${peak.lat},${peak.lon}`;
   const displayPhoto = photo;
   const coordinates =
     typeof peak.lat === "number" && typeof peak.lon === "number"
       ? `${peak.lat.toFixed(4)}, ${peak.lon.toFixed(4)}`
-      : "Unknown";
+      : "Not recorded";
+  const { country, region } = splitLocation(peak.location);
+  const aboutText = peak.description
+    ? peak.description
+    : summitAbout(peak, country, region, lists.length, units);
 
   function startListFor(list: CatalogueList) {
     if (!profile) {
@@ -192,11 +248,43 @@ export default function PeakDetailPage() {
           <div className="peak-photo">
             <SourcePhotoFigure photo={displayPhoto} variant="banner" />
           </div>
-        ) : null}
+        ) : typeof peak.lat === "number" && typeof peak.lon === "number" ? (
+          <div className="peak-photo">
+            <LocationMap
+              lat={peak.lat}
+              lon={peak.lon}
+              label={peak.name}
+              caption={country !== "Not recorded" ? country : "Mapped summit"}
+            />
+          </div>
+        ) : (
+          <div className="peak-photo">
+            <div className="poi-location-missing">
+              <span className="poi-location-panel__label">No mapped summit point</span>
+              <strong>Coordinates not recorded</strong>
+              <p>
+                This summit record has no usable coordinate, so the page does not
+                invent a map or distance.
+              </p>
+            </div>
+          </div>
+        )}
 
         <NearYou lat={peak.lat} lon={peak.lon} />
 
         <dl className="peak-facts" aria-label={`${peak.name} facts`}>
+          <div>
+            <dt>Activity</dt>
+            <dd>Summit ascent</dd>
+          </div>
+          <div>
+            <dt>Country</dt>
+            <dd>{country}</dd>
+          </div>
+          <div>
+            <dt>Region</dt>
+            <dd>{region}</dd>
+          </div>
           <div>
             <dt>Elevation</dt>
             <dd>{formatElevation(peak.elevationM, units, peak.elevationFt)}</dd>
@@ -236,6 +324,19 @@ export default function PeakDetailPage() {
             <dd className="peak-facts__coordinates">{coordinates}</dd>
           </div>
         </dl>
+
+        <section className="poi-about" aria-labelledby="peak-about-title">
+          <div className="poi-section-head">
+            <p className="eyebrow">The summit</p>
+            <h2 id="peak-about-title">About this summit</h2>
+            <span className="poi-badge poi-badge--quiet">Source note</span>
+          </div>
+          <p className="poi-about__copy">{aboutText}</p>
+          <p className="poi-about__pending">
+            This is a source-derived orientation, not a human-written guide.
+            Route grades, access and conditions stay with the linked source.
+          </p>
+        </section>
 
         <div className="peak-body">
           <div className="peak-body__main">
@@ -333,13 +434,8 @@ export default function PeakDetailPage() {
           <aside className="peak-body__aside">
             <PlanBlock
               title="Plan the climb."
-              links={[
-                {
-                  label: "Search Mountain Project",
-                  href: mountainProjectHref,
-                  note: "Route and approach detail, held off-site",
-                },
-                ...(typeof peak.lat === "number" && typeof peak.lon === "number"
+              links={
+                typeof peak.lat === "number" && typeof peak.lon === "number"
                   ? [
                       {
                         label: "Get directions",
@@ -347,8 +443,8 @@ export default function PeakDetailPage() {
                         note: "Open the mapped summit point in maps",
                       },
                     ]
-                  : []),
-              ]}
+                  : []
+              }
               note="Terrane records the summit, its facts, its lists and your own ascents. Route grades, beta, access and conditions stay with the source."
             />
           </aside>

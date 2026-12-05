@@ -17,6 +17,7 @@
     "verify:activities": "node scripts/verify-activity-sample.mjs",
     "verify:pois": "node scripts/verify-poi-catalogue.mjs",
     "check:guidelines": "node scripts/check-poi-guidelines.mjs",
+    "check:photos": "node scripts/check-photo-integrity.mjs --head-sample 12",
     "sync:activity-pois": "node scripts/sync-activity-pois.mjs",
     "sync:activity-bundles": "node scripts/build-activity-bundles.mjs",
     "sync:activity-photos": "node scripts/sync-activity-photos.mjs",

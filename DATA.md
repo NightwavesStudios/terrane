@@ -70,7 +70,7 @@ guidebook or operator content is copied.
 | Caves | 502 records / 554 entrances | OpenStreetMap via Cave World Map + Wikidata show caves | ODbL 1.0 / CC0 1.0 | Manual monthly/quarterly review | Deterministic identity audit + public-access evidence |
 | Activity places | 23,470 places | Curated Wikipedia/OSM/official pages + OpenStreetMap + OpenSkiData | CC BY-SA 4.0 / ODbL 1.0 | Manual; ski slice one-off | Full online source re-fetch, structure audit, sampler |
 | Tensleep routes | 12 routes | USFS Bighorn climbing inventory | Public-domain US government data | Manual | One route per wall; names/grades as recorded; source per route |
-| Place photographs | 6,154 credited images | Wikimedia Commons | Free licences | Manual snapshot | Exact item/article or titled lead image, coordinate-checked |
+| Place photographs | 6,141 credited images | Wikimedia Commons | Free licences | Manual snapshot | Exact item/article or titled lead image, coordinate-checked |
 | Mountain discovery queue | 0 published (350 candidates) | Wikidata | CC0 1.0 | Weekly curation; manual publication | Private review queue; two-step moderator approval |
 | Community places | User-submitted | Contributor public URL | CC0 1.0 | On moderation | Pending until a moderator approves |
 
@@ -359,10 +359,10 @@ complete Tensleep inventory, and Mountain Project is not a source.
 
 | Surface | Images | Rule |
 |---|---:|---|
-| Summit pages | 4,585 | Wikidata `P18`, or the English Wikipedia lead image accepted only when Commons carries the file and its title/description names the summit; a named-article match needs a coordinate within 25 km and elevation within 400 m |
+| Summit pages | 4,574 | Wikidata `P18`, or the English Wikipedia lead image accepted only when Commons carries the file and its title/description names the summit; a named-article match needs a coordinate within 25 km and elevation within 400 m |
 | Cave pages | 418 | The exact Wikidata item or Wikipedia article the record names; no nearby or parent cave image |
 | Verified climbing pages | 480 | The exact Wikipedia title, Wikidata item within 2 km, not a settlement |
-| Activity pages | 671 | Wikimedia Commons image on a coordinate-bearing Wikidata item, non-settlement type, with a distinctive name token; direct OSM `image`/`wikimedia_commons` tags trusted |
+| Activity pages | 669 | Wikimedia Commons image on a coordinate-bearing Wikidata item, non-settlement type, with a distinctive name token; direct OSM `image`/`wikimedia_commons` tags trusted |
 | Category tabs | 8 | Editorial Commons photographs: Matterhorn (Liridon, CC BY-SA 4.0), Son Doong (Dave Bunnell, CC BY-SA 4.0), Yosemite climbing (tpuyol, CC BY 2.0) and five activity-tab photographs |
 
 Place photographs stay on Wikimedia thumbnail hosts and are not mirrored. The
@@ -376,7 +376,7 @@ lead-image tier; 43 lead images were rejected because the file names a range, a
 map or another subject; 164 name matches were rejected on coordinates; 1,163
 items record no usable image. The activity pass considered 2,390 candidates and
 rejected 500 on missing/nearby coordinates, 5 as settlements and 1,214 on image
-or identity checks; 671 places carry an actual photograph and the rest show no
+or identity checks; 669 places carry an actual photograph and the rest show no
 photograph.
 
 ## Review queues (not published)
@@ -432,6 +432,7 @@ edition and at least quarterly. The workflow map and runbooks are in
 npm run audit:activities        # structure + re-fetch every primary source online
 npm run verify:activities       # sceptical OSM sample across every activity
 npm run check:guidelines        # admission rules, aliases, nearby review queue
+npm run check:photos            # every credited page photograph resolves through Commons
 npm run sync:activity-pois      # rebuild from OpenStreetMap + Natural Earth
 npm run sync:activity-bundles   # rebuild client bundles from existing JSON
 npm run curate:activities       # harvest review candidates; publishes nothing
@@ -534,7 +535,7 @@ here rather than spread across old plan documents.
 6. **Source drift.** The full audit re-fetches every primary source. How often
    should that run, and which upstream failures should quarantine a record
    instead of merely opening an issue?
-7. **Photographs.** 6,154 place pages have a sourced image and the rest show
+7. **Photographs.** 6,141 place pages have a sourced image and the rest show
    none. Is the current exact-identity bar the right trade-off, or is more
    coverage worth accepting a weaker match?
 8. **Review ownership.** Weekly curation produces candidates, but no reviewer is

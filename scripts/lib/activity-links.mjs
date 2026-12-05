@@ -1,106 +1,12 @@
 /**
  * Build the outbound links shown on an activity place.
  *
- * A verified record can carry an official website, a Wikipedia article or a
- * Wikidata item in its source tags. Those are the strongest links and come
- * first. When a record has none, the page still needs somewhere useful to go:
- * the specialist guide for that activity, or a Wikipedia search as the last
- * resort. OpenStreetMap is deliberately never rendered as a destination link;
- * the element URL stays in the record only so the weekly audit can re-fetch it.
+ * Only record-specific destinations are emitted: the source's own website, an
+ * OpenSkiMap object, the exact Wikipedia article or the exact Wikidata item.
+ * Generic "search this guide site" URLs are deliberately not invented for a
+ * record that has no destination link. OpenStreetMap is kept as an audit
+ * source only; it is not rendered as a destination link.
  */
-
-const WIKIPEDIA_SEARCH = (name) =>
-  `https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(name)}`;
-
-const WEB_SEARCH = (base, name) => `${base}${encodeURIComponent(name)}`;
-
-const GUIDES = {
-  hiking: {
-    label: "Search Hiking Project",
-    url: (name) => WEB_SEARCH("https://www.hikingproject.com/search?q=", name),
-    note: "Trail maps, photos and trip reports on Hiking Project",
-  },
-  backpacking: {
-    label: "Search Hiking Project",
-    url: (name) => WEB_SEARCH("https://www.hikingproject.com/search?q=", name),
-    note: "Multi-day trail maps and reports on Hiking Project",
-  },
-  snowshoeing: {
-    label: "Search Hiking Project",
-    url: (name) => WEB_SEARCH("https://www.hikingproject.com/search?q=", name),
-    note: "Winter route maps and reports on Hiking Project",
-  },
-  sledding: {
-    label: "Search Wikipedia",
-    url: (name) => WIKIPEDIA_SEARCH(name),
-    note: "An encyclopaedia search; a dedicated article may not exist",
-  },
-  "alpine-skiing": {
-    label: "Search Skimap.org",
-    url: (name) => WEB_SEARCH("https://www.skimap.org/search?q=", name),
-    note: "Ski-area and trail maps on Skimap.org",
-  },
-  snowboarding: {
-    label: "Explore Snowpark.com",
-    url: () => "https://www.snowpark.com/",
-    note: "A snow-park and terrain-park directory",
-  },
-  "ski-touring": {
-    label: "Search Skitour",
-    url: (name) => WEB_SEARCH("https://skitour.fr/topos/recherche?search=", name),
-    note: "Ski-touring routes and reports on Skitour",
-  },
-  "cross-country-skiing": {
-    label: "Find a Nordic center",
-    url: () => "https://www.xcski.org/",
-    note: "The Cross Country Ski Areas Association directory",
-  },
-  "mountain-biking": {
-    label: "Search MTB Project",
-    url: (name) => WEB_SEARCH("https://www.mtbproject.com/search?q=", name),
-    note: "Trail maps, photos and reports on MTB Project",
-  },
-  cycling: {
-    label: "Search Trailforks",
-    url: (name) => WEB_SEARCH("https://www.trailforks.com/search/?q=", name),
-    note: "Route maps and trail reports on Trailforks",
-  },
-  surfing: {
-    label: "Search Surfline",
-    url: (name) => WEB_SEARCH("https://www.surfline.com/search?q=", name),
-    note: "Break guides and forecasts on Surfline",
-  },
-  "scuba-diving": {
-    label: "Search DiveBuddy",
-    url: (name) => WEB_SEARCH("https://www.divebuddy.com/divesite/?search=", name),
-    note: "Dive-site maps, reviews and local dive shops",
-  },
-  kayaking: {
-    label: "Search Paddling.com",
-    url: (name) => WEB_SEARCH("https://paddling.com/search?q=", name),
-    note: "Paddling routes, launches and trip reports",
-  },
-  whitewater: {
-    label: "Search Paddling.com",
-    url: (name) => WEB_SEARCH("https://paddling.com/search?q=", name),
-    note: "River guides and paddling reports",
-  },
-  "horse-riding": {
-    label: "Search Equitrekking",
-    url: (name) => WEB_SEARCH("https://www.equitrekking.com/search?q=", name),
-    note: "Riding routes and equestrian travel guides",
-  },
-  "via-ferrata": {
-    label: "Explore via ferrata",
-    url: () => "https://www.viaferrata.com/",
-    note: "A worldwide via-ferrata directory",
-  },
-  tubing: {
-    label: "Search Wikipedia",
-    url: (name) => WIKIPEDIA_SEARCH(name),
-    note: "An encyclopaedia search; a dedicated article may not exist",
-  },
-};
 
 function webUrl(value) {
   if (typeof value !== "string") return null;
@@ -200,21 +106,6 @@ export function buildActivityLinks(place) {
     });
   }
 
-  /* A place can carry two activities (for example a Nordic trail also used
-     for ski touring), so each activity's specialist guide is offered before
-     the general reference links. */
-  for (const activity of [...new Set(place.activities ?? [])]) {
-    const guide = GUIDES[activity];
-    if (guide) {
-      add({
-        label: guide.label,
-        url: guide.url(place.name),
-        kind: "guide",
-        note: guide.note,
-      });
-    }
-  }
-
   const wikipedia =
     wikipediaUrl(external.wikipedia) ??
     sourceWikipediaUrl(place.sources);
@@ -236,15 +127,6 @@ export function buildActivityLinks(place) {
       url: wikidata,
       kind: "reference",
       note: "Structured facts and linked identifiers",
-    });
-  }
-
-  if (!links.length) {
-    add({
-      label: "Search Wikipedia",
-      url: WIKIPEDIA_SEARCH(place.name),
-      kind: "reference",
-      note: "An encyclopaedia search; a dedicated article may not exist",
     });
   }
 

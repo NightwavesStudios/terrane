@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import ContributionForm from "../components/ContributionForm";
 import Icon from "../components/Icon";
+import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
 import SaveButton from "../components/SaveButton";
@@ -234,6 +235,24 @@ function shortSpotRole(child: ClimbingSpot): string {
         : role;
 }
 
+/** A short, source-derived orientation; never presented as human editorial. */
+function climbingAbout(spot: ClimbingSpot): string {
+  const kind = SPOT_KIND_LABELS[spot.kind];
+  const where = spot.region
+    ? `${spot.region.split(" › ")[0]}, ${spot.country}`
+    : spot.country;
+  const styles = spot.disciplines.length
+    ? `The open record lists ${spotDisciplineDetail(spot)}.`
+    : "The open record carries no style totals.";
+  const identity =
+    spot.verification === "verified"
+      ? "Its identity is independently checked against the linked Wikipedia article."
+      : spot.verification === "recorded"
+        ? "Its identity comes from recorded climbs in the OpenBeta hierarchy."
+        : "Its identity is source-only; no independent article check is available.";
+  return `A ${kind} in ${where}. ${styles} ${identity} This is orientation from the source, not a route guide or an access check.`;
+}
+
 /** A generated, location-only climbing spot with an outbound Mountain link. */
 function SpotRecord({ spot }: { spot: ClimbingSpot }) {
   const direct = spot.mountainProjectId !== null;
@@ -312,7 +331,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
 
       <PageHeader
         eyebrow={`Climbing areas / ${kindLabel[0].toUpperCase()}${kindLabel.slice(1)}`}
-        title={<>{spot.name}.</>}
+        title={spot.name}
         actions={
           <SaveButton
             target={{ kind: "spot", slug: spot.slug, name: spot.name }}
@@ -322,15 +341,21 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
 
       {displayPhoto ? (
         <SourcePhotoFigure photo={displayPhoto} variant="banner" />
+      ) : located && spot.lat !== null && spot.lon !== null ? (
+        <LocationMap
+          lat={spot.lat}
+          lon={spot.lon}
+          label={spot.name}
+          caption={`${kindLabel} · ${spot.country}`}
+        />
       ) : (
-        <div className="poi-location-panel climb-location-panel" aria-label="Mapped location">
-          <span className="poi-location-panel__grid" aria-hidden="true" />
-          <span className="poi-location-panel__pin" aria-hidden="true">
-            <Icon name="pin" size={24} />
-          </span>
-          <span className="poi-location-panel__label">Mapped climbing area</span>
+        <div className="poi-location-missing" aria-label="No mapped location">
+          <span className="poi-location-panel__label">No mapped coordinate</span>
           <strong>{coordinates}</strong>
-          <small>{spot.country}</small>
+          <p>
+            The source does not publish a usable point for this record, so there
+            is no map to show. It stays in the hierarchy without a fake centre.
+          </p>
         </div>
       )}
 
@@ -349,8 +374,10 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           <dd>{spot.region || "Not recorded"}</dd>
         </div>
         <div>
-          <dt>Climbing</dt>
+          <dt>Activity</dt>
           <dd>
+            {spot.kind === "boulder_area" ? "Bouldering" : "Rock climbing"}
+            {" · "}
             {spot.disciplines.length
               ? spotDisciplineDetail(spot)
               : "No style totals"}
@@ -363,19 +390,17 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
       </dl>
 
       <div className="spot-links spot-links--actions">
-        <a
-          href={spot.mountainProjectUrl}
-          target="_blank"
-          rel="noreferrer"
-          title={
-            direct
-              ? "This area's Mountain Project page"
-              : "Name search; no area id in the open index"
-          }
-        >
-          {direct ? "Open on Mountain Project" : "Search Mountain Project"}
-          <Icon name="arrow" size={14} />
-        </a>
+        {direct ? (
+          <a
+            href={spot.mountainProjectUrl}
+            target="_blank"
+            rel="noreferrer"
+            title="This area's Mountain Project page"
+          >
+            Open on Mountain Project
+            <Icon name="arrow" size={14} />
+          </a>
+        ) : null}
         {articleUrl ? (
           <a href={articleUrl} target="_blank" rel="noreferrer">
             Wikipedia: {spot.verifiedArticle}
@@ -389,6 +414,20 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           </a>
         ) : null}
       </div>
+
+      <section className="poi-about" aria-labelledby="spot-about-title">
+        <div className="poi-section-head">
+          <p className="eyebrow">The place</p>
+          <h2 id="spot-about-title">About this climbing area</h2>
+          <span className="poi-badge poi-badge--quiet">Source note</span>
+        </div>
+        <p className="poi-about__copy">{climbingAbout(spot)}</p>
+        <p className="poi-about__pending">
+          This is an automatically assembled orientation, not a human-written
+          local guide. Route grades, access and conditions stay with the linked
+          source.
+        </p>
+      </section>
 
       {spot.coordinateQuality === "coarse" ? (
         <p className="spot-note">

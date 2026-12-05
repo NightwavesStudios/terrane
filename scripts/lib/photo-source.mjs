@@ -331,7 +331,7 @@ export async function resolveImages(fileNames) {
       action: "query",
       prop: "imageinfo",
       titles: batch.map((name) => `File:${name}`).join("|"),
-      iiprop: "url|size|extmetadata",
+      iiprop: "url|size|mime|extmetadata",
       iiurlwidth: String(THUMB_WIDTH),
       formatversion: "2",
     });
@@ -355,9 +355,16 @@ export async function resolveImages(fileNames) {
       const page = byTitle.get(step2) ?? byTitle.get(step1) ?? byTitle.get(key);
       const info = page?.imageinfo?.[0];
       if (!info) continue;
+      /* imageinfo can exist for a PDF, DJVU or audio file. An SVG is usually a
+         map, route diagram or logo, not a photograph of the place. Only a
+         raster image belongs in a page hero. */
+      if (!/^image\//i.test(info.mime ?? "")) continue;
+      if (info.mime === "image/svg+xml") continue;
+      if (/\b(?:basemap|locator|diagram|logo|chart)\b/i.test(name)) continue;
       const meta = info.extmetadata ?? {};
       images.set(name, {
         title: page.title.replace(/^File:/, ""),
+        mime: info.mime,
         thumbnailUrl: canonicalThumbUrl(info.thumburl ?? info.url),
         width: info.thumbwidth ?? info.width,
         height: info.thumbheight ?? info.height,
