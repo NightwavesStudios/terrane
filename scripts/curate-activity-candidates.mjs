@@ -1,0 +1,317 @@
+#!/usr/bin/env node
+/**
+ * Weekly activity-candidate harvest.
+ *
+ * This job never publishes a candidate. It searches Wikipedia for one
+ * destination per activity, normalizes the results into candidate records,
+ * and runs the exact same live `checkActivitySources` gate used by
+ * `npm run audit:activities`. Accepted candidates are review material; rejected
+ * candidates are written only to the report.
+ *
+ * Report: artifacts/activity-curation-report.json
+ */
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import path from "node:path";
+import {
+  checkActivitySources,
+  fetchSource,
+  fetchWikipediaPageInfo,
+} from "./lib/activity-source-check.mjs";
+
+const DATA_FILE = "data/activity-places.json";
+const REPORT_FILE = path.join("artifacts", "activity-curation-report.json");
+const LIMIT = Math.max(1, Math.min(50, Number(process.env.ACTIVITY_CURATION_LIMIT ?? 30)));
+const TODAY = new Date().toISOString().slice(0, 10);
+
+const ACTIVITIES = [
+  { id: "kayaking", label: "Kayaking", query: "kayaking river" },
+  { id: "whitewater", label: "Whitewater", query: "whitewater rafting" },
+  { id: "tubing", label: "Tubing", query: "river tubing" },
+  { id: "surfing", label: "Surfing", query: "surf break" },
+  { id: "hiking", label: "Hiking", query: "hiking trail" },
+  { id: "backpacking", label: "Backpacking", query: "backpacking trail" },
+  { id: "snowshoeing", label: "Snowshoeing", query: "snowshoe trail" },
+  { id: "mountain-biking", label: "Mountain biking", query: "mountain bike trail" },
+  { id: "cycling", label: "Cycling", query: "cycle route" },
+  { id: "via-ferrata", label: "Via ferrata", query: "via ferrata" },
+];
+
+const GENERIC_TITLE =
+  /^(kayaking|kayak|whitewater|white water|tubing|surfing|surf|hiking|hike|backpacking|snowshoeing|mountain biking|mountain bike|cycling|cycle|via ferrata)\b/i;
+const SETTLEMENT_DESCRIPTION =
+  /^(city|town|township|village|municipality|county|district|province|census-designated place|unincorporated community|human settlement|neighbourhood|neighborhood|suburb)\b/i;
+const NON_PLACE_DESCRIPTION =
+  /\b(list of|film|album|song|book|company|organisation|organization|club|resort|hotel|hostel|restaurant|cafe|café|library|museum|university|school|airport|railway station|church|building|sports venue|venue|stadium|arena|ski area|ski hill|tourist attraction|government institute|institute|walkway|boardwalk)\b/i;
+const FACILITY_TITLE =
+  /\b(lodge|hotel|motel|hostel|restaurant|cafe|café|parking|rental|resort|campground|visitor cent(?:er|re)|water ?park|theme park|amusement|bikepark|bike park|trail cent(?:er|re)|ski (?:area|hill|club|and bike)|nordic ski|hut|haus|inn)\b/i;
+const EDITORIAL_TITLE = /\b(list of|outline of|index of|history of|geography of)\b/i;
+
+function canonicalWikipediaTitle(url) {
+  const match = /^https:\/\/en\.wikipedia\.org\/wiki\/([^#?]+)/.exec(url ?? "");
+  if (!match) return "";
+  return decodeURIComponent(match[1]).replaceAll("_", " ").replace(/\s+/g, " ").trim().toLowerCase();
+}
+
+function slugify(value) {
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 80)
+    .replace(/-+$/g, "");
+}
+
+function writeReport(report) {
+  mkdirSync(path.dirname(REPORT_FILE), { recursive: true });
+  writeFileSync(REPORT_FILE, `${JSON.stringify(report, null, 2)}\n`);
+}
+
+async function search(activity) {
+  const url = new URL("https://en.wikipedia.org/w/rest.php/v1/search/page");
+  url.searchParams.set("q", activity.query);
+  url.searchParams.set("limit", String(LIMIT));
+  const response = await fetchSource(url, { accept: "application/json" });
+  if (!response.ok) throw new Error(`Wikipedia search returned ${response.status} for ${activity.id}`);
+  const data = await response.json();
+  return Array.isArray(data.pages) ? data.pages : [];
+}
+
+async function main() {
+  const curated = JSON.parse(readFileSync(DATA_FILE, "utf8"));
+  if (!Array.isArray(curated.places)) throw new Error("activity-places.json has no places array");
+  const curatedCount = curated.places.length;
+  const curatedTitles = new Set();
+  for (const place of curated.places) {
+    for (const source of place.sources ?? []) {
+      const title = canonicalWikipediaTitle(source.url);
+      if (title) curatedTitles.add(title);
+    }
+  }
+
+  const harvested = [];
+  const skippedExisting = [];
+  const rejected = [];
+  const rawByActivity = Object.fromEntries(ACTIVITIES.map((activity) => [activity.id, 0]));
+  const seen = new Set();
+
+  for (const activity of ACTIVITIES) {
+    const pages = await search(activity);
+    await new Promise((resolve) => setTimeout(resolve, 500));
+    for (const page of pages) {
+      const title = typeof page.title === "string" ? page.title.trim() : "";
+      const key = typeof page.key === "string" ? page.key : "";
+      if (!title || !key) {
+        rejected.push({ name: title || key || "(untitled)", activity: activity.id, stage: "harvest", reason: "search result has no usable title or page key" });
+        continue;
+      }
+      const sourceUrl = `https://en.wikipedia.org/wiki/${key}`;
+      const canonical = canonicalWikipediaTitle(sourceUrl);
+      const identityKey = `${activity.id}|${canonical}`;
+      if (seen.has(identityKey)) continue;
+      seen.add(identityKey);
+
+      if (curatedTitles.has(canonical)) {
+        skippedExisting.push({ name: title, activity: activity.id, sourceUrl });
+        continue;
+      }
+      rawByActivity[activity.id] += 1;
+
+      const description = typeof page.description === "string" ? page.description.trim() : "";
+      if (GENERIC_TITLE.test(title) || EDITORIAL_TITLE.test(title) || FACILITY_TITLE.test(title)) {
+        rejected.push({ name: title, activity: activity.id, sourceUrl, stage: "identity", reason: "title is an activity, list or facility rather than a destination" });
+        continue;
+      }
+      if (description && SETTLEMENT_DESCRIPTION.test(description)) {
+        rejected.push({ name: title, activity: activity.id, sourceUrl, stage: "identity", reason: `description identifies a settlement rather than a destination: “${description}”` });
+        continue;
+      }
+      if (description && NON_PLACE_DESCRIPTION.test(description)) {
+        rejected.push({ name: title, activity: activity.id, sourceUrl, stage: "identity", reason: `description identifies a list, facility or venue rather than a destination: “${description}”` });
+        continue;
+      }
+      if (description && /mountain range/i.test(description) && !/\(mountain\)/i.test(title)) {
+        rejected.push({ name: title, activity: activity.id, sourceUrl, stage: "identity", reason: `description is a broad range rather than a specific destination: “${description}”` });
+        continue;
+      }
+
+      harvested.push({
+        name: title,
+        activity: activity.id,
+        sourceUrl,
+        sourceKey: key,
+        description,
+      });
+    }
+  }
+
+  const metadata = harvested.length
+    ? await fetchWikipediaPageInfo([...new Set(harvested.map((candidate) => candidate.name))])
+    : new Map();
+  const normalized = [];
+  for (const candidate of harvested) {
+    const info = metadata.get(candidate.name);
+    if (!info) {
+      rejected.push({ name: candidate.name, activity: candidate.activity, sourceUrl: candidate.sourceUrl, stage: "identity", reason: "Wikipedia page did not resolve during metadata lookup" });
+      continue;
+    }
+    if (typeof info.lat !== "number" || typeof info.lon !== "number" || (info.lat === 0 && info.lon === 0)) {
+      rejected.push({ name: candidate.name, activity: candidate.activity, sourceUrl: candidate.sourceUrl, stage: "identity", reason: "Wikipedia page has no usable coordinate" });
+      continue;
+    }
+    normalized.push({
+      ...candidate,
+      lat: info.lat,
+      lon: info.lon,
+      wikibaseItem: info.wikibaseItem ?? null,
+      slug: `${slugify(candidate.name)}-${candidate.activity}`,
+      summary: candidate.description || `A candidate ${candidate.activity.replaceAll("-", " ")} destination in its source article.`,
+      access: "Candidate only. Check access, permits, conditions and closures with the land manager or a current guide before publishing.",
+    });
+  }
+
+  let sourceIssues = [];
+  let sourceStats = { wikiTitles: 0, osmElements: 0, officialPages: 0, primaryKinds: {} };
+  if (normalized.length) {
+    const checked = await checkActivitySources(
+      normalized.map((candidate) => ({
+        slug: candidate.slug,
+        name: candidate.name,
+        activities: [candidate.activity],
+        country: "Unknown",
+        region: "Unknown",
+        lat: candidate.lat,
+        lon: candidate.lon,
+        summary: candidate.summary,
+        access: candidate.access,
+        checkedAt: TODAY,
+        sources: [{
+          label: "Wikipedia",
+          url: candidate.sourceUrl,
+          license: "CC BY-SA 4.0",
+          kind: "reference",
+        }],
+      })),
+    );
+    sourceIssues = checked.issues;
+    sourceStats = checked.stats;
+    const fatal = sourceIssues.find((issue) => issue.slug.startsWith("("));
+    if (fatal) throw new Error(`live source verification failed: ${fatal.message}`);
+  }
+
+  const issueBySlug = new Map();
+  for (const issue of sourceIssues) {
+    if (issue.slug.startsWith("(")) continue;
+    const current = issueBySlug.get(issue.slug) ?? [];
+    current.push(issue.message);
+    issueBySlug.set(issue.slug, current);
+  }
+
+  const accepted = [];
+  for (const candidate of normalized) {
+    const messages = issueBySlug.get(candidate.slug);
+    if (messages?.length) {
+      rejected.push({
+        name: candidate.name,
+        activity: candidate.activity,
+        sourceUrl: candidate.sourceUrl,
+        stage: "source",
+        reason: messages.join("; "),
+      });
+      continue;
+    }
+    accepted.push({
+      slug: candidate.slug,
+      name: candidate.name,
+      activity: candidate.activity,
+      country: null,
+      region: null,
+      lat: candidate.lat,
+      lon: candidate.lon,
+      description: candidate.description,
+      summary: candidate.summary,
+      access: candidate.access,
+      checkedAt: TODAY,
+      wikibaseItem: candidate.wikibaseItem,
+      sourceUrl: candidate.sourceUrl,
+      sources: [{
+        label: "Wikipedia",
+        url: candidate.sourceUrl,
+        license: "CC BY-SA 4.0",
+        kind: "reference",
+      }],
+      review: "Add country, region and access notes, then re-run the live audit before merging into data/activity-places.json. This job never writes that file.",
+    });
+  }
+
+  const byActivity = Object.fromEntries(ACTIVITIES.map((activity) => [activity.id, {
+    harvested: rawByActivity[activity.id],
+    normalized: 0,
+    skippedExisting: 0,
+    accepted: 0,
+    rejected: 0,
+  }]));
+  for (const item of normalized) byActivity[item.activity].normalized += 1;
+  for (const item of skippedExisting) byActivity[item.activity].skippedExisting += 1;
+  for (const item of accepted) byActivity[item.activity].accepted += 1;
+  for (const item of rejected) byActivity[item.activity].rejected += 1;
+
+  const reasonCounts = {};
+  for (const item of rejected) {
+    reasonCounts[item.stage] = (reasonCounts[item.stage] ?? 0) + 1;
+  }
+
+  const report = {
+    version: 1,
+    generatedAt: new Date().toISOString(),
+    curatedPlaces: curatedCount,
+    curatedUnchanged: true,
+    pipeline: {
+      queries: Object.fromEntries(ACTIVITIES.map((activity) => [activity.id, activity.query])),
+      limitPerActivity: LIMIT,
+      verification: "scripts/lib/activity-source-check.mjs checkActivitySources; title removed before activity matching",
+      publishesCandidates: false,
+    },
+    summary: {
+      harvested: Object.values(rawByActivity).reduce((total, count) => total + count, 0),
+      normalized: normalized.length,
+      skippedExisting: skippedExisting.length,
+      accepted: accepted.length,
+      rejected: rejected.length,
+      rejectedByStage: reasonCounts,
+      source: sourceStats,
+    },
+    byActivity,
+    skippedExisting,
+    accepted,
+    rejected,
+  };
+  writeReport(report);
+
+  console.log(`Weekly activity curation: ${curatedCount} curated places unchanged; ${report.summary.harvested} new candidates harvested (${skippedExisting.length} already curated).`);
+  for (const activity of ACTIVITIES) {
+    const row = byActivity[activity.id];
+    console.log(`${activity.id}: harvested ${row.harvested}, accepted ${row.accepted}, rejected ${row.rejected}, skipped existing ${row.skippedExisting}`);
+  }
+  console.log(`Accepted ${accepted.length}; rejected ${rejected.length} (${Object.entries(reasonCounts).map(([stage, total]) => `${stage} ${total}`).join(", ") || "none"}).`);
+  console.log(`Report: ${REPORT_FILE}`);
+  console.log("No candidate was written into the curated catalogue.");
+}
+
+try {
+  await main();
+} catch (error) {
+  const message = error instanceof Error ? error.message : String(error);
+  writeReport({
+    version: 1,
+    generatedAt: new Date().toISOString(),
+    error: message,
+    curatedUnchanged: true,
+    accepted: [],
+    rejected: [],
+  });
+  console.error(`Activity curation failed: ${message}`);
+  process.exitCode = 1;
+}

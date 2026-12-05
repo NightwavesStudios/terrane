@@ -179,14 +179,39 @@ Then run `npm run audit:activities`, `npm test`, `npx tsc -b` and
 activity the source does not mention or a facility/tour name is rejected rather
 than guessed.
 
-## Weekly check
+## Weekly candidate curation
 
-`npm run audit:activities` is the repeatable weekly check. It re-fetches the
-sources, checks the activity keywords and tags, reports counts per activity and
-fails on any unresolved or mismatched source. Source pages can change; a record
-that fails a later run must be repaired or removed, not silently retained.
-The collection scripts are intentionally outside the published build; the audit
-is the gate that keeps the published JSON honest.
+Run the read-only candidate walk by hand with:
+
+```bash
+npm run curate:activities
+```
+
+It searches Wikipedia for new candidates across all ten activities, keeps one
+normalized candidate per activity and page, skips pages already used by the
+curated file, and rejects settlements, lists, facilities, venues, pages without
+a usable coordinate and anything whose source does not pass the same live check
+as the audit. It never writes `data/activity-places.json`; an accepted candidate
+is a review item, not a published record. Add its country, region and access
+notes, then run `npm run audit:activities` before merging it by hand.
+
+The machine-readable report is `artifacts/activity-curation-report.json` (ignored
+by Git). It contains the per-activity harvest, accepted and rejected counts, every
+accepted candidate, and every rejected candidate with its stage and reason. A
+non-zero exit means harvesting or the live source service failed; fix the source
+or drop the candidate, never relax the check.
+
+`.github/workflows/activity-curation.yml` runs the command every Monday at 05:07
+UTC and on manual dispatch. It uploads the report as the `activity-curation-report`
+artifact and opens or updates an “Activity curation failed” issue when the job
+fails. It does not commit candidates.
+
+`npm run audit:activities` remains the repeatable published-set check. It
+re-fetches the sources, checks the activity keywords and tags, reports counts per
+activity and fails on any unresolved or mismatched source. Source pages can
+change; a record that fails a later run must be repaired or removed, not silently
+retained. The collection scripts are intentionally outside the published build;
+the audit is the gate that keeps the published JSON honest.
 
 ## Limits and next steps
 

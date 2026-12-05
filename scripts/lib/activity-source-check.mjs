@@ -31,7 +31,8 @@ const OSM_TAG = {
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-async function request(url, options = {}, tries = 3) {
+async function request(url, options = {}, tries = 4) {
+  let lastStatus = 0;
   for (let attempt = 0; attempt < tries; attempt += 1) {
     try {
       const response = await fetch(url, {
@@ -40,7 +41,16 @@ async function request(url, options = {}, tries = 3) {
         signal: AbortSignal.timeout(30000),
         ...options,
       });
-      if (response.status === 429 || response.status >= 500) {
+      lastStatus = response.status;
+      if (response.status === 429) {
+        const retryAfter = Number(response.headers.get("retry-after"));
+        const wait = Number.isFinite(retryAfter) && retryAfter > 0
+          ? Math.min(retryAfter * 1000, 120000)
+          : 30000 * (attempt + 1);
+        await sleep(wait);
+        continue;
+      }
+      if (response.status >= 500) {
         await sleep(15000 * (attempt + 1));
         continue;
       }
@@ -50,7 +60,7 @@ async function request(url, options = {}, tries = 3) {
       await sleep(1000 * (attempt + 1));
     }
   }
-  throw new Error("source request was rate-limited");
+  throw new Error(`source request failed after ${tries} attempts${lastStatus ? ` (HTTP ${lastStatus})` : ""}`);
 }
 
 function decodeXml(value) {
@@ -144,6 +154,43 @@ async function fetchWikipedia(titles) {
     }
     for (const title of chunk) if (!result.has(title)) result.set(title, "");
     await sleep(1200);
+  }
+  return result;
+}
+
+export async function fetchSource(url, options = {}) {
+  return request(url, options);
+}
+
+/** Coordinates and Wikidata ids for a normalized Wikipedia candidate. */
+export async function fetchWikipediaPageInfo(titles) {
+  const result = new Map();
+  for (let i = 0; i < titles.length; i += 25) {
+    const chunk = titles.slice(i, i + 25);
+    const url = new URL("https://en.wikipedia.org/w/api.php");
+    url.searchParams.set("action", "query");
+    url.searchParams.set("format", "json");
+    url.searchParams.set("redirects", "1");
+    url.searchParams.set("prop", "coordinates|pageprops");
+    url.searchParams.set("titles", chunk.join("|"));
+    const response = await fetchSource(url, { accept: "application/json" });
+    if (!response.ok) throw new Error(`Wikipedia page-info API returned ${response.status}`);
+    const data = await response.json();
+    const redirects = new Map((data.query?.redirects ?? []).map((entry) => [entry.from, entry.to]));
+    for (const page of Object.values(data.query?.pages ?? {})) {
+      const point = page.coordinates?.[0];
+      const info = page.missing !== undefined ? null : {
+        lat: typeof point?.lat === "number" ? point.lat : null,
+        lon: typeof point?.lon === "number" ? point.lon : null,
+        wikibaseItem: page.pageprops?.wikibase_item ?? null,
+      };
+      result.set(page.title, info);
+      for (const [from, to] of redirects) {
+        if (to === page.title) result.set(from, info);
+      }
+    }
+    for (const title of chunk) if (!result.has(title)) result.set(title, null);
+    await sleep(800);
   }
   return result;
 }

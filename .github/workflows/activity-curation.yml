@@ -1,0 +1,63 @@
+name: Activity curation
+
+on:
+  schedule:
+    # Weekly, Monday at 05:07 UTC: after the weekly climbing refresh.
+    - cron: "7 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: activity-curation
+  cancel-in-progress: false
+
+jobs:
+  curate:
+    name: harvest and verify activity candidates
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Harvest and verify candidates
+        run: npm run curate:activities
+      - name: Upload the curation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: activity-curation-report
+          path: artifacts/activity-curation-report.json
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Open or update a failure issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title="Activity curation failed"
+          body="The weekly curation at ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} failed. The curated catalogue was not changed. Inspect the report artifact and the failed source, then repair the source or drop the affected candidate; do not weaken the verification gate."
+          number=$(gh issue list --state open --limit 100 --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body "$body"
+          else
+            gh issue create --title "$title" --body "$body"
+          fi
+      - name: Close a recovered issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title="Activity curation failed"
+          number=$(gh issue list --state open --limit 100 --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
+          if [ -n "$number" ]; then
+            gh issue close "$number" --comment "Recovered in ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}."
+          fi
