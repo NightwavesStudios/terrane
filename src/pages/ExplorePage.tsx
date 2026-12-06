@@ -681,7 +681,8 @@ export default function ExplorePage() {
                     ) : null}
                     {group.id === "air" ? (
                       <p className="globe-category__note">
-                        No verified launch sites yet.
+                        Mapped OSM paragliding and hang-gliding take-off
+                        points; no operator or official-site list is published.
                       </p>
                     ) : null}
                   </div>
