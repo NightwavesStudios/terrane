@@ -2,8 +2,9 @@
 
 Terrane is a global discovery and personal record for climbing and the outdoor
 activities that connect to it. The catalogue is deliberately smaller and more
-defensible than a generic POI directory: every published record must be a real,
-specific place where the advertised activity can actually be done.
+defensible than a generic POI directory: every published record is a specific,
+sourced destination. The climbing layer also keeps a labelled source-only
+directory tier; those rows are never counted as verified.
 
 Current catalogue: **82,555 published records** from **154,411 source records**.
 That is 51,573 climbing locations, 502 public-access cave systems, 6,328 summit
@@ -79,8 +80,9 @@ exports must survive any future schema change.
 - `/climbing` — climbing areas with style, evidence, country and hierarchy filters.
 - `/summits` — sourced summit objectives and publisher-list filters.
 - `/caves` — 502 public-access cave records with entrance and access evidence.
-- `/activities/water`, `/activities/trail`, `/activities/snow`,
-  `/activities/wheels`, `/activities/vertical` — the five outdoor-place
+- `/activities/climbing`, `/activities/mountains-trails`, `/activities/caving`,
+  `/activities/paddling`, `/activities/water`, `/activities/cycling-riding`,
+  `/activities/snow-ice`, `/activities/air` — the eight outdoor-place
   categories.
 - `/places/:slug`, `/peaks/:slug`, `/caves/:slug`, `/activities/:slug` — place,
   summit, cave and activity detail pages.
@@ -88,9 +90,10 @@ exports must survive any future schema change.
   `/import` and `/settings` — data portability and account controls.
 - `/about/data` — the public data summary; `/moderation` — the review queue.
 
-There is no generic “Activities” tab. Water sports, Trails, Snow sports, Wheels
-and Via ferrata are first-class Places categories beside climbing areas, caves
-and summits.
+There is no generic “Activities” tab. Climbing, Mountains & Trails, Caving,
+Paddling, Water, Cycling & Riding, Snow & Ice and Air are first-class Places
+categories beside climbing areas, caves and summits. The taxonomy has 46
+disciplines; 25 currently have published places.
 
 ## Current coverage, honestly
 
@@ -99,7 +102,7 @@ and summits.
 | Climbing areas | 51,573 | OpenBeta locations; 628 independently verified, 47,363 with recorded climb evidence and 4,028 source-only. 1,054 quarantined. |
 | Caves | 502 systems / 554 entrances | 57 countries; deterministic identity plus public-access evidence. 70,776 systems suppressed, mostly for no access evidence. |
 | Summits | 6,328 | 23 publisher lists plus a 4,853-record Wikidata index; 682 derived ranges. |
-| Activity places | 23,470 | 17 activities, 130 countries; 1,132 hand-reviewed and 22,338 generated records, 47 with human-written area summaries. |
+| Activity places | 23,470 | 17 source activity IDs across 46 disciplines (25 populated), 130 countries; 1,132 hand-reviewed and 22,338 generated records, 47 with human-written area summaries. |
 | Tensleep routes | 12 | One sourced editorial route list; not a route catalogue. |
 
 The climbing layer is the clearest example of the intended compromise: publish
@@ -153,8 +156,8 @@ place catalogue and review queue are trustworthy enough to support it.
 
 ## Future disciplines and activities
 
-Via ferratas, kayaking and water sports already ship as activity categories.
-The same admission contract applies to any future layer:
+Via ferrata, kayaking and the Water disciplines already ship inside the eight
+categories. The same admission contract applies to any future layer:
 
 - approved source and licence;
 - specific identity, not a feature class;

@@ -29,7 +29,7 @@ the source footer, not in a second page about the database.
 
 - The place name is the `<h1>`, without a trailing full stop.
 - A short breadcrumb names the category, for example `Climbing areas ›
-  Castleton Tower` or `Water sports / Kayaking`.
+  Castleton Tower` or `Water / Kayaking`.
 - The primary activity is a visible chip or label, not hidden in metadata.
 - A secondary activity is a chip too. Do not repeat the same activity twice.
 

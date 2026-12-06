@@ -5,10 +5,10 @@ climbing areas, public-access caves, summit objectives and activity places, with
 a private log and portable record.
 
 Terrane is a discovery and personal-record product, not a route guidebook or a
-generic outdoor POI directory. Every published place must be a specific,
-source-linked destination where the advertised activity can actually be done.
-Uncertainty is labelled; failed records are quarantined rather than padded into
-the catalogue.
+generic outdoor POI directory. Every published place is a specific, source-linked
+destination. The climbing layer also keeps a labelled source-only directory
+tier, never counted as verified. Uncertainty is labelled; failed records are
+quarantined rather than padded into the catalogue.
 
 ## Current catalogue
 
@@ -20,7 +20,7 @@ the catalogue.
 | Caves | 502 systems / 554 entrances | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence. |
 | Summits | 6,328 | 23 publisher peak lists plus a 4,853-record Wikidata summit index; 682 derived mountain ranges. |
 | Mountain ranges | 682 | Derived browse groupings from sourced summits; not independent boundaries. |
-| Activity places | 23,470 | 46 disciplines across the eight map categories; 17 source activity IDs in 130 countries. 1,132 hand-reviewed and 22,338 generated records; 47 have human-written area summaries. |
+| Activity places | 23,470 | 46 disciplines across the eight map categories (25 populated); 17 source activity IDs in 130 countries. 1,132 hand-reviewed and 22,338 generated records; 47 have human-written area summaries. |
 | Route objectives | 12 | One editorial Tensleep Canyon list from a USFS inventory. |
 
 The remaining source records are quarantined with a reason; they are kept for

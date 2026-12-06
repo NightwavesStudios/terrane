@@ -47,7 +47,7 @@ recovery key in a separate browser context.
 
 The Vercel rewrite sends every non-API path to `index.html` so nested routes
 survive a reload; `/api/*` is deliberately excluded and returns a real 404. Check
-`/`, `/progress`, `/summits`, `/caves`, `/activities/snow`, `/settings` and
+`/`, `/progress`, `/summits`, `/caves`, `/activities/snow-ice`, `/settings` and
 `/about/data` return HTML, and `/api/me` remains non-HTML 404.
 
 ## Accounts and storage

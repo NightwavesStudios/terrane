@@ -4,7 +4,7 @@
 category and to every future import. A record that fails a hard rule is
 quarantined, not padded into the published count.
 
-**Last enforcement run:** 5 December 2026, against the published activity,
+**Last enforcement run:** 6 December 2026, against the published activity,
 climbing, cave and summit payloads.
 
 ## 1. What a POI is
@@ -188,9 +188,10 @@ make a map cluster look tidy.
 
 | Tier | Meaning | Page treatment |
 | --- | --- | --- |
-| `verified` | Independent identity evidence: exact Wikipedia/Wikidata identity for climbing, or a credible reference/official source for an activity | Show the verification source and the checked date; call it identity verification, not a field check |
+| `verified` | Independent climbing identity evidence: exact English Wikipedia title, Wikidata item within 2 km, not a settlement, and a climbing-area or climbable-landform category. This term is reserved for climbing. | Show the verification source and checked date; call it identity verification, not a field check |
 | `recorded` | Climbing has a recorded climb under the area or a descendant | Say "recorded climbs", not "verified access" |
-| `source-only` | A mapped or source identity with no independent activity confirmation | Say "source checked"; do not imply a field visit |
+| `source-only` | A named climbing directory row with a numeric Mountain Project id and no recorded climb | Say "source checked"; do not imply a field visit or verified activity |
+| `evidence-gated` | An activity, cave or summit record accepted by a deterministic source rule: specific name, usable coordinate and an activity-encoding OSM tag, or a publisher/specialist source | Show the source and checked date; do not call it a field check |
 | `quarantined` | Failed a hard rule | No public page, bundle or search entry; keep the audit reason |
 
 No tier means "legal right of way", "open today", "safe", "bookable" or
@@ -231,18 +232,20 @@ Exit code is non-zero when there is a hard violation. Review items do not fail
 the command, but they are the curation queue. The checker reads published
 bundles and the canonical source shards; it never edits data.
 
-**Baseline on 5 December 2026**
+**Baseline: source snapshots checked 3–5 December 2026; guidelines re-run
+6 December 2026**
 
 - 23,470 published activity places; 51,573 published climbing records from
   52,627 source rows; 502 cave systems / 554 entrances from 72,951 cave rows;
-  4,853 world-index summits and 1,382 range-country labels.
+  6,328 summit objectives (1,475 publisher-list objectives plus 4,853
+  world-index summits) and 682 derived mountain ranges.
 - 2,322 same-activity pairs in 649 clusters under 100 m, reported for review.
   The largest cluster has 44 records; most are distinct dive sculptures,
   wrecks, rapids or trail variants.
 - **0 hard violations.** The first enforcement pass quarantined three
   facility/business names (`Allmannshausen: Wasserwacht (Tauchen)`,
   `Aloha surf & glisse`, `Tauchstation`), one alias duplicate
-  (`Scudders Falls`), and seven climbing records literally named `Unknown`.
+  (`Scudders Falls`), and climbing placeholder rows literally named `Unknown`.
   They stay in the audit reason, not in a public bundle.
 - 3,829 review findings in total. These include 2,322 nearby pairs, 180
   facility-like climbing names (often a crag named after a campground or
