@@ -159,7 +159,7 @@ export default function ActivityDetailPage() {
         <section className="poi-empty">
           <p className="eyebrow">Outdoor place</p>
           <h1>No place has that address.</h1>
-          <p>The slug is not in the verified outdoor places catalogue.</p>
+          <p>The slug is not in the outdoor places catalogue.</p>
           <div className="form-actions">
             <Link to="/explore" className="button">
               Browse all outdoor categories
