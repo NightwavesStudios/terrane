@@ -153,12 +153,14 @@ function loadCaves() {
   const systems = [];
   for (const [key, members] of groups) {
     const published = members.some(
-      (row) => (row[22] === 0 || row[22] === 1) && row[23] === 0,
+      (row) => [0, 1, 6].includes(row[22]) && row[23] === 0,
     );
     const reason = published
       ? members.some((row) => row[22] === 0)
         ? "destination_evidence"
-        : "credible_cave_identity"
+        : members.some((row) => row[22] === 6)
+          ? "guided_caving_evidence"
+          : "credible_cave_identity"
       : caveReason(members);
     records.push([key, published ? 1 : 0, reason]);
     systems.push({

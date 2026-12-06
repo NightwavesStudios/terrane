@@ -73,7 +73,7 @@ function systemRows() {
 }
 
 const publishedRows = rows.filter(
-  (row) => (row[22] === 0 || row[22] === 1) && row[23] === 0,
+  (row) => [0, 1, 6].includes(row[22]) && row[23] === 0,
 );
 const publishedSystems = [...new Set(publishedRows.map((row) => row[19]))];
 
@@ -101,7 +101,7 @@ describe("cave entrance catalogue", () => {
           return `${key}: bad longitude`;
         }
         if (!Array.isArray(altNames)) return `${key}: bad alternative names`;
-        if (!Number.isInteger(row[22]) || row[22] < 0 || row[22] > 5) {
+        if (!Number.isInteger(row[22]) || row[22] < 0 || row[22] > 6) {
           return `${key}: bad audit code`;
         }
         if (!Number.isInteger(row[23]) || row[23] < 0 || row[23] > 2) {
@@ -193,6 +193,7 @@ describe("cave entrance catalogue", () => {
     expect(count(3)).toBe(CAVES_META.duplicateCaves);
     expect(count(4)).toBe(CAVES_META.invalidCaves);
     expect(count(5)).toBe(CAVES_META.sensitiveCaves);
+    expect(count(6)).toBe(CAVES_META.guidedCaves);
 
     expect(publishedRows).toHaveLength(CAVES_META.publishedCount);
     expect(publishedSystems).toHaveLength(CAVES_META.publishedSystems);
@@ -208,7 +209,10 @@ describe("cave entrance catalogue", () => {
       ).size;
     expect(publishedCode(0)).toBe(CAVES_META.verifiedDestinations);
     expect(publishedCode(1)).toBe(CAVES_META.verifiedCaves);
-    expect(publishedCode(0) + publishedCode(1)).toBe(CAVES_META.publishedSystems);
+    expect(publishedCode(6)).toBe(CAVES_META.guidedCaves);
+    expect(
+      publishedCode(0) + publishedCode(1) + publishedCode(6),
+    ).toBe(CAVES_META.publishedSystems);
 
     const openRows = rows.filter((row) => row[23] === 0);
     const openSystems = new Set(openRows.map((row) => row[19]));

@@ -102,7 +102,7 @@ async function loadSystems() {
       }
       /* The page only exists for a system with an admitted identity and
          positive public-access evidence. */
-      if ((row[22] === 0 || row[22] === 1) && row[23] === 0) {
+      if ([0, 1, 6].includes(row[22]) && row[23] === 0) {
         system.published = true;
       }
       if (typeof accessQid === "string" && /^Q\d+$/.test(accessQid)) {

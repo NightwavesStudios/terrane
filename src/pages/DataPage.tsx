@@ -153,9 +153,9 @@ export default function DataPage() {
             ).join(" · ")}
             . Each category is split into the disciplines listed on its page.
             Caving is counted from the cave layer: {CAVES_META.verifiedDestinations}{" "}
-            show caves and {CAVES_META.verifiedCaves} other public-access caves,
-            not added again to the {ACTIVITY_META.count.toLocaleString("en-US")}{" "}
-            activity places.
+            show caves, {CAVES_META.verifiedCaves} other public-access caves and{" "}
+            {CAVES_META.guidedCaves} guided caving records, not added again to the{" "}
+            {ACTIVITY_META.count.toLocaleString("en-US")} activity places.
           </p>
           <p className="page-footnote">
             A climbing area is a location, not a route list. A cave record is a
@@ -498,9 +498,10 @@ export default function DataPage() {
             entrances in {CAVES_META.publishedSystems.toLocaleString("en-US")}{" "}
             records across {CAVES_META.publishedCountries} countries:{" "}
             {CAVES_META.verifiedDestinations.toLocaleString("en-US")} with
-            destination evidence and{" "}
-            {CAVES_META.verifiedCaves.toLocaleString("en-US")} with a credible
-            cave identity. {CAVES_META.showCaveLinked.toLocaleString("en-US")}{" "}
+            destination evidence, {CAVES_META.verifiedCaves.toLocaleString("en-US")}{" "}
+            with a credible cave identity and{" "}
+            {CAVES_META.guidedCaves.toLocaleString("en-US")} with guided caving
+            evidence. {CAVES_META.showCaveLinked.toLocaleString("en-US")}{" "}
             show caves match an existing entrance;{" "}
             {CAVES_META.showCaveAdded.toLocaleString("en-US")} were added from
             Wikidata because the OSM extract had no entrance within 2 km, and{" "}

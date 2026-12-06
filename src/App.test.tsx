@@ -228,7 +228,7 @@ describe("App", () => {
       `Public-access caves <small>${CAVES_META.verifiedCaves}</small>`,
     );
     expect(caving).toContain(
-      "Established guided caving <small>0</small>",
+      `Established guided caving <small>${CAVES_META.guidedCaves}</small>`,
     );
 
     const air = renderAt("/activities/air");

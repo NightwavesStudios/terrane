@@ -41,6 +41,12 @@ export const CAVE_AUDIT_CLASSES = [
     label: "Sensitive",
     published: false,
   },
+  {
+    code: 6,
+    key: "guided_caving",
+    label: "Guided caving",
+    published: true,
+  },
 ] as const;
 
 /**

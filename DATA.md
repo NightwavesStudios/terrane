@@ -93,7 +93,7 @@ the app and are taken from the generated bundles and catalogue metadata.
 |---|---:|---|
 | Climbing | **53,570** | 51,573 OpenBeta climbing areas + 1,997 via ferrata activity places |
 | Mountains & Trails | **8,049** | 6,328 summit objectives + 1,721 hiking, trekking, scrambling, mountaineering and trail-running activity places |
-| Caving | **502** | 502 public-access cave systems: 39 show caves and 463 other public-access caves, each counted once in the cave layer |
+| Caving | **502** | 502 public-access cave systems: 39 show caves, 459 other public-access caves and 4 guided caving records, each counted once in the cave layer |
 | Paddling | **4,403** | kayaking (including whitewater), canoeing, rafting, stand-up paddleboarding and tubing activity places |
 | Water | **3,412** | canyoning, surfing, scuba diving, freediving, snorkelling and open-water swimming activity places |
 | Cycling & Riding | **10,462** | mountain biking, bikepacking, road and gravel cycling, horseback riding and legacy cycling routes |
@@ -107,8 +107,8 @@ the app and are taken from the generated bundles and catalogue metadata.
   Mixed climbing 440 · Big wall climbing 1,750 · Via ferrata 1,997.
 - **Mountains & Trails (7):** Hiking 506 · Backpacking 285 · Trekking 11 ·
   Peak bagging 6,328 · Scrambling 21 · Mountaineering 13 · Trail running 1,128.
-- **Caving (3):** Established show caves 39 · Public-access caves 463 ·
-  Established guided caving 0. These are the same 502 cave systems, split by
+- **Caving (3):** Established show caves 39 · Public-access caves 459 ·
+  Established guided caving 4. These are the same 502 cave systems, split by
   their audit class; the caving view counts each system once.
 - **Paddling (5):** Kayaking 3,792 · Canoeing 555 · Rafting 5 · Tubing 51 ·
   Stand-up paddleboarding 7.
@@ -128,8 +128,8 @@ cross-listed under another primary category; the source-wide membership totals
 in the table below are 519, 287, 302, 74 and 1,087. The 29,089 activity places
 are still counted once.
 
-There are **46 disciplines** in the taxonomy. **43 currently have at least one
-published record**; three are honest empty slots. Discipline counts overlap:
+There are **46 disciplines** in the taxonomy. **44 currently have at least one
+published record**; two are honest empty slots. Discipline counts overlap:
 a climbing area can carry sport, trad and bouldering at once; a trail can be
 hiking and backpacking; a river can be kayaking and whitewater; a snow record
 can be skiing and ski touring. Do not add the discipline counts to get unique
@@ -150,9 +150,9 @@ into 46 disciplines:
 
 The aliases are read-only migration shims, not duplicate places. The caving
 category is a view of the cave catalogue: each of its 502 systems carries
-exactly one caving discipline (39 show caves or 463 other public-access
-caves), so the two counts add up once and are not added again to the activity
-total. Bikepacking is a primary discipline for routes whose own name says so,
+exactly one caving discipline (39 show caves, 459 other public-access caves
+or 4 guided caving records), so the counts add up once and are not added again
+to the activity total. Bikepacking is a primary discipline for routes whose own name says so,
 not a second copy of the cycling record.
 
 ## Verification gate and admission rules
@@ -429,8 +429,9 @@ Access is never inferred from opening hours, a website, a wheelchair tag or a
 nearby entrance. **503 systems / 556 entrances** are access-open, **70,767 /
 72,386** have no access evidence and **8 / 9** are explicitly closed. The
 published set is **502 systems / 554 entrances across 57 countries**: 39 from the
-audit's verified-destination class and 463 from its verified-cave class. One
-open record is suppressed because its name is not a cave.
+audit's verified-destination class, 459 from its verified-cave class and 4 from
+its guided-caving class. One open record is suppressed because its name is not
+a cave.
 
 Of **547** Wikidata show caves, **435** link to an OSM entrance, **59** are added
 as their own records, **38** stay unresolved at 100 m–2 km rather than merged on
@@ -619,23 +620,30 @@ material only; the curated JSON is never changed automatically. The weekly
 workflow uploads the report and opens a review issue when candidates are
 accepted. Nothing is published by this job.
 
+### Guided caving evidence
+
+Four of the 502 published cave systems carry source text for an established
+guided visit. Each is classified `guided_caving`, keeps public access, and stays
+the cave destination itself rather than a separate bookable tour product:
+
+| Record | Source text | Decision |
+|---|---|---|
+| Minnetonka Cave | “A large limestone cave through which guided tours are offered. Lighting, walkways, and many stairs have been installed in the cave.” | `guided_caving`: guided tours are the cave's visitor offering. |
+| Trezkinn Cave | “Entry permitted only with Queensland Parks and Wildlife Service ranger-guided tours.” | `guided_caving`: the only permitted visit is a ranger-guided tour. |
+| Donna Cave (entrances “Donna Cave” and “Donna Cave Exit”) | “Entry permitted only with Queensland Parks and Wildlife Service ranger-guided tours.” / “Exit only with Queensland Parks and Wildlife Service ranger-guided tours.” | `guided_caving`: entry and exit are both restricted to ranger-guided tours. |
+| Royal Arch Cave | “Entry permitted only with Queensland Parks and Wildlife Service ranger-guided tours.” | `guided_caving`: the only permitted visit is a ranger-guided tour. |
+
+The counts are **39 show caves + 459 other public-access caves + 4 guided caving
+records = 502 systems**; every system carries exactly one audit class. OSM
+Taginfo returns **11 elements** for `sport=caving`; the catalogue does not treat
+that tag as a licensed operator or a separate tour record, and **0 of the 29,089
+published activity places** carry a caving or guided-caving activity.
+
 ### Empty disciplines
 
-Three disciplines currently have no published places and render as honest
-zeroes rather than invented records:
+Two disciplines currently have no published places and render as honest zeroes
+rather than invented records:
 
-- **Caving:** established guided caving. The 39 show caves and 463 other
-  public-access caves already carry their real counts from the cave layer. A
-  repository check finds **4 of the 502 published systems** with source text
-  that mentions guided access: Minnetonka Cave and the three Queensland Parks
-  and Wildlife Service ranger-guided caves (Trezkinn, Donna and Royal Arch).
-  All four are already counted once as public-access caves; they are cave
-  destinations with an access note, not separate bookable tour records. OSM
-  Taginfo returns **11 elements** for `sport=caving`; the catalogue does not
-  treat that tag as a licensed operator or a bookable tour, and **0 of the
-  29,089 published activity places** carry a caving or guided-caving activity.
-  Guided caving therefore stays an empty experience slot until a licensed
-  operator's trip record, distinct from the cave destination, is admitted.
 - **Snow & Ice:** splitboarding and winter mountaineering. OSM Taginfo reports
   **zero elements** for `sport=splitboarding`, `sport=winter_mountaineering`
   and `route=winter_hiking`; the only nearby tag, `route=winterwalks`, has
@@ -660,11 +668,25 @@ disk. Its key output on 6 December 2026 was:
   },
   "caveCatalogue": {
     "publishedSystems": 502,
-    "systemsMentioningGuidedAccess": 4
+    "guidedCavingSystems": 4,
+    "guidedSystems": [
+      { "name": "Minnetonka Cave", "auditClass": "guided-caving" },
+      { "name": "Trezkinn Cave", "auditClass": "guided-caving" },
+      { "name": "Donna Cave Exit", "auditClass": "guided-caving" },
+      { "name": "Royal Arch Cave", "auditClass": "guided-caving" }
+    ]
   },
   "activityCatalogue": {
     "publishedActivityPlaces": 29089,
+    "checkedSourceRecords": 29101,
     "placesWithCavingActivity": 0
+  },
+  "guidedCaving": {
+    "decision": "The four published systems whose source text names a guided visit are classified as guided_caving, each in exactly one primary caving discipline."
+  },
+  "zeros": {
+    "splitboarding": "no source element; not reclassified",
+    "winter-mountaineering": "no source element; not reclassified"
   }
 }
 ```
@@ -931,9 +953,7 @@ here rather than spread across old plan documents.
    built?
 10. **Licensing.** The legal/licensing review is still open. Which guidebook or
     land-manager route sources are approved for a route-level pilot?
-11. **Remaining empty disciplines.** Three disciplines still have no published
-    places: guided caving, splitboarding and winter mountaineering. Guided
-    caving needs a licensed operator's trip record distinct from the cave
-    destination; splitboarding and winter mountaineering have no OSM tag
+11. **Remaining empty disciplines.** Two disciplines still have no published
+    places: splitboarding and winter mountaineering. Both have no OSM tag
     elements to select. Which licensed sources fill them, and which should stay
     empty rather than be padded?

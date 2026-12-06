@@ -7,7 +7,7 @@
  * review rather than published.
  */
 
-export const AUDIT_VERSION = 1;
+export const AUDIT_VERSION = 2;
 
 export const AUDIT_CLASSES = [
   {
@@ -51,9 +51,16 @@ export const AUDIT_CLASSES = [
     description:
       "The source explicitly describes a closure, private access, protected bat habitat, archaeology or cultural sensitivity.",
   },
+  {
+    code: 6,
+    key: "guided_caving",
+    label: "Guided caving",
+    description:
+      "Published cave with explicit source text for an established guided tour, ranger-guided visit or guided caving trip.",
+  },
 ];
 
-export const PUBLISHED_CODES = new Set([0, 1]);
+export const PUBLISHED_CODES = new Set([0, 1, 6]);
 
 const BY_CODE = new Map(AUDIT_CLASSES.map((entry) => [entry.code, entry]));
 const BY_KEY = new Map(AUDIT_CLASSES.map((entry) => [entry.key, entry]));
@@ -68,6 +75,33 @@ export function auditClassForKey(key) {
 
 export function isPublishedAuditCode(code) {
   return PUBLISHED_CODES.has(Number(code));
+}
+
+/**
+ * Evidence for a discoverable guided caving offering, not a general access
+ * note. “Self guided” is deliberately not a match.
+ */
+const GUIDED_CAVING =
+  /\bguided\s+(?:cave\s+)?(?:tours?|trips?|visits?|caving)\b|\branger[- ]guided\b/i;
+
+export function guidedCavingReason(caves) {
+  const text = caves
+    .map((cave) => cave.description ?? "")
+    .join("\n");
+  return GUIDED_CAVING.test(text)
+    ? "Source describes an established guided cave tour or visit."
+    : null;
+}
+
+/**
+ * Guided caving is still a public-access cave record, but it gets its own
+ * primary caving discipline so all three counts remain mutually exclusive.
+ */
+export function applyGuidedCavingClass(result, caves) {
+  if (result.code !== 0 && result.code !== 1) return result;
+  if (!caves.some((cave) => cave.accessCode === 0)) return result;
+  const reason = guidedCavingReason(caves);
+  return reason ? { ...result, code: 6, reason } : result;
 }
 
 /** Lower-case, accent-free name used only for audit comparisons. */
@@ -469,7 +503,7 @@ export function summarizeCaveAudit(caves, systems) {
   const countries = new Set(caves.map((cave) => cave.country));
 
   const publishedClassCounts = new Map(
-    [0, 1].map((code) => [
+    [0, 1, 6].map((code) => [
       auditClassForCode(code).key,
       { systems: 0, entrances: 0 },
     ]),

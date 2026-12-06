@@ -303,11 +303,12 @@ export default function PlacesPage({
   const cavePool = useMemo(() => {
     if (!caves) return [] as CaveSystem[];
     if (tab !== "caving" || caveDiscipline === "all") return caves;
-    if (caveDiscipline === "guided-caving") return [];
     return caves.filter((cave) =>
       caveDiscipline === "show-caves"
         ? cave.auditClass === "verified_destination"
-        : cave.auditClass === "verified_cave",
+        : caveDiscipline === "guided-caving"
+          ? cave.auditClass === "guided_caving"
+          : cave.auditClass === "verified_cave",
     );
   }, [caves, tab, caveDiscipline]);
 
@@ -470,10 +471,10 @@ export default function PlacesPage({
           <>
             {count(CAVES_META.publishedSystems)} caving places from the cave
             catalogue: {count(CAVES_META.verifiedDestinations)} established
-            show caves and {count(CAVES_META.verifiedCaves)} other
-            public-access caves. These are the cave records themselves,
-            counted once and not again in the activity total; established
-            guided caving has no verified places.{" "}
+            show caves, {count(CAVES_META.verifiedCaves)} other public-access
+            caves and {count(CAVES_META.guidedCaves)} established guided caving
+            records. Each cave system is in exactly one of those disciplines and
+            is not counted again in the activity total.{" "}
             <Link to="/explore?category=caving">
               View caving on the globe
             </Link>.
@@ -595,7 +596,8 @@ export default function PlacesPage({
                   aria-pressed={caveDiscipline === "guided-caving"}
                   onClick={() => setCaveDiscipline("guided-caving")}
                 >
-                  Established guided caving <small>0</small>
+                  Established guided caving{" "}
+                  <small>{count(CAVES_META.guidedCaves)}</small>
                 </button>
               </div>
             ) : null}
@@ -687,12 +689,12 @@ export default function PlacesPage({
             <section className="data-card">
               <h2>
                 {isCaving && caveDiscipline === "guided-caving"
-                  ? "No established guided caving yet."
+                  ? "No guided caving record matches that search."
                   : "No cave matches that search."}
               </h2>
               <p>
                 {isCaving && caveDiscipline === "guided-caving"
-                  ? "No licensed source names an established guided cave trip that passes the public-access gate, so the discipline stays empty rather than being padded."
+                  ? "Guided caving records are cave systems whose source text names an established guided tour, ranger-guided visit or guided caving trip."
                   : "Try a country, a region or a shorter name."}
               </p>
             </section>
@@ -700,7 +702,7 @@ export default function PlacesPage({
 
           <p className="page-footnote">
             {isCaving
-              ? "Caving places are the cave catalogue's public-access systems: 39 show caves and 463 other public-access caves, each counted once. Public-access evidence is not a booking or a current opening check; confirm with the operator and go with trained cavers."
+              ? `Caving places are the cave catalogue's public-access systems: ${CAVES_META.verifiedDestinations} show caves, ${CAVES_META.verifiedCaves} other public-access caves and ${CAVES_META.guidedCaves} guided caving records, each counted once. Public-access evidence is not a booking or a current opening check; confirm with the operator and go with trained cavers.`
               : "Public-access evidence is not a booking or a current opening check. Confirm with the operator and go with trained cavers."}
           </p>
         </>

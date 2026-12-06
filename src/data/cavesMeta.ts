@@ -8,7 +8,7 @@
  * deterministic audit classification.
  */
 export const CAVES_META = {
-  generatedAt: "2026-12-04",
+  generatedAt: "2026-12-06",
   count: 72951,
   named: 52033,
   countries: 217,
@@ -27,7 +27,8 @@ export const CAVES_META = {
   closedAccessSystems: 8,
   closedAccessEntrances: 9,
   verifiedDestinations: 39,
-  verifiedCaves: 463,
+  verifiedCaves: 459,
+  guidedCaves: 4,
   showCaveItems: 547,
   showCaveLinked: 435,
   showCaveAdded: 59,
@@ -39,7 +40,7 @@ export const CAVES_META = {
   duplicateCaves: 0,
   invalidCaves: 22038,
   sensitiveCaves: 15,
-  auditVersion: 1,
+  auditVersion: 2,
   accessVersion: 1,
   bucketCount: 32,
   source: "OpenStreetMap via Cave World Map",

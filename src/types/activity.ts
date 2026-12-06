@@ -216,7 +216,7 @@ export const ACTIVITY_DEFINITIONS = [
     id: "guided-caving",
     label: "Established guided caving",
     group: "caving",
-    summary: "Cave trips that are run by an established guide service.",
+    summary: "Cave systems whose source text documents an established guided visit.",
   },
 
   /* Paddling */

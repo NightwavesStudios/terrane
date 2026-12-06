@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04",
-  "auditVersion": 1,
+  "generatedAt": "2026-12-06",
+  "auditVersion": 2,
   "accessVersion": 1,
   "source": "OpenStreetMap via Cave World Map",
   "sourceUrl": "https://caveworldmap.com",
@@ -30,8 +30,8 @@
       "entrances": 1336
     },
     "verified_cave": {
-      "systems": 40602,
-      "entrances": 41918
+      "systems": 40598,
+      "entrances": 41913
     },
     "needs_review": {
       "systems": 7317,
@@ -48,6 +48,10 @@
     "sensitive": {
       "systems": 15,
       "entrances": 17
+    },
+    "guided_caving": {
+      "systems": 4,
+      "entrances": 5
     }
   },
   "access": {
@@ -71,8 +75,12 @@
         "entrances": 51
       },
       "verified_cave": {
-        "systems": 463,
-        "entrances": 503
+        "systems": 459,
+        "entrances": 498
+      },
+      "guided_caving": {
+        "systems": 4,
+        "entrances": 5
       }
     },
     "showCaves": {
@@ -1187,6 +1195,48 @@
         "reason": "Source describes private access.",
         "classification": "sensitive",
         "access": "unknown",
+        "spreadKm": 0
+      }
+    ],
+    "guided_caving": [
+      {
+        "systemKey": "n9858176658",
+        "name": "Minnetonka Cave",
+        "country": "United States of America",
+        "entrances": 1,
+        "reason": "Source describes an established guided cave tour or visit.",
+        "classification": "guided_caving",
+        "access": "open",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "n11647241587",
+        "name": "Trezkinn Cave",
+        "country": "Australia",
+        "entrances": 1,
+        "reason": "Source describes an established guided cave tour or visit.",
+        "classification": "guided_caving",
+        "access": "open",
+        "spreadKm": 0
+      },
+      {
+        "systemKey": "n13018256762",
+        "name": "Donna Cave",
+        "country": "Australia",
+        "entrances": 2,
+        "reason": "Source describes an established guided cave tour or visit.",
+        "classification": "guided_caving",
+        "access": "open",
+        "spreadKm": 0.06
+      },
+      {
+        "systemKey": "n13018256741",
+        "name": "Royal Arch Cave",
+        "country": "Australia",
+        "entrances": 1,
+        "reason": "Source describes an established guided cave tour or visit.",
+        "classification": "guided_caving",
+        "access": "open",
         "spreadKm": 0
       }
     ]

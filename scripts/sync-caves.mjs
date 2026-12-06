@@ -26,6 +26,7 @@ import process from "node:process";
 import {
   AUDIT_VERSION,
   auditClassForCode,
+  applyGuidedCavingClass,
   classifyCaveGroup,
   isGenericCaveName,
   summarizeCaveAudit,
@@ -465,7 +466,7 @@ function buildCaves(features) {
 /**
  * Apply the same deterministic audit rules used by scripts/audit-caves.mjs so
  * a refresh never publishes an unclassified record. The audit code is stored
- * on every entrance; the page loader publishes only codes 0 and 1.
+ * on every entrance; the page loader publishes codes 0, 1 and 6.
  */
 function applyCaveAudit(caves, systems) {
   const systemByKey = new Map(systems.map((system) => [system.key, system]));
@@ -485,10 +486,13 @@ function applyCaveAudit(caves, systems) {
     const first = group[0];
     const coordinate = `${first.lat.toFixed(5)}|${first.lon.toFixed(5)}`;
     const system = systemByKey.get(systemKey);
-    const result = classifyCaveGroup(group, {
-      coLocated: (coordinates.get(coordinate)?.size ?? 0) > 1,
-      showCaveQid: system?.showCaveQid,
-    });
+    const result = applyGuidedCavingClass(
+      classifyCaveGroup(group, {
+        coLocated: (coordinates.get(coordinate)?.size ?? 0) > 1,
+        showCaveQid: system?.showCaveQid,
+      }),
+      group,
+    );
     const audit = auditClassForCode(result.code);
     for (const cave of group) {
       cave.auditCode = result.code;
@@ -622,7 +626,7 @@ async function main() {
     if (!cave.systemBuckets.includes(bucketOf(cave.key))) {
       throw new Error(`${cave.key}: its own bucket is not in the cave record`);
     }
-    if (!Number.isInteger(cave.auditCode) || cave.auditCode < 0 || cave.auditCode > 5) {
+    if (!Number.isInteger(cave.auditCode) || cave.auditCode < 0 || cave.auditCode > 6) {
       throw new Error(`${cave.key}: missing audit classification`);
     }
     if (!Number.isInteger(cave.accessCode) || cave.accessCode < 0 || cave.accessCode > 2) {

@@ -286,6 +286,7 @@ export default function ExplorePage() {
     if (group === "caving") {
       if (discipline === "show-caves") return CAVES_META.verifiedDestinations;
       if (discipline === "public-access-caves") return CAVES_META.verifiedCaves;
+      if (discipline === "guided-caving") return CAVES_META.guidedCaves;
       return 0;
     }
     return activityDisciplineCount(group, discipline);
@@ -673,10 +674,10 @@ export default function ExplorePage() {
                     ) : null}
                     {group.id === "caving" ? (
                       <p className="globe-category__note">
-                        {CAVES_META.verifiedDestinations} show caves and{" "}
-                        {CAVES_META.verifiedCaves} other public-access caves
-                        come from the cave layer; guided caving has no verified
-                        places.
+                        {CAVES_META.verifiedDestinations} show caves,{" "}
+                        {CAVES_META.verifiedCaves} other public-access caves and{" "}
+                        {CAVES_META.guidedCaves} guided caving records come from
+                        the cave layer; each is counted once.
                       </p>
                     ) : null}
                     {group.id === "air" ? (

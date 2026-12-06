@@ -31,6 +31,7 @@ export const CAVES_META = {
   closedAccessEntrances: ${meta.access?.closed?.entrances ?? 0},
   verifiedDestinations: ${meta.publishedClasses?.verified_destination?.systems ?? 0},
   verifiedCaves: ${meta.publishedClasses?.verified_cave?.systems ?? 0},
+  guidedCaves: ${meta.publishedClasses?.guided_caving?.systems ?? 0},
   showCaveItems: ${meta.showCaveItems},
   showCaveLinked: ${meta.showCaveLinked},
   showCaveAdded: ${meta.showCaveAdded},

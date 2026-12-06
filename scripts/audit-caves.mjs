@@ -25,6 +25,7 @@ import path from "node:path";
 import {
   AUDIT_CLASSES,
   AUDIT_VERSION,
+  applyGuidedCavingClass,
   auditClassForCode,
   classifyCaveGroup,
   isGenericCaveName,
@@ -296,11 +297,14 @@ async function main() {
     const coLocated = (coordinateIndex.get(coordinate)?.size ?? 0) > 1;
     const identity = `${normalizeAuditName(first.systemName)}|${first.lat.toFixed(6)}|${first.lon.toFixed(6)}`;
     const duplicate = (identityIndex.get(identity)?.size ?? 0) > 1;
-    const result = classifyCaveGroup(group, {
-      coLocated,
-      duplicate,
-      showCaveQid: system.showCaveQid,
-    });
+    const result = applyGuidedCavingClass(
+      classifyCaveGroup(group, {
+        coLocated,
+        duplicate,
+        showCaveQid: system.showCaveQid,
+      }),
+      group,
+    );
     const audit = auditClassForCode(result.code);
     system.auditCode = result.code;
     system.auditKey = audit.key;

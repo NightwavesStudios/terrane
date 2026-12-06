@@ -498,7 +498,7 @@ for (const file of readdirSync("data/caves")) {
   caveRows.push(...readJson(path.join("data/caves", file)));
 }
 const publishedCaves = caveRows.filter(
-  (row) => [0, 1].includes(row[22]) && row[23] === 0,
+  (row) => [0, 1, 6].includes(row[22]) && row[23] === 0,
 );
 const caveSystems = new Map();
 for (const row of publishedCaves) {
