@@ -6,9 +6,9 @@ defensible than a generic POI directory: every published record is source-linked
 and carries an evidence tier. The climbing layer also keeps a labelled
 source-only directory tier; those rows are never counted as verified.
 
-Current catalogue: **82,555 published records** from **154,411 source records**.
+Current catalogue: **88,174 published records** from **160,016 source records**.
 That is 51,573 climbing locations, 502 public-access cave systems, 6,328 summit
-objectives, 682 derived mountain ranges and 23,470 activity places. Counts,
+objectives, 682 derived mountain ranges and 29,089 activity places. Counts,
 sources and verification rules live in [DATA.md](DATA.md); this file explains
 what the product is for and what we deliberately do not build.
 
@@ -97,7 +97,7 @@ not a product surface.
 There is no generic “Activities” tab. Climbing, Mountains & Trails, Caving,
 Paddling, Water, Cycling & Riding, Snow & Ice and Air are first-class Places
 categories beside climbing areas, caves and summits. The taxonomy has 46
-disciplines; 25 currently have published places.
+disciplines; 41 currently have published places.
 
 ## Current coverage, honestly
 
@@ -106,7 +106,7 @@ disciplines; 25 currently have published places.
 | Climbing areas | 51,573 | OpenBeta locations; 628 independently verified (a subset of recorded), 47,363 with recorded climb evidence, 182 hierarchy containers and 4,028 source-only. 1,054 quarantined. |
 | Caves | 502 systems / 554 entrances | 57 countries; deterministic identity plus public-access evidence. 70,776 systems suppressed, mostly for no access evidence. |
 | Summits | 6,328 | 23 publisher lists plus a 4,853-record Wikidata index; 682 derived ranges. |
-| Activity places | 23,470 | 17 source activity IDs across 46 disciplines (25 populated), 130 countries; 1,132 hand-reviewed and 22,338 generated records, 47 with human-written area summaries. |
+| Activity places | 29,089 | 33 source activity IDs across 46 disciplines (41 populated), 141 countries; 1,132 hand-reviewed and 27,957 generated records, 47 with human-written area summaries. |
 | Tensleep routes | 12 | One sourced editorial route list; not a route catalogue. |
 
 The climbing layer is the clearest example of the intended compromise: publish

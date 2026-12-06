@@ -204,7 +204,7 @@ describe("App", () => {
     expect(index).toContain("<h1>Paddling");
     expect(index).toContain("Kayaking");
     expect(index).toContain("Stand-up paddleboarding");
-    expect(index).toContain("checked 2026-12-05");
+    expect(index).toContain("checked 2026-12-06");
     expect(index).not.toContain("Activities <");
     expect(index).toContain(
       ACTIVITY_GROUP_COUNTS.paddling.toLocaleString("en-US"),
@@ -226,7 +226,9 @@ describe("App", () => {
     expect(air).toContain("Paragliding");
     expect(air).toContain("Hang gliding");
     expect(air).toContain("Loading the air index");
-    expect(air).toContain("Air <span>0</span>");
+    expect(air).toContain(
+      `Air <span>${ACTIVITY_GROUP_COUNTS.air.toLocaleString("en-US")}</span>`,
+    );
 
     const snow = renderAt("/activities/snow-ice");
     expect(snow).toContain("<h1>Snow &amp; Ice");

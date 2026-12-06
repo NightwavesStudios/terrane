@@ -175,7 +175,7 @@ pages now use the same source/action treatment and no longer have their old
 provenance/access cards.
 
 The editorial gap is explicit: 47 activity records have human `summary` copy;
-the other 23,423 activity records show a labelled source note until an editor
+the other 29,042 activity records show a labelled source note until an editor
 writes a local guide. Climbing and summit pages still need a human editorial
 pass because their source records do not carry a description.
 A page with a provenance tab is not finished, and a page with an unlabelled

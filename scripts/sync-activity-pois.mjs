@@ -39,6 +39,7 @@ const TODAY = new Date().toISOString().slice(0, 10);
 const OVERPASS_ENDPOINTS = [
   "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
   "https://overpass-api.de/api/interpreter",
+  "https://overpass.kumi.systems/api/interpreter",
 ];
 const COUNTRY_BOUNDARIES =
   "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson";
@@ -46,40 +47,132 @@ const ADMIN1_BOUNDARIES =
   "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_1_states_provinces.geojson";
 
 const ACTIVITY_ORDER = [
+  "via-ferrata",
+  "scrambling",
+  "mountaineering",
+  "canyoning",
+  "paragliding",
+  "hang-gliding",
   "whitewater",
   "kayaking",
+  "canoeing",
+  "rafting",
+  "stand-up-paddleboarding",
   "tubing",
   "surfing",
   "scuba-diving",
+  "freediving",
+  "snorkeling",
+  "open-water-swimming",
+  "trekking",
   "hiking",
   "backpacking",
+  "trail-running",
   "alpine-skiing",
+  "backcountry-skiing",
   "snowboarding",
   "ski-touring",
   "cross-country-skiing",
   "snowshoeing",
   "sledding",
   "horse-riding",
-  "mountain-biking",
+  "road-cycling",
+  "gravel-cycling",
   "cycling",
-  "via-ferrata",
+  "mountain-biking",
 ];
 
+/* Every query names an activity the OSM element or relation itself encodes.
+   A free-flying node counts only when it is a takeoff (not a landing field or
+   a training slope), and a swimming area is open water rather than a pool. */
 const SOURCES = [
   { id: "via-ferrata", activity: "via-ferrata", query: 'nwr["highway"="via_ferrata"]["name"];' },
   { id: "whitewater", activity: "whitewater", query: 'nwr["whitewater"]["name"];' },
   { id: "rapids", activity: "whitewater", query: 'nwr["waterway"="rapids"]["name"];' },
   { id: "surfing", activity: "surfing", query: 'nwr["sport"="surfing"]["name"];' },
   { id: "scuba-diving", activity: "scuba-diving", query: 'nwr["sport"="scuba_diving"]["name"];' },
-  { id: "canoe", activity: "kayaking", query: 'relation["route"="canoe"]["name"];' },
+  { id: "canoe", activity: "canoeing", query: 'relation["route"="canoe"]["name"];' },
   { id: "hiking", activity: "hiking", query: 'relation["route"="foot"]["network"~"^(iwn|nwn)$"]["name"];' },
   { id: "cycling", activity: "cycling", query: 'relation["route"="bicycle"]["network"~"^(icn|ncn)$"]["name"];' },
+  { id: "cycling-gravel", activity: "gravel-cycling", query: 'relation["route"="bicycle"]["surface"~"^(gravel|fine_gravel|compacted|unpaved|dirt|ground|pebblestone)$"]["name"];' },
   { id: "mountain-biking", activity: "mountain-biking", query: 'relation["route"="mtb"]["network"~"^(iwn|nwn|icn|ncn|rcn|rwn)$"]["name"];' },
   { id: "snowshoeing", activity: "snowshoeing", query: 'relation["route"="snowshoe"]["name"];' },
   { id: "sledding", activity: "sledding", query: 'nwr["piste:type"="sled"]["name"];' },
   { id: "horse-riding", activity: "horse-riding", query: 'relation["route"="horse"]["name"];' },
   { id: "tubing", activity: "tubing", query: 'nwr["sport"="tubing"]["name"];' },
+
+  /* Air: a free-flying takeoff is the launch site itself; landing fields and
+     training slopes are deliberately excluded. */
+  { id: "paragliding", activity: "paragliding", query: 'nwr["sport"="paragliding"]["name"];' },
+  { id: "free-flying-takeoff", activity: "paragliding", query: 'node["sport"="free_flying"]["free_flying:site"="takeoff"]["name"];' },
+  { id: "hang-gliding", activity: "hang-gliding", query: 'nwr["sport"="hang_gliding"]["name"];' },
+
+  /* Water sports with a direct activity tag. */
+  { id: "canyoning", activity: "canyoning", query: 'nwr["sport"="canyoning"]["name"];' },
+  { id: "freediving", activity: "freediving", query: 'nwr["sport"~"^(freediving|free_diving)$"]["name"];' },
+  { id: "snorkeling", activity: "snorkeling", query: 'nwr["sport"~"^(snorkeling|snorkelling)$"]["name"];' },
+  { id: "open-water-swimming", activity: "open-water-swimming", query: 'nwr["leisure"="swimming_area"]["name"];' },
+
+  /* Paddling: rafting and SUP have their own tags; canoe routes are no longer
+     folded into kayaking now that both disciplines have data. */
+  { id: "rafting", activity: "rafting", query: 'nwr["sport"="rafting"]["name"];' },
+  { id: "sup", activity: "stand-up-paddleboarding", query: 'nwr["sport"="stand_up_paddling"]["name"];' },
+
+  /* Mountains & Trails: running routes and the alpine grades of the Swiss
+     hiking scale. T5 is scrambling; T6 is glacier-grade mountaineering. */
+  { id: "trail-running", activity: "trail-running", query: 'relation["route"="running"]["name"];' },
+  { id: "scrambling", activity: "scrambling", query: 'relation["route"~"^(foot|hiking)$"]["sac_scale"="alpine_hiking"]["name"];' },
+  { id: "mountaineering", activity: "mountaineering", query: 'relation["route"~"^(foot|hiking)$"]["sac_scale"~"^(demanding_alpine_hiking|difficult_alpine_hiking)$"]["name"];' },
+
+  /* Snow & Ice: an explicitly ungroomed backcountry line. */
+  { id: "backcountry-skiing", activity: "backcountry-skiing", query: 'nwr["piste:type"="backcountry"]["name"];' },
 ];
+
+const PAVED_SURFACES = new Set([
+  "asphalt",
+  "paved",
+  "concrete",
+  "concrete:lanes",
+  "concrete:plates",
+  "chipseal",
+  "sealed",
+  "cobblestone",
+  "sett",
+]);
+const GRAVEL_SURFACES = new Set([
+  "gravel",
+  "fine_gravel",
+  "compacted",
+  "unpaved",
+  "dirt",
+  "earth",
+  "ground",
+  "grass",
+  "pebblestone",
+]);
+
+/** A signed cycle route is road or gravel only when its surface says so. */
+function resolveActivity(source, tags) {
+  if (source.id === "cycling") {
+    const surface = clean(tags.surface).toLowerCase();
+    if (PAVED_SURFACES.has(surface)) return "road-cycling";
+    if (GRAVEL_SURFACES.has(surface)) return "gravel-cycling";
+  }
+  return source.activity;
+}
+
+/** Additional disciplines the same source feature genuinely supports. */
+function activitiesFor(activity, tags) {
+  const list = [activity];
+  if (activity === "hiking") {
+    list.push("backpacking");
+    if (clean(tags.network) === "iwn") list.push("trekking");
+  }
+  if (activity === "road-cycling" || activity === "gravel-cycling") {
+    list.push("cycling");
+  }
+  return list;
+}
 
 const COUNTRY_ALIASES = {
   "United States of America": "United States",
@@ -103,9 +196,20 @@ const DIVE_FACILITY =
 const RIDING_FACILITY =
   /(?:riding\s*(?:school|centre|center|stable|club)|equestrian\s*cent(?:er|re)|reitschule|reitstall|pferdehof)/i;
 const LOW_SIGNAL_NAME =
-  /^(?:\d+(?:[.,]\d+)?|\d+(?:st|nd|rd|th)|\d+(?:[-\s]\d+)*)$|^\d+(?:[.,]\d+)?\s*(?:m|metres?|meters?|ft|feet|foot)\b|^\d+(?:-[а-яa-z]+)?\s*(?:порог|ступень|rapid|rapids|slenkstukas|porog)/i;
+  /^(?:\d+(?:[.,]\d+)?|\d+(?:st|nd|rd|th)|\d+(?:[-\s]\d+)*)$|^\d+(?:[.,]\d+)?\s*(?:m|metres?|meters?|ft|feet|foot|km|kms?|kilometres?|kilometers?)\b|^\d+(?:[.,]\d+)?\s*км\b|^\d+(?:-[а-яa-z]+)?\s*(?:порог|ступень|rapid|rapids|slenkstukas|porog)/i;
 const NON_PLACE_NAME =
-  /(^_|^\s*\[\s*(?:revisar|todo|check)|revisar|\b(?:proposed|projet|project|planned|planning|geplant|construction|under construction|en cours de construction|baustelle|temporary|closed|umleitung|omleiding|detour|deviation|alternate route)\b)/i;
+  /(^_|^\s*\[\s*(?:revisar|todo|check)|revisar|\b(?:proposed|projet|project|planned|planning|geplant|construction|under construction|en cours de construction|baustelle|temporary|closed|umleitung|omleiding|detour|deviation|alternate route)\b|ikke i bruk|ikke ibruk|stengt|avstengt|nicht in betrieb|au(?:ß|ss)er betrieb|ferm[eé] d[eé]finitivement|cerrado|fuera de servicio|buiten gebruik)/i;
+/* A whole name that is only the feature class. A longer name that contains
+   the word ("Badestelle Ahrensee") still identifies a place. */
+const SWIM_GENERIC_NAME =
+  /^(?:badestelle|badestrand|strandbad|badeplatz|badesee|lido|swimming area|swim area|swimming spot|swim spot|public beach|the beach|the lake|a pool|the pool|pool)$/i;
+/* Pools, lidos and indoor baths are facilities, not open-water swimming. */
+const SWIM_FACILITY_NAME =
+  /\b(?:swimming pools?|pool|lido|aquatic cent(?:er|re)|freibad|schwimmbad|hallenbad|ujula|uimahalli|piscine|piscina|swimming (?:area|zone)|swim (?:area|zone))\b/i;
+const RUN_GENERIC_NAME =
+  /^(?:laufstrecke|laufrunde|laufparcours|löprunda|loprunda|finnenbahn|running route|running trail|run route|running loop|jogging route|jogging trail|cross country course|xc course)$|^[a-z]\s*(?:course|コース|코스)$/i;
+const FLY_GENERIC_NAME =
+  /^(?:startplatz|startplätze|décollage|decollage|aire de décollage|landeplatz|landing|takeoff|take-off|übungshang|ubungshang|launch|launch site|paragliding site|hang gliding site|take ?off site)$/i;
 const ACCESS_POINT_NAME =
   /\b(einsetzstelle|ausstieg|einstieg|boat ramp|slipway|put-?in|take-?out|parking|access point)\b/i;
 const FACILITY_TAGS = new Set([
@@ -116,6 +220,20 @@ const FACILITY_TAGS = new Set([
   "craft",
   "harbour",
   "marina",
+]);
+const FACILITY_TOURISM = new Set([
+  "hotel",
+  "motel",
+  "hostel",
+  "guest_house",
+  "apartment",
+  "camp_site",
+  "caravan_site",
+  "resort",
+  "museum",
+  "zoo",
+  "theme_park",
+  "information",
 ]);
 const FACILITY_LEISURE = new Set([
   "marina",
@@ -163,6 +281,7 @@ function rejectedTags(tags) {
     if (tags[key]) return `facility tag ${key}=${tags[key]}`;
   }
   if (FACILITY_LEISURE.has(clean(tags.leisure))) return `facility leisure=${tags.leisure}`;
+  if (FACILITY_TOURISM.has(clean(tags.tourism))) return `facility tourism=${tags.tourism}`;
   if (clean(tags.man_made) === "water_tower") return "water tower";
   if (clean(tags.waterway) === "slipway") return "slipway";
   for (const key of NON_OPERATIONAL) {
@@ -221,7 +340,7 @@ async function overpass(sourceId, query) {
   const data = `[out:json][timeout:120];${query} out center tags;`;
   let lastError;
   for (const endpoint of OVERPASS_ENDPOINTS) {
-    for (let attempt = 1; attempt <= 2; attempt += 1) {
+    for (let attempt = 1; attempt <= 3; attempt += 1) {
       try {
         const response = await fetch(endpoint, {
           method: "POST",
@@ -241,8 +360,8 @@ async function overpass(sourceId, query) {
         return payload.elements;
       } catch (error) {
         lastError = error;
-        console.warn(`Overpass ${endpoint} failed (${attempt}/2): ${error.message}`);
-        await sleep(attempt * 4000);
+        console.warn(`Overpass ${endpoint} failed (${attempt}/3): ${error.message}`);
+        await sleep(attempt * 5000);
       }
     }
   }
@@ -404,8 +523,48 @@ function activityTags(activity, tags) {
         /^(?:[1-6](?:[+-])?|~|x|yes|true|rapids?|whitewater)$/.test(value)
       );
     }
+    case "canoeing":
+      return tags.route === "canoe";
     case "kayaking":
       return tags.route === "canoe";
+    case "rafting":
+      return tags.sport === "rafting";
+    case "stand-up-paddleboarding":
+      return tags.sport === "stand_up_paddling";
+    case "canyoning":
+      return tags.sport === "canyoning";
+    case "freediving":
+      return tags.sport === "freediving" || tags.sport === "free_diving";
+    case "snorkeling":
+      return tags.sport === "snorkeling" || tags.sport === "snorkelling";
+    case "open-water-swimming":
+      return tags.leisure === "swimming_area";
+    case "trail-running":
+      return tags.route === "running";
+    case "scrambling":
+      return (
+        (tags.route === "foot" || tags.route === "hiking") &&
+        clean(tags.sac_scale) === "alpine_hiking"
+      );
+    case "mountaineering":
+      return (
+        (tags.route === "foot" || tags.route === "hiking") &&
+        /^(?:demanding_alpine_hiking|difficult_alpine_hiking)$/.test(
+          clean(tags.sac_scale),
+        )
+      );
+    case "paragliding":
+      return (
+        tags.sport === "paragliding" ||
+        (tags.sport === "free_flying" && tags["free_flying:site"] === "takeoff")
+      );
+    case "hang-gliding":
+      return tags.sport === "hang_gliding";
+    case "backcountry-skiing":
+      return clean(tags["piste:type"]) === "backcountry";
+    case "road-cycling":
+    case "gravel-cycling":
+      return tags.route === "bicycle";
     case "surfing":
       return tags.sport === "surfing";
     case "scuba-diving":
@@ -448,8 +607,38 @@ function activityAccess(activity) {
       return "Check access, local rules, tides and current surf conditions. A mapped surf location is not a break guide or a safety rating.";
     case "scuba-diving":
       return "Dive within your certification and training. Check access, entry, depth, currents, hazards and local rules; a mapped dive site is not a dive plan or a safety rating.";
-    case "kayaking":
+    case "canoeing":
       return "Check water levels, access, portages and current conditions. A mapped canoe route is not a route guide or an access guarantee.";
+    case "kayaking":
+      return "Check water levels, access, portages and current conditions. A mapped paddling route is not a route guide or an access guarantee.";
+    case "rafting":
+      return "Rafting is a guided or crewed activity: check whether the operator is running, the grade and flow, access and current conditions. A mapped river feature is not a booking or a safety rating.";
+    case "stand-up-paddleboarding":
+      return "Check access, wind, currents, water levels and local rules before launching. A mapped launch spot is not a route guide or a safety rating.";
+    case "canyoning":
+      return "Canyoning needs ropework, navigation and water judgement. Check access, closures, flow, weather, anchors and current conditions with a qualified guide; a mapped canyon is not a route guide or a safety rating.";
+    case "freediving":
+      return "Freedive with a trained buddy and within your limits. Check access, depth, currents, boat traffic, hazards and local rules; a mapped site is not a dive plan or a safety rating.";
+    case "snorkeling":
+      return "Check access, currents, boat traffic, visibility and local rules before entering the water. A mapped site is not a safety rating.";
+    case "open-water-swimming":
+      return "Check access, water quality, depth, currents, boat traffic and whether the site is officially open for swimming. A mapped swimming area is not a lifeguard, water-quality or safety check.";
+    case "trail-running":
+      return "Check access, closures, surface, distance and current conditions. A mapped running route is not a route guide or a safety rating.";
+    case "scrambling":
+      return "Alpine hiking needs surefootedness and route judgement, and some sections may need hands. Check access, closures, weather and current conditions; the source grade is not a safety rating.";
+    case "mountaineering":
+      return "This is glacier-grade alpine terrain. Mountaineering needs training, equipment, ropework and local judgement. Check the route, glacier conditions, weather and access with a qualified guide; a mapped line is not a route guide or a safety rating.";
+    case "paragliding":
+      return "Paragliding requires a licence, equipment and site briefing. Check access, launch and landing conditions, wind, airspace and local club rules; a mapped takeoff is not a flying-site briefing or a safety rating.";
+    case "hang-gliding":
+      return "Hang gliding requires training, equipment and a site briefing. Check access, launch conditions, wind, airspace and local club rules; a mapped takeoff is not a flying-site briefing or a safety rating.";
+    case "backcountry-skiing":
+      return "Backcountry skiing needs avalanche training and equipment. Check the snowpack, forecast, access, closures and current conditions with a qualified guide; a mapped line is not a route guide or a safety rating.";
+    case "road-cycling":
+      return "Check route access, traffic, surface, closures and current conditions. A mapped cycle route is not a turn-by-turn guide.";
+    case "gravel-cycling":
+      return "Check surface, access, closures and current conditions. A mapped gravel route is not a turn-by-turn guide or a difficulty grade.";
     case "hiking":
       return "Check trail access, closures and current conditions with the land manager or a current guide. A mapped route is not a route guide.";
     case "backpacking":
@@ -532,14 +721,26 @@ async function main() {
       ),
     ),
   );
+  const failedSources = [];
   for (const source of SOURCES) {
     if (requested.size && !requested.has(source.id)) continue;
     console.log(`Harvesting ${source.id}…`);
-    const elements = await overpass(source.id, source.query);
+    let elements;
+    try {
+      elements = await overpass(source.id, source.query);
+    } catch (error) {
+      /* Keep fetching the remaining sources so their responses are cached for
+         the retry, but never write a partial catalogue. */
+      console.warn(`Source ${source.id} failed: ${error.message}`);
+      failedSources.push(source.id);
+      sourceStats[source.id] = { elements: 0, accepted: 0, failed: true };
+      continue;
+    }
     sourceStats[source.id] = { elements: elements.length, accepted: 0 };
     let accepted = 0;
     for (const element of elements) {
       const tags = element.tags ?? {};
+      const activity = resolveActivity(source, tags);
       const name = clean(tags.name || tags["name:en"]);
       const coordinate = coordinateOf(element);
       if (!name || !coordinate || (coordinate[0] === 0 && coordinate[1] === 0)) continue;
@@ -547,15 +748,30 @@ async function main() {
       if (malformedNameReason(name)) continue;
       if (GENERIC_NAME.test(name) || facilityNameReason(name)) continue;
       if (NON_PLACE_NAME.test(name) || LOW_SIGNAL_NAME.test(name)) continue;
-      if (source.activity === "whitewater" && ACCESS_POINT_NAME.test(name)) continue;
-      if (source.activity === "surfing" && SURF_FACILITY.test(name)) continue;
-      if (source.activity === "scuba-diving" && DIVE_FACILITY.test(name)) continue;
-      if (source.activity === "horse-riding" && RIDING_FACILITY.test(name)) continue;
-      if (source.activity === "scuba-diving" && (tags.tourism || tags.leisure)) continue;
-      if (source.activity === "scuba-diving" && ACCESS_POINT_NAME.test(name)) continue;
+      if (activity === "whitewater" && ACCESS_POINT_NAME.test(name)) continue;
+      if (activity === "surfing" && SURF_FACILITY.test(name)) continue;
+      if (activity === "scuba-diving" && DIVE_FACILITY.test(name)) continue;
+      if (activity === "horse-riding" && RIDING_FACILITY.test(name)) continue;
+      if (activity === "scuba-diving" && (tags.tourism || tags.leisure)) continue;
+      if (activity === "scuba-diving" && ACCESS_POINT_NAME.test(name)) continue;
+      if (activity === "open-water-swimming" && SWIM_GENERIC_NAME.test(name)) continue;
+      if (activity === "open-water-swimming" && SWIM_FACILITY_NAME.test(name)) continue;
+      if (activity === "trail-running" && RUN_GENERIC_NAME.test(name)) continue;
+      if (
+        (activity === "paragliding" || activity === "hang-gliding") &&
+        FLY_GENERIC_NAME.test(name)
+      ) {
+        continue;
+      }
+      if (
+        activity === "trail-running" &&
+        (clean(tags.leisure) === "track" || clean(tags.sport) === "athletics")
+      ) {
+        continue;
+      }
       if (["sports_centre", "water_park", "fitness_centre"].includes(clean(tags.leisure))) continue;
       if (rejectedTags(tags)) continue;
-      if (!activityTags(source.activity, tags)) continue;
+      if (!activityTags(activity, tags)) continue;
       if (/^(no|private)$/i.test(clean(tags.access))) continue;
       if (/^(yes|true)$/i.test(clean(tags.disused)) || /^(yes|true)$/i.test(clean(tags.abandoned))) continue;
       const url = sourceUrl(element);
@@ -582,7 +798,7 @@ async function main() {
         name,
         country,
         region,
-        activity: source.activity,
+        activity,
         coordinate,
         tags,
         element,
@@ -593,6 +809,10 @@ async function main() {
     }
     sourceStats[source.id].accepted = accepted;
     await sleep(800);
+  }
+
+  if (failedSources.length) {
+    throw new Error(`Incomplete Overpass snapshot; failed: ${failedSources.join(", ")}`);
   }
 
   /* One destination per normalized name and country. Different OSM elements
@@ -609,10 +829,7 @@ async function main() {
     if (!current) {
       merged.set(key, {
         ...entry,
-        activities: [...new Set([
-          entry.activity,
-          ...(entry.activity === "hiking" ? ["backpacking"] : []),
-        ])],
+        activities: activitiesFor(entry.activity, entry.tags),
         sourceElements: [entry.url],
       });
       continue;
@@ -621,9 +838,8 @@ async function main() {
       skippedDuplicateElements += 1;
       continue;
     }
-    if (!current.activities.includes(entry.activity)) current.activities.push(entry.activity);
-    if (entry.activity === "hiking" && !current.activities.includes("backpacking")) {
-      current.activities.push("backpacking");
+    for (const activity of activitiesFor(entry.activity, entry.tags)) {
+      if (!current.activities.includes(activity)) current.activities.push(activity);
     }
     if (
       ACTIVITY_ORDER.indexOf(entry.activity) < ACTIVITY_ORDER.indexOf(current.activity)
@@ -642,6 +858,24 @@ async function main() {
      normalized name, activity and 2 km cluster keeps the catalogue readable
      without merging genuinely different numbered trails (which are usually
      farther apart or have distinct names). */
+  /* A full rebuild keeps the OpenSkiData runs from the previous snapshot. A
+     generated place at the same name and point would be the same destination
+     with a different activity, but its source element does not carry that
+     activity, so it is dropped rather than merged across source elements. */
+  const preservedSki =
+    !extending && !skiRequested
+      ? existingPlaces.filter((place) =>
+          SKI_ACTIVITY_IDS.includes(place.activities?.[0]),
+        )
+      : [];
+  const preservedSkiByName = new Map();
+  for (const place of preservedSki) {
+    const key = normalizedName(place.name);
+    const list = preservedSkiByName.get(key) ?? [];
+    list.push(place);
+    preservedSkiByName.set(key, list);
+  }
+
   const uniqueEntries = [];
   const nearNameClusters = new Map();
   let skippedNearDuplicates = 0;
@@ -659,6 +893,16 @@ async function main() {
         `${normalizedName(entry.name)}|${normalizedName(entry.country)}`,
       )
     ) {
+      skippedExisting += 1;
+      continue;
+    }
+    const conflictingSki = (
+      preservedSkiByName.get(normalizedName(entry.name)) ?? []
+    ).some(
+      (place) =>
+        distanceKm(entry.coordinate, [place.lon, place.lat]) <= 1,
+    );
+    if (conflictingSki) {
       skippedExisting += 1;
       continue;
     }
@@ -682,6 +926,7 @@ async function main() {
   const usedSlugs = new Set([
     ...curatedPlaces.map((place) => place.slug),
     ...previousPlaces.map((place) => place.slug),
+    ...preservedSki.map((place) => place.slug),
   ]);
   const places = [];
   for (const entry of uniqueEntries) {
@@ -742,9 +987,6 @@ async function main() {
   } else if (!extending) {
     /* A full rebuild still has to preserve the local OpenSkiData slice, which
        is not an Overpass source and therefore was not re-fetched. */
-    const preservedSki = existingPlaces.filter((place) =>
-      SKI_ACTIVITY_IDS.includes(place.activities?.[0]),
-    );
     places.push(...preservedSki);
   }
   if (extending) places.push(...previousPlaces);

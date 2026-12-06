@@ -40,13 +40,25 @@ const GROUP_IDS = [
 ];
 const GROUP_OF = {
   kayaking: "paddling",
+  canoeing: "paddling",
   whitewater: "paddling",
+  rafting: "paddling",
+  "stand-up-paddleboarding": "paddling",
   tubing: "paddling",
   surfing: "water",
   "scuba-diving": "water",
+  canyoning: "water",
+  freediving: "water",
+  snorkeling: "water",
+  "open-water-swimming": "water",
   hiking: "mountains-trails",
+  trekking: "mountains-trails",
   backpacking: "mountains-trails",
+  scrambling: "mountains-trails",
+  mountaineering: "mountains-trails",
+  "trail-running": "mountains-trails",
   "alpine-skiing": "snow-ice",
+  "backcountry-skiing": "snow-ice",
   snowboarding: "snow-ice",
   "ski-touring": "snow-ice",
   "cross-country-skiing": "snow-ice",
@@ -55,7 +67,11 @@ const GROUP_OF = {
   "horse-riding": "cycling-riding",
   "mountain-biking": "cycling-riding",
   cycling: "cycling-riding",
+  "road-cycling": "cycling-riding",
+  "gravel-cycling": "cycling-riding",
   "via-ferrata": "climbing",
+  paragliding: "air",
+  "hang-gliding": "air",
 };
 
 export function buildActivityBundles() {

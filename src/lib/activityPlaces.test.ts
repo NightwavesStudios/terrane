@@ -23,8 +23,13 @@ import {
   type RecordedActivityId,
 } from "../types/activity";
 
-/** Activity ids the existing canonical files and bundles still carry. */
-const DATA_ACTIVITY_IDS = [
+/** Activity ids the bundled catalogue carries, read from the generated meta. */
+const DATA_ACTIVITY_IDS = Object.keys(
+  ACTIVITY_COUNTS,
+) as RecordedActivityId[];
+
+/** The activities collected before the 2026-12 expansion. They stay large. */
+const ESTABLISHED_ACTIVITY_IDS = [
   "kayaking",
   "whitewater",
   "tubing",
@@ -83,7 +88,7 @@ describe("activity places", () => {
     expect(ACTIVITY_GROUP_COUNTS["cycling-riding"]).toBeGreaterThan(1_000);
     expect(ACTIVITY_GROUP_COUNTS["snow-ice"]).toBeGreaterThan(1_000);
     expect(ACTIVITY_GROUP_COUNTS.caving).toBe(0);
-    expect(ACTIVITY_GROUP_COUNTS.air).toBe(0);
+    expect(ACTIVITY_GROUP_COUNTS.air).toBeGreaterThan(500);
 
     expect(
       ACTIVITY_GROUP_IDS.reduce(
@@ -114,15 +119,13 @@ describe("activity places", () => {
       expect(ACTIVITY_GROUP_IDS, activity.id).toContain(activity.group);
     }
 
-    /* The canonical files still carry seventeen source activity ids. Every one
-       is either a canonical discipline or an explicit legacy alias. */
+    /* Every bundled source activity is a canonical discipline or an explicit
+       legacy alias, and every one has published records. */
     expect(ACTIVITY_META.activities).toBe(DATA_ACTIVITY_IDS.length);
-    expect(new Set(Object.keys(ACTIVITY_COUNTS))).toEqual(
-      new Set(DATA_ACTIVITY_IDS),
-    );
+    expect(DATA_ACTIVITY_IDS.length).toBeGreaterThanOrEqual(30);
     for (const activity of DATA_ACTIVITY_IDS) {
       expect(ACTIVITY_IDS.has(activity), activity).toBe(true);
-      expect(ACTIVITY_COUNTS[activity]!, activity).toBeGreaterThanOrEqual(40);
+      expect(ACTIVITY_COUNTS[activity]!, activity).toBeGreaterThan(0);
       expect(
         ACTIVITY_PLACES_BY_ACTIVITY.get(activity)?.length,
         activity,
@@ -132,9 +135,14 @@ describe("activity places", () => {
         `${activity} primary records`,
       ).not.toHaveLength(0);
     }
+    for (const activity of ESTABLISHED_ACTIVITY_IDS) {
+      expect(ACTIVITY_COUNTS[activity]!, activity).toBeGreaterThanOrEqual(40);
+    }
 
-    /* A discipline with no collection run yet is valid structure, not a
-       failure. It must still have zero published places. */
+    /* A discipline with no activity-place collection yet is valid structure,
+       not a failure. It must still have zero published activity places. Some
+       of these (the climbing styles and peak bagging) are populated by the
+       climbing-spot and summit layers instead. */
     const dataDisciplines = new Set(
       DATA_ACTIVITY_IDS.map((activity) => activityDisciplineFor(activity)),
     );
@@ -149,7 +157,7 @@ describe("activity places", () => {
         activity.id,
       ).toHaveLength(0);
     }
-    expect(emptyDisciplines).toBe(30);
+    expect(emptyDisciplines).toBe(14);
   });
 
   it("keeps identity, sources and coordinates complete", () => {

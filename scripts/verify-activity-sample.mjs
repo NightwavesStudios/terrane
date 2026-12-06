@@ -27,12 +27,24 @@ const COUNTRY_BOUNDARIES =
 const ACTIVITIES = [
   "whitewater",
   "kayaking",
+  "canoeing",
+  "rafting",
+  "stand-up-paddleboarding",
   "tubing",
   "surfing",
   "scuba-diving",
+  "freediving",
+  "snorkeling",
+  "open-water-swimming",
+  "canyoning",
   "hiking",
+  "trekking",
   "backpacking",
+  "scrambling",
+  "mountaineering",
+  "trail-running",
   "alpine-skiing",
+  "backcountry-skiing",
   "snowboarding",
   "ski-touring",
   "cross-country-skiing",
@@ -40,7 +52,11 @@ const ACTIVITIES = [
   "horse-riding",
   "mountain-biking",
   "cycling",
+  "road-cycling",
+  "gravel-cycling",
   "via-ferrata",
+  "paragliding",
+  "hang-gliding",
 ];
 const OSM_TAG = {
   "via-ferrata": (tags) => tags.highway === "via_ferrata",
@@ -50,11 +66,39 @@ const OSM_TAG = {
       String(tags.whitewater ?? "").trim(),
     ),
   kayaking: (tags) => tags.route === "canoe",
+  canoeing: (tags) => tags.route === "canoe",
+  rafting: (tags) => tags.sport === "rafting",
+  "stand-up-paddleboarding": (tags) => tags.sport === "stand_up_paddling",
+  canyoning: (tags) => tags.sport === "canyoning",
+  freediving: (tags) => tags.sport === "freediving" || tags.sport === "free_diving",
+  snorkeling: (tags) => tags.sport === "snorkeling" || tags.sport === "snorkelling",
+  "open-water-swimming": (tags) => tags.leisure === "swimming_area",
+  "trail-running": (tags) => tags.route === "running",
+  scrambling: (tags) =>
+    (tags.route === "foot" || tags.route === "hiking") &&
+    tags.sac_scale === "alpine_hiking",
+  mountaineering: (tags) =>
+    (tags.route === "foot" || tags.route === "hiking") &&
+    /^(?:demanding_alpine_hiking|difficult_alpine_hiking)$/.test(tags.sac_scale ?? ""),
+  trekking: (tags) =>
+    (tags.route === "foot" || tags.route === "hiking") && tags.network === "iwn",
+  paragliding: (tags) =>
+    tags.sport === "paragliding" ||
+    (tags.sport === "free_flying" && tags["free_flying:site"] === "takeoff"),
+  "hang-gliding": (tags) => tags.sport === "hang_gliding",
+  "backcountry-skiing": (tags) => tags["piste:type"] === "backcountry",
+  "road-cycling": (tags) =>
+    tags.route === "bicycle" &&
+    /^(?:asphalt|paved|concrete|concrete:lanes|concrete:plates|chipseal|sealed|cobblestone|sett)$/.test(tags.surface ?? ""),
+  "gravel-cycling": (tags) =>
+    tags.route === "bicycle" &&
+    /^(?:gravel|fine_gravel|compacted|unpaved|dirt|earth|ground|grass|pebblestone)$/.test(tags.surface ?? ""),
   surfing: (tags) => tags.sport === "surfing",
   "scuba-diving": (tags) => tags.sport === "scuba_diving",
   hiking: (tags) => tags.route === "foot" || tags.route === "hiking",
   backpacking: (tags) => tags.route === "foot" || tags.route === "hiking",
   snowshoeing: (tags) => tags.route === "snowshoe",
+  sledding: (tags) => tags["piste:type"] === "sled",
   "alpine-skiing": (tags) => tags["piste:type"] === "downhill",
   snowboarding: (tags) => tags["piste:type"] === "snow_park",
   "ski-touring": (tags) => tags["piste:type"] === "skitour" || tags.route === "ski",

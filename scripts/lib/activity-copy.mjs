@@ -44,6 +44,38 @@ export function activitySummary(activity, region, country) {
       return `A long-distance cycle route through ${where}. Check surface, access and closures before following it.`;
     case "tubing":
       return `A river-tubing stretch in ${where}. Check flow, access and whether the stretch is open for tubing.`;
+    case "canoeing":
+      return `A canoe route in ${where}. Check water levels, portages, access and current conditions before setting out.`;
+    case "rafting":
+      return `A rafting run in ${where}. Check whether an operator is running, the grade and flow, and access before booking or travelling.`;
+    case "stand-up-paddleboarding":
+      return `A stand-up paddleboarding launch spot in ${where}. Check access, wind, currents and local rules before getting on the water.`;
+    case "canyoning":
+      return `A canyoning route in ${where}. Ropework, water levels and weather all matter; treat the record as a place to research, not a route guide.`;
+    case "freediving":
+      return `A freediving site in ${where}. Depth, currents and boat traffic are not recorded here; dive with a trained buddy and a local briefing.`;
+    case "snorkeling":
+      return `A snorkelling site in ${where}. Check access, currents, boat traffic and visibility locally.`;
+    case "open-water-swimming":
+      return `An open-water swimming area in ${where}. Check access, water quality, currents and whether the site is officially open.`;
+    case "trail-running":
+      return `A running route in ${where}. It is a named line on the map, not a surface or distance guide.`;
+    case "scrambling":
+      return `An alpine hiking route in ${where}, classified by the source as T5: hands may be needed and the ground is exposed.`;
+    case "mountaineering":
+      return `A glacier-grade alpine route in ${where}, classified by the source as T6. Ropework, equipment and local judgement are required.`;
+    case "trekking":
+      return `A long-distance international walking route through ${where}. Plan stages, supplies and access rather than treating it as a day walk.`;
+    case "paragliding":
+      return `A paragliding takeoff in ${where}. A mapped launch site is not a site briefing, a wind check or a licence.`;
+    case "hang-gliding":
+      return `A hang-gliding launch site in ${where}. A mapped launch is not a site briefing, a wind check or a licence.`;
+    case "backcountry-skiing":
+      return `An ungroomed backcountry ski line in ${where}. Check the snowpack, forecast, access and closures before committing.`;
+    case "road-cycling":
+      return `A signed cycle route on a paved surface through ${where}. Check traffic, access and closures before following it.`;
+    case "gravel-cycling":
+      return `A signed cycle route on gravel or unpaved surface through ${where}. Check surface, access and closures before following it.`;
     default:
       return `An outdoor activity place in ${where}.`;
   }

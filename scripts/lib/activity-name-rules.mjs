@@ -13,7 +13,7 @@ const ACCOMMODATION =
 
 /** An activity business: surf school, dive centre, horse stable, bike shop. */
 const ACTIVITY_BUSINESS =
-  /\b(?:surf\w*|dive|diving|scuba|tauch\w*|plong\w*|escafandr\w*|riding|reit\w*|pferde\w*|equestrian|kite\w*|paddle\w*|canoe\w*|kayak\w*|bike\w*|cycle\w*|climb\w*|hike\w*|hiking)\b.{0,40}\b(?:club|school|academy|centre|center|shop|store|stables?|guides?|tours?|rentals?)\b/i;
+  /\b(?:surf\w*|dive|diving|scuba|tauch\w*|plong\w*|escafandr\w*|riding|reit\w*|pferde\w*|equestrian|kite\w*|paddle\w*|canoe\w*|kayak\w*|bike\w*|cycle\w*|climb\w*|hike\w*|hiking|paraglid\w*|hang[- ]?glid\w*|freediv\w*|free[- ]?div\w*|apnea|raft\w*|canyon\w*|snorkel\w*|sup)\b.{0,40}\b(?:club|school|academy|centre|center|shop|store|stables?|guides?|tours?|rentals?|resort)\b/i;
 
 /** A business word used as the head of the name. */
 const BUSINESS_END =
@@ -22,6 +22,10 @@ const BUSINESS_END =
 /** Compound non-English facility names, plus named rescue/retail sites. */
 const FACILITY_COMPOUND =
   /(?:tauchsport|tauchclub|tauchschule|tauchstation|duikclub|plong[eé]e|escafandrisme|escafandrismo|reitverein|pferdeverein|reitschule|reitstall|pferdehof|wasserwacht)/i;
+
+/** A Russian/Ukrainian activity venue: dive school, kayak rental, bike shop. */
+const ACTIVITY_VENUE_CYRILLIC =
+  /(?:дайв|фридайв|каяк|рафт|параплан|дельтаплан|скалолаз|вело|конн)\w*.{0,30}(?:школ|клуб|центр|магазин|прокат)|(?:школ|клуб|центр|магазин|прокат)\w*.{0,30}(?:дайв|фридайв|каяк|рафт|параплан|дельтаплан|скалолаз|вело|конн)/i;
 
 /**
  * A retail or rescue label joined to an activity word without the usual
@@ -43,6 +47,7 @@ export function facilityNameReason(name) {
   if (ACTIVITY_BUSINESS.test(value)) return "activity business name";
   if (BUSINESS_END.test(value)) return "business name";
   if (FACILITY_COMPOUND.test(value)) return "non-English facility name";
+  if (ACTIVITY_VENUE_CYRILLIC.test(value)) return "non-English activity venue name";
   if (ACTIVITY_RETAIL.test(value)) return "activity retail or rescue name";
   return null;
 }

@@ -26,13 +26,25 @@ const TODAY = new Date().toISOString().slice(0, 10);
 
 const ACTIVITIES = [
   { id: "kayaking", label: "Kayaking", query: "kayaking river" },
+  { id: "canoeing", label: "Canoeing", query: "canoe route" },
   { id: "whitewater", label: "Whitewater", query: "whitewater rafting" },
+  { id: "rafting", label: "Rafting", query: "rafting river" },
+  { id: "stand-up-paddleboarding", label: "Stand-up paddleboarding", query: "stand up paddleboarding" },
+  { id: "canyoning", label: "Canyoning", query: "canyoning" },
+  { id: "freediving", label: "Freediving", query: "freediving site" },
+  { id: "snorkeling", label: "Snorkeling", query: "snorkeling site" },
+  { id: "open-water-swimming", label: "Open-water swimming", query: "open water swimming" },
   { id: "tubing", label: "Tubing", query: "river tubing" },
   { id: "surfing", label: "Surfing", query: "surf break" },
   { id: "scuba-diving", label: "Scuba diving", query: "dive site" },
   { id: "hiking", label: "Hiking", query: "hiking trail" },
+  { id: "trekking", label: "Trekking", query: "trekking route" },
   { id: "backpacking", label: "Backpacking", query: "backpacking trail" },
+  { id: "scrambling", label: "Scrambling", query: "scrambling route" },
+  { id: "mountaineering", label: "Mountaineering", query: "mountaineering route" },
+  { id: "trail-running", label: "Trail running", query: "trail running route" },
   { id: "alpine-skiing", label: "Alpine skiing", query: "alpine ski run" },
+  { id: "backcountry-skiing", label: "Backcountry skiing", query: "backcountry skiing" },
   { id: "snowboarding", label: "Snowboarding", query: "snow park" },
   { id: "ski-touring", label: "Ski touring", query: "ski touring route" },
   { id: "cross-country-skiing", label: "Cross-country skiing", query: "cross-country ski trail" },
@@ -41,11 +53,15 @@ const ACTIVITIES = [
   { id: "horse-riding", label: "Horse riding", query: "bridleway" },
   { id: "mountain-biking", label: "Mountain biking", query: "mountain bike trail" },
   { id: "cycling", label: "Cycling", query: "cycle route" },
+  { id: "road-cycling", label: "Road cycling", query: "road cycling route" },
+  { id: "gravel-cycling", label: "Gravel cycling", query: "gravel cycling route" },
   { id: "via-ferrata", label: "Via ferrata", query: "via ferrata" },
+  { id: "paragliding", label: "Paragliding", query: "paragliding launch" },
+  { id: "hang-gliding", label: "Hang gliding", query: "hang gliding launch" },
 ];
 
 const GENERIC_TITLE =
-  /^(kayaking|kayak|whitewater|white water|tubing|surfing|surf|scuba diving|scuba|dive site|diving site|hiking|hike|backpacking|alpine skiing|alpine ski|downhill ski|snowboarding|snowboard|snow park|ski touring|skitour|backcountry ski|cross-country ski|nordic ski|snowshoeing|horse riding|horse|bridleway|riding route|equestrian|mountain biking|mountain bike|cycling|cycle|via ferrata)\b/i;
+  /^(kayaking|kayak|whitewater|white water|tubing|surfing|surf|scuba diving|scuba|dive site|diving site|hiking|hike|backpacking|alpine skiing|alpine ski|downhill ski|snowboarding|snowboard|snow park|ski touring|skitour|backcountry ski|cross-country ski|nordic ski|snowshoeing|horse riding|horse|bridleway|riding route|equestrian|mountain biking|mountain bike|cycling|cycle|via ferrata|canoeing|canoe|rafting|raft|stand[- ]up paddleboarding|paddleboarding|canyoning|freediving|free diving|snorkeling|snorkelling|open[- ]water swimming|trail running|scrambling|mountaineering|trekking|paragliding|hang[- ]gliding|road cycling|gravel cycling)\b/i;
 const SETTLEMENT_DESCRIPTION =
   /^(city|town|township|village|municipality|county|district|province|census-designated place|unincorporated community|human settlement|neighbourhood|neighborhood|suburb)\b/i;
 const NON_PLACE_DESCRIPTION =

@@ -18,6 +18,89 @@ import { activityVerdict } from "./lib/poi-evidence.mjs";
 const FILES = ["data/activity-places.json", "data/activity-osm-places.json"];
 const ACTIVITIES = [
   "kayaking",
+  "canoeing",
+  "whitewater",
+  "rafting",
+  "stand-up-paddleboarding",
+  "tubing",
+  "surfing",
+  "scuba-diving",
+  "freediving",
+  "snorkeling",
+  "open-water-swimming",
+  "canyoning",
+  "hiking",
+  "trekking",
+  "backpacking",
+  "scrambling",
+  "mountaineering",
+  "trail-running",
+  "alpine-skiing",
+  "backcountry-skiing",
+  "snowboarding",
+  "ski-touring",
+  "cross-country-skiing",
+  "snowshoeing",
+  "sledding",
+  "horse-riding",
+  "mountain-biking",
+  "cycling",
+  "road-cycling",
+  "gravel-cycling",
+  "via-ferrata",
+  "paragliding",
+  "hang-gliding",
+];
+const GROUPS = [
+  "climbing",
+  "mountains-trails",
+  "caving",
+  "paddling",
+  "water",
+  "cycling-riding",
+  "snow-ice",
+  "air",
+];
+const ACTIVITY_GROUPS = {
+  kayaking: "paddling",
+  canoeing: "paddling",
+  whitewater: "paddling",
+  rafting: "paddling",
+  "stand-up-paddleboarding": "paddling",
+  tubing: "paddling",
+  surfing: "water",
+  "scuba-diving": "water",
+  freediving: "water",
+  snorkeling: "water",
+  "open-water-swimming": "water",
+  canyoning: "water",
+  hiking: "mountains-trails",
+  trekking: "mountains-trails",
+  backpacking: "mountains-trails",
+  scrambling: "mountains-trails",
+  mountaineering: "mountains-trails",
+  "trail-running": "mountains-trails",
+  "alpine-skiing": "snow-ice",
+  "backcountry-skiing": "snow-ice",
+  snowboarding: "snow-ice",
+  "ski-touring": "snow-ice",
+  "cross-country-skiing": "snow-ice",
+  snowshoeing: "snow-ice",
+  sledding: "snow-ice",
+  "horse-riding": "cycling-riding",
+  "mountain-biking": "cycling-riding",
+  cycling: "cycling-riding",
+  "road-cycling": "cycling-riding",
+  "gravel-cycling": "cycling-riding",
+  "via-ferrata": "climbing",
+  paragliding: "air",
+  "hang-gliding": "air",
+};
+/* Activities with an established collection history must stay substantial.
+   A newly sourced discipline is allowed to be small as long as every record
+   has a primary membership; a zero is a documented gap, not a failure. */
+const ESTABLISHED_ACTIVITIES = new Set([
+  "kayaking",
   "whitewater",
   "tubing",
   "surfing",
@@ -34,36 +117,7 @@ const ACTIVITIES = [
   "mountain-biking",
   "cycling",
   "via-ferrata",
-];
-const GROUPS = [
-  "climbing",
-  "mountains-trails",
-  "caving",
-  "paddling",
-  "water",
-  "cycling-riding",
-  "snow-ice",
-  "air",
-];
-const ACTIVITY_GROUPS = {
-  kayaking: "paddling",
-  whitewater: "paddling",
-  tubing: "paddling",
-  surfing: "water",
-  "scuba-diving": "water",
-  hiking: "mountains-trails",
-  backpacking: "mountains-trails",
-  "alpine-skiing": "snow-ice",
-  snowboarding: "snow-ice",
-  "ski-touring": "snow-ice",
-  "cross-country-skiing": "snow-ice",
-  snowshoeing: "snow-ice",
-  sledding: "snow-ice",
-  "horse-riding": "cycling-riding",
-  "mountain-biking": "cycling-riding",
-  cycling: "cycling-riding",
-  "via-ferrata": "climbing",
-};
+]);
 const CLOSURE_WORDS = /\b(closed|closure|private property|no access|no climbing|keep out)\b/i;
 const NUMERIC_NAME = /^(?:\d+(?:[.,]\d+)?|\d+(?:[-\s]\d+)*)$/;
 
@@ -236,7 +290,8 @@ for (const place of raw.places) {
 }
 
 for (const activity of ACTIVITIES) {
-  if (counts[activity] < 4) {
+  if (counts[activity] === 0) continue;
+  if (ESTABLISHED_ACTIVITIES.has(activity) && counts[activity] < 4) {
     flag("", "activities", `${activity} has only ${counts[activity]} places.`);
   }
   if (primaryCounts[activity] < 1) {

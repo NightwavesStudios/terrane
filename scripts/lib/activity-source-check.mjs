@@ -29,10 +29,53 @@ const ACTIVITY_PATTERNS = {
   "mountain-biking": /\b(mountain[- ]?bik|mtb)\b/i,
   cycling: /\b(cycl(?:e|ing|ist)|bicycle|bike|v[eé]lo)\b/i,
   "via-ferrata": /\b(via ferrata|ferrata|klettersteig)\b/i,
+  canoeing: /\b(canoe|canoeing|kayak)\b/i,
+  rafting: /\braft(?:ing)?\b/i,
+  "stand-up-paddleboarding": /\b(?:stand[- ]?up paddle|paddleboard|sup)\b/i,
+  canyoning: /\bcanyoning\b/i,
+  freediving: /\bfree[- ]?diving\b/i,
+  snorkeling: /\bsnorkel/i,
+  "open-water-swimming": /\b(?:open[- ]water|wild swimming|swimming)\b/i,
+  "trail-running": /\b(?:trail running|fell running|running)\b/i,
+  scrambling: /\bscrambl/i,
+  mountaineering: /\bmountaineer/i,
+  trekking: /\b(?:trek(?:king)?|long-distance (?:walk|trail))\b/i,
+  paragliding: /\bparaglid/i,
+  "hang-gliding": /\bhang[- ]?glid/i,
+  "backcountry-skiing": /\b(?:backcountry|off[- ]piste|ski touring)\b/i,
+  "road-cycling": /\b(?:road cycl|cycl|bicycle)\b/i,
+  "gravel-cycling": /\b(?:gravel|unpaved|cycle route)\b/i,
 };
 
 const OSM_TAG = {
   "via-ferrata": (tags) => tags.highway === "via_ferrata",
+  canoeing: (tags) => tags.route === "canoe",
+  rafting: (tags) => tags.sport === "rafting",
+  "stand-up-paddleboarding": (tags) => tags.sport === "stand_up_paddling",
+  canyoning: (tags) => tags.sport === "canyoning",
+  freediving: (tags) => tags.sport === "freediving" || tags.sport === "free_diving",
+  snorkeling: (tags) => tags.sport === "snorkeling" || tags.sport === "snorkelling",
+  "open-water-swimming": (tags) => tags.leisure === "swimming_area",
+  "trail-running": (tags) => tags.route === "running",
+  scrambling: (tags) =>
+    (tags.route === "foot" || tags.route === "hiking") &&
+    tags.sac_scale === "alpine_hiking",
+  mountaineering: (tags) =>
+    (tags.route === "foot" || tags.route === "hiking") &&
+    /^(?:demanding_alpine_hiking|difficult_alpine_hiking)$/.test(tags.sac_scale ?? ""),
+  trekking: (tags) =>
+    (tags.route === "foot" || tags.route === "hiking") && tags.network === "iwn",
+  paragliding: (tags) =>
+    tags.sport === "paragliding" ||
+    (tags.sport === "free_flying" && tags["free_flying:site"] === "takeoff"),
+  "hang-gliding": (tags) => tags.sport === "hang_gliding",
+  "backcountry-skiing": (tags) => tags["piste:type"] === "backcountry",
+  "road-cycling": (tags) =>
+    tags.route === "bicycle" &&
+    /^(?:asphalt|paved|concrete|concrete:lanes|concrete:plates|chipseal|sealed|cobblestone|sett)$/.test(tags.surface ?? ""),
+  "gravel-cycling": (tags) =>
+    tags.route === "bicycle" &&
+    /^(?:gravel|fine_gravel|compacted|unpaved|dirt|earth|ground|grass|pebblestone)$/.test(tags.surface ?? ""),
   whitewater: (tags) =>
     tags.waterway === "rapids" ||
     /^(?:[1-6](?:[+-])?|~|x|yes|true|rapids?|whitewater)$/i.test(
@@ -150,6 +193,10 @@ function decodeXml(value) {
 
 function normalize(value) {
   return value
+    /* The OSM XML API re-escapes entity text inside a name, so a name that
+       reached the snapshot as a decoded newline comes back as "&#10;". That
+       is an encoding artefact, not a different place name. */
+    .replace(/&#?\w+;/g, " ")
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()

@@ -12,7 +12,7 @@ records are quarantined rather than padded into the catalogue.
 
 ## Current catalogue
 
-**82,555 published records** from **154,411 source records**.
+**88,174 published records** from **160,016 source records**.
 
 | Layer | Published | What it is |
 |---|---:|---|
@@ -20,7 +20,7 @@ records are quarantined rather than padded into the catalogue.
 | Caves | 502 systems / 554 entrances | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence. |
 | Summits | 6,328 | 23 publisher peak lists plus a 4,853-record Wikidata summit index; 682 derived mountain ranges. |
 | Mountain ranges | 682 | Derived browse groupings from sourced summits; not independent boundaries. |
-| Activity places | 23,470 | 46 disciplines across the eight map categories (25 populated); 17 source activity IDs in 130 countries. 1,132 hand-reviewed and 22,338 generated records; 47 have human-written area summaries. |
+| Activity places | 29,089 | 46 disciplines across the eight map categories (41 populated); 33 source activity IDs in 141 countries. 1,132 hand-reviewed and 27,957 generated records; 47 have human-written area summaries. |
 | Route objectives | 12 | One editorial Tensleep Canyon list from a USFS inventory. |
 
 The remaining source records are quarantined with a reason; they are kept for

@@ -246,14 +246,14 @@ Exit code is non-zero when there is a hard violation. Review items do not fail
 the command, but they are the curation queue. The checker reads published
 bundles and the canonical source shards; it never edits data.
 
-**Baseline: source snapshots checked 3–5 December 2026; guidelines re-run
+**Baseline: source snapshots checked 3–6 December 2026; guidelines re-run
 6 December 2026**
 
-- 23,470 published activity places; 51,573 published climbing records from
+- 29,089 published activity places; 51,573 published climbing records from
   52,627 source rows; 502 cave systems / 554 entrances from 72,951 cave rows;
   6,328 summit objectives (1,475 publisher-list objectives plus 4,853
   world-index summits) and 682 derived mountain ranges.
-- 2,322 same-activity pairs in 649 clusters under 100 m, reported for review.
+- 2,391 same-activity pairs in 707 clusters under 100 m, reported for review.
   The largest cluster has 44 records; most are distinct dive sculptures,
   wrecks, rapids or trail variants.
 - **0 hard violations.** The first enforcement pass quarantined three
@@ -261,7 +261,7 @@ bundles and the canonical source shards; it never edits data.
   `Aloha surf & glisse`, `Tauchstation`), one alias duplicate
   (`Scudders Falls`), and climbing placeholder rows literally named `Unknown`.
   They stay in the audit reason, not in a public bundle.
-- 3,829 review findings in total. These include 2,322 nearby pairs, 180
+- 3,898 review findings in total. These include 2,391 nearby pairs, 180
   facility-like climbing names (often a crag named after a campground or
   lodge), 89 possible duplicate names across climbing, caves and summits,
   3 climbing hierarchy records without usable coordinates, 3 shared source

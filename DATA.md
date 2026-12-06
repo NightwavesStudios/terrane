@@ -7,7 +7,7 @@ check does **not** prove.
 
 This document covers the published catalogue, not the private review queues.
 The document was reviewed on **6 December 2026**. The underlying source snapshots
-are dated **3–5 December 2026**; the exact date is repeated per dataset below.
+are dated **3–6 December 2026**; the exact date is repeated per dataset below.
 
 ## Ground rules
 
@@ -57,28 +57,28 @@ recorded class; they are not a fourth additive class.
 | Dataset | Published | Primary source | Licence | Snapshot/check date |
 |---|---:|---|---|---|
 | Climbing areas | **51,573** | OpenBeta GraphQL API | CC0 1.0 | 5 Dec 2026 |
-| Via ferrata activity places | included in the 1,996 Climbing-category activities | OpenStreetMap + curated sources | ODbL 1.0 / source terms | 5 Dec 2026 |
+| Via ferrata activity places | included in the 1,997 Climbing-category activities | OpenStreetMap + curated sources | ODbL 1.0 / source terms | 6 Dec 2026 |
 | Cave systems | **502** systems / **554** entrances | OpenStreetMap via Cave World Map + Wikidata show caves | ODbL 1.0 / CC0 1.0 | 4 Dec 2026 |
 | Summit objectives | **6,328** (1,475 publisher-list objectives + 4,853 Wikidata index) | 23 publisher lists + Wikidata | Publisher terms / CC0 1.0 | 3 Dec 2026 |
 | Mountain ranges | **682** derived labels | Published summit range names | As the summit sources | 3 Dec 2026 |
-| Activity places | **23,470** (1,132 curated + 22,338 published generated; 26 generated quarantined) | Wikipedia/OSM/official curated sources + OpenStreetMap + OpenSkiData | CC BY-SA 4.0 / ODbL 1.0 / source terms | 5 Dec 2026 |
+| Activity places | **29,089** (1,132 curated + 27,957 published generated; 12 generated quarantined) | Wikipedia/OSM/official curated sources + OpenStreetMap + OpenSkiData | CC BY-SA 4.0 / ODbL 1.0 / source terms | 6 Dec 2026 |
 | Tensleep routes | **12** routes | USFS Bighorn climbing inventory | Public-domain US government data | Manual edition |
 | Place photographs | **6,141** credited images | Wikimedia Commons | Free licences | 4–5 Dec 2026 |
 | Places-tab editorial photographs | **8 distinct files / 9 slots** | Wikimedia Commons | Free licences | 5 Dec 2026 |
 | Mountain discovery queue | **0 published** / 350 candidates | Wikidata | CC0 1.0 | 30 Nov 2026 |
 | Community places | Pending moderation | Contributor public URL | CC0 1.0 | On submission |
 
-The **All outdoor places** map total is **81,873**:
+The **All outdoor places** map total is **87,492**:
 
 ```
 51,573 climbing areas
 + 6,328 summits
 +    502 caves
-+ 23,470 activity places
-= 81,873
++ 29,089 activity places
+= 87,492
 ```
 
-The catalogue-wide verification report says **82,555 published records** because
+The catalogue-wide verification report says **88,174 published records** because
 it also counts the **682 derived mountain ranges**. Ranges are browse labels
 shared by at least two sourced summits, not separate destinations, so the map
 category total excludes them.
@@ -91,48 +91,49 @@ the app and are taken from the generated bundles and catalogue metadata.
 
 | Category | Category total | What the total contains |
 |---|---:|---|
-| Climbing | **53,569** | 51,573 OpenBeta climbing areas + 1,996 via ferrata activity places |
-| Mountains & Trails | **6,887** | 6,328 summit objectives + 559 hiking/backpacking activity places |
-| Caving | **502** | 502 public-access cave systems; no separate show-cave or guided-caving activity records |
-| Paddling | **4,401** | kayaking (including whitewater) and tubing activity places |
-| Water | **1,495** | surfing and scuba-diving activity places |
-| Cycling & Riding | **10,446** | mountain biking, horseback riding and legacy cycling routes |
-| Snow & Ice | **4,573** | skiing, ski touring, snowboarding, Nordic skiing, snowshoeing and sledding |
-| Air | **0** | no paragliding or hang-gliding launch site has passed the activity gate yet |
+| Climbing | **53,570** | 51,573 OpenBeta climbing areas + 1,997 via ferrata activity places |
+| Mountains & Trails | **8,049** | 6,328 summit objectives + 1,721 hiking, trekking, scrambling, mountaineering and trail-running activity places |
+| Caving | **502** | 502 public-access cave systems; 39 are show caves inside the cave layer, not separate activity records |
+| Paddling | **4,403** | kayaking (including whitewater), canoeing, rafting, stand-up paddleboarding and tubing activity places |
+| Water | **3,412** | canyoning, surfing, scuba diving, freediving, snorkelling and open-water swimming activity places |
+| Cycling & Riding | **10,462** | mountain biking, road and gravel cycling, horseback riding and legacy cycling routes |
+| Snow & Ice | **4,607** | skiing, backcountry skiing, ski touring, snowboarding, Nordic skiing, snowshoeing and sledding |
+| Air | **2,487** | paragliding and hang-gliding launch sites |
 
 **Discipline counts rendered in the legend:**
 
 - **Climbing (8):** Sport climbing 24,689 · Trad climbing 18,642 ·
   Bouldering 25,183 · Alpine climbing 3,179 · Ice climbing 733 ·
-  Mixed climbing 440 · Big wall climbing 1,750 · Via ferrata 1,996.
-- **Mountains & Trails (7):** Hiking 506 · Backpacking 285 · Trekking 0 ·
-  Peak bagging 6,328 · Scrambling 0 · Mountaineering 0 · Trail running 0.
+  Mixed climbing 440 · Big wall climbing 1,750 · Via ferrata 1,997.
+- **Mountains & Trails (7):** Hiking 519 · Backpacking 287 · Trekking 11 ·
+  Peak bagging 6,328 · Scrambling 21 · Mountaineering 13 · Trail running 1,128.
 - **Caving (3):** Established show caves 0 · Public-access caves 502 ·
   Established guided caving 0.
-- **Paddling (5):** Kayaking 4,356 · Canoeing 0 · Rafting 0 · Tubing 52 ·
-  Stand-up paddleboarding 0.
-- **Water (6):** Canyoning 0 · Surfing 299 · Scuba diving 1,196 ·
-  Freediving 0 · Snorkeling 0 · Open-water swimming 0.
-- **Cycling & Riding (6):** Mountain biking 2,244 · Gravel cycling 0 ·
-  Road cycling 0 · Bikepacking 0 · Horseback riding 4,662 ·
-  Cycling routes 3,540.
-- **Snow & Ice (9):** Skiing 1,483 · Backcountry skiing 0 · Ski touring 796 ·
-  Snowboarding 490 · Splitboarding 0 · Cross-country skiing 1,200 ·
-  Snowshoeing 73 · Winter mountaineering 0 · Sledding 1,092.
-- **Air (2):** Paragliding 0 · Hang gliding 0.
+- **Paddling (5):** Kayaking 3,792 · Canoeing 555 · Rafting 5 · Tubing 51 ·
+  Stand-up paddleboarding 7.
+- **Water (6):** Canyoning 21 · Surfing 302 · Scuba diving 1,196 ·
+  Freediving 1 · Snorkeling 4 · Open-water swimming 1,892.
+- **Cycling & Riding (6):** Mountain biking 2,243 · Gravel cycling 20 ·
+  Road cycling 9 · Bikepacking 0 · Horseback riding 4,660 ·
+  Cycling routes 3,559.
+- **Snow & Ice (9):** Skiing 1,500 · Backcountry skiing 10 · Ski touring 800 ·
+  Snowboarding 500 · Splitboarding 0 · Cross-country skiing 1,200 ·
+  Snowshoeing 74 · Winter mountaineering 0 · Sledding 1,087.
+- **Air (2):** Paragliding 2,484 · Hang gliding 3.
 
-There are **46 disciplines** in the taxonomy. **25 currently have at least one
-published record**; the rest are honest empty slots. Discipline counts overlap:
+There are **46 disciplines** in the taxonomy. **41 currently have at least one
+published record**; five are honest empty slots. Discipline counts overlap:
 a climbing area can carry sport, trad and bouldering at once; a trail can be
 hiking and backpacking; a river can be kayaking and whitewater; a snow record
 can be skiing and ski touring. Do not add the discipline counts to get unique
 places.
 
-The source records still use **17 activity ids** (`whitewater`, `kayaking`,
-`tubing`, `surfing`, `scuba-diving`, `hiking`, `backpacking`, `alpine-skiing`,
-`snowboarding`, `ski-touring`, `cross-country-skiing`, `snowshoeing`,
-`sledding`, `horse-riding`, `mountain-biking`, `cycling`, `via-ferrata`). The
-current taxonomy folds them into 46 disciplines:
+The source records now use **33 activity ids**. The 2026-12 expansion added
+`canoeing`, `rafting`, `stand-up-paddleboarding`, `canyoning`, `freediving`,
+`snorkeling`, `open-water-swimming`, `trekking`, `scrambling`, `mountaineering`,
+`trail-running`, `paragliding`, `hang-gliding`, `backcountry-skiing`,
+`road-cycling` and `gravel-cycling`. The current taxonomy folds the legacy ids
+into 46 disciplines:
 
 - `whitewater` → **kayaking** (whitewater is a kayaking subtype)
 - `alpine-skiing` → **skiing**
@@ -156,13 +157,13 @@ the activity bundles from accepted records, and writes:
   is large; the weekly workflow uploads it as an artifact).
 - `data/poi-verification-report.json` — totals, reasons, samples and regressions.
 
-The last report (gate re-run 6 Dec 2026; source snapshots 3–5 Dec) covers
-**154,411 source records**, publishing **82,555** and quarantining **71,856**:
+The last report (gate re-run 6 Dec 2026; source snapshots 3–6 Dec) covers
+**160,016 source records**, publishing **88,174** and quarantining **71,842**:
 
 | Group | Seen | Published | Quarantined |
 |---|---:|---:|---:|
 | Climbing | 52,627 | 51,573 | 1,054 |
-| Activities | 23,496 | 23,470 | 26 |
+| Activities | 29,101 | 29,089 | 12 |
 | Caves | 71,278 systems | 502 | 70,776 |
 | Peaks | 6,328 | 6,328 | 0 |
 | Ranges | 682 | 682 | 0 |
@@ -365,7 +366,7 @@ served to the app with gzip; the meta file is generated at
   so no MP page content is copied.
 
 The 51,573 climbing areas are location-only: no route, grade, description or
-beta is imported. The 1,996 via ferrata places are a separate activity layer
+beta is imported. The 1,997 via ferrata places are a separate activity layer
 inside the Climbing category; they are not part of the 51,573 OpenBeta count.
 
 ## Caves
@@ -433,14 +434,14 @@ Two source files are merged into one place-first catalogue with a page at
 `/activities/:slug`:
 
 - `data/activity-places.json` — **1,132 hand-reviewed places**.
-- `data/activity-osm-places.json` — **22,364 generated source places**.
+- `data/activity-osm-places.json` — **27,969 generated source places**.
 - `data/activity-meta.json` — generated counts, category membership and curated
   slug lists used by the client.
 
-The build gate publishes **23,470** places: **1,132 curated + 22,338 generated**.
-The other **26 generated records** are quarantined with a reason. There are
-**130 countries**, **17 source activity ids**, **24,289 activity memberships**
-and **23,470 primary places**.
+The build gate publishes **29,089** places: **1,132 curated + 27,957 generated**.
+The other **12 generated records** are quarantined with a reason. There are
+**141 countries**, **33 source activity ids**, **29,951 activity memberships**
+and **29,089 primary places**.
 
 The client bundles are regenerated at
 `public/data/activity/{climbing,mountains-trails,caving,paddling,water,cycling-riding,snow-ice,air}.json`
@@ -462,7 +463,7 @@ cited page. That does not make every description editorial: **47 records carry
 records still use a template-generated orientation sentence, so their pages
 label it as a source note. Wikipedia text is not copied.
 
-### Generated records: 22,364 source / 22,338 published
+### Generated records: 27,969 source / 27,957 published
 
 All generated records start from a named OpenStreetMap feature or relation.
 Each record keeps the exact OSM element URL as its audit source. **3,439** ski
@@ -471,23 +472,36 @@ API; the rest of the snow layer comes from existing OSM piste records.
 
 | Source id | OSM query / evidence | Published discipline (final count) |
 |---|---|---:|
-| `via-ferrata` | `nwr["highway"="via_ferrata"]["name"]` | Via ferrata **1,996** |
-| `whitewater` | `nwr["whitewater"]["name"]`, or `nwr["waterway"="rapids"]["name"]` | Kayaking **4,356** (whitewater folded into kayaking) |
-| `canoe` | `relation["route"="canoe"]["name"]` | Kayaking |
-| `tubing` | `nwr["sport"="tubing"]["name"]` | Tubing **52** |
-| `surfing` | `nwr["sport"="surfing"]["name"]` | Surfing **299** in the Water category (302 across all categories) |
+| `via-ferrata` | `nwr["highway"="via_ferrata"]["name"]` | Via ferrata **1,997** |
+| `whitewater` | `nwr["whitewater"]["name"]`, or `nwr["waterway"="rapids"]["name"]` | Kayaking **3,792** (whitewater folded into kayaking) |
+| `canoe` | `relation["route"="canoe"]["name"]` | Canoeing **555** |
+| `rafting` | `nwr["sport"="rafting"]["name"]` | Rafting **5** |
+| `sup` | `nwr["sport"="stand_up_paddling"]["name"]` | Stand-up paddleboarding **7** |
+| `tubing` | `nwr["sport"="tubing"]["name"]` | Tubing **51** |
+| `surfing` | `nwr["sport"="surfing"]["name"]` | Surfing **302** (299 primary) |
 | `scuba-diving` | `nwr["sport"="scuba_diving"]["name"]` | Scuba diving **1,196** |
-| `hiking` | `relation["route"="foot"]["network"~"^(iwn|nwn)$"]["name"]` | Hiking **506** |
-| `backpacking` | the same foot routes, for overnight travel | Backpacking **285** |
-| `alpine-skiing` | OpenSkiData `piste:type=downhill`, re-fetched from OSM | Skiing **1,483** |
-| `snowboarding` | `piste:type=snow_park`, re-fetched from OSM | Snowboarding **490** |
-| `ski-touring` | `piste:type=skitour`, re-fetched from OSM | Ski touring **796** |
+| `canyoning` | `nwr["sport"="canyoning"]["name"]` | Canyoning **21** |
+| `freediving` | `nwr["sport"~"^(freediving|free_diving)$"]["name"]` | Freediving **1** |
+| `snorkeling` | `nwr["sport"~"^(snorkeling|snorkelling)$"]["name"]` | Snorkeling **4** |
+| `open-water-swimming` | `nwr["leisure"="swimming_area"]["name"]` | Open-water swimming **1,892** |
+| `hiking` | `relation["route"="foot"]["network"~"^(iwn|nwn)$"]["name"]` | Hiking **519**, Trekking **11** (international routes) |
+| `backpacking` | the same foot routes, for overnight travel | Backpacking **287** |
+| `trail-running` | `relation["route"="running"]["name"]` | Trail running **1,128** |
+| `scrambling` | foot/hiking routes with `sac_scale=alpine_hiking` (T5) | Scrambling **21** |
+| `mountaineering` | foot/hiking routes with `sac_scale=demanding_alpine_hiking` or `difficult_alpine_hiking` (T6) | Mountaineering **13** |
+| `alpine-skiing` | OpenSkiData `piste:type=downhill`, re-fetched from OSM | Skiing **1,500** |
+| `backcountry-skiing` | `nwr["piste:type"="backcountry"]["name"]` | Backcountry skiing **10** |
+| `snowboarding` | `piste:type=snow_park`, re-fetched from OSM | Snowboarding **500** |
+| `ski-touring` | `piste:type=skitour`, re-fetched from OSM | Ski touring **800** |
 | `cross-country-skiing` | `piste:type=nordic`, re-fetched from OSM | Cross-country skiing **1,200** |
-| `snowshoeing` | `relation["route"="snowshoe"]["name"]` | Snowshoeing **73** |
-| `sledding` | `nwr["piste:type"="sled"]["name"]` | Sledding **1,092** |
-| `horse-riding` | `relation["route"="horse"]["name"]` | Horseback riding **4,662** |
-| `mountain-biking` | `relation["route"="mtb"]` with a named national/regional network | Mountain biking **2,244** |
-| `cycling` | `relation["route"="bicycle"]["network"~"^(icn|ncn)$"]["name"]` | Cycling routes **3,540** (legacy) |
+| `snowshoeing` | `relation["route"="snowshoe"]["name"]` | Snowshoeing **74** |
+| `sledding` | `nwr["piste:type"="sled"]["name"]` | Sledding **1,087** |
+| `horse-riding` | `relation["route"="horse"]["name"]` | Horseback riding **4,660** |
+| `mountain-biking` | `relation["route"="mtb"]` with a named national/regional network | Mountain biking **2,243** |
+| `cycling` | `relation["route"="bicycle"]["network"~"^(icn|ncn)$"]["name"]` | Cycling routes **3,559** (legacy); road **9** where `surface` is paved |
+| `cycling-gravel` | named bicycle routes with a gravel or unpaved `surface` | Gravel cycling **20** |
+| `paragliding` | `nwr["sport"="paragliding"]["name"]` and named free-flying takeoff nodes | Paragliding **2,484** |
+| `hang-gliding` | `nwr["sport"="hang_gliding"]["name"]` | Hang gliding **3** |
 
 The final counts in the right-hand column are the app's folded discipline
 counts, after curated records, aliases and quarantine. They are not the raw OSM
@@ -523,6 +537,13 @@ OpenSkiMap object page is a specialist reference.
 
 - facility tags (`amenity`, `building`, `shop`, `office`, `craft`, `harbour`,
   `marina`), facility leisure values, water towers and slipways;
+- pools and indoor baths mapped as swimming areas (`swimming pool`, `lido`,
+  `ujula`, `uimahalli`, `Freibad`, `Schwimmbad`, `piscine`);
+- free-flying landing fields and training slopes, and sites whose name records
+  that they are closed or out of use (“ikke i bruk”, “stengt”, “nicht in
+  Betrieb”);
+- distance-only, class-only and venue-only names (“1 km”, “10 km”, “Bコース”,
+  “Laufstrecke”, “Finnenbahn”, “Aire de décollage”, “Badestelle”);
 - accommodation and activity-business names (lodge, hotel, hostel, resort,
   campground, chalet, guest centre, surf/dive/kite/paddle school or shop,
   riding school or stable, club, tours, guide service and common German, French
@@ -541,9 +562,13 @@ OpenSkiMap object page is a specialist reference.
 
 Scuba diving is filtered more strictly: `tourism` and `leisure` elements are
 excluded, so underwater artworks, dive shops, dive centres and pool training
-sites do not enter. Horse riding excludes riding schools and stables. The
-published scuba set is **1,196** named dive sites; horseback riding is **4,662**
-named `route=horse` routes.
+sites do not enter. Horse riding excludes riding schools and stables. The new
+sports follow the same rule: freediving schools and apnea centres, rafting
+operators, paragliding schools and hang-gliding clubs are businesses, not
+destinations. That is why the freediving and hang-gliding layers are so small:
+the tags exist, but most named elements are venues. The published scuba set is
+**1,196** named dive sites; horseback riding is **4,660** named `route=horse`
+routes.
 
 ### Catalogue-wide verification
 
@@ -552,7 +577,7 @@ for facility/business names, malformed names, duplicate slugs and source URLs,
 same-name same-activity near-duplicates within 2 km, and country-polygon
 mismatches. Final published state: **0 facility/business names, 0 malformed
 names, 0 duplicate slugs, 0 duplicate source URLs and 0 same-activity
-near-duplicates** across **23,496 source records** (23,470 published; 26
+near-duplicates** across **29,101 source records** (29,089 published; 12
 quarantined). The scan reports **41 border-country labels** and **60 off-shore
 or no-polygon points** separately; neither is a duplicate identity. For every
 off-shore point, the nearest country matches the assigned country (maximum
@@ -560,15 +585,15 @@ nearest distance 59.5 km), so they are documented coastal exceptions.
 
 The independent live sample (`npm run verify:activities -- --target 300`)
 follows stored OSM element links and re-fetches the current tags. Last result:
-**300 sampled, 300 passed, 0 issues**, across all 17 source activities and all
-six continents with records. The full audit separately re-fetches every primary
-source: **23,496 source records valid, 0 flagged**, resolved through 860
-Wikipedia-sourced records (857 unique articles), 22,634 OSM elements and 2
-official pages.
+**300 sampled, 300 passed, 0 issues**, across 32 sampled source activities and
+all six continents with records. The full audit separately re-fetches every
+primary source: **29,101 source records valid, 0 flagged**, resolved through
+860 Wikipedia-sourced records (857 unique articles), 28,239 OSM elements and
+2 official pages.
 
-The **26 quarantined generated records** are: 19 generic feature names, 3
-facility names, 3 generic activity names and 1 duplicate identity
-(`scudders-falls`). Quarantined records are absent from every bundle, search
+The **12 quarantined generated records** are: 6 generic feature names (dive
+sites, islands and a surf spot), 5 generic activity names (trails, a ski route
+and a river path) and 1 duplicate identity (`scudders-falls`). Quarantined records are absent from every bundle, search
 index and direct route.
 
 ### Activity curation queue
@@ -585,19 +610,19 @@ accepted. Nothing is published by this job.
 The following disciplines currently have no published places and render as
 honest zeroes rather than invented records:
 
-- **Air:** paragliding, hang gliding. No launch-site source has passed the
-  activity gate yet.
-- **Caving activities:** show caves and guided caving. The 502 caves are
-  public-access systems; they are not re-labelled as show-cave or guided
-  products.
-- **Mountains & Trails:** trekking, scrambling, mountaineering, trail running.
-- **Paddling:** canoeing, rafting, stand-up paddleboarding.
-- **Water:** canyoning, freediving, snorkeling, open-water swimming.
-- **Cycling & Riding:** gravel cycling, road cycling, bikepacking.
-- **Snow & Ice:** backcountry skiing, splitboarding, winter mountaineering.
+- **Caving:** established show caves and guided caving. The 502 public-access
+  cave systems include 39 show caves, but caving is published from the cave
+  layer, not as an activity product; guided wild-cave trips have no licensed
+  source and are not inferred.
+- **Cycling & Riding:** bikepacking. No OSM tag or publisher source separates a
+  multi-day off-road ride from a mountain-bike route.
+- **Snow & Ice:** splitboarding and winter mountaineering. OSM has no distinct
+  tag for either, and a splitboard tour is recorded as ski touring.
 
-Filling these slots requires a new source/query and the same admission gate; a
-zero is not a claim that the activity does not exist.
+The air, paddling, water, mountains and snow layers were filled on 6 December
+2026 from direct OSM activity tags and the Swiss hiking scale. Filling the
+remaining slots requires a new source and the same admission gate; a zero is not
+a claim that the activity does not exist.
 
 ## Tensleep route list
 
@@ -661,7 +686,7 @@ a visual or licensing review.
 | Climbing spots | 5 Dec 2026 | 45 days | OpenBeta fetch; admission audit |
 | Climbing verification | 5 Dec 2026 | 45 days | Wikipedia/Wikidata identity scan |
 | Caves | 4 Dec 2026 | 60 days | Cave World Map + show-cave access audit |
-| Activity places | 5 Dec 2026 | 60 days | OSM/OpenSkiData source audit + live sample |
+| Activity places | 6 Dec 2026 | 60 days | OSM/OpenSkiData source audit + live sample |
 | Global summits | 3 Dec 2026 | Manual quarterly review | Wikidata prominence/coordinate qualification |
 | Publisher peak lists | Per edition | Manual per edition / quarterly | Publisher membership and facts |
 | Photographs | 4–5 Dec 2026 | Weekly integrity check | Commons file titles + local assets + HEAD sample |
@@ -806,7 +831,7 @@ npm run build
 | `data/cave-access.json` | Wikidata show-cave snapshot |
 | `data/cave-audit-report.json` | Identity, access and grouping audit |
 | `data/activity-places.json` | 1,132 hand-reviewed activity places |
-| `data/activity-osm-places.json` | 22,364 generated source places (OSM; ski runs cross-checked through OpenSkiData against OSM) |
+| `data/activity-osm-places.json` | 27,969 generated source places (OSM; ski runs cross-checked through OpenSkiData against OSM) |
 | `data/activity-meta.json` | Counts, eight-category membership and curated slugs |
 | `public/data/activity/*.json` | Eight lazy category bundles, slug index and search index |
 | `data/place-photos.json`, `data/cave-photos.json`, `data/climbing-photos.json`, `data/activity-photos.json` | Photo credits and licence records |
@@ -815,7 +840,6 @@ npm run build
 | `data/mountain-discovery-report.json` | Candidate qualification/rejection report |
 | `data/poi-verification-report.json` | Catalogue-wide gate totals, reasons, samples, regressions |
 | `src/data/tensleep.ts` | Twelve-route editorial list |
-| `data/badges.json` | Application badge content, not place provenance |
 
 ## Reliability questions to settle
 
@@ -832,15 +856,15 @@ here rather than spread across old plan documents.
    ids, 222 whole-degree coordinates and 3 missing points remain. Which
    hierarchy/link defects should block publication rather than merely label a
    row?
-3. **Generated activity identity.** 22,338 generated places come from OSM tags;
+3. **Generated activity identity.** 27,957 generated places come from OSM tags;
    1,132 are hand-reviewed. How much field checking is realistic, and should
    weekly curation grow the curated share or only replace broken generated rows?
 4. **Caves are mostly suppressed.** 70,767 cave systems have no public-access
    evidence. Is a 502-system public layer the right size, or should access
    evidence be expanded from another licensed source?
-5. **Ski refresh.** The ski layer includes 3,439 newly selected OpenSkiData runs.
-   Should it be refreshed on a schedule, and how should a changed run identity be
-   handled without duplicating a resort?
+5. **Ski refresh.** The ski layer includes 4,000 selected OpenSkiData runs,
+   refreshed on 6 December 2026. Should it be refreshed on a schedule, and how
+   should a changed run identity be handled without duplicating a resort?
 6. **Source drift.** The full audit re-fetches every primary source. How often
    should that run, and which upstream failures should quarantine a record
    instead of merely opening an issue?
@@ -854,6 +878,7 @@ here rather than spread across old plan documents.
    built?
 10. **Licensing.** The legal/licensing review is still open. Which guidebook or
     land-manager route sources are approved for a route-level pilot?
-11. **Empty disciplines and Air.** 21 disciplines currently have no published
-    places. Which source and query should fill each one, and which should stay
-    empty rather than be padded?
+11. **Remaining empty disciplines.** Five disciplines still have no published
+    places: established show caves, guided caving, bikepacking, splitboarding
+    and winter mountaineering. Which licensed source could fill each one, and
+    which should stay empty rather than be padded?

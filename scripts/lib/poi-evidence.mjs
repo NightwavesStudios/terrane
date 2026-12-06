@@ -19,17 +19,35 @@ export const POI_EVIDENCE_VERSION = 1;
 /** OSM source identifiers that directly encode an activity, not a landform. */
 export const OSM_ACTIVITY_SOURCES = {
   "mountain-biking": "mountain-biking",
-  hiking: "hiking",
+  /* The hiking source also supplies international trekking routes. */
+  hiking: ["hiking", "trekking", "backpacking"],
   backpacking: "hiking",
   "horse-riding": "horse-riding",
-  cycling: "cycling",
+  /* A signed cycle route is classified road or gravel when its surface is
+     recorded, and keeps the legacy cycling id as a second membership. */
+  cycling: ["cycling", "road-cycling", "gravel-cycling"],
+  "cycling-gravel": "gravel-cycling",
   "via-ferrata": "via-ferrata",
   surfing: "surfing",
   "scuba-diving": "scuba-diving",
   rapids: "whitewater",
   whitewater: "whitewater",
-  canoe: "kayaking",
+  canoe: "canoeing",
+  kayaking: "kayaking",
   tubing: "tubing",
+  rafting: "rafting",
+  sup: "stand-up-paddleboarding",
+  canyoning: "canyoning",
+  freediving: "freediving",
+  snorkeling: "snorkeling",
+  "open-water-swimming": "open-water-swimming",
+  "trail-running": "trail-running",
+  scrambling: "scrambling",
+  mountaineering: "mountaineering",
+  paragliding: "paragliding",
+  "free-flying-takeoff": "paragliding",
+  "hang-gliding": "hang-gliding",
+  "backcountry-skiing": "backcountry-skiing",
   snowshoeing: "snowshoeing",
   sledding: "sledding",
   "ski-downhill": "alpine-skiing",
@@ -40,7 +58,7 @@ export const OSM_ACTIVITY_SOURCES = {
 
 export const ACTIVITY_IDS = new Set([
   ...Object.keys(OSM_ACTIVITY_SOURCES),
-  ...Object.values(OSM_ACTIVITY_SOURCES),
+  ...Object.values(OSM_ACTIVITY_SOURCES).flat(),
 ]);
 
 /** Activities for which a mapped OSM route or structure is itself evidence. */
@@ -258,7 +276,11 @@ export function activityEvidence(place) {
 
   const sources = Array.isArray(place.sources) ? place.sources : [];
   const osm = place.osm;
-  if (osm && OSM_ACTIVITY_SOURCES[osm.sourceId] === primary) {
+  const sourceActivities = osm ? OSM_ACTIVITY_SOURCES[osm.sourceId] : undefined;
+  const sourceSupportsActivity = Array.isArray(sourceActivities)
+    ? sourceActivities.includes(primary)
+    : sourceActivities === primary;
+  if (osm && sourceSupportsActivity) {
     const mapSource = sources.find((source) => osmElementUrl(source?.url));
     if (!mapSource) {
       return { method: null, reason: "missing_osm_element" };
