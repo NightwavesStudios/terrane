@@ -15,7 +15,7 @@ const listFilters = peakLists.map((list) => ({
 
 /** The sourced summit layer, shown as a tab of the combined places catalogue. */
 export default function SummitCatalogue() {
-  const { completedSlugs, profile, units } = useRecord();
+  const { units } = useRecord();
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState("all");
   const [ascent, setAscent] = useState("all");
@@ -46,8 +46,6 @@ export default function SummitCatalogue() {
         ascentStyleLabel(peak.ascent).toLowerCase().includes(term) ||
         peakListLabel(peak).toLowerCase().includes(term);
       if (!matches) return false;
-      if (filter === "climbed") return completedSlugs.has(peak.slug);
-      if (filter === "remaining") return !completedSlugs.has(peak.slug);
       const listFilter = listFilters.find((item) => item.id === filter);
       if (listFilter) return peak.listIds?.includes(listFilter.id);
       if (ascent === "unclassified") return !peak.ascent;
@@ -62,7 +60,7 @@ export default function SummitCatalogue() {
         (a.elevationFt ?? a.elevationM * 3.28084)
       );
     });
-  }, [query, filter, ascent, sort, completedSlugs]);
+  }, [query, filter, ascent, sort]);
 
   useEffect(() => {
     setVisible(PAGE_SIZE);
@@ -94,10 +92,6 @@ export default function SummitCatalogue() {
                   {item.label}
                 </option>
               ))}
-            </optgroup>
-            <optgroup label="Your record">
-              <option value="climbed">Climbed</option>
-              <option value="remaining">Remaining</option>
             </optgroup>
           </select>
         </label>
@@ -135,16 +129,12 @@ export default function SummitCatalogue() {
           {peaks.length.toLocaleString("en-US")}{" "}
           {peaks.length === 1 ? "summit" : "summits"}
         </span>
-        <span>{profile ? "Your record is private" : "Sign in to keep a record"}</span>
+        <span>Source-checked catalogue</span>
       </div>
 
       {peaks.length ? (
         <>
-          <PeakTable
-            peaks={peaks.slice(0, visible)}
-            completed={completedSlugs}
-            units={units}
-          />
+          <PeakTable peaks={peaks.slice(0, visible)} units={units} />
           {peaks.length > visible ? (
             <div className="form-actions">
               <button

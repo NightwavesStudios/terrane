@@ -13,7 +13,7 @@ function safeTarget(value: string | null): string {
   if (value && value.startsWith("/") && !value.startsWith("//") && !value.startsWith("/signin")) {
     return value;
   }
-  return "/progress";
+  return "/";
 }
 
 function messageFor(error: unknown): string {
@@ -26,10 +26,9 @@ function messageFor(error: unknown): string {
 }
 
 export default function SignInPage() {
-  const { profile, hydrated, localRecord } = useRecord();
+  const { profile, hydrated } = useRecord();
   const [params] = useSearchParams();
   const target = safeTarget(params.get("returnTo"));
-  const localTrips = localRecord?.trips.length ?? 0;
   const supportsPasskeys =
     typeof window !== "undefined" && typeof window.PublicKeyCredential !== "undefined";
 
@@ -116,21 +115,13 @@ export default function SignInPage() {
     return <Navigate to={target} replace />;
   }
 
-  const title = target.startsWith("/log") ? (
+  const title = target.startsWith("/collections") ? (
     <>
-      Save this <span className="display-italic">climb.</span>
-    </>
-  ) : target.startsWith("/lists") ? (
-    <>
-      Start this <span className="display-italic">list.</span>
-    </>
-  ) : target.startsWith("/peaks") ? (
-    <>
-      Log this <span className="display-italic">peak.</span>
+      Your saved <span className="display-italic">lists.</span>
     </>
   ) : (
     <>
-      Your <span className="display-italic">record.</span>
+      Your <span className="display-italic">account.</span>
     </>
   );
 
@@ -220,12 +211,6 @@ export default function SignInPage() {
                       {busy === "create" ? "Waiting for your device…" : "Create account"}
                     </button>
                   </form>
-                  {localTrips ? (
-                    <p className="auth-note">
-                      {localTrips} {localTrips === 1 ? "climb is" : "climbs are"} saved in this
-                      browser. Import after signing in.
-                    </p>
-                  ) : null}
                 </>
               ) : (
                 <>
@@ -259,12 +244,6 @@ export default function SignInPage() {
                       </button>
                     </form>
                   </details>
-                  {localTrips ? (
-                    <p className="auth-note">
-                      {localTrips} {localTrips === 1 ? "climb is" : "climbs are"} saved in this
-                      browser. Import after signing in.
-                    </p>
-                  ) : null}
                 </>
               )}
 

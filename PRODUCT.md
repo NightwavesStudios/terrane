@@ -1,7 +1,7 @@
 # Terrane product direction
 
-Terrane is a global discovery and personal record for climbing and the outdoor
-activities that connect to it. The catalogue is deliberately smaller and more
+Terrane is a global discovery surface for climbing and the outdoor activities
+that connect to it. The catalogue is deliberately smaller and more
 defensible than a generic POI directory: every published record is source-linked
 and carries an evidence tier. The climbing layer also keeps a labelled
 source-only directory tier; those rows are never counted as verified.
@@ -15,10 +15,10 @@ what the product is for and what we deliberately do not build.
 ## The core loop
 
 1. **Discover** a place or objective worth pursuing.
-2. **Organise** it into saved lists and goals.
-3. **Record** the experience, including private notes and custom climbs.
+2. **Organise** it into saved lists for a future plan.
+3. **Plan** the visit with the source-linked access and planning links.
 
-The globe is the way in; the record is the through-line. A place page should
+The globe is the way in; discovery is the through-line. A place page should
 answer “what is this, where is it, what can I do there, and where did that claim
 come from?” It should not pretend to be a route guide, a conditions report or a
 booking engine.
@@ -73,10 +73,10 @@ source publishes.
 
 ### Activity
 
-What a person actually did. The existing `Trip` record is the activity layer: it
-can attach peaks and sourced route objectives, a climbing style, date precision,
-notes and private custom climbs. Existing records, dates, list associations and
-exports must survive any future schema change.
+What a place supports: hiking, climbing, paddling, caving, cycling, snow sports
+or another sourced discipline. Activities are filters across the place
+catalogue, not a personal log. Legacy account records remain in storage but are
+not a product surface.
 
 ## Shipped surfaces
 
@@ -90,8 +90,8 @@ exports must survive any future schema change.
   categories.
 - `/places/:slug`, `/peaks/:slug`, `/caves/:slug`, `/activities/:slug` — place,
   summit, cave and activity detail pages.
-- `/collections` — private saved lists; `/progress` and `/log` — personal record;
-  `/import` and `/settings` — data portability and account controls.
+- `/collections` — private saved lists; `/settings` — profile, security and
+  account controls.
 - `/about/data` — the public data summary; `/moderation` — the review queue.
 
 There is no generic “Activities” tab. Climbing, Mountains & Trails, Caving,
@@ -184,10 +184,10 @@ facilities stay out unless they are a sourced access fact on an existing place.
 - Peak and list data are compiled from `src/data/catalogue.ts`.
 - Climbing, cave, summit-index and activity snapshots are generated JSON
   shards; the client loads only the published set.
-- D1 stores accounts, private records, contributions, candidate staging and
+- D1 stores accounts, saved lists, contributions, candidate staging and
   published community places. Passkeys are the account primitive.
-- The public catalogue and the private record are separate: saving or logging a
-  place never changes publisher-list progress or public data.
+- The public catalogue and private saved lists are separate: saving a place
+  never changes catalogue facts or public data.
 
 The full source and field map is in [DATA.md](DATA.md); deployment and account
 operations are in [OPERATIONS.md](OPERATIONS.md).
@@ -208,7 +208,7 @@ operations are in [OPERATIONS.md](OPERATIONS.md).
 
 Do not measure progress by raw record count alone. Measure published records
 with a page and source, the verified share, broken-source rate, quarantine
-reasons, review throughput and whether people save and log what they discover.
+reasons, review throughput and whether people save what they discover.
 
 ## Open product decisions
 

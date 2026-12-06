@@ -2,7 +2,6 @@ import { useMemo, useState, type FormEvent } from "react";
 import { Link, Navigate } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import { CATALOGUE, OBJECTIVE_BY_SLUG } from "../data/catalogue";
-import { completedRouteSlugs } from "../lib/progress";
 import { savedLocationHref } from "../lib/savedLocations";
 import { useRecord } from "../state/RecordContext";
 import type { UserList } from "../types/record";
@@ -19,8 +18,6 @@ export default function CollectionsPage() {
   const {
     profile,
     hydrated,
-    trips,
-    completedSlugs,
     userLists,
     createUserList,
     updateUserList,
@@ -33,12 +30,6 @@ export default function CollectionsPage() {
   const [editingId, setEditingId] = useState<string | null>(null);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
-
-  const completed = useMemo(() => {
-    const set = new Set(completedSlugs);
-    for (const slug of completedRouteSlugs(trips)) set.add(slug);
-    return set;
-  }, [completedSlugs, trips]);
 
   const results = useMemo(() => {
     const needle = query.trim().toLowerCase();
@@ -106,7 +97,7 @@ export default function CollectionsPage() {
       setError("Sign in again to create a list.");
       return;
     }
-    setMessage("Private list created.");
+    setMessage("List created.");
     reset();
   }
 
@@ -232,15 +223,15 @@ export default function CollectionsPage() {
       {userLists.length ? (
         <div className="list-index">
           {userLists.map((list) => {
-            const done = list.objectiveSlugs.filter((slug) =>
-              completed.has(slug),
-            ).length;
             return (
               <article className="data-card" key={list.id}>
                 <p className="eyebrow">
-                  {done} of {list.objectiveSlugs.length} climbed
+                  {list.objectiveSlugs.length} saved{" "}
+                  {list.objectiveSlugs.length === 1 ? "objective" : "objectives"}
                   {list.locations?.length
-                    ? ` · ${list.locations.length} saved`
+                    ? ` · ${list.locations.length} saved ${
+                        list.locations.length === 1 ? "place" : "places"
+                      }`
                     : ""}
                 </p>
                 <h2>{list.title}</h2>
@@ -254,7 +245,6 @@ export default function CollectionsPage() {
                         key={slug}
                       >
                         {OBJECTIVE_BY_SLUG.get(slug)?.name ?? slug}
-                        {completed.has(slug) ? " ✓" : ""}
                       </Link>
                     ))}
                     {(list.locations ?? []).map((location) => (
@@ -306,10 +296,6 @@ export default function CollectionsPage() {
         </section>
       )}
 
-      <p className="page-footnote">
-        These lists are part of your exported record.{" "}
-        <Link to="/progress">Peak-bagging progress</Link>.
-      </p>
     </div>
   );
 }

@@ -8,42 +8,44 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { buildFacts } from "../badges/facts";
-import { missingLaunchAwards, sourceTripForBadge } from "../badges/awards";
-import { DEFAULT_CLIMB_STYLE } from "../data/climbStyles";
-import { getList, PEAKS } from "../data/catalogue";
-import { NH48_LIST } from "../data/nh48";
-import { missingCompletions } from "../lib/completions";
-import { listProgress, statsFor, summitSlugs } from "../lib/progress";
+import type { RecordData } from "../types/account";
 import type { Units } from "../lib/format";
-import { ApiError, deleteAccount, fetchAccount, saveRecord, signOutNow, updateAccountProfile } from "../lib/api";
-import { mergeRecords, recordData } from "../lib/mergeRecords";
+import {
+  ApiError,
+  deleteAccount,
+  fetchAccount,
+  saveRecord,
+  signOutNow,
+  updateAccountProfile,
+} from "../lib/api";
 import { uniqueLocations } from "../lib/savedLocations";
 import type {
-  BadgeAward,
-  ListCompletion,
-  ListStart,
-  NewTripInput,
   Profile,
   RecordState,
   SavedLocation,
-  Trip,
-  TripPeak,
   UserList,
 } from "../types/record";
 
-const STORAGE_KEY = "terrane.record.v1";
 const UNITS_KEY = "terrane.units.v1";
 
-const EMPTY: RecordState = {
+interface AccountState {
+  profile: Profile | null;
+  userLists: UserList[];
+}
+
+/**
+ * The account payload may contain fields written by retired features. They stay
+ * opaque and are sent back unchanged so older account data survives a profile
+ * or saved-list write.
+ */
+type LegacyRecord = Omit<RecordState, "profile" | "userLists">;
+
+const EMPTY: AccountState = {
   profile: null,
-  startedLists: [],
-  listStarts: {},
-  badges: [],
-  listCompletions: [],
   userLists: [],
-  trips: [],
 };
+
+const EMPTY_LEGACY = {} as LegacyRecord;
 
 type SyncState = "idle" | "saving" | "saved" | "error";
 type Mode = "guest" | "account";
@@ -51,32 +53,15 @@ type Mode = "guest" | "account";
 interface RecordContextValue {
   profile: Profile | null;
   units: Units;
-  startedLists: string[];
-  listStarts: Record<string, ListStart>;
-  badges: BadgeAward[];
-  listCompletions: ListCompletion[];
   userLists: UserList[];
-  badgeFacts: ReturnType<typeof buildFacts>;
-  trips: Trip[];
   hydrated: boolean;
   mode: Mode;
   isModerator: boolean;
   syncState: SyncState;
   syncError: string;
-  localRecord: RecordState | null;
-  completedSlugs: Set<string>;
-  progress: ReturnType<typeof listProgress>;
-  progressFor: (listId: string) => ReturnType<typeof listProgress>;
-  stats: ReturnType<typeof statsFor>;
   updateProfile: (displayName: string, units: Units) => Promise<void>;
   setUnits: (units: Units) => Promise<void>;
   signOut: () => void;
-  startList: (listId?: string) => void;
-  addTrip: (input: NewTripInput) => Trip;
-  importTrips: (inputs: NewTripInput[]) => Trip[];
-  mergeTripPeaks: (id: string, peaks: TripPeak[]) => void;
-  updateTrip: (id: string, input: NewTripInput) => void;
-  deleteTrip: (id: string) => void;
   createUserList: (
     title: string,
     objectiveSlugs: string[],
@@ -94,7 +79,6 @@ interface RecordContextValue {
   ) => void;
   deleteUserList: (id: string) => void;
   deleteRecord: () => Promise<void>;
-  importLocalRecord: () => Promise<void>;
   retrySync: () => void;
 }
 
@@ -104,32 +88,7 @@ function newId(): string {
   if (typeof crypto !== "undefined" && "randomUUID" in crypto) {
     return crypto.randomUUID();
   }
-  return `trip_${Date.now()}_${Math.random().toString(16).slice(2)}`;
-}
-
-function readStored(): RecordState {
-  if (typeof window === "undefined") return EMPTY;
-  try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
-    if (!raw) return EMPTY;
-    const parsed = JSON.parse(raw) as Partial<RecordState>;
-    return {
-      profile: parsed.profile ?? null,
-      startedLists: Array.isArray(parsed.startedLists) ? parsed.startedLists : [],
-      listStarts:
-        parsed.listStarts && typeof parsed.listStarts === "object" ? parsed.listStarts : {},
-      badges: Array.isArray(parsed.badges) ? parsed.badges : [],
-      listCompletions: Array.isArray(parsed.listCompletions) ? parsed.listCompletions : [],
-      userLists: Array.isArray(parsed.userLists) ? parsed.userLists : [],
-      trips: Array.isArray(parsed.trips) ? parsed.trips : [],
-    };
-  } catch {
-    return EMPTY;
-  }
-}
-
-function hasLocalData(record: RecordState): boolean {
-  return record.trips.length > 0 || record.startedLists.length > 0;
+  return `list_${Date.now()}_${Math.random().toString(16).slice(2)}`;
 }
 
 function readUnitsPreference(): Units {
@@ -151,36 +110,24 @@ function storeUnitsPreference(units: Units): void {
   }
 }
 
-function tripFrom(input: NewTripInput, existing?: Trip): Trip {
-  const now = new Date().toISOString();
-  const customClimbs = (input.customClimbs ?? [])
-    .map((climb) => ({
-      id: newId(),
-      name: climb.name.trim(),
-      area: climb.area?.trim() || undefined,
-      outcome: climb.outcome,
-    }))
-    .filter((climb) => climb.name.length > 0);
-  const objectives = (input.objectives ?? []).filter(
-    (objective) => objective.slug.length > 0,
-  );
+function legacyFrom(record: RecordState): LegacyRecord {
+  const legacy = { ...record } as Record<string, unknown>;
+  delete legacy.profile;
+  delete legacy.userLists;
+  return legacy as unknown as LegacyRecord;
+}
 
+function recordData(state: AccountState, legacy: LegacyRecord): RecordData {
   return {
-    id: existing?.id ?? newId(),
-    title: input.title?.trim() || "Climbing day",
-    date: input.date,
-    precision: input.precision,
-    source: input.source,
-    notes: input.notes?.trim() ?? "",
-    peaks: input.peaks?.length
-      ? input.peaks
-      : input.peakSlugs.map((slug) => ({ slug, outcome: input.outcome })),
-    objectives: objectives.length ? objectives : undefined,
-    style: input.style ?? DEFAULT_CLIMB_STYLE,
-    customClimbs: customClimbs.length ? customClimbs : undefined,
-    createdAt: existing?.createdAt ?? now,
-    updatedAt: now,
-  };
+    ...legacy,
+    userLists: state.userLists,
+  } as RecordData;
+}
+
+function mergeUserLists(base: UserList[], incoming: UserList[]): UserList[] {
+  const merged = new Map(base.map((list) => [list.id, list]));
+  for (const list of incoming) merged.set(list.id, list);
+  return [...merged.values()];
 }
 
 function conflictPayload(error: unknown): { revision: number; record: RecordState } | null {
@@ -191,17 +138,17 @@ function conflictPayload(error: unknown): { revision: number; record: RecordStat
 }
 
 export function RecordProvider({ children }: { children: ReactNode }) {
-  const [state, setState] = useState<RecordState>(EMPTY);
+  const [state, setState] = useState<AccountState>(EMPTY);
   const [localUnits, setLocalUnits] = useState<Units>(readUnitsPreference);
   const [mode, setMode] = useState<Mode>("guest");
   const [isModerator, setIsModerator] = useState(false);
   const [hydrated, setHydrated] = useState(false);
   const [syncState, setSyncState] = useState<SyncState>("idle");
   const [syncError, setSyncError] = useState("");
-  const [localRecord, setLocalRecord] = useState<RecordState | null>(null);
   const [saveTick, setSaveTick] = useState(0);
 
   const stateRef = useRef(state);
+  const legacyRef = useRef<LegacyRecord>(EMPTY_LEGACY);
   const modeRef = useRef(mode);
   const hydratedRef = useRef(hydrated);
   const revisionRef = useRef(0);
@@ -222,9 +169,6 @@ export function RecordProvider({ children }: { children: ReactNode }) {
   }, [hydrated]);
 
   useEffect(() => {
-    const stored = readStored();
-    setLocalRecord(hasLocalData(stored) ? stored : null);
-
     let cancelled = false;
     async function boot() {
       try {
@@ -234,12 +178,17 @@ export function RecordProvider({ children }: { children: ReactNode }) {
           setMode("guest");
           setIsModerator(false);
           setState(EMPTY);
+          legacyRef.current = EMPTY_LEGACY;
           setSyncState("idle");
           return;
         }
         revisionRef.current = account.revision;
-        stateRef.current = account.record;
-        setState(account.record);
+        legacyRef.current = legacyFrom(account.record);
+        stateRef.current = {
+          profile: account.record.profile,
+          userLists: account.record.userLists ?? [],
+        };
+        setState(stateRef.current);
         if (account.record.profile) {
           setLocalUnits(account.record.profile.units);
           storeUnitsPreference(account.record.profile.units);
@@ -253,10 +202,12 @@ export function RecordProvider({ children }: { children: ReactNode }) {
           setMode("guest");
           setIsModerator(false);
           setState(EMPTY);
+          legacyRef.current = EMPTY_LEGACY;
         } else {
           setMode("guest");
           setIsModerator(false);
           setState(EMPTY);
+          legacyRef.current = EMPTY_LEGACY;
           setSyncState("error");
           setSyncError(
             error instanceof Error
@@ -296,31 +247,42 @@ export function RecordProvider({ children }: { children: ReactNode }) {
     setSyncState("saving");
 
     try {
-      const result = await saveRecord(recordData(snapshot), revisionRef.current);
+      const result = await saveRecord(
+        recordData(snapshot, legacyRef.current),
+        revisionRef.current,
+      );
       revisionRef.current = result.revision;
       setSyncState("saved");
       setSyncError("");
     } catch (error) {
       const conflict = conflictPayload(error);
       if (conflict) {
-        const merged = mergeRecords(conflict.record, snapshot);
+        legacyRef.current = legacyFrom(conflict.record);
+        const merged: AccountState = {
+          profile: snapshot.profile,
+          userLists: mergeUserLists(
+            conflict.record.userLists ?? [],
+            snapshot.userLists,
+          ),
+        };
         revisionRef.current = conflict.revision;
         stateRef.current = merged;
         setState(merged);
         dirtyRef.current = true;
-        setSyncError("This record changed in another session. Both copies were merged.");
+        setSyncError("This account changed in another session. Both copies were merged.");
         setSyncState("saving");
       } else if (error instanceof ApiError && error.status === 401) {
         modeRef.current = "guest";
         setMode("guest");
         setState(EMPTY);
+        legacyRef.current = EMPTY_LEGACY;
         setSyncState("idle");
         setSyncError("Your session expired. Sign in again to keep syncing.");
       } else {
         dirtyRef.current = true;
         setSyncState("error");
         setSyncError(
-          error instanceof Error ? error.message : "The record could not be saved.",
+          error instanceof Error ? error.message : "The account could not be saved.",
         );
       }
     } finally {
@@ -386,98 +348,6 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       .finally(() => window.location.assign("/"));
   }, []);
 
-  const startList = useCallback(
-    (listId: string = NH48_LIST.id) => {
-      if (!stateRef.current.profile) return;
-      const list = getList(listId);
-      if (!list) return;
-      setState((current) => {
-        if (current.startedLists.includes(listId)) return current;
-        return {
-          ...current,
-          startedLists: [...current.startedLists, listId],
-          listStarts: {
-            ...current.listStarts,
-            [listId]: {
-              version: list.version,
-              edition: list.edition,
-              peakSlugs: list.peaks.map((peak) => peak.slug),
-              memberSlugs: list.objectives.map((objective) => objective.slug),
-              startedAt: new Date().toISOString(),
-            },
-          },
-        };
-      });
-      markDirty();
-    },
-    [markDirty],
-  );
-
-  const addTrip = useCallback(
-    (input: NewTripInput) => {
-      const trip = tripFrom(input);
-      setState((current) => ({ ...current, trips: [trip, ...current.trips] }));
-      markDirty();
-      return trip;
-    },
-    [markDirty],
-  );
-
-  const importTrips = useCallback(
-    (inputs: NewTripInput[]) => {
-      const created = inputs.map((input) => tripFrom(input));
-      if (created.length) {
-        setState((current) => ({ ...current, trips: [...created, ...current.trips] }));
-        markDirty();
-      }
-      return created;
-    },
-    [markDirty],
-  );
-
-  const mergeTripPeaks = useCallback(
-    (id: string, peaks: TripPeak[]) => {
-      setState((current) => ({
-        ...current,
-        trips: current.trips.map((trip) => {
-          if (trip.id !== id) return trip;
-          const missing = peaks.filter(
-            (peak) => !trip.peaks.some((existing) => existing.slug === peak.slug),
-          );
-          return missing.length
-            ? { ...trip, peaks: [...trip.peaks, ...missing], updatedAt: new Date().toISOString() }
-            : trip;
-        }),
-      }));
-      markDirty();
-    },
-    [markDirty],
-  );
-
-  const updateTrip = useCallback(
-    (id: string, input: NewTripInput) => {
-      setState((current) => ({
-        ...current,
-        trips: current.trips.map((trip) =>
-          trip.id === id ? tripFrom(input, trip) : trip,
-        ),
-      }));
-      markDirty();
-    },
-    [markDirty],
-  );
-
-  const deleteTrip = useCallback(
-    (id: string) => {
-      setState((current) => ({
-        ...current,
-        trips: current.trips.filter((trip) => trip.id !== id),
-      }));
-      markDirty();
-    },
-    [markDirty],
-  );
-
   const createUserList = useCallback(
     (
       title: string,
@@ -499,7 +369,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       };
       setState((current) => ({
         ...current,
-        userLists: [...(current.userLists ?? []), list],
+        userLists: [...current.userLists, list],
       }));
       markDirty();
       return list;
@@ -519,7 +389,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
     ) => {
       setState((current) => ({
         ...current,
-        userLists: (current.userLists ?? []).map((list) => {
+        userLists: current.userLists.map((list) => {
           if (list.id !== id) return list;
           const nextLocations =
             patch.locations === undefined
@@ -553,7 +423,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
     (id: string) => {
       setState((current) => ({
         ...current,
-        userLists: (current.userLists ?? []).filter((list) => list.id !== id),
+        userLists: current.userLists.filter((list) => list.id !== id),
       }));
       markDirty();
     },
@@ -563,182 +433,50 @@ export function RecordProvider({ children }: { children: ReactNode }) {
   const deleteRecord = useCallback(async () => {
     if (modeRef.current === "account") {
       await deleteAccount();
-      window.localStorage.removeItem(STORAGE_KEY);
       window.location.assign("/");
       return;
     }
-    window.localStorage.removeItem(STORAGE_KEY);
-    setLocalRecord(null);
     setState(EMPTY);
+    legacyRef.current = EMPTY_LEGACY;
   }, []);
 
-  const importLocalRecord = useCallback(async () => {
-    const local = localRecord;
-    const current = stateRef.current;
-    if (!local || !current.profile) return;
-
-    let merged = mergeRecords(current, local);
-    setSyncState("saving");
-    try {
-      let result;
-      try {
-        result = await saveRecord(recordData(merged), revisionRef.current);
-      } catch (error) {
-        const conflict = conflictPayload(error);
-        if (!conflict) throw error;
-        merged = mergeRecords(conflict.record, merged);
-        revisionRef.current = conflict.revision;
-        result = await saveRecord(recordData(merged), conflict.revision);
-      }
-      revisionRef.current = result.revision;
-      stateRef.current = merged;
-      setState(merged);
-      setLocalRecord(null);
-      window.localStorage.removeItem(STORAGE_KEY);
-      setSyncState("saved");
-      setSyncError("");
-    } catch (error) {
-      setSyncState("error");
-      setSyncError(error instanceof Error ? error.message : "The local record could not be imported.");
-      throw error;
-    }
-  }, [localRecord]);
-
-  const badges = state.badges ?? [];
-  const listCompletions = state.listCompletions ?? [];
-  const badgeFacts = useMemo(
-    () =>
-      buildFacts({
-        trips: state.trips,
-        profile: state.profile,
-        startedLists: state.startedLists,
-        listStarts: state.listStarts,
-        completions: listCompletions,
-      }),
-    [state.trips, state.profile, state.startedLists, state.listStarts, listCompletions],
-  );
-
-  useEffect(() => {
-    if (!hydrated || !state.profile) return;
-    const missing = missingCompletions(
-      state.trips,
-      state.startedLists,
-      state.listStarts,
-      listCompletions,
-    );
-    if (missing.length) {
-      setState((current) => ({
-        ...current,
-        listCompletions: [...(current.listCompletions ?? []), ...missing],
-      }));
-      markDirty();
-    }
-  }, [hydrated, state.trips, state.startedLists, state.listStarts, listCompletions, state.profile, markDirty]);
-
-  useEffect(() => {
-    if (!hydrated || !state.profile) return;
-    const missing = missingLaunchAwards(badgeFacts, badges).map((award) => ({
-      ...award,
-      sourceTripId: sourceTripForBadge(award.badgeId, {
-        trips: state.trips,
-        profile: state.profile,
-        startedLists: state.startedLists,
-        listStarts: state.listStarts,
-        completions: listCompletions,
-      }),
-    }));
-    if (missing.length) {
-      setState((current) => ({
-        ...current,
-        badges: [...(current.badges ?? []), ...missing],
-      }));
-      markDirty();
-    }
-  }, [hydrated, badgeFacts, badges, state.trips, state.profile, state.startedLists, state.listStarts, listCompletions, markDirty]);
-
   const units = state.profile?.units ?? localUnits;
-  const completedSlugs = useMemo(() => summitSlugs(state.trips), [state.trips]);
-  const progress = useMemo(
-    () => listProgress(state.trips, state.startedLists),
-    [state.trips, state.startedLists],
-  );
-  const progressFor = useCallback(
-    (listId: string) => listProgress(state.trips, state.startedLists, listId),
-    [state.trips, state.startedLists],
-  );
-  const stats = useMemo(() => statsFor(state.trips), [state.trips]);
 
   const value = useMemo<RecordContextValue>(
     () => ({
       profile: state.profile,
       units,
-      startedLists: state.startedLists,
-      listStarts: state.listStarts,
-      badges,
-      listCompletions,
-      userLists: state.userLists ?? [],
-      badgeFacts,
-      trips: state.trips,
+      userLists: state.userLists,
       hydrated,
       mode,
       isModerator,
       syncState,
       syncError,
-      localRecord,
-      completedSlugs,
-      progress,
-      progressFor,
-      stats,
       updateProfile,
       setUnits,
       signOut,
-      startList,
-      addTrip,
-      importTrips,
-      mergeTripPeaks,
-      updateTrip,
-      deleteTrip,
       createUserList,
       updateUserList,
       deleteUserList,
       deleteRecord,
-      importLocalRecord,
       retrySync,
     }),
     [
       state.profile,
+      state.userLists,
       units,
-      state.startedLists,
-      state.listStarts,
-      badges,
-      listCompletions,
-      state.userLists ?? [],
-      badgeFacts,
-      state.trips,
       hydrated,
       mode,
       isModerator,
       syncState,
       syncError,
-      localRecord,
-      completedSlugs,
-      progress,
-      progressFor,
-      stats,
       updateProfile,
       setUnits,
       signOut,
-      startList,
-      addTrip,
-      importTrips,
-      mergeTripPeaks,
-      updateTrip,
-      deleteTrip,
       createUserList,
       updateUserList,
       deleteUserList,
       deleteRecord,
-      importLocalRecord,
       retrySync,
     ],
   );
@@ -751,5 +489,3 @@ export function useRecord(): RecordContextValue {
   if (!value) throw new Error("useRecord must be used inside RecordProvider");
   return value;
 }
-
-export const PEAK_NAMES = new Map(PEAKS.map((peak) => [peak.slug, peak.name]));

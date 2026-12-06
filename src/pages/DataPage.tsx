@@ -392,9 +392,9 @@ export default function DataPage() {
             ))}
           </ul>
           <p>
-            A discipline appears only where sourced records exist. Private log
-            styles are personal: they never change catalogue facts or peak-list
-            progress.
+            A discipline appears only where sourced records exist. Browse by
+            activity to see the places that can support it, not a promise that
+            conditions or access are current.
           </p>
           <div className="form-actions">
             <Link to="/climbing" className="button">
@@ -646,13 +646,13 @@ export default function DataPage() {
             complete world inventory
             of every trail, river or break. The build still has no
             complete route databases for bouldering, ice and mixed, scrambling
-            or cave trips, and no sourced camping or natural-landmark layers.
+            or cave exploration, and no sourced camping or natural-landmark layers.
             The counts above describe what is published now, not worldwide
             completeness.
           </p>
           <div className="form-actions">
-            <Link to="/progress" className="button">
-              Your record
+            <Link to="/places" className="button">
+              Browse all places
             </Link>
             <Link to="/summits" className="button button--bright">
               Browse the summits

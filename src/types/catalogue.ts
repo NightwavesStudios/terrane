@@ -3,9 +3,8 @@ import type { Peak } from "./geography";
 /**
  * The generalised catalogue model.
  *
- * A Place is where something is, an Objective is a climbing experience
- * attached to a place, and the existing Trip is the Activity that records what
- * a climber actually did. The catalogue is the single source of truth for
+ * A Place is where something is, an Objective is an activity attached to a
+ * place, and an Activity records what a person actually did. The catalogue is the single source of truth for
  * peaks, objectives and list membership; the peak-shaped views in this file are
  * projections of it.
  */

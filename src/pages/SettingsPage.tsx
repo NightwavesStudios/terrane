@@ -2,34 +2,26 @@ import { useEffect, useState, type FormEvent } from "react";
 import { Link, Navigate } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import { addPasskey, rotateRecoveryKey } from "../lib/api";
-import { exportCsv, exportJson } from "../lib/export";
 import { useRecord } from "../state/RecordContext";
 
 export default function SettingsPage() {
   const {
     profile,
     units,
-    startedLists,
-    listStarts,
-    badges,
-    listCompletions,
-    trips,
     hydrated,
     isModerator,
+    userLists,
     syncState,
     syncError,
-    localRecord,
     updateProfile,
     setUnits,
     signOut,
     deleteRecord,
-    importLocalRecord,
     retrySync,
   } = useRecord();
   const [name, setName] = useState(profile?.displayName ?? "");
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
-  const [importing, setImporting] = useState(false);
   const [securityBusy, setSecurityBusy] = useState<"passkey" | "recovery" | null>(null);
   const [securityMessage, setSecurityMessage] = useState("");
   const [securityError, setSecurityError] = useState("");
@@ -44,9 +36,6 @@ export default function SettingsPage() {
   if (!profile) {
     return <Navigate to={`/signin?returnTo=${encodeURIComponent("/settings")}`} replace />;
   }
-
-  const record = { profile, startedLists, listStarts, badges, listCompletions, trips };
-  const localTrips = localRecord?.trips.length ?? 0;
 
   async function save(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -75,7 +64,7 @@ export default function SettingsPage() {
   function removeRecord() {
     if (
       !window.confirm(
-        "Delete this account, including every trip, started list, passkey and recovery key? This cannot be undone.",
+        "Delete this account, including saved lists, passkeys and recovery key? This cannot be undone.",
       )
     ) {
       return;
@@ -116,35 +105,22 @@ export default function SettingsPage() {
     }
   }
 
-  async function importLocal() {
-    setError("");
-    setImporting(true);
-    try {
-      await importLocalRecord();
-      setMessage("The climbs from this browser are now in your account.");
-    } catch (caught) {
-      setError(caught instanceof Error ? caught.message : "The local record could not be imported.");
-    } finally {
-      setImporting(false);
-    }
-  }
-
   return (
     <div className="content-page">
       <PageHeader
         eyebrow="Settings"
         title={
           <>
-            Record <span className="display-italic">settings.</span>
+            Account <span className="display-italic">settings.</span>
           </>
         }
-        description="Profile, sync, export and security."
+        description="Profile, saved lists and security."
         aside={
           <div className="status-card">
             <span className="status-card__label">Storage</span>
             <strong>Cloud account</strong>
             <span>
-              {trips.length} trips · {startedLists.length} started lists
+              {userLists.length} saved {userLists.length === 1 ? "list" : "lists"}
             </span>
           </div>
         }
@@ -153,7 +129,7 @@ export default function SettingsPage() {
       <div className="settings-layout">
         <form className="settings-card" onSubmit={save}>
           <p className="eyebrow">Profile</p>
-          <h2>How the record reads.</h2>
+          <h2>How your account reads.</h2>
           <label className="form-field">
             <span>Name</span>
             <input
@@ -197,8 +173,8 @@ export default function SettingsPage() {
             <button type="submit" className="button button--bright">
               Save profile
             </button>
-            <Link to="/progress" className="button">
-              Back to progress
+            <Link to="/collections" className="button">
+              Back to saved lists
             </Link>
           </div>
         </form>
@@ -217,7 +193,7 @@ export default function SettingsPage() {
                 ? "Saving the latest change…"
                 : syncState === "error"
                   ? "A change has not reached the server yet."
-                  : "Every trip and list change is saved."}
+                  : "Every saved list change is saved."}
             </p>
             {syncError ? (
               <p className="form-error" role="alert">
@@ -228,23 +204,6 @@ export default function SettingsPage() {
               <div className="form-actions">
                 <button type="button" className="button" onClick={retrySync}>
                   Retry sync
-                </button>
-              </div>
-            ) : null}
-            {localTrips ? (
-              <div className="local-import">
-                <p className="eyebrow">From this browser</p>
-                <h3>
-                  {localTrips} {localTrips === 1 ? "climb" : "climbs"} from before accounts.
-                </h3>
-                <p>Add them to this account. Nothing is overwritten.</p>
-                <button
-                  type="button"
-                  className="button button--bright"
-                  onClick={() => void importLocal()}
-                  disabled={importing}
-                >
-                  {importing ? "Importing…" : "Import local climbs"}
                 </button>
               </div>
             ) : null}
@@ -298,30 +257,13 @@ export default function SettingsPage() {
             <p className="eyebrow">Collections</p>
             <h2>Saved lists.</h2>
             <p>
-              Build a wishlist of peaks and route objectives. It travels with
-              your exported record and never changes publisher progress.
+              Build a wishlist of peaks, places and route objectives. It stays
+              with your account and never changes public data.
             </p>
             <div className="form-actions">
               <Link to="/collections" className="button">
                 Open collections
               </Link>
-            </div>
-          </section>
-
-          <section className="settings-block">
-            <p className="eyebrow">Portable record</p>
-            <h2>Take it with you.</h2>
-            <p>Export every trip, including source, precision and peak outcome. No lock-in.</p>
-            <div className="form-actions">
-              <Link to="/import" className="button">
-                Import CSV
-              </Link>
-              <button type="button" className="button" onClick={() => exportJson(record)}>
-                Export JSON
-              </button>
-              <button type="button" className="button" onClick={() => exportCsv(record)}>
-                Export CSV
-              </button>
             </div>
           </section>
 
@@ -344,7 +286,7 @@ export default function SettingsPage() {
           <section className="settings-block settings-block--danger">
             <p className="eyebrow">Leaving / erasing</p>
             <h2>No hidden retention.</h2>
-            <p>Signing out ends the browser session. Deleting removes the account, passkeys and recovery key.</p>
+            <p>Signing out ends the browser session. Deleting removes the account, saved lists, passkeys and recovery key.</p>
             <div className="form-actions">
               <button type="button" className="button" onClick={signOut}>
                 Sign out

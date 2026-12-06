@@ -51,12 +51,6 @@ export interface CustomClimb {
   outcome: PeakOutcome;
 }
 
-export interface NewCustomClimb {
-  name: string;
-  area?: string;
-  outcome: PeakOutcome;
-}
-
 export interface Trip {
   id: string;
   title: string;
@@ -145,30 +139,4 @@ export interface ListStart {
   /** Full membership snapshot, including route objectives. */
   memberSlugs?: string[];
   startedAt: string;
-}
-
-export interface NewTripInput {
-  title?: string;
-  date: string;
-  precision: DatePrecision;
-  source: TripSource;
-  notes?: string;
-  peakSlugs: string[];
-  outcome: PeakOutcome;
-  /** Per-peak outcomes for imports and multi-outcome trips. */
-  peaks?: TripPeak[];
-  /** Sourced route-list outcomes, kept separate from summit outcomes. */
-  objectives?: TripObjective[];
-  style?: ClimbStyle;
-  customClimbs?: NewCustomClimb[];
-}
-
-export interface ListProgress {
-  listId: string;
-  total: number;
-  completed: number;
-  remaining: number;
-  percent: number;
-  completedSlugs: Set<string>;
-  started: boolean;
 }

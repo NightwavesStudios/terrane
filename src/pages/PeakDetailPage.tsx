@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useNavigate, useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
@@ -7,20 +7,12 @@ import PageHeader from "../components/PageHeader";
 import PlanBlock from "../components/PlanBlock";
 import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
-import { climbStyleLabel, tripStyle } from "../data/climbStyles";
-import {
-  getListForPeak,
-  getPeak,
-  PEAKS,
-  peakRankInList,
-} from "../data/catalogue";
-import type { CatalogueList } from "../types/catalogue";
+import { getListForPeak, getPeak, PEAKS, peakRankInList } from "../data/catalogue";
 import { ascentStyleLabel } from "../lib/ascent";
 import { formatElevation } from "../lib/format";
 import { areaForPeak } from "../lib/peakAreas";
 import { loadPlacePhoto } from "../lib/placePhoto";
-import { formatTripDate, getPeakTrips } from "../lib/progress";
-import { PEAK_NAMES, useRecord } from "../state/RecordContext";
+import { useRecord } from "../state/RecordContext";
 import type { SourcePhoto } from "../types/photos";
 
 function splitLocation(location: string | undefined): {
@@ -123,9 +115,7 @@ function sourceLabel(listId: string | undefined): string {
 export default function PeakDetailPage() {
   const { slug = "" } = useParams();
   const peak = getPeak(slug);
-  const navigate = useNavigate();
-  const { profile, units, progressFor, trips, completedSlugs, startList } =
-    useRecord();
+  const { units } = useRecord();
   const [photo, setPhoto] = useState<SourcePhoto | null>(null);
 
   // The photo index is its own chunk, so it arrives after the facts do.
@@ -163,14 +153,6 @@ export default function PeakDetailPage() {
   const area = areaForPeak(peak);
   const primaryList = lists[0];
   const primaryRank = peakRankInList(peak, primaryList?.id);
-  const climbed = completedSlugs.has(peak.slug);
-  const peakTrips = getPeakTrips(trips, peak.slug);
-  const attempted = !climbed && peakTrips.length > 0;
-  const logTarget = `/log?peak=${peak.slug}`;
-  const logHref = profile
-    ? logTarget
-    : `/signin?returnTo=${encodeURIComponent(logTarget)}`;
-  const status = climbed ? "Climbed" : attempted ? "Attempted" : "Not climbed";
   const sourceHref = peak.sourceUrl ?? primaryList?.sourceUrl;
   const sourceName = primaryList ? sourceLabel(primaryList.id) : "Wikidata item";
   const directionsHref = `https://www.google.com/maps/dir/?api=1&destination=${peak.lat},${peak.lon}`;
@@ -183,17 +165,6 @@ export default function PeakDetailPage() {
   const aboutText = peak.description
     ? peak.description
     : summitAbout(peak, country, region, lists.length, units);
-
-  function startListFor(list: CatalogueList) {
-    if (!profile) {
-      navigate(
-        `/signin?returnTo=${encodeURIComponent(`/lists/${list.slug}?start=1`)}`,
-      );
-      return;
-    }
-    startList(list.id);
-    navigate(`/lists/${list.slug}`);
-  }
 
   return (
     <div className="content-page content-page--detail">
@@ -221,17 +192,7 @@ export default function PeakDetailPage() {
           </div>
 
           <div className="peak-hero__aside">
-            <span
-              className={`peak-status${climbed ? " is-climbed" : attempted ? " is-attempted" : ""}`}
-            >
-              <i aria-hidden="true" />
-              {status}
-            </span>
             <div className="peak-hero__actions">
-              <Link to={logHref} className="button button--bright">
-                <Icon name="check" size={16} />
-                {climbed ? "Log another climb" : "Log this climb"}
-              </Link>
               <SaveButton
                 target={{ kind: "peak", slug: peak.slug, name: peak.name }}
               />
@@ -342,46 +303,6 @@ export default function PeakDetailPage() {
           <div className="peak-body__main">
             <section className="peak-section">
               <div className="peak-section__head">
-                <h2>Your record</h2>
-                {peakTrips.length ? (
-                  <span>{peakTrips.length} recorded</span>
-                ) : null}
-              </div>
-              {peakTrips.length ? (
-                <div className="trip-list">
-                  {peakTrips.slice(0, 4).map((trip) => (
-                    <Link
-                      key={trip.id}
-                      to={`/log?trip=${trip.id}`}
-                      className="trip-row"
-                    >
-                      <span>
-                        <strong>{formatTripDate(trip)}</strong>
-                        <small>
-                          {trip.title ||
-                            trip.peaks
-                              .map(
-                                (item) =>
-                                  PEAK_NAMES.get(item.slug) ?? item.slug,
-                              )
-                              .join(", ")}
-                        </small>
-                      </span>
-                      <span className="trip-row__outcome">
-                        {climbStyleLabel(tripStyle(trip))}
-                      </span>
-                    </Link>
-                  ))}
-                </div>
-              ) : (
-                <p className="detail-copy">
-                  Ascents, attempts and notes will appear here.
-                </p>
-              )}
-            </section>
-
-            <section className="peak-section">
-              <div className="peak-section__head">
                 <h2>Lists</h2>
                 {lists.length ? (
                   <span>
@@ -398,35 +319,21 @@ export default function PeakDetailPage() {
                 </p>
               ) : null}
               <div className="peak-list-rows">
-                {lists.map((list) => {
-                  const listState = progressFor(list.id);
-                  return (
-                    <div className="peak-list-row" key={list.id}>
-                      <div className="peak-list-row__copy">
-                        <Link to={`/lists/${list.slug}`}>{list.title}</Link>
-                        <p>
-                          {list.publisher} · {list.edition}
-                        </p>
-                      </div>
-                      {listState.started ? (
-                        <div className="peak-list-row__standing">
-                          <strong>{listState.percent}%</strong>
-                          <span>
-                            {listState.completed} of {listState.total}
-                          </span>
-                        </div>
-                      ) : (
-                        <button
-                          type="button"
-                          className="button button--small"
-                          onClick={() => startListFor(list)}
-                        >
-                          <Icon name="list" size={14} /> Start list
-                        </button>
-                      )}
+                {lists.map((list) => (
+                  <Link
+                    to={`/lists/${list.slug}`}
+                    className="peak-list-row"
+                    key={list.id}
+                  >
+                    <div className="peak-list-row__copy">
+                      <strong>{list.title}</strong>
+                      <p>
+                        {list.publisher} · {list.edition}
+                      </p>
                     </div>
-                  );
-                })}
+                    <Icon name="arrow" size={16} />
+                  </Link>
+                ))}
               </div>
             </section>
           </div>
@@ -445,7 +352,7 @@ export default function PeakDetailPage() {
                     ]
                   : []
               }
-              note="Terrane records the summit, its facts, its lists and your own ascents. Route grades, beta, access and conditions stay with the source."
+              note="Terrane records the summit, its facts and its publisher lists. Route grades, beta, access and conditions stay with the source."
             />
           </aside>
         </div>

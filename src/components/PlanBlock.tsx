@@ -10,7 +10,7 @@ export interface PlanLink {
 /**
  * The consistent way out of Terrane.
  *
- * Every page that can lead to a trip shows the same block: labelled outbound
+ * Every page that can lead outdoors shows the same block: labelled outbound
  * links, with the source's role stated and no claim of live access, conditions
  * or route beta.
  */

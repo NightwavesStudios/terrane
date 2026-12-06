@@ -6,11 +6,11 @@ export type IconName =
   | "compass"
   | "crag"
   | "download"
+  | "layers"
   | "list"
   | "peak"
   | "pin"
   | "plus"
-  | "progress"
   | "search"
   | "star"
   | "user";
@@ -42,6 +42,13 @@ const paths: Record<IconName, ReactNode> = {
       <path d="M5 20h14" />
     </>
   ),
+  layers: (
+    <>
+      <path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z" />
+      <path d="m3 12 9 4.5 9-4.5" />
+      <path d="m3 16.5 9 4.5 9-4.5" />
+    </>
+  ),
   list: (
     <>
       <path d="M9 7h11M9 12h11M9 17h11" />
@@ -61,12 +68,6 @@ const paths: Record<IconName, ReactNode> = {
     </>
   ),
   plus: <path d="M12 5v14M5 12h14" />,
-  progress: (
-    <>
-      <path d="M5 19V9M12 19V5M19 19v-7" />
-      <path d="M3 19h18" />
-    </>
-  ),
   search: (
     <>
       <circle cx="10.8" cy="10.8" r="6.4" />

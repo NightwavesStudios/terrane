@@ -7,15 +7,12 @@ import CaveDetailPage from "./pages/CaveDetailPage";
 import CollectionsPage from "./pages/CollectionsPage";
 import DataPage from "./pages/DataPage";
 import ExplorePage from "./pages/ExplorePage";
-import ImportPage from "./pages/ImportPage";
 import ListDetailPage from "./pages/ListDetailPage";
-import LogPage from "./pages/LogPage";
 import ModerationPage from "./pages/ModerationPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import PeakDetailPage from "./pages/PeakDetailPage";
 import PlaceDetailPage from "./pages/PlaceDetailPage";
 import PlacesPage from "./pages/PlacesPage";
-import ProgressPage from "./pages/ProgressPage";
 import SettingsPage from "./pages/SettingsPage";
 import SignInPage from "./pages/SignInPage";
 import { LocationProvider } from "./state/LocationContext";
@@ -59,11 +56,12 @@ export function AppRoutes() {
           <Route path="moderation" element={<ModerationPage />} />
           <Route path="collections" element={<CollectionsPage />} />
           {/* The publisher-list index is retired; list records keep their pages. */}
-          <Route path="lists" element={<Navigate to="/progress" replace />} />
+          <Route path="lists" element={<Navigate to="/places" replace />} />
           <Route path="lists/:slug" element={<ListDetailPage />} />
-          <Route path="log" element={<LogPage />} />
-          <Route path="import" element={<ImportPage />} />
-          <Route path="progress" element={<ProgressPage />} />
+          {/* Retired personal-record URLs now return to discovery. */}
+          <Route path="log" element={<Navigate to="/" replace />} />
+          <Route path="import" element={<Navigate to="/" replace />} />
+          <Route path="progress" element={<Navigate to="/" replace />} />
           <Route path="signin" element={<SignInPage />} />
           <Route path="settings" element={<SettingsPage />} />
           <Route path="about/data" element={<DataPage />} />

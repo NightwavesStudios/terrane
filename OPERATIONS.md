@@ -42,12 +42,12 @@ Passkeys are bound to their origin, so preview and production accounts are
 separate even after production is published. Publishing production is an owner
 decision. After an authorized publish, check `/api/health` (expect
 `{"ok":true,"storage":"d1","accounts":"passkey"}`), create a passkey account,
-save a climb, reload, sign in with the passkey, sign out, and sign in with the
+save a list, reload, sign in with the passkey, sign out, and sign in with the
 recovery key in a separate browser context.
 
 The Vercel rewrite sends every non-API path to `index.html` so nested routes
 survive a reload; `/api/*` is deliberately excluded and returns a real 404. Check
-`/`, `/progress`, `/summits`, `/caves`, `/activities/snow-ice`, `/settings` and
+`/`, `/collections`, `/summits`, `/caves`, `/activities/snow-ice`, `/settings` and
 `/about/data` return HTML, and `/api/me` remains non-HTML 404.
 
 ## Accounts and storage
@@ -262,11 +262,10 @@ the record and record the decision.
 
 ## Recovery
 
-The JSON export contains the profile, list progress, list starts and every trip
-with style, display date and peak names, including custom climbs. Keep it before
-deleting an account or clearing browser storage. CSV export is one row per
-catalogue peak and can be imported back through the documented template; custom
-climbs live in the JSON archive.
+Saved lists live in the account record in D1. The product no longer exposes a
+personal climb log or an in-app export/import surface. Keep an independent D1
+backup if account data must be retained, and save the recovery key before
+changing devices or deleting an account.
 
 If the Worker returns 500s after a deploy, inspect the Sites deployment receipt
 and Worker logs. `ensureSchema` creates missing D1 tables on first request; it

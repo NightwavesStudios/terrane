@@ -181,6 +181,42 @@ const ACTIVITY_LAYERS = ACTIVITY_GROUP_IDS.flatMap((group) =>
   Object.values(activityLayerIds(group)),
 );
 
+/**
+ * Hide or show the whole POI stack. A category toggle only changes a handful
+ * of layers, but clearing every category changes 70+. Setting those one by one
+ * made a large desktop map spend seconds rebuilding the style while the click
+ * was still being handled. A single style diff keeps that operation atomic.
+ */
+function applyPoiLayerVisibility(
+  map: MapLibreMap,
+  updates: Map<string, "visible" | "none">,
+) {
+  const changed = [...updates].filter(([layer, desired]) => {
+    if (!map.getLayer(layer)) return false;
+    const current = map.getLayoutProperty(layer, "visibility") ?? "visible";
+    return current !== desired;
+  });
+  if (!changed.length) return;
+
+  if (changed.length < 12) {
+    for (const [layer, desired] of changed) {
+      map.setLayoutProperty(layer, "visibility", desired);
+    }
+    return;
+  }
+
+  const style = map.getStyle();
+  for (const layer of style.layers) {
+    const desired = updates.get(layer.id);
+    if (!desired) continue;
+    (layer as { layout?: Record<string, unknown> }).layout = {
+      ...((layer as { layout?: Record<string, unknown> }).layout ?? {}),
+      visibility: desired,
+    };
+  }
+  map.setStyle(style, { diff: true });
+}
+
 const USER_LOCATION_LAYERS = [
   "user-location-accuracy",
   "user-location-outline",
@@ -916,34 +952,6 @@ export default function MapGlobe({
 
   useEffect(() => {
     const liveMap = mapRef.current;
-    if (!liveMap || !mapReady) return;
-    const desired = showPeaks ? "visible" : "none";
-    for (const layer of PEAK_LAYERS) {
-      if (
-        liveMap.getLayer(layer) &&
-        liveMap.getLayoutProperty(layer, "visibility") !== desired
-      ) {
-        liveMap.setLayoutProperty(layer, "visibility", desired);
-      }
-    }
-  }, [mapReady, showPeaks, peaks]);
-
-  useEffect(() => {
-    const liveMap = mapRef.current;
-    if (!liveMap || !mapReady) return;
-    const desired = showSpots ? "visible" : "none";
-    for (const layer of SPOT_LAYERS) {
-      if (
-        liveMap.getLayer(layer) &&
-        liveMap.getLayoutProperty(layer, "visibility") !== desired
-      ) {
-        liveMap.setLayoutProperty(layer, "visibility", desired);
-      }
-    }
-  }, [mapReady, showSpots, filteredSpots]);
-
-  useEffect(() => {
-    const liveMap = mapRef.current;
     if (!liveMap || !mapReady || !caves.length) return;
     try {
       ensureCaveLayers(liveMap, caves);
@@ -981,34 +989,34 @@ export default function MapGlobe({
   useEffect(() => {
     const liveMap = mapRef.current;
     if (!liveMap || !mapReady) return;
-    const desired = showCaves ? "visible" : "none";
-    for (const layer of CAVE_LAYERS) {
-      if (
-        liveMap.getLayer(layer) &&
-        liveMap.getLayoutProperty(layer, "visibility") !== desired
-      ) {
-        liveMap.setLayoutProperty(layer, "visibility", desired);
-      }
-    }
-  }, [mapReady, showCaves, caves]);
+    const updates = new Map<string, "visible" | "none">();
+    const peakVisibility = showPeaks ? "visible" : "none";
+    for (const layer of PEAK_LAYERS) updates.set(layer, peakVisibility);
+    const spotVisibility = showSpots ? "visible" : "none";
+    for (const layer of SPOT_LAYERS) updates.set(layer, spotVisibility);
+    const caveVisibility = showCaves ? "visible" : "none";
+    for (const layer of CAVE_LAYERS) updates.set(layer, caveVisibility);
 
-  useEffect(() => {
-    const liveMap = mapRef.current;
-    if (!liveMap || !mapReady) return;
     const visibleGroups = new Set(activeActivityGroups);
     for (const group of ACTIVITY_GROUP_IDS) {
       const desired =
         showActivities && visibleGroups.has(group) ? "visible" : "none";
       for (const layer of Object.values(activityLayerIds(group))) {
-        if (
-          liveMap.getLayer(layer) &&
-          liveMap.getLayoutProperty(layer, "visibility") !== desired
-        ) {
-          liveMap.setLayoutProperty(layer, "visibility", desired);
-        }
+        updates.set(layer, desired);
       }
     }
-  }, [mapReady, showActivities, activeActivityGroups]);
+    applyPoiLayerVisibility(liveMap, updates);
+  }, [
+    mapReady,
+    showPeaks,
+    showSpots,
+    showCaves,
+    showActivities,
+    activeActivityGroups,
+    filteredSpots,
+    caves,
+    activities,
+  ]);
 
   useEffect(() => {
     const liveMap = mapRef.current;

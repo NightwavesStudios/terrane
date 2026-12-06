@@ -43,10 +43,6 @@ export default function PrimaryNav() {
     pathname.startsWith("/peaks/") ||
     pathname === "/activities" ||
     pathname.startsWith("/activities/");
-  const showLogCta = !/^\/(log|signin|lists\/|peaks\/|places\/|caves(?:\/|$))/.test(
-    pathname,
-  );
-
   return (
     <>
       <header className="primary-header">
@@ -82,18 +78,12 @@ export default function PrimaryNav() {
             <NavLink
               to={accountHref}
               className="account-chip"
-              aria-label={profile ? `Open ${profile.displayName}'s record settings` : "Sign in or create a record"}
+              aria-label={profile ? `Open ${profile.displayName}'s account settings` : "Sign in"}
             >
               <span className={`account-chip__avatar${profile ? "" : " account-chip__avatar--guest"}`}>
                 {profile ? initials(profile.displayName) : <Icon name="user" size={16} />}
               </span>
               <span className="account-chip__name">{profile?.displayName ?? "Sign in"}</span>
-            </NavLink>
-          ) : null}
-          {showLogCta ? (
-            <NavLink to="/log" className="nav-cta">
-              <Icon name="plus" size={15} />
-              Log a climb
             </NavLink>
           ) : null}
         </div>
@@ -117,15 +107,6 @@ export default function PrimaryNav() {
           <Icon name="search" size={20} />
           <span>Search</span>
         </Link>
-        <NavLink
-          to="/log"
-          className={({ isActive }) => `${linkClass({ isActive })} nav-link--log`}
-        >
-          <span className="mobile-log-mark">
-            <Icon name="plus" size={18} />
-          </span>
-          <span>Log</span>
-        </NavLink>
         <NavLink to="/collections" className={linkClass}>
           <Icon name="star" size={20} />
           <span>Saved</span>

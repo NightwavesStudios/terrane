@@ -1,10 +1,10 @@
 # Terrane
 
-A quiet record of climbing and outdoor places: a blue-hour globe, sourced
+A quiet way into climbing and outdoor places: a blue-hour globe, sourced
 climbing areas, public-access caves, summit objectives and activity places, with
-a private log and portable record.
+private saved lists for planning what comes next.
 
-Terrane is a discovery and personal-record product, not a route guidebook or a
+Terrane is a discovery product, not a route guidebook, a personal logbook or a
 generic outdoor POI directory. Every published record is source-linked and
 carries an evidence tier. The climbing layer also keeps a labelled source-only
 directory tier, never counted as verified. Uncertainty is labelled; failed
@@ -31,15 +31,16 @@ The exact counts, sources, licences, verification rules and known gaps are in
 ## What ships
 
 - **Explore** — globe, Discover search, location-aware nearby suggestions, and
-  separate climbing, cave and summit layers.
+  separate climbing, cave and summit layers with select-all and unselect-all
+  controls.
 - **Places** — climbing areas, caves, summits and the eight map categories:
   Climbing, Mountains & Trails, Caving, Paddling, Water, Cycling & Riding,
   Snow & Ice and Air.
 - **Place pages** — identity, location, source evidence, confidence, access
   caveat and outbound planning links. OpenStreetMap stays an audit source, never
   the destination link.
-- **Private record** — passkey account, saved lists, climbing log, progress,
-  import/export and account deletion.
+- **Saved lists** — passkey account, private collections of places and
+  objectives, and account deletion.
 - **Moderation** — CC0 community place submissions and a private candidate
   queue. Candidates never become public without a moderator approval and a
   separate publish action.

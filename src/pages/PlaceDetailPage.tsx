@@ -8,7 +8,7 @@ import PageHeader from "../components/PageHeader";
 import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import SpotBreadcrumbs from "../components/SpotBreadcrumbs";
-import { getListsForPlace, getPlace, listShortName } from "../data/catalogue";
+import { getListsForPlace, getPlace } from "../data/catalogue";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { fetchApprovedPlace } from "../lib/api";
 import {
@@ -27,7 +27,6 @@ import {
 import { disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel } from "../lib/freshness";
 import { loadClimbingSpotPhoto } from "../lib/placePhoto";
-import { useRecord } from "../state/RecordContext";
 import type { SourcePhoto } from "../types/photos";
 import type { Place, PlaceCoverage } from "../types/catalogue";
 
@@ -53,7 +52,6 @@ const SPOT_KIND_LABELS = {
 
 /** The verified and moderated place records that predate the spot catalogue. */
 function PlaceRecord({ place }: { place: Place }) {
-  const { profile, progressFor } = useRecord();
   const lists = getListsForPlace(place.slug);
   const coordinates =
     typeof place.lat === "number" && typeof place.lon === "number"
@@ -128,45 +126,23 @@ function PlaceRecord({ place }: { place: Place }) {
         </p>
         {lists.length ? (
           <div className="list-index">
-            {lists.map((list) => {
-              const progress = progressFor(list.id);
-              return (
-                <Link
-                  to={`/lists/${list.slug}`}
-                  className="list-index__row"
-                  key={list.id}
-                >
-                  <div className="list-index__main">
-                    <p className="eyebrow">
-                      {list.publisher} · {list.edition}
-                    </p>
-                    <h2>{list.title}</h2>
-                    <p>{list.description}</p>
-                    <span className="list-index__meta">
-                      {progress.started
-                        ? `${progress.completed} climbed`
-                        : profile
-                          ? "Not started"
-                          : "Open to browse"}
-                    </span>
-                  </div>
-                  <div className="list-index__progress">
-                    <span className="list-index__value">
-                      {progress.started ? `${progress.percent}%` : "—"}
-                    </span>
-                    <span className="list-index__meter" aria-hidden="true">
-                      <i
-                        style={{
-                          width: `${progress.started ? progress.percent : 0}%`,
-                        }}
-                      />
-                    </span>
-                    <small>{listShortName(list)}</small>
-                  </div>
-                  <Icon name="arrow" size={18} />
-                </Link>
-              );
-            })}
+            {lists.map((list) => (
+              <Link
+                to={`/lists/${list.slug}`}
+                className="list-index__row"
+                key={list.id}
+              >
+                <div className="list-index__main">
+                  <p className="eyebrow">
+                    {list.publisher} · {list.edition}
+                  </p>
+                  <h2>{list.title}</h2>
+                  <p>{list.description}</p>
+                  <span className="list-index__meta">Publisher list</span>
+                </div>
+                <Icon name="arrow" size={18} />
+              </Link>
+            ))}
           </div>
         ) : null}
       </section>

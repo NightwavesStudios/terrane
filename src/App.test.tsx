@@ -38,7 +38,8 @@ describe("App", () => {
   it("retires the lists index but keeps each list's own page", () => {
     const detail = renderAt("/lists/nh48");
     expect(detail).not.toContain('href="/lists"');
-    expect(detail).toContain('href="/progress"');
+    expect(detail).toContain('href="/summits"');
+    expect(detail).not.toContain('href="/progress"');
   });
 
   it("serves peak pages and list memberships from the generalised catalogue", () => {
@@ -123,14 +124,13 @@ describe("App", () => {
     expect(data).toContain("Ice &amp; mixed");
   });
 
-  it("renders the Progress empty state without invented statistics", () => {
-    const html = renderAt("/progress");
-
-    expect(html).toContain("Your first");
-    expect(html).toContain("ascent");
-    expect(html).toContain("No record yet");
-    expect(html).toContain("Start with one summit.");
-    expect(html).not.toContain("1,234");
+  it("retires the personal-record routes", () => {
+    for (const path of ["/log", "/progress", "/import"]) {
+      const html = renderAt(path);
+      expect(html).not.toContain("No record yet");
+      expect(html).not.toContain("Log a climb");
+      expect(html).toContain("Skip to content");
+    }
   });
 
   it("renders the NH 48 list and its 48 rows", () => {
@@ -139,7 +139,7 @@ describe("App", () => {
     expect(html).toContain("The");
     expect(html).toContain("New Hampshire 48.");
     expect(html).toContain("All 48 peaks");
-    expect(html).toContain("Not started");
+    expect(html).toContain("Source-checked");
     expect(html).toContain("Mount Tecumseh");
   });
 
@@ -264,7 +264,7 @@ describe("App", () => {
     expect(placeHtml).toContain("Tensleep Canyon: Editor");
   });
 
-  it("renders the local-record surface and all list sources", () => {
+  it("renders the account surface and all list sources", () => {
     const signIn = renderAt("/signin");
     expect(signIn).toContain("Passkey account");
     expect(signIn).toContain("Create account");

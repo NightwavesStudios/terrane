@@ -120,6 +120,7 @@ function count(value: number): string {
 
 export default function ExplorePage() {
   const [selected, setSelected] = useState<Selection>(null);
+  const [layersOpen, setLayersOpen] = useState(false);
   const [spots, setSpots] = useState<ClimbingSpot[] | null>(null);
   const [spotsLoading, setSpotsLoading] = useState(false);
   const [spotsError, setSpotsError] = useState("");
@@ -161,7 +162,7 @@ export default function ExplorePage() {
   const activeCategory = ACTIVITY_GROUPS.find(
     (category) => category === requestedCategory,
   );
-  const { profile, units } = useRecord();
+  const { units } = useRecord();
   const { location, status, error, locate } = useUserLocation();
 
   /* A category link from another page is a starting filter, not permanent
@@ -171,12 +172,16 @@ export default function ExplorePage() {
     setVisibleGroups(new Set([activeCategory]));
     setExpandedGroup(activeCategory);
     setHiddenDisciplines(new Set());
+    setLayersOpen(true);
   }, [activeCategory]);
 
   const visibleActivityGroups = useMemo(
     () => ACTIVITY_GROUPS.filter((group) => visibleGroups.has(group)),
     [visibleGroups],
   );
+  const allSelected =
+    visibleGroups.size === ALL_ACTIVITY_GROUPS.length &&
+    hiddenDisciplines.size === 0;
 
   const requestSpots = useCallback(() => {
     if (spotsRequested.current) return;
@@ -391,6 +396,13 @@ export default function ExplorePage() {
     setExpandedGroup(null);
   }
 
+  function unselectAll() {
+    clearCategoryParam();
+    setVisibleGroups(new Set());
+    setHiddenDisciplines(new Set());
+    setExpandedGroup(null);
+  }
+
   function locateArea(area: PeakArea) {
     setSelected(null);
     setFocus({
@@ -423,10 +435,6 @@ export default function ExplorePage() {
     selected?.kind === "activity"
       ? activityPlaces.find((place) => place.slug === selected.slug)
       : undefined;
-  const logTarget = selectedPeak ? `/log?peak=${selectedPeak.slug}` : "/log";
-  const logHref = profile
-    ? logTarget
-    : `/signin?returnTo=${encodeURIComponent(logTarget)}`;
 
   function awayFrom(lat: number | null, lon: number | null): string {
     if (!location || lat === null || lon === null) return "";
@@ -490,6 +498,19 @@ export default function ExplorePage() {
             </span>
           ) : null}
         </button>
+        <button
+          type="button"
+          className="search-open globe-layers-toggle"
+          aria-expanded={layersOpen}
+          aria-controls="globe-layers"
+          onClick={() => setLayersOpen((current) => !current)}
+        >
+          <Icon name="layers" size={15} />
+          <span className="search-open-label">Layers</span>
+          <span className="spot-toggle__count">
+            {visibleGroups.size}/{ACTIVITY_GROUP_DEFINITIONS.length}
+          </span>
+        </button>
         {error ? (
           <p className="location-note" role="alert">
             {error}{" "}
@@ -516,30 +537,45 @@ export default function ExplorePage() {
           }}
         />
         <div
-          className="activity-legend globe-categories"
+          id="globe-layers"
+          className={`activity-legend globe-categories${layersOpen ? " is-open" : ""}`}
           role="group"
-          aria-label="Globe categories"
+          aria-label="Map layers"
         >
           <div className="globe-categories__head">
-            <span className="eyebrow">Globe categories</span>
-            <button
-              type="button"
-              className={`globe-categories__all${
-                visibleGroups.size === ALL_ACTIVITY_GROUPS.length &&
-                hiddenDisciplines.size === 0
-                  ? " is-active"
-                  : ""
-              }`}
-              aria-pressed={
-                visibleGroups.size === ALL_ACTIVITY_GROUPS.length &&
-                hiddenDisciplines.size === 0
-              }
-              onClick={selectAll}
+            <div className="globe-categories__heading">
+              <span className="eyebrow">Map layers</span>
+              <span className="globe-categories__summary">
+                {visibleGroups.size}/{ACTIVITY_GROUP_DEFINITIONS.length} categories
+              </span>
+            </div>
+            <div
+              className="globe-categories__actions"
+              role="group"
+              aria-label="Bulk layer controls"
             >
+              <button
+                type="button"
+                className="globe-categories__action"
+                onClick={selectAll}
+                disabled={allSelected}
+              >
+                Select all
+              </button>
+              <button
+                type="button"
+                className="globe-categories__action"
+                onClick={unselectAll}
+                disabled={visibleGroups.size === 0}
+              >
+                Unselect all
+              </button>
+            </div>
+            <div className="globe-categories__all">
               <span className="activity-legend__all" aria-hidden="true" />
               All outdoor places
               <small>{count(ALL_OUTDOOR_PLACES_COUNT)}</small>
-            </button>
+            </div>
           </div>
 
           {ACTIVITY_GROUP_DEFINITIONS.map((group) => {
@@ -890,9 +926,6 @@ export default function ExplorePage() {
           <div className="globe-preview__actions">
             <Link to={`/peaks/${selectedPeak.slug}`} className="button">
               View peak
-            </Link>
-            <Link to={logHref} className="button button--bright">
-              <Icon name="plus" size={15} /> Log climb
             </Link>
           </div>
         </aside>

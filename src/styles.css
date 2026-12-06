@@ -642,8 +642,6 @@ button.text-link {
   vertical-align: 1px;
 }
 
-/* ── progress ─────────────────────────────────────────────── */
-
 .stat-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -696,12 +694,6 @@ button.text-link {
   letter-spacing: 0.05em;
 }
 
-.progress-panel {
-  margin-top: 56px;
-  padding-top: 24px;
-  border-top: 1px solid var(--line);
-}
-
 .panel-heading {
   display: flex;
   align-items: flex-start;
@@ -743,16 +735,6 @@ button.text-link {
   font: 8px var(--mono);
   letter-spacing: 0.12em;
   text-transform: uppercase;
-}
-
-.progress-panel .empty-state {
-  padding: 38px 0 30px;
-  border-bottom: 0;
-}
-
-.progress-panel .empty-state__art {
-  width: 112px;
-  height: 112px;
 }
 
 .panel-empty {
@@ -1655,10 +1637,6 @@ button.text-link {
     font-size: 36px;
   }
 
-  .progress-panel {
-    margin-top: 42px;
-  }
-
   .panel-heading {
     gap: 14px;
   }
@@ -1669,15 +1647,6 @@ button.text-link {
 
   .history-head {
     display: none;
-  }
-
-  .progress-panel .empty-state {
-    padding: 30px 0 22px;
-  }
-
-  .progress-panel .empty-state__art {
-    width: 90px;
-    height: 90px;
   }
 
   .detail-fields {

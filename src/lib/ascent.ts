@@ -7,7 +7,7 @@ import type { AscentStyle } from "../types/geography";
  * buckets below only make it filterable. A blank field stays unknown.
  *
  * These are not personal climb styles. The same summit can be a walk, a
- * scramble or a mountaineering day, and the log records what the climber did.
+ * scramble or a mountaineering day, and the source records what the climber did.
  */
 export interface AscentClassification {
   style: AscentStyle;
