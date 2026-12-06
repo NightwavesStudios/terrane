@@ -1,0 +1,723 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-06T21:18:34.365Z",
+  "gated": {
+    "activity": true,
+    "climbing": true,
+    "cave": true,
+    "peak": true
+  },
+  "surfaces": {
+    "map": {
+      "activity": true,
+      "climbing": true,
+      "cave": true,
+      "peak": true
+    },
+    "lists": {
+      "activity": true,
+      "climbing": true,
+      "cave": true,
+      "peak": true
+    },
+    "search": {
+      "activity": true,
+      "climbing": true,
+      "cave": true,
+      "peak": true
+    },
+    "detailRoutes": {
+      "activity": true,
+      "climbing": true,
+      "cave": true,
+      "peak": true
+    },
+    "referenceOnlySurfaces": [
+      {
+        "surface": "publisher-list records",
+        "routes": "/lists/:slug",
+        "reason": "Publisher metadata, not a place. Only verified members are listed; an empty list shows its publisher record with 'All 0 peaks' and a non-doable note, and never links an unverified summit."
+      }
+    ]
+  },
+  "gate": {
+    "manifest": "public/data/verification.json",
+    "definition": "A POI is doability-verified only when at least one exact, live outbound source from the source registry responds successfully and establishes that the named place is a place for the recorded activity. Wikipedia, Wikidata, OpenStreetMap, generic search links, identity-only references and client-rendered map shells never verify doability.",
+    "counts": {
+      "activity": {
+        "seen": 29089,
+        "verified": 5170,
+        "unverified": 23919,
+        "byDiscipline": {
+          "backcountry-skiing": {
+            "seen": 10,
+            "verified": 0,
+            "unverified": 10,
+            "reasons": {
+              "no_doability_source": 10
+            }
+          },
+          "backpacking": {
+            "seen": 57,
+            "verified": 0,
+            "unverified": 57,
+            "reasons": {
+              "no_doability_source": 57
+            }
+          },
+          "bikepacking": {
+            "seen": 23,
+            "verified": 0,
+            "unverified": 23,
+            "reasons": {
+              "no_accepted_doability_source": 22,
+              "source_dead": 1
+            }
+          },
+          "canoeing": {
+            "seen": 555,
+            "verified": 116,
+            "unverified": 439,
+            "reasons": {
+              "no_doability_source": 391,
+              "source_blocked": 9,
+              "no_accepted_doability_source": 26,
+              "source_dead": 12,
+              "source_unreachable": 1
+            }
+          },
+          "canyoning": {
+            "seen": 21,
+            "verified": 1,
+            "unverified": 20,
+            "reasons": {
+              "no_doability_source": 18,
+              "source_dead": 1,
+              "no_accepted_doability_source": 1
+            }
+          },
+          "cross-country-skiing": {
+            "seen": 739,
+            "verified": 183,
+            "unverified": 556,
+            "reasons": {
+              "no_doability_source": 358,
+              "no_accepted_doability_source": 113,
+              "source_blocked": 11,
+              "source_dead": 61,
+              "social_or_aggregator_source": 13
+            }
+          },
+          "cycling-routes": {
+            "seen": 3529,
+            "verified": 1207,
+            "unverified": 2322,
+            "reasons": {
+              "no_doability_source": 1817,
+              "no_accepted_doability_source": 263,
+              "source_dead": 167,
+              "source_unreachable": 39,
+              "source_blocked": 23,
+              "source_server_error": 6,
+              "social_or_aggregator_source": 7
+            }
+          },
+          "freediving": {
+            "seen": 1,
+            "verified": 0,
+            "unverified": 1,
+            "reasons": {
+              "no_doability_source": 1
+            }
+          },
+          "gravel-cycling": {
+            "seen": 20,
+            "verified": 1,
+            "unverified": 19,
+            "reasons": {
+              "no_doability_source": 18,
+              "no_accepted_doability_source": 1
+            }
+          },
+          "hang-gliding": {
+            "seen": 3,
+            "verified": 0,
+            "unverified": 3,
+            "reasons": {
+              "no_doability_source": 2,
+              "no_accepted_doability_source": 1
+            }
+          },
+          "hiking": {
+            "seen": 491,
+            "verified": 60,
+            "unverified": 431,
+            "reasons": {
+              "no_doability_source": 394,
+              "source_blocked": 2,
+              "source_dead": 1,
+              "no_accepted_doability_source": 34
+            }
+          },
+          "horseback-riding": {
+            "seen": 4660,
+            "verified": 476,
+            "unverified": 4184,
+            "reasons": {
+              "no_doability_source": 3908,
+              "source_dead": 93,
+              "social_or_aggregator_source": 6,
+              "source_blocked": 100,
+              "no_accepted_doability_source": 69,
+              "source_unreachable": 8
+            }
+          },
+          "kayaking": {
+            "seen": 3785,
+            "verified": 5,
+            "unverified": 3780,
+            "reasons": {
+              "no_doability_source": 3777,
+              "no_accepted_doability_source": 1,
+              "source_unreachable": 1,
+              "source_dead": 1
+            }
+          },
+          "mountain-biking": {
+            "seen": 2221,
+            "verified": 314,
+            "unverified": 1907,
+            "reasons": {
+              "no_doability_source": 794,
+              "source_dead": 178,
+              "no_accepted_doability_source": 816,
+              "source_blocked": 17,
+              "source_unreachable": 75,
+              "social_or_aggregator_source": 25,
+              "search_only_source": 2
+            }
+          },
+          "mountaineering": {
+            "seen": 13,
+            "verified": 1,
+            "unverified": 12,
+            "reasons": {
+              "no_doability_source": 12
+            }
+          },
+          "open-water-swimming": {
+            "seen": 1891,
+            "verified": 144,
+            "unverified": 1747,
+            "reasons": {
+              "source_dead": 33,
+              "no_doability_source": 1628,
+              "no_accepted_doability_source": 43,
+              "source_unreachable": 28,
+              "source_blocked": 12,
+              "source_server_error": 2,
+              "social_or_aggregator_source": 1
+            }
+          },
+          "paragliding": {
+            "seen": 2484,
+            "verified": 2032,
+            "unverified": 452,
+            "reasons": {
+              "no_doability_source": 373,
+              "no_accepted_doability_source": 28,
+              "source_blocked": 22,
+              "social_or_aggregator_source": 1,
+              "source_dead": 20,
+              "source_unreachable": 7,
+              "source_server_error": 1
+            }
+          },
+          "rafting": {
+            "seen": 5,
+            "verified": 0,
+            "unverified": 5,
+            "reasons": {
+              "no_doability_source": 4,
+              "no_accepted_doability_source": 1
+            }
+          },
+          "road-cycling": {
+            "seen": 9,
+            "verified": 5,
+            "unverified": 4,
+            "reasons": {
+              "no_doability_source": 3,
+              "source_dead": 1
+            }
+          },
+          "scrambling": {
+            "seen": 21,
+            "verified": 2,
+            "unverified": 19,
+            "reasons": {
+              "no_doability_source": 19
+            }
+          },
+          "scuba-diving": {
+            "seen": 1196,
+            "verified": 47,
+            "unverified": 1149,
+            "reasons": {
+              "source_dead": 348,
+              "no_doability_source": 745,
+              "no_accepted_doability_source": 49,
+              "source_unreachable": 4,
+              "source_blocked": 1,
+              "identity_only_source": 1,
+              "social_or_aggregator_source": 1
+            }
+          },
+          "ski-touring": {
+            "seen": 800,
+            "verified": 104,
+            "unverified": 696,
+            "reasons": {
+              "no_doability_source": 531,
+              "source_dead": 39,
+              "source_unreachable": 5,
+              "no_accepted_doability_source": 108,
+              "social_or_aggregator_source": 9,
+              "source_blocked": 4
+            }
+          },
+          "skiing": {
+            "seen": 1399,
+            "verified": 34,
+            "unverified": 1365,
+            "reasons": {
+              "no_doability_source": 1213,
+              "no_accepted_doability_source": 138,
+              "source_dead": 10,
+              "social_or_aggregator_source": 3,
+              "identity_only_source": 1
+            }
+          },
+          "sledding": {
+            "seen": 1086,
+            "verified": 89,
+            "unverified": 997,
+            "reasons": {
+              "no_doability_source": 957,
+              "no_accepted_doability_source": 28,
+              "source_dead": 5,
+              "source_blocked": 6,
+              "identity_only_source": 1
+            }
+          },
+          "snorkeling": {
+            "seen": 4,
+            "verified": 0,
+            "unverified": 4,
+            "reasons": {
+              "no_doability_source": 3,
+              "source_blocked": 1
+            }
+          },
+          "snowboarding": {
+            "seen": 500,
+            "verified": 4,
+            "unverified": 496,
+            "reasons": {
+              "no_doability_source": 491,
+              "source_dead": 1,
+              "no_accepted_doability_source": 4
+            }
+          },
+          "snowshoeing": {
+            "seen": 73,
+            "verified": 0,
+            "unverified": 73,
+            "reasons": {
+              "no_doability_source": 72,
+              "source_dead": 1
+            }
+          },
+          "stand-up-paddleboarding": {
+            "seen": 7,
+            "verified": 0,
+            "unverified": 7,
+            "reasons": {
+              "no_accepted_doability_source": 4,
+              "no_doability_source": 2,
+              "source_dead": 1
+            }
+          },
+          "surfing": {
+            "seen": 299,
+            "verified": 5,
+            "unverified": 294,
+            "reasons": {
+              "no_doability_source": 260,
+              "no_accepted_doability_source": 32,
+              "source_dead": 1,
+              "search_only_source": 1
+            }
+          },
+          "trail-running": {
+            "seen": 1128,
+            "verified": 178,
+            "unverified": 950,
+            "reasons": {
+              "no_doability_source": 658,
+              "source_dead": 58,
+              "source_unreachable": 189,
+              "no_accepted_doability_source": 23,
+              "source_blocked": 21,
+              "social_or_aggregator_source": 1
+            }
+          },
+          "trekking": {
+            "seen": 11,
+            "verified": 0,
+            "unverified": 11,
+            "reasons": {
+              "no_doability_source": 7,
+              "source_server_error": 4
+            }
+          },
+          "tubing": {
+            "seen": 51,
+            "verified": 0,
+            "unverified": 51,
+            "reasons": {
+              "no_doability_source": 51
+            }
+          },
+          "via-ferrata": {
+            "seen": 1997,
+            "verified": 162,
+            "unverified": 1835,
+            "reasons": {
+              "no_doability_source": 1758,
+              "source_blocked": 1,
+              "no_accepted_doability_source": 60,
+              "source_dead": 16
+            }
+          }
+        },
+        "reasons": {
+          "no_doability_source": 20332,
+          "no_accepted_doability_source": 1865,
+          "source_dead": 1049,
+          "source_unreachable": 357,
+          "source_blocked": 230,
+          "social_or_aggregator_source": 67,
+          "source_server_error": 13,
+          "identity_only_source": 3,
+          "search_only_source": 3
+        }
+      },
+      "climbing": {
+        "seen": 52627,
+        "verified": 2783,
+        "unverified": 49844,
+        "byDiscipline": {
+          "alpine-climbing": {
+            "seen": 2271,
+            "verified": 118,
+            "unverified": 2153,
+            "reasons": {
+              "no_doability_source": 2115,
+              "source_blocked": 38
+            }
+          },
+          "bouldering": {
+            "seen": 22849,
+            "verified": 15,
+            "unverified": 22834,
+            "reasons": {
+              "no_doability_source": 22828,
+              "source_blocked": 6
+            }
+          },
+          "climbing": {
+            "seen": 5162,
+            "verified": 2586,
+            "unverified": 2576,
+            "reasons": {
+              "no_doability_source": 1516,
+              "source_dead": 179,
+              "source_blocked": 881
+            }
+          },
+          "ice-climbing": {
+            "seen": 307,
+            "verified": 0,
+            "unverified": 307,
+            "reasons": {
+              "no_doability_source": 306,
+              "source_blocked": 1
+            }
+          },
+          "mixed-climbing": {
+            "seen": 50,
+            "verified": 2,
+            "unverified": 48,
+            "reasons": {
+              "no_doability_source": 47,
+              "source_blocked": 1
+            }
+          },
+          "sport-climbing": {
+            "seen": 12746,
+            "verified": 12,
+            "unverified": 12734,
+            "reasons": {
+              "no_doability_source": 12731,
+              "source_dead": 1,
+              "source_blocked": 2
+            }
+          },
+          "trad-climbing": {
+            "seen": 9242,
+            "verified": 50,
+            "unverified": 9192,
+            "reasons": {
+              "no_doability_source": 9170,
+              "source_blocked": 22
+            }
+          }
+        },
+        "reasons": {
+          "no_doability_source": 48713,
+          "source_blocked": 951,
+          "source_dead": 180
+        }
+      },
+      "cave": {
+        "seen": 502,
+        "verified": 33,
+        "unverified": 469,
+        "byDiscipline": {
+          "guided-caving": {
+            "seen": 4,
+            "verified": 0,
+            "unverified": 4,
+            "reasons": {
+              "no_doability_source": 4
+            }
+          },
+          "public-access-caves": {
+            "seen": 459,
+            "verified": 31,
+            "unverified": 428,
+            "reasons": {
+              "no_doability_source": 325,
+              "no_accepted_doability_source": 92,
+              "source_blocked": 2,
+              "source_unreachable": 7,
+              "source_dead": 2
+            }
+          },
+          "show-caves": {
+            "seen": 39,
+            "verified": 2,
+            "unverified": 37,
+            "reasons": {
+              "no_doability_source": 32,
+              "no_accepted_doability_source": 5
+            }
+          }
+        },
+        "reasons": {
+          "no_doability_source": 361,
+          "no_accepted_doability_source": 97,
+          "source_unreachable": 7,
+          "source_blocked": 2,
+          "source_dead": 2
+        }
+      },
+      "peak": {
+        "seen": 6328,
+        "verified": 63,
+        "unverified": 6265,
+        "byDiscipline": {
+          "peak-bagging": {
+            "seen": 6328,
+            "verified": 63,
+            "unverified": 6265,
+            "reasons": {
+              "no_doability_source": 6052,
+              "source_not_doability_page": 70,
+              "source_name_mismatch": 43,
+              "source_blocked": 48,
+              "source_unreachable": 2,
+              "source_dead": 2,
+              "identity_only_source": 43,
+              "search_only_source": 5
+            }
+          }
+        },
+        "reasons": {
+          "no_doability_source": 6052,
+          "source_not_doability_page": 70,
+          "source_blocked": 48,
+          "source_name_mismatch": 43,
+          "identity_only_source": 43,
+          "search_only_source": 5,
+          "source_unreachable": 2,
+          "source_dead": 2
+        }
+      },
+      "totals": {
+        "seen": 88546,
+        "verified": 8049,
+        "unverified": 80497
+      }
+    }
+  },
+  "raw": {
+    "activity": 29089,
+    "climbing": 52627,
+    "cave": 502,
+    "peak": 6328
+  },
+  "exposed": {
+    "activity": 5170,
+    "climbing": 2783,
+    "cave": 33,
+    "peak": 63
+  },
+  "unverified": {
+    "activity": 23919,
+    "climbing": 49844,
+    "cave": 469,
+    "peak": 6265
+  },
+  "samples": {
+    "activity": [
+      {
+        "key": "adlerhorst",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      },
+      {
+        "key": "alpspitze",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      },
+      {
+        "key": "alter-klettersteig",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      },
+      {
+        "key": "averau",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      },
+      {
+        "key": "bernadeinkopf",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      }
+    ],
+    "climbing": [
+      {
+        "key": "105714336",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      },
+      {
+        "key": "105714432",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      },
+      {
+        "key": "105714528",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      },
+      {
+        "key": "105714624",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      },
+      {
+        "key": "105714656",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      }
+    ],
+    "cave": [
+      {
+        "key": "h60a0c1c08087",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      },
+      {
+        "key": "h179882a0b765",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      },
+      {
+        "key": "hb5cf718029b3",
+        "reason": "no_accepted_doability_source",
+        "sourceUrl": "https://laverna.fr"
+      },
+      {
+        "key": "n4480576512",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      },
+      {
+        "key": "n4395956192",
+        "reason": "no_doability_source",
+        "sourceUrl": null
+      }
+    ],
+    "peak": [
+      {
+        "key": "mount-washington",
+        "reason": "no_doability_source",
+        "sourceUrl": "https://nh48.info/catalog"
+      },
+      {
+        "key": "mount-adams",
+        "reason": "no_doability_source",
+        "sourceUrl": "https://nh48.info/catalog"
+      },
+      {
+        "key": "mount-jefferson",
+        "reason": "no_doability_source",
+        "sourceUrl": "https://nh48.info/catalog"
+      },
+      {
+        "key": "mount-monroe",
+        "reason": "no_doability_source",
+        "sourceUrl": "https://nh48.info/catalog"
+      },
+      {
+        "key": "mount-madison",
+        "reason": "no_doability_source",
+        "sourceUrl": "https://nh48.info/catalog"
+      }
+    ]
+  },
+  "missingVerifiedKeys": {
+    "activity": [],
+    "climbing": [],
+    "cave": [],
+    "peak": []
+  },
+  "manifestCompleteness": {
+    "passingVerdictsMissingFromManifest": {
+      "activity": [],
+      "climbing": [],
+      "cave": [],
+      "peak": []
+    },
+    "manifestKeysWithoutPassingVerdict": {
+      "activity": [],
+      "climbing": [],
+      "cave": [],
+      "peak": []
+    }
+  }
+}

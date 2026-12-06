@@ -45,11 +45,3 @@ export function formatAccuracy(
   }
   return `±${Math.round(metres).toLocaleString("en-US")} m`;
 }
-
-export function formatNumber(value: number): string {
-  return value.toLocaleString("en-US");
-}
-
-export function formatPercent(value: number): string {
-  return `${Math.round(value)}%`;
-}

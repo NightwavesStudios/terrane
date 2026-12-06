@@ -2,7 +2,10 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
-import { PEAK_AREAS, isPublisherSection } from "../lib/peakAreas";
+import {
+  VERIFIED_PEAK_AREAS,
+  isPublisherSection,
+} from "../lib/peakAreas";
 
 /** Every range name the summit sources record, with its grouped peaks. */
 export default function AreasPage() {
@@ -11,11 +14,16 @@ export default function AreasPage() {
   const areas = useMemo(
     () =>
       term
-        ? PEAK_AREAS.filter((area) => area.name.toLowerCase().includes(term))
-        : PEAK_AREAS,
+        ? VERIFIED_PEAK_AREAS.filter((area) =>
+            area.name.toLowerCase().includes(term),
+          )
+        : VERIFIED_PEAK_AREAS,
     [term],
   );
-  const peakCount = PEAK_AREAS.reduce((total, area) => total + area.count, 0);
+  const peakCount = VERIFIED_PEAK_AREAS.reduce(
+    (total, area) => total + area.count,
+    0,
+  );
 
   return (
     <div className="content-page">
@@ -26,7 +34,7 @@ export default function AreasPage() {
             Mountain <span className="display-italic">ranges.</span>
           </>
         }
-        description={`${PEAK_AREAS.length} source range names grouping ${peakCount.toLocaleString("en-US")} summits. A label from the sources, not a surveyed boundary.`}
+        description={`${VERIFIED_PEAK_AREAS.length} source range names grouping ${peakCount.toLocaleString("en-US")} doability-verified summits. A label from the sources, not a surveyed boundary.`}
       />
 
       <section className="data-card" aria-label="Range index">
@@ -70,7 +78,8 @@ export default function AreasPage() {
       </section>
 
       <p className="page-footnote">
-        Some names are publisher section headings, kept as published.{" "}
+        Only ranges with verified summit members are shown. Some names are
+        publisher section headings, kept as published.{" "}
         <Link to="/summits" className="text-link">
           Browse the summits
         </Link>{" "}

@@ -95,6 +95,49 @@ scheduled jobs are read-only quality and curation checks.
 Scheduled workflows run only from the default branch. A manual **Run workflow**
 works from any branch that has the file.
 
+### Doability verification and the weekly curation job
+
+The deterministic admission gate is not enough to call a POI doable. Run the
+live exact-source check over the whole catalogue with:
+
+```bash
+npm run verify:doability
+npm run verify:doability-exposure
+```
+
+The first command writes the per-record verdicts, the JSON/Markdown operator
+report and the fail-closed client manifest. Summit sources additionally pass a
+page-title identity check, so a shared park, massif or list page cannot verify
+a different peak. The second compares the manifest with the raw source
+catalogue and prints hidden samples with their reasons. The 6 December 2026 run
+verified 8,049 records (5,170 activities, 2,783 climbing areas, 33 caves and 63
+summits); 6,265 summits are gated: 6,052 with no eligible source and 213 whose
+candidate pages failed the exact-page check (wrong name, hub or identity page,
+search-only, blocked or unreachable). If
+`public/data/verification.json` is missing or malformed, the client renders no
+activity, climbing, cave or summit records rather than an unfiltered catalogue.
+
+The weekly operator command is:
+
+```bash
+npm run curate:weekly
+```
+
+It collects review-only activity candidates and then runs the incremental
+doability check. Search, metadata and source-check responses are cached in
+`data/activity-curation-cache.json`; the URL/page caches (`data/doability-cache.json`)
+make a rerun within seven days a cache lookup rather than a blind refetch;
+`--force` rechecks. A full 6 December run harvested 882 search candidates,
+normalized 174, accepted 144 for review and wrote both the harvest and report.
+The immediate second run made 0 network phases (34 search, 577 metadata and 1
+source-check cache hits) and reused 10,024 doability cache entries with 0 live
+requests; the harvest and report were identical apart from timestamps and cache
+counters. The schedule is `.github/workflows/curation.yml` (Monday 05:23 UTC),
+which restores the cache, uploads the reports and opens a review or failure
+issue. It never publishes candidates. The same workflow should be run manually
+after changing the source registry so the operator report matches the current
+classifier.
+
 ### Why source syncs are manual
 
 The upstream Overpass, OpenBeta, Cave World Map and Wikidata passes are large,
@@ -130,6 +173,19 @@ It re-checks each selected run against the live OSM piste and preserves the
 existing records. Do not rerun the old worldwide Overpass piste/Nordic queries;
 they time out.
 
+Trail lines are a separate, capped collection:
+
+```bash
+npm run sync:trails             # resumable; caches each OSM element in /tmp
+npm run verify:trails           # offline gate over the committed snapshot
+```
+
+`TRAIL_LIMIT_HIKING`, `TRAIL_LIMIT_TRAIL_RUNNING`, `TRAIL_LIMIT_MTB` and
+`TRAIL_LIMIT_SKI` raise a cap; `--only=at` refreshes only the Appalachian Trail
+route. Relations are fetched one at a time from the OSM API because public
+Overpass mirrors time out on a few very long routes; way-based ski runs use
+Overpass. Every element is cached, so a rerun resumes rather than restarting.
+
 ### Weekly data quality
 
 `data-quality.yml` is a drift gate over the committed catalogue. It runs:
@@ -140,6 +196,7 @@ they time out.
   `node scripts/scan-activity-catalogue.mjs`;
 - `npm run verify:pois -- --fail-on-regression`;
 - `npm run check:guidelines`;
+- `npm run verify:trails`;
 - `npm run check:photos`;
 - `npm test`.
 
@@ -250,6 +307,10 @@ sources.
    every primary source and rejects unknown activities, duplicate identities,
    generic names, facility names and unresolved sources.
 5. Run `npm run sync:activity-bundles` after a curated-only edit.
+6. If the place has a trail line, refresh it with `npm run sync:trails`; the
+   collector selects published places from `data/activity-osm-places.json`, so a
+   new place must be in that snapshot first. Never hand-draw or trace a line.
+   Hiking, MTB, Trail Run and Powder Project are link destinations only.
 
 ### Community places and candidates
 
@@ -292,6 +353,10 @@ migration, not a rename of an existing column.
 - The scheduled workflows have not been observed over a full quarterly cycle.
 - The live activity audit and 300-record sample are manual and can fail on
   upstream rate limits.
+- Trail geometry is capped per discipline; most published activity places still
+  render as points until a later `sync:trails` run raises the cap.
+- Hiking, MTB, Trail Run and Powder Project cannot be ingested: their public API
+  was withdrawn and onX's terms prohibit crawlers. Only outbound links are legal.
 - No automated browser test exists; browser passes are manual.
 - The legal and licensing review is still open.
 - The 10-user validation cohort and retention measurement have not run.

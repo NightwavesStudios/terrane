@@ -118,9 +118,28 @@ const evidence = {
       "The four published systems whose source text names a guided visit are classified as guided_caving, each in exactly one primary caving discipline.",
   },
   zeros: {
-    splitboarding: "no source element; not reclassified",
-    "winter-mountaineering": "no source element; not reclassified",
+    splitboarding: zeroClaim("sport=splitboarding"),
+    "winter-mountaineering": zeroClaim("sport=winter_mountaineering"),
   },
 };
 
+function zeroClaim(tag) {
+  const count = tags[tag] ?? 0;
+  return count === 0
+    ? "no source element; not reclassified"
+    : `${count} source element(s); the empty-discipline claim needs review`;
+}
+
 console.log(JSON.stringify(evidence, null, 2));
+
+const staleZeros = Object.entries(evidence.zeros).filter(([, value]) =>
+  value.includes("needs review"),
+);
+if (staleZeros.length) {
+  console.error(
+    `Empty-discipline evidence is stale: ${staleZeros
+      .map(([name, value]) => `${name} (${value})`)
+      .join(", ")}.`,
+  );
+  process.exitCode = 1;
+}

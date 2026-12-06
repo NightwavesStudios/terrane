@@ -5,9 +5,9 @@ import PageHeader from "../components/PageHeader";
 import { LIST_BY_ID, listShortName, peakListLabel } from "../data/catalogue";
 import { formatElevation } from "../lib/format";
 import {
-  PEAK_AREA_BY_SLUG,
+  VERIFIED_PEAK_AREA_BY_SLUG,
   isPublisherSection,
-  peaksInArea,
+  verifiedPeaksInArea,
 } from "../lib/peakAreas";
 import { useRecord } from "../state/RecordContext";
 
@@ -16,7 +16,7 @@ const MEMBER_PAGE = 24;
 export default function AreaDetailPage() {
   const { slug = "" } = useParams();
   const { units } = useRecord();
-  const area = PEAK_AREA_BY_SLUG.get(slug);
+  const area = VERIFIED_PEAK_AREA_BY_SLUG.get(slug);
   const [visible, setVisible] = useState(MEMBER_PAGE);
 
   useEffect(() => {
@@ -33,7 +33,7 @@ export default function AreaDetailPage() {
               No range <span className="display-italic">record.</span>
             </>
           }
-          description={`“${slug}” is not one of the range names the summit sources record. A range needs a recorded name shared by at least two mapped summits.`}
+          description={`“${slug}” is not a range with at least two doability-verified mapped summits.`}
         />
         <Link to="/areas" className="text-link">
           Back to all ranges <span aria-hidden="true">→</span>
@@ -42,7 +42,7 @@ export default function AreaDetailPage() {
     );
   }
 
-  const members = peaksInArea(area).sort(
+  const members = verifiedPeaksInArea(area).sort(
     (a, b) => b.elevationM - a.elevationM,
   );
   const shown = members.slice(0, visible);
@@ -66,7 +66,7 @@ export default function AreaDetailPage() {
             : "Ranges / Recorded range"
         }
         title={<>{area.name}.</>}
-        description={`${area.count} catalogue summits are recorded under this name.`}
+        description={`${area.count} doability-verified summits are recorded under this name.`}
       />
 
       <dl className="peak-facts" aria-label={`${area.name} facts`}>

@@ -12,9 +12,6 @@ const ROUTE_SLUGS = new Set(
     .filter((objective) => objective.kind !== "summit")
     .map((objective) => objective.slug),
 );
-const OUTCOMES = new Set(["summit", "attempt", "traverse"]);
-const ROUTE_OUTCOMES = new Set(["sent", "attempt", "repeat"]);
-const PRECISIONS = new Set(["day", "month", "year"]);
 const CLIMB_STYLES = [
   "summit",
   "scramble",
@@ -32,6 +29,16 @@ const CLIMB_STYLES = [
 ] as const;
 const DATE_SHAPE = /^\d{4}-\d{2}-\d{2}$/;
 const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z$/;
+
+/** A shaped date that also exists on the calendar, so 31 February is refused. */
+function calendarDate(value: string): boolean {
+  if (!DATE_SHAPE.test(value)) return false;
+  const parsed = new Date(`${value}T00:00:00.000Z`);
+  return (
+    Number.isFinite(parsed.getTime()) &&
+    parsed.toISOString().slice(0, 10) === value
+  );
+}
 
 const peakSchema = z.object({
   slug: z.string().min(1).max(160),
@@ -53,7 +60,7 @@ const customClimbSchema = z.object({
 const tripSchema = z.object({
   id: z.string().min(1).max(120),
   title: z.string().max(200),
-  date: z.string().regex(DATE_SHAPE),
+  date: z.string().refine(calendarDate, "Use a real calendar date."),
   precision: z.enum(["day", "month", "year"]),
   source: z.enum(["manual", "backfill"]),
   notes: z.string().max(20_000),
@@ -252,6 +259,15 @@ export const recordDataSchema = z
           message: `Unknown list: ${completion.listId}`,
         });
       }
+      for (const slug of completion.peakSlugs) {
+        if (!PEAK_SLUGS.has(slug)) {
+          ctx.addIssue({
+            code: "custom",
+            path: ["listCompletions", completion.listId, "peakSlugs"],
+            message: `Unknown peak: ${slug}`,
+          });
+        }
+      }
       for (const slug of completion.memberSlugs ?? []) {
         if (!OBJECTIVE_SLUGS.has(slug)) {
           ctx.addIssue({
@@ -317,16 +333,4 @@ export const recordDataSchema = z
 
 export function parseRecordData(input: unknown): RecordData {
   return recordDataSchema.parse(input) as RecordData;
-}
-
-export function isKnownOutcome(value: string): boolean {
-  return OUTCOMES.has(value);
-}
-
-export function isKnownPrecision(value: string): boolean {
-  return PRECISIONS.has(value);
-}
-
-export function isKnownRouteOutcome(value: string): boolean {
-  return ROUTE_OUTCOMES.has(value);
 }

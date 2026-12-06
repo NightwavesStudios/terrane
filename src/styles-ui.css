@@ -4727,6 +4727,43 @@ body {
   color: #f1c4c4;
 }
 
+.doability-banner {
+  margin: 14px 0 0;
+  padding: 11px 14px;
+  border: 1px solid rgba(139, 201, 165, 0.28);
+  border-radius: 12px;
+  background: rgba(15, 38, 29, 0.55);
+  color: var(--muted);
+  font: 10px/1.6 var(--mono);
+}
+
+.doability-banner strong {
+  color: #d9ecdf;
+}
+
+.doability-banner a {
+  color: #b9e3c3;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.doability-banner--compact {
+  margin-top: 10px;
+  padding: 8px 11px;
+  font-size: 9px;
+}
+
+.data-command {
+  margin: 10px 0;
+  padding: 10px 12px;
+  overflow-x: auto;
+  border: 1px solid rgba(237, 239, 245, 0.14);
+  border-radius: 10px;
+  background: rgba(5, 9, 15, 0.66);
+  color: #cfe9d7;
+  font: 11px/1.5 var(--mono);
+}
+
 .place-status {
   margin: 0;
   padding: 28px 0;
@@ -5264,9 +5301,97 @@ body {
   line-height: 1.6;
 }
 
+/* A trail is a line, not a pin: the same geometry shown on the globe appears
+   here at a readable scale, with the difficulty colour and the OSM credit. */
+.trail-map {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: #101923;
+}
+
+.trail-map__canvas {
+  width: 100%;
+  height: 380px;
+}
+
+.trail-map__fallback {
+  display: grid;
+  place-items: center;
+  min-height: 240px;
+  padding: 24px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.trail-map figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  border-top: 1px solid var(--line);
+}
+
+.trail-map figcaption > span {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+}
+
+.trail-map figcaption strong {
+  overflow: hidden;
+  font: 500 13px var(--sans);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.trail-map figcaption small {
+  color: var(--muted);
+  font: 10px var(--mono);
+}
+
+.poi-trail {
+  margin: 32px 0;
+}
+
+.poi-trail__map {
+  margin: 16px 0;
+}
+
+.trail-route-hero {
+  max-width: 70ch;
+  margin: 18px 0 6px;
+}
+
+.trail-route-hero h1 {
+  margin: 8px 0 12px;
+  font: 400 clamp(34px, 5vw, 56px)/1.02 var(--display);
+  letter-spacing: -0.02em;
+}
+
+.trail-route-hero__map {
+  margin: 24px 0 20px;
+}
+
+.trail-route-hero__map .trail-map__canvas {
+  height: 480px;
+}
+
 @media (max-width: 760px) {
   .poi-map iframe {
     height: 300px;
+  }
+
+  .trail-map__canvas {
+    height: 300px;
+  }
+
+  .trail-route-hero__map .trail-map__canvas {
+    height: 360px;
   }
 }
 

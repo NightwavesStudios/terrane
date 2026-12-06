@@ -181,9 +181,10 @@ export function runCandidateChecks(
   known: KnownIdentity[],
 ): Candidate {
   const type = PLACE_TYPE_BY_ID.get(candidate.subtype);
+  const keys = new Set(sourceKeys(candidate));
   const matches = findKnownMatches(candidate, known);
   const sourceMatch = matches.some((identity) =>
-    identity.sourceKeys?.some((key) => sourceKeys(candidate).includes(key)),
+    identity.sourceKeys?.some((key) => keys.has(key)),
   );
   const idMatch = matches.some((identity) => identity.id === candidate.proposedId);
   const duplicateStatus: Candidate["duplicateStatus"] = sourceMatch || idMatch
@@ -198,6 +199,7 @@ export function runCandidateChecks(
   );
   const independentSources = uniqueSourceKeys.size;
   const sourceIds = candidate.sources.map((source) => source.id);
+  const geometryIssue = candidateGeometryIssue(candidate);
   const checks: CandidateCheck[] = [
     check(
       "source_ids",
@@ -228,8 +230,8 @@ export function runCandidateChecks(
     check(
       "geometry",
       "Geometry",
-      candidateGeometryIssue(candidate) ? "fail" : "pass",
-      candidateGeometryIssue(candidate) ?? "Geometry is a valid point, line or polygon.",
+      geometryIssue ? "fail" : "pass",
+      geometryIssue ?? "Geometry is a valid point, line or polygon.",
     ),
     check(
       "country",
@@ -305,7 +307,7 @@ export function runCandidateChecks(
     .filter((entry) => entry.status === "fail")
     .map((entry) => entry.detail);
   const score = scoreCandidate(
-    { ...candidate, duplicateStatus, licensingStatus: candidate.licensingStatus },
+    { ...candidate, duplicateStatus },
     checks,
     independentSources,
   );
@@ -492,67 +494,59 @@ export function candidateToPlace(
   candidate: Candidate,
   publishedId = candidate.proposedId,
 ): PlaceEntity {
-  const plan = candidateToPlacePlan(candidate, publishedId);
-  return plan.place;
-}
-
-function candidateToPlacePlan(
-  candidate: Candidate,
-  publishedId: string,
-): { place: PlaceEntity } {
   const type = PLACE_TYPE_BY_ID.get(candidate.subtype);
+  const checkedAt = candidate.sources.find(
+    (source) => source.checkedAt,
+  )?.checkedAt;
   return {
-    place: {
-      id: publishedId,
-      name: candidate.name,
-      aliases: candidate.aliases,
-      type: candidate.subtype,
-      disciplines: [candidate.discipline],
-      identityKind: type?.identityKind ?? "place",
-      geometry: candidate.geometry,
-      country: candidate.country || undefined,
-      countryCode: candidate.countryCode,
-      regionPath: candidate.regionPath,
-      parents: candidate.parentId
-        ? [{ id: candidate.parentId, relationship: "parent" }]
-        : [],
-      sources: candidate.sources,
-      access: {
-        status: candidate.sensitivityFlags.length ? "sensitive" : "unknown",
-        summary:
-          candidate.accessSummary ||
-          "Access has not been established; an unknown status is not permission.",
-        sourceIds: candidate.sources.map((source) => source.id),
-        checkedAt: candidate.sources.find((source) => source.checkedAt)?.checkedAt,
-      },
-      verification: {
-        level: "human_reviewed",
-        evidenceSourceIds: candidate.sources.map((source) => source.id),
-        humanReviewed: true,
-        reviewer: candidate.review?.reviewerName,
-        reviewedAt: candidate.review?.reviewedAt,
-        automatedChecks: candidate.checks
-          .filter((entry) => entry.status === "pass")
-          .map((entry) => entry.id),
-      },
-      freshness: {
-        checkedAt: candidate.sources.find((source) => source.checkedAt)?.checkedAt,
-      },
-      publication: {
-        status: "published",
-        approvedBy: candidate.review?.reviewerName,
-        approvedAt: candidate.review?.reviewedAt,
-        reason: "Approved through the candidate review queue.",
-      },
-      sensitivity: {
-        flags: candidate.sensitivityFlags,
-        suppressExactLocation: candidate.suppressExactLocation,
-        note: candidate.sensitivityNote,
-      },
-      attributes: {},
-      unknownFields: type?.requires.filter((requirement) =>
+    id: publishedId,
+    name: candidate.name,
+    aliases: candidate.aliases,
+    type: candidate.subtype,
+    disciplines: [candidate.discipline],
+    identityKind: type?.identityKind ?? "place",
+    geometry: candidate.geometry,
+    country: candidate.country || undefined,
+    countryCode: candidate.countryCode,
+    regionPath: candidate.regionPath,
+    parents: candidate.parentId
+      ? [{ id: candidate.parentId, relationship: "parent" }]
+      : [],
+    sources: candidate.sources,
+    access: {
+      status: candidate.sensitivityFlags.length ? "sensitive" : "unknown",
+      summary:
+        candidate.accessSummary ||
+        "Access has not been established; an unknown status is not permission.",
+      sourceIds: candidate.sources.map((source) => source.id),
+      checkedAt,
+    },
+    verification: {
+      level: "human_reviewed",
+      evidenceSourceIds: candidate.sources.map((source) => source.id),
+      humanReviewed: true,
+      reviewer: candidate.review?.reviewerName,
+      reviewedAt: candidate.review?.reviewedAt,
+      automatedChecks: candidate.checks
+        .filter((entry) => entry.status === "pass")
+        .map((entry) => entry.id),
+    },
+    freshness: { checkedAt },
+    publication: {
+      status: "published",
+      approvedBy: candidate.review?.reviewerName,
+      approvedAt: candidate.review?.reviewedAt,
+      reason: "Approved through the candidate review queue.",
+    },
+    sensitivity: {
+      flags: candidate.sensitivityFlags,
+      suppressExactLocation: candidate.suppressExactLocation,
+      note: candidate.sensitivityNote,
+    },
+    attributes: {},
+    unknownFields:
+      type?.requires.filter((requirement) =>
         ["elevation", "grade", "distance"].includes(requirement),
       ) ?? [],
-    },
   };
 }

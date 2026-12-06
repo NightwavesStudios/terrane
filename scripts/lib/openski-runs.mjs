@@ -13,7 +13,14 @@
  * the existing activity records.
  */
 import { createHash } from "node:crypto";
-import { createReadStream, createWriteStream, existsSync, mkdirSync } from "node:fs";
+import {
+  createReadStream,
+  createWriteStream,
+  existsSync,
+  mkdirSync,
+  renameSync,
+  rmSync,
+} from "node:fs";
 import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 import path from "node:path";
@@ -24,6 +31,7 @@ import {
   cleanActivityName,
   genericActivityNameReason,
 } from "./poi-evidence.mjs";
+import { slugify } from "./slugify.mjs";
 
 export const SKI_ACTIVITY_IDS = [
   "alpine-skiing",
@@ -96,18 +104,6 @@ function clean(value) {
   return typeof value === "string" ? value.replace(/\s+/g, " ").trim() : "";
 }
 
-function slugify(value) {
-  return value
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/['’]/g, "")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "")
-    .slice(0, 80)
-    .replace(/-+$/g, "");
-}
-
 function normalizedName(value) {
   return cleanActivityName(value)
     .normalize("NFD")
@@ -117,12 +113,6 @@ function normalizedName(value) {
     .replace(/[^\p{L}\p{N}]+/gu, " ")
     .replace(/\s+/g, " ")
     .trim();
-}
-
-function nameVariants(value) {
-  const normalized = normalizedName(value);
-  const withoutParenthetical = normalized.replace(/\s*\([^)]*\)\s*$/g, "").trim();
-  return new Set([normalized, withoutParenthetical].filter(Boolean));
 }
 
 function distanceKm(left, right) {
@@ -225,7 +215,16 @@ async function readCandidates(targets) {
     });
     if (!response.ok) throw new Error(`OpenSkiData runs.csv returned HTTP ${response.status}`);
     mkdirSync(path.dirname(CSV_FILE), { recursive: true });
-    await pipeline(Readable.fromWeb(response.body), createWriteStream(CSV_FILE));
+    const partial = `${CSV_FILE}.part`;
+    try {
+      await pipeline(Readable.fromWeb(response.body), createWriteStream(partial));
+      renameSync(partial, CSV_FILE);
+    } catch (error) {
+      // An interrupted download must not leave a truncated CSV that every later
+      // run treats as a complete source.
+      rmSync(partial, { force: true });
+      throw error;
+    }
   }
 
   const lines = readline.createInterface({

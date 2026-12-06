@@ -107,10 +107,18 @@ const SCHEMA = [
 const ready = new WeakMap<object, Promise<void>>();
 
 export function ensureSchema(db: D1Database): Promise<void> {
-  let pending = ready.get(db);
-  if (!pending) {
-    pending = db.batch(SCHEMA.map((statement) => db.prepare(statement))).then(() => undefined);
-    ready.set(db, pending);
-  }
+  const existing = ready.get(db);
+  if (existing) return existing;
+
+  const pending = db
+    .batch(SCHEMA.map((statement) => db.prepare(statement)))
+    .then(() => undefined)
+    .catch((error: unknown) => {
+      /* A transient D1 failure must not poison every later request in this
+         isolate, so the rejected promise is dropped and the next call retries. */
+      ready.delete(db);
+      throw error;
+    });
+  ready.set(db, pending);
   return pending;
 }

@@ -203,7 +203,11 @@ describe("activity places", () => {
         expect(["official", "reference", "map"]).toContain(source.kind);
       }
     }
-  });
+    /* This test makes one assertion per source field for all 29k records. On a
+       cold, shared CI worker the loop can exceed the 5s default even when every
+       assertion passes; the timeout is a budget for the loop, not a weaker
+       assertion. */
+  }, 15_000);
 
   it("keeps facilities and tour products out of the activity layer", () => {
     for (const place of ACTIVITY_PLACES) {

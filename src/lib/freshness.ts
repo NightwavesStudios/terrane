@@ -31,16 +31,3 @@ export function freshnessLabel(value: Freshness): string {
       return "Unchecked";
   }
 }
-
-export function freshnessNote(value: Freshness): string {
-  switch (value) {
-    case "current":
-      return "Checked within the last six months.";
-    case "aging":
-      return "Checked six to twelve months ago.";
-    case "stale":
-      return "Checked more than a year ago; verify before relying on it.";
-    default:
-      return "No checked date is recorded for this source.";
-  }
-}

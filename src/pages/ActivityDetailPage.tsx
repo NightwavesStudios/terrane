@@ -4,6 +4,7 @@ import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
+import TrailMap from "../components/TrailMap";
 import {
   activityGroupLabel,
   activityGroupOf,
@@ -11,6 +12,18 @@ import {
   loadActivityPlace,
 } from "../data/activityPlaces";
 import { loadActivityPhoto } from "../lib/placePhoto";
+import {
+  loadTrails,
+  TRAIL_DIFFICULTY_LABELS,
+  type TrailGeometry,
+} from "../lib/activityTrails";
+import {
+  recreationSearchUrl,
+  wikipediaSearchUrl,
+} from "../lib/externalLinks";
+import { trailProjectLinks } from "../lib/trailProjects";
+import { formatDistance } from "../lib/format";
+import { useRecord } from "../state/RecordContext";
 import {
   ACTIVITY_VERIFICATION_LABELS,
   type ActivityPlace,
@@ -36,27 +49,59 @@ function pageActions(place: ActivityPlace): Action[] {
   const links = place.links ?? [];
   const official = links.find((link) => link.kind === "official");
   const ordered: Action[] = [];
+  const seen = new Set<string>();
+  const add = (action: Action) => {
+    if (seen.has(action.href)) return;
+    seen.add(action.href);
+    ordered.push(action);
+  };
 
   if (official) {
-    ordered.push({
+    add({
       label: official.label,
       href: official.url,
       note:
         "The operator or destination's own page — hours, booking and current access when published",
     });
   }
-  ordered.push(directions);
+  add(directions);
+  for (const project of trailProjectLinks(place.activities, place.name)) {
+    add({
+      label: project.label,
+      href: project.href,
+      note: project.note,
+    });
+  }
+  const hasWikipedia = links.some((link) =>
+    /wikipedia\.org/i.test(link.url),
+  );
+  const wikipedia = hasWikipedia ? null : wikipediaSearchUrl(place.name);
+  if (wikipedia) {
+    add({
+      label: "Search Wikipedia",
+      href: wikipedia,
+      note: "Find an encyclopaedia article, coordinates and background for this name",
+    });
+  }
+  const recreation = recreationSearchUrl(place.name, place.country);
+  if (recreation) {
+    add({
+      label: "Search Recreation.gov",
+      href: recreation,
+      note: "The U.S. federal recreation portal; check official access and permits",
+    });
+  }
   for (const link of links) {
     if (!link.url || link.url === directions.href || link.url === official?.url) {
       continue;
     }
-    ordered.push({
+    add({
       label: link.label,
       href: link.url,
       note: link.note ?? "More about this place",
     });
   }
-  return ordered.slice(0, 5);
+  return ordered.slice(0, 8);
 }
 
 function sourceHref(source: { kind: string; url: string }): string | null {
@@ -73,6 +118,8 @@ export default function ActivityDetailPage() {
   const [error, setError] = useState("");
   const [attempt, setAttempt] = useState(0);
   const [photo, setPhoto] = useState<SourcePhoto | null>(null);
+  const [trail, setTrail] = useState<TrailGeometry | undefined>();
+  const { units } = useRecord();
 
   useEffect(() => {
     let cancelled = false;
@@ -106,6 +153,23 @@ export default function ActivityDetailPage() {
       cancelled = true;
     };
   }, [attempt, slug]);
+
+  useEffect(() => {
+    let cancelled = false;
+    setTrail(undefined);
+    loadTrails()
+      .then((data) => {
+        if (!cancelled) {
+          setTrail(data.trails.find((entry) => entry.slug === slug));
+        }
+      })
+      .catch(() => {
+        /* The place page remains complete without the optional line. */
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [slug]);
 
   if (state === "loading") {
     return (
@@ -261,6 +325,48 @@ export default function ActivityDetailPage() {
           </p>
         )}
       </section>
+
+      {trail ? (
+        <section className="poi-trail" aria-labelledby="poi-trail-title">
+          <div className="poi-section-head">
+            <p className="eyebrow">Trail line</p>
+            <h2 id="poi-trail-title">Follow the trail.</h2>
+            <span className="poi-badge poi-badge--quiet">
+              {TRAIL_DIFFICULTY_LABELS[trail.difficulty]}
+            </span>
+          </div>
+          <TrailMap
+            lines={trail.lines}
+            bbox={trail.bbox}
+            name={trail.name}
+            difficulty={trail.difficulty}
+            className="poi-trail__map"
+          />
+          <dl className="poi-facts" aria-label={`${trail.name} trail facts`}>
+            <div>
+              <dt>Trail length</dt>
+              <dd>{formatDistance(trail.distanceKm, units)}</dd>
+            </div>
+            <div>
+              <dt>Difficulty</dt>
+              <dd>{TRAIL_DIFFICULTY_LABELS[trail.difficulty]}</dd>
+            </div>
+            <div>
+              <dt>Geometry</dt>
+              <dd>
+                <a href={trail.sourceUrl} target="_blank" rel="noreferrer">
+                  OpenStreetMap {trail.osmType} {trail.osmId}
+                </a>
+              </dd>
+            </div>
+          </dl>
+          <p className="poi-action-note">
+            The line is OpenStreetMap geometry under ODbL 1.0. It is not copied
+            from Hiking, MTB, Trail Run or Powder Project; those sites are
+            outbound planning links only.
+          </p>
+        </section>
+      ) : null}
 
       <section className="poi-actions" aria-labelledby="poi-actions-title">
         <div className="poi-section-head">

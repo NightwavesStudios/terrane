@@ -10,10 +10,14 @@ import {
 import { useRecord } from "../state/RecordContext";
 
 function safeTarget(value: string | null): string {
-  if (value && value.startsWith("/") && !value.startsWith("//") && !value.startsWith("/signin")) {
-    return value;
+  if (!value || !value.startsWith("/") || value.startsWith("//")) return "/";
+  /* URL parsers normalise backslashes to slashes, so "/\\evil.example" would
+     turn into a protocol-relative redirect. Control characters are no better.
+     Keep the post-sign-in redirect on this app. */
+  if (/[\\\u0000-\u001f\u007f]/.test(value) || value.startsWith("/signin")) {
+    return "/";
   }
-  return "/";
+  return value;
 }
 
 function messageFor(error: unknown): string {

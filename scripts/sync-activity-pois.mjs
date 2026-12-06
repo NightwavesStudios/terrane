@@ -28,6 +28,7 @@ import {
   SKI_ACTIVITY_IDS,
   SKI_SOURCE_IDS,
 } from "./lib/openski-runs.mjs";
+import { slugify } from "./lib/slugify.mjs";
 import { mkdirSync, readFileSync, renameSync, writeFileSync, existsSync } from "node:fs";
 import path from "node:path";
 
@@ -190,10 +191,7 @@ function activitiesFor(activity, tags, name = "") {
 const COUNTRY_ALIASES = {
   "United States of America": "United States",
   "Russian Federation": "Russia",
-  "Czechia": "Czechia",
   "Republic of Serbia": "Serbia",
-  "Bosnia and Herzegovina": "Bosnia and Herzegovina",
-  "North Macedonia": "North Macedonia",
   "United Republic of Tanzania": "Tanzania",
   "Democratic Republic of the Congo": "DR Congo",
   "Republic of the Congo": "Congo",
@@ -320,7 +318,13 @@ function cachePath(name) {
 async function downloadJson(url, cacheName, timeoutMs = 180000) {
   mkdirSync(CACHE_DIR, { recursive: true });
   const cached = cachePath(cacheName);
-  if (existsSync(cached)) return JSON.parse(readFileSync(cached, "utf8"));
+  if (existsSync(cached)) {
+    try {
+      return JSON.parse(readFileSync(cached, "utf8"));
+    } catch {
+      // A truncated cache is refetched instead of aborting the whole run.
+    }
+  }
   let lastError;
   for (let attempt = 1; attempt <= 3; attempt += 1) {
     try {
@@ -347,8 +351,12 @@ async function downloadJson(url, cacheName, timeoutMs = 180000) {
 async function overpass(sourceId, query) {
   const cached = cachePath(`osm-${sourceId}-${TODAY}.json`);
   if (existsSync(cached)) {
-    const payload = JSON.parse(readFileSync(cached, "utf8"));
-    if (Array.isArray(payload.elements)) return payload.elements;
+    try {
+      const payload = JSON.parse(readFileSync(cached, "utf8"));
+      if (Array.isArray(payload.elements)) return payload.elements;
+    } catch {
+      // Refetch a truncated element cache below.
+    }
   }
   const data = `[out:json][timeout:120];${query} out center tags;`;
   let lastError;
@@ -383,18 +391,6 @@ async function overpass(sourceId, query) {
 
 function clean(value) {
   return typeof value === "string" ? value.replace(/\s+/g, " ").trim() : "";
-}
-
-function slugify(value) {
-  return value
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/['’]/g, "")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "")
-    .slice(0, 80)
-    .replace(/-+$/g, "");
 }
 
 function pointInRing(point, ring) {
@@ -725,6 +721,17 @@ async function main() {
       .map((id) => id.trim())
       .filter(Boolean),
   );
+  const knownSourceIds = new Set([
+    ...SOURCES.map((source) => source.id),
+    ...SKI_SOURCE_IDS,
+  ]);
+  const unknownSources = [...requested].filter((id) => !knownSourceIds.has(id));
+  if (unknownSources.length) {
+    throw new Error(
+      `Unknown ACTIVITY_POI_SOURCES: ${unknownSources.join(", ")}. ` +
+        `Known ids: ${[...knownSourceIds].sort().join(", ")}.`,
+    );
+  }
 
   /* A narrowed run fetches only the requested sources and appends them to the
      published generated file, so adding a category never re-fetches the rest. */
@@ -963,6 +970,7 @@ async function main() {
       suffix += 1;
     }
     usedSlugs.add(slug);
+    const external = externalFor(entry.tags);
     places.push({
       slug,
       name: entry.name,
@@ -980,9 +988,7 @@ async function main() {
         license: "ODbL 1.0",
         kind: "map",
       }],
-      ...(Object.keys(externalFor(entry.tags)).length
-        ? { external: externalFor(entry.tags) }
-        : {}),
+      ...(Object.keys(external).length ? { external } : {}),
       osm: {
         type: entry.element.type,
         id: entry.element.id,

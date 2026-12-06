@@ -60,7 +60,11 @@ for (const check of CHECKS) {
   const generatedAt = field(text, check.field ?? "generatedAt");
   const count = Number(field(text, check.countField ?? "count"));
   const generated = generatedAt
-    ? Date.parse(`${generatedAt}T00:00:00.000Z`)
+    ? Date.parse(
+        /^\d{4}-\d{2}-\d{2}$/.test(generatedAt)
+          ? `${generatedAt}T00:00:00.000Z`
+          : generatedAt,
+      )
     : Number.NaN;
 
   if (!generatedAt || Number.isNaN(generated)) {

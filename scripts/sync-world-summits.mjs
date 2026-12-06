@@ -316,7 +316,7 @@ async function wikipediaBatch(titles) {
       return payload.query;
     } catch (error) {
       lastError = error;
-      if (attempt < 5) {
+      if (attempt < 3) {
         const wait = /retry after (\d+)s/.exec(error.message);
         await new Promise((resolve) =>
           setTimeout(resolve, wait ? Number(wait[1]) * 1_000 + 2_000 : 10_000),

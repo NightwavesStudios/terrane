@@ -20,7 +20,10 @@ import { resolveImages } from "./lib/photo-source.mjs";
 
 const args = process.argv.slice(2);
 const headSampleArg = args.indexOf("--head-sample");
-const headSample = headSampleArg >= 0 ? Number(args[headSampleArg + 1]) : 0;
+const headSample =
+  headSampleArg >= 0
+    ? Math.max(0, Number(args[headSampleArg + 1]) || 0)
+    : 0;
 
 async function publishedActivitySlugs() {
   const groups = [

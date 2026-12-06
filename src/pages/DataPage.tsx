@@ -6,14 +6,30 @@ import {
 } from "../data/activityPlaces";
 import { ACTIVITY_GROUP_DEFINITIONS } from "../types/activity";
 import { ACTIVITY_PHOTOS_META } from "../data/activityPhotos";
-import { LISTS, PEAKS, PLACES } from "../data/catalogue";
+import trailMetaRaw from "../../data/activity-trails-meta.json";
+import { LISTS, PLACES } from "../data/catalogue";
+import { VERIFIED_PEAKS } from "../lib/verifiedPeaks";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
 import { WORLD_SUMMITS_META } from "../data/worldSummits";
+import DoabilityBanner from "../components/DoabilityBanner";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
-import { PEAK_AREAS } from "../lib/peakAreas";
+import { VERIFIED_PEAK_AREAS } from "../lib/peakAreas";
+
+const TRAIL_META = trailMetaRaw as {
+  checkedAt: string;
+  trails: number;
+  routes: number;
+  points: number;
+  route: {
+    slug: string;
+    name: string;
+    states: number;
+    distanceKm: number;
+  } | null;
+};
 
 export default function DataPage() {
   const mountainProjectCoverage = Math.round(
@@ -28,7 +44,7 @@ export default function DataPage() {
     },
     { current: 0, aging: 0, stale: 0, unknown: 0 },
   );
-  const coverage = PEAKS.reduce(
+  const coverage = VERIFIED_PEAKS.reduce(
     (tally, peak) => {
       if (typeof peak.lat === "number" && typeof peak.lon === "number") {
         tally.coordinates += 1;
@@ -41,11 +57,14 @@ export default function DataPage() {
     },
     { coordinates: 0, prominence: 0, range: 0, source: 0, ascent: 0 },
   );
-  const areaPeaks = PEAK_AREAS.reduce((total, area) => total + area.count, 0);
+  const areaPeaks = VERIFIED_PEAK_AREAS.reduce(
+    (total, area) => total + area.count,
+    0,
+  );
   const noRegion = CLIMBING_SPOTS_META.count - CLIMBING_SPOTS_META.withRegion;
   const noStyle = CLIMBING_SPOTS_META.count - CLIMBING_SPOTS_META.withDisciplines;
   const peakShare = (count: number) =>
-    `${Math.round((count / PEAKS.length) * 100)}%`;
+    `${Math.round((count / VERIFIED_PEAKS.length) * 100)}%`;
   const coverageRows: [string, number][] = [
     ["With coordinates", coverage.coordinates],
     ["With prominence", coverage.prominence],
@@ -74,9 +93,25 @@ export default function DataPage() {
       />
 
       <div className="data-layout">
-        <section className="data-card" aria-labelledby="catalogue-overview">
+        <section className="data-card" id="catalogue-overview" aria-labelledby="catalogue-overview">
           <p className="eyebrow">What is in the catalogue</p>
           <h2 id="catalogue-overview">Four record kinds, sourced separately.</h2>
+          <DoabilityBanner />
+          <p className="page-footnote">
+            The counts below describe the source catalogue; the map, search and
+            every place page — including summits — expose only the
+            doability-verified subset. A summit without a live exact source is
+            not a doable place anywhere in the UI. The operator report with
+            every failure reason is published as{" "}
+            <a
+              href={`${import.meta.env.BASE_URL}data/poi-doability-report.md`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              poi-doability-report.md
+            </a>
+            .
+          </p>
           <table className="source-table">
             <thead>
               <tr>
@@ -118,11 +153,11 @@ export default function DataPage() {
                   <Link to="/summits">Summits</Link>
                 </th>
                 <td data-label="Records">
-                  {PEAKS.length.toLocaleString("en-US")}
+                  {VERIFIED_PEAKS.length.toLocaleString("en-US")}
                 </td>
-                <td data-label="Source">Publisher lists · Wikidata</td>
+                <td data-label="Source">Live exact land-manager, specialist or official page</td>
                 <td data-label="What it is">
-                  List objectives plus a global summit index
+                  Verified summit objectives; identity-only records are not published
                 </td>
               </tr>
               <tr>
@@ -172,6 +207,74 @@ export default function DataPage() {
             places carry a photograph of the place itself; the rest show no
             image rather than a category illustration. The global Search link searches all activity places,
             summits, climbing areas, caves, ranges and lists.
+          </p>
+          <p className="page-footnote">
+            {TRAIL_META.trails.toLocaleString("en-US")} activity places also
+            carry a clickable trail line from OpenStreetMap (ODbL 1.0).{" "}
+            {TRAIL_META.route ? (
+              <>
+                The{" "}
+                <Link to={`/trails/${TRAIL_META.route.slug}`}>
+                  {TRAIL_META.route.name}
+                </Link>{" "}
+                is one line across {TRAIL_META.route.states} states, not a
+                state-by-state POI count.
+              </>
+            ) : null}{" "}
+            Hiking, MTB, Trail Run and Powder Project links are outbound planning
+            searches; their data is not copied into this catalogue. Detail pages
+            also link to Wikipedia, Mountain Project and Recreation.gov where
+            applicable, as outbound references rather than copied records.
+          </p>
+        </section>
+
+        <section className="data-card" id="doability">
+          <p className="eyebrow">Verification, not link guessing</p>
+          <h2>Doability is a live, exact-source check.</h2>
+          <p>
+            A record is doability-verified only when an exact outbound page from
+            the source registry responds successfully and establishes that the
+            named place is for the recorded activity. Accepted classes are a
+            government or land-manager page, an exact Recreation.gov listing,
+            an exact Adventure Projects area/trail page, an exact specialist
+            record, or an exact operator/destination website. Wikipedia,
+            Wikidata, OpenStreetMap, search URLs and client-rendered map shells
+            are identity only and never verify doability.
+          </p>
+          <p>
+            Records that fail are kept in the source catalogue and audit report
+            with a failure reason, but they are removed from the client
+            manifest. The map, Discover search, category lists, publisher-list
+            rows and direct routes load through that manifest, so an unverified
+            record cannot appear as a doable place. Summits are held to the same
+            rule: a summit without a live exact source is not reachable on any
+            visitor-facing surface, including its detail URL.
+          </p>
+          <pre className="data-command">
+            <code>npm run verify:doability</code>
+          </pre>
+          <p className="page-footnote">
+            The weekly operator job runs the bounded candidate harvest and then
+            the incremental doability check; it is safe to rerun because
+            accepted URL checks and identity-link discovery are cached and
+            reused within their freshness windows:
+          </p>
+          <pre className="data-command">
+            <code>npm run curate:weekly</code>
+          </pre>
+          <p className="page-footnote">
+            Per-record verdicts are written to data/poi-doability-verdicts.json;
+            the machine report is data/poi-doability-report.json and the
+            operator-readable report is data/poi-doability-report.md. The live
+            gate is public/data/verification.json. No Adventure Projects data
+            is fetched or stored; its exact pages are outbound links only.
+          </p>
+          <p className="page-footnote">
+            Caves and summits are held to the same doability bar. A summit is a
+            named place with a live exact source, not a promise that a route or
+            access exists. Cave records remain public-access evidence, not a
+            current opening-hours check. Where a cave has no official operator
+            page it is not doability-verified and the client gate removes it.
           </p>
         </section>
 
@@ -225,14 +328,15 @@ export default function DataPage() {
         <section className="data-card">
           <p className="eyebrow">Summit coverage</p>
           <h2>
-            {PEAKS.length.toLocaleString("en-US")} summit objectives,{" "}
-            {PEAK_AREAS.length} mountain ranges.
+            {VERIFIED_PEAKS.length.toLocaleString("en-US")} doability-verified
+            summit objectives, {VERIFIED_PEAK_AREAS.length} mountain ranges.
           </h2>
           <p>
-            Every summit has a named source. Publisher-list objectives come
-            from complete lists; the remaining{" "}
-            {WORLD_SUMMITS_META.count.toLocaleString("en-US")} come from a global
-            Wikidata index of mountains with at least{" "}
+            Every visible summit has a live exact doability source. The wider
+            source catalogue still contains{" "}
+            {WORLD_SUMMITS_META.count.toLocaleString("en-US")} publisher and
+            Wikidata-index records; those without an exact source are excluded.
+            The global index includes mountains with at least{" "}
             {WORLD_SUMMITS_META.minimumProminenceM} m of recorded prominence.
             The index adds reach, not access or route verification.
           </p>

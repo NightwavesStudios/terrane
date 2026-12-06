@@ -1,5 +1,7 @@
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
+import { loadCatalogueShard } from "./catalogueShard";
 import { countryName } from "./countries";
+import { loadDoability } from "./doability";
 import { slugify } from "./slugify";
 
 /**
@@ -71,18 +73,6 @@ export const SPOT_VERIFICATION_LABELS: Record<SpotVerification, string> = {
   verified: "Verified",
   recorded: "Recorded climbs",
   source: "Source only",
-};
-
-export const SPOT_CONTAINER_NOTE =
-  "OpenBeta records no climb total on this area itself. It stays published because a recorded or verified sub-area is active; that is not a route count for this record.";
-
-export const SPOT_VERIFICATION_NOTES: Record<SpotVerification, string> = {
-  verified:
-    "An exact English Wikipedia article and its Wikidata point identify this place; that is identity evidence, not a booking, access or route check.",
-  recorded:
-    "OpenBeta aggregates at least one climb under this area or a descendant. The totals are not a route count for this record.",
-  source:
-    "This is a source-only OpenBeta climbing area with a numeric Mountain Project directory id, but no recorded climb total under it. It is published as directory evidence, not as verified; a missing total is not a claim that the area is closed or unclimbable.",
 };
 
 export const SPOT_COORDINATE_LABELS: Record<SpotCoordinateQuality, string> = {
@@ -296,50 +286,14 @@ function toSpot(row: RawSpot): ClimbingSpot {
   };
 }
 
-const bucketCache = new Map<number, Promise<RawSpot[]>>();
-
+/* Suppressed rows stay in the shard for the audit, not for the app. An
+   unaudited shard has no code and is treated as publishable. */
 function loadBucket(bucket: number): Promise<RawSpot[]> {
-  const cached = bucketCache.get(bucket);
-  if (cached) return cached;
-
-  const pending = (async () => {
-    const response = await fetch(`${DATA_ROOT}/${bucket}.json.gz`);
-    if (!response.ok) {
-      throw new Error(
-        `The climbing area index returned HTTP ${response.status}.`,
-      );
-    }
-    const compressed = await response.arrayBuffer();
-    const bytes = new Uint8Array(compressed);
-    let text: string;
-
-    /* Some static hosts add Content-Encoding: gzip for a .gz asset, which
-       transparently decompresses it before fetch sees the bytes. Sniff the
-       gzip magic so the client works with either behaviour. */
-    if (bytes[0] === 0x1f && bytes[1] === 0x8b) {
-      if (typeof DecompressionStream === "undefined") {
-        throw new Error(
-          "This browser cannot decompress the climbing area catalogue.",
-        );
-      }
-      const stream = new Blob([compressed])
-        .stream()
-        .pipeThrough(new DecompressionStream("gzip"));
-      text = await new Response(stream).text();
-    } else {
-      text = new TextDecoder().decode(bytes);
-    }
-
-    /* Suppressed rows stay in the shard for the audit, not for the app. An
-       unaudited shard has no code and is treated as publishable. */
-    return (JSON.parse(text) as RawSpot[]).filter(
-      (row) => row[10] !== 0,
-    );
-  })();
-
-  bucketCache.set(bucket, pending);
-  pending.catch(() => bucketCache.delete(bucket));
-  return pending;
+  return loadCatalogueShard<RawSpot, RawSpot[]>(
+    `${DATA_ROOT}/${bucket}.json.gz`,
+    "climbing area",
+    (rows) => rows.filter((row) => row[10] !== 0),
+  );
 }
 
 let allSpots: Promise<ClimbingSpot[]> | null = null;
@@ -348,15 +302,19 @@ let allSpots: Promise<ClimbingSpot[]> | null = null;
 export function loadClimbingSpots(): Promise<ClimbingSpot[]> {
   if (allSpots) return allSpots;
 
-  allSpots = Promise.all(
-    Array.from({ length: CLIMBING_SPOTS_META.bucketCount }, (_, bucket) =>
-      loadBucket(bucket),
-    ),
-  )
-    .then((buckets) =>
+    allSpots = Promise.all([
+      Promise.all(
+        Array.from({ length: CLIMBING_SPOTS_META.bucketCount }, (_, bucket) =>
+          loadBucket(bucket),
+        ),
+      ),
+      loadDoability(),
+    ])
+    .then(([buckets, doability]) =>
       buckets
         .flat()
         .map(toSpot)
+        .filter((spot) => doability.sets.climbing.has(spot.key))
         .sort((a, b) => collator.compare(a.name, b.name)),
     )
     .catch((error: unknown) => {
@@ -376,7 +334,10 @@ export async function loadClimbingSpot(
 
   const rows = await loadBucket(bucketForKey(key));
   const row = rows.find((candidate) => candidate[1] === key);
-  return row ? toSpot(row) : undefined;
+  if (!row) return undefined;
+  const doability = await loadDoability();
+  if (!doability.sets.climbing.has(key)) return undefined;
+  return toSpot(row);
 }
 
 /** Load a spot by its stable key, for a parent link or a hierarchy walk. */
@@ -385,7 +346,10 @@ export async function loadClimbingSpotByKey(
 ): Promise<ClimbingSpot | undefined> {
   const rows = await loadBucket(bucketForKey(key));
   const row = rows.find((candidate) => candidate[1] === key);
-  return row ? toSpot(row) : undefined;
+  if (!row) return undefined;
+  const doability = await loadDoability();
+  if (!doability.sets.climbing.has(key)) return undefined;
+  return toSpot(row);
 }
 
 /**
@@ -593,10 +557,13 @@ export async function loadClimbingSpotChildren(
   spot: ClimbingSpot,
 ): Promise<ClimbingSpot[]> {
   if (!spot.childBuckets.length) return [];
-  const buckets = await Promise.all(spot.childBuckets.map(loadBucket));
+  const [buckets, doability] = await Promise.all([
+    Promise.all(spot.childBuckets.map(loadBucket)),
+    loadDoability(),
+  ]);
   return buckets
     .flat()
-    .filter((row) => row[7] === spot.key)
+    .filter((row) => row[7] === spot.key && doability.sets.climbing.has(row[1]))
     .map(toSpot)
     .sort((a, b) => collator.compare(a.name, b.name));
 }

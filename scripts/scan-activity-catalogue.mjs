@@ -49,15 +49,12 @@ const COUNTRY_ALIASES = {
   "Republic of the Congo": "Congo",
   "Côte d'Ivoire": "Ivory Coast",
   "eSwatini": "Eswatini",
-  "Czechia": "Czechia",
   "Czech Republic": "Czechia",
   "People's Republic of China": "China",
   "Hong Kong S.A.R.": "China",
   "Macao S.A.R": "China",
   "Puerto Rico": "United States",
   "Norfolk Island": "Australia",
-  "Bosnia and Herzegovina": "Bosnia and Herzegovina",
-  "North Macedonia": "North Macedonia",
 };
 
 function clean(value) {
@@ -128,6 +125,9 @@ function featureBox(geometry) {
   return { minX, minY, maxX, maxY };
 }
 
+const hasCoordinate = (place) =>
+  Number.isFinite(place.lat) && Number.isFinite(place.lon);
+
 const haversineKm = (left, right) => {
   const toRad = (value) => (value * Math.PI) / 180;
   const dLat = toRad(right.lat - left.lat);
@@ -176,15 +176,17 @@ for (const place of places) {
     }
   }
 
-  const pointKey = `${Math.round(Number(place.lat) * 100)}|${Math.round(Number(place.lon) * 100)}`;
-  const key = `${normalize(name)}|${normalize(country)}|${pointKey}`;
-  if (nameCountry.has(key)) {
-    findings.duplicate.push({
-      slug,
-      reason: `same normalized name, country and location as ${nameCountry.get(key).slug}`,
-    });
-  } else {
-    nameCountry.set(key, place);
+  if (hasCoordinate(place)) {
+    const pointKey = `${Math.round(place.lat * 100)}|${Math.round(place.lon * 100)}`;
+    const key = `${normalize(name)}|${normalize(country)}|${pointKey}`;
+    if (nameCountry.has(key)) {
+      findings.duplicate.push({
+        slug,
+        reason: `same normalized name, country and location as ${nameCountry.get(key).slug}`,
+      });
+    } else {
+      nameCountry.set(key, place);
+    }
   }
 
   for (const source of place.sources ?? []) {
@@ -211,6 +213,7 @@ for (const list of byName.values()) {
     for (let j = i + 1; j < list.length; j += 1) {
       const left = list[i];
       const right = list[j];
+      if (!hasCoordinate(left) || !hasCoordinate(right)) continue;
       const distance = haversineKm(left, right);
       if (distance > 2) continue;
       const sharedActivity = (left.activities ?? []).some((activity) =>
@@ -270,6 +273,17 @@ const countries = geo.features
   .filter((entry) => entry.name);
 
 for (const place of places) {
+  if (!hasCoordinate(place)) {
+    findings.offshore.push({
+      slug: place.slug,
+      name: place.name,
+      country: place.country,
+      nearest: null,
+      nearestKm: null,
+      reason: "no usable coordinate",
+    });
+    continue;
+  }
   const point = [place.lon, place.lat];
   const matches = [];
   for (const country of countries) {

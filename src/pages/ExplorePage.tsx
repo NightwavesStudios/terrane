@@ -10,13 +10,11 @@ import {
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
-import { PEAKS, getPeak, peakListLabel } from "../data/catalogue";
-import { CAVES_META } from "../data/cavesMeta";
-import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
+import { peakListLabel } from "../data/catalogue";
+import { VERIFIED_PEAKS, verifiedPeak } from "../lib/verifiedPeaks";
+import DoabilityBanner from "../components/DoabilityBanner";
+import { GATE_COUNTS, verifiedActivityCount } from "../lib/gateCounts";
 import {
-  ACTIVITY_GROUP_COUNTS,
-  ACTIVITY_META,
-  activityDisciplineCount,
   activityDisciplineOptions,
   activityGroupLabel,
   activityGroupOf,
@@ -40,6 +38,12 @@ import {
 } from "../lib/climbingSpots";
 import { formatAccuracy, formatDistance, formatElevation } from "../lib/format";
 import { distanceKm } from "../lib/geo";
+import {
+  loadTrails,
+  type TrailCatalogue,
+  type TrailGeometry,
+  type TrailRoute,
+} from "../lib/activityTrails";
 import type { PeakArea } from "../lib/peakAreas";
 import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
@@ -47,7 +51,10 @@ import type { GeoBounds } from "../lib/camera";
 
 const Globe = lazy(() => import("../components/MapGlobe"));
 
-type Selection = { kind: "peak" | "spot" | "cave" | "activity"; slug: string } | null;
+type Selection = {
+  kind: "peak" | "spot" | "cave" | "activity" | "route";
+  slug: string;
+} | null;
 
 interface AreaFocus {
   bounds: GeoBounds;
@@ -58,10 +65,20 @@ interface AreaFocus {
 
 const NO_SPOTS: ClimbingSpot[] = [];
 const NO_CAVES: CaveSystem[] = [];
+const NO_TRAILS: TrailGeometry[] = [];
+const NO_ROUTES: TrailRoute[] = [];
 const ALL_ACTIVITY_GROUPS: readonly ActivityGroupId[] = ACTIVITY_GROUPS;
 
+/* Caves are one layer with three entering disciplines; the cave audit class
+   decides which discipline a system belongs to. */
+const CAVE_DISCIPLINE: Partial<Record<CaveSystem["auditClass"], ActivityId>> = {
+  verified_destination: "show-caves",
+  verified_cave: "public-access-caves",
+  guided_caving: "guided-caving",
+};
+
 /* Climbing spots carry source styles, not the activity catalogue's ids. This
-   bridge lets a discipline toggle filter the existing 51k-point layer. */
+   bridge lets a discipline toggle filter the verified spot layer. */
 const SPOT_DISCIPLINE_TO_ACTIVITY: Partial<Record<SpotDiscipline, ActivityId>> = {
   sport: "sport-climbing",
   trad: "trad-climbing",
@@ -88,30 +105,21 @@ const CLIMBING_SPOT_DISCIPLINES = activityDisciplineOptions("climbing").filter(
   (discipline) => discipline.id !== "via-ferrata",
 );
 
-const ALL_OUTDOOR_PLACES_COUNT =
-  CLIMBING_SPOTS_META.count +
-  ACTIVITY_GROUP_COUNTS.climbing +
-  PEAKS.length +
-  ACTIVITY_GROUP_COUNTS["mountains-trails"] +
-  CAVES_META.publishedSystems +
-  ACTIVITY_GROUP_COUNTS.caving +
-  ACTIVITY_GROUP_COUNTS.paddling +
-  ACTIVITY_GROUP_COUNTS.water +
-  ACTIVITY_GROUP_COUNTS["cycling-riding"] +
-  ACTIVITY_GROUP_COUNTS["snow-ice"] +
-  ACTIVITY_GROUP_COUNTS.air;
+const ALL_OUTDOOR_PLACES_COUNT = GATE_COUNTS.totals.verified;
 
+/** Category totals add the verified record layer (climbing, summits, caves)
+    to the verified activity places in that category. */
 function groupTotal(group: ActivityGroupId): number {
   if (group === "climbing") {
-    return CLIMBING_SPOTS_META.count + ACTIVITY_GROUP_COUNTS.climbing;
+    return GATE_COUNTS.climbing.verified + verifiedActivityCount(group);
   }
   if (group === "mountains-trails") {
-    return PEAKS.length + ACTIVITY_GROUP_COUNTS["mountains-trails"];
+    return GATE_COUNTS.peak.verified + verifiedActivityCount(group);
   }
   if (group === "caving") {
-    return CAVES_META.publishedSystems + ACTIVITY_GROUP_COUNTS.caving;
+    return GATE_COUNTS.cave.verified + verifiedActivityCount(group);
   }
-  return ACTIVITY_GROUP_COUNTS[group];
+  return verifiedActivityCount(group);
 }
 
 function count(value: number): string {
@@ -142,6 +150,7 @@ export default function ExplorePage() {
   const [activityLoading, setActivityLoading] = useState(true);
   const [activityError, setActivityError] = useState("");
   const [activityAttempt, setActivityAttempt] = useState(0);
+  const [trailCatalogue, setTrailCatalogue] = useState<TrailCatalogue | null>(null);
   const activityFilterCache = useRef(
     new Map<
       ActivityGroupId,
@@ -203,6 +212,20 @@ export default function ExplorePage() {
   useEffect(() => {
     if (visibleGroups.has("climbing")) requestSpots();
   }, [requestSpots, visibleGroups]);
+
+  useEffect(() => {
+    let cancelled = false;
+    loadTrails()
+      .then((data) => {
+        if (!cancelled) setTrailCatalogue(data);
+      })
+      .catch(() => {
+        /* Trail lines are an enhancement; the point catalogue still works. */
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(() => {
     if (!visibleActivityGroups.length) {
@@ -275,21 +298,18 @@ export default function ExplorePage() {
   ): number | null {
     if (group === "climbing") {
       if (discipline === "via-ferrata") {
-        return activityDisciplineCount(group, discipline);
+        return GATE_COUNTS.activity.byDiscipline[discipline]?.verified ?? 0;
       }
       if (spots === null) return null;
       return spotsByDiscipline.get(discipline) ?? 0;
     }
     if (group === "mountains-trails" && discipline === "peak-bagging") {
-      return PEAKS.length;
+      return GATE_COUNTS.peak.verified;
     }
     if (group === "caving") {
-      if (discipline === "show-caves") return CAVES_META.verifiedDestinations;
-      if (discipline === "public-access-caves") return CAVES_META.verifiedCaves;
-      if (discipline === "guided-caving") return CAVES_META.guidedCaves;
-      return 0;
+      return GATE_COUNTS.cave.byDiscipline[discipline]?.verified ?? 0;
     }
-    return activityDisciplineCount(group, discipline);
+    return GATE_COUNTS.activity.byDiscipline[discipline]?.verified ?? 0;
   }
 
   const visibleSpotDisciplines = useMemo(() => {
@@ -309,9 +329,15 @@ export default function ExplorePage() {
   const showPeaks =
     visibleGroups.has("mountains-trails") &&
     !hiddenDisciplines.has("peak-bagging");
-  const showCaves =
-    visibleGroups.has("caving") &&
-    !hiddenDisciplines.has("public-access-caves");
+  const mapCaves = useMemo(
+    () =>
+      (caves ?? NO_CAVES).filter((cave) => {
+        const discipline = CAVE_DISCIPLINE[cave.auditClass];
+        return !discipline || !hiddenDisciplines.has(discipline);
+      }),
+    [caves, hiddenDisciplines],
+  );
+  const showCaves = visibleGroups.has("caving") && mapCaves.length > 0;
 
   const mapActivityData = useMemo(() => {
     const next: Partial<Record<ActivityGroupId, readonly ActivityPlace[]>> = {};
@@ -425,7 +451,7 @@ export default function ExplorePage() {
     [caves],
   );
   const selectedPeak =
-    selected?.kind === "peak" ? getPeak(selected.slug) : undefined;
+    selected?.kind === "peak" ? verifiedPeak(selected.slug) : undefined;
   const selectedSpot =
     selected?.kind === "spot" ? spotsBySlug.get(selected.slug) : undefined;
   const selectedCave =
@@ -434,10 +460,40 @@ export default function ExplorePage() {
     () => Object.values(activityData).flatMap((places) => places ?? []),
     [activityData],
   );
+  const verifiedAreaCount = GATE_COUNTS.climbing.verified;
+  const verifiedCaveCount = GATE_COUNTS.cave.verified;
+  const verifiedActivityCount = GATE_COUNTS.activity.verified;
   const selectedActivity =
     selected?.kind === "activity"
       ? activityPlaces.find((place) => place.slug === selected.slug)
       : undefined;
+  const selectedRoute =
+    selected?.kind === "route"
+      ? trailCatalogue?.routes.find((route) => route.slug === selected.slug)
+      : undefined;
+  const selectedTrail =
+    selected?.kind === "activity"
+      ? trailCatalogue?.trails.find((trail) => trail.slug === selected.slug)
+      : undefined;
+  const mapTrails = useMemo(() => {
+    if (!trailCatalogue) return NO_TRAILS;
+    return trailCatalogue.trails.filter(
+      (trail) =>
+        visibleGroups.has(trail.group) &&
+        trail.activities.some(
+          (activity) => !hiddenDisciplines.has(activityDisciplineFor(activity)),
+        ),
+    );
+  }, [hiddenDisciplines, trailCatalogue, visibleGroups]);
+  const mapRoutes = useMemo(() => {
+    if (!trailCatalogue || !visibleGroups.has("mountains-trails")) {
+      return NO_ROUTES;
+    }
+    if (hiddenDisciplines.has("hiking") && hiddenDisciplines.has("backpacking")) {
+      return NO_ROUTES;
+    }
+    return trailCatalogue.routes;
+  }, [hiddenDisciplines, trailCatalogue, visibleGroups]);
 
   function awayFrom(lat: number | null, lon: number | null): string {
     if (!location || lat === null || lon === null) return "";
@@ -454,10 +510,12 @@ export default function ExplorePage() {
     >
       <Suspense fallback={<div className="globe" aria-hidden="true" />}>
         <Globe
-          peaks={PEAKS}
+          peaks={VERIFIED_PEAKS}
           spots={spots ?? NO_SPOTS}
-          caves={caves ?? NO_CAVES}
+          caves={mapCaves}
           activities={mapActivityData}
+          trails={mapTrails}
+          routes={mapRoutes}
           activeActivityGroups={visibleActivityGroups}
           showPeaks={showPeaks}
           showSpots={showSpots}
@@ -579,6 +637,10 @@ export default function ExplorePage() {
               All outdoor places
               <small>{count(ALL_OUTDOOR_PLACES_COUNT)}</small>
             </div>
+            <p className="globe-category__note">
+              The world view combines every discipline. Zoom in for the eight
+              categories, then their disciplines, then the individual places.
+            </p>
           </div>
 
           {ACTIVITY_GROUP_DEFINITIONS.map((group) => {
@@ -674,10 +736,14 @@ export default function ExplorePage() {
                     ) : null}
                     {group.id === "caving" ? (
                       <p className="globe-category__note">
-                        {CAVES_META.verifiedDestinations} show caves,{" "}
-                        {CAVES_META.verifiedCaves} other public-access caves and{" "}
-                        {CAVES_META.guidedCaves} guided caving records come from
-                        the cave layer; each is counted once.
+                        {GATE_COUNTS.cave.byDiscipline["show-caves"]?.verified ?? 0}{" "}
+                        show caves,{" "}
+                        {GATE_COUNTS.cave.byDiscipline["public-access-caves"]
+                          ?.verified ?? 0}{" "}
+                        other public-access caves and{" "}
+                        {GATE_COUNTS.cave.byDiscipline["guided-caving"]?.verified ?? 0}{" "}
+                        guided caving records come from the cave layer; each is
+                        counted once.
                       </p>
                     ) : null}
                     {group.id === "air" ? (
@@ -753,27 +819,29 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${PEAKS.length.toLocaleString("en-US")} summits, ${CLIMBING_SPOTS_META.count} climbing areas and ${CAVES_META.publishedSystems} caves`}
+        aria-label={`${VERIFIED_PEAKS.length.toLocaleString("en-US")} doability-verified summits, ${verifiedAreaCount.toLocaleString("en-US")} climbing areas and ${verifiedCaveCount.toLocaleString("en-US")} caves`}
       >
         <Link to="/explore?category=summits">
-          <strong>{PEAKS.length.toLocaleString("en-US")}</strong> summits
+          <strong>{VERIFIED_PEAKS.length.toLocaleString("en-US")}</strong>{" "}
+          doability-verified summits
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/explore?category=climbing">
-          <strong>{CLIMBING_SPOTS_META.count.toLocaleString("en-US")}</strong>{" "}
+          <strong>{verifiedAreaCount.toLocaleString("en-US")}</strong>{" "}
           climbing areas
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/explore?category=caves">
-          <strong>{CAVES_META.publishedSystems.toLocaleString("en-US")}</strong>{" "}
-          caves
+          <strong>{verifiedCaveCount.toLocaleString("en-US")}</strong> caves
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/activities">
-          <strong>{ACTIVITY_META.count.toLocaleString("en-US")}</strong>{" "}
+          <strong>{verifiedActivityCount.toLocaleString("en-US")}</strong>{" "}
           activity places
         </Link>
       </div>
+
+      <DoabilityBanner compact />
 
       {focus ? (
         <aside
@@ -894,10 +962,43 @@ export default function ExplorePage() {
           <p className="globe-preview__meta">
             {activityPlaceSummary(selectedActivity)}
             {selectedActivity.region ? ` · ${selectedActivity.region}` : ""}
+            {selectedTrail
+              ? ` · ${formatDistance(selectedTrail.distanceKm, units)} trail line`
+              : ""}
           </p>
           <div className="globe-preview__actions">
             <Link to={`/activities/${selectedActivity.slug}`} className="button">
               View place
+            </Link>
+          </div>
+        </aside>
+      ) : null}
+
+      {selectedRoute ? (
+        <aside
+          className="globe-preview"
+          aria-label={`${selectedRoute.name} preview`}
+        >
+          <button
+            type="button"
+            className="globe-preview__close"
+            onClick={() => setSelected(null)}
+            aria-label="Close route preview"
+          >
+            ×
+          </button>
+          <p className="eyebrow">
+            Long-distance route · {selectedRoute.country}
+          </p>
+          <h2>{selectedRoute.name}</h2>
+          <p className="globe-preview__meta">
+            {formatDistance(selectedRoute.distanceKm, units)} ·{" "}
+            {selectedRoute.states.length} states · one trail line, not a
+            state-by-state POI count
+          </p>
+          <div className="globe-preview__actions">
+            <Link to={`/trails/${selectedRoute.slug}`} className="button">
+              View route
             </Link>
           </div>
         </aside>

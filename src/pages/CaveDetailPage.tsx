@@ -7,11 +7,16 @@ import PageHeader from "../components/PageHeader";
 import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import { CAVES_META } from "../data/cavesMeta";
+import verification from "../../public/data/verification.json";
 import {
   loadCaveSystem,
   type Cave,
   type CaveSystemPage,
 } from "../lib/caves";
+import {
+  recreationSearchUrl,
+  wikipediaSearchUrl,
+} from "../lib/externalLinks";
 import { formatElevation } from "../lib/format";
 import { loadCavePhoto } from "../lib/placePhoto";
 import { useRecord } from "../state/RecordContext";
@@ -41,6 +46,8 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
       ? `https://www.wikidata.org/wiki/${system.accessQid}`
       : null);
   const website = firstValue(entrances, (cave) => cave.website);
+  const wikipediaSearch = wikipediaSearchUrl(system.name);
+  const recreation = recreationSearchUrl(system.name, system.country);
   const operator = firstValue(entrances, (cave) => cave.operator);
   const openingHours = firstValue(entrances, (cave) => cave.openingHours);
   const phone = firstValue(entrances, (cave) => cave.phone);
@@ -63,21 +70,19 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
       cancelled = true;
     };
   }, [system.key]);
-  const displayPhoto = photo;
   const directionsHref = `https://www.google.com/maps/dir/?api=1&destination=${system.lat},${system.lon}`;
 
   const elevations = entrances
     .map((cave) => cave.elevationM)
     .filter((value): value is number => value !== null);
-  const elevation =
-    elevations.length === 0
-      ? "Not recorded"
-      : Math.min(...elevations) === Math.max(...elevations)
-        ? formatElevation(Math.min(...elevations), units)
-        : `${formatElevation(Math.min(...elevations), units)} – ${formatElevation(
-            Math.max(...elevations),
-            units,
-          )}`;
+  const elevation = (() => {
+    if (!elevations.length) return "Not recorded";
+    const lowest = Math.min(...elevations);
+    const highest = Math.max(...elevations);
+    return lowest === highest
+      ? formatElevation(lowest, units)
+      : `${formatElevation(lowest, units)} – ${formatElevation(highest, units)}`;
+  })();
 
   const visitorFields: [string, string][] = [];
   if (operator) visitorFields.push(["Operator", operator]);
@@ -112,8 +117,8 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
         }
       />
 
-      {displayPhoto ? (
-        <SourcePhotoFigure photo={displayPhoto} variant="banner" />
+      {photo ? (
+        <SourcePhotoFigure photo={photo} variant="banner" />
       ) : (
         <LocationMap
           lat={system.lat}
@@ -224,6 +229,25 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
               className="button"
             >
               Wikipedia article <span aria-hidden="true">↗</span>
+            </a>
+          ) : wikipediaSearch ? (
+            <a
+              href={wikipediaSearch}
+              target="_blank"
+              rel="noreferrer"
+              className="button"
+            >
+              Search Wikipedia <span aria-hidden="true">↗</span>
+            </a>
+          ) : null}
+          {recreation ? (
+            <a
+              href={recreation}
+              target="_blank"
+              rel="noreferrer"
+              className="button"
+            >
+              Search Recreation.gov <span aria-hidden="true">↗</span>
             </a>
           ) : null}
           {wikidataHref ? (
@@ -390,7 +414,7 @@ export default function CaveDetailPage() {
             No cave <span className="display-italic">record.</span>
           </>
         }
-        description={`“${slug}” is not one of the ${CAVES_META.publishedSystems.toLocaleString("en-US")} public-access cave records.`}
+        description={`“${slug}” is not one of the ${verification.counts.cave.verified.toLocaleString("en-US")} doability-verified caves.`}
       />
       <Link to="/caves" className="text-link">
         Back to caves <span aria-hidden="true">→</span>

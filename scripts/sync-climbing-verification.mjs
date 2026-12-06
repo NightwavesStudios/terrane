@@ -125,7 +125,8 @@ async function loadTitleCache() {
 /** Wikipedia categories, following the API's continuation pages. */
 async function resolveCategories(titles) {
   const categories = new Map();
-  for (const [index, batch] of chunk([...new Set(titles)], 50).entries()) {
+  const batches = chunk([...new Set(titles)], 50);
+  for (const [index, batch] of batches.entries()) {
     let continuation = null;
     do {
       const params = {
@@ -150,7 +151,7 @@ async function resolveCategories(titles) {
       continuation = data.continue ?? null;
       if (continuation) await sleep(150);
     } while (continuation);
-    if (index < 20) await sleep(150);
+    if (index < batches.length - 1) await sleep(150);
   }
   return categories;
 }

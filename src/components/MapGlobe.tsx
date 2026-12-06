@@ -11,12 +11,15 @@ import {
 import type { CaveSystem } from "../lib/caves";
 import type { ClimbingSpot, SpotDiscipline } from "../lib/climbingSpots";
 import {
+  ACTIVITY_DEFINITIONS,
   ACTIVITY_GROUPS,
   ACTIVITY_GROUP_DEFINITIONS,
   type ActivityGroupId,
+  type ActivityId,
   type ActivityPlace,
 } from "../types/activity";
 import type { Peak } from "../types/geography";
+import type { TrailGeometry, TrailRoute } from "../lib/activityTrails";
 import type { UserLocation } from "../types/location";
 import type { Units } from "../lib/format";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
@@ -31,8 +34,16 @@ import {
   worldZoom,
   type GeoBounds,
 } from "../lib/camera";
-import { buildActivityFeatures } from "../map/activityFeatures";
+import {
+  buildActivityFeatures,
+  type ActivityFeature,
+} from "../map/activityFeatures";
+import {
+  buildOverviewFeatures,
+  type OverviewFeature,
+} from "../map/overviewFeatures";
 import { buildCaveFeatures } from "../map/caveFeatures";
+import { buildTrailFeatures } from "../map/trailFeatures";
 import { buildPeakFeatures, PEAK_MAP_TIERS } from "../map/peakFeatures";
 import { buildSpotFeatures, SPOT_MAP_TIERS } from "../map/spotFeatures";
 import { createStyle, peakLabelField } from "../map/style";
@@ -103,6 +114,58 @@ const CAVE_LAYERS = [
   "cave-cluster-count",
   "cave-points",
   "cave-hit",
+] as const;
+
+const NO_TRAILS: TrailGeometry[] = [];
+const NO_ROUTES: TrailRoute[] = [];
+
+const TRAIL_SOURCE = "activity-trails";
+
+/* Four zoom bands, from the widest camera to the closest. Each band owns one
+   abstraction: every record combined, then the eight broad categories, then
+   the discipline inside a category, and finally the records themselves. */
+const OVERVIEW_MAX_ZOOM = 4.6;
+const CATEGORY_MAX_ZOOM = 8;
+const DISCIPLINE_MAX_ZOOM = 10.5;
+
+const OVERVIEW_SOURCE = "activity-overview";
+const OVERVIEW_LAYERS = [
+  "activity-overview-clusters",
+  "activity-overview-count",
+  "activity-overview-points",
+] as const;
+
+const DISCIPLINE_GROUP = Object.fromEntries(
+  ACTIVITY_DEFINITIONS.map((discipline) => [discipline.id, discipline.group]),
+) as Record<ActivityId, ActivityGroupId>;
+const DISCIPLINE_LABELS = Object.fromEntries(
+  ACTIVITY_DEFINITIONS.map((discipline) => [discipline.id, discipline.label]),
+) as Record<ActivityId, string>;
+const DISCIPLINE_IDS = ACTIVITY_DEFINITIONS.map((discipline) => discipline.id);
+
+function disciplineLayerIds(discipline: ActivityId) {
+  return {
+    clusters: `activity-discipline-${discipline}-clusters`,
+    clusterCount: `activity-discipline-${discipline}-count`,
+    points: `activity-discipline-${discipline}-points`,
+    labels: `activity-discipline-${discipline}-labels`,
+  } as const;
+}
+
+
+
+const TRAIL_DIFFICULTY_PAINT = [
+  "match",
+  ["get", "difficulty"],
+  "easy",
+  "#79c68a",
+  "intermediate",
+  "#63a9dd",
+  "advanced",
+  "#d8b567",
+  "expert",
+  "#d97272",
+  "#b9a7e6",
 ] as const;
 
 const ACTIVITY_GROUP_IDS = ACTIVITY_GROUPS;
@@ -336,6 +399,8 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
 
   for (const tier of SPOT_MAP_TIERS) {
     const sourceId = `spots-${tier.id}`;
+    const minzoom = Math.max(OVERVIEW_MAX_ZOOM, tier.minZoom);
+    const pointMinzoom = Math.max(DISCIPLINE_MAX_ZOOM, tier.minZoom);
     const data = {
       type: "FeatureCollection" as const,
       features: features.filter(
@@ -352,7 +417,7 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
       type: "geojson",
       data,
       cluster: true,
-      clusterMaxZoom: tier.clusterMaxZoom,
+      clusterMaxZoom: Math.max(tier.clusterMaxZoom, DISCIPLINE_MAX_ZOOM),
       clusterRadius: tier.id === "detail" ? 26 : 38,
     });
 
@@ -366,7 +431,7 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
         id: clusterLayer,
         type: "circle",
         source: sourceId,
-        minzoom: tier.minZoom,
+        minzoom,
         filter: ["has", "point_count"],
         paint: {
           "circle-color": [
@@ -400,7 +465,7 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
         id: countLayer,
         type: "symbol",
         source: sourceId,
-        minzoom: tier.minZoom,
+        minzoom,
         filter: ["has", "point_count"],
         layout: {
           "text-field": ["get", "point_count_abbreviated"],
@@ -418,7 +483,7 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
         id: pointLayer,
         type: "circle",
         source: sourceId,
-        minzoom: tier.minZoom,
+        minzoom: pointMinzoom,
         filter: ["!", ["has", "point_count"]],
         paint: {
           "circle-color": "#e39b73",
@@ -436,7 +501,7 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
         id: hitLayer,
         type: "circle",
         source: sourceId,
-        minzoom: tier.minZoom,
+        minzoom: pointMinzoom,
         filter: ["!", ["has", "point_count"]],
         paint: {
           "circle-color": "rgba(5, 7, 12, 0.01)",
@@ -480,7 +545,7 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
     type: "geojson",
     data,
     cluster: true,
-    clusterMaxZoom: 9,
+    clusterMaxZoom: DISCIPLINE_MAX_ZOOM,
     clusterRadius: 34,
   });
 
@@ -495,6 +560,7 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
       id: "cave-clusters",
       type: "circle",
       source: "caves",
+      minzoom: OVERVIEW_MAX_ZOOM,
       filter: ["has", "point_count"],
       paint: {
         "circle-color": [
@@ -528,6 +594,7 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
       id: "cave-cluster-count",
       type: "symbol",
       source: "caves",
+      minzoom: OVERVIEW_MAX_ZOOM,
       filter: ["has", "point_count"],
       layout: {
         "text-field": ["get", "point_count_abbreviated"],
@@ -545,6 +612,7 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
       id: "cave-points",
       type: "circle",
       source: "caves",
+      minzoom: DISCIPLINE_MAX_ZOOM,
       filter: ["!", ["has", "point_count"]],
       paint: {
         "circle-color": "#b9a7e6",
@@ -562,6 +630,7 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
       id: "cave-hit",
       type: "circle",
       source: "caves",
+      minzoom: DISCIPLINE_MAX_ZOOM,
       filter: ["!", ["has", "point_count"]],
       paint: {
         "circle-color": "rgba(5, 7, 12, 0.01)",
@@ -586,6 +655,362 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
  * is a sourced place record; the category colour makes the split readable and
  * a cluster expands rather than hiding a dense region behind one dot.
  */
+function ensureTrailLayers(
+  map: MapLibreMap,
+  trails: readonly TrailGeometry[],
+  routes: readonly TrailRoute[],
+) {
+  const data = {
+    type: "FeatureCollection" as const,
+    features: buildTrailFeatures(trails, routes),
+  };
+  const existing = map.getSource(TRAIL_SOURCE) as GeoJSONSource | undefined;
+  if (existing) {
+    existing.setData(data);
+    return;
+  }
+  if (!data.features.length) return;
+
+  map.addSource(TRAIL_SOURCE, { type: "geojson", data });
+  const before = map.getLayer(FIRST_PEAK_LAYER) ? FIRST_PEAK_LAYER : undefined;
+
+  map.addLayer(
+    {
+      id: "activity-trail-casing",
+      type: "line",
+      source: TRAIL_SOURCE,
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: {
+        "line-color": "rgba(4, 8, 13, 0.8)",
+        "line-width": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          2,
+          2.5,
+          6,
+          4,
+          10,
+          5.5,
+          14,
+          7,
+        ],
+        "line-opacity": 0.9,
+      },
+    },
+    before,
+  );
+
+  map.addLayer(
+    {
+      id: "activity-trail-line",
+      type: "line",
+      source: TRAIL_SOURCE,
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: {
+        "line-color": TRAIL_DIFFICULTY_PAINT as unknown as never,
+        "line-width": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          2,
+          1.4,
+          6,
+          2.2,
+          10,
+          3.2,
+          14,
+          4.2,
+        ],
+        "line-opacity": 0.96,
+      },
+    },
+    before,
+  );
+
+  map.addLayer(
+    {
+      id: "activity-trail-hit",
+      type: "line",
+      source: TRAIL_SOURCE,
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: {
+        "line-color": "rgba(5, 7, 12, 0.01)",
+        "line-width": 16,
+      },
+    },
+    before,
+  );
+
+  map.on("mouseenter", "activity-trail-hit", () => {
+    map.getCanvas().style.cursor = "pointer";
+  });
+  map.on("mouseleave", "activity-trail-hit", () => {
+    map.getCanvas().style.cursor = "";
+  });
+}
+
+/**
+ * The world view: one cluster source over every visible record type. The
+ * separate category layers wait until the camera passes OVERVIEW_MAX_ZOOM, so
+ * the first thing a reader sees is one combined activity world rather than
+ * eight competing category colours.
+ */
+function ensureOverviewLayers(
+  map: MapLibreMap,
+  features: readonly OverviewFeature[],
+) {
+  const data = {
+    type: "FeatureCollection" as const,
+    features,
+  };
+  const existing = map.getSource(OVERVIEW_SOURCE) as GeoJSONSource | undefined;
+  if (existing) {
+    existing.setData(data);
+    return;
+  }
+  if (!features.length) return;
+
+  map.addSource(OVERVIEW_SOURCE, {
+    type: "geojson",
+    data,
+    cluster: true,
+    clusterMaxZoom: OVERVIEW_MAX_ZOOM,
+    clusterRadius: 46,
+  });
+
+  map.addLayer({
+    id: "activity-overview-clusters",
+    type: "circle",
+    source: OVERVIEW_SOURCE,
+    maxzoom: OVERVIEW_MAX_ZOOM,
+    filter: ["has", "point_count"],
+    paint: {
+      "circle-color": [
+        "step",
+        ["get", "point_count"],
+        "#7f9cad",
+        100,
+        "#a9c4d2",
+        1000,
+        "#d8e6ee",
+      ],
+      "circle-radius": [
+        "step",
+        ["get", "point_count"],
+        13,
+        100,
+        17,
+        1000,
+        21,
+      ],
+      "circle-stroke-width": 1,
+      "circle-stroke-color": "rgba(216, 230, 238, 0.5)",
+      "circle-opacity": 0.92,
+    },
+  });
+
+  map.addLayer({
+    id: "activity-overview-count",
+    type: "symbol",
+    source: OVERVIEW_SOURCE,
+    maxzoom: OVERVIEW_MAX_ZOOM,
+    filter: ["has", "point_count"],
+    layout: {
+      "text-field": ["get", "point_count_abbreviated"],
+      "text-font": ["Noto Sans Bold"],
+      "text-size": 9,
+      "text-allow-overlap": true,
+    },
+    paint: { "text-color": "#05070c" },
+  });
+
+  map.addLayer({
+    id: "activity-overview-points",
+    type: "circle",
+    source: OVERVIEW_SOURCE,
+    maxzoom: OVERVIEW_MAX_ZOOM,
+    filter: ["!", ["has", "point_count"]],
+    paint: {
+      "circle-color": "#cfe0e8",
+      "circle-radius": 3,
+      "circle-stroke-width": 0.7,
+      "circle-stroke-color": "#05070c",
+      "circle-opacity": 0.92,
+    },
+  });
+
+  for (const layer of [
+    "activity-overview-clusters",
+    "activity-overview-points",
+  ] as const) {
+    map.on("mouseenter", layer, () => {
+      map.getCanvas().style.cursor = "pointer";
+    });
+    map.on("mouseleave", layer, () => {
+      map.getCanvas().style.cursor = "";
+    });
+  }
+}
+
+/**
+ * The band between broad categories and individual points. Each discipline is
+ * its own clustered source, so a cluster count never includes a discipline
+ * that is toggled off, and the map can show hiking beside trail running instead
+ * of one undifferentiated category cluster.
+ */
+function ensureDisciplineLayers(
+  map: MapLibreMap,
+  activities: Partial<Record<ActivityGroupId, readonly ActivityPlace[]>>,
+) {
+  const buckets = new Map<ActivityId, ActivityFeature[]>();
+  for (const places of Object.values(activities)) {
+    for (const feature of buildActivityFeatures(places ?? [])) {
+      const discipline = feature.properties.discipline;
+      const bucket = buckets.get(discipline) ?? [];
+      bucket.push(feature);
+      buckets.set(discipline, bucket);
+    }
+  }
+
+  const before = map.getLayer(FIRST_PEAK_LAYER)
+    ? FIRST_PEAK_LAYER
+    : undefined;
+
+  for (const discipline of DISCIPLINE_IDS) {
+    const features = buckets.get(discipline) ?? [];
+    const sourceId = `activity-discipline-${discipline}`;
+    const data = {
+      type: "FeatureCollection" as const,
+      features,
+    };
+    const existing = map.getSource(sourceId) as GeoJSONSource | undefined;
+    if (existing) {
+      existing.setData(data);
+      continue;
+    }
+    if (!features.length) continue;
+
+    const style = ACTIVITY_STYLES[DISCIPLINE_GROUP[discipline]];
+    const ids = disciplineLayerIds(discipline);
+
+    map.addSource(sourceId, {
+      type: "geojson",
+      data,
+      cluster: true,
+      clusterMaxZoom: DISCIPLINE_MAX_ZOOM,
+      clusterRadius: 36,
+    });
+
+    map.addLayer(
+      {
+        id: ids.clusters,
+        type: "circle",
+        source: sourceId,
+        minzoom: CATEGORY_MAX_ZOOM,
+        maxzoom: DISCIPLINE_MAX_ZOOM,
+        filter: ["has", "point_count"],
+        paint: {
+          "circle-color": [
+            "step",
+            ["get", "point_count"],
+            style.cluster,
+            25,
+            style.clusterLarge,
+          ],
+          "circle-radius": [
+            "step",
+            ["get", "point_count"],
+            8,
+            25,
+            11,
+            100,
+            14,
+          ],
+          "circle-stroke-width": 1,
+          "circle-stroke-color": style.clusterHalo,
+          "circle-opacity": 0.92,
+        },
+      },
+      before,
+    );
+
+    map.addLayer(
+      {
+        id: ids.clusterCount,
+        type: "symbol",
+        source: sourceId,
+        minzoom: CATEGORY_MAX_ZOOM,
+        maxzoom: DISCIPLINE_MAX_ZOOM,
+        filter: ["has", "point_count"],
+        layout: {
+          "text-field": ["get", "point_count_abbreviated"],
+          "text-font": ["Noto Sans Bold"],
+          "text-size": 8,
+          "text-allow-overlap": true,
+        },
+        paint: { "text-color": "#05070c" },
+      },
+      before,
+    );
+
+    map.addLayer(
+      {
+        id: ids.points,
+        type: "circle",
+        source: sourceId,
+        minzoom: CATEGORY_MAX_ZOOM,
+        maxzoom: DISCIPLINE_MAX_ZOOM,
+        filter: ["!", ["has", "point_count"]],
+        paint: {
+          "circle-color": style.point,
+          "circle-radius": 3.2,
+          "circle-stroke-width": 0.8,
+          "circle-stroke-color": "#05070c",
+          "circle-opacity": 0.94,
+        },
+      },
+      before,
+    );
+
+    map.addLayer(
+      {
+        id: ids.labels,
+        type: "symbol",
+        source: sourceId,
+        minzoom: CATEGORY_MAX_ZOOM,
+        maxzoom: DISCIPLINE_MAX_ZOOM,
+        filter: ["!", ["has", "point_count"]],
+        layout: {
+          "text-field": DISCIPLINE_LABELS[discipline],
+          "text-font": ["Noto Sans Regular"],
+          "text-size": 9,
+          "text-anchor": "top",
+          "text-offset": [0, 0.45],
+          "text-max-width": 8,
+          "text-padding": 4,
+          "text-optional": true,
+        },
+        paint: {
+          "text-color": "#e6f0f4",
+          "text-halo-color": "#04070c",
+          "text-halo-width": 1.1,
+        },
+      },
+      before,
+    );
+
+    for (const layer of [ids.clusters, ids.points]) {
+      map.on("mouseenter", layer, () => {
+        map.getCanvas().style.cursor = "pointer";
+      });
+      map.on("mouseleave", layer, () => {
+        map.getCanvas().style.cursor = "";
+      });
+    }
+  }
+}
+
 function ensureActivityLayers(
   map: MapLibreMap,
   group: ActivityGroupId,
@@ -609,8 +1034,8 @@ function ensureActivityLayers(
     type: "geojson",
     data,
     cluster: true,
-    clusterMaxZoom: 9,
-    clusterRadius: 34,
+    clusterMaxZoom: CATEGORY_MAX_ZOOM,
+    clusterRadius: 78,
   });
 
   /* Activity clusters sit above the summit clusters at low zoom. The summit
@@ -623,6 +1048,8 @@ function ensureActivityLayers(
       id: ids.clusters,
       type: "circle",
       source: sourceId,
+      minzoom: OVERVIEW_MAX_ZOOM,
+      maxzoom: CATEGORY_MAX_ZOOM,
       filter: ["has", "point_count"],
       paint: {
         "circle-color": [
@@ -646,6 +1073,8 @@ function ensureActivityLayers(
       id: ids.clusterCount,
       type: "symbol",
       source: sourceId,
+      minzoom: OVERVIEW_MAX_ZOOM,
+      maxzoom: CATEGORY_MAX_ZOOM,
       filter: ["has", "point_count"],
       layout: {
         "text-field": ["get", "point_count_abbreviated"],
@@ -663,6 +1092,7 @@ function ensureActivityLayers(
       id: ids.points,
       type: "circle",
       source: sourceId,
+      minzoom: DISCIPLINE_MAX_ZOOM,
       filter: ["!", ["has", "point_count"]],
       paint: {
         "circle-color": style.point,
@@ -680,6 +1110,7 @@ function ensureActivityLayers(
       id: ids.hit,
       type: "circle",
       source: sourceId,
+      minzoom: DISCIPLINE_MAX_ZOOM,
       filter: ["!", ["has", "point_count"]],
       paint: {
         "circle-color": "rgba(5, 7, 12, 0.01)",
@@ -694,7 +1125,7 @@ function ensureActivityLayers(
       id: ids.labels,
       type: "symbol",
       source: sourceId,
-      minzoom: 8,
+      minzoom: DISCIPLINE_MAX_ZOOM,
       filter: ["!", ["has", "point_count"]],
       layout: {
         "text-field": ["get", "name"],
@@ -867,6 +1298,8 @@ interface Props {
   spots?: ClimbingSpot[];
   caves?: CaveSystem[];
   activities?: Partial<Record<ActivityGroupId, readonly ActivityPlace[]>>;
+  trails?: readonly TrailGeometry[];
+  routes?: readonly TrailRoute[];
   activeActivityGroups?: readonly ActivityGroupId[];
   showPeaks?: boolean;
   showSpots?: boolean;
@@ -877,7 +1310,10 @@ interface Props {
   focus?: GlobeFocus | null;
   location?: UserLocation | null;
   units?: Units;
-  onSelect?: (kind: "peak" | "spot" | "cave" | "activity", slug: string) => void;
+  onSelect?: (
+    kind: "peak" | "spot" | "cave" | "activity" | "route",
+    slug: string,
+  ) => void;
   onOpenPeak?: (slug: string) => void;
 }
 
@@ -886,6 +1322,8 @@ export default function MapGlobe({
   spots = [],
   caves = [],
   activities = {},
+  trails = NO_TRAILS,
+  routes = NO_ROUTES,
   activeActivityGroups = ACTIVITY_GROUP_IDS,
   showPeaks = true,
   showSpots = true,
@@ -971,6 +1409,16 @@ export default function MapGlobe({
   useEffect(() => {
     const liveMap = mapRef.current;
     if (!liveMap || !mapReady) return;
+    try {
+      ensureTrailLayers(liveMap, trails, routes);
+    } catch (error) {
+      if (import.meta.env.DEV) console.error("Terrane trail layers", error);
+    }
+  }, [mapReady, retryKey, trails, routes]);
+
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
     for (const group of ACTIVITY_GROUP_IDS) {
       const data = activities[group];
       /* A hidden category is omitted from `activities`. Leave its source in
@@ -989,6 +1437,47 @@ export default function MapGlobe({
   useEffect(() => {
     const liveMap = mapRef.current;
     if (!liveMap || !mapReady) return;
+    try {
+      ensureDisciplineLayers(liveMap, activities);
+    } catch (error) {
+      if (import.meta.env.DEV) {
+        console.error("Terrane discipline layers", error);
+      }
+    }
+  }, [mapReady, activities]);
+
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
+    try {
+      ensureOverviewLayers(
+        liveMap,
+        buildOverviewFeatures({
+          activities,
+          peaks: showPeaks ? peaks : [],
+          spots: showSpots ? filteredSpots : [],
+          caves: showCaves ? caves : [],
+        }),
+      );
+    } catch (error) {
+      if (import.meta.env.DEV) {
+        console.error("Terrane overview layer", error);
+      }
+    }
+  }, [
+    mapReady,
+    activities,
+    peaks,
+    filteredSpots,
+    caves,
+    showPeaks,
+    showSpots,
+    showCaves,
+  ]);
+
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
     const updates = new Map<string, "visible" | "none">();
     const peakVisibility = showPeaks ? "visible" : "none";
     for (const layer of PEAK_LAYERS) updates.set(layer, peakVisibility);
@@ -1002,6 +1491,20 @@ export default function MapGlobe({
       const desired =
         showActivities && visibleGroups.has(group) ? "visible" : "none";
       for (const layer of Object.values(activityLayerIds(group))) {
+        updates.set(layer, desired);
+      }
+    }
+    const overviewVisible =
+      showActivities || showPeaks || showSpots || showCaves;
+    for (const layer of OVERVIEW_LAYERS) {
+      updates.set(layer, overviewVisible ? "visible" : "none");
+    }
+    for (const discipline of DISCIPLINE_IDS) {
+      const desired =
+        showActivities && visibleGroups.has(DISCIPLINE_GROUP[discipline])
+          ? "visible"
+          : "none";
+      for (const layer of Object.values(disciplineLayerIds(discipline))) {
         updates.set(layer, desired);
       }
     }
@@ -1107,6 +1610,8 @@ export default function MapGlobe({
          other 39 are local hills that appear at zoom 7. */
       for (const tier of PEAK_MAP_TIERS) {
         const sourceId = `peaks-${tier.id}`;
+        const minzoom = Math.max(OVERVIEW_MAX_ZOOM, tier.minZoom);
+        const pointMinzoom = Math.max(DISCIPLINE_MAX_ZOOM, tier.minZoom);
         liveMap.addSource(sourceId, {
           type: "geojson",
           data: {
@@ -1116,10 +1621,9 @@ export default function MapGlobe({
             ),
           },
           cluster: true,
-          /* Summit-group fits land near 8.5 at narrow width and 9.1 at
-             desktop. Keep every cutoff below both so a fitted dive reveals
-             the summits themselves rather than another cluster ring. */
-          clusterMaxZoom: tier.clusterMaxZoom,
+          /* Keep summit clusters through the discipline band, then reveal the
+             individual summits with the other records at the closest tier. */
+          clusterMaxZoom: Math.max(tier.clusterMaxZoom, DISCIPLINE_MAX_ZOOM),
           clusterRadius: 34,
         });
 
@@ -1134,7 +1638,7 @@ export default function MapGlobe({
           id: clusterLayer,
           type: "circle",
           source: sourceId,
-          minzoom: tier.minZoom,
+          minzoom,
           filter: ["has", "point_count"],
           paint: {
             "circle-color": [
@@ -1165,7 +1669,7 @@ export default function MapGlobe({
           id: countLayer,
           type: "symbol",
           source: sourceId,
-          minzoom: tier.minZoom,
+          minzoom,
           filter: ["has", "point_count"],
           layout: {
             "text-field": ["get", "point_count_abbreviated"],
@@ -1180,7 +1684,7 @@ export default function MapGlobe({
           id: haloLayer,
           type: "circle",
           source: sourceId,
-          minzoom: tier.minZoom,
+          minzoom: pointMinzoom,
           filter: ["!", ["has", "point_count"]],
           paint: {
             "circle-color": "rgba(139, 201, 165, 0.18)",
@@ -1193,7 +1697,7 @@ export default function MapGlobe({
           id: pointLayer,
           type: "circle",
           source: sourceId,
-          minzoom: tier.minZoom,
+          minzoom: pointMinzoom,
           filter: ["!", ["has", "point_count"]],
           paint: {
             "circle-color": "#cfe6d5",
@@ -1211,7 +1715,7 @@ export default function MapGlobe({
           id: hitLayer,
           type: "circle",
           source: sourceId,
-          minzoom: tier.minZoom,
+          minzoom: pointMinzoom,
           filter: ["!", ["has", "point_count"]],
           paint: {
             "circle-color": "rgba(5, 7, 12, 0.01)",
@@ -1224,7 +1728,7 @@ export default function MapGlobe({
           type: "symbol",
           source: sourceId,
           filter: ["!", ["has", "point_count"]],
-          minzoom: 9.5,
+          minzoom: DISCIPLINE_MAX_ZOOM,
           layout: {
             "text-field": peakLabelField(unitsRef.current),
             "text-font": ["Noto Sans Regular"],
@@ -1250,7 +1754,7 @@ export default function MapGlobe({
 
     function addInteractions(liveMap: MapLibreMap) {
       function selectLocation(
-        kind: "peak" | "spot" | "cave" | "activity",
+        kind: "peak" | "spot" | "cave" | "activity" | "route",
         slug: string | undefined,
         coordinates: [number, number] | undefined,
       ) {
@@ -1372,6 +1876,60 @@ export default function MapGlobe({
       }
 
       liveMap.on("click", (event) => {
+        if (liveMap.getLayer("activity-overview-clusters")) {
+          const overviewCluster = liveMap.queryRenderedFeatures(event.point, {
+            layers: ["activity-overview-clusters"],
+          })[0];
+          if (overviewCluster) {
+            const source = liveMap.getSource(OVERVIEW_SOURCE) as
+              | GeoJSONSource
+              | undefined;
+            const clusterId = Number(
+              overviewCluster.properties?.cluster_id,
+            );
+            const coordinates = (
+              overviewCluster.geometry as { coordinates: [number, number] }
+            ).coordinates;
+            if (source && Number.isFinite(clusterId)) {
+              void source
+                .getClusterExpansionZoom(clusterId)
+                .then((zoom) => {
+                  liveMap.easeTo({
+                    center: coordinates,
+                    zoom: Math.min(zoom, OVERVIEW_MAX_ZOOM + 1.2),
+                    duration: 700,
+                  });
+                })
+                .catch(() => {
+                  // A stale cluster id only means the view moved first.
+                });
+            }
+            return;
+          }
+        }
+
+        if (liveMap.getLayer("activity-overview-points")) {
+          const overviewPoint = liveMap.queryRenderedFeatures(event.point, {
+            layers: ["activity-overview-points"],
+          })[0];
+          const slug = overviewPoint?.properties?.slug as string | undefined;
+          const kind = overviewPoint?.properties?.kind as
+            | "activity"
+            | "peak"
+            | "spot"
+            | "cave"
+            | undefined;
+          const coordinates = (
+            overviewPoint?.geometry as
+              | { coordinates?: [number, number] }
+              | undefined
+          )?.coordinates;
+          if (slug && kind) {
+            selectLocation(kind, slug, coordinates);
+            return;
+          }
+        }
+
         for (const tier of PEAK_MAP_TIERS) {
           const clusterLayer = `peak-clusters-${tier.id}`;
           if (!liveMap.getLayer(clusterLayer)) continue;
@@ -1486,6 +2044,66 @@ export default function MapGlobe({
           }
         }
 
+        for (const discipline of DISCIPLINE_IDS) {
+          const ids = disciplineLayerIds(discipline);
+          if (liveMap.getLayer(ids.clusters)) {
+            const disciplineCluster = liveMap.queryRenderedFeatures(
+              event.point,
+              { layers: [ids.clusters] },
+            )[0];
+            if (disciplineCluster) {
+              const source = liveMap.getSource(
+                `activity-discipline-${discipline}`,
+              ) as GeoJSONSource | undefined;
+              const clusterId = Number(
+                disciplineCluster.properties?.cluster_id,
+              );
+              const coordinates = (
+                disciplineCluster.geometry as {
+                  coordinates: [number, number];
+                }
+              ).coordinates;
+              if (source && Number.isFinite(clusterId)) {
+                void source
+                  .getClusterExpansionZoom(clusterId)
+                  .then((zoom) => {
+                    liveMap.easeTo({
+                      center: coordinates,
+                      zoom: Math.min(zoom, DISCIPLINE_MAX_ZOOM + 0.5),
+                      duration: 600,
+                    });
+                  })
+                  .catch(() => {
+                    // A stale cluster id only means the view moved first.
+                  });
+              }
+              return;
+            }
+          }
+
+          if (liveMap.getLayer(ids.points)) {
+            const disciplinePoint = liveMap.queryRenderedFeatures(event.point, {
+              layers: [ids.points],
+            })[0];
+            const disciplineSlug = disciplinePoint?.properties?.slug as
+              | string
+              | undefined;
+            const disciplineCoordinates = (
+              disciplinePoint?.geometry as
+                | { coordinates?: [number, number] }
+                | undefined
+            )?.coordinates;
+            if (disciplineSlug) {
+              selectLocation(
+                "activity",
+                disciplineSlug,
+                disciplineCoordinates,
+              );
+              return;
+            }
+          }
+        }
+
         for (const group of ACTIVITY_GROUP_IDS) {
           const ids = activityLayerIds(group);
           if (liveMap.getLayer(ids.clusters)) {
@@ -1530,6 +2148,21 @@ export default function MapGlobe({
               selectLocation("activity", activitySlug, activityCoordinates);
               return;
             }
+          }
+        }
+
+        if (liveMap.getLayer("activity-trail-hit")) {
+          const trailHit = liveMap.queryRenderedFeatures(event.point, {
+            layers: ["activity-trail-hit"],
+          })[0];
+          const trailSlug = trailHit?.properties?.slug as string | undefined;
+          if (trailSlug) {
+            const trailKind = trailHit?.properties?.kind as string | undefined;
+            onSelectRef.current?.(
+              trailKind === "route" ? "route" : "activity",
+              trailSlug,
+            );
+            return;
           }
         }
 
@@ -1594,6 +2227,9 @@ export default function MapGlobe({
       if (disposed || ready) return;
       ready = true;
       stage?.setAttribute("data-map", "ready");
+      /* A slow basemap may pass the failure timer and then load; clear the
+         cover instead of leaving a working globe behind an error message. */
+      setFailed(false);
     };
 
     function applyTerrain(liveMap: MapLibreMap) {

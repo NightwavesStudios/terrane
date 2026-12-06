@@ -151,7 +151,9 @@ async function main() {
     batches += 1;
     if (batches % CACHE_SAVE_EVERY === 0) {
       await writeFile(CACHE_FILE, JSON.stringify(cache), "utf8");
-      console.log(`  cached ${names.length - missing.length + batches * 50} names…`);
+      console.log(
+        `  cached ${names.length - missing.length + Math.min(batches * 50, missing.length)} names…`,
+      );
     }
     await sleep(650);
   }

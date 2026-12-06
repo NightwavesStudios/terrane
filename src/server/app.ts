@@ -239,21 +239,27 @@ const candidateReviewBody = z
 
 const EXISTING_PLACE_SLUGS = new Set(PLACES.map((place) => place.slug));
 
+/* The published catalogue is static for the isolate; only approved community
+   places change per request. */
+const CATALOGUE_IDENTITIES: KnownIdentity[] = [
+  ...PEAKS.map((peak) => ({
+    id: peak.slug,
+    name: peak.name,
+    lat: peak.lat,
+    lon: peak.lon,
+  })),
+  ...PLACES.map((place) => ({
+    id: place.slug,
+    name: place.name,
+    country: place.country,
+    lat: place.lat,
+    lon: place.lon,
+  })),
+];
+
 function knownIdentities(approved: ApprovedPlace[]): KnownIdentity[] {
   return [
-    ...PEAKS.map((peak) => ({
-      id: peak.slug,
-      name: peak.name,
-      lat: peak.lat,
-      lon: peak.lon,
-    })),
-    ...PLACES.map((place) => ({
-      id: place.slug,
-      name: place.name,
-      country: place.country,
-      lat: place.lat,
-      lon: place.lon,
-    })),
+    ...CATALOGUE_IDENTITIES,
     ...approved.map((place) => ({
       id: place.slug,
       name: place.name,
@@ -316,9 +322,19 @@ export function createApp({
     });
   }
 
-  function authError(_c: AppContext, error: unknown) {
+  function authError(error: unknown) {
     if (error instanceof AuthError) return problem(error.status, "Account", error.message);
     throw error;
+  }
+
+  /** Every signed-in surface shares one 401 shape. */
+  function requireUser(message: string) {
+    return async (c: AppContext, next: () => Promise<void>) => {
+      const user = await currentUser(c);
+      if (!user) return problem(401, "Sign in required", message);
+      c.set("user", user);
+      await next();
+    };
   }
 
   app.use("/api/*", async (c, next) => {
@@ -355,7 +371,7 @@ export function createApp({
       setFlow(c, result.flowId);
       return c.json({ options: result.options });
     } catch (error) {
-      return authError(c, error);
+      return authError(error);
     }
   });
 
@@ -378,7 +394,7 @@ export function createApp({
       setSession(c, result.token);
       return c.json({ profile: result.profile, recoveryCode: result.recoveryCode });
     } catch (error) {
-      return authError(c, error);
+      return authError(error);
     }
   });
 
@@ -389,7 +405,7 @@ export function createApp({
       setFlow(c, result.flowId);
       return c.json({ options: result.options });
     } catch (error) {
-      return authError(c, error);
+      return authError(error);
     }
   });
 
@@ -412,7 +428,7 @@ export function createApp({
       setSession(c, result.token);
       return c.json({ profile: result.profile });
     } catch (error) {
-      return authError(c, error);
+      return authError(error);
     }
   });
 
@@ -431,7 +447,7 @@ export function createApp({
       setSession(c, result.token);
       return c.json({ profile: result.profile });
     } catch (error) {
-      return authError(c, error);
+      return authError(error);
     }
   });
 
@@ -444,28 +460,19 @@ export function createApp({
   app.get("/api/session", async (c) => {
     const user = await currentUser(c);
     if (!user) return c.body(null, 204);
-    await loadProfile(user);
-    const snapshot = await repo.getRecord(user);
-    return c.json({ ...snapshot, moderator: isModerator(user) });
+    const profile = await loadProfile(user);
+    const snapshot = await repo.getRecord(profile);
+    return c.json({ ...snapshot, moderator: isModerator(profile) });
   });
 
-  app.use("/api/me", async (c, next) => {
-    const user = await currentUser(c);
-    if (!user) {
-      return problem(401, "Sign in required", "Sign in with a passkey to open this record.");
-    }
-    c.set("user", user);
-    await next();
-  });
-
-  app.use("/api/record", async (c, next) => {
-    const user = await currentUser(c);
-    if (!user) {
-      return problem(401, "Sign in required", "Sign in with a passkey to open this record.");
-    }
-    c.set("user", user);
-    await next();
-  });
+  app.use(
+    "/api/me",
+    requireUser("Sign in with a passkey to open this record."),
+  );
+  app.use(
+    "/api/record",
+    requireUser("Sign in with a passkey to open this record."),
+  );
 
   app.get("/api/me", async (c) => {
     const user = await loadProfile(c.get("user"));
@@ -473,41 +480,22 @@ export function createApp({
     return c.json({ ...snapshot, moderator: isModerator(user) });
   });
 
-  app.use("/api/contributions", async (c, next) => {
-    const user = await currentUser(c);
-    if (!user) {
-      return problem(401, "Sign in required", "Sign in with a passkey to contribute.");
-    }
-    c.set("user", user);
-    await next();
-  });
-
-  app.use("/api/contributions/*", async (c, next) => {
-    const user = await currentUser(c);
-    if (!user) {
-      return problem(401, "Sign in required", "Sign in with a passkey to contribute.");
-    }
-    c.set("user", user);
-    await next();
-  });
-
-  app.use("/api/candidates", async (c, next) => {
-    const user = await currentUser(c);
-    if (!user) {
-      return problem(401, "Sign in required", "Sign in with a passkey to review candidates.");
-    }
-    c.set("user", user);
-    await next();
-  });
-
-  app.use("/api/candidates/*", async (c, next) => {
-    const user = await currentUser(c);
-    if (!user) {
-      return problem(401, "Sign in required", "Sign in with a passkey to review candidates.");
-    }
-    c.set("user", user);
-    await next();
-  });
+  app.use(
+    "/api/contributions",
+    requireUser("Sign in with a passkey to contribute."),
+  );
+  app.use(
+    "/api/contributions/*",
+    requireUser("Sign in with a passkey to contribute."),
+  );
+  app.use(
+    "/api/candidates",
+    requireUser("Sign in with a passkey to review candidates."),
+  );
+  app.use(
+    "/api/candidates/*",
+    requireUser("Sign in with a passkey to review candidates."),
+  );
 
   app.patch("/api/me", async (c) => {
     let body: unknown;
@@ -585,7 +573,7 @@ export function createApp({
       setFlow(c, result.flowId);
       return c.json({ options: result.options });
     } catch (error) {
-      return authError(c, error);
+      return authError(error);
     }
   });
 
@@ -610,7 +598,7 @@ export function createApp({
       deleteCookie(c, FLOW_COOKIE, { path: "/" });
       return c.json({ ok: true });
     } catch (error) {
-      return authError(c, error);
+      return authError(error);
     }
   });
 
@@ -622,7 +610,7 @@ export function createApp({
       const code = await auth.rotateRecovery(user);
       return c.json({ recoveryCode: code });
     } catch (error) {
-      return authError(c, error);
+      return authError(error);
     }
   });
 
@@ -730,15 +718,15 @@ export function createApp({
       return problem(403, "Moderator required", "This account cannot review candidates.");
     }
     const requested = c.req.query("status");
-    const parsed = requested
-      ? z.enum(CANDIDATE_STATUSES).safeParse(requested)
-      : null;
-    if (requested && !parsed?.success) {
-      return problem(400, "Invalid status", "That candidate status is not known.");
+    let status: CandidateStatus | undefined;
+    if (requested) {
+      const parsed = z.enum(CANDIDATE_STATUSES).safeParse(requested);
+      if (!parsed.success) {
+        return problem(400, "Invalid status", "That candidate status is not known.");
+      }
+      status = parsed.data;
     }
-    const candidates = await repo.listCandidates(
-      parsed?.success ? (parsed.data as CandidateStatus) : undefined,
-    );
+    const candidates = await repo.listCandidates(status);
     return c.json({ candidates });
   });
 

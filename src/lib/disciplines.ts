@@ -1,4 +1,4 @@
-import type { Discipline, ObjectiveKind } from "../types/catalogue";
+import type { Discipline } from "../types/catalogue";
 
 /**
  * The one climbing vocabulary.
@@ -55,18 +55,6 @@ export const DISCIPLINE_LABELS: Record<Discipline, string> = {
   cave: "Cave",
 };
 
-export const OBJECTIVE_KIND_LABELS: Record<ObjectiveKind, string> = {
-  summit: "Summits",
-  scramble: "Scrambles",
-  route: "Routes",
-  boulder_problem: "Boulder problems",
-  cave_trip: "Cave trips",
-};
-
 export function disciplineLabel(discipline: Discipline): string {
   return DISCIPLINE_LABELS[discipline] ?? discipline;
-}
-
-export function objectiveKindLabel(kind: ObjectiveKind): string {
-  return OBJECTIVE_KIND_LABELS[kind] ?? kind;
 }

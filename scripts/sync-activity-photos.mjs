@@ -211,6 +211,12 @@ async function main() {
   const curatedPlaces = Array.isArray(curated.places) ? curated.places : [];
   const generatedPlaces = Array.isArray(generated.places) ? generated.places : [];
   const tagsByElement = await loadGeneratedTags();
+  if (generatedPlaces.length && tagsByElement.size === 0) {
+    throw new Error(
+      `No OpenStreetMap tag cache found in ${CACHE_DIR}; run npm run sync:activity-pois first ` +
+        "so the photo index is not rebuilt without its source tags.",
+    );
+  }
 
   const candidates = [];
   const titleCandidates = [];
@@ -249,12 +255,7 @@ async function main() {
   for (const entry of titleCandidates) {
     const hit = entry.language === "en" ? titleMap.get(entry.title) : null;
     if (!hit?.qid) continue;
-    candidates.push({
-      place: entry.place,
-      qid: hit.qid,
-      article: hit.article,
-      curated: curatedPlaces.includes(entry.place),
-    });
+    candidates.push({ place: entry.place, qid: hit.qid, article: hit.article });
   }
 
   const qids = candidates

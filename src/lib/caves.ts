@@ -5,7 +5,9 @@ import {
   caveAccessClassForCode,
   caveAuditClassForCode,
 } from "./caveAudit";
+import { loadCatalogueShard } from "./catalogueShard";
 import { countryName } from "./countries";
+import { loadDoability } from "./doability";
 import { slugify } from "./slugify";
 
 /**
@@ -130,11 +132,6 @@ export function caveSlug(name: string, key: string): string {
   return `${slugify(name || "cave")}-${key}`;
 }
 
-/** The page URL for a cave record, built from its primary entrance. */
-export function caveSystemSlug(cave: Cave): string {
-  return caveSlug(cave.systemName || cave.name || "cave", cave.systemKey);
-}
-
 /** Parse the stable key back out of a cave URL, or null for another page. */
 export function caveKeyFromSlug(slug: string): string | null {
   const separator = slug.lastIndexOf("-");
@@ -252,46 +249,11 @@ function toCave(row: RawCave): Cave {
   };
 }
 
-const bucketCache = new Map<number, Promise<RawCave[]>>();
-
 function loadBucket(bucket: number): Promise<RawCave[]> {
-  const cached = bucketCache.get(bucket);
-  if (cached) return cached;
-
-  const pending = (async () => {
-    const response = await fetch(`${DATA_ROOT}/${bucket}.json.gz`);
-    if (!response.ok) {
-      throw new Error(
-        `The cave entrance index returned HTTP ${response.status}.`,
-      );
-    }
-    const compressed = await response.arrayBuffer();
-    const bytes = new Uint8Array(compressed);
-    let text: string;
-
-    /* Some static hosts add Content-Encoding: gzip for a .gz asset, which
-       transparently decompresses it before fetch sees the bytes. Sniff the
-       gzip magic so the client works with either behaviour. */
-    if (bytes[0] === 0x1f && bytes[1] === 0x8b) {
-      if (typeof DecompressionStream === "undefined") {
-        throw new Error(
-          "This browser cannot decompress the cave entrance catalogue.",
-        );
-      }
-      const stream = new Blob([compressed])
-        .stream()
-        .pipeThrough(new DecompressionStream("gzip"));
-      text = await new Response(stream).text();
-    } else {
-      text = new TextDecoder().decode(bytes);
-    }
-
-    return JSON.parse(text) as RawCave[];
-  })();
-
-  bucketCache.set(bucket, pending);
-  pending.catch(() => bucketCache.delete(bucket));
-  return pending;
+  return loadCatalogueShard<RawCave>(
+    `${DATA_ROOT}/${bucket}.json.gz`,
+    "cave entrance",
+  );
 }
 
 function sortEntrances(entrances: Cave[]): Cave[] {
@@ -360,16 +322,21 @@ let allSystems: Promise<CaveSystem[]> | null = null;
 export function loadCaves(): Promise<Cave[]> {
   if (allCaves) return allCaves;
 
-  allCaves = Promise.all(
-    Array.from({ length: CAVES_META.bucketCount }, (_, bucket) =>
-      loadBucket(bucket),
+  allCaves = Promise.all([
+    Promise.all(
+      Array.from({ length: CAVES_META.bucketCount }, (_, bucket) =>
+        loadBucket(bucket),
+      ),
     ),
-  )
-    .then((buckets) =>
+    loadDoability(),
+  ])
+    .then(([buckets, doability]) =>
       buckets
         .flat()
         .map(toCave)
-        .filter((cave) => cave.published)
+        .filter(
+          (cave) => cave.published && doability.sets.cave.has(cave.systemKey),
+        )
         .sort((a, b) => {
           if (Boolean(a.name) !== Boolean(b.name)) return a.name ? -1 : 1;
           return (
@@ -398,18 +365,6 @@ export function loadCaveSystems(): Promise<CaveSystem[]> {
   return allSystems;
 }
 
-/** Load one shard for a direct cave page rather than the whole catalogue. */
-export async function loadCave(slug: string): Promise<Cave | undefined> {
-  const key = caveKeyFromSlug(slug);
-  if (!key) return undefined;
-
-  const rows = await loadBucket(caveBucketForKey(key));
-  const row = rows.find((candidate) => candidate[1] === key);
-  if (!row) return undefined;
-  const cave = toCave(row);
-  return cave.published ? cave : undefined;
-}
-
 /**
  * Load a cave page from just the shards its entrances touch.
  *
@@ -428,6 +383,8 @@ export async function loadCaveSystem(
 
   const requested = toCave(row);
   if (!requested.published) return undefined;
+  const doability = await loadDoability();
+  if (!doability.sets.cave.has(requested.systemKey)) return undefined;
   const buckets = await Promise.all(
     requested.systemBuckets.map((bucket) => loadBucket(bucket)),
   );
@@ -447,8 +404,4 @@ export async function loadCaveSystem(
 }
 
 /** A name search for the entrances whose source did not publish a Wikipedia link. */
-export function wikipediaSearchUrl(name: string): string | null {
-  return name
-    ? `https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(name)}`
-    : null;
-}
+export { wikipediaSearchUrl } from "./externalLinks";

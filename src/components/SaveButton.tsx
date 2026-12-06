@@ -10,13 +10,7 @@ import Icon from "./Icon";
  * climbers choose a list; a first-time save creates "Want to go". Peaks are
  * stored as objective slugs so the saved membership stays stable.
  */
-export default function SaveButton({
-  target,
-  compact = false,
-}: {
-  target: SaveTarget;
-  compact?: boolean;
-}) {
+export default function SaveButton({ target }: { target: SaveTarget }) {
   const {
     profile,
     hydrated,
@@ -107,7 +101,7 @@ export default function SaveButton({
           size={15}
           fill={saved ? "currentColor" : "none"}
         />
-        {compact ? "" : saved ? "Saved" : "Save"}
+        {saved ? "Saved" : "Save"}
       </button>
 
       {open ? (

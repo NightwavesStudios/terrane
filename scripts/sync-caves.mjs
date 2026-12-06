@@ -97,12 +97,10 @@ function httpUrl(value) {
 }
 
 function wikipediaTag(value) {
-  const raw = cleanText(value);
   /* The OSM tag is "<language>:<article>". A bare article is treated as
-     English, which is what the wiki link builder assumes. */
-  return /^[a-z][a-z-]{0,11}:\S+$/i.test(raw) || /\S+/.test(raw)
-    ? raw
-    : null;
+     English, which is what the wiki link builder assumes, so any non-empty
+     tag is kept as the source states it. */
+  return cleanText(value) || null;
 }
 
 function wikidataTag(value) {

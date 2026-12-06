@@ -309,6 +309,14 @@ bundle by hand.
    candidates and open a review queue; they never publish. Community candidates
    require human approval, and generated catalogue rows enter only through the
    documented source gate and manual refresh.
+8. **A trail line is the OSM element's geometry, not a traced illustration.**
+   The line must come from the same named OSM way or relation as the place, keep
+   its element URL, and be simplified only for drawing. Difficulty comes from a
+   recorded `piste:difficulty`, `mtb:scale` or `sac_scale` tag; an unrecorded
+   grade stays unknown. A long-distance route is one route line, not a new POI
+   per state. Hiking, MTB, Trail Run and Powder Project are outbound planning
+   searches only; their terms prohibit crawling, so no name, description,
+   photograph or line may be copied from them.
 
 ## 10. Change control
 

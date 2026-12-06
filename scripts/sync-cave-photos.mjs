@@ -48,10 +48,6 @@ function splitWikipediaTag(tag) {
   return { language: "en", title: tag };
 }
 
-function titleOf(tag) {
-  return splitWikipediaTag(tag).title.replace(/_/g, " ");
-}
-
 async function loadSystems() {
   const systems = new Map();
   const files = (await readdir(DATA_DIR))

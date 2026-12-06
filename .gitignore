@@ -9,3 +9,10 @@ artifacts
 
 # Generated per-record POI verdicts (~13 MB); the weekly workflow uploads them.
 data/poi-verification.json
+data/poi-doability-verdicts.json
+
+# Live URL checks are an incremental working cache, not source code.
+data/doability-cache.json
+
+# Weekly collect/search/source-check reuse; never published as a verdict.
+data/activity-curation-cache.json

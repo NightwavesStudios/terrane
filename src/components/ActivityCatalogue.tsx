@@ -1,9 +1,8 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import { verifiedGroupCount } from "../lib/gateCounts";
 import {
-  ACTIVITY_GROUP_COUNTS,
   ACTIVITY_META,
-  activityDisciplineCount,
   activityDisciplineOptions,
   activityGroupLabel,
   activityPlaceSearchText,
@@ -174,7 +173,7 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
           >
             All{" "}
             <small>
-              {count(loaded ? groupPlaces.length : ACTIVITY_GROUP_COUNTS[group])}
+              {count(loaded ? groupPlaces.length : verifiedGroupCount(group))}
             </small>
           </button>
           {groupActivities.map((definition) => (
@@ -187,10 +186,9 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
             >
               {definition.label}{" "}
               <small>
-                {count(
-                  groupDisciplineCounts.get(definition.id) ??
-                    activityDisciplineCount(group, definition.id),
-                )}
+                {loaded
+                  ? count(groupDisciplineCounts.get(definition.id) ?? 0)
+                  : "…"}
               </small>
             </button>
           ))}
@@ -200,10 +198,10 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
           <span>
             {loaded
               ? `Showing ${count(Math.min(visible, filtered.length))} of ${count(filtered.length)} ${activityGroupLabel(group).toLowerCase()} places`
-              : `Loading ${count(ACTIVITY_GROUP_COUNTS[group])} ${activityGroupLabel(group).toLowerCase()} places…`}
+              : `Loading ${count(verifiedGroupCount(group))} ${activityGroupLabel(group).toLowerCase()} places…`}
           </span>
           <span>
-            {count(ACTIVITY_GROUP_COUNTS[group])} in this category
+            {count(verifiedGroupCount(group))} in this category
             {hasPlaces ? ` · ${count(countries.length)} countries` : ""} ·
             checked {ACTIVITY_META.checkedAt}
           </span>

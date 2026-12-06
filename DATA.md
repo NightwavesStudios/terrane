@@ -5,7 +5,7 @@ the index of what is in the catalogue, where each field comes from, which licenc
 applies, how the record was collected, whether it has been checked, and what the
 check does **not** prove.
 
-This document covers the published catalogue, not the private review queues.
+This document covers the source-admitted catalogue and the separate doability-visible subset the app renders, not the private review queues.
 The document was reviewed on **6 December 2026**. The underlying source snapshots
 are dated **3–6 December 2026**; the exact date is repeated per dataset below.
 
@@ -13,8 +13,8 @@ are dated **3–6 December 2026**; the exact date is repeated per dataset below.
 
 - A record enters the catalogue only when its identity and a named source are
   present. A destination needs a usable point where the source supplies one;
-  the three climbing areas and fourteen summit objectives without one stay
-  explicitly unplaced. Unknown fields stay unknown; no elevation, prominence,
+  the three climbing areas and fourteen source summit objectives without one
+  stay explicitly unplaced. Unknown fields stay unknown; no elevation, prominence,
   coordinate, activity or access claim is invented to complete a record.
 - A source is stored per record and linked in the UI. Aggregate counts are
   labelled as counts, not as complete inventories.
@@ -58,14 +58,20 @@ identities — the same normalized name at the same point across hierarchies. Th
 strongest row survives, children are reparented, and the suppressed copy stays
 in the shards with code 0.
 
-## Published totals at a glance
+## Source totals at a glance
 
-| Dataset | Published | Primary source | Licence | Snapshot/check date |
+These are deterministic source-admission totals. The client renders only the
+live exact-doability subset: **8,049** records (5,170 activities, 2,783 climbing
+areas, 33 caves, 63 summits). Unverified records remain in the source snapshots
+for reproducibility but are gated out of the map, search, lists and detail
+routes.
+
+| Dataset | Source-admitted | Primary source | Licence | Snapshot/check date |
 |---|---:|---|---|---|
 | Climbing areas | **51,534** | OpenBeta GraphQL API | CC0 1.0 | 5 Dec 2026 |
 | Via ferrata activity places | included in the 1,997 Climbing-category activities | OpenStreetMap + curated sources | ODbL 1.0 / source terms | 6 Dec 2026 |
 | Cave systems | **502** systems / **554** entrances | OpenStreetMap via Cave World Map + Wikidata show caves | ODbL 1.0 / CC0 1.0 | 4 Dec 2026 |
-| Summit objectives | **6,328** (1,475 publisher-list objectives + 4,853 Wikidata index) | 23 publisher lists + Wikidata | Publisher terms / CC0 1.0 | 3 Dec 2026 |
+| Summit objectives | **6,328** source records (1,475 publisher-list objectives + 4,853 Wikidata index); **63 doability-verified** | 23 publisher lists + Wikidata | Publisher terms / CC0 1.0 | 3 Dec 2026; doability 6 Dec 2026 |
 | Mountain ranges | **682** derived labels | Published summit range names | As the summit sources | 3 Dec 2026 |
 | Activity places | **29,089** (1,132 curated + 27,957 published generated; 12 generated quarantined) | Wikipedia/OSM/official curated sources + OpenStreetMap + OpenSkiData | CC BY-SA 4.0 / ODbL 1.0 / source terms | 6 Dec 2026 |
 | Tensleep routes | **12** routes | USFS Bighorn climbing inventory | Public-domain US government data | Manual edition |
@@ -74,20 +80,21 @@ in the shards with code 0.
 | Mountain discovery queue | **0 published** / 350 candidates | Wikidata | CC0 1.0 | 30 Nov 2026 |
 | Community places | Pending moderation | Contributor public URL | CC0 1.0 | On submission |
 
-The **All outdoor places** map total is **87,453**:
+The **doability-visible** map total is **8,049**:
 
 ```
-51,534 climbing areas
-+ 6,328 summits
-+    502 caves
-+ 29,089 activity places
-= 87,453
+5,170 activity places
++ 2,783 climbing areas
++    33 caves
++    63 summits
+= 8,049
 ```
 
-The catalogue-wide verification report says **88,135 published records** because
-it also counts the **682 derived mountain ranges**. Ranges are browse labels
-shared by at least two sourced summits, not separate destinations, so the map
-category total excludes them.
+The broader source-admission report says **88,135 published records** because it
+counts the deterministic source catalogue, including the **682 derived mountain
+ranges**, before the live exact-doability gate. Those source counts are not what
+the client renders; the gate removes 80,497 records, and the map category total
+excludes ranges because they are browse labels rather than destinations.
 
 ## The eight map categories and 46 disciplines
 
@@ -98,7 +105,7 @@ the app and are taken from the generated bundles and catalogue metadata.
 | Category | Category total | What the total contains |
 |---|---:|---|
 | Climbing | **53,531** | 51,534 OpenBeta climbing areas + 1,997 via ferrata activity places |
-| Mountains & Trails | **8,049** | 6,328 summit objectives + 1,721 hiking, trekking, scrambling, mountaineering and trail-running activity places |
+| Mountains & Trails | **1,784** | 63 doability-verified summit objectives + 1,721 hiking, trekking, scrambling, mountaineering and trail-running activity places; the other 6,265 summit source records are gated out |
 | Caving | **502** | 502 public-access cave systems: 39 show caves, 459 other public-access caves and 4 guided caving records, each counted once in the cave layer |
 | Paddling | **4,403** | kayaking (including whitewater), canoeing, rafting, stand-up paddleboarding and tubing activity places |
 | Water | **3,412** | canyoning, surfing, scuba diving, freediving, snorkelling and open-water swimming activity places |
@@ -112,7 +119,7 @@ the app and are taken from the generated bundles and catalogue metadata.
   Bouldering 25,183 · Alpine climbing 3,179 · Ice climbing 733 ·
   Mixed climbing 440 · Big wall climbing 1,750 · Via ferrata 1,997.
 - **Mountains & Trails (7):** Hiking 506 · Backpacking 285 · Trekking 11 ·
-  Peak bagging 6,328 · Scrambling 21 · Mountaineering 13 · Trail running 1,128.
+  Peak bagging 63 (doability-verified; 6,265 source records gated) · Scrambling 21 · Mountaineering 13 · Trail running 1,128.
 - **Caving (3):** Established show caves 39 · Public-access caves 459 ·
   Established guided caving 4. These are the same 502 cave systems, split by
   their audit class; the caving view counts each system once.
@@ -161,6 +168,69 @@ or 4 guided caving records), so the counts add up once and are not added again
 to the activity total. Bikepacking is a primary discipline for routes whose own name says so,
 not a second copy of the cycling record.
 
+## Doability verification
+
+The admission gate above decides whether a record is structurally publishable.
+The doability gate is a second, live check that decides whether it may appear as
+a **doable activity** in the client. Run it with:
+
+```bash
+npm run verify:doability
+```
+
+The source registry (`scripts/lib/doability-registry.mjs`) accepts only exact,
+live outbound pages:
+
+- government / land-manager pages (NPS, USFS, BLM, state and national agencies);
+- exact Recreation.gov listings (never the search page);
+- exact Mountain Project / Hiking Project / MTB Project / Trail Run Project /
+  Powder Project area or trail pages;
+- exact specialist records for the activity (for example Flightlog, Winterrodeln,
+  Dive Links, SchweizMobil, Ravel, Fietssnelwegen, Polish ski register);
+- exact operator/destination websites.
+
+Wikipedia, Wikidata, OpenStreetMap, generic search links and client-rendered map
+shells are identity evidence only. They never verify doability. Adventure
+Projects pages are checked as outbound URLs only; no Adventure Projects content
+is fetched or stored.
+
+The run writes:
+
+- `data/poi-doability-verdicts.json` — one verdict per record, with source URL,
+  source class and check timestamp (ignored by git when large; uploaded by the
+  weekly workflow);
+- `data/poi-doability-report.json` and `.md` — totals, per-discipline counts,
+  failure reasons and source classes;
+- `public/data/verification.json` — the compact, fail-closed client manifest
+  used by every map, search, list and detail loader.
+
+Checks are cached for seven days in `data/doability-cache.json` (a URL cache,
+not committed). A second run reuses fresh verdicts; `--force` rechecks every
+accepted URL. Summit candidates also get a page-title identity check cached in
+the same file, so a shared park, massif or list page cannot verify an unrelated
+peak. The 6 December 2026 live run evaluated **88,546** records and verified
+**8,049** (5,170 activities, 2,783 climbing areas, 33 caves, 63 summits); the
+incremental rerun made **0** live requests and reused **10,054** cached checks.
+The 63 verified summits are counted in the same client manifest and are held to
+the same gate as every other discipline. The 6,265 unverified summits break down
+as 6,052 with no eligible source and 213 whose candidate pages failed the
+exact-page check (wrong name, hub or identity page, search-only, blocked or
+unreachable). Publisher-list records remain as publisher
+metadata, not places; they show verified members only, and an empty list shows
+`All 0 peaks` with a non-doable note. The operator weekly command is:
+
+```bash
+npm run curate:weekly
+```
+
+It harvests review-only candidates, runs the incremental doability check, and
+writes `artifacts/weekly-curation-summary.json` plus
+`artifacts/activity-curation-harvest.json` and
+`artifacts/activity-curation-report.json`. Search, metadata and source-check
+responses are cached in `data/activity-curation-cache.json`; an immediate rerun
+reuses 34 search hits, 577 metadata hits and 1 source-check hit with 0 network
+phases. It never publishes a candidate.
+
 ## Verification gate and admission rules
 
 The deterministic catalogue-wide gate is:
@@ -184,7 +254,7 @@ The last report (gate re-run 6 Dec 2026; source snapshots 3–6 Dec) covers
 | Climbing | 52,627 | 51,534 | 1,093 |
 | Activities | 29,101 | 29,089 | 12 |
 | Caves | 71,278 systems | 502 | 70,776 |
-| Peaks | 6,328 | 6,328 | 0 |
+| Peaks | 6,328 | 6,328 source-admitted | 0; 63 pass the separate live exact-doability gate |
 | Ranges | 682 | 682 | 0 |
 
 The gate is **deterministic source triage**, not a field visit, legal-access
@@ -314,7 +384,8 @@ identities by slug, name distance and proximity. The query runs in three
 prominence bands (1,000 m+, 500–1,000 m, 300–500 m) because a single query over
 every qualifying mountain exceeds Wikidata Query Service's 60-second limit.
 
-The combined summit catalogue has **6,328 objectives**. **6,314 are mapped**;
+The combined source summit catalogue has **6,328 objectives**; only the 63
+listed above pass the live exact-doability gate and render in the app. **6,314 are mapped**;
 14 have no usable coordinate. **1,228** records keep a Wikipedia easiest-route
 description; **965** are classified from it: **370 hike**, **228 scramble**,
 **367 mountaineering**. A blank or ambiguous description stays unknown. The
@@ -469,6 +540,41 @@ The client bundles are regenerated at
 `public/data/activity/{climbing,mountains-trails,caving,paddling,water,cycling-riding,snow-ice,air}.json`
 plus `index.json` and `search.json`. The eight bundles are the map/toggle units;
 the source activity ids stay in the records so provenance is not rewritten.
+
+### Trail geometry
+
+`public/data/activity/trails.json` adds a clickable line to **1,407** published
+activity places in this snapshot (510 mountains/trails, 297 cycling/riding and
+600 snow/ice; 149,000 simplified points). It is not another POI count: one trail
+record points at the same place slug as its point. `data/activity-trails-meta.json`
+carries the small counts used by the Data page, and
+`data/activity-trails-report.json` records selection limits and the 20 OSM
+elements that returned no drawable geometry.
+
+- **Source:** OpenStreetMap ways and relations, ODbL 1.0. Every line keeps its
+exact `https://www.openstreetmap.org/{way|relation}/{id}` audit URL.
+- **Selection:** all published hiking routes up to the cap, plus a stable
+hash sample of trail-running and mountain-biking routes and ski/snow runs. The
+caps are collection limits, not claims of completeness; `coverage.byTarget`
+records eligible, selected and limit per discipline.
+- **Geometry:** OSM member ways are stitched end to end, simplified with a
+point budget, and stored as lon/lat lines. The displayed distance is measured on
+the unsimplified OSM geometry, not on the drawing.
+- **Difficulty:** only from `piste:difficulty`, `mtb:scale` or `sac_scale`; an
+unrecorded grade stays `unknown` rather than being inferred.
+- **Long-distance route:** the Appalachian Trail is one route assembled from the
+14 OSM state relations (3,406 km), not fourteen state-shaped POIs. It has a page
+at `/trails/appalachian-trail` and is excluded from POI counts.
+- **Adventure Projects:** Hiking Project, MTB Project, Trail Run Project and
+Powder Project are outbound search links only. Their public data API was
+withdrawn in 2020 and their terms prohibit crawlers and substantial downloads;
+no record, description, photograph or line is copied from them.
+
+The weekly quality workflow runs `npm run verify:trails` on the committed
+snapshot. A live refresh is `npm run sync:trails`; it fetches route relations
+from the OSM API (Overpass mirrors repeatedly time out on a few very long
+routes), fetches way-based ski runs from Overpass, caches every element under
+`/tmp/terrane-activity-trails`, and can raise a cap without a schema change.
 
 ### Hand-reviewed records: 1,132
 
@@ -790,6 +896,7 @@ manual refresh cadence; they are not a daily-sync alarm.
 | Climbing verification | Manual only | `refresh-data.yml` (`dataset=climbing-verification`) | `data/climbing-verification*.json` |
 | Caves and show caves | Manual only | `refresh-data.yml` (`dataset=caves`) | `data/caves/*`, `data/cave-*.json`, meta |
 | Activity places | Manual only | `refresh-data.yml` (`dataset=activities`) | `data/activity-osm-places.json`, `data/activity-photos.json`, `data/activity-meta.json`, the eight `public/data/activity/*.json` bundles, `src/data/activityPhotos/*` |
+| Trail geometry | Manual only | `npm run sync:trails`; verified weekly in `data-quality.yml` | `public/data/activity/trails.json`, `data/activity-trails-meta.json`, `data/activity-trails-report.json` |
 | Activity and mountain curation | Weekly Monday 05:23 | `curation.yml` | Review artifacts and an issue; no catalogue writes |
 | Data quality and freshness | Weekly Monday 06:17 | `data-quality.yml` | Issue and verification artifact only |
 | CI | Push/PR to `main` | `ci.yml` | None |
@@ -829,6 +936,8 @@ npm run check:photos            # Commons titles, local assets, live HEAD sample
 npm run sync:activity-pois      # rebuild generated places from OSM + OpenSkiData
 npm run sync:activity-bundles   # rebuild the eight client bundles from existing JSON
 npm run sync:activity-photos    # rebuild activity photo records
+npm run sync:trails             # cached OSM geometry for trail places and the AT route
+npm run verify:trails           # offline structure/provenance check for trails.json
 npm run curate:activities       # harvest review candidates; publishes nothing
 
 # Climbing
@@ -883,11 +992,12 @@ npm run build
 | [Wikimedia Commons](https://commons.wikimedia.org/) | Place photographs and credits | 40 free licences, mostly CC BY-SA 3.0/4.0 and public domain | Exact item/article/title checks; weekly integrity audit |
 | [USFS Bighorn climbing inventory](https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Tensleep_Project_Area/FeatureServer/0) | Tensleep project boundary and twelve selected routes | Public-domain US government data | Manual editorial selection; `globalid` per route |
 | [Mountain Project](https://www.mountainproject.com/about) | Outbound area links only; no content copied | Linked, not imported | Direct numeric area ids only; no scraping |
+| [Hiking Project](https://www.hikingproject.com/), [MTB Project](https://www.mtbproject.com/), [Trail Run Project](https://www.trailrunproject.com/), [Powder Project](https://www.powderproject.com/) | Outbound trail-search planning links only; no content copied | Linked, not imported; onX terms prohibit crawlers/downloads | `search?q=` link built from the place name; no scraping |
 
 ## What is deliberately absent
 
-- No Mountain Project, guidebook, operator or tour content, and no scraping of
-  sites whose terms prohibit it.
+- No Mountain Project, Hiking/MTB/Trail Run/Powder Project, guidebook, operator
+  or tour content, and no scraping of sites whose terms prohibit it.
 - No AllTrails, Komoot, Strava or social route data.
 - No booking, price or availability inventory.
 - No live conditions, weather, tides, flow, avalanche or water-quality feed.

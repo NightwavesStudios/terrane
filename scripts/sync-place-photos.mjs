@@ -147,11 +147,8 @@ function fileNamesPeak(peak, image) {
 }
 
 function licenceEntry(licences, photo) {
-  const index = licences.findIndex((entry) => entry.name === photo.licence);
-  return {
-    name: licences[index]?.[0] ?? photo.licence,
-    url: licences[index]?.[1] ?? photo.licenceUrl,
-  };
+  const entry = licences.find((candidate) => candidate.name === photo.licence);
+  return { name: entry?.name ?? photo.licence, url: entry?.url ?? photo.licenceUrl };
 }
 
 /**

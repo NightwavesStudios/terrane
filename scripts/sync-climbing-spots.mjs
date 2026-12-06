@@ -107,40 +107,10 @@ async function fetchAreas() {
   return all;
 }
 
-/** A lower-case ASCII slug fragment; the stable key makes the URL unique. */
-function slugify(value) {
-  return (
-    value
-      .normalize("NFKD")
-      .replace(/[\u0300-\u036f]/g, "")
-      .toLowerCase()
-      .replace(/&/g, " and ")
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-+|-+$/g, "") || "spot"
-  );
-}
-
 function roundCoordinate(value) {
   return typeof value === "number" && Number.isFinite(value)
     ? Math.round(value * 100_000) / 100_000
     : null;
-}
-
-/**
- * Classify a coordinate the same way the app does. A whole-degree point is a
- * regional source default rather than a surveyed location, and 0,0 is missing.
- */
-function coordinateClass(lat, lon) {
-  if (
-    lat === null ||
-    lon === null ||
-    !Number.isFinite(lat) ||
-    !Number.isFinite(lon) ||
-    (lat === 0 && lon === 0)
-  ) {
-    return "missing";
-  }
-  return Number.isInteger(lat) && Number.isInteger(lon) ? "coarse" : "mapped";
 }
 
 function kindOf(metadata) {

@@ -8,19 +8,23 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { LISTS, PEAKS, peakContextLabel, peakListLabel } from "../data/catalogue";
+import { LISTS, peakContextLabel, peakListLabel } from "../data/catalogue";
+import { VERIFIED_PEAKS, VERIFIED_PEAK_SLUGS } from "../lib/verifiedPeaks";
 import {
-  ACTIVITY_GROUP_COUNTS,
   activityLabel,
   activitySearchEntryText,
   loadActivitySearch,
   normalizeSearchText,
 } from "../data/activityPlaces";
-import { CAVES_META } from "../data/cavesMeta";
-import { ACTIVITY_GROUP_DEFINITIONS, type ActivitySearchEntry } from "../types/activity";
+import { verifiedGroupCount } from "../lib/gateCounts";
+import {
+  ACTIVITY_GROUP_DEFINITIONS,
+  type ActivitySearchEntry,
+} from "../types/activity";
 import { ascentStyleLabel } from "../lib/ascent";
 import type { CaveSystem } from "../lib/caves";
 import {
+  SPOT_KIND_LABELS,
   spotDisciplineSummary,
   type ClimbingSpot,
 } from "../lib/climbingSpots";
@@ -34,7 +38,11 @@ import {
   spotPoint,
   type Nearby,
 } from "../lib/nearby";
-import { PEAK_AREAS, matchingPeakAreas, type PeakArea } from "../lib/peakAreas";
+import {
+  VERIFIED_PEAK_AREAS,
+  matchingVerifiedPeakAreas,
+  type PeakArea,
+} from "../lib/peakAreas";
 import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
 import type { Peak } from "../types/geography";
@@ -47,13 +55,6 @@ const LIST_TERMS = new Map(
     [list.region, ...(list.searchTerms ?? [])].filter(Boolean),
   ]),
 );
-
-const SPOT_KIND_LABELS = {
-  area: "Area",
-  crag: "Crag",
-  boulder_area: "Bouldering area",
-} as const;
-
 function matchingSpots(
   term: string,
   spots: ClimbingSpot[] | null,
@@ -108,7 +109,7 @@ function matchingActivities(
 function matchingPeaks(term: string): Peak[] {
   const query = term.trim().toLowerCase();
   if (!query) return [];
-  return PEAKS.filter((peak) => {
+  return VERIFIED_PEAKS.filter((peak) => {
     const listTerms = (peak.listIds ?? []).flatMap(
       (id) => LIST_TERMS.get(id) ?? [],
     );
@@ -125,13 +126,7 @@ function matchingPeaks(term: string): Peak[] {
   });
 }
 
-const featured = [
-  ...new Map(
-    LISTS.map((list) => list.peaks[0])
-      .filter(Boolean)
-      .map((peak) => [peak.slug, peak]),
-  ).values(),
-];
+const featured = VERIFIED_PEAKS.slice(0, 8);
 
 export default function Discover({
   spots = null,
@@ -203,7 +198,10 @@ export default function Discover({
     return matchingCaves(deferredTerm, caves);
   }, [deferredTerm, caves, nearActive, location]);
   const areaResults = useMemo(() => {
-    const found = matchingPeakAreas(deferredTerm, nearActive ? Infinity : 4);
+    const found = matchingVerifiedPeakAreas(
+      deferredTerm,
+      nearActive ? Infinity : 4,
+    );
     const ordered =
       nearActive && location
         ? sortByDistance(location, found, (area) => ({
@@ -230,7 +228,7 @@ export default function Discover({
   }, [nearActive, location, spots]);
   const nearbyPeaks = useMemo(() => {
     if (!nearActive || !location) return [] as Nearby<Peak>[];
-    return nearestMatching(location, PEAKS, () => true, peakPoint, 3);
+    return nearestMatching(location, VERIFIED_PEAKS, () => true, peakPoint, 3);
   }, [nearActive, location]);
 
   function awayLabel(
@@ -386,7 +384,7 @@ export default function Discover({
       goToActivity(activity);
       return;
     }
-    const area = matchingPeakAreas(term)[0];
+    const area = matchingVerifiedPeakAreas(term)[0];
     if (area) {
       setOpen(false);
       navigate(`/areas/${area.slug}`);
@@ -591,18 +589,28 @@ export default function Discover({
                 <>
                   <p className="discover-kicker">Go straight to a list</p>
                   <div className="discover-lists">
-                    {LISTS.map((list) => (
-                      <Link
-                        key={list.id}
-                        to={`/lists/${list.slug}`}
-                        className="discover-list"
-                        onClick={() => setOpen(false)}
-                      >
-                        <span>{list.title}</span>
-                        <small>{list.peaks.length} peaks</small>
-                        <Icon name="arrow" size={15} />
-                      </Link>
-                    ))}
+                    {LISTS.map((list) => {
+                      const routes = list.subject === "route";
+                      const members = routes
+                        ? list.objectives.length
+                        : list.peaks.filter((peak) =>
+                            VERIFIED_PEAK_SLUGS.has(peak.slug),
+                          ).length;
+                      return (
+                        <Link
+                          key={list.id}
+                          to={`/lists/${list.slug}`}
+                          className="discover-list"
+                          onClick={() => setOpen(false)}
+                        >
+                          <span>{list.title}</span>
+                          <small>
+                            {members} {routes ? "routes" : "peaks"}
+                          </small>
+                          <Icon name="arrow" size={15} />
+                        </Link>
+                      );
+                    })}
                   </div>
                   {nearActive ? null : (
                     <p className="discover-kicker">A few high places</p>
@@ -866,10 +874,7 @@ export default function Discover({
                     >
                       <span>{group.label}</span>
                       <small>
-                        {(group.id === "caving"
-                          ? (caves?.length ?? CAVES_META.publishedSystems)
-                          : ACTIVITY_GROUP_COUNTS[group.id]
-                        ).toLocaleString("en-US")}{" "}
+                        {verifiedGroupCount(group.id).toLocaleString("en-US")}{" "}
                         places
                       </small>
                       <Icon name="arrow" size={15} />
@@ -881,7 +886,7 @@ export default function Discover({
 
             <div className="discover-foot">
               <span>
-                {PEAKS.length} peaks ·{" "}
+                {VERIFIED_PEAKS.length} verified peaks ·{" "}
                 {spots === null
                   ? "loading spots"
                   : `${spots.length.toLocaleString("en-US")} spots`}{" "}
@@ -893,7 +898,7 @@ export default function Discover({
                 {activityIndex === null
                   ? "loading activity places"
                   : `${activityIndex.length.toLocaleString("en-US")} activity places`}{" "}
-                · {PEAK_AREAS.length} areas ·{" "}
+                · {VERIFIED_PEAK_AREAS.length} areas ·{" "}
                 {LISTS.filter((list) => list.subject === "peak").length} peak
                 lists
               </span>

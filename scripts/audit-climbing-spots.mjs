@@ -30,8 +30,8 @@ async function main() {
   }
 
   const files = (await readdir(DATA_DIR))
-    .filter((file) => file.endsWith(".json"))
-    .sort();
+    .filter((file) => /^\d+\.json$/.test(file))
+    .sort((left, right) => Number(left.split(".")[0]) - Number(right.split(".")[0]));
   const rows = [];
   for (const file of files) {
     rows.push(

@@ -211,24 +211,9 @@ export class D1PasskeyAuth implements PasskeyAuth {
     };
     await this.repo.createProfile(profile);
 
-    const credential = verification.registrationInfo.credential;
     try {
-      await this.db
-        .prepare(
-          "INSERT INTO webauthn_credentials (credential_id, user_id, public_key, counter, transports, device_type, backed_up, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-        )
-        .bind(
-          credential.id,
-          profile.id,
-          base64Url(credential.publicKey),
-          credential.counter,
-          JSON.stringify(credential.transports ?? []),
-          verification.registrationInfo.credentialDeviceType,
-          verification.registrationInfo.credentialBackedUp ? 1 : 0,
-          new Date().toISOString(),
-        )
-        .run();
-    } catch (error) {
+      await this.saveCredential(profile.id, verification.registrationInfo);
+    } catch {
       await this.repo.deleteAccount(profile.id);
       throw new AuthError(409, "That passkey is already registered. Try signing in.");
     }
@@ -384,23 +369,8 @@ export class D1PasskeyAuth implements PasskeyAuth {
     if (!verification.verified) {
       throw new AuthError(400, "This passkey could not be verified. Try again.");
     }
-    const credential = verification.registrationInfo.credential;
     try {
-      await this.db
-        .prepare(
-          "INSERT INTO webauthn_credentials (credential_id, user_id, public_key, counter, transports, device_type, backed_up, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-        )
-        .bind(
-          credential.id,
-          profile.id,
-          base64Url(credential.publicKey),
-          credential.counter,
-          JSON.stringify(credential.transports ?? []),
-          verification.registrationInfo.credentialDeviceType,
-          verification.registrationInfo.credentialBackedUp ? 1 : 0,
-          new Date().toISOString(),
-        )
-        .run();
+      await this.saveCredential(profile.id, verification.registrationInfo);
     } catch {
       throw new AuthError(409, "That passkey is already linked to this account.");
     }
@@ -428,6 +398,32 @@ export class D1PasskeyAuth implements PasskeyAuth {
       this.db.prepare("DELETE FROM user_records WHERE user_id = ?").bind(userId),
       this.db.prepare("DELETE FROM profiles WHERE user_id = ?").bind(userId),
     ]);
+  }
+
+  /** Store one verified passkey; a duplicate credential id is the unique-key error. */
+  private async saveCredential(
+    userId: string,
+    info: Extract<
+      Awaited<ReturnType<typeof verifyRegistrationResponse>>,
+      { verified: true }
+    >["registrationInfo"],
+  ): Promise<void> {
+    const { credential } = info;
+    await this.db
+      .prepare(
+        "INSERT INTO webauthn_credentials (credential_id, user_id, public_key, counter, transports, device_type, backed_up, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+      )
+      .bind(
+        credential.id,
+        userId,
+        base64Url(credential.publicKey),
+        credential.counter,
+        JSON.stringify(credential.transports ?? []),
+        info.credentialDeviceType,
+        info.credentialBackedUp ? 1 : 0,
+        new Date().toISOString(),
+      )
+      .run();
   }
 
   private async getCredential(credentialId: string): Promise<CredentialRow | null> {

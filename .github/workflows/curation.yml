@@ -18,7 +18,7 @@ jobs:
   curate:
     name: harvest candidates for review
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -26,8 +26,17 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - name: Restore the doability URL cache
+        uses: actions/cache@v4
+        with:
+          path: data/doability-cache.json
+          key: doability-${{ github.run_id }}
+          restore-keys: |
+            doability-
       - name: Harvest and verify activity candidates
         run: npm run curate:activities
+      - name: Verify doability across the catalogue
+        run: npm run verify:doability
       - name: Refresh the private mountain review queue
         run: npm run discover:mountains
       - name: Summarise the review queue
@@ -44,6 +53,16 @@ jobs:
               '
             else
               echo "- Activity report missing; see the failed step."
+            fi
+            if [ -f data/poi-doability-report.json ]; then
+              node -e '
+                const r = require("./data/poi-doability-report.json");
+                console.log(`- Doability-verified: ${r.totals.verified}`);
+                console.log(`- Unverified and hidden: ${r.totals.unverified}`);
+                console.log(`- Live checks: ${r.fetch.networkChecks}; cache hits: ${r.fetch.cacheHits}`);
+              '
+            else
+              echo "- Doability report missing; see the failed step."
             fi
             if [ -f data/mountain-candidates.json ]; then
               node -e '
@@ -63,6 +82,8 @@ jobs:
           name: weekly-curation
           path: |
             artifacts/activity-curation-report.json
+            data/poi-doability-report.json
+            data/poi-doability-report.md
             data/mountain-candidates.json
             data/mountain-discovery-report.json
           if-no-files-found: warn

@@ -459,6 +459,7 @@ export async function writePhotoShards({
     const entries = shardPhotos
       .map((photo) => {
         const index = licences.findIndex((entry) => entry.name === photo.licence);
+        const licence = licences[index];
         const record = {
           src: canonicalThumbUrl(photo.thumbnailUrl),
           width: photo.width,
@@ -466,8 +467,8 @@ export async function writePhotoShards({
           alt: photo.alt,
           caption: photo.caption,
           credit: photo.credit,
-          licence: licences[index]?.[0] ?? photo.licence,
-          licenceUrl: licences[index]?.[1] ?? photo.licenceUrl,
+          licence: licence?.name ?? photo.licence,
+          licenceUrl: licence?.url ?? photo.licenceUrl,
           filePage: photo.filePage || filePage + photo.title.replace(/ /g, "_"),
         };
         return `  ${JSON.stringify(photo.slug)}: ${JSON.stringify(record)},`;

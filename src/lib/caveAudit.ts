@@ -95,7 +95,3 @@ const BY_CODE = new Map<number, CaveAuditClass>(
 export function caveAuditClassForCode(code: number): CaveAuditClass {
   return BY_CODE.get(code) ?? BY_CODE.get(4)!;
 }
-
-export function isPublishedCave(code: number): boolean {
-  return caveAuditClassForCode(code).published;
-}

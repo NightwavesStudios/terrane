@@ -197,11 +197,6 @@ export async function promoteApprovedPlace(
   return result.place;
 }
 
-export async function fetchApprovedPlaces(): Promise<Place[]> {
-  const result = await request<{ places: ApprovedPlace[] }>("/api/community/places");
-  return result.places.map(approvedPlace);
-}
-
 export async function fetchApprovedPlace(slug: string): Promise<Place | null> {
   try {
     const result = await request<{ place: ApprovedPlace }>(
@@ -224,12 +219,6 @@ export async function submitContribution(
   return result.contribution;
 }
 
-export async function fetchMyContributions(): Promise<Contribution[]> {
-  const result = await request<{ contributions: Contribution[] }>(
-    "/api/contributions/mine",
-  );
-  return result.contributions;
-}
 
 export async function fetchModerationQueue(): Promise<Contribution[]> {
   const result = await request<{ contributions: Contribution[] }>(

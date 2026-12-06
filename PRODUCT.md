@@ -107,6 +107,7 @@ disciplines; 44 currently have published places.
 | Caves | 502 systems / 554 entrances | 57 countries; 39 show caves, 459 other public-access caves plus 4 guided caving records, each in one primary caving discipline. Deterministic identity plus public-access evidence; 70,776 systems suppressed, mostly for no access evidence. |
 | Summits | 6,328 | 23 publisher lists plus a 4,853-record Wikidata index; 682 derived ranges. |
 | Activity places | 29,089 | 34 recorded activity IDs across 46 disciplines (44 populated), 141 countries; 1,132 hand-reviewed and 27,957 generated records; 862 independent-source and 28,227 source-tagged (OpenStreetMap) places; 47 with human-written area summaries. Caving is a view of the cave layer (39 show caves, 459 other public-access caves, 4 guided caving records), not a duplicate set. |
+| Trail lines | 1,407 | Clickable OpenStreetMap geometry for published hiking, trail-running, mountain-biking and snow places, plus the 14-state Appalachian Trail as one route. Lines are not extra POIs; 20 selected OSM elements had no drawable geometry. |
 | Tensleep routes | 12 | One sourced editorial route list; not a route catalogue. |
 
 The climbing layer is the clearest example of the intended compromise: publish
@@ -114,6 +115,20 @@ the broad source index so discovery is useful, label source-only records plainly
 and reserve “verified” for the smaller independently checked tier. The goal is
 not 50,000 unverified claims dressed as facts; it is a useful base with an
 explicit confidence ladder.
+
+Trail lines follow the same rule. The point remains the published place; the
+line is OpenStreetMap evidence for where that trail goes, simplified for the
+map and labelled with only the difficulty the source records. A route that
+crosses many states stays one line rather than becoming a chain of duplicate
+POIs. The Adventure Projects sites are planning destinations, not sources:
+their API is closed and their terms prohibit crawling, so Terrane links out to
+their own search and copies nothing.
+
+The map hierarchy is deliberate: one combined cluster at world scale, the eight
+broad categories at regional scale, discipline clusters at local scale, then
+individual points and labels. Detail pages carry outbound links to Wikipedia,
+Mountain Project and Recreation.gov where applicable, so a record is a starting
+point for the reader's own planning rather than a dead end.
 
 ## Candidate and publication pipeline
 
@@ -156,7 +171,9 @@ An experience needs:
 
 The first pilot should be three hand-written experiences using existing records.
 Do not build an experience index, recommendation engine or booking flow until the
-place catalogue and review queue are trustworthy enough to support it.
+place catalogue and review queue are trustworthy enough to support it. The
+Appalachian Trail route page is the first route-shaped record: it proves the
+single-line, multi-state model without pretending to be a curated experience.
 
 ## Future disciplines and activities
 

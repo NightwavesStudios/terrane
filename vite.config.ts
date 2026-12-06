@@ -79,10 +79,10 @@ function gzippedCatalogues(): Plugin {
 
 export default defineConfig({
   build: {
-    /* The globe engine is a lazy 1.1 MB chunk (303 kB gzip): MapLibre has no
-       smaller split, and it is requested only after the initial route paints.
-       The remaining chunks are under this ceiling. */
-    chunkSizeWarningLimit: 1_200,
+    /* MapLibre is a lazy 1 MB chunk (292 kB gzip) requested only after the
+       initial route paints; the main bundle is ~1.3 MB because it carries the
+       verification manifest. Both are under this ceiling. */
+    chunkSizeWarningLimit: 1_400,
     rolldownOptions: {
       output: {
         manualChunks(id) {

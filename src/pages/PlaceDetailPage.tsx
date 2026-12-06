@@ -9,6 +9,7 @@ import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import SpotBreadcrumbs from "../components/SpotBreadcrumbs";
 import { getListsForPlace, getPlace } from "../data/catalogue";
+import { isVerifiedPeak } from "../lib/verifiedPeaks";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { fetchApprovedPlace } from "../lib/api";
 import {
@@ -25,6 +26,10 @@ import {
   type ClimbingSpotKind,
 } from "../lib/climbingSpots";
 import { disciplineLabel } from "../lib/disciplines";
+import {
+  recreationSearchUrl,
+  wikipediaSearchUrl,
+} from "../lib/externalLinks";
 import { freshnessFor, freshnessLabel } from "../lib/freshness";
 import { loadClimbingSpotPhoto } from "../lib/placePhoto";
 import type { SourcePhoto } from "../types/photos";
@@ -234,6 +239,8 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
   const direct = spot.mountainProjectId !== null;
   const located = spot.coordinateQuality === "mapped";
   const articleUrl = verifiedArticleUrl(spot.verifiedArticle);
+  const wikipediaSearch = wikipediaSearchUrl(spot.name);
+  const recreation = recreationSearchUrl(spot.name, spot.country);
   const coordinates =
     located && spot.lat !== null && spot.lon !== null
       ? `${spot.lat.toFixed(5)}, ${spot.lon.toFixed(5)}`
@@ -299,8 +306,6 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
     label: CHILD_KIND_LABELS[kind],
     children: orderedChildren.filter((child) => child.kind === kind),
   })).filter((group) => group.children.length > 0);
-  const displayPhoto = photo;
-
   return (
     <div className="content-page content-page--detail">
       <SpotBreadcrumbs spot={spot} trail={family?.trail ?? []} />
@@ -315,8 +320,8 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         }
       />
 
-      {displayPhoto ? (
-        <SourcePhotoFigure photo={displayPhoto} variant="banner" />
+      {photo ? (
+        <SourcePhotoFigure photo={photo} variant="banner" />
       ) : located && spot.lat !== null && spot.lon !== null ? (
         <LocationMap
           lat={spot.lat}
@@ -366,20 +371,33 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
       </dl>
 
       <div className="spot-links spot-links--actions">
-        {direct ? (
-          <a
-            href={spot.mountainProjectUrl}
-            target="_blank"
-            rel="noreferrer"
-            title="This area's Mountain Project page"
-          >
-            Open on Mountain Project
-            <Icon name="arrow" size={14} />
-          </a>
-        ) : null}
+        <a
+          href={spot.mountainProjectUrl}
+          target="_blank"
+          rel="noreferrer"
+          title={
+            direct
+              ? "This area's Mountain Project page"
+              : "Search this area on Mountain Project"
+          }
+        >
+          {direct ? "Open on Mountain Project" : "Search Mountain Project"}
+          <Icon name="arrow" size={14} />
+        </a>
         {articleUrl ? (
           <a href={articleUrl} target="_blank" rel="noreferrer">
             Wikipedia: {spot.verifiedArticle}
+            <Icon name="arrow" size={14} />
+          </a>
+        ) : wikipediaSearch ? (
+          <a href={wikipediaSearch} target="_blank" rel="noreferrer">
+            Search Wikipedia
+            <Icon name="arrow" size={14} />
+          </a>
+        ) : null}
+        {recreation ? (
+          <a href={recreation} target="_blank" rel="noreferrer">
+            Search Recreation.gov
             <Icon name="arrow" size={14} />
           </a>
         ) : null}
@@ -515,7 +533,11 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
 
 export default function PlaceDetailPage() {
   const { slug = "" } = useParams();
-  const staticPlace = getPlace(slug);
+  const rawStaticPlace = getPlace(slug);
+  const staticPlace =
+    rawStaticPlace?.kind === "peak" && !isVerifiedPeak(slug)
+      ? undefined
+      : rawStaticPlace;
   const [remotePlace, setRemotePlace] = useState<Place | null>(null);
   const [spot, setSpot] = useState<ClimbingSpot | null>(null);
   const [lookup, setLookup] = useState<"idle" | "loading" | "missing">(

@@ -18,17 +18,9 @@
  *   node scripts/verify-poi-catalogue.mjs
  *   node scripts/verify-poi-catalogue.mjs --fail-on-regression
  */
-import { build as esbuild } from "esbuild";
-import {
-  mkdirSync,
-  readFileSync,
-  readdirSync,
-  unlinkSync,
-  writeFileSync,
-} from "node:fs";
+import { readdirSync } from "node:fs";
 import path from "node:path";
 import process from "node:process";
-import { pathToFileURL } from "node:url";
 import { buildActivityBundles } from "./build-activity-bundles.mjs";
 import {
   ACTIVITY_EVIDENCE_RULE_TEXT,
@@ -36,6 +28,13 @@ import {
   activityVerdict,
 } from "./lib/poi-evidence.mjs";
 import { auditClimbingRows } from "./lib/climbing-audit.mjs";
+import {
+  formatNumber,
+  importBundledModule,
+  mergeCounts,
+  readJson,
+  writeJson,
+} from "./lib/script-utils.mjs";
 
 const ROOT = process.cwd();
 const CLIMBING_DIR = path.join(ROOT, "data", "climbing-spots");
@@ -65,15 +64,6 @@ const CATEGORY_RULES = {
   ranges:
     "A published range is a label shared by at least two sourced, mapped summits. It has no separate source or boundary claim; quarantining a summit removes it from the derived range membership.",
 };
-
-function readJson(file) {
-  return JSON.parse(readFileSync(file, "utf8"));
-}
-
-function writeJson(file, value) {
-  mkdirSync(path.dirname(file), { recursive: true });
-  writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`, "utf8");
-}
 
 function climbingReason(row, result, parentKeysWithChildren) {
   const code = row[10];
@@ -185,40 +175,15 @@ function loadCaves() {
 }
 
 async function loadPeaks() {
-  const entryFile = path.join(ROOT, ".poi-peaks-entry.ts");
-  const outputFile = path.join(ROOT, ".poi-peaks-bundle.mjs");
-  writeFileSync(
-    entryFile,
+  return importBundledModule(
+    ROOT,
+    "poi-peaks",
     [
       'export { PEAKS, LISTS } from "./src/data/catalogue.ts";',
       'export { PEAK_AREAS } from "./src/lib/peakAreas.ts";',
       "",
     ].join("\n"),
-    "utf8",
   );
-  try {
-    await esbuild({
-      entryPoints: [entryFile],
-      outfile: outputFile,
-      bundle: true,
-      platform: "node",
-      format: "esm",
-      target: "node20",
-      logLevel: "silent",
-    });
-    return await import(`${pathToFileURL(outputFile).href}?v=${Date.now()}`);
-  } finally {
-    try {
-      unlinkSync(entryFile);
-    } catch {
-      /* best effort */
-    }
-    try {
-      unlinkSync(outputFile);
-    } catch {
-      /* best effort */
-    }
-  }
 }
 
 function peakEvidence(peak) {
@@ -242,7 +207,8 @@ function genericPeakNameReason(name) {
 }
 
 function loadPeakData(module) {
-  const records = [];
+  const peakRecords = [];
+  const rangeRecords = [];
   const peaks = module.PEAKS.map((peak) => {
     const nameReason = genericPeakNameReason(peak.name);
     const hasLat = typeof peak.lat === "number" && Number.isFinite(peak.lat);
@@ -257,8 +223,9 @@ function loadPeakData(module) {
       !(peak.lat === 0 && peak.lon === 0);
     const coordinateMissing = !hasLat && !hasLon;
     const evidence = peakEvidence(peak);
-    const published =
-      !nameReason && (coordinateValid || coordinateMissing) && evidence;
+    const published = Boolean(
+      !nameReason && (coordinateValid || coordinateMissing) && evidence,
+    );
     const reason = nameReason
       ? nameReason
       : !published && !coordinateMissing
@@ -270,15 +237,24 @@ function loadPeakData(module) {
             : (peak.listIds?.length ?? 0) > 0
               ? "publisher_list_and_named_source"
               : "wikidata_summit_index";
-    records.push([peak.slug, published ? 1 : 0, reason]);
+    peakRecords.push([peak.slug, published ? 1 : 0, reason]);
     return { peak, published, reason, evidence };
   });
+  const publishedBySlug = new Map(
+    peaks.map((entry) => [entry.peak.slug, entry.published]),
+  );
+  const membersByRange = new Map();
+  for (const peak of module.PEAKS) {
+    const list = membersByRange.get(peak.range) ?? [];
+    list.push(peak);
+    membersByRange.set(peak.range, list);
+  }
   const ranges = module.PEAK_AREAS.map((area) => {
-    const members = module.PEAKS.filter((peak) => peak.range === area.name);
+    const members = membersByRange.get(area.name) ?? [];
     const published = members.some(
-      (peak) => peaks.find((entry) => entry.peak.slug === peak.slug)?.published,
+      (peak) => publishedBySlug.get(peak.slug) === true,
     );
-    records.push([
+    rangeRecords.push([
       area.slug,
       published ? 1 : 0,
       published ? "derived_from_sourced_summits" : "no_sourced_summit",
@@ -288,7 +264,8 @@ function loadPeakData(module) {
   const publishedPeaks = peaks.filter((entry) => entry.published).length;
   const publishedRanges = ranges.filter((entry) => entry.published).length;
   return {
-    records,
+    peakRecords,
+    rangeRecords,
     peaks,
     ranges,
     published: publishedPeaks + publishedRanges,
@@ -315,18 +292,6 @@ function countReasons(records, category) {
     counts[reason] = (counts[reason] ?? 0) + 1;
   }
   return counts;
-}
-
-function mergeReasons(...parts) {
-  const merged = {};
-  for (const part of parts) {
-    for (const [reason, count] of Object.entries(part)) {
-      merged[reason] = (merged[reason] ?? 0) + count;
-    }
-  }
-  return Object.fromEntries(
-    Object.entries(merged).sort((left, right) => right[1] - left[1]),
-  );
 }
 
 function findActivity(activities, slug) {
@@ -437,10 +402,6 @@ function regressionsFor(totals, previous) {
   return regressions;
 }
 
-function formatNumber(value) {
-  return Number(value).toLocaleString("en-US");
-}
-
 async function main() {
   const activityBuild = buildActivityBundles();
   const acceptedSlugs = new Set(
@@ -487,18 +448,9 @@ async function main() {
 
   const peakModule = await loadPeaks();
   const peakData = loadPeakData(peakModule);
-  const peakSlugs = new Set(peakData.peaks.map((entry) => entry.peak.slug));
-  const rangeSlugs = new Set(peakData.ranges.map((entry) => entry.area.slug));
-  const peakRecords = peakData.records.filter((record) =>
-    peakSlugs.has(record[0]),
-  );
-  const rangeRecords = peakData.records.filter((record) =>
-    rangeSlugs.has(record[0]),
-  );
+  const { peakRecords, rangeRecords } = peakData;
   const peakCounts = {
     ...peakData.peakCounts,
-    published: peakData.peaks.filter((entry) => entry.published).length,
-    quarantined: peakData.peaks.filter((entry) => !entry.published).length,
     reasons: countReasons(peakRecords, "peak"),
   };
   const rangeCounts = {
@@ -639,7 +591,7 @@ async function main() {
       peaks: peakCounts,
       ranges: rangeCounts,
     },
-    reasons: mergeReasons(
+    reasons: mergeCounts(
       climbingCounts.reasons,
       activityCounts.reasons,
       caveCounts.reasons,
@@ -654,8 +606,8 @@ async function main() {
       activityQuarantinedAbsentFromIndex: absence.absentFromIndex,
       activityQuarantineLeaks: absence.leaked.length,
       climbingRowsInSourceShards: climbing.rows.length,
+      climbingPublishedRows: climbingCounts.published,
       climbingQuarantinedRowsRetainedForAudit: quarantinedClimbing.length,
-      climbingQuarantinedRowsInPublicShardSet: 0,
       caveQuarantinedSystems: caveCounts.quarantined,
       peakQuarantinedObjectives: peakCounts.quarantined,
     },

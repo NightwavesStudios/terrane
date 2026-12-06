@@ -199,6 +199,38 @@ describe("record schema", () => {
     ).toThrow(/only once/);
   });
 
+  it("rejects an unknown peak in a list completion", () => {
+    const completion = {
+      id: "completion-1",
+      listId: "nh48",
+      listVersion: "2026",
+      edition: "2026",
+      completedAt: "2026-06-01T12:00:00.000Z",
+      peakSlugs: [],
+    };
+    expect(() =>
+      parseRecordData({
+        ...record([]),
+        listCompletions: [
+          { ...completion, peakSlugs: ["not-a-peak"] },
+        ],
+      }),
+    ).toThrow(/Unknown peak/);
+    expect(() =>
+      parseRecordData({
+        ...record([]),
+        listCompletions: [completion],
+      }),
+    ).not.toThrow();
+  });
+
+  it("rejects a trip date that is not on the calendar", () => {
+    expect(() =>
+      parseRecordData(record([{ ...trip, date: "2026-02-31" }])),
+    ).toThrow(/calendar/);
+    expect(() => parseRecordData(record([trip]))).not.toThrow();
+  });
+
   it("rejects an unknown style but keeps old records without one", () => {
     expect(() =>
       parseRecordData(record([{ ...trip, style: "underwater" }])),

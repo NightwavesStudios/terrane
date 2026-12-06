@@ -7,10 +7,20 @@ import PageHeader from "../components/PageHeader";
 import PlanBlock from "../components/PlanBlock";
 import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
-import { getListForPeak, getPeak, PEAKS, peakRankInList } from "../data/catalogue";
+import { getListForPeak, peakRankInList } from "../data/catalogue";
+import {
+  VERIFIED_PEAKS,
+  peakDoabilitySource,
+  verifiedPeak,
+} from "../lib/verifiedPeaks";
 import { ascentStyleLabel } from "../lib/ascent";
 import { formatElevation } from "../lib/format";
-import { areaForPeak } from "../lib/peakAreas";
+import {
+  mountainProjectSearchUrl,
+  recreationSearchUrl,
+  wikipediaSearchUrl,
+} from "../lib/externalLinks";
+import { verifiedAreaForPeak } from "../lib/peakAreas";
 import { loadPlacePhoto } from "../lib/placePhoto";
 import { useRecord } from "../state/RecordContext";
 import type { SourcePhoto } from "../types/photos";
@@ -114,7 +124,8 @@ function sourceLabel(listId: string | undefined): string {
 
 export default function PeakDetailPage() {
   const { slug = "" } = useParams();
-  const peak = getPeak(slug);
+  const peak = verifiedPeak(slug);
+  const doabilitySource = peakDoabilitySource(slug);
   const { units } = useRecord();
   const [photo, setPhoto] = useState<SourcePhoto | null>(null);
 
@@ -140,7 +151,7 @@ export default function PeakDetailPage() {
               No summit <span className="display-italic">record.</span>
             </>
           }
-          description={`“${slug}” is not one of the ${PEAKS.length} indexed summits.`}
+          description={`“${slug}” is not one of the ${VERIFIED_PEAKS.length} summits with a live exact doability source.`}
         />
         <Link to="/summits" className="text-link">
           Back to all summits <span aria-hidden="true">→</span>
@@ -150,18 +161,28 @@ export default function PeakDetailPage() {
   }
 
   const lists = getListForPeak(peak);
-  const area = areaForPeak(peak);
+  const area = verifiedAreaForPeak(peak);
   const primaryList = lists[0];
   const primaryRank = peakRankInList(peak, primaryList?.id);
-  const sourceHref = peak.sourceUrl ?? primaryList?.sourceUrl;
-  const sourceName = primaryList ? sourceLabel(primaryList.id) : "Wikidata item";
+  const sourceHref = doabilitySource?.url ?? peak.sourceUrl ?? primaryList?.sourceUrl;
+  /* The label must describe the URL it is attached to: a live source with no
+     label never borrows a publisher-list name. */
+  const sourceName = doabilitySource
+    ? `${doabilitySource.label ?? "Live doability source"} (live doability source)`
+    : primaryList
+      ? sourceLabel(primaryList.id)
+      : "Wikidata item";
   const directionsHref = `https://www.google.com/maps/dir/?api=1&destination=${peak.lat},${peak.lon}`;
-  const displayPhoto = photo;
   const coordinates =
     typeof peak.lat === "number" && typeof peak.lon === "number"
       ? `${peak.lat.toFixed(4)}, ${peak.lon.toFixed(4)}`
       : "Not recorded";
   const { country, region } = splitLocation(peak.location);
+  const mountainProject = mountainProjectSearchUrl(peak.name);
+  const wikipedia = peak.sourceUrl?.includes("wikipedia.org")
+    ? peak.sourceUrl
+    : wikipediaSearchUrl(peak.name);
+  const recreation = recreationSearchUrl(peak.name, country);
   const aboutText = peak.description
     ? peak.description
     : summitAbout(peak, country, region, lists.length, units);
@@ -205,9 +226,9 @@ export default function PeakDetailPage() {
           </div>
         </header>
 
-        {displayPhoto ? (
+        {photo ? (
           <div className="peak-photo">
-            <SourcePhotoFigure photo={displayPhoto} variant="banner" />
+            <SourcePhotoFigure photo={photo} variant="banner" />
           </div>
         ) : typeof peak.lat === "number" && typeof peak.lon === "number" ? (
           <div className="peak-photo">
@@ -297,6 +318,13 @@ export default function PeakDetailPage() {
             This is a source-derived orientation, not a human-written guide.
             Route grades, access and conditions stay with the linked source.
           </p>
+          <p className="poi-about__pending">
+            This summit passed a live exact doability source check. The linked
+            source establishes that this is a named place for a summit visit;
+            it is not a route guide, a conditions report or a guarantee of
+            legal access. Confirm routes, closures and permission with the land
+            manager or guidebook before travelling.
+          </p>
         </section>
 
         <div className="peak-body">
@@ -382,14 +410,33 @@ export default function PeakDetailPage() {
                   Route source ↗
                 </a>
               ) : null}
+              {mountainProject ? (
+                <a href={mountainProject} target="_blank" rel="noreferrer">
+                  Search Mountain Project ↗
+                </a>
+              ) : null}
+              {wikipedia && wikipedia !== sourceHref ? (
+                <a href={wikipedia} target="_blank" rel="noreferrer">
+                  {peak.sourceUrl?.includes("wikipedia.org")
+                    ? "Wikipedia article ↗"
+                    : "Search Wikipedia ↗"}
+                </a>
+              ) : null}
+              {recreation ? (
+                <a href={recreation} target="_blank" rel="noreferrer">
+                  Search Recreation.gov ↗
+                </a>
+              ) : null}
             </div>
           </div>
           <div>
             <p className="eyebrow">Checked</p>
             <p>
-              {primaryList
-                ? "28 November 2026 · publisher-list membership"
-                : "3 December 2026 · Wikidata is community data, not a survey"}
+              {doabilitySource?.checkedAt
+                ? `${doabilitySource.class.replaceAll("_", " ")} · live check ${new Date(doabilitySource.checkedAt).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}`
+                : primaryList
+                  ? "Publisher-list membership · identity only"
+                  : "Wikidata identity item · not a survey"}
             </p>
             <p className="poi-source__note">
               A summit record is not a route, an access check or a conditions

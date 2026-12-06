@@ -41,6 +41,8 @@ jobs:
           grep -E "^(  [0-9]|  (climbing|activities|caves|peaks|ranges):|  Activity quarantine:|  Published spot checks:|  Regressions:)" /tmp/poi-verification.log >> "$GITHUB_STEP_SUMMARY" || true
       - name: Enforce the POI admission guidelines
         run: npm run check:guidelines
+      - name: Verify the committed trail geometry
+        run: npm run verify:trails
       - name: Resolve every published page photograph
         run: npm run check:photos
       - name: Validate the published app

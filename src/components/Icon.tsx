@@ -4,13 +4,10 @@ export type IconName =
   | "arrow"
   | "check"
   | "compass"
-  | "crag"
-  | "download"
   | "layers"
   | "list"
   | "peak"
   | "pin"
-  | "plus"
   | "search"
   | "star"
   | "user";
@@ -27,19 +24,6 @@ const paths: Record<IconName, ReactNode> = {
     <>
       <circle cx="12" cy="12" r="8.5" />
       <path d="m14.8 9.2-1.7 4.1-4.1 1.7 1.7-4.1 4.1-1.7Z" />
-    </>
-  ),
-  crag: (
-    <>
-      <path d="M3 19h18" />
-      <path d="m4 19 4-11 3 6 2-9 7 14" />
-    </>
-  ),
-  download: (
-    <>
-      <path d="M12 4v11" />
-      <path d="m7 10 5 5 5-5" />
-      <path d="M5 20h14" />
     </>
   ),
   layers: (
@@ -67,7 +51,6 @@ const paths: Record<IconName, ReactNode> = {
       <circle cx="12" cy="10" r="2" />
     </>
   ),
-  plus: <path d="M12 5v14M5 12h14" />,
   search: (
     <>
       <circle cx="10.8" cy="10.8" r="6.4" />
