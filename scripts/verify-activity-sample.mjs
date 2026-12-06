@@ -15,14 +15,13 @@
  *   node scripts/verify-activity-sample.mjs --target 400 --verbose
  *   node scripts/verify-activity-sample.mjs --per-activity 5   # legacy shape
  */
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import path from "node:path";
 import { facilityNameReason, malformedNameReason } from "./lib/activity-name-rules.mjs";
+import { loadCountryBoundaries } from "./lib/country-cache.mjs";
 import { cleanActivityName } from "./lib/poi-evidence.mjs";
 
 const CACHE_DIR = "/tmp/terrane-activity-pois";
-const COUNTRY_BOUNDARIES =
-  "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson";
 
 const ACTIVITIES = [
   "whitewater",
@@ -145,7 +144,9 @@ const verbose = args.includes("--verbose");
 const targetIndex = args.indexOf("--target");
 const perActivityIndex = args.indexOf("--per-activity");
 const requestedTarget = targetIndex >= 0 ? Number(args[targetIndex + 1]) : 300;
-const target = Math.max(250, Number.isFinite(requestedTarget) ? requestedTarget : 300);
+/* 300 is the normal sample. A single record is allowed so CI can exercise the
+   live cold-cache path without hammering the OSM API on every push. */
+const target = Math.max(1, Number.isFinite(requestedTarget) ? requestedTarget : 300);
 const perActivity = perActivityIndex >= 0
   ? Math.max(1, Number(args[perActivityIndex + 1]) || 2)
   : null;
@@ -209,20 +210,7 @@ async function fetchText(url, options = {}) {
 }
 
 async function loadContinents() {
-  const cached = readdirSync(CACHE_DIR)
-    .filter((name) => /^countries-.*\.geojson$/.test(name))
-    .sort()
-    .pop();
-  let geo;
-  if (cached) {
-    geo = JSON.parse(readFileSync(path.join(CACHE_DIR, cached), "utf8"));
-  } else {
-    const response = await fetch(COUNTRY_BOUNDARIES, {
-      headers: { "user-agent": UA },
-    });
-    if (!response.ok) throw new Error(`country boundaries returned ${response.status}`);
-    geo = await response.json();
-  }
+  const geo = await loadCountryBoundaries({ cacheDir: CACHE_DIR, userAgent: UA });
   const map = new Map();
   for (const feature of geo.features ?? []) {
     const admin = feature.properties?.ADMIN || feature.properties?.name;
@@ -405,6 +393,13 @@ if (selected.length < target) {
     selected.push(candidate);
     selectedKeys.add(keyOf(candidate));
   }
+}
+
+/* `--target` is an upper bound. The per-bucket pass fills coverage first, so a
+   small target (the CI cold-cache check uses 1) does not fan out to every
+   bucket and hammer the OSM API. `--per-activity` keeps its explicit shape. */
+if (perActivity === null && selected.length > target) {
+  selected.length = target;
 }
 
 selected.sort(

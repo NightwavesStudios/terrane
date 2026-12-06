@@ -136,11 +136,16 @@ they time out.
 
 - `node scripts/check-data-freshness.mjs`;
 - `npm run audit:climbing-spots`;
-- `node scripts/scan-activity-catalogue.mjs`;
+- `rm -rf /tmp/terrane-activity-pois` (cold-cache path) then
+  `node scripts/scan-activity-catalogue.mjs`;
 - `npm run verify:pois -- --fail-on-regression`;
 - `npm run check:guidelines`;
 - `npm run check:photos`;
 - `npm test`.
+
+CI also removes the Overpass cache on every push and runs the catalogue scan
+plus a one-record live sample check, so the fetch fallback is exercised instead
+of failing with a missing `/tmp/terrane-activity-pois`.
 
 It uploads the verification and audit reports and opens one **Data quality
 failed** issue. A published-count drop, quarantine rise, stale snapshot or

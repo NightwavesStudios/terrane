@@ -101,7 +101,9 @@ rules are category-specific:
   rejected; the page's access caveat is not evidence of permission.
 - **Climbing:** known closures, private land and no-access rules are blocked
   by the climbing admission audit; a Mountain Project or OpenBeta record is
-  not proof that the land is open.
+  not proof that the land is open. A repeated identity — the same normalized
+  name at the same point under a different parent or kind — is suppressed, with
+  the strongest row kept and the suppressed row's children reparented.
 - **Caves:** only `open` public-access evidence is published; a mapped
   entrance or opening hours alone are not enough; sensitive records stay
   suppressed.
@@ -203,6 +205,8 @@ make a map cluster look tidy.
 | `recorded` | Climbing has a recorded climb under the area or a descendant | Say "recorded climbs", not "verified access" |
 | `source-only` | A named climbing directory row with a numeric Mountain Project id and no recorded climb | Say "source checked"; do not imply a field visit or verified activity |
 | `evidence-gated` | An activity, cave or summit record accepted by a deterministic source rule: specific name, usable coordinate and an activity-encoding OSM tag, or a publisher/specialist source | Show the source and checked date; do not call it a field check |
+| `independent` | An activity place with a named reference, encyclopaedia, specialist or official source that describes the place | Show the source and checked date; call it independent source evidence, not a field check |
+| `source-tagged` | An activity place mapped in OpenStreetMap with an activity-encoding tag, route or via ferrata structure, and no independent source | Say “source-tagged (OpenStreetMap)”; never call it verified |
 | `quarantined` | Failed a hard rule | No public page, bundle or search entry; keep the audit reason |
 
 No tier means "legal right of way", "open today", "safe", "bookable" or
@@ -249,7 +253,8 @@ bundles and the canonical source shards; it never edits data.
 **Baseline: source snapshots checked 3–6 December 2026; guidelines re-run
 6 December 2026**
 
-- 29,089 published activity places; 51,573 published climbing records from
+- 29,089 published activity places (862 independent-source and 28,227
+  source-tagged); 51,534 published climbing records from
   52,627 source rows; 502 cave systems / 554 entrances from 72,951 cave rows
   (39 show caves, 459 other public-access caves and 4 guided caving records,
   each in one primary discipline); 6,328 summit objectives (1,475
@@ -258,6 +263,9 @@ bundles and the canonical source shards; it never edits data.
 - 2,391 same-activity pairs in 707 clusters under 100 m, reported for review.
   The largest cluster has 44 records; most are distinct dive sculptures,
   wrecks, rapids or trail variants.
+- 38 climbing duplicate identities suppressed by the audit (same normalized
+  name at the same point across hierarchies); none is published twice and the
+  suppressed rows remain in the shards with code 0.
 - **0 hard violations.** The first enforcement pass quarantined three
   facility/business names (`Allmannshausen: Wasserwacht (Tauchen)`,
   `Aloha surf & glisse`, `Tauchstation`), one alias duplicate

@@ -11,8 +11,8 @@
  * fetched or copied. Mountain Project's terms prohibit crawling its site.
  *
  * Output:
- *   public/data/climbing-spots/<bucket>.json   compact spot records
- *   src/data/climbingSpotsMeta.ts              counts used before the data loads
+ *   data/climbing-spots/<bucket>.json   compact spot records
+ *   src/data/climbingSpotsMeta.ts       counts used before the data loads
  *
  * The snapshot is only written after a complete fetch and validation, so a
  * failed or truncated API response never erases the previous catalogue.

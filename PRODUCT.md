@@ -6,8 +6,8 @@ defensible than a generic POI directory: every published record is source-linked
 and carries an evidence tier. The climbing layer also keeps a labelled
 source-only directory tier; those rows are never counted as verified.
 
-Current catalogue: **88,174 published records** from **160,016 source records**.
-That is 51,573 climbing locations, 502 public-access cave systems, 6,328 summit
+Current catalogue: **88,135 published records** from **160,016 source records**.
+That is 51,534 climbing locations, 502 public-access cave systems, 6,328 summit
 objectives, 682 derived mountain ranges and 29,089 activity places. Counts,
 sources and verification rules live in [DATA.md](DATA.md); this file explains
 what the product is for and what we deliberately do not build.
@@ -103,10 +103,10 @@ disciplines; 44 currently have published places.
 
 | Layer | Published | Status |
 |---|---:|---|
-| Climbing areas | 51,573 | OpenBeta locations; 628 independently verified (a subset of recorded), 47,363 with recorded climb evidence, 182 hierarchy containers and 4,028 source-only. 1,054 quarantined. |
+| Climbing areas | 51,534 | OpenBeta locations; 626 independently verified (466 with recorded climbs and 160 verified containers), 47,330 with recorded climb evidence, 180 hierarchy containers and 4,024 source-only. 1,093 quarantined, including 38 duplicate identities. |
 | Caves | 502 systems / 554 entrances | 57 countries; 39 show caves, 459 other public-access caves plus 4 guided caving records, each in one primary caving discipline. Deterministic identity plus public-access evidence; 70,776 systems suppressed, mostly for no access evidence. |
 | Summits | 6,328 | 23 publisher lists plus a 4,853-record Wikidata index; 682 derived ranges. |
-| Activity places | 29,089 | 34 recorded activity IDs across 46 disciplines (44 populated), 141 countries; 1,132 hand-reviewed and 27,957 generated records, 47 with human-written area summaries. Caving is a view of the cave layer (39 show caves, 459 other public-access caves, 4 guided caving records), not a duplicate set. |
+| Activity places | 29,089 | 34 recorded activity IDs across 46 disciplines (44 populated), 141 countries; 1,132 hand-reviewed and 27,957 generated records; 862 independent-source and 28,227 source-tagged (OpenStreetMap) places; 47 with human-written area summaries. Caving is a view of the cave layer (39 show caves, 459 other public-access caves, 4 guided caving records), not a duplicate set. |
 | Tensleep routes | 12 | One sourced editorial route list; not a route catalogue. |
 
 The climbing layer is the clearest example of the intended compromise: publish
@@ -197,7 +197,7 @@ operations are in [OPERATIONS.md](OPERATIONS.md).
 1. **Trust the published base.** Fix broken hierarchy and source links, keep
    quarantines out of search and bundles, and make every count reproducible.
 2. **Improve the verified tier without hiding the source-only tier.** Grow the
-   628 independently verified climbing records and the curated activity set;
+   626 independently verified climbing records and the curated activity set;
    do not relabel an OpenBeta row as verified.
 3. **Make weekly curation useful.** Review the candidate artifacts, accept a
    small number by hand and record why the rest were rejected.
@@ -212,8 +212,8 @@ reasons, review throughput and whether people save what they discover.
 
 ## Open product decisions
 
-- How much of the 51,573-record OpenBeta layer should remain public while only
-  628 are independently verified?
+- How much of the 51,534-record OpenBeta layer should remain public while only
+  626 are independently verified?
 - Which next activity or discipline gets a reviewed pilot: scrambling, alpine
   routes, via ferrata coverage or a regional water layer?
 - Who reviews weekly activity and mountain candidates, and at what batch size?

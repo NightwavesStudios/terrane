@@ -217,7 +217,15 @@ export function buildActivityBundles() {
       );
     }
     place.verification = {
-      status: "verified",
+      /* "Verified" is reserved for independent evidence: a named reference,
+         encyclopaedia, specialist or official source. An OpenStreetMap tag,
+         route or structure proves the activity is mapped, not that an
+         independent reviewer confirmed the place, so it is source-tagged. */
+      status: ["reference_source", "official_source"].includes(
+        verdict.evidence.method,
+      )
+        ? "independent"
+        : "source-tagged",
       method: verdict.evidence.method,
       reason: verdict.reason,
       source: verdict.evidence.sourceLabel,

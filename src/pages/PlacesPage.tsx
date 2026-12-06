@@ -481,7 +481,7 @@ export default function PlacesPage({
           </>
         ) : activityGroup ? (
           <>
-            {count(ACTIVITY_GROUP_COUNTS[activityGroup])} source-verified{" "}
+            {count(ACTIVITY_GROUP_COUNTS[activityGroup])} source-backed{" "}
             {activityGroupDefinition?.label.toLowerCase()}{" "}
             {ACTIVITY_GROUP_COUNTS[activityGroup] === 1 ? "place" : "places"}
             {ACTIVITY_GROUP_COUNTS[activityGroup] > 0
@@ -493,7 +493,7 @@ export default function PlacesPage({
                 (definition) => definition.group === activityGroup,
               ).length
             }{" "}
-            disciplines; a discipline with no verified places yet still appears
+            disciplines; a discipline with no published places yet still appears
             in the filter, so the structure is visible before collection fills
             it. Every primary source resolves and mentions its activity.{" "}
             <Link to={`/explore?category=${activityGroup}`}>

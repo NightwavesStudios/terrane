@@ -133,14 +133,16 @@ export default function DataPage() {
                   {ACTIVITY_META.count.toLocaleString("en-US")}
                 </td>
                 <td data-label="Source">
-                  Verified public sources · checked {ACTIVITY_META.checkedAt}
+                  Named public sources · checked {ACTIVITY_META.checkedAt}
                 </td>
                 <td data-label="What it is">
                   Eight activity categories: climbing, mountains &amp; trails,
                   caving, paddling, water, cycling &amp; riding, snow &amp;
-                  ice, and air. Every place is source-verified; disciplines
-                  without verified records are shown but empty. Caving is a
-                  view of the cave layer, not a second copy of its records.
+                  ice, and air. Every place carries an evidence label:
+                  independent (named reference or official source) or
+                  source-tagged (OpenStreetMap); disciplines without published
+                  records are shown but empty. Caving is a view of the cave
+                  layer, not a second copy of its records.
                 </td>
               </tr>
             </tbody>
@@ -161,11 +163,11 @@ export default function DataPage() {
             A climbing area is a location, not a route list. A cave record is a
             public-access cave, not a survey or an opening-hours check. A summit
             is a sourced objective; the global index is an index, not a complete
-            world catalogue.             An activity place is a source-verified destination
-            with a named source and access caveat, not a route guide or a tour.
-            Every activity record has at least one specialist, official or
-            encyclopaedia link for planning; the OpenStreetMap element is kept
-            for audit and is never the outbound destination. {" "}
+            world catalogue. An activity place is a source-backed destination
+            with a named source, an evidence label and an access caveat, not a
+            route guide or a tour. Where a specialist, official or encyclopaedia
+            link exists it is offered for planning; the OpenStreetMap element is
+            kept for audit and is never the outbound destination. {" "}
             {ACTIVITY_PHOTOS_META.count.toLocaleString("en-US")} activity
             places carry a photograph of the place itself; the rest show no
             image rather than a category illustration. The global Search link searches all activity places,

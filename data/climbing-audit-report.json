@@ -1,45 +1,47 @@
 {
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "source": "OpenBeta + English Wikipedia/Wikidata + admission audit",
   "method": "Every source row is classified. Published rows must be a real climbing place or a hierarchy container with a published climbing child; known closure/private/no-access and facility/tour-product rows are blocked; source-only rows stay published with the activity gap stated. Verified requires an exact article title, a Wikidata point within 2 km, a non-settlement item and a climbing-area or climbable-landform category. Recorded means OpenBeta aggregates at least one climb under the area or a descendant.",
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
     "checked": 52627,
-    "published": 51573,
-    "blocked": 1054,
+    "published": 51534,
+    "blocked": 1093,
     "blockedByReason": {
       "known_closure_or_no_access": 68,
       "placeholder_name": 9,
-      "no_activity_evidence": 883,
+      "no_activity_evidence": 884,
       "parent_known_closure_or_no_access": 51,
       "facility_or_tour_product": 23,
-      "synthetic_source_record": 20
+      "synthetic_source_record": 20,
+      "duplicate_identity": 38
     },
     "facilityOrTourBlocked": 23,
     "knownClosureOrNoAccessBlocked": 119,
     "facilityOrTourPublished": 0,
     "knownClosureOrNoAccessPublished": 0,
-    "evidenceBlocked": 883,
+    "evidenceBlocked": 884,
     "facilityContainersRetained": 119,
     "facilityContainersWithoutActivity": 0,
     "facilityContainersBlocked": 5,
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 12,
     "accessWordingReview": 11,
-    "activityUnresolved": 4028,
+    "activityUnresolved": 4024,
     "activityUnresolvedByReason": {
       "facility_like_name_without_activity": 5,
-      "source_only_no_activity": 4023
+      "source_only_no_activity": 4019
     },
     "samples": {
       "blockedByReason": {
         "known_closure_or_no_access": 68,
         "placeholder_name": 9,
-        "no_activity_evidence": 883,
+        "no_activity_evidence": 884,
         "parent_known_closure_or_no_access": 51,
         "facility_or_tour_product": 23,
-        "synthetic_source_record": 20
+        "synthetic_source_record": 20,
+        "duplicate_identity": 38
       },
       "facilityLeaves": [
         {
@@ -357,7 +359,7 @@
         "count": 4916,
         "byReason": {
           "facility_like_name_without_activity": 5,
-          "source_only_no_activity": 4023
+          "source_only_no_activity": 4019
         },
         "samples": [
           {
@@ -493,29 +495,32 @@
   },
   "counts": {
     "total": 52627,
-    "published": 51573,
-    "verified": 628,
-    "recorded": 47363,
-    "activityContainers": 182,
-    "sourceOnly": 4028,
-    "suppressed": 1054,
-    "evidenceBlocked": 883,
+    "published": 51534,
+    "duplicateSuppressed": 38,
+    "verified": 626,
+    "verificationIdentities": 628,
+    "verifiedDuplicateSuppressed": 2,
+    "recorded": 47330,
+    "activityContainers": 180,
+    "sourceOnly": 4024,
+    "suppressed": 1093,
+    "evidenceBlocked": 884,
     "admissionBlocked": 163,
     "facilityBlocked": 23,
     "facilityContainersBlocked": 5,
     "reparentedChildren": 0,
     "closureBlocked": 119,
-    "activityUnresolved": 4028,
+    "activityUnresolved": 4024,
     "facilityContainersRetained": 119,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 12,
     "accessWordingReview": 11,
-    "roots": 973,
-    "mountainProjectLinked": 38601,
-    "withDisciplines": 47360,
-    "withRegion": 51474,
-    "mappedCoordinates": 51348,
-    "coarseCoordinates": 222,
+    "roots": 972,
+    "mountainProjectLinked": 38573,
+    "withDisciplines": 47327,
+    "withRegion": 51435,
+    "mappedCoordinates": 51310,
+    "coarseCoordinates": 221,
     "missingCoordinates": 3,
     "countries": 31
   },
@@ -528,12 +533,13 @@
       "verifiedNotPublished": 0,
       "unknownVerificationKeys": 0,
       "duplicateKeys": 0,
+      "duplicateIdentitiesPublished": 0,
       "missingArticles": 0,
       "unmappedVerified": 0,
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 4028,
+      "activityUnresolvedPublished": 4024,
       "facilityContainersRetained": 119,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
@@ -554,31 +560,32 @@
     ]
   },
   "publishedClasses": {
-    "verified": 628,
-    "recorded": 47363,
-    "activityContainers": 182,
-    "sourceOnly": 4028,
-    "activityUnresolved": 4028,
-    "blocked": 1054,
-    "evidenceBlocked": 883,
+    "verified": 626,
+    "recorded": 47330,
+    "activityContainers": 180,
+    "sourceOnly": 4024,
+    "activityUnresolved": 4024,
+    "blocked": 1093,
+    "evidenceBlocked": 884,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence, stay in the shards with code 0 and have no public page."
   },
   "suppressed": {
     "reasons": {
       "known_closure_or_no_access": 68,
       "placeholder_name": 9,
-      "no_activity_evidence": 883,
+      "no_activity_evidence": 884,
       "parent_known_closure_or_no_access": 51,
       "facility_or_tour_product": 23,
-      "synthetic_source_record": 20
+      "synthetic_source_record": 20,
+      "duplicate_identity": 38
     },
     "byCountry": {
-      "Canada": 381,
-      "USA": 278,
+      "Canada": 388,
+      "USA": 308,
       "South Africa": 106,
       "New Zealand": 47,
       "United Kingdom": 44,
-      "Spain": 38,
+      "Spain": 39,
       "Italy": 25,
       "Greece": 24,
       "Australia": 17,
@@ -589,7 +596,7 @@
       "Mexico": 8,
       "Norway": 6,
       "Austria": 5,
-      "France": 4,
+      "France": 5,
       "Bolivia": 3,
       "Hong Kong": 3,
       "Switzerland": 3,
@@ -930,6 +937,133 @@
         "detail": null
       }
     ]
+  },
+  "duplicates": {
+    "suppressed": 38,
+    "publishedGroups": 0,
+    "samples": [
+      {
+        "key": "116709525",
+        "name": "Musty Marsh",
+        "survivorKey": "ob0067cfc03870",
+        "survivorName": "Musty Marsh"
+      },
+      {
+        "key": "ob7b9130d9b9e1",
+        "name": "Trans",
+        "survivorKey": "ob3d09b9c139a6",
+        "survivorName": "Trans"
+      },
+      {
+        "key": "110102229",
+        "name": "Lone Eagle Peak",
+        "survivorKey": "105746826",
+        "survivorName": "Lone Eagle Peak"
+      },
+      {
+        "key": "118691530",
+        "name": "Last Unicorn, The",
+        "survivorKey": "ob06172f6c5a80",
+        "survivorName": "Last Unicorn, The"
+      },
+      {
+        "key": "ob3122728d177a",
+        "name": "Margalef",
+        "survivorKey": "ob388ad68a2db9",
+        "survivorName": "Margalef"
+      },
+      {
+        "key": "106524587",
+        "name": "Jump Off Canyon",
+        "survivorKey": "ob56e859a5f1f6",
+        "survivorName": "Jump Off Canyon"
+      },
+      {
+        "key": "107596235",
+        "name": "Upper Wall",
+        "survivorKey": "107577329",
+        "survivorName": "Upper Wall"
+      },
+      {
+        "key": "112774987",
+        "name": "Beam Me Up Scotty Area",
+        "survivorKey": "obd6c453b241a2",
+        "survivorName": "Beam Me Up Scotty Area"
+      },
+      {
+        "key": "120459417",
+        "name": "Ewing",
+        "survivorKey": "ob3d254eac462e",
+        "survivorName": "Ewing"
+      },
+      {
+        "key": "107318224",
+        "name": "Right Sector",
+        "survivorKey": "107306989",
+        "survivorName": "Right Sector"
+      },
+      {
+        "key": "108802157",
+        "name": "[Redacted]",
+        "survivorKey": "ob52955d53d20e",
+        "survivorName": "[Redacted]"
+      },
+      {
+        "key": "113119577",
+        "name": "Palace Wall",
+        "survivorKey": "ob3ce1b52df99e",
+        "survivorName": "Palace Wall"
+      },
+      {
+        "key": "109052302",
+        "name": "West Side",
+        "survivorKey": "109052315",
+        "survivorName": "West Side"
+      },
+      {
+        "key": "119113582",
+        "name": "Waitts Mountain Cliff",
+        "survivorKey": "ob460fa9351594",
+        "survivorName": "Waitts Mountain Cliff"
+      },
+      {
+        "key": "111474447",
+        "name": "Mushroom Boulder",
+        "survivorKey": "obbd8178a9b77b",
+        "survivorName": "Mushroom Boulder"
+      },
+      {
+        "key": "ob7a95cfcf1b3b",
+        "name": "Moonlight",
+        "survivorKey": "ob24363cf48ee9",
+        "survivorName": "Moonlight"
+      },
+      {
+        "key": "121240008",
+        "name": "G2",
+        "survivorKey": "ob438e06f0f290",
+        "survivorName": "G2"
+      },
+      {
+        "key": "112774996",
+        "name": "Half Pipe Area",
+        "survivorKey": "ob75b535f091e8",
+        "survivorName": "Half Pipe Area"
+      },
+      {
+        "key": "106090469",
+        "name": "North Clear Creek",
+        "survivorKey": "ob8bb759d0ac9e",
+        "survivorName": "North Clear Creek"
+      },
+      {
+        "key": "obc72287c2e25c",
+        "name": "Beta",
+        "survivorKey": "oba194a59015cf",
+        "survivorName": "Beta"
+      }
+    ],
+    "note": "Same normalized name at the same point, regardless of parent or kind. The strongest record survives and children of a suppressed row are reparented; identity duplicates are never counted as published places."
   },
   "verified": {
     "byReason": {

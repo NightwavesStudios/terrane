@@ -257,7 +257,9 @@ describe("App", () => {
 
     const data = renderAt("/about/data");
     expect(data).toContain("Outdoor activity places");
-    expect(data).toContain("Verified public sources");
+    expect(data).toContain("Named public sources");
+    expect(data).toContain("source-tagged (OpenStreetMap)");
+    expect(data).not.toContain("source-verified");
   });
 
   it("renders the Tensleep route list and its place source hub", () => {

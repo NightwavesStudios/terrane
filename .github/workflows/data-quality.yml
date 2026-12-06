@@ -30,6 +30,8 @@ jobs:
         run: node scripts/check-data-freshness.mjs
       - name: Re-run the climbing admission audit
         run: npm run audit:climbing-spots
+      - name: Clear the Overpass cache (cold-cache path)
+        run: rm -rf /tmp/terrane-activity-pois
       - name: Scan every activity source record
         run: node scripts/scan-activity-catalogue.mjs
       - name: Apply the deterministic POI gate

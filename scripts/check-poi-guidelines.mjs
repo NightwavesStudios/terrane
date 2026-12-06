@@ -32,6 +32,7 @@ import {
   facilityNameReason,
   malformedNameReason,
 } from "./lib/activity-name-rules.mjs";
+import { climbingDuplicateKey } from "./lib/climbing-audit.mjs";
 
 const args = process.argv.slice(2);
 const verbose = args.includes("--verbose");
@@ -453,6 +454,7 @@ stats.climbing = { source: climbingRows.length, published: climbing.length };
 
 const climbingSlugs = new Map();
 const climbingNameParent = new Map();
+const climbingDuplicatePoint = new Map();
 for (const spot of climbing) {
   if (climbingSlugs.has(spot.key)) {
     hard("duplicate", spot, `duplicate climbing key; already used by ${climbingSlugs.get(spot.key).key}`);
@@ -478,6 +480,31 @@ for (const spot of climbing) {
   const key = `${normalized}|${spot.parentKey ?? ""}|${spot.kind}`;
   if (!climbingNameParent.has(key)) climbingNameParent.set(key, []);
   climbingNameParent.get(key).push(spot);
+  const duplicateKey = climbingDuplicateKey([
+    spot.name,
+    spot.key,
+    spot.country,
+    spot.region,
+    spot.lat,
+    spot.lon,
+  ]);
+  if (duplicateKey) {
+    if (!climbingDuplicatePoint.has(duplicateKey)) {
+      climbingDuplicatePoint.set(duplicateKey, []);
+    }
+    climbingDuplicatePoint.get(duplicateKey).push(spot);
+  }
+}
+for (const list of climbingDuplicatePoint.values()) {
+  if (list.length < 2) continue;
+  for (let i = 1; i < list.length; i += 1) {
+    hard(
+      "duplicate",
+      list[i],
+      `same name at the same point as ${list[0].key}; one place must be merged or suppressed`,
+      { against: list[0].key },
+    );
+  }
 }
 for (const list of climbingNameParent.values()) {
   if (list.length < 2) continue;

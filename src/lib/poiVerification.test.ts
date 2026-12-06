@@ -31,7 +31,12 @@ interface ActivityBundle {
     slug: string;
     name: string;
     sources: { url: string }[];
-    verification?: { status: string; source: string; sourceUrl: string | null };
+    verification?: {
+      status: string;
+      method: string;
+      source: string;
+      sourceUrl: string | null;
+    };
     links?: { url: string }[];
   }[];
 }
@@ -131,8 +136,18 @@ describe("catalogue-wide POI verification", () => {
   it("keeps every published activity record sourced and non-OSM outbound", () => {
     for (const group of groups) {
       for (const place of bundles[group].places) {
-        expect(place.verification?.status, place.slug).toBe("verified");
-        expect(place.verification?.source, place.slug).toBeTruthy();
+        const verification = place.verification;
+        expect(verification, place.slug).toBeTruthy();
+        const independent =
+          verification?.method === "reference_source" ||
+          verification?.method === "official_source";
+        expect(verification?.status, place.slug).toBe(
+          independent ? "independent" : "source-tagged",
+        );
+        if (!independent) {
+          expect(verification?.method, place.slug).toMatch(/^osm_/);
+        }
+        expect(verification?.source, place.slug).toBeTruthy();
         expect(place.sources.length, place.slug).toBeGreaterThan(0);
         for (const link of place.links ?? []) {
           expect(link.url).not.toMatch(/openstreetmap\.org/i);

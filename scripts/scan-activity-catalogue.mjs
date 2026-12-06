@@ -24,16 +24,15 @@
  *   node scripts/scan-activity-catalogue.mjs
  *   node scripts/scan-activity-catalogue.mjs --verbose --limit 50
  */
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import path from "node:path";
 import { facilityNameReason, malformedNameReason } from "./lib/activity-name-rules.mjs";
+import { loadCountryBoundaries } from "./lib/country-cache.mjs";
 import { activityVerdict } from "./lib/poi-evidence.mjs";
 
 const CURATED_FILE = "data/activity-places.json";
 const GENERATED_FILE = "data/activity-osm-places.json";
 const CACHE_DIR = "/tmp/terrane-activity-pois";
-const COUNTRY_BOUNDARIES =
-  "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson";
 
 const args = process.argv.slice(2);
 const verbose = args.includes("--verbose");
@@ -129,21 +128,6 @@ function featureBox(geometry) {
   return { minX, minY, maxX, maxY };
 }
 
-async function loadCountries() {
-  const cached = readdirSync(CACHE_DIR)
-    .filter((name) => /^countries-.*\.geojson$/.test(name))
-    .sort()
-    .pop();
-  if (cached) {
-    return JSON.parse(readFileSync(path.join(CACHE_DIR, cached), "utf8"));
-  }
-  const response = await fetch(COUNTRY_BOUNDARIES, {
-    headers: { "user-agent": "Terrane/0.1 (activity catalogue scan)" },
-  });
-  if (!response.ok) throw new Error(`country boundaries returned ${response.status}`);
-  return response.json();
-}
-
 const haversineKm = (left, right) => {
   const toRad = (value) => (value * Math.PI) / 180;
   const dLat = toRad(right.lat - left.lat);
@@ -233,7 +217,7 @@ for (const list of byName.values()) {
         (right.activities ?? []).includes(activity),
       );
       if (!sharedActivity) continue;
-      findings.duplicate.push({
+      findings.nearDuplicate.push({
         slug: right.slug,
         reason: `near-duplicate ${left.slug} at ${Math.round(distance * 100) / 100} km`,
       });
@@ -273,7 +257,10 @@ function pointToGeometryKm(point, geometry) {
   return best;
 }
 
-const geo = await loadCountries();
+const geo = await loadCountryBoundaries({
+  cacheDir: CACHE_DIR,
+  userAgent: "Terrane/0.1 (activity catalogue scan)",
+});
 const countries = geo.features
   .map((feature) => ({
     name: countryName(feature.properties?.ADMIN || feature.properties?.name),
@@ -357,7 +344,6 @@ print("Malformed names", findings.malformed);
 print("Duplicates", findings.duplicate);
 print("Near-duplicates", findings.nearDuplicate);
 print("Country mismatches", findings.countryMismatch);
-print("Off-shore with matching nearest country", findings.offshore);
 print("Off-shore / no country polygon", findings.offshore);
 
 const hardIssues =

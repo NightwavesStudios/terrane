@@ -379,8 +379,12 @@ describe("climbing spot catalogue", () => {
       };
     };
     expect(Object.keys(snapshot.records)).toHaveLength(
-      CLIMBING_SPOTS_META.verified,
+      CLIMBING_SPOTS_META.verificationIdentities,
     );
+    expect(
+      CLIMBING_SPOTS_META.verificationIdentities -
+        CLIMBING_SPOTS_META.verified,
+    ).toBe(CLIMBING_SPOTS_META.verifiedDuplicateSuppressed);
     expect(snapshot.counts).toMatchObject({
       published: CLIMBING_SPOTS_META.count,
       verified: CLIMBING_SPOTS_META.verified,
@@ -414,15 +418,25 @@ describe("climbing spot catalogue", () => {
     );
 
     const byKey = new Map(rows.map((row) => [row[1], row]));
+    const suppressedVerified = [];
     for (const [key, record] of Object.entries(snapshot.records)) {
       const row = byKey.get(key);
       expect(row, key).toBeDefined();
+      if (row?.[10] === 0) {
+        /* A verified identity can be the duplicate copy of another verified
+           row; it stays in the snapshot for audit but is not published twice. */
+        suppressedVerified.push(key);
+        continue;
+      }
       expect(row?.[10], key).toBe(2);
       expect(row?.[11], key).toBe(record.article);
       expect(coordinateQualityOf(row?.[4] ?? null, row?.[5] ?? null)).toBe(
         "mapped",
       );
     }
+    expect(suppressedVerified).toHaveLength(
+      CLIMBING_SPOTS_META.verifiedDuplicateSuppressed,
+    );
   });
 
   it("counts the published hierarchy without inventing a level", () => {

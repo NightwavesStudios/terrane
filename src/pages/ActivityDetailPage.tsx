@@ -11,7 +11,10 @@ import {
   loadActivityPlace,
 } from "../data/activityPlaces";
 import { loadActivityPhoto } from "../lib/placePhoto";
-import type { ActivityPlace } from "../types/activity";
+import {
+  ACTIVITY_VERIFICATION_LABELS,
+  type ActivityPlace,
+} from "../types/activity";
 import type { SourcePhoto } from "../types/photos";
 
 interface Action {
@@ -319,11 +322,14 @@ export default function ActivityDetailPage() {
           <p className="eyebrow">Checked</p>
           <p>
             {place.verification?.source ?? place.sources[0]?.label ?? "A named source"}
-            {place.verification ? ` · ${place.verification.status}` : ""} ·{" "}
-            {place.checkedAt}
+            {place.verification
+              ? ` · ${ACTIVITY_VERIFICATION_LABELS[place.verification.status]}`
+              : ""}{" "}
+            · {place.checkedAt}
           </p>
           <p className="poi-source__note">
-            Identity evidence only. A photograph shows appearance, not access.
+            Evidence only. A photograph shows appearance, not access, opening
+            hours or conditions.
           </p>
         </div>
       </footer>

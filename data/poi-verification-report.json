@@ -5,21 +5,21 @@
   "method": "Deterministic evidence gate over the source snapshots and generated audit shards. The activity bundles are regenerated from accepted records; climbing, cave and summit rules are evaluated over their audited rows. No source is fetched.",
   "totals": {
     "seen": 160016,
-    "published": 88174,
-    "quarantined": 71842
+    "published": 88135,
+    "quarantined": 71881
   },
   "categories": {
     "climbing": {
       "seen": 52627,
-      "published": 51573,
-      "quarantined": 1054,
-      "verified": 628,
-      "recorded": 47363,
-      "sourceOnly": 4028,
+      "published": 51534,
+      "quarantined": 1093,
+      "verified": 626,
+      "recorded": 47330,
+      "sourceOnly": 4024,
       "reasons": {
         "climbing:known_closure_or_no_access": 68,
-        "climbing:blocked_by_source_rule": 7,
-        "climbing:no_activity_evidence": 884,
+        "climbing:blocked_by_source_rule": 45,
+        "climbing:no_activity_evidence": 885,
         "climbing:parent_known_closure_or_no_access": 51,
         "climbing:facility_or_tour_product": 23,
         "climbing:synthetic_source_record": 21
@@ -68,14 +68,14 @@
     "cave:cave_no_public_access_evidence": 41398,
     "cave:cave_name_or_feature_invalid": 22038,
     "cave:cave_identity_needs_review": 7317,
-    "climbing:no_activity_evidence": 884,
+    "climbing:no_activity_evidence": 885,
     "climbing:known_closure_or_no_access": 68,
     "climbing:parent_known_closure_or_no_access": 51,
+    "climbing:blocked_by_source_rule": 45,
     "climbing:facility_or_tour_product": 23,
     "climbing:synthetic_source_record": 21,
     "cave:cave_sensitive": 15,
     "cave:cave_closed_or_restricted": 8,
-    "climbing:blocked_by_source_rule": 7,
     "activity:generic_feature_name": 7,
     "activity:generic_activity_name": 4,
     "activity:duplicate_identity:scudders-falls": 1
@@ -156,7 +156,7 @@
     "activityQuarantinedAbsentFromIndex": 12,
     "activityQuarantineLeaks": 0,
     "climbingRowsInSourceShards": 52627,
-    "climbingQuarantinedRowsRetainedForAudit": 1054,
+    "climbingQuarantinedRowsRetainedForAudit": 1093,
     "climbingQuarantinedRowsInPublicShardSet": 0,
     "caveQuarantinedSystems": 70776,
     "peakQuarantinedObjectives": 0

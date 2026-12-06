@@ -74,6 +74,29 @@ function keyOrder(left, right) {
   return left.localeCompare(right);
 }
 
+/**
+ * One identity for a climbing row: its normalized name at one five-decimal
+ * point. Parent and kind are deliberately excluded: OpenBeta records the same
+ * named place both as a container and as its own child, or under two parents.
+ */
+export function climbingDuplicateKey(row) {
+  const name =
+    typeof row?.[0] === "string"
+      ? row[0]
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .toLowerCase()
+          .replace(/['’]/g, "")
+          .replace(/[^\p{L}\p{N}]+/gu, " ")
+          .trim()
+      : "";
+  const lat = row?.[4];
+  const lon = row?.[5];
+  if (!name || !Number.isFinite(lat) || !Number.isFinite(lon)) return null;
+  if (lat === 0 && lon === 0) return null;
+  return `${name}|${lat.toFixed(5)},${lon.toFixed(5)}`;
+}
+
 function coordinateClass(lat, lon) {
   if (
     lat === null ||
@@ -186,6 +209,62 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
     }
   }
 
+  /* One identity, one published climbing place. OpenBeta sometimes records the
+     same named point twice under different parents, or as both a container and
+     its own child. Keep the strongest record and reparent the children of any
+     suppressed duplicate so no published row points at a blocked parent. */
+  const duplicateGroups = new Map();
+  for (const row of outputSourceRows) {
+    if (blockReason(row, activity, admission, parentKeysWithChildren)) continue;
+    const duplicateKey = climbingDuplicateKey(row);
+    if (!duplicateKey) continue;
+    const list = duplicateGroups.get(duplicateKey) ?? [];
+    list.push(row);
+    duplicateGroups.set(duplicateKey, list);
+  }
+  const hasChildByKey = new Set(
+    outputSourceRows.map((row) => row[7]).filter(Boolean),
+  );
+  const evidenceRank = (row) =>
+    (verifiedKeys.has(row[1]) ? 8 : 0) +
+    (activity.hasRecorded(row[1]) ? 4 : 0) +
+    (activity.hasActivity(row[1]) ? 2 : 0) +
+    (hasChildByKey.has(row[1]) ? 1 : 0);
+  const duplicateSuppressedByKey = new Map();
+  const duplicateParentRemap = new Map();
+  for (const list of duplicateGroups.values()) {
+    if (list.length < 2) continue;
+    const ranked = [...list].sort(
+      (left, right) =>
+        evidenceRank(right) - evidenceRank(left) ||
+        keyOrder(left[1], right[1]),
+    );
+    const [survivor, ...losers] = ranked;
+    for (const loser of losers) {
+      duplicateSuppressedByKey.set(loser[1], survivor[1]);
+      for (const child of outputSourceRows) {
+        if (child[7] !== loser[1]) continue;
+        if (child[1] === survivor[1]) {
+          /* The survivor was a child of the row being suppressed: it takes the
+             loser's place in the hierarchy instead of becoming its own parent. */
+          duplicateParentRemap.set(survivor[1], loser[7] ?? null);
+        } else {
+          duplicateParentRemap.set(child[1], survivor[1]);
+        }
+      }
+    }
+  }
+  const resolveDuplicateParent = (parentKey, seen = new Set()) => {
+    if (!parentKey || !duplicateParentRemap.has(parentKey)) return parentKey;
+    if (seen.has(parentKey)) return null;
+    seen.add(parentKey);
+    return resolveDuplicateParent(duplicateParentRemap.get(parentKey), seen);
+  };
+  for (const row of outputSourceRows) {
+    if (!duplicateParentRemap.has(row[1])) continue;
+    row[7] = resolveDuplicateParent(duplicateParentRemap.get(row[1]));
+  }
+
   const auditedRows = outputSourceRows.map((row) => {
     const key = row[1];
     const verified = verifiedKeys.has(key);
@@ -198,7 +277,8 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
       parentKeysWithChildren,
     );
     let code;
-    if (blocked) code = AUDIT_CODE.suppressed;
+    if (duplicateSuppressedByKey.has(key)) code = AUDIT_CODE.suppressed;
+    else if (blocked) code = AUDIT_CODE.suppressed;
     else if (verified) code = AUDIT_CODE.verified;
     else if (active || recorded) code = AUDIT_CODE.recorded;
     else code = AUDIT_CODE.sourceOnly;
@@ -261,6 +341,18 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
     (key) => !rowKeys.has(key),
   );
   const duplicateKeys = sourceRows.length - rowKeys.size;
+  const duplicatePublishedGroups = new Map();
+  for (const row of published) {
+    const duplicateKey = climbingDuplicateKey(row);
+    if (!duplicateKey) continue;
+    duplicatePublishedGroups.set(
+      duplicateKey,
+      (duplicatePublishedGroups.get(duplicateKey) ?? 0) + 1,
+    );
+  }
+  const duplicateIdentitiesPublished = [...
+    duplicatePublishedGroups.values()
+  ].filter((count) => count > 1).length;
   const missingArticles = verifiedRows.filter((row) => !row[11]);
   const unmappedVerified = verifiedRows.filter(
     (row) => !isMappedCoordinate(row[4], row[5]),
@@ -282,9 +374,13 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
   );
 
   const suppressed = auditedRows.filter((row) => row[10] === 0);
+  const suppressionReasonByKey = new Map(
+    [...duplicateSuppressedByKey.keys()].map((key) => [key, "duplicate_identity"]),
+  );
   const suppressionReasons = {};
   for (const row of suppressed) {
     const reason =
+      suppressionReasonByKey.get(row[1]) ??
       blockReason(row, activity, admission, parentKeysWithChildren)?.reason ??
       "other";
     suppressionReasons[reason] = (suppressionReasons[reason] ?? 0) + 1;
@@ -318,7 +414,10 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
   const counts = {
     total: auditedRows.length,
     published: published.length,
+    duplicateSuppressed: duplicateSuppressedByKey.size,
     verified: verifiedRows.length,
+    verificationIdentities: verifiedKeys.size,
+    verifiedDuplicateSuppressed: verifiedKeys.size - verifiedRows.length,
     recorded: recordedRows.length,
     activityContainers: activeWithoutRecorded.length,
     sourceOnly: sourceOnlyRows.length,
@@ -353,6 +452,7 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
     verifiedNotPublished: verifiedNotPublished.length,
     unknownVerificationKeys: unknownVerificationKeys.length,
     duplicateKeys,
+    duplicateIdentitiesPublished,
     missingArticles: missingArticles.length,
     unmappedVerified: unmappedVerified.length,
     suppressedWithActivity: suppressedWithActivity.length,
@@ -380,23 +480,28 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
  * place name, hierarchy, coordinates, source key and discipline totals.
  *
  * ${counts.published.toLocaleString("en-US")} of ${counts.total.toLocaleString("en-US")} source records are published.
- * ${counts.verified.toLocaleString("en-US")} are independently verified by an exact English Wikipedia article,
+ * ${counts.verified.toLocaleString("en-US")} are independently verified (${counts.verificationIdentities.toLocaleString("en-US")} verification identities;
+ * ${counts.verifiedDuplicateSuppressed.toLocaleString("en-US")} suppressed as duplicate copies) by an exact English Wikipedia article,
  * a Wikidata point within 2 km and a climbing-area or climbable-landform
  * category. ${counts.recorded.toLocaleString("en-US")} carry recorded-climb evidence; ${counts.sourceOnly.toLocaleString("en-US")} are
  * source-only and say so. ${counts.suppressed.toLocaleString("en-US")} are blocked by the admission audit
  * (known closure/private/no-access, facility/tour product, unusable, or a
- * synthetic source row with no directory identity) and remain in the shards
- * with audit code 0.
+ * synthetic source row with no directory identity) or suppressed as duplicate
+ * identities; ${counts.duplicateSuppressed.toLocaleString("en-US")} of those are the same named point recorded
+ * twice in the source. Blocked rows remain in the shards with audit code 0.
  */
 export const CLIMBING_SPOTS_META = {
   generatedAt: ${JSON.stringify(generatedAt)},
   count: ${counts.published},
   sourceCount: ${counts.total},
   verified: ${counts.verified},
+  verificationIdentities: ${counts.verificationIdentities},
+  verifiedDuplicateSuppressed: ${counts.verifiedDuplicateSuppressed},
   recorded: ${counts.recorded},
   activityContainers: ${counts.activityContainers},
   sourceOnly: ${counts.sourceOnly},
   suppressed: ${counts.suppressed},
+  duplicateSuppressed: ${counts.duplicateSuppressed},
   evidenceBlocked: ${counts.evidenceBlocked},
   admissionBlocked: ${counts.admissionBlocked},
   facilityBlocked: ${counts.facilityBlocked},
@@ -518,12 +623,28 @@ export const CLIMBING_SPOTS_META = {
         country: countryOf(row),
         parentKey: row[7],
         reason:
+          suppressionReasonByKey.get(row[1]) ??
           blockReason(row, activity, admission, parentKeysWithChildren)
-            ?.reason ?? "other",
+            ?.reason ??
+          "other",
         detail:
           blockReason(row, activity, admission, parentKeysWithChildren)
             ?.detail ?? null,
       })),
+    },
+    duplicates: {
+      suppressed: counts.duplicateSuppressed,
+      publishedGroups: duplicateIdentitiesPublished,
+      samples: [...duplicateSuppressedByKey.entries()]
+        .slice(0, 20)
+        .map(([key, survivorKey]) => ({
+          key,
+          name: byKey.get(key)?.[0] ?? null,
+          survivorKey,
+          survivorName: byKey.get(survivorKey)?.[0] ?? null,
+        })),
+      note:
+        "Same normalized name at the same point, regardless of parent or kind. The strongest record survives and children of a suppressed row are reparented; identity duplicates are never counted as published places.",
     },
     verified: {
       byReason: verification?.counts?.byReason ?? {},

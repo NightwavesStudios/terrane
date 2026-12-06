@@ -5,38 +5,43 @@
  * OpenBeta publishes its climbing data under CC0 1.0. Each record keeps the
  * place name, hierarchy, coordinates, source key and discipline totals.
  *
- * 51,573 of 52,627 source records are published.
- * 628 are independently verified by an exact English Wikipedia article,
+ * 51,534 of 52,627 source records are published.
+ * 626 are independently verified (628 verification identities;
+ * 2 suppressed as duplicate copies) by an exact English Wikipedia article,
  * a Wikidata point within 2 km and a climbing-area or climbable-landform
- * category. 47,363 carry recorded-climb evidence; 4,028 are
- * source-only and say so. 1,054 are blocked by the admission audit
+ * category. 47,330 carry recorded-climb evidence; 4,024 are
+ * source-only and say so. 1,093 are blocked by the admission audit
  * (known closure/private/no-access, facility/tour product, unusable, or a
- * synthetic source row with no directory identity) and remain in the shards
- * with audit code 0.
+ * synthetic source row with no directory identity) or suppressed as duplicate
+ * identities; 38 of those are the same named point recorded
+ * twice in the source. Blocked rows remain in the shards with audit code 0.
  */
 export const CLIMBING_SPOTS_META = {
-  generatedAt: "2026-12-05",
-  count: 51573,
+  generatedAt: "2026-12-06",
+  count: 51534,
   sourceCount: 52627,
-  verified: 628,
-  recorded: 47363,
-  activityContainers: 182,
-  sourceOnly: 4028,
-  suppressed: 1054,
-  evidenceBlocked: 883,
+  verified: 626,
+  verificationIdentities: 628,
+  verifiedDuplicateSuppressed: 2,
+  recorded: 47330,
+  activityContainers: 180,
+  sourceOnly: 4024,
+  suppressed: 1093,
+  duplicateSuppressed: 38,
+  evidenceBlocked: 884,
   admissionBlocked: 163,
   facilityBlocked: 23,
   closureBlocked: 119,
-  activityUnresolved: 4028,
-  roots: 973,
-  mountainProjectLinked: 38601,
-  withDisciplines: 47360,
-  withRegion: 51474,
+  activityUnresolved: 4024,
+  roots: 972,
+  mountainProjectLinked: 38573,
+  withDisciplines: 47327,
+  withRegion: 51435,
   /* A whole-degree source point is a regional default, not a surveyed crag;
      0,0 is treated as missing. The records stay in the catalogue, but neither
      class is used for distance or globe placement. */
-  mappedCoordinates: 51348,
-  coarseCoordinates: 222,
+  mappedCoordinates: 51310,
+  coarseCoordinates: 221,
   missingCoordinates: 3,
   countries: 31,
   bucketCount: 32,

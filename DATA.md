@@ -44,19 +44,25 @@ These words are used precisely throughout the catalogue and the UI:
 | **Recorded** | OpenBeta records at least one climb somewhere under the area or a descendant. The aggregate is not a route count for the row itself. | Climbing |
 | **Source-only** | A named climbing directory row with a numeric Mountain Project id but no recorded climb. It is published as a directory entry, not as activity-verified. | Climbing |
 | **Evidence-gated** | A deterministic source rule accepts the record: a specific name, usable coordinate and an activity-encoding OSM tag, or a publisher/specialist source. | Activity places, caves, summits |
+| **Independent** | A named reference, encyclopaedia, specialist or official source describes the activity place. Rendered as "independent source". | Activity places |
+| **Source-tagged** | OpenStreetMap maps the activity at the place (an activity tag, mapped route or via ferrata structure) and no independent source describes it. Rendered as "source-tagged (OpenStreetMap)". | Activity places |
 | **Quarantined** | The record failed identity, admission, access or duplicate rules. It remains in the raw source/audit shard for reproducibility but is absent from bundles, search and direct routes. | All layers |
 
 `source-only` is deliberately not counted as verified. The current climbing layer
-therefore contains three published classes: 47,363 rows with recorded-climb
-evidence, 182 hierarchy containers whose activity exists in a child, and 4,028
-directory rows without recorded activity. The 628 verified rows overlap the
-recorded class; they are not a fourth additive class.
+therefore contains three published classes: 47,330 rows with recorded-climb
+evidence, 180 hierarchy containers whose activity exists in a child, and 4,024
+directory rows without recorded activity. The 626 verified rows overlap the
+recorded class (466 have a recorded climb; 160 are verified containers without
+one); they are not a fourth additive class. Another 38 rows are duplicate
+identities — the same normalized name at the same point across hierarchies. The
+strongest row survives, children are reparented, and the suppressed copy stays
+in the shards with code 0.
 
 ## Published totals at a glance
 
 | Dataset | Published | Primary source | Licence | Snapshot/check date |
 |---|---:|---|---|---|
-| Climbing areas | **51,573** | OpenBeta GraphQL API | CC0 1.0 | 5 Dec 2026 |
+| Climbing areas | **51,534** | OpenBeta GraphQL API | CC0 1.0 | 5 Dec 2026 |
 | Via ferrata activity places | included in the 1,997 Climbing-category activities | OpenStreetMap + curated sources | ODbL 1.0 / source terms | 6 Dec 2026 |
 | Cave systems | **502** systems / **554** entrances | OpenStreetMap via Cave World Map + Wikidata show caves | ODbL 1.0 / CC0 1.0 | 4 Dec 2026 |
 | Summit objectives | **6,328** (1,475 publisher-list objectives + 4,853 Wikidata index) | 23 publisher lists + Wikidata | Publisher terms / CC0 1.0 | 3 Dec 2026 |
@@ -68,17 +74,17 @@ recorded class; they are not a fourth additive class.
 | Mountain discovery queue | **0 published** / 350 candidates | Wikidata | CC0 1.0 | 30 Nov 2026 |
 | Community places | Pending moderation | Contributor public URL | CC0 1.0 | On submission |
 
-The **All outdoor places** map total is **87,492**:
+The **All outdoor places** map total is **87,453**:
 
 ```
-51,573 climbing areas
+51,534 climbing areas
 + 6,328 summits
 +    502 caves
 + 29,089 activity places
-= 87,492
+= 87,453
 ```
 
-The catalogue-wide verification report says **88,174 published records** because
+The catalogue-wide verification report says **88,135 published records** because
 it also counts the **682 derived mountain ranges**. Ranges are browse labels
 shared by at least two sourced summits, not separate destinations, so the map
 category total excludes them.
@@ -91,7 +97,7 @@ the app and are taken from the generated bundles and catalogue metadata.
 
 | Category | Category total | What the total contains |
 |---|---:|---|
-| Climbing | **53,570** | 51,573 OpenBeta climbing areas + 1,997 via ferrata activity places |
+| Climbing | **53,531** | 51,534 OpenBeta climbing areas + 1,997 via ferrata activity places |
 | Mountains & Trails | **8,049** | 6,328 summit objectives + 1,721 hiking, trekking, scrambling, mountaineering and trail-running activity places |
 | Caving | **502** | 502 public-access cave systems: 39 show caves, 459 other public-access caves and 4 guided caving records, each counted once in the cave layer |
 | Paddling | **4,403** | kayaking (including whitewater), canoeing, rafting, stand-up paddleboarding and tubing activity places |
@@ -171,11 +177,11 @@ the activity bundles from accepted records, and writes:
 - `data/poi-verification-report.json` — totals, reasons, samples and regressions.
 
 The last report (gate re-run 6 Dec 2026; source snapshots 3–6 Dec) covers
-**160,016 source records**, publishing **88,174** and quarantining **71,842**:
+**160,016 source records**, publishing **88,135** and quarantining **71,881**:
 
 | Group | Seen | Published | Quarantined |
 |---|---:|---:|---:|
-| Climbing | 52,627 | 51,573 | 1,054 |
+| Climbing | 52,627 | 51,534 | 1,093 |
 | Activities | 29,101 | 29,089 | 12 |
 | Caves | 71,278 systems | 502 | 70,776 |
 | Peaks | 6,328 | 6,328 | 0 |
@@ -198,15 +204,14 @@ obvious test or placeholder, and must not be a lodging, restaurant, rental desk,
 parking area, trailhead, campground, visitor centre or tour/guide product.
 A self-guided place does not need a booking, guide, operator or fee.
 
-The current admission audit (5 Dec 2026) checked **52,627 source rows** and
-published **51,573**:
+The current admission audit (source 5 Dec 2026; re-run 6 Dec 2026) checked
+**52,627 source rows** and published **51,534**:
 
-- **9,398 areas**, **40,934 crags**, **1,241 boulder-area rows**.
-- **973 published roots** across **31 countries**.
-- **1,054 blocked**: 119 known closure/private/no-access rows (68 named plus 51
-  inherited), 23 facility/tour products, and 912 no-activity, placeholder or
-  synthetic rows. The admission report and the catalogue gate classify a few of
-  the last group at different stages, but both totals are 1,054.
+- **9,394 areas**, **40,903 crags**, **1,237 boulder-area rows**.
+- **972 published roots** across **31 countries**.
+- **1,093 blocked**: 119 known closure/private/no-access rows (68 named plus 51
+  inherited), 23 facility/tour products, 38 duplicate identities, and 913
+  no-activity, placeholder or synthetic rows.
 - Blocked rows stay in the shards with audit code `0`; they are not deleted.
   The client filters them before any point is drawn.
 
@@ -338,49 +343,48 @@ truncated API response never erases the previous catalogue. The JSON shards are
 served to the app with gzip; the meta file is generated at
 `src/data/climbingSpotsMeta.ts`.
 
-**Checked:** 5 December 2026. **52,627 source records** checked;
-**51,573 published**:
+**Checked:** source 5 December 2026, audit re-run 6 December 2026. **52,627
+source records** checked; **51,534 published**:
 
-- **9,398 areas**, **40,934 crags**, **1,241 boulder-area rows**.
-- **973 published roots** across **31 countries**.
-- **628 independently verified**: 71 from climbing-area Wikipedia categories,
-  557 from landform categories. The full verification scan checked all
-  **52,225 mapped records** (44,667 distinct names, 9,038 exact title hits, 925
-  identity candidates); `remainingMapped: 0`, `scanMode: full`.
-- **47,363 with recorded climb evidence** (OpenBeta aggregate under the area or
-  a descendant). This measure overlaps the verified set; it is not an exclusive
-  tier and is not added to the 628.
-- **182 hierarchy containers** whose activity exists only in a child.
-- **4,028 source-only**: 4,023 rows with no activity evidence plus 5
-  facility-like names with no recorded activity; mostly a numeric Mountain
-  Project directory id or an active hierarchy container with no climb total on
-  the row itself. They stay published because a missing aggregate is a data
-  gap, not proof that the crag does not exist. The page states the gap and does
-  not call them verified.
-- **1,054 blocked**: 119 known closure/private/no-access rows (68 named plus 51
-  inherited from a parent), 23 facility/tour products, and the remainder
-  no-activity, placeholder or synthetic rows. The admission report and the
-  catalogue gate classify a handful of the last group at different stages, but
-  both totals are 1,054. Blocked rows remain in the shards with audit code `0`.
+- **9,394 areas**, **40,903 crags**, **1,237 boulder-area rows**.
+- **972 published roots** across **31 countries**.
+- **626 independently verified** (628 verification identities; two were
+  duplicate copies suppressed by the identity rule): 71 from climbing-area
+  Wikipedia categories, 557 from landform categories. The full verification
+  scan checked all **52,225 mapped records** (44,667 distinct names, 9,038 exact
+  title hits, 925 identity candidates); `remainingMapped: 0`, `scanMode: full`.
+- **47,330 with recorded climb evidence** (OpenBeta aggregate under the area or
+  a descendant). This measure overlaps the verified set (466 of the 626 have a
+  recorded climb); it is not an exclusive tier and is not added to the 626.
+- **180 hierarchy containers** whose activity exists only in a child.
+- **4,024 source-only**: a numeric Mountain Project directory id or an active
+  hierarchy container with no recorded climb total on the row itself. They stay
+  published because a missing aggregate is a data gap, not proof that the crag
+  does not exist. The page states the gap and does not call them verified.
+- **1,093 blocked**: 119 known closure/private/no-access rows (68 named plus 51
+  inherited from a parent), 23 facility/tour products, 38 duplicate identities
+  (the same normalized name at the same point across hierarchies) and 913
+  no-activity, placeholder or synthetic rows. Blocked rows remain in the shards
+  with audit code `0`.
 
 **Links and coordinates:**
 
-- **38,601** records have a direct Mountain Project area id and link to
+- **38,573** records have a direct Mountain Project area id and link to
   `mountainproject.com/area/<id>`; the rest link to a name search rather than a
   guessed URL.
-- **51,348 mapped**, **222 whole-degree source defaults**, **3 missing points**.
-  The 225 unusable points keep their pages and hierarchy but are not placed on
+- **51,310 mapped**, **221 whole-degree source defaults**, **3 missing points**.
+  The 224 unusable points keep their pages and hierarchy but are not placed on
   the globe or used for distance.
-- **51,474 have a region**; 99 stay blank.
-- **47,360 have at least one recorded style**; 4,213 keep the style blank rather
+- **51,435 have a region**; 99 stay blank.
+- **47,327 have at least one recorded style**; 4,207 keep the style blank rather
   than guessed.
 - Mountain Project's published 83,635 areas mean the direct ids cover about 46%
   of its area count, not all of it. Mountain Project's terms prohibit crawling,
   so no MP page content is copied.
 
-The 51,573 climbing areas are location-only: no route, grade, description or
+The 51,534 climbing areas are location-only: no route, grade, description or
 beta is imported. The 1,997 via ferrata places are a separate activity layer
-inside the Climbing category; they are not part of the 51,573 OpenBeta count.
+inside the Climbing category; they are not part of the 51,534 OpenBeta count.
 
 ## Caves
 
@@ -453,7 +457,11 @@ Two source files are merged into one place-first catalogue with a page at
   slug lists used by the client.
 
 The build gate publishes **29,089** places: **1,132 curated + 27,957 generated**.
-The other **12 generated records** are quarantined with a reason. There are
+Every published place carries an evidence label: **862 independent** (a named
+reference, encyclopaedia, specialist or official source describes the place)
+and **28,227 source-tagged** (OpenStreetMap maps the activity there). The label
+is rendered on the place page; neither class is called verified without
+independent evidence. The other **12 generated records** are quarantined with a reason. There are
 **141 countries**, **34 recorded activity ids**, **29,974 activity memberships**
 and **29,089 primary places**.
 
@@ -921,14 +929,14 @@ npm run build
 These are the decisions that should drive the next data pass. They are listed
 here rather than spread across old plan documents.
 
-1. **Climbing volume vs confidence.** 51,573 areas are published: 47,363 have
-   recorded evidence (including 628 independently verified), 182 are hierarchy
-   containers and 4,028 are source-only. Is a large directory layer acceptable
+1. **Climbing volume vs confidence.** 51,534 areas are published: 47,330 have
+   recorded evidence (including 626 independently verified), 180 are hierarchy
+   containers and 4,024 are source-only. Is a large directory layer acceptable
    when every row is labelled, or should the public layer be narrowed to
    recorded/verified evidence? The current default is to publish the directory
    and reserve “verified” for the smaller identity tier.
-2. **OpenBeta hierarchy and links.** 973 roots, 38,601 direct Mountain Project
-   ids, 222 whole-degree coordinates and 3 missing points remain. Which
+2. **OpenBeta hierarchy and links.** 972 roots, 38,573 direct Mountain Project
+   ids, 221 whole-degree coordinates and 3 missing points remain. Which
    hierarchy/link defects should block publication rather than merely label a
    row?
 3. **Generated activity identity.** 27,957 generated places come from OSM tags;

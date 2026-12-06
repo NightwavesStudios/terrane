@@ -487,8 +487,23 @@ export interface ActivityLink {
   note?: string;
 }
 
+/**
+ * "independent" means a named reference, encyclopaedia, specialist or official
+ * source describes the place. "source-tagged" means OpenStreetMap maps the
+ * activity there; that is evidence, not independent verification.
+ */
+export type ActivityVerificationStatus = "independent" | "source-tagged";
+
+export const ACTIVITY_VERIFICATION_LABELS: Record<
+  ActivityVerificationStatus,
+  string
+> = {
+  independent: "independent source",
+  "source-tagged": "source-tagged (OpenStreetMap)",
+};
+
 export interface ActivityVerification {
-  status: "verified";
+  status: ActivityVerificationStatus;
   method: string;
   reason: string;
   source: string;

@@ -26,6 +26,12 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - name: Clear the Overpass cache (cold-cache path)
+        run: rm -rf /tmp/terrane-activity-pois
+      - name: Scan every activity source record from a cold cache
+        run: node scripts/scan-activity-catalogue.mjs
+      - name: Verify one live activity record from a cold cache
+        run: node scripts/verify-activity-sample.mjs --target 1
       - name: Apply the deterministic POI gate
         run: npm run verify:pois -- --fail-on-regression
       - name: Enforce the POI admission guidelines
