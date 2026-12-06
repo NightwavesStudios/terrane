@@ -18,14 +18,15 @@ export const POI_EVIDENCE_VERSION = 1;
 
 /** OSM source identifiers that directly encode an activity, not a landform. */
 export const OSM_ACTIVITY_SOURCES = {
-  "mountain-biking": "mountain-biking",
+  "mountain-biking": ["mountain-biking", "bikepacking"],
   /* The hiking source also supplies international trekking routes. */
   hiking: ["hiking", "trekking", "backpacking"],
   backpacking: "hiking",
   "horse-riding": "horse-riding",
   /* A signed cycle route is classified road or gravel when its surface is
-     recorded, and keeps the legacy cycling id as a second membership. */
-  cycling: ["cycling", "road-cycling", "gravel-cycling"],
+     recorded, and keeps the legacy cycling id as a second membership. A route
+     named as a bikepacking route is classified primarily as bikepacking. */
+  cycling: ["cycling", "road-cycling", "gravel-cycling", "bikepacking"],
   "cycling-gravel": "gravel-cycling",
   "via-ferrata": "via-ferrata",
   surfing: "surfing",
@@ -74,6 +75,7 @@ const MAPPED_ROUTE_ACTIVITIES = new Set([
   "horse-riding",
   "mountain-biking",
   "cycling",
+  "bikepacking",
   "via-ferrata",
   "kayaking",
   "whitewater",

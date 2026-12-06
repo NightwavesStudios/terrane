@@ -4,6 +4,7 @@ import { MemoryRouter } from "react-router-dom";
 import { AppRoutes } from "./App";
 import { ACTIVITY_GROUP_COUNTS } from "./data/activityPlaces";
 import { getObjective, LISTS, PEAKS } from "./data/catalogue";
+import { CAVES_META } from "./data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "./data/climbingSpotsMeta";
 import { WORLD_SUMMITS_META } from "./data/worldSummits";
 import { PEAK_AREAS } from "./lib/peakAreas";
@@ -219,7 +220,16 @@ describe("App", () => {
     expect(caving).toContain("<h1>Caving");
     expect(caving).toContain("Established show caves");
     expect(caving).toContain("Loading the caving index");
-    expect(caving).toContain("Caving <span>0</span>");
+    expect(caving).toContain("Caving <span>502</span>");
+    expect(caving).toContain(
+      `Established show caves <small>${CAVES_META.verifiedDestinations}</small>`,
+    );
+    expect(caving).toContain(
+      `Public-access caves <small>${CAVES_META.verifiedCaves}</small>`,
+    );
+    expect(caving).toContain(
+      "Established guided caving <small>0</small>",
+    );
 
     const air = renderAt("/activities/air");
     expect(air).toContain("<h1>Air");

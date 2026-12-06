@@ -93,10 +93,10 @@ the app and are taken from the generated bundles and catalogue metadata.
 |---|---:|---|
 | Climbing | **53,570** | 51,573 OpenBeta climbing areas + 1,997 via ferrata activity places |
 | Mountains & Trails | **8,049** | 6,328 summit objectives + 1,721 hiking, trekking, scrambling, mountaineering and trail-running activity places |
-| Caving | **502** | 502 public-access cave systems; 39 are show caves inside the cave layer, not separate activity records |
+| Caving | **502** | 502 public-access cave systems: 39 show caves and 463 other public-access caves, each counted once in the cave layer |
 | Paddling | **4,403** | kayaking (including whitewater), canoeing, rafting, stand-up paddleboarding and tubing activity places |
 | Water | **3,412** | canyoning, surfing, scuba diving, freediving, snorkelling and open-water swimming activity places |
-| Cycling & Riding | **10,462** | mountain biking, road and gravel cycling, horseback riding and legacy cycling routes |
+| Cycling & Riding | **10,462** | mountain biking, bikepacking, road and gravel cycling, horseback riding and legacy cycling routes |
 | Snow & Ice | **4,607** | skiing, backcountry skiing, ski touring, snowboarding, Nordic skiing, snowshoeing and sledding |
 | Air | **2,487** | paragliding and hang-gliding launch sites |
 
@@ -107,32 +107,34 @@ the app and are taken from the generated bundles and catalogue metadata.
   Mixed climbing 440 · Big wall climbing 1,750 · Via ferrata 1,997.
 - **Mountains & Trails (7):** Hiking 519 · Backpacking 287 · Trekking 11 ·
   Peak bagging 6,328 · Scrambling 21 · Mountaineering 13 · Trail running 1,128.
-- **Caving (3):** Established show caves 0 · Public-access caves 502 ·
-  Established guided caving 0.
+- **Caving (3):** Established show caves 39 · Public-access caves 463 ·
+  Established guided caving 0. These are the same 502 cave systems, split by
+  their audit class; the caving view counts each system once.
 - **Paddling (5):** Kayaking 3,792 · Canoeing 555 · Rafting 5 · Tubing 51 ·
   Stand-up paddleboarding 7.
 - **Water (6):** Canyoning 21 · Surfing 302 · Scuba diving 1,196 ·
   Freediving 1 · Snorkeling 4 · Open-water swimming 1,892.
 - **Cycling & Riding (6):** Mountain biking 2,243 · Gravel cycling 20 ·
-  Road cycling 9 · Bikepacking 0 · Horseback riding 4,660 ·
+  Road cycling 9 · Bikepacking 23 · Horseback riding 4,660 ·
   Cycling routes 3,559.
 - **Snow & Ice (9):** Skiing 1,500 · Backcountry skiing 10 · Ski touring 800 ·
   Snowboarding 500 · Splitboarding 0 · Cross-country skiing 1,200 ·
   Snowshoeing 74 · Winter mountaineering 0 · Sledding 1,087.
 - **Air (2):** Paragliding 2,484 · Hang gliding 3.
 
-There are **46 disciplines** in the taxonomy. **41 currently have at least one
-published record**; five are honest empty slots. Discipline counts overlap:
+There are **46 disciplines** in the taxonomy. **43 currently have at least one
+published record**; three are honest empty slots. Discipline counts overlap:
 a climbing area can carry sport, trad and bouldering at once; a trail can be
 hiking and backpacking; a river can be kayaking and whitewater; a snow record
 can be skiing and ski touring. Do not add the discipline counts to get unique
 places.
 
-The source records now use **33 activity ids**. The 2026-12 expansion added
+The source records now use **34 activity ids**. The 2026-12 expansion added
 `canoeing`, `rafting`, `stand-up-paddleboarding`, `canyoning`, `freediving`,
 `snorkeling`, `open-water-swimming`, `trekking`, `scrambling`, `mountaineering`,
 `trail-running`, `paragliding`, `hang-gliding`, `backcountry-skiing`,
-`road-cycling` and `gravel-cycling`. The current taxonomy folds the legacy ids
+`road-cycling` and `gravel-cycling`; bikepacking was reclassified from routes
+already named as bikepacking. The current taxonomy folds the legacy ids
 into 46 disciplines:
 
 - `whitewater` → **kayaking** (whitewater is a kayaking subtype)
@@ -140,7 +142,12 @@ into 46 disciplines:
 - `horse-riding` → **horseback-riding**
 - `cycling` → **cycling-routes** (legacy until surface/discipline is recorded)
 
-The aliases are read-only migration shims, not duplicate places.
+The aliases are read-only migration shims, not duplicate places. The caving
+category is a view of the cave catalogue: each of its 502 systems carries
+exactly one caving discipline (39 show caves or 463 other public-access
+caves), so the two counts add up once and are not added again to the activity
+total. Bikepacking is a primary discipline for routes whose own name says so,
+not a second copy of the cycling record.
 
 ## Verification gate and admission rules
 
@@ -440,7 +447,7 @@ Two source files are merged into one place-first catalogue with a page at
 
 The build gate publishes **29,089** places: **1,132 curated + 27,957 generated**.
 The other **12 generated records** are quarantined with a reason. There are
-**141 countries**, **33 source activity ids**, **29,951 activity memberships**
+**141 countries**, **34 recorded activity ids**, **29,974 activity memberships**
 and **29,089 primary places**.
 
 The client bundles are regenerated at
@@ -500,6 +507,7 @@ API; the rest of the snow layer comes from existing OSM piste records.
 | `mountain-biking` | `relation["route"="mtb"]` with a named national/regional network | Mountain biking **2,243** |
 | `cycling` | `relation["route"="bicycle"]["network"~"^(icn|ncn)$"]["name"]` | Cycling routes **3,559** (legacy); road **9** where `surface` is paved |
 | `cycling-gravel` | named bicycle routes with a gravel or unpaved `surface` | Gravel cycling **20** |
+| `cycling` / `mountain-biking` names | a bicycle or MTB route whose own name contains “bikepacking” | Bikepacking **23** (the same records keep their cycling or MTB membership) |
 | `paragliding` | `nwr["sport"="paragliding"]["name"]` and named free-flying takeoff nodes | Paragliding **2,484** |
 | `hang-gliding` | `nwr["sport"="hang_gliding"]["name"]` | Hang gliding **3** |
 
@@ -585,7 +593,7 @@ nearest distance 59.5 km), so they are documented coastal exceptions.
 
 The independent live sample (`npm run verify:activities -- --target 300`)
 follows stored OSM element links and re-fetches the current tags. Last result:
-**300 sampled, 300 passed, 0 issues**, across 32 sampled source activities and
+**300 sampled, 300 passed, 0 issues**, across 33 sampled source activities and
 all six continents with records. The full audit separately re-fetches every
 primary source: **29,101 source records valid, 0 flagged**, resolved through
 860 Wikipedia-sourced records (857 unique articles), 28,239 OSM elements and
@@ -607,22 +615,26 @@ accepted. Nothing is published by this job.
 
 ### Empty disciplines
 
-The following disciplines currently have no published places and render as
-honest zeroes rather than invented records:
+Three disciplines currently have no published places and render as honest
+zeroes rather than invented records:
 
-- **Caving:** established show caves and guided caving. The 502 public-access
-  cave systems include 39 show caves, but caving is published from the cave
-  layer, not as an activity product; guided wild-cave trips have no licensed
-  source and are not inferred.
-- **Cycling & Riding:** bikepacking. No OSM tag or publisher source separates a
-  multi-day off-road ride from a mountain-bike route.
-- **Snow & Ice:** splitboarding and winter mountaineering. OSM has no distinct
-  tag for either, and a splitboard tour is recorded as ski touring.
+- **Caving:** established guided caving. The 39 show caves and 463 other
+  public-access caves already carry their real counts from the cave layer; no
+  licensed source names an established guided cave trip that passes the
+  public-access gate, so guided caving is not inferred from the cave records.
+- **Snow & Ice:** splitboarding and winter mountaineering. OSM Taginfo reports
+  **zero elements** for `sport=splitboarding`, `sport=winter_mountaineering`
+  and `route=winter_hiking` (checked 6 December 2026), so no existing route
+  record can be reclassified. A splitboard tour is recorded as ski touring, and
+  the 13 mountaineering routes carry no winter-specific tag.
 
-The air, paddling, water, mountains and snow layers were filled on 6 December
-2026 from direct OSM activity tags and the Swiss hiking scale. Filling the
-remaining slots requires a new source and the same admission gate; a zero is not
-a claim that the activity does not exist.
+The air, paddling, water, mountains, snow and cycling layers were filled on
+6 December 2026; caving is served from the cave catalogue described above.
+Bikepacking was reclassified from 23 already-published route
+records whose own names say “bikepacking” (22 Montsec loops in Spain and the
+South by Cycle route in Finland), keeping their mountain-biking or cycling
+membership. Filling the remaining slots requires a new source and the same
+admission gate; a zero is not a claim that the activity does not exist.
 
 ## Tensleep route list
 
@@ -878,7 +890,8 @@ here rather than spread across old plan documents.
    built?
 10. **Licensing.** The legal/licensing review is still open. Which guidebook or
     land-manager route sources are approved for a route-level pilot?
-11. **Remaining empty disciplines.** Five disciplines still have no published
-    places: established show caves, guided caving, bikepacking, splitboarding
-    and winter mountaineering. Which licensed source could fill each one, and
-    which should stay empty rather than be padded?
+11. **Remaining empty disciplines.** Three disciplines still have no published
+    places: guided caving, splitboarding and winter mountaineering. Show caves
+    and public-access caves are now served from the cave layer, and bikepacking
+    from routes already named as bikepacking. Which licensed source could fill
+    each remaining one, and which should stay empty rather than be padded?

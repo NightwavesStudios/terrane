@@ -17,10 +17,10 @@ records are quarantined rather than padded into the catalogue.
 | Layer | Published | What it is |
 |---|---:|---|
 | Climbing areas | 51,573 | OpenBeta locations with hierarchy, discipline totals and Mountain Project links where available; 628 independently verified (a subset of recorded), 47,363 with recorded climb evidence, 182 hierarchy containers and 4,028 source-only. |
-| Caves | 502 systems / 554 entrances | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence. |
+| Caves | 502 systems / 554 entrances | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence; 39 are show caves and 463 other public-access caves. Caving places are this same set, not a second copy. |
 | Summits | 6,328 | 23 publisher peak lists plus a 4,853-record Wikidata summit index; 682 derived mountain ranges. |
 | Mountain ranges | 682 | Derived browse groupings from sourced summits; not independent boundaries. |
-| Activity places | 29,089 | 46 disciplines across the eight map categories (41 populated); 33 source activity IDs in 141 countries. 1,132 hand-reviewed and 27,957 generated records; 47 have human-written area summaries. |
+| Activity places | 29,089 | 46 disciplines across the eight map categories (43 populated); 34 recorded activity IDs in 141 countries. 1,132 hand-reviewed and 27,957 generated records; 47 have human-written area summaries. Bikepacking is 23 routes already named as bikepacking; caving splits the cave layer into 39 show caves and 463 other public-access caves. |
 | Route objectives | 12 | One editorial Tensleep Canyon list from a USFS inventory. |
 
 The remaining source records are quarantined with a reason; they are kept for

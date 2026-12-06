@@ -16,6 +16,7 @@ import {
   loadActivitySearch,
   normalizeSearchText,
 } from "../data/activityPlaces";
+import { CAVES_META } from "../data/cavesMeta";
 import { ACTIVITY_GROUP_DEFINITIONS, type ActivitySearchEntry } from "../types/activity";
 import { ascentStyleLabel } from "../lib/ascent";
 import type { CaveSystem } from "../lib/caves";
@@ -865,7 +866,11 @@ export default function Discover({
                     >
                       <span>{group.label}</span>
                       <small>
-                        {ACTIVITY_GROUP_COUNTS[group.id].toLocaleString("en-US")} places
+                        {(group.id === "caving"
+                          ? (caves?.length ?? CAVES_META.publishedSystems)
+                          : ACTIVITY_GROUP_COUNTS[group.id]
+                        ).toLocaleString("en-US")}{" "}
+                        places
                       </small>
                       <Icon name="arrow" size={15} />
                     </Link>

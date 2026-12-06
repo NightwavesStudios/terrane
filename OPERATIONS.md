@@ -168,7 +168,16 @@ catalogue:
 
 The workflow uploads the artifacts and opens **Weekly curation: candidates
 ready** when at least one activity candidate is accepted. It does not add a
-record, change a bundle or publish anything.
+record, change a bundle or publish anything. For a small live smoke test that
+exercises the same fetch, identity, source gate and report without the full
+30-results-per-activity harvest:
+
+```bash
+ACTIVITY_CURATION_LIMIT=2 npm run curate:activities
+```
+
+The mountain pass refreshes the private shortlist and writes `published: 0`;
+candidates stay `awaiting_review` until a person adds them.
 
 ## Quality commands
 

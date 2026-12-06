@@ -157,7 +157,12 @@ describe("activity places", () => {
         activity.id,
       ).toHaveLength(0);
     }
-    expect(emptyDisciplines).toBe(14);
+    /* 13 disciplines have no activity-place collection. Eight are populated
+       by the climbing and summit layers, two caving disciplines are served by
+       the cave catalogue (not duplicated as activity places), and three are
+       genuine empty slots: guided caving, splitboarding and winter
+       mountaineering. */
+    expect(emptyDisciplines).toBe(13);
   });
 
   it("keeps identity, sources and coordinates complete", () => {

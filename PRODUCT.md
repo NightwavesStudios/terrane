@@ -97,16 +97,16 @@ not a product surface.
 There is no generic “Activities” tab. Climbing, Mountains & Trails, Caving,
 Paddling, Water, Cycling & Riding, Snow & Ice and Air are first-class Places
 categories beside climbing areas, caves and summits. The taxonomy has 46
-disciplines; 41 currently have published places.
+disciplines; 43 currently have published places.
 
 ## Current coverage, honestly
 
 | Layer | Published | Status |
 |---|---:|---|
 | Climbing areas | 51,573 | OpenBeta locations; 628 independently verified (a subset of recorded), 47,363 with recorded climb evidence, 182 hierarchy containers and 4,028 source-only. 1,054 quarantined. |
-| Caves | 502 systems / 554 entrances | 57 countries; deterministic identity plus public-access evidence. 70,776 systems suppressed, mostly for no access evidence. |
+| Caves | 502 systems / 554 entrances | 57 countries; 39 show caves plus 463 other public-access caves, each in one primary caving discipline. Deterministic identity plus public-access evidence; 70,776 systems suppressed, mostly for no access evidence. |
 | Summits | 6,328 | 23 publisher lists plus a 4,853-record Wikidata index; 682 derived ranges. |
-| Activity places | 29,089 | 33 source activity IDs across 46 disciplines (41 populated), 141 countries; 1,132 hand-reviewed and 27,957 generated records, 47 with human-written area summaries. |
+| Activity places | 29,089 | 34 recorded activity IDs across 46 disciplines (43 populated), 141 countries; 1,132 hand-reviewed and 27,957 generated records, 47 with human-written area summaries. Caving is a view of the cave layer (39 show caves, 463 other public-access caves), not a duplicate set. |
 | Tensleep routes | 12 | One sourced editorial route list; not a route catalogue. |
 
 The climbing layer is the clearest example of the intended compromise: publish

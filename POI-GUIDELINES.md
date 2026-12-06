@@ -250,9 +250,10 @@ bundles and the canonical source shards; it never edits data.
 6 December 2026**
 
 - 29,089 published activity places; 51,573 published climbing records from
-  52,627 source rows; 502 cave systems / 554 entrances from 72,951 cave rows;
-  6,328 summit objectives (1,475 publisher-list objectives plus 4,853
-  world-index summits) and 682 derived mountain ranges.
+  52,627 source rows; 502 cave systems / 554 entrances from 72,951 cave rows
+  (39 show caves and 463 other public-access caves, each in one primary
+  discipline); 6,328 summit objectives (1,475 publisher-list objectives plus
+  4,853 world-index summits) and 682 derived mountain ranges.
 - 2,391 same-activity pairs in 707 clusters under 100 m, reported for review.
   The largest cluster has 44 records; most are distinct dive sculptures,
   wrecks, rapids or trail variants.

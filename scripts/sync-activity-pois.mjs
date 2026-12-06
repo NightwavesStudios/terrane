@@ -76,6 +76,7 @@ const ACTIVITY_ORDER = [
   "snowshoeing",
   "sledding",
   "horse-riding",
+  "bikepacking",
   "road-cycling",
   "gravel-cycling",
   "cycling",
@@ -162,7 +163,7 @@ function resolveActivity(source, tags) {
 }
 
 /** Additional disciplines the same source feature genuinely supports. */
-function activitiesFor(activity, tags) {
+function activitiesFor(activity, tags, name = "") {
   const list = [activity];
   if (activity === "hiking") {
     list.push("backpacking");
@@ -171,7 +172,19 @@ function activitiesFor(activity, tags) {
   if (activity === "road-cycling" || activity === "gravel-cycling") {
     list.push("cycling");
   }
-  return list;
+  /* A route whose own name says it is a bikepacking route keeps its cycling
+     evidence as a second membership but is classified primarily as
+     bikepacking. The name is the source evidence; the tag alone does not
+     distinguish a day route from a multi-day ride. */
+  if (
+    ["cycling", "mountain-biking", "road-cycling", "gravel-cycling"].includes(
+      activity,
+    ) &&
+    /\bbikepacking\b/i.test(name)
+  ) {
+    list.unshift("bikepacking");
+  }
+  return [...new Set(list)];
 }
 
 const COUNTRY_ALIASES = {
@@ -590,6 +603,11 @@ function activityTags(activity, tags) {
       return tags.route === "mtb";
     case "cycling":
       return tags.route === "bicycle";
+    case "bikepacking":
+      return (
+        (tags.route === "bicycle" || tags.route === "mtb") &&
+        /\bbikepacking\b/i.test(clean(tags.name))
+      );
     case "tubing":
       return tags.sport === "tubing";
     default:
@@ -625,6 +643,8 @@ function activityAccess(activity) {
       return "Check access, water quality, depth, currents, boat traffic and whether the site is officially open for swimming. A mapped swimming area is not a lifeguard, water-quality or safety check.";
     case "trail-running":
       return "Check access, closures, surface, distance and current conditions. A mapped running route is not a route guide or a safety rating.";
+    case "bikepacking":
+      return "Bikepacking means carrying overnight gear over a multi-day route. Check surface, water, resupply, camping rules and closures; a mapped route is not a route guide or an access guarantee.";
     case "scrambling":
       return "Alpine hiking needs surefootedness and route judgement, and some sections may need hands. Check access, closures, weather and current conditions; the source grade is not a safety rating.";
     case "mountaineering":
@@ -829,7 +849,7 @@ async function main() {
     if (!current) {
       merged.set(key, {
         ...entry,
-        activities: activitiesFor(entry.activity, entry.tags),
+        activities: activitiesFor(entry.activity, entry.tags, entry.name),
         sourceElements: [entry.url],
       });
       continue;
@@ -838,7 +858,7 @@ async function main() {
       skippedDuplicateElements += 1;
       continue;
     }
-    for (const activity of activitiesFor(entry.activity, entry.tags)) {
+    for (const activity of activitiesFor(entry.activity, entry.tags, entry.name)) {
       if (!current.activities.includes(activity)) current.activities.push(activity);
     }
     if (

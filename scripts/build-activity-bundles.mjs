@@ -66,6 +66,7 @@ const GROUP_OF = {
   sledding: "snow-ice",
   "horse-riding": "cycling-riding",
   "mountain-biking": "cycling-riding",
+  bikepacking: "cycling-riding",
   cycling: "cycling-riding",
   "road-cycling": "cycling-riding",
   "gravel-cycling": "cycling-riding",

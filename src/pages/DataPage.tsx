@@ -139,7 +139,8 @@ export default function DataPage() {
                   Eight activity categories: climbing, mountains &amp; trails,
                   caving, paddling, water, cycling &amp; riding, snow &amp;
                   ice, and air. Every place is source-verified; disciplines
-                  without verified places yet are shown but empty.
+                  without verified records are shown but empty. Caving is a
+                  view of the cave layer, not a second copy of its records.
                 </td>
               </tr>
             </tbody>
@@ -148,9 +149,13 @@ export default function DataPage() {
             Outdoor place coverage by main category:{" "}
             {ACTIVITY_GROUP_DEFINITIONS.map(
               (group) =>
-                `${group.label} ${ACTIVITY_GROUP_COUNTS[group.id].toLocaleString("en-US")}`,
+                `${group.label} ${(group.id === "caving" ? CAVES_META.publishedSystems : ACTIVITY_GROUP_COUNTS[group.id]).toLocaleString("en-US")}`,
             ).join(" · ")}
             . Each category is split into the disciplines listed on its page.
+            Caving is counted from the cave layer: {CAVES_META.verifiedDestinations}{" "}
+            show caves and {CAVES_META.verifiedCaves} other public-access caves,
+            not added again to the {ACTIVITY_META.count.toLocaleString("en-US")}{" "}
+            activity places.
           </p>
           <p className="page-footnote">
             A climbing area is a location, not a route list. A cave record is a

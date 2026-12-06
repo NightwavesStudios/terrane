@@ -64,6 +64,13 @@ function count(value: number): string {
   return value.toLocaleString("en-US");
 }
 
+/** Caving is counted from the cave catalogue; the other groups from activities. */
+function groupCount(group: ActivityGroupId): number {
+  return group === "caving"
+    ? CAVES_META.publishedSystems
+    : ACTIVITY_GROUP_COUNTS[group];
+}
+
 function evidenceFromParam(value: string | null): SpotVerification | "all" {
   return value === "verified" || value === "recorded" || value === "source"
     ? value
@@ -113,6 +120,9 @@ export default function PlacesPage({
   const [caveError, setCaveError] = useState("");
   const [caveQuery, setCaveQuery] = useState("");
   const [caveCountry, setCaveCountry] = useState("all");
+  const [caveDiscipline, setCaveDiscipline] = useState<
+    "all" | "show-caves" | "public-access-caves" | "guided-caving"
+  >("all");
   const [caveVisible, setCaveVisible] = useState(PAGE_SIZE);
   const deferredCaveQuery = useDeferredValue(caveQuery);
   const { units } = useRecord();
@@ -164,7 +174,7 @@ export default function PlacesPage({
   }, [tab, spots, error]);
 
   useEffect(() => {
-    if (tab !== "caves" || caves || caveError) return;
+    if ((tab !== "caves" && tab !== "caving") || caves || caveError) return;
     let cancelled = false;
     loadCaveSystems()
       .then((rows) => {
@@ -203,7 +213,11 @@ export default function PlacesPage({
 
   useEffect(() => {
     setCaveVisible(PAGE_SIZE);
-  }, [deferredCaveQuery, caveCountry, tab]);
+  }, [deferredCaveQuery, caveCountry, caveDiscipline, tab]);
+
+  useEffect(() => {
+    setCaveDiscipline("all");
+  }, [tab]);
 
   /* Count the countries inside the current browse scope, search and style so
      an option never advertises records the list cannot show. The selected
@@ -283,25 +297,38 @@ export default function PlacesPage({
     [inScope, discipline],
   );
 
+  /* Caving is served by the cave catalogue, not duplicated as a second set
+     of activity records. Each system has one primary caving discipline:
+     verified destination (show cave) or other public-access cave. */
+  const cavePool = useMemo(() => {
+    if (!caves) return [] as CaveSystem[];
+    if (tab !== "caving" || caveDiscipline === "all") return caves;
+    if (caveDiscipline === "guided-caving") return [];
+    return caves.filter((cave) =>
+      caveDiscipline === "show-caves"
+        ? cave.auditClass === "verified_destination"
+        : cave.auditClass === "verified_cave",
+    );
+  }, [caves, tab, caveDiscipline]);
+
   const caveCountries = useMemo(() => {
     if (!caves) return [] as [string, number][];
     const counts = new Map<string, number>();
-    for (const cave of caves) {
+    for (const cave of cavePool) {
       counts.set(cave.country, (counts.get(cave.country) ?? 0) + 1);
     }
     return [...counts.entries()].sort(
       (a, b) => b[1] - a[1] || a[0].localeCompare(b[0]),
     );
-  }, [caves]);
+  }, [caves, cavePool]);
 
   const caveFiltered = useMemo(() => {
-    if (!caves) return [] as CaveSystem[];
     const needle = deferredCaveQuery.trim().toLowerCase();
-    return caves.filter((cave) => {
+    return cavePool.filter((cave) => {
       if (caveCountry !== "all" && cave.country !== caveCountry) return false;
       return !needle || cave.searchText.includes(needle);
     });
-  }, [caves, caveCountry, deferredCaveQuery]);
+  }, [cavePool, caveCountry, deferredCaveQuery]);
 
   function selectVerification(next: SpotVerification | "all") {
     setVerification(next);
@@ -315,6 +342,8 @@ export default function PlacesPage({
   }
 
   const isCaves = tab === "caves";
+  const isCaving = tab === "caving";
+  const isCaveBrowse = isCaves || isCaving;
   const isSummits = tab === "summits";
   const isActivityGroup = isActivityGroupId(tab);
   const activityGroup: ActivityGroupId | null = isActivityGroup ? tab : null;
@@ -352,7 +381,13 @@ export default function PlacesPage({
             ? "areas"
             : "top-level areas";
   const spotVisible = Math.min(visible, filtered.length);
-  const caveNoun = caveFiltered.length === 1 ? "cave record" : "cave records";
+  const caveNoun = isCaving
+    ? caveFiltered.length === 1
+      ? "caving place"
+      : "caving places"
+    : caveFiltered.length === 1
+      ? "cave record"
+      : "cave records";
   const distanceNote = (
     <span className="results-meta__distance">
       {location
@@ -417,7 +452,7 @@ export default function PlacesPage({
             className={`place-tab${tab === group.id ? " place-tab--active" : ""}`}
             aria-current={tab === group.id ? "page" : undefined}
           >
-            {group.label} <span>{count(ACTIVITY_GROUP_COUNTS[group.id])}</span>
+            {group.label} <span>{count(groupCount(group.id))}</span>
           </Link>
         ))}
       </nav>
@@ -430,6 +465,18 @@ export default function PlacesPage({
             mountains, one record per summit.{" "}
             <Link to="/areas">Browse by mountain range</Link>.{" "}
             <Link to="/explore?category=summits">View summits on the globe</Link>.
+          </>
+        ) : activityGroup === "caving" ? (
+          <>
+            {count(CAVES_META.publishedSystems)} caving places from the cave
+            catalogue: {count(CAVES_META.verifiedDestinations)} established
+            show caves and {count(CAVES_META.verifiedCaves)} other
+            public-access caves. These are the cave records themselves,
+            counted once and not again in the activity total; established
+            guided caving has no verified places.{" "}
+            <Link to="/explore?category=caving">
+              View caving on the globe
+            </Link>.
           </>
         ) : activityGroup ? (
           <>
@@ -475,11 +522,14 @@ export default function PlacesPage({
 
       {isSummits ? (
         <SummitCatalogue />
-      ) : activityGroup ? (
+      ) : activityGroup && !isCaving ? (
         <ActivityCatalogue key={activityGroup} group={activityGroup} />
-      ) : isCaves ? (
+      ) : isCaveBrowse ? (
         <>
-          <section className="place-controls" aria-label="Filter caves">
+          <section
+            className="place-controls"
+            aria-label={isCaving ? "Filter caving places" : "Filter caves"}
+          >
             <div className="place-filters">
               <label className="form-field">
                 <span>Search</span>
@@ -506,6 +556,49 @@ export default function PlacesPage({
                 </select>
               </label>
             </div>
+            {isCaving ? (
+              <div
+                className="place-styles"
+                role="group"
+                aria-label="Filter caving places by discipline"
+              >
+                <span className="eyebrow">Discipline</span>
+                <button
+                  type="button"
+                  className={`type-tab${caveDiscipline === "all" ? " type-tab--active" : ""}`}
+                  aria-pressed={caveDiscipline === "all"}
+                  onClick={() => setCaveDiscipline("all")}
+                >
+                  All <small>{count(CAVES_META.publishedSystems)}</small>
+                </button>
+                <button
+                  type="button"
+                  className={`type-tab${caveDiscipline === "show-caves" ? " type-tab--active" : ""}`}
+                  aria-pressed={caveDiscipline === "show-caves"}
+                  onClick={() => setCaveDiscipline("show-caves")}
+                >
+                  Established show caves{" "}
+                  <small>{count(CAVES_META.verifiedDestinations)}</small>
+                </button>
+                <button
+                  type="button"
+                  className={`type-tab${caveDiscipline === "public-access-caves" ? " type-tab--active" : ""}`}
+                  aria-pressed={caveDiscipline === "public-access-caves"}
+                  onClick={() => setCaveDiscipline("public-access-caves")}
+                >
+                  Public-access caves{" "}
+                  <small>{count(CAVES_META.verifiedCaves)}</small>
+                </button>
+                <button
+                  type="button"
+                  className={`type-tab${caveDiscipline === "guided-caving" ? " type-tab--active" : ""}`}
+                  aria-pressed={caveDiscipline === "guided-caving"}
+                  onClick={() => setCaveDiscipline("guided-caving")}
+                >
+                  Established guided caving <small>0</small>
+                </button>
+              </div>
+            ) : null}
             {caves ? (
               <div className="results-meta">
                 <span>
@@ -524,7 +617,9 @@ export default function PlacesPage({
           ) : null}
 
           {!caves && !caveError ? (
-            <p className="place-status">Loading the cave index…</p>
+            <p className="place-status">
+              {isCaving ? "Loading the caving index…" : "Loading the cave index…"}
+            </p>
           ) : null}
 
           {caves && caveFiltered.length ? (
@@ -590,14 +685,23 @@ export default function PlacesPage({
 
           {caves && !caveFiltered.length ? (
             <section className="data-card">
-              <h2>No cave matches that search.</h2>
-              <p>Try a country, a region or a shorter name.</p>
+              <h2>
+                {isCaving && caveDiscipline === "guided-caving"
+                  ? "No established guided caving yet."
+                  : "No cave matches that search."}
+              </h2>
+              <p>
+                {isCaving && caveDiscipline === "guided-caving"
+                  ? "No licensed source names an established guided cave trip that passes the public-access gate, so the discipline stays empty rather than being padded."
+                  : "Try a country, a region or a shorter name."}
+              </p>
             </section>
           ) : null}
 
           <p className="page-footnote">
-            Public-access evidence is not a booking or a current opening check.
-            Confirm with the operator and go with trained cavers.
+            {isCaving
+              ? "Caving places are the cave catalogue's public-access systems: 39 show caves and 463 other public-access caves, each counted once. Public-access evidence is not a booking or a current opening check; confirm with the operator and go with trained cavers."
+              : "Public-access evidence is not a booking or a current opening check. Confirm with the operator and go with trained cavers."}
           </p>
         </>
       ) : (

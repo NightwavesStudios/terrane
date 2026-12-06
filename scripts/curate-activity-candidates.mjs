@@ -52,6 +52,7 @@ const ACTIVITIES = [
   { id: "sledding", label: "Sledding", query: "sledding hill" },
   { id: "horse-riding", label: "Horse riding", query: "bridleway" },
   { id: "mountain-biking", label: "Mountain biking", query: "mountain bike trail" },
+  { id: "bikepacking", label: "Bikepacking", query: "bikepacking route" },
   { id: "cycling", label: "Cycling", query: "cycle route" },
   { id: "road-cycling", label: "Road cycling", query: "road cycling route" },
   { id: "gravel-cycling", label: "Gravel cycling", query: "gravel cycling route" },
@@ -61,7 +62,7 @@ const ACTIVITIES = [
 ];
 
 const GENERIC_TITLE =
-  /^(kayaking|kayak|whitewater|white water|tubing|surfing|surf|scuba diving|scuba|dive site|diving site|hiking|hike|backpacking|alpine skiing|alpine ski|downhill ski|snowboarding|snowboard|snow park|ski touring|skitour|backcountry ski|cross-country ski|nordic ski|snowshoeing|horse riding|horse|bridleway|riding route|equestrian|mountain biking|mountain bike|cycling|cycle|via ferrata|canoeing|canoe|rafting|raft|stand[- ]up paddleboarding|paddleboarding|canyoning|freediving|free diving|snorkeling|snorkelling|open[- ]water swimming|trail running|scrambling|mountaineering|trekking|paragliding|hang[- ]gliding|road cycling|gravel cycling)\b/i;
+  /^(kayaking|kayak|whitewater|white water|tubing|surfing|surf|scuba diving|scuba|dive site|diving site|hiking|hike|backpacking|alpine skiing|alpine ski|downhill ski|snowboarding|snowboard|snow park|ski touring|skitour|backcountry ski|cross-country ski|nordic ski|snowshoeing|horse riding|horse|bridleway|riding route|equestrian|mountain biking|mountain bike|bikepacking|cycling|cycle|via ferrata|canoeing|canoe|rafting|raft|stand[- ]up paddleboarding|paddleboarding|canyoning|freediving|free diving|snorkeling|snorkelling|open[- ]water swimming|trail running|scrambling|mountaineering|trekking|paragliding|hang[- ]gliding|road cycling|gravel cycling)\b/i;
 const SETTLEMENT_DESCRIPTION =
   /^(city|town|township|village|municipality|county|district|province|census-designated place|unincorporated community|human settlement|neighbourhood|neighborhood|suburb)\b/i;
 const NON_PLACE_DESCRIPTION =

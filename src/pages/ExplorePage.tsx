@@ -283,8 +283,10 @@ export default function ExplorePage() {
     if (group === "mountains-trails" && discipline === "peak-bagging") {
       return PEAKS.length;
     }
-    if (group === "caving" && discipline === "public-access-caves") {
-      return CAVES_META.publishedSystems;
+    if (group === "caving") {
+      if (discipline === "show-caves") return CAVES_META.verifiedDestinations;
+      if (discipline === "public-access-caves") return CAVES_META.verifiedCaves;
+      return 0;
     }
     return activityDisciplineCount(group, discipline);
   }
@@ -671,8 +673,10 @@ export default function ExplorePage() {
                     ) : null}
                     {group.id === "caving" ? (
                       <p className="globe-category__note">
-                        Show caves and guided caving have no verified places
-                        yet.
+                        {CAVES_META.verifiedDestinations} show caves and{" "}
+                        {CAVES_META.verifiedCaves} other public-access caves
+                        come from the cave layer; guided caving has no verified
+                        places.
                       </p>
                     ) : null}
                     {group.id === "air" ? (

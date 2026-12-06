@@ -18,6 +18,7 @@ import { activityVerdict } from "./lib/poi-evidence.mjs";
 const FILES = ["data/activity-places.json", "data/activity-osm-places.json"];
 const ACTIVITIES = [
   "kayaking",
+  "bikepacking",
   "canoeing",
   "whitewater",
   "rafting",
@@ -88,6 +89,7 @@ const ACTIVITY_GROUPS = {
   snowshoeing: "snow-ice",
   sledding: "snow-ice",
   "horse-riding": "cycling-riding",
+  "bikepacking": "cycling-riding",
   "mountain-biking": "cycling-riding",
   cycling: "cycling-riding",
   "road-cycling": "cycling-riding",

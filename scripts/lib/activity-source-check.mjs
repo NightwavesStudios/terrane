@@ -27,6 +27,7 @@ const ACTIVITY_PATTERNS = {
   "cross-country-skiing": /\b(?:cross[- ]country|nordic|xc ski)\b/i,
   "horse-riding": /\b(?:horse|riding|bridleway|equestrian)\b/i,
   "mountain-biking": /\b(mountain[- ]?bik|mtb)\b/i,
+  bikepacking: /\bbikepack/i,
   cycling: /\b(cycl(?:e|ing|ist)|bicycle|bike|v[eé]lo)\b/i,
   "via-ferrata": /\b(via ferrata|ferrata|klettersteig)\b/i,
   canoeing: /\b(canoe|canoeing|kayak)\b/i,
@@ -95,6 +96,9 @@ const OSM_TAG = {
   "horse-riding": (tags) => tags.route === "horse",
   "mountain-biking": (tags) => tags.route === "mtb",
   cycling: (tags) => tags.route === "bicycle",
+  bikepacking: (tags) =>
+    (tags.route === "bicycle" || tags.route === "mtb") &&
+    /\bbikepacking\b/i.test(tags.name ?? ""),
   tubing: (tags) => tags.sport === "tubing",
 };
 

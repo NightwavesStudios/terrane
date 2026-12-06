@@ -42,6 +42,8 @@ export function activitySummary(activity, region, country) {
       return `A mountain-bike route in ${where}. It is a named trail line, not a difficulty grade or a current conditions report.`;
     case "cycling":
       return `A long-distance cycle route through ${where}. Check surface, access and closures before following it.`;
+    case "bikepacking":
+      return `A multi-day bikepacking route through ${where}. Check surface, water, resupply, camping rules and closures before following it.`;
     case "tubing":
       return `A river-tubing stretch in ${where}. Check flow, access and whether the stretch is open for tubing.`;
     case "canoeing":

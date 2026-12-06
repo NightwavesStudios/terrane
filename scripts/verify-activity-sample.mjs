@@ -51,6 +51,7 @@ const ACTIVITIES = [
   "snowshoeing",
   "horse-riding",
   "mountain-biking",
+  "bikepacking",
   "cycling",
   "road-cycling",
   "gravel-cycling",
@@ -106,6 +107,9 @@ const OSM_TAG = {
   "horse-riding": (tags) => tags.route === "horse",
   "mountain-biking": (tags) => tags.route === "mtb",
   cycling: (tags) => tags.route === "bicycle",
+  bikepacking: (tags) =>
+    (tags.route === "bicycle" || tags.route === "mtb") &&
+    /\bbikepacking\b/i.test(tags.name ?? ""),
   tubing: (tags) => tags.sport === "tubing",
 };
 const NON_OPERATIONAL = [
