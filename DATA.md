@@ -11,17 +11,19 @@ are dated **3–5 December 2026**; the exact date is repeated per dataset below.
 
 ## Ground rules
 
-- A record enters the catalogue only when its identity, point and source are
-  present. Unknown fields stay unknown; no elevation, prominence, coordinate,
-  activity or access claim is invented to complete a record.
+- A record enters the catalogue only when its identity and a named source are
+  present. A destination needs a usable point where the source supplies one;
+  the three climbing areas and fourteen summit objectives without one stay
+  explicitly unplaced. Unknown fields stay unknown; no elevation, prominence,
+  coordinate, activity or access claim is invented to complete a record.
 - A source is stored per record and linked in the UI. Aggregate counts are
   labelled as counts, not as complete inventories.
-- **Identity evidence is not access evidence.** A verified place is the thing
+- **Identity evidence is not access evidence.** An identity match is the thing
   its name says; it is not a promise that it is open, legal, safe or currently
   usable.
-- **A source match is not a field check.** The activity and cave layers are
-  evidence-gated from public sources. They are not a visit, a current closure
-  check or a legal-access determination.
+- **A source match is not a field check.** The activity, cave and summit layers
+  are evidence-gated from public sources. They are not a visit, a current
+  closure check or a legal-access determination.
 - Facilities, rental desks, tour products, lodges, parking areas, trailheads,
   campgrounds, visitor centres and operator pages are not adventure places.
   Names that indicate them are rejected or quarantined.
@@ -45,8 +47,10 @@ These words are used precisely throughout the catalogue and the UI:
 | **Quarantined** | The record failed identity, admission, access or duplicate rules. It remains in the raw source/audit shard for reproducibility but is absent from bundles, search and direct routes. | All layers |
 
 `source-only` is deliberately not counted as verified. The current climbing layer
-therefore contains two different promises: 47,363 rows with recorded-climb
-evidence and 4,028 directory rows without it.
+therefore contains three published classes: 47,363 rows with recorded-climb
+evidence, 182 hierarchy containers whose activity exists in a child, and 4,028
+directory rows without recorded activity. The 628 verified rows overlap the
+recorded class; they are not a fourth additive class.
 
 ## Published totals at a glance
 
@@ -94,7 +98,7 @@ the app and are taken from the generated bundles and catalogue metadata.
 | Water | **1,495** | surfing and scuba-diving activity places |
 | Cycling & Riding | **10,446** | mountain biking, horseback riding and legacy cycling routes |
 | Snow & Ice | **4,573** | skiing, ski touring, snowboarding, Nordic skiing, snowshoeing and sledding |
-| Air | **0** | no verified paragliding or hang-gliding launch sites yet |
+| Air | **0** | no paragliding or hang-gliding launch site has passed the activity gate yet |
 
 **Discipline counts rendered in the legend:**
 
@@ -404,12 +408,15 @@ The audit classes:
 | Sensitive | 15 | 17 |
 | Duplicate | 0 | 0 |
 
+These are the cave audit's internal access classes. “Verified” here means the
+access rule was satisfied, not the climbing identity tier used elsewhere.
+
 Access is never inferred from opening hours, a website, a wheelchair tag or a
 nearby entrance. **503 systems / 556 entrances** are access-open, **70,767 /
 72,386** have no access evidence and **8 / 9** are explicitly closed. The
-published set is **502 systems / 554 entrances across 57 countries**: 39 verified
-destinations and 463 verified caves. One open record is suppressed because its
-name is not a cave.
+published set is **502 systems / 554 entrances across 57 countries**: 39 from the
+audit's verified-destination class and 463 from its verified-cave class. One
+open record is suppressed because its name is not a cave.
 
 Of **547** Wikidata show caves, **435** link to an OSM entrance, **59** are added
 as their own records, **38** stay unresolved at 100 m–2 km rather than merged on
@@ -555,8 +562,9 @@ The independent live sample (`npm run verify:activities -- --target 300`)
 follows stored OSM element links and re-fetches the current tags. Last result:
 **300 sampled, 300 passed, 0 issues**, across all 17 source activities and all
 six continents with records. The full audit separately re-fetches every primary
-source: **23,496 source records valid, 0 flagged**, with 857 Wikipedia pages,
-22,634 OSM elements and 2 official pages resolved.
+source: **23,496 source records valid, 0 flagged**, resolved through 860
+Wikipedia-sourced records (857 unique articles), 22,634 OSM elements and 2
+official pages.
 
 The **26 quarantined generated records** are: 19 generic feature names, 3
 facility names, 3 generic activity names and 1 duplicate identity
@@ -574,11 +582,11 @@ accepted. Nothing is published by this job.
 
 ### Empty disciplines
 
-The following disciplines currently have no verified places and render as
+The following disciplines currently have no published places and render as
 honest zeroes rather than invented records:
 
-- **Air:** paragliding, hang gliding. No verified launch-site source has been
-  collected yet.
+- **Air:** paragliding, hang gliding. No launch-site source has passed the
+  activity gate yet.
 - **Caving activities:** show caves and guided caving. The 502 caves are
   public-access systems; they are not re-labelled as show-cave or guided
   products.
@@ -594,7 +602,7 @@ zero is not a claim that the activity does not exist.
 ## Tensleep route list
 
 Twelve routes across twelve normalized walls, selected from the U.S. Forest
-Service Bighorn climbing inventory and placed on the verified USFS Tensleep
+Service Bighorn climbing inventory and placed on the official USFS Tensleep
 Project Area boundary
 ([FeatureServer](https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Tensleep_Project_Area/FeatureServer/0)).
 The selection is editorial: one route per wall, sport or trad only, no recorded
@@ -674,7 +682,7 @@ manual refresh cadence; they are not a daily-sync alarm.
 | Climbing verification | Manual only | `refresh-data.yml` (`dataset=climbing-verification`) | `data/climbing-verification*.json` |
 | Caves and show caves | Manual only | `refresh-data.yml` (`dataset=caves`) | `data/caves/*`, `data/cave-*.json`, meta |
 | Activity places | Manual only | `refresh-data.yml` (`dataset=activities`) | `data/activity-osm-places.json`, `data/activity-photos.json`, `data/activity-meta.json`, the eight `public/data/activity/*.json` bundles, `src/data/activityPhotos/*` |
-| Activity and mountain curation | Weekly Monday 05:23 | `curation.yml` | Report and private queue artifacts only |
+| Activity and mountain curation | Weekly Monday 05:23 | `curation.yml` | Review artifacts and an issue; no catalogue writes |
 | Data quality and freshness | Weekly Monday 06:17 | `data-quality.yml` | Issue and verification artifact only |
 | CI | Push/PR to `main` | `ci.yml` | None |
 
@@ -798,7 +806,7 @@ npm run build
 | `data/cave-access.json` | Wikidata show-cave snapshot |
 | `data/cave-audit-report.json` | Identity, access and grouping audit |
 | `data/activity-places.json` | 1,132 hand-reviewed activity places |
-| `data/activity-osm-places.json` | 22,364 generated source places (OSM; ski runs verified through OpenSkiData against OSM) |
+| `data/activity-osm-places.json` | 22,364 generated source places (OSM; ski runs cross-checked through OpenSkiData against OSM) |
 | `data/activity-meta.json` | Counts, eight-category membership and curated slugs |
 | `public/data/activity/*.json` | Eight lazy category bundles, slug index and search index |
 | `data/place-photos.json`, `data/cave-photos.json`, `data/climbing-photos.json`, `data/activity-photos.json` | Photo credits and licence records |
@@ -814,11 +822,12 @@ npm run build
 These are the decisions that should drive the next data pass. They are listed
 here rather than spread across old plan documents.
 
-1. **Climbing volume vs confidence.** 51,573 areas are published, but only 628
-   are independently verified and 4,028 are source-only. Is a large directory
-   layer acceptable when every row is labelled, or should the public layer be
-   narrowed to recorded/verified evidence? The current default is to publish the
-   directory and reserve “verified” for the smaller identity tier.
+1. **Climbing volume vs confidence.** 51,573 areas are published: 47,363 have
+   recorded evidence (including 628 independently verified), 182 are hierarchy
+   containers and 4,028 are source-only. Is a large directory layer acceptable
+   when every row is labelled, or should the public layer be narrowed to
+   recorded/verified evidence? The current default is to publish the directory
+   and reserve “verified” for the smaller identity tier.
 2. **OpenBeta hierarchy and links.** 973 roots, 38,601 direct Mountain Project
    ids, 222 whole-degree coordinates and 3 missing points remain. Which
    hierarchy/link defects should block publication rather than merely label a
@@ -845,6 +854,6 @@ here rather than spread across old plan documents.
    built?
 10. **Licensing.** The legal/licensing review is still open. Which guidebook or
     land-manager route sources are approved for a route-level pilot?
-11. **Empty disciplines and Air.** 21 disciplines currently have no verified
+11. **Empty disciplines and Air.** 21 disciplines currently have no published
     places. Which source and query should fill each one, and which should stay
     empty rather than be padded?

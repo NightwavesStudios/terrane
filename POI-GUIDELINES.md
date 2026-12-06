@@ -10,8 +10,10 @@ climbing, cave and summit payloads.
 ## 1. What a POI is
 
 A POI is the **base unit of discovery**: a specific real-world place where a
-person can do the named activity. It is not an experience, a route plan, a
-guided trip, a tour product, a booking, a rental desk, a shop or a hotel.
+person can do the named activity. The climbing source-only directory tier is a
+labelled exception: it is a directory row, not proof that the activity can be
+done. A POI is not an experience, a route plan, a guided trip, a tour product,
+a booking, a rental desk, a shop or a hotel.
 
 Experiences are a later layer. They will curate, sequence or package POIs
 (for example a two-day kayak-and-camp itinerary). An experience may point at
@@ -23,11 +25,15 @@ The test is deliberately stricter than "there is an OSM element here":
 > with public access supported by a source, without the record being a
 > business, facility, route plan or duplicate of another record?**
 
-If the answer is not clearly yes, do not publish it.
+For a destination-tier page, if the answer is not clearly yes, do not publish
+it. Source-only climbing directory rows are the labelled exception described
+below.
 
 ## 2. The admission test
 
-Every published record must pass all six parts.
+Every destination-tier record must pass all six parts. Source-only climbing
+directory rows pass identity, naming and source rules but do not claim
+recorded-climb evidence; the page states that gap.
 
 1. **Specific place.** A named beach, river section, rapid, dive site, wreck,
    trail, piste, crag, boulder area, cave system, summit or via-ferrata route.
@@ -51,10 +57,11 @@ Every published record must pass all six parts.
    activity business. A named crag such as "Campground Boulder" is reviewed
    because the crag may be the destination; an activity-page record called
    "Surf & Glisse" is a shop and is rejected.
-6. **One identity, one record.** A usable coordinate, a country and a region
-   (or an explicitly unknown region for a valid source record), at least one
-   public source and a checked date. Duplicate and alias rules in section 5
-   apply.
+6. **One identity, one record.** A usable coordinate (or an explicit unplaced
+   state for the three climbing areas and fourteen summit objectives the source
+   cannot place), a country and a region (or an explicitly unknown region for a
+   valid source record), at least one public source and a checked date.
+   Duplicate and alias rules in section 5 apply.
 
 A record may be source-only. Source-only is still an admission tier, not a
 promise that the place is open today. The page must say which evidence tier it
@@ -62,7 +69,9 @@ has and must not present a map tag as a field check.
 
 ## 3. Hard rejections
 
-These are never published:
+These are never published as destination records. A climbing area or summit
+without a usable source point may remain as an explicitly unplaced record; it
+is not rendered as a map POI.
 
 | Rejection | Why | Examples |
 | --- | --- | --- |
@@ -74,10 +83,12 @@ These are never published:
 | Duplicate identity | It fragments search and double-counts one place | two records for Scudders Falls |
 | Unsourced access claim | A trail on a map is not a right of way | a route across private land with no public-access evidence |
 | Sensitive cave | Publishing an exact location can damage the site or endanger users | a cave suppressed by the cave audit as sensitive |
-| Bad coordinate | A 0,0 point, a country centroid or a whole-degree placeholder is not a POI location | a source coordinate at 0,0 |
+| Bad coordinate | A 0,0 point or a country centroid is not a destination location; a whole-degree source default is never used for distance or map placement | a source coordinate at 0,0; three climbing areas and fourteen summits are labelled and not mapped |
 
 A hard rejection is **quarantined** with a reason in the audit report. It is
 not silently deleted, and it does not stay in a public bundle "for coverage".
+The only retained exceptions are the unplaced climbing areas and summit
+objectives noted above; they are not presented as destination records.
 
 ### Legality is evidence, not inference
 
@@ -213,10 +224,13 @@ No tier means "legal right of way", "open today", "safe", "bookable" or
 | `access` | A factual access caveat; not a promise and not proof of permission |
 | `verification` | Tier, method and source when the generator attaches one |
 
-A page/record without these fields is incomplete. Missing name, country,
-coordinate or source is a hard violation. A missing region is a review item
-when the source publishes none; low-quality coordinates are a review item for
-hierarchy-only climbing records and a hard problem for a destination page.
+A page/record without these fields is incomplete. Missing name, country or
+source is a hard violation. A destination needs a usable coordinate; the three
+climbing areas and fourteen summit objectives the source cannot place are
+explicitly unplaced and are not used for distance or map placement. A missing
+region is a review item when the source publishes none; low-quality coordinates
+are a review item for hierarchy-only climbing records and a hard problem for a
+destination page.
 
 ## 8. Current enforcement
 
@@ -252,7 +266,7 @@ bundles and the canonical source shards; it never edits data.
   lodge), 89 possible duplicate names across climbing, caves and summits,
   3 climbing hierarchy records without usable coordinates, 3 shared source
   URLs and 1,232 metadata gaps (99 climbing records without a region and
-  1,133 summits without a range label).
+  1,133 world-index summits without a range label).
 
 These findings are **not** permission to keep those records. They are the
 current cleanup list. Fix the canonical record or quarantine it; do not edit a
@@ -265,8 +279,10 @@ bundle by hand.
    activity. Identify the public-access evidence and the land-manager model.
 2. **Find one authoritative source.** Prefer an official agency, a named
    publisher, a maintained route database or a reference article. A generic
-   OSM tag alone is enough for a source-only candidate only when it encodes
-   the activity and the name is specific.
+   OSM tag alone is not enough for a published activity destination; a
+   generated candidate is accepted only when the tag directly encodes the
+   activity and the name is specific. Source-only is reserved for the climbing
+   directory tier.
 3. **Build a 100-record sample.** Run the name, facility, closure, coordinate
    and duplicate rules against it. Manually inspect every hard failure and a
    random 20% of the rest.
@@ -280,8 +296,9 @@ bundle by hand.
    actions and sources. No "Before you go" or "Where this record comes from"
    tab.
 7. **Keep collection and publication separate.** Weekly jobs may discover
-   candidates and open a review queue. A human publication gate decides what
-   enters the catalogue.
+   candidates and open a review queue; they never publish. Community candidates
+   require human approval, and generated catalogue rows enter only through the
+   documented source gate and manual refresh.
 
 ## 10. Change control
 

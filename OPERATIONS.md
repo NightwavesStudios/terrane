@@ -87,9 +87,9 @@ scheduled jobs are read-only quality and curation checks.
 
 | Workflow | Trigger | Writes | What it does |
 |---|---|---|---|
-| `ci.yml` | push/PR to `main`, manual | none | `npm ci`, build, tests and the deterministic POI gate. |
-| `data-quality.yml` | weekly Monday 06:17 UTC, manual | issue only | Freshness, climbing admission audit, activity scan, POI gate, tests and evidence artifact. |
-| `curation.yml` | weekly Monday 05:23 UTC, manual | issue only | Harvests activity candidates and refreshes the private mountain review queue. Publishes nothing. |
+| `ci.yml` | push/PR to `main`, manual | none | `npm ci`, build, tests, the deterministic POI gate and the POI guidelines. |
+| `data-quality.yml` | weekly Monday 06:17 UTC, manual | issue + evidence artifact | Freshness, climbing admission audit, activity scan, POI gate, tests and evidence artifact. |
+| `curation.yml` | weekly Monday 05:23 UTC, manual | issue + review artifacts | Harvests activity candidates and refreshes the private mountain review queue. Publishes nothing. |
 | `refresh-data.yml` | manual only, dataset choice | commits data | Fetches one selected catalogue, runs its audits, the POI gate, tests and build, then commits and pushes. |
 
 Scheduled workflows run only from the default branch. A manual **Run workflow**

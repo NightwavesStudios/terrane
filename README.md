@@ -5,10 +5,10 @@ climbing areas, public-access caves, summit objectives and activity places, with
 a private log and portable record.
 
 Terrane is a discovery and personal-record product, not a route guidebook or a
-generic outdoor POI directory. Every published place is a specific, source-linked
-destination. The climbing layer also keeps a labelled source-only directory
-tier, never counted as verified. Uncertainty is labelled; failed records are
-quarantined rather than padded into the catalogue.
+generic outdoor POI directory. Every published record is source-linked and
+carries an evidence tier. The climbing layer also keeps a labelled source-only
+directory tier, never counted as verified. Uncertainty is labelled; failed
+records are quarantined rather than padded into the catalogue.
 
 ## Current catalogue
 
@@ -16,7 +16,7 @@ quarantined rather than padded into the catalogue.
 
 | Layer | Published | What it is |
 |---|---:|---|
-| Climbing areas | 51,573 | OpenBeta locations with hierarchy, discipline totals and Mountain Project links where available; 628 independently verified, 47,363 with recorded climb evidence, 4,028 source-only. |
+| Climbing areas | 51,573 | OpenBeta locations with hierarchy, discipline totals and Mountain Project links where available; 628 independently verified (a subset of recorded), 47,363 with recorded climb evidence, 182 hierarchy containers and 4,028 source-only. |
 | Caves | 502 systems / 554 entrances | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence. |
 | Summits | 6,328 | 23 publisher peak lists plus a 4,853-record Wikidata summit index; 682 derived mountain ranges. |
 | Mountain ranges | 682 | Derived browse groupings from sourced summits; not independent boundaries. |
@@ -46,14 +46,17 @@ The exact counts, sources, licences, verification rules and known gaps are in
 
 ## Product rules
 
-- A raw map feature is not enough: identity, a usable coordinate, an activity
-  claim and a named source are required.
+- For a destination page, a raw map feature is not enough: identity, a usable
+  coordinate, an activity claim and a named source are required. Source-only
+  climbing rows and unplaced records are labelled exceptions.
 - No lodges, rental desks, car parks, tour products, shops or unnamed features.
 - Unknown fields stay unknown; no invented access, grade, elevation or
   description.
 - A place with no source-stated photograph shows no photograph. Category-tab
   photography is editorial and never a place fallback.
-- Automated collection may stage candidates; only a human publishes.
+- Automated collection may stage discovery candidates; only a human publishes a
+  community place. Generated catalogue rows are admitted by the documented
+  source gate and carry their evidence tier.
 - Counts are allowed to be incomplete, but they must be honest about what they
   count and what they do not.
 

@@ -2,9 +2,9 @@
 
 Terrane is a global discovery and personal record for climbing and the outdoor
 activities that connect to it. The catalogue is deliberately smaller and more
-defensible than a generic POI directory: every published record is a specific,
-sourced destination. The climbing layer also keeps a labelled source-only
-directory tier; those rows are never counted as verified.
+defensible than a generic POI directory: every published record is source-linked
+and carries an evidence tier. The climbing layer also keeps a labelled
+source-only directory tier; those rows are never counted as verified.
 
 Current catalogue: **82,555 published records** from **154,411 source records**.
 That is 51,573 climbing locations, 502 public-access cave systems, 6,328 summit
@@ -25,9 +25,12 @@ booking engine.
 
 ## Product rules
 
-- **Verified base first.** A raw map feature is not enough. Identity, a usable
-  coordinate, an activity claim and a named source are the minimum. Records that
-  fail are quarantined, not deleted, so the decision is reproducible.
+- **Evidence-tiered base first.** For a destination page, a raw map feature is
+  not enough: identity, a usable coordinate, an activity claim and a named
+  source are the minimum. The climbing source-only directory tier and unplaced
+  records carry those gaps explicitly and are never called verified.
+  Records that fail are quarantined, not deleted, so the decision is
+  reproducible.
 - **No generic outdoor directory.** No parking, lodges, rental desks, shops,
   tour products, campsites or unnamed rocks. A facility can be an access fact on
   a place page; it is not a place record.
@@ -46,9 +49,10 @@ booking engine.
 - **No fallback photography.** A place with no source-stated photograph shows no
   photograph. Category-tab photographs are editorial and never substitute for a
   place image.
-- **Human publication gate.** Automated collection may stage, check and rank
-  candidates. It never publishes them. A named moderator approves a candidate
-  and then publishes it in a separate action.
+- **Human gate for community candidates.** Automated collection may stage,
+  check and rank discovery candidates, and generated catalogue rows are
+  admitted by the documented source gate. A named moderator approves a
+  community candidate and then publishes it in a separate action.
 
 ## Three related concepts
 
@@ -99,7 +103,7 @@ disciplines; 25 currently have published places.
 
 | Layer | Published | Status |
 |---|---:|---|
-| Climbing areas | 51,573 | OpenBeta locations; 628 independently verified, 47,363 with recorded climb evidence and 4,028 source-only. 1,054 quarantined. |
+| Climbing areas | 51,573 | OpenBeta locations; 628 independently verified (a subset of recorded), 47,363 with recorded climb evidence, 182 hierarchy containers and 4,028 source-only. 1,054 quarantined. |
 | Caves | 502 systems / 554 entrances | 57 countries; deterministic identity plus public-access evidence. 70,776 systems suppressed, mostly for no access evidence. |
 | Summits | 6,328 | 23 publisher lists plus a 4,853-record Wikidata index; 682 derived ranges. |
 | Activity places | 23,470 | 17 source activity IDs across 46 disciplines (25 populated), 130 countries; 1,132 hand-reviewed and 22,338 generated records, 47 with human-written area summaries. |
@@ -146,7 +150,7 @@ An experience needs:
 - a stated theme and a real sequence of published records;
 - a named curator and a reviewed date;
 - source links for every factual claim;
-- a clear distinction between editorial suggestion and verified place data;
+- a clear distinction between editorial suggestion and source-backed place data;
 - a “check current access and conditions” warning;
 - no generated pages, no auto-published itineraries and no ranking claims.
 
