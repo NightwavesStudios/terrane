@@ -166,7 +166,7 @@ describe("App", () => {
   it("renders the combined places index and a climbing area lookup", () => {
     const index = renderAt("/places");
     expect(index).toContain("<h1>Climbing areas");
-    expect(index).toContain("Water sports");
+    expect(index).toContain("Mountains &amp; Trails");
     expect(index).toContain("Mountain Project");
     expect(index).toContain("Style");
     expect(index).toContain("All countries");
@@ -201,22 +201,41 @@ describe("App", () => {
 
   it("renders the activity categories and their details", () => {
     const index = renderAt("/activities");
-    expect(index).toContain("Water sports");
+    expect(index).toContain("<h1>Paddling");
     expect(index).toContain("Kayaking");
-    expect(index).toContain("Via ferrata");
+    expect(index).toContain("Stand-up paddleboarding");
     expect(index).toContain("checked 2026-12-05");
     expect(index).not.toContain("Activities <");
     expect(index).toContain(
-      ACTIVITY_GROUP_COUNTS.water.toLocaleString("en-US"),
+      ACTIVITY_GROUP_COUNTS.paddling.toLocaleString("en-US"),
     );
 
-    const snow = renderAt("/activities/snow");
-    expect(snow).toContain("<h1>Snow sports");
-    expect(snow).toContain("Alpine skiing");
+    const climbing = renderAt("/activities/climbing");
+    expect(climbing).toContain("<h1>Climbing");
+    expect(climbing).toContain("Via ferrata");
+    expect(climbing).toContain("Bouldering");
+
+    const caving = renderAt("/activities/caving");
+    expect(caving).toContain("<h1>Caving");
+    expect(caving).toContain("Established show caves");
+    expect(caving).toContain("Loading the caving index");
+    expect(caving).toContain("Caving <span>0</span>");
+
+    const air = renderAt("/activities/air");
+    expect(air).toContain("<h1>Air");
+    expect(air).toContain("Paragliding");
+    expect(air).toContain("Hang gliding");
+    expect(air).toContain("Loading the air index");
+    expect(air).toContain("Air <span>0</span>");
+
+    const snow = renderAt("/activities/snow-ice");
+    expect(snow).toContain("<h1>Snow &amp; Ice");
+    expect(snow).toContain("Backcountry skiing");
     expect(snow).toContain("Snowboarding");
     expect(snow).toContain("Ski touring");
     expect(snow).toContain("Cross-country skiing");
     expect(snow).toContain("Snowshoeing");
+    expect(snow).toContain("Winter mountaineering");
     expect(snow).toContain("Sledding");
 
     const detail = renderAt("/activities/gauley-river");
@@ -225,7 +244,7 @@ describe("App", () => {
     expect(detail).not.toContain("Activities</dt>");
 
     const data = renderAt("/about/data");
-    expect(data).toContain("Outdoor places");
+    expect(data).toContain("Outdoor activity places");
     expect(data).toContain("Verified public sources");
   });
 

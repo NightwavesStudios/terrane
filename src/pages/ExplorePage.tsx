@@ -15,19 +15,28 @@ import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import {
   ACTIVITY_GROUP_COUNTS,
-  ACTIVITY_GROUPS,
   ACTIVITY_META,
+  activityDisciplineCount,
+  activityDisciplineOptions,
   activityGroupLabel,
   activityGroupOf,
   activityPlaceSummary,
   loadActivityGroup,
 } from "../data/activityPlaces";
-import type { ActivityGroupId, ActivityPlace } from "../types/activity";
+import {
+  ACTIVITY_GROUPS,
+  ACTIVITY_GROUP_DEFINITIONS,
+  activityDisciplineFor,
+  type ActivityGroupId,
+  type ActivityId,
+  type ActivityPlace,
+} from "../types/activity";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
 import {
   loadClimbingSpots,
   spotDisciplineSummary,
   type ClimbingSpot,
+  type SpotDiscipline,
 } from "../lib/climbingSpots";
 import { formatAccuracy, formatDistance, formatElevation } from "../lib/format";
 import { distanceKm } from "../lib/geo";
@@ -49,35 +58,65 @@ interface AreaFocus {
 
 const NO_SPOTS: ClimbingSpot[] = [];
 const NO_CAVES: CaveSystem[] = [];
-const ALL_ACTIVITY_GROUPS: readonly ActivityGroupId[] = ACTIVITY_GROUPS.map(
-  (group) => group.id,
-);
+const ALL_ACTIVITY_GROUPS: readonly ActivityGroupId[] = ACTIVITY_GROUPS;
 
-const MAP_CATEGORY_IDS = [
-  "climbing",
-  "caves",
-  "summits",
-  ...ALL_ACTIVITY_GROUPS,
-] as const;
+/* Climbing spots carry source styles, not the activity catalogue's ids. This
+   bridge lets a discipline toggle filter the existing 51k-point layer. */
+const SPOT_DISCIPLINE_TO_ACTIVITY: Partial<Record<SpotDiscipline, ActivityId>> = {
+  sport: "sport-climbing",
+  trad: "trad-climbing",
+  bouldering: "bouldering",
+  alpine: "alpine-climbing",
+  ice: "ice-climbing",
+  mixed: "mixed-climbing",
+  aid: "big-wall-climbing",
+  tr: "sport-climbing",
+  snow: "alpine-climbing",
+  deepwatersolo: "bouldering",
+};
 
-type MapCategory = (typeof MAP_CATEGORY_IDS)[number];
-
-function isActivityCategory(
-  category: MapCategory | undefined,
-): category is ActivityGroupId {
-  return ALL_ACTIVITY_GROUPS.some((group) => group === category);
+const ACTIVITY_TO_SPOT_DISCIPLINES: Partial<Record<ActivityId, SpotDiscipline[]>> = {};
+for (const [spotDiscipline, activity] of Object.entries(
+  SPOT_DISCIPLINE_TO_ACTIVITY,
+) as [SpotDiscipline, ActivityId][]) {
+  const list = ACTIVITY_TO_SPOT_DISCIPLINES[activity] ?? [];
+  list.push(spotDiscipline);
+  ACTIVITY_TO_SPOT_DISCIPLINES[activity] = list;
 }
 
-const MAP_LEGEND_CATEGORIES = [
-  { id: "climbing", label: "Climbing areas", total: CLIMBING_SPOTS_META.count },
-  { id: "caves", label: "Caves", total: CAVES_META.publishedSystems },
-  { id: "summits", label: "Summits", total: PEAKS.length },
-  ...ACTIVITY_GROUPS.map((group) => ({
-    id: group.id,
-    label: group.label,
-    total: ACTIVITY_GROUP_COUNTS[group.id],
-  })),
-] as { id: MapCategory; label: string; total: number }[];
+const CLIMBING_SPOT_DISCIPLINES = activityDisciplineOptions("climbing").filter(
+  (discipline) => discipline.id !== "via-ferrata",
+);
+
+const ALL_OUTDOOR_PLACES_COUNT =
+  CLIMBING_SPOTS_META.count +
+  ACTIVITY_GROUP_COUNTS.climbing +
+  PEAKS.length +
+  ACTIVITY_GROUP_COUNTS["mountains-trails"] +
+  CAVES_META.publishedSystems +
+  ACTIVITY_GROUP_COUNTS.caving +
+  ACTIVITY_GROUP_COUNTS.paddling +
+  ACTIVITY_GROUP_COUNTS.water +
+  ACTIVITY_GROUP_COUNTS["cycling-riding"] +
+  ACTIVITY_GROUP_COUNTS["snow-ice"] +
+  ACTIVITY_GROUP_COUNTS.air;
+
+function groupTotal(group: ActivityGroupId): number {
+  if (group === "climbing") {
+    return CLIMBING_SPOTS_META.count + ACTIVITY_GROUP_COUNTS.climbing;
+  }
+  if (group === "mountains-trails") {
+    return PEAKS.length + ACTIVITY_GROUP_COUNTS["mountains-trails"];
+  }
+  if (group === "caving") {
+    return CAVES_META.publishedSystems + ACTIVITY_GROUP_COUNTS.caving;
+  }
+  return ACTIVITY_GROUP_COUNTS[group];
+}
+
+function count(value: number): string {
+  return value.toLocaleString("en-US");
+}
 
 export default function ExplorePage() {
   const [selected, setSelected] = useState<Selection>(null);
@@ -87,16 +126,31 @@ export default function ExplorePage() {
   const [caves, setCaves] = useState<CaveSystem[] | null>(null);
   const [cavesLoading, setCavesLoading] = useState(false);
   const [cavesError, setCavesError] = useState("");
-  const [showPeaks, setShowPeaks] = useState(true);
-  const [showSpots, setShowSpots] = useState(true);
-  const [showCaves, setShowCaves] = useState(false);
-  const [showActivities, setShowActivities] = useState(true);
+  const [visibleGroups, setVisibleGroups] = useState<Set<ActivityGroupId>>(
+    () => new Set(ALL_ACTIVITY_GROUPS),
+  );
+  const [expandedGroup, setExpandedGroup] = useState<ActivityGroupId | null>(
+    null,
+  );
+  const [hiddenDisciplines, setHiddenDisciplines] = useState<Set<ActivityId>>(
+    () => new Set(),
+  );
   const [activityData, setActivityData] = useState<
     Partial<Record<ActivityGroupId, readonly ActivityPlace[]>>
   >({});
   const [activityLoading, setActivityLoading] = useState(true);
   const [activityError, setActivityError] = useState("");
   const [activityAttempt, setActivityAttempt] = useState(0);
+  const activityFilterCache = useRef(
+    new Map<
+      ActivityGroupId,
+      {
+        places: readonly ActivityPlace[];
+        hiddenKey: string;
+        filtered: readonly ActivityPlace[];
+      }
+    >(),
+  );
   const [focus, setFocus] = useState<AreaFocus | null>(null);
   const cavesRequested = useRef(false);
   const spotsRequested = useRef(false);
@@ -104,23 +158,25 @@ export default function ExplorePage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const requestedCategory = searchParams.get("category");
   const searchRequested = searchParams.has("search");
-  const activeCategory = MAP_CATEGORY_IDS.find(
+  const activeCategory = ACTIVITY_GROUPS.find(
     (category) => category === requestedCategory,
-  );
-  const activeActivityGroup = isActivityCategory(activeCategory)
-    ? activeCategory
-    : null;
-  const activeGroups = useMemo(
-    () =>
-      activeActivityGroup
-        ? [activeActivityGroup]
-        : activeCategory
-          ? []
-          : ALL_ACTIVITY_GROUPS,
-    [activeActivityGroup, activeCategory],
   );
   const { profile, units } = useRecord();
   const { location, status, error, locate } = useUserLocation();
+
+  /* A category link from another page is a starting filter, not permanent
+     state. Once it is applied, the panel toggles are the source of truth. */
+  useEffect(() => {
+    if (!activeCategory) return;
+    setVisibleGroups(new Set([activeCategory]));
+    setExpandedGroup(activeCategory);
+    setHiddenDisciplines(new Set());
+  }, [activeCategory]);
+
+  const visibleActivityGroups = useMemo(
+    () => ACTIVITY_GROUPS.filter((group) => visibleGroups.has(group)),
+    [visibleGroups],
+  );
 
   const requestSpots = useCallback(() => {
     if (spotsRequested.current) return;
@@ -136,15 +192,15 @@ export default function ExplorePage() {
       .finally(() => setSpotsLoading(false));
   }, []);
 
-  /* A filtered map must not download the 52k-record climbing catalogue just
-     because the globe can display it. The category query asks for its own
-     layer only; toggling climbing on requests the catalogue on demand. */
+  /* A hidden category does not download its activity bundle. The unfiltered
+     globe still asks for climbing spots and caves because its Climbing and
+     Caving categories are on. */
   useEffect(() => {
-    if (activeCategory === "climbing" || !activeCategory) requestSpots();
-  }, [activeCategory, requestSpots]);
+    if (visibleGroups.has("climbing")) requestSpots();
+  }, [requestSpots, visibleGroups]);
 
   useEffect(() => {
-    if (!showActivities) {
+    if (!visibleActivityGroups.length) {
       setActivityLoading(false);
       return;
     }
@@ -152,7 +208,7 @@ export default function ExplorePage() {
     setActivityLoading(true);
     setActivityError("");
     Promise.all(
-      activeGroups.map((group) =>
+      visibleActivityGroups.map((group) =>
         loadActivityGroup(group).then((data) => [group, data.places] as const),
       ),
     )
@@ -177,7 +233,7 @@ export default function ExplorePage() {
     return () => {
       cancelled = true;
     };
-  }, [activeGroups, activityAttempt, showActivities]);
+  }, [activityAttempt, visibleActivityGroups]);
 
   const requestCaves = useCallback(() => {
     if (cavesRequested.current) return;
@@ -193,26 +249,146 @@ export default function ExplorePage() {
       .finally(() => setCavesLoading(false));
   }, []);
 
-  /* A category query is a complete map filter, not just a legend highlight:
-     opening it hides the other layers and asks only for the data it needs. */
   useEffect(() => {
-    if (!activeCategory) {
-      setShowPeaks(true);
-      setShowSpots(true);
-      setShowCaves(false);
-      setShowActivities(true);
+    if (visibleGroups.has("caving")) requestCaves();
+  }, [requestCaves, visibleGroups]);
+
+  const spotsByDiscipline = useMemo(() => {
+    const counts = new Map<ActivityId, number>();
+    for (const spot of spots ?? []) {
+      for (const discipline of spot.disciplines) {
+        const activity = SPOT_DISCIPLINE_TO_ACTIVITY[discipline.id];
+        if (activity) counts.set(activity, (counts.get(activity) ?? 0) + 1);
+      }
+    }
+    return counts;
+  }, [spots]);
+
+  function disciplineTotal(
+    group: ActivityGroupId,
+    discipline: ActivityId,
+  ): number | null {
+    if (group === "climbing") {
+      if (discipline === "via-ferrata") {
+        return activityDisciplineCount(group, discipline);
+      }
+      if (spots === null) return null;
+      return spotsByDiscipline.get(discipline) ?? 0;
+    }
+    if (group === "mountains-trails" && discipline === "peak-bagging") {
+      return PEAKS.length;
+    }
+    if (group === "caving" && discipline === "public-access-caves") {
+      return CAVES_META.publishedSystems;
+    }
+    return activityDisciplineCount(group, discipline);
+  }
+
+  const visibleSpotDisciplines = useMemo(() => {
+    if (!visibleGroups.has("climbing")) return [] as SpotDiscipline[];
+    const allVisible = CLIMBING_SPOT_DISCIPLINES.every(
+      (discipline) => !hiddenDisciplines.has(discipline.id),
+    );
+    if (allVisible) return null;
+    return CLIMBING_SPOT_DISCIPLINES.filter(
+      (discipline) => !hiddenDisciplines.has(discipline.id),
+    ).flatMap((discipline) => ACTIVITY_TO_SPOT_DISCIPLINES[discipline.id] ?? []);
+  }, [hiddenDisciplines, visibleGroups]);
+
+  const showSpots =
+    visibleGroups.has("climbing") &&
+    (visibleSpotDisciplines === null || visibleSpotDisciplines.length > 0);
+  const showPeaks =
+    visibleGroups.has("mountains-trails") &&
+    !hiddenDisciplines.has("peak-bagging");
+  const showCaves =
+    visibleGroups.has("caving") &&
+    !hiddenDisciplines.has("public-access-caves");
+
+  const mapActivityData = useMemo(() => {
+    const next: Partial<Record<ActivityGroupId, readonly ActivityPlace[]>> = {};
+    const cache = activityFilterCache.current;
+    for (const group of visibleActivityGroups) {
+      const places = activityData[group];
+      if (!places) continue;
+      /* Only a discipline in this category can change its points. Keeping the
+         previous array for every other category avoids re-uploading all 23k
+         activity features on each toggle. */
+      const hiddenKey = activityDisciplineOptions(group)
+        .filter((discipline) => hiddenDisciplines.has(discipline.id))
+        .map((discipline) => discipline.id)
+        .join("|");
+      const cached = cache.get(group);
+      if (cached?.places === places && cached.hiddenKey === hiddenKey) {
+        next[group] = cached.filtered;
+        continue;
+      }
+      const filtered = places.filter((place) =>
+        place.activities.some(
+          (activity) => !hiddenDisciplines.has(activityDisciplineFor(activity)),
+        ),
+      );
+      cache.set(group, { places, hiddenKey, filtered });
+      next[group] = filtered;
+    }
+    return next;
+  }, [activityData, hiddenDisciplines, visibleActivityGroups]);
+
+  function clearCategoryParam() {
+    if (!searchParams.has("category")) return;
+    const next = new URLSearchParams(searchParams);
+    next.delete("category");
+    setSearchParams(next, { replace: true });
+  }
+
+  function toggleGroup(group: ActivityGroupId) {
+    clearCategoryParam();
+    setVisibleGroups((current) => {
+      const next = new Set(current);
+      if (next.has(group)) {
+        next.delete(group);
+      } else {
+        next.add(group);
+      }
+      return next;
+    });
+    if (!visibleGroups.has(group)) {
+      setHiddenDisciplines((current) => {
+        const next = new Set(current);
+        for (const discipline of activityDisciplineOptions(group)) {
+          next.delete(discipline.id);
+        }
+        return next;
+      });
+    }
+  }
+
+  function toggleDiscipline(group: ActivityGroupId, discipline: ActivityId) {
+    clearCategoryParam();
+    /* An off category shows every discipline as off. Clicking one should turn
+       that discipline on and bring its category back, not hide it. */
+    if (!visibleGroups.has(group)) {
+      setVisibleGroups((current) => new Set(current).add(group));
+      setHiddenDisciplines((current) => {
+        const next = new Set(current);
+        next.delete(discipline);
+        return next;
+      });
       return;
     }
-    setShowPeaks(activeCategory === "summits");
-    setShowSpots(activeCategory === "climbing");
-    setShowCaves(activeCategory === "caves");
-    setShowActivities(activeActivityGroup !== null);
-    if (activeCategory === "caves") requestCaves();
-  }, [activeCategory, activeActivityGroup, requestCaves]);
+    setHiddenDisciplines((current) => {
+      const next = new Set(current);
+      if (next.has(discipline)) next.delete(discipline);
+      else next.add(discipline);
+      return next;
+    });
+  }
 
-  function toggleCaves() {
-    setShowCaves((current) => !current);
-    requestCaves();
+  function selectAll() {
+    clearCategoryParam();
+    setVisibleGroups(new Set(ALL_ACTIVITY_GROUPS));
+    setHiddenDisciplines(new Set());
+    setExpandedGroup(null);
   }
 
   function locateArea(area: PeakArea) {
@@ -225,15 +401,6 @@ export default function ExplorePage() {
     });
   }
 
-  /* Whole-degree source points and 0,0 are not placed on the globe, so the
-     layer count shows what is actually mapped rather than every record. */
-  const mappedRootCount =
-    spots === null
-      ? null
-      : spots.filter(
-          (spot) =>
-            spot.parentKey === null && spot.coordinateQuality === "mapped",
-        ).length;
   const spotsBySlug = useMemo(
     () => new Map((spots ?? []).map((spot) => [spot.slug, spot])),
     [spots],
@@ -279,12 +446,13 @@ export default function ExplorePage() {
           peaks={PEAKS}
           spots={spots ?? NO_SPOTS}
           caves={caves ?? NO_CAVES}
-          activities={activityData}
-          activeActivityGroups={activeGroups}
+          activities={mapActivityData}
+          activeActivityGroups={visibleActivityGroups}
           showPeaks={showPeaks}
           showSpots={showSpots}
           showCaves={showCaves}
-          showActivities={showActivities}
+          showActivities={visibleActivityGroups.length > 0}
+          visibleSpotDisciplines={visibleSpotDisciplines}
           focus={focus}
           location={location}
           units={units}
@@ -347,89 +515,144 @@ export default function ExplorePage() {
             setSearchParams(next, { replace: true });
           }}
         />
-        <button
-          type="button"
-          className="search-open spot-toggle"
-          aria-pressed={showPeaks}
-          onClick={() => setShowPeaks((current) => !current)}
+        <div
+          className="activity-legend globe-categories"
+          role="group"
+          aria-label="Globe categories"
         >
-          <Icon name="peak" size={15} />
-          <span className="search-open-label">
-            {showPeaks ? "Summits on" : "Summits off"}
-          </span>
-          <span className="spot-toggle__count">
-            {PEAKS.length.toLocaleString("en-US")}
-          </span>
-        </button>
-        <button
-          type="button"
-          className="search-open spot-toggle"
-          aria-pressed={showSpots}
-          onClick={() => {
-            setShowSpots((current) => !current);
-            requestSpots();
-          }}
-          title="Top-level climbing areas with a usable source coordinate"
-        >
-          <Icon name="crag" size={15} />
-          <span className="search-open-label">
-            {showSpots ? "Climbing areas on" : "Climbing areas off"}
-          </span>
-          <span className="spot-toggle__count">
-            {mappedRootCount === null
-              ? "…"
-              : mappedRootCount.toLocaleString("en-US")}
-          </span>
-        </button>
-        <button
-          type="button"
-          className="search-open spot-toggle activity-toggle"
-          aria-pressed={showActivities}
-          onClick={() => setShowActivities((current) => !current)}
-          title="Sourced category layers for water sports, trails, wheels and via ferrata"
-        >
-          <Icon name="pin" size={15} />
-          <span className="search-open-label">
-            {activeActivityGroup
-              ? `${activityGroupLabel(activeActivityGroup)} ${showActivities ? "on" : "off"}`
-              : showActivities
-                ? "Outdoor places on"
-                : "Outdoor places off"}
-          </span>
-          <span className="spot-toggle__count">
-            {(activeActivityGroup
-              ? ACTIVITY_GROUP_COUNTS[activeActivityGroup]
-              : ACTIVITY_META.count
-            ).toLocaleString("en-US")}
-          </span>
-        </button>
-        <div className="activity-legend" role="group" aria-label="Outdoor place categories">
-          <span className="eyebrow">Globe categories</span>
-          <Link
-            to="/explore"
-            className={`activity-legend__item${activeCategory ? "" : " is-active"}`}
-          >
-            <span className="activity-legend__all" aria-hidden="true" />
-            All outdoor places
-            <small>{ACTIVITY_META.count.toLocaleString("en-US")}</small>
-          </Link>
-          {MAP_LEGEND_CATEGORIES.map((category) => (
-            <Link
-              key={category.id}
-              to={`/explore?category=${category.id}`}
-              className={`activity-legend__item activity-legend__item--${category.id}${
-                activeCategory === category.id ? " is-active" : ""
+          <div className="globe-categories__head">
+            <span className="eyebrow">Globe categories</span>
+            <button
+              type="button"
+              className={`globe-categories__all${
+                visibleGroups.size === ALL_ACTIVITY_GROUPS.length &&
+                hiddenDisciplines.size === 0
+                  ? " is-active"
+                  : ""
               }`}
+              aria-pressed={
+                visibleGroups.size === ALL_ACTIVITY_GROUPS.length &&
+                hiddenDisciplines.size === 0
+              }
+              onClick={selectAll}
             >
-              <span className="activity-legend__dot" aria-hidden="true" />
-              {category.label}
-              <small>{category.total.toLocaleString("en-US")}</small>
-            </Link>
-          ))}
+              <span className="activity-legend__all" aria-hidden="true" />
+              All outdoor places
+              <small>{count(ALL_OUTDOOR_PLACES_COUNT)}</small>
+            </button>
+          </div>
+
+          {ACTIVITY_GROUP_DEFINITIONS.map((group) => {
+            const expanded = expandedGroup === group.id;
+            const groupVisible = visibleGroups.has(group.id);
+            const total = groupTotal(group.id);
+            return (
+              <div
+                className={`globe-category${groupVisible ? " is-on" : ""}`}
+                key={group.id}
+              >
+                <div className="globe-category__head">
+                  <button
+                    type="button"
+                    className="globe-category__toggle"
+                    aria-pressed={groupVisible}
+                    onClick={() => toggleGroup(group.id)}
+                    title={group.summary}
+                  >
+                    <span
+                      className="globe-category__dot"
+                      style={{ background: group.color }}
+                      aria-hidden="true"
+                    />
+                    <span className="globe-category__label">{group.label}</span>
+                    <small>{count(total)}</small>
+                  </button>
+                  <button
+                    type="button"
+                    className="globe-category__expand"
+                    aria-expanded={expanded}
+                    aria-controls={`globe-group-${group.id}`}
+                    aria-label={`${expanded ? "Hide" : "Show"} ${
+                      group.label
+                    } disciplines`}
+                    onClick={() =>
+                      setExpandedGroup(expanded ? null : group.id)
+                    }
+                  >
+                    <span aria-hidden="true">⌄</span>
+                  </button>
+                </div>
+
+                {expanded ? (
+                  <div
+                    className="globe-category__disciplines"
+                    id={`globe-group-${group.id}`}
+                  >
+                    {activityDisciplineOptions(group.id).map((discipline) => {
+                      const disciplineVisible =
+                        groupVisible && !hiddenDisciplines.has(discipline.id);
+                      const disciplineCount = disciplineTotal(
+                        group.id,
+                        discipline.id,
+                      );
+                      return (
+                        <button
+                          type="button"
+                          key={discipline.id}
+                          className={`globe-category__discipline${
+                            disciplineVisible ? " is-on" : ""
+                          }`}
+                          aria-pressed={disciplineVisible}
+                          onClick={() =>
+                            toggleDiscipline(group.id, discipline.id)
+                          }
+                          title={discipline.summary}
+                        >
+                          <span
+                            className="globe-category__subdot"
+                            style={{
+                              borderColor: group.color,
+                              background: disciplineVisible
+                                ? group.color
+                                : "transparent",
+                            }}
+                            aria-hidden="true"
+                          />
+                          <span>{discipline.label}</span>
+                          <small>
+                            {disciplineCount === null
+                              ? "…"
+                              : count(disciplineCount)}
+                          </small>
+                        </button>
+                      );
+                    })}
+                    {group.id === "climbing" ? (
+                      <p className="globe-category__note">
+                        Climbing areas carry source style counts; via ferrata
+                        is a climbing activity.
+                      </p>
+                    ) : null}
+                    {group.id === "caving" ? (
+                      <p className="globe-category__note">
+                        Show caves and guided caving have no verified places
+                        yet.
+                      </p>
+                    ) : null}
+                    {group.id === "air" ? (
+                      <p className="globe-category__note">
+                        No verified launch sites yet.
+                      </p>
+                    ) : null}
+                  </div>
+                ) : null}
+              </div>
+            );
+          })}
         </div>
         {activityLoading ? (
           <p className="map-data-status" role="status">
-            Loading {activeActivityGroup ? activityGroupLabel(activeActivityGroup).toLowerCase() : "all outdoor place categories"}…
+            Loading outdoor place categories…
           </p>
         ) : null}
         {activityError ? (
@@ -484,22 +707,6 @@ export default function ExplorePage() {
             </button>
           </p>
         ) : null}
-        <button
-          type="button"
-          className="search-open spot-toggle cave-toggle"
-          aria-pressed={showCaves}
-          onClick={toggleCaves}
-        >
-          <Icon name="pin" size={15} />
-          <span className="search-open-label">
-            {showCaves ? "Caves on" : "Caves off"}
-          </span>
-          <span className="spot-toggle__count">
-            {caves === null
-              ? "…"
-              : caves.length.toLocaleString("en-US")}
-          </span>
-        </button>
       </div>
 
       <div
@@ -520,9 +727,9 @@ export default function ExplorePage() {
           caves
         </Link>
         <span aria-hidden="true">/</span>
-        <Link to="/activities/water">
+        <Link to="/activities">
           <strong>{ACTIVITY_META.count.toLocaleString("en-US")}</strong>{" "}
-          outdoor places
+          activity places
         </Link>
       </div>
 
@@ -602,7 +809,9 @@ export default function ExplorePage() {
           >
             ×
           </button>
-          <p className="eyebrow">Cave · {selectedCave.country}</p>
+          <p className="eyebrow">
+            Caving · Public-access cave · {selectedCave.country}
+          </p>
           <h2>{selectedCave.name}</h2>
           <p className="globe-preview__meta">
             {[
@@ -666,7 +875,8 @@ export default function ExplorePage() {
             ×
           </button>
           <p className="eyebrow">
-            {peakListLabel(selectedPeak)} · #{selectedPeak.rank}
+            Peak bagging · {peakListLabel(selectedPeak)} · #
+            {selectedPeak.rank}
           </p>
           <h2>{selectedPeak.name}</h2>
           <p className="globe-preview__meta">

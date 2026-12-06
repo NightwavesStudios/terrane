@@ -23,7 +23,16 @@ const headSampleArg = args.indexOf("--head-sample");
 const headSample = headSampleArg >= 0 ? Number(args[headSampleArg + 1]) : 0;
 
 async function publishedActivitySlugs() {
-  const groups = ["water", "trail", "snow", "wheels", "vertical"];
+  const groups = [
+    "climbing",
+    "mountains-trails",
+    "caving",
+    "paddling",
+    "water",
+    "cycling-riding",
+    "snow-ice",
+    "air",
+  ];
   const slugs = new Set();
   for (const group of groups) {
     const bundle = JSON.parse(

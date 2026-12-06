@@ -38,7 +38,16 @@ const verbose = args.includes("--verbose");
 const limitIndex = args.indexOf("--limit");
 const limit = limitIndex >= 0 ? Math.max(1, Number(args[limitIndex + 1]) || 20) : 20;
 
-const ACTIVITY_GROUPS = ["water", "trail", "snow", "wheels", "vertical"];
+const ACTIVITY_GROUPS = [
+  "climbing",
+  "mountains-trails",
+  "caving",
+  "paddling",
+  "water",
+  "cycling-riding",
+  "snow-ice",
+  "air",
+];
 const CLOSURE_WORDS =
   /\b(?:private property|no access|no public access|no climbing|keep out|closed to (?:the )?public|access prohibited)\b/i;
 const CLIMBING_PLACEHOLDER =

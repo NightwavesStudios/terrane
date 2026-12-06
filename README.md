@@ -20,7 +20,7 @@ the catalogue.
 | Caves | 502 systems / 554 entrances | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence. |
 | Summits | 6,328 | 23 publisher peak lists plus a 4,853-record Wikidata summit index; 682 derived mountain ranges. |
 | Mountain ranges | 682 | Derived browse groupings from sourced summits; not independent boundaries. |
-| Activity places | 23,470 | 17 activities in 130 countries: water sports, trails, snow sports, wheels and via ferrata. 1,132 hand-reviewed and 22,338 generated records; 47 have human-written area summaries. |
+| Activity places | 23,470 | 46 disciplines across the eight map categories; 17 source activity IDs in 130 countries. 1,132 hand-reviewed and 22,338 generated records; 47 have human-written area summaries. |
 | Route objectives | 12 | One editorial Tensleep Canyon list from a USFS inventory. |
 
 The remaining source records are quarantined with a reason; they are kept for
@@ -32,8 +32,9 @@ The exact counts, sources, licences, verification rules and known gaps are in
 
 - **Explore** — globe, Discover search, location-aware nearby suggestions, and
   separate climbing, cave and summit layers.
-- **Places** — climbing areas, caves, summits and the five activity categories:
-  Water sports, Trails, Snow sports, Wheels and Via ferrata.
+- **Places** — climbing areas, caves, summits and the eight map categories:
+  Climbing, Mountains & Trails, Caving, Paddling, Water, Cycling & Riding,
+  Snow & Ice and Air.
 - **Place pages** — identity, location, source evidence, confidence, access
   caveat and outbound planning links. OpenStreetMap stays an audit source, never
   the destination link.

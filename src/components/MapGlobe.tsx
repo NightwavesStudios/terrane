@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   AttributionControl,
   LngLat,
@@ -9,8 +9,13 @@ import {
   type IControl,
 } from "maplibre-gl";
 import type { CaveSystem } from "../lib/caves";
-import type { ClimbingSpot } from "../lib/climbingSpots";
-import type { ActivityGroupId, ActivityPlace } from "../types/activity";
+import type { ClimbingSpot, SpotDiscipline } from "../lib/climbingSpots";
+import {
+  ACTIVITY_GROUPS,
+  ACTIVITY_GROUP_DEFINITIONS,
+  type ActivityGroupId,
+  type ActivityPlace,
+} from "../types/activity";
 import type { Peak } from "../types/geography";
 import type { UserLocation } from "../types/location";
 import type { Units } from "../lib/format";
@@ -100,47 +105,65 @@ const CAVE_LAYERS = [
   "cave-hit",
 ] as const;
 
-const ACTIVITY_GROUP_IDS = [
-  "water",
-  "trail",
-  "snow",
-  "wheels",
-  "vertical",
-] as const satisfies readonly ActivityGroupId[];
+const ACTIVITY_GROUP_IDS = ACTIVITY_GROUPS;
 
+const ACTIVITY_COLORS = Object.fromEntries(
+  ACTIVITY_GROUP_DEFINITIONS.map((group) => [group.id, group.color]),
+) as Record<ActivityGroupId, string>;
+
+/* One colour per main category. The point colour is the taxonomy's swatch;
+   clusters use a darker and lighter shade of the same hue. */
 const ACTIVITY_STYLES: Record<
   ActivityGroupId,
   { point: string; cluster: string; clusterLarge: string; clusterHalo: string }
 > = {
-  water: {
-    point: "#5cb7d8",
-    cluster: "#3e8fa8",
-    clusterLarge: "#8cc9d8",
-    clusterHalo: "rgba(92, 183, 216, 0.45)",
+  climbing: {
+    point: ACTIVITY_COLORS.climbing,
+    cluster: "#a8633f",
+    clusterLarge: "#efb99b",
+    clusterHalo: "rgba(227, 155, 115, 0.45)",
   },
-  trail: {
-    point: "#8bc9a5",
+  "mountains-trails": {
+    point: ACTIVITY_COLORS["mountains-trails"],
     cluster: "#568f73",
     clusterLarge: "#a8d8b8",
     clusterHalo: "rgba(139, 201, 165, 0.45)",
   },
-  snow: {
-    point: "#a9c7e6",
-    cluster: "#5d7fa6",
-    clusterLarge: "#c6dcf0",
-    clusterHalo: "rgba(169, 199, 230, 0.45)",
+  caving: {
+    point: ACTIVITY_COLORS.caving,
+    cluster: "#7f68b8",
+    clusterLarge: "#d0c3f2",
+    clusterHalo: "rgba(185, 167, 230, 0.45)",
   },
-  wheels: {
-    point: "#d8b567",
+  paddling: {
+    point: ACTIVITY_COLORS.paddling,
+    cluster: "#3e8fa8",
+    clusterLarge: "#8cc9d8",
+    clusterHalo: "rgba(92, 183, 216, 0.45)",
+  },
+  water: {
+    point: ACTIVITY_COLORS.water,
+    cluster: "#3d639c",
+    clusterLarge: "#93b3e3",
+    clusterHalo: "rgba(95, 143, 206, 0.45)",
+  },
+  "cycling-riding": {
+    point: ACTIVITY_COLORS["cycling-riding"],
     cluster: "#9a7838",
     clusterLarge: "#e3c98e",
     clusterHalo: "rgba(216, 181, 103, 0.45)",
   },
-  vertical: {
-    point: "#db8f6d",
-    cluster: "#a85f42",
-    clusterLarge: "#e9ae90",
-    clusterHalo: "rgba(219, 143, 109, 0.45)",
+  "snow-ice": {
+    point: ACTIVITY_COLORS["snow-ice"],
+    cluster: "#5d7fa6",
+    clusterLarge: "#c6dcf0",
+    clusterHalo: "rgba(169, 199, 230, 0.45)",
+  },
+  air: {
+    point: ACTIVITY_COLORS.air,
+    cluster: "#a5688e",
+    clusterLarge: "#efc4da",
+    clusterHalo: "rgba(224, 162, 196, 0.45)",
   },
 };
 
@@ -313,11 +336,11 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
           "circle-color": [
             "step",
             ["get", "point_count"],
-            "#7fb8a3",
+            "#b0714e",
             50,
-            "#9acbb8",
+            "#c98a63",
             200,
-            "#c4e3d5",
+            "#efb99b",
           ],
           "circle-radius": [
             "step",
@@ -329,7 +352,7 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
             17,
           ],
           "circle-stroke-width": 1,
-          "circle-stroke-color": "rgba(196, 227, 213, 0.45)",
+          "circle-stroke-color": "rgba(239, 185, 155, 0.45)",
           "circle-opacity": 0.9,
         },
       },
@@ -362,7 +385,7 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
         minzoom: tier.minZoom,
         filter: ["!", ["has", "point_count"]],
         paint: {
-          "circle-color": "#84c7ad",
+          "circle-color": "#e39b73",
           "circle-radius": tier.id === "detail" ? 2.4 : 3.4,
           "circle-stroke-width": 0.8,
           "circle-stroke-color": "#05070c",
@@ -813,6 +836,8 @@ interface Props {
   showSpots?: boolean;
   showCaves?: boolean;
   showActivities?: boolean;
+  /** When set, only climbing spots with one of these styles are drawn. */
+  visibleSpotDisciplines?: readonly SpotDiscipline[] | null;
   focus?: GlobeFocus | null;
   location?: UserLocation | null;
   units?: Units;
@@ -830,6 +855,7 @@ export default function MapGlobe({
   showSpots = true,
   showCaves = false,
   showActivities = true,
+  visibleSpotDisciplines = null,
   focus = null,
   location = null,
   units = "imperial",
@@ -845,6 +871,20 @@ export default function MapGlobe({
   const [failed, setFailed] = useState(false);
   const [mapReady, setMapReady] = useState(false);
   const [retryKey, setRetryKey] = useState(0);
+  const activityDataRef = useRef<
+    Partial<Record<ActivityGroupId, readonly ActivityPlace[]>>
+  >({});
+  const filteredSpots = useMemo(
+    () =>
+      visibleSpotDisciplines === null
+        ? spots
+        : spots.filter((spot) =>
+            spot.disciplines.some((discipline) =>
+              visibleSpotDisciplines.includes(discipline.id),
+            ),
+          ),
+    [spots, visibleSpotDisciplines],
+  );
 
   useEffect(() => {
     onSelectRef.current = onSelect;
@@ -868,22 +908,22 @@ export default function MapGlobe({
     const liveMap = mapRef.current;
     if (!liveMap || !mapReady) return;
     try {
-      ensureSpotLayers(liveMap, spots);
+      ensureSpotLayers(liveMap, filteredSpots);
     } catch (error) {
       if (import.meta.env.DEV) console.error("Terrane spot layers", error);
     }
-  }, [mapReady, spots]);
+  }, [mapReady, filteredSpots]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
     if (!liveMap || !mapReady) return;
+    const desired = showPeaks ? "visible" : "none";
     for (const layer of PEAK_LAYERS) {
-      if (liveMap.getLayer(layer)) {
-        liveMap.setLayoutProperty(
-          layer,
-          "visibility",
-          showPeaks ? "visible" : "none",
-        );
+      if (
+        liveMap.getLayer(layer) &&
+        liveMap.getLayoutProperty(layer, "visibility") !== desired
+      ) {
+        liveMap.setLayoutProperty(layer, "visibility", desired);
       }
     }
   }, [mapReady, showPeaks, peaks]);
@@ -891,16 +931,16 @@ export default function MapGlobe({
   useEffect(() => {
     const liveMap = mapRef.current;
     if (!liveMap || !mapReady) return;
+    const desired = showSpots ? "visible" : "none";
     for (const layer of SPOT_LAYERS) {
-      if (liveMap.getLayer(layer)) {
-        liveMap.setLayoutProperty(
-          layer,
-          "visibility",
-          showSpots ? "visible" : "none",
-        );
+      if (
+        liveMap.getLayer(layer) &&
+        liveMap.getLayoutProperty(layer, "visibility") !== desired
+      ) {
+        liveMap.setLayoutProperty(layer, "visibility", desired);
       }
     }
-  }, [mapReady, showSpots, spots]);
+  }, [mapReady, showSpots, filteredSpots]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -913,11 +953,25 @@ export default function MapGlobe({
   }, [mapReady, caves]);
 
   useEffect(() => {
+    if (!mapReady) {
+      /* A fresh map style has no layers yet; force the next data pass to add
+         them back after a retry. */
+      activityDataRef.current = {};
+    }
+  }, [mapReady, retryKey]);
+
+  useEffect(() => {
     const liveMap = mapRef.current;
     if (!liveMap || !mapReady) return;
     for (const group of ACTIVITY_GROUP_IDS) {
+      const data = activities[group];
+      /* A hidden category is omitted from `activities`. Leave its source in
+         place and just hide its layers; re-uploading every category on a
+         toggle is what made the panel freeze. */
+      if (!data || activityDataRef.current[group] === data) continue;
+      activityDataRef.current[group] = data;
       try {
-        ensureActivityLayers(liveMap, group, activities[group] ?? []);
+        ensureActivityLayers(liveMap, group, data);
       } catch (error) {
         if (import.meta.env.DEV) console.error(`Terrane ${group} activity layers`, error);
       }
@@ -927,13 +981,13 @@ export default function MapGlobe({
   useEffect(() => {
     const liveMap = mapRef.current;
     if (!liveMap || !mapReady) return;
+    const desired = showCaves ? "visible" : "none";
     for (const layer of CAVE_LAYERS) {
-      if (liveMap.getLayer(layer)) {
-        liveMap.setLayoutProperty(
-          layer,
-          "visibility",
-          showCaves ? "visible" : "none",
-        );
+      if (
+        liveMap.getLayer(layer) &&
+        liveMap.getLayoutProperty(layer, "visibility") !== desired
+      ) {
+        liveMap.setLayoutProperty(layer, "visibility", desired);
       }
     }
   }, [mapReady, showCaves, caves]);
@@ -943,16 +997,18 @@ export default function MapGlobe({
     if (!liveMap || !mapReady) return;
     const visibleGroups = new Set(activeActivityGroups);
     for (const group of ACTIVITY_GROUP_IDS) {
+      const desired =
+        showActivities && visibleGroups.has(group) ? "visible" : "none";
       for (const layer of Object.values(activityLayerIds(group))) {
-        if (!liveMap.getLayer(layer)) continue;
-        liveMap.setLayoutProperty(
-          layer,
-          "visibility",
-          showActivities && visibleGroups.has(group) ? "visible" : "none",
-        );
+        if (
+          liveMap.getLayer(layer) &&
+          liveMap.getLayoutProperty(layer, "visibility") !== desired
+        ) {
+          liveMap.setLayoutProperty(layer, "visibility", desired);
+        }
       }
     }
-  }, [mapReady, showActivities, activeActivityGroups, activities]);
+  }, [mapReady, showActivities, activeActivityGroups]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -1076,11 +1132,11 @@ export default function MapGlobe({
             "circle-color": [
               "step",
               ["get", "point_count"],
-              "#d9c9a7",
+              "#6f9f7f",
               10,
-              "#efdcb8",
+              "#9fcaae",
               40,
-              "#f7eeda",
+              "#cfe6d5",
             ],
             "circle-radius": [
               "step",
@@ -1092,7 +1148,7 @@ export default function MapGlobe({
               23,
             ],
             "circle-stroke-width": 1,
-            "circle-stroke-color": "rgba(247, 238, 218, 0.5)",
+            "circle-stroke-color": "rgba(207, 230, 213, 0.5)",
             "circle-opacity": 0.94,
           },
         });
@@ -1119,7 +1175,7 @@ export default function MapGlobe({
           minzoom: tier.minZoom,
           filter: ["!", ["has", "point_count"]],
           paint: {
-            "circle-color": "rgba(141, 214, 191, 0.16)",
+            "circle-color": "rgba(139, 201, 165, 0.18)",
             "circle-radius": 10,
             "circle-blur": 0.4,
           },
@@ -1132,7 +1188,7 @@ export default function MapGlobe({
           minzoom: tier.minZoom,
           filter: ["!", ["has", "point_count"]],
           paint: {
-            "circle-color": "#f7eeda",
+            "circle-color": "#cfe6d5",
             "circle-radius": 4.5,
             "circle-stroke-width": 1,
             "circle-stroke-color": "#05070c",

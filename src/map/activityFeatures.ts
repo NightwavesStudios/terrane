@@ -1,5 +1,11 @@
 import { activityGroupOf } from "../data/activityPlaces";
-import type { ActivityGroupId, ActivityPlace } from "../types/activity";
+import {
+  activityDisciplineFor,
+  type ActivityGroupId,
+  type ActivityId,
+  type ActivityPlace,
+  type RecordedActivityId,
+} from "../types/activity";
 
 export interface ActivityFeature {
   type: "Feature";
@@ -7,7 +13,10 @@ export interface ActivityFeature {
     slug: string;
     name: string;
     group: ActivityGroupId;
-    activity: string;
+    /** The record's primary activity id, including legacy aliases. */
+    activity: RecordedActivityId;
+    /** The modern discipline the primary activity belongs to. */
+    discipline: ActivityId;
     country: string;
     region: string;
   };
@@ -37,6 +46,7 @@ export function buildActivityFeatures(places: readonly ActivityPlace[]): Activit
         name: place.name,
         group: activityGroupOf(place),
         activity: place.activities[0],
+        discipline: activityDisciplineFor(place.activities[0]),
         country: place.country,
         region: place.region,
       },

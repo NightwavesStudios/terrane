@@ -1,6 +1,10 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
-import { ACTIVITY_COUNTS, ACTIVITY_META } from "../data/activityPlaces";
+import {
+  ACTIVITY_GROUP_COUNTS,
+  ACTIVITY_META,
+} from "../data/activityPlaces";
+import { ACTIVITY_GROUP_DEFINITIONS } from "../types/activity";
 import { ACTIVITY_PHOTOS_META } from "../data/activityPhotos";
 import { LISTS, PEAKS, PLACES } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
@@ -8,7 +12,6 @@ import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
 import { WORLD_SUMMITS_META } from "../data/worldSummits";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
-import { ACTIVITY_DEFINITIONS } from "../types/activity";
 import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
 import { PEAK_AREAS } from "../lib/peakAreas";
 
@@ -124,7 +127,7 @@ export default function DataPage() {
               </tr>
               <tr>
                 <th scope="row">
-                  <Link to="/activities/water">Outdoor places</Link>
+                  <Link to="/activities">Outdoor activity places</Link>
                 </th>
                 <td data-label="Records">
                   {ACTIVITY_META.count.toLocaleString("en-US")}
@@ -133,22 +136,21 @@ export default function DataPage() {
                   Verified public sources · checked {ACTIVITY_META.checkedAt}
                 </td>
                 <td data-label="What it is">
-                  Water sports, trails, snow sports, wheels and via ferratas:
-                  paddling, whitewater, tubing, surfing, scuba diving, hiking,
-                  backpacking, alpine skiing, snowboarding, ski touring,
-                  cross-country skiing, snowshoeing, sledding, horse riding,
-                  cycling, mountain biking and via ferratas
+                  Eight activity categories: climbing, mountains &amp; trails,
+                  caving, paddling, water, cycling &amp; riding, snow &amp;
+                  ice, and air. Every place is source-verified; disciplines
+                  without verified places yet are shown but empty.
                 </td>
               </tr>
             </tbody>
           </table>
           <p className="page-footnote">
-            Outdoor place coverage, as memberships:{" "}
-            {ACTIVITY_DEFINITIONS.map(
-              (activity) =>
-                `${activity.label} ${ACTIVITY_COUNTS[activity.id].toLocaleString("en-US")}`,
+            Outdoor place coverage by main category:{" "}
+            {ACTIVITY_GROUP_DEFINITIONS.map(
+              (group) =>
+                `${group.label} ${ACTIVITY_GROUP_COUNTS[group.id].toLocaleString("en-US")}`,
             ).join(" · ")}
-            .
+            . Each category is split into the disciplines listed on its page.
           </p>
           <p className="page-footnote">
             A climbing area is a location, not a route list. A cave record is a

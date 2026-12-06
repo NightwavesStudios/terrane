@@ -24,25 +24,38 @@ const CURATED_FILE = "data/activity-places.json";
 const GENERATED_FILE = "data/activity-osm-places.json";
 const OUTPUT_DIR = path.join("public", "data", "activity");
 const META_FILE = path.join("data", "activity-meta.json");
-const GROUP_IDS = ["water", "trail", "snow", "wheels", "vertical"];
+/* The eight main categories are the map/toggle units. Existing activity ids
+   are preserved in the records; only the category bundle they belong to
+   changes. Whitewater stays a kayaking subtype, alpine skiing folds into
+   skiing, and horse riding folds into horseback riding. */
+const GROUP_IDS = [
+  "climbing",
+  "mountains-trails",
+  "caving",
+  "paddling",
+  "water",
+  "cycling-riding",
+  "snow-ice",
+  "air",
+];
 const GROUP_OF = {
-  kayaking: "water",
-  whitewater: "water",
-  tubing: "water",
+  kayaking: "paddling",
+  whitewater: "paddling",
+  tubing: "paddling",
   surfing: "water",
   "scuba-diving": "water",
-  hiking: "trail",
-  backpacking: "trail",
-  "alpine-skiing": "snow",
-  snowboarding: "snow",
-  "ski-touring": "snow",
-  "cross-country-skiing": "snow",
-  snowshoeing: "snow",
-  sledding: "snow",
-  "horse-riding": "trail",
-  "mountain-biking": "wheels",
-  cycling: "wheels",
-  "via-ferrata": "vertical",
+  hiking: "mountains-trails",
+  backpacking: "mountains-trails",
+  "alpine-skiing": "snow-ice",
+  snowboarding: "snow-ice",
+  "ski-touring": "snow-ice",
+  "cross-country-skiing": "snow-ice",
+  snowshoeing: "snow-ice",
+  sledding: "snow-ice",
+  "horse-riding": "cycling-riding",
+  "mountain-biking": "cycling-riding",
+  cycling: "cycling-riding",
+  "via-ferrata": "climbing",
 };
 
 export function buildActivityBundles() {
@@ -54,7 +67,7 @@ export function buildActivityBundles() {
 
   function groupFor(place) {
     const primary = place.activities?.[0];
-    return GROUP_OF[primary] ?? "trail";
+    return GROUP_OF[primary] ?? "mountains-trails";
   }
 
   const LOCATION_QUALIFIER =

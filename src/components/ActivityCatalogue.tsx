@@ -1,20 +1,43 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import {
-  ACTIVITY_COUNTS,
-  ACTIVITY_GROUP_ACTIVITY_COUNTS,
   ACTIVITY_GROUP_COUNTS,
   ACTIVITY_META,
+  activityDisciplineCount,
+  activityDisciplineOptions,
   activityGroupLabel,
   activityPlaceSearchText,
   activityPlaceSummary,
   loadActivityGroup,
   normalizeSearchText,
+  placeHasDiscipline,
   type ActivityGroupData,
 } from "../data/activityPlaces";
-import { ACTIVITY_DEFINITIONS, type ActivityGroupId, type ActivityId } from "../types/activity";
+import {
+  activityDisciplineFor,
+  type ActivityGroupId,
+  type ActivityId,
+} from "../types/activity";
 
 const PAGE_SIZE = 60;
+
+/** Record catalogues that sit alongside the activity layer. */
+const RECORD_CATALOGUES: Partial<
+  Record<ActivityGroupId, { href: string; label: string }>
+> = {
+  climbing: {
+    href: "/climbing",
+    label: "Browse the climbing area catalogue",
+  },
+  "mountains-trails": {
+    href: "/summits",
+    label: "Browse the summit catalogue",
+  },
+  caving: {
+    href: "/caves",
+    label: "Browse the cave catalogue",
+  },
+};
 
 function count(value: number): string {
   return value.toLocaleString("en-US");
@@ -30,7 +53,8 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
   const [loadError, setLoadError] = useState("");
   const [attempt, setAttempt] = useState(0);
   const deferredQuery = useDeferredValue(query);
-  const groupActivities = ACTIVITY_DEFINITIONS.filter((definition) => definition.group === group);
+  const groupActivities = activityDisciplineOptions(group);
+  const recordCatalogue = RECORD_CATALOGUES[group];
 
   useEffect(() => {
     let cancelled = false;
@@ -65,11 +89,14 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
   }, [deferredQuery, activity, country]);
 
   const groupPlaces = loaded?.places ?? [];
-  const groupActivityCounts = useMemo(() => {
+  const groupDisciplineCounts = useMemo(() => {
     const counts = new Map<ActivityId, number>();
     for (const place of groupPlaces) {
-      for (const id of place.activities) {
-        counts.set(id, (counts.get(id) ?? 0) + 1);
+      const disciplines = new Set(
+        place.activities.map((entry) => activityDisciplineFor(entry)),
+      );
+      for (const discipline of disciplines) {
+        counts.set(discipline, (counts.get(discipline) ?? 0) + 1);
       }
     }
     return counts;
@@ -87,9 +114,10 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
 
   const filtered = useMemo(() => {
     const needle = normalizeSearchText(deferredQuery);
-    const pool = activity === "all"
-      ? groupPlaces
-      : groupPlaces.filter((place) => place.activities.includes(activity));
+    const pool =
+      activity === "all"
+        ? groupPlaces
+        : groupPlaces.filter((place) => placeHasDiscipline(place, activity));
     return pool
       .filter((place) => {
         if (country !== "all" && place.country !== country) return false;
@@ -103,6 +131,8 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
       });
   }, [activity, country, deferredQuery, groupPlaces, loaded?.curatedSlugs]);
 
+  const hasPlaces = groupPlaces.length > 0;
+
   return (
     <>
       <section className="place-controls" aria-label={`Filter ${activityGroupLabel(group)}`}>
@@ -114,7 +144,7 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder={`Search ${activityGroupLabel(group).toLowerCase()}, a country, a river or a trail`}
-              aria-label={`Search ${activityGroupLabel(group)} places by name, country or activity`}
+              aria-label={`Search ${activityGroupLabel(group)} places by name, country or discipline`}
             />
           </label>
           <label className="form-field">
@@ -134,15 +164,18 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
           </label>
         </div>
 
-        <div className="place-styles" role="group" aria-label={`Filter ${activityGroupLabel(group)} by activity`}>
-          <span className="eyebrow">Activity</span>
+        <div className="place-styles" role="group" aria-label={`Filter ${activityGroupLabel(group)} by discipline`}>
+          <span className="eyebrow">Discipline</span>
           <button
             type="button"
             className={`type-tab${activity === "all" ? " type-tab--active" : ""}`}
             aria-pressed={activity === "all"}
             onClick={() => setActivity("all")}
           >
-            All <small>{count(loaded ? groupPlaces.length : ACTIVITY_GROUP_COUNTS[group])}</small>
+            All{" "}
+            <small>
+              {count(loaded ? groupPlaces.length : ACTIVITY_GROUP_COUNTS[group])}
+            </small>
           </button>
           {groupActivities.map((definition) => (
             <button
@@ -155,9 +188,8 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
               {definition.label}{" "}
               <small>
                 {count(
-                  groupActivityCounts.get(definition.id) ??
-                    ACTIVITY_GROUP_ACTIVITY_COUNTS[group][definition.id] ??
-                    ACTIVITY_COUNTS[definition.id],
+                  groupDisciplineCounts.get(definition.id) ??
+                    activityDisciplineCount(group, definition.id),
                 )}
               </small>
             </button>
@@ -171,9 +203,9 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
               : `Loading ${count(ACTIVITY_GROUP_COUNTS[group])} ${activityGroupLabel(group).toLowerCase()} places…`}
           </span>
           <span>
-            {count(ACTIVITY_GROUP_COUNTS[group])} in this category ·{" "}
-            {count(ACTIVITY_META.countries)} countries · checked{" "}
-            {ACTIVITY_META.checkedAt}
+            {count(ACTIVITY_GROUP_COUNTS[group])} in this category
+            {hasPlaces ? ` · ${count(countries.length)} countries` : ""} ·
+            checked {ACTIVITY_META.checkedAt}
           </span>
         </div>
       </section>
@@ -200,7 +232,26 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
         </p>
       ) : null}
 
-      {loaded && filtered.length ? (
+      {loaded && !hasPlaces ? (
+        <section className="data-card">
+          <h2>No verified {activityGroupLabel(group).toLowerCase()} places yet.</h2>
+          <p>
+            The category and its {groupActivities.length} disciplines are in
+            place, but no place has passed the source check for this activity
+            layer yet. A record appears only after a public source confirms the
+            activity and the location.
+          </p>
+          {recordCatalogue ? (
+            <div className="form-actions">
+              <Link to={recordCatalogue.href} className="button">
+                {recordCatalogue.label}
+              </Link>
+            </div>
+          ) : null}
+        </section>
+      ) : null}
+
+      {loaded && hasPlaces && filtered.length ? (
         <>
           <div className="list-index place-list">
             {filtered.slice(0, visible).map((place) => (
@@ -239,10 +290,10 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
         </>
       ) : null}
 
-      {loaded && !filtered.length ? (
+      {loaded && hasPlaces && !filtered.length ? (
         <section className="data-card">
           <h2>No {activityGroupLabel(group).toLowerCase()} place matches that search.</h2>
-          <p>Try another activity in this category, a country or a shorter name.</p>
+          <p>Try another discipline in this category, a country or a shorter name.</p>
           <div className="form-actions">
             <button
               type="button"
@@ -257,6 +308,13 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
             </button>
           </div>
         </section>
+      ) : null}
+
+      {recordCatalogue && hasPlaces ? (
+        <p className="page-footnote">
+          Looking for the place catalogue rather than the activity layer?{" "}
+          <Link to={recordCatalogue.href}>{recordCatalogue.label}</Link>.
+        </p>
       ) : null}
 
       <p className="page-footnote">

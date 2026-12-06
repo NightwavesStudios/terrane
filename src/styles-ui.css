@@ -4732,25 +4732,6 @@ body {
   letter-spacing: 0.04em;
 }
 
-/* ── cave entrances ───────────────────────────────────────── */
-.activity-toggle[aria-pressed="true"] {
-  border-color: rgba(139, 201, 165, 0.42);
-  color: #d7f0e2;
-}
-
-.activity-toggle[aria-pressed="true"] .spot-toggle__count {
-  color: #9bcbb9;
-}
-
-.cave-toggle[aria-pressed="true"] {
-  border-color: rgba(203, 188, 243, 0.42);
-  color: #e9e2fa;
-}
-
-.cave-toggle[aria-pressed="true"] .spot-toggle__count {
-  color: #cbbcf3;
-}
-
 .explore-meta {
   flex-wrap: wrap;
   max-width: min(620px, calc(100% - 60px));
@@ -5017,17 +4998,23 @@ body {
   }
 }
 
-/* ── activity category legend and load states ─────────────── */
+/* ── globe category tree and load states ──────────────────── */
 .activity-legend {
-  width: min(248px, calc(100vw - 44px));
+  width: min(292px, calc(100vw - 44px));
+  max-height: min(64vh, 680px);
   padding: 10px;
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 2px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   border: 1px solid rgba(237, 239, 245, 0.14);
   border-radius: 14px;
-  background: rgba(5, 9, 15, 0.82);
+  background: rgba(5, 9, 15, 0.86);
   backdrop-filter: blur(14px);
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(237, 239, 245, 0.2) transparent;
 }
 
 .activity-legend .eyebrow {
@@ -5035,53 +5022,214 @@ body {
   font-size: 8px;
 }
 
-.activity-legend__item {
+.globe-categories__head {
+  display: grid;
+  gap: 1px;
+  padding-bottom: 3px;
+}
+
+.globe-categories__all {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 8px;
+  width: 100%;
+  padding: 7px 8px;
+  border: 0;
   border-radius: 8px;
-  color: rgba(237, 239, 245, 0.66);
-  font: 500 10px var(--body);
-  transition: color 0.15s ease, background 0.15s ease;
+  background: none;
+  color: rgba(237, 239, 245, 0.72);
+  font: 600 10px var(--body);
+  text-align: left;
+  cursor: pointer;
 }
 
-.activity-legend__item:hover,
-.activity-legend__item.is-active {
+.globe-categories__all:hover,
+.globe-categories__all.is-active {
   color: #f0f5f9;
   background: rgba(237, 239, 245, 0.08);
 }
 
-.activity-legend__item.is-active {
+.globe-categories__all.is-active {
   box-shadow: inset 0 0 0 1px rgba(237, 239, 245, 0.1);
 }
 
-.activity-legend__item small {
+.globe-categories__all small {
   margin-left: auto;
   color: rgba(237, 239, 245, 0.45);
   font: 9px var(--mono);
 }
 
-.activity-legend__dot,
 .activity-legend__all {
-  width: 7px;
-  height: 7px;
+  width: 8px;
+  height: 8px;
   flex: 0 0 auto;
   border-radius: 50%;
-  background: #b8cbd8;
+  background: conic-gradient(
+    #e39b73 0 12.5%,
+    #8bc9a5 12.5% 25%,
+    #b9a7e6 25% 37.5%,
+    #5cb7d8 37.5% 50%,
+    #5f8fce 50% 62.5%,
+    #d8b567 62.5% 75%,
+    #a9c7e6 75% 87.5%,
+    #e0a2c4 87.5%
+  );
 }
 
-.activity-legend__all {
-  background: conic-gradient(#5cb7d8 0 25%, #8bc9a5 25% 50%, #d8b567 50% 75%, #db8f6d 75%);
+.globe-category {
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
 }
 
-.activity-legend__item--climbing .activity-legend__dot { background: #84c7ad; }
-.activity-legend__item--caves .activity-legend__dot { background: #b9a7e6; }
-.activity-legend__item--summits .activity-legend__dot { background: #efdcb8; }
-.activity-legend__item--water .activity-legend__dot { background: #5cb7d8; }
-.activity-legend__item--trail .activity-legend__dot { background: #8bc9a5; }
-.activity-legend__item--wheels .activity-legend__dot { background: #d8b567; }
-.activity-legend__item--vertical .activity-legend__dot { background: #db8f6d; }
+.globe-category.is-on {
+  background: rgba(237, 239, 245, 0.035);
+}
+
+.globe-category__head {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.globe-category__toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  padding: 7px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: rgba(237, 239, 245, 0.6);
+  font: 600 10px var(--body);
+  text-align: left;
+  cursor: pointer;
+}
+
+.globe-category.is-on .globe-category__toggle {
+  color: #f0f5f9;
+}
+
+.globe-category__toggle:hover,
+.globe-category__toggle:focus-visible {
+  background: rgba(237, 239, 245, 0.06);
+}
+
+.globe-category__toggle small {
+  margin-left: auto;
+  color: rgba(237, 239, 245, 0.42);
+  font: 9px var(--mono);
+}
+
+.globe-category__dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+  opacity: 0.42;
+}
+
+.globe-category.is-on .globe-category__dot {
+  opacity: 1;
+}
+
+.globe-category__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.globe-category__expand {
+  width: 24px;
+  height: 28px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: rgba(237, 239, 245, 0.45);
+  cursor: pointer;
+}
+
+.globe-category__expand:hover,
+.globe-category__expand:focus-visible {
+  color: #f0f5f9;
+  background: rgba(237, 239, 245, 0.07);
+}
+
+.globe-category__expand span {
+  display: block;
+  font-size: 12px;
+  transition: transform 0.16s ease;
+}
+
+.globe-category__expand[aria-expanded="true"] span {
+  transform: rotate(180deg);
+}
+
+.globe-category__disciplines {
+  display: grid;
+  gap: 1px;
+  margin: 0 4px 5px 14px;
+  padding: 2px 0 3px;
+  border-left: 1px solid rgba(237, 239, 245, 0.1);
+}
+
+.globe-category__discipline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: rgba(237, 239, 245, 0.48);
+  font: 500 9.5px/1.35 var(--body);
+  text-align: left;
+  cursor: pointer;
+}
+
+.globe-category__discipline:hover,
+.globe-category__discipline:focus-visible {
+  color: #eef4fa;
+  background: rgba(237, 239, 245, 0.055);
+}
+
+.globe-category__discipline.is-on {
+  color: rgba(237, 239, 245, 0.82);
+}
+
+.globe-category__discipline small {
+  margin-left: auto;
+  color: rgba(237, 239, 245, 0.38);
+  font: 8.5px var(--mono);
+}
+
+.globe-category__subdot {
+  width: 6px;
+  height: 6px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  border: 1px solid;
+  opacity: 0.9;
+}
+
+.globe-category__note {
+  margin: 4px 8px 2px;
+  color: rgba(237, 239, 245, 0.34);
+  font: 8.5px/1.45 var(--mono);
+}
+
+@media (max-width: 760px) {
+  .activity-legend {
+    width: min(272px, calc(100vw - 24px));
+    max-height: min(54vh, 460px);
+  }
+}
 
 .map-data-status {
   max-width: 270px;

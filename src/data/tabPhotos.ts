@@ -15,11 +15,14 @@ export type PlacesTab =
   | "spots"
   | "caves"
   | "summits"
+  | "climbing"
+  | "mountains-trails"
+  | "caving"
+  | "paddling"
   | "water"
-  | "trail"
-  | "snow"
-  | "wheels"
-  | "vertical";
+  | "cycling-riding"
+  | "snow-ice"
+  | "air";
 
 export const PLACES_TAB_PHOTOS: Partial<Record<PlacesTab, SourcePhoto>> = {
   spots: {
@@ -46,7 +49,7 @@ export const PLACES_TAB_PHOTOS: Partial<Record<PlacesTab, SourcePhoto>> = {
     filePage:
       "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(3).jpg",
   },
-  water: {
+  paddling: {
     src: "/photos/activity-water.jpg",
     width: 1280,
     height: 853,
@@ -57,7 +60,7 @@ export const PLACES_TAB_PHOTOS: Partial<Record<PlacesTab, SourcePhoto>> = {
     licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
     filePage: "https://commons.wikimedia.org/wiki/File:River_Kayak.jpg",
   },
-  trail: {
+  "mountains-trails": {
     src: "/photos/activity-trail.jpg",
     width: 1280,
     height: 849,
@@ -69,7 +72,7 @@ export const PLACES_TAB_PHOTOS: Partial<Record<PlacesTab, SourcePhoto>> = {
     filePage:
       "https://commons.wikimedia.org/wiki/File:Hiking_trail_at_N%C3%A1mafjall_Mountain,_Iceland,_20240716_1124_1330.jpg",
   },
-  snow: {
+  "snow-ice": {
     src: "/photos/activity-snowshoeing.jpg",
     width: 1280,
     height: 855,
@@ -81,7 +84,7 @@ export const PLACES_TAB_PHOTOS: Partial<Record<PlacesTab, SourcePhoto>> = {
     filePage:
       "https://commons.wikimedia.org/wiki/File:Snowshoe_Hikers_(8529625850).jpg",
   },
-  wheels: {
+  "cycling-riding": {
     src: "/photos/activity-wheels.jpg",
     width: 1280,
     height: 853,
@@ -93,7 +96,7 @@ export const PLACES_TAB_PHOTOS: Partial<Record<PlacesTab, SourcePhoto>> = {
     filePage:
       "https://commons.wikimedia.org/wiki/File:MTB_cyclist_(Mohican_State_Park).jpg",
   },
-  vertical: {
+  climbing: {
     src: "/photos/activity-vertical.jpg",
     width: 1280,
     height: 960,
@@ -104,6 +107,18 @@ export const PLACES_TAB_PHOTOS: Partial<Record<PlacesTab, SourcePhoto>> = {
     licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     filePage:
       "https://commons.wikimedia.org/wiki/File:Via_Ferrata_og_utsikt_mot_Lodalen.JPG",
+  },
+  caving: {
+    src: "/photos/son-doong.jpg",
+    width: 1280,
+    height: 853,
+    alt: "A daylight opening above the forested floor of Hang Son Doong, with a person standing on a rock ledge.",
+    caption: "Hang Son Doong, Vietnam",
+    credit: "Dave Bunnell",
+    licence: "CC BY-SA 4.0",
+    licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    filePage:
+      "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(3).jpg",
   },
   summits: {
     src: "/photos/matterhorn.jpg",

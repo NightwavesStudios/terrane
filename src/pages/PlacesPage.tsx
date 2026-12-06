@@ -10,7 +10,12 @@ import { LISTS, PEAKS } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { PLACES_TAB_PHOTOS, type PlacesTab } from "../data/tabPhotos";
 import { ACTIVITY_GROUP_COUNTS, ACTIVITY_META } from "../data/activityPlaces";
-import { ACTIVITY_GROUP_DEFINITIONS, type ActivityGroupId } from "../types/activity";
+import {
+  ACTIVITY_DEFINITIONS,
+  ACTIVITY_GROUPS,
+  ACTIVITY_GROUP_DEFINITIONS,
+  type ActivityGroupId,
+} from "../types/activity";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { WORLD_SUMMITS_META } from "../data/worldSummits";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
@@ -41,12 +46,19 @@ const TAB_PATHS: Record<CatalogueTab, string> = {
   spots: "/climbing",
   caves: "/caves",
   summits: "/summits",
+  climbing: "/activities/climbing",
+  "mountains-trails": "/activities/mountains-trails",
+  caving: "/activities/caving",
+  paddling: "/activities/paddling",
   water: "/activities/water",
-  trail: "/activities/trail",
-  snow: "/activities/snow",
-  wheels: "/activities/wheels",
-  vertical: "/activities/vertical",
+  "cycling-riding": "/activities/cycling-riding",
+  "snow-ice": "/activities/snow-ice",
+  air: "/activities/air",
 };
+
+function isActivityGroupId(value: string | null): value is ActivityGroupId {
+  return ACTIVITY_GROUPS.some((group) => group === value);
+}
 
 function count(value: number): string {
   return value.toLocaleString("en-US");
@@ -75,11 +87,7 @@ export default function PlacesPage({
     requested === "summits" ||
     requested === "spots" ||
     requested === "caves" ||
-    requested === "water" ||
-    requested === "trail" ||
-    requested === "snow" ||
-    requested === "wheels" ||
-    requested === "vertical"
+    isActivityGroupId(requested)
       ? requested
       : initialTab;
 
@@ -308,12 +316,7 @@ export default function PlacesPage({
 
   const isCaves = tab === "caves";
   const isSummits = tab === "summits";
-  const isActivityGroup =
-    tab === "water" ||
-    tab === "trail" ||
-    tab === "snow" ||
-    tab === "wheels" ||
-    tab === "vertical";
+  const isActivityGroup = isActivityGroupId(tab);
   const activityGroup: ActivityGroupId | null = isActivityGroup ? tab : null;
   const activityGroupDefinition = ACTIVITY_GROUP_DEFINITIONS.find(
     (group) => group.id === activityGroup,
@@ -431,13 +434,22 @@ export default function PlacesPage({
         ) : activityGroup ? (
           <>
             {count(ACTIVITY_GROUP_COUNTS[activityGroup])} source-verified{" "}
-            {ACTIVITY_GROUP_DEFINITIONS.find((group) => group.id === activityGroup)?.label.toLowerCase()}{" "}
-            places in {count(ACTIVITY_META.countries)} countries; every primary
-            source resolves and mentions its activity. A place can belong to
-            several activities in its category, and via ferratas stay separate
-            from climbing areas.{" "}
+            {activityGroupDefinition?.label.toLowerCase()}{" "}
+            {ACTIVITY_GROUP_COUNTS[activityGroup] === 1 ? "place" : "places"}
+            {ACTIVITY_GROUP_COUNTS[activityGroup] > 0
+              ? ` in ${count(ACTIVITY_META.countries)} countries`
+              : ""}
+            . The category has{" "}
+            {
+              ACTIVITY_DEFINITIONS.filter(
+                (definition) => definition.group === activityGroup,
+              ).length
+            }{" "}
+            disciplines; a discipline with no verified places yet still appears
+            in the filter, so the structure is visible before collection fills
+            it. Every primary source resolves and mentions its activity.{" "}
             <Link to={`/explore?category=${activityGroup}`}>
-              View {ACTIVITY_GROUP_DEFINITIONS.find((group) => group.id === activityGroup)?.label.toLowerCase()} on the globe
+              View {activityGroupDefinition?.label.toLowerCase()} on the globe
             </Link>.
           </>
         ) : isCaves ? (

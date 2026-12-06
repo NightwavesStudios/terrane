@@ -354,7 +354,16 @@ function checkAbsence(quarantined, acceptedSlugs) {
   const search = readJson(ACTIVITY_SEARCH);
   const index = readJson(ACTIVITY_INDEX);
   const bundles = {};
-  for (const group of ["water", "trail", "snow", "wheels", "vertical"]) {
+  for (const group of [
+    "climbing",
+    "mountains-trails",
+    "caving",
+    "paddling",
+    "water",
+    "cycling-riding",
+    "snow-ice",
+    "air",
+  ]) {
     bundles[group] = readJson(path.join(ACTIVITY_BUNDLE_DIR, `${group}.json`));
   }
   const searchSlugs = new Set(search.places.map((place) => place.s));

@@ -2,11 +2,15 @@ import metaRaw from "../../data/activity-meta.json";
 import {
   ACTIVITY_DEFINITIONS,
   ACTIVITY_GROUP_DEFINITIONS,
+  LEGACY_ACTIVITY_ALIASES,
+  activityDisciplineFor,
+  activityGroupFor,
   type ActivityGroupId,
   type ActivityId,
   type ActivityPlace,
   type ActivityPlaceCollection,
   type ActivitySearchEntry,
+  type RecordedActivityId,
 } from "../types/activity";
 
 interface ActivityMetaFile {
@@ -19,9 +23,12 @@ interface ActivityMetaFile {
   countries: number;
   activityCount: number;
   groupCounts: Record<ActivityGroupId, number>;
-  groupActivityCounts: Record<ActivityGroupId, Partial<Record<ActivityId, number>>>;
-  activityCounts: Record<ActivityId, number>;
-  primaryActivityCounts: Record<ActivityId, number>;
+  groupActivityCounts: Record<
+    ActivityGroupId,
+    Partial<Record<RecordedActivityId, number>>
+  >;
+  activityCounts: Partial<Record<RecordedActivityId, number>>;
+  primaryActivityCounts: Partial<Record<RecordedActivityId, number>>;
   curatedSlugsByGroup: Record<ActivityGroupId, string[]>;
 }
 
@@ -36,8 +43,8 @@ const ACTIVITY_BASE = `${import.meta.env.BASE_URL}data/activity`;
 
 /**
  * The catalogue's metadata, kept out of the generated payloads so a category
- * tab can name itself and show its count before the 4 MB category bundle
- * arrives. The full records are loaded by `loadActivityGroup`.
+ * tab can name itself and show its count before the category bundle arrives.
+ * The full records are loaded by `loadActivityGroup`.
  */
 export const ACTIVITY_META = {
   checkedAt: meta.checkedAt,
@@ -56,15 +63,19 @@ export const ACTIVITY_GROUP_ACTIVITY_COUNTS = meta.groupActivityCounts;
 export const ACTIVITY_COUNTS = meta.activityCounts;
 export const ACTIVITY_PRIMARY_COUNTS = meta.primaryActivityCounts;
 
-export const ACTIVITY_LABELS: Record<ActivityId, string> = Object.fromEntries(
-  ACTIVITY_DEFINITIONS.map((activity) => [activity.id, activity.label]),
-) as Record<ActivityId, string>;
+export const ACTIVITY_LABELS: Record<RecordedActivityId, string> = Object.fromEntries([
+  ...ACTIVITY_DEFINITIONS.map((activity) => [activity.id, activity.label]),
+  ...Object.entries(LEGACY_ACTIVITY_ALIASES).map(([id, alias]) => [
+    id,
+    alias.label,
+  ]),
+]) as Record<RecordedActivityId, string>;
 
 export const ACTIVITY_BY_ID = new Map(
   ACTIVITY_DEFINITIONS.map((activity) => [activity.id, activity]),
 );
 
-export function activityLabel(id: ActivityId): string {
+export function activityLabel(id: RecordedActivityId): string {
   return ACTIVITY_LABELS[id] ?? id;
 }
 
@@ -72,9 +83,51 @@ export function activityGroupLabel(id: ActivityGroupId): string {
   return ACTIVITY_GROUP_DEFINITIONS.find((group) => group.id === id)?.label ?? id;
 }
 
+/** Disciplines belonging to one main category, in taxonomy order. */
+export function activityDisciplineOptions(
+  group: ActivityGroupId,
+): readonly (typeof ACTIVITY_DEFINITIONS)[number][] {
+  return ACTIVITY_DEFINITIONS.filter(
+    (definition) => definition.group === group,
+  );
+}
+
 export function activityGroupOf(place: ActivityPlace): ActivityGroupId {
-  const primary = place.activities[0];
-  return ACTIVITY_DEFINITIONS.find((activity) => activity.id === primary)?.group ?? "trail";
+  return activityGroupFor(place.activities[0]);
+}
+
+/** The modern discipline of a place's primary activity. */
+export function activityDisciplineOf(place: ActivityPlace): ActivityId {
+  return activityDisciplineFor(place.activities[0]);
+}
+
+/** Whether a place belongs to a discipline, following legacy aliases. */
+export function placeHasDiscipline(
+  place: ActivityPlace,
+  discipline: ActivityId,
+): boolean {
+  return place.activities.some(
+    (activity) => activityDisciplineFor(activity) === discipline,
+  );
+}
+
+/**
+ * Membership count for a discipline in the generated metadata. Aliases are
+ * folded into their modern discipline, so whitewater is counted under
+ * kayaking and alpine skiing under skiing.
+ */
+export function activityDisciplineCount(
+  group: ActivityGroupId,
+  discipline: ActivityId,
+): number {
+  const counts = meta.groupActivityCounts[group] ?? {};
+  let total = 0;
+  for (const [id, count] of Object.entries(counts)) {
+    if (activityDisciplineFor(id as RecordedActivityId) === discipline) {
+      total += count ?? 0;
+    }
+  }
+  return total;
 }
 
 export function normalizeSearchText(value: string): string {
@@ -107,7 +160,7 @@ export function activitySearchEntryText(entry: ActivitySearchEntry): string {
 
 /** Primary activity first, then any other labels, for a compact row. */
 export function activityPlaceSummary(place: ActivityPlace): string {
-  return place.activities.map(activityLabel).join(" · ");
+  return [...new Set(place.activities.map(activityLabel))].join(" · ");
 }
 
 const groupCache = new Map<ActivityGroupId, Promise<ActivityGroupData>>();
@@ -147,8 +200,8 @@ export function loadActivityGroup(group: ActivityGroupId): Promise<ActivityGroup
 
 /**
  * Load the compact cross-category index used by Discover. It carries only the
- * fields a result row needs, so searching all activities does not fetch four
- * multi-megabyte detail bundles.
+ * fields a result row needs, so searching all activities does not fetch every
+ * multi-megabyte detail bundle.
  */
 export function loadActivitySearch(): Promise<ActivitySearchEntry[]> {
   if (searchPromise) return searchPromise;

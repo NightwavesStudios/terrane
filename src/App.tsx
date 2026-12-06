@@ -39,12 +39,20 @@ export function AppRoutes() {
           <Route path="summits" element={<PlacesPage key="summits" initialTab="summits" />} />
           <Route path="places" element={<PlacesPage key="places" />} />
           <Route path="places/:slug" element={<PlaceDetailPage />} />
-          <Route path="activities" element={<PlacesPage key="activities" initialTab="water" />} />
+          <Route path="activities" element={<PlacesPage key="activities" initialTab="paddling" />} />
+          <Route path="activities/climbing" element={<PlacesPage key="climbing-activities" initialTab="climbing" />} />
+          <Route path="activities/mountains-trails" element={<PlacesPage key="mountains-trails" initialTab="mountains-trails" />} />
+          <Route path="activities/caving" element={<PlacesPage key="caving-activities" initialTab="caving" />} />
+          <Route path="activities/paddling" element={<PlacesPage key="paddling" initialTab="paddling" />} />
           <Route path="activities/water" element={<PlacesPage key="water" initialTab="water" />} />
-          <Route path="activities/trail" element={<PlacesPage key="trail" initialTab="trail" />} />
-          <Route path="activities/snow" element={<PlacesPage key="snow" initialTab="snow" />} />
-          <Route path="activities/wheels" element={<PlacesPage key="wheels" initialTab="wheels" />} />
-          <Route path="activities/vertical" element={<PlacesPage key="vertical" initialTab="vertical" />} />
+          <Route path="activities/cycling-riding" element={<PlacesPage key="cycling-riding" initialTab="cycling-riding" />} />
+          <Route path="activities/snow-ice" element={<PlacesPage key="snow-ice" initialTab="snow-ice" />} />
+          <Route path="activities/air" element={<PlacesPage key="air" initialTab="air" />} />
+          {/* Retired category URLs keep working with the matching new group. */}
+          <Route path="activities/trail" element={<PlacesPage key="trail" initialTab="mountains-trails" />} />
+          <Route path="activities/snow" element={<PlacesPage key="snow" initialTab="snow-ice" />} />
+          <Route path="activities/wheels" element={<PlacesPage key="wheels" initialTab="cycling-riding" />} />
+          <Route path="activities/vertical" element={<PlacesPage key="vertical" initialTab="climbing" />} />
           <Route path="activities/:slug" element={<ActivityDetailPage />} />
           <Route path="caves" element={<PlacesPage key="caves" initialTab="caves" />} />
           <Route path="caves/:slug" element={<CaveDetailPage />} />
