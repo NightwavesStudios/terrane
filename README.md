@@ -50,7 +50,7 @@ substitute another dataset or to label a source-only record as verified.
 
 The globe discloses one hierarchy as the camera closes: one combined cluster
 of summits, crags, caves and activity places at world scale; the eight broad
-action categories at regional scale; discipline clusters at local scale; then
+action categories for the next two zoom steps at regional scale; then
 individual points and labels at detail scale. Detail pages link to Wikipedia,
 Mountain Project and Recreation.gov (for U.S. records) where applicable, in
 addition to the matching Adventure Projects search.

@@ -130,8 +130,8 @@ than copying anything. A committed collector can ingest API returns once a
 valid source key is supplied.
 
 The map hierarchy is deliberate: one combined cluster at world scale, the eight
-broad categories at regional scale, discipline clusters at local scale, then
-individual points and labels. Detail pages carry outbound links to Wikipedia,
+broad categories for two zoom steps at regional scale, then individual points
+and labels. Detail pages carry outbound links to Wikipedia,
 Mountain Project and Recreation.gov where applicable, so a record is a starting
 point for the reader's own planning rather than a dead end.
 

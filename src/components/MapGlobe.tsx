@@ -129,13 +129,13 @@ const NO_ROUTES: TrailRoute[] = [];
 const TRAIL_SOURCE = "activity-trails";
 
 /* Three zoom levels, from the widest camera to the closest: one combined pie
-   per region, then the eight broad activity types grouped separately, then
-   every record drawn individually. Every record is represented at every
-   level, either inside a cluster or as its own dot.
+   per region, then the eight broad activity types grouped separately for two
+   zoom steps, then every record drawn individually. Every record is
+   represented at every level, either inside a cluster or as its own dot.
 
    The boundaries are anchored to the opening globe rather than to fixed zoom
    numbers: the camera's opening zoom depends on the stage. One zoom step in
-   leaves the combined pies for the eight type groups; one more step leaves the
+   leaves the combined pies for the eight type groups; two more steps leave the
    groups for individual dots. One step back out re-forms the groups, and one
    more re-forms the pies. */
 interface MapBands {
@@ -148,8 +148,8 @@ interface MapBands {
   /**
    * The last source tile zoom that clusters. MapLibre rounds a GeoJSON
    * source's clusterMaxZoom to a whole zoom and superclusters per tile, so
-   * this is the first type-group level's tile zoom: records stay clustered
-   * through the group step and uncluster on the individual step.
+   * this is the first type-group level's tile zoom plus one: records stay
+   * clustered through both group steps and uncluster on the individual step.
    */
   clusterMaxZoom: number;
 }
@@ -157,9 +157,9 @@ interface MapBands {
 const MAP_BANDS = new WeakMap<MapLibreMap, MapBands>();
 const DEFAULT_BANDS: MapBands = {
   overview: 3,
-  category: 4,
-  detail: 4,
-  clusterMaxZoom: 3,
+  category: 5,
+  detail: 5,
+  clusterMaxZoom: 4,
 };
 
 function bandsFor(map: MapLibreMap): MapBands {
@@ -171,14 +171,17 @@ function bandsFor(map: MapLibreMap): MapBands {
    layer visible and the type-group layer hidden at exactly one step in. */
 const BAND_EPSILON = 0.001;
 
+/* One combined-pie step, then two grouped steps before individual records. */
+const GROUP_BAND_STEPS = 2;
+
 function bandsAtWorldZoom(world: number): MapBands {
   const groupStart = world + 1 - BAND_EPSILON;
-  const individualStart = world + 2 - BAND_EPSILON;
+  const individualStart = world + 1 + GROUP_BAND_STEPS - BAND_EPSILON;
   return {
     overview: groupStart,
     category: individualStart,
     detail: individualStart,
-    clusterMaxZoom: Math.floor(world + 1),
+    clusterMaxZoom: Math.floor(world + GROUP_BAND_STEPS),
   };
 }
 
