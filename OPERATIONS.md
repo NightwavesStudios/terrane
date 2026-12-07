@@ -311,7 +311,9 @@ sources.
 6. If the place has a trail line, refresh it with `npm run sync:trails`; the
    collector selects published places from `data/activity-osm-places.json`, so a
    new place must be in that snapshot first. Never hand-draw or trace a line.
-   Hiking, MTB, Trail Run and Powder Project are link destinations only.
+   Hiking, MTB, Trail Run and Powder Project are link destinations only; the
+   separate Adventure Projects API collector is credential-gated and adds no
+   record without a valid source key.
 
 ### Community places and candidates
 
@@ -356,8 +358,12 @@ migration, not a rename of an existing column.
   upstream rate limits.
 - Trail geometry is capped per discipline; most published activity places still
   render as points until a later `sync:trails` run raises the cap.
-- Hiking, MTB, Trail Run and Powder Project cannot be ingested: their public API
-  was withdrawn and onX's terms prohibit crawlers. Only outbound links are legal.
+- Mountain Project, Hiking, MTB, Trail Run and Powder Project are not ingested:
+  their Data API returns `403 Invalid Key` without a key, no key is present in
+  this environment, and onX's terms prohibit crawlers. `npm run
+  probe:adventure-projects` records the exact evidence; `npm run
+  sync:adventure-projects` is the credential-ready collector. A weekly run is
+  feasible only after a valid source key or written onX access is supplied.
 - No automated browser test exists; browser passes are manual.
 - The legal and licensing review is still open.
 - The 10-user validation cohort and retention measurement have not run.

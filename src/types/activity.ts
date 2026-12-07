@@ -532,6 +532,20 @@ export interface ActivityPlace {
   links?: ActivityLink[];
   /** Source tags retained from OpenStreetMap: website, Wikipedia, Wikidata, image. */
   external?: Record<string, string>;
+  /** Provenance for a record returned by an Adventure Projects Data API. */
+  adventureProjects?: {
+    source: string;
+    sourceId: string;
+    apiUrl: string;
+    fetchedAt: string;
+    rawType: string | null;
+    difficulty: string | null;
+    length: number | null;
+    ascent: number | null;
+    descent: number | null;
+    high: number | null;
+    low: number | null;
+  };
 }
 
 /** One row of the cross-category Discover index. */

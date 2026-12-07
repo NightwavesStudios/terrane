@@ -20,6 +20,8 @@
     "verify:doability": "node scripts/verify-poi-doability.mjs",
     "verify:doability-exposure": "node scripts/verify-doability-exposure.mjs",
     "curate:weekly": "node scripts/weekly-curation.mjs",
+    "probe:adventure-projects": "node scripts/sync-adventure-projects.mjs --probe",
+    "sync:adventure-projects": "node scripts/sync-adventure-projects.mjs --sync",
     "check:guidelines": "node scripts/check-poi-guidelines.mjs",
     "check:photos": "node scripts/check-photo-integrity.mjs --head-sample 12",
     "sync:activity-pois": "node scripts/sync-activity-pois.mjs",

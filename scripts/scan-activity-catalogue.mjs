@@ -24,7 +24,7 @@
  *   node scripts/scan-activity-catalogue.mjs
  *   node scripts/scan-activity-catalogue.mjs --verbose --limit 50
  */
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { facilityNameReason, malformedNameReason } from "./lib/activity-name-rules.mjs";
 import { loadCountryBoundaries } from "./lib/country-cache.mjs";
@@ -32,6 +32,7 @@ import { activityVerdict } from "./lib/poi-evidence.mjs";
 
 const CURATED_FILE = "data/activity-places.json";
 const GENERATED_FILE = "data/activity-osm-places.json";
+const ADVENTURE_FILE = "data/activity-adventure-projects.json";
 const CACHE_DIR = "/tmp/terrane-activity-pois";
 
 const args = process.argv.slice(2);
@@ -140,7 +141,14 @@ const haversineKm = (left, right) => {
 
 const curated = JSON.parse(readFileSync(CURATED_FILE, "utf8"));
 const generated = JSON.parse(readFileSync(GENERATED_FILE, "utf8"));
-const places = [...(curated.places ?? []), ...(generated.places ?? [])];
+const adventure = existsSync(ADVENTURE_FILE)
+  ? JSON.parse(readFileSync(ADVENTURE_FILE, "utf8"))
+  : { places: [] };
+const places = [
+  ...(curated.places ?? []),
+  ...(adventure.places ?? []),
+  ...(generated.places ?? []),
+];
 
 const findings = {
   facility: [],

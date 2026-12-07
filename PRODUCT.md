@@ -123,9 +123,11 @@ Trail lines follow the same rule. The point remains the published place; the
 line is OpenStreetMap evidence for where that trail goes, simplified for the
 map and labelled with only the difficulty the source records. A route that
 crosses many states stays one line rather than becoming a chain of duplicate
-POIs. The Adventure Projects sites are planning destinations, not sources:
-their API is closed and their terms prohibit crawling, so Terrane links out to
-their own search and copies nothing.
+POIs. The Adventure Projects sites are planning destinations and
+credential-gated APIs: the documented endpoints return 403 without a key, no
+key is held in this build, and Terrane links out to their own search rather
+than copying anything. A committed collector can ingest API returns once a
+valid source key is supplied.
 
 The map hierarchy is deliberate: one combined cluster at world scale, the eight
 broad categories at regional scale, discipline clusters at local scale, then

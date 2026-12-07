@@ -9,13 +9,18 @@
  * slipped into either file. Set SKIP_SOURCE_CHECK=1 for a fast structure-only
  * pass while editing.
  */
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import process from "node:process";
 import { checkActivitySources } from "./lib/activity-source-check.mjs";
 import { facilityNameReason } from "./lib/activity-name-rules.mjs";
 import { activityVerdict } from "./lib/poi-evidence.mjs";
 
-const FILES = ["data/activity-places.json", "data/activity-osm-places.json"];
+const ADVENTURE_FILE = "data/activity-adventure-projects.json";
+const FILES = [
+  "data/activity-places.json",
+  ...(existsSync(ADVENTURE_FILE) ? [ADVENTURE_FILE] : []),
+  "data/activity-osm-places.json",
+];
 const ACTIVITIES = [
   "kayaking",
   "bikepacking",

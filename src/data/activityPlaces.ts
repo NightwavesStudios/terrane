@@ -30,6 +30,7 @@ interface ActivityMetaFile {
   activityCounts: Partial<Record<RecordedActivityId, number>>;
   primaryActivityCounts: Partial<Record<RecordedActivityId, number>>;
   curatedSlugsByGroup: Record<ActivityGroupId, string[]>;
+  adventureProjectCounts?: Record<string, number>;
 }
 
 export interface ActivityGroupData {
@@ -54,6 +55,7 @@ export const ACTIVITY_META = {
   quarantinedCount: meta.quarantinedCount,
   countries: meta.countries,
   activities: meta.activityCount,
+  adventureProjectCounts: meta.adventureProjectCounts ?? {},
 } as const;
 
 export const ACTIVITY_GROUPS = ACTIVITY_GROUP_DEFINITIONS;

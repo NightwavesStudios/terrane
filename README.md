@@ -42,9 +42,11 @@ in [DATA.md](DATA.md).
 Trail lines are a separate geometry layer, not another place count: a capped
 subset of hiking, trail-running, mountain-biking and snow places carries a
 clickable OpenStreetMap line, including the Appalachian Trail as one 14-state
-route. The four Adventure Projects sites are outbound planning searches only;
-their API is closed and their terms prohibit crawling, so no record is copied
-from them.
+route. The four Adventure Projects trail sites and Mountain Project are outbound
+planning searches; their Data API is deprecated and every endpoint is
+credential-gated. No key is present in this build, so no record is copied from
+them. A live access probe and a keyed collector are committed; they refuse to
+substitute another dataset or to label a source-only record as verified.
 
 The globe discloses one hierarchy as the camera closes: one combined cluster
 of summits, crags, caves and activity places at world scale; the eight broad
@@ -68,7 +70,9 @@ Recreation.gov listings, exact Adventure Projects area/trail pages, exact
 specialist records and exact operator/destination websites. Wikipedia,
 Wikidata, OpenStreetMap, search URLs and client-rendered map shells are
 identity evidence only; they never verify doability. Adventure Projects pages
-are checked as outbound links only and are never scraped.
+are checked as outbound links only and are never scraped. The five Data API
+endpoints return `403 Invalid Key` without a key; the committed probe records
+the exact responses, and the collector remains inert until a key is supplied.
 
 The run writes `data/poi-doability-verdicts.json` (one verdict, source URL and
 timestamp per record), `data/poi-doability-report.json`/`.md` (totals, by
@@ -92,7 +96,7 @@ It harvests review-only activity candidates and then runs the incremental
 doability check. Search, metadata and source-check responses are cached, so an
 immediate rerun makes 0 network phases. The run never publishes a candidate.
 `npm run verify:doability-exposure` prints the raw-versus-manifest counts and
-samples of hidden records with their failure reasons.
+samples of source-only records with their failure reasons.
 
 The 6 December 2026 live run evaluated **88,546** records and verified **8,049**:
 **5,170** activity places, **2,783** climbing areas, **33** caves and **63**

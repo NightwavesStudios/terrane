@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import verification from "../../public/data/verification.json";
+import adventureAccessRaw from "../../data/adventure-projects-access.json";
 import PageHeader from "../components/PageHeader";
 import {
   ACTIVITY_GROUP_COUNTS,
@@ -18,6 +19,32 @@ import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
 import { PEAK_AREAS } from "../lib/peakAreas";
 import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
+
+const ADVENTURE_ACCESS = adventureAccessRaw as {
+  checkedAt: string;
+  sources: Array<{
+    id: string;
+    label: string;
+    docsUrl: string;
+    endpoint: string;
+    keyEnv: string;
+    keyPresent: boolean;
+    access: string;
+    recordCount: number;
+    response: { status: number; statusText: string } | null;
+    note: string;
+  }>;
+};
+
+const ADVENTURE_ACCESS_LABELS: Record<string, string> = {
+  available: "Key accepted",
+  "credential-required": "Credential required",
+  forbidden: "Forbidden",
+  "endpoint-retired": "Endpoint retired",
+  "rate-limited": "Rate limited",
+  "network-error": "Network error",
+  "unexpected-response": "Unexpected response",
+};
 
 const TRAIL_META = trailMetaRaw as {
   checkedAt: string;
@@ -224,9 +251,10 @@ export default function DataPage() {
               </>
             ) : null}{" "}
             Hiking, MTB, Trail Run and Powder Project links are outbound planning
-            searches; their data is not copied into this catalogue. Detail pages
-            also link to Wikipedia, Mountain Project and Recreation.gov where
-            applicable, as outbound references rather than copied records.
+            searches. Their Data API is credential-gated; no API record is added
+            without a valid source key. Detail pages also link to Wikipedia,
+            Mountain Project and Recreation.gov where applicable, as outbound
+            references rather than copied records.
           </p>
         </section>
 
@@ -268,8 +296,8 @@ export default function DataPage() {
             the machine report is data/poi-doability-report.json and the
             operator-readable report is data/poi-doability-report.md. The
             verified badge manifest is public/data/verification.json. No
-            Adventure Projects data is fetched or stored; its exact pages are
-            outbound links only.
+            Adventure Projects record is fetched or stored without a key; the
+            exact API probe is recorded in data/adventure-projects-access.json.
           </p>
           <p className="page-footnote">
             Caves and summits use the same two levels. A cave is source-admitted
@@ -279,6 +307,70 @@ export default function DataPage() {
             records remain public-access evidence, not a current opening-hours
             check, and a summit record is not a promise that a route or access
             exists.
+          </p>
+        </section>
+
+        <section className="data-card" id="adventure-projects">
+          <p className="eyebrow">Adventure Projects</p>
+          <h2>Five named sources, kept separate.</h2>
+          <p>
+            A live probe on {ADVENTURE_ACCESS.checkedAt.slice(0, 10)} called the
+            documented Data API endpoint for each source.{" "}
+            {ADVENTURE_ACCESS.sources.some((source) => source.keyPresent)
+              ? `${ADVENTURE_ACCESS.sources.filter((source) => source.keyPresent).length} of ${ADVENTURE_ACCESS.sources.length} source keys were present; the table records what each endpoint actually returned.`
+              : "No source key is present in this build, so the endpoints returned an access error instead of records."}{" "}
+            These are the API-returned counts, not counts borrowed from another
+            dataset.
+          </p>
+          <table className="source-table">
+            <thead>
+              <tr>
+                <th>Source</th>
+                <th>API result</th>
+                <th>Ingested</th>
+              </tr>
+            </thead>
+            <tbody>
+              {ADVENTURE_ACCESS.sources.map((source) => {
+                const count =
+                  ACTIVITY_META.adventureProjectCounts[source.id] ?? 0;
+                const status = source.response
+                  ? `${source.response.status} ${ADVENTURE_ACCESS_LABELS[source.access] ?? source.access}`
+                  : ADVENTURE_ACCESS_LABELS[source.access] ?? source.access;
+                return (
+                  <tr key={source.id}>
+                    <td>
+                      <a href={source.docsUrl} target="_blank" rel="noreferrer">
+                        {source.label}
+                      </a>
+                      <small>{source.keyEnv}</small>
+                    </td>
+                    <td>{status}</td>
+                    <td>{count.toLocaleString("en-US")}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+          <p className="page-footnote">
+            The {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
+            OpenBeta climbing records with a Mountain Project area id are links
+            to those areas, not records returned by the Mountain Project API.
+            They are counted in the OpenBeta climbing layer only. The same rule
+            applies to the other four sources: a source link is not an ingested
+            POI.
+          </p>
+          <pre className="data-command">
+            <code>npm run probe:adventure-projects</code>
+          </pre>
+          <p className="page-footnote">
+            Keys are read from MOUNTAIN_PROJECT_API_KEY, MTB_PROJECT_API_KEY,
+            POWDER_PROJECT_API_KEY, HIKING_PROJECT_API_KEY and
+            TRAIL_RUN_PROJECT_API_KEY. The collector refuses to publish when a
+            key is absent and never substitutes another dataset. The official
+            data pages say the API was deprecated in 2020 and that new key
+            requests are declined, so a valid existing key or written access
+            permission is required.
           </p>
         </section>
 

@@ -10,9 +10,16 @@
  * Run after changing either canonical file, or automatically at the end of
  * `npm run sync:activity-pois`.
  */
-import { mkdirSync, readFileSync, writeFileSync, renameSync } from "node:fs";
+import {
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  writeFileSync,
+  renameSync,
+} from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
+import { ADVENTURE_PROJECTS_SOURCES } from "./lib/adventure-projects.mjs";
 import { buildActivityLinks } from "./lib/activity-links.mjs";
 import { activitySummary } from "./lib/activity-copy.mjs";
 import {
@@ -22,6 +29,7 @@ import {
 
 const CURATED_FILE = "data/activity-places.json";
 const GENERATED_FILE = "data/activity-osm-places.json";
+const ADVENTURE_FILE = "data/activity-adventure-projects.json";
 const OUTPUT_DIR = path.join("public", "data", "activity");
 const META_FILE = path.join("data", "activity-meta.json");
 /* The eight main categories are the map/toggle units. Existing activity ids
@@ -78,9 +86,17 @@ const GROUP_OF = {
 export function buildActivityBundles() {
   const curated = JSON.parse(readFileSync(CURATED_FILE, "utf8"));
   const generated = JSON.parse(readFileSync(GENERATED_FILE, "utf8"));
+  const adventure = existsSync(ADVENTURE_FILE)
+    ? JSON.parse(readFileSync(ADVENTURE_FILE, "utf8"))
+    : { places: [] };
   const curatedPlaces = Array.isArray(curated.places) ? curated.places : [];
   const generatedPlaces = Array.isArray(generated.places) ? generated.places : [];
-  const sourcePlaces = [...curatedPlaces, ...generatedPlaces];
+  const adventurePlaces = Array.isArray(adventure.places)
+    ? adventure.places
+    : [];
+  /* Curated records win identity collisions, then the named Adventure
+     Projects records, then the generated OpenStreetMap layer. */
+  const sourcePlaces = [...curatedPlaces, ...adventurePlaces, ...generatedPlaces];
 
   function groupFor(place) {
     const primary = place.activities?.[0];
@@ -196,10 +212,10 @@ export function buildActivityBundles() {
   published = canonical;
   const allPlaces = published.map((entry) => entry.place);
   const curatedSlugs = new Set(curatedPlaces.map((place) => place.slug));
-  const checkedAt =
-    generated.checkedAt && generated.checkedAt > curated.checkedAt
-      ? generated.checkedAt
-      : curated.checkedAt;
+  const checkedAt = [curated.checkedAt, generated.checkedAt, adventure.checkedAt]
+    .filter((value) => typeof value === "string" && value)
+    .sort()
+    .at(-1);
 
   for (const { place, verdict } of published) {
     if (place.editorial === true) {
@@ -325,6 +341,14 @@ renameSync(indexTmp, indexTarget);
     }
   }
 
+  const adventureProjectCounts = Object.fromEntries(
+    ADVENTURE_PROJECTS_SOURCES.map((source) => [source.id, 0]),
+  );
+  for (const place of allPlaces) {
+    const sourceId = place.adventureProjects?.source;
+    if (sourceId in adventureProjectCounts) adventureProjectCounts[sourceId] += 1;
+  }
+
   const meta = {
     version: 1,
     checkedAt,
@@ -347,6 +371,7 @@ renameSync(indexTmp, indexTarget);
     activityCounts: activities,
     primaryActivityCounts: primaryActivities,
     curatedSlugsByGroup,
+    adventureProjectCounts,
   };
   const metaTmp = `${META_FILE}.tmp`;
   writeFileSync(metaTmp, `${JSON.stringify(meta, null, 2)}\n`);

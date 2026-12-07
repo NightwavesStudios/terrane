@@ -58,7 +58,7 @@ jobs:
               node -e '
                 const r = require("./data/poi-doability-report.json");
                 console.log(`- Doability-verified: ${r.totals.verified}`);
-                console.log(`- Unverified and hidden: ${r.totals.unverified}`);
+                console.log(`- Source-only (not verified): ${r.totals.unverified}`);
                 console.log(`- Live checks: ${r.fetch.networkChecks}; cache hits: ${r.fetch.cacheHits}`);
               '
             else

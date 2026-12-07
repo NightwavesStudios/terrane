@@ -106,6 +106,62 @@ records, **8,049** are doability-verified:
 The other **79,404** records are rendered with their source evidence and are
 labelled source-only.
 
+## Adventure Projects API access
+
+A live probe on **7 December 2026** called the documented Data API endpoint for
+each of the five named sources from this sandbox. No source key is present in
+the repository, environment or workflows. Every endpoint returned the same
+access failure; the exact request, selected response headers and response body
+are committed in `data/adventure-projects-access.json`.
+
+| Source | Documented endpoint | API response | Ingested |
+|---|---|---|---:|
+| Mountain Project | `/data/get-routes-for-lat-lon` | `403` · `{"success": 0, "message": "Invalid Key"}` | **0** |
+| MTB Project | `/data/get-trails` | `403` · `{"success": 0, "message": "Invalid Key"}` | **0** |
+| Powder Project | `/data/get-trails` | `403` · `{"success": 0, "message": "Invalid Key"}` | **0** |
+| Hiking Project | `/data/get-trails` | `403` · `{"success": 0, "message": "Invalid Key"}` | **0** |
+| Trail Run Project | `/data/get-trails` | `403` · `{"success": 0, "message": "Invalid Key"}` | **0** |
+
+The official Data API pages state that public API access was deprecated in
+2020 and that onX declines new key requests. The endpoints still answer, so the
+missing piece is a valid credential or written permission, not a different
+dataset. The **38,573** OpenBeta climbing records with a numeric Mountain
+Project area id are outbound links, not API-returned POIs, and are not counted
+as Mountain Project ingestion.
+
+### Credential-ready collector
+
+`npm run sync:adventure-projects` is a real collector, not a placeholder. It
+reads one key per source from `MOUNTAIN_PROJECT_API_KEY`,
+`MTB_PROJECT_API_KEY`, `POWDER_PROJECT_API_KEY`, `HIKING_PROJECT_API_KEY` and
+`TRAIL_RUN_PROJECT_API_KEY`; refuses to run if none is present; queries the
+documented lat/lon API in a 4-degree grid with the API's 200-mile maximum
+radius; recursively splits a cell that returns the 500-record page cap; rejects
+missing ids, names, coordinates or exact source URLs instead of inventing them;
+and deduplicates only an exact source URL or the same normalized name at the
+same activity within 50 m. It writes `data/activity-adventure-projects.json`,
+then rebuilds the activity bundles. Those records are source-only until the
+separate exact-doability check labels them verified.
+
+Probe without changing anything:
+
+```bash
+npm run probe:adventure-projects
+```
+
+A keyed run (start with one source, inspect the report, then expand):
+
+```bash
+MOUNTAIN_PROJECT_API_KEY=... npm run sync:adventure-projects -- --source mountain-project
+npm run verify:doability
+```
+
+A weekly collection job is feasible **only after access is granted**. It needs
+five valid keys or written onX/Adventure Projects permission, plus a rate-limit
+budget for the global grid (roughly 4,000 cells per source at the default
+4-degree step). The collector reports request and saturation counts; it must not be
+scheduled against a site whose terms forbid it.
+
 ## The eight map categories and 46 disciplines
 
 The map legend is the primary browse unit. It has eight main categories; each
@@ -202,8 +258,9 @@ live outbound pages:
 
 Wikipedia, Wikidata, OpenStreetMap, generic search links and client-rendered map
 shells are identity evidence only. They never verify doability. Adventure
-Projects pages are checked as outbound URLs only; no Adventure Projects content
-is fetched or stored.
+Projects pages are checked as outbound URLs only. The five Data API endpoints
+are probed separately; without a key they answer `403 Invalid Key`, and no API
+record enters the catalogue. See the access section above.
 
 The run writes:
 
@@ -576,10 +633,12 @@ unrecorded grade stays `unknown` rather than being inferred.
 - **Long-distance route:** the Appalachian Trail is one route assembled from the
 14 OSM state relations (3,406 km), not fourteen state-shaped POIs. It has a page
 at `/trails/appalachian-trail` and is excluded from POI counts.
-- **Adventure Projects:** Hiking Project, MTB Project, Trail Run Project and
-Powder Project are outbound search links only. Their public data API was
-withdrawn in 2020 and their terms prohibit crawlers and substantial downloads;
-no record, description, photograph or line is copied from them.
+- **Adventure Projects:** Mountain Project, Hiking Project, MTB Project, Trail
+  Run Project and Powder Project are outbound search links. Their Data API is
+  deprecated and credential-gated: the documented endpoints return `403 Invalid
+  Key` without a key, and this build holds no key. No record, description,
+  photograph or line is copied or scraped. The credential-ready collector is
+  documented above; it never fabricates a record or substitutes another source.
 
 The weekly quality workflow runs `npm run verify:trails` on the committed
 snapshot. A live refresh is `npm run sync:trails`; it fetches route relations
@@ -1002,13 +1061,15 @@ npm run build
 | [Natural Earth](https://www.naturalearthdata.com/) | Country and admin-1 labels for generated activity records | Public domain | Static GeoJSON; labels only |
 | [Wikimedia Commons](https://commons.wikimedia.org/) | Place photographs and credits | 40 free licences, mostly CC BY-SA 3.0/4.0 and public domain | Exact item/article/title checks; weekly integrity audit |
 | [USFS Bighorn climbing inventory](https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Tensleep_Project_Area/FeatureServer/0) | Tensleep project boundary and twelve selected routes | Public-domain US government data | Manual editorial selection; `globalid` per route |
-| [Mountain Project](https://www.mountainproject.com/about) | Outbound area links only; no content copied | Linked, not imported | Direct numeric area ids only; no scraping |
-| [Hiking Project](https://www.hikingproject.com/), [MTB Project](https://www.mtbproject.com/), [Trail Run Project](https://www.trailrunproject.com/), [Powder Project](https://www.powderproject.com/) | Outbound trail-search planning links only; no content copied | Linked, not imported; onX terms prohibit crawlers/downloads | `search?q=` link built from the place name; no scraping |
+| [Mountain Project](https://www.mountainproject.com/about) | Outbound area links; API is credential-gated and no key is held | Linked, not imported | Direct numeric area ids; no scraping; access probe above |
+| [Hiking Project](https://www.hikingproject.com/), [MTB Project](https://www.mtbproject.com/), [Trail Run Project](https://www.trailrunproject.com/), [Powder Project](https://www.powderproject.com/) | Outbound trail-search planning links; API is credential-gated and no key is held | Linked, not imported; onX terms prohibit crawlers/downloads | `search?q=` link; no scraping; access probe above |
 
 ## What is deliberately absent
 
 - No Mountain Project, Hiking/MTB/Trail Run/Powder Project, guidebook, operator
-  or tour content, and no scraping of sites whose terms prohibit it.
+  or tour content, and no scraping of sites whose terms prohibit it. A key
+  supplied to the committed collector would add only source-only API records
+  until the separate exact-doability check labels them verified.
 - No AllTrails, Komoot, Strava or social route data.
 - No booking, price or availability inventory.
 - No live conditions, weather, tides, flow, avalanche or water-quality feed.

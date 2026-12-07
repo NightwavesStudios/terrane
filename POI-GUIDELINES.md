@@ -315,7 +315,7 @@ bundle by hand.
    recorded `piste:difficulty`, `mtb:scale` or `sac_scale` tag; an unrecorded
    grade stays unknown. A long-distance route is one route line, not a new POI
    per state. Hiking, MTB, Trail Run and Powder Project are outbound planning
-   searches only; their terms prohibit crawling, so no name, description,
+   searches only; their Data API is credential-gated and no key is held, so no name, description,
    photograph or line may be copied from them.
 
 ## 10. Change control
