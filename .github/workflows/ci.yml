@@ -34,6 +34,8 @@ jobs:
         run: node scripts/verify-activity-sample.mjs --target 1
       - name: Apply the deterministic POI gate
         run: npm run verify:pois -- --fail-on-regression
+      - name: Reapply the committed doability gate
+        run: npm run gate:apply
       - name: Validate the shipped POI payloads
         run: npm run validate:published
       - name: Enforce the POI admission guidelines

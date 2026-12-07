@@ -39,6 +39,8 @@ jobs:
           set -o pipefail
           npm run verify:pois -- --fail-on-regression 2>&1 | tee /tmp/poi-verification.log
           grep -E "^(  [0-9]|  (climbing|activities|caves|peaks|ranges):|  Activity quarantine:|  Published spot checks:|  Regressions:)" /tmp/poi-verification.log >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Reapply the committed doability gate
+        run: npm run gate:apply
       - name: Enforce the POI admission guidelines
         run: npm run check:guidelines
       - name: Verify the committed trail geometry

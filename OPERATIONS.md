@@ -88,8 +88,8 @@ verified gate and gated app payloads after those checks pass.
 
 | Workflow | Trigger | Writes | What it does |
 |---|---|---|---|
-| `ci.yml` | push/PR to `main`, manual | none | `npm ci`, build, tests, the deterministic POI gate and the POI guidelines. |
-| `data-quality.yml` | weekly Monday 06:17 UTC, manual | issue + evidence artifact | Freshness, climbing admission audit, activity scan, POI gate, tests and evidence artifact. |
+| `ci.yml` | push/PR to `main`, manual | none | `npm ci`, the deterministic and doability gates, build, tests and the POI guidelines. |
+| `data-quality.yml` | weekly Monday 06:17 UTC, manual | issue + evidence artifact | Freshness, climbing admission audit, activity scan, both gates, tests and evidence artifact. |
 | `curation.yml` | weekly Monday 05:23 UTC, manual | verified gate/payload commit, issue + review artifacts | Harvests review-only activity candidates, re-runs the live gate, commits the verified app payloads when they change, and refreshes the private mountain review queue. Never approves a candidate. |
 | `refresh-data.yml` | manual only, dataset choice | commits data | Fetches one selected catalogue, runs its audits, the POI gate, tests and build, then commits and pushes. |
 
