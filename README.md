@@ -79,13 +79,17 @@ doability. Adventure Projects pages are checked as outbound links only and are
 never scraped.
 
 The run writes `data/poi-doability-verdicts.json` (one verdict, source URL and
-timestamp per record), `data/poi-doability-prune-report.json` (every removed
-record with id, type, reason, evidence URL and timestamp),
+timestamp per record; an ignored working artifact),
+`data/poi-doability-evidence.json` (the committed, compact evidence map for
+exactly the shipped records), `data/poi-doability-prune-report.json` (every
+removed record with id, type, reason, evidence URL and timestamp),
 `data/poi-doability-report.json`/`.md` (totals by type and failure reason), and
 `public/data/verification.json` (the gate manifest). It then rebuilds the
 gated activity payloads and runs `npm run verify:shipped`, which fails unless
 every public activity chunk, climbing shard, cave system and peak matches the
-manifest and every passing verdict has a source URL and timestamp. The manifest
+manifest and every shipped key has a committed evidence row with a source URL
+and timestamp.
+ The manifest
 is a visibility gate: a missing or unreadable manifest yields no records, not a
 fallback to the source catalogue. Vite filters climbing/cave shards at build and
 dev-serving time; the client loaders check the same manifest again.

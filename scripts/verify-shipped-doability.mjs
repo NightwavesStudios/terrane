@@ -22,7 +22,7 @@ import {
 
 const ROOT = process.cwd();
 const MANIFEST = path.join(ROOT, "public", "data", "verification.json");
-const VERDICTS = path.join(ROOT, "data", "poi-doability-verdicts.json");
+const EVIDENCE = path.join(ROOT, "data", "poi-doability-evidence.json");
 const REPORT = path.join(ROOT, "data", "poi-shipped-report.json");
 const ACTIVITY_DIR = path.join(ROOT, "public", "data", "activity");
 const CATEGORY_TO_RECORDS = {
@@ -65,7 +65,7 @@ function collectCatalogueRows(directory) {
 
 const errors = [];
 const manifest = readJson(MANIFEST);
-const verdicts = readJson(VERDICTS);
+const evidence = readJson(EVIDENCE);
 const verified = {
   activity: new Set(manifest.verified?.activity ?? []),
   climbing: new Set(manifest.verified?.climbing ?? []),
@@ -80,20 +80,40 @@ for (const [kind, set] of Object.entries(verified)) {
       `${kind}: manifest verified set has ${set.size} keys, counts say ${expected}`,
     );
   }
-  const rows = verdicts.records?.[CATEGORY_TO_RECORDS[kind]] ?? [];
-  const passing = rows.filter((row) => row[1] === 1);
-  if (passing.length !== set.size) {
-    errors.push(
-      `${kind}: ${passing.length} passing verdicts but ${set.size} manifest keys`,
-    );
+  const rows = evidence.records?.[CATEGORY_TO_RECORDS[kind]] ?? [];
+  if (!Array.isArray(rows)) {
+    errors.push(`${kind}: evidence records are malformed`);
   }
-  for (const row of passing) {
-    if (!row[3] || !/^https?:\/\//i.test(String(row[3]))) {
-      errors.push(`${kind}:${row[0]} has no recorded evidence URL`);
+  const seen = new Set();
+  for (const row of Array.isArray(rows) ? rows : []) {
+    if (!Array.isArray(row) || row.length < 3) {
+      errors.push(`${kind}: evidence row is malformed`);
+      continue;
     }
-    if (!row[4] || Number.isNaN(Date.parse(String(row[4])))) {
-      errors.push(`${kind}:${row[0]} has no valid check timestamp`);
+    const [id, sourceUrl, checkedAt] = row;
+    if (seen.has(id)) {
+      errors.push(`${kind}:${id} has duplicate evidence`);
     }
+    seen.add(id);
+    if (!set.has(id)) {
+      errors.push(`${kind}:${id} has evidence but is not in the manifest`);
+    }
+    if (!sourceUrl || !/^https?:\/\//i.test(String(sourceUrl))) {
+      errors.push(`${kind}:${id} has no recorded evidence URL`);
+    }
+    if (!checkedAt || Number.isNaN(Date.parse(String(checkedAt)))) {
+      errors.push(`${kind}:${id} has no valid check timestamp`);
+    }
+  }
+  for (const key of set) {
+    if (!seen.has(key)) {
+      errors.push(`${kind}:${key} has no evidence URL or check timestamp`);
+    }
+  }
+  if (seen.size !== set.size) {
+    errors.push(
+      `${kind}: ${seen.size} evidence records but ${set.size} manifest keys`,
+    );
   }
 }
 

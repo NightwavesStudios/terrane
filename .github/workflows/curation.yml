@@ -41,7 +41,7 @@ jobs:
         run: |
           git config user.name "terrane-sync"
           git config user.email "actions@users.noreply.github.com"
-          git add public/data/verification.json public/data/activity
+          git add public/data/verification.json public/data/activity data/poi-doability-evidence.json
           if git diff --cached --quiet; then
             echo "Shipped app payloads unchanged."
             exit 0

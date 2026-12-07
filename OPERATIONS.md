@@ -108,14 +108,16 @@ npm run verify:shipped
 ```
 
 The first command evaluates every source record, writes the per-record verdicts,
-the JSON/Markdown report and `data/poi-doability-prune-report.json` (one row per
-removed record with id, type, reason, evidence URL and timestamp), writes the
-gate manifest, rebuilds the gated activity payloads and runs `verify:shipped`.
-Peak sources also pass a page-title identity check, so a shared park, massif or
-list page cannot verify a different peak. `verify:doability-exposure` compares source and
-shipped sets and prints unverified examples with reasons. `verify:shipped`
-fails unless every public activity chunk, climbing shard, cave system and peak
-matches a passing verdict that has a source URL and timestamp.
+the committed `data/poi-doability-evidence.json` map, the JSON/Markdown report
+and `data/poi-doability-prune-report.json` (one row per removed record with id,
+type, reason, evidence URL and timestamp), writes the gate manifest, rebuilds
+the gated activity payloads and runs `verify:shipped`. Peak sources also pass a
+page-title identity check, so a shared park, massif or list page cannot verify
+a different peak. `verify:doability-exposure` compares source and shipped sets
+and prints unverified examples with reasons. `verify:shipped` fails unless
+every public activity chunk, climbing shard, cave system and peak matches the
+manifest and every shipped key has a committed evidence row with a source URL
+and timestamp.
 
 If `public/data/verification.json` is missing or malformed, the app ships no
 catalogue records and the gate fails; there is no fallback to the source

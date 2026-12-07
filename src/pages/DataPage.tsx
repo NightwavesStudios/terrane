@@ -283,9 +283,11 @@ export default function DataPage() {
           </pre>
           <p className="page-footnote">
             Per-record verdicts are written to data/poi-doability-verdicts.json;
-            the machine report is data/poi-doability-report.json and the
-            operator-readable report is data/poi-doability-report.md. The
-            shipped gate manifest is public/data/verification.json. No
+            the committed evidence for shipped records is
+            data/poi-doability-evidence.json; the machine report is
+            data/poi-doability-report.json and the operator-readable report is
+            data/poi-doability-report.md. The shipped gate manifest is
+            public/data/verification.json. No
             Adventure Projects record is fetched or stored without a key; the
             exact API probe is recorded in data/adventure-projects-access.json.
           </p>

@@ -262,6 +262,8 @@ The run writes:
 - `data/poi-doability-verdicts.json` — one verdict per record, with source URL,
   source class and check timestamp (ignored by git when large; uploaded by the
   weekly workflow);
+- `data/poi-doability-evidence.json` — the committed compact evidence map for
+  exactly the shipped records (id, source URL, timestamp and source class);
 - `data/poi-doability-report.json` and `.md` — totals, per-discipline counts,
   failure reasons and source classes;
 - `data/poi-doability-prune-report.json` — every removed record with id, type,

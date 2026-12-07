@@ -56,6 +56,7 @@ const CLIMBING_DIR = path.join(ROOT, "data", "climbing-spots");
 const CAVE_DIR = path.join(ROOT, "data", "caves");
 const SUMMIT_FILE = path.join(ROOT, "data", "world-summits.json");
 const VERDICTS_FILE = path.join(ROOT, "data", "poi-doability-verdicts.json");
+const EVIDENCE_FILE = path.join(ROOT, "data", "poi-doability-evidence.json");
 const PRUNE_FILE = path.join(ROOT, "data", "poi-doability-prune-report.json");
 const REPORT_JSON = path.join(ROOT, "data", "poi-doability-report.json");
 const REPORT_MD = path.join(ROOT, "data", "poi-doability-report.md");
@@ -965,6 +966,33 @@ async function main() {
     reasons,
   };
 
+  /* Compact, committed evidence for exactly the shipped records. The
+     per-record verdict file stays a large ignored working artifact; this
+     smaller map lets a cold checkout run `verify:shipped` without refetching
+     or trusting a missing generated file. */
+  const shippedEvidence = (records) =>
+    records
+      .filter((record) => record.verified)
+      .map((record) => [
+        record.key,
+        record.sourceUrl,
+        record.checkedAt,
+        record.sourceClass ?? null,
+        record.sourceLabel ?? null,
+      ]);
+  const evidence = {
+    version: 1,
+    registryVersion: DOABILITY_REGISTRY_VERSION,
+    definition: DOABILITY_DEFINITION,
+    fields: ["id", "sourceUrl", "checkedAt", "sourceClass", "sourceLabel"],
+    records: {
+      activities: shippedEvidence(activities),
+      climbing: shippedEvidence(climbing),
+      caves: shippedEvidence(caves),
+      peaks: shippedEvidence(peakList),
+    },
+  };
+
   /* A network-wide transport failure is not evidence that every source is
      gone: it means the check itself did not run. Keep the previous gate and
      fail the job instead of republishing a zero-verified catalogue. */
@@ -1020,6 +1048,7 @@ async function main() {
     process.exitCode = 1;
   } else {
     writeJson(VERDICTS_FILE, verdicts);
+    writeJson(EVIDENCE_FILE, evidence);
     writeJson(REPORT_JSON, report);
     writeJson(MANIFEST_FILE, manifest);
 
