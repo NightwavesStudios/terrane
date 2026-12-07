@@ -290,10 +290,37 @@ export function catalogueFromSeeds(
   );
 }
 
+/** A summit ships only with a real, in-range coordinate. */
+function hasPublishedCoordinate(peak: Peak): boolean {
+  return (
+    typeof peak.lat === "number" &&
+    Number.isFinite(peak.lat) &&
+    typeof peak.lon === "number" &&
+    Number.isFinite(peak.lon) &&
+    !(peak.lat === 0 && peak.lon === 0)
+  );
+}
+
+const SEED_PEAKS: Peak[] = [
+  ...buildPeakCatalogue(LIST_SEEDS),
+  ...WORLD_SUMMIT_PEAKS,
+];
+
+/**
+ * Publisher-list sub-summits that publish no coordinate.
+ *
+ * They stay here as the exclusion list the verification report counts, but they
+ * are not shipped: a summit the catalogue cannot place is not a discoverable
+ * POI. Their publisher list keeps the raw membership.
+ */
+export const UNPLACEABLE_PEAKS: Peak[] = SEED_PEAKS.filter(
+  (peak) => !hasPublishedCoordinate(peak),
+);
+
 export const CATALOGUE: Catalogue = buildUnifiedCatalogue({
   // Publisher-list objectives first, so an existing identity always wins, then
   // the global index of mountains no list covers.
-  peaks: [...buildPeakCatalogue(LIST_SEEDS), ...WORLD_SUMMIT_PEAKS],
+  peaks: SEED_PEAKS.filter(hasPublishedCoordinate),
   lists: peakListSeeds(LIST_SEEDS),
   places: [TENSLEEP_PLACE],
   objectives: TENSLEEP_ROUTES,

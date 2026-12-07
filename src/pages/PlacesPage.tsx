@@ -305,17 +305,19 @@ export default function PlacesPage({
     let recorded = 0;
     let source = 0;
     let linked = 0;
+    let openBeta = 0;
     for (const spot of spots ?? []) {
       if (spot.verification === "verified") verified += 1;
       if (spot.verification === "source") source += 1;
       if (spot.hasRecordedClimbs) recorded += 1;
       if (spot.mountainProjectId !== null) linked += 1;
+      if (spot.openBetaUrl !== null) openBeta += 1;
     }
-    return { verified, recorded, source, linked };
+    return { verified, recorded, source, linked, openBeta };
   }, [spots]);
   const spotNote = spots
-    ? `${count(spots.length)} source-admitted climbing areas from OpenBeta; ${count(spotEvidence.verified)} carry an independent identity reference, ${count(spotEvidence.linked)} link to a Mountain Project record and ${count(GATE_COUNTS.climbing.verified)} have a live exact doability source.`
-    : `${count(CATALOGUE_COUNTS.climbing)} source-admitted climbing areas from OpenBeta; ${count(GATE_COUNTS.climbing.verified)} have a live exact doability source. Records with a Mountain Project area id link straight there.`;
+    ? `${count(spots.length)} source-admitted climbing areas from OpenBeta; ${count(spotEvidence.verified)} carry an independent identity reference, ${count(spotEvidence.linked)} link to a Mountain Project record, ${count(spotEvidence.openBeta)} link to their exact OpenBeta area page and ${count(GATE_COUNTS.climbing.verified)} have a live exact doability source.`
+    : `${count(CATALOGUE_COUNTS.climbing)} source-admitted climbing areas from OpenBeta; ${count(GATE_COUNTS.climbing.verified)} have a live exact doability source. Records with a Mountain Project area id link straight there; the rest link to their OpenBeta area page.`;
 
   /* Caving is served by the cave catalogue, not duplicated as a second set
      of activity records. Each system has one primary caving discipline:

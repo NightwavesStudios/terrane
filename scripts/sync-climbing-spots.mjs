@@ -22,6 +22,7 @@ import path from "node:path";
 import process from "node:process";
 import {
   auditClimbingRows,
+  bucketOf,
   writeClimbingOutputs,
 } from "./lib/climbing-audit.mjs";
 
@@ -169,6 +170,7 @@ function buildSpots(rawAreas) {
     if (!key) continue;
     if (!area.areaName?.trim()) continue;
 
+    const uuid = String(area.uuid ?? "").trim().toLowerCase();
     const candidate = {
       name: area.areaName.trim(),
       key,
@@ -180,6 +182,15 @@ function buildSpots(rawAreas) {
       disciplines: disciplinesOf(area),
       tokens,
       depth: tokens.length,
+      /* A synthetic key has no Mountain Project id, so OpenBeta's own area
+         page is the exact citation a reader can open. */
+      openBetaUrl: /^\d+$/.test(key)
+        ? null
+        : /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(
+              uuid,
+            )
+          ? `https://openbeta.io/area/${uuid}`
+          : null,
     };
 
     const existing = byKey.get(key);
@@ -276,6 +287,13 @@ async function main() {
     spot.parentKey,
     spot.childBuckets,
     spot.disciplines,
+    /* The audit fills the code, article and recorded fields. The OpenBeta
+       page rides along as the fourth extra field so a synthetic-key row keeps
+       an exact citation. */
+    null,
+    null,
+    null,
+    spot.openBetaUrl,
   ]);
   /* A source deletion is not a floating verification key. Drop keys that no
      longer resolve for this audit; the weekly verification pass rewrites the

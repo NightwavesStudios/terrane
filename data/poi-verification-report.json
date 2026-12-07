@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "rulesVersion": 1,
   "method": "Deterministic evidence gate over the source snapshots and generated audit shards. The activity bundles are regenerated from accepted records; climbing, cave and summit rules are evaluated over their audited rows. No source is fetched.",
   "totals": {
     "seen": 160016,
-    "published": 88135,
-    "quarantined": 71881
+    "published": 88121,
+    "quarantined": 71895
   },
   "categories": {
     "climbing": {
@@ -53,9 +53,11 @@
     },
     "peaks": {
       "seen": 6328,
-      "published": 6328,
-      "quarantined": 0,
-      "reasons": {}
+      "published": 6314,
+      "quarantined": 14,
+      "reasons": {
+        "peak:no_published_coordinate": 14
+      }
     },
     "ranges": {
       "seen": 682,
@@ -75,6 +77,7 @@
     "climbing:facility_or_tour_product": 23,
     "climbing:synthetic_source_record": 21,
     "cave:cave_sensitive": 15,
+    "peak:no_published_coordinate": 14,
     "cave:cave_closed_or_restricted": 8,
     "activity:generic_feature_name": 7,
     "activity:generic_activity_name": 4,
@@ -159,7 +162,7 @@
     "climbingPublishedRows": 51534,
     "climbingQuarantinedRowsRetainedForAudit": 1093,
     "caveQuarantinedSystems": 70776,
-    "peakQuarantinedObjectives": 0
+    "peakQuarantinedObjectives": 14
   },
   "rules": {
     "climbing": "Published rows must be verified by an exact English Wikipedia article plus a Wikidata point within 2 km in a climbing-area or climbable-landform category, carry a recorded OpenBeta climb, be an activity container with a published child, or be a source-only row with a numeric Mountain Project directory id. Synthetic OpenBeta UUID leaves with no recorded or child activity, known closures, facility/tour products and unusable rows are quarantined.",

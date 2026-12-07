@@ -7,10 +7,10 @@ that pass the live exact doability check are counted as verified. The climbing
 layer also keeps a labelled source-only directory tier; those rows are never
 counted as verified.
 
-Current catalogue: **88,135 published records** from **160,016 source records**.
-That is 51,534 climbing locations, 502 public-access cave systems, 6,328 summit
+Current catalogue: **88,121 published records** from **160,016 source records**.
+That is 51,534 climbing locations, 502 public-access cave systems, 6,314 summit
 objectives, 682 derived mountain ranges and 29,089 activity places. The map
-renders **87,453 locations**; 8,049 are doability-verified and the rest carry
+renders **87,439 locations**; 8,049 are doability-verified and the rest carry
 their source evidence without a verified claim. Counts, sources and verification
 rules live in [DATA.md](DATA.md); this file explains what the product is for and
 what we deliberately do not build.
@@ -108,7 +108,7 @@ disciplines; 44 currently have published places.
 |---|---:|---|
 | Climbing areas | 51,534 | OpenBeta locations; 2,783 doability-verified, 626 independently verified (466 with recorded climbs and 160 verified containers), 47,330 with recorded climb evidence, 180 hierarchy containers and 4,024 source-only. 1,093 quarantined, including 38 duplicate identities. |
 | Caves | 502 systems / 554 entrances | 57 countries; 39 show caves, 459 other public-access caves plus 4 guided caving records, each in one primary caving discipline. Deterministic identity plus public-access evidence; 70,776 systems suppressed, mostly for no access evidence. 33 systems are doability-verified. |
-| Summits | 6,328 | 23 publisher lists plus a 4,853-record Wikidata index; 682 derived ranges. 63 are doability-verified; the rest are source-only. |
+| Summits | 6,314 | 23 publisher lists plus a 4,853-record Wikidata index; 682 derived ranges. 63 are doability-verified; the rest are source-only. 14 UIAA sub-summits with no published coordinate are excluded and counted as rejected. |
 | Activity places | 29,089 | 34 recorded activity IDs across 46 disciplines (44 populated), 141 countries; 1,132 hand-reviewed and 27,957 generated records; 862 independent-source and 28,227 source-tagged (OpenStreetMap) places; 47 with human-written area summaries. Caving is a view of the cave layer (39 show caves, 459 other public-access caves, 4 guided caving records), not a duplicate set. |
 | Trail lines | 1,407 | Clickable OpenStreetMap geometry for published hiking, trail-running, mountain-biking and snow places, plus the 14-state Appalachian Trail as one route. Lines are not extra POIs; 20 selected OSM elements had no drawable geometry. |
 | Tensleep routes | 12 | One sourced editorial route list; not a route catalogue. |
@@ -155,9 +155,13 @@ The discovery pipeline is separate from the public catalogue.
 7. **Approve**, then **publish** in a separate action. The public projection is
    rebuilt from accepted rows; the candidate retains its audit trail.
 
-The weekly curation workflow runs steps 1–5 and uploads a report. It never
-publishes. The manual refresh workflow is the only path that changes a committed
-source snapshot, and it still runs the full audits and tests before committing.
+The weekly curation workflow runs steps 1–5, rechecks live doability and then
+runs `npm run publish:pois`. That last step regenerates the client payloads from
+the committed source snapshot and fails if any shipped record breaks the
+validator. It republishes generated catalogue data; it never approves a staged
+candidate, and it never invents a record to fill a count. The manual refresh
+workflow is the only path that changes a committed source snapshot, and it
+still runs the full audits and tests before committing.
 
 ## Experiences
 

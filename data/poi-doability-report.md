@@ -1,6 +1,6 @@
 # POI doability verification
 
-Generated: 2026-12-06T21:16:31.465Z
+Generated: 2026-12-07T16:35:33.215Z
 Command: `npm run verify:doability`
 Registry: v3
 
@@ -10,9 +10,9 @@ A POI is doability-verified only when at least one exact, live outbound source f
 
 ## Totals
 
-- 88,546 records evaluated
+- 88,532 records evaluated
 - 8,049 doability-verified
-- 80,497 unverified — excluded from every client payload, map layer, printed list and direct detail route, including summits
+- 80,483 unverified — excluded from every client payload, map layer, printed list and direct detail route, including summits
 - 0 live URL checks, 10,054 reused from cache
 
 ## By category
@@ -22,7 +22,7 @@ A POI is doability-verified only when at least one exact, live outbound source f
 | activities | 5,170 | 23,919 |
 | climbing | 2,783 | 49,844 |
 | caves | 33 | 469 |
-| peaks | 63 | 6,265 |
+| peaks | 63 | 6,251 |
 
 ## Activity disciplines
 
@@ -86,7 +86,7 @@ A POI is doability-verified only when at least one exact, live outbound source f
 
 | Discipline | Doability verified | Unverified | Top reason |
 | --- | ---: | ---: | --- |
-| peak-bagging | 63 | 6,265 | no_doability_source (6,052) |
+| peak-bagging | 63 | 6,251 | no_doability_source (6,052) |
 
 ## Retained reference-only surfaces
 
@@ -99,12 +99,12 @@ No summit without a live exact doability source is exposed as a doable place on 
 | no_doability_source | 75,458 |
 | no_accepted_doability_source | 1,962 |
 | source_dead | 1,233 |
-| source_blocked | 1,231 |
+| source_blocked | 1,230 |
 | source_unreachable | 366 |
 | source_not_doability_page | 70 |
 | social_or_aggregator_source | 67 |
-| identity_only_source | 46 |
-| source_name_mismatch | 43 |
+| identity_only_source | 38 |
+| source_name_mismatch | 38 |
 | source_server_error | 13 |
 | search_only_source | 8 |
 

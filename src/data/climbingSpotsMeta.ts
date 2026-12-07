@@ -10,14 +10,15 @@
  * 2 suppressed as duplicate copies) by an exact English Wikipedia article,
  * a Wikidata point within 2 km and a climbing-area or climbable-landform
  * category. 47,330 carry recorded-climb evidence; 4,024 are
- * source-only and say so. 1,093 are blocked by the admission audit
- * (known closure/private/no-access, facility/tour product, unusable, or a
- * synthetic source row with no directory identity) or suppressed as duplicate
- * identities; 38 of those are the same named point recorded
- * twice in the source. Blocked rows remain in the shards with audit code 0.
+ * source-only and say so. 12,961 rows cite their exact OpenBeta area page. 1,093 are blocked by the admission audit
+ * (known closure/private/no-access, facility/tour product, unusable, a
+ * synthetic source row with no directory identity, or no exact source page)
+ * or suppressed as duplicate identities; 38 of those are the
+ * same named point recorded twice in the source. Blocked rows remain in the
+ * shards with audit code 0.
  */
 export const CLIMBING_SPOTS_META = {
-  generatedAt: "2026-12-06",
+  generatedAt: "2026-12-07",
   count: 51534,
   sourceCount: 52627,
   verified: 626,
@@ -35,6 +36,7 @@ export const CLIMBING_SPOTS_META = {
   activityUnresolved: 4024,
   roots: 972,
   mountainProjectLinked: 38573,
+  openBetaLinked: 12961,
   withDisciplines: 47327,
   withRegion: 51435,
   /* A whole-degree source point is a regional default, not a surveyed crag;

@@ -104,7 +104,7 @@ describe("catalogue-wide POI verification", () => {
     expect(CAVES_META.publishedSystems).toBe(
       report.categories.caves.published,
     );
-    expect(PEAKS).toHaveLength(report.categories.peaks.seen);
+    expect(PEAKS).toHaveLength(report.categories.peaks.published);
     expect(PEAK_AREAS).toHaveLength(report.categories.ranges.seen);
   });
 

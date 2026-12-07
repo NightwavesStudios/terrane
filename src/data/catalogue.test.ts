@@ -11,6 +11,7 @@ import {
   getPlace,
   LISTS,
   PEAKS,
+  UNPLACEABLE_PEAKS,
   type ListSeed,
 } from "./catalogue";
 import { LIST_SEEDS } from "./lists";
@@ -38,7 +39,9 @@ function seed(peakSlugs: string[], overrides: Partial<ListSeed> = {}): ListSeed 
   return { ...metadata, peakSlugs, ...overrides };
 }
 
-const TOTAL_PEAKS = 1475 + WORLD_SUMMIT_PEAKS.length;
+/* 1,475 publisher-list peaks plus the Wikidata index, less the 14 UIAA
+   sub-summits whose publisher list gives no coordinate. */
+const TOTAL_PEAKS = 1475 + WORLD_SUMMIT_PEAKS.length - UNPLACEABLE_PEAKS.length;
 
 const alpha: Peak = { slug: "alpha", name: "Alpha", elevationM: 1000 };
 const beta: Peak = { slug: "beta", name: "Beta", elevationM: 2000 };
@@ -63,6 +66,17 @@ describe("generalised catalogue", () => {
     }
   });
 
+  it("ships no summit without a published coordinate", () => {
+    for (const peak of PEAKS) {
+      expect(Number.isFinite(peak.lat), peak.slug).toBe(true);
+      expect(Number.isFinite(peak.lon), peak.slug).toBe(true);
+    }
+    expect(UNPLACEABLE_PEAKS).toHaveLength(14);
+    expect(PEAKS.length + UNPLACEABLE_PEAKS.length).toBe(
+      1475 + WORLD_SUMMIT_PEAKS.length,
+    );
+  });
+
   it("keeps every peak slug as the place, objective and peak identity", () => {
     const peakSlugs = PEAKS.map((peak) => peak.slug).sort();
     expect(peakPlaces().map((place) => place.slug).sort()).toEqual(peakSlugs);
@@ -85,22 +99,27 @@ describe("generalised catalogue", () => {
     expect(LISTS).toBe(CATALOGUE.lists);
     expect(LISTS.filter((list) => list.subject === "peak")).toHaveLength(23);
 
+    /* A publisher list keeps its raw membership; the catalogue resolves only
+       members that ship with a published coordinate. */
+    const shipped = new Set(PEAKS.map((peak) => peak.slug));
+    const shippedMembers = (peaks: (typeof LIST_SEEDS)[number]["peaks"]) =>
+      peaks.filter((peak) => shipped.has(peak.slug));
     let memberships = 0;
     for (const seedList of LIST_SEEDS) {
       const list = getList(seedList.slug);
       expect(list, seedList.id).toBeDefined();
       expect(list?.objectiveSlugs).toEqual(
-        seedList.peaks.map((peak) => peak.slug),
+        shippedMembers(seedList.peaks).map((peak) => peak.slug),
       );
       expect(list?.peaks.map((peak) => peak.slug)).toEqual(
-        seedList.peaks.map((peak) => peak.slug),
+        shippedMembers(seedList.peaks).map((peak) => peak.slug),
       );
       expect(list?.peaks.map((peak) => peak.rank)).toEqual(
-        seedList.peaks.map((peak) => peak.rank),
+        shippedMembers(seedList.peaks).map((peak) => peak.rank),
       );
       memberships += list?.peaks.length ?? 0;
     }
-    expect(memberships).toBe(1764);
+    expect(memberships).toBe(1764 - UNPLACEABLE_PEAKS.length);
 
     const tensleep = getList(TENSLEEP_LIST.slug);
     expect(tensleep).toMatchObject({

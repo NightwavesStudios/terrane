@@ -5,28 +5,29 @@ climbing areas, public-access caves, summit objectives and activity places, with
 private saved lists for planning what comes next.
 
 Terrane is a discovery product, not a route guidebook, a personal logbook or a
-generic outdoor POI directory. Every source-admitted record is source-linked and
-carries an evidence tier. The climbing layer also keeps a labelled source-only
+generic outdoor POI directory. Every source-admitted record carries an exact
+outbound source page and an evidence tier; a bare dataset id is never accepted
+as a citation. The climbing layer also keeps a labelled source-only
 directory tier, never counted as verified. Uncertainty is labelled; failed
 records are quarantined rather than padded into the catalogue.
 
 ## Current catalogue
 
-The source catalogue admits **88,135 records** from **160,016 source records**,
+The source catalogue admits **88,121 records** from **160,016 source records**,
 including **682 derived mountain ranges**. The app renders every map location:
-**87,453 records** — 51,534 climbing areas, 29,089 activity places, 502 caves and
-6,328 summits. Of those, **8,049** (5,170 activity places, 2,783 climbing areas,
+**87,439 records** — 51,534 climbing areas, 29,089 activity places, 502 caves and
+6,314 summits. Of those, **8,049** (5,170 activity places, 2,783 climbing areas,
 33 caves and 63 summits) have passed the live exact doability check and are
-labelled verified. The other **79,404** are rendered with their source evidence
+labelled verified. The other **79,390** are rendered with their source evidence
 and are never called doability-verified; their reasons are in
 `data/poi-doability-report.md`. The 682 ranges are browse labels, not extra
 destinations, so they are excluded from the map total.
 
 | Layer | Source-admitted | What it is |
 |---|---:|---|
-| Climbing areas | 51,534 | OpenBeta locations with hierarchy, discipline totals and Mountain Project links where available; **2,783 have a live exact doability source** and 626 have an independent Wikipedia identity (466 with recorded climbs and 160 verified containers); 47,330 with recorded climb evidence, 180 hierarchy containers and 4,024 source-only. 1,093 quarantined, including 38 duplicate identities suppressed so each named point appears once. |
+| Climbing areas | 51,534 | OpenBeta locations with hierarchy, discipline totals and an exact source page on every row: 38,573 Mountain Project area ids, 12,961 exact OpenBeta area pages and 626 verified Wikipedia articles. **2,783 have a live exact doability source** and 626 have an independent Wikipedia identity (466 with recorded climbs and 160 verified containers); 47,330 with recorded climb evidence, 180 hierarchy containers and 4,024 source-only. 1,093 quarantined, including 38 duplicate identities suppressed so each named point appears once. |
 | Caves | 502 systems / 554 entrances | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence; 39 are show caves, 459 other public-access caves and 4 guided caving records, each in one primary caving discipline. Caving places are this same set, not a second copy. |
-| Summits | 6,328 | 23 publisher peak lists plus a 4,853-record Wikidata summit index; 682 derived mountain ranges. **63 pass the live exact doability check and are labelled verified; 6,265 are rendered as source-only records.** |
+| Summits | 6,314 | 23 publisher peak lists plus a 4,853-record Wikidata summit index; 682 derived mountain ranges. **63 pass the live exact doability check and are labelled verified; 6,251 are rendered as source-only records.** 14 UIAA sub-summits whose publisher list gives no coordinate stay out of the shipped catalogue and are counted as rejected in the publish report. |
 | Mountain ranges | 682 | Derived browse groupings from sourced summits; not independent boundaries. |
 | Activity places | 29,089 | 46 disciplines across the eight map categories (44 populated); 34 recorded activity IDs in 141 countries. 1,132 hand-reviewed and 27,957 generated records; evidence labels are 862 independent-source and 28,227 source-tagged (OpenStreetMap) places; 47 have human-written area summaries. Bikepacking is 23 routes already named as bikepacking; caving splits the cave layer into 39 show caves, 459 other public-access caves and 4 guided caving records. |
 | Trail lines | 1,407 | Clickable OpenStreetMap geometry for published hiking, trail-running, mountain-biking and snow places, including the Appalachian Trail as one 14-state route. A line is not another POI record. |
@@ -98,16 +99,59 @@ immediate rerun makes 0 network phases. The run never publishes a candidate.
 `npm run verify:doability-exposure` prints the raw-versus-manifest counts and
 samples of source-only records with their failure reasons.
 
-The 6 December 2026 live run evaluated **88,546** records and verified **8,049**:
+The 7 December 2026 run evaluated **88,532** records and verified **8,049**:
 **5,170** activity places, **2,783** climbing areas, **33** caves and **63**
-summits with a live exact page. The remaining **80,497** have a recorded
-failure reason, including **6,265** summits (6,052 with no eligible source and
-213 whose candidate pages failed the exact-page check: wrong name, hub or
+summits with a live exact page. The remaining **80,483** have a recorded
+failure reason, including **6,251** summits (6,052 with no eligible source and
+199 whose candidate pages failed the exact-page check: wrong name, hub or
 identity page, search-only, blocked or unreachable). They are rendered from
 their source evidence as source-only records; only the 8,049 are labelled
 verified. Summit sources must also pass a page-title identity check, so a shared
 park or massif page cannot verify a different peak. An immediate rerun reused
 **10,054** cached checks with **0** live requests.
+
+## Publishing and validating the dataset
+
+`npm run publish:pois` regenerates and validates the shipped payloads end to end:
+
+1. apply the climbing admission and cave access audits to the committed source
+   snapshots;
+2. rebuild the eight activity bundles and the catalogue-wide verdicts;
+3. validate every client record and write `data/poi-publish-report.json`.
+
+The run is offline, deterministic and has no manual JSON step. It fails with a
+non-zero exit and the offending ids if any shipped record has no id or name, an
+unknown activity type, a missing or out-of-range coordinate, a duplicate
+identity, or no resolvable source citation. A record that cannot be placed is
+not shipped: the 14 UIAA sub-summits whose publisher list gives no coordinate
+stay out of the peak catalogue and are counted as rejected. Three OpenBeta
+hierarchy containers have no coordinate of their own; they are browse nodes
+with published children and are counted separately rather than presented as
+destinations.
+
+`data/poi-publish-report.json` is machine-readable. It records, for each source,
+`fetched`, `accepted`, `rejected` and the rejection reasons, alongside the
+citation counts, the excluded records and every validation failure. Those counts
+are yields, not targets: a source that cannot supply a citable record keeps its
+rejected count. Every shipped record cites an exact page. Of the 51,534 climbing
+rows, 38,573 have a Mountain Project area id, 12,961 have an exact OpenBeta area
+page and 626 have a verified Wikipedia article; 12,680 rely on the OpenBeta page
+as their citation. A row with no exact page is quarantined, not shipped under a
+bare dataset id.
+
+The weekly job runs collection, the live doability check, then this publish
+step:
+
+```bash
+npm run curate:weekly      # collect + live doability + publish validation
+npm run publish:pois       # regenerate and validate only
+npm run validate:published # validate the current payloads only
+```
+
+Schedule `curate:weekly` once a week from your scheduler or run it by hand. The
+collection step stages review material only; it never admits a candidate by
+itself. Counts move only when a source yields a record that passes the same
+validator the app relies on.
 
 ## What ships
 

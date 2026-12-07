@@ -124,6 +124,8 @@ export interface ClimbingSpot {
   disciplines: SpotDisciplineCount[];
   mountainProjectId: string | null;
   mountainProjectUrl: string;
+  /** Exact OpenBeta area page for a row without a Mountain Project id. */
+  openBetaUrl: string | null;
   /** Lower-case name, region and country for the client-side filter. */
   searchText: string;
 }
@@ -143,6 +145,7 @@ type RawSpot = [
   auditCode: 2 | 1 | 3 | 0,
   verifiedArticle: string | null,
   hasRecorded: 0 | 1,
+  openBetaUrl?: string | null,
 ];
 
 const DATA_ROOT = "/data/climbing-spots";
@@ -231,6 +234,7 @@ function toSpot(row: RawSpot): ClimbingSpot {
     auditCode,
     verifiedArticle,
     hasRecorded,
+    openBetaUrl,
   ] = row;
   /* Keep the URL derived from the source name so existing links keep working;
      only the label shown on screen is decoded. */
@@ -281,6 +285,11 @@ function toSpot(row: RawSpot): ClimbingSpot {
     disciplines: parsedDisciplines,
     mountainProjectId: /^\d+$/.test(key) ? key : null,
     mountainProjectUrl: mountainProjectUrl(name, key),
+    openBetaUrl:
+      typeof openBetaUrl === "string" &&
+      /^https:\/\/openbeta\.io\/area\/[0-9a-f-]{36}$/i.test(openBetaUrl)
+        ? openBetaUrl
+        : null,
     searchText: `${displayName} ${region} ${displayCountry}`.toLowerCase(),
   };
 }

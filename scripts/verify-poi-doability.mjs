@@ -24,7 +24,7 @@
  *   node scripts/verify-poi-doability.mjs --offline
  *   node scripts/verify-poi-doability.mjs --max-urls=25
  */
-import { readdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import process from "node:process";
 import { buildActivityBundles } from "./build-activity-bundles.mjs";
@@ -60,6 +60,7 @@ const REPORT_JSON = path.join(ROOT, "data", "poi-doability-report.json");
 const REPORT_MD = path.join(ROOT, "data", "poi-doability-report.md");
 const MANIFEST_FILE = path.join(ROOT, "public", "data", "verification.json");
 const PUBLIC_REPORT = path.join(ROOT, "public", "data", "poi-doability-report.md");
+const RUN_FILE = path.join(ROOT, "artifacts", "doability-run.json");
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const args = process.argv.slice(2);
@@ -931,13 +932,59 @@ async function main() {
     reasons,
   };
 
+  /* A network-wide transport failure is not evidence that every source is
+     gone: it means the check itself did not run. Keep the previous gate and
+     fail the job instead of republishing a zero-verified catalogue. */
+  const liveChecks = [...results.values()].filter((entry) => !entry.cacheHit);
+  const transportFailures = liveChecks.filter(
+    (entry) => entry.outcome === "failed" && !Number(entry.status),
+  ).length;
+  const networkBlocked =
+    liveChecks.length > 0 && transportFailures === liveChecks.length;
+
   /* A partial pass must never replace the fail-closed client gate with a
-     subset: --max-urls and --only exist for debugging counts and sampling. */
+     subset: --offline, --max-urls and --only exist for debugging counts and
+     sampling. A pipeline that cannot check the network reports unverified and
+     fails loudly rather than writing a gate that claims zero verification. */
   const partialRun = OFFLINE || MAX_URLS > 0 || ONLY.size !== 4;
-  if (partialRun) {
-    console.warn(
-      "  Partial run: no verdicts, report or client manifest were written. Re-run without --max-urls/--only to publish a gate.",
+  const failedRun = partialRun || networkBlocked;
+  mkdirSync(path.dirname(RUN_FILE), { recursive: true });
+  writeFileSync(
+    RUN_FILE,
+    `${JSON.stringify(
+      {
+        version: 1,
+        command: "npm run verify:doability",
+        generatedAt: report.generatedAt,
+        finishedAt: report.finishedAt,
+        offline: OFFLINE,
+        partial: partialRun,
+        networkBlocked,
+        maxUrls: MAX_URLS,
+        totals,
+        categories,
+        reasons,
+        fetch: report.fetch,
+      },
+      null,
+      2,
+    )}\n`,
+    "utf8",
+  );
+  if (failedRun) {
+    const reason = OFFLINE
+      ? "offline mode"
+      : MAX_URLS > 0
+        ? `--max-urls=${MAX_URLS} bounds the checks`
+        : ONLY.size !== 4
+          ? "--only skipped record families"
+          : "every live source check failed at the transport layer";
+    console.error(
+      `  Verification INCOMPLETE: ${reason}. ${formatNumber(
+        totals.unverified,
+      )} records are unverified and none may be counted as verified. No client gate was written; the previous gate is unchanged.`,
     );
+    process.exitCode = 1;
   } else {
     writeJson(VERDICTS_FILE, verdicts);
     writeJson(REPORT_JSON, report);
@@ -1026,7 +1073,7 @@ async function main() {
     )}\`; public gate: \`${path.relative(ROOT, MANIFEST_FILE)}\`.`,
     "",
   ];
-  if (!partialRun) {
+  if (!failedRun) {
     writeFileSync(REPORT_MD, lines.join("\n"), "utf8");
     writeFileSync(PUBLIC_REPORT, lines.join("\n"), "utf8");
   }
@@ -1053,7 +1100,7 @@ async function main() {
   for (const [reason, count] of Object.entries(reasons).slice(0, 8)) {
     console.log(`    ${reason}: ${formatNumber(count)}`);
   }
-  if (!partialRun) console.log(`  Wrote ${path.relative(ROOT, REPORT_MD)}.`);
+  if (!failedRun) console.log(`  Wrote ${path.relative(ROOT, REPORT_MD)}.`);
 }
 
 main().catch((error) => {

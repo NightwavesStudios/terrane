@@ -17,6 +17,8 @@
     "verify:activities": "node scripts/verify-activity-sample.mjs",
     "verify:empty-disciplines": "node scripts/verify-empty-disciplines.mjs",
     "verify:pois": "node scripts/verify-poi-catalogue.mjs",
+    "publish:pois": "node scripts/publish-pois.mjs",
+    "validate:published": "node scripts/validate-published-pois.mjs",
     "verify:doability": "node scripts/verify-poi-doability.mjs",
     "verify:doability-exposure": "node scripts/verify-doability-exposure.mjs",
     "curate:weekly": "node scripts/weekly-curation.mjs",

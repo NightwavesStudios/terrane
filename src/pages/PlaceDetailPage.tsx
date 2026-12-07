@@ -383,6 +383,17 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           {direct ? "Open on Mountain Project" : "Search Mountain Project"}
           <Icon name="arrow" size={14} />
         </a>
+        {spot.openBetaUrl ? (
+          <a
+            href={spot.openBetaUrl}
+            target="_blank"
+            rel="noreferrer"
+            title="This area's exact OpenBeta source page"
+          >
+            OpenBeta area page
+            <Icon name="arrow" size={14} />
+          </a>
+        ) : null}
         {articleUrl ? (
           <a href={articleUrl} target="_blank" rel="noreferrer">
             Wikipedia: {spot.verifiedArticle}

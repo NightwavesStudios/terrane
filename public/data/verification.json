@@ -1,7 +1,7 @@
 {
   "version": 1,
   "registryVersion": 3,
-  "generatedAt": "2026-12-06T21:16:31.465Z",
+  "generatedAt": "2026-12-07T16:35:33.215Z",
   "definition": "A POI is doability-verified only when at least one exact, live outbound source from the source registry responds successfully and establishes that the named place is a place for the recorded activity. Wikipedia, Wikidata, OpenStreetMap, generic search links, identity-only references and client-rendered map shells never verify doability.",
   "counts": {
     "activity": {
@@ -494,22 +494,22 @@
       }
     },
     "peak": {
-      "seen": 6328,
+      "seen": 6314,
       "verified": 63,
-      "unverified": 6265,
+      "unverified": 6251,
       "byDiscipline": {
         "peak-bagging": {
-          "seen": 6328,
+          "seen": 6314,
           "verified": 63,
-          "unverified": 6265,
+          "unverified": 6251,
           "reasons": {
             "no_doability_source": 6052,
             "source_not_doability_page": 70,
-            "source_name_mismatch": 43,
-            "source_blocked": 48,
+            "source_name_mismatch": 38,
+            "source_blocked": 47,
             "source_unreachable": 2,
             "source_dead": 2,
-            "identity_only_source": 43,
+            "identity_only_source": 35,
             "search_only_source": 5
           }
         }
@@ -517,18 +517,18 @@
       "reasons": {
         "no_doability_source": 6052,
         "source_not_doability_page": 70,
-        "source_blocked": 48,
-        "source_name_mismatch": 43,
-        "identity_only_source": 43,
+        "source_blocked": 47,
+        "source_name_mismatch": 38,
+        "identity_only_source": 35,
         "search_only_source": 5,
         "source_unreachable": 2,
         "source_dead": 2
       }
     },
     "totals": {
-      "seen": 88546,
+      "seen": 88532,
       "verified": 8049,
-      "unverified": 80497
+      "unverified": 80483
     }
   },
   "verified": {
@@ -8976,12 +8976,12 @@
     "no_doability_source": 75458,
     "no_accepted_doability_source": 1962,
     "source_dead": 1233,
-    "source_blocked": 1231,
+    "source_blocked": 1230,
     "source_unreachable": 366,
     "source_not_doability_page": 70,
     "social_or_aggregator_source": 67,
-    "identity_only_source": 46,
-    "source_name_mismatch": 43,
+    "identity_only_source": 38,
+    "source_name_mismatch": 38,
     "source_server_error": 13,
     "search_only_source": 8
   }

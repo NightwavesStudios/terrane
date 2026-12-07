@@ -34,6 +34,7 @@ type RawSpot = [
   auditCode: 2 | 1 | 3 | 0,
   verifiedArticle: string | null,
   hasRecorded: 0 | 1,
+  openBetaUrl: string | null,
 ];
 
 const directory = path.join(process.cwd(), "data", "climbing-spots");
@@ -89,8 +90,9 @@ describe("climbing spot catalogue", () => {
           auditCode,
           verifiedArticle,
           hasRecorded,
+          openBetaUrl,
         ] = row;
-        if (row.length !== 13) return `${key}: wrong field count`;
+        if (row.length !== 14) return `${key}: wrong field count`;
         if (!name || name.trim() !== name) return `${key}: bad name`;
         if (!/^(?:\d+|ob[0-9a-f]{12})$/.test(key)) return `${key}: bad key`;
         if (!country) return `${key}: missing country`;
@@ -154,6 +156,29 @@ describe("climbing spot catalogue", () => {
         }
         if (auditCode === 3 && hasRecorded !== 0) {
           return `${key}: source-only row with a recorded climb`;
+        }
+        if (
+          openBetaUrl !== null &&
+          !/^https:\/\/openbeta\.io\/area\/[0-9a-f-]{36}$/i.test(openBetaUrl)
+        ) {
+          return `${key}: invalid OpenBeta page`;
+        }
+        /* Every synthetic-key row carries its exact OpenBeta area page; every
+           numeric row builds a Mountain Project URL. A published row with
+           neither has no citation the reader can open. */
+        if (
+          /^ob[0-9a-f]{12}$/.test(key) &&
+          typeof openBetaUrl !== "string"
+        ) {
+          return `${key}: missing OpenBeta page`;
+        }
+        if (
+          auditCode !== 0 &&
+          !/^\d+$/.test(key) &&
+          !verifiedArticle &&
+          !openBetaUrl
+        ) {
+          return `${key}: published without a source page`;
         }
         return null;
       }),
@@ -301,6 +326,10 @@ describe("climbing spot catalogue", () => {
     );
     expect(mountainProjectUrl("Kalymnos", "obefcc68afad61")).toBe(
       "https://www.mountainproject.com/search?q=Kalymnos",
+    );
+    const uuidRow = rows.find((row) => /^ob/.test(row[1]));
+    expect(uuidRow?.[13]).toMatch(
+      /^https:\/\/openbeta\.io\/area\/[0-9a-f-]{36}$/,
     );
   });
 

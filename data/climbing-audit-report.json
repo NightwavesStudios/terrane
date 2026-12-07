@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "source": "OpenBeta + English Wikipedia/Wikidata + admission audit",
-  "method": "Every source row is classified. Published rows must be a real climbing place or a hierarchy container with a published climbing child; known closure/private/no-access and facility/tour-product rows are blocked; source-only rows stay published with the activity gap stated. Verified requires an exact article title, a Wikidata point within 2 km, a non-settlement item and a climbing-area or climbable-landform category. Recorded means OpenBeta aggregates at least one climb under the area or a descendant.",
+  "method": "Every source row is classified. Published rows must be a real climbing place with a public source page (an exact Mountain Project area id or an exact Wikipedia article); known closure/private/no-access and facility/tour-product rows are blocked; numeric source-only rows stay published with the activity gap stated; unverified OpenBeta UUID rows with no per-record page are quarantined rather than shown without a citation. Verified requires an exact article title, a Wikidata point within 2 km, a non-settlement item and a climbing-area or climbable-landform category. Recorded means OpenBeta aggregates at least one climb under the area or a descendant.",
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
@@ -14,8 +14,8 @@
       "no_activity_evidence": 884,
       "parent_known_closure_or_no_access": 51,
       "facility_or_tour_product": 23,
-      "synthetic_source_record": 20,
-      "duplicate_identity": 38
+      "duplicate_identity": 38,
+      "synthetic_source_record": 20
     },
     "facilityOrTourBlocked": 23,
     "knownClosureOrNoAccessBlocked": 119,
@@ -40,8 +40,8 @@
         "no_activity_evidence": 884,
         "parent_known_closure_or_no_access": 51,
         "facility_or_tour_product": 23,
-        "synthetic_source_record": 20,
-        "duplicate_identity": 38
+        "duplicate_identity": 38,
+        "synthetic_source_record": 20
       },
       "facilityLeaves": [
         {
@@ -54,6 +54,42 @@
           "key": "119860993",
           "name": "Parking Lot Area",
           "kind": "parking",
+          "country": "USA"
+        },
+        {
+          "key": "106079139",
+          "name": "Sundance Ski Resort",
+          "kind": "resort",
+          "country": "USA"
+        },
+        {
+          "key": "117593827",
+          "name": "Dora Belle Picnic Site",
+          "kind": "picnic",
+          "country": "USA"
+        },
+        {
+          "key": "119403108",
+          "name": "Portal TH Parking, The",
+          "kind": "parking",
+          "country": "USA"
+        },
+        {
+          "key": "107126309",
+          "name": "-Camping",
+          "kind": "camping",
+          "country": "USA"
+        },
+        {
+          "key": "107293958",
+          "name": "Reservoir Parking Lot",
+          "kind": "parking",
+          "country": "USA"
+        },
+        {
+          "key": "107984041",
+          "name": "Spanish Creek Trailhead",
+          "kind": "trailhead",
           "country": "USA"
         },
         {
@@ -115,57 +151,21 @@
           "name": "Rampart Creek Hostel Campground",
           "kind": "campground",
           "country": "Canada"
-        },
-        {
-          "key": "106079139",
-          "name": "Sundance Ski Resort",
-          "kind": "resort",
-          "country": "USA"
-        },
-        {
-          "key": "117593827",
-          "name": "Dora Belle Picnic Site",
-          "kind": "picnic",
-          "country": "USA"
-        },
-        {
-          "key": "119403108",
-          "name": "Portal TH Parking, The",
-          "kind": "parking",
-          "country": "USA"
-        },
-        {
-          "key": "107126309",
-          "name": "-Camping",
-          "kind": "camping",
-          "country": "USA"
-        },
-        {
-          "key": "107293958",
-          "name": "Reservoir Parking Lot",
-          "kind": "parking",
-          "country": "USA"
-        },
-        {
-          "key": "107984041",
-          "name": "Spanish Creek Trailhead",
-          "kind": "trailhead",
-          "country": "USA"
         }
       ],
       "blockedFacilityContainers": [
-        {
-          "key": "ob902167705505",
-          "name": "Upper Campground",
-          "kind": "campground",
-          "country": "South Africa",
-          "childCount": 0
-        },
         {
           "key": "ob00c7b8a25add",
           "name": "Whitney Portal Family Campground",
           "kind": "campground",
           "country": "USA",
+          "childCount": 0
+        },
+        {
+          "key": "ob902167705505",
+          "name": "Upper Campground",
+          "kind": "campground",
+          "country": "South Africa",
           "childCount": 0
         },
         {
@@ -197,6 +197,24 @@
           "name": "Gun Club",
           "kind": "club",
           "country": "USA"
+        },
+        {
+          "key": "105747044",
+          "name": "Racquet Club Area",
+          "kind": "club",
+          "country": "USA"
+        },
+        {
+          "key": "108457061",
+          "name": "Side Walk Cafe",
+          "kind": "cafe",
+          "country": "USA"
+        },
+        {
+          "key": "ob270e2009abcc",
+          "name": "Tour de France",
+          "kind": "tour",
+          "country": "South Africa"
         },
         {
           "key": "oba52e6d4ccd96",
@@ -245,24 +263,6 @@
           "name": "Jungle Bar",
           "kind": "bar",
           "country": "South Africa"
-        },
-        {
-          "key": "105747044",
-          "name": "Racquet Club Area",
-          "kind": "club",
-          "country": "USA"
-        },
-        {
-          "key": "108457061",
-          "name": "Side Walk Cafe",
-          "kind": "cafe",
-          "country": "USA"
-        },
-        {
-          "key": "ob270e2009abcc",
-          "name": "Tour de France",
-          "kind": "tour",
-          "country": "South Africa"
         }
       ],
       "accessWordingReview": [
@@ -283,6 +283,30 @@
           ]
         },
         {
+          "key": "111774306",
+          "name": "1. No Trespassing",
+          "country": "USA",
+          "labels": [
+            "trespass"
+          ]
+        },
+        {
+          "key": "105745573",
+          "name": "Private Idaho",
+          "country": "USA",
+          "labels": [
+            "private_name"
+          ]
+        },
+        {
+          "key": "105969993",
+          "name": "Private Idaho",
+          "country": "USA",
+          "labels": [
+            "private_name"
+          ]
+        },
+        {
           "key": "106149810",
           "name": "Trespass Rock",
           "country": "USA",
@@ -296,14 +320,6 @@
           "country": "USA",
           "labels": [
             "no_camping"
-          ]
-        },
-        {
-          "key": "111774306",
-          "name": "1. No Trespassing",
-          "country": "USA",
-          "labels": [
-            "trespass"
           ]
         },
         {
@@ -336,22 +352,6 @@
           "country": "USA",
           "labels": [
             "road_closure"
-          ]
-        },
-        {
-          "key": "105745573",
-          "name": "Private Idaho",
-          "country": "USA",
-          "labels": [
-            "private_name"
-          ]
-        },
-        {
-          "key": "105969993",
-          "name": "Private Idaho",
-          "country": "USA",
-          "labels": [
-            "private_name"
           ]
         }
       ],
@@ -509,6 +509,8 @@
     "facilityBlocked": 23,
     "facilityContainersBlocked": 5,
     "reparentedChildren": 0,
+    "reparentedFromNoSource": 0,
+    "noSourceUrl": 0,
     "closureBlocked": 119,
     "activityUnresolved": 4024,
     "facilityContainersRetained": 119,
@@ -517,6 +519,7 @@
     "accessWordingReview": 11,
     "roots": 972,
     "mountainProjectLinked": 38573,
+    "openBetaLinked": 12961,
     "withDisciplines": 47327,
     "withRegion": 51435,
     "mappedCoordinates": 51310,
@@ -544,6 +547,7 @@
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
       "reparentedChildren": 0,
+      "publishedWithoutSourceUrl": 0,
       "unresolvedFacilityNames": 12,
       "accessWordingReview": 11,
       "verifiedBlocked": 0
@@ -567,7 +571,7 @@
     "activityUnresolved": 4024,
     "blocked": 1093,
     "evidenceBlocked": 884,
-    "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence, stay in the shards with code 0 and have no public page."
+    "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
   },
   "suppressed": {
     "reasons": {
@@ -576,8 +580,8 @@
       "no_activity_evidence": 884,
       "parent_known_closure_or_no_access": 51,
       "facility_or_tour_product": 23,
-      "synthetic_source_record": 20,
-      "duplicate_identity": 38
+      "duplicate_identity": 38,
+      "synthetic_source_record": 20
     },
     "byCountry": {
       "Canada": 388,
@@ -955,6 +959,72 @@
         "survivorName": "Trans"
       },
       {
+        "key": "obc72287c2e25c",
+        "name": "Beta",
+        "survivorKey": "oba194a59015cf",
+        "survivorName": "Beta"
+      },
+      {
+        "key": "109052323",
+        "name": "East Side",
+        "survivorKey": "109052306",
+        "survivorName": "East Side"
+      },
+      {
+        "key": "114071643",
+        "name": "Crane, The",
+        "survivorKey": "ob449373c3dc3b",
+        "survivorName": "Crane, The"
+      },
+      {
+        "key": "106090469",
+        "name": "North Clear Creek",
+        "survivorKey": "ob8bb759d0ac9e",
+        "survivorName": "North Clear Creek"
+      },
+      {
+        "key": "ob30713c857da4",
+        "name": "Alpha",
+        "survivorKey": "ob29d05a7ca9d6",
+        "survivorName": "Alpha"
+      },
+      {
+        "key": "106524587",
+        "name": "Jump Off Canyon",
+        "survivorKey": "ob56e859a5f1f6",
+        "survivorName": "Jump Off Canyon"
+      },
+      {
+        "key": "120093853",
+        "name": "Cave Rock",
+        "survivorKey": "ob8d6b3105046a",
+        "survivorName": "Cave Rock"
+      },
+      {
+        "key": "106981078",
+        "name": "Atkins Wall",
+        "survivorKey": "ob7398992644fd",
+        "survivorName": "Atkins Wall"
+      },
+      {
+        "key": "121240008",
+        "name": "G2",
+        "survivorKey": "ob438e06f0f290",
+        "survivorName": "G2"
+      },
+      {
+        "key": "obd392cd5cd76b",
+        "name": "Weir",
+        "survivorKey": "ob5b7a97c843f7",
+        "survivorName": "Weir"
+      },
+      {
+        "key": "111474447",
+        "name": "Mushroom Boulder",
+        "survivorKey": "obbd8178a9b77b",
+        "survivorName": "Mushroom Boulder"
+      },
+      {
         "key": "110102229",
         "name": "Lone Eagle Peak",
         "survivorKey": "105746826",
@@ -971,12 +1041,6 @@
         "name": "Margalef",
         "survivorKey": "ob388ad68a2db9",
         "survivorName": "Margalef"
-      },
-      {
-        "key": "106524587",
-        "name": "Jump Off Canyon",
-        "survivorKey": "ob56e859a5f1f6",
-        "survivorName": "Jump Off Canyon"
       },
       {
         "key": "107596235",
@@ -1001,66 +1065,6 @@
         "name": "Right Sector",
         "survivorKey": "107306989",
         "survivorName": "Right Sector"
-      },
-      {
-        "key": "108802157",
-        "name": "[Redacted]",
-        "survivorKey": "ob52955d53d20e",
-        "survivorName": "[Redacted]"
-      },
-      {
-        "key": "113119577",
-        "name": "Palace Wall",
-        "survivorKey": "ob3ce1b52df99e",
-        "survivorName": "Palace Wall"
-      },
-      {
-        "key": "109052302",
-        "name": "West Side",
-        "survivorKey": "109052315",
-        "survivorName": "West Side"
-      },
-      {
-        "key": "119113582",
-        "name": "Waitts Mountain Cliff",
-        "survivorKey": "ob460fa9351594",
-        "survivorName": "Waitts Mountain Cliff"
-      },
-      {
-        "key": "111474447",
-        "name": "Mushroom Boulder",
-        "survivorKey": "obbd8178a9b77b",
-        "survivorName": "Mushroom Boulder"
-      },
-      {
-        "key": "ob7a95cfcf1b3b",
-        "name": "Moonlight",
-        "survivorKey": "ob24363cf48ee9",
-        "survivorName": "Moonlight"
-      },
-      {
-        "key": "121240008",
-        "name": "G2",
-        "survivorKey": "ob438e06f0f290",
-        "survivorName": "G2"
-      },
-      {
-        "key": "112774996",
-        "name": "Half Pipe Area",
-        "survivorKey": "ob75b535f091e8",
-        "survivorName": "Half Pipe Area"
-      },
-      {
-        "key": "106090469",
-        "name": "North Clear Creek",
-        "survivorKey": "ob8bb759d0ac9e",
-        "survivorName": "North Clear Creek"
-      },
-      {
-        "key": "obc72287c2e25c",
-        "name": "Beta",
-        "survivorKey": "oba194a59015cf",
-        "survivorName": "Beta"
       }
     ],
     "note": "Same normalized name at the same point, regardless of parent or kind. The strongest record survives and children of a suppressed row are reparented; identity duplicates are never counted as published places."
@@ -1443,7 +1447,7 @@
   "limits": [
     "The audit is automated source triage, not a field check or a legal-access, route or safety claim.",
     "A recorded climb is OpenBeta's aggregate, not a route count for the record itself.",
-    "OpenBeta's climb aggregates are uneven between countries; source-only rows with a numeric Mountain Project id stay listed rather than being deleted or called verified.",
+    "OpenBeta's climb aggregates are uneven between countries; source-only rows with a numeric Mountain Project id stay listed rather than being deleted or called verified. Unverified OpenBeta UUID rows are quarantined because the source publishes no per-record page for them.",
     "Blocked rows remain in the shards with code 0; they are not deleted.",
     "Activity status is not established for every directory-linked source-only row. Those rows are reported as activity-unresolved and carry the source-only label; they are not silently treated as valid. Synthetic UUID rows without directory or activity evidence are quarantined."
   ]

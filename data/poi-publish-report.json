@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-07T16:36:00.102Z",
+  "command": "npm run publish:pois",
+  "rules": {
+    "identity": "Every shipped record needs a non-empty id and name, a known activity type, finite in-range coordinates that are not 0,0, a recorded verification method and source, and at least one resolvable public source page. A bare dataset id is not a citation.",
+    "duplicates": "An id may appear once; the same normalized name at the same point may not ship twice.",
+    "exceptions": {
+      "hierarchyContainer": "An OpenBeta hierarchy node with published children is a browse node, not a destination; it may lack a coordinate and is counted separately.",
+      "unplaceablePeak": "A publisher-list sub-summit with no published coordinate is kept out of the shipped peak catalogue and counted as rejected."
+    },
+    "citationKinds": "Every shipped record cites an exact page: an activity place its Wikipedia, OpenStreetMap, Wikidata, operator or land-manager URL; a climbing row its Mountain Project area page, exact OpenBeta area page, or exact Wikipedia article; a cave its OSM element, Wikipedia article or Wikidata item; a summit its publisher list, elevation source or OSM/Wikidata record. A row with no such page is quarantined."
+  },
+  "validation": {
+    "valid": true,
+    "recordsChecked": 87491,
+    "placeablePois": 87488,
+    "hierarchyContainers": 3,
+    "excludedUnplaceablePeaks": 14,
+    "errorCount": 0,
+    "errors": [],
+    "families": {
+      "activity": {
+        "checked": 29089,
+        "errors": 0,
+        "errorCodes": {},
+        "exceptions": []
+      },
+      "climbing": {
+        "checked": 51534,
+        "errors": 0,
+        "errorCodes": {},
+        "exceptions": [
+          {
+            "code": "hierarchy_container_without_coordinate",
+            "count": 3,
+            "detail": "OpenBeta hierarchy nodes with published children; they organize places and are not drawn as destinations."
+          }
+        ]
+      },
+      "cave": {
+        "checked": 554,
+        "errors": 0,
+        "errorCodes": {},
+        "exceptions": []
+      },
+      "peak": {
+        "checked": 6314,
+        "errors": 0,
+        "errorCodes": {},
+        "exceptions": [
+          {
+            "code": "publisher_sub_summit_without_coordinate",
+            "count": 14,
+            "detail": "UIAA sub-summits whose publisher list publishes no coordinate; they are kept out of the shipped peak catalogue."
+          }
+        ]
+      }
+    }
+  },
+  "totals": {
+    "publishedRecords": 87491,
+    "placeablePois": 87488,
+    "exactUrlCitations": 87491,
+    "openBetaAreaCitations": 12680,
+    "excludedNoSourceUrl": 0,
+    "doabilityVerified": 8049,
+    "doabilityCheckedAt": "2026-12-07T16:35:33.215Z"
+  },
+  "sources": [
+    {
+      "id": "openbeta-climbing",
+      "label": "OpenBeta climbing areas",
+      "datasetUrl": "https://openbeta.io",
+      "citation": "Exact Mountain Project area page, OpenBeta area page, or exact Wikipedia article",
+      "fetched": 52627,
+      "accepted": 51534,
+      "rejected": 1093,
+      "acceptedRecords": 51534,
+      "verified": 2783,
+      "reasons": {
+        "no_activity_evidence": 885,
+        "known_closure_or_no_access": 68,
+        "parent_known_closure_or_no_access": 51,
+        "blocked_by_source_rule": 45,
+        "facility_or_tour_product": 23,
+        "synthetic_source_record": 21
+      }
+    },
+    {
+      "id": "activity-places",
+      "label": "Curated places and OpenStreetMap activity features",
+      "datasetUrl": "https://www.openstreetmap.org",
+      "citation": "Per-record Wikipedia, OpenStreetMap, Wikidata, operator or land-manager URL",
+      "fetched": 29101,
+      "accepted": 29089,
+      "rejected": 12,
+      "acceptedRecords": 29089,
+      "verified": 5170,
+      "reasons": {
+        "generic_feature_name": 7,
+        "generic_activity_name": 4,
+        "duplicate_identity:scudders-falls": 1
+      }
+    },
+    {
+      "id": "cave-world-map",
+      "label": "Cave World Map / OpenStreetMap entrances",
+      "datasetUrl": "https://caveworldmap.com",
+      "citation": "OSM element id, Wikipedia article, Wikidata item, operator website or access Wikidata item",
+      "fetched": 71278,
+      "accepted": 502,
+      "rejected": 70776,
+      "acceptedRecords": 554,
+      "verified": 33,
+      "reasons": {
+        "cave_no_public_access_evidence": 41398,
+        "cave_name_or_feature_invalid": 22038,
+        "cave_identity_needs_review": 7317,
+        "cave_sensitive": 15,
+        "cave_closed_or_restricted": 8
+      }
+    },
+    {
+      "id": "publisher-lists-wikidata",
+      "label": "Publisher peak lists and Wikidata summit items",
+      "datasetUrl": "https://www.wikidata.org",
+      "citation": "Publisher list source URL, elevation source or OSM/Wikidata record",
+      "fetched": 6328,
+      "accepted": 6314,
+      "rejected": 14,
+      "acceptedRecords": 6314,
+      "verified": 63,
+      "reasons": {
+        "no_published_coordinate": 14
+      }
+    }
+  ],
+  "activitySources": [
+    {
+      "label": "OpenStreetMap",
+      "accepted": 24789
+    },
+    {
+      "label": "OpenStreetMap piste",
+      "accepted": 3438
+    },
+    {
+      "label": "Wikipedia",
+      "accepted": 860
+    },
+    {
+      "label": "Finale Outdoor Region",
+      "accepted": 1
+    },
+    {
+      "label": "Loire à Vélo",
+      "accepted": 1
+    }
+  ]
+}

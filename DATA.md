@@ -6,8 +6,8 @@ applies, how the record was collected, whether it has been checked, and what the
 check does **not** prove.
 
 This document covers the source-admitted catalogue the app renders and the separate doability-verified subset, not the private review queues.
-The document was reviewed on **6 December 2026**. The underlying source snapshots
-are dated **3–6 December 2026**; the exact date is repeated per dataset below.
+The document was reviewed on **7 December 2026**. The underlying source snapshots
+are dated **3–7 December 2026**; the exact date is repeated per dataset below.
 
 ## Ground rules
 
@@ -68,10 +68,10 @@ live-doability verification are separate labels, not a visibility gate.
 
 | Dataset | Source-admitted | Primary source | Licence | Snapshot/check date |
 |---|---:|---|---|---|
-| Climbing areas | **51,534** | OpenBeta GraphQL API | CC0 1.0 | 5 Dec 2026 |
+| Climbing areas | **51,534** | OpenBeta GraphQL API; 12,961 exact OpenBeta area pages, of which 12,680 are the record's citation | CC0 1.0 | 7 Dec 2026 |
 | Via ferrata activity places | included in the 1,997 Climbing-category activities | OpenStreetMap + curated sources | ODbL 1.0 / source terms | 6 Dec 2026 |
 | Cave systems | **502** systems / **554** entrances | OpenStreetMap via Cave World Map + Wikidata show caves | ODbL 1.0 / CC0 1.0 | 4 Dec 2026 |
-| Summit objectives | **6,328** source records (1,475 publisher-list objectives + 4,853 Wikidata index); **63 doability-verified** | 23 publisher lists + Wikidata | Publisher terms / CC0 1.0 | 3 Dec 2026; doability 6 Dec 2026 |
+| Summit objectives | **6,314** shipped from **6,328** source records (1,475 publisher-list objectives + 4,853 Wikidata index; 14 UIAA sub-summits have no published coordinate and stay excluded); **63 doability-verified** | 23 publisher lists + Wikidata | Publisher terms / CC0 1.0 | 3 Dec 2026; doability 7 Dec 2026 |
 | Mountain ranges | **682** derived labels | Published summit range names | As the summit sources | 3 Dec 2026 |
 | Activity places | **29,089** (1,132 curated + 27,957 published generated; 12 generated quarantined) | Wikipedia/OSM/official curated sources + OpenStreetMap + OpenSkiData | CC BY-SA 4.0 / ODbL 1.0 / source terms | 6 Dec 2026 |
 | Tensleep routes | **12** routes | USFS Bighorn climbing inventory | Public-domain US government data | Manual edition |
@@ -80,19 +80,19 @@ live-doability verification are separate labels, not a visibility gate.
 | Mountain discovery queue | **0 published** / 350 candidates | Wikidata | CC0 1.0 | 30 Nov 2026 |
 | Community places | Pending moderation | Contributor public URL | CC0 1.0 | On submission |
 
-The **source-admitted map total** is **87,453**:
+The **source-admitted map total** is **87,439**:
 
 ```
 51,534 climbing areas
 + 29,089 activity places
 +    502 caves
-+  6,328 summits
-= 87,453
++  6,314 summits
+= 87,439
 ```
 
-The broader source-admission report says **88,135 published records** because it
+The broader source-admission report says **88,121 published records** because it
 also counts the **682 derived mountain ranges**. Those ranges are browse labels,
-not extra destinations, so the map total excludes them. Of the 87,453 map
+not extra destinations, so the map total excludes them. Of the 87,439 map
 records, **8,049** are doability-verified:
 
 ```
@@ -103,7 +103,7 @@ records, **8,049** are doability-verified:
 = 8,049
 ```
 
-The other **79,404** records are rendered with their source evidence and are
+The other **79,390** records are rendered with their source evidence and are
 labelled source-only.
 
 ## Adventure Projects API access
@@ -172,7 +172,7 @@ metadata.
 | Category | Category total | What the total contains |
 |---|---:|---|
 | Climbing | **53,531** | 51,534 OpenBeta climbing areas + 1,997 via ferrata activity places |
-| Mountains & Trails | **8,049** | 6,328 source-admitted summit objectives + 1,721 hiking, trekking, scrambling, mountaineering and trail-running activity places |
+| Mountains & Trails | **8,035** | 6,314 source-admitted summit objectives + 1,721 hiking, trekking, scrambling, mountaineering and trail-running activity places |
 | Caving | **502** | 502 public-access cave systems: 39 show caves, 459 other public-access caves and 4 guided caving records, each counted once in the cave layer |
 | Paddling | **4,403** | kayaking (including whitewater), canoeing, rafting, stand-up paddleboarding and tubing activity places |
 | Water | **3,412** | canyoning, surfing, scuba diving, freediving, snorkelling and open-water swimming activity places |
@@ -186,7 +186,7 @@ metadata.
   Bouldering 25,183 · Alpine climbing 3,179 · Ice climbing 733 ·
   Mixed climbing 440 · Big wall climbing 1,750 · Via ferrata 1,997.
 - **Mountains & Trails (7):** Hiking 506 · Backpacking 285 · Trekking 11 ·
-  Peak bagging 6,328 (63 doability-verified; the rest source-only) · Scrambling 21 · Mountaineering 13 · Trail running 1,128.
+  Peak bagging 6,314 (63 doability-verified; the rest source-only) · Scrambling 21 · Mountaineering 13 · Trail running 1,128.
 - **Caving (3):** Established show caves 39 · Public-access caves 459 ·
   Established guided caving 4. These are the same 502 cave systems, split by
   their audit class; the caving view counts each system once.
@@ -276,12 +276,12 @@ Checks are cached for seven days in `data/doability-cache.json` (a URL cache,
 not committed). A second run reuses fresh verdicts; `--force` rechecks every
 accepted URL. Summit candidates also get a page-title identity check cached in
 the same file, so a shared park, massif or list page cannot verify an unrelated
-peak. The 6 December 2026 live run evaluated **88,546** records and verified
+peak. The 7 December 2026 run evaluated **88,532** records and verified
 **8,049** (5,170 activities, 2,783 climbing areas, 33 caves, 63 summits); the
 incremental rerun made **0** live requests and reused **10,054** cached checks.
 The 63 verified summits are counted in the same manifest and carry the same
-verified badge as every other discipline. The 6,265 unverified summits break down
-as 6,052 with no eligible source and 213 whose candidate pages failed the
+verified badge as every other discipline. The 6,251 unverified summits break down
+as 6,052 with no eligible source and 199 whose candidate pages failed the
 exact-page check (wrong name, hub or identity page, search-only, blocked or
 unreachable). They remain visible as source-only summit records.
 Publisher-list records remain as publisher metadata, not places; they show every
@@ -314,15 +314,15 @@ the activity bundles from accepted records, and writes:
   is large; the weekly workflow uploads it as an artifact).
 - `data/poi-verification-report.json` — totals, reasons, samples and regressions.
 
-The last report (gate re-run 6 Dec 2026; source snapshots 3–6 Dec) covers
-**160,016 source records**, publishing **88,135** and quarantining **71,881**:
+The last report (gate re-run 7 Dec 2026; source snapshots 3–7 Dec) covers
+**160,016 source records**, publishing **88,121** and quarantining **71,895**:
 
 | Group | Seen | Published | Quarantined |
 |---|---:|---:|---:|
 | Climbing | 52,627 | 51,534 | 1,093 |
 | Activities | 29,101 | 29,089 | 12 |
 | Caves | 71,278 systems | 502 | 70,776 |
-| Peaks | 6,328 | 6,328 source-admitted | 0; 63 carry the separate live exact-doability verified badge |
+| Peaks | 6,328 | 6,314 shipped | 14 with no published coordinate; 63 carry the separate live exact-doability verified badge |
 | Ranges | 682 | 682 | 0 |
 
 The gate is **deterministic source triage**, not a field visit, legal-access
@@ -342,7 +342,7 @@ obvious test or placeholder, and must not be a lodging, restaurant, rental desk,
 parking area, trailhead, campground, visitor centre or tour/guide product.
 A self-guided place does not need a booking, guide, operator or fee.
 
-The current admission audit (source 5 Dec 2026; re-run 6 Dec 2026) checked
+The current admission audit (source 7 Dec 2026; re-run 7 Dec 2026) checked
 **52,627 source rows** and published **51,534**:
 
 - **9,394 areas**, **40,903 crags**, **1,237 boulder-area rows**.
@@ -452,9 +452,10 @@ identities by slug, name distance and proximity. The query runs in three
 prominence bands (1,000 m+, 500–1,000 m, 300–500 m) because a single query over
 every qualifying mountain exceeds Wikidata Query Service's 60-second limit.
 
-The combined source summit catalogue has **6,328 objectives**; only the 63
-listed above pass the live exact-doability gate and render in the app. **6,314 are mapped**;
-14 have no usable coordinate. **1,228** records keep a Wikipedia easiest-route
+The combined source summit catalogue has **6,328 objectives**. **6,314 are
+mapped and ship** as source-admitted records; 14 have no usable coordinate and
+stay out of the shipped catalogue. The 63 listed above pass the live
+exact-doability gate and carry the verified badge. **1,228** records keep a Wikipedia easiest-route
 description; **965** are classified from it: **370 hike**, **228 scramble**,
 **367 mountaineering**. A blank or ambiguous description stays unknown. The
 index is reach, not a survey: Wikidata prominence and elevation can be
@@ -482,7 +483,7 @@ truncated API response never erases the previous catalogue. The JSON shards are
 served to the app with gzip; the meta file is generated at
 `src/data/climbingSpotsMeta.ts`.
 
-**Checked:** source 5 December 2026, audit re-run 6 December 2026. **52,627
+**Checked:** source 7 December 2026, audit re-run 7 December 2026. **52,627
 source records** checked; **51,534 published**:
 
 - **9,394 areas**, **40,903 crags**, **1,237 boulder-area rows**.
@@ -509,8 +510,12 @@ source records** checked; **51,534 published**:
 **Links and coordinates:**
 
 - **38,573** records have a direct Mountain Project area id and link to
-  `mountainproject.com/area/<id>`; the rest link to a name search rather than a
-  guessed URL.
+  `mountainproject.com/area/<id>`.
+- **12,961** records carry their exact OpenBeta area page
+  (`openbeta.io/area/<uuid>`). For the **12,680** without a Mountain Project id
+  or verified Wikipedia article, that page is the record's citation; no row
+  ships with only a dataset id. The **626** verified rows cite their Wikipedia
+  article, and **12,680** cite the OpenBeta page.
 - **51,310 mapped**, **221 whole-degree source defaults**, **3 missing points**.
   The 224 unusable points keep their pages and hierarchy but are not placed on
   the globe or used for distance.
@@ -942,7 +947,7 @@ a visual or licensing review.
 
 | Dataset | Snapshot/check date | Freshness limit | What is checked |
 |---|---|---|---|
-| Climbing spots | 5 Dec 2026 | 45 days | OpenBeta fetch; admission audit |
+| Climbing spots | 7 Dec 2026 | 45 days | OpenBeta fetch; admission audit |
 | Climbing verification | 5 Dec 2026 | 45 days | Wikipedia/Wikidata identity scan |
 | Caves | 4 Dec 2026 | 60 days | Cave World Map + show-cave access audit |
 | Activity places | 6 Dec 2026 | 60 days | OSM/OpenSkiData source audit + live sample |
@@ -980,9 +985,11 @@ and a source refresh that commits to `main` needs human review of the diff.
 
 The weekly jobs are:
 
-- **`curation.yml`** — `npm run curate:activities` plus
-  `npm run discover:mountains`. It uploads review artifacts and opens a review
-  issue. It publishes nothing.
+- **`curation.yml`** — `npm run curate:weekly` (bounded collection, live
+  doability verification, publish validation) plus `npm run discover:mountains`.
+  It uploads the verified/failed counts, the publish report and review artifacts,
+  and opens a review issue. It never approves a candidate or commits a source
+  change.
 - **`data-quality.yml`** — checks snapshot ages, re-runs the climbing admission
   audit, scans every activity source, applies `verify:pois --fail-on-regression`,
   runs `check:guidelines`, `check:photos` and the tests. It uploads evidence and

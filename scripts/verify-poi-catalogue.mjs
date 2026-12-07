@@ -179,7 +179,7 @@ async function loadPeaks() {
     ROOT,
     "poi-peaks",
     [
-      'export { PEAKS, LISTS } from "./src/data/catalogue.ts";',
+      'export { PEAKS, LISTS, UNPLACEABLE_PEAKS } from "./src/data/catalogue.ts";',
       'export { PEAK_AREAS } from "./src/lib/peakAreas.ts";',
       "",
     ].join("\n"),
@@ -209,6 +209,12 @@ function genericPeakNameReason(name) {
 function loadPeakData(module) {
   const peakRecords = [];
   const rangeRecords = [];
+  /* Publisher-list sub-summits with no coordinate are excluded from the shipped
+     catalogue; they are still counted here so the report shows the rejection. */
+  const excludedPeaks = (module.UNPLACEABLE_PEAKS ?? []).map((peak) => {
+    peakRecords.push([peak.slug, 0, "no_published_coordinate"]);
+    return { peak, published: false, reason: "no_published_coordinate" };
+  });
   const peaks = module.PEAKS.map((peak) => {
     const nameReason = genericPeakNameReason(peak.name);
     const hasLat = typeof peak.lat === "number" && Number.isFinite(peak.lat);
@@ -270,11 +276,15 @@ function loadPeakData(module) {
     ranges,
     published: publishedPeaks + publishedRanges,
     quarantined:
-      peaks.length + ranges.length - publishedPeaks - publishedRanges,
+      peaks.length +
+      excludedPeaks.length +
+      ranges.length -
+      publishedPeaks -
+      publishedRanges,
     peakCounts: {
-      seen: peaks.length,
+      seen: peaks.length + excludedPeaks.length,
       published: publishedPeaks,
-      quarantined: peaks.length - publishedPeaks,
+      quarantined: peaks.length + excludedPeaks.length - publishedPeaks,
     },
     rangeCounts: {
       seen: ranges.length,
