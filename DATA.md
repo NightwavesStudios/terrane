@@ -272,7 +272,8 @@ The run writes:
 - `public/data/verification.json` — the gate manifest. It is the visibility
   contract for every map, search, list, count and detail surface.
 
-Checks are cached for seven days in `data/doability-cache.json` (a URL cache,
+Checks are cached for seven days in `data/doability-cache.json` (a URL cache;
+a cold checkout seeds it from `data/poi-doability-evidence.json`),
 not committed). A second run reuses fresh verdicts; `--force` rechecks every
 accepted URL. Summit candidates also get a page-title identity check cached in
 the same file, so a shared park, massif or list page cannot verify an unrelated

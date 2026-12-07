@@ -95,7 +95,10 @@ fallback to the source catalogue. Vite filters climbing/cave shards at build and
 dev-serving time; the client loaders check the same manifest again.
 
 Accepted URL checks are cached for seven days. A second run reuses those
-verdicts instead of refetching; `--force` rechecks everything. The 7 December
+verdicts instead of refetching; `--force` rechecks everything. On a cold
+checkout the verifier seeds the URL cache from the committed evidence for
+already-shipped records, so only unverified candidates need live checks and a
+transient rate limit cannot silently shrink the gate. The 7 December
 2026 expansion evaluated 14,980 new Mountain Project candidates, then shipped
 20,933 records. The gate write reused 25,020 cached checks; a weekly rerun made
 0 live requests and 25,020 cache hits with the same

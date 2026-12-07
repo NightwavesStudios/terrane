@@ -140,7 +140,10 @@ payload validation and the shipped self-check). If verification fails, publish
 is skipped and the previous gate stays in place. Search, metadata and
 source-check responses are cached in `data/activity-curation-cache.json`; the
 URL/page caches (`data/doability-cache.json`) make a rerun within seven days a
-cache lookup rather than a blind refetch; `--force` rechecks. The weekly run on
+cache lookup rather than a blind refetch; `--force` rechecks. On a cold
+checkout the verifier seeds accepted URL checks from
+`data/poi-doability-evidence.json`, so the shipped sources are not all
+refetched and transient rate limits cannot silently shrink the gate. The weekly run on
 7 December 2026 harvested 882 candidates for review, accepted 144 (none
 published automatically), made 0 live source requests and 25,020 cache hits,
 and produced the same 20,933-record shipped manifest. It is safe to rerun. The

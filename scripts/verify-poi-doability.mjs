@@ -648,6 +648,38 @@ function summarize(records) {
   };
 }
 
+/* A cold checkout has no URL cache. Seed it from the committed evidence for
+   already-shipped records so the weekly run does not recheck every shipped
+   source and accidentally lose records to transient rate limits. The normal
+   seven-day freshness rule still expires these entries. */
+function seedCacheFromEvidence(cache) {
+  let evidence;
+  try {
+    evidence = readJson(EVIDENCE_FILE);
+  } catch {
+    return;
+  }
+  let seeded = 0;
+  for (const rows of Object.values(evidence.records ?? {})) {
+    for (const [key, sourceUrl, checkedAt] of rows ?? []) {
+      if (!key || !sourceUrl || !checkedAt || cache.urls[sourceUrl]) continue;
+      cache.urls[sourceUrl] = {
+        outcome: "ok",
+        status: 200,
+        finalUrl: sourceUrl,
+        error: null,
+        checkedAt,
+      };
+      seeded += 1;
+    }
+  }
+  if (seeded) {
+    console.log(
+      `  seeded ${formatNumber(seeded)} shipped source checks from committed evidence`,
+    );
+  }
+}
+
 async function main() {
   const startedAt = new Date();
   console.log("POI doability verification");
@@ -671,6 +703,7 @@ async function main() {
   );
 
   const cache = readCache();
+  seedCacheFromEvidence(cache);
   const caveRows = [];
   for (const file of readdirSync(CAVE_DIR)
     .filter((name) => /^\d+\.json$/.test(name))
