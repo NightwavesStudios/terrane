@@ -296,6 +296,41 @@ const ACTIVITY_STYLES: Record<
   },
 };
 
+/* Every cluster source carries a verified count beside its total. The map is
+   verified-only by default; when the user deliberately shows source-admitted
+   records, the bubble label still counts verified records only and source-only
+   points render hollow, so no bubble or pie total can pass unverified rows off
+   as verified. */
+const POI_CLUSTER_PROPERTIES = {
+  verified: ["+", ["case", ["get", "verified"], 1, 0]],
+} as Record<string, [unknown, unknown]>;
+
+function clusterCountField(): never {
+  return [
+    "case",
+    ["==", ["get", "verified"], ["get", "point_count"]],
+    ["get", "point_count_abbreviated"],
+    ["concat", ["get", "verified"], ""],
+  ] as unknown as never;
+}
+
+/* Verified points keep the category fill. Source-only points are hollow, so a
+   record that has not passed the live check never reads as a verified dot. */
+function poiPointPaint(color: string, radius: number): never {
+  return {
+    "circle-color": [
+      "case",
+      ["get", "verified"],
+      color,
+      "rgba(5, 7, 12, 0.18)",
+    ],
+    "circle-radius": ["case", ["get", "verified"], radius, radius + 0.4],
+    "circle-stroke-width": ["case", ["get", "verified"], 0.8, 1.4],
+    "circle-stroke-color": ["case", ["get", "verified"], "#05070c", color],
+    "circle-opacity": ["case", ["get", "verified"], 0.94, 0.9],
+  } as unknown as never;
+}
+
 function activityLayerIds(group: ActivityGroupId) {
   return {
     clusters: `activity-${group}-clusters`,
@@ -339,7 +374,15 @@ const OVERVIEW_PIE_ICON = [
 const OVERVIEW_CLUSTER_PROPERTIES = Object.fromEntries(
   OVERVIEW_CATEGORIES.map((category, index) => [
     `c${index}`,
-    ["+", ["case", ["==", ["get", "category"], category], 1, 0]],
+    [
+      "+",
+      [
+        "case",
+        ["==", ["get", "category"], category],
+        ["case", ["==", ["get", "verified"], true], 1, 0],
+        0,
+      ],
+    ],
   ]),
 ) as Record<string, [unknown, unknown]>;
 
@@ -522,6 +565,7 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
         tier.id === "detail"
           ? DETAIL_CLUSTER_RADIUS
           : CATEGORY_CLUSTER_RADIUS,
+      clusterProperties: POI_CLUSTER_PROPERTIES,
     });
 
     const clusterLayer = `spot-clusters-${tier.id}`;
@@ -555,9 +599,19 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
             200,
             17,
           ],
-          "circle-stroke-width": 1,
+          "circle-stroke-width": [
+            "case",
+            ["==", ["get", "verified"], ["get", "point_count"]],
+            1,
+            2,
+          ],
           "circle-stroke-color": "rgba(239, 185, 155, 0.45)",
-          "circle-opacity": 0.9,
+          "circle-opacity": [
+            "case",
+            ["==", ["get", "verified"], ["get", "point_count"]],
+            0.9,
+            0.55,
+          ],
         },
       },
       before,
@@ -571,7 +625,7 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
         minzoom,
         filter: ["has", "point_count"],
         layout: {
-          "text-field": ["get", "point_count_abbreviated"],
+          "text-field": clusterCountField(),
           "text-font": ["Noto Sans Bold"],
           "text-size": 9,
           "text-allow-overlap": true,
@@ -588,13 +642,7 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
         source: sourceId,
         minzoom: pointMinzoom,
         filter: ["!", ["has", "point_count"]],
-        paint: {
-          "circle-color": "#e39b73",
-          "circle-radius": tier.id === "detail" ? 2.4 : 3.4,
-          "circle-stroke-width": 0.8,
-          "circle-stroke-color": "#05070c",
-          "circle-opacity": 0.92,
-        },
+        paint: poiPointPaint("#e39b73", tier.id === "detail" ? 2.4 : 3.4),
       },
       before,
     );
@@ -651,6 +699,7 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
     cluster: true,
     clusterMaxZoom: bands.clusterMaxZoom,
     clusterRadius: DETAIL_CLUSTER_RADIUS,
+    clusterProperties: POI_CLUSTER_PROPERTIES,
   });
 
   const before = map.getLayer("spot-clusters")
@@ -685,9 +734,19 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
           200,
           14,
         ],
-        "circle-stroke-width": 1,
+        "circle-stroke-width": [
+          "case",
+          ["==", ["get", "verified"], ["get", "point_count"]],
+          1,
+          2,
+        ],
         "circle-stroke-color": "rgba(216, 205, 246, 0.45)",
-        "circle-opacity": 0.9,
+        "circle-opacity": [
+          "case",
+          ["==", ["get", "verified"], ["get", "point_count"]],
+          0.9,
+          0.55,
+        ],
       },
     },
     before,
@@ -701,7 +760,7 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
       minzoom: bands.overview,
       filter: ["has", "point_count"],
       layout: {
-        "text-field": ["get", "point_count_abbreviated"],
+        "text-field": clusterCountField(),
         "text-font": ["Noto Sans Bold"],
         "text-size": 8,
         "text-allow-overlap": true,
@@ -718,13 +777,7 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
       source: "caves",
       minzoom: bands.overview,
       filter: ["!", ["has", "point_count"]],
-      paint: {
-        "circle-color": "#b9a7e6",
-        "circle-radius": 3,
-        "circle-stroke-width": 0.7,
-        "circle-stroke-color": "#05070c",
-        "circle-opacity": 0.92,
-      },
+      paint: poiPointPaint("#b9a7e6", 3),
     },
     before,
   );
@@ -883,7 +936,10 @@ function ensureOverviewLayers(
     cluster: true,
     clusterMaxZoom: bands.clusterMaxZoom,
     clusterRadius: OVERVIEW_CLUSTER_RADIUS,
-    clusterProperties: OVERVIEW_CLUSTER_PROPERTIES,
+    clusterProperties: {
+      ...OVERVIEW_CLUSTER_PROPERTIES,
+      ...POI_CLUSTER_PROPERTIES,
+    },
   });
 
   /* The base is only a hit target under the pie. It stays inside the pie's
@@ -896,8 +952,21 @@ function ensureOverviewLayers(
     filter: ["has", "point_count"],
     paint: {
       "circle-color": "#101820",
-      "circle-radius": ["step", ["get", "point_count"], 8, 50, 11, 200, 14],
-      "circle-opacity": 0.95,
+      "circle-radius": [
+        "step",
+        ["get", "point_count"],
+        8,
+        50,
+        11,
+        200,
+        14,
+      ],
+      "circle-opacity": [
+        "case",
+        ["==", ["get", "verified"], ["get", "point_count"]],
+        0.95,
+        0.6,
+      ],
     },
   });
 
@@ -932,9 +1001,17 @@ function ensureOverviewLayers(
     maxzoom: bands.overview,
     filter: ["has", "point_count"],
     layout: {
-      "text-field": ["get", "point_count_abbreviated"],
+      "text-field": clusterCountField(),
       "text-font": ["Noto Sans Bold"],
-      "text-size": ["step", ["get", "point_count"], 7.5, 50, 8.5, 200, 9.5],
+      "text-size": [
+        "step",
+        ["get", "point_count"],
+        7.5,
+        50,
+        8.5,
+        200,
+        9.5,
+      ],
       "text-allow-overlap": true,
     },
     paint: {
@@ -953,11 +1030,21 @@ function ensureOverviewLayers(
     maxzoom: bands.overview,
     filter: ["!", ["has", "point_count"]],
     paint: {
-      "circle-color": OVERVIEW_POINT_COLOR,
-      "circle-radius": 3.2,
-      "circle-stroke-width": 0.7,
-      "circle-stroke-color": "#05070c",
-      "circle-opacity": 0.92,
+      "circle-color": [
+        "case",
+        ["get", "verified"],
+        OVERVIEW_POINT_COLOR,
+        "rgba(5, 7, 12, 0.18)",
+      ],
+      "circle-radius": ["case", ["get", "verified"], 3.2, 3.6],
+      "circle-stroke-width": ["case", ["get", "verified"], 0.7, 1.4],
+      "circle-stroke-color": [
+        "case",
+        ["get", "verified"],
+        "#05070c",
+        OVERVIEW_POINT_COLOR,
+      ],
+      "circle-opacity": ["case", ["get", "verified"], 0.92, 0.9],
     },
   });
 
@@ -1164,6 +1251,7 @@ function ensureActivityLayers(
     cluster: true,
     clusterMaxZoom: bands.clusterMaxZoom,
     clusterRadius: CATEGORY_CLUSTER_RADIUS,
+    clusterProperties: POI_CLUSTER_PROPERTIES,
   });
 
   /* Activity clusters sit above the summit clusters at low zoom. The summit
@@ -1187,10 +1275,28 @@ function ensureActivityLayers(
           50,
           style.clusterLarge,
         ],
-        "circle-radius": ["step", ["get", "point_count"], 9, 50, 12, 200, 15],
-        "circle-stroke-width": 1,
+        "circle-radius": [
+          "step",
+          ["get", "point_count"],
+          9,
+          50,
+          12,
+          200,
+          15,
+        ],
+        "circle-stroke-width": [
+          "case",
+          ["==", ["get", "verified"], ["get", "point_count"]],
+          1,
+          2,
+        ],
         "circle-stroke-color": style.clusterHalo,
-        "circle-opacity": 0.9,
+        "circle-opacity": [
+          "case",
+          ["==", ["get", "verified"], ["get", "point_count"]],
+          0.9,
+          0.55,
+        ],
       },
     },
     before,
@@ -1205,7 +1311,7 @@ function ensureActivityLayers(
       maxzoom: bands.category,
       filter: ["has", "point_count"],
       layout: {
-        "text-field": ["get", "point_count_abbreviated"],
+        "text-field": clusterCountField(),
         "text-font": ["Noto Sans Bold"],
         "text-size": 8,
         "text-allow-overlap": true,
@@ -1225,13 +1331,7 @@ function ensureActivityLayers(
       minzoom: bands.overview,
       maxzoom: bands.category,
       filter: ["!", ["has", "point_count"]],
-      paint: {
-        "circle-color": style.point,
-        "circle-radius": 3.2,
-        "circle-stroke-width": 0.8,
-        "circle-stroke-color": "#05070c",
-        "circle-opacity": 0.94,
-      },
+      paint: poiPointPaint(style.point, 3.2),
     },
     before,
   );
@@ -1243,13 +1343,7 @@ function ensureActivityLayers(
       source: sourceId,
       minzoom: bands.detail,
       filter: ["!", ["has", "point_count"]],
-      paint: {
-        "circle-color": style.point,
-        "circle-radius": 3.4,
-        "circle-stroke-width": 0.8,
-        "circle-stroke-color": "#05070c",
-        "circle-opacity": 0.94,
-      },
+      paint: poiPointPaint(style.point, 3.4),
     },
     before,
   );
@@ -1537,6 +1631,29 @@ export default function MapGlobe({
     }
   }, [mapReady, filteredSpots]);
 
+  /* Summit sources are created with the style, so refresh their tier data when
+     the verified-only toggle changes the peak list. */
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
+    try {
+      const features = buildPeakFeatures(peaks);
+      for (const tier of PEAK_MAP_TIERS) {
+        const source = liveMap.getSource(`peaks-${tier.id}`) as
+          | GeoJSONSource
+          | undefined;
+        source?.setData({
+          type: "FeatureCollection",
+          features: features.filter(
+            (feature) => feature.properties.tier === tier.id,
+          ),
+        });
+      }
+    } catch (error) {
+      if (import.meta.env.DEV) console.error("Terrane peak layers", error);
+    }
+  }, [mapReady, peaks]);
+
   useEffect(() => {
     const liveMap = mapRef.current;
     if (!liveMap || !mapReady || !caves.length) return;
@@ -1771,6 +1888,7 @@ export default function MapGlobe({
              singles are drawn as soon as their tier is on screen. */
           clusterMaxZoom: bands.clusterMaxZoom,
           clusterRadius: DETAIL_CLUSTER_RADIUS,
+          clusterProperties: POI_CLUSTER_PROPERTIES,
         });
 
         const clusterLayer = `peak-clusters-${tier.id}`;
@@ -1805,9 +1923,19 @@ export default function MapGlobe({
               40,
               23,
             ],
-            "circle-stroke-width": 1,
+            "circle-stroke-width": [
+              "case",
+              ["==", ["get", "verified"], ["get", "point_count"]],
+              1,
+              2,
+            ],
             "circle-stroke-color": "rgba(207, 230, 213, 0.5)",
-            "circle-opacity": 0.94,
+            "circle-opacity": [
+              "case",
+              ["==", ["get", "verified"], ["get", "point_count"]],
+              0.94,
+              0.55,
+            ],
           },
         });
 
@@ -1818,7 +1946,7 @@ export default function MapGlobe({
           minzoom,
           filter: ["has", "point_count"],
           layout: {
-            "text-field": ["get", "point_count_abbreviated"],
+            "text-field": clusterCountField(),
             "text-font": ["Noto Sans Bold"],
             "text-size": 10,
             "text-allow-overlap": true,
@@ -1833,7 +1961,12 @@ export default function MapGlobe({
           minzoom: pointMinzoom,
           filter: ["!", ["has", "point_count"]],
           paint: {
-            "circle-color": "rgba(139, 201, 165, 0.18)",
+            "circle-color": [
+              "case",
+              ["get", "verified"],
+              "rgba(139, 201, 165, 0.18)",
+              "rgba(139, 201, 165, 0.05)",
+            ],
             "circle-radius": 10,
             "circle-blur": 0.4,
           },
@@ -1845,12 +1978,7 @@ export default function MapGlobe({
           source: sourceId,
           minzoom: pointMinzoom,
           filter: ["!", ["has", "point_count"]],
-          paint: {
-            "circle-color": "#cfe6d5",
-            "circle-radius": 4.5,
-            "circle-stroke-width": 1,
-            "circle-stroke-color": "#05070c",
-          },
+          paint: poiPointPaint("#cfe6d5", 4.5),
         });
 
         /* A summit marker is deliberately small, but the discovery target

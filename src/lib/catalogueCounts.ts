@@ -17,6 +17,7 @@ import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import type { ActivityGroupId, ActivityId } from "../types/activity";
 import type { DoabilityManifest } from "./doability";
+import { verifiedActivityCount } from "./gateCounts";
 
 const COUNTS: DoabilityManifest["counts"] = verification.counts;
 
@@ -76,4 +77,44 @@ export function catalogueDisciplineCount(
     return COUNTS.cave.byDiscipline[discipline]?.seen ?? 0;
   }
   return ACTIVITY_COUNTS[discipline] ?? 0;
+}
+
+/**
+ * Doability-verified places in one category.
+ *
+ * These are the numbers the map legend and its layer rows show as primary.
+ * The all-record totals above stay available beside them, explicitly labelled
+ * source-admitted.
+ */
+export function catalogueVerifiedGroupCount(group: ActivityGroupId): number {
+  if (group === "climbing") {
+    return COUNTS.climbing.verified + verifiedActivityCount(group);
+  }
+  if (group === "mountains-trails") {
+    return COUNTS.peak.verified + verifiedActivityCount(group);
+  }
+  if (group === "caving") {
+    return COUNTS.cave.verified;
+  }
+  return verifiedActivityCount(group);
+}
+
+/** The verified category tab count: caving is the cave layer, the others are
+    activity places only, so a tab never counts a sibling catalogue layer. */
+export function catalogueVerifiedGroupTabCount(group: ActivityGroupId): number {
+  return group === "caving" ? COUNTS.cave.verified : verifiedActivityCount(group);
+}
+
+/** Doability-verified records in one discipline. */
+export function catalogueVerifiedDisciplineCount(
+  group: ActivityGroupId,
+  discipline: ActivityId,
+): number {
+  if (group === "mountains-trails" && discipline === "peak-bagging") {
+    return COUNTS.peak.verified;
+  }
+  if (group === "caving") {
+    return COUNTS.cave.byDiscipline[discipline]?.verified ?? 0;
+  }
+  return COUNTS.activity.byDiscipline[discipline]?.verified ?? 0;
 }

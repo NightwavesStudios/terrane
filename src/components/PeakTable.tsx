@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
+import DoabilityBadge from "./DoabilityBadge";
 import { peakContextLabel } from "../data/catalogue";
+import { isDoabilityVerified } from "../lib/doabilityStatus";
 import { ascentStyleLabel } from "../lib/ascent";
 import { formatDistance, formatElevation, type Units } from "../lib/format";
 import { distanceKm } from "../lib/geo";
@@ -46,7 +48,11 @@ export default function PeakTable({ peaks, units, limit, label = "Peak list" }: 
               {peak.rank ?? index + 1}
             </span>
             <span className="peak-row__name" role="cell">
-              {peak.name}
+              {peak.name}{" "}
+              <DoabilityBadge
+                verified={isDoabilityVerified("peak", peak.slug)}
+                compact
+              />
               <small>
                 {[
                   ascentStyleLabel(peak.ascent),

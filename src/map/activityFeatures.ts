@@ -1,4 +1,5 @@
 import { activityGroupOf } from "../data/activityPlaces";
+import { isDoabilityVerified } from "../lib/doabilityStatus";
 import {
   activityDisciplineFor,
   type ActivityGroupId,
@@ -19,6 +20,7 @@ export interface ActivityFeature {
     discipline: ActivityId;
     country: string;
     region: string;
+    verified: boolean;
   };
   geometry: {
     type: "Point";
@@ -49,6 +51,7 @@ export function buildActivityFeatures(places: readonly ActivityPlace[]): Activit
         discipline: activityDisciplineFor(place.activities[0]),
         country: place.country,
         region: place.region,
+        verified: isDoabilityVerified("activity", place.slug),
       },
       geometry: {
         type: "Point" as const,

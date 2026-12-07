@@ -8,14 +8,19 @@ import verification from "../public/data/verification.json";
 import { PEAK_AREAS } from "./lib/peakAreas";
 import { peakDoabilitySource } from "./lib/verifiedPeaks";
 
-const SUMMIT_NOTE = `${PEAKS.length.toLocaleString("en-US")} source-admitted summits: 23 publisher lists and a global Wikidata index of ${WORLD_SUMMITS_META.count.toLocaleString("en-US")} mountains`;
+const SUMMIT_NOTE = `${verification.counts.peak.verified.toLocaleString("en-US")} doability-verified summits out of ${PEAKS.length.toLocaleString("en-US")} source-admitted: 23 publisher lists and a global Wikidata index of ${WORLD_SUMMITS_META.count.toLocaleString("en-US")} mountains`;
 const activitySeen = verification.counts.activity.byDiscipline as Record<
   string,
-  { seen: number }
+  { seen: number; verified: number }
 >;
 const seenIn = (...disciplines: string[]) =>
   disciplines.reduce(
     (total, discipline) => total + (activitySeen[discipline]?.seen ?? 0),
+    0,
+  );
+const verifiedIn = (...disciplines: string[]) =>
+  disciplines.reduce(
+    (total, discipline) => total + (activitySeen[discipline]?.verified ?? 0),
     0,
   );
 
@@ -181,7 +186,8 @@ describe("App", () => {
     const index = renderAt("/places");
     expect(index).toContain("<h1>Climbing areas");
     expect(index).toContain("Mountains &amp; Trails");
-    expect(index).toContain("Mountain Project");
+    expect(index).toContain("Doability");
+    expect(index).toContain("source-admitted");
     expect(index).toContain("Style");
     expect(index).toContain("All countries");
     expect(index).toContain(
@@ -206,8 +212,9 @@ describe("App", () => {
     const summits = renderAt("/summits");
     expect(summits).toContain("<h1>Summits");
     expect(summits).toContain(
-      `Showing ${Math.min(120, PEAKS.length).toLocaleString("en-US")} of ${PEAKS.length.toLocaleString("en-US")} summits`,
+      `Showing ${Math.min(120, verification.counts.peak.verified).toLocaleString("en-US")} of ${verification.counts.peak.verified.toLocaleString("en-US")} summits`,
     );
+    expect(summits).toContain("Doability verified");
     expect(summits).toContain('href="/climbing"');
 
     const lookup = renderAt("/places/griffin-falls-105923472");
@@ -241,16 +248,17 @@ describe("App", () => {
     expect(caving).toContain("<h1>Caving");
     expect(caving).toContain("Established show caves");
     expect(caving).toContain("Loading the caving index");
-    expect(      caving).toContain(`Caving <span>${verification.counts.cave.seen}</span>`);
+    expect(caving).toContain(`Caving <span>${verification.counts.cave.verified}</span>`);
     expect(caving).toContain(
-      `Established show caves <small>${verification.counts.cave.byDiscipline["show-caves"].seen}</small>`,
+      `Established show caves <small>${verification.counts.cave.byDiscipline["show-caves"].verified}</small>`,
     );
     expect(caving).toContain(
-      `Public-access caves <small>${verification.counts.cave.byDiscipline["public-access-caves"].seen}</small>`,
+      `Public-access caves <small>${verification.counts.cave.byDiscipline["public-access-caves"].verified}</small>`,
     );
     expect(caving).toContain(
-      `Established guided caving <small>${verification.counts.cave.byDiscipline["guided-caving"].seen}</small>`,
+      `Established guided caving <small>${verification.counts.cave.byDiscipline["guided-caving"].verified}</small>`,
     );
+    expect(caving).toContain("Source-only, not verified");
 
     const air = renderAt("/activities/air");
     expect(air).toContain("<h1>Air");
@@ -258,7 +266,7 @@ describe("App", () => {
     expect(air).toContain("Hang gliding");
     expect(air).toContain("Loading the air index");
     expect(air).toContain(
-      `Air <span>${seenIn("paragliding", "hang-gliding").toLocaleString("en-US")}</span>`,
+      `Air <span>${verifiedIn("paragliding", "hang-gliding").toLocaleString("en-US")}</span>`,
     );
 
     const snow = renderAt("/activities/snow-ice");

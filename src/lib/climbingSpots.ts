@@ -1,6 +1,11 @@
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { loadCatalogueShard } from "./catalogueShard";
 import { countryName } from "./countries";
+import {
+  doabilitySource,
+  isDoabilityVerified,
+  type DoabilitySource,
+} from "./doabilityStatus";
 import { slugify } from "./slugify";
 
 /**
@@ -126,6 +131,10 @@ export interface ClimbingSpot {
   mountainProjectUrl: string;
   /** Exact OpenBeta area page for a row without a Mountain Project id. */
   openBetaUrl: string | null;
+  /** Passed the live exact doability check; never derived from identity alone. */
+  doabilityVerified: boolean;
+  /** The exact live page that passed the check, when one exists. */
+  doabilitySource: DoabilitySource | null;
   /** Lower-case name, region and country for the client-side filter. */
   searchText: string;
 }
@@ -290,6 +299,8 @@ function toSpot(row: RawSpot): ClimbingSpot {
       /^https:\/\/openbeta\.io\/area\/[0-9a-f-]{36}$/i.test(openBetaUrl)
         ? openBetaUrl
         : null,
+    doabilityVerified: isDoabilityVerified("climbing", key),
+    doabilitySource: doabilitySource("climbing", key),
     searchText: `${displayName} ${region} ${displayCountry}`.toLowerCase(),
   };
 }

@@ -1,4 +1,5 @@
 import type { CaveSystem } from "../lib/caves";
+import { isDoabilityVerified } from "../lib/doabilityStatus";
 
 export interface CaveFeature {
   type: "Feature";
@@ -7,6 +8,7 @@ export interface CaveFeature {
     name: string;
     country: string;
     entrances: number;
+    verified: boolean;
   };
   geometry: {
     type: "Point";
@@ -37,6 +39,7 @@ export function buildCaveFeatures(systems: CaveSystem[]): CaveFeature[] {
         name: system.name,
         country: system.country,
         entrances: system.entrances.length,
+        verified: isDoabilityVerified("cave", system.key),
       },
       geometry: {
         type: "Point" as const,

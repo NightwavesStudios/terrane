@@ -14,6 +14,8 @@ function spot(overrides: Partial<ClimbingSpot> = {}): ClimbingSpot {
     coordinateQuality: "mapped",
     verification: "recorded",
     verifiedArticle: null,
+    doabilityVerified: false,
+    doabilitySource: null,
     climbTotal: 0,
     hasRecordedClimbs: false,
     kind: "crag",
@@ -137,6 +139,19 @@ describe("climbing spot globe features", () => {
       ["first", "local"],
       ["second", "detail"],
     ]);
+  });
+
+  it("carries the doability gate onto the rendered point", () => {
+    const sources = [
+      spot({ key: "source-only", slug: "source-only", doabilityVerified: false }),
+      spot({ key: "verified", slug: "verified", doabilityVerified: true }),
+    ];
+    const features = buildSpotFeatures(sources);
+    const bySlug = new Map(
+      features.map((feature) => [feature.properties.slug, feature]),
+    );
+    expect(bySlug.get("source-only")?.properties.verified).toBe(false);
+    expect(bySlug.get("verified")?.properties.verified).toBe(true);
   });
 
   it("labels hierarchy roles without claiming an official taxonomy", () => {

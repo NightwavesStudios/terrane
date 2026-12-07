@@ -48,6 +48,8 @@ export interface SpotFeature {
     children: number;
     descendants: number;
     role: string;
+    /** Passed the live exact doability check, not merely source-admitted. */
+    verified: boolean;
   };
   geometry: {
     type: "Point";
@@ -132,6 +134,7 @@ export function buildSpotFeatures(spots: ClimbingSpot[]): SpotFeature[] {
           children,
           descendants,
           role: spotRoleLabel(spot, hierarchy),
+          verified: spot.doabilityVerified,
         },
         geometry: {
           type: "Point" as const,

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
+import DoabilityBadge from "../components/DoabilityBadge";
 import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
@@ -16,6 +17,7 @@ import {
   recreationSearchUrl,
   wikipediaSearchUrl,
 } from "../lib/externalLinks";
+import { isDoabilityVerified } from "../lib/doabilityStatus";
 import { formatElevation } from "../lib/format";
 import { loadCavePhoto } from "../lib/placePhoto";
 import { useRecord } from "../state/RecordContext";
@@ -110,9 +112,14 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
         eyebrow={entrances.length > 1 ? "Caves / Cave system" : "Caves"}
         title={system.name}
         actions={
-          <SaveButton
-            target={{ kind: "cave", slug: system.slug, name: system.name }}
-          />
+          <div className="page-header__badge-row">
+            <DoabilityBadge
+              verified={isDoabilityVerified("cave", system.key)}
+            />
+            <SaveButton
+              target={{ kind: "cave", slug: system.slug, name: system.name }}
+            />
+          </div>
         }
       />
 

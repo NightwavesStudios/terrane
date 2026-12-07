@@ -1,6 +1,7 @@
 import type { ClimbingSpot } from "../lib/climbingSpots";
 import type { CaveSystem } from "../lib/caves";
 import type { Peak } from "../types/geography";
+import { isDoabilityVerified } from "../lib/doabilityStatus";
 import type {
   ActivityGroupId,
   ActivityPlace,
@@ -41,6 +42,7 @@ export interface OverviewFeature {
     name: string;
     kind: OverviewKind;
     category: OverviewCategory;
+    verified: boolean;
   };
   geometry: {
     type: "Point";
@@ -60,6 +62,7 @@ function point(
   name: string,
   kind: OverviewKind,
   category: OverviewCategory,
+  verified: boolean,
   lon: number,
   lat: number,
 ): OverviewFeature | null {
@@ -76,7 +79,7 @@ function point(
   }
   return {
     type: "Feature",
-    properties: { slug, name, kind, category },
+    properties: { slug, name, kind, category, verified },
     geometry: { type: "Point", coordinates: [lon, lat] },
   };
 }
@@ -108,6 +111,7 @@ export function buildOverviewFeatures({
         place.name,
         "activity",
         group,
+        isDoabilityVerified("activity", place.slug),
         place.lon,
         place.lat,
       );
@@ -122,6 +126,7 @@ export function buildOverviewFeatures({
       peak.name,
       "peak",
       "peak",
+      isDoabilityVerified("peak", peak.slug),
       peak.lon,
       peak.lat,
     );
@@ -136,6 +141,7 @@ export function buildOverviewFeatures({
       spot.name,
       "spot",
       "spot",
+      spot.doabilityVerified,
       spot.lon,
       spot.lat,
     );
@@ -148,6 +154,7 @@ export function buildOverviewFeatures({
       cave.name,
       "cave",
       "cave",
+      isDoabilityVerified("cave", cave.key),
       cave.lon,
       cave.lat,
     );

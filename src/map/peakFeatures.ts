@@ -1,4 +1,5 @@
 import type { Peak } from "../types/geography";
+import { isDoabilityVerified } from "../lib/doabilityStatus";
 
 /**
  * Rendering tiers for the globe, not a second catalogue.
@@ -61,6 +62,7 @@ export interface PeakFeature {
     elevationFt?: number;
     prominenceM?: number;
     tier: PeakMapTier;
+    verified: boolean;
   };
   geometry: {
     type: "Point";
@@ -87,6 +89,7 @@ export function buildPeakFeatures(peaks: Peak[]): PeakFeature[] {
         elevationFt: peak.elevationFt,
         prominenceM: peak.prominenceM,
         tier: peakMapTier(peak),
+        verified: isDoabilityVerified("peak", peak.slug),
       },
       geometry: {
         type: "Point" as const,

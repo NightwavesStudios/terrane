@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import verification from "../../public/data/verification.json";
 import { buildCaveSystems, type Cave, type CaveSystem } from "../lib/caves";
 import { buildCaveFeatures } from "./caveFeatures";
 
@@ -91,6 +92,18 @@ describe("cave globe features", () => {
     expect(feature.properties.slug).toBe("eisensteinhohle-n123456");
     expect(feature.properties.country).toBe("Austria");
     expect(feature.properties.entrances).toBe(1);
+  });
+
+  it("matches the verified cave key, not the display slug", () => {
+    const key = verification.verified.cave[0];
+    const [verified] = buildCaveFeatures([
+      caveSystem({ key, slug: "a-different-display-slug" }),
+    ]);
+    const [sourceOnly] = buildCaveFeatures([
+      caveSystem({ key: `${key}-missing`, slug: "not-verified" }),
+    ]);
+    expect(verified.properties.verified).toBe(true);
+    expect(sourceOnly.properties.verified).toBe(false);
   });
 
   it("carries every entrance of a multi-entrance cave on one feature", () => {

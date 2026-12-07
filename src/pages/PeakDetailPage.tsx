@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import DoabilityBadge from "../components/DoabilityBadge";
 import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
@@ -206,6 +207,7 @@ export default function PeakDetailPage() {
               ) : null}
             </p>
             <h1>{peak.name}</h1>
+            <DoabilityBadge verified={Boolean(doabilitySource)} />
           </div>
 
           <div className="peak-hero__aside">
