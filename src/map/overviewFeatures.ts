@@ -13,12 +13,34 @@ import type {
  */
 export type OverviewKind = "activity" | "peak" | "spot" | "cave";
 
+/**
+ * Every colour a world-view group can contain. The order is the bit order of
+ * a cluster's category mask, so it must stay stable across the layer and the
+ * icon resolver that draws the split marker.
+ */
+export type OverviewCategory = ActivityGroupId | "peak" | "spot" | "cave";
+
+export const OVERVIEW_CATEGORIES = [
+  "climbing",
+  "mountains-trails",
+  "caving",
+  "paddling",
+  "water",
+  "cycling-riding",
+  "snow-ice",
+  "air",
+  "peak",
+  "spot",
+  "cave",
+] as const satisfies readonly OverviewCategory[];
+
 export interface OverviewFeature {
   type: "Feature";
   properties: {
     slug: string;
     name: string;
     kind: OverviewKind;
+    category: OverviewCategory;
   };
   geometry: {
     type: "Point";
@@ -37,6 +59,7 @@ function point(
   slug: string,
   name: string,
   kind: OverviewKind,
+  category: OverviewCategory,
   lon: number,
   lat: number,
 ): OverviewFeature | null {
@@ -53,7 +76,7 @@ function point(
   }
   return {
     type: "Feature",
-    properties: { slug, name, kind },
+    properties: { slug, name, kind, category },
     geometry: { type: "Point", coordinates: [lon, lat] },
   };
 }
@@ -63,7 +86,9 @@ function point(
  * contribute only their roots: the children are a hierarchy for closer zooms,
  * and including all 52k at world scale would bury the combined counts without
  * adding a distinct destination. Caves, summits and activity places keep one
- * marker per record, because each is already the destination.
+ * marker per record, because each is already the destination. Every feature
+ * carries its category so a world cluster can be drawn in all the colours it
+ * actually contains.
  */
 export function buildOverviewFeatures({
   activities,
@@ -73,12 +98,16 @@ export function buildOverviewFeatures({
 }: OverviewInput): OverviewFeature[] {
   const features: OverviewFeature[] = [];
 
-  for (const places of Object.values(activities)) {
+  for (const [group, places] of Object.entries(activities) as [
+    ActivityGroupId,
+    readonly ActivityPlace[] | undefined,
+  ][]) {
     for (const place of places ?? []) {
       const feature = point(
         place.slug,
         place.name,
         "activity",
+        group,
         place.lon,
         place.lat,
       );
@@ -91,6 +120,7 @@ export function buildOverviewFeatures({
     const feature = point(
       peak.slug,
       peak.name,
+      "peak",
       "peak",
       peak.lon,
       peak.lat,
@@ -105,6 +135,7 @@ export function buildOverviewFeatures({
       spot.slug,
       spot.name,
       "spot",
+      "spot",
       spot.lon,
       spot.lat,
     );
@@ -115,6 +146,7 @@ export function buildOverviewFeatures({
     const feature = point(
       cave.slug,
       cave.name,
+      "cave",
       "cave",
       cave.lon,
       cave.lat,

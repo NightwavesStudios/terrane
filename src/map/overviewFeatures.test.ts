@@ -59,6 +59,12 @@ describe("buildOverviewFeatures", () => {
       "spot",
       "cave",
     ]);
+    expect(features.map((feature) => feature.properties.category)).toEqual([
+      "mountains-trails",
+      "peak",
+      "spot",
+      "cave",
+    ]);
     expect(features.map((feature) => feature.properties.slug)).not.toContain(
       "child",
     );
