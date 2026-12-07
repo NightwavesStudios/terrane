@@ -53,6 +53,7 @@ function run(label, script, scriptArgs = []) {
       status: "passed",
       durationMs: Date.now() - begin,
     });
+    return true;
   } catch (error) {
     steps.push({
       label,
@@ -61,6 +62,7 @@ function run(label, script, scriptArgs = []) {
       error: error instanceof Error ? error.message : String(error),
     });
     console.error(`[weekly] ${label} failed`);
+    return false;
   }
 }
 
@@ -70,8 +72,20 @@ if (!skipCollect) {
   steps.push({ label: "Collect activity candidates (review only)", status: "skipped" });
 }
 
-run("Verify doability across the catalogue", "scripts/verify-poi-doability.mjs", passthrough);
-run("Publish and validate the shipped POI dataset", "scripts/publish-pois.mjs");
+const verified = run(
+  "Verify doability across the catalogue",
+  "scripts/verify-poi-doability.mjs",
+  passthrough,
+);
+if (verified) {
+  run("Publish and validate the shipped POI dataset", "scripts/publish-pois.mjs");
+} else {
+  steps.push({
+    label: "Publish and validate the shipped POI dataset",
+    status: "skipped",
+    error: "doability verification did not produce a gate; the previous gate stays shipped",
+  });
+}
 
 function optionalJson(file) {
   try {

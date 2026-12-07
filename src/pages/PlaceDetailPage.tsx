@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import ContributionForm from "../components/ContributionForm";
-import DoabilityBadge from "../components/DoabilityBadge";
 import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
@@ -230,11 +229,8 @@ function climbingAbout(spot: ClimbingSpot): string {
       ? "Its identity is independently checked against the linked Wikipedia article."
       : spot.verification === "recorded"
         ? "Its identity comes from recorded climbs in the OpenBeta hierarchy."
-        : "Its identity is source-only; no independent article check is available.";
-  const doability = spot.doabilityVerified
-    ? "A live exact source page confirms the activity at this place, so it is labelled doability-verified."
-    : "No live exact page has confirmed the activity here, so it is labelled source-only and is not counted as verified.";
-  return `A ${kind} in ${where}. ${styles} ${identity} ${doability} This is orientation from the source, not a route guide or an access check.`;
+        : "Its identity comes from the linked climbing source page.";
+  return `A ${kind} in ${where}. ${styles} ${identity} This is orientation from the source, not a route guide or an access check.`;
 }
 
 /** A generated, location-only climbing spot with an outbound Mountain link. */
@@ -323,30 +319,19 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         }
       />
 
-      <div className="spot-verification">
-        <DoabilityBadge verified={spot.doabilityVerified} />
-        {spot.doabilityVerified ? (
-          spot.doabilitySource ? (
-            <a
-              href={spot.doabilitySource.url}
-              target="_blank"
-              rel="noreferrer"
-              className="spot-verification__source"
-            >
-              Live source · {spot.doabilitySource.class}{" "}
-              <Icon name="arrow" size={12} />
-            </a>
-          ) : (
-            <span className="spot-verification__note">
-              A live exact doability source confirms activity here.
-            </span>
-          )
-        ) : (
-          <span className="spot-verification__note">
-            Exact source page present; not doability-verified.
-          </span>
-        )}
-      </div>
+      {spot.doabilitySource ? (
+        <div className="spot-verification">
+          <a
+            href={spot.doabilitySource.url}
+            target="_blank"
+            rel="noreferrer"
+            className="spot-verification__source"
+          >
+            Source page · {spot.doabilitySource.class}{" "}
+            <Icon name="arrow" size={12} />
+          </a>
+        </div>
+      ) : null}
 
       {photo ? (
         <SourcePhotoFigure photo={photo} variant="banner" />
@@ -480,11 +465,9 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         <div className="spot-section__head">
           <h2 id="spot-children-title">Sub-areas</h2>
           <span>
-                            {family === null
+            {family === null
               ? "Reading source"
-              : `${orderedChildren
-                  .filter((child) => child.doabilityVerified)
-                  .length.toLocaleString("en-US")} of ${orderedChildren.length.toLocaleString("en-US")} verified`}
+              : `${orderedChildren.length.toLocaleString("en-US")} mapped sub-areas`}
           </span>
         </div>
 
@@ -507,10 +490,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
               <div className="spot-group__head">
                 <h3>{group.label}</h3>
                 <span>
-                  {group.children
-                    .filter((child) => child.doabilityVerified)
-                    .length.toLocaleString("en-US")}{" "}
-                  of {group.children.length.toLocaleString("en-US")} verified
+                  {group.children.length.toLocaleString("en-US")} mapped
                 </span>
               </div>
               <div className="spot-list">
@@ -528,10 +508,6 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
                         {spotDisciplineSummary(child) || "No style totals"}
                       </p>
                     </div>
-                    <DoabilityBadge
-                      verified={child.doabilityVerified}
-                      compact
-                    />
                     <Icon name="arrow" size={16} />
                   </Link>
                 ))}

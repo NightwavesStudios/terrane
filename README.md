@@ -1,44 +1,44 @@
 # Terrane
 
 A quiet way into climbing and outdoor places: a blue-hour globe, sourced
-climbing areas, public-access caves, summit objectives and activity places, with
+climbing areas, public-access caves, peak activities and activity places, with
 private saved lists for planning what comes next.
 
 Terrane is a discovery product, not a route guidebook, a personal logbook or a
-generic outdoor POI directory. Every source-admitted record carries an exact
-outbound source page and an evidence tier; a bare dataset id is never accepted
-as a citation. The climbing layer also keeps a labelled source-only
-directory tier, never counted as verified. Uncertainty is labelled; failed
-records are quarantined rather than padded into the catalogue.
+generic outdoor POI directory. Every **shipped** record has a positive,
+machine-recorded doability verdict: an exact public source that names the place
+and shows that the activity or visit is possible, with no closure or no-access
+signal. Records without that evidence are not rendered at all, and a bare
+dataset id is never accepted as a citation. Uncertainty is not labelled as a
+place any more; it is retained only in the audit trail and removed from search,
+lists, counts, map layers and detail routes.
 
 ## Current catalogue
 
-The source catalogue admits **88,121 records** from **160,016 source records**,
-including **682 derived mountain ranges**. The app renders every map location:
-**87,439 records** — 51,534 climbing areas, 29,089 activity places, 502 caves and
-6,314 summits. Of those, **8,049** (5,170 activity places, 2,783 climbing areas,
-33 caves and 63 summits) have passed the live exact doability check and are
-labelled verified. The other **79,390** are rendered with their source evidence
-and are never called doability-verified; their reasons are in
-`data/poi-doability-report.md`. The 682 ranges are browse labels, not extra
-destinations, so they are excluded from the map total.
+The source snapshot holds **159,625 records** (83,842 admitted by the
+deterministic source gate). The doability gate ships **8,785 places**:
+**5,179 activity places, 3,513 climbing areas, 33 cave systems and 60 peak
+activities**, plus 12 Tensleep route objectives. The other **75,859 records**
+lack a positive doability source and are excluded from every shipped surface.
+Their per-record reasons and evidence URLs are in
+`data/poi-doability-prune-report.json`; the aggregate is in
+`data/poi-doability-report.md`.
 
-| Layer | Source-admitted | What it is |
-|---|---:|---|
-| Climbing areas | 51,534 | OpenBeta locations with hierarchy, discipline totals and an exact source page on every row: 38,573 Mountain Project area ids, 12,961 exact OpenBeta area pages and 626 verified Wikipedia articles. **2,783 have a live exact doability source** and 626 have an independent Wikipedia identity (466 with recorded climbs and 160 verified containers); 47,330 with recorded climb evidence, 180 hierarchy containers and 4,024 source-only. 1,093 quarantined, including 38 duplicate identities suppressed so each named point appears once. |
-| Caves | 502 systems / 554 entrances | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence; 39 are show caves, 459 other public-access caves and 4 guided caving records, each in one primary caving discipline. Caving places are this same set, not a second copy. |
-| Summits | 6,314 | 23 publisher peak lists plus a 4,853-record Wikidata summit index; 682 derived mountain ranges. **63 pass the live exact doability check and are labelled verified; 6,251 are rendered as source-only records.** 14 UIAA sub-summits whose publisher list gives no coordinate stay out of the shipped catalogue and are counted as rejected in the publish report. |
-| Mountain ranges | 682 | Derived browse groupings from sourced summits; not independent boundaries. |
-| Activity places | 29,089 | 46 disciplines across the eight map categories (44 populated); 34 recorded activity IDs in 141 countries. 1,132 hand-reviewed and 27,957 generated records; evidence labels are 862 independent-source and 28,227 source-tagged (OpenStreetMap) places; 47 have human-written area summaries. Bikepacking is 23 routes already named as bikepacking; caving splits the cave layer into 39 show caves, 459 other public-access caves and 4 guided caving records. |
-| Trail lines | 1,407 | Clickable OpenStreetMap geometry for published hiking, trail-running, mountain-biking and snow places, including the Appalachian Trail as one 14-state route. A line is not another POI record. |
-| Route objectives | 12 | One editorial Tensleep Canyon list from a USFS inventory. |
+| Layer | Shipped | Source snapshot | What it is |
+|---|---:|---:|---|
+| Climbing areas | 3,513 | 51,534 admitted | OpenBeta locations with hierarchy, discipline totals and an exact source page. The gate kept only rows whose own Mountain Project area page, exact OpenBeta page or exact Wikipedia article actually names the area and confirms public access. 49,114 rows failed closed, overwhelmingly because they had no exact doability page (`no_doability_source`). |
+| Caves | 33 systems | 502 audited systems | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence. All 33 have an official, operator or land-manager page confirming visitor access. 469 systems failed, including Russell Cave, because the access gate found no positive public-entry evidence. Caving uses this same set, not a copy. |
+| Peak activities | 60 | 2,426 admitted | 23 publisher peak lists plus the Wikidata summit index. The 60 shipped records each have an exact summit page that confirms the objective; 2,366 failed, mostly with no doability source. 3,888 identity-only summits and 14 UIAA sub-summits with no coordinate stay out before the gate. |
+| Mountain ranges | 5 | 291 | Derived browse groupings from the shipped peak activities; not independent boundaries. |
+| Activity places | 5,179 | 29,089 admitted | 46 disciplines across eight map categories; 5,179 places have an official/operator/land-manager page that names the activity. 23,910 failed; cycling, air, water, snow and horse-riding carry most of the retained set. Caving is a view of the cave layer. |
+| Trail lines | 1,407 | 1,407 | Clickable OpenStreetMap geometry for retained hiking, trail-running, mountain-biking and snow places. A line is not another POI record. |
+| Route objectives | 12 | 12 | One editorial Tensleep Canyon list from a USFS inventory. |
 
-Records rejected by the deterministic source gate are quarantined with a reason;
-they are kept for reproducibility and do not appear in search, category bundles
-or direct routes. Records admitted there are rendered from their source evidence;
-the live exact doability result is a separate verified badge, not a visibility
-gate. The exact counts, sources, licences, verification rules and known gaps are
-in [DATA.md](DATA.md).
+Records rejected by the deterministic source gate or the doability gate are
+retained for reproducibility in the source audit, but they do not appear in
+search, category bundles, detail routes, map layers or any count surface. The
+exact sources, licences, verification rules and known gaps are in
+[DATA.md](DATA.md).
 
 Trail lines are a separate geometry layer, not another place count: a capped
 subset of hiking, trail-running, mountain-biking and snow places carries a
@@ -58,57 +58,66 @@ addition to the matching Adventure Projects search.
 
 ## Doability verification
 
-A POI is labelled **verified** only after the weekly verifier finds a live,
-exact source for it. Source-admitted POIs remain visible with their evidence
-label. Run the whole catalogue check with:
+A POI ships only after the full verifier finds a live, exact source for it.
+There is no manual exclusion list and no source-only visibility tier. Run the
+whole catalogue check with:
 
 ```bash
 npm run verify:doability
 ```
 
-The source registry accepts government/land-manager pages, exact
-Recreation.gov listings, exact Adventure Projects area/trail pages, exact
-specialist records and exact operator/destination websites. Wikipedia,
-Wikidata, OpenStreetMap, search URLs and client-rendered map shells are
-identity evidence only; they never verify doability. Adventure Projects pages
-are checked as outbound links only and are never scraped. The five Data API
-endpoints return `403 Invalid Key` without a key; the committed probe records
-the exact responses, and the collector remains inert until a key is supplied.
+The predicate is per record type. Climbing rows need their own exact Mountain
+Project/OpenBeta area page or a verified exact Wikipedia article with access
+information. Activity places need an official, operator or land-manager page
+that names the activity. Caves need an official/operator page confirming that a
+visitor can enter. Peaks need an exact summit page whose title matches the peak
+and confirms the objective. The registry accepts government and land-manager
+pages, exact Recreation.gov listings, exact specialist records and exact
+operator/destination sites. Wikipedia, Wikidata, OpenStreetMap, search URLs and
+client-rendered shells are identity evidence only; they never verify
+doability. Adventure Projects pages are checked as outbound links only and are
+never scraped.
 
 The run writes `data/poi-doability-verdicts.json` (one verdict, source URL and
-timestamp per record), `data/poi-doability-report.json`/`.md` (totals, by
-discipline, failure reasons), and `public/data/verification.json` (the verified
-badge manifest). Activity, climbing, cave and summit map points, Discover
-search, category lists and direct routes render every source-admitted record;
-the manifest only controls the verified label and count. An unverified record is
-shown as source-only, never as doable-verified. Publisher-list records remain as
-publisher metadata, not as places: they list every source member, with the
-verified badge where it applies.
+timestamp per record), `data/poi-doability-prune-report.json` (every removed
+record with id, type, reason, evidence URL and timestamp),
+`data/poi-doability-report.json`/`.md` (totals by type and failure reason), and
+`public/data/verification.json` (the gate manifest). It then rebuilds the
+gated activity payloads and runs `npm run verify:shipped`, which fails unless
+every public activity chunk, climbing shard, cave system and peak matches the
+manifest and every passing verdict has a source URL and timestamp. The manifest
+is a visibility gate: a missing or unreadable manifest yields no records, not a
+fallback to the source catalogue. Vite filters climbing/cave shards at build and
+dev-serving time; the client loaders check the same manifest again.
 
 Accepted URL checks are cached for seven days. A second run reuses those
-verdicts instead of refetching; `--force` rechecks everything. The weekly
-collect/curate job is:
+verdicts instead of refetching; `--force` rechecks everything. The 7 December
+2026 run used 1,027 live checks and 9,013 cache hits, then shipped 8,785
+records. A weekly rerun made 0 live requests and 10,040 cache hits with the same
+shipped count and a fresh report.
+
+The scheduled job is:
 
 ```bash
 npm run curate:weekly
 ```
 
-It harvests review-only activity candidates and then runs the incremental
-doability check. Search, metadata and source-check responses are cached, so an
-immediate rerun makes 0 network phases. The run never publishes a candidate.
-`npm run verify:doability-exposure` prints the raw-versus-manifest counts and
-samples of source-only records with their failure reasons.
+It collects review-only activity candidates, re-runs the full doability check,
+and only if verification succeeded rebuilds and validates the shipped payloads.
+Search, metadata and source-check responses are cached, so an immediate rerun
+makes 0 network phases. It is idempotent and never publishes a candidate.
+`npm run verify:doability-exposure` prints the source-versus-shipped counts and
+unverified examples with their failure reasons. The schedule is
+`.github/workflows/curation.yml` (Monday 05:23 UTC).
 
-The 7 December 2026 run evaluated **88,532** records and verified **8,049**:
-**5,170** activity places, **2,783** climbing areas, **33** caves and **63**
-summits with a live exact page. The remaining **80,483** have a recorded
-failure reason, including **6,251** summits (6,052 with no eligible source and
-199 whose candidate pages failed the exact-page check: wrong name, hub or
-identity page, search-only, blocked or unreachable). They are rendered from
-their source evidence as source-only records; only the 8,049 are labelled
-verified. Summit sources must also pass a page-title identity check, so a shared
-park or massif page cannot verify a different peak. An immediate rerun reused
-**10,054** cached checks with **0** live requests.
+The same 7 December run removed 75,859 records, almost all for
+`no_doability_source`: 48,713 climbing rows, 20,332 activity places, 2,176
+peaks and 361 caves. The rest failed on an unreachable, dead, blocked,
+social-only, identity-only or mismatched source. The per-record evidence URLs
+and timestamps are in `data/poi-doability-prune-report.json`. Peak sources must
+also pass a page-title identity check, so a shared park or massif page cannot
+verify a different peak. The 3,888 identity-only summits never enter the
+peak-activity layer.
 
 ## Publishing and validating the dataset
 
@@ -117,7 +126,10 @@ park or massif page cannot verify a different peak. An immediate rerun reused
 1. apply the climbing admission and cave access audits to the committed source
    snapshots;
 2. rebuild the eight activity bundles and the catalogue-wide verdicts;
-3. validate every client record and write `data/poi-publish-report.json`.
+3. apply the doability manifest to the activity payloads, then validate only
+   the records that the app can ship and write `data/poi-publish-report.json`;
+4. run `verify:shipped` and fail unless every shipped record matches a passing
+   verdict with a source URL and timestamp.
 
 The run is offline, deterministic and has no manual JSON step. It fails with a
 non-zero exit and the offending ids if any shipped record has no id or name, an
@@ -133,11 +145,11 @@ destinations.
 `fetched`, `accepted`, `rejected` and the rejection reasons, alongside the
 citation counts, the excluded records and every validation failure. Those counts
 are yields, not targets: a source that cannot supply a citable record keeps its
-rejected count. Every shipped record cites an exact page. Of the 51,534 climbing
-rows, 38,573 have a Mountain Project area id, 12,961 have an exact OpenBeta area
-page and 626 have a verified Wikipedia article; 12,680 rely on the OpenBeta page
-as their citation. A row with no exact page is quarantined, not shipped under a
-bare dataset id.
+rejected count. Every shipped record cites an exact page. The 3,513 shipped
+climbing rows each have a Mountain Project area id, an exact OpenBeta area page
+or an exact Wikipedia article; the 5,179 shipped activity places and 60 peaks
+have exact source pages too. A row with no exact page is quarantined, not
+shipped under a bare dataset id.
 
 The weekly job runs collection, the live doability check, then this publish
 step:
@@ -156,9 +168,9 @@ validator the app relies on.
 ## What ships
 
 - **Explore** — globe, Discover search, location-aware nearby suggestions, and
-  separate climbing, cave and summit layers with select-all and unselect-all
-  controls.
-- **Places** — climbing areas, caves, summits and the eight map categories:
+  separate climbing, cave and peak-activity layers with select-all and
+  unselect-all controls.
+- **Places** — climbing areas, caves, peak activities and the eight map categories:
   Climbing, Mountains & Trails, Caving, Paddling, Water, Cycling & Riding,
   Snow & Ice and Air.
 - **Place pages** — identity, location, source evidence, confidence, access

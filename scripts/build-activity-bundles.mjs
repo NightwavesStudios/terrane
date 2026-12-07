@@ -16,6 +16,7 @@ import {
   readFileSync,
   writeFileSync,
   renameSync,
+  rmSync,
 } from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
@@ -46,6 +47,21 @@ const GROUP_IDS = [
   "snow-ice",
   "air",
 ];
+/* Second-level chunks: four stable slug-hash buckets per category. The
+   category remains the L1 unit; opening one category fetches these in
+   parallel, and a detail route fetches only the bucket its slug hashes to.
+   Four is intentionally a small increase over one whole-category file. */
+export const ACTIVITY_CHUNK_COUNT = 4;
+
+/** Stable FNV-1a bucket. Mirrored in src/data/activityPlaces.ts. */
+export function activityChunkForSlug(slug) {
+  let hash = 2166136261;
+  for (let index = 0; index < slug.length; index += 1) {
+    hash ^= slug.charCodeAt(index);
+    hash = Math.imul(hash, 16777619);
+  }
+  return (hash >>> 0) % ACTIVITY_CHUNK_COUNT;
+}
 const GROUP_OF = {
   kayaking: "paddling",
   canoeing: "paddling",
@@ -83,7 +99,7 @@ const GROUP_OF = {
   "hang-gliding": "air",
 };
 
-export function buildActivityBundles() {
+export function buildActivityBundles({ doabilityGate = null } = {}) {
   const curated = JSON.parse(readFileSync(CURATED_FILE, "utf8"));
   const generated = JSON.parse(readFileSync(GENERATED_FILE, "utf8"));
   const adventure = existsSync(ADVENTURE_FILE)
@@ -210,6 +226,14 @@ export function buildActivityBundles() {
     }
   }
   published = canonical;
+  const gateSet =
+    doabilityGate instanceof Set ? doabilityGate : null;
+  const prunedByDoability = gateSet
+    ? published.filter(({ place }) => !gateSet.has(place.slug))
+    : [];
+  if (gateSet) {
+    published = published.filter(({ place }) => gateSet.has(place.slug));
+  }
   const allPlaces = published.map((entry) => entry.place);
   const curatedSlugs = new Set(curatedPlaces.map((place) => place.slug));
   const checkedAt = [curated.checkedAt, generated.checkedAt, adventure.checkedAt]
@@ -262,22 +286,52 @@ export function buildActivityBundles() {
   mkdirSync(OUTPUT_DIR, { recursive: true });
 
   for (const [group, places] of Object.entries(groups)) {
-  // Curated first, then name: the category page uses the same order, and the
-  // payload stays deterministic between syncs.
-  places.sort((left, right) => {
-    const curatedOrder =
-      Number(curatedSlugs.has(right.slug)) - Number(curatedSlugs.has(left.slug));
-    return curatedOrder || left.name.localeCompare(right.name);
-  });
-  const output = {
-    version: 1,
-    checkedAt,
-    places,
-  };
-  const target = path.join(OUTPUT_DIR, `${group}.json`);
-  const tmp = `${target}.tmp`;
-  writeFileSync(tmp, JSON.stringify(output));
-  renameSync(tmp, target);
+    // Curated first, then name: the category page uses the same order, and the
+    // payload stays deterministic between syncs.
+    places.sort((left, right) => {
+      const curatedOrder =
+        Number(curatedSlugs.has(right.slug)) -
+        Number(curatedSlugs.has(left.slug));
+      return curatedOrder || left.name.localeCompare(right.name);
+    });
+
+    const groupDir = path.join(OUTPUT_DIR, group);
+    const mapDir = path.join(OUTPUT_DIR, "map", group);
+    rmSync(groupDir, { recursive: true, force: true });
+    rmSync(mapDir, { recursive: true, force: true });
+    rmSync(path.join(OUTPUT_DIR, `${group}.json`), { force: true });
+    mkdirSync(groupDir, { recursive: true });
+    mkdirSync(mapDir, { recursive: true });
+
+    const chunks = Array.from({ length: ACTIVITY_CHUNK_COUNT }, () => []);
+    const mapChunks = Array.from({ length: ACTIVITY_CHUNK_COUNT }, () => []);
+    for (const place of places) {
+      const chunk = activityChunkForSlug(place.slug);
+      chunks[chunk].push(place);
+      /* The globe needs identity, position and activity, not sources, access
+         notes or links. This compact L2 payload keeps Explore out of the full
+         detail bundles. */
+      mapChunks[chunk].push({
+        s: place.slug,
+        n: place.name,
+        c: place.country,
+        r: place.region,
+        a: place.activities ?? [],
+        lat: place.lat,
+        lon: place.lon,
+      });
+    }
+
+    for (let chunk = 0; chunk < ACTIVITY_CHUNK_COUNT; chunk += 1) {
+      writeFileSync(
+        path.join(groupDir, `${chunk}.json`),
+        JSON.stringify({ version: 2, checkedAt, places: chunks[chunk] }),
+      );
+      writeFileSync(
+        path.join(mapDir, `${chunk}.json`),
+        JSON.stringify({ version: 2, checkedAt, places: mapChunks[chunk] }),
+      );
+    }
 }
 
 const indexTarget = path.join(OUTPUT_DIR, "index.json");
@@ -357,6 +411,7 @@ renameSync(indexTmp, indexTarget);
     generatedCount: allPlaces.filter((place) => !curatedSlugs.has(place.slug))
       .length,
     quarantinedCount: quarantined.length,
+    doabilityPrunedCount: prunedByDoability.length,
     countries: new Set(
       allPlaces.flatMap((place) =>
         String(place.country)
@@ -378,7 +433,7 @@ renameSync(indexTmp, indexTarget);
   renameSync(metaTmp, META_FILE);
 
   console.log(
-    `Wrote ${GROUP_IDS.length} activity bundles (${allPlaces.length} places) to ${OUTPUT_DIR}.`,
+    `Wrote ${GROUP_IDS.length} activity categories (${allPlaces.length} places) in ${ACTIVITY_CHUNK_COUNT} L2 chunks each, plus compact map chunks, to ${OUTPUT_DIR}.`,
   );
   for (const id of GROUP_IDS) {
     console.log(`  ${id}: ${groupCounts[id].toLocaleString("en-US")}`);
@@ -398,6 +453,7 @@ renameSync(indexTmp, indexTarget);
     generatedPlaces,
     published,
     quarantined,
+    prunedByDoability,
     meta,
     checkedAt,
   };

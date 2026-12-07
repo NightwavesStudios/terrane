@@ -21,7 +21,10 @@
 import { readdirSync } from "node:fs";
 import path from "node:path";
 import process from "node:process";
-import { buildActivityBundles } from "./build-activity-bundles.mjs";
+import {
+  ACTIVITY_CHUNK_COUNT,
+  buildActivityBundles,
+} from "./build-activity-bundles.mjs";
 import {
   ACTIVITY_EVIDENCE_RULE_TEXT,
   POI_EVIDENCE_VERSION,
@@ -179,8 +182,8 @@ async function loadPeaks() {
     ROOT,
     "poi-peaks",
     [
-      'export { PEAKS, LISTS, UNPLACEABLE_PEAKS } from "./src/data/catalogue.ts";',
-      'export { PEAK_AREAS } from "./src/lib/peakAreas.ts";',
+      'export { ALL_PEAKS, UNPLACEABLE_PEAKS, IDENTITY_ONLY_PEAKS } from "./src/data/catalogue.ts";',
+      'export { ALL_PEAK_AREAS } from "./src/lib/peakAreas.ts";',
       "",
     ].join("\n"),
   );
@@ -209,13 +212,18 @@ function genericPeakNameReason(name) {
 function loadPeakData(module) {
   const peakRecords = [];
   const rangeRecords = [];
-  /* Publisher-list sub-summits with no coordinate are excluded from the shipped
-     catalogue; they are still counted here so the report shows the rejection. */
-  const excludedPeaks = (module.UNPLACEABLE_PEAKS ?? []).map((peak) => {
+  /* Excluded summits stay in the audit counts: publisher-list sub-summits with
+     no coordinate, and global-index identities with no ascent activity. */
+  const excludedPeaks = [];
+  for (const peak of module.UNPLACEABLE_PEAKS ?? []) {
     peakRecords.push([peak.slug, 0, "no_published_coordinate"]);
-    return { peak, published: false, reason: "no_published_coordinate" };
-  });
-  const peaks = module.PEAKS.map((peak) => {
+    excludedPeaks.push({ peak, published: false, reason: "no_published_coordinate" });
+  }
+  for (const peak of module.IDENTITY_ONLY_PEAKS ?? []) {
+    peakRecords.push([peak.slug, 0, "no_ascent_activity"]);
+    excludedPeaks.push({ peak, published: false, reason: "no_ascent_activity" });
+  }
+  const peaks = module.ALL_PEAKS.map((peak) => {
     const nameReason = genericPeakNameReason(peak.name);
     const hasLat = typeof peak.lat === "number" && Number.isFinite(peak.lat);
     const hasLon = typeof peak.lon === "number" && Number.isFinite(peak.lon);
@@ -250,12 +258,12 @@ function loadPeakData(module) {
     peaks.map((entry) => [entry.peak.slug, entry.published]),
   );
   const membersByRange = new Map();
-  for (const peak of module.PEAKS) {
+  for (const peak of module.ALL_PEAKS) {
     const list = membersByRange.get(peak.range) ?? [];
     list.push(peak);
     membersByRange.set(peak.range, list);
   }
-  const ranges = module.PEAK_AREAS.map((area) => {
+  const ranges = module.ALL_PEAK_AREAS.map((area) => {
     const members = membersByRange.get(area.name) ?? [];
     const published = members.some(
       (peak) => publishedBySlug.get(peak.slug) === true,
@@ -341,7 +349,14 @@ function checkAbsence(quarantined, acceptedSlugs) {
     "snow-ice",
     "air",
   ]) {
-    bundles[group] = readJson(path.join(ACTIVITY_BUNDLE_DIR, `${group}.json`));
+    bundles[group] = {
+      places: Array.from(
+        { length: ACTIVITY_CHUNK_COUNT },
+        (_, chunk) =>
+          readJson(path.join(ACTIVITY_BUNDLE_DIR, group, `${chunk}.json`))
+            .places ?? [],
+      ).flat(),
+    };
   }
   const searchSlugs = new Set(search.places.map((place) => place.s));
   const bundleSlugs = new Set(

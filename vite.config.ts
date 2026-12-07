@@ -1,4 +1,5 @@
 import { getRequestListener } from "@hono/node-server";
+import { readFileSync } from "node:fs";
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { gzipSync } from "node:zlib";
@@ -21,6 +22,28 @@ const CATALOGUE_DIRS = [
   { route: "climbing-spots", directory: path.resolve("data/climbing-spots") },
   { route: "caves", directory: path.resolve("data/caves") },
 ];
+const DOABILITY_GATE = JSON.parse(
+  readFileSync(path.resolve("public/data/verification.json"), "utf8"),
+);
+const VERIFIED_KEYS: Record<string, Set<string>> = {
+  "climbing-spots": new Set(
+    (DOABILITY_GATE.verified?.climbing ?? []).map((key: string) => String(key)),
+  ),
+  caves: new Set(
+    (DOABILITY_GATE.verified?.cave ?? []).map((key: string) => String(key)),
+  ),
+};
+
+/**
+ * A catalogue shard is shipped only for records with a positive doability
+ * verdict. This is the server/build half of the gate; the client loaders check
+ * the same manifest again so a stale shard cannot bypass it.
+ */
+function gatedCatalogueRows(route: string, rows: unknown[][]): unknown[][] {
+  const verified = VERIFIED_KEYS[route];
+  if (!verified) return [];
+  return rows.filter((row) => verified.has(String(route === "caves" ? row[19] : row[1])));
+}
 
 /**
  * The catalogues are text in the repository and compressed shards in the app.
@@ -50,10 +73,12 @@ function gzippedCatalogues(): Plugin {
         }
         readFile(path.join(catalogue.directory, `${match[2]}.json`))
           .then((raw) => {
+            const rows = JSON.parse(raw.toString("utf8"));
+            const gated = gatedCatalogueRows(catalogue.route, rows);
             response.statusCode = 200;
             response.setHeader("content-type", "application/gzip");
             response.setHeader("cache-control", "no-cache");
-            response.end(gzipSync(raw));
+            response.end(gzipSync(JSON.stringify(gated)));
           })
           .catch(() => {
             response.statusCode = 404;
@@ -66,10 +91,12 @@ function gzippedCatalogues(): Plugin {
         for (const file of await readdir(catalogue.directory)) {
           if (!/^\d+\.json$/.test(file)) continue;
           const raw = await readFile(path.join(catalogue.directory, file));
+          const rows = JSON.parse(raw.toString("utf8"));
+          const gated = gatedCatalogueRows(catalogue.route, rows);
           this.emitFile({
             type: "asset",
             fileName: `data/${catalogue.route}/${file}.gz`,
-            source: gzipSync(raw, { level: 9 }),
+            source: gzipSync(JSON.stringify(gated), { level: 9 }),
           });
         }
       }

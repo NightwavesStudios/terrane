@@ -2,15 +2,20 @@ import { describe, expect, it } from "vitest";
 import type { Peak } from "../types/geography";
 import type { Place } from "../types/catalogue";
 import {
+  ALL_LISTS,
+  ALL_PEAKS,
   buildCatalogue,
   CATALOGUE,
-  getList,
-  getListForPeak,
   getObjective,
   getPeak,
   getPlace,
+  getSourceList,
+  getSourceListForPeak,
+  getSourcePeak,
+  IDENTITY_ONLY_PEAKS,
   LISTS,
   PEAKS,
+  PEAK_ACTIVITY_COUNTS,
   UNPLACEABLE_PEAKS,
   type ListSeed,
 } from "./catalogue";
@@ -39,10 +44,12 @@ function seed(peakSlugs: string[], overrides: Partial<ListSeed> = {}): ListSeed 
   return { ...metadata, peakSlugs, ...overrides };
 }
 
-/* 1,475 publisher-list peaks plus the Wikidata index, less the 14 UIAA
-   sub-summits whose publisher list gives no coordinate. */
-const TOTAL_PEAKS = 1475 + WORLD_SUMMIT_PEAKS.length - UNPLACEABLE_PEAKS.length;
-
+/* 1,475 publisher-list peaks, less the 14 UIAA sub-summits whose publisher list
+   gives no coordinate, plus the global-index summits with a source-stated
+   ascent activity. Identity-only summits never reach the catalogue. */
+const ACTIVITY_WORLD_PEAKS = WORLD_SUMMIT_PEAKS.filter(
+  (peak) => peak.ascent,
+).length;
 const alpha: Peak = { slug: "alpha", name: "Alpha", elevationM: 1000 };
 const beta: Peak = { slug: "beta", name: "Beta", elevationM: 2000 };
 
@@ -55,8 +62,6 @@ describe("generalised catalogue", () => {
     const summitObjectives = CATALOGUE.objectives.filter(
       (objective) => objective.kind === "summit",
     );
-    expect(peakPlaces()).toHaveLength(TOTAL_PEAKS);
-    expect(summitObjectives).toHaveLength(TOTAL_PEAKS);
     expect(peakPlaces()).toHaveLength(PEAKS.length);
     expect(summitObjectives).toHaveLength(PEAKS.length);
     for (const place of peakPlaces()) expect(place.kind).toBe("peak");
@@ -67,14 +72,41 @@ describe("generalised catalogue", () => {
   });
 
   it("ships no summit without a published coordinate", () => {
-    for (const peak of PEAKS) {
+    for (const peak of ALL_PEAKS) {
       expect(Number.isFinite(peak.lat), peak.slug).toBe(true);
       expect(Number.isFinite(peak.lon), peak.slug).toBe(true);
     }
     expect(UNPLACEABLE_PEAKS).toHaveLength(14);
-    expect(PEAKS.length + UNPLACEABLE_PEAKS.length).toBe(
-      1475 + WORLD_SUMMIT_PEAKS.length,
+    expect(ALL_PEAKS.length + UNPLACEABLE_PEAKS.length).toBe(
+      1475 + ACTIVITY_WORLD_PEAKS,
     );
+  });
+
+  it("publishes only summits that name an activity", () => {
+    for (const peak of PEAKS) {
+      expect(Boolean(peak.ascent || peak.listIds?.length), peak.slug).toBe(
+        true,
+      );
+    }
+    expect(PEAK_ACTIVITY_COUNTS.published).toBe(PEAKS.length);
+    expect(PEAK_ACTIVITY_COUNTS.sourceSummits).toBe(
+      ALL_PEAKS.length + UNPLACEABLE_PEAKS.length + IDENTITY_ONLY_PEAKS.length,
+    );
+    expect(PEAK_ACTIVITY_COUNTS.identityOnly).toBe(
+      WORLD_SUMMIT_PEAKS.filter((peak) => !peak.ascent).length,
+    );
+    expect(
+      Object.values(PEAK_ACTIVITY_COUNTS.byActivity).reduce(
+        (total, count) => total + count,
+        0,
+      ),
+    ).toBe(PEAKS.length);
+
+    /* A cable car is not an ascent activity; a route-stated hike is. */
+    expect(getSourcePeak("mount-tai")).toBeUndefined();
+    expect(getSourcePeak("niesen")).toBeUndefined();
+    expect(getSourcePeak("patscherkofel")).toBeUndefined();
+    expect(getSourcePeak("mount-kota-kinabalu")?.ascent).toBe("hike");
   });
 
   it("keeps every peak slug as the place, objective and peak identity", () => {
@@ -86,42 +118,36 @@ describe("generalised catalogue", () => {
         .map((objective) => objective.slug)
         .sort(),
     ).toEqual(peakSlugs);
-    expect(getPeak("mount-washington")?.name).toBe("Mount Washington");
-    expect(getPlace("mount-washington")?.name).toBe("Mount Washington");
-    expect(getObjective("mount-washington")?.name).toBe("Mount Washington");
+    expect(getPeak("mount-mansfield")?.name).toBe("Mount Mansfield");
+    expect(getPlace("mount-mansfield")?.name).toBe("Mount Mansfield");
+    expect(getObjective("mount-mansfield")?.name).toBe("Mount Mansfield");
     expect(getPeak("no-such-peak")).toBeUndefined();
     expect(getPlace("no-such-place")).toBeUndefined();
     expect(getObjective("no-such-objective")).toBeUndefined();
   });
 
   it("keeps all 23 peak lists and adds the Tensleep route list", () => {
-    expect(CATALOGUE.lists).toHaveLength(24);
-    expect(LISTS).toBe(CATALOGUE.lists);
-    expect(LISTS.filter((list) => list.subject === "peak")).toHaveLength(23);
+    expect(ALL_LISTS).toHaveLength(24);
+    expect(LISTS).toHaveLength(24);
+    expect(ALL_LISTS.filter((list) => list.subject === "peak")).toHaveLength(
+      23,
+    );
 
-    /* A publisher list keeps its raw membership; the catalogue resolves only
-       members that ship with a published coordinate. */
-    const shipped = new Set(PEAKS.map((peak) => peak.slug));
-    const shippedMembers = (peaks: (typeof LIST_SEEDS)[number]["peaks"]) =>
-      peaks.filter((peak) => shipped.has(peak.slug));
+    /* Source memberships stay complete before the gate. */
     let memberships = 0;
     for (const seedList of LIST_SEEDS) {
-      const list = getList(seedList.slug);
+      const list = getSourceList(seedList.slug);
       expect(list, seedList.id).toBeDefined();
       expect(list?.objectiveSlugs).toEqual(
-        shippedMembers(seedList.peaks).map((peak) => peak.slug),
-      );
-      expect(list?.peaks.map((peak) => peak.slug)).toEqual(
-        shippedMembers(seedList.peaks).map((peak) => peak.slug),
-      );
-      expect(list?.peaks.map((peak) => peak.rank)).toEqual(
-        shippedMembers(seedList.peaks).map((peak) => peak.rank),
+        seedList.peaks
+          .filter((peak) => ALL_PEAKS.some((entry) => entry.slug === peak.slug))
+          .map((peak) => peak.slug),
       );
       memberships += list?.peaks.length ?? 0;
     }
     expect(memberships).toBe(1764 - UNPLACEABLE_PEAKS.length);
 
-    const tensleep = getList(TENSLEEP_LIST.slug);
+    const tensleep = getSourceList(TENSLEEP_LIST.slug);
     expect(tensleep).toMatchObject({
       subject: "route",
       objectiveSlugs: TENSLEEP_LIST.objectiveSlugs,
@@ -131,20 +157,28 @@ describe("generalised catalogue", () => {
   });
 
   it("reads peak membership from the lists, not a denormalised peak field", () => {
-    const washington = getPeak("mount-washington");
+    const washington = getSourcePeak("mount-washington");
     expect(washington).toBeDefined();
-    expect(getListForPeak(washington!)).toEqual(
-      LISTS.filter((list) => list.objectiveSlugs.includes("mount-washington")),
+    expect(getSourceListForPeak(washington!)).toEqual(
+      ALL_LISTS.filter((list) =>
+        list.objectiveSlugs.includes("mount-washington"),
+      ),
     );
-    expect(getListForPeak(washington!).map((list) => list.id)).toEqual(
+    expect(getSourceListForPeak(washington!).map((list) => list.id)).toEqual(
       washington?.listIds,
     );
-    expect(getListForPeak(alpha)).toEqual([]);
+    expect(getSourceListForPeak(alpha)).toEqual([]);
+  });
+
+  it("projects each peak's activity onto its summit objective", () => {
+    expect(getObjective("camelback-mountain")?.activity).toBe("hike");
+    expect(getObjective("k2")?.activity).toBe("peak-bagging");
+    expect(getObjective("mount-mansfield")?.activity).toBe("peak-bagging");
   });
 
   it("keeps every peak's denormalised listIds consistent with list membership", () => {
-    for (const peak of PEAKS) {
-      expect(getListForPeak(peak).map((list) => list.id), peak.slug).toEqual(
+    for (const peak of ALL_PEAKS) {
+      expect(getSourceListForPeak(peak).map((list) => list.id), peak.slug).toEqual(
         peak.listIds ?? [],
       );
     }
@@ -156,6 +190,7 @@ describe("generalised catalogue", () => {
       (item) => item.kind === "summit",
     )) {
       expect(objective.disciplines).toEqual([]);
+      expect(objective.activity).toBeDefined();
       for (const source of objective.sources) {
         expect(source.sourceUrl).not.toBe("");
         expect(source.license).toBeUndefined();

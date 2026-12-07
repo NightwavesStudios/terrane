@@ -4,9 +4,9 @@
   "rulesVersion": 1,
   "method": "Deterministic evidence gate over the source snapshots and generated audit shards. The activity bundles are regenerated from accepted records; climbing, cave and summit rules are evaluated over their audited rows. No source is fetched.",
   "totals": {
-    "seen": 160016,
-    "published": 88121,
-    "quarantined": 71895
+    "seen": 159625,
+    "published": 83842,
+    "quarantined": 75783
   },
   "categories": {
     "climbing": {
@@ -53,15 +53,16 @@
     },
     "peaks": {
       "seen": 6328,
-      "published": 6314,
-      "quarantined": 14,
+      "published": 2426,
+      "quarantined": 3902,
       "reasons": {
-        "peak:no_published_coordinate": 14
+        "peak:no_published_coordinate": 14,
+        "peak:no_ascent_activity": 3888
       }
     },
     "ranges": {
-      "seen": 682,
-      "published": 682,
+      "seen": 291,
+      "published": 291,
       "quarantined": 0,
       "reasons": {}
     }
@@ -70,6 +71,7 @@
     "cave:cave_no_public_access_evidence": 41398,
     "cave:cave_name_or_feature_invalid": 22038,
     "cave:cave_identity_needs_review": 7317,
+    "peak:no_ascent_activity": 3888,
     "climbing:no_activity_evidence": 885,
     "climbing:known_closure_or_no_access": 68,
     "climbing:parent_known_closure_or_no_access": 51,
@@ -162,7 +164,7 @@
     "climbingPublishedRows": 51534,
     "climbingQuarantinedRowsRetainedForAudit": 1093,
     "caveQuarantinedSystems": 70776,
-    "peakQuarantinedObjectives": 14
+    "peakQuarantinedObjectives": 3902
   },
   "rules": {
     "climbing": "Published rows must be verified by an exact English Wikipedia article plus a Wikidata point within 2 km in a climbing-area or climbable-landform category, carry a recorded OpenBeta climb, be an activity container with a published child, or be a source-only row with a numeric Mountain Project directory id. Synthetic OpenBeta UUID leaves with no recorded or child activity, known closures, facility/tour products and unusable rows are quarantined.",

@@ -293,10 +293,16 @@ function clusterSummary(pairs) {
 
 // ── Activity places ──────────────────────────────────────────────────────────
 const activityPlaces = [];
+/* Four L2 slug-hash chunks per category; the published records are the union. */
+const ACTIVITY_CHUNK_COUNT = 4;
 for (const group of ACTIVITY_GROUPS) {
-  const payload = readJson(`public/data/activity/${group}.json`);
-  for (const place of payload.places ?? []) {
-    activityPlaces.push({ ...place, group });
+  for (let chunk = 0; chunk < ACTIVITY_CHUNK_COUNT; chunk += 1) {
+    const payload = readJson(
+      `public/data/activity/${group}/${chunk}.json`,
+    );
+    for (const place of payload.places ?? []) {
+      activityPlaces.push({ ...place, group });
+    }
   }
 }
 stats.activity = activityPlaces.length;
@@ -634,17 +640,22 @@ for (const finding of findings.review) {
   reviewByKind.set(finding.kind, (reviewByKind.get(finding.kind) ?? 0) + 1);
 }
 
+const gate = JSON.parse(
+  readFileSync(path.join("public", "data", "verification.json"), "utf8"),
+);
 console.log("POI guideline check");
 console.log(
-  `Activity: ${stats.activity.toLocaleString("en-US")} published places across ${ACTIVITY_GROUPS.length} bundles.`,
+  `Activity: ${stats.activity.toLocaleString("en-US")} shipped places across ${ACTIVITY_GROUPS.length} bundles (${gate.counts.activity.seen.toLocaleString("en-US")} source-admitted).`,
 );
 console.log(
-  `Climbing: ${stats.climbing.published.toLocaleString("en-US")} published of ${stats.climbing.source.toLocaleString("en-US")} source rows.`,
+  `Climbing: ${gate.counts.climbing.verified.toLocaleString("en-US")} shipped of ${stats.climbing.published.toLocaleString("en-US")} source-admitted (${stats.climbing.source.toLocaleString("en-US")} source rows).`,
 );
 console.log(
-  `Caves: ${stats.caves.publishedSystems} systems / ${stats.caves.publishedEntrances} entrances from ${stats.caves.sourceRows.toLocaleString("en-US")} source rows.`,
+  `Caves: ${gate.counts.cave.verified} shipped systems; ${stats.caves.publishedSystems} source-admitted systems / ${stats.caves.publishedEntrances} entrances from ${stats.caves.sourceRows.toLocaleString("en-US")} source rows.`,
 );
-console.log(`Summits: ${stats.summits.toLocaleString("en-US")} world-index records; ${stats.ranges.toLocaleString("en-US")} range labels.`);
+console.log(
+  `Summits: ${gate.counts.peak.verified} shipped peak activities; ${stats.summits.toLocaleString("en-US")} world-index records; ${stats.ranges.toLocaleString("en-US")} source range labels.`,
+);
 console.log(
   `Nearby same-activity review: ${closeClusters.pairs} pairs in ${closeClusters.clusters} clusters under 100 m (largest ${closeClusters.largest}); distinct places are not merged.`,
 );

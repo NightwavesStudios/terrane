@@ -1,4 +1,4 @@
-import type { Peak } from "./geography";
+import type { Peak, PeakActivityId } from "./geography";
 
 /**
  * The generalised catalogue model.
@@ -113,6 +113,8 @@ export interface Objective {
   lengthM?: number;
   /** The sourced peak record, present when this is a summit objective. */
   peak?: Peak;
+  /** The activity a summit objective stands for. */
+  activity?: PeakActivityId;
   facts?: Record<string, string | number>;
   sources: Provenance[];
 }

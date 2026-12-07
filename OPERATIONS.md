@@ -98,25 +98,31 @@ works from any branch that has the file.
 ### Doability verification and the weekly curation job
 
 The deterministic admission gate is not enough to call a POI doable. Run the
-live exact-source check over the whole catalogue with:
+full exact-source check with:
 
 ```bash
 npm run verify:doability
 npm run verify:doability-exposure
+npm run verify:shipped
 ```
 
-The first command writes the per-record verdicts, the JSON/Markdown operator
-report and the verified badge manifest. Summit sources additionally pass a
-page-title identity check, so a shared park, massif or list page cannot verify
-a different peak. The second compares the manifest with the raw source
-catalogue and prints the source-only samples with their reasons. The 6 December
-2026 run verified 8,049 records (5,170 activities, 2,783 climbing areas, 33 caves
-and 63 summits); the other 80,497 remain visible with their source evidence and
-are labelled source-only, including 6,265 summits (6,052 with no eligible source
-and 213 whose candidate pages failed the exact-page check). If
-`public/data/verification.json` is missing or malformed, the build or badge fails;
-the source catalogue is not hidden behind it. The manifest is a badge input, not
-a visibility gate.
+The first command evaluates every source record, writes the per-record verdicts,
+the JSON/Markdown report and `data/poi-doability-prune-report.json` (one row per
+removed record with id, type, reason, evidence URL and timestamp), writes the
+gate manifest, rebuilds the gated activity payloads and runs `verify:shipped`.
+Peak sources also pass a page-title identity check, so a shared park, massif or
+list page cannot verify a different peak. `verify:doability-exposure` compares source and
+shipped sets and prints unverified examples with reasons. `verify:shipped`
+fails unless every public activity chunk, climbing shard, cave system and peak
+matches a passing verdict that has a source URL and timestamp.
+
+If `public/data/verification.json` is missing or malformed, the app ships no
+catalogue records and the gate fails; there is no fallback to the source
+catalogue. Vite filters climbing/cave shards at serving and build time, and the
+client loaders re-check the same manifest. The 7 December 2026 run shipped
+**8,785** records (5,179 activities, 3,513 climbing areas, 33 cave systems, 60
+peak activities) from 84,644 evaluated records; 75,859 failed closed. It used
+1,027 live checks and 9,013 cache hits.
 
 The weekly operator command is:
 
@@ -124,20 +130,20 @@ The weekly operator command is:
 npm run curate:weekly
 ```
 
-It collects review-only activity candidates and then runs the incremental
-doability check. Search, metadata and source-check responses are cached in
-`data/activity-curation-cache.json`; the URL/page caches (`data/doability-cache.json`)
-make a rerun within seven days a cache lookup rather than a blind refetch;
-`--force` rechecks. A full 6 December run harvested 882 search candidates,
-normalized 174, accepted 144 for review and wrote both the harvest and report.
-The immediate second run made 0 network phases (34 search, 577 metadata and 1
-source-check cache hits) and reused 10,024 doability cache entries with 0 live
-requests; the harvest and report were identical apart from timestamps and cache
-counters. The schedule is `.github/workflows/curation.yml` (Monday 05:23 UTC),
-which restores the cache, uploads the reports and opens a review or failure
-issue. It never publishes candidates. The same workflow should be run manually
-after changing the source registry so the operator report matches the current
-classifier.
+It collects review-only activity candidates, runs the full doability check, and
+only when verification succeeds runs `publish:pois` (audits, gated rebuild,
+payload validation and the shipped self-check). If verification fails, publish
+is skipped and the previous gate stays in place. Search, metadata and
+source-check responses are cached in `data/activity-curation-cache.json`; the
+URL/page caches (`data/doability-cache.json`) make a rerun within seven days a
+cache lookup rather than a blind refetch; `--force` rechecks. The weekly run on
+7 December 2026 harvested 882 candidates for review, accepted 144 (none
+published automatically), made 0 live source requests and 10,040 cache hits,
+and produced the same 8,785-record shipped manifest. It is safe to rerun. The
+schedule is `.github/workflows/curation.yml` (Monday 05:23 UTC), which restores
+the cache, uploads the reports and opens a review or failure issue. It never
+publishes candidates. Run it manually after changing the source registry so the
+operator report matches the current classifier.
 
 ### Why source syncs are manual
 
@@ -267,7 +273,7 @@ sources.
 
 ## Data change procedures
 
-### Publisher lists and summit facts
+### Publisher lists and peak-activity facts
 
 1. Update the seed in `src/data/*.ts` and register the list in
    `src/data/lists.ts`.

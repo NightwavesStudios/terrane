@@ -41,7 +41,9 @@
     "sync:cave-photos": "node scripts/sync-cave-photos.mjs",
     "sync:climbing-photos": "node scripts/sync-climbing-photos.mjs",
     "test": "vitest run",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "verify:shipped": "node scripts/verify-shipped-doability.mjs",
+    "gate:apply": "node scripts/apply-doability-gate.mjs"
   },
   "dependencies": {
     "@hono/node-server": "^2.1.11",

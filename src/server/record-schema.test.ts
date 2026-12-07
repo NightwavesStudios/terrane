@@ -110,7 +110,7 @@ describe("record schema", () => {
             id: "wishlist",
             title: "Wyoming summer",
             objectiveSlugs: [
-              "mount-washington",
+              "mount-mansfield",
               "tensleep-canyon--rage-rocks-testify",
             ],
             createdAt: "2026-06-01T12:00:00.000Z",
@@ -166,7 +166,7 @@ describe("record schema", () => {
         userLists: [
           {
             ...base,
-            locations: [{ kind: "peak", slug: "mount-washington", name: "Mount Washington" }],
+            locations: [{ kind: "peak", slug: "mount-mansfield", name: "Mount Mansfield" }],
           },
         ],
       }),
@@ -192,7 +192,7 @@ describe("record schema", () => {
         userLists: [
           {
             ...base,
-            objectiveSlugs: ["mount-washington", "mount-washington"],
+            objectiveSlugs: ["mount-mansfield", "mount-mansfield"],
           },
         ],
       }),

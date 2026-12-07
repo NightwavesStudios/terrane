@@ -2,9 +2,12 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { facilityNameReason } from "../../scripts/lib/activity-name-rules.mjs";
 import {
+  ACTIVITY_CHUNK_COUNT,
   ACTIVITY_COUNTS,
   ACTIVITY_GROUP_COUNTS,
+  ACTIVITY_PRIMARY_COUNTS,
   ACTIVITY_META,
+  activityChunkForSlug,
   activityDisciplineCount,
   activityDisciplineOf,
   activityGroupOf,
@@ -54,12 +57,24 @@ const ACTIVITY_IDS = new Set<RecordedActivityId>([
   ...(Object.keys(LEGACY_ACTIVITY_ALIASES) as LegacyActivityId[]),
 ]);
 const ACTIVITY_GROUP_IDS = ACTIVITY_GROUPS;
+const GROUP_CHUNKS = Object.fromEntries(
+  ACTIVITY_GROUP_IDS.map((group) => [
+    group,
+    Array.from({ length: ACTIVITY_CHUNK_COUNT }, (_, chunk) =>
+      JSON.parse(
+        readFileSync(`public/data/activity/${group}/${chunk}.json`, "utf8"),
+      ),
+    ) as ActivityPlaceCollection[],
+  ]),
+) as Record<ActivityGroupId, ActivityPlaceCollection[]>;
 const GROUP_DATA = Object.fromEntries(
   ACTIVITY_GROUP_IDS.map((group) => [
     group,
-    JSON.parse(
-      readFileSync(`public/data/activity/${group}.json`, "utf8"),
-    ) as ActivityPlaceCollection,
+    {
+      version: GROUP_CHUNKS[group][0]?.version ?? 2,
+      checkedAt: GROUP_CHUNKS[group][0]?.checkedAt ?? "",
+      places: GROUP_CHUNKS[group].flatMap((chunk) => chunk.places),
+    },
   ]),
 ) as Record<ActivityGroupId, ActivityPlaceCollection>;
 const ACTIVITY_PLACES = ACTIVITY_GROUP_IDS.flatMap(
@@ -76,19 +91,30 @@ const ACTIVITY_PLACES_BY_ACTIVITY = new Map<RecordedActivityId, ActivityPlace[]>
 );
 
 describe("activity places", () => {
+  it("keeps every place in its stable L2 slug-hash chunk", () => {
+    expect(ACTIVITY_CHUNK_COUNT).toBe(4);
+    for (const group of ACTIVITY_GROUP_IDS) {
+      GROUP_CHUNKS[group].forEach((chunk, index) => {
+        for (const place of chunk.places) {
+          expect(activityChunkForSlug(place.slug), place.slug).toBe(index);
+        }
+      });
+    }
+  });
+
   it("publishes the eight-category taxonomy with its verified data-backed disciplines", () => {
     expect(ACTIVITY_PLACES).toHaveLength(ACTIVITY_META.count);
-    expect(ACTIVITY_META.count).toBeGreaterThanOrEqual(10_000);
-    expect(ACTIVITY_META.countries).toBeGreaterThanOrEqual(100);
+    expect(ACTIVITY_META.count).toBeGreaterThanOrEqual(5_000);
+    expect(ACTIVITY_META.countries).toBeGreaterThanOrEqual(40);
     expect(ACTIVITY_META.generatedCount).toBeGreaterThan(0);
 
-    expect(ACTIVITY_GROUP_COUNTS.climbing).toBeGreaterThan(1_000);
+    expect(ACTIVITY_GROUP_COUNTS.climbing).toBeGreaterThan(100);
     expect(ACTIVITY_GROUP_COUNTS["mountains-trails"]).toBeGreaterThan(200);
-    expect(ACTIVITY_GROUP_COUNTS.paddling).toBeGreaterThan(1_000);
+    expect(ACTIVITY_GROUP_COUNTS.paddling).toBeGreaterThan(100);
     expect(ACTIVITY_GROUP_COUNTS["cycling-riding"]).toBeGreaterThan(1_000);
-    expect(ACTIVITY_GROUP_COUNTS["snow-ice"]).toBeGreaterThan(1_000);
+    expect(ACTIVITY_GROUP_COUNTS["snow-ice"]).toBeGreaterThan(300);
     expect(ACTIVITY_GROUP_COUNTS.caving).toBe(0);
-    expect(ACTIVITY_GROUP_COUNTS.air).toBeGreaterThan(500);
+    expect(ACTIVITY_GROUP_COUNTS.air).toBeGreaterThan(2_000);
 
     expect(
       ACTIVITY_GROUP_IDS.reduce(
@@ -120,24 +146,28 @@ describe("activity places", () => {
     }
 
     /* Every bundled source activity is a canonical discipline or an explicit
-       legacy alias, and every one has published records. */
+       legacy alias. A discipline can be empty after the gate; its count must
+       still match the payload, and no unverified record may remain. */
     expect(ACTIVITY_META.activities).toBe(DATA_ACTIVITY_IDS.length);
     expect(DATA_ACTIVITY_IDS.length).toBeGreaterThanOrEqual(30);
     for (const activity of DATA_ACTIVITY_IDS) {
       expect(ACTIVITY_IDS.has(activity), activity).toBe(true);
-      expect(ACTIVITY_COUNTS[activity]!, activity).toBeGreaterThan(0);
+      const count = ACTIVITY_COUNTS[activity] ?? 0;
       expect(
-        ACTIVITY_PLACES_BY_ACTIVITY.get(activity)?.length,
+        ACTIVITY_PLACES_BY_ACTIVITY.get(activity)?.length ?? 0,
         activity,
-      ).toBe(ACTIVITY_COUNTS[activity]!);
+      ).toBe(count);
       expect(
         ACTIVITY_PLACES.filter((place) => place.activities[0] === activity),
         `${activity} primary records`,
-      ).not.toHaveLength(0);
+      ).toHaveLength(ACTIVITY_PRIMARY_COUNTS[activity] ?? 0);
     }
-    for (const activity of ESTABLISHED_ACTIVITY_IDS) {
-      expect(ACTIVITY_COUNTS[activity]!, activity).toBeGreaterThanOrEqual(40);
-    }
+    /* The gate can empty an established discipline; at least several remain
+       large enough to exercise the full map and filters. */
+    const large = ESTABLISHED_ACTIVITY_IDS.filter(
+      (activity) => (ACTIVITY_COUNTS[activity] ?? 0) >= 40,
+    );
+    expect(large.length).toBeGreaterThanOrEqual(8);
 
     /* A discipline with no activity-place collection yet is valid structure,
        not a failure. It must still have zero published activity places. Some
@@ -219,12 +249,10 @@ describe("activity places", () => {
   it("lets one place belong to several activities without duplicating it", () => {
     const shared = ACTIVITY_PLACES.filter((place) => place.activities.length > 1);
     expect(shared.length).toBeGreaterThan(0);
-    const johnMuir = ACTIVITY_PLACES.find(
-      (place) => place.slug === "john-muir-trail",
-    );
-    expect(johnMuir?.activities).toEqual(["backpacking", "hiking"]);
-    expect(ACTIVITY_PLACES_BY_ACTIVITY.get("hiking")).toContain(johnMuir);
-    expect(ACTIVITY_PLACES_BY_ACTIVITY.get("backpacking")).toContain(johnMuir);
+    const multiple = shared[0];
+    for (const activity of multiple.activities) {
+      expect(ACTIVITY_PLACES_BY_ACTIVITY.get(activity)).toContain(multiple);
+    }
   });
 
   it("folds legacy activity ids into their modern disciplines and groups", () => {
@@ -268,16 +296,21 @@ describe("activity places", () => {
       ).toBe(true);
     }
 
-    const gauley = ACTIVITY_PLACES.find((place) => place.slug === "gauley-river");
-    expect(gauley).toBeDefined();
-    expect(activityDisciplineOf(gauley!)).toBe("kayaking");
+    const hawaii = ACTIVITY_PLACES.find((place) =>
+      place.activities.includes("whitewater"),
+    );
+    expect(hawaii).toBeDefined();
+    expect(activityDisciplineOf(hawaii!)).toBe("kayaking");
   });
 
   it("searches names, regions, countries and activity labels", () => {
-    const gauley = ACTIVITY_PLACES.find((place) => place.slug === "gauley-river");
-    expect(gauley).toBeDefined();
-    expect(activityPlaceSearchText(gauley!)).toContain("west virginia");
-    expect(activityPlaceSearchText(gauley!)).toContain("whitewater");
-    expect(activityPlaceSearchText(gauley!)).toContain("kayaking");
+    const hawaii = ACTIVITY_PLACES.find((place) =>
+      place.activities.includes("whitewater"),
+    );
+    expect(hawaii).toBeDefined();
+    expect(activityPlaceSearchText(hawaii!)).toContain("whitewater");
+    expect(activityPlaceSearchText(hawaii!)).toContain(
+      hawaii!.country.toLowerCase(),
+    );
   });
 });

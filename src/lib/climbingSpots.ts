@@ -311,7 +311,11 @@ function loadBucket(bucket: number): Promise<RawSpot[]> {
   return loadCatalogueShard<RawSpot, RawSpot[]>(
     `${DATA_ROOT}/${bucket}.json.gz`,
     "climbing area",
-    (rows) => rows.filter((row) => row[10] !== 0),
+    (rows) =>
+      rows.filter(
+        (row) =>
+          row[10] !== 0 && isDoabilityVerified("climbing", String(row[1])),
+      ),
   );
 }
 

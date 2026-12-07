@@ -136,10 +136,13 @@ The same anatomy applies to every POI:
 - **Cave:** hero, country/coordinate/access facts, About the cave from the
   sourced description, official site/Wikipedia/directions actions, compact
   source footer. Do not turn the legal caveat into a tab.
-- **Summit:** hero, elevation/prominence/range/coordinate facts, About the
-  summit when editorial copy exists, map/source actions, compact source footer.
-- **Mountain range:** name, member summits, map/list actions; no invented
-  boundary or access claim.
+- **Peak activity:** hero with the activity and its list or route context,
+  elevation/prominence/range/coordinate facts, the activity basis (a publisher
+  list objective or a source-stated route), About the peak when editorial copy
+  exists, map/source actions, compact source footer. Say “Peak bagging” when the
+  list states no route; never present the list as a route grade.
+- **Mountain range:** name, member peak activities, map/list actions; no
+  invented boundary or access claim.
 
 ## 7. Writing and accessibility checks
 
@@ -170,13 +173,13 @@ The same anatomy applies to every POI:
 
 The activity detail page is the reference implementation: sourced hero image
 or mapped-location panel, activity/country/region/coordinates strip, About the
-area, actions, then a compact source footer. The climbing, cave and summit
-pages now use the same source/action treatment and no longer have their old
-provenance/access cards.
+area, actions, then a compact source footer. The climbing, cave and
+peak-activity pages now use the same source/action treatment and no longer have
+their old provenance/access cards.
 
 The editorial gap is explicit: 47 activity records have human `summary` copy;
 the other 29,042 activity records show a labelled source note until an editor
-writes a local guide. Climbing and summit pages still need a human editorial
+writes a local guide. Climbing and peak-activity pages still need a human editorial
 pass because their source records do not carry a description.
 A page with a provenance tab is not finished, and a page with an unlabelled
 generated paragraph pretending to be editorial is also not finished.

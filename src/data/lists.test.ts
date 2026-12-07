@@ -16,13 +16,13 @@ import { FURTHS_LIST, FURTHS_PEAKS } from "./furths";
 import { GEORGIA_4000_LIST, GEORGIA_4000_PEAKS } from "./georgia4000";
 import { GRAHAMS_LIST, GRAHAMS_PEAKS } from "./grahams";
 import {
+  ALL_LISTS as LISTS,
+  ALL_PEAKS as PEAKS,
   buildPeakCatalogue,
-  LISTS,
-  PEAKS,
   UNPLACEABLE_PEAKS,
-  getList,
-  getListForPeak,
-  getPeak,
+  getSourceList as getList,
+  getSourceListForPeak as getListForPeak,
+  getSourcePeak as getPeak,
 } from "./catalogue";
 import type { MountainList } from "./lists";
 import { MUNROS_LIST, MUNROS_PEAKS } from "./munros";
@@ -53,6 +53,10 @@ import {
 } from "./volcanicSeven";
 import { WAINWRIGHTS_LIST, WAINWRIGHTS_PEAKS } from "./wainwrights";
 import { WORLD_SUMMIT_PEAKS } from "./worldSummits";
+
+const ACTIVITY_WORLD_PEAKS = WORLD_SUMMIT_PEAKS.filter(
+  (peak) => peak.ascent,
+).length;
 
 describe("complete list registry", () => {
   it("has all twenty-three complete peak lists plus the Tensleep route list", () => {
@@ -126,7 +130,7 @@ describe("complete list registry", () => {
     expect(VOLCANIC_SEVEN_LIST.peaks).toHaveLength(7);
     expect(VOLCANIC_SEVEN_PEAKS).toHaveLength(7);
     expect(PEAKS).toHaveLength(
-      1475 + WORLD_SUMMIT_PEAKS.length - UNPLACEABLE_PEAKS.length,
+      1475 + ACTIVITY_WORLD_PEAKS - UNPLACEABLE_PEAKS.length,
     );
     expect(
       LISTS.reduce((total, list) => total + list.peaks.length, 0),
@@ -135,7 +139,7 @@ describe("complete list registry", () => {
 
   it("keeps peak identity unique across every entry", () => {
     expect(PEAKS).toHaveLength(
-      1475 + WORLD_SUMMIT_PEAKS.length - UNPLACEABLE_PEAKS.length,
+      1475 + ACTIVITY_WORLD_PEAKS - UNPLACEABLE_PEAKS.length,
     );
     expect(new Set(PEAKS.map((peak) => peak.slug)).size).toBe(PEAKS.length);
     expect(getPeak("mount-marcy")?.listIds).toEqual([

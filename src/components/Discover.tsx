@@ -883,7 +883,7 @@ export default function Discover({
 
             <div className="discover-foot">
               <span>
-                {PEAKS.length.toLocaleString("en-US")} source-admitted peaks ·{" "}
+                {PEAKS.length.toLocaleString("en-US")} peak activities ·{" "}
                 {spots === null
                   ? "loading spots"
                   : `${spots.length.toLocaleString("en-US")} spots`}{" "}

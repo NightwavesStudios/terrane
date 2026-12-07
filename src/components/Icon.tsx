@@ -8,6 +8,7 @@ export type IconName =
   | "list"
   | "peak"
   | "pin"
+  | "route"
   | "search"
   | "star"
   | "user";
@@ -49,6 +50,13 @@ const paths: Record<IconName, ReactNode> = {
     <>
       <path d="M12 21s6-5.1 6-11a6 6 0 1 0-12 0c0 5.9 6 11 6 11Z" />
       <circle cx="12" cy="10" r="2" />
+    </>
+  ),
+  route: (
+    <>
+      <circle cx="6" cy="19" r="2" />
+      <circle cx="18" cy="5" r="2" />
+      <path d="M8 19h6a4 4 0 0 0 0-8H9a4 4 0 0 1 0-8h5" />
     </>
   ),
   search: (

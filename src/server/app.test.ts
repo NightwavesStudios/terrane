@@ -32,7 +32,7 @@ function recordWithTrip(): RecordData {
       nh48: {
         version: "2026",
         edition: "2026",
-        peakSlugs: ["mount-washington"],
+        peakSlugs: ["mount-mansfield"],
         startedAt: "2024-07-01T10:00:00.000Z",
       },
     },
@@ -44,7 +44,7 @@ function recordWithTrip(): RecordData {
         precision: "day",
         source: "manual",
         notes: "",
-        peaks: [{ slug: "mount-washington", outcome: "summit" }],
+        peaks: [{ slug: "mount-mansfield", outcome: "summit" }],
         createdAt: "2024-07-01T10:00:00.000Z",
         updatedAt: "2024-07-01T10:00:00.000Z",
       },

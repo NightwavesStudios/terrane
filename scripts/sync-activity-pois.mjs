@@ -16,7 +16,7 @@
  * Output:
  *   data/activity-osm-places.json
  *   data/activity-meta.json
- *   public/data/activity/*.json
+ *   public/data/activity/<group>/<0-3>.json and map/<group>/<0-3>.json
  *   artifacts/activity-osm-report.json
  */
 import { execFileSync } from "node:child_process";

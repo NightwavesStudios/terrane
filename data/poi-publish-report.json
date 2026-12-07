@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T16:36:00.102Z",
+  "generatedAt": "2026-12-07T21:54:50.464Z",
   "command": "npm run publish:pois",
   "rules": {
     "identity": "Every shipped record needs a non-empty id and name, a known activity type, finite in-range coordinates that are not 0,0, a recorded verification method and source, and at least one resolvable public source page. A bare dataset id is not a citation.",
@@ -13,39 +13,33 @@
   },
   "validation": {
     "valid": true,
-    "recordsChecked": 87491,
-    "placeablePois": 87488,
-    "hierarchyContainers": 3,
+    "recordsChecked": 8792,
+    "placeablePois": 8792,
+    "hierarchyContainers": 0,
     "excludedUnplaceablePeaks": 14,
     "errorCount": 0,
     "errors": [],
     "families": {
       "activity": {
-        "checked": 29089,
+        "checked": 5179,
         "errors": 0,
         "errorCodes": {},
         "exceptions": []
       },
       "climbing": {
-        "checked": 51534,
+        "checked": 3513,
         "errors": 0,
         "errorCodes": {},
-        "exceptions": [
-          {
-            "code": "hierarchy_container_without_coordinate",
-            "count": 3,
-            "detail": "OpenBeta hierarchy nodes with published children; they organize places and are not drawn as destinations."
-          }
-        ]
+        "exceptions": []
       },
       "cave": {
-        "checked": 554,
+        "checked": 40,
         "errors": 0,
         "errorCodes": {},
         "exceptions": []
       },
       "peak": {
-        "checked": 6314,
+        "checked": 60,
         "errors": 0,
         "errorCodes": {},
         "exceptions": [
@@ -59,13 +53,13 @@
     }
   },
   "totals": {
-    "publishedRecords": 87491,
-    "placeablePois": 87488,
-    "exactUrlCitations": 87491,
-    "openBetaAreaCitations": 12680,
+    "publishedRecords": 8792,
+    "placeablePois": 8792,
+    "exactUrlCitations": 8792,
+    "openBetaAreaCitations": 0,
     "excludedNoSourceUrl": 0,
-    "doabilityVerified": 8049,
-    "doabilityCheckedAt": "2026-12-07T16:35:33.215Z"
+    "doabilityVerified": 8785,
+    "doabilityCheckedAt": "2026-12-07T21:54:39.425Z"
   },
   "sources": [
     {
@@ -76,8 +70,8 @@
       "fetched": 52627,
       "accepted": 51534,
       "rejected": 1093,
-      "acceptedRecords": 51534,
-      "verified": 2783,
+      "acceptedRecords": 3513,
+      "verified": 3513,
       "reasons": {
         "no_activity_evidence": 885,
         "known_closure_or_no_access": 68,
@@ -95,8 +89,8 @@
       "fetched": 29101,
       "accepted": 29089,
       "rejected": 12,
-      "acceptedRecords": 29089,
-      "verified": 5170,
+      "acceptedRecords": 5179,
+      "verified": 5179,
       "reasons": {
         "generic_feature_name": 7,
         "generic_activity_name": 4,
@@ -111,7 +105,7 @@
       "fetched": 71278,
       "accepted": 502,
       "rejected": 70776,
-      "acceptedRecords": 554,
+      "acceptedRecords": 40,
       "verified": 33,
       "reasons": {
         "cave_no_public_access_evidence": 41398,
@@ -127,11 +121,12 @@
       "datasetUrl": "https://www.wikidata.org",
       "citation": "Publisher list source URL, elevation source or OSM/Wikidata record",
       "fetched": 6328,
-      "accepted": 6314,
-      "rejected": 14,
-      "acceptedRecords": 6314,
-      "verified": 63,
+      "accepted": 2426,
+      "rejected": 3902,
+      "acceptedRecords": 60,
+      "verified": 60,
       "reasons": {
+        "no_ascent_activity": 3888,
         "no_published_coordinate": 14
       }
     }
@@ -139,22 +134,14 @@
   "activitySources": [
     {
       "label": "OpenStreetMap",
-      "accepted": 24789
+      "accepted": 4853
     },
     {
       "label": "OpenStreetMap piste",
-      "accepted": 3438
-    },
-    {
-      "label": "Wikipedia",
-      "accepted": 860
+      "accepted": 325
     },
     {
       "label": "Finale Outdoor Region",
-      "accepted": 1
-    },
-    {
-      "label": "Loire à Vélo",
       "accepted": 1
     }
   ]

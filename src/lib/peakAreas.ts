@@ -1,4 +1,4 @@
-import { PEAKS } from "../data/catalogue";
+import { ALL_PEAKS, PEAKS } from "../data/catalogue";
 import type { Peak } from "../types/geography";
 import { boundsCenter, boundsOfPoints, type GeoBounds } from "./camera";
 import { slugify } from "./slugify";
@@ -86,9 +86,13 @@ function buildAreaIndex(peaks: readonly Peak[]): AreaIndex {
   };
 }
 
+const sourceIndex = buildAreaIndex(ALL_PEAKS);
 const rawIndex = buildAreaIndex(PEAKS);
 
-/** The full source-derived index used by every visitor-facing summit surface. */
+/** The full source-derived index, for the source audit only. */
+export const ALL_PEAK_AREAS: PeakArea[] = sourceIndex.areas;
+
+/** The doability-gated index used by every visitor-facing summit surface. */
 export const PEAK_AREAS: PeakArea[] = rawIndex.areas;
 export const PEAK_AREA_BY_SLUG = rawIndex.bySlug;
 export const PEAK_AREA_BY_NAME = rawIndex.byName;

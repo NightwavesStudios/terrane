@@ -1,24 +1,28 @@
 import { Link } from "react-router-dom";
-import verification from "../../public/data/verification.json";
 import adventureAccessRaw from "../../data/adventure-projects-access.json";
 import PageHeader from "../components/PageHeader";
 import {
-  ACTIVITY_GROUP_COUNTS,
   ACTIVITY_META,
 } from "../data/activityPlaces";
 import { ACTIVITY_GROUP_DEFINITIONS } from "../types/activity";
 import { ACTIVITY_PHOTOS_META } from "../data/activityPhotos";
 import trailMetaRaw from "../../data/activity-trails-meta.json";
-import { LISTS, PEAKS, PLACES } from "../data/catalogue";
+import {
+  LISTS,
+  PEAKS,
+  PEAK_ACTIVITY_COUNTS,
+  PLACES,
+} from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
-import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
-import { WORLD_SUMMITS_META } from "../data/worldSummits";
 import DoabilityBanner from "../components/DoabilityBanner";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
 import { PEAK_AREAS } from "../lib/peakAreas";
-import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
+import {
+  CATALOGUE_COUNTS,
+  catalogueGroupTabCount,
+} from "../lib/catalogueCounts";
 
 const ADVENTURE_ACCESS = adventureAccessRaw as {
   checkedAt: string;
@@ -60,10 +64,6 @@ const TRAIL_META = trailMetaRaw as {
 };
 
 export default function DataPage() {
-  const mountainProjectCoverage = Math.round(
-    (CLIMBING_SPOTS_META.mountainProjectLinked / MOUNTAIN_PROJECT_STATS.areas) *
-      100,
-  );
   const placeSources = PLACES.flatMap((place) => place.sources);
   const freshness = placeSources.reduce<Record<Freshness, number>>(
     (counts, source) => {
@@ -89,8 +89,6 @@ export default function DataPage() {
     (total, area) => total + area.count,
     0,
   );
-  const noRegion = CLIMBING_SPOTS_META.count - CLIMBING_SPOTS_META.withRegion;
-  const noStyle = CLIMBING_SPOTS_META.count - CLIMBING_SPOTS_META.withDisciplines;
   const peakShare = (count: number) =>
     `${Math.round((count / PEAKS.length) * 100)}%`;
   const coverageRows: [string, number][] = [
@@ -98,16 +96,12 @@ export default function DataPage() {
     ["With prominence", coverage.prominence],
     ["With a recorded range", coverage.range],
     ["With a source link", coverage.source],
-    ["With a sourced standard route", coverage.ascent],
+    ["With a source-stated ascent route", coverage.ascent],
+    [
+      "With a publisher-list peak-bagging objective",
+      PEAK_ACTIVITY_COUNTS.byActivity["peak-bagging"],
+    ],
   ];
-  const worldCheckedAt = new Date(
-    WORLD_SUMMITS_META.checkedAt,
-  ).toLocaleDateString("en-GB", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  });
-
   return (
     <div className="content-page">
       <PageHeader
@@ -126,11 +120,9 @@ export default function DataPage() {
           <h2 id="catalogue-overview">Four record kinds, sourced separately.</h2>
           <DoabilityBanner />
           <p className="page-footnote">
-            The counts below describe the source-admitted catalogue. The map,
-            search and every place page render these records; the{" "}
-            {CATALOGUE_COUNTS.verified.toLocaleString("en-US")} records with a
-            live exact doability check are separately labelled verified. The
-            operator report with every failure reason is published as{" "}
+            The counts below describe the published catalogue. The map, search
+            and every place page render these records. The operator report with
+            every source check is published as{" "}
             <a
               href={`${import.meta.env.BASE_URL}data/poi-doability-report.md`}
               target="_blank"
@@ -155,13 +147,11 @@ export default function DataPage() {
                   <Link to="/climbing">Climbing areas</Link>
                 </th>
                 <td data-label="Records">
-                  {CLIMBING_SPOTS_META.count.toLocaleString("en-US")}
+                  {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")}
                 </td>
                 <td data-label="Source">OpenBeta · CC0 1.0</td>
                 <td data-label="What it is">
-                  Location-only records, browsed from{" "}
-                  {CLIMBING_SPOTS_META.roots.toLocaleString("en-US")} top-level
-                  areas
+                  Location-only records, each with a positive doability source
                 </td>
               </tr>
               <tr>
@@ -169,7 +159,7 @@ export default function DataPage() {
                   <Link to="/caves">Caves</Link>
                 </th>
                 <td data-label="Records">
-                  {CAVES_META.publishedSystems.toLocaleString("en-US")}
+                  {CATALOGUE_COUNTS.cave.toLocaleString("en-US")}
                 </td>
                 <td data-label="Source">OpenStreetMap · Wikidata</td>
                 <td data-label="What it is">
@@ -178,15 +168,16 @@ export default function DataPage() {
               </tr>
               <tr>
                 <th scope="row">
-                  <Link to="/summits">Summits</Link>
+                  <Link to="/summits">Peak activities</Link>
                 </th>
                 <td data-label="Records">
                   {PEAKS.length.toLocaleString("en-US")}
                 </td>
-                <td data-label="Source">Publisher lists · Wikidata · exact source links where available</td>
+                <td data-label="Source">Publisher lists · Wikidata · source-stated ascent routes</td>
                 <td data-label="What it is">
-                  Source-admitted summit objectives; the verified subset is
-                  labelled separately
+                  Peak activities with a source-stated ascent route or a
+                  publisher-list peak-bagging objective; identity-only summits
+                  are excluded
                 </td>
               </tr>
               <tr>
@@ -194,7 +185,7 @@ export default function DataPage() {
                   <Link to="/activities">Outdoor activity places</Link>
                 </th>
                 <td data-label="Records">
-                  {ACTIVITY_META.count.toLocaleString("en-US")}
+                  {CATALOGUE_COUNTS.activity.toLocaleString("en-US")}
                 </td>
                 <td data-label="Source">
                   Named public sources · checked {ACTIVITY_META.checkedAt}
@@ -215,13 +206,13 @@ export default function DataPage() {
             Outdoor place coverage by main category:{" "}
             {ACTIVITY_GROUP_DEFINITIONS.map(
               (group) =>
-                `${group.label} ${(group.id === "caving" ? CAVES_META.publishedSystems : ACTIVITY_GROUP_COUNTS[group.id]).toLocaleString("en-US")}`,
+                `${group.label} ${catalogueGroupTabCount(group.id).toLocaleString("en-US")}`,
             ).join(" · ")}
             . Each category is split into the disciplines listed on its page.
-            Caving is counted from the cave layer: {CAVES_META.verifiedDestinations}{" "}
-            show caves, {CAVES_META.verifiedCaves} other public-access caves and{" "}
-            {CAVES_META.guidedCaves} guided caving records, not added again to the{" "}
-            {ACTIVITY_META.count.toLocaleString("en-US")} activity places.
+            Caving is counted from the cave layer: {" "}
+            {CATALOGUE_COUNTS.cave.toLocaleString("en-US")} cave systems with
+            positive access evidence, not added again to the{" "}
+            {CATALOGUE_COUNTS.activity.toLocaleString("en-US")} activity places.
           </p>
           <p className="page-footnote">
             A climbing area is a location, not a route list. A cave record is a
@@ -234,8 +225,9 @@ export default function DataPage() {
             kept for audit and is never the outbound destination. {" "}
             {ACTIVITY_PHOTOS_META.count.toLocaleString("en-US")} activity
             places carry a photograph of the place itself; the rest show no
-            image rather than a category illustration. The global Search link searches all activity places,
-            summits, climbing areas, caves, ranges and lists.
+            image rather than a category illustration. The global Search link
+            searches all activity places, peak activities, climbing areas,
+            caves, ranges and lists.
           </p>
           <p className="page-footnote">
             {TRAIL_META.trails.toLocaleString("en-US")} activity places also
@@ -259,25 +251,23 @@ export default function DataPage() {
         </section>
 
         <section className="data-card" id="doability">
-          <p className="eyebrow">Verification, not link guessing</p>
-          <h2>Doability is a live, exact-source check.</h2>
+          <p className="eyebrow">Source checks</p>
+          <h2>Every place carries a checked source page.</h2>
           <p>
-            A record is doability-verified only when an exact outbound page from
-            the source registry responds successfully and establishes that the
-            named place is for the recorded activity. Accepted classes are a
+            The source audit checks each record against an exact outbound page
+            and the admission rules for its activity. Accepted pages include a
             government or land-manager page, an exact Recreation.gov listing,
-            an exact Adventure Projects area/trail page, an exact specialist
-            record, or an exact operator/destination website. Wikipedia,
-            Wikidata, OpenStreetMap, search URLs and client-rendered map shells
-            are identity only and never verify doability.
+            an exact Adventure Projects area or trail page, an exact specialist
+            record, or an operator or destination site. Wikipedia, Wikidata,
+            OpenStreetMap, search URLs and map shells are identity evidence.
           </p>
           <p>
-            Records that are source-admitted stay visible with their source and
-            evidence label. The map, Discover search, category lists,
-            publisher-list rows and direct routes no longer hide them. The
-            manifest remains the badge for the records whose live exact check
-            passed; it is not the definition of the catalogue. A record without
-            a live exact source is shown as source-only, never as verified.
+            The catalogue has one published tier: every record shown has a
+            positive, recorded doability verdict from an exact source page.
+            Records with no positive evidence, a closure or private/no-entry
+            status are withheld. The weekly report records dead, blocked,
+            closed and private sources so those records can be repaired or
+            quarantined.
           </p>
           <pre className="data-command">
             <code>npm run verify:doability</code>
@@ -295,17 +285,17 @@ export default function DataPage() {
             Per-record verdicts are written to data/poi-doability-verdicts.json;
             the machine report is data/poi-doability-report.json and the
             operator-readable report is data/poi-doability-report.md. The
-            verified badge manifest is public/data/verification.json. No
+            shipped gate manifest is public/data/verification.json. No
             Adventure Projects record is fetched or stored without a key; the
             exact API probe is recorded in data/adventure-projects-access.json.
           </p>
           <p className="page-footnote">
-            Caves and summits use the same two levels. A cave is source-admitted
-            when its public-access evidence is acceptable; a summit is
-            source-admitted when a publisher list or Wikidata records it. Their
-            live exact doability checks are badges, not visibility gates. Cave
-            records remain public-access evidence, not a current opening-hours
-            check, and a summit record is not a promise that a route or access
+            Caves and peak activities use different admission rules. A cave is
+            published when its public-access evidence is acceptable; a peak
+            activity is published when a publisher list states a peak-bagging
+            objective or a source states an ascent route. Cave records remain
+            public-access evidence, not a current opening-hours check, and a
+            peak activity record is not a promise that a route or access
             exists.
           </p>
         </section>
@@ -353,12 +343,10 @@ export default function DataPage() {
             </tbody>
           </table>
           <p className="page-footnote">
-            The {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
-            OpenBeta climbing records with a Mountain Project area id are links
-            to those areas, not records returned by the Mountain Project API.
-            They are counted in the OpenBeta climbing layer only. The same rule
-            applies to the other four sources: a source link is not an ingested
-            POI.
+            Some OpenBeta climbing records carry a Mountain Project area id.
+            That id is an outbound link to the source area, not a record
+            returned by the Mountain Project API. The same rule applies to the
+            other four sources: a source link is not an ingested POI.
           </p>
           <pre className="data-command">
             <code>npm run probe:adventure-projects</code>
@@ -422,25 +410,29 @@ export default function DataPage() {
         </section>
 
         <section className="data-card">
-          <p className="eyebrow">Summit coverage</p>
+          <p className="eyebrow">Peak activity coverage</p>
           <h2>
-            {PEAKS.length.toLocaleString("en-US")} source-admitted summit
-            objectives, {PEAK_AREAS.length} mountain ranges.
+            {PEAKS.length.toLocaleString("en-US")} published peak activities,{" "}
+            {PEAK_AREAS.length} mountain ranges.
           </h2>
           <p>
-            Every summit in this layer has a publisher-list or Wikidata source.{" "}
-            {verification.counts.peak.verified.toLocaleString("en-US")} of them
-            have a live exact doability source and are labelled verified; the
-            rest stay source-only. The global index includes mountains with at
-            least{" "}
-            {WORLD_SUMMITS_META.minimumProminenceM} m of recorded prominence.
-            The index adds reach, not access or route verification.
+            A published peak activity is a named summit plus a source-stated
+            ascent route or a publisher-list peak-bagging objective.{" "}
+            {PEAK_ACTIVITY_COUNTS.byActivity.hike.toLocaleString("en-US")} are
+            hikes, {PEAK_ACTIVITY_COUNTS.byActivity.scramble.toLocaleString("en-US")}{" "}
+            scrambles,{" "}
+            {PEAK_ACTIVITY_COUNTS.byActivity.mountaineering.toLocaleString("en-US")}{" "}
+            mountaineering routes and{" "}
+            {PEAK_ACTIVITY_COUNTS.byActivity["peak-bagging"].toLocaleString("en-US")}{" "}
+            are publisher-list peak-bagging objectives. Summits with no
+            source-stated ascent activity are identity-only and stay out of the
+            published layer. Every shipped peak activity carries a source page.
           </p>
           <table className="source-table">
             <thead>
               <tr>
                 <th scope="col">Measure</th>
-                <th scope="col">Peaks</th>
+                <th scope="col">Peak activities</th>
                 <th scope="col">Share</th>
               </tr>
             </thead>
@@ -448,7 +440,7 @@ export default function DataPage() {
               {coverageRows.map(([label, count]) => (
                 <tr key={label}>
                   <th scope="row">{label}</th>
-                  <td data-label="Peaks">
+                  <td data-label="Peak activities">
                     {count.toLocaleString("en-US")}
                   </td>
                   <td data-label="Share">{peakShare(count)}</td>
@@ -457,62 +449,22 @@ export default function DataPage() {
             </tbody>
           </table>
           <p>
-            Standard-route labels are the source&apos;s own easiest-route
-            description, classified as hike, scramble or mountaineering.{" "}
-            {WORLD_SUMMITS_META.withAscent.toLocaleString("en-US")} of the
-            global index records carry one; the rest stay unclassified because
-            the source is blank or ambiguous.
+            Ascent labels are the source&apos;s own easiest-route description,
+            classified as hike, scramble or mountaineering. A blank or
+            ambiguous description is never classified. Publisher-list
+            peak-bagging objectives state the list membership, not a route
+            character or grade.
           </p>
           <p>
-            {areaPeaks.toLocaleString("en-US")} summits share a range name with
-            another summit and have a range page. Names are source values, not
-            surveyed boundaries.
+            {areaPeaks.toLocaleString("en-US")} published peak activities share
+            a range name with another peak activity and have a range page. Names
+            are source values, not surveyed boundaries.
           </p>
           <div className="form-actions">
             <Link to="/areas" className="button">
               Browse the ranges
             </Link>
           </div>
-        </section>
-
-        <section className="data-card">
-          <p className="eyebrow">Global summit index</p>
-          <h2>
-            {WORLD_SUMMITS_META.count.toLocaleString("en-US")} mountains beyond
-            the lists.
-          </h2>
-          <p>
-            Generated from{" "}
-            <a
-              href={WORLD_SUMMITS_META.sourceUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Wikidata
-            </a>{" "}
-            under {WORLD_SUMMITS_META.license}: every mountain with a recorded
-            prominence of at least {WORLD_SUMMITS_META.minimumProminenceM} m, a
-            coordinate, an elevation and a country, across{" "}
-            {WORLD_SUMMITS_META.countries} countries and{" "}
-            {WORLD_SUMMITS_META.ranges} recorded ranges. Published-list
-            identities are excluded first, so one summit never has two records.
-          </p>
-          <p>
-            {WORLD_SUMMITS_META.withRoute.toLocaleString("en-US")} records keep
-            the English Wikipedia easiest-route description;{" "}
-            {WORLD_SUMMITS_META.withAscent.toLocaleString("en-US")} are
-            classified ({WORLD_SUMMITS_META.routes.hike} hike,{" "}
-            {WORLD_SUMMITS_META.routes.scramble} scramble,{" "}
-            {WORLD_SUMMITS_META.routes.mountaineering} mountaineering). A blank
-            field stays unknown. Read {worldCheckedAt}.
-          </p>
-          <p>
-            This is an index, not a survey: no access, closure, permit,
-            protection or cultural-sensitivity check was made, and elevation
-            and prominence are community values rather than surveyed heights.
-            Antarctica is absent because the published model requires a country
-            statement and the source items do not carry one.
-          </p>
         </section>
 
         <section className="data-card">
@@ -585,9 +537,9 @@ export default function DataPage() {
 
         <section className="data-card">
           <p className="eyebrow">Climbing disciplines</p>
-          <h2>Summits, climbing areas, caves and one rock list.</h2>
+          <h2>Peak activities, climbing areas, caves and one rock list.</h2>
           <p>
-            The catalogue holds summits, a location-only climbing index,
+            The catalogue holds peak activities, a location-only climbing index,
             public-access caves and one editorial rock route list.
           </p>
           <ul className="discipline-families">
@@ -613,7 +565,7 @@ export default function DataPage() {
         <section className="data-card">
           <p className="eyebrow">Climbing areas</p>
           <h2>
-            {CLIMBING_SPOTS_META.count.toLocaleString("en-US")} climbing
+            {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")} climbing
             locations.
           </h2>
           <p>
@@ -621,49 +573,22 @@ export default function DataPage() {
             <a href={CLIMBING_SPOTS_META.sourceUrl} target="_blank" rel="noreferrer">
               {CLIMBING_SPOTS_META.source}
             </a>
-            , published under {CLIMBING_SPOTS_META.license}. Every record keeps
-            its name, hierarchy, coordinates, source key and OpenBeta&apos;s
-            discipline totals;{" "}
-            {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
-            records with a Mountain Project area id link straight there. The
-            catalogue covers {CLIMBING_SPOTS_META.countries} countries and
-            refreshes daily.
-          </p>
-          <p>
-            Every usable OpenBeta record that passes the admission audit is
-            published with an evidence label.{" "}
-            {CLIMBING_SPOTS_META.verified.toLocaleString("en-US")} records are
-            independently verified by an exact English Wikipedia article whose
-            Wikidata item is within 2 km and whose categories identify a
-            climbing area or a climbable landform.{" "}
-            {CLIMBING_SPOTS_META.recorded.toLocaleString("en-US")} have a
-            recorded climb under the area or a descendant;{" "}
-            {CLIMBING_SPOTS_META.activityContainers.toLocaleString("en-US")}{" "}
-            contain activity only in a sub-area.{" "}
-            {CLIMBING_SPOTS_META.sourceOnly.toLocaleString("en-US")} are
-            source-only: a directly linked Mountain Project area or an active
-            hierarchy container, but OpenBeta records no climb total on the row
-            itself, so they are not called verified. A missing climb total is
-            not a claim that the area is closed or unclimbable.{" "}
-            {CLIMBING_SPOTS_META.suppressed.toLocaleString("en-US")} source
-            records are quarantined: known closure/private/no-access,
-            facility/tour-product rows and synthetic source rows with no
-            directory or activity evidence. They stay in the source shards as
-            audit code 0 with no public page, not deleted. Verification is
-            identity evidence, not a booking, access, route or safety check.
+            , published under {CLIMBING_SPOTS_META.license}. Every shipped
+            record keeps its name, hierarchy, coordinates, source key and
+            OpenBeta&apos;s discipline totals. The doability gate withholds
+            source rows that lack a positive, recorded public-access source;
+            those rows are listed in the prune report rather than published.
           </p>
           <p>
             The layer is location-only: no route, grade or description, and
             mountainproject.com is never crawled or copied. A header photograph
-            comes from Wikimedia Commons only on a verified record, with its
+            comes from Wikimedia Commons only on a shipped record, with its
             author and licence; the rest use a clearly labelled climbing-area
             illustration rather than a nearby or parent-area image. Browsing
-            starts at the{" "}
-            {CLIMBING_SPOTS_META.roots.toLocaleString("en-US")} published
-            top-level areas;{" "}
-            {CLIMBING_SPOTS_META.withDisciplines.toLocaleString("en-US")}{" "}
-            records carry a style, and the rest say it is not recorded rather
-            than guessing.
+            starts at the published top-level areas; records with a source
+            style show it, and the rest say it is not recorded rather than
+            guessing. Verification is source and access evidence, not a booking,
+            route or safety check.
           </p>
           <div className="form-actions">
             <Link to="/climbing" className="button">
@@ -675,8 +600,8 @@ export default function DataPage() {
         <section className="data-card">
           <p className="eyebrow">Caves</p>
           <h2>
-            {CAVES_META.publishedSystems.toLocaleString("en-US")} caves open to
-            the public.
+            {CATALOGUE_COUNTS.cave.toLocaleString("en-US")} caves open to the
+            public.
           </h2>
           <p>
             Generated from OpenStreetMap&apos;s{" "}
@@ -688,27 +613,18 @@ export default function DataPage() {
             >
               Cave World Map&apos;s monthly extract
             </a>
-            , published under {CAVES_META.license}. The snapshot holds{" "}
-            {CAVES_META.count.toLocaleString("en-US")} entrances in{" "}
-            {CAVES_META.countries} countries, grouped into{" "}
-            {CAVES_META.systems.toLocaleString("en-US")} source records. Public
-            access is checked against Wikidata&apos;s show-cave class and explicit
-            visitor text, under CC0 1.0, checked {CAVES_META.accessCheckedAt}.
+            , published under {CAVES_META.license}. Public access is checked
+            against Wikidata&apos;s show-cave class and explicit visitor text,
+            under CC0 1.0, checked {CAVES_META.accessCheckedAt}. The source
+            extract is audited separately from the catalogue count.
           </p>
           <p>
-            The audit publishes {CAVES_META.publishedCount.toLocaleString("en-US")}{" "}
-            entrances in {CAVES_META.publishedSystems.toLocaleString("en-US")}{" "}
-            records across {CAVES_META.publishedCountries} countries:{" "}
-            {CAVES_META.verifiedDestinations.toLocaleString("en-US")} with
-            destination evidence, {CAVES_META.verifiedCaves.toLocaleString("en-US")}{" "}
-            with a credible cave identity and{" "}
-            {CAVES_META.guidedCaves.toLocaleString("en-US")} with guided caving
-            evidence. {CAVES_META.showCaveLinked.toLocaleString("en-US")}{" "}
-            show caves match an existing entrance;{" "}
-            {CAVES_META.showCaveAdded.toLocaleString("en-US")} were added from
-            Wikidata because the OSM extract had no entrance within 2 km, and{" "}
-            {CAVES_META.showCaveUnresolved.toLocaleString("en-US")} stay
-            unresolved rather than merged with a nearby cave.
+            The doability gate re-checks every record against a public-access
+            source and ships only {" "}
+            {CATALOGUE_COUNTS.cave.toLocaleString("en-US")} cave systems.
+            Audited systems are withheld when no source positively confirms that
+            a visitor can enter them; the per-record reasons are in the prune
+            report.
           </p>
           <p>
             Entrances share a record by Wikipedia or Wikidata item, or by name
@@ -727,89 +643,15 @@ export default function DataPage() {
           </div>
         </section>
 
-        <section className="data-card">
-          <p className="eyebrow">Coverage check</p>
-          <h2>
-            {CLIMBING_SPOTS_META.mountainProjectLinked.toLocaleString("en-US")}{" "}
-            of {MOUNTAIN_PROJECT_STATS.areas.toLocaleString("en-US")} Mountain
-            Project areas ({mountainProjectCoverage}%).
-          </h2>
-          <p>
-            Mountain Project&apos;s{" "}
-            <a
-              href={MOUNTAIN_PROJECT_STATS.sourceUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
-              published site statistics
-            </a>{" "}
-            report {MOUNTAIN_PROJECT_STATS.areas.toLocaleString("en-US")} areas
-            and {MOUNTAIN_PROJECT_STATS.routes.toLocaleString("en-US")} routes,
-            checked {MOUNTAIN_PROJECT_STATS.checkedAt}. OpenBeta&apos;s public
-            statistics report 42,602 crags; the rest of Mountain Project&apos;s
-            tree is not in the open dataset.
-          </p>
-          <p>
-            A climbing area enters only when an open source publishes it; the
-            daily sync cannot invent the missing ids.
-          </p>
-        </section>
-
         <section className="data-card" aria-labelledby="reliability-title">
           <p className="eyebrow">Reliability</p>
           <h2 id="reliability-title">Unknown stays unknown.</h2>
           <p>
             A record is kept when a field is missing; the catalogue marks the gap
-            instead of filling it. These are measured from the published climbing
-            area snapshot, not estimated.
-          </p>
-          <dl className="peak-facts">
-            <div>
-              <dt>Usable coordinates</dt>
-              <dd>
-                {CLIMBING_SPOTS_META.mappedCoordinates.toLocaleString("en-US")}{" "}
-                of {CLIMBING_SPOTS_META.count.toLocaleString("en-US")}
-              </dd>
-            </div>
-            <div>
-              <dt>Whole-degree coordinates</dt>
-              <dd>
-                {CLIMBING_SPOTS_META.coarseCoordinates.toLocaleString("en-US")}
-              </dd>
-            </div>
-            <div>
-              <dt>0,0 coordinates</dt>
-              <dd>
-                {CLIMBING_SPOTS_META.missingCoordinates.toLocaleString("en-US")}
-              </dd>
-            </div>
-            <div>
-              <dt>Without a region</dt>
-              <dd>{noRegion.toLocaleString("en-US")}</dd>
-            </div>
-            <div>
-              <dt>Without a style</dt>
-              <dd>{noStyle.toLocaleString("en-US")}</dd>
-            </div>
-            <div>
-              <dt>Independently verified</dt>
-              <dd>
-                {CLIMBING_SPOTS_META.verified.toLocaleString("en-US")}{" "}
-                of {CLIMBING_SPOTS_META.count.toLocaleString("en-US")}
-              </dd>
-            </div>
-            <div>
-              <dt>Source-only, no recorded climb</dt>
-              <dd>
-                {CLIMBING_SPOTS_META.sourceOnly.toLocaleString("en-US")}
-              </dd>
-            </div>
-          </dl>
-          <p>
-            Whole-degree points such as 54, -2 and 0,0 placeholders keep their
-            pages and hierarchy, but not a globe position or distance.
-            Only the{" "}
-            {CLIMBING_SPOTS_META.mappedCoordinates.toLocaleString("en-US")}{" "}
+            instead of filling it. The shipped climbing layer contains{" "}
+            {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")} gate-verified
+            areas. A whole-degree point or a 0,0 placeholder keeps its page and
+            hierarchy but is not used for a globe position or distance; only
             records with a usable point drive distance and nearby results.
           </p>
           <p>
@@ -843,27 +685,23 @@ export default function DataPage() {
           <p className="eyebrow">Current boundary</p>
           <h2>What is not here yet.</h2>
           <p>
-            The global summit index is not a complete peak catalogue: it is
-            bounded at {WORLD_SUMMITS_META.minimumProminenceM} m of recorded
-            prominence, so lower hills and badly tagged peaks are absent. The
-            activity layer combines {ACTIVITY_META.curatedCount.toLocaleString("en-US")}{" "}
-            hand-reviewed records with {ACTIVITY_META.generatedCount.toLocaleString("en-US")}{" "}
-            OpenStreetMap records;{" "}
-            {ACTIVITY_META.quarantinedCount.toLocaleString("en-US")} generic-name
-            records are quarantined from search and listings. It is still not a
-            complete world inventory
-            of every trail, river or break. The build still has no
-            complete route databases for bouldering, ice and mixed, scrambling
-            or cave exploration, and no sourced camping or natural-landmark layers.
-            The counts above describe what is published now, not worldwide
-            completeness.
+            The {CATALOGUE_COUNTS.activity.toLocaleString("en-US")} shipped
+            activity places are a verified base for discovery, not a complete
+            world inventory of every trail, river or break. The global summit
+            identity index is not a published peak layer: only{" "}
+            {CATALOGUE_COUNTS.peak.toLocaleString("en-US")} peak activities
+            carry a source-stated ascent or list objective. The build still has
+            no complete route databases for bouldering, ice and mixed,
+            scrambling or cave exploration, and no sourced camping or
+            natural-landmark layers. Source candidates that failed the doability
+            gate are recorded in the prune report, not shown here.
           </p>
           <div className="form-actions">
             <Link to="/places" className="button">
               Browse all places
             </Link>
             <Link to="/summits" className="button button--bright">
-              Browse the summits
+              Browse the peak activities
             </Link>
           </div>
         </section>

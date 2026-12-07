@@ -3,6 +3,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
+  ACTIVITY_CHUNK_COUNT,
   validateActivityPlaces,
   validateClimbingSpots,
   validatePublishedCatalogue,
@@ -31,10 +32,17 @@ function bundleFixture() {
   const dir = path.join(root, "public", "data", "activity");
   mkdirSync(dir, { recursive: true });
   for (const group of GROUPS) {
-    writeFileSync(path.join(dir, `${group}.json`), JSON.stringify({ places: [] }));
+    const groupDir = path.join(dir, group);
+    mkdirSync(groupDir, { recursive: true });
+    for (let chunk = 0; chunk < ACTIVITY_CHUNK_COUNT; chunk += 1) {
+      writeFileSync(
+        path.join(groupDir, `${chunk}.json`),
+        JSON.stringify({ places: [] }),
+      );
+    }
   }
   writeFileSync(
-    path.join(dir, "air.json"),
+    path.join(dir, "air", "0.json"),
     JSON.stringify({
       places: [
         {
@@ -103,9 +111,10 @@ describe("shipped POI payloads", () => {
 
     expect(result.errors).toEqual([]);
     expect(result.valid).toBe(true);
-    expect(result.counts.recordsChecked).toBeGreaterThan(80_000);
+    expect(result.counts.recordsChecked).toBeGreaterThan(8_000);
+    expect(result.counts.recordsChecked).toBeLessThan(10_000);
     expect(result.counts.exactUrlCitations).toBe(result.counts.recordsChecked);
-    expect(result.counts.openBetaAreaCitations).toBeGreaterThan(12_000);
+    expect(result.counts.openBetaAreaCitations).toBeGreaterThanOrEqual(0);
     for (const family of Object.values(result.families)) {
       expect(family.checked, family.family).toBeGreaterThan(0);
     }

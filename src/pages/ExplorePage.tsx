@@ -9,21 +9,19 @@ import {
 } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import Discover from "../components/Discover";
-import DoabilityBadge from "../components/DoabilityBadge";
 import Icon from "../components/Icon";
 import { PEAKS, getPeak, peakListLabel } from "../data/catalogue";
-import DoabilityBanner from "../components/DoabilityBanner";
 import {
   CATALOGUE_COUNTS,
-  catalogueVerifiedDisciplineCount,
-  catalogueVerifiedGroupCount,
+  catalogueDisciplineCount,
+  catalogueGroupTabCount,
 } from "../lib/catalogueCounts";
 import {
   activityDisciplineOptions,
   activityGroupLabel,
   activityGroupOf,
   activityPlaceSummary,
-  loadActivityGroup,
+  loadActivityMapGroup,
 } from "../data/activityPlaces";
 import {
   ACTIVITY_GROUPS,
@@ -31,7 +29,7 @@ import {
   activityDisciplineFor,
   type ActivityGroupId,
   type ActivityId,
-  type ActivityPlace,
+  type ActivityMapPlace,
 } from "../types/activity";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
 import {
@@ -40,8 +38,11 @@ import {
   type ClimbingSpot,
   type SpotDiscipline,
 } from "../lib/climbingSpots";
-import { DOABILITY_COUNTS, isDoabilityVerified } from "../lib/doabilityStatus";
-import { GATE_COUNTS } from "../lib/gateCounts";
+import {
+  PEAK_ACTIVITY_DISCIPLINE,
+  peakActivityId,
+  peakActivityLabel,
+} from "../lib/peakActivity";
 import { formatAccuracy, formatDistance, formatElevation } from "../lib/format";
 import { distanceKm } from "../lib/geo";
 import {
@@ -111,8 +112,7 @@ const CLIMBING_SPOT_DISCIPLINES = activityDisciplineOptions("climbing").filter(
   (discipline) => discipline.id !== "via-ferrata",
 );
 
-const ALL_SOURCE_ADMITTED_COUNT = CATALOGUE_COUNTS.total;
-const ALL_VERIFIED_COUNT = DOABILITY_COUNTS.totals.verified;
+const ALL_PLACE_COUNT = CATALOGUE_COUNTS.total;
 
 function count(value: number): string {
   return value.toLocaleString("en-US");
@@ -121,10 +121,6 @@ function count(value: number): string {
 export default function ExplorePage() {
   const [selected, setSelected] = useState<Selection>(null);
   const [layersOpen, setLayersOpen] = useState(false);
-  /* Off by default: the opening map is the doability-verified layer. Turning
-     this on deliberately shows source-admitted records, with hollow markers
-     and verified/total bubble labels. */
-  const [showSourceOnly, setShowSourceOnly] = useState(false);
   const [spots, setSpots] = useState<ClimbingSpot[] | null>(null);
   const [spotsLoading, setSpotsLoading] = useState(false);
   const [spotsError, setSpotsError] = useState("");
@@ -141,7 +137,7 @@ export default function ExplorePage() {
     () => new Set(),
   );
   const [activityData, setActivityData] = useState<
-    Partial<Record<ActivityGroupId, readonly ActivityPlace[]>>
+    Partial<Record<ActivityGroupId, readonly ActivityMapPlace[]>>
   >({});
   const [activityLoading, setActivityLoading] = useState(true);
   const [activityError, setActivityError] = useState("");
@@ -151,9 +147,9 @@ export default function ExplorePage() {
     new Map<
       ActivityGroupId,
       {
-        places: readonly ActivityPlace[];
+        places: readonly ActivityMapPlace[];
         hiddenKey: string;
-        filtered: readonly ActivityPlace[];
+        filtered: readonly ActivityMapPlace[];
       }
     >(),
   );
@@ -233,7 +229,7 @@ export default function ExplorePage() {
     setActivityError("");
     Promise.all(
       visibleActivityGroups.map((group) =>
-        loadActivityGroup(group).then((data) => [group, data.places] as const),
+        loadActivityMapGroup(group).then((places) => [group, places] as const),
       ),
     )
       .then((entries) => {
@@ -277,9 +273,9 @@ export default function ExplorePage() {
     if (visibleGroups.has("caving")) requestCaves();
   }, [requestCaves, visibleGroups]);
 
-  const verifiedSpotActivityCounts = useMemo(() => {
+  const spotActivityCounts = useMemo(() => {
     const counts = new Map<ActivityId, number>();
-    for (const spot of (spots ?? []).filter((row) => row.doabilityVerified)) {
+    for (const spot of spots ?? []) {
       for (const discipline of spot.disciplines) {
         const activity = SPOT_DISCIPLINE_TO_ACTIVITY[discipline.id];
         if (activity) counts.set(activity, (counts.get(activity) ?? 0) + 1);
@@ -288,20 +284,18 @@ export default function ExplorePage() {
     return counts;
   }, [spots]);
 
-  /* Legend and layer counts are doability-verified only. The source-admitted
-     totals stay visible in the labelled summary, never inside these rows. */
   function disciplineTotal(
     group: ActivityGroupId,
     discipline: ActivityId,
   ): number | null {
     if (group === "climbing") {
       if (discipline === "via-ferrata") {
-        return catalogueVerifiedDisciplineCount(group, discipline);
+        return catalogueDisciplineCount(group, discipline);
       }
       if (spots === null) return null;
-      return verifiedSpotActivityCounts.get(discipline) ?? 0;
+      return spotActivityCounts.get(discipline) ?? 0;
     }
-    return catalogueVerifiedDisciplineCount(group, discipline);
+    return catalogueDisciplineCount(group, discipline);
   }
 
   const visibleSpotDisciplines = useMemo(() => {
@@ -318,38 +312,32 @@ export default function ExplorePage() {
   const showSpots =
     visibleGroups.has("climbing") &&
     (visibleSpotDisciplines === null || visibleSpotDisciplines.length > 0);
+  const mapPeaks = useMemo(
+    () =>
+      PEAKS.filter((peak) => {
+        const activity = peakActivityId(peak);
+        return (
+          activity !== null &&
+          !hiddenDisciplines.has(PEAK_ACTIVITY_DISCIPLINE[activity])
+        );
+      }),
+    [hiddenDisciplines],
+  );
   const showPeaks =
-    visibleGroups.has("mountains-trails") &&
-    !hiddenDisciplines.has("peak-bagging");
+    visibleGroups.has("mountains-trails") && mapPeaks.length > 0;
   const mapCaves = useMemo(
     () =>
       (caves ?? NO_CAVES).filter((cave) => {
-        if (!showSourceOnly && !isDoabilityVerified("cave", cave.key)) {
-          return false;
-        }
         const discipline = CAVE_DISCIPLINE[cave.auditClass];
         return !discipline || !hiddenDisciplines.has(discipline);
       }),
-    [caves, hiddenDisciplines, showSourceOnly],
+    [caves, hiddenDisciplines],
   );
-  const mapPeaks = useMemo(
-    () =>
-      showSourceOnly
-        ? PEAKS
-        : PEAKS.filter((peak) => isDoabilityVerified("peak", peak.slug)),
-    [showSourceOnly],
-  );
-  const mapSpots = useMemo(
-    () =>
-      showSourceOnly
-        ? (spots ?? NO_SPOTS)
-        : (spots ?? NO_SPOTS).filter((spot) => spot.doabilityVerified),
-    [showSourceOnly, spots],
-  );
+  const mapSpots = spots ?? NO_SPOTS;
   const showCaves = visibleGroups.has("caving") && mapCaves.length > 0;
 
   const mapActivityData = useMemo(() => {
-    const next: Partial<Record<ActivityGroupId, readonly ActivityPlace[]>> = {};
+    const next: Partial<Record<ActivityGroupId, readonly ActivityMapPlace[]>> = {};
     const cache = activityFilterCache.current;
     for (const group of visibleActivityGroups) {
       const places = activityData[group];
@@ -361,18 +349,16 @@ export default function ExplorePage() {
         .filter((discipline) => hiddenDisciplines.has(discipline.id))
         .map((discipline) => discipline.id)
         .join("|");
-      const cacheKey = `${hiddenKey}|${showSourceOnly ? "all" : "verified"}`;
+      const cacheKey = hiddenKey;
       const cached = cache.get(group);
       if (cached?.places === places && cached.hiddenKey === cacheKey) {
         next[group] = cached.filtered;
         continue;
       }
-      const filtered = places.filter(
-        (place) =>
-          (showSourceOnly || isDoabilityVerified("activity", place.slug)) &&
-          place.activities.some(
-            (activity) => !hiddenDisciplines.has(activityDisciplineFor(activity)),
-          ),
+      const filtered = places.filter((place) =>
+        place.activities.some(
+          (activity) => !hiddenDisciplines.has(activityDisciplineFor(activity)),
+        ),
       );
       cache.set(group, { places, hiddenKey: cacheKey, filtered });
       next[group] = filtered;
@@ -381,7 +367,6 @@ export default function ExplorePage() {
   }, [
     activityData,
     hiddenDisciplines,
-    showSourceOnly,
     visibleActivityGroups,
   ]);
 
@@ -651,45 +636,20 @@ export default function ExplorePage() {
             </div>
             <div className="globe-categories__all">
               <span className="activity-legend__all" aria-hidden="true" />
-              Doability-verified places
-              <small>{count(ALL_VERIFIED_COUNT)}</small>
+              Mapped outdoor places
+              <small>{count(ALL_PLACE_COUNT)}</small>
             </div>
-            <div className="map-legend-keys" aria-label="Map marker legend">
-              <span>
-                <i className="map-legend-key map-legend-key--verified" />
-                Verified
-              </span>
-              <span>
-                <i className="map-legend-key map-legend-key--source" />
-                Source-only
-              </span>
-              <span className="map-legend-keys__total">
-                {count(ALL_SOURCE_ADMITTED_COUNT)} source-admitted total
-              </span>
-            </div>
-            <label className="map-verification-toggle">
-              <input
-                type="checkbox"
-                checked={showSourceOnly}
-                onChange={(event) => setShowSourceOnly(event.target.checked)}
-              />
-              <span>
-                Show source-admitted places
-                <small>not doability-verified</small>
-              </span>
-            </label>
             <p className="globe-category__note">
-              Counts, bubble labels and pie wedges are doability-verified only.
-              Source-admitted markers are hollow and never add to a bubble or
-              pie. The world view combines every discipline; zoom in for the
-              eight categories, then individual places.
+              The world view combines every discipline; zoom in for the eight
+              categories, then individual places. Counts and pie wedges use the
+              same published catalogue.
             </p>
           </div>
 
           {ACTIVITY_GROUP_DEFINITIONS.map((group) => {
             const expanded = expandedGroup === group.id;
             const groupVisible = visibleGroups.has(group.id);
-            const verifiedTotal = catalogueVerifiedGroupCount(group.id);
+            const groupTotal = catalogueGroupTabCount(group.id);
             return (
               <div
                 className={`globe-category${groupVisible ? " is-on" : ""}`}
@@ -709,7 +669,7 @@ export default function ExplorePage() {
                       aria-hidden="true"
                     />
                     <span className="globe-category__label">{group.label}</span>
-                    <small>{count(verifiedTotal)} verified</small>
+                    <small>{count(groupTotal)} places</small>
                   </button>
                   <button
                     type="button"
@@ -773,19 +733,19 @@ export default function ExplorePage() {
                     })}
                     {group.id === "climbing" ? (
                       <p className="globe-category__note">
-                        Style counts are doability-verified climbing areas only;
-                        via ferrata is verified as a climbing activity.
+                        Style counts come from the published climbing areas;
+                        via ferrata is counted as a climbing activity.
                       </p>
                     ) : null}
                     {group.id === "caving" ? (
                       <p className="globe-category__note">
-                        {catalogueVerifiedDisciplineCount("caving", "show-caves")}{" "}
-                        verified show caves,{" "}
-                        {catalogueVerifiedDisciplineCount("caving", "public-access-caves")}{" "}
+                        {catalogueDisciplineCount("caving", "show-caves")}{" "}
+                        show caves,{" "}
+                        {catalogueDisciplineCount("caving", "public-access-caves")}{" "}
                         other public-access caves and{" "}
-                        {catalogueVerifiedDisciplineCount("caving", "guided-caving")}{" "}
-                        guided caving records are doability-verified from the cave
-                        layer; each is counted once.
+                        {catalogueDisciplineCount("caving", "guided-caving")}{" "}
+                        guided caving records come from the cave layer; each is
+                        counted once.
                       </p>
                     ) : null}
                     {group.id === "air" ? (
@@ -861,32 +821,26 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${GATE_COUNTS.peak.verified.toLocaleString("en-US")} doability-verified summits of ${PEAKS.length.toLocaleString("en-US")} source-admitted, ${GATE_COUNTS.climbing.verified.toLocaleString("en-US")} verified climbing areas of ${climbingAreaCount.toLocaleString("en-US")} source-admitted, and ${GATE_COUNTS.cave.verified.toLocaleString("en-US")} verified caves of ${caveCount.toLocaleString("en-US")} source-admitted`}
+        aria-label={`${PEAKS.length.toLocaleString("en-US")} peak activities, ${climbingAreaCount.toLocaleString("en-US")} climbing areas, ${caveCount.toLocaleString("en-US")} caves, and ${activityCount.toLocaleString("en-US")} activity places`}
       >
         <Link to="/explore?category=summits">
-          <strong>{GATE_COUNTS.peak.verified.toLocaleString("en-US")}</strong>{" "}
-          verified summits · {PEAKS.length.toLocaleString("en-US")} source-admitted
+          <strong>{PEAKS.length.toLocaleString("en-US")}</strong> peak
+          activities
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/explore?category=climbing">
-          <strong>{GATE_COUNTS.climbing.verified.toLocaleString("en-US")}</strong>{" "}
-          verified climbing areas · {climbingAreaCount.toLocaleString("en-US")}{" "}
-          source-admitted
+          <strong>{climbingAreaCount.toLocaleString("en-US")}</strong> climbing
+          areas
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/explore?category=caves">
-          <strong>{GATE_COUNTS.cave.verified.toLocaleString("en-US")}</strong>{" "}
-          verified caves · {caveCount.toLocaleString("en-US")} source-admitted
+          <strong>{caveCount.toLocaleString("en-US")}</strong> caves
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/activities">
-          <strong>{GATE_COUNTS.activity.verified.toLocaleString("en-US")}</strong>{" "}
-          verified activity places · {activityCount.toLocaleString("en-US")}{" "}
-          source-admitted
+          <strong>{activityCount.toLocaleString("en-US")}</strong> activity places
         </Link>
       </div>
-
-      <DoabilityBanner compact />
 
       {focus ? (
         <aside
@@ -932,7 +886,6 @@ export default function ExplorePage() {
             · {selectedSpot.country}
           </p>
           <h2>{selectedSpot.name}</h2>
-          <DoabilityBadge verified={selectedSpot.doabilityVerified} compact />
           <p className="globe-preview__meta">
             {[
               spotDisciplineSummary(selectedSpot, 2) || "Style not recorded",
@@ -969,10 +922,6 @@ export default function ExplorePage() {
             Caving · Public-access cave · {selectedCave.country}
           </p>
           <h2>{selectedCave.name}</h2>
-          <DoabilityBadge
-            verified={isDoabilityVerified("cave", selectedCave.key)}
-            compact
-          />
           <p className="globe-preview__meta">
             {[
               selectedCave.entrances.length === 1
@@ -1009,10 +958,6 @@ export default function ExplorePage() {
             {selectedActivity.country}
           </p>
           <h2>{selectedActivity.name}</h2>
-          <DoabilityBadge
-            verified={isDoabilityVerified("activity", selectedActivity.slug)}
-            compact
-          />
           <p className="globe-preview__meta">
             {activityPlaceSummary(selectedActivity)}
             {selectedActivity.region ? ` · ${selectedActivity.region}` : ""}
@@ -1072,14 +1017,15 @@ export default function ExplorePage() {
             ×
           </button>
           <p className="eyebrow">
-            Peak bagging · {peakListLabel(selectedPeak)} · #
-            {selectedPeak.rank}
+            {peakActivityLabel(peakActivityId(selectedPeak))}
+            {peakListLabel(selectedPeak)
+              ? ` · ${peakListLabel(selectedPeak)}`
+              : ""}
+            {typeof selectedPeak.rank === "number"
+              ? ` · #${selectedPeak.rank}`
+              : ""}
           </p>
           <h2>{selectedPeak.name}</h2>
-          <DoabilityBadge
-            verified={isDoabilityVerified("peak", selectedPeak.slug)}
-            compact
-          />
           <p className="globe-preview__meta">
             {formatElevation(
               selectedPeak.elevationM,

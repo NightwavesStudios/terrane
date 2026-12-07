@@ -1,42 +1,50 @@
 /**
- * Counts for the source-admitted catalogue the app actually renders.
+ * Counts for the doability-gated catalogue the app actually renders.
  *
- * The doability manifest is still the source of the verified subset, but it is
- * no longer a visibility gate. Every loader returns the records its source
- * admits; these totals are the numbers shown on the map, category tabs and
- * catalogue pages. `GATE_COUNTS` remains available for the verified badge and
- * the data page's verification section.
+ * Every loader drops a record without a positive, recorded doability verdict.
+ * These totals therefore come from the manifest, never from a raw source
+ * snapshot or an all-record count.
  */
 import verification from "../../public/data/verification.json";
-import {
-  ACTIVITY_COUNTS,
-  ACTIVITY_GROUP_COUNTS,
-  ACTIVITY_META,
-} from "../data/activityPlaces";
-import { CAVES_META } from "../data/cavesMeta";
-import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
+import { PEAKS } from "../data/catalogue";
 import type { ActivityGroupId, ActivityId } from "../types/activity";
+import type { PeakActivityId } from "../types/geography";
 import type { DoabilityManifest } from "./doability";
+import { isDoabilityVerified } from "./doabilityStatus";
 import { verifiedActivityCount } from "./gateCounts";
+import { PEAK_DISCIPLINE_ACTIVITY, peakActivityId } from "./peakActivity";
 
 const COUNTS: DoabilityManifest["counts"] = verification.counts;
 
+const verifiedPeakActivityCounts: Record<PeakActivityId, number> = {
+  hike: 0,
+  scramble: 0,
+  mountaineering: 0,
+  "peak-bagging": 0,
+};
+for (const peak of PEAKS) {
+  if (!isDoabilityVerified("peak", peak.slug)) continue;
+  const activity = peakActivityId(peak);
+  if (activity) verifiedPeakActivityCounts[activity] += 1;
+}
+
 export const CATALOGUE_COUNTS = {
-  climbing: CLIMBING_SPOTS_META.count,
-  activity: ACTIVITY_META.count,
-  cave: CAVES_META.publishedSystems,
-  peak: COUNTS.peak.seen,
+  climbing: COUNTS.climbing.verified,
+  activity: COUNTS.activity.verified,
+  cave: COUNTS.cave.verified,
+  /** Published peak activities, not every identity in the source index. */
+  peak: PEAKS.length,
   total:
-    CLIMBING_SPOTS_META.count +
-    ACTIVITY_META.count +
-    CAVES_META.publishedSystems +
-    COUNTS.peak.seen,
+    COUNTS.climbing.verified +
+    COUNTS.activity.verified +
+    COUNTS.cave.verified +
+    PEAKS.length,
   verified: COUNTS.totals.verified,
 } as const;
 
 /** Source-admitted activity places in one category, excluding cave/peak layers. */
 export function catalogueActivityCount(group: ActivityGroupId): number {
-  return ACTIVITY_GROUP_COUNTS[group];
+  return verifiedActivityCount(group);
 }
 
 /** The category tab count: caving is served by the cave layer, not activities. */
@@ -70,13 +78,17 @@ export function catalogueDisciplineCount(
   group: ActivityGroupId,
   discipline: ActivityId,
 ): number {
-  if (group === "mountains-trails" && discipline === "peak-bagging") {
-    return CATALOGUE_COUNTS.peak;
+  if (group === "mountains-trails") {
+    const peakActivity = PEAK_DISCIPLINE_ACTIVITY[discipline];
+    return (
+      (COUNTS.activity.byDiscipline[discipline]?.verified ?? 0) +
+      (peakActivity ? verifiedPeakActivityCounts[peakActivity] : 0)
+    );
   }
   if (group === "caving") {
-    return COUNTS.cave.byDiscipline[discipline]?.seen ?? 0;
+    return COUNTS.cave.byDiscipline[discipline]?.verified ?? 0;
   }
-  return ACTIVITY_COUNTS[discipline] ?? 0;
+  return COUNTS.activity.byDiscipline[discipline]?.verified ?? 0;
 }
 
 /**
@@ -110,8 +122,12 @@ export function catalogueVerifiedDisciplineCount(
   group: ActivityGroupId,
   discipline: ActivityId,
 ): number {
-  if (group === "mountains-trails" && discipline === "peak-bagging") {
-    return COUNTS.peak.verified;
+  if (group === "mountains-trails") {
+    const peakActivity = PEAK_DISCIPLINE_ACTIVITY[discipline];
+    return (
+      (COUNTS.activity.byDiscipline[discipline]?.verified ?? 0) +
+      (peakActivity ? verifiedPeakActivityCounts[peakActivity] : 0)
+    );
   }
   if (group === "caving") {
     return COUNTS.cave.byDiscipline[discipline]?.verified ?? 0;

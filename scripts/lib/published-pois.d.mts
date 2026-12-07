@@ -24,6 +24,7 @@ export interface PublishedPoiValidation {
 
 export const ACTIVITY_IDS: Set<string>;
 export const ACTIVITY_GROUPS: string[];
+export const ACTIVITY_CHUNK_COUNT: number;
 export function validatePublishedCatalogue(
   root: string,
 ): Promise<PublishedPoiValidation>;

@@ -33,7 +33,7 @@ export default function AreaDetailPage() {
               No range <span className="display-italic">record.</span>
             </>
           }
-          description={`“${slug}” is not a range with at least two mapped catalogue summits.`}
+          description={`“${slug}” is not a range with at least two mapped published peak activities.`}
         />
         <Link to="/areas" className="text-link">
           Back to all ranges <span aria-hidden="true">→</span>
@@ -66,12 +66,12 @@ export default function AreaDetailPage() {
             : "Ranges / Recorded range"
         }
         title={<>{area.name}.</>}
-        description={`${area.count} source-admitted summits are recorded under this name.`}
+        description={`${area.count} published peak activities are recorded under this name.`}
       />
 
       <dl className="peak-facts" aria-label={`${area.name} facts`}>
         <div>
-          <dt>Summits</dt>
+          <dt>Peak activities</dt>
           <dd>{area.count}</dd>
         </div>
         <div>
@@ -93,7 +93,7 @@ export default function AreaDetailPage() {
         aria-labelledby="range-summits-title"
       >
         <div className="peak-section__head">
-          <h2 id="range-summits-title">Summits</h2>
+          <h2 id="range-summits-title">Peak activities</h2>
         </div>
         <div className="area-peaks">
           {shown.map((peak) => (
@@ -173,8 +173,9 @@ export default function AreaDetailPage() {
           </a>
         </div>
         <p className="page-footnote">
-          Membership is every summit whose source records “{area.name}” as its
-          range. The centre is the midpoint of the member summits, not a
+          Membership is every published peak activity whose source records
+          “{area.name}” as its range. The centre is the midpoint of the member
+          summits, not a
           surveyed or administrative boundary. Terrane holds no route data.
         </p>
       </section>

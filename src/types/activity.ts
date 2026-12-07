@@ -566,3 +566,31 @@ export interface ActivityPlaceCollection {
   checkedAt: string;
   places: ActivityPlace[];
 }
+
+/** The compact record the globe needs; full detail fields stay in L2 chunks. */
+export interface ActivityMapPlace {
+  slug: string;
+  name: string;
+  country: string;
+  region: string;
+  activities: RecordedActivityId[];
+  lat: number;
+  lon: number;
+}
+
+/** On-disk compact L2 record, keyed short to keep the map payload small. */
+export interface ActivityMapRecord {
+  s: string;
+  n: string;
+  c: string;
+  r: string;
+  a: RecordedActivityId[];
+  lat: number;
+  lon: number;
+}
+
+export interface ActivityMapCollection {
+  version: number;
+  checkedAt: string;
+  places: ActivityMapRecord[];
+}

@@ -16,7 +16,7 @@ import {
   ACTIVITY_GROUP_DEFINITIONS,
   type ActivityGroupId,
   type ActivityId,
-  type ActivityPlace,
+  type ActivityMapPlace,
 } from "../types/activity";
 import type { Peak } from "../types/geography";
 import type { TrailGeometry, TrailRoute } from "../lib/activityTrails";
@@ -296,38 +296,24 @@ const ACTIVITY_STYLES: Record<
   },
 };
 
-/* Every cluster source carries a verified count beside its total. The map is
-   verified-only by default; when the user deliberately shows source-admitted
-   records, the bubble label still counts verified records only and source-only
-   points render hollow, so no bubble or pie total can pass unverified rows off
-   as verified. */
+/* Every cluster source carries its published point total. All rendered POIs
+   are one catalogue tier: solid category fill, no hollow or outline state. */
 const POI_CLUSTER_PROPERTIES = {
   verified: ["+", ["case", ["get", "verified"], 1, 0]],
 } as Record<string, [unknown, unknown]>;
 
 function clusterCountField(): never {
-  return [
-    "case",
-    ["==", ["get", "verified"], ["get", "point_count"]],
-    ["get", "point_count_abbreviated"],
-    ["concat", ["get", "verified"], ""],
-  ] as unknown as never;
+  return ["get", "point_count_abbreviated"] as unknown as never;
 }
 
-/* Verified points keep the category fill. Source-only points are hollow, so a
-   record that has not passed the live check never reads as a verified dot. */
+/* One published catalogue: every point uses its category fill, with no
+   border or hollow treatment. */
 function poiPointPaint(color: string, radius: number): never {
   return {
-    "circle-color": [
-      "case",
-      ["get", "verified"],
-      color,
-      "rgba(5, 7, 12, 0.18)",
-    ],
-    "circle-radius": ["case", ["get", "verified"], radius, radius + 0.4],
-    "circle-stroke-width": ["case", ["get", "verified"], 0.8, 1.4],
-    "circle-stroke-color": ["case", ["get", "verified"], "#05070c", color],
-    "circle-opacity": ["case", ["get", "verified"], 0.94, 0.9],
+    "circle-color": color,
+    "circle-radius": radius,
+    "circle-stroke-width": 0,
+    "circle-opacity": 0.94,
   } as unknown as never;
 }
 
@@ -374,15 +360,7 @@ const OVERVIEW_PIE_ICON = [
 const OVERVIEW_CLUSTER_PROPERTIES = Object.fromEntries(
   OVERVIEW_CATEGORIES.map((category, index) => [
     `c${index}`,
-    [
-      "+",
-      [
-        "case",
-        ["==", ["get", "category"], category],
-        ["case", ["==", ["get", "verified"], true], 1, 0],
-        0,
-      ],
-    ],
+    ["+", ["case", ["==", ["get", "category"], category], 1, 0]],
   ]),
 ) as Record<string, [unknown, unknown]>;
 
@@ -599,19 +577,8 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
             200,
             17,
           ],
-          "circle-stroke-width": [
-            "case",
-            ["==", ["get", "verified"], ["get", "point_count"]],
-            1,
-            2,
-          ],
-          "circle-stroke-color": "rgba(239, 185, 155, 0.45)",
-          "circle-opacity": [
-            "case",
-            ["==", ["get", "verified"], ["get", "point_count"]],
-            0.9,
-            0.55,
-          ],
+          "circle-stroke-width": 0,
+          "circle-opacity": 0.9,
         },
       },
       before,
@@ -734,19 +701,8 @@ function ensureCaveLayers(map: MapLibreMap, caves: CaveSystem[]) {
           200,
           14,
         ],
-        "circle-stroke-width": [
-          "case",
-          ["==", ["get", "verified"], ["get", "point_count"]],
-          1,
-          2,
-        ],
-        "circle-stroke-color": "rgba(216, 205, 246, 0.45)",
-        "circle-opacity": [
-          "case",
-          ["==", ["get", "verified"], ["get", "point_count"]],
-          0.9,
-          0.55,
-        ],
+        "circle-stroke-width": 0,
+        "circle-opacity": 0.9,
       },
     },
     before,
@@ -961,12 +917,7 @@ function ensureOverviewLayers(
         200,
         14,
       ],
-      "circle-opacity": [
-        "case",
-        ["==", ["get", "verified"], ["get", "point_count"]],
-        0.95,
-        0.6,
-      ],
+      "circle-opacity": 0.95,
     },
   });
 
@@ -978,16 +929,15 @@ function ensureOverviewLayers(
     filter: ["has", "point_count"],
     layout: {
       "icon-image": OVERVIEW_PIE_ICON,
-      /* The pie keeps the same 18/24/30 px bubble the eight activity groups
-         draw at the next step, so the marker does not jump size on zoom. */
+      /* A 1.5x version of the original 18/24/30 px pie. */
       "icon-size": [
         "step",
         ["get", "point_count"],
-        overviewPieIconSize(18),
+        overviewPieIconSize(27),
         50,
-        overviewPieIconSize(24),
+        overviewPieIconSize(36),
         200,
-        overviewPieIconSize(30),
+        overviewPieIconSize(45),
       ],
       "icon-allow-overlap": true,
       "icon-ignore-placement": true,
@@ -1016,10 +966,6 @@ function ensureOverviewLayers(
     },
     paint: {
       "text-color": "#05070c",
-      /* The pie fills the whole marker now, so the count carries a light halo
-         instead of a pale hub to stay legible over any wedge combination. */
-      "text-halo-color": "rgba(238, 244, 247, 0.9)",
-      "text-halo-width": 1.1,
     },
   });
 
@@ -1030,21 +976,10 @@ function ensureOverviewLayers(
     maxzoom: bands.overview,
     filter: ["!", ["has", "point_count"]],
     paint: {
-      "circle-color": [
-        "case",
-        ["get", "verified"],
-        OVERVIEW_POINT_COLOR,
-        "rgba(5, 7, 12, 0.18)",
-      ],
-      "circle-radius": ["case", ["get", "verified"], 3.2, 3.6],
-      "circle-stroke-width": ["case", ["get", "verified"], 0.7, 1.4],
-      "circle-stroke-color": [
-        "case",
-        ["get", "verified"],
-        "#05070c",
-        OVERVIEW_POINT_COLOR,
-      ],
-      "circle-opacity": ["case", ["get", "verified"], 0.92, 0.9],
+      "circle-color": OVERVIEW_POINT_COLOR,
+      "circle-radius": 3.2,
+      "circle-stroke-width": 0,
+      "circle-opacity": 0.92,
     },
   });
 
@@ -1070,7 +1005,7 @@ function ensureOverviewLayers(
  */
 function ensureDisciplineLayers(
   map: MapLibreMap,
-  activities: Partial<Record<ActivityGroupId, readonly ActivityPlace[]>>,
+  activities: Partial<Record<ActivityGroupId, readonly ActivityMapPlace[]>>,
 ) {
   const bands = bandsFor(map);
   const buckets = new Map<ActivityId, ActivityFeature[]>();
@@ -1138,8 +1073,7 @@ function ensureDisciplineLayers(
             100,
             14,
           ],
-          "circle-stroke-width": 1,
-          "circle-stroke-color": style.clusterHalo,
+          "circle-stroke-width": 0,
           "circle-opacity": 0.92,
         },
       },
@@ -1178,8 +1112,7 @@ function ensureDisciplineLayers(
         paint: {
           "circle-color": style.point,
           "circle-radius": 3.2,
-          "circle-stroke-width": 0.8,
-          "circle-stroke-color": "#05070c",
+          "circle-stroke-width": 0,
           "circle-opacity": 0.94,
         },
       },
@@ -1228,7 +1161,7 @@ function ensureDisciplineLayers(
 function ensureActivityLayers(
   map: MapLibreMap,
   group: ActivityGroupId,
-  activities: readonly ActivityPlace[],
+  activities: readonly ActivityMapPlace[],
 ) {
   const bands = bandsFor(map);
   const ids = activityLayerIds(group);
@@ -1284,19 +1217,8 @@ function ensureActivityLayers(
           200,
           15,
         ],
-        "circle-stroke-width": [
-          "case",
-          ["==", ["get", "verified"], ["get", "point_count"]],
-          1,
-          2,
-        ],
-        "circle-stroke-color": style.clusterHalo,
-        "circle-opacity": [
-          "case",
-          ["==", ["get", "verified"], ["get", "point_count"]],
-          0.9,
-          0.55,
-        ],
+        "circle-stroke-width": 0,
+        "circle-opacity": 0.9,
       },
     },
     before,
@@ -1540,7 +1462,7 @@ interface Props {
   peaks?: Peak[];
   spots?: ClimbingSpot[];
   caves?: CaveSystem[];
-  activities?: Partial<Record<ActivityGroupId, readonly ActivityPlace[]>>;
+  activities?: Partial<Record<ActivityGroupId, readonly ActivityMapPlace[]>>;
   trails?: readonly TrailGeometry[];
   routes?: readonly TrailRoute[];
   activeActivityGroups?: readonly ActivityGroupId[];
@@ -1589,7 +1511,7 @@ export default function MapGlobe({
   const [mapReady, setMapReady] = useState(false);
   const [retryKey, setRetryKey] = useState(0);
   const activityDataRef = useRef<
-    Partial<Record<ActivityGroupId, readonly ActivityPlace[]>>
+    Partial<Record<ActivityGroupId, readonly ActivityMapPlace[]>>
   >({});
   const filteredSpots = useMemo(
     () =>
@@ -1923,19 +1845,8 @@ export default function MapGlobe({
               40,
               23,
             ],
-            "circle-stroke-width": [
-              "case",
-              ["==", ["get", "verified"], ["get", "point_count"]],
-              1,
-              2,
-            ],
-            "circle-stroke-color": "rgba(207, 230, 213, 0.5)",
-            "circle-opacity": [
-              "case",
-              ["==", ["get", "verified"], ["get", "point_count"]],
-              0.94,
-              0.55,
-            ],
+            "circle-stroke-width": 0,
+            "circle-opacity": 0.94,
           },
         });
 
@@ -1961,12 +1872,7 @@ export default function MapGlobe({
           minzoom: pointMinzoom,
           filter: ["!", ["has", "point_count"]],
           paint: {
-            "circle-color": [
-              "case",
-              ["get", "verified"],
-              "rgba(139, 201, 165, 0.18)",
-              "rgba(139, 201, 165, 0.05)",
-            ],
+            "circle-color": "rgba(139, 201, 165, 0.18)",
             "circle-radius": 10,
             "circle-blur": 0.4,
           },

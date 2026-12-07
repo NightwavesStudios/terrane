@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
-import DoabilityBadge from "../components/DoabilityBadge";
 import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
@@ -8,6 +7,7 @@ import PageHeader from "../components/PageHeader";
 import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import { CAVES_META } from "../data/cavesMeta";
+import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
 import {
   loadCaveSystem,
   type Cave,
@@ -17,7 +17,6 @@ import {
   recreationSearchUrl,
   wikipediaSearchUrl,
 } from "../lib/externalLinks";
-import { isDoabilityVerified } from "../lib/doabilityStatus";
 import { formatElevation } from "../lib/format";
 import { loadCavePhoto } from "../lib/placePhoto";
 import { useRecord } from "../state/RecordContext";
@@ -113,9 +112,6 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
         title={system.name}
         actions={
           <div className="page-header__badge-row">
-            <DoabilityBadge
-              verified={isDoabilityVerified("cave", system.key)}
-            />
             <SaveButton
               target={{ kind: "cave", slug: system.slug, name: system.name }}
             />
@@ -420,7 +416,7 @@ export default function CaveDetailPage() {
             No cave <span className="display-italic">record.</span>
           </>
         }
-        description={`“${slug}” is not one of the ${CAVES_META.publishedSystems.toLocaleString("en-US")} source-admitted cave systems.`}
+        description={`“${slug}” is not one of the ${CATALOGUE_COUNTS.cave.toLocaleString("en-US")} published cave systems.`}
       />
       <Link to="/caves" className="text-link">
         Back to caves <span aria-hidden="true">→</span>

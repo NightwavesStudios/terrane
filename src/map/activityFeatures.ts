@@ -4,7 +4,7 @@ import {
   activityDisciplineFor,
   type ActivityGroupId,
   type ActivityId,
-  type ActivityPlace,
+  type ActivityMapPlace,
   type RecordedActivityId,
 } from "../types/activity";
 
@@ -29,7 +29,9 @@ export interface ActivityFeature {
 }
 
 /** One globe point per sourced activity place, with its category for styling. */
-export function buildActivityFeatures(places: readonly ActivityPlace[]): ActivityFeature[] {
+export function buildActivityFeatures(
+  places: readonly ActivityMapPlace[],
+): ActivityFeature[] {
   return places
     .filter(
       (place) =>

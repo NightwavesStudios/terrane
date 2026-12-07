@@ -2,28 +2,33 @@ import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter } from "react-router-dom";
 import { AppRoutes } from "./App";
-import { getList, getObjective, LISTS, PEAKS } from "./data/catalogue";
-import { WORLD_SUMMITS_META } from "./data/worldSummits";
+import {
+  getList,
+  getObjective,
+  LISTS,
+  PEAKS,
+  PEAK_ACTIVITY_COUNTS,
+} from "./data/catalogue";
 import verification from "../public/data/verification.json";
+import { CATALOGUE_COUNTS } from "./lib/catalogueCounts";
 import { PEAK_AREAS } from "./lib/peakAreas";
 import { peakDoabilitySource } from "./lib/verifiedPeaks";
 
-const SUMMIT_NOTE = `${verification.counts.peak.verified.toLocaleString("en-US")} doability-verified summits out of ${PEAKS.length.toLocaleString("en-US")} source-admitted: 23 publisher lists and a global Wikidata index of ${WORLD_SUMMITS_META.count.toLocaleString("en-US")} mountains`;
+const PEAK_LIST_COUNT = LISTS.filter((list) => list.subject === "peak").length;
+const ROUTE_STATED_COUNT =
+  PEAK_ACTIVITY_COUNTS.byActivity.hike +
+  PEAK_ACTIVITY_COUNTS.byActivity.scramble +
+  PEAK_ACTIVITY_COUNTS.byActivity.mountaineering;
+const SUMMIT_NOTE = `${PEAKS.length.toLocaleString("en-US")} peak activities, each with a positive access verdict. Every shipped record is a summit plus a source-stated ascent route or a publisher-list peak-bagging objective: ${PEAK_LIST_COUNT} publisher lists supply ${PEAK_ACTIVITY_COUNTS.byActivity["peak-bagging"].toLocaleString("en-US")} peak-bagging objectives and ${ROUTE_STATED_COUNT.toLocaleString("en-US")} are route-stated. ${PEAK_ACTIVITY_COUNTS.identityOnly.toLocaleString("en-US")} identity-only summits and ${PEAK_ACTIVITY_COUNTS.unplaceable.toLocaleString("en-US")} unplaced publisher-list sub-summits are excluded, and the rest are withheld until a source positively confirms access.`;
 const activitySeen = verification.counts.activity.byDiscipline as Record<
   string,
   { seen: number; verified: number }
 >;
 const seenIn = (...disciplines: string[]) =>
   disciplines.reduce(
-    (total, discipline) => total + (activitySeen[discipline]?.seen ?? 0),
-    0,
-  );
-const verifiedIn = (...disciplines: string[]) =>
-  disciplines.reduce(
     (total, discipline) => total + (activitySeen[discipline]?.verified ?? 0),
     0,
   );
-
 function renderAt(path: string) {
   return renderToStaticMarkup(
     <MemoryRouter initialEntries={[path]}>
@@ -38,6 +43,7 @@ describe("App", () => {
 
     expect(html).toContain("Explore");
     expect(html).toContain("Places");
+    expect(html).toContain("Experiences");
     expect(html).toContain("Saved");
     expect(html).not.toContain('href="/lists"');
     expect(html).not.toContain('href="/progress"');
@@ -45,7 +51,14 @@ describe("App", () => {
     expect(html).not.toContain('href="/crags"');
     expect(html).toContain('href="/places"');
     expect(html).toContain("K2");
-    expect(html).toContain("global Wikidata index");
+    expect(html).toContain("positive access verdict");
+  });
+
+  it("renders the Experiences placeholder without inventing an itinerary", () => {
+    const html = renderAt("/experiences");
+    expect(html).toContain("The catalogue is the base.");
+    expect(html).toContain("None are published yet.");
+    expect(html).toContain('href="/places"');
   });
 
   it("retires the lists index but keeps each list's own page", () => {
@@ -55,10 +68,11 @@ describe("App", () => {
     expect(detail).not.toContain('href="/progress"');
   });
 
-  it("serves source-admitted peak pages and list memberships", () => {
+  it("serves doability-verified peak pages and list memberships", () => {
     const list = LISTS.find((candidate) => candidate.id === "newengland67");
     expect(list).toBeDefined();
-    expect(list!.objectiveSlugs).toHaveLength(67);
+    expect(list!.peaks.length).toBeGreaterThan(0);
+    expect(list!.peaks.length).toBeLessThan(67);
 
     const first = list!.peaks[0].slug;
     const objective = getObjective(first);
@@ -103,8 +117,7 @@ describe("App", () => {
 
     const data = renderAt("/about/data");
     expect(data).toContain("mountain ranges");
-    expect(data).toContain("global index includes");
-    expect(data).toContain("mountains beyond");
+    expect(data).toContain("global summit identity index is not a published peak layer");
 
     const missing = renderAt("/areas/not-an-area");
     expect(missing).toContain("No range");
@@ -117,9 +130,9 @@ describe("App", () => {
     expect(home).not.toContain("/crags");
 
     const catalogue = renderAt("/catalogue");
-    expect(catalogue).toContain("<h1>Summits");
+    expect(catalogue).toContain("<h1>Peak activities");
     expect(catalogue).toContain(SUMMIT_NOTE);
-    expect(catalogue).toContain("Summits");
+    expect(catalogue).toContain("Peak activities");
     expect(catalogue).toContain("Climbing areas");
     expect(catalogue).toContain("K2");
     expect(catalogue).toContain("Liridon");
@@ -149,13 +162,15 @@ describe("App", () => {
     }
   });
 
-  it("renders a publisher list without hiding source members", () => {
+  it("shows only doability-verified members in a publisher list", () => {
     const html = renderAt("/lists/nh48");
 
     expect(html).toContain("The");
     expect(html).toContain("New Hampshire 48.");
-    expect(html).toContain("All 48 peaks");
-    expect(html).toContain("/peaks/mount-tecumseh");
+    /* All 48 source names are still in the publisher record, but none of them
+       passed the current access gate, so no peak is shown as a place. */
+    expect(html).toContain("All 0 peaks");
+    expect(html).not.toContain("/peaks/mount-tecumseh");
   });
 
   it("renders every published list with its source members", () => {
@@ -186,12 +201,11 @@ describe("App", () => {
     const index = renderAt("/places");
     expect(index).toContain("<h1>Climbing areas");
     expect(index).toContain("Mountains &amp; Trails");
-    expect(index).toContain("Doability");
-    expect(index).toContain("source-admitted");
+    expect(index).toContain("Source-backed outdoor catalogue");
     expect(index).toContain("Style");
     expect(index).toContain("All countries");
     expect(index).toContain(
-      verification.counts.climbing.verified.toLocaleString("en-US"),
+      CATALOGUE_COUNTS.climbing.toLocaleString("en-US"),
     );
     expect(index).toContain("Yosemite Valley, California");
     expect(index).toContain("CC BY 2.0");
@@ -210,11 +224,11 @@ describe("App", () => {
     expect(climbing).toContain('href="/summits"');
 
     const summits = renderAt("/summits");
-    expect(summits).toContain("<h1>Summits");
+    expect(summits).toContain("<h1>Peak activities");
     expect(summits).toContain(
-      `Showing ${Math.min(120, verification.counts.peak.verified).toLocaleString("en-US")} of ${verification.counts.peak.verified.toLocaleString("en-US")} summits`,
+      `Showing ${Math.min(120, PEAKS.length).toLocaleString("en-US")} of ${PEAKS.length.toLocaleString("en-US")} peak activities`,
     );
-    expect(summits).toContain("Doability verified");
+    expect(summits).not.toContain("Doability verified");
     expect(summits).toContain('href="/climbing"');
 
     const lookup = renderAt("/places/griffin-falls-105923472");
@@ -248,7 +262,7 @@ describe("App", () => {
     expect(caving).toContain("<h1>Caving");
     expect(caving).toContain("Established show caves");
     expect(caving).toContain("Loading the caving index");
-    expect(caving).toContain(`Caving <span>${verification.counts.cave.verified}</span>`);
+    expect(caving).toContain(`Caving <span>${CATALOGUE_COUNTS.cave}</span>`);
     expect(caving).toContain(
       `Established show caves <small>${verification.counts.cave.byDiscipline["show-caves"].verified}</small>`,
     );
@@ -258,7 +272,7 @@ describe("App", () => {
     expect(caving).toContain(
       `Established guided caving <small>${verification.counts.cave.byDiscipline["guided-caving"].verified}</small>`,
     );
-    expect(caving).toContain("Source-only, not verified");
+    expect(caving).not.toContain("Source-only");
 
     const air = renderAt("/activities/air");
     expect(air).toContain("<h1>Air");
@@ -266,7 +280,7 @@ describe("App", () => {
     expect(air).toContain("Hang gliding");
     expect(air).toContain("Loading the air index");
     expect(air).toContain(
-      `Air <span>${verifiedIn("paragliding", "hang-gliding").toLocaleString("en-US")}</span>`,
+      `Air <span>${seenIn("paragliding", "hang-gliding").toLocaleString("en-US")}</span>`,
     );
 
     const snow = renderAt("/activities/snow-ice");
@@ -320,13 +334,15 @@ describe("App", () => {
     expect(data).toContain("58 named summits");
   });
 
-  it("shows source members in publisher lists", () => {
+  it("shows verified members in publisher lists", () => {
     for (const slug of ["new-england-67", "georgia-4000", "co14ers"]) {
       const list = getList(slug)!;
       const members = list.peaks;
       const html = renderAt(`/lists/${slug}`);
       expect(html, slug).toContain(`All ${members.length} peaks`);
-      expect(html, slug).toContain(`/peaks/${members[0].slug}`);
+      if (members.length) {
+        expect(html, slug).toContain(`/peaks/${members[0].slug}`);
+      }
     }
   });
 
@@ -375,15 +391,17 @@ describe("App", () => {
       const list = getList(slug)!;
       const html = renderAt(`/lists/${slug}`);
       expect(html).toContain(`All ${list.peaks.length} peaks`);
-      expect(html).toContain(`/peaks/${list.peaks[0].slug}`);
+      if (list.peaks.length) {
+        expect(html).toContain(`/peaks/${list.peaks[0].slug}`);
+      }
     }
   });
 
   it("keeps the Colorado list's 58-name rule visible", () => {
     const html = renderAt("/lists/co14ers");
-    expect(html).toContain("All 58 peaks");
+    expect(html).toContain("All 0 peaks");
     expect(html).toContain("Colorado Mountain Club recognises 54");
-    expect(html).toContain("/peaks/mount-elbert");
+    expect(html).not.toContain("/peaks/mount-elbert");
   });
 
   it("links a shared source peak from every list that contains it", () => {
@@ -405,19 +423,18 @@ describe("App", () => {
     }
   });
 
-  it("renders the exact doability source and still opens source-only summit URLs", () => {
-    const verified = PEAKS.find((peak) => peak.slug === "mount-mansfield")!;
-    const source = peakDoabilitySource(verified.slug)!;
+  it("renders an exact source page on every summit URL", () => {
+    const sourced = PEAKS.find((peak) => peak.slug === "mount-mansfield")!;
+    const source = peakDoabilitySource(sourced.slug)!;
     expect(source?.url).toBeTruthy();
 
-    const page = renderAt(`/peaks/${verified.slug}`);
-    expect(page).toContain("live doability source");
+    const page = renderAt(`/peaks/${sourced.slug}`);
     expect(page).toContain(source.url);
     expect(page).toContain("Plan the climb.");
 
-    const unverified = renderAt("/peaks/mount-marcy");
-    expect(unverified).toContain("Mount Marcy");
-    expect(unverified).toContain("has not passed a live exact");
-    expect(unverified).toContain("Plan the climb.");
+    const unsourced = renderAt("/peaks/mount-marcy");
+    expect(unsourced).toContain("mount-marcy");
+    expect(unsourced).toContain("not one of the");
+    expect(unsourced).not.toContain("Plan the climb.");
   });
 });

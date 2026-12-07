@@ -38,10 +38,15 @@ async function publishedActivitySlugs() {
   ];
   const slugs = new Set();
   for (const group of groups) {
-    const bundle = JSON.parse(
-      await readFile(`public/data/activity/${group}.json`, "utf8"),
-    );
-    for (const place of bundle.places ?? []) slugs.add(place.slug);
+    for (let chunk = 0; chunk < 4; chunk += 1) {
+      const bundle = JSON.parse(
+        await readFile(
+          `public/data/activity/${group}/${chunk}.json`,
+          "utf8",
+        ),
+      );
+      for (const place of bundle.places ?? []) slugs.add(place.slug);
+    }
   }
   return slugs;
 }

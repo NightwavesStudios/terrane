@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import DoabilityBadge from "../components/DoabilityBadge";
 import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
@@ -12,7 +11,6 @@ import {
   activityLabel,
   loadActivityPlace,
 } from "../data/activityPlaces";
-import { isDoabilityVerified } from "../lib/doabilityStatus";
 import { loadActivityPhoto } from "../lib/placePhoto";
 import {
   loadTrails,
@@ -260,9 +258,6 @@ export default function ActivityDetailPage() {
         <div className="poi-hero__copy">
           <p className="eyebrow">{activities.join(" · ")}</p>
           <h1>{place.name}</h1>
-          <DoabilityBadge
-            verified={isDoabilityVerified("activity", place.slug)}
-          />
           <p className="poi-hero__location">
             <Icon name="pin" size={15} /> {location}
           </p>

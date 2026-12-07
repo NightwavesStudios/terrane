@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
+import { PEAKS } from "../data/catalogue";
 import { PEAK_AREAS, isPublisherSection } from "../lib/peakAreas";
 
 /** Every range name the summit sources record, with its grouped peaks. */
@@ -31,7 +32,7 @@ export default function AreasPage() {
             Mountain <span className="display-italic">ranges.</span>
           </>
         }
-        description={`${PEAK_AREAS.length} source range names grouping ${peakCount.toLocaleString("en-US")} source-admitted summits. A label from the sources, not a surveyed boundary.`}
+        description={`${PEAK_AREAS.length} source range names grouping ${peakCount.toLocaleString("en-US")} of the ${PEAKS.length.toLocaleString("en-US")} published peak activities. A label from the sources, not a surveyed boundary.`}
       />
 
       <section className="data-card" aria-label="Range index">
@@ -75,10 +76,10 @@ export default function AreasPage() {
       </section>
 
       <p className="page-footnote">
-        Every range with at least two mapped catalogue summits is shown. Some
-        names are publisher section headings, kept as published.{" "}
+        Every range with at least two mapped published peak activities is shown.
+        Some names are publisher section headings, kept as published.{" "}
         <Link to="/summits" className="text-link">
-          Browse the summits
+          Browse the peak activities
         </Link>{" "}
         ·{" "}
         <Link to="/about/data" className="text-link">

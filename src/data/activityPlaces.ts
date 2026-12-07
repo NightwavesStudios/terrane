@@ -1,4 +1,5 @@
 import metaRaw from "../../data/activity-meta.json";
+import { isDoabilityVerified } from "../lib/doabilityStatus";
 import {
   ACTIVITY_DEFINITIONS,
   ACTIVITY_GROUP_DEFINITIONS,
@@ -7,6 +8,8 @@ import {
   activityGroupFor,
   type ActivityGroupId,
   type ActivityId,
+  type ActivityMapCollection,
+  type ActivityMapPlace,
   type ActivityPlace,
   type ActivityPlaceCollection,
   type ActivitySearchEntry,
@@ -94,7 +97,9 @@ export function activityDisciplineOptions(
   );
 }
 
-export function activityGroupOf(place: ActivityPlace): ActivityGroupId {
+export function activityGroupOf(place: {
+  activities: RecordedActivityId[];
+}): ActivityGroupId {
   return activityGroupFor(place.activities[0]);
 }
 
@@ -161,13 +166,30 @@ export function activitySearchEntryText(entry: ActivitySearchEntry): string {
 }
 
 /** Primary activity first, then any other labels, for a compact row. */
-export function activityPlaceSummary(place: ActivityPlace): string {
+export function activityPlaceSummary(place: {
+  activities: RecordedActivityId[];
+}): string {
   return [...new Set(place.activities.map(activityLabel))].join(" · ");
 }
 
 const groupCache = new Map<ActivityGroupId, Promise<ActivityGroupData>>();
+const mapGroupCache = new Map<ActivityGroupId, Promise<ActivityMapPlace[]>>();
+const chunkCache = new Map<string, Promise<ActivityPlaceCollection>>();
 let indexPromise: Promise<Record<string, ActivityGroupId>> | null = null;
 let searchPromise: Promise<ActivitySearchEntry[]> | null = null;
+
+/** Four stable slug-hash buckets per category. Mirrors the bundle builder. */
+export const ACTIVITY_CHUNK_COUNT = 4;
+
+/** Stable FNV-1a bucket. Keep this identical to the generated bundle rule. */
+export function activityChunkForSlug(slug: string): number {
+  let hash = 2166136261;
+  for (let index = 0; index < slug.length; index += 1) {
+    hash ^= slug.charCodeAt(index);
+    hash = Math.imul(hash, 16777619);
+  }
+  return (hash >>> 0) % ACTIVITY_CHUNK_COUNT;
+}
 
 async function fetchJson<T>(url: string): Promise<T> {
   const response = await fetch(url, { headers: { accept: "application/json" } });
@@ -177,28 +199,95 @@ async function fetchJson<T>(url: string): Promise<T> {
   return (await response.json()) as T;
 }
 
+function loadActivityChunk(
+  group: ActivityGroupId,
+  chunk: number,
+): Promise<ActivityPlaceCollection> {
+  const key = `${group}:${chunk}`;
+  const cached = chunkCache.get(key);
+  if (cached) return cached;
+  const request = fetchJson<ActivityPlaceCollection>(
+    `${ACTIVITY_BASE}/${group}/${chunk}.json`,
+  ).then((collection) => {
+    if (!Array.isArray(collection.places)) {
+      throw new Error(`The ${activityGroupLabel(group)} chunk ${chunk} is malformed.`);
+    }
+    /* Payloads are generated from the gate, and this second check keeps a
+       stale or hand-edited chunk from exposing an unverified record. */
+    return {
+      ...collection,
+      places: collection.places.filter((place) =>
+        isDoabilityVerified("activity", place.slug),
+      ),
+    };
+  });
+  chunkCache.set(key, request);
+  request.catch(() => chunkCache.delete(key));
+  return request;
+}
+
 /** Load one category only. The generated and curated records are already merged. */
 export function loadActivityGroup(group: ActivityGroupId): Promise<ActivityGroupData> {
   const cached = groupCache.get(group);
   if (cached) return cached;
 
-  const request = fetchJson<ActivityPlaceCollection>(
-    `${ACTIVITY_BASE}/${group}.json`,
-  ).then((collection) => {
-    if (!Array.isArray(collection.places)) {
-      throw new Error(`The ${activityGroupLabel(group)} data is malformed.`);
-    }
-    /* Every source-admitted place is visible. The doability manifest still
-       labels the verified subset, but it does not decide what exists. */
+  const request = Promise.all(
+    Array.from({ length: ACTIVITY_CHUNK_COUNT }, (_, chunk) =>
+      loadActivityChunk(group, chunk),
+    ),
+  ).then((chunks) => {
     return {
-      checkedAt: collection.checkedAt,
-      places: collection.places,
+      checkedAt: chunks[0]?.checkedAt ?? meta.checkedAt,
+      places: chunks.flatMap((collection) => collection.places),
       curatedSlugs: new Set(meta.curatedSlugsByGroup[group] ?? []),
     };
   });
 
   groupCache.set(group, request);
   request.catch(() => groupCache.delete(group));
+  return request;
+}
+
+/**
+ * Load the compact L2 map payload for a category. It carries only what the
+ * globe and its preview card need, so Explore never downloads full detail
+ * bundles to draw points.
+ */
+export function loadActivityMapGroup(
+  group: ActivityGroupId,
+): Promise<ActivityMapPlace[]> {
+  const cached = mapGroupCache.get(group);
+  if (cached) return cached;
+
+  const request = Promise.all(
+    Array.from({ length: ACTIVITY_CHUNK_COUNT }, (_, chunk) =>
+      fetchJson<ActivityMapCollection>(
+        `${ACTIVITY_BASE}/map/${group}/${chunk}.json`,
+      ),
+    ),
+  ).then((chunks) => {
+    for (const collection of chunks) {
+      if (!Array.isArray(collection.places)) {
+        throw new Error(`The ${activityGroupLabel(group)} map data is malformed.`);
+      }
+    }
+    return chunks.flatMap((collection) =>
+      collection.places
+        .filter((place) => isDoabilityVerified("activity", place.s))
+        .map((place) => ({
+          slug: place.s,
+          name: place.n,
+          country: place.c,
+          region: place.r,
+          activities: place.a,
+          lat: place.lat,
+          lon: place.lon,
+        })),
+    );
+  });
+
+  mapGroupCache.set(group, request);
+  request.catch(() => mapGroupCache.delete(group));
   return request;
 }
 
@@ -217,7 +306,9 @@ export function loadActivitySearch(): Promise<ActivitySearchEntry[]> {
       if (!Array.isArray(payload.places)) {
         throw new Error("The activity search index is malformed.");
       }
-      return payload.places;
+      return payload.places.filter((place) =>
+        isDoabilityVerified("activity", place.s),
+      );
     })
     .catch((error: unknown) => {
       searchPromise = null;
@@ -242,7 +333,10 @@ export async function loadActivityPlace(
   }
   const index = await indexPromise;
   const group = index[slug];
-  if (!group) return undefined;
-  const data = await loadActivityGroup(group);
-  return data.places.find((place) => place.slug === slug);
+  if (!group || !isDoabilityVerified("activity", slug)) return undefined;
+  const collection = await loadActivityChunk(
+    group,
+    activityChunkForSlug(slug),
+  );
+  return collection.places.find((place) => place.slug === slug);
 }

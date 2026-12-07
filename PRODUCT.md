@@ -1,19 +1,19 @@
 # Terrane product direction
 
 Terrane is a global discovery surface for climbing and the outdoor activities
-that connect to it. The catalogue is deliberately evidence-tiered: every
-published record is source-linked and carries an evidence tier, and only records
-that pass the live exact doability check are counted as verified. The climbing
-layer also keeps a labelled source-only directory tier; those rows are never
-counted as verified.
+that connect to it. The catalogue is fail-closed: every shipped record has a
+positive, machine-recorded doability verdict with an exact source URL and check
+timestamp. A record without that evidence is not published, counted, mapped or
+searchable. The source snapshot is retained for audit and re-verification, but
+it is not a visible directory.
 
-Current catalogue: **88,121 published records** from **160,016 source records**.
-That is 51,534 climbing locations, 502 public-access cave systems, 6,314 summit
-objectives, 682 derived mountain ranges and 29,089 activity places. The map
-renders **87,439 locations**; 8,049 are doability-verified and the rest carry
-their source evidence without a verified claim. Counts, sources and verification
-rules live in [DATA.md](DATA.md); this file explains what the product is for and
-what we deliberately do not build.
+Current catalogue: **8,785 shipped places** from an **84,644-record doability
+check** (159,625 source records in the published/source audit). That is 5,179 activity
+places, 3,513 climbing areas, 33 public-access cave systems and 60 peak
+activities, plus 12 editorial Tensleep routes. The other 75,859 records failed
+closed with a recorded reason. Counts, sources and rules live in
+[DATA.md](DATA.md); this file explains what the product is for and what we
+deliberately do not build.
 
 ## The core loop
 
@@ -28,12 +28,11 @@ booking engine.
 
 ## Product rules
 
-- **Evidence-tiered base first.** For a destination page, a raw map feature is
-  not enough: identity, a usable coordinate, an activity claim and a named
-  source are the minimum. The climbing source-only directory tier and unplaced
-  records carry those gaps explicitly and are never called verified.
-  Records that fail are quarantined, not deleted, so the decision is
-  reproducible.
+- **Evidence-gated base first.** For a destination page, a raw map feature is
+  not enough: identity, a usable coordinate, an activity claim and a positive
+exact source are the minimum. A record without that positive source is removed
+  from every shipped surface and kept only in the audit trail, so the decision
+  is reproducible.
 - **No generic outdoor directory.** No parking, lodges, rental desks, shops,
   tour products, campsites or unnamed rocks. A facility can be an access fact on
   a place page; it is not a place record.
@@ -70,8 +69,9 @@ one, and source-linked facts.
 ### Objective
 
 A specific thing a person pursues: a summit, a route, a boulder problem or a
-cave trip. Every peak is projected as a summit objective but keeps one canonical
-`/peaks/:slug` page. Objectives inherit a parent place and carry only facts the
+cave trip. Every peak is projected as a summit objective with its ascent
+activity and keeps one canonical `/peaks/:slug` page. Objectives inherit a
+parent place and carry only facts the
 source publishes.
 
 ### Activity
@@ -85,8 +85,8 @@ not a product surface.
 
 - `/` — globe, Discover search and nearby suggestions.
 - `/climbing` — climbing areas with style, evidence, country and hierarchy filters.
-- `/summits` — sourced summit objectives and publisher-list filters.
-- `/caves` — 502 public-access cave records with entrance and access evidence.
+- `/summits` — published peak activities and publisher-list filters.
+- `/caves` — 33 public-access cave systems with an exact visitor-access page.
 - `/activities/climbing`, `/activities/mountains-trails`, `/activities/caving`,
   `/activities/paddling`, `/activities/water`, `/activities/cycling-riding`,
   `/activities/snow-ice`, `/activities/air` — the eight outdoor-place
@@ -99,25 +99,25 @@ not a product surface.
 
 There is no generic “Activities” tab. Climbing, Mountains & Trails, Caving,
 Paddling, Water, Cycling & Riding, Snow & Ice and Air are first-class Places
-categories beside climbing areas, caves and summits. The taxonomy has 46
-disciplines; 44 currently have published places.
+categories beside climbing areas, caves and peak activities. The taxonomy has 46
+disciplines; a discipline with no verified place is shown empty rather than
+filled from an unverified source.
 
 ## Current coverage, honestly
 
-| Layer | Published | Status |
+| Layer | Shipped | Status |
 |---|---:|---|
-| Climbing areas | 51,534 | OpenBeta locations; 2,783 doability-verified, 626 independently verified (466 with recorded climbs and 160 verified containers), 47,330 with recorded climb evidence, 180 hierarchy containers and 4,024 source-only. 1,093 quarantined, including 38 duplicate identities. |
-| Caves | 502 systems / 554 entrances | 57 countries; 39 show caves, 459 other public-access caves plus 4 guided caving records, each in one primary caving discipline. Deterministic identity plus public-access evidence; 70,776 systems suppressed, mostly for no access evidence. 33 systems are doability-verified. |
-| Summits | 6,314 | 23 publisher lists plus a 4,853-record Wikidata index; 682 derived ranges. 63 are doability-verified; the rest are source-only. 14 UIAA sub-summits with no published coordinate are excluded and counted as rejected. |
-| Activity places | 29,089 | 34 recorded activity IDs across 46 disciplines (44 populated), 141 countries; 1,132 hand-reviewed and 27,957 generated records; 862 independent-source and 28,227 source-tagged (OpenStreetMap) places; 47 with human-written area summaries. Caving is a view of the cave layer (39 show caves, 459 other public-access caves, 4 guided caving records), not a duplicate set. |
-| Trail lines | 1,407 | Clickable OpenStreetMap geometry for published hiking, trail-running, mountain-biking and snow places, plus the 14-state Appalachian Trail as one route. Lines are not extra POIs; 20 selected OSM elements had no drawable geometry. |
+| Climbing areas | 3,513 | OpenBeta locations whose own exact Mountain Project/OpenBeta page or exact Wikipedia article confirms public access; 49,114 source rows failed closed. |
+| Caves | 33 systems | Public-access systems across 57 countries, each with an official/operator/land-manager page confirming that a visitor can enter. 469 audited systems failed closed, including Russell Cave. |
+| Peak activities | 60 | A named summit plus an exact summit page confirming the objective. 2,366 failed; 3,888 identity-only summits and 14 unplaced UIAA sub-summits stay out before the gate. 5 derived ranges. |
+| Activity places | 5,179 | 46 disciplines across eight categories; each place has an official/operator/land-manager page naming the activity. 23,910 failed closed. Caving is a view of the cave layer, not a duplicate set. |
+| Trail lines | 1,407 | Clickable OpenStreetMap geometry for retained hiking, trail-running, mountain-biking and snow places, plus the 14-state Appalachian Trail as one route. Lines are not extra POIs. |
 | Tensleep routes | 12 | One sourced editorial route list; not a route catalogue. |
 
-The climbing layer is the clearest example of the intended compromise: publish
-the broad source index so discovery is useful, label source-only records plainly,
-and reserve “verified” for the smaller independently checked tier. The goal is
-not 50,000 records dressed as verified facts; it is a broad, honestly labelled
-base with an explicit confidence ladder.
+The climbing layer is the clearest example of the gate: the broad source index
+is kept for audit and rescanning, but only rows with their own positive access
+page ship. The goal is not 50,000 records dressed as verified facts; it is a
+smaller base where every visible record can be defended from its own source.
 
 Trail lines follow the same rule. The point remains the published place; the
 line is OpenStreetMap evidence for where that trail goes, simplified for the
@@ -222,9 +222,9 @@ operations are in [OPERATIONS.md](OPERATIONS.md).
 
 1. **Trust the published base.** Fix broken hierarchy and source links, keep
    quarantines out of search and bundles, and make every count reproducible.
-2. **Improve the verified tier without hiding the source-only tier.** Grow the
-   626 independently verified climbing records and the curated activity set;
-   do not relabel an OpenBeta row as verified.
+2. **Grow the shipped set with evidence.** Find positive access pages for more
+   of the source catalogue; never relabel an OpenBeta or Wikipedia identity row
+   as doable without that page.
 3. **Make weekly curation useful.** Review the candidate artifacts, accept a
    small number by hand and record why the rest were rejected.
 4. **Complete the place pages.** Every published record needs a useful page,

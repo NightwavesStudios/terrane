@@ -7,6 +7,7 @@ import {
 } from "./caveAudit";
 import { loadCatalogueShard } from "./catalogueShard";
 import { countryName } from "./countries";
+import { isDoabilityVerified } from "./doabilityStatus";
 import { slugify } from "./slugify";
 
 /**
@@ -125,7 +126,6 @@ type RawCave = [
 
 const DATA_ROOT = "/data/caves";
 const collator = new Intl.Collator("en", { sensitivity: "base" });
-
 /** A URL-safe identity for one entrance. The key keeps names from colliding. */
 export function caveSlug(name: string, key: string): string {
   return `${slugify(name || "cave")}-${key}`;
@@ -244,7 +244,8 @@ function toCave(row: RawCave): Cave {
     accessLabel: access.label,
     accessReason: accessReason ?? access.label,
     accessQid,
-    published: audit.published && access.published,
+    published:
+      audit.published && access.published && isDoabilityVerified("cave", systemKey),
   };
 }
 

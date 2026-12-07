@@ -12,11 +12,28 @@
  * allowed to lack a coordinate because it is a browse node, not a destination;
  * it is reported separately so the count is never hidden.
  */
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { importBundledModule } from "./script-utils.mjs";
 
 /** The 34 activity ids the catalogue may name. */
+const VERIFICATION_FILE = path.join("public", "data", "verification.json");
+
+/**
+ * The doability manifest is the visibility gate. When it exists, the validator
+ * checks only records the app can ship; a missing manifest keeps the older
+ * source-audit behaviour for fixture directories.
+ */
+function verifiedSets(root) {
+  const file = path.join(root, VERIFICATION_FILE);
+  if (!existsSync(file)) return null;
+  const manifest = JSON.parse(readFileSync(file, "utf8"));
+  return {
+    climbing: new Set(manifest.verified?.climbing ?? []),
+    cave: new Set(manifest.verified?.cave ?? []),
+  };
+}
+
 export const ACTIVITY_IDS = new Set([
   "kayaking",
   "canoeing",
@@ -65,6 +82,9 @@ export const ACTIVITY_GROUPS = [
   "snow-ice",
   "air",
 ];
+
+/** Four stable slug-hash chunks per activity category. */
+export const ACTIVITY_CHUNK_COUNT = 4;
 
 const CLIMBING_KINDS = new Set(["a", "c", "b"]);
 const CLIMBING_DISCIPLINES = new Set([
@@ -203,7 +223,7 @@ function duplicateSlugErrors(errors, family, ids) {
 }
 
 /**
- * Activity records: one bundle per category under public/data/activity.
+ * Activity records: four L2 chunks per category under public/data/activity.
  */
 export function validateActivityPlaces(root) {
   const errors = [];
@@ -212,85 +232,93 @@ export function validateActivityPlaces(root) {
   const dir = path.join(root, "public", "data", "activity");
 
   for (const group of ACTIVITY_GROUPS) {
-    const file = path.join(dir, `${group}.json`);
-    let bundle;
-    try {
-      bundle = readJson(file);
-    } catch {
-      error(errors, "activity", group, "missing_bundle", file);
-      continue;
-    }
-    if (!bundle || !Array.isArray(bundle.places)) {
-      error(errors, "activity", group, "malformed_bundle", "places is not an array");
-      continue;
-    }
-
-    for (const place of bundle.places) {
-      if (!place || typeof place !== "object" || Array.isArray(place)) {
-        error(errors, "activity", group, "malformed_record", "record is not an object");
+    for (let chunk = 0; chunk < ACTIVITY_CHUNK_COUNT; chunk += 1) {
+      const file = path.join(dir, group, `${chunk}.json`);
+      let bundle;
+      try {
+        bundle = readJson(file);
+      } catch {
+        error(errors, "activity", group, "missing_bundle", file);
         continue;
       }
-      const id = typeof place.slug === "string" ? place.slug : "(unknown)";
-      if (typeof place.slug !== "string" || !place.slug.trim()) {
-        error(errors, "activity", id, "missing_id", null);
-      }
-      if (typeof place.name !== "string" || !place.name.trim()) {
-        error(errors, "activity", id, "missing_name", null);
-      }
-      if (!coordinatesValid(place.lat, place.lon)) {
+      if (!bundle || !Array.isArray(bundle.places)) {
         error(
           errors,
           "activity",
-          id,
-          "invalid_coordinates",
-          `${place.lat}, ${place.lon}`,
+          group,
+          "malformed_bundle",
+          `chunk ${chunk}: places is not an array`,
         );
+        continue;
       }
-      if (!Array.isArray(place.activities) || place.activities.length === 0) {
-        error(errors, "activity", id, "missing_activity", null);
-      } else {
-        for (const activity of place.activities) {
-          if (!ACTIVITY_IDS.has(activity)) {
-            error(errors, "activity", id, "unknown_activity", String(activity));
+
+      for (const place of bundle.places) {
+        if (!place || typeof place !== "object" || Array.isArray(place)) {
+          error(errors, "activity", group, "malformed_record", "record is not an object");
+          continue;
+        }
+        const id = typeof place.slug === "string" ? place.slug : "(unknown)";
+        if (typeof place.slug !== "string" || !place.slug.trim()) {
+          error(errors, "activity", id, "missing_id", null);
+        }
+        if (typeof place.name !== "string" || !place.name.trim()) {
+          error(errors, "activity", id, "missing_name", null);
+        }
+        if (!coordinatesValid(place.lat, place.lon)) {
+          error(
+            errors,
+            "activity",
+            id,
+            "invalid_coordinates",
+            `${place.lat}, ${place.lon}`,
+          );
+        }
+        if (!Array.isArray(place.activities) || place.activities.length === 0) {
+          error(errors, "activity", id, "missing_activity", null);
+        } else {
+          for (const activity of place.activities) {
+            if (!ACTIVITY_IDS.has(activity)) {
+              error(errors, "activity", id, "unknown_activity", String(activity));
+            }
           }
         }
-      }
 
-      const sources = Array.isArray(place.sources)
-        ? place.sources.filter(
-            (source) =>
-              source && citationUrlIsResolvable(source.url),
-          )
-        : [];
-      if (sources.length === 0) {
-        error(errors, "activity", id, "missing_source", null);
-      } else {
-        const label = String(sources[0].label ?? "unspecified");
-        citations[label] = (citations[label] ?? 0) + 1;
-      }
-      if (!place.verification || typeof place.verification !== "object") {
-        error(errors, "activity", id, "missing_verification", null);
-      } else if (!activityVerificationValid(place.verification)) {
-        error(
-          errors,
-          "activity",
+        const sources = Array.isArray(place.sources)
+          ? place.sources.filter(
+              (source) =>
+                source && citationUrlIsResolvable(source.url),
+            )
+          : [];
+        if (sources.length === 0) {
+          error(errors, "activity", id, "missing_source", null);
+        } else {
+          const label = String(sources[0].label ?? "unspecified");
+          citations[label] = (citations[label] ?? 0) + 1;
+        }
+        if (!place.verification || typeof place.verification !== "object") {
+          error(errors, "activity", id, "missing_verification", null);
+        } else if (!activityVerificationValid(place.verification)) {
+          error(
+            errors,
+            "activity",
+            id,
+            "invalid_verification",
+            JSON.stringify({
+              status: place.verification.status ?? null,
+              method: place.verification.method ?? null,
+              source: place.verification.source ?? null,
+              checkedAt: place.verification.checkedAt ?? null,
+            }),
+          );
+        }
+
+        places.push({
           id,
-          "invalid_verification",
-          JSON.stringify({
-            status: place.verification.status ?? null,
-            method: place.verification.method ?? null,
-            source: place.verification.source ?? null,
-            checkedAt: place.verification.checkedAt ?? null,
-          }),
-        );
+          name: place.name,
+          lat: place.lat,
+          lon: place.lon,
+        });
       }
-
-      places.push({
-        id,
-        name: place.name,
-        lat: place.lat,
-        lon: place.lon,
-      });
     }
   }
 
@@ -319,6 +347,7 @@ export function validateClimbingSpots(root) {
   let urlCitations = 0;
   let openBetaCitations = 0;
   let checked = 0;
+  const gate = verifiedSets(root);
 
   let files;
   try {
@@ -347,10 +376,11 @@ export function validateClimbingSpots(root) {
         error(errors, "climbing", file, "malformed_record", null);
         continue;
       }
+      const key = String(row[1]);
+      if (gate && !gate.climbing.has(key)) continue;
       const auditCode = row[10];
       if (auditCode === 0) continue;
       checked += 1;
-      const key = String(row[1]);
       const id = key || "(unknown)";
       if (!CLIMBING_KEY.test(key)) {
         error(errors, "climbing", id, "invalid_source_key", key);
@@ -437,6 +467,7 @@ export function validateCaves(root) {
   const places = [];
   const dir = path.join(root, "data", "caves");
   let checked = 0;
+  const gate = verifiedSets(root);
 
   let files;
   try {
@@ -463,6 +494,7 @@ export function validateCaves(root) {
         error(errors, "cave", file, "malformed_record", null);
         continue;
       }
+      if (gate && !gate.cave.has(String(row[19]))) continue;
       const auditCode = row[22];
       const accessCode = row[23];
       const published =

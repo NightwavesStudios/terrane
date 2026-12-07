@@ -6,8 +6,13 @@ import type {
   Provenance,
   RouteListSeed,
 } from "../types/catalogue";
-import type { Peak } from "../types/geography";
+import type { Peak, PeakActivityId } from "../types/geography";
+import {
+  isPeakActivity,
+  peakActivityId,
+} from "../lib/peakActivity";
 import { LIST_SEEDS, type MountainList } from "./lists";
+import { isDoabilityVerified } from "../lib/doabilityStatus";
 import { WORLD_SUMMIT_PEAKS } from "./worldSummits";
 import {
   TENSLEEP_LIST,
@@ -104,6 +109,7 @@ function placeFor(peak: Peak): Place {
 }
 
 function objectiveFor(peak: Peak): Objective {
+  const activity = peakActivityId(peak);
   return {
     slug: peak.slug,
     name: peak.name,
@@ -112,6 +118,7 @@ function objectiveFor(peak: Peak): Objective {
     disciplines: [],
     elevationM: peak.elevationM,
     peak,
+    ...(activity ? { activity } : {}),
     sources: provenanceFor(peak),
   };
 }
@@ -307,30 +314,101 @@ const SEED_PEAKS: Peak[] = [
 ];
 
 /**
+ * A published summit must name an activity, not only a mountain.
+ *
+ * Publisher-list membership is a peak-bagging objective. A global-index
+ * summit needs a source-stated standard route. A bare Wikidata identity has
+ * neither, so it stays in the raw source snapshot and out of the catalogue.
+ */
+const ACTIVITY_PEAKS: Peak[] = SEED_PEAKS.filter(isPeakActivity);
+
+/** Identity-only summits retained in the source snapshot, never published. */
+export const IDENTITY_ONLY_PEAKS: Peak[] = SEED_PEAKS.filter(
+  (peak) => !isPeakActivity(peak),
+);
+
+/**
  * Publisher-list sub-summits that publish no coordinate.
  *
  * They stay here as the exclusion list the verification report counts, but they
  * are not shipped: a summit the catalogue cannot place is not a discoverable
  * POI. Their publisher list keeps the raw membership.
  */
-export const UNPLACEABLE_PEAKS: Peak[] = SEED_PEAKS.filter(
+export const UNPLACEABLE_PEAKS: Peak[] = ACTIVITY_PEAKS.filter(
   (peak) => !hasPublishedCoordinate(peak),
 );
 
-export const CATALOGUE: Catalogue = buildUnifiedCatalogue({
+/**
+ * The full source-level summit catalogue, before the doability gate. The
+ * verifier reads this so a discarded summit can be reconsidered on a later
+ * run; the app and its count surfaces read the gated `CATALOGUE` below.
+ */
+const SOURCE_CATALOGUE: Catalogue = buildUnifiedCatalogue({
   // Publisher-list objectives first, so an existing identity always wins, then
-  // the global index of mountains no list covers.
-  peaks: SEED_PEAKS.filter(hasPublishedCoordinate),
+  // the global index of mountains no list covers. Identity-only summits never
+  // enter the published catalogue.
+  peaks: ACTIVITY_PEAKS.filter(hasPublishedCoordinate),
   lists: peakListSeeds(LIST_SEEDS),
   places: [TENSLEEP_PLACE],
   objectives: TENSLEEP_ROUTES,
   routeLists: [TENSLEEP_LIST],
 });
 
-/** Peak-shaped projection of the catalogue, kept for existing consumers. */
+export const ALL_PEAKS: Peak[] = SOURCE_CATALOGUE.objectives.flatMap(
+  (objective) => (objective.peak ? [objective.peak] : []),
+);
+
+/** Source-level lists, before the doability gate. For verifiers and audits. */
+export const ALL_LISTS = SOURCE_CATALOGUE.lists;
+
+/** Source-level lookups, used only by audits and source-integrity tests. */
+export function getSourcePeak(slug: string): Peak | undefined {
+  return ALL_PEAKS.find((peak) => peak.slug === slug);
+}
+
+export function getSourceList(idOrSlug: string) {
+  return ALL_LISTS.find(
+    (list) => list.slug === idOrSlug || list.id === idOrSlug,
+  );
+}
+
+export function getSourceListForPeak(peak: Peak) {
+  return ALL_LISTS.filter((list) => list.objectiveSlugs.includes(peak.slug));
+}
+
+/** Only a summit with a positive doability verdict is shipped. */
+export const CATALOGUE: Catalogue = buildUnifiedCatalogue({
+  peaks: ALL_PEAKS.filter((peak) => isDoabilityVerified("peak", peak.slug)),
+  lists: peakListSeeds(LIST_SEEDS),
+  places: [TENSLEEP_PLACE],
+  objectives: TENSLEEP_ROUTES,
+  routeLists: [TENSLEEP_LIST],
+});
+
+/** Peak-shaped projection of the shipped catalogue. */
 export const PEAKS: Peak[] = CATALOGUE.objectives.flatMap((objective) =>
   objective.peak ? [objective.peak] : [],
 );
+
+const peakActivityCounts: Record<PeakActivityId, number> = {
+  hike: 0,
+  scramble: 0,
+  mountaineering: 0,
+  "peak-bagging": 0,
+};
+for (const peak of PEAKS) {
+  const activity = peakActivityId(peak);
+  if (activity) peakActivityCounts[activity] += 1;
+}
+
+/** Activity admission totals for the published peak layer. */
+export const PEAK_ACTIVITY_COUNTS = {
+  sourceSummits: SEED_PEAKS.length,
+  published: PEAKS.length,
+  unplaceable: UNPLACEABLE_PEAKS.length,
+  identityOnly: IDENTITY_ONLY_PEAKS.length,
+  byActivity: peakActivityCounts,
+} as const;
 export const ROUTE_OBJECTIVES: Objective[] = CATALOGUE.objectives.filter(
   (objective) => objective.kind !== "summit",
 );

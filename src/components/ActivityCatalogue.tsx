@@ -1,9 +1,6 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import DoabilityBadge from "./DoabilityBadge";
 import { catalogueActivityCount } from "../lib/catalogueCounts";
-import { isDoabilityVerified } from "../lib/doabilityStatus";
-import { verifiedActivityCount } from "../lib/gateCounts";
 import {
   ACTIVITY_META,
   activityDisciplineOptions,
@@ -50,16 +47,12 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
   const [query, setQuery] = useState("");
   const [activity, setActivity] = useState<ActivityId | "all">("all");
   const [country, setCountry] = useState("all");
-  const [doability, setDoability] = useState<"verified" | "source" | "all">(
-    "verified",
-  );
   const [visible, setVisible] = useState(PAGE_SIZE);
   const [loaded, setLoaded] = useState<ActivityGroupData | null>(null);
   const [loadError, setLoadError] = useState("");
   const [attempt, setAttempt] = useState(0);
   const deferredQuery = useDeferredValue(query);
   const groupActivities = activityDisciplineOptions(group);
-  const verifiedTotal = verifiedActivityCount(group);
   const recordCatalogue = RECORD_CATALOGUES[group];
 
   useEffect(() => {
@@ -88,7 +81,6 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
     setVisible(PAGE_SIZE);
     setActivity("all");
     setCountry("all");
-    setDoability("verified");
   }, [group]);
 
   useEffect(() => {
@@ -96,24 +88,7 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
   }, [deferredQuery, activity, country]);
 
   const groupPlaces = loaded?.places ?? [];
-  const verifiedPlaces = useMemo(
-    () =>
-      groupPlaces.filter((place) => isDoabilityVerified("activity", place.slug)),
-    [groupPlaces],
-  );
-  const sourceOnlyPlaces = useMemo(
-    () =>
-      groupPlaces.filter(
-        (place) => !isDoabilityVerified("activity", place.slug),
-      ),
-    [groupPlaces],
-  );
-  const basePlaces =
-    doability === "verified"
-      ? verifiedPlaces
-      : doability === "source"
-        ? sourceOnlyPlaces
-        : groupPlaces;
+  const basePlaces = groupPlaces;
   const groupDisciplineCounts = useMemo(() => {
     const counts = new Map<ActivityId, number>();
     for (const place of basePlaces) {
@@ -187,32 +162,6 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
               ))}
             </select>
           </label>
-          <label className="form-field">
-            <span>Verification</span>
-            <select
-              value={doability}
-              onChange={(event) => {
-                setDoability(
-                  event.target.value as "verified" | "source" | "all",
-                );
-                setCountry("all");
-              }}
-              disabled={!loaded}
-            >
-              <option value="verified">
-                Doability verified ({" "}
-                {loaded ? count(verifiedPlaces.length) : "…"})
-              </option>
-              <option value="source">
-                Source-only, not verified ({" "}
-                {loaded ? count(sourceOnlyPlaces.length) : "…"})
-              </option>
-              <option value="all">
-                All source-admitted ({" "}
-                {loaded ? count(groupPlaces.length) : "…"})
-              </option>
-            </select>
-          </label>
         </div>
 
         <div className="place-styles" role="group" aria-label={`Filter ${activityGroupLabel(group)} by discipline`}>
@@ -226,9 +175,7 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
             All{" "}
             <small>
               {count(
-                loaded
-                  ? basePlaces.length
-                  : verifiedTotal,
+                loaded ? basePlaces.length : catalogueActivityCount(group),
               )}
             </small>
           </button>
@@ -253,19 +200,11 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
         <div className="results-meta">
           <span>
             {loaded
-              ? `Showing ${count(Math.min(visible, filtered.length))} of ${count(filtered.length)} ${
-                  doability === "verified"
-                    ? "doability-verified"
-                    : doability === "source"
-                      ? "source-only"
-                      : "source-admitted"
-                } ${activityGroupLabel(group).toLowerCase()} places`
-              : `Loading ${count(verifiedTotal)} doability-verified ${activityGroupLabel(group).toLowerCase()} places…`}
+              ? `Showing ${count(Math.min(visible, filtered.length))} of ${count(filtered.length)} ${activityGroupLabel(group).toLowerCase()} places`
+              : `Loading ${count(catalogueActivityCount(group))} ${activityGroupLabel(group).toLowerCase()} places…`}
           </span>
           <span>
-            {count(verifiedTotal)} verified ·{" "}
-            {count(catalogueActivityCount(group))} source-admitted in this
-            category
+            {count(catalogueActivityCount(group))} places in this category
             {hasPlaces ? ` · ${count(countries.length)} countries` : ""} ·
             checked {ACTIVITY_META.checkedAt}
           </span>
@@ -329,10 +268,6 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
                   </p>
                 </div>
                 <div className="list-index__progress">
-                  <DoabilityBadge
-                    verified={isDoabilityVerified("activity", place.slug)}
-                    compact
-                  />
                   <span className="list-index__meta">{activityPlaceSummary(place)}</span>
                   <span className="list-index__meta">
                     {place.links?.[0]?.label ?? "Source checked"}
@@ -384,13 +319,10 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
       ) : null}
 
       <p className="page-footnote">
-        {count(verifiedTotal)}{" "}
-        {activityGroupLabel(group).toLowerCase()} places are doability-verified;
-        the rest of the {count(catalogueActivityCount(group))} source-admitted
-        records are source-only and labelled not verified. Every primary source resolves and
-        mentions the activity; each record still carries a checked date because
-        access, permits and conditions can change. These are not route guides
-        and no record is a booking or a guided tour.
+        Every {activityGroupLabel(group).toLowerCase()} place is a source-backed
+        outdoor place. Each record carries a checked date because access,
+        permits and conditions can change. These are not route guides and no
+        record is a booking or a guided tour.
       </p>
     </>
   );

@@ -56,6 +56,7 @@ const CLIMBING_DIR = path.join(ROOT, "data", "climbing-spots");
 const CAVE_DIR = path.join(ROOT, "data", "caves");
 const SUMMIT_FILE = path.join(ROOT, "data", "world-summits.json");
 const VERDICTS_FILE = path.join(ROOT, "data", "poi-doability-verdicts.json");
+const PRUNE_FILE = path.join(ROOT, "data", "poi-doability-prune-report.json");
 const REPORT_JSON = path.join(ROOT, "data", "poi-doability-report.json");
 const REPORT_MD = path.join(ROOT, "data", "poi-doability-report.md");
 const MANIFEST_FILE = path.join(ROOT, "public", "data", "verification.json");
@@ -260,8 +261,8 @@ async function loadPeakModule() {
       ROOT,
       "doability-peaks",
       [
-        'export { PEAKS } from "./src/data/catalogue.ts";',
-        'export { PEAK_AREAS } from "./src/lib/peakAreas.ts";',
+        'export { ALL_PEAKS } from "./src/data/catalogue.ts";',
+        'export { ALL_PEAK_AREAS } from "./src/lib/peakAreas.ts";',
         "",
       ].join("\n"),
     );
@@ -636,7 +637,7 @@ async function main() {
   }
   const summitData = readJson(SUMMIT_FILE);
   const peakModule = await loadPeakModule();
-  const peaks = peakModule?.PEAKS ?? summitData.records ?? [];
+  const peaks = peakModule?.ALL_PEAKS ?? summitData.records ?? [];
   const articleByQid = new Map(
     (summitData.records ?? [])
       .filter((record) => record.qid && record.article)
@@ -862,6 +863,13 @@ async function main() {
     version: 1,
     registryVersion: DOABILITY_REGISTRY_VERSION,
     generatedAt: startedAt.toISOString(),
+    fields: ["id", "verified", "reason", "evidenceUrl", "checkedAt"],
+    types: {
+      activities: "activity",
+      climbing: "climbing",
+      caves: "cave",
+      peaks: "peak",
+    },
     totals,
     records: {
       activities: activities.map((record) => [
@@ -989,6 +997,65 @@ async function main() {
     writeJson(VERDICTS_FILE, verdicts);
     writeJson(REPORT_JSON, report);
     writeJson(MANIFEST_FILE, manifest);
+
+    const removedRecords = [];
+    for (const [category, rows] of Object.entries(verdicts.records)) {
+      const type = verdicts.types[category];
+      for (const row of rows) {
+        if (row[1] === 1) continue;
+        removedRecords.push({
+          id: row[0],
+          type,
+          reason: row[2],
+          evidenceUrl: row[3] ?? null,
+          checkedAt: row[4] ?? null,
+        });
+      }
+    }
+    const removedByReason = removedRecords.reduce((counts, record) => {
+      const key = `${record.type}:${record.reason}`;
+      counts[key] = (counts[key] ?? 0) + 1;
+      return counts;
+    }, {});
+    const removedByType = removedRecords.reduce((counts, record) => {
+      counts[record.type] = (counts[record.type] ?? 0) + 1;
+      return counts;
+    }, {});
+    writeJson(PRUNE_FILE, {
+      version: 1,
+      generatedAt: report.generatedAt,
+      command: "npm run verify:doability",
+      fields: ["id", "type", "reason", "evidenceUrl", "checkedAt"],
+      totals: {
+        seen: totals.seen,
+        shipped: totals.verified,
+        removed: totals.unverified,
+      },
+      removedByType,
+      removedByReason: Object.fromEntries(
+        Object.entries(removedByReason).sort((left, right) => right[1] - left[1]),
+      ),
+      records: removedRecords,
+    });
+
+    try {
+      const { applyDoabilityGate } = await import(
+        "./apply-doability-gate.mjs"
+      );
+      applyDoabilityGate();
+      const { execFileSync } = await import("node:child_process");
+      execFileSync(process.execPath, ["scripts/verify-shipped-doability.mjs"], {
+        stdio: "inherit",
+        env: process.env,
+      });
+    } catch (error) {
+      console.error(
+        `  Shipped gate failed: ${
+          error instanceof Error ? error.message : error
+        }`,
+      );
+      process.exitCode = 1;
+    }
   }
 
   const lines = [

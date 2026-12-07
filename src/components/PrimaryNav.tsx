@@ -13,6 +13,7 @@ interface NavItem {
 const items: NavItem[] = [
   { to: "/", label: "Explore", icon: "compass" },
   { to: "/places", label: "Places", icon: "pin" },
+  { to: "/experiences", label: "Experiences", icon: "route" },
   { to: "/collections", label: "Saved", icon: "star" },
 ];
 
@@ -102,6 +103,10 @@ export default function PrimaryNav() {
         >
           <Icon name="pin" size={20} />
           <span>Places</span>
+        </NavLink>
+        <NavLink to="/experiences" className={linkClass}>
+          <Icon name="route" size={20} />
+          <span>Experiences</span>
         </NavLink>
         <Link to="/?search=1" className="nav-link nav-link--search-mobile">
           <Icon name="search" size={20} />

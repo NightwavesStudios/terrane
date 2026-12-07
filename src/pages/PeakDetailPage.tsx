@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import DoabilityBadge from "../components/DoabilityBadge";
 import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
@@ -11,6 +10,11 @@ import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import { PEAKS, getListForPeak, getPeak, peakRankInList } from "../data/catalogue";
 import { peakDoabilitySource } from "../lib/verifiedPeaks";
 import { ascentStyleLabel } from "../lib/ascent";
+import {
+  peakActivityBasis,
+  peakActivityId,
+  peakActivityLabel,
+} from "../lib/peakActivity";
 import { formatElevation } from "../lib/format";
 import {
   mountainProjectSearchUrl,
@@ -142,22 +146,25 @@ export default function PeakDetailPage() {
     return (
       <div className="content-page">
         <PageHeader
-          eyebrow="Summits / Not found"
+          eyebrow="Peak activities / Not found"
           title={
             <>
-              No summit <span className="display-italic">record.</span>
+              No peak <span className="display-italic">activity.</span>
             </>
           }
-          description={`“${slug}” is not one of the ${PEAKS.length.toLocaleString("en-US")} source-admitted summits.`}
+          description={`“${slug}” is not one of the ${PEAKS.length.toLocaleString("en-US")} published peak activities.`}
         />
         <Link to="/summits" className="text-link">
-          Back to all summits <span aria-hidden="true">→</span>
+          Back to all peak activities <span aria-hidden="true">→</span>
         </Link>
       </div>
     );
   }
 
   const lists = getListForPeak(peak);
+  const activity = peakActivityId(peak);
+  const activityLabel = peakActivityLabel(activity);
+  const activityBasis = peakActivityBasis(peak);
   const area = areaForPeak(peak);
   const primaryList = lists[0];
   const primaryRank = peakRankInList(peak, primaryList?.id);
@@ -165,7 +172,7 @@ export default function PeakDetailPage() {
   /* The label must describe the URL it is attached to: a live source with no
      label never borrows a publisher-list name. */
   const sourceName = doabilitySource
-    ? `${doabilitySource.label ?? "Live doability source"} (live doability source)`
+    ? `${doabilitySource.label ?? "Source page"}`
     : primaryList
       ? sourceLabel(primaryList.id)
       : "Wikidata item";
@@ -187,7 +194,7 @@ export default function PeakDetailPage() {
   return (
     <div className="content-page content-page--detail">
       <nav className="spot-breadcrumbs" aria-label="Breadcrumb">
-        <Link to="/summits">Summits</Link>
+        <Link to="/summits">Peak activities</Link>
         <span className="spot-breadcrumbs__part">
           <span className="spot-breadcrumbs__sep" aria-hidden="true">›</span>
           <span aria-current="page">{peak.name}</span>
@@ -198,7 +205,8 @@ export default function PeakDetailPage() {
         <header className="peak-hero">
           <div className="peak-hero__intro">
             <p className="eyebrow">
-              {primaryList?.title ?? "Global summit index"}
+              {activityLabel ? `${activityLabel} · ` : ""}
+              {primaryList?.title ?? "Source-stated route"}
               {typeof primaryRank === "number" ? (
                 <>
                   {" "}
@@ -207,7 +215,6 @@ export default function PeakDetailPage() {
               ) : null}
             </p>
             <h1>{peak.name}</h1>
-            <DoabilityBadge verified={Boolean(doabilitySource)} />
           </div>
 
           <div className="peak-hero__aside">
@@ -255,7 +262,7 @@ export default function PeakDetailPage() {
         <dl className="peak-facts" aria-label={`${peak.name} facts`}>
           <div>
             <dt>Activity</dt>
-            <dd>Summit ascent</dd>
+            <dd>{activityLabel}</dd>
           </div>
           <div>
             <dt>Country</dt>
@@ -282,7 +289,9 @@ export default function PeakDetailPage() {
                 ? ascentStyleLabel(peak.ascent)
                 : peak.ascentLabel
                   ? "Not classified"
-                  : "Not recorded"}
+                  : activityBasis === "list"
+                    ? "Not recorded (list objective)"
+                    : "Not recorded"}
             </dd>
           </div>
           <div>
@@ -307,21 +316,26 @@ export default function PeakDetailPage() {
 
         <section className="poi-about" aria-labelledby="peak-about-title">
           <div className="poi-section-head">
-            <p className="eyebrow">The summit</p>
-            <h2 id="peak-about-title">About this summit</h2>
+            <p className="eyebrow">The activity</p>
+            <h2 id="peak-about-title">About this peak activity</h2>
             <span className="poi-badge poi-badge--quiet">Source note</span>
           </div>
           <p className="poi-about__copy">{aboutText}</p>
+          <p className="poi-about__pending">
+            {activityBasis === "list"
+              ? `Activity: ${activityLabel}. The publisher list defines this summit as an ascent objective; it does not state a route character, grade or access.`
+              : `Activity: ${activityLabel}, from the source's standard-route description. That is a route character, not a conditions report.`}
+          </p>
           <p className="poi-about__pending">
             This is a source-derived orientation, not a human-written guide.
             Route grades, access and conditions stay with the linked source.
           </p>
           <p className="poi-about__pending">
-            {doabilitySource
-              ? "This summit passed a live exact doability source check. The linked source establishes that this is a named place for a summit visit; it is not a route guide, a conditions report or a guarantee of legal access."
-              : "This summit is source-admitted but has not passed a live exact doability source check. The linked record establishes its identity; it is not a verification that a visit is currently open or permitted."}{" "}
-            Confirm routes, closures and permission with the land manager or
-            guidebook before travelling.
+            This peak activity is published from its source record. The linked
+            source establishes the summit and activity; it is not a route
+            guide, a conditions report or a guarantee of legal access. Confirm
+            routes, closures and permission with the land manager or guidebook
+            before travelling.
           </p>
         </section>
 
@@ -378,7 +392,7 @@ export default function PeakDetailPage() {
                     ]
                   : []
               }
-              note="Terrane records the summit, its facts and its publisher lists. Route grades, beta, access and conditions stay with the source."
+              note="Terrane records the summit, its activity and its publisher lists. Route grades, beta, access and conditions stay with the source."
             />
           </aside>
         </div>
@@ -431,14 +445,15 @@ export default function PeakDetailPage() {
             <p className="eyebrow">Checked</p>
             <p>
               {doabilitySource?.checkedAt
-                ? `${doabilitySource.class.replaceAll("_", " ")} · live check ${new Date(doabilitySource.checkedAt).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}`
+                ? `${doabilitySource.class.replaceAll("_", " ")} · source checked ${new Date(doabilitySource.checkedAt).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}`
                 : primaryList
                   ? "Publisher-list membership · identity only"
                   : "Wikidata identity item · not a survey"}
             </p>
             <p className="poi-source__note">
-              A summit record is not a route, an access check or a conditions
-              report. A missing prominence or coordinate stays unknown.
+              A peak activity record is not a route guide, an access check or a
+              conditions report. A missing prominence, coordinate or route
+              character stays unknown.
             </p>
           </div>
         </footer>

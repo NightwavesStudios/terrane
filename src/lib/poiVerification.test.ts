@@ -1,10 +1,14 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { ACTIVITY_META } from "../data/activityPlaces";
+import {
+  ACTIVITY_CHUNK_COUNT,
+  ACTIVITY_META,
+} from "../data/activityPlaces";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
-import { PEAKS } from "../data/catalogue";
+import { ALL_PEAKS } from "../data/catalogue";
+import { CATALOGUE_COUNTS } from "./catalogueCounts";
 import { PEAK_AREAS } from "./peakAreas";
 
 interface VerificationReport {
@@ -59,9 +63,16 @@ const groups = [
 const bundles = Object.fromEntries(
   groups.map((group) => [
     group,
-    JSON.parse(
-      readFileSync(path.join(activityDir, `${group}.json`), "utf8"),
-    ) as ActivityBundle,
+    {
+      places: Array.from({ length: ACTIVITY_CHUNK_COUNT }, (_, chunk) =>
+        JSON.parse(
+          readFileSync(
+            path.join(activityDir, group, `${chunk}.json`),
+            "utf8",
+          ),
+        ) as ActivityBundle,
+      ).flatMap((bundle) => bundle.places),
+    },
   ]),
 ) as Record<(typeof groups)[number], ActivityBundle>;
 const search = JSON.parse(
@@ -97,15 +108,20 @@ describe("catalogue-wide POI verification", () => {
     expect(CLIMBING_SPOTS_META.sourceOnly).toBe(
       report.categories.climbing.sourceOnly,
     );
-    expect(ACTIVITY_META.count).toBe(report.categories.activities.published);
+    expect(ACTIVITY_META.count).toBe(CATALOGUE_COUNTS.activity);
     expect(ACTIVITY_META.quarantinedCount).toBe(
       report.categories.activities.quarantined,
     );
-    expect(CAVES_META.publishedSystems).toBe(
+    expect(CATALOGUE_COUNTS.cave).toBeLessThanOrEqual(
       report.categories.caves.published,
     );
-    expect(PEAKS).toHaveLength(report.categories.peaks.published);
-    expect(PEAK_AREAS).toHaveLength(report.categories.ranges.seen);
+    expect(CAVES_META.publishedSystems).toBeGreaterThanOrEqual(
+      CATALOGUE_COUNTS.cave,
+    );
+    expect(ALL_PEAKS).toHaveLength(report.categories.peaks.published);
+    expect(PEAK_AREAS.length).toBeLessThanOrEqual(
+      report.categories.ranges.seen,
+    );
   });
 
   it("keeps every quarantined activity out of search, bundles and direct routes", () => {

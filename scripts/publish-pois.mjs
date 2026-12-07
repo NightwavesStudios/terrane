@@ -64,11 +64,23 @@ const verified =
     "Rebuild activity bundles and catalogue verdicts",
     "scripts/verify-poi-catalogue.mjs",
   );
-const validated =
+const gated =
   verified &&
+  run(
+    "Apply the doability gate to shipped activity payloads",
+    "scripts/apply-doability-gate.mjs",
+  );
+const validated =
+  gated &&
   run(
     "Validate shipped POI payloads",
     "scripts/validate-published-pois.mjs",
+  );
+const gateChecked =
+  validated &&
+  run(
+    "Verify every shipped record has positive doability evidence",
+    "scripts/verify-shipped-doability.mjs",
   );
 
 const summary = {
@@ -90,4 +102,4 @@ const failed = steps.filter((step) => step.status === "failed");
 console.log(`\n[publish] ${failed.length ? "FAILED" : "complete"} (${steps.length} steps)`);
 console.log("[publish] summary: artifacts/publish-pois-summary.json");
 console.log("[publish] report: data/poi-publish-report.json");
-if (!validated || failed.length) process.exitCode = 1;
+if (!gateChecked || failed.length) process.exitCode = 1;

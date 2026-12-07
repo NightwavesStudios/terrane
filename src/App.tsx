@@ -6,6 +6,7 @@ import AreasPage from "./pages/AreasPage";
 import CaveDetailPage from "./pages/CaveDetailPage";
 import CollectionsPage from "./pages/CollectionsPage";
 import DataPage from "./pages/DataPage";
+import ExperiencesPage from "./pages/ExperiencesPage";
 import ExplorePage from "./pages/ExplorePage";
 import ListDetailPage from "./pages/ListDetailPage";
 import ModerationPage from "./pages/ModerationPage";
@@ -37,6 +38,7 @@ export function AppRoutes() {
             <Route path="summits" element={<PlacesPage key="summits" initialTab="summits" />} />
             <Route path="places" element={<PlacesPage key="places" />} />
             <Route path="places/:slug" element={<PlaceDetailPage />} />
+            <Route path="experiences" element={<ExperiencesPage />} />
             <Route path="activities" element={<PlacesPage key="activities" initialTab="paddling" />} />
             <Route path="activities/climbing" element={<PlacesPage key="climbing-activities" initialTab="climbing" />} />
             <Route path="activities/mountains-trails" element={<PlacesPage key="mountains-trails" initialTab="mountains-trails" />} />

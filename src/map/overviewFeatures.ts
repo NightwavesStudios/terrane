@@ -4,7 +4,7 @@ import type { Peak } from "../types/geography";
 import { isDoabilityVerified } from "../lib/doabilityStatus";
 import type {
   ActivityGroupId,
-  ActivityPlace,
+  ActivityMapPlace,
 } from "../types/activity";
 
 /**
@@ -51,7 +51,7 @@ export interface OverviewFeature {
 }
 
 export interface OverviewInput {
-  activities: Partial<Record<ActivityGroupId, readonly ActivityPlace[]>>;
+  activities: Partial<Record<ActivityGroupId, readonly ActivityMapPlace[]>>;
   peaks: readonly Peak[];
   spots: readonly ClimbingSpot[];
   caves: readonly CaveSystem[];
@@ -103,7 +103,7 @@ export function buildOverviewFeatures({
 
   for (const [group, places] of Object.entries(activities) as [
     ActivityGroupId,
-    readonly ActivityPlace[] | undefined,
+    readonly ActivityMapPlace[] | undefined,
   ][]) {
     for (const place of places ?? []) {
       const feature = point(

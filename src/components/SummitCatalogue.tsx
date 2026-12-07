@@ -3,9 +3,11 @@ import EmptyState from "./EmptyState";
 import PeakTable from "./PeakTable";
 import SearchField from "./SearchField";
 import { LISTS, PEAKS, listShortName, peakListLabel } from "../data/catalogue";
-import { GATE_COUNTS } from "../lib/gateCounts";
-import { isDoabilityVerified } from "../lib/doabilityStatus";
-import { ASCENT_STYLES, ascentStyleLabel } from "../lib/ascent";
+import {
+  PEAK_ACTIVITY_OPTIONS,
+  peakActivityId,
+  peakActivityLabel,
+} from "../lib/peakActivity";
 import { useRecord } from "../state/RecordContext";
 
 const PAGE_SIZE = 120;
@@ -20,53 +22,34 @@ export default function SummitCatalogue() {
   const { units } = useRecord();
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState("all");
-  const [ascent, setAscent] = useState("all");
-  const [doability, setDoability] = useState<"verified" | "source" | "all">(
-    "verified",
-  );
+  const [activity, setActivity] = useState("all");
   const [sort, setSort] = useState("elevation");
   const [visible, setVisible] = useState(PAGE_SIZE);
 
-  const ascentCounts = useMemo(() => {
-    const counts: Record<string, number> = {
-      hike: 0,
-      scramble: 0,
-      mountaineering: 0,
-      unclassified: 0,
-    };
+  const activityCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const option of PEAK_ACTIVITY_OPTIONS) counts[option.id] = 0;
     for (const peak of PEAKS) {
-      if (doability === "verified" && !isDoabilityVerified("peak", peak.slug)) {
-        continue;
-      }
-      if (doability === "source" && isDoabilityVerified("peak", peak.slug)) {
-        continue;
-      }
-      counts[peak.ascent ?? "unclassified"] += 1;
+      const id = peakActivityId(peak);
+      if (id) counts[id] += 1;
     }
     return counts;
-  }, [doability]);
+  }, []);
 
   const peaks = useMemo(() => {
     const term = query.trim().toLowerCase();
     const filtered = PEAKS.filter((peak) => {
-      if (doability === "verified" && !isDoabilityVerified("peak", peak.slug)) {
-        return false;
-      }
-      if (doability === "source" && isDoabilityVerified("peak", peak.slug)) {
-        return false;
-      }
       const matches =
         !term ||
         peak.name.toLowerCase().includes(term) ||
         (peak.range ?? "").toLowerCase().includes(term) ||
         (peak.location ?? "").toLowerCase().includes(term) ||
-        ascentStyleLabel(peak.ascent).toLowerCase().includes(term) ||
+        peakActivityLabel(peakActivityId(peak)).toLowerCase().includes(term) ||
         peakListLabel(peak).toLowerCase().includes(term);
       if (!matches) return false;
       const listFilter = listFilters.find((item) => item.id === filter);
       if (listFilter) return peak.listIds?.includes(listFilter.id);
-      if (ascent === "unclassified") return !peak.ascent;
-      if (ascent !== "all") return peak.ascent === ascent;
+      if (activity !== "all") return peakActivityId(peak) === activity;
       return true;
     });
 
@@ -77,11 +60,11 @@ export default function SummitCatalogue() {
         (a.elevationFt ?? a.elevationM * 3.28084)
       );
     });
-  }, [query, filter, ascent, sort, doability]);
+  }, [query, filter, activity, sort]);
 
   useEffect(() => {
     setVisible(PAGE_SIZE);
-  }, [query, filter, ascent, sort, doability]);
+  }, [query, filter, activity, sort]);
 
   return (
     <>
@@ -90,8 +73,8 @@ export default function SummitCatalogue() {
         aria-label="Catalogue discovery controls"
       >
         <SearchField
-          label="Search the summits"
-          placeholder="Search a summit, range or list"
+          label="Search the peak activities"
+          placeholder="Search a peak, range, list or activity"
           onChange={setQuery}
           onSubmit={setQuery}
         />
@@ -102,7 +85,7 @@ export default function SummitCatalogue() {
             value={filter}
             onChange={(event) => setFilter(event.target.value)}
           >
-            <option value="all">All summits</option>
+            <option value="all">All peak activities</option>
             <optgroup label="Publisher lists">
               {listFilters.map((item) => (
                 <option key={item.id} value={item.id}>
@@ -114,41 +97,17 @@ export default function SummitCatalogue() {
         </label>
 
         <label className="select-field">
-          <span>Ascent</span>
+          <span>Activity</span>
           <select
-            value={ascent}
-            onChange={(event) => setAscent(event.target.value)}
+            value={activity}
+            onChange={(event) => setActivity(event.target.value)}
           >
-            <option value="all">Any ascent</option>
-            {ASCENT_STYLES.map((style) => (
-              <option key={style.id} value={style.id}>
-                {style.label} ({ascentCounts[style.id]})
+            <option value="all">Any activity</option>
+            {PEAK_ACTIVITY_OPTIONS.map((option) => (
+              <option key={option.id} value={option.id}>
+                {option.label} ({activityCounts[option.id]})
               </option>
             ))}
-            <option value="unclassified">
-              Not recorded ({ascentCounts.unclassified})
-            </option>
-          </select>
-        </label>
-
-        <label className="select-field">
-          <span>Verification</span>
-          <select
-            value={doability}
-            onChange={(event) =>
-              setDoability(
-                event.target.value as "verified" | "source" | "all",
-              )
-            }
-          >
-            <option value="verified">
-              Doability verified ({GATE_COUNTS.peak.verified})
-            </option>
-            <option value="source">
-              Source-only, not verified (
-              {PEAKS.length - GATE_COUNTS.peak.verified})
-            </option>
-            <option value="all">All source-admitted ({PEAKS.length})</option>
           </select>
         </label>
 
@@ -165,12 +124,9 @@ export default function SummitCatalogue() {
         <span>
           Showing {Math.min(visible, peaks.length).toLocaleString("en-US")} of{" "}
           {peaks.length.toLocaleString("en-US")}{" "}
-          {peaks.length === 1 ? "summit" : "summits"}
+          {peaks.length === 1 ? "peak activity" : "peak activities"}
         </span>
-        <span>
-          {GATE_COUNTS.peak.verified.toLocaleString("en-US")} doability-verified
-          · {PEAKS.length.toLocaleString("en-US")} source-admitted
-        </span>
+        <span>{PEAKS.length.toLocaleString("en-US")} published</span>
       </div>
 
       {peaks.length ? (
@@ -190,8 +146,8 @@ export default function SummitCatalogue() {
         </>
       ) : (
         <EmptyState
-          eyebrow="No matching summits"
-          title="No summit matches that filter."
+          eyebrow="No matching peak activities"
+          title="No peak activity matches that filter."
           description="Try another name, clear the search, or show the full catalogue."
         >
           <button
@@ -200,11 +156,10 @@ export default function SummitCatalogue() {
             onClick={() => {
               setQuery("");
               setFilter("all");
-              setAscent("all");
-              setDoability("verified");
+              setActivity("all");
             }}
           >
-            Show all {GATE_COUNTS.peak.verified} verified{" "}
+            Show all {PEAKS.length.toLocaleString("en-US")} peak activities{" "}
             <span aria-hidden="true">→</span>
           </button>
         </EmptyState>

@@ -21,7 +21,6 @@ export const OVERVIEW_PIE_PIXEL_RATIO = 2;
 
 /** The generated image is this many CSS pixels across. */
 const ICON_SIZE = 64;
-const SEPARATOR_WIDTH = 2;
 
 /** The icon size that draws the generated pie at `diameter` CSS pixels. */
 export function overviewPieIconSize(diameter: number): number {
@@ -66,23 +65,6 @@ function drawPie(context: CanvasRenderingContext2D, size: number, colors: string
     context.fill();
   }
 
-  /* Thin interior spokes keep neighbouring categories distinct without
-     drawing a border around the outside of the pie. */
-  if (colors.length > 1) {
-    context.lineWidth = SEPARATOR_WIDTH;
-    context.strokeStyle = "rgba(5, 7, 12, 0.38)";
-    context.lineCap = "butt";
-    for (let index = 0; index < colors.length; index++) {
-      const angle = start + index * slice;
-      context.beginPath();
-      context.moveTo(center, center);
-      context.lineTo(
-        center + Math.cos(angle) * (radius - 0.5),
-        center + Math.sin(angle) * (radius - 0.5),
-      );
-      context.stroke();
-    }
-  }
 }
 
 /** A ready-to-add image, or null when the mask names no category. */

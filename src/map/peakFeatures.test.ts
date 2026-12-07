@@ -26,16 +26,12 @@ describe("buildPeakFeatures", () => {
 
   it("does not duplicate a peak shared by several lists", () => {
     const features = buildPeakFeatures(PEAKS);
-    for (const slug of [
-      "scafell-pike",
-      "merrick",
-      "mount-washington",
-      "kilimanjaro",
-      "ojos-del-salado",
-    ]) {
-      expect(getPeak(slug)?.listIds?.length).toBeGreaterThan(1);
+    const shared = PEAKS.filter((peak) => (peak.listIds?.length ?? 0) > 1);
+    expect(shared.length).toBeGreaterThan(0);
+    for (const peak of shared) {
+      expect(getPeak(peak.slug)?.listIds?.length).toBeGreaterThan(1);
       expect(
-        features.filter((feature) => feature.properties.slug === slug),
+        features.filter((feature) => feature.properties.slug === peak.slug),
       ).toHaveLength(1);
     }
   });
@@ -82,6 +78,23 @@ describe("buildPeakFeatures", () => {
 
     expect(lowProminence && peakMapTier(lowProminence)).toBe("local");
     expect(midProminence && peakMapTier(midProminence)).toBe("regional");
+  });
+
+  it("carries the source-stated activity for every published peak", () => {
+    const features = buildPeakFeatures(PEAKS);
+    for (const feature of features) {
+      expect(feature.properties.activity).toMatch(
+        /^(hike|scramble|mountaineering|peak-bagging)$/,
+      );
+    }
+    expect(
+      features.find((feature) => feature.properties.slug === "camelback-mountain")
+        ?.properties.activity,
+    ).toBe("hike");
+    expect(
+      features.find((feature) => feature.properties.slug === "k2")
+        ?.properties.activity,
+    ).toBe("peak-bagging");
   });
 
   it("omits peaks without coordinates rather than placing a placeholder", () => {

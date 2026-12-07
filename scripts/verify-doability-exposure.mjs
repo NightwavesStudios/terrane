@@ -34,7 +34,12 @@ function fail(message) {
 const manifest = readJson(MANIFEST);
 const verdicts = readJson(VERDICTS);
 const activity = GROUPS.flatMap((group) =>
-  readJson(path.join(ROOT, "public", "data", "activity", `${group}.json`)).places,
+  [0, 1, 2, 3].flatMap(
+    (chunk) =>
+      readJson(
+        path.join(ROOT, "public", "data", "activity", group, `${chunk}.json`),
+      ).places ?? [],
+  ),
 );
 const climbing = [];
 for (const file of readdirSync(path.join(ROOT, "data", "climbing-spots")).filter(
@@ -54,12 +59,12 @@ async function loadCataloguePeaks() {
   const module = await importBundledModule(
     ROOT,
     "exposure-peaks",
-    'export { PEAKS } from "./src/data/catalogue.ts";\n',
+    'export { PEAKS, ALL_PEAKS } from "./src/data/catalogue.ts";\n',
   );
-  return module.PEAKS;
+  return { publicPeaks: module.PEAKS, sourcePeaks: module.ALL_PEAKS };
 }
 
-const peaks = await loadCataloguePeaks();
+const { publicPeaks, sourcePeaks } = await loadCataloguePeaks();
 
 const sets = {
   activity: new Set(manifest.verified.activity ?? []),
@@ -69,10 +74,18 @@ const sets = {
 };
 
 const rawByKind = {
-  activity: activity.map((place) => place.slug),
+  activity: (verdicts.records?.activities ?? []).map((row) => row[0]),
   climbing: climbing.map((row) => row[1]),
   cave: [...caveSystems],
-  peak: peaks.map((peak) => peak.slug),
+  peak: sourcePeaks.map((peak) => peak.slug),
+};
+const publicKeys = {
+  activity: activity.map((place) => place.slug),
+  climbing: climbing
+    .filter((row) => sets.climbing.has(String(row[1])) && row[10] !== 0)
+    .map((row) => String(row[1])),
+  cave: [...caveSystems].filter((key) => sets.cave.has(key)),
+  peak: publicPeaks.map((peak) => peak.slug),
 };
 const rawSets = Object.fromEntries(
   Object.entries(rawByKind).map(([kind, keys]) => [kind, new Set(keys)]),
@@ -116,6 +129,20 @@ for (const kind of Object.keys(sets)) {
   }
 }
 
+for (const kind of Object.keys(sets)) {
+  const keys = publicKeys[kind];
+  const publicSet = new Set(keys);
+  if (publicSet.size !== sets[kind].size) {
+    fail(
+      `${kind}: public payloads expose ${publicSet.size} records but the manifest has ${sets[kind].size}`,
+    );
+  }
+  const leaked = keys.filter((key) => !sets[kind].has(key));
+  if (leaked.length) {
+    fail(`${kind}: public payloads expose ${leaked.length} unverified record(s)`);
+  }
+}
+
 const verdictIndex = new Map();
 for (const [category, rows] of Object.entries(verdicts.records ?? {})) {
   for (const row of rows) verdictIndex.set(`${category}:${row[0]}`, row);
@@ -145,10 +172,7 @@ function sampleUnverified(kind, keys, limit = 5) {
 }
 
 const exposed = Object.fromEntries(
-  Object.entries(rawByKind).map(([kind, keys]) => [
-    kind,
-    keys.filter((key) => sets[kind].has(key)).length,
-  ]),
+  Object.entries(publicKeys).map(([kind, keys]) => [kind, keys.length]),
 );
 const gated = { activity: true, climbing: true, cave: true, peak: true };
 const summary = {
