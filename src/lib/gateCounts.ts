@@ -1,9 +1,8 @@
 /**
- * Visitor-facing counts from the build-time doability manifest.
+ * Verified-subset counts from the build-time doability manifest.
  *
- * These are the only counts the catalogue UI may show. A source-catalogue
- * total (51,534 climbing areas, 502 cave systems) is not what the app renders,
- * so it must never stand in for a verified count.
+ * These are badge counts, not the catalogue totals: the app renders every
+ * source-admitted record. Use `catalogueCounts` for the catalogue numbers.
  */
 import verification from "../../public/data/verification.json";
 import { activityDisciplineOptions } from "../data/activityPlaces";

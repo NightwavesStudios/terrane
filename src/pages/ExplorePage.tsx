@@ -10,10 +10,13 @@ import {
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
-import { peakListLabel } from "../data/catalogue";
-import { VERIFIED_PEAKS, verifiedPeak } from "../lib/verifiedPeaks";
+import { PEAKS, getPeak, peakListLabel } from "../data/catalogue";
 import DoabilityBanner from "../components/DoabilityBanner";
-import { GATE_COUNTS, verifiedActivityCount } from "../lib/gateCounts";
+import {
+  CATALOGUE_COUNTS,
+  catalogueDisciplineCount,
+  catalogueGroupCount,
+} from "../lib/catalogueCounts";
 import {
   activityDisciplineOptions,
   activityGroupLabel,
@@ -105,21 +108,12 @@ const CLIMBING_SPOT_DISCIPLINES = activityDisciplineOptions("climbing").filter(
   (discipline) => discipline.id !== "via-ferrata",
 );
 
-const ALL_OUTDOOR_PLACES_COUNT = GATE_COUNTS.totals.verified;
+const ALL_OUTDOOR_PLACES_COUNT = CATALOGUE_COUNTS.total;
 
-/** Category totals add the verified record layer (climbing, summits, caves)
-    to the verified activity places in that category. */
+/** Category totals add the source-admitted climbing, summit and cave layers
+    to the activity places in that category. */
 function groupTotal(group: ActivityGroupId): number {
-  if (group === "climbing") {
-    return GATE_COUNTS.climbing.verified + verifiedActivityCount(group);
-  }
-  if (group === "mountains-trails") {
-    return GATE_COUNTS.peak.verified + verifiedActivityCount(group);
-  }
-  if (group === "caving") {
-    return GATE_COUNTS.cave.verified + verifiedActivityCount(group);
-  }
-  return verifiedActivityCount(group);
+  return catalogueGroupCount(group);
 }
 
 function count(value: number): string {
@@ -298,18 +292,12 @@ export default function ExplorePage() {
   ): number | null {
     if (group === "climbing") {
       if (discipline === "via-ferrata") {
-        return GATE_COUNTS.activity.byDiscipline[discipline]?.verified ?? 0;
+        return catalogueDisciplineCount(group, discipline);
       }
       if (spots === null) return null;
       return spotsByDiscipline.get(discipline) ?? 0;
     }
-    if (group === "mountains-trails" && discipline === "peak-bagging") {
-      return GATE_COUNTS.peak.verified;
-    }
-    if (group === "caving") {
-      return GATE_COUNTS.cave.byDiscipline[discipline]?.verified ?? 0;
-    }
-    return GATE_COUNTS.activity.byDiscipline[discipline]?.verified ?? 0;
+    return catalogueDisciplineCount(group, discipline);
   }
 
   const visibleSpotDisciplines = useMemo(() => {
@@ -451,7 +439,7 @@ export default function ExplorePage() {
     [caves],
   );
   const selectedPeak =
-    selected?.kind === "peak" ? verifiedPeak(selected.slug) : undefined;
+    selected?.kind === "peak" ? getPeak(selected.slug) : undefined;
   const selectedSpot =
     selected?.kind === "spot" ? spotsBySlug.get(selected.slug) : undefined;
   const selectedCave =
@@ -460,9 +448,9 @@ export default function ExplorePage() {
     () => Object.values(activityData).flatMap((places) => places ?? []),
     [activityData],
   );
-  const verifiedAreaCount = GATE_COUNTS.climbing.verified;
-  const verifiedCaveCount = GATE_COUNTS.cave.verified;
-  const verifiedActivityCount = GATE_COUNTS.activity.verified;
+  const climbingAreaCount = CATALOGUE_COUNTS.climbing;
+  const caveCount = CATALOGUE_COUNTS.cave;
+  const activityCount = CATALOGUE_COUNTS.activity;
   const selectedActivity =
     selected?.kind === "activity"
       ? activityPlaces.find((place) => place.slug === selected.slug)
@@ -510,7 +498,7 @@ export default function ExplorePage() {
     >
       <Suspense fallback={<div className="globe" aria-hidden="true" />}>
         <Globe
-          peaks={VERIFIED_PEAKS}
+          peaks={PEAKS}
           spots={spots ?? NO_SPOTS}
           caves={mapCaves}
           activities={mapActivityData}
@@ -736,12 +724,11 @@ export default function ExplorePage() {
                     ) : null}
                     {group.id === "caving" ? (
                       <p className="globe-category__note">
-                        {GATE_COUNTS.cave.byDiscipline["show-caves"]?.verified ?? 0}{" "}
+                        {catalogueDisciplineCount("caving", "show-caves")}{" "}
                         show caves,{" "}
-                        {GATE_COUNTS.cave.byDiscipline["public-access-caves"]
-                          ?.verified ?? 0}{" "}
+                        {catalogueDisciplineCount("caving", "public-access-caves")}{" "}
                         other public-access caves and{" "}
-                        {GATE_COUNTS.cave.byDiscipline["guided-caving"]?.verified ?? 0}{" "}
+                        {catalogueDisciplineCount("caving", "guided-caving")}{" "}
                         guided caving records come from the cave layer; each is
                         counted once.
                       </p>
@@ -819,24 +806,24 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${VERIFIED_PEAKS.length.toLocaleString("en-US")} doability-verified summits, ${verifiedAreaCount.toLocaleString("en-US")} climbing areas and ${verifiedCaveCount.toLocaleString("en-US")} caves`}
+        aria-label={`${PEAKS.length.toLocaleString("en-US")} source-admitted summits, ${climbingAreaCount.toLocaleString("en-US")} climbing areas and ${caveCount.toLocaleString("en-US")} caves`}
       >
         <Link to="/explore?category=summits">
-          <strong>{VERIFIED_PEAKS.length.toLocaleString("en-US")}</strong>{" "}
-          doability-verified summits
+          <strong>{PEAKS.length.toLocaleString("en-US")}</strong>{" "}
+          source-admitted summits
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/explore?category=climbing">
-          <strong>{verifiedAreaCount.toLocaleString("en-US")}</strong>{" "}
+          <strong>{climbingAreaCount.toLocaleString("en-US")}</strong>{" "}
           climbing areas
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/explore?category=caves">
-          <strong>{verifiedCaveCount.toLocaleString("en-US")}</strong> caves
+          <strong>{caveCount.toLocaleString("en-US")}</strong> caves
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/activities">
-          <strong>{verifiedActivityCount.toLocaleString("en-US")}</strong>{" "}
+          <strong>{activityCount.toLocaleString("en-US")}</strong>{" "}
           activity places
         </Link>
       </div>

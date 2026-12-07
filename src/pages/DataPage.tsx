@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import verification from "../../public/data/verification.json";
 import PageHeader from "../components/PageHeader";
 import {
   ACTIVITY_GROUP_COUNTS,
@@ -7,8 +8,7 @@ import {
 import { ACTIVITY_GROUP_DEFINITIONS } from "../types/activity";
 import { ACTIVITY_PHOTOS_META } from "../data/activityPhotos";
 import trailMetaRaw from "../../data/activity-trails-meta.json";
-import { LISTS, PLACES } from "../data/catalogue";
-import { VERIFIED_PEAKS } from "../lib/verifiedPeaks";
+import { LISTS, PEAKS, PLACES } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { MOUNTAIN_PROJECT_STATS } from "../data/mountainProject";
@@ -16,7 +16,8 @@ import { WORLD_SUMMITS_META } from "../data/worldSummits";
 import DoabilityBanner from "../components/DoabilityBanner";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
-import { VERIFIED_PEAK_AREAS } from "../lib/peakAreas";
+import { PEAK_AREAS } from "../lib/peakAreas";
+import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
 
 const TRAIL_META = trailMetaRaw as {
   checkedAt: string;
@@ -44,7 +45,7 @@ export default function DataPage() {
     },
     { current: 0, aging: 0, stale: 0, unknown: 0 },
   );
-  const coverage = VERIFIED_PEAKS.reduce(
+  const coverage = PEAKS.reduce(
     (tally, peak) => {
       if (typeof peak.lat === "number" && typeof peak.lon === "number") {
         tally.coordinates += 1;
@@ -57,14 +58,14 @@ export default function DataPage() {
     },
     { coordinates: 0, prominence: 0, range: 0, source: 0, ascent: 0 },
   );
-  const areaPeaks = VERIFIED_PEAK_AREAS.reduce(
+  const areaPeaks = PEAK_AREAS.reduce(
     (total, area) => total + area.count,
     0,
   );
   const noRegion = CLIMBING_SPOTS_META.count - CLIMBING_SPOTS_META.withRegion;
   const noStyle = CLIMBING_SPOTS_META.count - CLIMBING_SPOTS_META.withDisciplines;
   const peakShare = (count: number) =>
-    `${Math.round((count / VERIFIED_PEAKS.length) * 100)}%`;
+    `${Math.round((count / PEAKS.length) * 100)}%`;
   const coverageRows: [string, number][] = [
     ["With coordinates", coverage.coordinates],
     ["With prominence", coverage.prominence],
@@ -98,11 +99,11 @@ export default function DataPage() {
           <h2 id="catalogue-overview">Four record kinds, sourced separately.</h2>
           <DoabilityBanner />
           <p className="page-footnote">
-            The counts below describe the source catalogue; the map, search and
-            every place page — including summits — expose only the
-            doability-verified subset. A summit without a live exact source is
-            not a doable place anywhere in the UI. The operator report with
-            every failure reason is published as{" "}
+            The counts below describe the source-admitted catalogue. The map,
+            search and every place page render these records; the{" "}
+            {CATALOGUE_COUNTS.verified.toLocaleString("en-US")} records with a
+            live exact doability check are separately labelled verified. The
+            operator report with every failure reason is published as{" "}
             <a
               href={`${import.meta.env.BASE_URL}data/poi-doability-report.md`}
               target="_blank"
@@ -153,11 +154,12 @@ export default function DataPage() {
                   <Link to="/summits">Summits</Link>
                 </th>
                 <td data-label="Records">
-                  {VERIFIED_PEAKS.length.toLocaleString("en-US")}
+                  {PEAKS.length.toLocaleString("en-US")}
                 </td>
-                <td data-label="Source">Live exact land-manager, specialist or official page</td>
+                <td data-label="Source">Publisher lists · Wikidata · exact source links where available</td>
                 <td data-label="What it is">
-                  Verified summit objectives; identity-only records are not published
+                  Source-admitted summit objectives; the verified subset is
+                  labelled separately
                 </td>
               </tr>
               <tr>
@@ -242,13 +244,12 @@ export default function DataPage() {
             are identity only and never verify doability.
           </p>
           <p>
-            Records that fail are kept in the source catalogue and audit report
-            with a failure reason, but they are removed from the client
-            manifest. The map, Discover search, category lists, publisher-list
-            rows and direct routes load through that manifest, so an unverified
-            record cannot appear as a doable place. Summits are held to the same
-            rule: a summit without a live exact source is not reachable on any
-            visitor-facing surface, including its detail URL.
+            Records that are source-admitted stay visible with their source and
+            evidence label. The map, Discover search, category lists,
+            publisher-list rows and direct routes no longer hide them. The
+            manifest remains the badge for the records whose live exact check
+            passed; it is not the definition of the catalogue. A record without
+            a live exact source is shown as source-only, never as verified.
           </p>
           <pre className="data-command">
             <code>npm run verify:doability</code>
@@ -265,16 +266,19 @@ export default function DataPage() {
           <p className="page-footnote">
             Per-record verdicts are written to data/poi-doability-verdicts.json;
             the machine report is data/poi-doability-report.json and the
-            operator-readable report is data/poi-doability-report.md. The live
-            gate is public/data/verification.json. No Adventure Projects data
-            is fetched or stored; its exact pages are outbound links only.
+            operator-readable report is data/poi-doability-report.md. The
+            verified badge manifest is public/data/verification.json. No
+            Adventure Projects data is fetched or stored; its exact pages are
+            outbound links only.
           </p>
           <p className="page-footnote">
-            Caves and summits are held to the same doability bar. A summit is a
-            named place with a live exact source, not a promise that a route or
-            access exists. Cave records remain public-access evidence, not a
-            current opening-hours check. Where a cave has no official operator
-            page it is not doability-verified and the client gate removes it.
+            Caves and summits use the same two levels. A cave is source-admitted
+            when its public-access evidence is acceptable; a summit is
+            source-admitted when a publisher list or Wikidata records it. Their
+            live exact doability checks are badges, not visibility gates. Cave
+            records remain public-access evidence, not a current opening-hours
+            check, and a summit record is not a promise that a route or access
+            exists.
           </p>
         </section>
 
@@ -328,15 +332,15 @@ export default function DataPage() {
         <section className="data-card">
           <p className="eyebrow">Summit coverage</p>
           <h2>
-            {VERIFIED_PEAKS.length.toLocaleString("en-US")} doability-verified
-            summit objectives, {VERIFIED_PEAK_AREAS.length} mountain ranges.
+            {PEAKS.length.toLocaleString("en-US")} source-admitted summit
+            objectives, {PEAK_AREAS.length} mountain ranges.
           </h2>
           <p>
-            Every visible summit has a live exact doability source. The wider
-            source catalogue still contains{" "}
-            {WORLD_SUMMITS_META.count.toLocaleString("en-US")} publisher and
-            Wikidata-index records; those without an exact source are excluded.
-            The global index includes mountains with at least{" "}
+            Every summit in this layer has a publisher-list or Wikidata source.{" "}
+            {verification.counts.peak.verified.toLocaleString("en-US")} of them
+            have a live exact doability source and are labelled verified; the
+            rest stay source-only. The global index includes mountains with at
+            least{" "}
             {WORLD_SUMMITS_META.minimumProminenceM} m of recorded prominence.
             The index adds reach, not access or route verification.
           </p>

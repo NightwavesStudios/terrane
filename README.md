@@ -5,25 +5,28 @@ climbing areas, public-access caves, summit objectives and activity places, with
 private saved lists for planning what comes next.
 
 Terrane is a discovery product, not a route guidebook, a personal logbook or a
-generic outdoor POI directory. Every doability-visible record is source-linked
-and carries an evidence tier. The climbing layer also keeps a labelled
-source-only directory tier, never counted as verified. Uncertainty is labelled;
-failed records are quarantined rather than padded into the catalogue.
+generic outdoor POI directory. Every source-admitted record is source-linked and
+carries an evidence tier. The climbing layer also keeps a labelled source-only
+directory tier, never counted as verified. Uncertainty is labelled; failed
+records are quarantined rather than padded into the catalogue.
 
 ## Current catalogue
 
-The source catalogue admits **88,135 records** from **160,016 source records**.
-The app renders only the doability-verified subset: **8,049 records** — 5,170
-activity places, 2,783 climbing areas, 33 caves and 63 summits. The 6,265
-unverified summits and all other unverified records stay out of the map, search,
-publisher-list rows and detail routes; their reasons are in
-`data/poi-doability-report.md`.
+The source catalogue admits **88,135 records** from **160,016 source records**,
+including **682 derived mountain ranges**. The app renders every map location:
+**87,453 records** — 51,534 climbing areas, 29,089 activity places, 502 caves and
+6,328 summits. Of those, **8,049** (5,170 activity places, 2,783 climbing areas,
+33 caves and 63 summits) have passed the live exact doability check and are
+labelled verified. The other **79,404** are rendered with their source evidence
+and are never called doability-verified; their reasons are in
+`data/poi-doability-report.md`. The 682 ranges are browse labels, not extra
+destinations, so they are excluded from the map total.
 
 | Layer | Source-admitted | What it is |
 |---|---:|---|
-| Climbing areas | 51,534 | OpenBeta locations with hierarchy, discipline totals and Mountain Project links where available; 626 independently verified (466 with recorded climbs and 160 verified containers), 47,330 with recorded climb evidence, 180 hierarchy containers and 4,024 source-only. 1,093 quarantined, including 38 duplicate identities suppressed so each named point appears once. |
+| Climbing areas | 51,534 | OpenBeta locations with hierarchy, discipline totals and Mountain Project links where available; **2,783 have a live exact doability source** and 626 have an independent Wikipedia identity (466 with recorded climbs and 160 verified containers); 47,330 with recorded climb evidence, 180 hierarchy containers and 4,024 source-only. 1,093 quarantined, including 38 duplicate identities suppressed so each named point appears once. |
 | Caves | 502 systems / 554 entrances | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence; 39 are show caves, 459 other public-access caves and 4 guided caving records, each in one primary caving discipline. Caving places are this same set, not a second copy. |
-| Summits | 6,328 | 23 publisher peak lists plus a 4,853-record Wikidata summit index; 682 derived mountain ranges. **63 pass the live exact doability gate; 6,265 are identity-only and not rendered as doable places.** |
+| Summits | 6,328 | 23 publisher peak lists plus a 4,853-record Wikidata summit index; 682 derived mountain ranges. **63 pass the live exact doability check and are labelled verified; 6,265 are rendered as source-only records.** |
 | Mountain ranges | 682 | Derived browse groupings from sourced summits; not independent boundaries. |
 | Activity places | 29,089 | 46 disciplines across the eight map categories (44 populated); 34 recorded activity IDs in 141 countries. 1,132 hand-reviewed and 27,957 generated records; evidence labels are 862 independent-source and 28,227 source-tagged (OpenStreetMap) places; 47 have human-written area summaries. Bikepacking is 23 routes already named as bikepacking; caving splits the cave layer into 39 show caves, 459 other public-access caves and 4 guided caving records. |
 | Trail lines | 1,407 | Clickable OpenStreetMap geometry for published hiking, trail-running, mountain-biking and snow places, including the Appalachian Trail as one 14-state route. A line is not another POI record. |
@@ -31,9 +34,10 @@ publisher-list rows and detail routes; their reasons are in
 
 Records rejected by the deterministic source gate are quarantined with a reason;
 they are kept for reproducibility and do not appear in search, category bundles
-or direct routes. Records admitted there still need a live exact doability
-source before the client can render them. The exact counts, sources, licences,
-verification rules and known gaps are in [DATA.md](DATA.md).
+or direct routes. Records admitted there are rendered from their source evidence;
+the live exact doability result is a separate verified badge, not a visibility
+gate. The exact counts, sources, licences, verification rules and known gaps are
+in [DATA.md](DATA.md).
 
 Trail lines are a separate geometry layer, not another place count: a capped
 subset of hiking, trail-running, mountain-biking and snow places carries a
@@ -51,8 +55,9 @@ addition to the matching Adventure Projects search.
 
 ## Doability verification
 
-A POI is shown as a doable activity only after the weekly verifier finds a
-live, exact source for it. Run the whole catalogue check with:
+A POI is labelled **verified** only after the weekly verifier finds a live,
+exact source for it. Source-admitted POIs remain visible with their evidence
+label. Run the whole catalogue check with:
 
 ```bash
 npm run verify:doability
@@ -67,13 +72,13 @@ are checked as outbound links only and are never scraped.
 
 The run writes `data/poi-doability-verdicts.json` (one verdict, source URL and
 timestamp per record), `data/poi-doability-report.json`/`.md` (totals, by
-discipline, failure reasons), and `public/data/verification.json` (the fail-closed
-client gate). Activity, climbing, cave and summit map points, Discover search, category
-lists and direct routes load through that gate, so an unverified activity,
-climbing, cave or summit record cannot be shown as doable. Publisher-list
-records remain as publisher metadata, not as places: they list only verified
-members, and an empty list says `All 0 peaks` with a non-doable note and no
-member links.
+discipline, failure reasons), and `public/data/verification.json` (the verified
+badge manifest). Activity, climbing, cave and summit map points, Discover
+search, category lists and direct routes render every source-admitted record;
+the manifest only controls the verified label and count. An unverified record is
+shown as source-only, never as doable-verified. Publisher-list records remain as
+publisher metadata, not as places: they list every source member, with the
+verified badge where it applies.
 
 Accepted URL checks are cached for seven days. A second run reuses those
 verdicts instead of refetching; `--force` rechecks everything. The weekly
@@ -94,10 +99,11 @@ The 6 December 2026 live run evaluated **88,546** records and verified **8,049**
 summits with a live exact page. The remaining **80,497** have a recorded
 failure reason, including **6,265** summits (6,052 with no eligible source and
 213 whose candidate pages failed the exact-page check: wrong name, hub or
-identity page, search-only, blocked or unreachable). Every unverified record is
-absent from the client manifest. Summit sources must also pass a page-title
-identity check, so a shared park or massif page cannot verify a different peak.
-An immediate rerun reused **10,054** cached checks with **0** live requests.
+identity page, search-only, blocked or unreachable). They are rendered from
+their source evidence as source-only records; only the 8,049 are labelled
+verified. Summit sources must also pass a page-title identity check, so a shared
+park or massif page cannot verify a different peak. An immediate rerun reused
+**10,054** cached checks with **0** live requests.
 
 ## What ships
 

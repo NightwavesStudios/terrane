@@ -1,5 +1,4 @@
 import { PEAKS } from "../data/catalogue";
-import { VERIFIED_PEAKS } from "./verifiedPeaks";
 import type { Peak } from "../types/geography";
 import { boundsCenter, boundsOfPoints, type GeoBounds } from "./camera";
 import { slugify } from "./slugify";
@@ -88,30 +87,21 @@ function buildAreaIndex(peaks: readonly Peak[]): AreaIndex {
 }
 
 const rawIndex = buildAreaIndex(PEAKS);
-const verifiedIndex = buildAreaIndex(VERIFIED_PEAKS);
 
-/** The full source-derived index, used by catalogue tests and data summaries. */
+/** The full source-derived index used by every visitor-facing summit surface. */
 export const PEAK_AREAS: PeakArea[] = rawIndex.areas;
-
-/** The doability-verified index used by every visitor-facing summit surface. */
-export const VERIFIED_PEAK_AREAS: PeakArea[] = verifiedIndex.areas;
-export const VERIFIED_PEAK_AREA_BY_SLUG = verifiedIndex.bySlug;
-export const VERIFIED_PEAK_AREA_BY_NAME = verifiedIndex.byName;
+export const PEAK_AREA_BY_SLUG = rawIndex.bySlug;
+export const PEAK_AREA_BY_NAME = rawIndex.byName;
 
 /** Every catalogue peak recorded under an area's range name. */
 export function peaksInArea(area: PeakArea): Peak[] {
   return [...(rawIndex.membersByName.get(area.name) ?? [])];
 }
 
-/** Every doability-verified peak recorded under an area's range name. */
-export function verifiedPeaksInArea(area: PeakArea): Peak[] {
-  return [...(verifiedIndex.membersByName.get(area.name) ?? [])];
-}
-
-/** The verified area page for a verified peak's range name. */
-export function verifiedAreaForPeak(peak: Peak): PeakArea | undefined {
+/** The area page for a peak's range name. */
+export function areaForPeak(peak: Peak): PeakArea | undefined {
   const name = peak.range?.trim();
-  return name ? VERIFIED_PEAK_AREA_BY_NAME.get(name) : undefined;
+  return name ? PEAK_AREA_BY_NAME.get(name) : undefined;
 }
 
 /**
@@ -128,22 +118,6 @@ export function matchingPeakAreas(term: string, limit = 4): PeakArea[] {
   if (!query) return [];
   const matches: PeakArea[] = [];
   for (const area of PEAK_AREAS) {
-    if (!area.name.toLowerCase().includes(query)) continue;
-    matches.push(area);
-    if (matches.length === limit) break;
-  }
-  return matches;
-}
-
-/** Visitor-facing range search; only areas built from verified summits. */
-export function matchingVerifiedPeakAreas(
-  term: string,
-  limit = 4,
-): PeakArea[] {
-  const query = term.trim().toLowerCase();
-  if (!query) return [];
-  const matches: PeakArea[] = [];
-  for (const area of VERIFIED_PEAK_AREAS) {
     if (!area.name.toLowerCase().includes(query)) continue;
     matches.push(area);
     if (matches.length === limit) break;

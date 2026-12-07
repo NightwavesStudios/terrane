@@ -1,7 +1,6 @@
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { loadCatalogueShard } from "./catalogueShard";
 import { countryName } from "./countries";
-import { loadDoability } from "./doability";
 import { slugify } from "./slugify";
 
 /**
@@ -302,19 +301,15 @@ let allSpots: Promise<ClimbingSpot[]> | null = null;
 export function loadClimbingSpots(): Promise<ClimbingSpot[]> {
   if (allSpots) return allSpots;
 
-    allSpots = Promise.all([
-      Promise.all(
-        Array.from({ length: CLIMBING_SPOTS_META.bucketCount }, (_, bucket) =>
-          loadBucket(bucket),
-        ),
+    allSpots = Promise.all(
+      Array.from({ length: CLIMBING_SPOTS_META.bucketCount }, (_, bucket) =>
+        loadBucket(bucket),
       ),
-      loadDoability(),
-    ])
-    .then(([buckets, doability]) =>
+    )
+    .then((buckets) =>
       buckets
         .flat()
         .map(toSpot)
-        .filter((spot) => doability.sets.climbing.has(spot.key))
         .sort((a, b) => collator.compare(a.name, b.name)),
     )
     .catch((error: unknown) => {
@@ -335,8 +330,6 @@ export async function loadClimbingSpot(
   const rows = await loadBucket(bucketForKey(key));
   const row = rows.find((candidate) => candidate[1] === key);
   if (!row) return undefined;
-  const doability = await loadDoability();
-  if (!doability.sets.climbing.has(key)) return undefined;
   return toSpot(row);
 }
 
@@ -347,8 +340,6 @@ export async function loadClimbingSpotByKey(
   const rows = await loadBucket(bucketForKey(key));
   const row = rows.find((candidate) => candidate[1] === key);
   if (!row) return undefined;
-  const doability = await loadDoability();
-  if (!doability.sets.climbing.has(key)) return undefined;
   return toSpot(row);
 }
 
@@ -557,13 +548,10 @@ export async function loadClimbingSpotChildren(
   spot: ClimbingSpot,
 ): Promise<ClimbingSpot[]> {
   if (!spot.childBuckets.length) return [];
-  const [buckets, doability] = await Promise.all([
-    Promise.all(spot.childBuckets.map(loadBucket)),
-    loadDoability(),
-  ]);
+  const buckets = await Promise.all(spot.childBuckets.map(loadBucket));
   return buckets
     .flat()
-    .filter((row) => row[7] === spot.key && doability.sets.climbing.has(row[1]))
+    .filter((row) => row[7] === spot.key)
     .map(toSpot)
     .sort((a, b) => collator.compare(a.name, b.name));
 }

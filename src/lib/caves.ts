@@ -7,7 +7,6 @@ import {
 } from "./caveAudit";
 import { loadCatalogueShard } from "./catalogueShard";
 import { countryName } from "./countries";
-import { loadDoability } from "./doability";
 import { slugify } from "./slugify";
 
 /**
@@ -322,21 +321,16 @@ let allSystems: Promise<CaveSystem[]> | null = null;
 export function loadCaves(): Promise<Cave[]> {
   if (allCaves) return allCaves;
 
-  allCaves = Promise.all([
-    Promise.all(
-      Array.from({ length: CAVES_META.bucketCount }, (_, bucket) =>
-        loadBucket(bucket),
-      ),
+  allCaves = Promise.all(
+    Array.from({ length: CAVES_META.bucketCount }, (_, bucket) =>
+      loadBucket(bucket),
     ),
-    loadDoability(),
-  ])
-    .then(([buckets, doability]) =>
+  )
+    .then((buckets) =>
       buckets
         .flat()
         .map(toCave)
-        .filter(
-          (cave) => cave.published && doability.sets.cave.has(cave.systemKey),
-        )
+        .filter((cave) => cave.published)
         .sort((a, b) => {
           if (Boolean(a.name) !== Boolean(b.name)) return a.name ? -1 : 1;
           return (
@@ -383,8 +377,6 @@ export async function loadCaveSystem(
 
   const requested = toCave(row);
   if (!requested.published) return undefined;
-  const doability = await loadDoability();
-  if (!doability.sets.cave.has(requested.systemKey)) return undefined;
   const buckets = await Promise.all(
     requested.systemBuckets.map((bucket) => loadBucket(bucket)),
   );

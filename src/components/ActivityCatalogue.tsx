@@ -1,6 +1,6 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { verifiedGroupCount } from "../lib/gateCounts";
+import { catalogueActivityCount } from "../lib/catalogueCounts";
 import {
   ACTIVITY_META,
   activityDisciplineOptions,
@@ -173,7 +173,7 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
           >
             All{" "}
             <small>
-              {count(loaded ? groupPlaces.length : verifiedGroupCount(group))}
+              {count(loaded ? groupPlaces.length : catalogueActivityCount(group))}
             </small>
           </button>
           {groupActivities.map((definition) => (
@@ -198,10 +198,10 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
           <span>
             {loaded
               ? `Showing ${count(Math.min(visible, filtered.length))} of ${count(filtered.length)} ${activityGroupLabel(group).toLowerCase()} places`
-              : `Loading ${count(verifiedGroupCount(group))} ${activityGroupLabel(group).toLowerCase()} places…`}
+              : `Loading ${count(catalogueActivityCount(group))} ${activityGroupLabel(group).toLowerCase()} places…`}
           </span>
           <span>
-            {count(verifiedGroupCount(group))} in this category
+            {count(catalogueActivityCount(group))} in this category
             {hasPlaces ? ` · ${count(countries.length)} countries` : ""} ·
             checked {ACTIVITY_META.checkedAt}
           </span>

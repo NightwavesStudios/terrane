@@ -1,16 +1,19 @@
 # Terrane product direction
 
 Terrane is a global discovery surface for climbing and the outdoor activities
-that connect to it. The catalogue is deliberately smaller and more
-defensible than a generic POI directory: every published record is source-linked
-and carries an evidence tier. The climbing layer also keeps a labelled
-source-only directory tier; those rows are never counted as verified.
+that connect to it. The catalogue is deliberately evidence-tiered: every
+published record is source-linked and carries an evidence tier, and only records
+that pass the live exact doability check are counted as verified. The climbing
+layer also keeps a labelled source-only directory tier; those rows are never
+counted as verified.
 
 Current catalogue: **88,135 published records** from **160,016 source records**.
 That is 51,534 climbing locations, 502 public-access cave systems, 6,328 summit
-objectives, 682 derived mountain ranges and 29,089 activity places. Counts,
-sources and verification rules live in [DATA.md](DATA.md); this file explains
-what the product is for and what we deliberately do not build.
+objectives, 682 derived mountain ranges and 29,089 activity places. The map
+renders **87,453 locations**; 8,049 are doability-verified and the rest carry
+their source evidence without a verified claim. Counts, sources and verification
+rules live in [DATA.md](DATA.md); this file explains what the product is for and
+what we deliberately do not build.
 
 ## The core loop
 
@@ -103,9 +106,9 @@ disciplines; 44 currently have published places.
 
 | Layer | Published | Status |
 |---|---:|---|
-| Climbing areas | 51,534 | OpenBeta locations; 626 independently verified (466 with recorded climbs and 160 verified containers), 47,330 with recorded climb evidence, 180 hierarchy containers and 4,024 source-only. 1,093 quarantined, including 38 duplicate identities. |
-| Caves | 502 systems / 554 entrances | 57 countries; 39 show caves, 459 other public-access caves plus 4 guided caving records, each in one primary caving discipline. Deterministic identity plus public-access evidence; 70,776 systems suppressed, mostly for no access evidence. |
-| Summits | 6,328 | 23 publisher lists plus a 4,853-record Wikidata index; 682 derived ranges. |
+| Climbing areas | 51,534 | OpenBeta locations; 2,783 doability-verified, 626 independently verified (466 with recorded climbs and 160 verified containers), 47,330 with recorded climb evidence, 180 hierarchy containers and 4,024 source-only. 1,093 quarantined, including 38 duplicate identities. |
+| Caves | 502 systems / 554 entrances | 57 countries; 39 show caves, 459 other public-access caves plus 4 guided caving records, each in one primary caving discipline. Deterministic identity plus public-access evidence; 70,776 systems suppressed, mostly for no access evidence. 33 systems are doability-verified. |
+| Summits | 6,328 | 23 publisher lists plus a 4,853-record Wikidata index; 682 derived ranges. 63 are doability-verified; the rest are source-only. |
 | Activity places | 29,089 | 34 recorded activity IDs across 46 disciplines (44 populated), 141 countries; 1,132 hand-reviewed and 27,957 generated records; 862 independent-source and 28,227 source-tagged (OpenStreetMap) places; 47 with human-written area summaries. Caving is a view of the cave layer (39 show caves, 459 other public-access caves, 4 guided caving records), not a duplicate set. |
 | Trail lines | 1,407 | Clickable OpenStreetMap geometry for published hiking, trail-running, mountain-biking and snow places, plus the 14-state Appalachian Trail as one route. Lines are not extra POIs; 20 selected OSM elements had no drawable geometry. |
 | Tensleep routes | 12 | One sourced editorial route list; not a route catalogue. |
@@ -113,8 +116,8 @@ disciplines; 44 currently have published places.
 The climbing layer is the clearest example of the intended compromise: publish
 the broad source index so discovery is useful, label source-only records plainly,
 and reserve “verified” for the smaller independently checked tier. The goal is
-not 50,000 unverified claims dressed as facts; it is a useful base with an
-explicit confidence ladder.
+not 50,000 records dressed as verified facts; it is a broad, honestly labelled
+base with an explicit confidence ladder.
 
 Trail lines follow the same rule. The point remains the published place; the
 line is OpenStreetMap evidence for where that trail goes, simplified for the

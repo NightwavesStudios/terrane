@@ -8,15 +8,14 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { LISTS, peakContextLabel, peakListLabel } from "../data/catalogue";
-import { VERIFIED_PEAKS, VERIFIED_PEAK_SLUGS } from "../lib/verifiedPeaks";
+import { LISTS, PEAKS, peakContextLabel, peakListLabel } from "../data/catalogue";
 import {
   activityLabel,
   activitySearchEntryText,
   loadActivitySearch,
   normalizeSearchText,
 } from "../data/activityPlaces";
-import { verifiedGroupCount } from "../lib/gateCounts";
+import { catalogueGroupTabCount } from "../lib/catalogueCounts";
 import {
   ACTIVITY_GROUP_DEFINITIONS,
   type ActivitySearchEntry,
@@ -39,8 +38,8 @@ import {
   type Nearby,
 } from "../lib/nearby";
 import {
-  VERIFIED_PEAK_AREAS,
-  matchingVerifiedPeakAreas,
+  PEAK_AREAS,
+  matchingPeakAreas,
   type PeakArea,
 } from "../lib/peakAreas";
 import { useUserLocation } from "../state/LocationContext";
@@ -109,7 +108,7 @@ function matchingActivities(
 function matchingPeaks(term: string): Peak[] {
   const query = term.trim().toLowerCase();
   if (!query) return [];
-  return VERIFIED_PEAKS.filter((peak) => {
+  return PEAKS.filter((peak) => {
     const listTerms = (peak.listIds ?? []).flatMap(
       (id) => LIST_TERMS.get(id) ?? [],
     );
@@ -126,7 +125,7 @@ function matchingPeaks(term: string): Peak[] {
   });
 }
 
-const featured = VERIFIED_PEAKS.slice(0, 8);
+const featured = PEAKS.slice(0, 8);
 
 export default function Discover({
   spots = null,
@@ -198,7 +197,7 @@ export default function Discover({
     return matchingCaves(deferredTerm, caves);
   }, [deferredTerm, caves, nearActive, location]);
   const areaResults = useMemo(() => {
-    const found = matchingVerifiedPeakAreas(
+    const found = matchingPeakAreas(
       deferredTerm,
       nearActive ? Infinity : 4,
     );
@@ -228,7 +227,7 @@ export default function Discover({
   }, [nearActive, location, spots]);
   const nearbyPeaks = useMemo(() => {
     if (!nearActive || !location) return [] as Nearby<Peak>[];
-    return nearestMatching(location, VERIFIED_PEAKS, () => true, peakPoint, 3);
+    return nearestMatching(location, PEAKS, () => true, peakPoint, 3);
   }, [nearActive, location]);
 
   function awayLabel(
@@ -384,7 +383,7 @@ export default function Discover({
       goToActivity(activity);
       return;
     }
-    const area = matchingVerifiedPeakAreas(term)[0];
+    const area = matchingPeakAreas(term)[0];
     if (area) {
       setOpen(false);
       navigate(`/areas/${area.slug}`);
@@ -593,9 +592,7 @@ export default function Discover({
                       const routes = list.subject === "route";
                       const members = routes
                         ? list.objectives.length
-                        : list.peaks.filter((peak) =>
-                            VERIFIED_PEAK_SLUGS.has(peak.slug),
-                          ).length;
+                        : list.peaks.length;
                       return (
                         <Link
                           key={list.id}
@@ -874,7 +871,7 @@ export default function Discover({
                     >
                       <span>{group.label}</span>
                       <small>
-                        {verifiedGroupCount(group.id).toLocaleString("en-US")}{" "}
+                        {catalogueGroupTabCount(group.id).toLocaleString("en-US")}{" "}
                         places
                       </small>
                       <Icon name="arrow" size={15} />
@@ -886,7 +883,7 @@ export default function Discover({
 
             <div className="discover-foot">
               <span>
-                {VERIFIED_PEAKS.length} verified peaks ·{" "}
+                {PEAKS.length.toLocaleString("en-US")} source-admitted peaks ·{" "}
                 {spots === null
                   ? "loading spots"
                   : `${spots.length.toLocaleString("en-US")} spots`}{" "}
@@ -898,7 +895,7 @@ export default function Discover({
                 {activityIndex === null
                   ? "loading activity places"
                   : `${activityIndex.length.toLocaleString("en-US")} activity places`}{" "}
-                · {VERIFIED_PEAK_AREAS.length} areas ·{" "}
+                · {PEAK_AREAS.length} areas ·{" "}
                 {LISTS.filter((list) => list.subject === "peak").length} peak
                 lists
               </span>

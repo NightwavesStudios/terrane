@@ -7,12 +7,8 @@ import PageHeader from "../components/PageHeader";
 import PlanBlock from "../components/PlanBlock";
 import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
-import { getListForPeak, peakRankInList } from "../data/catalogue";
-import {
-  VERIFIED_PEAKS,
-  peakDoabilitySource,
-  verifiedPeak,
-} from "../lib/verifiedPeaks";
+import { PEAKS, getListForPeak, getPeak, peakRankInList } from "../data/catalogue";
+import { peakDoabilitySource } from "../lib/verifiedPeaks";
 import { ascentStyleLabel } from "../lib/ascent";
 import { formatElevation } from "../lib/format";
 import {
@@ -20,7 +16,7 @@ import {
   recreationSearchUrl,
   wikipediaSearchUrl,
 } from "../lib/externalLinks";
-import { verifiedAreaForPeak } from "../lib/peakAreas";
+import { areaForPeak } from "../lib/peakAreas";
 import { loadPlacePhoto } from "../lib/placePhoto";
 import { useRecord } from "../state/RecordContext";
 import type { SourcePhoto } from "../types/photos";
@@ -124,7 +120,7 @@ function sourceLabel(listId: string | undefined): string {
 
 export default function PeakDetailPage() {
   const { slug = "" } = useParams();
-  const peak = verifiedPeak(slug);
+  const peak = getPeak(slug);
   const doabilitySource = peakDoabilitySource(slug);
   const { units } = useRecord();
   const [photo, setPhoto] = useState<SourcePhoto | null>(null);
@@ -151,7 +147,7 @@ export default function PeakDetailPage() {
               No summit <span className="display-italic">record.</span>
             </>
           }
-          description={`“${slug}” is not one of the ${VERIFIED_PEAKS.length} summits with a live exact doability source.`}
+          description={`“${slug}” is not one of the ${PEAKS.length.toLocaleString("en-US")} source-admitted summits.`}
         />
         <Link to="/summits" className="text-link">
           Back to all summits <span aria-hidden="true">→</span>
@@ -161,7 +157,7 @@ export default function PeakDetailPage() {
   }
 
   const lists = getListForPeak(peak);
-  const area = verifiedAreaForPeak(peak);
+  const area = areaForPeak(peak);
   const primaryList = lists[0];
   const primaryRank = peakRankInList(peak, primaryList?.id);
   const sourceHref = doabilitySource?.url ?? peak.sourceUrl ?? primaryList?.sourceUrl;
@@ -319,11 +315,11 @@ export default function PeakDetailPage() {
             Route grades, access and conditions stay with the linked source.
           </p>
           <p className="poi-about__pending">
-            This summit passed a live exact doability source check. The linked
-            source establishes that this is a named place for a summit visit;
-            it is not a route guide, a conditions report or a guarantee of
-            legal access. Confirm routes, closures and permission with the land
-            manager or guidebook before travelling.
+            {doabilitySource
+              ? "This summit passed a live exact doability source check. The linked source establishes that this is a named place for a summit visit; it is not a route guide, a conditions report or a guarantee of legal access."
+              : "This summit is source-admitted but has not passed a live exact doability source check. The linked record establishes its identity; it is not a verification that a visit is currently open or permitted."}{" "}
+            Confirm routes, closures and permission with the land manager or
+            guidebook before travelling.
           </p>
         </section>
 

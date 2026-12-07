@@ -5,7 +5,7 @@ the index of what is in the catalogue, where each field comes from, which licenc
 applies, how the record was collected, whether it has been checked, and what the
 check does **not** prove.
 
-This document covers the source-admitted catalogue and the separate doability-visible subset the app renders, not the private review queues.
+This document covers the source-admitted catalogue the app renders and the separate doability-verified subset, not the private review queues.
 The document was reviewed on **6 December 2026**. The underlying source snapshots
 are dated **3–6 December 2026**; the exact date is repeated per dataset below.
 
@@ -60,11 +60,11 @@ in the shards with code 0.
 
 ## Source totals at a glance
 
-These are deterministic source-admission totals. The client renders only the
-live exact-doability subset: **8,049** records (5,170 activities, 2,783 climbing
-areas, 33 caves, 63 summits). Unverified records remain in the source snapshots
-for reproducibility but are gated out of the map, search, lists and detail
-routes.
+These are deterministic source-admission totals. The client renders every one
+of them; **8,049** records (5,170 activities, 2,783 climbing areas, 33 caves, 63
+summits) also pass the live exact-doability check and carry a verified badge.
+The rest are rendered as source-only records. Source-admission and
+live-doability verification are separate labels, not a visibility gate.
 
 | Dataset | Source-admitted | Primary source | Licence | Snapshot/check date |
 |---|---:|---|---|---|
@@ -80,7 +80,20 @@ routes.
 | Mountain discovery queue | **0 published** / 350 candidates | Wikidata | CC0 1.0 | 30 Nov 2026 |
 | Community places | Pending moderation | Contributor public URL | CC0 1.0 | On submission |
 
-The **doability-visible** map total is **8,049**:
+The **source-admitted map total** is **87,453**:
+
+```
+51,534 climbing areas
++ 29,089 activity places
++    502 caves
++  6,328 summits
+= 87,453
+```
+
+The broader source-admission report says **88,135 published records** because it
+also counts the **682 derived mountain ranges**. Those ranges are browse labels,
+not extra destinations, so the map total excludes them. Of the 87,453 map
+records, **8,049** are doability-verified:
 
 ```
 5,170 activity places
@@ -90,22 +103,20 @@ The **doability-visible** map total is **8,049**:
 = 8,049
 ```
 
-The broader source-admission report says **88,135 published records** because it
-counts the deterministic source catalogue, including the **682 derived mountain
-ranges**, before the live exact-doability gate. Those source counts are not what
-the client renders; the gate removes 80,497 records, and the map category total
-excludes ranges because they are browse labels rather than destinations.
+The other **79,404** records are rendered with their source evidence and are
+labelled source-only.
 
 ## The eight map categories and 46 disciplines
 
 The map legend is the primary browse unit. It has eight main categories; each
-expands to the disciplines below. Counts are the counts currently rendered by
-the app and are taken from the generated bundles and catalogue metadata.
+expands to the disciplines below. Counts are the source-admitted records
+rendered by the app and are taken from the generated bundles and catalogue
+metadata.
 
 | Category | Category total | What the total contains |
 |---|---:|---|
 | Climbing | **53,531** | 51,534 OpenBeta climbing areas + 1,997 via ferrata activity places |
-| Mountains & Trails | **1,784** | 63 doability-verified summit objectives + 1,721 hiking, trekking, scrambling, mountaineering and trail-running activity places; the other 6,265 summit source records are gated out |
+| Mountains & Trails | **8,049** | 6,328 source-admitted summit objectives + 1,721 hiking, trekking, scrambling, mountaineering and trail-running activity places |
 | Caving | **502** | 502 public-access cave systems: 39 show caves, 459 other public-access caves and 4 guided caving records, each counted once in the cave layer |
 | Paddling | **4,403** | kayaking (including whitewater), canoeing, rafting, stand-up paddleboarding and tubing activity places |
 | Water | **3,412** | canyoning, surfing, scuba diving, freediving, snorkelling and open-water swimming activity places |
@@ -119,7 +130,7 @@ the app and are taken from the generated bundles and catalogue metadata.
   Bouldering 25,183 · Alpine climbing 3,179 · Ice climbing 733 ·
   Mixed climbing 440 · Big wall climbing 1,750 · Via ferrata 1,997.
 - **Mountains & Trails (7):** Hiking 506 · Backpacking 285 · Trekking 11 ·
-  Peak bagging 63 (doability-verified; 6,265 source records gated) · Scrambling 21 · Mountaineering 13 · Trail running 1,128.
+  Peak bagging 6,328 (63 doability-verified; the rest source-only) · Scrambling 21 · Mountaineering 13 · Trail running 1,128.
 - **Caving (3):** Established show caves 39 · Public-access caves 459 ·
   Established guided caving 4. These are the same 502 cave systems, split by
   their audit class; the caving view counts each system once.
@@ -201,8 +212,8 @@ The run writes:
   weekly workflow);
 - `data/poi-doability-report.json` and `.md` — totals, per-discipline counts,
   failure reasons and source classes;
-- `public/data/verification.json` — the compact, fail-closed client manifest
-  used by every map, search, list and detail loader.
+- `public/data/verification.json` — the compact verified-badge manifest used
+  by every map, search, list and detail surface. It does not filter records.
 
 Checks are cached for seven days in `data/doability-cache.json` (a URL cache,
 not committed). A second run reuses fresh verdicts; `--force` rechecks every
@@ -211,13 +222,13 @@ the same file, so a shared park, massif or list page cannot verify an unrelated
 peak. The 6 December 2026 live run evaluated **88,546** records and verified
 **8,049** (5,170 activities, 2,783 climbing areas, 33 caves, 63 summits); the
 incremental rerun made **0** live requests and reused **10,054** cached checks.
-The 63 verified summits are counted in the same client manifest and are held to
-the same gate as every other discipline. The 6,265 unverified summits break down
+The 63 verified summits are counted in the same manifest and carry the same
+verified badge as every other discipline. The 6,265 unverified summits break down
 as 6,052 with no eligible source and 213 whose candidate pages failed the
 exact-page check (wrong name, hub or identity page, search-only, blocked or
-unreachable). Publisher-list records remain as publisher
-metadata, not places; they show verified members only, and an empty list shows
-`All 0 peaks` with a non-doable note. The operator weekly command is:
+unreachable). They remain visible as source-only summit records.
+Publisher-list records remain as publisher metadata, not places; they show every
+source member and mark the verified ones. The operator weekly command is:
 
 ```bash
 npm run curate:weekly
@@ -254,7 +265,7 @@ The last report (gate re-run 6 Dec 2026; source snapshots 3–6 Dec) covers
 | Climbing | 52,627 | 51,534 | 1,093 |
 | Activities | 29,101 | 29,089 | 12 |
 | Caves | 71,278 systems | 502 | 70,776 |
-| Peaks | 6,328 | 6,328 source-admitted | 0; 63 pass the separate live exact-doability gate |
+| Peaks | 6,328 | 6,328 source-admitted | 0; 63 carry the separate live exact-doability verified badge |
 | Ranges | 682 | 682 | 0 |
 
 The gate is **deterministic source triage**, not a field visit, legal-access

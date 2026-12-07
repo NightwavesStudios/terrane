@@ -106,16 +106,17 @@ npm run verify:doability-exposure
 ```
 
 The first command writes the per-record verdicts, the JSON/Markdown operator
-report and the fail-closed client manifest. Summit sources additionally pass a
+report and the verified badge manifest. Summit sources additionally pass a
 page-title identity check, so a shared park, massif or list page cannot verify
 a different peak. The second compares the manifest with the raw source
-catalogue and prints hidden samples with their reasons. The 6 December 2026 run
-verified 8,049 records (5,170 activities, 2,783 climbing areas, 33 caves and 63
-summits); 6,265 summits are gated: 6,052 with no eligible source and 213 whose
-candidate pages failed the exact-page check (wrong name, hub or identity page,
-search-only, blocked or unreachable). If
-`public/data/verification.json` is missing or malformed, the client renders no
-activity, climbing, cave or summit records rather than an unfiltered catalogue.
+catalogue and prints the source-only samples with their reasons. The 6 December
+2026 run verified 8,049 records (5,170 activities, 2,783 climbing areas, 33 caves
+and 63 summits); the other 80,497 remain visible with their source evidence and
+are labelled source-only, including 6,265 summits (6,052 with no eligible source
+and 213 whose candidate pages failed the exact-page check). If
+`public/data/verification.json` is missing or malformed, the build or badge fails;
+the source catalogue is not hidden behind it. The manifest is a badge input, not
+a visibility gate.
 
 The weekly operator command is:
 

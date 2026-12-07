@@ -6,8 +6,7 @@ import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import SummitCatalogue from "../components/SummitCatalogue";
-import { LISTS } from "../data/catalogue";
-import { VERIFIED_PEAKS } from "../lib/verifiedPeaks";
+import { LISTS, PEAKS } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { PLACES_TAB_PHOTOS, type PlacesTab } from "../data/tabPhotos";
 import {
@@ -19,7 +18,11 @@ import {
 import { WORLD_SUMMITS_META } from "../data/worldSummits";
 import DoabilityBanner from "../components/DoabilityBanner";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
-import { GATE_COUNTS, verifiedGroupCount } from "../lib/gateCounts";
+import { GATE_COUNTS } from "../lib/gateCounts";
+import {
+  CATALOGUE_COUNTS,
+  catalogueGroupTabCount,
+} from "../lib/catalogueCounts";
 import {
   buildSpotHierarchyStats,
   countSpotsByDiscipline,
@@ -295,8 +298,8 @@ export default function PlacesPage({
     [inScope, discipline],
   );
 
-  /* The evidence filter can only count records the gated list actually holds,
-     not the wider source catalogue. */
+  /* The evidence filter counts every source-admitted record in the loaded
+     catalogue, not only the doability-verified subset. */
   const spotEvidence = useMemo(() => {
     let verified = 0;
     let recorded = 0;
@@ -311,8 +314,8 @@ export default function PlacesPage({
     return { verified, recorded, source, linked };
   }, [spots]);
   const spotNote = spots
-    ? `${count(spots.length)} climbing areas with an exact live doability source; ${count(spotEvidence.verified)} also carry an independent identity reference and ${count(spotEvidence.linked)} link to a Mountain Project record.`
-    : `${count(GATE_COUNTS.climbing.verified)} climbing areas with an exact live doability source, each linking to a Mountain Project record.`;
+    ? `${count(spots.length)} source-admitted climbing areas from OpenBeta; ${count(spotEvidence.verified)} carry an independent identity reference, ${count(spotEvidence.linked)} link to a Mountain Project record and ${count(GATE_COUNTS.climbing.verified)} have a live exact doability source.`
+    : `${count(CATALOGUE_COUNTS.climbing)} source-admitted climbing areas from OpenBeta; ${count(GATE_COUNTS.climbing.verified)} have a live exact doability source. Records with a Mountain Project area id link straight there.`;
 
   /* Caving is served by the cave catalogue, not duplicated as a second set
      of activity records. Each system has one primary caving discipline:
@@ -385,10 +388,10 @@ export default function PlacesPage({
   const categoryDescription = activityGroupDefinition
     ? activityGroupDefinition.summary
     : isCaves
-      ? "Doability-verified public-access cave systems with mapped entrances and access evidence."
+      ? "Source-admitted public-access cave systems with mapped entrances and access evidence."
       : isSummits
-        ? "Doability-verified publisher-list peaks and global-index summits, one record per summit."
-        : "OpenBeta climbing areas with an exact live doability source; evidence tiers still describe how the name was identified.";
+        ? "Source-admitted publisher-list peaks and global-index summits, one record per summit."
+        : "Source-admitted OpenBeta climbing areas; evidence tiers describe how the name was identified.";
   const tabPhoto = PLACES_TAB_PHOTOS[tab];
   /* The result line is always shown once the data arrives, so a filtered or
      paged list never looks like the whole catalogue. */
@@ -454,21 +457,21 @@ export default function PlacesPage({
           className={`place-tab${tab === "spots" ? " place-tab--active" : ""}`}
           aria-current={tab === "spots" ? "page" : undefined}
         >
-          Climbing areas <span>{count(spots?.length ?? GATE_COUNTS.climbing.verified)}</span>
+          Climbing areas <span>{count(spots?.length ?? CATALOGUE_COUNTS.climbing)}</span>
         </Link>
         <Link
           to={TAB_PATHS.caves}
           className={`place-tab${tab === "caves" ? " place-tab--active" : ""}`}
           aria-current={tab === "caves" ? "page" : undefined}
         >
-          Caves <span>{count(caves?.length ?? GATE_COUNTS.cave.verified)}</span>
+          Caves <span>{count(caves?.length ?? CATALOGUE_COUNTS.cave)}</span>
         </Link>
         <Link
           to={TAB_PATHS.summits}
           className={`place-tab${tab === "summits" ? " place-tab--active" : ""}`}
           aria-current={tab === "summits" ? "page" : undefined}
         >
-          Summits <span>{count(VERIFIED_PEAKS.length)}</span>
+          Summits <span>{count(PEAKS.length)}</span>
         </Link>
         {ACTIVITY_GROUP_DEFINITIONS.map((group) => (
           <Link
@@ -477,7 +480,7 @@ export default function PlacesPage({
             className={`place-tab${tab === group.id ? " place-tab--active" : ""}`}
             aria-current={tab === group.id ? "page" : undefined}
           >
-            {group.label} <span>{count(verifiedGroupCount(group.id))}</span>
+            {group.label} <span>{count(catalogueGroupTabCount(group.id))}</span>
           </Link>
         ))}
       </nav>
@@ -487,29 +490,29 @@ export default function PlacesPage({
       <p className="place-tabs__note">
         {isSummits ? (
           <>
-            {count(VERIFIED_PEAKS.length)} doability-verified summits:{" "}
+            {count(PEAKS.length)} source-admitted summits:{" "}
             {PEAK_LIST_COUNT} publisher lists and a global Wikidata index of{" "}
-            {count(WORLD_SUMMITS_META.count)} mountains, one record per summit.
-            Unverified summit records are excluded from this list, the map,
-            search and direct summit URLs.{" "}
+            {count(WORLD_SUMMITS_META.count)} mountains, one record per summit.{" "}
+            {count(GATE_COUNTS.peak.verified)} have a live exact doability
+            source; the rest are labelled source-only.{" "}
             <Link to="/areas">Browse by mountain range</Link>.{" "}
             <Link to="/explore?category=summits">View summits on the globe</Link>.
           </>
         ) : activityGroup === "caving" ? (
           <>
-            {count(caves?.length ?? GATE_COUNTS.cave.verified)}{" "}
-            doability-verified cave systems from {count(CAVES_META.publishedSystems)}{" "}
-            public-access records. Unverified caves stay in the audit catalogue
-            but are not shown as doable places.{" "}
+            {count(caves?.length ?? CATALOGUE_COUNTS.cave)}{" "}
+            source-admitted cave systems from {count(CAVES_META.publishedSystems)}{" "}
+            public-access records. {count(GATE_COUNTS.cave.verified)} have a
+            live exact doability source; the rest are labelled source-only.{" "}
             <Link to="/explore?category=caving">
               View caving on the globe
             </Link>.
           </>
         ) : activityGroup ? (
           <>
-            {count(verifiedGroupCount(activityGroup))} doability-verified{" "}
+            {count(catalogueGroupTabCount(activityGroup))} source-admitted{" "}
             {activityGroupDefinition?.label.toLowerCase()}{" "}
-            {verifiedGroupCount(activityGroup) === 1 ? "place" : "places"}.
+            {catalogueGroupTabCount(activityGroup) === 1 ? "place" : "places"}.
             The category has{" "}
             {
               ACTIVITY_DEFINITIONS.filter(
@@ -588,7 +591,7 @@ export default function PlacesPage({
                   aria-pressed={caveDiscipline === "all"}
                   onClick={() => setCaveDiscipline("all")}
                 >
-                  All <small>{count(caves?.length ?? GATE_COUNTS.cave.verified)}</small>
+                  All <small>{count(caves?.length ?? CATALOGUE_COUNTS.cave)}</small>
                 </button>
                 <button
                   type="button"
@@ -598,7 +601,7 @@ export default function PlacesPage({
                 >
                   Established show caves{" "}
                   <small>
-                    {count(GATE_COUNTS.cave.byDiscipline["show-caves"]?.verified ?? 0)}
+                    {count(GATE_COUNTS.cave.byDiscipline["show-caves"]?.seen ?? 0)}
                   </small>
                 </button>
                 <button
@@ -611,7 +614,7 @@ export default function PlacesPage({
                   <small>
                     {count(
                       GATE_COUNTS.cave.byDiscipline["public-access-caves"]
-                        ?.verified ?? 0,
+                        ?.seen ?? 0,
                     )}
                   </small>
                 </button>
@@ -623,7 +626,7 @@ export default function PlacesPage({
                 >
                   Established guided caving{" "}
                   <small>
-                    {count(GATE_COUNTS.cave.byDiscipline["guided-caving"]?.verified ?? 0)}
+                    {count(GATE_COUNTS.cave.byDiscipline["guided-caving"]?.seen ?? 0)}
                   </small>
                 </button>
               </div>
@@ -729,7 +732,7 @@ export default function PlacesPage({
 
           <p className="page-footnote">
             {isCaving
-              ? `Caving places are the doability-verified cave systems: ${GATE_COUNTS.cave.byDiscipline["show-caves"]?.verified ?? 0} show caves, ${GATE_COUNTS.cave.byDiscipline["public-access-caves"]?.verified ?? 0} other public-access caves and ${GATE_COUNTS.cave.byDiscipline["guided-caving"]?.verified ?? 0} guided caving records, each counted once. Public-access evidence is not a booking or a current opening check; confirm with the operator and go with trained cavers.`
+              ? `Caving places are the source-admitted cave systems: ${GATE_COUNTS.cave.byDiscipline["show-caves"]?.seen ?? 0} show caves, ${GATE_COUNTS.cave.byDiscipline["public-access-caves"]?.seen ?? 0} other public-access caves and ${GATE_COUNTS.cave.byDiscipline["guided-caving"]?.seen ?? 0} guided caving records, each counted once. ${GATE_COUNTS.cave.verified} have a live exact doability source. Public-access evidence is not a booking or a current opening check; confirm with the operator and go with trained cavers.`
               : "Public-access evidence is not a booking or a current opening check. Confirm with the operator and go with trained cavers."}
           </p>
         </>
@@ -848,7 +851,7 @@ export default function PlacesPage({
 
           {!spots && !error ? (
             <p className="place-status">
-              Loading {count(GATE_COUNTS.climbing.verified)} climbing areas…
+              Loading {count(CATALOGUE_COUNTS.climbing)} climbing areas…
             </p>
           ) : null}
 

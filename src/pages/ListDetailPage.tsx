@@ -4,7 +4,6 @@ import PageHeader from "../components/PageHeader";
 import PeakTable from "../components/PeakTable";
 import RouteTable from "../components/RouteTable";
 import { getList } from "../data/catalogue";
-import { VERIFIED_PEAK_SLUGS } from "../lib/verifiedPeaks";
 import { useRecord } from "../state/RecordContext";
 
 export default function ListDetailPage() {
@@ -33,9 +32,7 @@ export default function ListDetailPage() {
 
   const isRoute = list.subject === "route";
   const unitPlural = isRoute ? "routes" : "peaks";
-  const peaks = isRoute
-    ? []
-    : list.peaks.filter((peak) => VERIFIED_PEAK_SLUGS.has(peak.slug));
+  const peaks = isRoute ? [] : list.peaks;
   const memberCount = isRoute ? list.objectives.length : peaks.length;
   const backTo = isRoute ? "/places" : "/summits";
   const backLabel = isRoute ? "places" : "summits";
@@ -90,9 +87,9 @@ export default function ListDetailPage() {
           <PeakTable peaks={peaks} units={units} />
         ) : (
           <p className="detail-copy">
-            No member of this publisher list has a live exact doability source
-            yet. Unverified summits are not shown as doable places; the list
-            remains available as a publisher record.
+            This publisher record has no mapped member in the summit catalogue.
+            The list remains available as a publisher record rather than an
+            invented set of places.
           </p>
         )}
       </section>

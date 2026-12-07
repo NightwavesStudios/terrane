@@ -9,7 +9,6 @@ import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import SpotBreadcrumbs from "../components/SpotBreadcrumbs";
 import { getListsForPlace, getPlace } from "../data/catalogue";
-import { isVerifiedPeak } from "../lib/verifiedPeaks";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { fetchApprovedPlace } from "../lib/api";
 import {
@@ -533,11 +532,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
 
 export default function PlaceDetailPage() {
   const { slug = "" } = useParams();
-  const rawStaticPlace = getPlace(slug);
-  const staticPlace =
-    rawStaticPlace?.kind === "peak" && !isVerifiedPeak(slug)
-      ? undefined
-      : rawStaticPlace;
+  const staticPlace = getPlace(slug);
   const [remotePlace, setRemotePlace] = useState<Place | null>(null);
   const [spot, setSpot] = useState<ClimbingSpot | null>(null);
   const [lookup, setLookup] = useState<"idle" | "loading" | "missing">(

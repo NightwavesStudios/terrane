@@ -2,8 +2,8 @@ import { useEffect, useMemo, useState } from "react";
 import EmptyState from "./EmptyState";
 import PeakTable from "./PeakTable";
 import SearchField from "./SearchField";
-import { LISTS, listShortName, peakListLabel } from "../data/catalogue";
-import { VERIFIED_PEAKS } from "../lib/verifiedPeaks";
+import { LISTS, PEAKS, listShortName, peakListLabel } from "../data/catalogue";
+import { GATE_COUNTS } from "../lib/gateCounts";
 import { ASCENT_STYLES, ascentStyleLabel } from "../lib/ascent";
 import { useRecord } from "../state/RecordContext";
 
@@ -30,7 +30,7 @@ export default function SummitCatalogue() {
       mountaineering: 0,
       unclassified: 0,
     };
-    for (const peak of VERIFIED_PEAKS) {
+    for (const peak of PEAKS) {
       counts[peak.ascent ?? "unclassified"] += 1;
     }
     return counts;
@@ -38,7 +38,7 @@ export default function SummitCatalogue() {
 
   const peaks = useMemo(() => {
     const term = query.trim().toLowerCase();
-    const filtered = VERIFIED_PEAKS.filter((peak) => {
+    const filtered = PEAKS.filter((peak) => {
       const matches =
         !term ||
         peak.name.toLowerCase().includes(term) ||
@@ -130,7 +130,10 @@ export default function SummitCatalogue() {
           {peaks.length.toLocaleString("en-US")}{" "}
           {peaks.length === 1 ? "summit" : "summits"}
         </span>
-        <span>Live doability-verified only</span>
+        <span>
+          Source-admitted · {GATE_COUNTS.peak.verified.toLocaleString("en-US")}{" "}
+          doability-verified
+        </span>
       </div>
 
       {peaks.length ? (
@@ -163,7 +166,7 @@ export default function SummitCatalogue() {
               setAscent("all");
             }}
           >
-            Show all {VERIFIED_PEAKS.length} <span aria-hidden="true">→</span>
+            Show all {PEAKS.length} <span aria-hidden="true">→</span>
           </button>
         </EmptyState>
       )}

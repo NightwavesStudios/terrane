@@ -1,5 +1,4 @@
 import metaRaw from "../../data/activity-meta.json";
-import { loadDoability } from "../lib/doability";
 import {
   ACTIVITY_DEFINITIONS,
   ACTIVITY_GROUP_DEFINITIONS,
@@ -181,18 +180,17 @@ export function loadActivityGroup(group: ActivityGroupId): Promise<ActivityGroup
   const cached = groupCache.get(group);
   if (cached) return cached;
 
-  const request = Promise.all([
-    fetchJson<ActivityPlaceCollection>(`${ACTIVITY_BASE}/${group}.json`),
-    loadDoability(),
-  ]).then(([collection, doability]) => {
+  const request = fetchJson<ActivityPlaceCollection>(
+    `${ACTIVITY_BASE}/${group}.json`,
+  ).then((collection) => {
     if (!Array.isArray(collection.places)) {
       throw new Error(`The ${activityGroupLabel(group)} data is malformed.`);
     }
+    /* Every source-admitted place is visible. The doability manifest still
+       labels the verified subset, but it does not decide what exists. */
     return {
       checkedAt: collection.checkedAt,
-      places: collection.places.filter((place) =>
-        doability.sets.activity.has(place.slug),
-      ),
+      places: collection.places,
       curatedSlugs: new Set(meta.curatedSlugsByGroup[group] ?? []),
     };
   });
@@ -209,19 +207,15 @@ export function loadActivityGroup(group: ActivityGroupId): Promise<ActivityGroup
  */
 export function loadActivitySearch(): Promise<ActivitySearchEntry[]> {
   if (searchPromise) return searchPromise;
-  searchPromise = Promise.all([
-    fetchJson<{ version: number; places: ActivitySearchEntry[] }>(
-      `${ACTIVITY_BASE}/search.json`,
-    ),
-    loadDoability(),
-  ])
-    .then(([payload, doability]) => {
+  searchPromise = fetchJson<{
+    version: number;
+    places: ActivitySearchEntry[];
+  }>(`${ACTIVITY_BASE}/search.json`)
+    .then((payload) => {
       if (!Array.isArray(payload.places)) {
         throw new Error("The activity search index is malformed.");
       }
-      return payload.places.filter((place) =>
-        doability.sets.activity.has(place.s),
-      );
+      return payload.places;
     })
     .catch((error: unknown) => {
       searchPromise = null;

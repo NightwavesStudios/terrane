@@ -2,24 +2,22 @@ import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter } from "react-router-dom";
 import { AppRoutes } from "./App";
-import { getList, getObjective, LISTS } from "./data/catalogue";
+import { getList, getObjective, LISTS, PEAKS } from "./data/catalogue";
 import { WORLD_SUMMITS_META } from "./data/worldSummits";
 import verification from "../public/data/verification.json";
-import { VERIFIED_PEAK_AREAS } from "./lib/peakAreas";
-import { peakDoabilitySource, VERIFIED_PEAKS } from "./lib/verifiedPeaks";
+import { PEAK_AREAS } from "./lib/peakAreas";
+import { peakDoabilitySource } from "./lib/verifiedPeaks";
 
-const SUMMIT_NOTE = `${VERIFIED_PEAKS.length.toLocaleString("en-US")} doability-verified summits: 23 publisher lists and a global Wikidata index of ${WORLD_SUMMITS_META.count.toLocaleString("en-US")} mountains`;
-const activityVerified = verification.counts.activity.byDiscipline as Record<
+const SUMMIT_NOTE = `${PEAKS.length.toLocaleString("en-US")} source-admitted summits: 23 publisher lists and a global Wikidata index of ${WORLD_SUMMITS_META.count.toLocaleString("en-US")} mountains`;
+const activitySeen = verification.counts.activity.byDiscipline as Record<
   string,
-  { verified: number }
+  { seen: number }
 >;
-const verifiedIn = (...disciplines: string[]) =>
+const seenIn = (...disciplines: string[]) =>
   disciplines.reduce(
-    (total, discipline) => total + (activityVerified[discipline]?.verified ?? 0),
+    (total, discipline) => total + (activitySeen[discipline]?.seen ?? 0),
     0,
   );
-const verifiedMembers = (listId: string) =>
-  VERIFIED_PEAKS.filter((peak) => peak.listIds?.includes(listId));
 
 function renderAt(path: string) {
   return renderToStaticMarkup(
@@ -52,12 +50,12 @@ describe("App", () => {
     expect(detail).not.toContain('href="/progress"');
   });
 
-  it("serves verified peak pages and only verified list memberships", () => {
+  it("serves source-admitted peak pages and list memberships", () => {
     const list = LISTS.find((candidate) => candidate.id === "newengland67");
     expect(list).toBeDefined();
     expect(list!.objectiveSlugs).toHaveLength(67);
 
-    const first = verifiedMembers("newengland67")[0].slug;
+    const first = list!.peaks[0].slug;
     const objective = getObjective(first);
     expect(objective?.kind).toBe("summit");
     expect(objective?.peak).toBeDefined();
@@ -67,29 +65,30 @@ describe("App", () => {
     expect(peakHtml).toContain(list!.title);
 
     const listHtml = renderAt(`/lists/${list!.slug}`);
-    expect(listHtml).toContain(`All ${verifiedMembers("newengland67").length} peaks`);
-    for (const peak of verifiedMembers("newengland67").slice(0, 3)) {
+    expect(listHtml).toContain(`All ${list!.peaks.length} peaks`);
+    for (const peak of list!.peaks.slice(0, 3)) {
       expect(listHtml).toContain(`/peaks/${peak.slug}`);
     }
   });
 
-  it("builds area pages only from verified range members", () => {
-    const area = VERIFIED_PEAK_AREAS.find((candidate) =>
-      VERIFIED_PEAKS.some((peak) => peak.range?.trim() === candidate.name),
+  it("builds area pages from source range members", () => {
+    const area = PEAK_AREAS.find((candidate) =>
+      PEAKS.some((peak) => peak.range?.trim() === candidate.name),
     );
     expect(area).toBeDefined();
 
+    const renderedAreaName = area!.name.replaceAll("&", "&amp;");
     const index = renderAt("/areas");
-    expect(index).toContain(area!.name);
+    expect(index).toContain(renderedAreaName);
     expect(index).toContain(`href="/areas/${area!.slug}"`);
 
-    const member = VERIFIED_PEAKS.find(
+    const member = PEAKS.find(
       (peak) => peak.range?.trim() === area!.name,
     );
     expect(member).toBeDefined();
 
     const page = renderAt(`/areas/${area!.slug}`);
-    expect(page).toContain(member!.name);
+    expect(page).toContain(member!.name.replaceAll("&", "&amp;"));
     expect(page).toContain("not a surveyed or administrative boundary");
     expect(page).toContain("Search Mountain Project");
 
@@ -145,17 +144,16 @@ describe("App", () => {
     }
   });
 
-  it("gates an unverified publisher list without hiding its record", () => {
+  it("renders a publisher list without hiding source members", () => {
     const html = renderAt("/lists/nh48");
 
     expect(html).toContain("The");
     expect(html).toContain("New Hampshire 48.");
-    expect(html).toContain("All 0 peaks");
-    expect(html).toContain("No member of this publisher list has a live exact");
-    expect(html).not.toContain("/peaks/mount-tecumseh");
+    expect(html).toContain("All 48 peaks");
+    expect(html).toContain("/peaks/mount-tecumseh");
   });
 
-  it("renders every published list with only verified members", () => {
+  it("renders every published list with its source members", () => {
     for (const list of LISTS) {
       const html = renderAt(`/lists/${list.slug}`);
       const unit = list.subject === "route" ? "routes" : "peaks";
@@ -170,14 +168,10 @@ describe("App", () => {
           `/places/${list.objectives[0].placeSlug}`,
         );
       } else {
-        const members = verifiedMembers(list.id);
+        const members = list.peaks;
         expect(html, list.id).toContain(`All ${members.length} peaks`);
         if (members.length) {
           expect(html, list.id).toContain(`/peaks/${members[0].slug}`);
-        } else {
-          expect(html, list.id).toContain(
-            "No member of this publisher list has a live exact",
-          );
         }
       }
     }
@@ -212,7 +206,7 @@ describe("App", () => {
     const summits = renderAt("/summits");
     expect(summits).toContain("<h1>Summits");
     expect(summits).toContain(
-      `Showing ${VERIFIED_PEAKS.length} of ${VERIFIED_PEAKS.length} summits`,
+      `Showing ${Math.min(120, PEAKS.length).toLocaleString("en-US")} of ${PEAKS.length.toLocaleString("en-US")} summits`,
     );
     expect(summits).toContain('href="/climbing"');
 
@@ -229,7 +223,7 @@ describe("App", () => {
     expect(index).toContain("checked 2026-12-06");
     expect(index).not.toContain("Activities <");
     expect(index).toContain(
-      verifiedIn(
+      seenIn(
         "kayaking",
         "canoeing",
         "rafting",
@@ -247,15 +241,15 @@ describe("App", () => {
     expect(caving).toContain("<h1>Caving");
     expect(caving).toContain("Established show caves");
     expect(caving).toContain("Loading the caving index");
-    expect(caving).toContain(`Caving <span>${verification.counts.cave.verified}</span>`);
+    expect(      caving).toContain(`Caving <span>${verification.counts.cave.seen}</span>`);
     expect(caving).toContain(
-      `Established show caves <small>${verification.counts.cave.byDiscipline["show-caves"].verified}</small>`,
+      `Established show caves <small>${verification.counts.cave.byDiscipline["show-caves"].seen}</small>`,
     );
     expect(caving).toContain(
-      `Public-access caves <small>${verification.counts.cave.byDiscipline["public-access-caves"].verified}</small>`,
+      `Public-access caves <small>${verification.counts.cave.byDiscipline["public-access-caves"].seen}</small>`,
     );
     expect(caving).toContain(
-      `Established guided caving <small>${verification.counts.cave.byDiscipline["guided-caving"].verified}</small>`,
+      `Established guided caving <small>${verification.counts.cave.byDiscipline["guided-caving"].seen}</small>`,
     );
 
     const air = renderAt("/activities/air");
@@ -264,7 +258,7 @@ describe("App", () => {
     expect(air).toContain("Hang gliding");
     expect(air).toContain("Loading the air index");
     expect(air).toContain(
-      `Air <span>${verifiedIn("paragliding", "hang-gliding").toLocaleString("en-US")}</span>`,
+      `Air <span>${seenIn("paragliding", "hang-gliding").toLocaleString("en-US")}</span>`,
     );
 
     const snow = renderAt("/activities/snow-ice");
@@ -318,35 +312,28 @@ describe("App", () => {
     expect(data).toContain("58 named summits");
   });
 
-  it("shows only verified members in publisher lists", () => {
+  it("shows source members in publisher lists", () => {
     for (const slug of ["new-england-67", "georgia-4000", "co14ers"]) {
       const list = getList(slug)!;
-      const members = verifiedMembers(list.id);
+      const members = list.peaks;
       const html = renderAt(`/lists/${slug}`);
       expect(html, slug).toContain(`All ${members.length} peaks`);
-      if (members.length === 0) {
-        expect(html, slug).toContain(
-          "No member of this publisher list has a live exact",
-        );
-      } else {
-        expect(html, slug).toContain(`/peaks/${members[0].slug}`);
-      }
+      expect(html, slug).toContain(`/peaks/${members[0].slug}`);
     }
   });
 
-  it("shows only verified members in the Scottish and English lists", () => {
+  it("shows source members in the Scottish and English lists", () => {
     for (const slug of ["corbetts", "donalds", "wainwrights", "furths", "grahams"]) {
       const list = getList(slug)!;
-      const members = verifiedMembers(list.id);
       const html = renderAt(`/lists/${slug}`);
-      expect(html, slug).toContain(`All ${members.length} peaks`);
+      expect(html, slug).toContain(`All ${list.peaks.length} peaks`);
     }
   });
 
-  it("shows only verified California, state-highpoint and UIAA members", () => {
+  it("shows source California, state-highpoint and UIAA members", () => {
     for (const slug of ["california-14ers", "state-highpoints", "uiaa-4000"]) {
       const list = getList(slug)!;
-      const members = verifiedMembers(list.id);
+      const members = list.peaks;
       const html = renderAt(`/lists/${slug}`);
       expect(html, slug).toContain(`All ${members.length} peaks`);
       if (members.length) {
@@ -355,51 +342,44 @@ describe("App", () => {
     }
   });
 
-  it("gates both Seven Second Summits definitions to verified members", () => {
+  it("shows both Seven Second Summits definitions", () => {
     for (const slug of ["seven-second-summits-bass", "seven-second-summits-messner"]) {
       const list = getList(slug)!;
-      const members = verifiedMembers(list.id);
       const html = renderAt(`/lists/${slug}`);
-      expect(html).toContain(`All ${members.length} peaks`);
-      for (const member of members.slice(0, 2)) {
+      expect(html).toContain(`All ${list.peaks.length} peaks`);
+      for (const member of list.peaks.slice(0, 2)) {
         expect(html).toContain(`/peaks/${member.slug}`);
       }
     }
   });
 
-  it("gates the eight-thousanders to verified members", () => {
+  it("shows the eight-thousanders list", () => {
     const list = getList("eight-thousanders")!;
-    const members = verifiedMembers(list.id);
     const html = renderAt("/lists/eight-thousanders");
-    expect(html).toContain(`All ${members.length} peaks`);
-    for (const member of members.slice(0, 3)) {
+    expect(html).toContain(`All ${list.peaks.length} peaks`);
+    for (const member of list.peaks.slice(0, 3)) {
       expect(html).toContain(`/peaks/${member.slug}`);
     }
   });
 
-  it("gates the Seven Summits variants and the Volcanic Seven", () => {
+  it("shows the Seven Summits variants and the Volcanic Seven", () => {
     for (const slug of ["seven-summits-bass", "seven-summits-messner", "volcanic-seven"]) {
       const list = getList(slug)!;
-      const members = verifiedMembers(list.id);
       const html = renderAt(`/lists/${slug}`);
-      expect(html).toContain(`All ${members.length} peaks`);
-      if (members.length) {
-        expect(html).toContain(`/peaks/${members[0].slug}`);
-      } else {
-        expect(html).toContain("No member of this publisher list has a live exact");
-      }
+      expect(html).toContain(`All ${list.peaks.length} peaks`);
+      expect(html).toContain(`/peaks/${list.peaks[0].slug}`);
     }
   });
 
-  it("does not pretend the unverified Colorado list is the CMC 54", () => {
+  it("keeps the Colorado list's 58-name rule visible", () => {
     const html = renderAt("/lists/co14ers");
-    expect(html).toContain("All 0 peaks");
+    expect(html).toContain("All 58 peaks");
     expect(html).toContain("Colorado Mountain Club recognises 54");
-    expect(html).not.toContain("/peaks/mount-elbert");
+    expect(html).toContain("/peaks/mount-elbert");
   });
 
-  it("links a shared verified peak from every list that contains it", () => {
-    const shared = VERIFIED_PEAKS.find((peak) => (peak.listIds?.length ?? 0) >= 2);
+  it("links a shared source peak from every list that contains it", () => {
+    const shared = PEAKS.find((peak) => (peak.listIds?.length ?? 0) >= 2);
     expect(shared).toBeDefined();
     const lists = (shared!.listIds ?? [])
       .map((id) => LISTS.find((candidate) => candidate.id === id))
@@ -417,8 +397,8 @@ describe("App", () => {
     }
   });
 
-  it("renders the exact doability source and rejects unverified summit URLs", () => {
-    const verified = VERIFIED_PEAKS.find((peak) => peak.slug === "mount-mansfield")!;
+  it("renders the exact doability source and still opens source-only summit URLs", () => {
+    const verified = PEAKS.find((peak) => peak.slug === "mount-mansfield")!;
     const source = peakDoabilitySource(verified.slug)!;
     expect(source?.url).toBeTruthy();
 
@@ -428,7 +408,8 @@ describe("App", () => {
     expect(page).toContain("Plan the climb.");
 
     const unverified = renderAt("/peaks/mount-marcy");
-    expect(unverified).toContain("No summit");
-    expect(unverified).not.toContain("Plan the climb.");
+    expect(unverified).toContain("Mount Marcy");
+    expect(unverified).toContain("has not passed a live exact");
+    expect(unverified).toContain("Plan the climb.");
   });
 });

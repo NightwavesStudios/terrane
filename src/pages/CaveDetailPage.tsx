@@ -7,7 +7,6 @@ import PageHeader from "../components/PageHeader";
 import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import { CAVES_META } from "../data/cavesMeta";
-import verification from "../../public/data/verification.json";
 import {
   loadCaveSystem,
   type Cave,
@@ -414,7 +413,7 @@ export default function CaveDetailPage() {
             No cave <span className="display-italic">record.</span>
           </>
         }
-        description={`“${slug}” is not one of the ${verification.counts.cave.verified.toLocaleString("en-US")} doability-verified caves.`}
+        description={`“${slug}” is not one of the ${CAVES_META.publishedSystems.toLocaleString("en-US")} source-admitted cave systems.`}
       />
       <Link to="/caves" className="text-link">
         Back to caves <span aria-hidden="true">→</span>
