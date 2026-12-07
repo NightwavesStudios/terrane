@@ -111,8 +111,8 @@ describe("shipped POI payloads", () => {
 
     expect(result.errors).toEqual([]);
     expect(result.valid).toBe(true);
-    expect(result.counts.recordsChecked).toBeGreaterThan(8_000);
-    expect(result.counts.recordsChecked).toBeLessThan(10_000);
+    expect(result.counts.recordsChecked).toBeGreaterThan(20_000);
+    expect(result.counts.recordsChecked).toBeLessThan(22_000);
     expect(result.counts.exactUrlCitations).toBe(result.counts.recordsChecked);
     expect(result.counts.openBetaAreaCitations).toBeGreaterThanOrEqual(0);
     for (const family of Object.values(result.families)) {

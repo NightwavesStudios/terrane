@@ -54,20 +54,23 @@ These words are used precisely throughout the catalogue and the UI:
 | **Quarantined** | The record failed identity, admission, access or duplicate rules. It remains in the raw source/audit shard for reproducibility but is absent from bundles, search and direct routes. | All layers |
 
 Source-only is not counted as verified and no longer ships. The climbing source
-snapshot contains 51,534 admitted rows, of which 3,513 have a positive exact
+snapshot contains 51,534 admitted rows, of which 15,661 have a positive exact
 page. The rest stay in the audit shard with their reason; they are not rendered.
+Recorded-climb rows need at least five recorded climbs across all styles to
+enter the live expansion batch; smaller rows remain in the audit with
+`recorded_climbs_below_minimum`.
 
 ## Source totals and shipped totals
 
 These are the deterministic source-admission totals beside the doability-gated
-set the app renders. **8,785** records ship: 5,179 activity places, 3,513
-climbing areas, 33 cave systems and 60 peak activities. The other 75,859
+set the app renders. **20,933** records ship: 5,179 activity places, 15,661
+climbing areas, 33 cave systems and 60 peak activities. The other 63,711
 source records failed the gate and are absent from every shipped surface, not
 labelled and left visible.
 
 | Dataset | Source-admitted | Shipped | Primary source | Licence | Snapshot/check date |
 |---|---:|---:|---|---|---|
-| Climbing areas | **51,534** | **3,513** | OpenBeta GraphQL API; exact Mountain Project/OpenBeta pages | CC0 1.0 | 7 Dec 2026 |
+| Climbing areas | **51,534** | **15,661** | OpenBeta GraphQL API; exact Mountain Project/OpenBeta pages | CC0 1.0 | 7 Dec 2026 |
 | Via ferrata activity places | included in the Climbing-category activities | **162** | OpenStreetMap + curated sources | ODbL 1.0 / source terms | 6 Dec 2026 |
 | Cave systems | **502** systems / **554** entrances | **33** systems | OpenStreetMap via Cave World Map + Wikidata show caves | ODbL 1.0 / CC0 1.0 | 4 Dec 2026; doability 7 Dec 2026 |
 | Peak activities | **2,426** published from **6,328** source summit records (1,461 publisher-list peak-bagging objectives + 965 route-stated Wikidata-index summits; 14 UIAA sub-summits have no published coordinate and 3,888 identity-only summits have no source-stated activity, so all 3,902 stay quarantined) | **60** | 23 publisher lists + Wikidata + source-stated easiest routes | Publisher terms / CC0 1.0 / CC BY-SA 4.0 | 3 Dec 2026; doability 7 Dec 2026 |
@@ -79,20 +82,20 @@ labelled and left visible.
 | Mountain discovery queue | **0 published** / 350 candidates | Wikidata | CC0 1.0 | 30 Nov 2026 |
 | Community places | Pending moderation | Contributor public URL | CC0 1.0 | On submission |
 
-The **shipped map total** is **8,785**:
+The **shipped map total** is **20,933**:
 
 ```
-3,513 climbing areas
+15,661 climbing areas
 + 5,179 activity places
 +    33 caves
 +    60 peak activities
-= 8,785
+= 20,933
 ```
 
 The source-admission report still counts **83,842 accepted records** (including
-291 derived ranges), but acceptance is not visibility. The **75,859** records
+291 derived ranges), but acceptance is not visibility. The **63,711** records
 without a positive doability verdict are absent from map, search, lists and
-direct routes: 49,114 climbing areas, 23,910 activity places, 469 cave systems
+direct routes: 36,966 climbing areas, 23,910 activity places, 469 cave systems
 and 2,366 peak activities. Every removal has a per-record reason, evidence URL
 and timestamp in `data/poi-doability-prune-report.json`.
 
@@ -271,10 +274,12 @@ Checks are cached for seven days in `data/doability-cache.json` (a URL cache,
 not committed). A second run reuses fresh verdicts; `--force` rechecks every
 accepted URL. Summit candidates also get a page-title identity check cached in
 the same file, so a shared park, massif or list page cannot verify an unrelated
-peak. The 7 December 2026 run evaluated **84,644** records and shipped
-**8,785** (5,179 activities, 3,513 climbing areas, 33 caves, 60 peak
-activities); it used 1,027 live checks and 9,013 cache hits. The immediate
-weekly rerun used 0 live requests and 10,040 cache hits with the same shipped
+peak. The 7 December 2026 expansion evaluated **84,644** records and shipped
+**20,933** (5,179 activities, 15,661 climbing areas, 33 caves, 60 peak
+activities); the gate write reused 25,020 cached checks. The expansion added
+12,148 verified climbing areas from 14,980 recorded-climb candidates; 2,943
+candidates hit a rate limit and stay rejected for the next weekly retry. The
+immediate weekly rerun used 0 live requests and 25,020 cache hits with the same shipped
 manifest. The 2,366 unshipped peak activities break down as 2,176 with no
 eligible source, 70 whose candidate page was not a doability page, 46 blocked,
 35 identity-only, 32 name-mismatched, 5 search-only, 1 unreachable and 1 dead.
@@ -294,7 +299,8 @@ writes `artifacts/weekly-curation-summary.json` plus
 `artifacts/activity-curation-report.json`. Search, metadata and source-check
 responses are cached in `data/activity-curation-cache.json`; an immediate rerun
 reuses 34 search hits, 577 metadata hits and 1 source-check hit with 0 network
-phases. It never publishes a candidate.
+phases. It never auto-approves a candidate; the scheduled workflow commits only
+the verified app payloads after the regression guard passes.
 
 ## Verification gate and admission rules
 
@@ -316,7 +322,7 @@ The last report (gate re-run 7 Dec 2026; source snapshots 3–7 Dec) covers
 
 | Group | Seen | Source-admitted | Doability-shipped |
 |---|---:|---:|---:|
-| Climbing | 52,627 | 51,534 | 3,513 |
+| Climbing | 52,627 | 51,534 | 15,661 |
 | Activities | 29,101 | 29,089 | 5,179 |
 | Caves | 71,278 systems | 502 | 33 |
 | Peaks | 6,328 | 2,426 peak activities | 60 |
@@ -976,7 +982,7 @@ manual refresh cadence; they are not a daily-sync alarm.
 | Caves and show caves | Manual only | `refresh-data.yml` (`dataset=caves`) | `data/caves/*`, `data/cave-*.json`, meta |
 | Activity places | Manual only | `refresh-data.yml` (`dataset=activities`) | `data/activity-osm-places.json`, `data/activity-photos.json`, `data/activity-meta.json`, the eight L2 `public/data/activity/<group>/<0-3>.json` chunk sets, the compact map shards and `src/data/activityPhotos/*` |
 | Trail geometry | Manual only | `npm run sync:trails`; verified weekly in `data-quality.yml` | `public/data/activity/trails.json`, `data/activity-trails-meta.json`, `data/activity-trails-report.json` |
-| Activity and mountain curation | Weekly Monday 05:23 | `curation.yml` | Review artifacts and an issue; no catalogue writes |
+| Activity and mountain curation | Weekly Monday 05:23 | `curation.yml` | Verified gate/payload commit when changed, review artifacts and an issue |
 | Data quality and freshness | Weekly Monday 06:17 | `data-quality.yml` | Issue and verification artifact only |
 | CI | Push/PR to `main` | `ci.yml` | None |
 
@@ -991,9 +997,11 @@ The weekly jobs are:
 
 - **`curation.yml`** — `npm run curate:weekly` (bounded collection, live
   doability verification, publish validation) plus `npm run discover:mountains`.
-  It uploads the verified/failed counts, the publish report and review artifacts,
-  and opens a review issue. It never approves a candidate or commits a source
-  change.
+  It commits the verified client gate and gated activity payloads when they
+  change, uploads the verified/failed counts, the publish report and review
+  artifacts, and opens a review issue. It never approves a candidate. A
+  transient source failure for a previously shipped record fails before the
+  commit and leaves the previous gate in place.
 - **`data-quality.yml`** — checks snapshot ages, re-runs the climbing admission
   audit, scans every activity source, applies `verify:pois --fail-on-regression`,
   runs `check:guidelines`, `check:photos` and the tests. It uploads evidence and

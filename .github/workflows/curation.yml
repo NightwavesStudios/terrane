@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 concurrency:
@@ -18,7 +18,7 @@ jobs:
   curate:
     name: harvest candidates for review
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -35,6 +35,21 @@ jobs:
             doability-
       - name: Collect, verify and validate the POI dataset
         run: npm run curate:weekly
+      - name: Refuse a transient doability regression
+        run: node scripts/check-doability-regression.mjs
+      - name: Commit the verified app payloads
+        run: |
+          git config user.name "terrane-sync"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/data/verification.json public/data/activity
+          if git diff --cached --quiet; then
+            echo "Shipped app payloads unchanged."
+            exit 0
+          fi
+          verified=$(node -e 'const v = require("./public/data/verification.json"); console.log(v.counts.totals.verified)')
+          git commit -m "Refresh verified shipped POIs (${verified} verified)"
+          git pull --rebase
+          git push
       - name: Refresh the private mountain review queue
         run: npm run discover:mountains
       - name: Summarise the review queue

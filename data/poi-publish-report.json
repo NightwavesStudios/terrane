@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T21:54:50.464Z",
+  "generatedAt": "2026-12-07T23:19:38.794Z",
   "command": "npm run publish:pois",
   "rules": {
     "identity": "Every shipped record needs a non-empty id and name, a known activity type, finite in-range coordinates that are not 0,0, a recorded verification method and source, and at least one resolvable public source page. A bare dataset id is not a citation.",
@@ -13,8 +13,8 @@
   },
   "validation": {
     "valid": true,
-    "recordsChecked": 8792,
-    "placeablePois": 8792,
+    "recordsChecked": 20933,
+    "placeablePois": 20933,
     "hierarchyContainers": 0,
     "excludedUnplaceablePeaks": 14,
     "errorCount": 0,
@@ -27,13 +27,13 @@
         "exceptions": []
       },
       "climbing": {
-        "checked": 3513,
+        "checked": 15661,
         "errors": 0,
         "errorCodes": {},
         "exceptions": []
       },
       "cave": {
-        "checked": 40,
+        "checked": 33,
         "errors": 0,
         "errorCodes": {},
         "exceptions": []
@@ -53,13 +53,13 @@
     }
   },
   "totals": {
-    "publishedRecords": 8792,
-    "placeablePois": 8792,
-    "exactUrlCitations": 8792,
+    "publishedRecords": 20933,
+    "placeablePois": 20933,
+    "exactUrlCitations": 20933,
     "openBetaAreaCitations": 0,
     "excludedNoSourceUrl": 0,
-    "doabilityVerified": 8785,
-    "doabilityCheckedAt": "2026-12-07T21:54:39.425Z"
+    "doabilityVerified": 20933,
+    "doabilityCheckedAt": "2026-12-07T23:19:07.760Z"
   },
   "sources": [
     {
@@ -70,8 +70,8 @@
       "fetched": 52627,
       "accepted": 51534,
       "rejected": 1093,
-      "acceptedRecords": 3513,
-      "verified": 3513,
+      "acceptedRecords": 15661,
+      "verified": 15661,
       "reasons": {
         "no_activity_evidence": 885,
         "known_closure_or_no_access": 68,
@@ -105,7 +105,7 @@
       "fetched": 71278,
       "accepted": 502,
       "rejected": 70776,
-      "acceptedRecords": 40,
+      "acceptedRecords": 33,
       "verified": 33,
       "reasons": {
         "cave_no_public_access_evidence": 41398,

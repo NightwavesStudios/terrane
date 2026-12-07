@@ -75,6 +75,11 @@ const OFFLINE = hasFlag("--offline");
 const FORCE = hasFlag("--force");
 const MAX_AGE_DAYS = Number(valueOf("max-age-days", "7"));
 const MAX_URLS = Number(valueOf("max-urls", "0"));
+/* Recorded-climb areas are real destinations, not every individual boulder
+ * problem. A candidate needs at least five recorded climbs across all styles;
+ * smaller records stay in the source catalogue and are reported as below the
+ * expansion threshold rather than being silently treated as unverifiable. */
+const MIN_RECORDED_CLIMBS = 5;
 const ONLY = new Set(
   valueOf("only", "activity,climbing,cave,peak")
     .split(",")
@@ -234,6 +239,16 @@ function verdictFor(record, classified, accepted, results, peakIdentity = new Ma
       sourceClass: successful.entry.class,
       sourceLabel: successful.entry.label,
       checkedAt: successful.result.checkedAt,
+    };
+  }
+  if (record.excludedReason) {
+    return {
+      verified: false,
+      reason: record.excludedReason,
+      sourceUrl: null,
+      sourceClass: null,
+      sourceLabel: null,
+      checkedAt: new Date().toISOString(),
     };
   }
   let reason = failureReason(classified, results, OFFLINE);
@@ -432,9 +447,15 @@ function activityRecords(publishedPlaces, wikidataSites) {
 
 function climbingRecords(rows, wikidataSites) {
   return rows.map((row) => {
-    const [name, key, , , , , , , , , auditCode] = row;
+    const [name, key, , , , , , , , disciplines, auditCode] = row;
+    const recordedClimbs = (disciplines ?? []).reduce(
+      (sum, [, count]) => sum + (Number(count) || 0),
+      0,
+    );
+    const recordedArea =
+      auditCode === 1 && recordedClimbs >= MIN_RECORDED_CLIMBS;
     const candidates = [];
-    if (/^\d+$/.test(key) && [2, 3].includes(auditCode)) {
+    if (/^\d+$/.test(key) && ([2, 3].includes(auditCode) || recordedArea)) {
       candidates.push(
         candidate(
           `https://www.mountainproject.com/area/${key}`,
@@ -455,6 +476,10 @@ function climbingRecords(rows, wikidataSites) {
       name,
       group: "climbing",
       discipline: climbingDiscipline(row),
+      excludedReason:
+        auditCode === 1 && !recordedArea
+          ? "recorded_climbs_below_minimum"
+          : null,
       candidates,
       classified,
       accepted,
@@ -727,8 +752,8 @@ async function main() {
       cache,
       maxAgeDays: MAX_AGE_DAYS,
       force: FORCE,
-      intervalMs: 140,
-      concurrency: 6,
+      intervalMs: 100,
+      concurrency: 8,
       log: (message) => {
         console.log(`  ${message}`);
         // Persist progress so a killed run resumes from the cache instead of

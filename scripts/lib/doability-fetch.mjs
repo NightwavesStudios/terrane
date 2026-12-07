@@ -5,6 +5,8 @@
  * pass, a 404/410 is a dead source, a 401/403/429 is blocked, and any other
  * non-2xx/3xx status is a failure. It never scrapes a page body. Adventure
  * Projects pages are checked with HEAD only; no route data is read or stored.
+ * A 429 is cached for one day, so a rate-limited run still terminates and the
+ * next weekly run retries the source instead of two runs disagreeing.
  */
 import { readFileSync, writeFileSync, mkdirSync, renameSync } from "node:fs";
 import path from "node:path";
@@ -103,10 +105,39 @@ function outcomeForStatus(status) {
   return "failed";
 }
 
-async function requestOnce(url, method, waitForTurn) {
+function cookiePair(header) {
+  const pair = String(header ?? "").split(";", 1)[0];
+  const equals = pair.indexOf("=");
+  if (equals <= 0) return null;
+  return [pair.slice(0, equals).trim(), pair.slice(equals + 1).trim()];
+}
+
+/** Keep a tiny per-host cookie jar so sites that rate-limit anonymous HEAD
+ * requests see one consistent session. The checker still never reads a body. */
+function rememberCookies(response, cookies, host) {
+  const headers =
+    typeof response.headers.getSetCookie === "function"
+      ? response.headers.getSetCookie()
+      : [response.headers.get("set-cookie")].filter(Boolean);
+  if (!headers.length) return;
+  const jar = new Map(
+    String(cookies.get(host) ?? "")
+      .split("; ")
+      .map(cookiePair)
+      .filter(Boolean),
+  );
+  for (const header of headers) {
+    const pair = cookiePair(header);
+    if (pair) jar.set(pair[0], pair[1]);
+  }
+  cookies.set(host, [...jar].map(([name, value]) => `${name}=${value}`).join("; "));
+}
+
+async function requestOnce(url, method, waitForTurn, cookies) {
   await waitForTurn();
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 12_000);
+  const host = new URL(url).host;
   try {
     const response = await fetch(url, {
       method,
@@ -115,9 +146,11 @@ async function requestOnce(url, method, waitForTurn) {
       headers: {
         "user-agent": USER_AGENT,
         accept: "text/html,application/xhtml+xml",
+        ...(cookies?.get(host) ? { cookie: cookies.get(host) } : {}),
         ...(method === "GET" ? { range: "bytes=0-2048" } : {}),
       },
     });
+    rememberCookies(response, cookies, host);
     // Do not download or inspect the body. In particular, never read a
     // Mountain Project response body (no Adventure Projects scraping).
     await response.body?.cancel().catch(() => {});
@@ -135,7 +168,7 @@ async function requestOnce(url, method, waitForTurn) {
  * Check one URL. HEAD is used first; a HEAD rejection due to method support
  * falls back to a Range GET. The body is cancelled immediately.
  */
-export async function checkUrl(url, { waitForTurn, cache, maxAgeDays, force = false, now = new Date() }) {
+export async function checkUrl(url, { waitForTurn, cache, maxAgeDays, force = false, now = new Date(), cookies = new Map() }) {
   const cached = cache.urls[url];
   if (!force && cacheFresh(cached, maxAgeDays)) {
     return { ...cached, outcome: outcomeForStatus(cached.status), cacheHit: true };
@@ -143,14 +176,14 @@ export async function checkUrl(url, { waitForTurn, cache, maxAgeDays, force = fa
 
   let result;
   try {
-    result = await requestOnce(url, "HEAD", waitForTurn);
+    result = await requestOnce(url, "HEAD", waitForTurn, cookies);
     if ([405, 501].includes(result.status)) {
-      result = await requestOnce(url, "GET", waitForTurn);
+      result = await requestOnce(url, "GET", waitForTurn, cookies);
     }
   } catch (error) {
     // Some servers reject HEAD outright; try one GET before calling it dead.
     try {
-      result = await requestOnce(url, "GET", waitForTurn);
+      result = await requestOnce(url, "GET", waitForTurn, cookies);
     } catch (secondError) {
       result = {
         status: 0,
@@ -193,6 +226,7 @@ export async function checkUrls(
   } = {},
 ) {
   const waitForTurn = createRateLimiter({ intervalMs });
+  const cookies = new Map();
   const unique = [...new Set(urls)].filter(Boolean);
   const results = new Map();
   let cursor = 0;
@@ -207,6 +241,7 @@ export async function checkUrls(
         cache,
         maxAgeDays,
         force,
+        cookies,
       });
       results.set(url, result);
       completed += 1;

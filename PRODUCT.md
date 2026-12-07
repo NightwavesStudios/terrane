@@ -7,10 +7,10 @@ timestamp. A record without that evidence is not published, counted, mapped or
 searchable. The source snapshot is retained for audit and re-verification, but
 it is not a visible directory.
 
-Current catalogue: **8,785 shipped places** from an **84,644-record doability
+Current catalogue: **20,933 shipped places** from an **84,644-record doability
 check** (159,625 source records in the published/source audit). That is 5,179 activity
-places, 3,513 climbing areas, 33 public-access cave systems and 60 peak
-activities, plus 12 editorial Tensleep routes. The other 75,859 records failed
+places, 15,661 climbing areas, 33 public-access cave systems and 60 peak
+activities, plus 12 editorial Tensleep routes. The other 63,711 records failed
 closed with a recorded reason. Counts, sources and rules live in
 [DATA.md](DATA.md); this file explains what the product is for and what we
 deliberately do not build.
@@ -107,7 +107,7 @@ filled from an unverified source.
 
 | Layer | Shipped | Status |
 |---|---:|---|
-| Climbing areas | 3,513 | OpenBeta locations whose own exact Mountain Project/OpenBeta page or exact Wikipedia article confirms public access; 49,114 source rows failed closed. |
+| Climbing areas | 15,661 | OpenBeta locations whose own exact Mountain Project/OpenBeta page or exact Wikipedia article confirms public access; 36,966 source rows failed closed, including 22,856 below the five-climb expansion threshold. |
 | Caves | 33 systems | Public-access systems across 57 countries, each with an official/operator/land-manager page confirming that a visitor can enter. 469 audited systems failed closed, including Russell Cave. |
 | Peak activities | 60 | A named summit plus an exact summit page confirming the objective. 2,366 failed; 3,888 identity-only summits and 14 unplaced UIAA sub-summits stay out before the gate. 5 derived ranges. |
 | Activity places | 5,179 | 46 disciplines across eight categories; each place has an official/operator/land-manager page naming the activity. 23,910 failed closed. Caving is a view of the cave layer, not a duplicate set. |

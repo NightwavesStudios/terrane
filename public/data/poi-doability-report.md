@@ -1,6 +1,6 @@
 # POI doability verification
 
-Generated: 2026-12-07T21:54:39.425Z
+Generated: 2026-12-07T23:19:07.760Z
 Command: `npm run verify:doability`
 Registry: v3
 
@@ -11,16 +11,16 @@ A POI is doability-verified only when at least one exact, live outbound source f
 ## Totals
 
 - 84,644 records evaluated
-- 8,785 doability-verified
-- 75,859 unverified — excluded from every client payload, map layer, printed list and direct detail route, including summits
-- 0 live URL checks, 10,040 reused from cache
+- 20,933 doability-verified
+- 63,711 unverified — excluded from every client payload, map layer, printed list and direct detail route, including summits
+- 0 live URL checks, 25,020 reused from cache
 
 ## By category
 
 | Category | Verified | Unverified |
 | --- | ---: | ---: |
 | activities | 5,179 | 23,910 |
-| climbing | 3,513 | 49,114 |
+| climbing | 15,661 | 36,966 |
 | caves | 33 | 469 |
 | peaks | 60 | 2,366 |
 
@@ -66,13 +66,13 @@ A POI is doability-verified only when at least one exact, live outbound source f
 
 | Discipline | Doability verified | Unverified | Top reason |
 | --- | ---: | ---: | --- |
-| alpine-climbing | 150 | 2,121 | no_doability_source (2,115) |
-| bouldering | 20 | 22,829 | no_doability_source (22,828) |
-| climbing | 3,256 | 1,906 | no_doability_source (1,516) |
-| ice-climbing | 1 | 306 | no_doability_source (306) |
-| mixed-climbing | 2 | 48 | no_doability_source (47) |
-| sport-climbing | 14 | 12,732 | no_doability_source (12,731) |
-| trad-climbing | 70 | 9,172 | no_doability_source (9,170) |
+| alpine-climbing | 704 | 1,567 | recorded_climbs_below_minimum (905) |
+| bouldering | 4,159 | 18,690 | recorded_climbs_below_minimum (13,483) |
+| climbing | 3,256 | 1,906 | no_doability_source (1,493) |
+| ice-climbing | 8 | 299 | no_doability_source (152) |
+| mixed-climbing | 6 | 44 | no_doability_source (28) |
+| sport-climbing | 4,586 | 8,160 | recorded_climbs_below_minimum (4,319) |
+| trad-climbing | 2,942 | 6,300 | recorded_climbs_below_minimum (3,965) |
 
 ## Cave disciplines
 
@@ -96,10 +96,11 @@ No summit without a live exact doability source is exposed as a doable place on 
 
 | Reason | Records |
 | --- | ---: |
-| no_doability_source | 71,582 |
+| no_doability_source | 33,746 |
+| recorded_climbs_below_minimum | 22,856 |
+| source_blocked | 3,215 |
 | no_accepted_doability_source | 1,962 |
-| source_dead | 1,271 |
-| source_blocked | 456 |
+| source_dead | 1,344 |
 | source_unreachable | 360 |
 | source_not_doability_page | 70 |
 | social_or_aggregator_source | 67 |
@@ -112,8 +113,8 @@ No summit without a live exact doability source is exposed as a doable place on 
 
 | Class | Records |
 | --- | ---: |
+| Exact Adventure Projects page | 15,661 |
 | Operator / destination website | 4,046 |
-| Exact Adventure Projects page | 3,513 |
 | Exact specialist record | 881 |
 | Government / land manager | 345 |
 

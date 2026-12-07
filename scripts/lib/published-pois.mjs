@@ -467,6 +467,7 @@ export function validateCaves(root) {
   const places = [];
   const dir = path.join(root, "data", "caves");
   let checked = 0;
+  const countedSystems = new Set();
   const gate = verifiedSets(root);
 
   let files;
@@ -500,7 +501,13 @@ export function validateCaves(root) {
       const published =
         CAVE_AUDIT_PUBLISHED.has(auditCode) && accessCode === CAVE_ACCESS_OPEN;
       if (!published) continue;
-      checked += 1;
+      /* The shipped unit is the cave system; one system can contribute
+         several entrance rows. Count the system once, not once per entrance. */
+      const systemKey = String(row[19]);
+      if (!countedSystems.has(systemKey)) {
+        countedSystems.add(systemKey);
+        checked += 1;
+      }
       const key = String(row[1]);
       const id = key || "(unknown)";
       if (!CAVE_KEY.test(key)) {

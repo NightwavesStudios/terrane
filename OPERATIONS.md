@@ -83,13 +83,14 @@ No third-party analytics, pixel, email provider or PII collection is configured.
 ## Workflow map
 
 There are four GitHub Actions workflows. Source refreshes are deliberate; the
-scheduled jobs are read-only quality and curation checks.
+scheduled jobs run the quality checks, and weekly curation commits only the
+verified gate and gated app payloads after those checks pass.
 
 | Workflow | Trigger | Writes | What it does |
 |---|---|---|---|
 | `ci.yml` | push/PR to `main`, manual | none | `npm ci`, build, tests, the deterministic POI gate and the POI guidelines. |
 | `data-quality.yml` | weekly Monday 06:17 UTC, manual | issue + evidence artifact | Freshness, climbing admission audit, activity scan, POI gate, tests and evidence artifact. |
-| `curation.yml` | weekly Monday 05:23 UTC, manual | issue + review artifacts | Harvests activity candidates and refreshes the private mountain review queue. Publishes nothing. |
+| `curation.yml` | weekly Monday 05:23 UTC, manual | verified gate/payload commit, issue + review artifacts | Harvests review-only activity candidates, re-runs the live gate, commits the verified app payloads when they change, and refreshes the private mountain review queue. Never approves a candidate. |
 | `refresh-data.yml` | manual only, dataset choice | commits data | Fetches one selected catalogue, runs its audits, the POI gate, tests and build, then commits and pushes. |
 
 Scheduled workflows run only from the default branch. A manual **Run workflow**
@@ -120,9 +121,10 @@ If `public/data/verification.json` is missing or malformed, the app ships no
 catalogue records and the gate fails; there is no fallback to the source
 catalogue. Vite filters climbing/cave shards at serving and build time, and the
 client loaders re-check the same manifest. The 7 December 2026 run shipped
-**8,785** records (5,179 activities, 3,513 climbing areas, 33 cave systems, 60
-peak activities) from 84,644 evaluated records; 75,859 failed closed. It used
-1,027 live checks and 9,013 cache hits.
+**20,933** records (5,179 activities, 15,661 climbing areas, 33 cave systems, 60
+peak activities) from 84,644 evaluated records; 63,711 failed closed. The gate
+write reused 25,020 cached checks after the expansion pass added 12,148 verified
+climbing areas from 14,980 candidates.
 
 The weekly operator command is:
 
@@ -138,12 +140,17 @@ source-check responses are cached in `data/activity-curation-cache.json`; the
 URL/page caches (`data/doability-cache.json`) make a rerun within seven days a
 cache lookup rather than a blind refetch; `--force` rechecks. The weekly run on
 7 December 2026 harvested 882 candidates for review, accepted 144 (none
-published automatically), made 0 live source requests and 10,040 cache hits,
-and produced the same 8,785-record shipped manifest. It is safe to rerun. The
+published automatically), made 0 live source requests and 25,020 cache hits,
+and produced the same 20,933-record shipped manifest. It is safe to rerun. The
 schedule is `.github/workflows/curation.yml` (Monday 05:23 UTC), which restores
-the cache, uploads the reports and opens a review or failure issue. It never
-publishes candidates. Run it manually after changing the source registry so the
-operator report matches the current classifier.
+the cache, re-runs the full gate, commits `public/data/verification.json` and the
+gated activity payloads when they change, uploads the reports and opens a
+review or failure issue. It never auto-approves a candidate. Before committing,
+`scripts/check-doability-regression.mjs` fails if a previously shipped record
+became unverified only because its source was rate-limited or unreachable; the
+previous gate then stays in place. Dead or no-longer-doable records prune
+normally. Run it manually after changing the source registry so the operator
+report matches the current classifier.
 
 ### Why source syncs are manual
 

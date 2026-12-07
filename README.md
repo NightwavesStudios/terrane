@@ -16,9 +16,9 @@ lists, counts, map layers and detail routes.
 ## Current catalogue
 
 The source snapshot holds **159,625 records** (83,842 admitted by the
-deterministic source gate). The doability gate ships **8,785 places**:
-**5,179 activity places, 3,513 climbing areas, 33 cave systems and 60 peak
-activities**, plus 12 Tensleep route objectives. The other **75,859 records**
+deterministic source gate). The doability gate ships **20,933 places**:
+**5,179 activity places, 15,661 climbing areas, 33 cave systems and 60 peak
+activities**, plus 12 Tensleep route objectives. The other **63,711 records**
 lack a positive doability source and are excluded from every shipped surface.
 Their per-record reasons and evidence URLs are in
 `data/poi-doability-prune-report.json`; the aggregate is in
@@ -26,7 +26,7 @@ Their per-record reasons and evidence URLs are in
 
 | Layer | Shipped | Source snapshot | What it is |
 |---|---:|---:|---|
-| Climbing areas | 3,513 | 51,534 admitted | OpenBeta locations with hierarchy, discipline totals and an exact source page. The gate kept only rows whose own Mountain Project area page, exact OpenBeta page or exact Wikipedia article actually names the area and confirms public access. 49,114 rows failed closed, overwhelmingly because they had no exact doability page (`no_doability_source`). |
+| Climbing areas | 15,661 | 51,534 admitted | OpenBeta locations with hierarchy, discipline totals and an exact source page. The gate kept only rows whose own Mountain Project area page, exact OpenBeta page or exact Wikipedia article actually names the area and confirms public access. 36,966 rows failed closed: 22,856 recorded-climb rows stay below the five-climb expansion threshold, 2,943 were rate-limited or blocked, 290 were dead and 10,877 had no exact doability page. |
 | Caves | 33 systems | 502 audited systems | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence. All 33 have an official, operator or land-manager page confirming visitor access. 469 systems failed, including Russell Cave, because the access gate found no positive public-entry evidence. Caving uses this same set, not a copy. |
 | Peak activities | 60 | 2,426 admitted | 23 publisher peak lists plus the Wikidata summit index. The 60 shipped records each have an exact summit page that confirms the objective; 2,366 failed, mostly with no doability source. 3,888 identity-only summits and 14 UIAA sub-summits with no coordinate stay out before the gate. |
 | Mountain ranges | 5 | 291 | Derived browse groupings from the shipped peak activities; not independent boundaries. |
@@ -92,8 +92,9 @@ dev-serving time; the client loaders check the same manifest again.
 
 Accepted URL checks are cached for seven days. A second run reuses those
 verdicts instead of refetching; `--force` rechecks everything. The 7 December
-2026 run used 1,027 live checks and 9,013 cache hits, then shipped 8,785
-records. A weekly rerun made 0 live requests and 10,040 cache hits with the same
+2026 expansion evaluated 14,980 new Mountain Project candidates, then shipped
+20,933 records. The gate write reused 25,020 cached checks; a weekly rerun made
+0 live requests and 25,020 cache hits with the same
 shipped count and a fresh report.
 
 The scheduled job is:
@@ -105,15 +106,21 @@ npm run curate:weekly
 It collects review-only activity candidates, re-runs the full doability check,
 and only if verification succeeded rebuilds and validates the shipped payloads.
 Search, metadata and source-check responses are cached, so an immediate rerun
-makes 0 network phases. It is idempotent and never publishes a candidate.
-`npm run verify:doability-exposure` prints the source-versus-shipped counts and
-unverified examples with their failure reasons. The schedule is
-`.github/workflows/curation.yml` (Monday 05:23 UTC).
+makes 0 network phases. It is idempotent and never auto-approves a review-only
+candidate. `npm run verify:doability-exposure` prints the source-versus-shipped
+counts and unverified examples with their failure reasons. The schedule is
+`.github/workflows/curation.yml` (Monday 05:23 UTC). It restores the doability
+cache, commits the verified client gate and gated activity payloads when they
+change, uploads the reports and opens a review or failure issue. If a
+previously shipped record becomes unverified only because its source is
+rate-limited or unreachable, the workflow fails before committing and leaves
+the previous gate in place; dead or no-longer-doable records prune normally.
 
-The same 7 December run removed 75,859 records, almost all for
-`no_doability_source`: 48,713 climbing rows, 20,332 activity places, 2,176
-peaks and 361 caves. The rest failed on an unreachable, dead, blocked,
-social-only, identity-only or mismatched source. The per-record evidence URLs
+The same 7 December run removed 63,711 records: 33,746 had no eligible source,
+22,856 recorded-climb rows fell below the five-climb expansion threshold, 3,215
+were rate-limited or blocked, 1,962 had no accepted page, 1,344 were dead and
+360 were unreachable; the rest failed on a non-doability, social-only,
+identity-only, name-mismatch, search-only or server error. The per-record evidence URLs
 and timestamps are in `data/poi-doability-prune-report.json`. Peak sources must
 also pass a page-title identity check, so a shared park or massif page cannot
 verify a different peak. The 3,888 identity-only summits never enter the
@@ -145,7 +152,7 @@ destinations.
 `fetched`, `accepted`, `rejected` and the rejection reasons, alongside the
 citation counts, the excluded records and every validation failure. Those counts
 are yields, not targets: a source that cannot supply a citable record keeps its
-rejected count. Every shipped record cites an exact page. The 3,513 shipped
+rejected count. Every shipped record cites an exact page. The 15,661 shipped
 climbing rows each have a Mountain Project area id, an exact OpenBeta area page
 or an exact Wikipedia article; the 5,179 shipped activity places and 60 peaks
 have exact source pages too. A row with no exact page is quarantined, not
