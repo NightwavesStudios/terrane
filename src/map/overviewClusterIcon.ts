@@ -19,9 +19,14 @@ export const OVERVIEW_PIE_PREFIX = "overview-pie-";
 /** Generated at 2x so the wedge edges stay crisp on a retina canvas. */
 export const OVERVIEW_PIE_PIXEL_RATIO = 2;
 
+/** The generated image is this many CSS pixels across. */
 const ICON_SIZE = 64;
-const INNER_RADIUS = 0.52;
 const SEPARATOR_WIDTH = 2;
+
+/** The icon size that draws the generated pie at `diameter` CSS pixels. */
+export function overviewPieIconSize(diameter: number): number {
+  return diameter / ICON_SIZE;
+}
 
 const CATEGORY_COLORS = Object.fromEntries(
   ACTIVITY_GROUP_DEFINITIONS.map((group) => [group.id, group.color]),
@@ -44,11 +49,12 @@ export function overviewPieCategories(mask: string): OverviewCategory[] {
 
 function drawPie(context: CanvasRenderingContext2D, size: number, colors: string[]) {
   const center = size / 2;
-  const radius = center - 1;
+  const radius = center;
   const slice = (Math.PI * 2) / colors.length;
   const start = -Math.PI / 2;
 
-  /* The category colours are the marker: no outer ring, no dark rim. */
+  /* The category colours are the infill: the pie is the whole marker, not a
+     ring around a pale hub, so every wedge reaches the centre. */
   for (const [index, color] of colors.entries()) {
     const from = start + index * slice;
     const to = from + slice;
@@ -77,13 +83,6 @@ function drawPie(context: CanvasRenderingContext2D, size: number, colors: string
       context.stroke();
     }
   }
-
-  /* A light, unstroked seat for the count so the number stays black and
-     legible on every wedge combination. */
-  context.beginPath();
-  context.arc(center, center, radius * INNER_RADIUS, 0, Math.PI * 2);
-  context.fillStyle = "#eef4f7";
-  context.fill();
 }
 
 /** A ready-to-add image, or null when the mask names no category. */

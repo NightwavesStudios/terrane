@@ -47,6 +47,7 @@ import {
   OVERVIEW_PIE_PIXEL_RATIO,
   OVERVIEW_PIE_PREFIX,
   overviewCategoryColor,
+  overviewPieIconSize,
   overviewPieImage,
 } from "../map/overviewClusterIcon";
 import { buildCaveFeatures } from "../map/caveFeatures";
@@ -885,9 +886,8 @@ function ensureOverviewLayers(
     clusterProperties: OVERVIEW_CLUSTER_PROPERTIES,
   });
 
-  /* The base is only a hit target and a backing under the pie. It stays
-     inside the pie's edge so it cannot read as a dark rim around the
-     otherwise borderless category colours. */
+  /* The base is only a hit target under the pie. It stays inside the pie's
+     edge so it cannot read as a dark rim around the category colours. */
   map.addLayer({
     id: "activity-overview-clusters",
     type: "circle",
@@ -896,15 +896,7 @@ function ensureOverviewLayers(
     filter: ["has", "point_count"],
     paint: {
       "circle-color": "#101820",
-      "circle-radius": [
-        "step",
-        ["get", "point_count"],
-        9,
-        100,
-        11.5,
-        1000,
-        14,
-      ],
+      "circle-radius": ["step", ["get", "point_count"], 8, 50, 11, 200, 14],
       "circle-opacity": 0.95,
     },
   });
@@ -917,14 +909,16 @@ function ensureOverviewLayers(
     filter: ["has", "point_count"],
     layout: {
       "icon-image": OVERVIEW_PIE_ICON,
+      /* The pie keeps the same 18/24/30 px bubble the eight activity groups
+         draw at the next step, so the marker does not jump size on zoom. */
       "icon-size": [
         "step",
         ["get", "point_count"],
-        0.6,
-        100,
-        0.75,
-        1000,
-        0.9,
+        overviewPieIconSize(18),
+        50,
+        overviewPieIconSize(24),
+        200,
+        overviewPieIconSize(30),
       ],
       "icon-allow-overlap": true,
       "icon-ignore-placement": true,
@@ -940,10 +934,16 @@ function ensureOverviewLayers(
     layout: {
       "text-field": ["get", "point_count_abbreviated"],
       "text-font": ["Noto Sans Bold"],
-      "text-size": ["step", ["get", "point_count"], 9, 100, 10, 1000, 11],
+      "text-size": ["step", ["get", "point_count"], 7.5, 50, 8.5, 200, 9.5],
       "text-allow-overlap": true,
     },
-    paint: { "text-color": "#05070c" },
+    paint: {
+      "text-color": "#05070c",
+      /* The pie fills the whole marker now, so the count carries a light halo
+         instead of a pale hub to stay legible over any wedge combination. */
+      "text-halo-color": "rgba(238, 244, 247, 0.9)",
+      "text-halo-width": 1.1,
+    },
   });
 
   map.addLayer({
