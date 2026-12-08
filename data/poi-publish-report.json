@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T23:19:38.794Z",
+  "generatedAt": "2026-12-08T00:27:38.304Z",
   "command": "npm run publish:pois",
   "rules": {
     "identity": "Every shipped record needs a non-empty id and name, a known activity type, finite in-range coordinates that are not 0,0, a recorded verification method and source, and at least one resolvable public source page. A bare dataset id is not a citation.",
@@ -13,21 +13,21 @@
   },
   "validation": {
     "valid": true,
-    "recordsChecked": 20933,
-    "placeablePois": 20933,
+    "recordsChecked": 22626,
+    "placeablePois": 22626,
     "hierarchyContainers": 0,
     "excludedUnplaceablePeaks": 14,
     "errorCount": 0,
     "errors": [],
     "families": {
       "activity": {
-        "checked": 5179,
+        "checked": 5189,
         "errors": 0,
         "errorCodes": {},
         "exceptions": []
       },
       "climbing": {
-        "checked": 15661,
+        "checked": 17342,
         "errors": 0,
         "errorCodes": {},
         "exceptions": []
@@ -39,7 +39,7 @@
         "exceptions": []
       },
       "peak": {
-        "checked": 60,
+        "checked": 62,
         "errors": 0,
         "errorCodes": {},
         "exceptions": [
@@ -53,13 +53,13 @@
     }
   },
   "totals": {
-    "publishedRecords": 20933,
-    "placeablePois": 20933,
-    "exactUrlCitations": 20933,
+    "publishedRecords": 22626,
+    "placeablePois": 22626,
+    "exactUrlCitations": 22626,
     "openBetaAreaCitations": 0,
     "excludedNoSourceUrl": 0,
-    "doabilityVerified": 20933,
-    "doabilityCheckedAt": "2026-12-07T23:19:07.760Z"
+    "doabilityVerified": 22626,
+    "doabilityCheckedAt": "2026-12-08T00:27:17.621Z"
   },
   "sources": [
     {
@@ -70,8 +70,8 @@
       "fetched": 52627,
       "accepted": 51534,
       "rejected": 1093,
-      "acceptedRecords": 15661,
-      "verified": 15661,
+      "acceptedRecords": 17342,
+      "verified": 17342,
       "reasons": {
         "no_activity_evidence": 885,
         "known_closure_or_no_access": 68,
@@ -89,8 +89,8 @@
       "fetched": 29101,
       "accepted": 29089,
       "rejected": 12,
-      "acceptedRecords": 5179,
-      "verified": 5179,
+      "acceptedRecords": 5189,
+      "verified": 5189,
       "reasons": {
         "generic_feature_name": 7,
         "generic_activity_name": 4,
@@ -123,8 +123,8 @@
       "fetched": 6328,
       "accepted": 2426,
       "rejected": 3902,
-      "acceptedRecords": 60,
-      "verified": 60,
+      "acceptedRecords": 62,
+      "verified": 62,
       "reasons": {
         "no_ascent_activity": 3888,
         "no_published_coordinate": 14
@@ -134,11 +134,11 @@
   "activitySources": [
     {
       "label": "OpenStreetMap",
-      "accepted": 4853
+      "accepted": 4862
     },
     {
       "label": "OpenStreetMap piste",
-      "accepted": 325
+      "accepted": 326
     },
     {
       "label": "Finale Outdoor Region",

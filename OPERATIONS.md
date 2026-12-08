@@ -122,11 +122,13 @@ and timestamp.
 If `public/data/verification.json` is missing or malformed, the app ships no
 catalogue records and the gate fails; there is no fallback to the source
 catalogue. Vite filters climbing/cave shards at serving and build time, and the
-client loaders re-check the same manifest. The 7 December 2026 run shipped
-**20,933** records (5,179 activities, 15,661 climbing areas, 33 cave systems, 60
-peak activities) from 84,644 evaluated records; 63,711 failed closed. The gate
-write reused 25,020 cached checks after the expansion pass added 12,148 verified
-climbing areas from 14,980 candidates.
+client loaders re-check the same manifest. The 8 December 2026 cold recheck
+shipped **22,626** records (5,189 activities, 17,342 climbing areas, 33 cave
+systems, 62 peak activities) from 84,644 evaluated records; 62,018 failed
+closed. It made 5,196 live URL checks and reused 19,824 cached checks. The
+recheck recovered 1,681 climbing areas that had been `source_blocked`, plus 10
+activity places and 2 peak activities; the climbing expansion now stands at
+13,829 verified areas from 14,980 candidates.
 
 The weekly operator command is:
 
@@ -143,10 +145,11 @@ URL/page caches (`data/doability-cache.json`) make a rerun within seven days a
 cache lookup rather than a blind refetch; `--force` rechecks. On a cold
 checkout the verifier seeds accepted URL checks from
 `data/poi-doability-evidence.json`, so the shipped sources are not all
-refetched and transient rate limits cannot silently shrink the gate. The weekly run on
-7 December 2026 harvested 882 candidates for review, accepted 144 (none
-published automatically), made 0 live source requests and 25,020 cache hits,
-and produced the same 20,933-record shipped manifest. It is safe to rerun. The
+refetched and transient rate limits cannot silently shrink the gate. The 8 December 2026 recheck made 5,196 live source requests and reused 19,824
+evidence-seeded checks before writing the 22,626-record manifest. The weekly
+job then reuses the warm URL cache; an immediate rerun makes 0 live source
+requests, reuses all 25,020 checks and reproduces the same manifest. It is safe
+to rerun. The
 schedule is `.github/workflows/curation.yml` (Monday 05:23 UTC), which restores
 the cache, re-runs the full gate, commits `public/data/verification.json` and the
 gated activity payloads when they change, uploads the reports and opens a

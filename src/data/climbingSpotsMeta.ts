@@ -18,7 +18,7 @@
  * shards with audit code 0.
  */
 export const CLIMBING_SPOTS_META = {
-  generatedAt: "2026-12-07",
+  generatedAt: "2026-12-08",
   count: 51534,
   sourceCount: 52627,
   verified: 626,

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "registryVersion": 3,
-  "generatedAt": "2026-12-07T23:19:07.760Z",
-  "finishedAt": "2026-12-07T23:19:29.497Z",
+  "generatedAt": "2026-12-08T00:27:17.621Z",
+  "finishedAt": "2026-12-08T00:27:31.028Z",
   "command": "npm run verify:doability",
   "definition": "A POI is doability-verified only when at least one exact, live outbound source from the source registry responds successfully and establishes that the named place is a place for the recorded activity. Wikipedia, Wikidata, OpenStreetMap, generic search links, identity-only references and client-rendered map shells never verify doability.",
   "sourceRegistry": {
@@ -257,14 +257,14 @@
   },
   "totals": {
     "seen": 84644,
-    "verified": 20933,
-    "unverified": 63711
+    "verified": 22626,
+    "unverified": 62018
   },
   "categories": {
     "activities": {
       "seen": 29089,
-      "verified": 5179,
-      "unverified": 23910,
+      "verified": 5189,
+      "unverified": 23900,
       "byDiscipline": {
         "backcountry-skiing": {
           "seen": 10,
@@ -315,13 +315,13 @@
         },
         "cross-country-skiing": {
           "seen": 739,
-          "verified": 183,
-          "unverified": 556,
+          "verified": 184,
+          "unverified": 555,
           "reasons": {
             "no_doability_source": 358,
             "no_accepted_doability_source": 113,
             "source_blocked": 11,
-            "source_dead": 61,
+            "source_dead": 60,
             "social_or_aggregator_source": 13
           }
         },
@@ -378,15 +378,16 @@
         },
         "horseback-riding": {
           "seen": 4660,
-          "verified": 481,
-          "unverified": 4179,
+          "verified": 483,
+          "unverified": 4177,
           "reasons": {
             "no_doability_source": 3908,
-            "source_dead": 94,
+            "source_dead": 78,
             "social_or_aggregator_source": 6,
-            "source_blocked": 95,
+            "source_blocked": 94,
             "no_accepted_doability_source": 69,
-            "source_unreachable": 7
+            "source_server_error": 7,
+            "source_unreachable": 15
           }
         },
         "kayaking": {
@@ -402,16 +403,17 @@
         },
         "mountain-biking": {
           "seen": 2221,
-          "verified": 314,
-          "unverified": 1907,
+          "verified": 319,
+          "unverified": 1902,
           "reasons": {
             "no_doability_source": 794,
-            "source_dead": 179,
+            "source_dead": 144,
             "no_accepted_doability_source": 816,
-            "source_blocked": 17,
-            "source_unreachable": 74,
+            "source_blocked": 12,
+            "source_unreachable": 107,
             "social_or_aggregator_source": 25,
-            "search_only_source": 2
+            "search_only_source": 2,
+            "source_server_error": 2
           }
         },
         "mountaineering": {
@@ -424,10 +426,10 @@
         },
         "open-water-swimming": {
           "seen": 1891,
-          "verified": 146,
-          "unverified": 1745,
+          "verified": 147,
+          "unverified": 1744,
           "reasons": {
-            "source_dead": 33,
+            "source_dead": 32,
             "no_doability_source": 1628,
             "no_accepted_doability_source": 43,
             "source_unreachable": 27,
@@ -438,15 +440,15 @@
         },
         "paragliding": {
           "seen": 2484,
-          "verified": 2032,
-          "unverified": 452,
+          "verified": 2033,
+          "unverified": 451,
           "reasons": {
             "no_doability_source": 373,
             "no_accepted_doability_source": 28,
             "source_blocked": 22,
             "social_or_aggregator_source": 1,
             "source_dead": 20,
-            "source_unreachable": 8
+            "source_unreachable": 7
           }
         },
         "rafting": {
@@ -621,101 +623,99 @@
       "reasons": {
         "no_doability_source": 20332,
         "no_accepted_doability_source": 1865,
-        "source_dead": 1051,
-        "source_unreachable": 352,
-        "source_blocked": 224,
+        "source_dead": 998,
+        "source_unreachable": 392,
+        "source_blocked": 218,
         "social_or_aggregator_source": 67,
-        "source_server_error": 13,
+        "source_server_error": 22,
         "identity_only_source": 3,
         "search_only_source": 3
       }
     },
     "climbing": {
       "seen": 52627,
-      "verified": 15661,
-      "unverified": 36966,
+      "verified": 17342,
+      "unverified": 35285,
       "byDiscipline": {
         "alpine-climbing": {
           "seen": 2271,
-          "verified": 704,
-          "unverified": 1567,
+          "verified": 786,
+          "unverified": 1485,
           "reasons": {
             "recorded_climbs_below_minimum": 905,
-            "source_blocked": 150,
             "no_doability_source": 510,
+            "source_blocked": 68,
             "source_dead": 2
           }
         },
         "bouldering": {
           "seen": 22849,
-          "verified": 4159,
-          "unverified": 18690,
+          "verified": 4746,
+          "unverified": 18103,
           "reasons": {
             "recorded_climbs_below_minimum": 13483,
-            "source_blocked": 1029,
-            "source_dead": 35,
-            "no_doability_source": 4143
+            "source_dead": 33,
+            "no_doability_source": 4143,
+            "source_blocked": 444
           }
         },
         "climbing": {
           "seen": 5162,
-          "verified": 3256,
-          "unverified": 1906,
+          "verified": 3378,
+          "unverified": 1784,
           "reasons": {
             "no_doability_source": 1493,
-            "source_dead": 216,
+            "source_dead": 150,
             "recorded_climbs_below_minimum": 23,
-            "source_blocked": 174
+            "source_blocked": 118
           }
         },
         "ice-climbing": {
           "seen": 307,
-          "verified": 8,
-          "unverified": 299,
+          "verified": 9,
+          "unverified": 298,
           "reasons": {
             "recorded_climbs_below_minimum": 146,
-            "no_doability_source": 152,
-            "source_blocked": 1
+            "no_doability_source": 152
           }
         },
         "mixed-climbing": {
           "seen": 50,
-          "verified": 6,
-          "unverified": 44,
+          "verified": 7,
+          "unverified": 43,
           "reasons": {
             "no_doability_source": 28,
-            "recorded_climbs_below_minimum": 15,
-            "source_blocked": 1
+            "recorded_climbs_below_minimum": 15
           }
         },
         "sport-climbing": {
           "seen": 12746,
-          "verified": 4586,
-          "unverified": 8160,
+          "verified": 5151,
+          "unverified": 7595,
           "reasons": {
             "recorded_climbs_below_minimum": 4319,
             "no_doability_source": 2803,
-            "source_blocked": 1012,
-            "source_dead": 26
+            "source_dead": 19,
+            "source_blocked": 454
           }
         },
         "trad-climbing": {
           "seen": 9242,
-          "verified": 2942,
-          "unverified": 6300,
+          "verified": 3265,
+          "unverified": 5977,
           "reasons": {
             "recorded_climbs_below_minimum": 3965,
-            "source_blocked": 576,
             "no_doability_source": 1748,
-            "source_dead": 11
+            "source_dead": 6,
+            "source_blocked": 258
           }
         }
       },
       "reasons": {
         "recorded_climbs_below_minimum": 22856,
         "no_doability_source": 10877,
-        "source_blocked": 2943,
-        "source_dead": 290
+        "source_blocked": 1342,
+        "source_dead": 210
       }
     },
     "caves": {
@@ -763,17 +763,17 @@
     },
     "peaks": {
       "seen": 2426,
-      "verified": 60,
-      "unverified": 2366,
+      "verified": 62,
+      "unverified": 2364,
       "byDiscipline": {
         "peak-bagging": {
           "seen": 2426,
-          "verified": 60,
-          "unverified": 2366,
+          "verified": 62,
+          "unverified": 2364,
           "reasons": {
             "no_doability_source": 2176,
             "source_not_doability_page": 70,
-            "source_name_mismatch": 32,
+            "source_name_mismatch": 30,
             "source_blocked": 46,
             "source_unreachable": 1,
             "source_dead": 1,
@@ -787,7 +787,7 @@
         "source_not_doability_page": 70,
         "source_blocked": 46,
         "identity_only_source": 35,
-        "source_name_mismatch": 32,
+        "source_name_mismatch": 30,
         "search_only_source": 5,
         "source_unreachable": 1,
         "source_dead": 1
@@ -797,22 +797,22 @@
   "reasons": {
     "no_doability_source": 33746,
     "recorded_climbs_below_minimum": 22856,
-    "source_blocked": 3215,
     "no_accepted_doability_source": 1962,
-    "source_dead": 1344,
-    "source_unreachable": 360,
+    "source_blocked": 1608,
+    "source_dead": 1211,
+    "source_unreachable": 400,
     "source_not_doability_page": 70,
     "social_or_aggregator_source": 67,
     "identity_only_source": 38,
-    "source_name_mismatch": 32,
-    "source_server_error": 13,
+    "source_name_mismatch": 30,
+    "source_server_error": 22,
     "search_only_source": 8
   },
   "sourceClasses": {
-    "operator_exact": 4046,
-    "specialist_exact": 881,
-    "land_manager": 345,
-    "project_exact": 15661
+    "operator_exact": 4054,
+    "specialist_exact": 883,
+    "land_manager": 347,
+    "project_exact": 17342
   },
   "fetch": {
     "acceptedUrls": 25020,

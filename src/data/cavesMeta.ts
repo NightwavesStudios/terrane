@@ -8,7 +8,7 @@
  * deterministic audit classification.
  */
 export const CAVES_META = {
-  generatedAt: "2026-12-07",
+  generatedAt: "2026-12-08",
   count: 72951,
   named: 52033,
   countries: 217,

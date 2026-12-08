@@ -1,6 +1,6 @@
 # POI doability verification
 
-Generated: 2026-12-07T23:19:07.760Z
+Generated: 2026-12-08T00:27:17.621Z
 Command: `npm run verify:doability`
 Registry: v3
 
@@ -11,18 +11,18 @@ A POI is doability-verified only when at least one exact, live outbound source f
 ## Totals
 
 - 84,644 records evaluated
-- 20,933 doability-verified
-- 63,711 unverified — excluded from every client payload, map layer, printed list and direct detail route, including summits
+- 22,626 doability-verified
+- 62,018 unverified — excluded from every client payload, map layer, printed list and direct detail route, including summits
 - 0 live URL checks, 25,020 reused from cache
 
 ## By category
 
 | Category | Verified | Unverified |
 | --- | ---: | ---: |
-| activities | 5,179 | 23,910 |
-| climbing | 15,661 | 36,966 |
+| activities | 5,189 | 23,900 |
+| climbing | 17,342 | 35,285 |
 | caves | 33 | 469 |
-| peaks | 60 | 2,366 |
+| peaks | 62 | 2,364 |
 
 ## Activity disciplines
 
@@ -33,18 +33,18 @@ A POI is doability-verified only when at least one exact, live outbound source f
 | bikepacking | 0 | 23 | no_accepted_doability_source (22) |
 | canoeing | 116 | 439 | no_doability_source (391) |
 | canyoning | 1 | 20 | no_doability_source (18) |
-| cross-country-skiing | 183 | 556 | no_doability_source (358) |
+| cross-country-skiing | 184 | 555 | no_doability_source (358) |
 | cycling-routes | 1,209 | 2,320 | no_doability_source (1,817) |
 | freediving | 0 | 1 | no_doability_source (1) |
 | gravel-cycling | 1 | 19 | no_doability_source (18) |
 | hang-gliding | 0 | 3 | no_doability_source (2) |
 | hiking | 60 | 431 | no_doability_source (394) |
-| horseback-riding | 481 | 4,179 | no_doability_source (3,908) |
+| horseback-riding | 483 | 4,177 | no_doability_source (3,908) |
 | kayaking | 5 | 3,780 | no_doability_source (3,777) |
-| mountain-biking | 314 | 1,907 | no_accepted_doability_source (816) |
+| mountain-biking | 319 | 1,902 | no_accepted_doability_source (816) |
 | mountaineering | 1 | 12 | no_doability_source (12) |
-| open-water-swimming | 146 | 1,745 | no_doability_source (1,628) |
-| paragliding | 2,032 | 452 | no_doability_source (373) |
+| open-water-swimming | 147 | 1,744 | no_doability_source (1,628) |
+| paragliding | 2,033 | 451 | no_doability_source (373) |
 | rafting | 0 | 5 | no_doability_source (4) |
 | road-cycling | 5 | 4 | no_doability_source (3) |
 | scrambling | 2 | 19 | no_doability_source (19) |
@@ -66,13 +66,13 @@ A POI is doability-verified only when at least one exact, live outbound source f
 
 | Discipline | Doability verified | Unverified | Top reason |
 | --- | ---: | ---: | --- |
-| alpine-climbing | 704 | 1,567 | recorded_climbs_below_minimum (905) |
-| bouldering | 4,159 | 18,690 | recorded_climbs_below_minimum (13,483) |
-| climbing | 3,256 | 1,906 | no_doability_source (1,493) |
-| ice-climbing | 8 | 299 | no_doability_source (152) |
-| mixed-climbing | 6 | 44 | no_doability_source (28) |
-| sport-climbing | 4,586 | 8,160 | recorded_climbs_below_minimum (4,319) |
-| trad-climbing | 2,942 | 6,300 | recorded_climbs_below_minimum (3,965) |
+| alpine-climbing | 786 | 1,485 | recorded_climbs_below_minimum (905) |
+| bouldering | 4,746 | 18,103 | recorded_climbs_below_minimum (13,483) |
+| climbing | 3,378 | 1,784 | no_doability_source (1,493) |
+| ice-climbing | 9 | 298 | no_doability_source (152) |
+| mixed-climbing | 7 | 43 | no_doability_source (28) |
+| sport-climbing | 5,151 | 7,595 | recorded_climbs_below_minimum (4,319) |
+| trad-climbing | 3,265 | 5,977 | recorded_climbs_below_minimum (3,965) |
 
 ## Cave disciplines
 
@@ -86,7 +86,7 @@ A POI is doability-verified only when at least one exact, live outbound source f
 
 | Discipline | Doability verified | Unverified | Top reason |
 | --- | ---: | ---: | --- |
-| peak-bagging | 60 | 2,366 | no_doability_source (2,176) |
+| peak-bagging | 62 | 2,364 | no_doability_source (2,176) |
 
 ## Retained reference-only surfaces
 
@@ -98,25 +98,25 @@ No summit without a live exact doability source is exposed as a doable place on 
 | --- | ---: |
 | no_doability_source | 33,746 |
 | recorded_climbs_below_minimum | 22,856 |
-| source_blocked | 3,215 |
 | no_accepted_doability_source | 1,962 |
-| source_dead | 1,344 |
-| source_unreachable | 360 |
+| source_blocked | 1,608 |
+| source_dead | 1,211 |
+| source_unreachable | 400 |
 | source_not_doability_page | 70 |
 | social_or_aggregator_source | 67 |
 | identity_only_source | 38 |
-| source_name_mismatch | 32 |
-| source_server_error | 13 |
+| source_name_mismatch | 30 |
+| source_server_error | 22 |
 | search_only_source | 8 |
 
 ## Source classes used by verified records
 
 | Class | Records |
 | --- | ---: |
-| Exact Adventure Projects page | 15,661 |
-| Operator / destination website | 4,046 |
-| Exact specialist record | 881 |
-| Government / land manager | 345 |
+| Exact Adventure Projects page | 17,342 |
+| Operator / destination website | 4,054 |
+| Exact specialist record | 883 |
+| Government / land manager | 347 |
 
 ## Incremental operation
 
