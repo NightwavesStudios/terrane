@@ -203,15 +203,19 @@ export default function DataPage() {
             </tbody>
           </table>
           <p className="page-footnote">
-            Outdoor place coverage by main category:{" "}
+            Outdoor activity place coverage by main category (caving from the
+            cave layer):{" "}
             {ACTIVITY_GROUP_DEFINITIONS.map(
               (group) =>
                 `${group.label} ${catalogueGroupTabCount(group.id).toLocaleString("en-US")}`,
             ).join(" · ")}
-            . Each category is split into the disciplines listed on its page.
-            Caving is counted from the cave layer: {" "}
-            {CATALOGUE_COUNTS.cave.toLocaleString("en-US")} cave systems with
-            positive access evidence, not added again to the{" "}
+            . Each activity category is split into the disciplines listed on its
+            page. Climbing areas and peak activities are separate catalogue
+            layers, so they are not part of this activity-place breakdown.
+            Caving has no separate activity records; its {" "}
+            {CATALOGUE_COUNTS.cave.toLocaleString("en-US")} public-access cave
+            systems are counted from the cave layer and are not added again to
+            the {" "}
             {CATALOGUE_COUNTS.activity.toLocaleString("en-US")} activity places.
           </p>
           <p className="page-footnote">
@@ -371,7 +375,7 @@ export default function DataPage() {
             <thead>
               <tr>
                 <th scope="col">List</th>
-                <th scope="col">Members</th>
+                <th scope="col">Published members</th>
                 <th scope="col">Publisher / edition</th>
                 <th scope="col">Rule note</th>
               </tr>
@@ -386,7 +390,9 @@ export default function DataPage() {
                       {list.subject === "route" ? "Route list" : "Peak list"}
                     </small>
                   </th>
-                  <td data-label="Members">{list.objectives.length}</td>
+                  <td data-label="Published members">
+                    {list.objectives.length}
+                  </td>
                   <td data-label="Publisher">
                     <a href={list.sourceUrl} target="_blank" rel="noreferrer">
                       {list.publisher}

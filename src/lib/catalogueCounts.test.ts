@@ -1,6 +1,11 @@
 import { describe, expect, it } from "vitest";
 import verification from "../../public/data/verification.json";
+import {
+  ACTIVITY_GROUP_ACTIVITY_COUNTS,
+  ACTIVITY_GROUP_COUNTS,
+} from "../data/activityPlaces";
 import { PEAKS } from "../data/catalogue";
+import { ACTIVITY_GROUPS } from "../types/activity";
 import { isDoabilityVerified } from "./doabilityStatus";
 import { peakActivityId } from "./peakActivity";
 import {
@@ -23,7 +28,7 @@ describe("catalogue counts", () => {
     );
   });
 
-  it("counts verified disciplines from the gate, never from all records", () => {
+  it("counts verified disciplines from the verified catalogue, never from all records", () => {
     expect(catalogueVerifiedDisciplineCount("caving", "show-caves")).toBe(
       verification.counts.cave.byDiscipline["show-caves"].verified,
     );
@@ -40,6 +45,50 @@ describe("catalogue counts", () => {
     ).toBe(
       verification.counts.activity.byDiscipline["via-ferrata"]?.verified ?? 0,
     );
+  });
+
+  it("counts activity tabs and disciplines as the places they control", () => {
+    for (const group of ACTIVITY_GROUPS) {
+      if (group === "caving") continue;
+      expect(catalogueGroupTabCount(group), group).toBe(
+        ACTIVITY_GROUP_COUNTS[group],
+      );
+    }
+    expect(
+      ACTIVITY_GROUPS.reduce(
+        (total, group) => total + catalogueGroupTabCount(group),
+        0,
+      ),
+    ).toBe(CATALOGUE_COUNTS.activity + CATALOGUE_COUNTS.cave);
+
+    /* Membership counts, not a primary-discipline partition: 60 places carry
+       backpacking and 274 carry cross-country skiing, even though the gate
+       records them under their first discipline. */
+    expect(
+      catalogueVerifiedDisciplineCount("mountains-trails", "backpacking"),
+    ).toBe(
+      ACTIVITY_GROUP_ACTIVITY_COUNTS["mountains-trails"].backpacking ?? 0,
+    );
+    expect(
+      catalogueVerifiedDisciplineCount("snow-ice", "cross-country-skiing"),
+    ).toBe(
+      ACTIVITY_GROUP_ACTIVITY_COUNTS["snow-ice"]["cross-country-skiing"] ??
+        0,
+    );
+  });
+
+  it("sums the map layer rows to the mapped total", () => {
+    expect(
+      catalogueVerifiedGroupCount("climbing"),
+    ).toBe(CATALOGUE_COUNTS.climbing + catalogueGroupTabCount("climbing"));
+    expect(catalogueVerifiedGroupCount("mountains-trails")).toBe(
+      CATALOGUE_COUNTS.peak + catalogueGroupTabCount("mountains-trails"),
+    );
+    const layerTotal = ACTIVITY_GROUPS.reduce(
+      (total, group) => total + catalogueVerifiedGroupCount(group),
+      0,
+    );
+    expect(layerTotal).toBe(CATALOGUE_COUNTS.total);
   });
 
   it("uses the cave layer for caving tabs", () => {

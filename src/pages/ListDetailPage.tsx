@@ -31,9 +31,14 @@ export default function ListDetailPage() {
   }
 
   const isRoute = list.subject === "route";
-  const unitPlural = isRoute ? "routes" : "peaks";
   const peaks = isRoute ? [] : list.peaks;
   const memberCount = isRoute ? list.objectives.length : peaks.length;
+  /* A publisher list is larger than the verified subset Terrane publishes. The
+     heading names the published count rather than claiming it is the whole
+     official roster. */
+  const memberHeading = isRoute
+    ? `All ${memberCount} routes`
+    : `${memberCount} published ${memberCount === 1 ? "peak" : "peaks"}`;
   const backTo = isRoute ? "/places" : "/summits";
   const backLabel = isRoute ? "places" : "summits";
 
@@ -75,9 +80,7 @@ export default function ListDetailPage() {
         <div className="panel-heading">
           <div>
             <p className="eyebrow">The list</p>
-            <h2 id="list-peaks-title">
-              All {memberCount} {unitPlural}
-            </h2>
+            <h2 id="list-peaks-title">{memberHeading}</h2>
           </div>
           <span className="panel-heading__meta">Source-checked</span>
         </div>

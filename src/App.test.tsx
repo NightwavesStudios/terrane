@@ -84,7 +84,7 @@ describe("App", () => {
     expect(peakHtml).toContain(list!.title);
 
     const listHtml = renderAt(`/lists/${list!.slug}`);
-    expect(listHtml).toContain(`All ${list!.peaks.length} peaks`);
+    expect(listHtml).toContain(`${list!.peaks.length} published peak`);
     for (const peak of list!.peaks.slice(0, 3)) {
       expect(listHtml).toContain(`/peaks/${peak.slug}`);
     }
@@ -169,7 +169,7 @@ describe("App", () => {
     expect(html).toContain("New Hampshire 48.");
     /* All 48 source names are still in the publisher record, but none of them
        passed the current access gate, so no peak is shown as a place. */
-    expect(html).toContain("All 0 peaks");
+    expect(html).toContain("0 published peaks");
     expect(html).not.toContain("/peaks/mount-tecumseh");
   });
 
@@ -189,7 +189,7 @@ describe("App", () => {
         );
       } else {
         const members = list.peaks;
-        expect(html, list.id).toContain(`All ${members.length} peaks`);
+        expect(html, list.id).toContain(`${members.length} published peak`);
         if (members.length) {
           expect(html, list.id).toContain(`/peaks/${members[0].slug}`);
         }
@@ -339,7 +339,7 @@ describe("App", () => {
       const list = getList(slug)!;
       const members = list.peaks;
       const html = renderAt(`/lists/${slug}`);
-      expect(html, slug).toContain(`All ${members.length} peaks`);
+      expect(html, slug).toContain(`${members.length} published peak`);
       if (members.length) {
         expect(html, slug).toContain(`/peaks/${members[0].slug}`);
       }
@@ -350,7 +350,7 @@ describe("App", () => {
     for (const slug of ["corbetts", "donalds", "wainwrights", "furths", "grahams"]) {
       const list = getList(slug)!;
       const html = renderAt(`/lists/${slug}`);
-      expect(html, slug).toContain(`All ${list.peaks.length} peaks`);
+      expect(html, slug).toContain(`${list.peaks.length} published peak`);
     }
   });
 
@@ -359,7 +359,7 @@ describe("App", () => {
       const list = getList(slug)!;
       const members = list.peaks;
       const html = renderAt(`/lists/${slug}`);
-      expect(html, slug).toContain(`All ${members.length} peaks`);
+      expect(html, slug).toContain(`${members.length} published peak`);
       if (members.length) {
         expect(html, slug).toContain(`/peaks/${members[0].slug}`);
       }
@@ -370,7 +370,7 @@ describe("App", () => {
     for (const slug of ["seven-second-summits-bass", "seven-second-summits-messner"]) {
       const list = getList(slug)!;
       const html = renderAt(`/lists/${slug}`);
-      expect(html).toContain(`All ${list.peaks.length} peaks`);
+      expect(html).toContain(`${list.peaks.length} published peak`);
       for (const member of list.peaks.slice(0, 2)) {
         expect(html).toContain(`/peaks/${member.slug}`);
       }
@@ -380,7 +380,7 @@ describe("App", () => {
   it("shows the eight-thousanders list", () => {
     const list = getList("eight-thousanders")!;
     const html = renderAt("/lists/eight-thousanders");
-    expect(html).toContain(`All ${list.peaks.length} peaks`);
+    expect(html).toContain(`${list.peaks.length} published peak`);
     for (const member of list.peaks.slice(0, 3)) {
       expect(html).toContain(`/peaks/${member.slug}`);
     }
@@ -390,7 +390,7 @@ describe("App", () => {
     for (const slug of ["seven-summits-bass", "seven-summits-messner", "volcanic-seven"]) {
       const list = getList(slug)!;
       const html = renderAt(`/lists/${slug}`);
-      expect(html).toContain(`All ${list.peaks.length} peaks`);
+      expect(html).toContain(`${list.peaks.length} published peak`);
       if (list.peaks.length) {
         expect(html).toContain(`/peaks/${list.peaks[0].slug}`);
       }
@@ -399,7 +399,7 @@ describe("App", () => {
 
   it("keeps the Colorado list's 58-name rule visible", () => {
     const html = renderAt("/lists/co14ers");
-    expect(html).toContain("All 0 peaks");
+    expect(html).toContain("0 published peaks");
     expect(html).toContain("Colorado Mountain Club recognises 54");
     expect(html).not.toContain("/peaks/mount-elbert");
   });

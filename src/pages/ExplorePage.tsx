@@ -14,7 +14,7 @@ import { PEAKS, getPeak, peakListLabel } from "../data/catalogue";
 import {
   CATALOGUE_COUNTS,
   catalogueDisciplineCount,
-  catalogueGroupTabCount,
+  catalogueVerifiedGroupCount,
 } from "../lib/catalogueCounts";
 import {
   activityDisciplineOptions,
@@ -642,14 +642,20 @@ export default function ExplorePage() {
             <p className="globe-category__note">
               The world view combines every discipline; zoom in for the eight
               categories, then individual places. Counts and pie wedges use the
-              same published catalogue.
+              same published catalogue. A place can carry more than one
+              discipline, so discipline rows overlap; a category row counts
+              each place once.
             </p>
           </div>
 
           {ACTIVITY_GROUP_DEFINITIONS.map((group) => {
             const expanded = expandedGroup === group.id;
             const groupVisible = visibleGroups.has(group.id);
-            const groupTotal = catalogueGroupTabCount(group.id);
+            /* The row counts every layer the category draws: climbing areas
+               and via ferrata for Climbing, summits and activity places for
+               Mountains & Trails. A tab count would show only the activity
+               points and break the sum against the map total. */
+            const groupTotal = catalogueVerifiedGroupCount(group.id);
             return (
               <div
                 className={`globe-category${groupVisible ? " is-on" : ""}`}

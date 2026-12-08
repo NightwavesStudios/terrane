@@ -602,7 +602,11 @@ export default function Discover({
                         >
                           <span>{list.title}</span>
                           <small>
-                            {members} {routes ? "routes" : "peaks"}
+                            {routes
+                              ? `${members} routes`
+                              : `${members} published ${
+                                  members === 1 ? "peak" : "peaks"
+                                }`}
                           </small>
                           <Icon name="arrow" size={15} />
                         </Link>

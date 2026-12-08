@@ -6,6 +6,7 @@
  * snapshot or an all-record count.
  */
 import verification from "../../public/data/verification.json";
+import { activityDisciplineCount } from "../data/activityPlaces";
 import { PEAKS } from "../data/catalogue";
 import type { ActivityGroupId, ActivityId } from "../types/activity";
 import type { PeakActivityId } from "../types/geography";
@@ -70,9 +71,13 @@ export function catalogueGroupCount(group: ActivityGroupId): number {
 }
 
 /**
- * Source-admitted records for one discipline. Climbing styles are counted from
- * the loaded spot layer in Explore; the map uses that separate count so it can
- * show a loading state. Caving and peak bagging come from their own layers.
+ * Doability-verified places for one discipline.
+ *
+ * These are membership counts, not a partition: a place that is both hiking
+ * and backpacking counts in both rows, which is exactly what the discipline
+ * filter controls. Climbing styles are counted from the loaded spot layer in
+ * Explore; the map uses that separate count so it can show a loading state.
+ * Caving and peak bagging come from their own layers.
  */
 export function catalogueDisciplineCount(
   group: ActivityGroupId,
@@ -81,14 +86,14 @@ export function catalogueDisciplineCount(
   if (group === "mountains-trails") {
     const peakActivity = PEAK_DISCIPLINE_ACTIVITY[discipline];
     return (
-      (COUNTS.activity.byDiscipline[discipline]?.verified ?? 0) +
+      activityDisciplineCount(group, discipline) +
       (peakActivity ? verifiedPeakActivityCounts[peakActivity] : 0)
     );
   }
   if (group === "caving") {
     return COUNTS.cave.byDiscipline[discipline]?.verified ?? 0;
   }
-  return COUNTS.activity.byDiscipline[discipline]?.verified ?? 0;
+  return activityDisciplineCount(group, discipline);
 }
 
 /**
@@ -117,20 +122,10 @@ export function catalogueVerifiedGroupTabCount(group: ActivityGroupId): number {
   return group === "caving" ? COUNTS.cave.verified : verifiedActivityCount(group);
 }
 
-/** Doability-verified records in one discipline. */
+/** Doability-verified membership count for one discipline. */
 export function catalogueVerifiedDisciplineCount(
   group: ActivityGroupId,
   discipline: ActivityId,
 ): number {
-  if (group === "mountains-trails") {
-    const peakActivity = PEAK_DISCIPLINE_ACTIVITY[discipline];
-    return (
-      (COUNTS.activity.byDiscipline[discipline]?.verified ?? 0) +
-      (peakActivity ? verifiedPeakActivityCounts[peakActivity] : 0)
-    );
-  }
-  if (group === "caving") {
-    return COUNTS.cave.byDiscipline[discipline]?.verified ?? 0;
-  }
-  return COUNTS.activity.byDiscipline[discipline]?.verified ?? 0;
+  return catalogueDisciplineCount(group, discipline);
 }

@@ -197,6 +197,12 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
           ))}
         </div>
 
+        <p className="place-tabs__note">
+          A place can carry more than one discipline, so the discipline counts
+          can add up to more than the category total; All counts each place
+          once.
+        </p>
+
         <div className="results-meta">
           <span>
             {loaded

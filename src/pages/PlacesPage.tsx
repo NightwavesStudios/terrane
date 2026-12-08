@@ -810,6 +810,11 @@ export default function PlacesPage({
               ))}
             </div>
 
+            <p className="place-tabs__note">
+              An area can carry more than one style, so the style counts can add
+              up to more than the browse total; All counts each area once.
+            </p>
+
             {spots ? (
               <div className="results-meta">
                 <span>
