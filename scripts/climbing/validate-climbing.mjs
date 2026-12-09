@@ -33,7 +33,9 @@ for (const name of readdirSync(join(root, "src/data/climbing/areas"))) {
   const shard = read(`src/data/climbing/areas/${name}`);
   areas.push(...Object.values(shard.items ?? {}));
 }
-const registry = new Set((read("src/data/sources.json").sources ?? []).map((row) => row.id));
+/* The catalogue ships its own source registry in meta.json, so the gate runs
+   on a clean checkout without a file from a working copy. */
+const registry = new Set((meta.sources ?? []).map((row) => row.id));
 const byId = new Map(areas.map((row) => [row.id, row]));
 const segments = new Set(["bouldering", "single_pitch", "multi_pitch", "ice"]);
 const disciplines = new Set([
