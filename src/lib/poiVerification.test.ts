@@ -54,7 +54,6 @@ const groups = [
   "climbing",
   "mountains-trails",
   "caving",
-  "paddling",
   "water",
   "cycling-riding",
   "snow-ice",

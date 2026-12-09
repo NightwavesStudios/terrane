@@ -9,8 +9,8 @@ import SummitCatalogue from "../components/SummitCatalogue";
 import { LISTS, PEAKS, PEAK_ACTIVITY_COUNTS } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { PLACES_TAB_PHOTOS, type PlacesTab } from "../data/tabPhotos";
+import { activityDisciplineOptions } from "../data/activityPlaces";
 import {
-  ACTIVITY_DEFINITIONS,
   ACTIVITY_GROUPS,
   ACTIVITY_GROUP_DEFINITIONS,
   type ActivityGroupId,
@@ -50,7 +50,6 @@ const TAB_PATHS: Record<CatalogueTab, string> = {
   climbing: "/activities/climbing",
   "mountains-trails": "/activities/mountains-trails",
   caving: "/activities/caving",
-  paddling: "/activities/paddling",
   water: "/activities/water",
   "cycling-riding": "/activities/cycling-riding",
   "snow-ice": "/activities/snow-ice",
@@ -121,7 +120,7 @@ export default function PlacesPage({
   const [caveQuery, setCaveQuery] = useState("");
   const [caveCountry, setCaveCountry] = useState("all");
   const [caveDiscipline, setCaveDiscipline] = useState<
-    "all" | "show-caves" | "public-access-caves" | "guided-caving"
+    "all" | "show-caves" | "guided-caving"
   >("all");
   const [caveVisible, setCaveVisible] = useState(PAGE_SIZE);
   const deferredCaveQuery = useDeferredValue(caveQuery);
@@ -323,11 +322,14 @@ export default function PlacesPage({
     return caves.filter((cave) =>
       caveDiscipline === "show-caves"
         ? cave.auditClass === "verified_destination"
-        : caveDiscipline === "guided-caving"
-          ? cave.auditClass === "guided_caving"
-          : cave.auditClass === "verified_cave",
+        : cave.auditClass === "guided_caving",
     );
   }, [caves, tab, caveDiscipline]);
+  /* Public-access caves with no show-cave or guided operation have no row in
+     this taxonomy yet. They stay in All and are reported, never relabelled. */
+  const publicAccessCaveCount =
+    caves?.filter((cave) => cave.auditClass === "verified_cave").length ??
+    verification.counts.cave.byDiscipline["public-access-caves"].verified;
 
   /* As with climbing, a country option must not advertise caves the current
      search or discipline filter cannot show. The chosen country stays listed. */
@@ -500,11 +502,7 @@ export default function PlacesPage({
             {activityGroupDefinition?.label.toLowerCase()}{" "}
             {catalogueGroupTabCount(activityGroup) === 1 ? "place" : "places"}.
             The category has{" "}
-            {
-              ACTIVITY_DEFINITIONS.filter(
-                (definition) => definition.group === activityGroup,
-              ).length
-            }{" "}
+            {activityDisciplineOptions(activityGroup).length}{" "}
             disciplines; a discipline with no published places yet still appears
             in the filter, so the structure is visible before collection fills
             it. Every primary source resolves and mentions its activity.{" "}
@@ -586,7 +584,7 @@ export default function PlacesPage({
                   aria-pressed={caveDiscipline === "show-caves"}
                   onClick={() => setCaveDiscipline("show-caves")}
                 >
-                  Established show caves{" "}
+                  Show Caves{" "}
                   <small>
                     {count(
                       caves?.filter(
@@ -599,28 +597,11 @@ export default function PlacesPage({
                 </button>
                 <button
                   type="button"
-                  className={`type-tab${caveDiscipline === "public-access-caves" ? " type-tab--active" : ""}`}
-                  aria-pressed={caveDiscipline === "public-access-caves"}
-                  onClick={() => setCaveDiscipline("public-access-caves")}
-                >
-                  Public-access caves{" "}
-                  <small>
-                    {count(
-                      caves?.filter((cave) => cave.auditClass === "verified_cave")
-                        .length ??
-                        verification.counts.cave.byDiscipline[
-                          "public-access-caves"
-                        ].verified,
-                    )}
-                  </small>
-                </button>
-                <button
-                  type="button"
                   className={`type-tab${caveDiscipline === "guided-caving" ? " type-tab--active" : ""}`}
                   aria-pressed={caveDiscipline === "guided-caving"}
                   onClick={() => setCaveDiscipline("guided-caving")}
                 >
-                  Established guided caving{" "}
+                  Guided Caves{" "}
                   <small>
                     {count(
                       caves?.filter((cave) => cave.auditClass === "guided_caving")
@@ -631,6 +612,13 @@ export default function PlacesPage({
                   </small>
                 </button>
               </div>
+            ) : null}
+            {isCaving && publicAccessCaveCount ? (
+              <p className="place-tabs__note">
+                {count(publicAccessCaveCount)} other public-access caves stay
+                under All. They have public-access evidence, but no show-cave or
+                guided operation is recorded.
+              </p>
             ) : null}
             {caves ? (
               <div className="results-meta">

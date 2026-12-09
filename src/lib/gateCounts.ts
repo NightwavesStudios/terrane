@@ -5,19 +5,32 @@
  * source-admitted record. Use `catalogueCounts` for the catalogue numbers.
  */
 import verification from "../../public/data/verification.json";
-import { activityDisciplineOptions } from "../data/activityPlaces";
-import type { ActivityGroupId } from "../types/activity";
+import {
+  activityGroupFor,
+  type ActivityGroupId,
+  type RecordedActivityId,
+} from "../types/activity";
 import type { DoabilityManifest } from "./doability";
 
 export const GATE_COUNTS: DoabilityManifest["counts"] = verification.counts;
 
-/** Verified activity places in one category, excluding the cave/peak layers. */
+/**
+ * Verified activity places in one category, excluding the cave/peak layers.
+ *
+ * The manifest keeps the source's recorded activity id, so legacy ids and
+ * merged disciplines are counted through the same alias map the app uses.
+ * A hidden discipline still belongs to its category; it must never vanish
+ * from the category total.
+ */
 export function verifiedActivityCount(group: ActivityGroupId): number {
-  return activityDisciplineOptions(group).reduce(
-    (total, discipline) =>
-      total + (GATE_COUNTS.activity.byDiscipline[discipline.id]?.verified ?? 0),
-    0,
-  );
+  let total = 0;
+  for (const [id, counts] of Object.entries(
+    GATE_COUNTS.activity.byDiscipline,
+  )) {
+    if (activityGroupFor(id as RecordedActivityId) !== group) continue;
+    total += counts.verified ?? 0;
+  }
+  return total;
 }
 
 /** Verified places in a category; caving is counted from its own layer. */

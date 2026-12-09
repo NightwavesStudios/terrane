@@ -30,7 +30,7 @@ Their per-record reasons and evidence URLs are in
 | Caves | 33 systems | 502 audited systems | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence. All 33 have an official, operator or land-manager page confirming visitor access. 469 systems failed, including Russell Cave, because the access gate found no positive public-entry evidence. Caving uses this same set, not a copy. |
 | Peak activities | 62 | 2,426 admitted | 23 publisher peak lists plus the Wikidata summit index. The 62 shipped records each have an exact summit page that confirms the objective; 2,364 failed, mostly with no doability source. 3,888 identity-only summits and 14 UIAA sub-summits with no coordinate stay out before the gate. |
 | Mountain ranges | 5 | 291 | Derived browse groupings from the shipped peak activities; not independent boundaries. |
-| Activity places | 5,189 | 29,089 admitted | 46 disciplines across eight map categories; 5,189 places have an official/operator/land-manager page that names the activity. 23,900 failed; cycling, air, water, snow and horse-riding carry most of the retained set. Caving is a view of the cave layer. |
+| Activity places | 5,189 | 29,089 admitted | 34 filter disciplines across seven map categories; 5,189 places have an official/operator/land-manager page that names the activity. 23,900 failed; cycling, air, water, snow and horse-riding carry most of the retained set. Caving is a view of the cave layer. |
 | Trail lines | 1,407 | 1,407 | Clickable OpenStreetMap geometry for retained hiking, trail-running, mountain-biking and snow places. A line is not another POI record. |
 | Route objectives | 12 | 12 | One editorial Tensleep Canyon list from a USFS inventory. |
 
@@ -50,8 +50,8 @@ them. A live access probe and a keyed collector are committed; they refuse to
 substitute another dataset or to label a source-only record as verified.
 
 The globe discloses one hierarchy as the camera closes: one combined cluster
-of summits, crags, caves and activity places at world scale; the eight broad
-action categories for the next two zoom steps at regional scale; then
+of summits, crags, caves and activity places at world scale; the seven broad
+activity categories for the next two zoom steps at regional scale; then
 individual points and labels at detail scale. Detail pages link to Wikipedia,
 Mountain Project and Recreation.gov (for U.S. records) where applicable, in
 addition to the matching Adventure Projects search.
@@ -140,7 +140,7 @@ peak-activity layer.
 
 1. apply the climbing admission and cave access audits to the committed source
    snapshots;
-2. rebuild the eight activity bundles and the catalogue-wide verdicts;
+2. rebuild the seven activity bundles and the catalogue-wide verdicts;
 3. apply the doability manifest to the activity payloads, then validate only
    the records that the app can ship and write `data/poi-publish-report.json`;
 4. run `verify:shipped` and fail unless every shipped record matches a passing
@@ -185,9 +185,9 @@ validator the app relies on.
 - **Explore** — globe, Discover search, location-aware nearby suggestions, and
   separate climbing, cave and peak-activity layers with select-all and
   unselect-all controls.
-- **Places** — climbing areas, caves, peak activities and the eight map categories:
-  Climbing, Mountains & Trails, Caving, Paddling, Water, Cycling & Riding,
-  Snow & Ice and Air.
+- **Places** — climbing areas, caves, peak activities and the seven map
+  categories: Climbing, Mountains & Trails, Caving, Water, Cycling & Riding,
+  Snow & Ice and Air Sports.
 - **Place pages** — identity, location, source evidence, confidence, access
   caveat and outbound planning links. OpenStreetMap stays an audit source, never
   the destination link.

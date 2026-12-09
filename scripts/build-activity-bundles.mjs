@@ -33,15 +33,15 @@ const GENERATED_FILE = "data/activity-osm-places.json";
 const ADVENTURE_FILE = "data/activity-adventure-projects.json";
 const OUTPUT_DIR = path.join("public", "data", "activity");
 const META_FILE = path.join("data", "activity-meta.json");
-/* The eight main categories are the map/toggle units. Existing activity ids
+/* The seven main categories are the map/toggle units. Existing activity ids
    are preserved in the records; only the category bundle they belong to
-   changes. Whitewater stays a kayaking subtype, alpine skiing folds into
-   skiing, and horse riding folds into horseback riding. */
+   changes. Paddling is part of water, whitewater stays a kayaking subtype,
+   alpine skiing folds into skiing, and horse riding folds into horseback
+   riding. */
 const GROUP_IDS = [
   "climbing",
   "mountains-trails",
   "caving",
-  "paddling",
   "water",
   "cycling-riding",
   "snow-ice",
@@ -63,12 +63,12 @@ export function activityChunkForSlug(slug) {
   return (hash >>> 0) % ACTIVITY_CHUNK_COUNT;
 }
 const GROUP_OF = {
-  kayaking: "paddling",
-  canoeing: "paddling",
-  whitewater: "paddling",
-  rafting: "paddling",
-  "stand-up-paddleboarding": "paddling",
-  tubing: "paddling",
+  kayaking: "water",
+  canoeing: "water",
+  whitewater: "water",
+  rafting: "water",
+  "stand-up-paddleboarding": "water",
+  tubing: "water",
   surfing: "water",
   "scuba-diving": "water",
   canyoning: "water",

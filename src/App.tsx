@@ -39,11 +39,12 @@ export function AppRoutes() {
             <Route path="places" element={<PlacesPage key="places" />} />
             <Route path="places/:slug" element={<PlaceDetailPage />} />
             <Route path="experiences" element={<ExperiencesPage />} />
-            <Route path="activities" element={<PlacesPage key="activities" initialTab="paddling" />} />
+            <Route path="activities" element={<PlacesPage key="activities" initialTab="water" />} />
             <Route path="activities/climbing" element={<PlacesPage key="climbing-activities" initialTab="climbing" />} />
             <Route path="activities/mountains-trails" element={<PlacesPage key="mountains-trails" initialTab="mountains-trails" />} />
             <Route path="activities/caving" element={<PlacesPage key="caving-activities" initialTab="caving" />} />
-            <Route path="activities/paddling" element={<PlacesPage key="paddling" initialTab="paddling" />} />
+            {/* Paddling is a water discipline now. Keep the old URL working. */}
+            <Route path="activities/paddling" element={<PlacesPage key="paddling" initialTab="water" />} />
             <Route path="activities/water" element={<PlacesPage key="water" initialTab="water" />} />
             <Route path="activities/cycling-riding" element={<PlacesPage key="cycling-riding" initialTab="cycling-riding" />} />
             <Route path="activities/snow-ice" element={<PlacesPage key="snow-ice" initialTab="snow-ice" />} />

@@ -130,17 +130,17 @@ const NO_ROUTES: TrailRoute[] = [];
 const TRAIL_SOURCE = "activity-trails";
 
 /* Three zoom levels, from the widest camera to the closest: one combined pie
-   per region, then the eight broad activity types grouped separately for two
+   per region, then the seven broad activity types grouped separately for two
    zoom steps, then every record drawn individually. Every record is
    represented at every level, either inside a cluster or as its own dot.
 
    The boundaries are anchored to the opening globe rather than to fixed zoom
    numbers: the camera's opening zoom depends on the stage. One zoom step in
-   leaves the combined pies for the eight type groups; two more steps leave the
+   leaves the combined pies for the seven type groups; two more steps leave the
    groups for individual dots. One step back out re-forms the groups, and one
    more re-forms the pies. */
 interface MapBands {
-  /** Pies end here and the eight activity-type groups take over. */
+  /** Pies end here and the seven activity-type groups take over. */
   overview: number;
   /** Type groups end here and every record is drawn individually. */
   category: number;
@@ -207,7 +207,9 @@ const DISCIPLINE_GROUP = Object.fromEntries(
 const DISCIPLINE_LABELS = Object.fromEntries(
   ACTIVITY_DEFINITIONS.map((discipline) => [discipline.id, discipline.label]),
 ) as Record<ActivityId, string>;
-const DISCIPLINE_IDS = ACTIVITY_DEFINITIONS.map((discipline) => discipline.id);
+const DISCIPLINE_IDS = ACTIVITY_DEFINITIONS.filter(
+  (discipline) => !("hidden" in discipline && discipline.hidden),
+).map((discipline) => discipline.id);
 
 function disciplineLayerIds(discipline: ActivityId) {
   return {
@@ -263,12 +265,6 @@ const ACTIVITY_STYLES: Record<
     cluster: "#7f68b8",
     clusterLarge: "#d0c3f2",
     clusterHalo: "rgba(185, 167, 230, 0.45)",
-  },
-  paddling: {
-    point: ACTIVITY_COLORS.paddling,
-    cluster: "#3e8fa8",
-    clusterLarge: "#8cc9d8",
-    clusterHalo: "rgba(92, 183, 216, 0.45)",
   },
   water: {
     point: ACTIVITY_COLORS.water,
@@ -999,7 +995,7 @@ function ensureOverviewLayers(
 
 /**
  * Disciplines are intentionally not a visible map level: the second level is
- * the eight broad activity types. Their sources and layers stay in place for
+ * the seven broad activity types. Their sources and layers stay in place for
  * click/visibility compatibility, but every discipline layer is created and
  * kept hidden so it cannot add a fourth abstraction between types and dots.
  */

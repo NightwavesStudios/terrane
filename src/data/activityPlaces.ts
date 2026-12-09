@@ -88,12 +88,28 @@ export function activityGroupLabel(id: ActivityGroupId): string {
   return ACTIVITY_GROUP_DEFINITIONS.find((group) => group.id === id)?.label ?? id;
 }
 
-/** Disciplines belonging to one main category, in taxonomy order. */
+/** Filter rows belonging to one main category, in taxonomy order. */
 export function activityDisciplineOptions(
   group: ActivityGroupId,
 ): readonly (typeof ACTIVITY_DEFINITIONS)[number][] {
   return ACTIVITY_DEFINITIONS.filter(
-    (definition) => definition.group === group,
+    (definition) =>
+      definition.group === group &&
+      !("hidden" in definition && definition.hidden),
+  );
+}
+
+/** True when a record's discipline has no filter row in the current taxonomy. */
+export function activityDisciplineIsHidden(
+  discipline: ActivityId,
+): boolean {
+  const definition = ACTIVITY_DEFINITIONS.find(
+    (entry) => entry.id === discipline,
+  );
+  return (
+    definition !== undefined &&
+    "hidden" in definition &&
+    definition.hidden === true
   );
 }
 

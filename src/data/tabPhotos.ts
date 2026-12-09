@@ -18,7 +18,6 @@ export type PlacesTab =
   | "climbing"
   | "mountains-trails"
   | "caving"
-  | "paddling"
   | "water"
   | "cycling-riding"
   | "snow-ice"
@@ -49,7 +48,7 @@ export const PLACES_TAB_PHOTOS: Partial<Record<PlacesTab, SourcePhoto>> = {
     filePage:
       "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(3).jpg",
   },
-  paddling: {
+  water: {
     src: "/photos/activity-water.jpg",
     width: 1280,
     height: 853,

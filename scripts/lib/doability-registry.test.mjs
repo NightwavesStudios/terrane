@@ -66,7 +66,6 @@ describe("doability source registry", () => {
       "climbing",
       "cycling",
       "mountains",
-      "paddling",
       "snow",
       "water",
     ]);

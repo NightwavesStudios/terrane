@@ -102,7 +102,7 @@ describe("activity places", () => {
     }
   });
 
-  it("publishes the eight-category taxonomy with its verified data-backed disciplines", () => {
+  it("publishes the seven-category taxonomy with its verified data-backed disciplines", () => {
     expect(ACTIVITY_PLACES).toHaveLength(ACTIVITY_META.count);
     expect(ACTIVITY_META.count).toBeGreaterThanOrEqual(5_000);
     expect(ACTIVITY_META.countries).toBeGreaterThanOrEqual(40);
@@ -110,7 +110,7 @@ describe("activity places", () => {
 
     expect(ACTIVITY_GROUP_COUNTS.climbing).toBeGreaterThan(100);
     expect(ACTIVITY_GROUP_COUNTS["mountains-trails"]).toBeGreaterThan(200);
-    expect(ACTIVITY_GROUP_COUNTS.paddling).toBeGreaterThan(100);
+    expect(ACTIVITY_GROUP_COUNTS.water).toBeGreaterThan(300);
     expect(ACTIVITY_GROUP_COUNTS["cycling-riding"]).toBeGreaterThan(1_000);
     expect(ACTIVITY_GROUP_COUNTS["snow-ice"]).toBeGreaterThan(300);
     expect(ACTIVITY_GROUP_COUNTS.caving).toBe(0);
@@ -132,9 +132,10 @@ describe("activity places", () => {
       }
     }
 
-    /* The structure is complete even where no POIs exist yet: eight groups and
-       forty-six canonical disciplines, each with a unique id and label. */
-    expect(ACTIVITY_DEFINITIONS).toHaveLength(46);
+    /* The structure is complete even where no POIs exist yet: seven groups and
+       forty-one disciplines, each with a unique id and label. Hidden entries
+       keep source records countable without showing a filter row. */
+    expect(ACTIVITY_DEFINITIONS).toHaveLength(41);
     expect(new Set(ACTIVITY_DEFINITIONS.map((activity) => activity.id)).size).toBe(
       ACTIVITY_DEFINITIONS.length,
     );
@@ -187,12 +188,10 @@ describe("activity places", () => {
         activity.id,
       ).toHaveLength(0);
     }
-    /* 13 disciplines have no activity-place collection. Eight are populated
-       by the climbing and summit layers, two caving disciplines are served by
-       the cave catalogue (not duplicated as activity places), and three are
-       genuine empty slots: guided caving, splitboarding and winter
-       mountaineering. */
-    expect(emptyDisciplines).toBe(13);
+    /* 10 disciplines have no activity-place collection. The climbing styles,
+       peak bagging and the caving rows are populated by their own catalogue
+       layers; winter mountaineering is a genuine empty slot. */
+    expect(emptyDisciplines).toBe(10);
   });
 
   it("keeps identity, sources and coordinates complete", () => {
@@ -256,7 +255,7 @@ describe("activity places", () => {
   });
 
   it("folds legacy activity ids into their modern disciplines and groups", () => {
-    expect(activityDisciplineCount("paddling", "kayaking")).toBe(
+    expect(activityDisciplineCount("water", "kayaking")).toBe(
       (ACTIVITY_COUNTS.kayaking ?? 0) + (ACTIVITY_COUNTS.whitewater ?? 0),
     );
     expect(activityDisciplineCount("snow-ice", "skiing")).toBe(
@@ -271,7 +270,7 @@ describe("activity places", () => {
     );
     expect(whitewater.length).toBeGreaterThan(0);
     for (const place of whitewater) {
-      expect(activityGroupOf(place), place.slug).toBe("paddling");
+      expect(activityGroupOf(place), place.slug).toBe("water");
       expect(placeHasDiscipline(place, "kayaking"), place.slug).toBe(true);
     }
 

@@ -394,10 +394,6 @@ export const DISCIPLINE_SOURCE_POLICY = {
     accepted: ["land_manager", "operator_exact"],
     preferred: ["official show-cave operator", "national/state cave register"],
   },
-  paddling: {
-    accepted: ["land_manager", "operator_exact", "specialist_exact"],
-    preferred: ["official river/lake access page", "state or federal waterway page"],
-  },
   water: {
     accepted: ["land_manager", "operator_exact", "specialist_exact"],
     preferred: ["official swim/dive/surf site", "coastal or marine-management page"],
@@ -420,7 +416,6 @@ export const DISCIPLINE_POLICY_BY_GROUP = {
   climbing: DISCIPLINE_SOURCE_POLICY.climbing,
   "mountains-trails": DISCIPLINE_SOURCE_POLICY.mountains,
   caving: DISCIPLINE_SOURCE_POLICY.caving,
-  paddling: DISCIPLINE_SOURCE_POLICY.paddling,
   water: DISCIPLINE_SOURCE_POLICY.water,
   "cycling-riding": DISCIPLINE_SOURCE_POLICY.cycling,
   "snow-ice": DISCIPLINE_SOURCE_POLICY.snow,

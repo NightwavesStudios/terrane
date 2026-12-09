@@ -238,9 +238,9 @@ describe("App", () => {
 
   it("renders the activity categories and their details", () => {
     const index = renderAt("/activities");
-    expect(index).toContain("<h1>Paddling");
+    expect(index).toContain("<h1>Water");
     expect(index).toContain("Kayaking");
-    expect(index).toContain("Stand-up paddleboarding");
+    expect(index).toContain("Stand-up Paddleboarding");
     expect(index).toContain("checked 2026-12-06");
     expect(index).not.toContain("Activities <");
     expect(index).toContain(
@@ -250,48 +250,55 @@ describe("App", () => {
         "rafting",
         "tubing",
         "stand-up-paddleboarding",
+        "canyoning",
+        "surfing",
+        "scuba-diving",
+        "freediving",
+        "snorkeling",
+        "open-water-swimming",
       ).toLocaleString("en-US"),
     );
 
     const climbing = renderAt("/activities/climbing");
     expect(climbing).toContain("<h1>Climbing");
-    expect(climbing).toContain("Via ferrata");
+    expect(climbing).toContain("Via Ferrata");
     expect(climbing).toContain("Bouldering");
+    expect(climbing).toContain("Single-Pitched Climbing");
+    expect(climbing).toContain("Multi-Pitch Climbing");
 
     const caving = renderAt("/activities/caving");
     expect(caving).toContain("<h1>Caving");
-    expect(caving).toContain("Established show caves");
+    expect(caving).toContain("Show Caves");
     expect(caving).toContain("Loading the caving index");
     expect(caving).toContain(`Caving <span>${CATALOGUE_COUNTS.cave}</span>`);
     expect(caving).toContain(
-      `Established show caves <small>${verification.counts.cave.byDiscipline["show-caves"].verified}</small>`,
+      `Show Caves <small>${verification.counts.cave.byDiscipline["show-caves"].verified}</small>`,
     );
     expect(caving).toContain(
-      `Public-access caves <small>${verification.counts.cave.byDiscipline["public-access-caves"].verified}</small>`,
+      `Guided Caves <small>${verification.counts.cave.byDiscipline["guided-caving"].verified}</small>`,
     );
-    expect(caving).toContain(
-      `Established guided caving <small>${verification.counts.cave.byDiscipline["guided-caving"].verified}</small>`,
-    );
+    expect(caving).toContain("other public-access caves stay");
     expect(caving).not.toContain("Source-only");
 
     const air = renderAt("/activities/air");
-    expect(air).toContain("<h1>Air");
+    expect(air).toContain("<h1>Air Sports");
     expect(air).toContain("Paragliding");
     expect(air).toContain("Hang gliding");
-    expect(air).toContain("Loading the air index");
+    expect(air).toContain("Loading the air sports index");
     expect(air).toContain(
-      `Air <span>${seenIn("paragliding", "hang-gliding").toLocaleString("en-US")}</span>`,
+      `Air Sports <span>${seenIn("paragliding", "hang-gliding").toLocaleString("en-US")}</span>`,
     );
 
     const snow = renderAt("/activities/snow-ice");
     expect(snow).toContain("<h1>Snow &amp; Ice");
-    expect(snow).toContain("Backcountry skiing");
+    expect(snow).toContain("Downhill Skiing");
+    expect(snow).toContain("Backcountry Skiing");
     expect(snow).toContain("Snowboarding");
-    expect(snow).toContain("Ski touring");
-    expect(snow).toContain("Cross-country skiing");
+    expect(snow).toContain("Cross-country Skiing");
     expect(snow).toContain("Snowshoeing");
-    expect(snow).toContain("Winter mountaineering");
-    expect(snow).toContain("Sledding");
+    expect(snow).not.toContain("Ski touring");
+    expect(snow).not.toContain("Winter mountaineering");
+    expect(snow).not.toContain("Sledding");
 
     const detail = renderAt("/activities/gauley-river");
     expect(detail).toContain("Loading this place.");

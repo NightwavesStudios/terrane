@@ -76,8 +76,9 @@ const NO_TRAILS: TrailGeometry[] = [];
 const NO_ROUTES: TrailRoute[] = [];
 const ALL_ACTIVITY_GROUPS: readonly ActivityGroupId[] = ACTIVITY_GROUPS;
 
-/* Caves are one layer with three entering disciplines; the cave audit class
-   decides which discipline a system belongs to. */
+/* Caves are one layer with two visible disciplines. Other public-access caves
+   keep their own hidden discipline: they stay in All until a source pass says
+   they are a show cave or a guided cave. */
 const CAVE_DISCIPLINE: Partial<Record<CaveSystem["auditClass"], ActivityId>> = {
   verified_destination: "show-caves",
   verified_cave: "public-access-caves",
@@ -87,16 +88,16 @@ const CAVE_DISCIPLINE: Partial<Record<CaveSystem["auditClass"], ActivityId>> = {
 /* Climbing spots carry source styles, not the activity catalogue's ids. This
    bridge lets a discipline toggle filter the verified spot layer. */
 const SPOT_DISCIPLINE_TO_ACTIVITY: Partial<Record<SpotDiscipline, ActivityId>> = {
-  sport: "sport-climbing",
-  trad: "trad-climbing",
+  sport: "single-pitch-climbing",
+  trad: "single-pitch-climbing",
+  tr: "single-pitch-climbing",
   bouldering: "bouldering",
-  alpine: "alpine-climbing",
-  ice: "ice-climbing",
-  mixed: "mixed-climbing",
-  aid: "big-wall-climbing",
-  tr: "sport-climbing",
-  snow: "alpine-climbing",
   deepwatersolo: "bouldering",
+  alpine: "alpine-climbing",
+  snow: "alpine-climbing",
+  aid: "multi-pitch-climbing",
+  ice: "ice-climbing",
+  mixed: "ice-climbing",
 };
 
 const ACTIVITY_TO_SPOT_DISCIPLINES: Partial<Record<ActivityId, SpotDiscipline[]>> = {};
@@ -276,9 +277,15 @@ export default function ExplorePage() {
   const spotActivityCounts = useMemo(() => {
     const counts = new Map<ActivityId, number>();
     for (const spot of spots ?? []) {
+      /* Several source styles can fold into one row: a sport-and-trad crag is
+         one Single-Pitched Climbing place, not two. */
+      const activities = new Set<ActivityId>();
       for (const discipline of spot.disciplines) {
         const activity = SPOT_DISCIPLINE_TO_ACTIVITY[discipline.id];
-        if (activity) counts.set(activity, (counts.get(activity) ?? 0) + 1);
+        if (activity) activities.add(activity);
+      }
+      for (const activity of activities) {
+        counts.set(activity, (counts.get(activity) ?? 0) + 1);
       }
     }
     return counts;
@@ -640,7 +647,7 @@ export default function ExplorePage() {
               <small>{count(ALL_PLACE_COUNT)}</small>
             </div>
             <p className="globe-category__note">
-              The world view combines every discipline; zoom in for the eight
+              The world view combines every discipline; zoom in for the seven
               categories, then individual places. Counts and pie wedges use the
               same published catalogue. A place can carry more than one
               discipline, so discipline rows overlap; a category row counts
@@ -739,19 +746,23 @@ export default function ExplorePage() {
                     })}
                     {group.id === "climbing" ? (
                       <p className="globe-category__note">
-                        Style counts come from the published climbing areas;
-                        via ferrata is counted as a climbing activity.
+                        Style counts come from the published climbing areas. The
+                        source records protection style, not pitch count: sport,
+                        trad and top-rope areas count as Single-Pitched Climbing,
+                        and big-wall or aid areas count as Multi-Pitch Climbing.
+                        A spot counts once in each row it matches. Via ferrata is
+                        counted as a climbing activity.
                       </p>
                     ) : null}
                     {group.id === "caving" ? (
                       <p className="globe-category__note">
                         {catalogueDisciplineCount("caving", "show-caves")}{" "}
-                        show caves,{" "}
-                        {catalogueDisciplineCount("caving", "public-access-caves")}{" "}
-                        other public-access caves and{" "}
+                        show caves and{" "}
                         {catalogueDisciplineCount("caving", "guided-caving")}{" "}
-                        guided caving records come from the cave layer; each is
-                        counted once.
+                        guided cave records come from the cave layer.{" "}
+                        {catalogueDisciplineCount("caving", "public-access-caves")}{" "}
+                        other public-access caves stay in All; they have no
+                        show-cave or guided operation recorded.
                       </p>
                     ) : null}
                     {group.id === "air" ? (

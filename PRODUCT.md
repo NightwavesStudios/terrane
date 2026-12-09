@@ -88,8 +88,8 @@ not a product surface.
 - `/summits` — published peak activities and publisher-list filters.
 - `/caves` — 33 public-access cave systems with an exact visitor-access page.
 - `/activities/climbing`, `/activities/mountains-trails`, `/activities/caving`,
-  `/activities/paddling`, `/activities/water`, `/activities/cycling-riding`,
-  `/activities/snow-ice`, `/activities/air` — the eight outdoor-place
+  `/activities/water`, `/activities/cycling-riding`,
+  `/activities/snow-ice`, `/activities/air` — the seven outdoor-place
   categories.
 - `/places/:slug`, `/peaks/:slug`, `/caves/:slug`, `/activities/:slug` — place,
   summit, cave and activity detail pages.
@@ -98,10 +98,11 @@ not a product surface.
 - `/about/data` — the public data summary; `/moderation` — the review queue.
 
 There is no generic “Activities” tab. Climbing, Mountains & Trails, Caving,
-Paddling, Water, Cycling & Riding, Snow & Ice and Air are first-class Places
-categories beside climbing areas, caves and peak activities. The taxonomy has 46
-disciplines; a discipline with no verified place is shown empty rather than
-filled from an unverified source.
+Water, Cycling & Riding, Snow & Ice and Air Sports are first-class Places
+categories beside climbing areas, caves and peak activities. The taxonomy has 34
+filter disciplines; a discipline with no verified place is shown empty rather
+than filled from an unverified source. Verified records that do not fit a row
+stay under All until a research pass classifies or removes them.
 
 ## Current coverage, honestly
 
@@ -110,7 +111,7 @@ filled from an unverified source.
 | Climbing areas | 17,342 | OpenBeta locations whose own exact Mountain Project/OpenBeta page or exact Wikipedia article confirms public access; 35,285 source rows failed closed, including 22,856 below the five-climb expansion threshold. |
 | Caves | 33 systems | Public-access systems across 57 countries, each with an official/operator/land-manager page confirming that a visitor can enter. 469 audited systems failed closed, including Russell Cave. |
 | Peak activities | 62 | A named summit plus an exact summit page confirming the objective. 2,364 failed; 3,888 identity-only summits and 14 unplaced UIAA sub-summits stay out before the gate. 5 derived ranges. |
-| Activity places | 5,189 | 46 disciplines across eight categories; each place has an official/operator/land-manager page naming the activity. 23,900 failed closed. Caving is a view of the cave layer, not a duplicate set. |
+| Activity places | 5,189 | 34 disciplines across seven categories; each place has an official/operator/land-manager page naming the activity. 23,900 failed closed. Caving is a view of the cave layer, not a duplicate set. |
 | Trail lines | 1,407 | Clickable OpenStreetMap geometry for retained hiking, trail-running, mountain-biking and snow places, plus the 14-state Appalachian Trail as one route. Lines are not extra POIs. |
 | Tensleep routes | 12 | One sourced editorial route list; not a route catalogue. |
 
@@ -129,7 +130,7 @@ key is held in this build, and Terrane links out to their own search rather
 than copying anything. A committed collector can ingest API returns once a
 valid source key is supplied.
 
-The map hierarchy is deliberate: one combined cluster at world scale, the eight
+The map hierarchy is deliberate: one combined cluster at world scale, the seven
 broad categories for two zoom steps at regional scale, then individual points
 and labels. Detail pages carry outbound links to Wikipedia,
 Mountain Project and Recreation.gov where applicable, so a record is a starting
@@ -186,7 +187,7 @@ single-line, multi-state model without pretending to be a curated experience.
 
 ## Future disciplines and activities
 
-Via ferrata, kayaking and the Water disciplines already ship inside the eight
+Via ferrata, kayaking and the Water disciplines already ship inside the seven
 categories. The same admission contract applies to any future layer:
 
 - approved source and licence;

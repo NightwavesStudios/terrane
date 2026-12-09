@@ -7,7 +7,7 @@
  * remaining one canonical place. No facility, rental desk, tour or lodging
  * record belongs in this layer.
  *
- * The eight main categories are the map's colour and toggle units. Their
+ * The seven main categories are the map's colour and toggle units. Their
  * disciplines are the subclasses shown when a category is expanded. Several
  * disciplines have no verified places yet; they are part of the structure so a
  * future collection run can fill them without another taxonomy change.
@@ -16,7 +16,6 @@ export const ACTIVITY_GROUPS = [
   "climbing",
   "mountains-trails",
   "caving",
-  "paddling",
   "water",
   "cycling-riding",
   "snow-ice",
@@ -38,54 +37,47 @@ export const ACTIVITY_GROUP_DEFINITIONS: readonly ActivityGroupDefinition[] = [
     id: "climbing",
     label: "Climbing",
     summary:
-      "Rock, ice, alpine and protected climbing, from bouldering to via ferrata.",
+      "Bouldering, single-pitch and multi-pitch climbing, alpine, ice and via ferrata.",
     color: "#e39b73",
   },
   {
     id: "mountains-trails",
     label: "Mountains & Trails",
     summary:
-      "Hiking, backpacking, trekking, peak bagging, scrambling and mountaineering.",
+      "Hiking, backpacking and trekking, scrambling, mountaineering and trail running.",
     color: "#8bc9a5",
   },
   {
     id: "caving",
     label: "Caving",
     summary:
-      "Established show caves, public-access caves and guided caving. No sensitive wild cave locations or obscure entrances.",
+      "Show caves and guided caves. No sensitive wild cave locations or obscure entrances.",
     color: "#b9a7e6",
-  },
-  {
-    id: "paddling",
-    label: "Paddling",
-    summary:
-      "Kayaking, canoeing, rafting, tubing and stand-up paddleboarding. Whitewater and sea kayaking are kayaking subtypes.",
-    color: "#5cb7d8",
   },
   {
     id: "water",
     label: "Water",
     summary:
-      "Canyoning, surfing, scuba diving, freediving, snorkelling and open-water swimming.",
+      "Kayaking, canoeing, rafting, tubing, stand-up paddleboarding, canyoning, surfing, scuba diving, freediving, snorkeling and open-water swimming.",
     color: "#5f8fce",
   },
   {
     id: "cycling-riding",
     label: "Cycling & Riding",
     summary:
-      "Mountain biking, gravel and road cycling, bikepacking and horseback riding. Downhill and enduro are mountain-biking subtypes.",
+      "Mountain biking, gravel cycling and road cycling. Downhill and enduro are mountain-biking subtypes.",
     color: "#d8b567",
   },
   {
     id: "snow-ice",
     label: "Snow & Ice",
     summary:
-      "Skiing, snowboarding, splitboarding, Nordic skiing, snowshoeing and winter mountaineering.",
+      "Downhill skiing, backcountry skiing, snowboarding, cross-country skiing and snowshoeing.",
     color: "#a9c7e6",
   },
   {
     id: "air",
-    label: "Air",
+    label: "Air Sports",
     summary: "Paragliding and hang gliding launch sites.",
     color: "#e0a2c4",
   },
@@ -102,22 +94,15 @@ export interface ActivityDefinition {
    * the modern discipline above it.
    */
   legacy?: boolean;
+  /**
+   * Kept for records, counts and source checks, but not a filter row in this
+   * taxonomy. The place stays under All until a source pass classifies it.
+   */
+  hidden?: boolean;
 }
 
 export const ACTIVITY_DEFINITIONS = [
   /* Climbing */
-  {
-    id: "sport-climbing",
-    label: "Sport climbing",
-    group: "climbing",
-    summary: "Bolted single-pitch and multi-pitch sport routes.",
-  },
-  {
-    id: "trad-climbing",
-    label: "Trad climbing",
-    group: "climbing",
-    summary: "Traditional climbing where the leader places protection.",
-  },
   {
     id: "bouldering",
     label: "Bouldering",
@@ -125,32 +110,34 @@ export const ACTIVITY_DEFINITIONS = [
     summary: "Short rock problems climbed without ropes.",
   },
   {
+    id: "single-pitch-climbing",
+    label: "Single-Pitched Climbing",
+    group: "climbing",
+    summary:
+      "Roped climbs that finish at one anchor, including sport, trad and top-rope records.",
+  },
+  {
+    id: "multi-pitch-climbing",
+    label: "Multi-Pitch Climbing",
+    group: "climbing",
+    summary:
+      "Roped climbs with more than one pitch, including big-wall and aid routes.",
+  },
+  {
     id: "alpine-climbing",
-    label: "Alpine climbing",
+    label: "Alpine",
     group: "climbing",
     summary: "Mountain routes on rock, snow and ice.",
   },
   {
     id: "ice-climbing",
-    label: "Ice climbing",
+    label: "Ice",
     group: "climbing",
-    summary: "Waterfall ice and frozen seepage climbs.",
-  },
-  {
-    id: "mixed-climbing",
-    label: "Mixed climbing",
-    group: "climbing",
-    summary: "Routes that combine rock, ice and dry-tooling.",
-  },
-  {
-    id: "big-wall-climbing",
-    label: "Big wall climbing",
-    group: "climbing",
-    summary: "Long multi-day routes up large faces.",
+    summary: "Waterfall ice, frozen seepage and mixed rock-and-ice climbs.",
   },
   {
     id: "via-ferrata",
-    label: "Via ferrata",
+    label: "Via Ferrata",
     group: "climbing",
     summary: "Protected climbing routes with fixed cables and ladders.",
   },
@@ -164,21 +151,10 @@ export const ACTIVITY_DEFINITIONS = [
   },
   {
     id: "backpacking",
-    label: "Backpacking",
+    label: "Backpacking & Trekking",
     group: "mountains-trails",
-    summary: "Multi-day routes and wilderness areas for overnight travel.",
-  },
-  {
-    id: "trekking",
-    label: "Trekking",
-    group: "mountains-trails",
-    summary: "Long, often supported walks through mountain country.",
-  },
-  {
-    id: "peak-bagging",
-    label: "Peak bagging",
-    group: "mountains-trails",
-    summary: "Named summits and list objectives climbed as a collection.",
+    summary:
+      "Multi-day routes, wilderness areas and long, often supported walks.",
   },
   {
     id: "scrambling",
@@ -194,65 +170,71 @@ export const ACTIVITY_DEFINITIONS = [
   },
   {
     id: "trail-running",
-    label: "Trail running",
+    label: "Trail Running",
     group: "mountains-trails",
     summary: "Off-road running routes and mountain trails.",
+  },
+  {
+    id: "peak-bagging",
+    label: "Peak bagging",
+    group: "mountains-trails",
+    summary: "Named summits and list objectives climbed as a collection.",
+    hidden: true,
   },
 
   /* Caving */
   {
     id: "show-caves",
-    label: "Established show caves",
+    label: "Show Caves",
     group: "caving",
     summary: "Caves open to visitors with an established visitor operation.",
+  },
+  {
+    id: "guided-caving",
+    label: "Guided Caves",
+    group: "caving",
+    summary: "Cave systems whose source text documents an established guided visit.",
   },
   {
     id: "public-access-caves",
     label: "Public-access caves",
     group: "caving",
     summary: "Cave systems with documented public access.",
-  },
-  {
-    id: "guided-caving",
-    label: "Established guided caving",
-    group: "caving",
-    summary: "Cave systems whose source text documents an established guided visit.",
+    hidden: true,
   },
 
-  /* Paddling */
+  /* Water */
   {
     id: "kayaking",
     label: "Kayaking",
-    group: "paddling",
+    group: "water",
     summary:
       "Sheltered water, coast and river paddling destinations, including whitewater and sea kayaking.",
   },
   {
     id: "canoeing",
     label: "Canoeing",
-    group: "paddling",
+    group: "water",
     summary: "Open-boat paddling on lakes, rivers and canals.",
   },
   {
     id: "rafting",
     label: "Rafting",
-    group: "paddling",
+    group: "water",
     summary: "Named river runs used for guided or crewed rafts.",
   },
   {
     id: "tubing",
     label: "Tubing",
-    group: "paddling",
+    group: "water",
     summary: "Seasonal river-tubing stretches managed for public use.",
   },
   {
     id: "stand-up-paddleboarding",
-    label: "Stand-up paddleboarding",
-    group: "paddling",
+    label: "Stand-up Paddleboarding",
+    group: "water",
     summary: "Sheltered water and coastal routes for stand-up paddleboards.",
   },
-
-  /* Water */
   {
     id: "canyoning",
     label: "Canyoning",
@@ -267,7 +249,7 @@ export const ACTIVITY_DEFINITIONS = [
   },
   {
     id: "scuba-diving",
-    label: "Scuba diving",
+    label: "Scuba Diving",
     group: "water",
     summary:
       "Named dive sites, wrecks and reefs with mapped entry or depth where the source records them.",
@@ -286,7 +268,7 @@ export const ACTIVITY_DEFINITIONS = [
   },
   {
     id: "open-water-swimming",
-    label: "Open-water swimming",
+    label: "Open-water Swimming",
     group: "water",
     summary: "Lakes, rivers and coastal water used for open-water swimming.",
   },
@@ -294,14 +276,14 @@ export const ACTIVITY_DEFINITIONS = [
   /* Cycling & Riding */
   {
     id: "mountain-biking",
-    label: "Mountain biking",
+    label: "Mountain Biking",
     group: "cycling-riding",
     summary:
       "Trail systems and backcountry rides for mountain bikes, including downhill and enduro.",
   },
   {
     id: "gravel-cycling",
-    label: "Gravel cycling",
+    label: "Gravel Cycling",
     group: "cycling-riding",
     summary: "Unpaved roads, rail trails and mixed-surface routes.",
   },
@@ -312,44 +294,42 @@ export const ACTIVITY_DEFINITIONS = [
     summary: "Signed paved routes and long-distance road rides.",
   },
   {
-    id: "bikepacking",
-    label: "Bikepacking",
-    group: "cycling-riding",
-    summary: "Multi-day off-road and mixed-surface rides with overnight gear.",
-  },
-  {
-    id: "horseback-riding",
-    label: "Horseback riding",
-    group: "cycling-riding",
-    summary: "Named bridleways and long-distance riding routes.",
-  },
-  {
     id: "cycling-routes",
     label: "Cycling routes",
     group: "cycling-riding",
     summary:
       "Existing sourced rail trails and long-distance cycle routes before surface and discipline were recorded.",
     legacy: true,
+    hidden: true,
+  },
+  {
+    id: "bikepacking",
+    label: "Bikepacking",
+    group: "cycling-riding",
+    summary: "Multi-day off-road and mixed-surface rides with overnight gear.",
+    hidden: true,
+  },
+  {
+    id: "horseback-riding",
+    label: "Horseback riding",
+    group: "cycling-riding",
+    summary: "Named bridleways and long-distance riding routes.",
+    hidden: true,
   },
 
   /* Snow & Ice */
   {
     id: "skiing",
-    label: "Skiing",
+    label: "Downhill Skiing",
     group: "snow-ice",
     summary: "Named downhill pistes and ski runs, in lift-served and backcountry areas.",
   },
   {
     id: "backcountry-skiing",
-    label: "Backcountry skiing",
+    label: "Backcountry Skiing",
     group: "snow-ice",
-    summary: "Ungroomed ski terrain away from lift service.",
-  },
-  {
-    id: "ski-touring",
-    label: "Ski touring",
-    group: "snow-ice",
-    summary: "Named ski-touring routes and backcountry ski lines.",
+    summary:
+      "Ungroomed ski terrain and ski-touring routes away from lift service.",
   },
   {
     id: "snowboarding",
@@ -358,14 +338,8 @@ export const ACTIVITY_DEFINITIONS = [
     summary: "Named snow parks, terrain parks and boardercross features.",
   },
   {
-    id: "splitboarding",
-    label: "Splitboarding",
-    group: "snow-ice",
-    summary: "Backcountry snowboard tours using splitboards.",
-  },
-  {
     id: "cross-country-skiing",
-    label: "Cross-country skiing",
+    label: "Cross-country Skiing",
     group: "snow-ice",
     summary: "Named Nordic pistes and groomed cross-country trail systems.",
   },
@@ -380,6 +354,7 @@ export const ACTIVITY_DEFINITIONS = [
     label: "Winter mountaineering",
     group: "snow-ice",
     summary: "Mountain routes climbed in winter conditions.",
+    hidden: true,
   },
   {
     id: "sledding",
@@ -387,9 +362,10 @@ export const ACTIVITY_DEFINITIONS = [
     group: "snow-ice",
     summary: "Named sled and toboggan runs already in the verified catalogue.",
     legacy: true,
+    hidden: true,
   },
 
-  /* Air */
+  /* Air Sports */
   {
     id: "paragliding",
     label: "Paragliding",
@@ -415,11 +391,11 @@ export type ActivityId = (typeof ACTIVITY_DEFINITIONS)[number]["id"];
 export const LEGACY_ACTIVITY_ALIASES = {
   whitewater: {
     label: "Whitewater kayaking",
-    group: "paddling",
+    group: "water",
     discipline: "kayaking",
   },
   "alpine-skiing": {
-    label: "Skiing",
+    label: "Downhill skiing",
     group: "snow-ice",
     discipline: "skiing",
   },
@@ -432,6 +408,41 @@ export const LEGACY_ACTIVITY_ALIASES = {
     label: "Cycling routes",
     group: "cycling-riding",
     discipline: "cycling-routes",
+  },
+  trekking: {
+    label: "Trekking",
+    group: "mountains-trails",
+    discipline: "backpacking",
+  },
+  "ski-touring": {
+    label: "Ski touring",
+    group: "snow-ice",
+    discipline: "backcountry-skiing",
+  },
+  splitboarding: {
+    label: "Splitboarding",
+    group: "snow-ice",
+    discipline: "snowboarding",
+  },
+  "sport-climbing": {
+    label: "Sport climbing",
+    group: "climbing",
+    discipline: "single-pitch-climbing",
+  },
+  "trad-climbing": {
+    label: "Trad climbing",
+    group: "climbing",
+    discipline: "single-pitch-climbing",
+  },
+  "mixed-climbing": {
+    label: "Mixed climbing",
+    group: "climbing",
+    discipline: "ice-climbing",
+  },
+  "big-wall-climbing": {
+    label: "Big wall climbing",
+    group: "climbing",
+    discipline: "multi-pitch-climbing",
   },
 } as const satisfies Record<
   string,

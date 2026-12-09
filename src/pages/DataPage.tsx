@@ -191,9 +191,9 @@ export default function DataPage() {
                   Named public sources · checked {ACTIVITY_META.checkedAt}
                 </td>
                 <td data-label="What it is">
-                  Eight activity categories: climbing, mountains &amp; trails,
-                  caving, paddling, water, cycling &amp; riding, snow &amp;
-                  ice, and air. Every place carries an evidence label:
+                  Seven activity categories: climbing, mountains &amp; trails,
+                  caving, water, cycling &amp; riding, snow &amp; ice, and air
+                  sports. Every place carries an evidence label:
                   independent (named reference or official source) or
                   source-tagged (OpenStreetMap); disciplines without published
                   records are shown but empty. Caving is a view of the cave

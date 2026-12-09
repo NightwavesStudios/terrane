@@ -4,7 +4,7 @@
  * report.
  *
  * Unlike `verify-poi-catalogue.mjs`, which audits the source snapshots, this
- * run reads the client artifacts: the eight activity bundles, the climbing and
+ * run reads the client artifacts: the seven activity bundles, the climbing and
  * cave shards, and the compiled peak catalogue. It fails loudly when a shipped
  * record is malformed, unplaceable, duplicated, has no activity type or has no
  * resolvable source citation.

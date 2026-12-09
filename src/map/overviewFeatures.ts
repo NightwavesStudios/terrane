@@ -25,7 +25,6 @@ export const OVERVIEW_CATEGORIES = [
   "climbing",
   "mountains-trails",
   "caving",
-  "paddling",
   "water",
   "cycling-riding",
   "snow-ice",

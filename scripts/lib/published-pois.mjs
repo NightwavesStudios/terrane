@@ -71,12 +71,11 @@ export const ACTIVITY_IDS = new Set([
   "hang-gliding",
 ]);
 
-/** The eight category bundles the map and catalogue load. */
+/** The seven category bundles the map and catalogue load. */
 export const ACTIVITY_GROUPS = [
   "climbing",
   "mountains-trails",
   "caving",
-  "paddling",
   "water",
   "cycling-riding",
   "snow-ice",

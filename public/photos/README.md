@@ -12,7 +12,7 @@ display.
 | `yosemite-climbing.jpg` | Climbing areas | Climbing in Yosemite Valley - 01 | tpuyol | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Climbing_in_Yosemite_Valley_-_01.jpg |
 | `activity-vertical.jpg` | Climbing | Via Ferrata Loen above Lodalen, Norway | Ie-hjelle | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Via_Ferrata_og_utsikt_mot_Lodalen.JPG |
 | `activity-trail.jpg` | Mountains & Trails | Hiking trail at Námafjall, Iceland | Jakub Hałun | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hiking_trail_at_N%C3%A1mafjall_Mountain,_Iceland,_20240716_1124_1330.jpg |
-| `activity-water.jpg` | Paddling | Kayaking on the Nashua River, New Hampshire | MarkBuckawicki | CC0 | https://commons.wikimedia.org/wiki/File:River_Kayak.jpg |
+| `activity-water.jpg` | Water | Kayaking on the Nashua River, New Hampshire | MarkBuckawicki | CC0 | https://commons.wikimedia.org/wiki/File:River_Kayak.jpg |
 | `activity-wheels.jpg` | Cycling & Riding | Mountain biking in Mohican State Park, Ohio | AMcDermot | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:MTB_cyclist_(Mohican_State_Park).jpg |
 | `activity-snowshoeing.jpg` | Snow & Ice | Snowshoeing in Denali National Park, Alaska | Denali National Park and Preserve | Public domain | https://commons.wikimedia.org/wiki/File:Snowshoe_Hikers_(8529625850).jpg |
 

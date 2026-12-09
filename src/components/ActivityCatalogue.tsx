@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { catalogueActivityCount } from "../lib/catalogueCounts";
 import {
   ACTIVITY_META,
+  activityDisciplineIsHidden,
   activityDisciplineOptions,
   activityGroupLabel,
   activityPlaceSearchText,
@@ -132,6 +133,15 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
   }, [activity, country, deferredQuery, basePlaces, loaded?.curatedSlugs]);
 
   const hasPlaces = groupPlaces.length > 0;
+  /* A source activity without a row in this taxonomy stays in the category
+     and under All. Report it instead of dropping or relabelling the place. */
+  const unclassifiedCount = useMemo(
+    () =>
+      basePlaces.filter((place) =>
+        activityDisciplineIsHidden(activityDisciplineFor(place.activities[0])),
+      ).length,
+    [basePlaces],
+  );
 
   return (
     <>
@@ -202,6 +212,14 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
           can add up to more than the category total; All counts each place
           once.
         </p>
+
+        {loaded && unclassifiedCount > 0 ? (
+          <p className="place-tabs__note">
+            {count(unclassifiedCount)} more places use a source activity that
+            is not one of these disciplines yet. They stay under All until the
+            per-topic research pass classifies or removes them.
+          </p>
+        ) : null}
 
         <div className="results-meta">
           <span>
