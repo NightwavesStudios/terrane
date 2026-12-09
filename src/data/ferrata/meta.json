@@ -1,0 +1,194 @@
+{
+ "generated": "2026-12-09",
+ "scope": "individual via ferrata routes: named protected climbing routes with fixed safety equipment",
+ "discovered": 3985,
+ "published": 2061,
+ "verification": {
+  "verified": 681,
+  "corroborated": 1380,
+  "unconfirmed": 1924
+ },
+ "countries": 14,
+ "countryCoverage": [
+  {
+   "country": "Austria",
+   "discovered": 1220,
+   "published": 813,
+   "verified": 223,
+   "corroborated": 590,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Italy",
+   "discovered": 1021,
+   "published": 466,
+   "verified": 150,
+   "corroborated": 316,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "France",
+   "discovered": 766,
+   "published": 241,
+   "verified": 162,
+   "corroborated": 79,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Spain",
+   "discovered": 207,
+   "published": 157,
+   "verified": 35,
+   "corroborated": 122,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Germany",
+   "discovered": 264,
+   "published": 130,
+   "verified": 29,
+   "corroborated": 101,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Switzerland",
+   "discovered": 232,
+   "published": 115,
+   "verified": 37,
+   "corroborated": 78,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Slovenia",
+   "discovered": 88,
+   "published": 48,
+   "verified": 19,
+   "corroborated": 29,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Slovakia",
+   "discovered": 85,
+   "published": 46,
+   "verified": 14,
+   "corroborated": 32,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Croatia",
+   "discovered": 64,
+   "published": 27,
+   "verified": 3,
+   "corroborated": 24,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Romania",
+   "discovered": 27,
+   "published": 12,
+   "verified": 6,
+   "corroborated": 6,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Andorra",
+   "discovered": 5,
+   "published": 3,
+   "verified": 1,
+   "corroborated": 2,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Poland",
+   "discovered": 4,
+   "published": 2,
+   "verified": 2,
+   "corroborated": 0,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Hungary",
+   "discovered": 1,
+   "published": 1,
+   "verified": 0,
+   "corroborated": 1,
+   "sources": [
+    "osm_ferrata"
+   ]
+  }
+ ],
+ "sourceRows": {
+  "osm_ferrata": 3985
+ },
+ "quality": {
+  "unnamed": 977,
+  "noCoordinate": 0,
+  "withGeometry": 2061,
+  "externalLinks": 249,
+  "catalogBytes": 2075559
+ },
+ "reasons": {
+  "unconfirmed": {
+   "no corroborating detail": 943,
+   "no usable name": 981
+  }
+ },
+ "sources": [
+  {
+   "id": "osm_ferrata",
+   "name": "OpenStreetMap via ferrata routes",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "attribution": "© OpenStreetMap contributors",
+   "terms": "ODbL 1.0: attribution, and share-alike for a derived database",
+   "endpoint": "https://download.geofabrik.de/",
+   "cadence": "weekly",
+   "version": "geofabrik;48 extracts;2026-12-09T21:10:19+00:00",
+   "fetched_at": "2026-12-09T21:10:19+00:00"
+  },
+  {
+   "id": "sat_trentino",
+   "name": "SAT Trentino vie ferrate",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.sat.tn.it/sentieri/catasto/",
+   "attribution": "© Società degli Alpinisti Tridentini (SAT)",
+   "terms": "ODbL 1.0: attribution, and share-alike for a derived database",
+   "endpoint": "https://www.sat.tn.it/sentieri/catasto/",
+   "cadence": "annual",
+   "version": "seed;manual export of the official list",
+   "fetched_at": "2026-12-09T21:10:19+00:00"
+  }
+ ],
+ "gaps": [
+  "OSM ferrata mapping is section-based: 5,173 highway=via_ferrata elements but only 327 route=via_ferrata relations, so the grouping rule decides the route count.",
+  "An unnamed mapped section is not published: the canonical name must come from a source.",
+  "No specialist directory is bulk-reusable. klettersteig.de, Via Peaks, Pick a Peak, Ferrata GO and bergsteigen are link targets, not sources.",
+  "The SAT Trentino list is a committed manual extract of the official ODbL register; without it Trentino contributes only its OSM rows.",
+  "Existence is not access: no row makes a claim about permission, closure or conditions.",
+  "Grades keep the source system. Numeric and letter values are not converted because no source states an equivalence."
+ ]
+}

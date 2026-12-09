@@ -1,0 +1,168 @@
+{
+ "generated": "2026-12-09",
+ "discovered": 3985,
+ "published": 2061,
+ "verification": {
+  "verified": 681,
+  "corroborated": 1380,
+  "unconfirmed": 1924
+ },
+ "countries": [
+  {
+   "country": "Austria",
+   "discovered": 1220,
+   "published": 813,
+   "verified": 223,
+   "corroborated": 590,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Italy",
+   "discovered": 1021,
+   "published": 466,
+   "verified": 150,
+   "corroborated": 316,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "France",
+   "discovered": 766,
+   "published": 241,
+   "verified": 162,
+   "corroborated": 79,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Spain",
+   "discovered": 207,
+   "published": 157,
+   "verified": 35,
+   "corroborated": 122,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Germany",
+   "discovered": 264,
+   "published": 130,
+   "verified": 29,
+   "corroborated": 101,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Switzerland",
+   "discovered": 232,
+   "published": 115,
+   "verified": 37,
+   "corroborated": 78,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Slovenia",
+   "discovered": 88,
+   "published": 48,
+   "verified": 19,
+   "corroborated": 29,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Slovakia",
+   "discovered": 85,
+   "published": 46,
+   "verified": 14,
+   "corroborated": 32,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Croatia",
+   "discovered": 64,
+   "published": 27,
+   "verified": 3,
+   "corroborated": 24,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Romania",
+   "discovered": 27,
+   "published": 12,
+   "verified": 6,
+   "corroborated": 6,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Andorra",
+   "discovered": 5,
+   "published": 3,
+   "verified": 1,
+   "corroborated": 2,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Poland",
+   "discovered": 4,
+   "published": 2,
+   "verified": 2,
+   "corroborated": 0,
+   "sources": [
+    "osm_ferrata"
+   ]
+  },
+  {
+   "country": "Hungary",
+   "discovered": 1,
+   "published": 1,
+   "verified": 0,
+   "corroborated": 1,
+   "sources": [
+    "osm_ferrata"
+   ]
+  }
+ ],
+ "quality": {
+  "unnamed": 977,
+  "noCoordinate": 0,
+  "withGeometry": 2061,
+  "externalLinks": 249,
+  "catalogBytes": 2075559
+ },
+ "ledger": {
+  "planned": 513,
+  "selected": 66,
+  "parsed": 48,
+  "failed": 0,
+  "skipped": 0,
+  "pending": 21,
+  "pendingWorld": 465,
+  "skippedLeaves": [],
+  "failedLeaves": []
+ },
+ "gaps": [
+  "OSM ferrata mapping is section-based: 5,173 highway=via_ferrata elements but only 327 route=via_ferrata relations, so the grouping rule decides the route count.",
+  "An unnamed mapped section is not published: the canonical name must come from a source.",
+  "No specialist directory is bulk-reusable. klettersteig.de, Via Peaks, Pick a Peak, Ferrata GO and bergsteigen are link targets, not sources.",
+  "The SAT Trentino list is a committed manual extract of the official ODbL register; without it Trentino contributes only its OSM rows.",
+  "Existence is not access: no row makes a claim about permission, closure or conditions.",
+  "Grades keep the source system. Numeric and letter values are not converted because no source states an equivalence."
+ ]
+}
