@@ -80,6 +80,9 @@ export const SPOT_VERIFICATION_LABELS: Record<SpotVerification, string> = {
   source: "Source only",
 };
 
+/** Label for a row that cites only its OpenStreetMap element page. */
+export const OSM_ONLY_LABEL = "OSM only";
+
 export const SPOT_COORDINATE_LABELS: Record<SpotCoordinateQuality, string> = {
   mapped: "Mapped location",
   coarse: "Approximate source location",
@@ -132,6 +135,10 @@ export interface ClimbingSpot {
   mountainProjectUrl: string;
   /** Exact OpenBeta area page for a row without a Mountain Project id. */
   openBetaUrl: string | null;
+  /** The citation a reader can open: area page or OSM element page. */
+  sourceUrl: string | null;
+  /** 1 = guidebook or area page, 2 = OpenStreetMap element page. */
+  sourceTier: 1 | 2 | null;
   /** Passed the live exact doability check; never derived from identity alone. */
   doabilityVerified: boolean;
   /** The exact live page that passed the check, when one exists. */
@@ -156,6 +163,7 @@ type RawSpot = [
   verifiedArticle: string | null,
   hasRecorded: 0 | 1,
   openBetaUrl?: string | null,
+  sourceTier?: 1 | 2 | null,
 ];
 
 const DATA_ROOT = "/data/climbing-spots";
@@ -245,6 +253,7 @@ function toSpot(row: RawSpot): ClimbingSpot {
     verifiedArticle,
     hasRecorded,
     openBetaUrl,
+    sourceTier,
   ] = row;
   /* Keep the URL derived from the source name so existing links keep working;
      only the label shown on screen is decoded. */
@@ -300,6 +309,14 @@ function toSpot(row: RawSpot): ClimbingSpot {
       /^https:\/\/openbeta\.io\/area\/[0-9a-f-]{36}$/i.test(openBetaUrl)
         ? openBetaUrl
         : null,
+    sourceUrl:
+      typeof openBetaUrl === "string" &&
+      /^https:\/\/(?:openbeta\.io\/area\/[0-9a-f-]{36}|www\.mountainproject\.com\/area\/\d+|(?:www\.)?openstreetmap\.org\/(?:node|way|relation)\/\d+)$/i.test(
+        openBetaUrl,
+      )
+        ? openBetaUrl
+        : null,
+    sourceTier: sourceTier === 2 ? 2 : sourceTier === 1 ? 1 : null,
     doabilityVerified: isDoabilityVerified("climbing", key),
     doabilitySource: doabilitySource("climbing", key),
     searchText: `${displayName} ${region} ${displayCountry}`.toLowerCase(),
@@ -307,7 +324,11 @@ function toSpot(row: RawSpot): ClimbingSpot {
 }
 
 /* Suppressed rows stay in the shard for the audit, not for the app. An
-   unaudited shard has no code and is treated as publishable. */
+   unaudited shard has no code and is treated as publishable.
+
+   A tier-1 row still needs the live doability verdict it needed before. A
+   tier-2 row stands on its OpenStreetMap element page and is shipped labelled
+   "OSM only"; it never claims a doability check it did not pass. */
 function loadBucket(bucket: number): Promise<RawSpot[]> {
   return loadCatalogueShard<RawSpot, RawSpot[]>(
     `${DATA_ROOT}/${bucket}.json.gz`,
@@ -315,7 +336,8 @@ function loadBucket(bucket: number): Promise<RawSpot[]> {
     (rows) =>
       rows.filter(
         (row) =>
-          row[10] !== 0 && isDoabilityVerified("climbing", String(row[1])),
+          row[10] !== 0 &&
+          (row[14] === 2 || isDoabilityVerified("climbing", String(row[1]))),
       ),
   );
 }

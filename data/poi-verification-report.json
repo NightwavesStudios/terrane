@@ -5,20 +5,20 @@
   "method": "Deterministic evidence gate over the source snapshots and generated audit shards. The activity bundles are regenerated from accepted records; climbing, cave and summit rules are evaluated over their audited rows. No source is fetched.",
   "totals": {
     "seen": 157574,
-    "published": 79818,
-    "quarantined": 77756
+    "published": 82737,
+    "quarantined": 74837
   },
   "categories": {
     "climbing": {
       "seen": 50576,
-      "published": 47510,
-      "quarantined": 3066,
+      "published": 50429,
+      "quarantined": 147,
       "verified": 461,
-      "recorded": 47510,
+      "recorded": 50429,
       "sourceOnly": 0,
       "reasons": {
         "climbing:known_closure_or_no_access": 44,
-        "climbing:blocked_by_source_rule": 2959,
+        "climbing:blocked_by_source_rule": 40,
         "climbing:parent_known_closure_or_no_access": 47,
         "climbing:synthetic_source_record": 14,
         "climbing:no_activity_evidence": 2
@@ -71,9 +71,9 @@
     "cave:cave_name_or_feature_invalid": 22038,
     "cave:cave_identity_needs_review": 7317,
     "peak:no_ascent_activity": 3888,
-    "climbing:blocked_by_source_rule": 2959,
     "climbing:parent_known_closure_or_no_access": 47,
     "climbing:known_closure_or_no_access": 44,
+    "climbing:blocked_by_source_rule": 40,
     "cave:cave_sensitive": 15,
     "climbing:synthetic_source_record": 14,
     "peak:no_published_coordinate": 14,
@@ -159,8 +159,8 @@
     "activityQuarantinedAbsentFromIndex": 12,
     "activityQuarantineLeaks": 0,
     "climbingRowsInSourceShards": 50576,
-    "climbingPublishedRows": 47510,
-    "climbingQuarantinedRowsRetainedForAudit": 3066,
+    "climbingPublishedRows": 50429,
+    "climbingQuarantinedRowsRetainedForAudit": 147,
     "caveQuarantinedSystems": 70776,
     "peakQuarantinedObjectives": 3902
   },

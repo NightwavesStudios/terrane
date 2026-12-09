@@ -16,6 +16,7 @@ import {
   loadClimbingSpot,
   loadClimbingSpotChildren,
   loadClimbingSpotTrail,
+  OSM_ONLY_LABEL,
   SPOT_COORDINATE_LABELS,
   spotDisciplineDetail,
   spotDisciplineSummary,
@@ -24,6 +25,7 @@ import {
   type ClimbingSpot,
   type ClimbingSpotKind,
 } from "../lib/climbingSpots";
+import { activityLabel, spotSlices } from "../lib/climbingActivities";
 import { disciplineLabel } from "../lib/disciplines";
 import {
   recreationSearchUrl,
@@ -233,6 +235,53 @@ function climbingAbout(spot: ClimbingSpot): string {
   return `A ${kind} in ${where}. ${styles} ${identity} This is orientation from the source, not a route guide or an access check.`;
 }
 
+/**
+ * The spot's own pie: its weights divided by their own sum, so the slices sum
+ * to 100% for this place. A single-discipline spot needs no pie.
+ */
+function SpotSharePie({ spot }: { spot: ClimbingSpot }) {
+  const slices = spotSlices(spot.disciplines);
+  if (slices.length < 2) return null;
+  let cursor = 0;
+  const stops = slices
+    .map((slice, index) => {
+      const from = cursor * 100;
+      cursor += slice.share;
+      return `${SPOT_SHARE_COLORS[index % SPOT_SHARE_COLORS.length]} ${from.toFixed(2)}% ${(cursor * 100).toFixed(2)}%`;
+    })
+    .join(", ");
+  return (
+    <section className="spot-share" aria-label="Share of this area's climbing">
+      <span
+        className="spot-share__pie"
+        style={{ background: `conic-gradient(${stops})` }}
+        aria-hidden="true"
+      />
+      <div>
+        <h2>Share of this area</h2>
+        <p>Weighted by the routes or problems each discipline records.</p>
+        <ul className="spot-share__legend">
+          {slices.map((slice, index) => (
+            <li key={slice.key}>
+              <span
+                className="spot-share__dot"
+                style={{
+                  background: SPOT_SHARE_COLORS[index % SPOT_SHARE_COLORS.length],
+                }}
+                aria-hidden="true"
+              />
+              {activityLabel(slice.key)}{" "}
+              <small>{Math.round(slice.share * 100)}%</small>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+const SPOT_SHARE_COLORS = ["#e39b73", "#8bc9a5", "#b9a7e6", "#5cb7d8"];
+
 /** A generated, location-only climbing spot with an outbound Mountain link. */
 function SpotRecord({ spot }: { spot: ClimbingSpot }) {
   const direct = spot.mountainProjectId !== null;
@@ -319,6 +368,26 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         }
       />
 
+      {spot.sourceTier === 2 ? (
+        <p className="osm-only">
+          <span className="osm-only__badge">{OSM_ONLY_LABEL}</span>
+          {spot.sourceUrl ? (
+            <a
+              href={spot.sourceUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="spot-verification__source"
+            >
+              OpenStreetMap element page <Icon name="arrow" size={12} />
+            </a>
+          ) : null}
+          <span>
+            No guidebook or area page is recorded for this place. Its location
+            comes from the OpenStreetMap element under ODbL.
+          </span>
+        </p>
+      ) : null}
+
       {spot.doabilitySource ? (
         <div className="spot-verification">
           <a
@@ -382,6 +451,8 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           <dd className="spot-facts__mono">{coordinates}</dd>
         </div>
       </dl>
+
+      <SpotSharePie spot={spot} />
 
       <div className="spot-links spot-links--actions">
         <a

@@ -48,6 +48,10 @@ const DATA_DIR = "data/climbing-spots";
 const META_FILE = "src/data/climbingSpotsMeta.ts";
 const REPORT_FILE = "data/climbing-audit-report.json";
 const KEY_RE = /^(?:\d+|ob[0-9a-f]{12})$/;
+/* A source page a reader can open: a guidebook or area page (tier 1) or an
+   OpenStreetMap element page (tier 2, ODbL). Nothing else is a citation. */
+const SOURCE_URL_RE =
+  /^https:\/\/(?:openbeta\.io\/area\/[0-9a-f-]{36}|www\.mountainproject\.com\/area\/\d+|(?:www\.)?openstreetmap\.org\/(?:node|way|relation)\/\d+)$/i;
 
 export const AUDIT_CODE = {
   verified: 2,
@@ -199,12 +203,15 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
      independently verified or has a numeric Mountain Project id. */
   const sourcePageByKey = new Map(
     rows
-      .filter(
-        (row) =>
-          typeof row[13] === "string" &&
-          /^https:\/\/openbeta\.io\/area\/[0-9a-f-]{36}$/i.test(row[13]),
-      )
+      .filter((row) => typeof row[13] === "string" && SOURCE_URL_RE.test(row[13]))
       .map((row) => [row[1], row[13]]),
+  );
+  /* Tier 1 is a guidebook or area page; tier 2 is an OSM element page. The
+     tier is recorded on the row so the app can mark the weaker citation. */
+  const tierByKey = new Map(
+    rows
+      .filter((row) => sourcePageByKey.has(row[1]))
+      .map((row) => [row[1], row[14] === 2 ? 2 : 1]),
   );
   const blockInfo = (row) =>
     blockReason(
@@ -352,6 +359,7 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
       code === AUDIT_CODE.verified ? records[key]?.article ?? null : null,
       recorded ? 1 : 0,
       sourcePageByKey.get(key) ?? null,
+      tierByKey.get(key) ?? null,
     ];
   });
 
@@ -515,6 +523,11 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
     openBetaLinked: published.filter(
       (row) => typeof row[13] === "string" && row[13].startsWith("https://openbeta.io/area/"),
     ).length,
+    osmELEMENTLinked: published.filter(
+      (row) => typeof row[13] === "string" && /openstreetmap\.org\//.test(row[13]),
+    ).length,
+    tier1: published.filter((row) => row[14] === 1).length,
+    tier2: published.filter((row) => row[14] === 2).length,
     withDisciplines: published.filter((row) => row[9].length > 0).length,
     withRegion: published.filter((row) => row[3].trim()).length,
     mappedCoordinates: coordinates.mapped,
@@ -592,6 +605,9 @@ export const CLIMBING_SPOTS_META = {
   roots: ${counts.roots},
   mountainProjectLinked: ${counts.mountainProjectLinked},
   openBetaLinked: ${counts.openBetaLinked},
+  osmElementLinked: ${counts.osmELEMENTLinked},
+  tier1: ${counts.tier1},
+  tier2: ${counts.tier2},
   withDisciplines: ${counts.withDisciplines},
   withRegion: ${counts.withRegion},
   /* A whole-degree source point is a regional default, not a surveyed crag;

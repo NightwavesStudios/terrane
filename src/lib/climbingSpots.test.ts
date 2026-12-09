@@ -35,6 +35,7 @@ type RawSpot = [
   verifiedArticle: string | null,
   hasRecorded: 0 | 1,
   openBetaUrl: string | null,
+  sourceTier: 1 | 2 | null,
 ];
 
 const directory = path.join(process.cwd(), "data", "climbing-spots");
@@ -91,8 +92,9 @@ describe("climbing spot catalogue", () => {
           verifiedArticle,
           hasRecorded,
           openBetaUrl,
+          sourceTier,
         ] = row;
-        if (row.length !== 14) return `${key}: wrong field count`;
+        if (row.length !== 15) return `${key}: wrong field count`;
         if (!name || name.trim() !== name) return `${key}: bad name`;
         if (!/^(?:\d+|ob[0-9a-f]{12})$/.test(key)) return `${key}: bad key`;
         if (!country) return `${key}: missing country`;
@@ -159,9 +161,28 @@ describe("climbing spot catalogue", () => {
         }
         if (
           openBetaUrl !== null &&
-          !/^https:\/\/openbeta\.io\/area\/[0-9a-f-]{36}$/i.test(openBetaUrl)
+          !/^https:\/\/(?:openbeta\.io\/area\/[0-9a-f-]{36}|www\.mountainproject\.com\/area\/\d+|(?:www\.)?openstreetmap\.org\/(?:node|way|relation)\/\d+)$/i.test(
+            openBetaUrl,
+          )
         ) {
-          return `${key}: invalid OpenBeta page`;
+          return `${key}: invalid source page`;
+        }
+        if (auditCode !== 0 && sourceTier !== 1 && sourceTier !== 2) {
+          return `${key}: bad source tier`;
+        }
+        if (
+          sourceTier === 2 &&
+          !/^https:\/\/(?:www\.)?openstreetmap\.org\/(?:node|way|relation)\/\d+$/i.test(
+            String(openBetaUrl),
+          )
+        ) {
+          return `${key}: tier 2 without an OSM element page`;
+        }
+        if (
+          sourceTier === 1 &&
+          /openstreetmap\.org\//i.test(String(openBetaUrl))
+        ) {
+          return `${key}: tier 1 with only an OSM page`;
         }
         /* Every synthetic-key row carries its exact OpenBeta area page; every
            numeric row builds a Mountain Project URL. A published row with

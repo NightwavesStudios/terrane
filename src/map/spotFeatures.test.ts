@@ -25,6 +25,8 @@ function spot(overrides: Partial<ClimbingSpot> = {}): ClimbingSpot {
     mountainProjectId: "105923472",
     mountainProjectUrl: "https://www.mountainproject.com/area/105923472",
     openBetaUrl: null,
+    sourceUrl: "https://www.mountainproject.com/area/105923472",
+    sourceTier: 1,
     searchText: "griffin falls montana usa",
     ...overrides,
   };

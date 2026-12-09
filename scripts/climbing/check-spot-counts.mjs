@@ -3,9 +3,10 @@
  * Print the four climbing activity counts the site renders.
  *
  * This mirrors the client exactly: a shard row is shown when the audit did not
- * block it (code !== 0) and the doability manifest verified its key. Each row
- * counts once per activity, and the source styles fold into the activities the
- * same way `src/pages/ExplorePage.tsx` folds them.
+ * block it (code !== 0) and either the doability manifest verified its key or
+ * it cites only its OpenStreetMap element page (tier 2, labelled "OSM only").
+ * Each row counts once per activity, and the source styles fold into the
+ * activities the same way `src/lib/climbingActivities.ts` folds them.
  *
  * Usage: node scripts/climbing/check-spot-counts.mjs [--json]
  */
@@ -31,9 +32,12 @@ const ACTIVITY_OF_STYLE = {
 };
 
 const counts = new Map();
+const weights = new Map();
 const styles = new Map();
 let published = 0;
 let shown = 0;
+let tier1Shown = 0;
+let tier2Shown = 0;
 
 for (let bucket = 0; bucket < 32; bucket += 1) {
   const rows = JSON.parse(
@@ -42,17 +46,29 @@ for (let bucket = 0; bucket < 32; bucket += 1) {
   for (const row of rows) {
     if (row[10] === 0) continue;
     published += 1;
-    if (!verified.has(String(row[1]))) continue;
+    const tier2 = row[14] === 2;
+    if (!tier2 && !verified.has(String(row[1]))) continue;
     shown += 1;
+    if (tier2) tier2Shown += 1;
+    else tier1Shown += 1;
     const activities = new Set();
+    const activityWeights = new Map();
     for (const [style, total] of row[9] ?? []) {
       if (!(total > 0)) continue;
       styles.set(style, (styles.get(style) ?? 0) + 1);
       const activity = ACTIVITY_OF_STYLE[style];
-      if (activity) activities.add(activity);
+      if (!activity) continue;
+      activities.add(activity);
+      activityWeights.set(
+        activity,
+        (activityWeights.get(activity) ?? 0) + total,
+      );
     }
     for (const activity of activities) {
       counts.set(activity, (counts.get(activity) ?? 0) + 1);
+    }
+    for (const [activity, total] of activityWeights) {
+      weights.set(activity, (weights.get(activity) ?? 0) + total);
     }
   }
 }
@@ -60,11 +76,23 @@ for (let bucket = 0; bucket < 32; bucket += 1) {
 const report = JSON.parse(
   readFileSync(path.join(ROOT, "data", "climbing-audit-report.json"), "utf8"),
 );
+const weightTotal = [...weights.values()].reduce((sum, total) => sum + total, 0);
+const shares = Object.fromEntries(
+  [...weights.entries()]
+    .sort((left, right) => right[1] - left[1])
+    .map(([activity, total]) => [
+      activity,
+      weightTotal ? Number((total / weightTotal).toFixed(4)) : 0,
+    ]),
+);
 const result = {
   generated: report.generatedAt,
   source: "src/data/climbing (OpenBeta area tree + 439 Geofabrik extracts)",
   auditedPublished: published,
-  doabilityVerified: shown,
+  listed: shown,
+  tier1Shown,
+  tier2Shown,
+  doabilityVerified: tier1Shown,
   blocked: {
     total: report.counts.suppressed,
     byReason: report.suppressed?.reasons ?? {},
@@ -77,6 +105,10 @@ const result = {
       "ice-climbing",
     ].map((activity) => [activity, counts.get(activity) ?? 0]),
   ),
+  weights: Object.fromEntries(
+    [...weights.entries()].sort((left, right) => right[1] - left[1]),
+  ),
+  shares,
   styles: Object.fromEntries([...styles.entries()].sort((a, b) => b[1] - a[1])),
 };
 
@@ -90,16 +122,23 @@ if (process.argv.includes("--write")) {
   console.log(
     `Wrote reports/climbing/app-catalogue.json: ` +
       `${published.toLocaleString("en-US")} audited, ` +
-      `${shown.toLocaleString("en-US")} shown.`,
+      `${shown.toLocaleString("en-US")} listed ` +
+      `(${tier1Shown.toLocaleString("en-US")} tier 1, ` +
+      `${tier2Shown.toLocaleString("en-US")} tier 2).`,
   );
 } else if (process.argv.includes("--json")) {
   console.log(JSON.stringify(result, null, 2));
 } else {
   console.log(
     `${published.toLocaleString("en-US")} audited rows, ` +
-      `${shown.toLocaleString("en-US")} doability-verified places shown:`,
+      `${shown.toLocaleString("en-US")} places listed ` +
+      `(${tier1Shown.toLocaleString("en-US")} tier 1, ` +
+      `${tier2Shown.toLocaleString("en-US")} tier 2):`,
   );
   for (const [activity, total] of Object.entries(result.activities)) {
-    console.log(`  ${activity}: ${total.toLocaleString("en-US")}`);
+    const share = ((result.shares[activity] ?? 0) * 100).toFixed(2);
+    console.log(
+      `  ${activity}: ${total.toLocaleString("en-US")} areas, ${share}% of climbing`,
+    );
   }
 }

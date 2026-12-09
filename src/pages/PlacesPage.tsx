@@ -873,6 +873,9 @@ export default function PlacesPage({
                               : "Activity in sub-areas"}
                           </span>
                         )}
+                        {spot.sourceTier === 2 ? (
+                          <span className="osm-only__badge">OSM only</span>
+                        ) : null}
                         {style ? (
                           <span className="list-index__meta">{style}</span>
                         ) : null}

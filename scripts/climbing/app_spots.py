@@ -87,6 +87,18 @@ def main() -> None:
             "SELECT entity_id, source_uid FROM entity_sources WHERE source_id='openbeta'"
         )
     }
+    # OpenStreetMap element pages are a real citation under ODbL. They rank
+    # below a guidebook or area page, so a row that only has one is tier 2.
+    osm_url_by_entity = {}
+    for row in connection.execute(
+        "SELECT entity_id, source_uid FROM entity_sources WHERE source_id='osm_climbing'"
+    ):
+        uid = str(row["source_uid"] or "")
+        kind, _, osm_id = uid.partition("/")
+        if kind in ("node", "way", "relation") and osm_id.isdigit():
+            osm_url_by_entity[row["entity_id"]] = (
+                f"https://www.openstreetmap.org/{kind}/{osm_id}"
+            )
 
     disciplines: dict[str, list] = {}
     for row in connection.execute(
@@ -138,6 +150,18 @@ def main() -> None:
             key=lambda pair: (-pair[1], pair[0]),
         )
         uuid = uuid_by_entity.get(entity_id)
+        mp_id = (row["mp_id"] or "").strip()
+        if uuid:
+            source_url, source_tier = f"https://openbeta.io/area/{uuid}", 1
+        elif mp_id.isdigit():
+            source_url, source_tier = (
+                f"https://www.mountainproject.com/area/{mp_id}",
+                1,
+            )
+        elif entity_id in osm_url_by_entity:
+            source_url, source_tier = osm_url_by_entity[entity_id], 2
+        else:
+            source_url, source_tier = None, None
         rows.append(
             [
                 row["name"],
@@ -153,7 +177,8 @@ def main() -> None:
                 None,
                 None,
                 None,
-                f"https://openbeta.io/area/{uuid}" if uuid else None,
+                source_url,
+                source_tier,
             ]
         )
 
@@ -163,11 +188,13 @@ def main() -> None:
         json.dump(rows, handle, ensure_ascii=False)
         handle.write("\n")
 
-    with_keys = sum(1 for row in rows if row[13] or row[1].isdigit())
+    tier1 = sum(1 for row in rows if row[14] == 1)
+    tier2 = sum(1 for row in rows if row[14] == 2)
     styled = sum(1 for row in rows if row[9])
     print(
-        f"wrote {len(rows):,} spot rows ({with_keys:,} with a citable page, "
-        f"{styled:,} with a style) to {os.path.relpath(ROWS_PATH, ROOT)}"
+        f"wrote {len(rows):,} spot rows ({tier1:,} tier 1, {tier2:,} tier 2 "
+        f"OSM citations, {styled:,} with a style) to "
+        f"{os.path.relpath(ROWS_PATH, ROOT)}"
     )
 
 

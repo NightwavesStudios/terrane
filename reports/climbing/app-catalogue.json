@@ -1,33 +1,47 @@
 {
   "generated": "2026-12-09",
   "source": "src/data/climbing (OpenBeta area tree + 439 Geofabrik extracts)",
-  "auditedPublished": 47510,
+  "auditedPublished": 50429,
+  "listed": 16886,
+  "tier1Shown": 13966,
+  "tier2Shown": 2920,
   "doabilityVerified": 13966,
   "blocked": {
-    "total": 3066,
+    "total": 147,
     "byReason": {
+      "duplicate_identity": 37,
       "known_closure_or_no_access": 44,
+      "no_activity_evidence": 2,
       "parent_known_closure_or_no_access": 47,
-      "duplicate_identity": 35,
       "placeholder_name": 3,
-      "synthetic_source_record": 14,
-      "no_source_url": 2921,
-      "no_activity_evidence": 2
+      "synthetic_source_record": 14
     }
   },
   "activities": {
-    "bouldering": 5533,
-    "single-pitch-climbing": 9535,
-    "multi-pitch-climbing": 1,
-    "ice-climbing": 110
+    "bouldering": 6276,
+    "single-pitch-climbing": 11719,
+    "multi-pitch-climbing": 100,
+    "ice-climbing": 125
+  },
+  "weights": {
+    "single-pitch-climbing": 123234,
+    "bouldering": 47200,
+    "ice-climbing": 305,
+    "multi-pitch-climbing": 128
+  },
+  "shares": {
+    "single-pitch-climbing": 0.7212,
+    "bouldering": 0.2762,
+    "ice-climbing": 0.0018,
+    "multi-pitch-climbing": 0.0007
   },
   "styles": {
-    "trad": 7198,
-    "sport": 6550,
-    "bouldering": 5533,
-    "tr": 3813,
-    "ice": 91,
-    "mixed": 62,
-    "multipitch": 1
+    "trad": 8775,
+    "sport": 7500,
+    "bouldering": 6276,
+    "tr": 3872,
+    "ice": 101,
+    "multipitch": 100,
+    "mixed": 67
   }
 }

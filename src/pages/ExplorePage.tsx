@@ -33,6 +33,8 @@ import {
 } from "../types/activity";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
 import {
+  activityLabel,
+  siteSlices,
   SPOT_DISCIPLINE_TO_ACTIVITY,
   spotActivities,
 } from "../lib/climbingActivities";
@@ -109,6 +111,57 @@ const ALL_PLACE_COUNT = CATALOGUE_COUNTS.total;
 
 function count(value: number): string {
   return value.toLocaleString("en-US");
+}
+
+const CLIMBING_SHARE_COLORS = ["#e39b73", "#8bc9a5", "#b9a7e6", "#5cb7d8"];
+
+/**
+ * The site-wide climbing pie: summed weights per discipline, so one spot with
+ * four disciplines cannot fill four slices. The discipline row counts above
+ * stay the unweighted "areas you can do X" number.
+ */
+function ClimbingShare({ spots }: { spots: ClimbingSpot[] }) {
+  const slices = useMemo(() => siteSlices(spots), [spots]);
+  if (!slices.length) return null;
+  let cursor = 0;
+  const stops = slices
+    .map((slice, index) => {
+      const from = cursor * 100;
+      cursor += slice.share;
+      return `${CLIMBING_SHARE_COLORS[index % CLIMBING_SHARE_COLORS.length]} ${from.toFixed(2)}% ${(cursor * 100).toFixed(2)}%`;
+    })
+    .join(", ");
+  return (
+    <div className="climbing-share">
+      <div className="climbing-share__head">
+        <span
+          className="climbing-share__pie"
+          style={{ background: `conic-gradient(${stops})` }}
+          aria-hidden="true"
+        />
+        <div>
+          <strong>Share of climbing</strong>
+          <p>Weighted by the routes and problems each area records.</p>
+        </div>
+      </div>
+      <ul className="climbing-share__legend">
+        {slices.map((slice, index) => (
+          <li key={slice.key}>
+            <span
+              className="climbing-share__dot"
+              style={{
+                background:
+                  CLIMBING_SHARE_COLORS[index % CLIMBING_SHARE_COLORS.length],
+              }}
+              aria-hidden="true"
+            />
+            {activityLabel(slice.key)}{" "}
+            <small>{Math.round(slice.share * 100)}%</small>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
 }
 
 export default function ExplorePage() {
@@ -733,6 +786,9 @@ export default function ExplorePage() {
                       );
                     })}
                     {group.id === "climbing" ? (
+                      <ClimbingShare spots={spots ?? []} />
+                    ) : null}
+                    {group.id === "climbing" ? (
                       <p className="globe-category__note">
                         Style counts come from the published climbing areas.
                         Bouldering needs a boulder tag or boulder-only climbs on
@@ -740,8 +796,10 @@ export default function ExplorePage() {
                         Single-Pitched Climbing. Multi-Pitch Climbing needs a
                         multi-pitch tag or a pitch count above one; a missing
                         pitch count never counts. Ice needs ice, mixed or dry
-                        evidence. A spot counts once in each row it matches. Via
-                        ferrata is counted as a climbing activity.
+                        evidence. A spot counts once in each row it matches. A
+                        place whose only citation is its OpenStreetMap element
+                        page is listed with an OSM only badge. Via ferrata is
+                        counted as a climbing activity.
                       </p>
                     ) : null}
                     {group.id === "caving" ? (

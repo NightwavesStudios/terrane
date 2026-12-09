@@ -5,47 +5,50 @@
  * OpenBeta publishes its climbing data under CC0 1.0. Each record keeps the
  * place name, hierarchy, coordinates, source key and discipline totals.
  *
- * 47,510 of 50,576 source records are published.
+ * 50,429 of 50,576 source records are published.
  * 461 are independently verified (461 verification identities;
  * 0 suppressed as duplicate copies) by an exact English Wikipedia article,
  * a Wikidata point within 2 km and a climbing-area or climbable-landform
- * category. 47,510 carry recorded-climb evidence; 0 are
- * source-only and say so. 47,510 rows cite their exact OpenBeta area page. 3,066 are blocked by the admission audit
+ * category. 50,429 carry recorded-climb evidence; 0 are
+ * source-only and say so. 47,509 rows cite their exact OpenBeta area page. 147 are blocked by the admission audit
  * (known closure/private/no-access, facility/tour product, unusable, a
  * synthetic source row with no directory identity, or no exact source page)
- * or suppressed as duplicate identities; 35 of those are the
+ * or suppressed as duplicate identities; 37 of those are the
  * same named point recorded twice in the source. Blocked rows remain in the
  * shards with audit code 0.
  */
 export const CLIMBING_SPOTS_META = {
   generatedAt: "2026-12-09",
-  count: 47510,
+  count: 50429,
   sourceCount: 50576,
   verified: 461,
   verificationIdentities: 461,
   verifiedDuplicateSuppressed: 0,
-  recorded: 47510,
+  recorded: 50429,
   activityContainers: 0,
   sourceOnly: 0,
-  suppressed: 3066,
-  duplicateSuppressed: 35,
+  suppressed: 147,
+  duplicateSuppressed: 37,
   evidenceBlocked: 2,
   admissionBlocked: 105,
   facilityBlocked: 0,
   closureBlocked: 91,
   activityUnresolved: 0,
-  roots: 150,
+  roots: 2565,
   mountainProjectLinked: 34914,
-  openBetaLinked: 47510,
-  withDisciplines: 47510,
-  withRegion: 47510,
+  openBetaLinked: 47509,
+  osmElementLinked: 2920,
+  tier1: 47509,
+  tier2: 2920,
+  withDisciplines: 50429,
+  withRegion: 47643,
   /* A whole-degree source point is a regional default, not a surveyed crag;
      0,0 is treated as missing. The records stay in the catalogue, but neither
      class is used for distance or globe placement. */
-  mappedCoordinates: 47307,
+  mappedCoordinates: 50226,
   coarseCoordinates: 203,
   missingCoordinates: 0,
-  countries: 23,
+  countries: 39,
   bucketCount: 32,
   source: "OpenBeta",
   sourceUrl: "https://openbeta.io",

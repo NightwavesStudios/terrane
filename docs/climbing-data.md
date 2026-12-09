@@ -239,6 +239,39 @@ Two runs of `apply-spots.mjs` write byte-identical shards, meta and report.
 `reports/climbing/app-catalogue.json` records the counts and the blocked rows
 for this build.
 
+## Citation tiers and weighted disciplines
+
+A row needs a page a reader can open. Two tiers now count:
+
+- **tier 1** is a guidebook or area page: the OpenBeta area page, or the
+  Mountain Project area page built from the numeric key. Tier-1 rows still need
+  the live doability verdict they needed before.
+- **tier 2** is the OpenStreetMap element page for the node, way or relation
+  the row came from. OpenStreetMap is ODbL, so the link is a real citation, but
+  it ranks below a guidebook page. A tier-2 row is shown with an "OSM only"
+  badge and never claims a doability check it did not pass.
+
+The ingest writes the tier on every row (`row[14]`). The audit accepts either
+host as the source page and blocks a row only when neither exists. This returns
+2,920 rows that the citation gate used to drop, including nearly all of the
+OSM-only multi-pitch areas. The rendered set is 16,886 places: 13,966 tier 1 and
+2,920 tier 2, out of 50,429 published.
+
+## Weighted disciplines
+
+A spot carries its styles with a weight. The weight is the number of routes or
+problems the source records for that style; when the source only states that a
+discipline is present, the weight is 1. `src/lib/climbingActivities.ts` folds
+the styles into the four activities and exposes two separate numbers:
+
+- **Areas you can do X** counts each spot once when X appears at all. This is
+  the headline count on every discipline row.
+- **Share of climbing** divides summed weights by the summed total, so a crag
+  with four disciplines cannot fill four slices. Each spot's own pie divides
+  its own weights by their own sum and always totals 100%.
+
+Current counts and shares are in `reports/climbing/app-catalogue.json`.
+
 ## Known gaps
 
 - OpenBeta has no pitch distribution at area level; multi-pitch is OSM-only.

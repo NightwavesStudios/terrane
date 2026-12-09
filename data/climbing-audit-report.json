@@ -6,13 +6,12 @@
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
     "checked": 50576,
-    "published": 47510,
-    "blocked": 3066,
+    "published": 50429,
+    "blocked": 147,
     "blockedByReason": {
-      "duplicate_identity": 35,
+      "duplicate_identity": 37,
       "known_closure_or_no_access": 44,
       "no_activity_evidence": 2,
-      "no_source_url": 2921,
       "parent_known_closure_or_no_access": 47,
       "placeholder_name": 3,
       "synthetic_source_record": 14
@@ -32,10 +31,9 @@
     "activityUnresolvedByReason": {},
     "samples": {
       "blockedByReason": {
-        "duplicate_identity": 35,
+        "duplicate_identity": 37,
         "known_closure_or_no_access": 44,
         "no_activity_evidence": 2,
-        "no_source_url": 2921,
         "parent_known_closure_or_no_access": 47,
         "placeholder_name": 3,
         "synthetic_source_record": 14
@@ -147,37 +145,40 @@
   },
   "counts": {
     "total": 50576,
-    "published": 47510,
-    "duplicateSuppressed": 35,
+    "published": 50429,
+    "duplicateSuppressed": 37,
     "verified": 461,
     "verificationIdentities": 461,
     "verifiedDuplicateSuppressed": 0,
-    "recorded": 47510,
+    "recorded": 50429,
     "activityContainers": 0,
     "sourceOnly": 0,
-    "suppressed": 3066,
+    "suppressed": 147,
     "evidenceBlocked": 2,
     "admissionBlocked": 105,
     "facilityBlocked": 0,
     "facilityContainersBlocked": 0,
     "reparentedChildren": 0,
     "reparentedFromNoSource": 0,
-    "noSourceUrl": 2921,
+    "noSourceUrl": 0,
     "closureBlocked": 91,
     "activityUnresolved": 0,
     "facilityContainersRetained": 124,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 0,
     "accessWordingReview": 9,
-    "roots": 150,
+    "roots": 2565,
     "mountainProjectLinked": 34914,
-    "openBetaLinked": 47510,
-    "withDisciplines": 47510,
-    "withRegion": 47510,
-    "mappedCoordinates": 47307,
+    "openBetaLinked": 47509,
+    "osmELEMENTLinked": 2920,
+    "tier1": 47509,
+    "tier2": 2920,
+    "withDisciplines": 50429,
+    "withRegion": 47643,
+    "mappedCoordinates": 50226,
     "coarseCoordinates": 203,
     "missingCoordinates": 0,
-    "countries": 23
+    "countries": 39
   },
   "checks": {
     "passed": true,
@@ -217,51 +218,29 @@
   },
   "publishedClasses": {
     "verified": 461,
-    "recorded": 47510,
+    "recorded": 50429,
     "activityContainers": 0,
     "sourceOnly": 0,
     "activityUnresolved": 0,
-    "blocked": 3066,
+    "blocked": 147,
     "evidenceBlocked": 2,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
   },
   "suppressed": {
     "reasons": {
-      "duplicate_identity": 35,
+      "duplicate_identity": 37,
       "known_closure_or_no_access": 44,
       "no_activity_evidence": 2,
-      "no_source_url": 2921,
       "parent_known_closure_or_no_access": 47,
       "placeholder_name": 3,
       "synthetic_source_record": 14
     },
     "byCountry": {
-      "Germany": 1080,
-      "Czechia": 442,
-      "Poland": 238,
-      "Austria": 221,
-      "United States of America": 220,
-      "Switzerland": 185,
-      "France": 152,
-      "Italy": 135,
-      "Norway": 97,
-      "Portugal": 58,
-      "Canada": 55,
-      "Spain": 50,
-      "Slovakia": 30,
-      "Sweden": 29,
-      "Croatia": 12,
-      "Finland": 11,
-      "United Kingdom": 11,
-      "Belgium": 10,
-      "New Zealand": 9,
-      "Greece": 8,
-      "Hong Kong S.A.R.": 5,
-      "Bosnia and Herzegovina": 2,
-      "Chile": 2,
-      "Albania": 1,
-      "Argentina": 1,
-      "Egypt": 1,
+      "United States of America": 101,
+      "Canada": 41,
+      "Austria": 2,
+      "France": 1,
+      "Italy": 1,
       "South Africa": 1
     },
     "samples": [
@@ -290,305 +269,305 @@
         "detail": null
       },
       {
-        "key": "ob006501e0f5e7",
-        "name": "Gips biwakowa",
-        "country": "Poland",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
+        "key": "ob63ef8cc00aa1",
+        "name": "Entre-deux [CLOSED]",
+        "country": "Canada",
+        "parentKey": "ob99120bd858b4",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
       },
       {
-        "key": "ob01afdd00ada2",
-        "name": "Pravý jižní amfiteátr - pravá stěna",
-        "country": "Czechia",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
+        "key": "ob6c71ebc0cb18",
+        "name": "Kamloops Bouldering **AREA CLOSED**",
+        "country": "Canada",
+        "parentKey": "oba95d67a1417b",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
       },
       {
-        "key": "ob01bbeac0c24c",
-        "name": "Wachsamer Förster",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
+        "key": "obc19e23203117",
+        "name": "Marge de crédit",
+        "country": "Canada",
+        "parentKey": "obf04ae525513b",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
       },
       {
-        "key": "ob020890c0844f",
-        "name": "Tlustá jehla",
-        "country": "Czechia",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob05ea7a008394",
-        "name": "Rochers de la Vierge",
-        "country": "Belgium",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob10d371a0cea7",
-        "name": "Abendwand",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob1b771ec09833",
-        "name": "Partyzán",
-        "country": "Czechia",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob1ea053e0f0be",
-        "name": "Parede Grande",
-        "country": "Portugal",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob1f1163a09dd1",
-        "name": "Vorderer Gansfels",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob209917a0c93b",
-        "name": "Krümel",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob23667fe0d7bc",
-        "name": "Dirkštajn",
-        "country": "Czechia",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob23c9b10056bc",
-        "name": "Higuera de la Peña o Sector Sombra",
-        "country": "Spain",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob2409bfa02835",
-        "name": "Budík",
-        "country": "Czechia",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob2c4ade0030ea",
-        "name": "Petersfelsen",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob2ca2662075c9",
-        "name": "Back to Back",
-        "country": "Switzerland",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob33976d803477",
-        "name": "Block 7",
-        "country": "Austria",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob34215ac0b9a7",
-        "name": "La Plagne du Mont",
-        "country": "France",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob384adfa0c876",
-        "name": "Die Säule",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob3a63db40042d",
-        "name": "Boulder 3 Boogalagga",
-        "country": "Switzerland",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob3b47984052e7",
-        "name": "Herbstsonnewände",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob3d3bed4067d4",
-        "name": "Grenzwegwächter",
-        "country": "Czechia",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob40dac6002c29",
-        "name": "A Torra di Seneca - U Tettu",
-        "country": "France",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob4233cca0e7af",
-        "name": "Adršpašské skály",
-        "country": "Czechia",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob435d02c0db84",
-        "name": "Lachtáně",
-        "country": "Czechia",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob448bfd6034e4",
-        "name": "Goldsteigwächter",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob45bec16040b9",
-        "name": "Vežičky",
-        "country": "Slovakia",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob45cc6f208f98",
-        "name": "Movibridge",
-        "country": "Austria",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob4677bc0061ba",
-        "name": "Kleiner Glücksturm",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob481639606546",
-        "name": "Lochstein",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
-      },
-      {
-        "key": "ob48ac9660ac46",
-        "name": "Rainbow Slabs",
+        "key": "106509857",
+        "name": "Gold Wall, The",
         "country": "United States of America",
-        "parentKey": "obff8a32389a4d",
-        "reason": "no_source_url",
+        "parentKey": "ob72f2752d0034",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "107305953",
+        "name": "Tiger Blood (***AREA CLOSED***)",
+        "country": "United States of America",
+        "parentKey": "obe7659e06f7af",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "118699681",
+        "name": "Tombstone (Private area, permission needed)",
+        "country": "United States of America",
+        "parentKey": "ob6d78caec3eb4",
+        "reason": "known_closure_or_no_access",
+        "detail": "private_property"
+      },
+      {
+        "key": "ob464eb2611f56",
+        "name": "Silverbell Boulders - Closed to all",
+        "country": "United States of America",
+        "parentKey": "ob60a17255ca26",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "ob66df7ec19f8e",
+        "name": "The Rectory",
+        "country": "Canada",
+        "parentKey": "obd45957af3bdf",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "106738786",
+        "name": "Brilliant Pebble (CLOSED), The",
+        "country": "United States of America",
+        "parentKey": "ob37f6855cbf8e",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "ob0837088217c3",
+        "name": "Dark Side (Closed to climbing, included for historic reference), The",
+        "country": "United States of America",
+        "parentKey": "ob09830eb93d49",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "obc72287c2e25c",
+        "name": "Beta",
+        "country": "Canada",
+        "parentKey": "obf23e6db215ce",
+        "reason": "duplicate_identity",
         "detail": null
       },
       {
-        "key": "ob4e68bae02e2e",
-        "name": "Blocco n.4",
-        "country": "Italy",
-        "parentKey": null,
-        "reason": "no_source_url",
+        "key": "105847875",
+        "name": "Jemez Cave (a.k.a. Crystal Cave) - CLOSED",
+        "country": "United States of America",
+        "parentKey": "ob671e371a61db",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "106933955",
+        "name": "Lower Boulder",
+        "country": "United States of America",
+        "parentKey": "obca69d32480bf",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "108602819",
+        "name": "Unknown",
+        "country": "United States of America",
+        "parentKey": "obba0b3b4d31b2",
+        "reason": "placeholder_name",
         "detail": null
       },
       {
-        "key": "ob4e8683605771",
-        "name": "Schildbürger",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
+        "key": "109052323",
+        "name": "East Side",
+        "country": "United States of America",
+        "parentKey": "oba93431847f55",
+        "reason": "duplicate_identity",
         "detail": null
       },
       {
-        "key": "ob4e92a0e0ff03",
-        "name": "Großes Spitzes Horn",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
+        "key": "118746499",
+        "name": "Unknown",
+        "country": "United States of America",
+        "parentKey": "ob46fef2c02710",
+        "reason": "placeholder_name",
         "detail": null
       },
       {
-        "key": "ob54af5bc0d42c",
-        "name": "Teufelstrichter",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
+        "key": "106210436",
+        "name": "Tidal Wave - CLOSED TO CLIMBING!!",
+        "country": "United States of America",
+        "parentKey": "ob9e95fbb2aa80",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "106749732",
+        "name": "South Cluster",
+        "country": "United States of America",
+        "parentKey": "ob464eb2611f56",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "106852132",
+        "name": "Other Place (CLOSED), The",
+        "country": "United States of America",
+        "parentKey": "ob37f6855cbf8e",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "112573092",
+        "name": "South Pinnacle Slab (Closed)",
+        "country": "United States of America",
+        "parentKey": "obedc01650a89b",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "ob25caf484ec8e",
+        "name": "Z: Closed Areas",
+        "country": "United States of America",
+        "parentKey": "ob9fcc0586276e",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "obca69d32480bf",
+        "name": "Bradbury Mountain State Park (CLOSED to Climbing Oct '17)",
+        "country": "United States of America",
+        "parentKey": "obfccee9a30f3e",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "106037541",
+        "name": "Desperado Wall",
+        "country": "United States of America",
+        "parentKey": "ob0837088217c3",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "106090469",
+        "name": "North Clear Creek",
+        "country": "United States of America",
+        "parentKey": "ob8bb759d0ac9e",
+        "reason": "duplicate_identity",
         "detail": null
       },
       {
-        "key": "ob5679a720d949",
-        "name": "Puknutá skala",
-        "country": "Slovakia",
-        "parentKey": null,
-        "reason": "no_source_url",
+        "key": "107314213",
+        "name": "Southern Boulder Patch",
+        "country": "United States of America",
+        "parentKey": "obca69d32480bf",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "ob30713c857da4",
+        "name": "Alpha",
+        "country": "Canada",
+        "parentKey": "obf23e6db215ce",
+        "reason": "duplicate_identity",
         "detail": null
       },
       {
-        "key": "ob571ad8e0060f",
-        "name": "Yosesigo",
-        "country": "Italy",
-        "parentKey": null,
-        "reason": "no_source_url",
+        "key": "obd2c0dac5fce9",
+        "name": "Bloc A",
+        "country": "Canada",
+        "parentKey": "ob2ae2021eeb71",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "obdfaca585a52e",
+        "name": "Val-Bélair (Closed)",
+        "country": "Canada",
+        "parentKey": "ob33abf2846cd8",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "obf04ae525513b",
+        "name": "Vieux-Stoneham (Closed)",
+        "country": "Canada",
+        "parentKey": "ob33abf2846cd8",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "105900710",
+        "name": "Lower Boulders",
+        "country": "United States of America",
+        "parentKey": "ob464eb2611f56",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "106036422",
+        "name": "Survivor Wall, The",
+        "country": "United States of America",
+        "parentKey": "ob0837088217c3",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "111409222",
+        "name": "Comfort for Fear",
+        "country": "United States of America",
+        "parentKey": "ob464eb2611f56",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "113286150",
+        "name": "Piano Boulder (closed)",
+        "country": "United States of America",
+        "parentKey": "ob8bb2b9136614",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
+      },
+      {
+        "key": "110714183",
+        "name": "Tioga Wall",
+        "country": "United States of America",
+        "parentKey": "ob72f2752d0034",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "121240008",
+        "name": "G2",
+        "country": "United States of America",
+        "parentKey": "ob438e06f0f290",
+        "reason": "duplicate_identity",
         "detail": null
       },
       {
-        "key": "ob5797b920af76",
-        "name": "Kobold",
-        "country": "Germany",
-        "parentKey": null,
-        "reason": "no_source_url",
-        "detail": null
+        "key": "ob36fbe8689867",
+        "name": "Main Wall",
+        "country": "Canada",
+        "parentKey": "obf04ae525513b",
+        "reason": "parent_known_closure_or_no_access",
+        "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "ob5628b2a8392d",
+        "name": "Lower (CLOSED)",
+        "country": "Canada",
+        "parentKey": "ob0ae3225e4cfd",
+        "reason": "known_closure_or_no_access",
+        "detail": "closed"
       }
     ]
   },
   "duplicates": {
-    "suppressed": 35,
+    "suppressed": 37,
     "publishedGroups": 0,
     "samples": [
       {
@@ -676,6 +655,18 @@
         "survivorName": "Last Unicorn, The"
       },
       {
+        "key": "oba396cbcadb1b",
+        "name": "Le Contortioniste Wall",
+        "survivorKey": "ob611bc1d9691f",
+        "survivorName": "Le Contortioniste Wall"
+      },
+      {
+        "key": "obb056c10a3516",
+        "name": "Peterskill East Cliff",
+        "survivorKey": "ob0598b496f874",
+        "survivorName": "Peterskill East Cliff"
+      },
+      {
         "key": "107596235",
         "name": "Upper Wall",
         "survivorKey": "107577329",
@@ -698,18 +689,6 @@
         "name": "[Redacted]",
         "survivorKey": "ob52955d53d20e",
         "survivorName": "[Redacted]"
-      },
-      {
-        "key": "113119577",
-        "name": "Palace Wall",
-        "survivorKey": "ob3ce1b52df99e",
-        "survivorName": "Palace Wall"
-      },
-      {
-        "key": "119113582",
-        "name": "Waitts Mountain Cliff",
-        "survivorKey": "ob460fa9351594",
-        "survivorName": "Waitts Mountain Cliff"
       }
     ],
     "note": "Same normalized name at the same point, regardless of parent or kind. The strongest record survives and children of a suppressed row are reparented; identity duplicates are never counted as published places."
