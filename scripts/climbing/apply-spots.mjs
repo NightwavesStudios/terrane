@@ -147,7 +147,6 @@ function pruneDoabilityManifest(auditedRows) {
       seen: 0,
       verified: 0,
       unverified: 0,
-      reasons: {},
     });
     entry.seen += 1;
     if (verified) entry.verified += 1;
@@ -155,11 +154,15 @@ function pruneDoabilityManifest(auditedRows) {
   }
   manifest.verified = { ...manifest.verified, climbing: kept };
   const categories = { ...manifest.counts };
+  /* The reason counts describe why the live doability pass rejected a row.
+     They are the source's record of that pass, so they carry over unchanged;
+     this step only re-states which keys the catalogue still ships. */
   categories.climbing = {
     seen: published.length,
     verified: kept.length,
     unverified: published.length - kept.length,
     byDiscipline,
+    reasons: manifest.counts?.climbing?.reasons ?? {},
   };
   const totals = {
     seen: 0,
