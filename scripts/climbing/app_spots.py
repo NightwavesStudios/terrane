@@ -49,14 +49,18 @@ KIND_CODE = {"area": "a", "crag": "c", "boulder": "b"}
 
 
 def is_published_place(row: dict) -> bool:
-    """Reuse the old sync's scope: no country node, and no US state node.
+    """Drop a country node and a US state node, keep every other place.
 
-    A country has depth 1. A US state is depth 2 under `USA`. Every other
-    depth-2 row is a climbing place that happens to share a region name
-    (`South Africa › Rocklands`), so it stays.
+    A country is identified by its kind, not by its depth. The old rule used
+    `depth < 2` and so dropped real crags that OSM places directly under a
+    country with no region (453 of them carry multi-pitch evidence). A US
+    state is still depth 2 under `USA`; every other depth-2 row is a climbing
+    place that happens to share a region name (`South Africa › Rocklands`).
     """
+    if row["kind"] == "country":
+        return False
     depth = row["depth"] or 0
-    if depth < 2:
+    if depth < 1:
         return False
     if (row["country"] or "") == "USA" and depth == 2:
         return False

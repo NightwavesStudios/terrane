@@ -4,24 +4,24 @@
   "rulesVersion": 1,
   "method": "Deterministic evidence gate over the source snapshots and generated audit shards. The activity bundles are regenerated from accepted records; climbing, cave and summit rules are evaluated over their audited rows. No source is fetched.",
   "totals": {
-    "seen": 157574,
-    "published": 82737,
-    "quarantined": 74837
+    "seen": 163806,
+    "published": 88886,
+    "quarantined": 74920
   },
   "categories": {
     "climbing": {
-      "seen": 50576,
-      "published": 50429,
-      "quarantined": 147,
+      "seen": 56808,
+      "published": 56578,
+      "quarantined": 230,
       "verified": 461,
-      "recorded": 50429,
+      "recorded": 56578,
       "sourceOnly": 0,
       "reasons": {
         "climbing:known_closure_or_no_access": 44,
-        "climbing:blocked_by_source_rule": 40,
+        "climbing:blocked_by_source_rule": 121,
         "climbing:parent_known_closure_or_no_access": 47,
         "climbing:synthetic_source_record": 14,
-        "climbing:no_activity_evidence": 2
+        "climbing:no_activity_evidence": 4
       }
     },
     "activities": {
@@ -71,16 +71,16 @@
     "cave:cave_name_or_feature_invalid": 22038,
     "cave:cave_identity_needs_review": 7317,
     "peak:no_ascent_activity": 3888,
+    "climbing:blocked_by_source_rule": 121,
     "climbing:parent_known_closure_or_no_access": 47,
     "climbing:known_closure_or_no_access": 44,
-    "climbing:blocked_by_source_rule": 40,
     "cave:cave_sensitive": 15,
     "climbing:synthetic_source_record": 14,
     "peak:no_published_coordinate": 14,
     "cave:cave_closed_or_restricted": 8,
     "activity:generic_feature_name": 7,
+    "climbing:no_activity_evidence": 4,
     "activity:generic_activity_name": 4,
-    "climbing:no_activity_evidence": 2,
     "activity:duplicate_identity:scudders-falls": 1
   },
   "samples": {
@@ -158,9 +158,9 @@
     "activityQuarantinedAbsentFromBundles": 12,
     "activityQuarantinedAbsentFromIndex": 12,
     "activityQuarantineLeaks": 0,
-    "climbingRowsInSourceShards": 50576,
-    "climbingPublishedRows": 50429,
-    "climbingQuarantinedRowsRetainedForAudit": 147,
+    "climbingRowsInSourceShards": 56808,
+    "climbingPublishedRows": 56578,
+    "climbingQuarantinedRowsRetainedForAudit": 230,
     "caveQuarantinedSystems": 70776,
     "peakQuarantinedObjectives": 3902
   },
@@ -171,7 +171,15 @@
     "peaks": "A published summit needs a specific name, a usable coordinate and a named publisher-list or Wikidata source. The range index is derived from those sourced summits; it is not an independent POI and no surveyed boundary is claimed.",
     "ranges": "A published range is a label shared by at least two sourced, mapped summits. It has no separate source or boundary claim; quarantining a summit removes it from the derived range membership."
   },
-  "regressions": [],
+  "regressions": [
+    {
+      "kind": "quarantine_count_rise",
+      "previous": 74837,
+      "current": 74920,
+      "delta": 83,
+      "note": "More records were quarantined than in the previous run."
+    }
+  ],
   "limitations": [
     "The gate is deterministic source triage, not a field visit, legal-access check, route guide or safety rating.",
     "Climbing identity verification is exact-title Wikipedia/Wikidata evidence; source-only numeric Mountain Project rows are directory evidence, not route counts.",

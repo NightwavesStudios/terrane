@@ -5,13 +5,13 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 50576,
-    "published": 50429,
-    "blocked": 147,
+    "checked": 56808,
+    "published": 56578,
+    "blocked": 230,
     "blockedByReason": {
-      "duplicate_identity": 37,
+      "duplicate_identity": 118,
       "known_closure_or_no_access": 44,
-      "no_activity_evidence": 2,
+      "no_activity_evidence": 4,
       "parent_known_closure_or_no_access": 47,
       "placeholder_name": 3,
       "synthetic_source_record": 14
@@ -20,8 +20,8 @@
     "knownClosureOrNoAccessBlocked": 91,
     "facilityOrTourPublished": 0,
     "knownClosureOrNoAccessPublished": 0,
-    "evidenceBlocked": 2,
-    "facilityContainersRetained": 124,
+    "evidenceBlocked": 4,
+    "facilityContainersRetained": 129,
     "facilityContainersWithoutActivity": 0,
     "facilityContainersBlocked": 0,
     "reparentedChildren": 0,
@@ -31,9 +31,9 @@
     "activityUnresolvedByReason": {},
     "samples": {
       "blockedByReason": {
-        "duplicate_identity": 37,
+        "duplicate_identity": 118,
         "known_closure_or_no_access": 44,
-        "no_activity_evidence": 2,
+        "no_activity_evidence": 4,
         "parent_known_closure_or_no_access": 47,
         "placeholder_name": 3,
         "synthetic_source_record": 14
@@ -117,13 +117,25 @@
         }
       ],
       "activityUnresolved": {
-        "count": 2,
+        "count": 4,
         "byReason": {},
         "samples": [
+          {
+            "key": "ob061709d5ca12",
+            "name": "Kuchl",
+            "country": "Austria",
+            "reason": "source_only_no_activity"
+          },
           {
             "key": "oba5391ab61abb",
             "name": "Toolpark",
             "country": "Austria",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "oba727fe9afac8",
+            "name": "Dry tool area",
+            "country": "United States of America",
             "reason": "source_only_no_activity"
           },
           {
@@ -144,17 +156,17 @@
     ]
   },
   "counts": {
-    "total": 50576,
-    "published": 50429,
-    "duplicateSuppressed": 37,
+    "total": 56808,
+    "published": 56578,
+    "duplicateSuppressed": 118,
     "verified": 461,
     "verificationIdentities": 461,
     "verifiedDuplicateSuppressed": 0,
-    "recorded": 50429,
+    "recorded": 56578,
     "activityContainers": 0,
     "sourceOnly": 0,
-    "suppressed": 147,
-    "evidenceBlocked": 2,
+    "suppressed": 230,
+    "evidenceBlocked": 4,
     "admissionBlocked": 105,
     "facilityBlocked": 0,
     "facilityContainersBlocked": 0,
@@ -163,22 +175,22 @@
     "noSourceUrl": 0,
     "closureBlocked": 91,
     "activityUnresolved": 0,
-    "facilityContainersRetained": 124,
+    "facilityContainersRetained": 129,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 0,
     "accessWordingReview": 9,
-    "roots": 2565,
+    "roots": 7735,
     "mountainProjectLinked": 34914,
     "openBetaLinked": 47509,
-    "osmELEMENTLinked": 2920,
+    "osmELEMENTLinked": 9069,
     "tier1": 47509,
-    "tier2": 2920,
-    "withDisciplines": 50429,
-    "withRegion": 47643,
-    "mappedCoordinates": 50226,
+    "tier2": 9069,
+    "withDisciplines": 56578,
+    "withRegion": 48116,
+    "mappedCoordinates": 56375,
     "coarseCoordinates": 203,
     "missingCoordinates": 0,
-    "countries": 39
+    "countries": 68
   },
   "checks": {
     "passed": true,
@@ -196,7 +208,7 @@
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
       "activityUnresolvedPublished": 0,
-      "facilityContainersRetained": 124,
+      "facilityContainersRetained": 129,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 0,
       "reparentedChildren": 0,
@@ -218,30 +230,266 @@
   },
   "publishedClasses": {
     "verified": 461,
-    "recorded": 50429,
+    "recorded": 56578,
     "activityContainers": 0,
     "sourceOnly": 0,
     "activityUnresolved": 0,
-    "blocked": 147,
-    "evidenceBlocked": 2,
+    "blocked": 230,
+    "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
   },
   "suppressed": {
     "reasons": {
-      "duplicate_identity": 37,
+      "duplicate_identity": 118,
       "known_closure_or_no_access": 44,
-      "no_activity_evidence": 2,
+      "no_activity_evidence": 4,
       "parent_known_closure_or_no_access": 47,
       "placeholder_name": 3,
       "synthetic_source_record": 14
     },
+    "byKey": {
+      "105847875": "known_closure_or_no_access",
+      "105873532": "known_closure_or_no_access",
+      "105873554": "known_closure_or_no_access",
+      "105873595": "known_closure_or_no_access",
+      "105874547": "known_closure_or_no_access",
+      "105900710": "parent_known_closure_or_no_access",
+      "105900713": "parent_known_closure_or_no_access",
+      "106035096": "parent_known_closure_or_no_access",
+      "106036422": "parent_known_closure_or_no_access",
+      "106036434": "parent_known_closure_or_no_access",
+      "106037541": "parent_known_closure_or_no_access",
+      "106090469": "duplicate_identity",
+      "106210436": "known_closure_or_no_access",
+      "106291053": "parent_known_closure_or_no_access",
+      "106300573": "parent_known_closure_or_no_access",
+      "106509857": "parent_known_closure_or_no_access",
+      "106524587": "duplicate_identity",
+      "106531580": "known_closure_or_no_access",
+      "106663886": "parent_known_closure_or_no_access",
+      "106737597": "known_closure_or_no_access",
+      "106738786": "known_closure_or_no_access",
+      "106749732": "parent_known_closure_or_no_access",
+      "106768062": "known_closure_or_no_access",
+      "106838221": "parent_known_closure_or_no_access",
+      "106838226": "parent_known_closure_or_no_access",
+      "106852064": "known_closure_or_no_access",
+      "106852132": "known_closure_or_no_access",
+      "106933955": "parent_known_closure_or_no_access",
+      "106945951": "duplicate_identity",
+      "106981078": "duplicate_identity",
+      "107134409": "known_closure_or_no_access",
+      "107292686": "known_closure_or_no_access",
+      "107305953": "known_closure_or_no_access",
+      "107314213": "parent_known_closure_or_no_access",
+      "107325470": "parent_known_closure_or_no_access",
+      "107382429": "duplicate_identity",
+      "107402094": "known_closure_or_no_access",
+      "107477209": "known_closure_or_no_access",
+      "107596235": "duplicate_identity",
+      "107618002": "duplicate_identity",
+      "108142198": "known_closure_or_no_access",
+      "108142202": "known_closure_or_no_access",
+      "108365557": "known_closure_or_no_access",
+      "108602819": "placeholder_name",
+      "108802157": "duplicate_identity",
+      "109052323": "duplicate_identity",
+      "109360958": "duplicate_identity",
+      "110714183": "parent_known_closure_or_no_access",
+      "110714348": "parent_known_closure_or_no_access",
+      "111398453": "parent_known_closure_or_no_access",
+      "111409222": "parent_known_closure_or_no_access",
+      "111474447": "duplicate_identity",
+      "112369202": "duplicate_identity",
+      "112573092": "known_closure_or_no_access",
+      "112774987": "duplicate_identity",
+      "112774996": "duplicate_identity",
+      "112851992": "parent_known_closure_or_no_access",
+      "113119577": "duplicate_identity",
+      "113285418": "known_closure_or_no_access",
+      "113286150": "known_closure_or_no_access",
+      "114071643": "duplicate_identity",
+      "114493184": "known_closure_or_no_access",
+      "115168603": "synthetic_source_record",
+      "116214477": "parent_known_closure_or_no_access",
+      "116214506": "parent_known_closure_or_no_access",
+      "116709525": "duplicate_identity",
+      "118319741": "duplicate_identity",
+      "118691530": "duplicate_identity",
+      "118699681": "known_closure_or_no_access",
+      "118746499": "placeholder_name",
+      "118946863": "parent_known_closure_or_no_access",
+      "119113582": "duplicate_identity",
+      "119154830": "known_closure_or_no_access",
+      "120037303": "duplicate_identity",
+      "120093853": "duplicate_identity",
+      "120459417": "duplicate_identity",
+      "121240008": "duplicate_identity",
+      "121877312": "placeholder_name",
+      "ob001c2f51621e": "synthetic_source_record",
+      "ob0108ab1446f4": "duplicate_identity",
+      "ob034f9ea6ed06": "duplicate_identity",
+      "ob061709d5ca12": "no_activity_evidence",
+      "ob0837088217c3": "known_closure_or_no_access",
+      "ob0c648e785bb2": "synthetic_source_record",
+      "ob0db57b8f2af4": "duplicate_identity",
+      "ob13a77a9f8ad7": "duplicate_identity",
+      "ob16d5a8e1d249": "duplicate_identity",
+      "ob177a3cb8a696": "duplicate_identity",
+      "ob17f45e76105c": "parent_known_closure_or_no_access",
+      "ob18c5dd5c8186": "synthetic_source_record",
+      "ob19e3ce1e3351": "duplicate_identity",
+      "ob1a3baf8a3dd8": "duplicate_identity",
+      "ob1a5818d99a13": "parent_known_closure_or_no_access",
+      "ob1b2e74bbe746": "parent_known_closure_or_no_access",
+      "ob1bba0d760525": "duplicate_identity",
+      "ob1f123e59fcf4": "synthetic_source_record",
+      "ob2019fa74aa41": "duplicate_identity",
+      "ob231f2b3ceb8b": "parent_known_closure_or_no_access",
+      "ob25caf484ec8e": "known_closure_or_no_access",
+      "ob269703d68b69": "parent_known_closure_or_no_access",
+      "ob28aebe75ea00": "duplicate_identity",
+      "ob2ae2021eeb71": "parent_known_closure_or_no_access",
+      "ob2ca2662075c9": "duplicate_identity",
+      "ob2cf88009b344": "duplicate_identity",
+      "ob2e9aa02f2786": "duplicate_identity",
+      "ob2ef788a72e1b": "duplicate_identity",
+      "ob30713c857da4": "duplicate_identity",
+      "ob30c07453707d": "synthetic_source_record",
+      "ob3101f6698b34": "synthetic_source_record",
+      "ob337e8ba57f82": "duplicate_identity",
+      "ob3469da33e063": "duplicate_identity",
+      "ob36fbe8689867": "parent_known_closure_or_no_access",
+      "ob370d93796b67": "duplicate_identity",
+      "ob3785da903859": "duplicate_identity",
+      "ob37f6855cbf8e": "known_closure_or_no_access",
+      "ob3a27c14f8c14": "parent_known_closure_or_no_access",
+      "ob3a63db40042d": "duplicate_identity",
+      "ob3caef2124e9d": "known_closure_or_no_access",
+      "ob3cbfb4072ab4": "duplicate_identity",
+      "ob416104df4a59": "duplicate_identity",
+      "ob45b44acb7236": "duplicate_identity",
+      "ob45c5a69972b5": "known_closure_or_no_access",
+      "ob464eb2611f56": "known_closure_or_no_access",
+      "ob46be5698631f": "duplicate_identity",
+      "ob47b39a6e86ec": "duplicate_identity",
+      "ob4bef2a89848d": "duplicate_identity",
+      "ob4c51cfdfc227": "parent_known_closure_or_no_access",
+      "ob4e8fdb6234b3": "duplicate_identity",
+      "ob4f17a42da0a9": "synthetic_source_record",
+      "ob53fcd81851ab": "parent_known_closure_or_no_access",
+      "ob5628b2a8392d": "known_closure_or_no_access",
+      "ob569c4fc3d02e": "duplicate_identity",
+      "ob5c2837f9ae23": "parent_known_closure_or_no_access",
+      "ob5dd5af75d90c": "duplicate_identity",
+      "ob5eacb3921814": "parent_known_closure_or_no_access",
+      "ob5ed3f7680ae2": "duplicate_identity",
+      "ob60b14008aea2": "synthetic_source_record",
+      "ob60b771debabc": "duplicate_identity",
+      "ob60cd720d574e": "parent_known_closure_or_no_access",
+      "ob619f1cc83748": "duplicate_identity",
+      "ob63ef8cc00aa1": "known_closure_or_no_access",
+      "ob657ba055a325": "duplicate_identity",
+      "ob66df7ec19f8e": "parent_known_closure_or_no_access",
+      "ob6949184c4a77": "parent_known_closure_or_no_access",
+      "ob6a6e4cec116c": "known_closure_or_no_access",
+      "ob6c71ebc0cb18": "known_closure_or_no_access",
+      "ob71e992ba8463": "duplicate_identity",
+      "ob72f2752d0034": "known_closure_or_no_access",
+      "ob7567ed31e638": "duplicate_identity",
+      "ob7a95cfcf1b3b": "duplicate_identity",
+      "ob7b9130d9b9e1": "duplicate_identity",
+      "ob7bcdf219c504": "duplicate_identity",
+      "ob7bdd304f0ac5": "duplicate_identity",
+      "ob7e4680f2d42c": "duplicate_identity",
+      "ob8539d051b3b3": "synthetic_source_record",
+      "ob874c52d83824": "duplicate_identity",
+      "ob8bae519bfdc2": "duplicate_identity",
+      "ob8bdde35f251c": "duplicate_identity",
+      "ob8bf04f9f2da3": "duplicate_identity",
+      "ob8cae6cf15850": "synthetic_source_record",
+      "ob8d5cf03163fa": "known_closure_or_no_access",
+      "ob8e229fc9ba7c": "parent_known_closure_or_no_access",
+      "ob8ea3fe1cab7a": "duplicate_identity",
+      "ob90fc213d2c74": "duplicate_identity",
+      "ob924312e3abac": "duplicate_identity",
+      "ob92b24ce3bada": "duplicate_identity",
+      "ob969e1db839b3": "parent_known_closure_or_no_access",
+      "ob9995eb1bc7a0": "duplicate_identity",
+      "ob9a86a5cacfde": "duplicate_identity",
+      "ob9e1074719792": "duplicate_identity",
+      "ob9fa1f34e3f7c": "duplicate_identity",
+      "oba15db8209836": "duplicate_identity",
+      "oba396cbcadb1b": "duplicate_identity",
+      "oba517922dcc64": "duplicate_identity",
+      "oba5391ab61abb": "no_activity_evidence",
+      "oba53d693dfa24": "parent_known_closure_or_no_access",
+      "oba681b57dc3a1": "duplicate_identity",
+      "oba727fe9afac8": "no_activity_evidence",
+      "oba7c2eb46d27e": "duplicate_identity",
+      "oba9003bdc073f": "duplicate_identity",
+      "oba9c17b1e7123": "no_activity_evidence",
+      "obb056c10a3516": "duplicate_identity",
+      "obb1dee1cdf62a": "duplicate_identity",
+      "obb58e90cb8090": "known_closure_or_no_access",
+      "obb8b5ec096bfe": "duplicate_identity",
+      "obb8e209c4c3f3": "duplicate_identity",
+      "obb9c0b4ba95b5": "duplicate_identity",
+      "obbc3eb6b0e117": "duplicate_identity",
+      "obbc818ea53645": "duplicate_identity",
+      "obbd6e44db27c3": "duplicate_identity",
+      "obbee25af2dae7": "known_closure_or_no_access",
+      "obbf4373cc2f22": "duplicate_identity",
+      "obc03b37b705ed": "duplicate_identity",
+      "obc19e23203117": "parent_known_closure_or_no_access",
+      "obc68bc3035336": "duplicate_identity",
+      "obc72287c2e25c": "duplicate_identity",
+      "obc833cf92f8a4": "duplicate_identity",
+      "obc94a2ebd6b0c": "parent_known_closure_or_no_access",
+      "obca69d32480bf": "known_closure_or_no_access",
+      "obd2c0dac5fce9": "parent_known_closure_or_no_access",
+      "obd385bab70a90": "parent_known_closure_or_no_access",
+      "obd392cd5cd76b": "duplicate_identity",
+      "obd45957af3bdf": "known_closure_or_no_access",
+      "obd4b0acf304ea": "duplicate_identity",
+      "obd6578faee582": "duplicate_identity",
+      "obd754c73ab3c3": "duplicate_identity",
+      "obd7ff6598194b": "duplicate_identity",
+      "obd81f1f3869e4": "duplicate_identity",
+      "obdb23a41fdb19": "duplicate_identity",
+      "obdbbd5c4c2d79": "parent_known_closure_or_no_access",
+      "obdcd1b59af2f4": "duplicate_identity",
+      "obdd8404ca116c": "duplicate_identity",
+      "obde93952afd1e": "duplicate_identity",
+      "obdfaca585a52e": "known_closure_or_no_access",
+      "obe11173cbcb07": "duplicate_identity",
+      "obe2846ee1c764": "duplicate_identity",
+      "obe39053352dd3": "synthetic_source_record",
+      "obe50d48f3ba2e": "duplicate_identity",
+      "obe561f157302e": "duplicate_identity",
+      "obe5cd7f865725": "duplicate_identity",
+      "obe5ce57964f67": "duplicate_identity",
+      "obe92c3e4e39b4": "duplicate_identity",
+      "obeb7cda205bf3": "duplicate_identity",
+      "obed197c527695": "duplicate_identity",
+      "obed3d79a470dc": "duplicate_identity",
+      "obf04ae525513b": "known_closure_or_no_access",
+      "obf1367c7e4454": "synthetic_source_record",
+      "obf75d5f12ba6a": "synthetic_source_record",
+      "obfbeca85f2e96": "duplicate_identity",
+      "obfde91645175d": "duplicate_identity"
+    },
     "byCountry": {
-      "United States of America": 101,
+      "United States of America": 103,
+      "Switzerland": 69,
       "Canada": 41,
-      "Austria": 2,
+      "Austria": 9,
+      "Italy": 2,
+      "Norway": 2,
+      "Czechia": 1,
       "France": 1,
-      "Italy": 1,
-      "South Africa": 1
+      "South Africa": 1,
+      "Spain": 1
     },
     "samples": [
       {
@@ -269,6 +517,22 @@
         "detail": null
       },
       {
+        "key": "ob2ca2662075c9",
+        "name": "Back to Back",
+        "country": "Switzerland",
+        "parentKey": "obcf51b5190af8",
+        "reason": "duplicate_identity",
+        "detail": null
+      },
+      {
+        "key": "ob3a63db40042d",
+        "name": "Boulder 3 Boogalagga",
+        "country": "Switzerland",
+        "parentKey": "ob05490b3ceb3f",
+        "reason": "duplicate_identity",
+        "detail": null
+      },
+      {
         "key": "ob63ef8cc00aa1",
         "name": "Entre-deux [CLOSED]",
         "country": "Canada",
@@ -285,12 +549,28 @@
         "detail": "closed"
       },
       {
+        "key": "oba15db8209836",
+        "name": "Sector 3 Boulder 1",
+        "country": "Switzerland",
+        "parentKey": "ob523b9c9487b0",
+        "reason": "duplicate_identity",
+        "detail": null
+      },
+      {
         "key": "obc19e23203117",
         "name": "Marge de crédit",
         "country": "Canada",
         "parentKey": "obf04ae525513b",
         "reason": "parent_known_closure_or_no_access",
         "detail": "a parent is explicitly closed, private or no-access"
+      },
+      {
+        "key": "obeb7cda205bf3",
+        "name": "Masso 23 Deliverance",
+        "country": "Switzerland",
+        "parentKey": "obfa543b6b278a",
+        "reason": "duplicate_identity",
+        "detail": null
       },
       {
         "key": "106509857",
@@ -317,6 +597,14 @@
         "detail": "private_property"
       },
       {
+        "key": "ob16d5a8e1d249",
+        "name": "Mit Gas",
+        "country": "Switzerland",
+        "parentKey": "obe7f7550467e6",
+        "reason": "duplicate_identity",
+        "detail": null
+      },
+      {
         "key": "ob464eb2611f56",
         "name": "Silverbell Boulders - Closed to all",
         "country": "United States of America",
@@ -333,6 +621,14 @@
         "detail": "a parent is explicitly closed, private or no-access"
       },
       {
+        "key": "obe2846ee1c764",
+        "name": "Masso 11 Rah Plats Plats",
+        "country": "Switzerland",
+        "parentKey": "ob1525f19df90c",
+        "reason": "duplicate_identity",
+        "detail": null
+      },
+      {
         "key": "106738786",
         "name": "Brilliant Pebble (CLOSED), The",
         "country": "United States of America",
@@ -347,6 +643,14 @@
         "parentKey": "ob09830eb93d49",
         "reason": "known_closure_or_no_access",
         "detail": "closed"
+      },
+      {
+        "key": "ob4e8fdb6234b3",
+        "name": "Boulder 22 Boogalagga",
+        "country": "Switzerland",
+        "parentKey": "ob4fefa54291e5",
+        "reason": "duplicate_identity",
+        "detail": null
       },
       {
         "key": "obc72287c2e25c",
@@ -397,6 +701,38 @@
         "detail": null
       },
       {
+        "key": "ob569c4fc3d02e",
+        "name": "Jim's nook trav's",
+        "country": "Switzerland",
+        "parentKey": "ob6a4855f9e4af",
+        "reason": "duplicate_identity",
+        "detail": null
+      },
+      {
+        "key": "ob924312e3abac",
+        "name": "Autopilot",
+        "country": "Switzerland",
+        "parentKey": "ob6ffd937d10c3",
+        "reason": "duplicate_identity",
+        "detail": null
+      },
+      {
+        "key": "ob92b24ce3bada",
+        "name": "Salsa Dura",
+        "country": "Switzerland",
+        "parentKey": "obce5180357f0d",
+        "reason": "duplicate_identity",
+        "detail": null
+      },
+      {
+        "key": "obc68bc3035336",
+        "name": "Opus Day",
+        "country": "Switzerland",
+        "parentKey": "ob01e8df86ae58",
+        "reason": "duplicate_identity",
+        "detail": null
+      },
+      {
         "key": "106210436",
         "name": "Tidal Wave - CLOSED TO CLIMBING!!",
         "country": "United States of America",
@@ -437,12 +773,28 @@
         "detail": "closed"
       },
       {
+        "key": "obb8e209c4c3f3",
+        "name": "Masso 14 Freak Brothers",
+        "country": "Switzerland",
+        "parentKey": "oba4a806145e37",
+        "reason": "duplicate_identity",
+        "detail": null
+      },
+      {
         "key": "obca69d32480bf",
         "name": "Bradbury Mountain State Park (CLOSED to Climbing Oct '17)",
         "country": "United States of America",
         "parentKey": "obfccee9a30f3e",
         "reason": "known_closure_or_no_access",
         "detail": "closed"
+      },
+      {
+        "key": "obed3d79a470dc",
+        "name": "Sør-øst-veggen",
+        "country": "Norway",
+        "parentKey": "obaa0491ae1707",
+        "reason": "duplicate_identity",
+        "detail": null
       },
       {
         "key": "106037541",
@@ -459,115 +811,11 @@
         "parentKey": "ob8bb759d0ac9e",
         "reason": "duplicate_identity",
         "detail": null
-      },
-      {
-        "key": "107314213",
-        "name": "Southern Boulder Patch",
-        "country": "United States of America",
-        "parentKey": "obca69d32480bf",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "ob30713c857da4",
-        "name": "Alpha",
-        "country": "Canada",
-        "parentKey": "obf23e6db215ce",
-        "reason": "duplicate_identity",
-        "detail": null
-      },
-      {
-        "key": "obd2c0dac5fce9",
-        "name": "Bloc A",
-        "country": "Canada",
-        "parentKey": "ob2ae2021eeb71",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "obdfaca585a52e",
-        "name": "Val-Bélair (Closed)",
-        "country": "Canada",
-        "parentKey": "ob33abf2846cd8",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
-      },
-      {
-        "key": "obf04ae525513b",
-        "name": "Vieux-Stoneham (Closed)",
-        "country": "Canada",
-        "parentKey": "ob33abf2846cd8",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
-      },
-      {
-        "key": "105900710",
-        "name": "Lower Boulders",
-        "country": "United States of America",
-        "parentKey": "ob464eb2611f56",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "106036422",
-        "name": "Survivor Wall, The",
-        "country": "United States of America",
-        "parentKey": "ob0837088217c3",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "111409222",
-        "name": "Comfort for Fear",
-        "country": "United States of America",
-        "parentKey": "ob464eb2611f56",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "113286150",
-        "name": "Piano Boulder (closed)",
-        "country": "United States of America",
-        "parentKey": "ob8bb2b9136614",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
-      },
-      {
-        "key": "110714183",
-        "name": "Tioga Wall",
-        "country": "United States of America",
-        "parentKey": "ob72f2752d0034",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "121240008",
-        "name": "G2",
-        "country": "United States of America",
-        "parentKey": "ob438e06f0f290",
-        "reason": "duplicate_identity",
-        "detail": null
-      },
-      {
-        "key": "ob36fbe8689867",
-        "name": "Main Wall",
-        "country": "Canada",
-        "parentKey": "obf04ae525513b",
-        "reason": "parent_known_closure_or_no_access",
-        "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "ob5628b2a8392d",
-        "name": "Lower (CLOSED)",
-        "country": "Canada",
-        "parentKey": "ob0ae3225e4cfd",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
       }
     ]
   },
   "duplicates": {
-    "suppressed": 37,
+    "suppressed": 118,
     "publishedGroups": 0,
     "samples": [
       {
@@ -577,10 +825,82 @@
         "survivorName": "Musty Marsh"
       },
       {
+        "key": "ob2ca2662075c9",
+        "name": "Back to Back",
+        "survivorKey": "obcf51b5190af8",
+        "survivorName": "Back to Back"
+      },
+      {
+        "key": "obb9c0b4ba95b5",
+        "name": "Kill Bill",
+        "survivorKey": "ob30f76900471d",
+        "survivorName": "Kill Bill"
+      },
+      {
+        "key": "ob3a63db40042d",
+        "name": "Boulder 3 Boogalagga",
+        "survivorKey": "ob05490b3ceb3f",
+        "survivorName": "Boulder 3 Boogalagga"
+      },
+      {
+        "key": "oba15db8209836",
+        "name": "Sector 3 Boulder 1",
+        "survivorKey": "ob523b9c9487b0",
+        "survivorName": "Sector 3 Boulder 1"
+      },
+      {
+        "key": "obdcd1b59af2f4",
+        "name": "Masso 8 Freak Brothers",
+        "survivorKey": "obd0e6c4407f90",
+        "survivorName": "Masso 8 Freak Brothers"
+      },
+      {
+        "key": "obe11173cbcb07",
+        "name": "Masso 5 Rah Plats Plats",
+        "survivorKey": "obe170dca0904b",
+        "survivorName": "Masso 5 Rah Plats Plats"
+      },
+      {
+        "key": "obeb7cda205bf3",
+        "name": "Masso 23 Deliverance",
+        "survivorKey": "obfa543b6b278a",
+        "survivorName": "Masso 23 Deliverance"
+      },
+      {
+        "key": "ob2e9aa02f2786",
+        "name": "Boulder 40 Boogalagga",
+        "survivorKey": "obecf6ed20c896",
+        "survivorName": "Boulder 40 Boogalagga"
+      },
+      {
+        "key": "ob16d5a8e1d249",
+        "name": "Mit Gas",
+        "survivorKey": "obe7f7550467e6",
+        "survivorName": "Mit Gas"
+      },
+      {
+        "key": "obe561f157302e",
+        "name": "Masso 25 Deliverance",
+        "survivorKey": "ob32c6cac16df4",
+        "survivorName": "Masso 25 Deliverance"
+      },
+      {
         "key": "ob7b9130d9b9e1",
         "name": "Trans",
         "survivorKey": "ob3d09b9c139a6",
         "survivorName": "Trans"
+      },
+      {
+        "key": "obe2846ee1c764",
+        "name": "Masso 11 Rah Plats Plats",
+        "survivorKey": "ob1525f19df90c",
+        "survivorName": "Masso 11 Rah Plats Plats"
+      },
+      {
+        "key": "ob4e8fdb6234b3",
+        "name": "Boulder 22 Boogalagga",
+        "survivorKey": "ob4fefa54291e5",
+        "survivorName": "Boulder 22 Boogalagga"
       },
       {
         "key": "obc72287c2e25c",
@@ -589,106 +909,34 @@
         "survivorName": "Beta"
       },
       {
+        "key": "obed197c527695",
+        "name": "Ciccio Bomba",
+        "survivorKey": "obfe703702c31a",
+        "survivorName": "Ciccio Bomba"
+      },
+      {
         "key": "109052323",
         "name": "East Side",
         "survivorKey": "109052306",
         "survivorName": "East Side"
       },
       {
+        "key": "ob60b771debabc",
+        "name": "Selection Door",
+        "survivorKey": "ob0db37c23a833",
+        "survivorName": "Selection Door"
+      },
+      {
+        "key": "ob8ea3fe1cab7a",
+        "name": "Klettergarten Nofels: Hauptwand",
+        "survivorKey": "ob22fcc263b234",
+        "survivorName": "Klettergarten Nofels: Hauptwand"
+      },
+      {
         "key": "114071643",
         "name": "Crane, The",
         "survivorKey": "ob449373c3dc3b",
         "survivorName": "Crane, The"
-      },
-      {
-        "key": "106090469",
-        "name": "North Clear Creek",
-        "survivorKey": "ob8bb759d0ac9e",
-        "survivorName": "North Clear Creek"
-      },
-      {
-        "key": "ob30713c857da4",
-        "name": "Alpha",
-        "survivorKey": "ob29d05a7ca9d6",
-        "survivorName": "Alpha"
-      },
-      {
-        "key": "106524587",
-        "name": "Jump Off Canyon",
-        "survivorKey": "ob56e859a5f1f6",
-        "survivorName": "Jump Off Canyon"
-      },
-      {
-        "key": "120093853",
-        "name": "Cave Rock",
-        "survivorKey": "ob8d6b3105046a",
-        "survivorName": "Cave Rock"
-      },
-      {
-        "key": "106981078",
-        "name": "Atkins Wall",
-        "survivorKey": "ob7398992644fd",
-        "survivorName": "Atkins Wall"
-      },
-      {
-        "key": "121240008",
-        "name": "G2",
-        "survivorKey": "ob438e06f0f290",
-        "survivorName": "G2"
-      },
-      {
-        "key": "obd392cd5cd76b",
-        "name": "Weir",
-        "survivorKey": "ob5b7a97c843f7",
-        "survivorName": "Weir"
-      },
-      {
-        "key": "111474447",
-        "name": "Mushroom Boulder",
-        "survivorKey": "obbd8178a9b77b",
-        "survivorName": "Mushroom Boulder"
-      },
-      {
-        "key": "118691530",
-        "name": "Last Unicorn, The",
-        "survivorKey": "ob06172f6c5a80",
-        "survivorName": "Last Unicorn, The"
-      },
-      {
-        "key": "oba396cbcadb1b",
-        "name": "Le Contortioniste Wall",
-        "survivorKey": "ob611bc1d9691f",
-        "survivorName": "Le Contortioniste Wall"
-      },
-      {
-        "key": "obb056c10a3516",
-        "name": "Peterskill East Cliff",
-        "survivorKey": "ob0598b496f874",
-        "survivorName": "Peterskill East Cliff"
-      },
-      {
-        "key": "107596235",
-        "name": "Upper Wall",
-        "survivorKey": "107577329",
-        "survivorName": "Upper Wall"
-      },
-      {
-        "key": "112774987",
-        "name": "Beam Me Up Scotty Area",
-        "survivorKey": "obd6c453b241a2",
-        "survivorName": "Beam Me Up Scotty Area"
-      },
-      {
-        "key": "120459417",
-        "name": "Ewing",
-        "survivorKey": "ob3d254eac462e",
-        "survivorName": "Ewing"
-      },
-      {
-        "key": "108802157",
-        "name": "[Redacted]",
-        "survivorKey": "ob52955d53d20e",
-        "survivorName": "[Redacted]"
       }
     ],
     "note": "Same normalized name at the same point, regardless of parent or kind. The strongest record survives and children of a suppressed row are reparented; identity duplicates are never counted as published places."
@@ -826,9 +1074,21 @@
     "samples": [],
     "quarantinedWithoutDirectoryIdentity": [
       {
+        "key": "ob061709d5ca12",
+        "name": "Kuchl",
+        "country": "Austria",
+        "reason": "no_activity_evidence"
+      },
+      {
         "key": "oba5391ab61abb",
         "name": "Toolpark",
         "country": "Austria",
+        "reason": "no_activity_evidence"
+      },
+      {
+        "key": "oba727fe9afac8",
+        "name": "Dry tool area",
+        "country": "United States of America",
         "reason": "no_activity_evidence"
       },
       {

@@ -252,10 +252,35 @@ A row needs a page a reader can open. Two tiers now count:
   badge and never claims a doability check it did not pass.
 
 The ingest writes the tier on every row (`row[14]`). The audit accepts either
-host as the source page and blocks a row only when neither exists. This returns
-2,920 rows that the citation gate used to drop, including nearly all of the
-OSM-only multi-pitch areas. The rendered set is 16,886 places: 13,966 tier 1 and
-2,920 tier 2, out of 50,429 published.
+host as the source page and blocks a row only when neither exists. No row is
+blocked for a missing source URL any more.
+
+The rendered set is 23,035 places: 13,966 tier 1 and 9,069 tier 2, out of
+56,578 published (47,653 tier 1, 9,155 tier 2). 230 rows stay blocked: 118
+duplicate identity, 47 parent closure, 44 known closure, 14 synthetic source
+record, 4 no activity evidence, 3 placeholder name.
+
+### Scope fix for depth-1 rows
+
+The first A1 build reported multi-pitch rising only from 1 to 100. The cause was
+the scope rule, not the citation: `is_published_place` dropped every row with
+`depth < 2` to remove country nodes, and 453 OSM crags that carry multi-pitch
+evidence sit at depth 1 with no parent. The rule now identifies a country by
+its kind. Every other place at depth 1 is kept; US state rows at depth 2 stay
+excluded.
+
+Multi-pitch evidence now resolves as 553 = 523 shown + 1 duplicate identity
+blocked + 29 source rows still `unconfirmed` by the export (their hierarchy is
+unresolved).
+
+### Deviation to approve: tier-2 rows do not pass the doability manifest
+
+This is a change the brief did not authorise and the user must approve. A
+tier-1 row is still shown only when the live doability manifest holds its key.
+A tier-2 row is shown on its OpenStreetMap element page alone, with the "OSM
+only" badge, and never claims a doability check it did not pass. If the strict
+rule must stay, revert the `row[14] === 2` branch in `loadBucket` and the four
+counts fall back to the 13,966 doability-verified rows.
 
 ## Weighted disciplines
 

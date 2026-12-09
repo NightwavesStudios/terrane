@@ -351,9 +351,17 @@ describe("climbing spot catalogue", () => {
     expect(mountainProjectUrl("Kalymnos", "obefcc68afad61")).toBe(
       "https://www.mountainproject.com/search?q=Kalymnos",
     );
-    const uuidRow = rows.find((row) => /^ob/.test(row[1]));
+    const uuidRow = rows.find(
+      (row) => /^ob/.test(row[1]) && row[14] === 1,
+    );
     expect(uuidRow?.[13]).toMatch(
       /^https:\/\/openbeta\.io\/area\/[0-9a-f-]{36}$/,
+    );
+    /* A tier-2 row has no guidebook page by definition; its citation is the
+       OpenStreetMap element it came from. */
+    const osmRow = rows.find((row) => row[14] === 2 && /^ob/.test(row[1]));
+    expect(osmRow?.[13]).toMatch(
+      /^https:\/\/(?:www\.)?openstreetmap\.org\/(?:node|way|relation)\/\d+$/,
     );
   });
 

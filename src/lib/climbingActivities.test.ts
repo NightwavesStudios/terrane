@@ -22,10 +22,10 @@ import { SPOT_DISCIPLINE_LABELS } from "./climbingSpots";
  * labelled "OSM only"). These numbers are the ones the site renders.
  */
 const EXPECTED = {
-  bouldering: 6_276,
-  "single-pitch-climbing": 11_719,
-  "multi-pitch-climbing": 100,
-  "ice-climbing": 125,
+  bouldering: 8_039,
+  "single-pitch-climbing": 16_129,
+  "multi-pitch-climbing": 523,
+  "ice-climbing": 215,
 } as const;
 
 const ROOT = process.cwd();
@@ -89,12 +89,12 @@ describe("climbing activities", () => {
     for (const [activity, expected] of Object.entries(EXPECTED)) {
       expect(counts.get(activity as never) ?? 0, activity).toBe(expected);
     }
-    expect(shown.length).toBeGreaterThan(16_000);
+    expect(shown.length).toBeGreaterThan(20_000);
   });
 
   it("returns the OSM-only rows at tier 2 with their own citation", () => {
     const tier2 = shown.filter((row) => row[14] === 2);
-    expect(tier2.length).toBe(2_920);
+    expect(tier2.length).toBe(9_069);
     for (const row of tier2) {
       expect(String(row[13])).toMatch(
         /^https:\/\/(?:www\.)?openstreetmap\.org\/(?:node|way|relation)\/\d+$/,

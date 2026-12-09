@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T17:42:34.611Z",
+  "generatedAt": "2026-12-09T18:29:00.690Z",
   "command": "npm run publish:pois",
   "rules": {
     "identity": "Every shipped record needs a non-empty id and name, a known activity type, finite in-range coordinates that are not 0,0, a recorded verification method and source, and at least one resolvable public source page. A bare dataset id is not a citation.",
@@ -67,17 +67,17 @@
       "label": "OpenBeta climbing areas",
       "datasetUrl": "https://openbeta.io",
       "citation": "Exact Mountain Project area page, OpenBeta area page, or exact Wikipedia article",
-      "fetched": 50576,
-      "accepted": 50429,
-      "rejected": 147,
+      "fetched": 56808,
+      "accepted": 56578,
+      "rejected": 230,
       "acceptedRecords": 13966,
       "verified": 17342,
       "reasons": {
+        "blocked_by_source_rule": 121,
         "parent_known_closure_or_no_access": 47,
         "known_closure_or_no_access": 44,
-        "blocked_by_source_rule": 40,
         "synthetic_source_record": 14,
-        "no_activity_evidence": 2
+        "no_activity_evidence": 4
       }
     },
     {

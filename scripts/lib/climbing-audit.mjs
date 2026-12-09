@@ -727,6 +727,17 @@ export const CLIMBING_SPOTS_META = {
     },
     suppressed: {
       reasons: suppressionReasons,
+      /* Exact key to reason, so a subset (for example one discipline) can be
+         accounted for without guessing from the samples. */
+      byKey: Object.fromEntries(
+        [...suppressionReasonByKey.entries()]
+          .concat(
+            suppressed
+              .filter((row) => !suppressionReasonByKey.has(row[1]))
+              .map((row) => [row[1], blockInfo(row)?.reason ?? "other"]),
+          )
+          .sort((left, right) => keyOrder(left[0], right[0])),
+      ),
       byCountry: Object.fromEntries(
         Object.entries(suppressedByCountry).sort(
           (left, right) => right[1] - left[1] || left[0].localeCompare(right[0]),
