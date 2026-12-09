@@ -12,7 +12,9 @@ import {
   coordinateQualityOf,
   countSpotsByDiscipline,
   mountainProjectUrl,
+  rankSpotsByEvidence,
   spotDisciplineSummary,
+  spotEvidenceOf,
   spotHasDiscipline,
   spotRegionParts,
   spotRoleLabel,
@@ -262,6 +264,25 @@ describe("climbing spot catalogue", () => {
     expect(coordinateQualityOf(0, 0)).toBe("missing");
     expect(coordinateQualityOf(null, 10)).toBe("missing");
     expect(coordinateQualityOf(10, Number.NaN)).toBe("missing");
+  });
+
+  it("ranks a verified row above an OSM-only row without dropping it", () => {
+    const verifiedRow = { name: "A", doabilityVerified: true };
+    const osmRow = { name: "B", doabilityVerified: false };
+    const otherOsmRow = { name: "C", doabilityVerified: false };
+
+    expect(spotEvidenceOf(verifiedRow)).toBe("verified");
+    expect(spotEvidenceOf(osmRow)).toBe("osm");
+    expect(
+      rankSpotsByEvidence([osmRow, verifiedRow]).map((spot) => spot.name),
+    ).toEqual(["A", "B"]);
+    /* Equal evidence keeps the order it came in, and no row is removed. */
+    expect(
+      rankSpotsByEvidence([osmRow, otherOsmRow]).map((spot) => spot.name),
+    ).toEqual(["B", "C"]);
+    expect(
+      rankSpotsByEvidence([osmRow, otherOsmRow, verifiedRow]),
+    ).toHaveLength(3);
   });
 
   it("decodes source text and presents common country names", () => {

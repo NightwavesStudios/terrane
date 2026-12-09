@@ -210,30 +210,28 @@ What the audit does, unchanged from the OpenBeta sync:
   facility, tour product, placeholder or duplicate identity;
 - a synthetic key needs its exact OpenBeta area page, so a reader can open the
   source. A row with no citable page is blocked, not published;
-- every shipped row must pass the doability manifest (a recorded climb or a
-  live public-access source). The gate is not relaxed for this source.
+- a tier-1 row must pass the doability manifest (a recorded climb or a live
+  public-access source). A tier-2 row is listed from its OpenStreetMap element
+  page and skips that manifest; the approved decision below covers it.
 
-Result on 2026-12-09: 50,576 source rows, **47,510 published**, 3,066 blocked,
-461 verified, 47,510 with recorded-climb evidence. Blocked: 2,921 no citable
-page (OSM-only areas), 91 closure or private-land (44 rows, 47 children), 35
-duplicate identities, 14 synthetic source rows, 3 placeholder names, 2 with no
-activity evidence.
+Result on 2026-12-09: 56,578 published (47,653 tier 1 and 9,155 tier 2), 230
+blocked. Blocked: 118 duplicate identities, 47 children of a closed parent, 44
+known closures, 14 synthetic source rows, 4 with no activity evidence and 3
+placeholder names. `reports/climbing/app-catalogue.json` holds the counts for
+the current build.
 
-Of the published rows, 13,966 keys pass the doability manifest and are the
-places the site shows. The four activity counts on the site come from those
-rows:
+The site shows 23,035 of them (13,966 tier 1 and 9,069 tier 2). The four
+activity counts on the site come from that set:
 
 | Activity | Places | Source styles folded in |
 | --- | ---: | --- |
-| Bouldering | 5,533 | `bouldering`, deep-water solo |
-| Single-Pitched Climbing | 9,535 | `sport`, `trad`, top rope |
-| Multi-Pitch Climbing | 1 | `multipitch` (OSM tag), aid |
-| Ice | 110 | `ice`, `mixed` |
+| Bouldering | 8,039 | `bouldering`, deep-water solo |
+| Single-Pitched Climbing | 16,129 | `sport`, `trad`, top rope |
+| Multi-Pitch Climbing | 523 | `multipitch` (OSM tag), aid |
+| Ice | 215 | `ice`, `mixed` |
 
-Multi-pitch is low because the 553 areas that state `climbing:multipitch` are
-mostly OSM-only: they have no OpenBeta page, so the citation rule blocks them,
-and they have no doability evidence. The single place that passes both is the
-number the site reports. That is the gate working, not a data loss.
+These are "areas you can do X" counts. Each area counts once per activity, so
+no count can exceed the 23,035 shown areas, and none of them is a share.
 
 Two runs of `apply-spots.mjs` write byte-identical shards, meta and report.
 `reports/climbing/app-catalogue.json` records the counts and the blocked rows
@@ -273,14 +271,19 @@ Multi-pitch evidence now resolves as 553 = 523 shown + 1 duplicate identity
 blocked + 29 source rows still `unconfirmed` by the export (their hierarchy is
 unresolved).
 
-### Deviation to approve: tier-2 rows do not pass the doability manifest
+### Approved decision: tier-2 rows do not pass the doability manifest
 
-This is a change the brief did not authorise and the user must approve. A
-tier-1 row is still shown only when the live doability manifest holds its key.
-A tier-2 row is shown on its OpenStreetMap element page alone, with the "OSM
-only" badge, and never claims a doability check it did not pass. If the strict
-rule must stay, revert the `row[14] === 2` branch in `loadBucket` and the four
-counts fall back to the 13,966 doability-verified rows.
+The user approved this on 2026-12-09. These rows are listed from OpenStreetMap
+alone and are not checked for access. A tier-1 row is still shown only when the
+live doability manifest holds its key. A tier-2 row is shown on its
+OpenStreetMap element page, with the "OSM only" badge, and never claims a
+doability check it did not pass.
+
+The badge does work in discovery. A verified row ranks above an OSM-only row
+when the two are otherwise equal, and the "Verified only" filter on `/climbing`
+keeps just the rows that passed the manifest. OSM-only rows stay in the default
+view: they are never hidden to make the catalogue look stricter. Both tiers
+count towards the four "areas you can do X" numbers in the table above.
 
 ## Weighted disciplines
 

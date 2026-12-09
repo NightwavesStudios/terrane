@@ -26,6 +26,7 @@ import {
   buildSpotHierarchyStats,
   countSpotsByDiscipline,
   loadClimbingSpots,
+  rankSpotsByEvidence,
   spotDisciplineSummary,
   spotHasDiscipline,
   SPOT_COORDINATE_LABELS,
@@ -64,11 +65,14 @@ function count(value: number): string {
   return value.toLocaleString("en-US");
 }
 
-type DoabilityFilter = "all";
+type DoabilityFilter = "all" | "verified";
 
-/** The catalogue has one published tier; old tier URLs resolve to it. */
-function doabilityFromParam(_value: string | null): DoabilityFilter {
-  return "all";
+/**
+ * `verified` hides the rows that cite only their OpenStreetMap page. Any other
+ * value, and no value, keeps every published row.
+ */
+function doabilityFromParam(value: string | null): DoabilityFilter {
+  return value === "verified" ? "verified" : "all";
 }
 
 /**
@@ -238,6 +242,7 @@ export default function PlacesPage({
       if (discipline !== "all" && !spotHasDiscipline(spot, discipline)) {
         continue;
       }
+      if (doability === "verified" && !spot.doabilityVerified) continue;
       counts.set(spot.country, (counts.get(spot.country) ?? 0) + 1);
     }
     /* Keep a selected country in the list even when the current style or
@@ -256,8 +261,12 @@ export default function PlacesPage({
     () => new Map((spots ?? []).map((spot) => [spot.key, spot])),
     [spots],
   );
-  const inScope = useMemo(() => {
+    /* Everything the current country, scope and search allow, before the
+     evidence filter. The filter tabs count from this set, so a tab never
+     advertises rows the other tab cannot show. */
+  const scopeBase = useMemo(() => {
     if (!spots) return [] as ClimbingSpot[];
+
     const needle = deferredQuery.trim().toLowerCase();
     return spots.filter((spot) => {
       if (country !== "all" && spot.country !== country) return false;
@@ -267,7 +276,17 @@ export default function PlacesPage({
       if (!needle && scope === "top" && spot.parentKey !== null) return false;
       return !needle || spot.searchText.includes(needle);
     });
-  }, [spots, country, deferredQuery, scope, doability]);
+  }, [spots, country, deferredQuery, scope]);
+
+  /* Only the verified option removes rows. OSM-only rows are listed by
+     default, so the catalogue never hides a real place to look stricter. */
+  const inScope = useMemo(
+    () =>
+      doability === "verified"
+        ? scopeBase.filter((spot) => spot.doabilityVerified)
+        : scopeBase,
+    [scopeBase, doability],
+  );
 
   /* Count the styles inside the current search, country and scope, so the
      filter never advertises spots the list below cannot show. */
@@ -276,11 +295,15 @@ export default function PlacesPage({
     [inScope],
   );
 
+  /* A verified row ranks above an OSM-only row when the two are otherwise
+     equal; name order still decides inside each group. */
   const filtered = useMemo(
     () =>
-      discipline === "all"
-        ? inScope
-        : inScope.filter((spot) => spotHasDiscipline(spot, discipline)),
+      rankSpotsByEvidence(
+        discipline === "all"
+          ? inScope
+          : inScope.filter((spot) => spotHasDiscipline(spot, discipline)),
+      ),
     [inScope, discipline],
   );
 
@@ -387,7 +410,7 @@ export default function PlacesPage({
     ? "matches"
     : scope === "all"
       ? "climbing records"
-      : country !== "all" || discipline !== "all"
+      : country !== "all" || discipline !== "all" || doability !== "all"
         ? "climbing areas"
         : "top-level climbing areas";
   const spotVisible = Math.min(visible, filtered.length);
@@ -798,9 +821,44 @@ export default function PlacesPage({
               ))}
             </div>
 
+            <div
+              className="place-styles"
+              role="group"
+              aria-label="Filter by evidence"
+            >
+              <span className="eyebrow">Evidence</span>
+              <button
+                type="button"
+                className={`type-tab${doability === "all" ? " type-tab--active" : ""}`}
+                aria-pressed={doability === "all"}
+                onClick={() => setDoability("all")}
+              >
+                All <small>{spots ? count(scopeBase.length) : "…"}</small>
+              </button>
+              <button
+                type="button"
+                className={`type-tab${doability === "verified" ? " type-tab--active" : ""}`}
+                aria-pressed={doability === "verified"}
+                onClick={() => setDoability("verified")}
+              >
+                Verified only{" "}
+                <small>
+                  {spots
+                    ? count(
+                        scopeBase.filter((spot) => spot.doabilityVerified)
+                          .length,
+                      )
+                    : "…"}
+                </small>
+              </button>
+            </div>
+
             <p className="place-tabs__note">
               An area can carry more than one style, so the style counts can add
-              up to more than the browse total; All counts each area once.
+              up to more than the browse total; All counts each area once. A
+              place marked “OSM only” is listed from its OpenStreetMap element
+              page and is not checked for access; Verified only hides those
+              places, and the default view keeps them.
             </p>
 
             {spots ? (

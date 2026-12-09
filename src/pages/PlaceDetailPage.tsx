@@ -383,7 +383,8 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           ) : null}
           <span>
             No guidebook or area page is recorded for this place. Its location
-            comes from the OpenStreetMap element under ODbL.
+            comes from the OpenStreetMap element under ODbL. It is not checked
+            for access.
           </span>
         </p>
       ) : null}

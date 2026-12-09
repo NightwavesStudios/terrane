@@ -23,6 +23,7 @@ import {
 import { ascentStyleLabel } from "../lib/ascent";
 import type { CaveSystem } from "../lib/caves";
 import {
+  rankSpotsByEvidence,
   SPOT_KIND_LABELS,
   spotDisciplineSummary,
   type ClimbingSpot,
@@ -65,9 +66,11 @@ function matchingSpots(
   for (const spot of spots) {
     if (!spot.searchText.includes(query)) continue;
     matches.push(spot);
-    if (matches.length === limit) break;
   }
-  return matches;
+  /* A verified match ranks above an OSM-only match; name order still decides
+     inside each group. A search away from the user's location has no better
+     relevance signal than the text match itself. */
+  return rankSpotsByEvidence(matches).slice(0, limit);
 }
 
 function matchingCaves(

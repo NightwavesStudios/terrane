@@ -83,6 +83,36 @@ export const SPOT_VERIFICATION_LABELS: Record<SpotVerification, string> = {
 /** Label for a row that cites only its OpenStreetMap element page. */
 export const OSM_ONLY_LABEL = "OSM only";
 
+/**
+ * How a shown row is evidenced in discovery.
+ *
+ * `verified` passed the live doability check. `osm` is listed from its
+ * OpenStreetMap element page alone and is not checked for access.
+ */
+export type SpotEvidence = "verified" | "osm";
+
+export function spotEvidenceOf(spot: {
+  doabilityVerified: boolean;
+}): SpotEvidence {
+  return spot.doabilityVerified ? "verified" : "osm";
+}
+
+/**
+ * Verified rows first, then the order they came in.
+ *
+ * The sort is stable, so name order still decides between two rows with the
+ * same evidence. Nothing is dropped: an OSM-only row stays in the list. Ranking
+ * alone is used, so a catalogue row does not reorder a distance-sorted result.
+ */
+export function rankSpotsByEvidence<
+  T extends { doabilityVerified: boolean },
+>(spots: readonly T[]): T[] {
+  return [...spots].sort(
+    (left, right) =>
+      Number(right.doabilityVerified) - Number(left.doabilityVerified),
+  );
+}
+
 export const SPOT_COORDINATE_LABELS: Record<SpotCoordinateQuality, string> = {
   mapped: "Mapped location",
   coarse: "Approximate source location",
