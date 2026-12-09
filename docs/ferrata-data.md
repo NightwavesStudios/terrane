@@ -1,0 +1,165 @@
+# Via ferrata data
+
+Terrane's via ferrata catalogue is a set of **individual routes**: an established
+route for protected climbing with fixed safety equipment. It is not a trail
+layer and not a climbing-area hierarchy.
+
+This page describes what is collected, how a route is verified, and what is still
+missing. The numbers live in `src/data/ferrata/meta.json` and
+`reports/ferrata/coverage.md`, never in prose that can go stale.
+
+## Sources
+
+| Source | Role | Licence | Method |
+| --- | --- | --- | --- |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) via [Geofabrik](https://download.geofabrik.de/) | Primary | ODbL 1.0 | leaf `.osm.pbf` extract, `osmium tags-filter -R`, pyosmium, two passes |
+| [SAT Trentino](https://www.sat.tn.it/sentieri/catasto/) | Trentino cross-check | ODbL 1.0 | committed extract of the official vie ferrate list |
+| [Natural Earth](https://www.naturalearthdata.com/) admin-0/admin-1 | Country and region lookup | Public domain | offline point-in-polygon, 50m |
+
+klettersteig.de, Via Peaks, Pick a Peak, Ferrata GO, bergsteigen.com,
+Outdooractive and alpenvereinaktiv are **link targets, not sources**. None grants
+bulk reuse, and two forbid automated extraction. A directory can show that a
+route exists; it cannot supply a row. That route publishes only when a permitted
+source confirms its name and position.
+
+`via_ferrata:start` is not used: the OSM key has zero uses. It was in the brief,
+not in the data.
+
+## What OSM provides, and what it does not
+
+- `highway=via_ferrata` is a **section**. 5,173 elements carry it, and only 327
+  relations use `route=via_ferrata`. A route is therefore assembled, not read.
+- `via_ferrata_scale` is the grade, as the mapper wrote it. The values are mostly
+  numbers (`1`–`6`), with a few letters (`A`–`F`) and some junk.
+- `length` and `duration` exist on a minority of elements. `ele`, `access`,
+  `seasonal`, `opening_hours`, `operator` and `fee` appear occasionally.
+- `bridge`, `tunnel`, `ladder` and `zipline` are rare and are copied only when a
+  mapper recorded them.
+- An OSM tag is evidence. Its absence is not evidence of absence.
+
+## The canonical unit
+
+One row is one route. The rules, in order:
+
+1. A `route=via_ferrata` relation is one route. Its member ways are absorbed and
+   their geometry is assembled with the shared gap-aware assembler: a gap starts
+   a new part and is never bridged.
+2. A free `highway=via_ferrata` way joins another free way only when an end of
+   each is within 25 m **and** the names agree (or one is unnamed).
+3. A node with a ferrata tag is a point route, kept only when it has a name.
+4. No route is split by a source boundary. Geometry is clipped by the extract,
+   and the row with more points wins when two extracts carry the same element.
+
+An unnamed section cannot publish. The canonical name must come from a source.
+
+## What qualifies
+
+Accepted evidence, by strength:
+
+| Basis | Strength |
+| --- | --- |
+| `highway=via_ferrata` | strong |
+| `route=via_ferrata` | strong |
+| `via_ferrata=*` (not `no`) | strong |
+| `sport=via_ferrata` | strong |
+| `via_ferrata_scale` | medium |
+| `climbing=route` | medium |
+
+Rejected and counted, never published: indoor walls, ziplines and ropes courses,
+abandoned or disused installations, a cable on a plain path with no scale tag, and
+anything else that carries no ferrata evidence.
+
+A name is not evidence. A path called "Klettersteig" without a ferrata tag is not
+in the catalogue.
+
+## Fields
+
+| Field | Source |
+| --- | --- |
+| Name, alternate names | OSM `name`, `alt_name`; SAT list |
+| Country, region | Natural Earth lookup on the route centroid |
+| Coordinate | Route centroid, or the mapped point |
+| Geometry | Assembled member ways, simplified to 10 m and 300 points |
+| Grade | `via_ferrata_scale`, raw value and system |
+| Length | `length`, or the measured geometry |
+| Equipped length | `via_ferrata:length` (rare) |
+| Elevation gain, high point | `elevation_gain` only. No value is inferred from `ele` |
+| Duration, approach | `duration`, `via_ferrata:approach` |
+| Descent | `via_ferrata:descent` |
+| Season, access, status, construction | `seasonal`, `access`, `opening_hours`, `construction` |
+| Features | `bridge`, `tunnel`, `ladder`, `zipline`, `rungs`, `steps` |
+| Website | `website`, `contact:website`, `url` |
+| Description | `description`, only when the source is licensed (OSM is ODbL) |
+
+Every stored fact keeps its `basis` string in `route_attributes`. A value with no
+basis is not written. Missing stays missing: no distance, grade, time or
+difficulty is derived from another field.
+
+Numeric and letter grades are **not converted**. No source states an
+equivalence, so the row keeps the raw value and the system name.
+
+## Publication states
+
+| State | Rule |
+| --- | --- |
+| `verified` | Name, coordinate, country and ferrata evidence, plus either two independent source lineages or a route relation with two or more member ways |
+| `corroborated` | The same basics with one lineage and one corroborating detail: a grade, a length, a duration, a description, an official link, or two or more members |
+| `unconfirmed` | Anything else. Kept in the store and counted, never published |
+
+Two copies of one dataset are one lineage. There is no second lineage for
+OpenStreetMap data in this pass; the SAT list is the only one.
+
+Existence is not access. No published row makes a claim about permission,
+season, closure or conditions.
+
+## Commands
+
+```bash
+npm run ferrata:baseline   # audit what exists before an import
+npm run ferrata:osm        # the yield order: alpine countries first, resumable
+npm run ferrata:sat        # read the committed SAT list
+npm run ferrata:build      # canonical + verify + export + reports
+npm run ferrata:all
+npm run validate:ferrata
+```
+
+Calibrate first:
+
+```bash
+python3 scripts/ferrata/run.py osm --only europe/andorra,europe/liechtenstein,europe/slovenia
+```
+
+`osm` keeps one extract on disk, writes the ledger after each extract, and never
+downloads a finished extract again. `--refresh` re-reads the Geofabrik sizes;
+`--force` re-parses extracts already done.
+
+## Outputs
+
+| Path | Committed | Contents |
+| --- | --- | --- |
+| `src/data/ferrata/catalog.json` | yes | Index of shards and the published count |
+| `src/data/ferrata/routes/<key>.json` | yes | Published routes, sharded by first slug character |
+| `src/data/ferrata/links.json` | yes | Official and source links |
+| `src/data/ferrata/meta.json` | yes | Counts, country coverage, source versions, gaps |
+| `reports/ferrata/baseline.md` | yes | Source audit before the import |
+| `reports/ferrata/coverage.md` | yes | Country-by-country coverage and gaps |
+| `reports/ferrata/match-candidates.json` | gitignored | Auto, review and separate decisions |
+| `.cache/ferrata/` | no | Raw rows, extracts, the working SQLite store and logs |
+
+The output files are committed, so a fresh clone builds without the network.
+`npm run build` does not run the harvest; it runs the validator over the
+committed files.
+
+## Known gaps
+
+- OSM ferrata mapping is section-based and uneven. Austria, Italy, Switzerland,
+  Germany and France are dense; most other countries are sparse.
+- Only 327 route relations exist, so most published rows are assembled from ways.
+- A route with no name in OSM publishes only when a permitted source names it.
+- No specialist directory grants bulk reuse, so directory-only routes need an
+  official page or written permission.
+- The SAT list is a manual extract of the official PDF. A machine-readable
+  export from SAT would remove the manual step.
+- Grades keep the source scale. A user-facing A–F conversion needs a published
+  mapping that this pipeline does not have.
+- Counts of 2,500 routes need the official-source phase. OSM alone is smaller.

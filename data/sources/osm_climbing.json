@@ -1,0 +1,29 @@
+{
+ "id": "osm_climbing",
+ "name": "OpenStreetMap climbing areas, crags and boulders",
+ "licence": "ODbL 1.0",
+ "family": "climbing",
+ "coverage": "global",
+ "endpoint": "https://download.geofabrik.de/",
+ "cadence": "weekly",
+ "expected": 1,
+ "gate": {
+  "min": 1,
+  "field": "fetched"
+ },
+ "note": "Geofabrik extracts read with pyosmium; site=climbing relation members resolved in a second pass",
+ "fetchedAt": "2026-12-09T16:05:38+00:00",
+ "updated": "2026-12-09",
+ "raw": 34844,
+ "fetched": 40890,
+ "placed": 34844,
+ "rejected": {
+  "indoor_or_via_ferrata": 5210,
+  "no_geometry": 836
+ },
+ "unaccounted": 0,
+ "bytes": 29417062,
+ "extracts": 439,
+ "planned": 439,
+ "failedExtracts": 0
+}

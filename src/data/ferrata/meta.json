@@ -1,0 +1,73 @@
+{
+ "generated": "2026-12-09",
+ "scope": "individual via ferrata routes: named protected climbing routes with fixed safety equipment",
+ "discovered": 5,
+ "published": 3,
+ "verification": {
+  "verified": 1,
+  "corroborated": 2,
+  "unconfirmed": 2
+ },
+ "countries": 1,
+ "countryCoverage": [
+  {
+   "country": "Andorra",
+   "discovered": 5,
+   "published": 3,
+   "verified": 1,
+   "corroborated": 2,
+   "sources": [
+    "osm_ferrata"
+   ]
+  }
+ ],
+ "sourceRows": {
+  "osm_ferrata": 5
+ },
+ "quality": {
+  "unnamed": 2,
+  "noCoordinate": 0,
+  "withGeometry": 3,
+  "externalLinks": 0,
+  "catalogBytes": 2584
+ },
+ "reasons": {
+  "unconfirmed": {
+   "no usable name": 2
+  }
+ },
+ "sources": [
+  {
+   "id": "osm_ferrata",
+   "name": "OpenStreetMap via ferrata routes",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.openstreetmap.org/copyright",
+   "attribution": "© OpenStreetMap contributors",
+   "terms": "ODbL 1.0: attribution, and share-alike for a derived database",
+   "endpoint": "https://download.geofabrik.de/",
+   "cadence": "weekly",
+   "version": "geofabrik;1 extracts;2026-12-09T14:49:06+00:00",
+   "fetched_at": "2026-12-09T14:49:06+00:00"
+  },
+  {
+   "id": "sat_trentino",
+   "name": "SAT Trentino vie ferrate",
+   "licence": "ODbL 1.0",
+   "licence_url": "https://www.sat.tn.it/sentieri/catasto/",
+   "attribution": "© Società degli Alpinisti Tridentini (SAT)",
+   "terms": "ODbL 1.0: attribution, and share-alike for a derived database",
+   "endpoint": "https://www.sat.tn.it/sentieri/catasto/",
+   "cadence": "annual",
+   "version": "seed;manual export of the official list",
+   "fetched_at": "2026-12-09T16:00:16+00:00"
+  }
+ ],
+ "gaps": [
+  "OSM ferrata mapping is section-based: 5,173 highway=via_ferrata elements but only 327 route=via_ferrata relations, so the grouping rule decides the route count.",
+  "An unnamed mapped section is not published: the canonical name must come from a source.",
+  "No specialist directory is bulk-reusable. klettersteig.de, Via Peaks, Pick a Peak, Ferrata GO and bergsteigen are link targets, not sources.",
+  "The SAT Trentino list is a committed manual extract of the official ODbL register; without it Trentino contributes only its OSM rows.",
+  "Existence is not access: no row makes a claim about permission, closure or conditions.",
+  "Grades keep the source system. Numeric and letter values are not converted because no source states an equivalence."
+ ]
+}

@@ -1,0 +1,206 @@
+# Climbing data
+
+Terrane's climbing catalogue starts with the **hierarchy**: countries, regions,
+areas, crags, sectors and boulders. Routes, problems and grades are deliberately
+out of scope for this pass. The schema accepts them later; no route row is
+imported now.
+
+This page describes what is collected, how it is verified, and what is still
+missing. The numbers live in `src/data/climbing/meta.json` and
+`reports/climbing/coverage.md`, never in prose that can go stale.
+
+## Sources
+
+| Source | Role | Licence | Method |
+| --- | --- | --- | --- |
+| [OpenBeta](https://openbeta.io/) GraphQL API | Primary hierarchy | CC0 1.0 | `areas` walked by offset, 500 per page, every page cached |
+| [OpenBeta Parquet export](https://github.com/OpenBeta/parquet-exporter) | Count cross-check only | CC0 1.0 | latest release downloaded, read with DuckDB |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) via [Geofabrik](https://download.geofabrik.de/) | Global expansion | ODbL 1.0 | leaf `.osm.pbf` extract, `osmium tags-filter`, pyosmium, two passes |
+| [Natural Earth](https://www.naturalearthdata.com/) admin-0/admin-1 | Country and region lookup | Public domain | offline point-in-polygon, 50m |
+
+Mountain Project, theCrag and 27 Crags are link targets, not sources. No crawler
+touches them. A Mountain Project id is stored only when OpenBeta publishes one
+(`Area.metadata.mp_id`).
+
+## What the sources do and do not provide
+
+- OpenBeta has a complete named area tree with coordinates, a Mountain Project
+  id, a description, a total climb count, and discipline totals
+  (`sport`, `trad`, `bouldering`, `tr`, `ice`, `mixed`, `alpine`, `snow`, `aid`).
+- OpenBeta **does not** provide a pitch distribution at area level and the
+  Parquet export has no pitch column. Multi-pitch membership therefore comes
+  from OSM tags only. This is a named gap, not a guessed value.
+- The Parquet export is route-level and its `pathTokens` columns are truncated
+  to five levels by the exporter's own SQL. It is used to check the climb count,
+  never to build an area.
+- `OpenBeta/climbing-data` says its raw route files are unavailable.
+- OSM carries the tree in `site=climbing` relations. The relation comes after
+  its members in the file, so the reader scans each extract twice: first for
+  relations and membership, then for node and way geometry.
+- A country extract holds tens of millions of objects and only a few hundred
+  climbing ones. `osmium tags-filter` (the `osmium-tool` binary) cuts the file
+  to the climbing keys and their referenced members in C++ before pyosmium sees
+  it. On Switzerland this took 7 s and left a 0.1 MB file from 553 MB; the whole
+  extract parsed in 10 s. Without the binary the harvester still runs, but the
+  two Python passes read the full extract and a world pass is not practical.
+- An OSM tag is evidence. Its absence is not evidence of absence.
+- OSM data can state a capability that OpenBeta does not. The full pass of 439
+  extracts produced 34,844 parsed rows, of which 31,900 have a name and a
+  location and enter the store. Every one of the 553 multi-pitch entities has the
+  basis `osm:climbing:multipitch` from `osm_climbing`; none comes from a length
+  tag or a missing pitch count.
+- The world pass is resumable across days. The ledger is written after each
+  extract, so the list of finished extracts never depends on a clean shutdown.
+
+## Discipline and segment rules
+
+An area can hold several disciplines. Membership is many-to-many.
+
+A published child is never left pointing at an unpublished parent. The export
+walks up to the nearest published ancestor, keeps the original id in
+`sourceParent`, and sets `hierarchy: "unresolved"` when no published ancestor
+exists. Depth follows the exported tree. This flattens a container that failed
+its own checks; it does not promote it.
+
+| Discipline | Accepted evidence |
+| --- | --- |
+| `bouldering` | `climbing=boulder`, `climbing:boulder`, OpenBeta bouldering climbs, `metadata.isBoulder` |
+| `sport` | `climbing:sport`, OpenBeta sport climbs |
+| `trad` | `climbing:trad`, OpenBeta trad climbs |
+| `top_rope` | `climbing:toprope`, OpenBeta top-rope climbs |
+| `multi_pitch` | `climbing:multipitch` only — never route length, never a missing pitch count |
+| `ice` | `climbing:ice`, OpenBeta ice climbs |
+| `mixed` | `climbing:mixed`, OpenBeta mixed climbs |
+| `dry` | `climbing:dry` |
+
+The four segments map from those disciplines:
+
+- **Bouldering** — `bouldering`
+- **Single-Pitched Climbing** — `sport`, `trad` or `top_rope`
+- **Multi-Pitch Climbing** — `multi_pitch`
+- **Ice** — `ice`, `mixed` or `dry`
+
+This is a claim about an **area**. It is not a claim that a route is
+single-pitch. No route is classified here. Areas with no evidence get no
+segment, not a default.
+
+OpenBeta `alpine` is not ice. Alpine is a route style; it stays unclassified
+until a source states an ice or mixed quality.
+
+## Canonical model
+
+One SQLite store (`.cache/climbing/climbing.sqlite`, gitignored) holds the
+normalized tables. It is rebuilt from the raw rows on every run, so a bug in the
+build cannot destroy evidence.
+
+| Table | Holds |
+| --- | --- |
+| `data_sources` | Source, licence, endpoint, version, fetch time |
+| `source_records` | One row per source feature, raw JSON preserved |
+| `canonical_entities` | The deduplicated hierarchy and publication state |
+| `entity_names` | Every source name for an entity |
+| `entity_disciplines` | Many-to-many discipline evidence with a count and a basis |
+| `entity_relationships` | Source-level parent links, including absorbed rows |
+| `entity_sources` | Which source rows make up an entity, and how they matched |
+| `geometries` | GeoJSON point, line, polygon or bbox per source |
+| `external_links` | Mountain Project and official links |
+| `verification_events` | Every check, score and reason |
+| `match_candidates` | Auto, review and separate decisions |
+
+The schema is plain SQL. Moving it to PostgreSQL/PostGIS later is a loader port,
+not a redesign. This is a deliberate deviation from the brief: Terrane has no
+server database, and the build must stay offline and reproducible.
+
+## Matching
+
+No universal distance threshold is used. Two crags 80 m apart can be different
+crags, and one crag can sit 900 m apart in two datasets.
+
+1. The same Mountain Project id is the same place.
+2. Identical normalised name, within 300 m, compatible kind, parent agreement.
+3. Identical name, within 150 m, identical kind, some parent information.
+4. Score 0.90 or more within 1 km is a **review** candidate, never a merge.
+5. Everything else stays separate.
+
+The score combines name similarity (45%), distance (30%), parent agreement
+(15%), kind (8%) and discipline overlap (2%). One-to-one assignment is greedy by
+score. A conflicting auto match is demoted to review.
+
+An absorbed OSM row keeps its source record and its provenance. Its children are
+re-parented to the OpenBeta entity that absorbed it.
+
+## Publication states
+
+| State | Rule |
+| --- | --- |
+| `verified` | Name, coordinate, country and discipline evidence, plus either two independent lineages or an OpenBeta area with climbs and a Mountain Project id |
+| `corroborated` | Same basics with one lineage and one corroborating detail (climb count, two or more climbing tags, a boulder, or a resolved parent) |
+| `unconfirmed` | Anything else. Kept in the store and counted, never published |
+
+Two mirrored copies of one dataset are one lineage. OpenBeta is one lineage even
+when the Parquet file agrees with the API.
+
+Existence is not access. No published row makes a claim about permission,
+season, closure or conditions.
+
+## Commands
+
+```bash
+npm run climbing:baseline   # audit what exists before an import
+npm run climbing:openbeta   # walk and cache the area tree, fetch the Parquet check
+npm run climbing:osm        # the world pass, resumable, one extract on disk at a time
+npm run climbing:build      # canonical + verify + export + reports
+npm run climbing:all
+npm run validate:climbing
+```
+
+Calibrate first:
+
+```bash
+python3 scripts/climbing/run.py osm --only europe/andorra,europe/luxembourg,europe/switzerland
+```
+
+The three-extract calibration, measured on 2026-12-09:
+
+| Extract | Bytes on disk | Rows | Crags | Boulders | Areas | Parse time |
+| --- | --- | --- | --- | --- | --- | --- |
+| Andorra | 3.5 MB | 13 | 13 | 0 | 0 | under 1 s |
+| Luxembourg | 48 MB | 10 | 10 | 0 | 0 | under 1 s |
+| Switzerland | 553 MB | 1,509 | 1,011 | 465 | 33 | 10 s |
+
+Download speed is the limit for the world pass, not parsing. At about 1.3 MB/s
+from Geofabrik, the planned 76.6 GB is roughly 16 hours of download time. The
+harvest writes the ledger after every extract, so a stopped run resumes at the
+next extract and never downloads a finished one again.
+
+A finished extract is never downloaded again. `--refresh` re-reads cached
+OpenBeta pages and Geofabrik sizes; `--force` re-parses extracts already done.
+
+## Outputs
+
+| Path | Committed | Contents |
+| --- | --- | --- |
+| `src/data/climbing/catalog.json` | yes | Index of shards and the published count |
+| `src/data/climbing/areas/<key>.json` | yes | Published hierarchy rows, sharded by first slug character |
+| `src/data/climbing/links.json` | yes | Mountain Project and official links |
+| `src/data/climbing/meta.json` | yes | Counts, per-segment coverage, source versions, gaps |
+| `reports/climbing/baseline.md` | yes | Source audit before the import |
+| `reports/climbing/coverage.md` | yes | Per-segment coverage and gaps |
+| `reports/climbing/match-candidates.json` | yes | Auto, review and separate decisions |
+| `.cache/climbing/logs/` | no | Per-run log, including calibration timings |
+| `.cache/climbing/raw/` | no | Raw OpenBeta pages, Parquet file, OSM rows |
+| `.cache/climbing/climbing.sqlite` | no | Working canonical store |
+
+## Known gaps
+
+- OpenBeta has no pitch distribution at area level; multi-pitch is OSM-only.
+- The OpenBeta Parquet export has no pitch column and truncates `pathTokens`.
+- OpenBeta's raw route files are unavailable.
+- Mountain Project, theCrag and 27 Crags have no authorized bulk access here.
+- OSM climbing tagging is uneven. Absence is not absence of climbing.
+- The world OSM pass is large (439 extracts, 76.6 GB) and runs at the speed of
+  the Geofabrik download. Progress is in `.cache/climbing/raw/osm/state.json`;
+  move that ledger to see what is done and what remains.
+- Areas outside OpenBeta's country roots cannot join its hierarchy. They are
+  kept with `hierarchy: "unresolved"`, not attached to an invented parent.
+- No route, problem, grade, pitch or descent row is imported in this pass.

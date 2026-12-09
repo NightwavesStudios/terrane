@@ -39,6 +39,11 @@ const ageDays = (date) =>
 
 const rows = [];
 for (const source of registry.sources ?? []) {
+  // Catalogue sources do not feed the POI/trail cells. Their own gate is
+  // `npm run validate:climbing` or `npm run validate:ferrata`; counting them
+  // here would demand cell freshness and cell counts that do not exist for a
+  // catalogue of areas or routes.
+  if (source.family === "climbing" || source.family === "ferrata") continue;
   const file = `data/sources/${source.id}.json`;
   const rec = read(file);
   if (!rec) {

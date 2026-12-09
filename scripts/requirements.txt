@@ -2,3 +2,10 @@
 # streaming PBF reads. Install with:
 #   python3 -m pip install -r scripts/requirements.txt
 osmium>=4.0
+
+# Climbing hierarchy pipeline (scripts/climbing/). Shapely does the offline
+# point-in-polygon country lookup, RapidFuzz the conservative name matching, and
+# DuckDB reads the OpenBeta Parquet cross-check. No PostGIS and no server.
+shapely>=2.0
+rapidfuzz>=3.0
+duckdb>=1.0

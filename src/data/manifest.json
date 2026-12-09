@@ -130,6 +130,38 @@
       "note": "Campsites, backcountry camping, oTENTik, yurts, tipis and cabins"
     },
     {
+      "id": "openbeta",
+      "name": "OpenBeta climbing areas and route counts",
+      "licence": "CC0 1.0",
+      "records": 52926,
+      "updated": "2026-12-09",
+      "note": "Area hierarchy from the live GraphQL API; the Parquet route export is a count cross-check only"
+    },
+    {
+      "id": "osm_climbing",
+      "name": "OpenStreetMap climbing areas, crags and boulders",
+      "licence": "ODbL 1.0",
+      "records": 34844,
+      "updated": "2026-12-09",
+      "note": "Geofabrik extracts read with pyosmium; site=climbing relation members resolved in a second pass"
+    },
+    {
+      "id": "osm_ferrata",
+      "name": "OpenStreetMap via ferrata routes",
+      "licence": "ODbL 1.0",
+      "records": 0,
+      "updated": "2026-12-09",
+      "note": "Geofabrik extracts read with pyosmium: highway=via_ferrata, route=via_ferrata, via_ferrata_scale and climbing=route, then grouped into routes"
+    },
+    {
+      "id": "sat_trentino",
+      "name": "SAT Trentino vie ferrate",
+      "licence": "ODbL 1.0",
+      "records": 0,
+      "updated": "2026-12-09",
+      "note": "69 vie ferrate in the official ODbL cadastre; committed extract of the official list in data/ferrata/sources/"
+    },
+    {
       "id": "doc_nz",
       "name": "New Zealand Department of Conservation campsites",
       "licence": "CC BY 4.0",

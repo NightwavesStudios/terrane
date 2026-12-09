@@ -98,6 +98,33 @@ of the 382 MB POI store. Dropping unnamed boards from the cell files would shrin
 both the store and the cell payloads, but it rewrites published objects, so it is
 a separate, approved data job — not part of the map pass.
 
+## Climbing hierarchy
+
+A fifth pipeline runs beside the map cells: the climbing hierarchy. It reads
+OpenBeta's area GraphQL API and the OSM climbing tags in Geofabrik extracts,
+writes raw rows under `.cache/climbing/`, builds one normalized SQLite store,
+and exports `src/data/climbing/` sharded by slug character. It does not touch
+the POI or trail cells, and the cell-store coverage gate skips it by family.
+
+```bash
+npm run climbing:baseline   # audit before the import
+npm run climbing:openbeta   # area tree + Parquet count cross-check
+npm run climbing:osm        # world extracts, resumable, one on disk at a time
+npm run climbing:build      # canonical + verify + export + reports
+npm run validate:climbing
+```
+
+The hierarchy pass imports no route, problem or grade row. It covers bouldering,
+single-pitch, multi-pitch and ice as area capabilities with a recorded basis.
+`docs/climbing-data.md` has the matching rules, the publication states and the
+named gaps.
+
+Each extract is cut with `osmium tags-filter` before pyosmium reads it. Install
+`osmium-tool` (`brew install osmium-tool`) for a usable world pass: Switzerland,
+553 MB, filtered in 7 s and parsed in 10 s. The ledger in
+`.cache/climbing/raw/osm/state.json` records every finished extract, so a stopped
+run continues at the next one.
+
 ## Destination pages
 
 Every destination has a page: 1,213 atlas rows plus 23,261 reach rows. Practical

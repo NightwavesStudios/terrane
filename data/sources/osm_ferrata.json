@@ -1,0 +1,27 @@
+{
+ "id": "osm_ferrata",
+ "name": "OpenStreetMap via ferrata routes",
+ "licence": "ODbL 1.0",
+ "family": "ferrata",
+ "coverage": "global",
+ "endpoint": "https://download.geofabrik.de/",
+ "cadence": "weekly",
+ "expected": 2500,
+ "gate": {
+  "min": 1200,
+  "field": "fetched"
+ },
+ "note": "Geofabrik extracts read with pyosmium: highway=via_ferrata, route=via_ferrata, via_ferrata_scale and climbing=route, then grouped into routes",
+ "fetchedAt": "2026-12-09T16:00:16+00:00",
+ "updated": "2026-12-09",
+ "raw": 0,
+ "fetched": 0,
+ "placed": 0,
+ "rejected": {},
+ "unaccounted": 0,
+ "bytes": 7991,
+ "extracts": 0,
+ "planned": 439,
+ "failedExtracts": 0,
+ "publishedRoutes": 3
+}
