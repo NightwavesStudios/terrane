@@ -734,12 +734,14 @@ export default function ExplorePage() {
                     })}
                     {group.id === "climbing" ? (
                       <p className="globe-category__note">
-                        Style counts come from the published climbing areas. The
-                        source records protection style, not pitch count: sport,
-                        trad and top-rope areas count as Single-Pitched Climbing,
-                        and big-wall or aid areas count as Multi-Pitch Climbing.
-                        A spot counts once in each row it matches. Via ferrata is
-                        counted as a climbing activity.
+                        Style counts come from the published climbing areas.
+                        Bouldering needs a boulder tag or boulder-only climbs on
+                        the source page. Sport, trad and top-rope areas count as
+                        Single-Pitched Climbing. Multi-Pitch Climbing needs a
+                        multi-pitch tag or a pitch count above one; a missing
+                        pitch count never counts. Ice needs ice, mixed or dry
+                        evidence. A spot counts once in each row it matches. Via
+                        ferrata is counted as a climbing activity.
                       </p>
                     ) : null}
                     {group.id === "caving" ? (
