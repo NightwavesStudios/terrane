@@ -143,6 +143,7 @@ const CLIMBING_STYLE_DISCIPLINE = {
   trad: "trad-climbing",
   sport: "sport-climbing",
   bouldering: "bouldering",
+  multipitch: "multi-pitch-climbing",
   ice: "ice-climbing",
   mixed: "mixed-climbing",
   alpine: "alpine-climbing",

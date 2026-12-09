@@ -33,6 +33,10 @@ import {
 } from "../types/activity";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
 import {
+  SPOT_DISCIPLINE_TO_ACTIVITY,
+  spotActivities,
+} from "../lib/climbingActivities";
+import {
   loadClimbingSpots,
   spotDisciplineSummary,
   type ClimbingSpot,
@@ -87,18 +91,6 @@ const CAVE_DISCIPLINE: Partial<Record<CaveSystem["auditClass"], ActivityId>> = {
 
 /* Climbing spots carry source styles, not the activity catalogue's ids. This
    bridge lets a discipline toggle filter the verified spot layer. */
-const SPOT_DISCIPLINE_TO_ACTIVITY: Partial<Record<SpotDiscipline, ActivityId>> = {
-  sport: "single-pitch-climbing",
-  trad: "single-pitch-climbing",
-  tr: "single-pitch-climbing",
-  bouldering: "bouldering",
-  deepwatersolo: "bouldering",
-  alpine: "alpine-climbing",
-  snow: "alpine-climbing",
-  aid: "multi-pitch-climbing",
-  ice: "ice-climbing",
-  mixed: "ice-climbing",
-};
 
 const ACTIVITY_TO_SPOT_DISCIPLINES: Partial<Record<ActivityId, SpotDiscipline[]>> = {};
 for (const [spotDiscipline, activity] of Object.entries(
@@ -279,11 +271,7 @@ export default function ExplorePage() {
     for (const spot of spots ?? []) {
       /* Several source styles can fold into one row: a sport-and-trad crag is
          one Single-Pitched Climbing place, not two. */
-      const activities = new Set<ActivityId>();
-      for (const discipline of spot.disciplines) {
-        const activity = SPOT_DISCIPLINE_TO_ACTIVITY[discipline.id];
-        if (activity) activities.add(activity);
-      }
+      const activities = spotActivities(spot.disciplines);
       for (const activity of activities) {
         counts.set(activity, (counts.get(activity) ?? 0) + 1);
       }

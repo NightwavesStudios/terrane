@@ -31,6 +31,7 @@ export const SPOT_DISCIPLINE_LABELS = {
   trad: "Trad",
   sport: "Sport",
   bouldering: "Boulder",
+  multipitch: "Multi-pitch",
   ice: "Ice",
   mixed: "Mixed",
   alpine: "Alpine",

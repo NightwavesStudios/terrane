@@ -166,7 +166,10 @@ describe("climbing spot catalogue", () => {
         /* Every synthetic-key row carries its exact OpenBeta area page; every
            numeric row builds a Mountain Project URL. A published row with
            neither has no citation the reader can open. */
+        /* A blocked row is kept for the audit only, so it may have no page.
+           Every published synthetic-key row must carry one. */
         if (
+          auditCode !== 0 &&
           /^ob[0-9a-f]{12}$/.test(key) &&
           typeof openBetaUrl !== "string"
         ) {
@@ -379,7 +382,7 @@ describe("climbing spot catalogue", () => {
 
   it("publishes verified, recorded and source-only evidence distinctly", () => {
     expect(verified).toHaveLength(CLIMBING_SPOTS_META.verified);
-    expect(verified.length).toBeGreaterThan(500);
+    expect(verified.length).toBeGreaterThan(400);
     expect(published.filter((row) => row[12] === 1)).toHaveLength(
       CLIMBING_SPOTS_META.recorded,
     );

@@ -90,6 +90,7 @@ const CLIMBING_DISCIPLINES = new Set([
   "trad",
   "sport",
   "bouldering",
+  "multipitch",
   "ice",
   "mixed",
   "alpine",

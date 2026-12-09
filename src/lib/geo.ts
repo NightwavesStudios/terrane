@@ -45,7 +45,14 @@ export function accuracyRing(
   return ring;
 }
 
-/** Great-circle distance in kilometres between two WGS84 points. */
+/**
+ * Great-circle distance in kilometres between two WGS84 points.
+ *
+ * `kmBetween` is the name the catalogue and nearby search import. It is the
+ * same function; keep both exports so neither caller breaks.
+ */
+export const kmBetween = distanceKm;
+
 export function distanceKm(
   aLat: number,
   aLon: number,

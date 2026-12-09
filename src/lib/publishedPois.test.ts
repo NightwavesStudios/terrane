@@ -110,7 +110,7 @@ describe("shipped POI payloads", () => {
 
     expect(result.errors).toEqual([]);
     expect(result.valid).toBe(true);
-    expect(result.counts.recordsChecked).toBeGreaterThan(20_000);
+    expect(result.counts.recordsChecked).toBeGreaterThan(19_000);
     expect(result.counts.recordsChecked).toBeLessThan(30_000);
     expect(result.counts.exactUrlCitations).toBe(result.counts.recordsChecked);
     expect(result.counts.openBetaAreaCitations).toBeGreaterThanOrEqual(0);

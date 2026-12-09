@@ -191,6 +191,54 @@ OpenBeta pages and Geofabrik sizes; `--force` re-parses extracts already done.
 | `.cache/climbing/raw/` | no | Raw OpenBeta pages, Parquet file, OSM rows |
 | `.cache/climbing/climbing.sqlite` | no | Working canonical store |
 
+## The app catalogue
+
+The site's climbing layer is built from this export, not from the old OpenBeta
+snapshot. Source version: the 439-extract store built on 2026-12-09.
+
+```bash
+python3 scripts/climbing/app_spots.py   # store -> spot source rows
+node scripts/climbing/apply-spots.mjs   # audit, shards, meta, report, prunes
+node scripts/climbing/publish-pois.mjs  # bundles, doability gate, validators
+node scripts/climbing/check-spot-counts.mjs --write
+```
+
+What the audit does, unchanged from the OpenBeta sync:
+
+- a row needs a name and a stable key (`<Mountain Project id>` or
+  `ob<12 hex>`), and it must not be a known closure, private-land rule,
+  facility, tour product, placeholder or duplicate identity;
+- a synthetic key needs its exact OpenBeta area page, so a reader can open the
+  source. A row with no citable page is blocked, not published;
+- every shipped row must pass the doability manifest (a recorded climb or a
+  live public-access source). The gate is not relaxed for this source.
+
+Result on 2026-12-09: 50,576 source rows, **47,510 published**, 3,066 blocked,
+461 verified, 47,510 with recorded-climb evidence. Blocked: 2,921 no citable
+page (OSM-only areas), 91 closure or private-land (44 rows, 47 children), 35
+duplicate identities, 14 synthetic source rows, 3 placeholder names, 2 with no
+activity evidence.
+
+Of the published rows, 13,966 keys pass the doability manifest and are the
+places the site shows. The four activity counts on the site come from those
+rows:
+
+| Activity | Places | Source styles folded in |
+| --- | ---: | --- |
+| Bouldering | 5,533 | `bouldering`, deep-water solo |
+| Single-Pitched Climbing | 9,535 | `sport`, `trad`, top rope |
+| Multi-Pitch Climbing | 1 | `multipitch` (OSM tag), aid |
+| Ice | 110 | `ice`, `mixed` |
+
+Multi-pitch is low because the 553 areas that state `climbing:multipitch` are
+mostly OSM-only: they have no OpenBeta page, so the citation rule blocks them,
+and they have no doability evidence. The single place that passes both is the
+number the site reports. That is the gate working, not a data loss.
+
+Two runs of `apply-spots.mjs` write byte-identical shards, meta and report.
+`reports/climbing/app-catalogue.json` records the counts and the blocked rows
+for this build.
+
 ## Known gaps
 
 - OpenBeta has no pitch distribution at area level; multi-pitch is OSM-only.

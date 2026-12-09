@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T21:42:32.404Z",
+  "generatedAt": "2026-12-09T16:35:50.490Z",
   "command": "npm run publish:pois",
   "rules": {
     "identity": "Every shipped record needs a non-empty id and name, a known activity type, finite in-range coordinates that are not 0,0, a recorded verification method and source, and at least one resolvable public source page. A bare dataset id is not a citation.",
@@ -13,8 +13,8 @@
   },
   "validation": {
     "valid": true,
-    "recordsChecked": 22626,
-    "placeablePois": 22626,
+    "recordsChecked": 19250,
+    "placeablePois": 19250,
     "hierarchyContainers": 0,
     "excludedUnplaceablePeaks": 14,
     "errorCount": 0,
@@ -27,7 +27,7 @@
         "exceptions": []
       },
       "climbing": {
-        "checked": 17342,
+        "checked": 13966,
         "errors": 0,
         "errorCodes": {},
         "exceptions": []
@@ -53,9 +53,9 @@
     }
   },
   "totals": {
-    "publishedRecords": 22626,
-    "placeablePois": 22626,
-    "exactUrlCitations": 22626,
+    "publishedRecords": 19250,
+    "placeablePois": 19250,
+    "exactUrlCitations": 19250,
     "openBetaAreaCitations": 0,
     "excludedNoSourceUrl": 0,
     "doabilityVerified": 22626,
@@ -67,18 +67,17 @@
       "label": "OpenBeta climbing areas",
       "datasetUrl": "https://openbeta.io",
       "citation": "Exact Mountain Project area page, OpenBeta area page, or exact Wikipedia article",
-      "fetched": 52627,
-      "accepted": 51534,
-      "rejected": 1093,
-      "acceptedRecords": 17342,
+      "fetched": 50576,
+      "accepted": 47510,
+      "rejected": 3066,
+      "acceptedRecords": 13966,
       "verified": 17342,
       "reasons": {
-        "no_activity_evidence": 885,
-        "known_closure_or_no_access": 68,
-        "parent_known_closure_or_no_access": 51,
-        "blocked_by_source_rule": 45,
-        "facility_or_tour_product": 23,
-        "synthetic_source_record": 21
+        "blocked_by_source_rule": 2959,
+        "parent_known_closure_or_no_access": 47,
+        "known_closure_or_no_access": 44,
+        "synthetic_source_record": 14,
+        "no_activity_evidence": 2
       }
     },
     {
