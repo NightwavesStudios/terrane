@@ -1,5 +1,8 @@
 node_modules
 dist
+
+# Local harvest caches (extracts, parquet, logs), never committed.
+.cache/
 dist-worker
 *.tsbuildinfo
 .DS_Store

@@ -1,0 +1,34 @@
+{
+ "id": "openbeta",
+ "name": "OpenBeta climbing areas and route counts",
+ "licence": "CC0 1.0",
+ "family": "climbing",
+ "coverage": "global",
+ "endpoint": "https://api.openbeta.io/graphql",
+ "cadence": "weekly",
+ "expected": 52926,
+ "gate": {
+  "min": 45000,
+  "field": "fetched"
+ },
+ "note": "Area hierarchy from the live GraphQL API; the Parquet route export is a count cross-check only",
+ "fetchedAt": "2026-12-09T16:05:38+00:00",
+ "updated": "2026-12-09",
+ "raw": 52926,
+ "fetched": 52926,
+ "placed": 52926,
+ "rejected": {},
+ "unaccounted": 0,
+ "bytes": 28356377,
+ "pages": 106,
+ "apiStats": {
+  "totalClimbs": 230683,
+  "totalCrags": 42602
+ },
+ "parquet": {
+  "status": "ok",
+  "release": "v2026-11-29",
+  "climbs": 232034,
+  "note": "route-level cross-check only; the exporter truncates pathTokens to 5 levels"
+ }
+}
