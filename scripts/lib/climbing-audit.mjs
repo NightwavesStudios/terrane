@@ -449,6 +449,16 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
       blockInfo(row)?.reason ?? "other";
     suppressionReasons[reason] = (suppressionReasons[reason] ?? 0) + 1;
   }
+  /* Key order must not depend on which entry point ran the audit: the sync and
+     the new-source script iterate their own maps. Sort so both write the same
+     report bytes. */
+  for (const reason of Object.keys(suppressionReasons)
+    .sort((left, right) => left.localeCompare(right))
+    .slice()) {
+    const total = suppressionReasons[reason];
+    delete suppressionReasons[reason];
+    suppressionReasons[reason] = total;
+  }
   const byCountry = {};
   for (const row of published) {
     const country = countryOf(row);
@@ -605,6 +615,22 @@ export const CLIMBING_SPOTS_META = {
     ${JSON.stringify(ADMISSION_RULE_TEXT)},
 } as const;
 `;
+
+  /* Sample order follows the input row order, which differs between the sync
+     (shard order) and the new-source script (key order). Sort by key so both
+     entry points write the same report. */
+  for (const list of [
+    admission.accessReview,
+    admission.unresolvedFacilityNames,
+    admission.facilityLeaves,
+    admission.blockedFacilityContainers,
+    admission.facilityContainersWithoutActivity,
+    admission.activityUnresolved,
+  ]) {
+    if (!Array.isArray(list)) continue;
+    if (!list.every((entry) => typeof entry?.key === "string")) continue;
+    list.sort((left, right) => keyOrder(left.key, right.key));
+  }
 
   const admissionSamples = {
     blockedByReason: suppressionReasons,

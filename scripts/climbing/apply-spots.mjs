@@ -10,6 +10,7 @@
  *
  * Usage: node scripts/climbing/apply-spots.mjs
  */
+import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 
 const STYLE_DISCIPLINE = {
@@ -91,6 +92,12 @@ if (audit.failedChecks.length) {
 } else {
   await writeClimbingOutputs(audit);
   pruneDoabilityManifest(audit.auditedRows);
+  /* Finish with the committed audit entry point. It re-reads the shards, so the
+     report it writes is the idempotent one `publish-pois` also writes; without
+     this the two write different sample orders and counts. */
+  execFileSync(process.execPath, ["scripts/audit-climbing-spots.mjs"], {
+    stdio: "inherit",
+  });
   const { counts } = audit;
   console.log(
     `Audited ${counts.total.toLocaleString("en-US")} source rows: ` +
