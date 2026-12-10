@@ -5,8 +5,8 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 49725,
-    "published": 49502,
+    "checked": 49755,
+    "published": 49532,
     "blocked": 223,
     "blockedByReason": {
       "duplicate_identity": 111,
@@ -27,9 +27,9 @@
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 1,
     "accessWordingReview": 8,
-    "activityUnresolved": 72,
+    "activityUnresolved": 102,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 71,
+      "source_only_no_activity": 101,
       "facility_like_name_without_activity": 1
     },
     "samples": {
@@ -119,15 +119,39 @@
         }
       ],
       "activityUnresolved": {
-        "count": 76,
+        "count": 106,
         "byReason": {
-          "source_only_no_activity": 71,
+          "source_only_no_activity": 101,
           "facility_like_name_without_activity": 1
         },
         "samples": [
           {
             "key": "105967163",
             "name": "Dolomites",
+            "country": "Italy",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105967407",
+            "name": "First Sella Tower",
+            "country": "Italy",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105967415",
+            "name": "Second Sella Tower",
+            "country": "Italy",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105967426",
+            "name": "Third Sella Tower",
+            "country": "Italy",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105967437",
+            "name": "Piz Ciavazes",
             "country": "Italy",
             "reason": "source_only_no_activity"
           },
@@ -216,32 +240,8 @@
             "reason": "source_only_no_activity"
           },
           {
-            "key": "107154214",
-            "name": "Torre Lusy",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "107438637",
-            "name": "Torre Grande, North Summit",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "107937960",
-            "name": "Vajolet Towers",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "107937968",
-            "name": "Torre Delago",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "107937983",
-            "name": "Torre Stabeler",
+            "key": "107055065",
+            "name": "Lagazuoi , Fanis and Conturines Group",
             "country": "Italy",
             "reason": "source_only_no_activity"
           }
@@ -257,15 +257,15 @@
     ]
   },
   "counts": {
-    "total": 49725,
-    "published": 49502,
+    "total": 49755,
+    "published": 49532,
     "duplicateSuppressed": 111,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49430,
     "activityContainers": 0,
-    "sourceOnly": 72,
+    "sourceOnly": 102,
     "suppressed": 223,
     "evidenceBlocked": 4,
     "admissionBlocked": 105,
@@ -275,21 +275,21 @@
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 91,
-    "activityUnresolved": 72,
+    "activityUnresolved": 102,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 1,
     "accessWordingReview": 8,
     "roots": 7597,
-    "mountainProjectLinked": 29737,
+    "mountainProjectLinked": 29767,
     "openBetaLinked": 41136,
     "osmELEMENTLinked": 8294,
-    "tier1": 36012,
+    "tier1": 36042,
     "tier2": 8294,
     "tier3": 5196,
     "withDisciplines": 49430,
-    "withRegion": 41778,
-    "mappedCoordinates": 49358,
+    "withRegion": 41808,
+    "mappedCoordinates": 49388,
     "coarseCoordinates": 144,
     "missingCoordinates": 0,
     "countries": 68
@@ -309,7 +309,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 72,
+      "activityUnresolvedPublished": 102,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 0,
@@ -334,8 +334,8 @@
     "verified": 451,
     "recorded": 49430,
     "activityContainers": 0,
-    "sourceOnly": 72,
-    "activityUnresolved": 72,
+    "sourceOnly": 102,
+    "activityUnresolved": 102,
     "blocked": 223,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
@@ -1168,6 +1168,12 @@
   "sourceOnly": {
     "samples": [
       {
+        "key": "108341760",
+        "name": "Sector A",
+        "country": "Italy",
+        "parentKey": "107459942"
+      },
+      {
         "key": "115124064",
         "name": "Torri Del Pordoi",
         "country": "Italy",
@@ -1198,16 +1204,34 @@
         "parentKey": "108281481"
       },
       {
+        "key": "105967426",
+        "name": "Third Sella Tower",
+        "country": "Italy",
+        "parentKey": "109768217"
+      },
+      {
         "key": "109769762",
         "name": "Cima Piccola",
         "country": "Italy",
         "parentKey": "106200473"
       },
       {
+        "key": "123107106",
+        "name": "Recktor Pfeiler",
+        "country": "Italy",
+        "parentKey": "108364633"
+      },
+      {
         "key": "107010339",
         "name": "Sella Group",
         "country": "Italy",
         "parentKey": "105967163"
+      },
+      {
+        "key": "109764675",
+        "name": "Via Ferrata",
+        "country": "Italy",
+        "parentKey": "107055065"
       },
       {
         "key": "126674531",
@@ -1240,6 +1264,12 @@
         "parentKey": "108094264"
       },
       {
+        "key": "107459942",
+        "name": "Sass Dlacia",
+        "country": "Italy",
+        "parentKey": "126763399"
+      },
+      {
         "key": "109768326",
         "name": "Via Ferrata",
         "country": "Italy",
@@ -1256,36 +1286,6 @@
         "name": "Tofana Group",
         "country": "Italy",
         "parentKey": "105967163"
-      },
-      {
-        "key": "107010152",
-        "name": "Catinaccio (Rosengarten) Group",
-        "country": "Italy",
-        "parentKey": "105967163"
-      },
-      {
-        "key": "107937960",
-        "name": "Vajolet Towers",
-        "country": "Italy",
-        "parentKey": "107010152"
-      },
-      {
-        "key": "201866600",
-        "name": "Dirupi di Larsech",
-        "country": "Italy",
-        "parentKey": "107010152"
-      },
-      {
-        "key": "201866664",
-        "name": "Pala Patech & Campanile Gardeccia",
-        "country": "Italy",
-        "parentKey": "201866600"
-      },
-      {
-        "key": "108215945",
-        "name": "Torre Romana",
-        "country": "Italy",
-        "parentKey": "108094264"
       }
     ],
     "quarantinedWithoutDirectoryIdentity": [

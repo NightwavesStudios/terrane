@@ -4,18 +4,18 @@
   "rulesVersion": 1,
   "method": "Deterministic evidence gate over the source snapshots and generated audit shards. The activity bundles are regenerated from accepted records; climbing, cave and summit rules are evaluated over their audited rows. No source is fetched.",
   "totals": {
-    "seen": 157250,
-    "published": 82337,
+    "seen": 157280,
+    "published": 82367,
     "quarantined": 74913
   },
   "categories": {
     "climbing": {
-      "seen": 49725,
-      "published": 49502,
+      "seen": 49755,
+      "published": 49532,
       "quarantined": 223,
       "verified": 451,
       "recorded": 49430,
-      "sourceOnly": 72,
+      "sourceOnly": 102,
       "reasons": {
         "climbing:known_closure_or_no_access": 44,
         "climbing:blocked_by_source_rule": 114,
@@ -177,8 +177,8 @@
     "activityQuarantinedAbsentFromBundles": 12,
     "activityQuarantinedAbsentFromIndex": 12,
     "activityQuarantineLeaks": 0,
-    "climbingRowsInSourceShards": 49725,
-    "climbingPublishedRows": 49502,
+    "climbingRowsInSourceShards": 49755,
+    "climbingPublishedRows": 49532,
     "climbingQuarantinedRowsRetainedForAudit": 223,
     "caveQuarantinedSystems": 70776,
     "peakQuarantinedObjectives": 3902,

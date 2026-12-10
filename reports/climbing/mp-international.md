@@ -4,21 +4,21 @@ Generated: 2026-12-10
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **74**
-- Areas with a usable point: **72**
-- Directory ids with a row: **72**
-- Rows added by this source: **72**
+- Directory areas seen: **104**
+- Areas with a usable point: **102**
+- Directory ids with a row: **102**
+- Rows added by this source: **102**
 - New rows that still carry a map point: **1**
 - Matched to an existing crag: **0**
-- Queue remaining: **139**
+- Queue remaining: **132**
 
-Last batch: 2, 30 pages in 1825s, 30 network and 0 cache.
+Last batch: 3, 30 pages in 1813s, 30 network and 0 cache.
 
 ## New map points per country
 
 | Country | Directory areas | Rows now | Map points | Rows added |
 | --- | ---: | ---: | ---: | ---: |
-| Italy | 72 | 72 | 1 | 72 |
+| Italy | 102 | 102 | 1 | 102 |
 
 ## Countries still thin
 
@@ -28,7 +28,7 @@ Last batch: 2, 30 pages in 1825s, 30 network and 0 cache.
 | Germany | 1494 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | France | 1191 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Poland | 1171 | 0 | 0 | not reached: no International directory page harvested for this country yet |
-| Italy | 758 | 28 | 72 | below the MP id share threshold; the next batch adds more areas |
+| Italy | 802 | 72 | 102 | below the MP id share threshold; the next batch adds more areas |
 | Czechia | 723 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Switzerland | 624 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Austria | 497 | 0 | 0 | not reached: no International directory page harvested for this country yet |

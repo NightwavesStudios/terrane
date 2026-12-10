@@ -222,7 +222,7 @@ What the audit does, unchanged from the OpenBeta sync:
   public-access source). A tier-2 row is listed from its OpenStreetMap element
   page and skips that manifest; the approved decision below covers it.
 
-Result on 2026-12-10: 49,502 published (36,012 tier 1, 8,294 tier 2 and 5,196
+Result on 2026-12-10: 49,532 published (36,042 tier 1, 8,294 tier 2 and 5,196
 tier 3 rows), 223
 blocked, after 7,155 sector, sub-area, boulder and single-problem rows were
 folded into their parents. Blocked: 111 duplicate identities, 47 children of a
@@ -232,7 +232,7 @@ the counts for the current build.
 
 The site shows 9,142 of them as map points (976 tier 1, 7,445 tier 2 and 721
 tier 3). The globe places 9,109 of those rows; 33 whole-degree
-source points keep a page and a count but no marker. The other 40,163 published
+source points keep a page and a count but no marker. The other 40,193 published
 rows are sections: they keep their page but are not map points and are not
 counted.
 The four
@@ -274,9 +274,9 @@ host as the source page and blocks a row only when neither exists. No row is
 blocked for a missing source URL any more.
 
 The rendered set is 9,142 map points: 976 tier 1, 7,445 tier 2 and 721 tier 3,
-out of 49,502 published. Of those, **9,109 are drawn**: the other 33 have only a whole-degree coordinate,
+out of 49,532 published. Of those, **9,109 are drawn**: the other 33 have only a whole-degree coordinate,
 so they keep their page and their count but are not placed on the globe. The
-remaining 40,163 published rows are sections with a page but no map point. 223
+remaining 40,193 published rows are sections with a page but no map point. 223
 rows stay blocked: 111 duplicate identity, 47 parent closure, 44 known closure,
 14 synthetic source record, 4 no activity evidence, 3 placeholder name.
 
@@ -382,9 +382,9 @@ type. No route name, grade, description or photograph is read or stored.
   discipline is inferred from area type.
 
 **34,992** directory areas have a mirrored name, point and type; **48,480** are
-listed without a country. **33,584** of 49,502 rows carry a Mountain Project
+listed without a country. **33,614** of 49,532 rows carry a Mountain Project
 id, 55 of them by this name-plus-location match (the rest came from OpenBeta
-or the International harvest below). **49,810** directory areas have no row.
+or the International harvest below). **49,780** directory areas have no row.
 `reports/climbing/mp-coverage.md` has the per-country table: rows, mirrored
 directory areas, matched, unmatched on our side and unmatched on theirs, plus
 the countries with thin coverage.
@@ -419,13 +419,14 @@ International area pages from a continent root, and
   fold uses that edge, so a late-added parent cannot leave its children holding
   the pins.
 
-Result after two batches: **72 rows added, 0 matched**; published rows
-49,430 → 49,502. Batch 1 was 30 pages in 31m 15s (28 rows). Batch 2 was 30
+Result after three batches: **102 rows added, 0 matched**; published rows
+49,430 → 49,532. Batch 1 was 30 pages in 31m 15s (28 rows). Batch 2 was 30
 pages in 30m 25s, plus 14 areas saved when the cloud runner restarted, for 44
-more rows. Directory areas: 72; queue: 139. The final hierarchy pass folds all
-72 into the Dolomites family: **1 point and 71 sections** (13 exact-coordinate
-siblings). After the land-manager pass, map points are 9,142 and 9,109 are drawn;
-sections are 40,163.
+more rows. Batch 3 was 30 pages in 30m 13s: 30 rows, 0 failures,
+30 network fetches and 0 cache hits. Directory areas: 102; queue: 132. The final
+hierarchy pass folds all 102 into the Dolomites family: **1 point and 101
+sections**; batch 3 added 30 sections and 4 exact-coordinate siblings. After all
+passes, map points are 9,142 and 9,109 are drawn; sections are 40,193.
 `reports/climbing/mp-international.md` has the per-country table and the 21
 countries that are still thin, with the reason.
 
@@ -501,7 +502,7 @@ Wall, Bridge Block and Teddy's Rock keep their pages and become sections. The
 next International batch added 44 sections and no point. The land-manager
 pass then moved 59 family points from parks and forests to 362 crags below
 them: map points 8,839 → 9,142, drawn 8,806 → 9,109, sections 40,526 → 40,163,
-421 families changed. Yosemite National Park now holds no point; Yosemite
+421 families changed. Batch 3 then added 30 sections, so sections are 40,193. Yosemite National Park now holds no point; Yosemite
 Valley holds its own point and its four child sections hold none. The 59
 families are listed before and after in `reports/climbing/hierarchy-final.json`
 under `landManagerFamilies`.
