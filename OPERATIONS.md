@@ -2,8 +2,10 @@
 
 This is the runbook for running Terrane, refreshing its data and responding when
 a check fails. It replaces the old separate runbook, data-refresh, POI-workflow
-and sync-workflow notes. Data facts and verification rules are in
-[DATA.md](DATA.md); product direction is in [PRODUCT.md](PRODUCT.md).
+and sync-workflow notes. Data trees are in
+[DATA.md](DATA.md); data facts and verification rules are in
+[docs/data-provenance.md](docs/data-provenance.md); product direction is in
+[PRODUCT.md](PRODUCT.md).
 
 ## Local
 
@@ -295,7 +297,8 @@ sources.
 1. Update the source records in `src/data/*.ts`.
 2. Keep the publisher, edition, rules, licence and source URL explicit on each
    record.
-3. Update the source provenance in [DATA.md](DATA.md).
+3. Update the source provenance in
+   [docs/data-provenance.md](docs/data-provenance.md).
 4. Update a contract test. A roster change must fail on count, duplicate slug or
    missing provenance.
 5. Run tests, typecheck and build.

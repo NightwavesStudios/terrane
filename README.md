@@ -41,7 +41,7 @@ Records rejected by the deterministic source gate or the doability gate are
 retained for reproducibility in the source audit, but they do not appear in
 search, category bundles, detail routes, map layers or any count surface. The
 exact sources, licences, verification rules and known gaps are in
-[DATA.md](DATA.md).
+[docs/data-provenance.md](docs/data-provenance.md).
 
 Trail lines are a separate geometry layer, not another place count: a capped
 subset of hiking, trail-running, mountain-biking and snow places carries a
@@ -238,8 +238,11 @@ test accounts on the Sites preview.
 - [PAGE-GUIDELINES.md](PAGE-GUIDELINES.md) — the required page anatomy: image,
   activity/location facts, human-written area copy, actions and a compact
   source footer, with no provenance/access tabs.
-- [DATA.md](DATA.md) — every dataset, source, licence, field, verification rule,
-  count, refresh cadence and known reliability question.
+- [DATA.md](DATA.md) — which data tree holds what, and the rule that generated
+  trees are never edited by hand.
+- [docs/data-provenance.md](docs/data-provenance.md) — every dataset, source,
+  licence, field, verification rule, count, refresh cadence and known
+  reliability question.
 - [PRODUCT.md](PRODUCT.md) — mission, place/objective/activity model, surfaces,
   candidate pipeline, experiences and the ordered roadmap.
 - [OPERATIONS.md](OPERATIONS.md) — local setup, deployment, accounts and D1,

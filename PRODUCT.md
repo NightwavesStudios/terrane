@@ -12,8 +12,8 @@ check** (159,625 source records in the published/source audit). That is 5,189 ac
 places, 17,342 climbing areas, 33 public-access cave systems and 62 peak
 activities, plus 12 editorial Tensleep routes. The other 62,018 records failed
 closed with a recorded reason. Counts, sources and rules live in
-[DATA.md](DATA.md); this file explains what the product is for and what we
-deliberately do not build.
+[docs/data-provenance.md](docs/data-provenance.md); this file explains what the
+product is for and what we deliberately do not build.
 
 ## The core loop
 
@@ -219,7 +219,8 @@ facilities stay out unless they are a sourced access fact on an existing place.
 - The public catalogue and private saved lists are separate: saving a place
   never changes catalogue facts or public data.
 
-The full source and field map is in [DATA.md](DATA.md); deployment and account
+The full source and field map is in
+[docs/data-provenance.md](docs/data-provenance.md); deployment and account
 operations are in [OPERATIONS.md](OPERATIONS.md).
 
 ## Priorities
