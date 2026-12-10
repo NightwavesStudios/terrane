@@ -34,8 +34,8 @@ import {
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
 import {
   activityLabel,
+  areaCounts,
   SPOT_DISCIPLINE_TO_ACTIVITY,
-  spotActivities,
 } from "../lib/climbingActivities";
 import {
   CLIMBING_MARKER_COLORS,
@@ -307,18 +307,8 @@ export default function ExplorePage() {
     [spots],
   );
 
-  const spotActivityCounts = useMemo(() => {
-    const counts = new Map<ActivityId, number>();
-    for (const spot of mapSpots) {
-      /* Several source styles can fold into one row: a sport-and-trad crag is
-         one Single-Pitched Climbing place, not two. */
-      const activities = spotActivities(spot.disciplines);
-      for (const activity of activities) {
-        counts.set(activity, (counts.get(activity) ?? 0) + 1);
-      }
-    }
-    return counts;
-  }, [mapSpots]);
+  /* One count per activity, from the map's own rows and one fold rule. */
+  const spotActivityCounts = useMemo(() => areaCounts(mapSpots), [mapSpots]);
 
   function disciplineTotal(
     group: ActivityGroupId,
@@ -674,13 +664,6 @@ export default function ExplorePage() {
               Mapped outdoor places
               <small>{count(ALL_PLACE_COUNT)}</small>
             </div>
-            <p className="globe-category__note">
-              The world view combines every discipline; zoom in for the seven
-              categories, then individual places. Counts and pie wedges use the
-              same published catalogue. A place can carry more than one
-              discipline, so discipline rows overlap; a category row counts
-              each place once.
-            </p>
           </div>
 
           {ACTIVITY_GROUP_DEFINITIONS.map((group) => {
@@ -777,16 +760,8 @@ export default function ExplorePage() {
                     ) : null}
                     {group.id === "climbing" ? (
                       <p className="globe-category__note">
-                        Style counts come from the published climbing areas.
-                        Bouldering needs a boulder tag or boulder-only climbs on
-                        the source page. Sport, trad and top-rope areas count as
-                        Single-Pitched Climbing. Multi-Pitch Climbing needs a
-                        multi-pitch tag or a pitch count above one; a missing
-                        pitch count never counts. Ice needs ice, mixed or dry
-                        evidence. A spot counts once in each row it matches. A
-                        place whose only citation is its OpenStreetMap element
-                        page is listed with an OSM only badge. Via ferrata is
-                        counted as a climbing activity.
+                        Counts use the map points; an OSM only badge marks an
+                        OpenStreetMap source.
                       </p>
                     ) : null}
                     {group.id === "caving" ? (

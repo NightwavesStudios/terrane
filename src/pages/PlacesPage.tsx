@@ -26,6 +26,7 @@ import {
   buildSpotHierarchyStats,
   countSpotsByDiscipline,
   loadClimbingSpots,
+  mapPointSpots,
   rankSpotsByEvidence,
   spotDisciplineSummary,
   spotHasDiscipline,
@@ -336,8 +337,14 @@ export default function PlacesPage({
       doabilityVerified,
     };
   }, [spots]);
+  /* The map count is the row set the globe draws; the catalogue also lists
+     a crag's sections, which have a page but no point of their own. */
+  const mapPointCount = useMemo(
+    () => mapPointSpots(spots ?? []).length,
+    [spots],
+  );
   const spotNote = spots
-    ? `${count(spots.length)} climbing areas. ${count(spotEvidence.identity)} carry an independent Wikipedia identity, ${count(spotEvidence.linked)} link to a Mountain Project record and ${count(spotEvidence.openBeta)} link to their exact OpenBeta area page.`
+    ? `${count(spots.length)} published climbing records, ${count(mapPointCount)} of them map points. ${count(spotEvidence.identity)} carry an independent Wikipedia identity, ${count(spotEvidence.linked)} link to a Mountain Project record and ${count(spotEvidence.openBeta)} link to their exact OpenBeta area page.`
     : `${count(CATALOGUE_COUNTS.climbing)} climbing areas with a source page.`;
 
   /* Caving is served by the cave catalogue, not duplicated as a second set

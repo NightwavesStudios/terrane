@@ -31,6 +31,7 @@ import {
   clusterDiscoveryZoom,
   peakFocusPadding,
   peakFocusZoom,
+  selectionZoom,
   worldZoom,
   type GeoBounds,
 } from "../lib/camera";
@@ -2011,7 +2012,12 @@ export default function MapGlobe({
             "(prefers-reduced-motion: reduce)",
           ).matches;
           const center: [number, number] = [coordinates[0], coordinates[1]];
-          const zoom = peakFocusZoom(liveMap.getZoom());
+          const currentZoom = liveMap.getZoom();
+          /* A click may hold the view or move closer, never pull it out. */
+          const zoom = selectionZoom(
+            currentZoom,
+            peakFocusZoom(currentZoom),
+          );
           const padding = peakFocusPadding(window.innerWidth);
           liveMap.stop();
           if (reducedMotion) {
@@ -2038,6 +2044,9 @@ export default function MapGlobe({
         targetZoom: number,
       ) {
         const currentZoom = liveMap.getZoom();
+        /* A cluster may be wider than the current view. The fit must not pull
+           the camera out, so the clicked zoom never drops below the view. */
+        const zoom = selectionZoom(currentZoom, targetZoom);
         const reducedMotion = window.matchMedia(
           "(prefers-reduced-motion: reduce)",
         ).matches;
@@ -2052,7 +2061,7 @@ export default function MapGlobe({
         if (reducedMotion) {
           liveMap.jumpTo({
             center: coordinates,
-            zoom: targetZoom,
+            zoom,
             bearing: 0,
             pitch: 0,
           });
@@ -2060,7 +2069,7 @@ export default function MapGlobe({
         }
         liveMap.flyTo({
           center: coordinates,
-          zoom: targetZoom,
+          zoom,
           bearing: 0,
           pitch: 0,
           curve: 1.3,
@@ -2146,9 +2155,12 @@ export default function MapGlobe({
                     center: coordinates,
                     /* A world pie should land in the type-group band even when
                        its expansion zoom is still inside the pie band. */
-                    zoom: Math.max(
-                      bandsFor(liveMap).overview + 0.2,
-                      Math.min(zoom, bandsFor(liveMap).overview + 1.2),
+                    zoom: selectionZoom(
+                      liveMap.getZoom(),
+                      Math.max(
+                        bandsFor(liveMap).overview + 0.2,
+                        Math.min(zoom, bandsFor(liveMap).overview + 1.2),
+                      ),
                     ),
                     duration: 700,
                   });
@@ -2270,7 +2282,7 @@ export default function MapGlobe({
               .then((zoom) => {
                 liveMap.easeTo({
                   center: clusterCoordinates,
-                  zoom: Math.min(zoom, 15),
+                  zoom: selectionZoom(liveMap.getZoom(), Math.min(zoom, 15)),
                   duration: 500,
                 });
               })
@@ -2322,7 +2334,10 @@ export default function MapGlobe({
                   .then((zoom) => {
                     liveMap.easeTo({
                       center: coordinates,
-                      zoom: Math.min(zoom, bandsFor(liveMap).detail + 0.5),
+                      zoom: selectionZoom(
+                        liveMap.getZoom(),
+                        Math.min(zoom, bandsFor(liveMap).detail + 0.5),
+                      ),
                       duration: 600,
                     });
                   })
@@ -2377,7 +2392,7 @@ export default function MapGlobe({
                   .then((zoom) => {
                     liveMap.easeTo({
                       center: coordinates,
-                      zoom: Math.min(zoom, 15),
+                      zoom: selectionZoom(liveMap.getZoom(), Math.min(zoom, 15)),
                       duration: 500,
                     });
                   })
@@ -2453,7 +2468,7 @@ export default function MapGlobe({
                 .then((zoom) => {
                   liveMap.easeTo({
                     center: coordinates,
-                    zoom: Math.min(zoom, 15),
+                    zoom: selectionZoom(liveMap.getZoom(), Math.min(zoom, 15)),
                     duration: 500,
                   });
                 })

@@ -2,9 +2,11 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { areaCounts, spotSlices } from "../lib/climbingActivities";
 import {
   loadClimbingSpot,
   loadClimbingSpots,
+  mapPointSpots,
 } from "../lib/climbingSpots";
 import { buildSpotFeatures } from "../map/spotFeatures";
 
@@ -58,6 +60,34 @@ describe("climbing map points", () => {
     expect(
       features.filter((feature) => feature.properties.name === "Trump's Wall Area"),
     ).toHaveLength(0);
+  }, 60_000);
+
+  it("counts the four activities from the rows the map draws", async () => {
+    const rows = await loadClimbingSpots();
+    const points = mapPointSpots(rows);
+    const features = buildSpotFeatures(rows);
+
+    /* Every drawn marker is one map point: no section, no extra feature. */
+    expect(features).toHaveLength(points.length);
+    expect(points.length).toBe(8_914);
+
+    const counts = areaCounts(points);
+    expect({
+      bouldering: counts.get("bouldering") ?? 0,
+      single: counts.get("single-pitch-climbing") ?? 0,
+      multi: counts.get("multi-pitch-climbing") ?? 0,
+      ice: counts.get("ice-climbing") ?? 0,
+    }).toEqual({ bouldering: 2_872, single: 6_603, multi: 471, ice: 151 });
+  }, 60_000);
+
+  it("sums every drawn place's pie shares to one", async () => {
+    const points = mapPointSpots(await loadClimbingSpots());
+    for (const spot of points) {
+      const slices = spotSlices(spot.disciplines);
+      if (!slices.length) continue;
+      const total = slices.reduce((sum, slice) => sum + slice.share, 0);
+      expect(total, spot.slug).toBeCloseTo(1, 10);
+    }
   }, 60_000);
 
   it("keeps a section reachable by its slug", async () => {

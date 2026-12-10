@@ -12,6 +12,20 @@ export function peakFocusZoom(currentZoom: number): number {
   return Math.min(11.2, Math.max(7.8, currentZoom + 1.9));
 }
 
+/**
+ * The zoom a click may land on: the current zoom or closer, never wider.
+ *
+ * A fixed focus level and a cluster fit can both be shallower than the view a
+ * reader already has. A click is a discovery gesture, so it may hold the view
+ * but it must never pull the map back out.
+ */
+export function selectionZoom(
+  currentZoom: number,
+  targetZoom: number,
+): number {
+  return Math.max(currentZoom, targetZoom);
+}
+
 export interface GeoBounds {
   west: number;
   south: number;

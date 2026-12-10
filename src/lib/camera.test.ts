@@ -5,6 +5,7 @@ import {
   boundsOfPoints,
   clusterDiscoveryZoom,
   collectionHeadroom,
+  selectionZoom,
 } from "./camera";
 
 describe("collectionHeadroom", () => {
@@ -60,6 +61,20 @@ describe("clusterDiscoveryZoom", () => {
     expect(clusterDiscoveryZoom(2)).toBe(2.75);
     expect(clusterDiscoveryZoom(9)).toBe(9.75);
     expect(clusterDiscoveryZoom(13)).toBe(13.75);
+  });
+});
+
+describe("selectionZoom", () => {
+  it("holds the current view when the target is shallower", () => {
+    expect(selectionZoom(12, 11.2)).toBe(12);
+    expect(selectionZoom(9, 4.2)).toBe(9);
+    expect(selectionZoom(10, 7.8)).toBe(10);
+  });
+
+  it("moves closer when the target is deeper", () => {
+    expect(selectionZoom(3, 7.8)).toBe(7.8);
+    expect(selectionZoom(8, 8.3)).toBe(8.3);
+    expect(selectionZoom(15, 15)).toBe(15);
   });
 });
 
