@@ -137,11 +137,14 @@ export default function SignInPage() {
           eyebrow="Account"
           title={
             <>
-              Accounts are not <span className="display-italic">available.</span>
+              Your <span className="display-italic">account.</span>
             </>
           }
-          description="Accounts are not available on this site yet. The catalogue, the map and every place page stay open without one."
         />
+        <p>
+          Accounts are not available on this site yet. The catalogue, the map
+          and every place page stay open without one.
+        </p>
         <div className="form-actions">
           <Link to="/places" className="button button--bright">
             Browse places
