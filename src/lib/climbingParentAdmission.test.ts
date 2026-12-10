@@ -155,7 +155,7 @@ describe("committed crag-plus-sections families", () => {
   const byKey = new Map(shards.map((entry) => [String(entry[1]), entry]));
 
   for (const [name, key] of [
-    ["Palisades, The", "obd440e0c68a70"],
+    ["The Palisades", "obd440e0c68a70"],
     ["Chopping Block", "obe523d4f2d47a"],
     ["Middle Earth", "obe15058900754"],
   ] as const) {

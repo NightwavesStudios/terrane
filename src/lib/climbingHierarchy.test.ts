@@ -287,7 +287,7 @@ describe("committed Palisades hierarchy", () => {
 
   it("gives the Atlanta Palisades one point and no section points", () => {
     const crag = byKey.get("obd440e0c68a70");
-    expect(crag?.[0]).toBe("Palisades, The");
+    expect(crag?.[0]).toBe("The Palisades");
     expect(crag?.[17]).toBe(1);
     const sections = rows.filter(
       (entry) => entry[10] !== 0 && String(entry[7]) === "obd440e0c68a70",

@@ -63,7 +63,7 @@ describe("climbing map points", () => {
        from the source name, so the key is the stable filter. */
     const palisades = features.filter(
       (feature) =>
-        feature.properties.slug === "palisades-the-obd440e0c68a70",
+        feature.properties.slug === "the-palisades-obd440e0c68a70",
     );
     expect(palisades).toHaveLength(1);
     expect(palisades[0].properties.name).toBe("The Palisades");
@@ -84,10 +84,10 @@ describe("climbing map points", () => {
     const unplaceable = points.filter(
       (spot) => spot.coordinateQuality !== "mapped",
     );
-    expect(unplaceable).toHaveLength(33);
+    expect(unplaceable).toHaveLength(0);
     expect(features).toHaveLength(points.length - unplaceable.length);
-    expect(features).toHaveLength(9_109);
-    expect(points.length).toBe(9_142);
+    expect(features).toHaveLength(9_102);
+    expect(points.length).toBe(9_102);
 
     const counts = areaCounts(points);
     expect({
@@ -95,7 +95,7 @@ describe("climbing map points", () => {
       single: counts.get("single-pitch-climbing") ?? 0,
       multi: counts.get("multi-pitch-climbing") ?? 0,
       ice: counts.get("ice-climbing") ?? 0,
-    }).toEqual({ bouldering: 3_034, single: 6_677, multi: 463, ice: 247 });
+    }).toEqual({ bouldering: 3_010, single: 6_658, multi: 463, ice: 247 });
   }, 60_000);
 
   it("country totals add up to the catalogue total", async () => {
@@ -106,14 +106,14 @@ describe("climbing map points", () => {
     /* The country list counts the rows the catalogue counts: one per map
        point. Counting only the top-level rows left it 1,536 rows short and
        put the United States below Germany, France and Poland. */
-    expect(points).toHaveLength(9_142);
+    expect(points).toHaveLength(9_102);
     expect(
       countries.reduce((total, [, count]) => total + count, 0),
     ).toBe(points.length);
     expect(countries[0][0]).toBe("United States");
-    expect(countries[0][1]).toBe(1_601);
+    expect(countries[0][1]).toBe(1_586);
     expect(countries.reduce((total, [, count]) => total + count, 0)).toBe(
-      CLIMBING_LAYER_COUNTS.mapPoints + 33,
+      CLIMBING_LAYER_COUNTS.mapPoints,
     );
   }, 60_000);
 

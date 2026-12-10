@@ -21,8 +21,8 @@ import { SPOT_DISCIPLINE_LABELS } from "./climbingSpots";
  * the ones the site renders.
  */
 const EXPECTED = {
-  bouldering: 3_034,
-  "single-pitch-climbing": 6_677,
+  bouldering: 3_010,
+  "single-pitch-climbing": 6_658,
   "multi-pitch-climbing": 463,
   "ice-climbing": 247,
 } as const;
@@ -93,10 +93,10 @@ describe("climbing activities", () => {
 
   it("returns the OSM-only rows at tier 2 with their own citation", () => {
     const tier2 = shown.filter((row) => row[14] === 2);
-    expect(tier2.length).toBe(7_445);
+    expect(tier2.length).toBe(7_440);
     /* Parent areas admitted on their own source page, because their sections
        already ship. They are not access-checked and are not tier 1. */
-    expect(rows.filter((row) => row[14] === 3).length).toBe(5_196);
+    expect(rows.filter((row) => row[14] === 3).length).toBe(5_194);
     for (const row of tier2) {
       expect(String(row[13])).toMatch(
         /^https:\/\/(?:www\.)?openstreetmap\.org\/(?:node|way|relation)\/\d+$/,

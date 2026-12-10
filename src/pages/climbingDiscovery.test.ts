@@ -270,8 +270,8 @@ describe("rendered climbing discovery", () => {
         value.toLocaleString("en-US"),
       );
     };
-    expectCount("Bouldering", 3_034);
-    expectCount("Single-Pitched Climbing", 6_677);
+    expectCount("Bouldering", 3_010);
+    expectCount("Single-Pitched Climbing", 6_658);
     expectCount("Multi-Pitch Climbing", 463);
     expectCount("Ice", 247);
 
