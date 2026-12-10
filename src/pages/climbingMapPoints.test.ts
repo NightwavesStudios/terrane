@@ -60,10 +60,14 @@ describe("climbing map points", () => {
     ).toBe(false);
 
     const features = buildSpotFeatures(rows);
+    /* The display fix moves the article to the front; the slug still comes
+       from the source name, so the key is the stable filter. */
     const palisades = features.filter(
-      (feature) => feature.properties.name === "Palisades, The",
+      (feature) =>
+        feature.properties.slug === "palisades-the-obd440e0c68a70",
     );
     expect(palisades).toHaveLength(1);
+    expect(palisades[0].properties.name).toBe("The Palisades");
     expect(palisades[0].geometry.coordinates).toEqual([-84.4413, 33.89129]);
     expect(
       features.filter((feature) => feature.properties.name === "Trump's Wall Area"),
@@ -75,9 +79,16 @@ describe("climbing map points", () => {
     const points = mapPointSpots(rows);
     const features = buildSpotFeatures(rows);
 
-    /* Every drawn marker is one map point: no section, no extra feature. */
-    expect(features).toHaveLength(points.length);
-    expect(points.length).toBe(8_914);
+    /* Every drawn marker is one map point with a placeable coordinate: no
+       section, no extra feature. A whole-degree row keeps its page and its
+       count but is not placed, so it is not a feature. */
+    const unplaceable = points.filter(
+      (spot) => spot.coordinateQuality !== "mapped",
+    );
+    expect(unplaceable).toHaveLength(33);
+    expect(features).toHaveLength(points.length - unplaceable.length);
+    expect(features).toHaveLength(9_099);
+    expect(points.length).toBe(9_132);
 
     const counts = areaCounts(points);
     expect({
@@ -85,7 +96,7 @@ describe("climbing map points", () => {
       single: counts.get("single-pitch-climbing") ?? 0,
       multi: counts.get("multi-pitch-climbing") ?? 0,
       ice: counts.get("ice-climbing") ?? 0,
-    }).toEqual({ bouldering: 2_872, single: 6_603, multi: 471, ice: 151 });
+    }).toEqual({ bouldering: 3_055, single: 6_681, multi: 463, ice: 219 });
   }, 60_000);
 
   it("sums every drawn place's pie shares to one", async () => {
@@ -100,11 +111,14 @@ describe("climbing map points", () => {
 
   it("counts the Climbing category from the layers the globe draws", async () => {
     const points = mapPointSpots(await loadClimbingSpots());
+    const placed = points.filter(
+      (spot) => spot.coordinateQuality === "mapped",
+    );
 
     /* This is the drift gate for every climbing count in the UI: the constant
        in catalogueCounts, the two catalogues and the drawn spot rows must
        agree. A change to the doability gate fails here, not on the live site. */
-    expect(CLIMBING_LAYER_COUNTS.mapPoints).toBe(points.length);
+    expect(CLIMBING_LAYER_COUNTS.mapPoints).toBe(placed.length);
     expect(CLIMBING_LAYER_COUNTS.ferrata).toBe(FERRATA_COUNT);
     expect(CLIMBING_LAYER_COUNTS.alpine).toBe(ALPINE_COUNT);
     expect(CLIMBING_LAYER_COUNTS.activityPlaces).toBe(
@@ -112,9 +126,9 @@ describe("climbing map points", () => {
     );
     expect(
       CATALOGUE_COUNTS.climbing,
-      "crag points + ferrata routes + alpine objectives + climbing activity places",
+      "drawn crag points + ferrata routes + alpine objectives + climbing activity places",
     ).toBe(
-      points.length +
+      placed.length +
         FERRATA_COUNT +
         ALPINE_COUNT +
         ACTIVITY_GROUP_COUNTS.climbing,

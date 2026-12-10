@@ -67,7 +67,8 @@
     "verify:shipped": "node scripts/verify-shipped-doability.mjs",
     "gate:apply": "node scripts/apply-doability-gate.mjs",
     "climbing:admit": "node scripts/climbing/admit-parents.mjs",
-    "climbing:fold": "node scripts/climbing/fold-hierarchy.mjs"
+    "climbing:fold": "node scripts/climbing/fold-hierarchy.mjs",
+    "climbing:dedupe": "node scripts/climbing/merge-near-duplicate-points.mjs"
   },
   "dependencies": {
     "@hono/node-server": "^2.1.11",

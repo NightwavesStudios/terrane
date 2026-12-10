@@ -24,13 +24,14 @@ const COUNTS: DoabilityManifest["counts"] = verification.counts;
 
 /**
  * The Climbing category is the layers the globe draws, not the doability
- * manifest. The spot count is the doability-gated map points (one per place,
- * no sections); `climbingLayerCounts` is checked against the loaded shards and
- * the built features in `pages/climbingMapPoints.test.ts`, so a change in the
- * gate, the catalogues or the drawn rows fails the suite.
+ * manifest. The spot count is the markers placed on the map (one per crag, no
+ * sections, no whole-degree point); `climbingLayerCounts` is checked against
+ * the loaded shards and the built features in
+ * `pages/climbingMapPoints.test.ts`, so a change in the gate, the catalogues or
+ * the drawn rows fails the suite.
  */
 export const CLIMBING_LAYER_COUNTS = {
-  mapPoints: 8_914,
+  mapPoints: 9_099,
   ferrata: ferrataCatalog.count,
   alpine: alpineCatalog.count,
   activityPlaces: ACTIVITY_GROUP_COUNTS.climbing,

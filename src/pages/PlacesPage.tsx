@@ -28,6 +28,7 @@ import {
   loadClimbingSpots,
   mapPointSpots,
   rankSpotsByEvidence,
+  showsOsmOnlyBadge,
   spotDisciplineSummary,
   spotHasDiscipline,
   SPOT_COORDINATE_LABELS,
@@ -942,7 +943,7 @@ export default function PlacesPage({
                               : "Activity in sub-areas"}
                           </span>
                         )}
-                        {spot.sourceTier === 2 ? (
+                        {showsOsmOnlyBadge(spot) ? (
                           <span className="osm-only__badge">OSM only</span>
                         ) : null}
                         {style ? (

@@ -230,20 +230,22 @@ closed parent, 44 known closures, 14 synthetic source rows, 4 with no activity
 evidence and 3 placeholder names. `reports/climbing/app-catalogue.json` holds
 the counts for the current build.
 
-The site shows 8,914 of them as map points (504 tier 1, 7,587 tier 2 and 823
-tier 3 parent areas). The other published rows are sections: they keep their
-page but are not map points and are not counted. The four
+The site shows 9,132 of them as map points (864 tier 1, 7,445 tier 2 and 823
+tier 3 parent areas). The globe places 9,099 of those rows; 33 whole-degree
+source points keep a page and a count but no marker. The other published rows
+are sections: they keep their page but are not map points and are not counted.
+The four
 activity counts on the site come from that set:
 
 | Activity | Places | Source styles folded in |
 | --- | ---: | --- |
-| Bouldering | 2,872 | `bouldering`, deep-water solo |
-| Single-Pitched Climbing | 6,603 | `sport`, `trad`, top rope |
-| Multi-Pitch Climbing | 514 | `multipitch` (OSM tag), aid |
-| Ice | 151 | `ice`, `mixed` |
+| Bouldering | 3,055 | `bouldering`, deep-water solo |
+| Single-Pitched Climbing | 6,681 | `sport`, `trad`, top rope |
+| Multi-Pitch Climbing | 463 | `multipitch` (OSM tag), aid |
+| Ice | 219 | `ice`, `mixed` |
 
 These are "areas you can do X" counts. Each area counts once per activity, so
-no count can exceed the 8,914 shown map points, and none of them is a share.
+no count can exceed the 9,132 shown map points, and none of them is a share.
 
 Two runs of `apply-spots.mjs` write byte-identical shards, meta and report.
 With the merge, attach and recovery stages fixed, two consecutive spot builds
@@ -257,8 +259,10 @@ blocked rows for this build.
 A row needs a page a reader can open. Two tiers now count:
 
 - **tier 1** is a guidebook or area page: the OpenBeta area page, or the
-  Mountain Project area page built from the numeric key. Tier-1 rows still need
-  the live doability verdict they needed before.
+  Mountain Project area page built from the numeric key. A tier-1 map point
+  ships whether or not it passed the live access check; a row without a
+  verdict keeps its source page, carries the "OSM only" badge and ranks below a
+  verified row. The check still decides the badge and the rank, not the row.
 - **tier 2** is the OpenStreetMap element page for the node, way or relation
   the row came from. OpenStreetMap is ODbL, so the link is a real citation, but
   it ranks below a guidebook page. A tier-2 row is shown with an "OSM only"
@@ -268,11 +272,13 @@ The ingest writes the tier on every row (`row[14]`). The audit accepts either
 host as the source page and blocks a row only when neither exists. No row is
 blocked for a missing source URL any more.
 
-The rendered set is 8,914 map points: 504 tier 1, 7,587 tier 2 and 823 tier 3,
-out of 49,430 published. The other 40,156 published rows are sections with a
-page but no map point. 223 rows stay blocked: 111
-duplicate identity, 47 parent closure, 44 known closure, 14 synthetic source
-record, 4 no activity evidence, 3 placeholder name.
+The rendered set is 9,132 map points: 864 tier 1 (504 with a live verdict and
+360 listed OSM-only), 7,445 tier 2 and 823 tier 3, out of 49,430 published. Of
+those, **9,099 are drawn**: the other 33 have only a whole-degree coordinate,
+so they keep their page and their count but are not placed on the globe. The
+remaining 40,298 published rows are sections with a page but no map point. 223
+rows stay blocked: 111 duplicate identity, 47 parent closure, 44 known closure,
+14 synthetic source record, 4 no activity evidence, 3 placeholder name.
 
 ### Scope fix for depth-1 rows
 
@@ -417,8 +423,30 @@ Map points within 0.25° of each family, before and after:
 | Middle Earth (High Desert) | 271 | 1 |
 
 Result: **9,274 published map points**, 39,952 sections under 1,079 crags and
-204 region rows without a point. 8,914 map points ship. The ledger is
-`reports/climbing/hierarchy-fold.json`.
+204 region rows without a point, before the near-duplicate pass below. The fold
+ledger is `reports/climbing/hierarchy-fold.json`.
+
+### Near-duplicate points
+
+Two published map points that share a normalized name and sit within **200 m**
+of each other are the same crag listed twice. The most trustworthy row keeps
+the point: verified, then source, then OSM-only; a fuller row breaks the tie and
+the stable key breaks the last one. Every other row in the group becomes a
+section under the kept row: it keeps its page and its own styles, loses its map
+point, and its styles add to the kept row.
+
+Result on 2026-12-10: **124 groups**, **266 rows**, **142 rows became sections**,
+with no row removed: **9,274 → 9,132 map points**. The group-by-group ledger is
+`reports/climbing/near-duplicate-merges.json`. `npm run climbing:dedupe` runs
+after `npm run climbing:fold`, and a rerun is a no-op because a merged row is no
+longer a map point.
+
+### Display names
+
+The source writes some names as "Palisades, The". The label moves a trailing
+", The" to the front ("The Palisades") and changes nothing else; "Parent, Child"
+names stay as they are. The URL still comes from the source name, so old links
+keep working. 77 map points carry this pattern.
 
 ### Parent admission (tier 3)
 

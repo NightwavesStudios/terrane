@@ -84,6 +84,21 @@ export const SPOT_VERIFICATION_LABELS: Record<SpotVerification, string> = {
 export const OSM_ONLY_LABEL = "OSM only";
 
 /**
+ * True when a row ships without a live access check.
+ *
+ * A tier-2 row cites its OpenStreetMap element; a tier-1 row keeps its own
+ * source page. Both are listed and rank below a verified row, and neither
+ * claims an access check it did not pass. A tier-3 parent already has the
+ * "Source only" badge, so it is not labelled twice.
+ */
+export function showsOsmOnlyBadge(spot: {
+  doabilityVerified: boolean;
+  sourceTier: 1 | 2 | 3 | null;
+}): boolean {
+  return !spot.doabilityVerified && spot.sourceTier !== 3;
+}
+
+/**
  * Label for a parent area admitted on its own source page because its
  * sections ship: no access check of its own is recorded.
  */
@@ -283,7 +298,19 @@ export function cleanSourceName(value: string): string {
     .replace(/^\d+\.\s+/, "")
     .replace(/\s+/g, " ")
     .trim();
-  return cleaned || decoded;
+  return moveTrailingArticle(cleaned || decoded);
+}
+
+/**
+ * Move a trailing article in front of the name, and change nothing else.
+ *
+ * The source writes some names as "Palisades, The". "Parent, Child" names are
+ * a different pattern and stay as they are; only a name whose last part is
+ * exactly "The" is rewritten. The slug still comes from the source name, so an
+ * existing link keeps working.
+ */
+export function moveTrailingArticle(name: string): string {
+  return name.replace(/^(.+),\s+The$/i, "The $1");
 }
 
 function toSpot(row: RawSpot): ClimbingSpot {
@@ -388,22 +415,14 @@ function toSpot(row: RawSpot): ClimbingSpot {
 /* Suppressed rows stay in the shard for the audit, not for the app. An
    unaudited shard has no code and is treated as publishable.
 
-   A tier-1 row still needs the live doability verdict it needed before. A
-   tier-2 row stands on its OpenStreetMap element page and is shipped labelled
-   "OSM only"; it never claims a doability check it did not pass. */
+   A published row ships whether or not it passed the live access check. A row
+   without a verdict is labelled "OSM only" and ranks below a verified row; it
+   keeps its own source page and never claims a check it did not pass. */
 function loadBucket(bucket: number): Promise<RawSpot[]> {
   return loadCatalogueShard<RawSpot, RawSpot[]>(
     `${DATA_ROOT}/${bucket}.json.gz`,
     "climbing area",
-    (rows) =>
-      rows.filter(
-        (row) =>
-          row[10] !== 0 &&
-          (row[17] === 0 ||
-            row[14] === 2 ||
-            row[14] === 3 ||
-            isDoabilityVerified("climbing", String(row[1]))),
-      ),
+    (rows) => rows.filter((row) => row[10] !== 0),
   );
 }
 

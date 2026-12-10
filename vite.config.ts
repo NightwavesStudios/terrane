@@ -39,23 +39,16 @@ const VERIFIED_KEYS: Record<string, Set<string>> = {
  * verdict. This is the server/build half of the gate; the client loaders check
  * the same manifest again so a stale shard cannot bypass it.
  *
- * A climbing tier-2 row is listed from its exact OpenStreetMap element page and
- * is shipped labelled "OSM only"; it never claims a doability verdict. The
- * client loader applies the same rule, so a row cannot be shown twice as
- * stricter than it is.
+ * A climbing row ships when the audit published it. A row without a live
+ * access verdict keeps its own source page and is shipped labelled "OSM only";
+ * it never claims a verdict it did not pass. The client loader applies the same
+ * rule, so a row cannot be hidden by the build but listed by the app.
  */
 function gatedCatalogueRows(route: string, rows: unknown[][]): unknown[][] {
   const verified = VERIFIED_KEYS[route];
   if (!verified) return [];
   if (route === "climbing-spots") {
-    return rows.filter(
-      (row) =>
-        row[10] !== 0 &&
-        (row[17] === 0 ||
-          row[14] === 2 ||
-          row[14] === 3 ||
-          verified.has(String(row[1]))),
-    );
+    return rows.filter((row) => row[10] !== 0);
   }
   return rows.filter((row) => verified.has(String(row[19])));
 }

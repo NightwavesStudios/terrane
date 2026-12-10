@@ -16,22 +16,18 @@ import { SPOT_DISCIPLINE_LABELS } from "./climbingSpots";
  *
  * Source: the 439-extract hierarchy export (`src/data/climbing/`), mapped into
  * the spot shards and audited by `scripts/climbing/apply-spots.mjs`. A row is
- * shown when the audit did not block it and either the doability manifest
- * verified its key (tier 1) or it cites its OpenStreetMap element page (tier 2,
- * labelled "OSM only"). These numbers are the ones the site renders.
+ * shown when the audit did not block it and it owns a map point. A row without
+ * a live access verdict is still shown, labelled "OSM only". These numbers are
+ * the ones the site renders.
  */
 const EXPECTED = {
-  bouldering: 2_872,
-  "single-pitch-climbing": 6_603,
-  "multi-pitch-climbing": 471,
-  "ice-climbing": 151,
+  bouldering: 3_055,
+  "single-pitch-climbing": 6_681,
+  "multi-pitch-climbing": 463,
+  "ice-climbing": 219,
 } as const;
 
 const ROOT = process.cwd();
-const manifest = JSON.parse(
-  readFileSync(path.join(ROOT, "public", "data", "verification.json"), "utf8"),
-);
-const verified = new Set<string>(manifest.verified?.climbing ?? []);
 
 type RawSpot = [
   name: string,
@@ -63,12 +59,9 @@ const buckets: RawSpot[][] = Array.from({ length: 32 }, (_, bucket) =>
   ),
 );
 const rows = buckets.flat();
-const shown = rows.filter(
-  (row) =>
-    row[10] !== 0 &&
-    row[17] !== 0 &&
-    (row[14] === 2 || row[14] === 3 || verified.has(String(row[1]))),
-);
+/* Every published map point ships. A row without a live access verdict keeps
+   its own source page and is labelled OSM only; it is not hidden. */
+const shown = rows.filter((row) => row[10] !== 0 && row[17] !== 0);
 
 function spots() {
   return shown.map((row) => ({
@@ -100,7 +93,7 @@ describe("climbing activities", () => {
 
   it("returns the OSM-only rows at tier 2 with their own citation", () => {
     const tier2 = shown.filter((row) => row[14] === 2);
-    expect(tier2.length).toBe(7_587);
+    expect(tier2.length).toBe(7_445);
     /* Parent areas admitted on their own source page, because their sections
        already ship. They are not access-checked and are not tier 1. */
     expect(rows.filter((row) => row[14] === 3).length).toBe(5_196);

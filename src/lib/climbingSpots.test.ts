@@ -13,6 +13,7 @@ import {
   countSpotsByDiscipline,
   mountainProjectUrl,
   rankSpotsByEvidence,
+  showsOsmOnlyBadge,
   spotDisciplineSummary,
   spotEvidenceOf,
   spotHasDiscipline,
@@ -288,6 +289,21 @@ describe("climbing spot catalogue", () => {
     const osmRow = { name: "B", doabilityVerified: false };
     const otherOsmRow = { name: "C", doabilityVerified: false };
 
+    /* A row with no live verdict shows the OSM-only badge; a tier-3 parent
+       keeps its own "Source only" badge instead. */
+    expect(showsOsmOnlyBadge({ doabilityVerified: false, sourceTier: 1 })).toBe(
+      true,
+    );
+    expect(showsOsmOnlyBadge({ doabilityVerified: false, sourceTier: 2 })).toBe(
+      true,
+    );
+    expect(showsOsmOnlyBadge({ doabilityVerified: false, sourceTier: 3 })).toBe(
+      false,
+    );
+    expect(showsOsmOnlyBadge({ doabilityVerified: true, sourceTier: 1 })).toBe(
+      false,
+    );
+
     expect(spotEvidenceOf(verifiedRow)).toBe("verified");
     expect(spotEvidenceOf(osmRow)).toBe("osm");
     expect(
@@ -312,6 +328,16 @@ describe("climbing spot catalogue", () => {
       "Christmas Tree Pass Bouldering",
     );
     expect(cleanSourceName("7. Garfield Crag")).toBe("Garfield Crag");
+    /* Minimal article fix: only a trailing ", The" moves to the front. */
+    expect(cleanSourceName("Palisades, The")).toBe("The Palisades");
+    expect(cleanSourceName("Buttermilks, The")).toBe("The Buttermilks");
+    expect(cleanSourceName("Gnome Boulder, the")).toBe("The Gnome Boulder");
+    expect(cleanSourceName("Buzetski kanjon, Befana")).toBe(
+      "Buzetski kanjon, Befana",
+    );
+    expect(cleanSourceName("Fünf Gipfel, Nordwestturm")).toBe(
+      "Fünf Gipfel, Nordwestturm",
+    );
     expect(countryName("USA")).toBe("United States");
     expect(countryName("Lao People's Democratic Republic")).toBe("Laos");
     expect(countryName("Wales")).toBe("Wales");
@@ -447,6 +473,18 @@ describe("climbing spot catalogue", () => {
     const osmRow = rows.find((row) => row[14] === 2 && /^ob/.test(row[1]));
     expect(osmRow?.[13]).toMatch(
       /^https:\/\/(?:www\.)?openstreetmap\.org\/(?:node|way|relation)\/\d+$/,
+    );
+  });
+
+  it("keeps the link derived from the source name when the label moves the article", () => {
+    expect(cleanSourceName("Palisades, The")).toBe("The Palisades");
+    /* The path still comes from the source name, so an old link to
+       "palisades-the-…" keeps working after the display fix. */
+    expect(climbingSpotSlug("Palisades, The", "obd440e0c68a70")).toBe(
+      "palisades-the-obd440e0c68a70",
+    );
+    expect(climbingSpotKeyFromSlug("palisades-the-obd440e0c68a70")).toBe(
+      "obd440e0c68a70",
     );
   });
 

@@ -34,7 +34,7 @@ export const CLIMBING_SPOTS_META = {
   facilityBlocked: 0,
   closureBlocked: 91,
   activityUnresolved: 0,
-  roots: 7738,
+  roots: 7596,
   mountainProjectLinked: 29665,
   openBetaLinked: 41136,
   osmElementLinked: 8294,
