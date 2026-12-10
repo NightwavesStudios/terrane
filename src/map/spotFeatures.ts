@@ -1,6 +1,7 @@
 import {
   buildSpotHierarchyStats,
   coordinateQualityOf,
+  mapPointSpots,
   spotRoleLabel,
   type ClimbingSpot,
 } from "../lib/climbingSpots";
@@ -82,10 +83,13 @@ function tierConfig(tier: SpotMapTier): SpotMapTierConfig {
  * their own pages.
  */
 export function buildSpotFeatures(spots: ClimbingSpot[]): SpotFeature[] {
-  const stats = buildSpotHierarchyStats(spots);
+  /* The map draws a marker only for a row that owns a map point. A section of
+     a crag keeps its page and its parent link, but not a point of its own. */
+  const points = mapPointSpots(spots);
+  const stats = buildSpotHierarchyStats(points);
   const duplicateRoots = new Set<string>();
 
-  const roots = spots
+  const roots = points
     .filter((spot) => spot.parentKey === null)
     .sort((left, right) => {
       const a = stats.get(left.key);
@@ -109,7 +113,7 @@ export function buildSpotFeatures(spots: ClimbingSpot[]): SpotFeature[] {
   /* A whole-degree point is a regional default and 0,0 is a missing value;
      neither is precise enough to place on the globe. The records stay in the
      catalogue and in search. */
-  return spots
+  return points
     .filter((spot) => coordinateQualityOf(spot.lat, spot.lon) === "mapped")
     .map((spot) => {
       const hierarchy = stats.get(spot.key);

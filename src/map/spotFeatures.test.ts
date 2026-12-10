@@ -179,4 +179,28 @@ describe("climbing spot globe features", () => {
     expect(bySlug.get("root")?.properties.role).toBe("Regional climbing area");
     expect(bySlug.get("child")?.properties.role).toBe("Crag");
   });
+
+  it("draws the crag and never its section", () => {
+    const crag = spot({
+      key: "crag",
+      slug: "crag",
+      name: "Crag",
+      kind: "area",
+      lat: 33.89129,
+      lon: -84.4413,
+    });
+    const section = spot({
+      key: "section",
+      slug: "section",
+      name: "Section",
+      kind: "crag",
+      parentKey: "crag",
+      mapPoint: false,
+      lat: 33.88695,
+      lon: -84.44285,
+    });
+    const features = buildSpotFeatures([crag, section]);
+    expect(features.map((feature) => feature.properties.name)).toEqual(["Crag"]);
+    expect(features[0].geometry.coordinates).toEqual([-84.4413, 33.89129]);
+  });
 });

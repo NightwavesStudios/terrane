@@ -407,9 +407,28 @@ function loadBucket(bucket: number): Promise<RawSpot[]> {
   );
 }
 
+/**
+ * The rows the map draws: only a place that owns a map point.
+ *
+ * A section keeps its page, its card and its parent link, but it has no marker
+ * of its own. Every consumer that feeds the globe passes its rows through this
+ * function, so a section can never draw a second point.
+ */
+export function mapPointSpots(
+  spots: readonly ClimbingSpot[],
+): ClimbingSpot[] {
+  return spots.filter((spot) => spot.mapPoint);
+}
+
 let allSpots: Promise<ClimbingSpot[]> | null = null;
 
-/** Load all 32 shards once and keep the merged, name-sorted result. */
+/**
+ * Load all 32 shards once and keep the merged, name-sorted result.
+ *
+ * Every published row is returned, sections included, because a section needs
+ * its page, its card and its parent link. The map filters with
+ * `mapPointSpots`; it is the only surface that drops a section.
+ */
 export function loadClimbingSpots(): Promise<ClimbingSpot[]> {
   if (allSpots) return allSpots;
 
@@ -422,8 +441,6 @@ export function loadClimbingSpots(): Promise<ClimbingSpot[]> {
       buckets
         .flat()
         .map(toSpot)
-        /* A section keeps its page but is not a map point or a count. */
-        .filter((spot) => spot.mapPoint)
         .sort((a, b) => collator.compare(a.name, b.name)),
     )
     .catch((error: unknown) => {

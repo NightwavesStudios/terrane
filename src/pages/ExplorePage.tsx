@@ -43,6 +43,7 @@ import {
 } from "../lib/spotMarker";
 import {
   loadClimbingSpots,
+  mapPointSpots,
   spotDisciplineSummary,
   type ClimbingSpot,
   type SpotDiscipline,
@@ -299,9 +300,16 @@ export default function ExplorePage() {
     if (visibleGroups.has("caving")) requestCaves();
   }, [requestCaves, visibleGroups]);
 
+  /* The map and every count beside its labels use the same list: only a place
+     that owns a map point. A section keeps its page, not a marker or a count. */
+  const mapSpots = useMemo(
+    () => mapPointSpots(spots ?? NO_SPOTS),
+    [spots],
+  );
+
   const spotActivityCounts = useMemo(() => {
     const counts = new Map<ActivityId, number>();
-    for (const spot of spots ?? []) {
+    for (const spot of mapSpots) {
       /* Several source styles can fold into one row: a sport-and-trad crag is
          one Single-Pitched Climbing place, not two. */
       const activities = spotActivities(spot.disciplines);
@@ -310,7 +318,7 @@ export default function ExplorePage() {
       }
     }
     return counts;
-  }, [spots]);
+  }, [mapSpots]);
 
   function disciplineTotal(
     group: ActivityGroupId,
@@ -361,7 +369,6 @@ export default function ExplorePage() {
       }),
     [caves, hiddenDisciplines],
   );
-  const mapSpots = spots ?? NO_SPOTS;
   const showCaves = visibleGroups.has("caving") && mapCaves.length > 0;
 
   const mapActivityData = useMemo(() => {
@@ -473,8 +480,8 @@ export default function ExplorePage() {
   }
 
   const spotsBySlug = useMemo(
-    () => new Map((spots ?? []).map((spot) => [spot.slug, spot])),
-    [spots],
+    () => new Map(mapSpots.map((spot) => [spot.slug, spot])),
+    [mapSpots],
   );
   const cavesBySlug = useMemo(
     () => new Map((caves ?? []).map((cave) => [cave.slug, cave])),
