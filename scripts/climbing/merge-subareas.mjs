@@ -172,6 +172,15 @@ function updatePoiReport(published) {
 const rows = loadRows();
 for (const row of rows) while (row.length < 17) row.push(null);
 const published = rows.filter((row) => row[10] !== 0);
+/* A merge removes the child, so its target must be a row the site ships.
+   Otherwise the child's styles vanish with a parent nobody can open. A parent
+   admitted at tier 3 by `admit-parents.mjs` does ship, so it can be a target. */
+const verifiedClimbing = new Set(
+  JSON.parse(readFileSync(MANIFEST_FILE, "utf8")).verified?.climbing ?? [],
+);
+const ships = (row) =>
+  row[10] !== 0 &&
+  (row[14] === 2 || row[14] === 3 || verifiedClimbing.has(String(row[1])));
 const byKey = new Map(published.map((row) => [row[1], row]));
 const childCount = new Map();
 for (const row of published) {
@@ -192,9 +201,14 @@ const isDuplicate = (row) => {
 /* Decide every merge against the hierarchy as it stands before this run. */
 const mergedByKey = new Map();
 let keptForDuplicateParent = 0;
+let keptForHiddenParent = 0;
 for (const child of published) {
   const parent = byKey.get(child[7]);
   if (!parent) continue;
+  if (!ships(parent)) {
+    keptForHiddenParent += 1;
+    continue;
+  }
   const distance = distanceMeters(child, parent);
   const rule = mergeRule(child, parent, childCount.get(child[1]) ?? 0, distance);
   if (!rule) continue;
@@ -353,6 +367,7 @@ function writeMerges(ledger, targetOfThisPass, publishedAfter) {
       mergedThisPass: ledger.length,
       unresolved,
       keptForDuplicateParent,
+      keptForHiddenParent,
       publishedAfter,
       byRule,
     },

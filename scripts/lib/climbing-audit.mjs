@@ -218,7 +218,7 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
   const tierByKey = new Map(
     rows
       .filter((row) => sourcePageByKey.has(row[1]))
-      .map((row) => [row[1], row[14] === 2 ? 2 : 1]),
+      .map((row) => [row[1], row[14] === 3 ? 3 : row[14] === 2 ? 2 : 1]),
   );
   const blockInfo = (row) =>
     blockReason(
@@ -536,6 +536,7 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
     ).length,
     tier1: published.filter((row) => row[14] === 1).length,
     tier2: published.filter((row) => row[14] === 2).length,
+    tier3: published.filter((row) => row[14] === 3).length,
     withDisciplines: published.filter((row) => row[9].length > 0).length,
     withRegion: published.filter((row) => row[3].trim()).length,
     mappedCoordinates: coordinates.mapped,

@@ -21,10 +21,10 @@ import { SPOT_DISCIPLINE_LABELS } from "./climbingSpots";
  * labelled "OSM only"). These numbers are the ones the site renders.
  */
 const EXPECTED = {
-  bouldering: 16_270,
-  "single-pitch-climbing": 22_488,
+  bouldering: 19_570,
+  "single-pitch-climbing": 25_594,
   "multi-pitch-climbing": 514,
-  "ice-climbing": 255,
+  "ice-climbing": 366,
 } as const;
 
 const ROOT = process.cwd();
@@ -61,14 +61,16 @@ const buckets: RawSpot[][] = Array.from({ length: 32 }, (_, bucket) =>
 );
 const rows = buckets.flat();
 const shown = rows.filter(
-  (row) => row[10] !== 0 && (row[14] === 2 || verified.has(String(row[1]))),
+  (row) =>
+    row[10] !== 0 &&
+    (row[14] === 2 || row[14] === 3 || verified.has(String(row[1]))),
 );
 
 function spots() {
   return shown.map((row) => ({
     key: String(row[1]),
     disciplines: (row[9] ?? []).map(([id, count]) => ({ id, count })),
-    sourceTier: row[14] === 2 ? 2 : null,
+    sourceTier: row[14] === 2 ? 2 : row[14] === 3 ? 3 : null,
   }));
 }
 
@@ -94,6 +96,9 @@ describe("climbing activities", () => {
   it("returns the OSM-only rows at tier 2 with their own citation", () => {
     const tier2 = shown.filter((row) => row[14] === 2);
     expect(tier2.length).toBe(8_294);
+    /* Parent areas admitted on their own source page, because their sections
+       already ship. They are not access-checked and are not tier 1. */
+    expect(rows.filter((row) => row[14] === 3).length).toBe(4_914);
     for (const row of tier2) {
       expect(String(row[13])).toMatch(
         /^https:\/\/(?:www\.)?openstreetmap\.org\/(?:node|way|relation)\/\d+$/,

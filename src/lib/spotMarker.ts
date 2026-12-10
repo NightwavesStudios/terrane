@@ -1,5 +1,5 @@
 import type { ActivityId } from "../types/activity";
-import { spotSlices, type DisciplineSlice } from "./climbingActivities";
+import { spotSlices } from "./climbingActivities";
 
 /**
  * The four climbing disciplines a map marker can paint, and their colours.
@@ -55,7 +55,10 @@ export interface MarkerSegment {
   weight: number;
   /** The spot pie's own share, in 0 to 1. */
   share: number;
-  /** The same share in whole percent, so every segment is at least 1%. */
+  /**
+   * The same share in percent, rounded once to one decimal for display. No
+   * floor: a 0.25% wedge prints as 0.3%, and the drawn angle stays exact.
+   */
   percent: number;
 }
 
@@ -80,35 +83,9 @@ export function spotMarkerCodeColor(code: string): string {
   return discipline ? CLIMBING_MARKER_COLORS[discipline] : CLIMBING_MARKER_FALLBACK;
 }
 
-/** Shares as whole percent that sum to 100 and never round a segment away. */
-function wholePercents(shares: number[]): number[] {
-  const exact = shares.map((share) => share * 100);
-  const base = exact.map((value) => Math.floor(value));
-  let rest = 100 - base.reduce((sum, value) => sum + value, 0);
-  const byRemainder = exact
-    .map((value, index) => ({ index, remainder: value - Math.floor(value) }))
-    .sort(
-      (left, right) =>
-        right.remainder - left.remainder || left.index - right.index,
-    );
-  for (const entry of byRemainder) {
-    if (rest <= 0) break;
-    base[entry.index] += 1;
-    rest -= 1;
-  }
-  /* A discipline the source records is always drawn: a 3% wedge keeps one
-     percent, and the largest wedge gives that percent back. */
-  for (let index = 0; index < base.length; index += 1) {
-    if (base[index] > 0) continue;
-    let largest = 0;
-    for (let other = 1; other < base.length; other += 1) {
-      if (base[other] > base[largest]) largest = other;
-    }
-    if (base[largest] <= 1) continue;
-    base[largest] -= 1;
-    base[index] += 1;
-  }
-  return base;
+/** One rounding at the end, in percent, for the printed legend. */
+export function sharePercent(share: number): number {
+  return Math.round(share * 1000) / 10;
 }
 
 /**
@@ -116,21 +93,18 @@ function wholePercents(shares: number[]): number[] {
  *
  * This is the spot's own pie, unchanged: the same `spotSlices` call the place
  * page draws. No second weighting lives here, so the marker and the pie cannot
- * drift apart. Only the drawing resolution is new: shares become whole
- * percent, because a 12 px icon cannot show a tenth of a percent.
+ * drift apart. The wedge geometry uses the true weight, so a 1-of-400 wedge is
+ * drawn at 0.25% instead of a forced 1%. The printed percent is rounded once.
  */
 export function spotMarkerSegments(
   styles: Iterable<{ id: string; count: number }>,
 ): MarkerSegment[] {
-  const slices: DisciplineSlice[] = spotSlices(styles);
-  if (!slices.length) return [];
-  const percents = wholePercents(slices.map((slice) => slice.share));
-  return slices.map((slice, index) => ({
+  return spotSlices(styles).map((slice) => ({
     key: slice.key,
     color: spotMarkerColor(slice.key),
     weight: slice.weight,
     share: slice.share,
-    percent: percents[index],
+    percent: sharePercent(slice.share),
   }));
 }
 
@@ -148,14 +122,15 @@ export function spotMarkerIsSplit(segments: readonly MarkerSegment[]): boolean {
 export const SPOT_MARKER_PREFIX = "spot-marker-";
 
 /**
- * The icon id for a split marker: the disciplines in order, then their whole
- * percent, for example `spot-marker-bs/96-4`. MapLibre asks the missing-image
- * resolver for exactly this name, and the resolver draws the wedges.
+ * The icon id for a split marker: the disciplines in order, then their true
+ * weights, for example `spot-marker-bs/50-2`. MapLibre asks the missing-image
+ * resolver for exactly this name, and the resolver divides each weight by the
+ * total, so the wedge angles are the counts themselves.
  */
 export function spotMarkerIconKey(segments: readonly MarkerSegment[]): string {
   const codes = segments.map((segment) => spotMarkerCode(segment.key)).join("");
-  const percents = segments.map((segment) => segment.percent).join("-");
-  return `${SPOT_MARKER_PREFIX}${codes}/${percents}`;
+  const weights = segments.map((segment) => segment.weight).join("-");
+  return `${SPOT_MARKER_PREFIX}${codes}/${weights}`;
 }
 
 /**
@@ -172,8 +147,8 @@ export function spotMarkerBackground(
   let cursor = 0;
   const stops = segments.map((segment) => {
     const from = cursor;
-    cursor += segment.percent;
-    return `${segment.color} ${from}% ${cursor}%`;
+    cursor += segment.share * 100;
+    return `${segment.color} ${Number(from.toFixed(4))}% ${Number(cursor.toFixed(4))}%`;
   });
   return `conic-gradient(${stops.join(", ")})`;
 }

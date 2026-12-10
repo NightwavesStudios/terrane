@@ -481,8 +481,8 @@ when fewer than two published peaks carry it; it is not a separate record.
 > **10 December 2026:** the app catalogue merged 7,155 sub-areas, boulders and
 > single-problem rows into their parent crags and recovered 15,508 rows on an
 > exact Mountain Project area id and slug from the published area sitemap. The
-> app now shows **37,260** climbing points: 28,966 verified tier 1 and 8,294
-> OSM-only. The source-admission figures below describe the 7 December snapshot
+> app now shows **42,174** climbing points: 28,966 verified tier 1, 8,294
+> OSM-only and 4,914 parent areas listed from their own source page. The source-admission figures below describe the 7 December snapshot
 > before those passes. The rule and the per-reason recovery are in
 > [`docs/climbing-data.md`](docs/climbing-data.md).
 

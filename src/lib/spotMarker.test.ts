@@ -56,7 +56,9 @@ const rows: RawSpot[] = Array.from({ length: 32 }, (_, bucket) =>
 ).flat();
 
 const shown = rows.filter(
-  (row) => row[10] !== 0 && (row[14] === 2 || verified.has(String(row[1]))),
+  (row) =>
+    row[10] !== 0 &&
+    (row[14] === 2 || row[14] === 3 || verified.has(String(row[1]))),
 );
 
 function styles(row: RawSpot) {
@@ -110,27 +112,47 @@ describe("climbing marker segments", () => {
     ]);
     expect(segments[0].share).toBeCloseTo(50 / 52, 10);
     expect(segments[1].share).toBeCloseTo(2 / 52, 10);
-    expect(segments.map((segment) => segment.percent)).toEqual([96, 4]);
-    expect(segments.reduce((sum, segment) => sum + segment.percent, 0)).toBe(100);
+    /* One rounding at the end, to one decimal: no floor, no forced 1%. */
+    expect(segments.map((segment) => segment.percent)).toEqual([96.2, 3.8]);
     /* The id the map layer puts in `marker` is the id the icon resolver
-       answers, prefix included: a bare "bs/96-4" would draw nothing. */
-    expect(spotMarkerIconKey(segments)).toBe("spot-marker-bs/96-4");
+       answers, prefix included: a bare "bs/50-2" would draw nothing. The two
+       numbers are the true weights, so the arc is 50/52 of the circle. */
+    expect(spotMarkerIconKey(segments)).toBe("spot-marker-bs/50-2");
     expect(spotMarkerBackground(segments)).toBe(
-      "conic-gradient(#e69f00 0% 96%, #56b4e9 96% 100%)",
+      "conic-gradient(#e69f00 0% 96.1538%, #56b4e9 96.1538% 100%)",
     );
   });
 
-  it("draws every segment the pie draws, so a tiny wedge still shows", () => {
+  it("draws a tiny share at its true angle, with no forced 1%", () => {
+    const segments = spotMarkerSegments([
+      { id: "sport", count: 399 },
+      { id: "ice", count: 1 },
+    ]);
+    expect(segments).toHaveLength(2);
+    /* 1 of 400 is 0.25%: the printed legend says 0.3%, the arc keeps 0.25%,
+       and the largest wedge is 99.75%, not 99%. */
+    expect(segments[1].share).toBeCloseTo(0.0025, 10);
+    expect(segments[1].percent).toBe(0.3);
+    expect(segments[0].percent).toBe(99.8);
+    expect(spotMarkerIconKey(segments)).toBe("spot-marker-si/399-1");
+    expect(spotMarkerBackground(segments)).toBe(
+      "conic-gradient(#56b4e9 0% 99.75%, #cc79a7 99.75% 100%)",
+    );
+  });
+
+  it("rounds each printed share once, and the shares still sum to one", () => {
     const segments = spotMarkerSegments([
       { id: "sport", count: 400 },
       { id: "bouldering", count: 3 },
       { id: "ice", count: 1 },
     ]);
     expect(segments).toHaveLength(3);
-    /* 0.74% and 0.25% would both round to zero; each keeps one percent and
-       the largest wedge gives the two points back. */
-    expect(segments.map((segment) => segment.percent)).toEqual([98, 1, 1]);
-    expect(segments.reduce((sum, segment) => sum + segment.percent, 0)).toBe(100);
+    expect(
+      segments.reduce((sum, segment) => sum + segment.share, 0),
+    ).toBeCloseTo(1, 10);
+    for (const segment of segments) {
+      expect(segment.percent).toBe(Math.round(segment.share * 1000) / 10);
+    }
   });
 });
 
@@ -149,16 +171,12 @@ describe("the marker split equals the place pie split", () => {
         expect(segment.share).toBe(pie[index].share);
         expect(segment.weight).toBe(pie[index].weight);
         expect(segment.color).toBe(spotMarkerColor(pie[index].key));
+        expect(segment.percent).toBe(Math.round(segment.share * 1000) / 10);
       });
       if (marker.length > 1) {
         multiDiscipline += 1;
         if (marker.length !== pie.length) split += 1;
         expect(marker.length).toBeGreaterThan(1);
-      }
-      if (marker.length) {
-        expect(
-          marker.reduce((sum, segment) => sum + segment.percent, 0),
-        ).toBe(100);
       }
     }
     /* The check is only meaningful with real multi-discipline places in it. */

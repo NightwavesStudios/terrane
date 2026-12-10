@@ -84,6 +84,12 @@ export const SPOT_VERIFICATION_LABELS: Record<SpotVerification, string> = {
 export const OSM_ONLY_LABEL = "OSM only";
 
 /**
+ * Label for a parent area admitted on its own source page because its
+ * sections ship: no access check of its own is recorded.
+ */
+export const SOURCE_ONLY_LABEL = "Source only";
+
+/**
  * How a shown row is evidenced in discovery.
  *
  * `verified` passed the live doability check. `osm` is listed from its
@@ -169,8 +175,11 @@ export interface ClimbingSpot {
   openBetaUrl: string | null;
   /** The citation a reader can open: area page or OSM element page. */
   sourceUrl: string | null;
-  /** 1 = guidebook or area page, 2 = OpenStreetMap element page. */
-  sourceTier: 1 | 2 | null;
+  /**
+   * 1 = guidebook or area page, 2 = OpenStreetMap element page,
+   * 3 = parent area admitted on its own source page, no access check.
+   */
+  sourceTier: 1 | 2 | 3 | null;
   /** Passed the live exact doability check; never derived from identity alone. */
   doabilityVerified: boolean;
   /** The exact live page that passed the check, when one exists. */
@@ -195,7 +204,7 @@ type RawSpot = [
   verifiedArticle: string | null,
   hasRecorded: 0 | 1,
   openBetaUrl?: string | null,
-  sourceTier?: 1 | 2 | null,
+  sourceTier?: 1 | 2 | 3 | null,
   mpId?: string | null,
   mpAreaType?: string | null,
 ];
@@ -360,7 +369,8 @@ function toSpot(row: RawSpot): ClimbingSpot {
       )
         ? openBetaUrl
         : null,
-    sourceTier: sourceTier === 2 ? 2 : sourceTier === 1 ? 1 : null,
+    sourceTier:
+      sourceTier === 3 ? 3 : sourceTier === 2 ? 2 : sourceTier === 1 ? 1 : null,
     doabilityVerified: isDoabilityVerified("climbing", key),
     doabilitySource: doabilitySource("climbing", key),
     searchText: `${displayName} ${region} ${displayCountry}`.toLowerCase(),
@@ -381,7 +391,9 @@ function loadBucket(bucket: number): Promise<RawSpot[]> {
       rows.filter(
         (row) =>
           row[10] !== 0 &&
-          (row[14] === 2 || isDoabilityVerified("climbing", String(row[1]))),
+          (row[14] === 2 ||
+            row[14] === 3 ||
+            isDoabilityVerified("climbing", String(row[1]))),
       ),
   );
 }

@@ -38,6 +38,7 @@ let published = 0;
 let shown = 0;
 let tier1Shown = 0;
 let tier2Shown = 0;
+let tier3Shown = 0;
 
 for (let bucket = 0; bucket < 32; bucket += 1) {
   const rows = JSON.parse(
@@ -47,9 +48,11 @@ for (let bucket = 0; bucket < 32; bucket += 1) {
     if (row[10] === 0) continue;
     published += 1;
     const tier2 = row[14] === 2;
-    if (!tier2 && !verified.has(String(row[1]))) continue;
+    const tier3 = row[14] === 3;
+    if (!tier2 && !tier3 && !verified.has(String(row[1]))) continue;
     shown += 1;
-    if (tier2) tier2Shown += 1;
+    if (tier3) tier3Shown += 1;
+    else if (tier2) tier2Shown += 1;
     else tier1Shown += 1;
     const activities = new Set();
     const activityWeights = new Map();
@@ -92,6 +95,7 @@ const result = {
   listed: shown,
   tier1Shown,
   tier2Shown,
+  tier3Shown,
   doabilityVerified: tier1Shown,
   blocked: {
     total: report.counts.suppressed,
@@ -124,7 +128,8 @@ if (process.argv.includes("--write")) {
       `${published.toLocaleString("en-US")} audited, ` +
       `${shown.toLocaleString("en-US")} listed ` +
       `(${tier1Shown.toLocaleString("en-US")} tier 1, ` +
-      `${tier2Shown.toLocaleString("en-US")} tier 2).`,
+      `${tier2Shown.toLocaleString("en-US")} tier 2, ` +
+      `${tier3Shown.toLocaleString("en-US")} tier 3).`,
   );
 } else if (process.argv.includes("--json")) {
   console.log(JSON.stringify(result, null, 2));
@@ -133,7 +138,8 @@ if (process.argv.includes("--write")) {
     `${published.toLocaleString("en-US")} audited rows, ` +
       `${shown.toLocaleString("en-US")} places listed ` +
       `(${tier1Shown.toLocaleString("en-US")} tier 1, ` +
-      `${tier2Shown.toLocaleString("en-US")} tier 2):`,
+      `${tier2Shown.toLocaleString("en-US")} tier 2, ` +
+      `${tier3Shown.toLocaleString("en-US")} tier 3):`,
   );
   for (const [activity, total] of Object.entries(result.activities)) {
     const share = ((result.shares[activity] ?? 0) * 100).toFixed(2);

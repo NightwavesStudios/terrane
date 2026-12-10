@@ -1,0 +1,59 @@
+#!/usr/bin/env node
+/**
+ * Admit the parent rows of climbing groups that already ship.
+ *
+ * A parent can be published yet hidden, because it has no access verdict of its
+ * own. Its sections still ship, so the map shows a heap of sections with no
+ * crag above them. This step admits such a parent at tier 3 ("source only") and
+ * keeps its own name, point, styles and citation. It never copies a child's
+ * counts and never claims a check it did not pass.
+ *
+ * The Mountain Project directory supplies an id and area type where it can. An
+ * ambiguous sitemap name attaches no id; two areas can share a name.
+ *
+ * Usage: node scripts/climbing/admit-parents.mjs
+ */
+import { readFileSync } from "node:fs";
+import path from "node:path";
+import { admitParentRows } from "../lib/climbing-parent-admission.mjs";
+import { loadRows, writeJsonFile, writeShards } from "../lib/climbing-spot-shards.mjs";
+
+const MANIFEST_FILE = "public/data/verification.json";
+const DIRECTORY_FILE = "data/climbing/mp-directory.json";
+const SITEMAP_FILE = "data/climbing/mp-areas.json";
+const REPORT_FILE = "reports/climbing/parent-admission.json";
+
+const manifest = JSON.parse(readFileSync(path.join(process.cwd(), MANIFEST_FILE), "utf8"));
+const shownKeys = new Set((manifest.verified?.climbing ?? []).map(String));
+const directory = JSON.parse(
+  readFileSync(path.join(process.cwd(), DIRECTORY_FILE), "utf8"),
+).areas;
+const sitemap = JSON.parse(
+  readFileSync(path.join(process.cwd(), SITEMAP_FILE), "utf8"),
+).areas;
+
+const rows = loadRows();
+for (const row of rows) while (row.length < 17) row.push(null);
+const { admitted, ambiguous, counts } = admitParentRows({
+  rows,
+  shownKeys,
+  directory,
+  sitemap,
+});
+
+writeShards(rows);
+writeJsonFile(REPORT_FILE, {
+  generatedAt: new Date().toISOString().slice(0, 10),
+  rule:
+    "A published parent row that does not ship, and that holds at least two published direct children that do ship, is admitted at tier 3 (source only). It keeps its own name, point, styles and citation. A Mountain Project id and area type attach from the mirrored directory, or from a sitemap name that is unique. An ambiguous sitemap name attaches no id.",
+  counts,
+  ambiguous,
+  rows: admitted,
+});
+console.log(
+  `Admitted ${counts.admitted.toLocaleString("en-US")} parent rows of ` +
+    `${counts.families.toLocaleString("en-US")} section families ` +
+    `(${counts.directoryId} directory id, ${counts.directoryName} directory name, ` +
+    `${counts.sitemapUnique} sitemap name, ${counts.sitemapAmbiguous} ambiguous name, ` +
+    `${counts.ownSource} own source); ${counts.shownChildren.toLocaleString("en-US")} shown sections now have a parent.`,
+);

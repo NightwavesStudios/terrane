@@ -37,7 +37,7 @@ type RawSpot = [
   verifiedArticle: string | null,
   hasRecorded: 0 | 1,
   openBetaUrl: string | null,
-  sourceTier: 1 | 2 | null,
+  sourceTier: 1 | 2 | 3 | null,
   mpId: string | null,
   mpAreaType: string | null,
 ];
@@ -171,8 +171,21 @@ describe("climbing spot catalogue", () => {
         ) {
           return `${key}: invalid source page`;
         }
-        if (auditCode !== 0 && sourceTier !== 1 && sourceTier !== 2) {
+        if (
+          auditCode !== 0 &&
+          sourceTier !== 1 &&
+          sourceTier !== 2 &&
+          sourceTier !== 3
+        ) {
           return `${key}: bad source tier`;
+        }
+        if (
+          sourceTier === 3 &&
+          !/^https:\/\/(?:openbeta\.io\/area\/|www\.mountainproject\.com\/area\/)/i.test(
+            String(openBetaUrl),
+          )
+        ) {
+          return `${key}: tier 3 without a climbing area page`;
         }
         if (
           sourceTier === 2 &&

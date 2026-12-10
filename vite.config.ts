@@ -49,7 +49,9 @@ function gatedCatalogueRows(route: string, rows: unknown[][]): unknown[][] {
   if (!verified) return [];
   if (route === "climbing-spots") {
     return rows.filter(
-      (row) => row[10] !== 0 && (row[14] === 2 || verified.has(String(row[1]))),
+      (row) =>
+        row[10] !== 0 &&
+        (row[14] === 2 || row[14] === 3 || verified.has(String(row[1]))),
     );
   }
   return rows.filter((row) => verified.has(String(row[19])));

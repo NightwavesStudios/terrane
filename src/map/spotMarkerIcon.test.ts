@@ -61,17 +61,17 @@ function stubCanvas(): DrawnWedge[] {
 describe("split marker image", () => {
   it("draws one wedge per discipline, in the marker's own order", () => {
     const wedges = stubCanvas();
-    expect(spotMarkerImage("spot-marker-bs/96-4")).not.toBeNull();
+    expect(spotMarkerImage("spot-marker-bs/50-2")).not.toBeNull();
     expect(wedges.map((wedge) => wedge.color)).toEqual(["#e69f00", "#56b4e9"]);
     const total = wedges.reduce((sum, wedge) => sum + wedge.sweep, 0);
     expect(total).toBeCloseTo(Math.PI * 2, 6);
-    expect(wedges[0].sweep / total).toBeCloseTo(0.96, 6);
-    expect(wedges[1].sweep / total).toBeCloseTo(0.04, 6);
+    expect(wedges[0].sweep / total).toBeCloseTo(50 / 52, 10);
+    expect(wedges[1].sweep / total).toBeCloseTo(2 / 52, 10);
   });
 
   it("draws three disciplines with their own shares", () => {
     const wedges = stubCanvas();
-    expect(spotMarkerImage("spot-marker-smx/50-25-25")).not.toBeNull();
+    expect(spotMarkerImage("spot-marker-smx/2-1-1")).not.toBeNull();
     expect(wedges.map((wedge) => wedge.color)).toEqual([
       "#56b4e9",
       "#009e73",
@@ -85,9 +85,11 @@ describe("split marker image", () => {
 
   it("refuses a key without the prefix or without segments", () => {
     stubCanvas();
-    expect(spotMarkerImage("bs/96-4")).toBeNull();
+    expect(spotMarkerImage("bs/50-2")).toBeNull();
     expect(spotMarkerImage("spot-marker-")).toBeNull();
     expect(spotMarkerImage("spot-marker-bs")).toBeNull();
     expect(spotMarkerImage("spot-marker-bs/0-100")).toBeNull();
+    /* A 1-of-400 wedge is drawn, not rounded away. */
+    expect(spotMarkerImage("spot-marker-si/399-1")).not.toBeNull();
   });
 });

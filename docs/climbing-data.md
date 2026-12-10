@@ -214,25 +214,27 @@ What the audit does, unchanged from the OpenBeta sync:
   public-access source). A tier-2 row is listed from its OpenStreetMap element
   page and skips that manifest; the approved decision below covers it.
 
-Result on 2026-12-10: 49,430 published (41,136 tier 1 and 8,294 tier 2), 223
+Result on 2026-12-10: 49,430 published (41,136 tier 1, 8,294 tier 2 and 4,914
+tier 3 parent areas), 223
 blocked, after 7,155 sector, sub-area, boulder and single-problem rows were
 folded into their parents. Blocked: 111 duplicate identities, 47 children of a
 closed parent, 44 known closures, 14 synthetic source rows, 4 with no activity
 evidence and 3 placeholder names. `reports/climbing/app-catalogue.json` holds
 the counts for the current build.
 
-The site shows 37,260 of them (28,966 tier 1 and 8,294 tier 2). The four
+The site shows 42,174 of them (28,966 tier 1, 8,294 tier 2 and 4,914 tier 3
+parent areas; see "Parent admission" below). The four
 activity counts on the site come from that set:
 
 | Activity | Places | Source styles folded in |
 | --- | ---: | --- |
-| Bouldering | 16,270 | `bouldering`, deep-water solo |
-| Single-Pitched Climbing | 22,488 | `sport`, `trad`, top rope |
+| Bouldering | 19,570 | `bouldering`, deep-water solo |
+| Single-Pitched Climbing | 25,594 | `sport`, `trad`, top rope |
 | Multi-Pitch Climbing | 514 | `multipitch` (OSM tag), aid |
-| Ice | 255 | `ice`, `mixed` |
+| Ice | 366 | `ice`, `mixed` |
 
 These are "areas you can do X" counts. Each area counts once per activity, so
-no count can exceed the 37,260 shown areas, and none of them is a share.
+no count can exceed the 42,174 shown areas, and none of them is a share.
 
 Two runs of `apply-spots.mjs` write byte-identical shards, meta and report.
 With the merge, attach and recovery stages fixed, two consecutive spot builds
@@ -257,8 +259,9 @@ The ingest writes the tier on every row (`row[14]`). The audit accepts either
 host as the source page and blocks a row only when neither exists. No row is
 blocked for a missing source URL any more.
 
-The rendered set is 37,260 places: 28,966 tier 1 and 8,294 tier 2, out of
-49,430 published (41,136 tier 1, 8,294 tier 2). 223 rows stay blocked: 111
+The rendered set is 42,174 places: 28,966 tier 1, 8,294 tier 2 and 4,914 tier 3,
+out of 49,430 published (41,136 tier 1, 8,294 tier 2, 4,914 tier 3). 223 rows
+stay blocked: 111
 duplicate identity, 47 parent closure, 44 known closure, 14 synthetic source
 record, 4 no activity evidence, 3 placeholder name.
 
@@ -370,6 +373,47 @@ id, 55 of them by this name-plus-location match (the rest came from OpenBeta).
 the per-country table: rows, mirrored directory areas, matched, unmatched on
 our side and unmatched on theirs, plus the countries with thin coverage.
 
+### Parent admission (tier 3)
+
+A parent row can be published and still not ship: it has no access verdict of
+its own. Its sections ship, so the map showed a heap of sections with no crag
+above them. `scripts/climbing/admit-parents.mjs` admits such a parent at tier 3
+when it holds at least two published direct children that already ship on their
+own evidence (tier 1 verified or tier 2 OSM-only). The row keeps its own name,
+point, style totals and citation. Nothing is copied from the children, no climb
+total is invented and no check is claimed. The page shows the "Source only"
+badge. A parent admitted by this rule cannot pull its own parent in: only a
+section that ships on its own evidence counts, so the rule cannot walk up to a
+continent.
+
+The Mountain Project directory supplies an id when it can: a mirrored name and
+point within 300 m, or a sitemap name that is unique. An ambiguous name attaches
+no id, because two areas can share it.
+
+Mountain Project area **107134105** (`the-palisades`) is the worked example:
+
+- It is **not** in the mirrored directory (the 34,992 OpenBeta-linked areas).
+  Only the published sitemap lists its id and slug, so there is no directory
+  point or area type to copy.
+- Our own row for the place is **Palisades, The** (`obd440e0c68a70`) at
+  33.89129, -84.4413, with 104 recorded climbs and no Mountain Project id. The
+  access gate hid it, so its ten sections (Bamboo Forest Area, Mangler Area,
+  Palisades North, Riverside Cliffs Area, ...) shipped without a parent point.
+- `the-palisades` is shared by two sitemap areas: 107134105 (Greater Atlanta)
+  and 123911131 (San Francisco Bay). Attaching either id would be a guess, so
+  the row is admitted on its own OpenBeta page and carries no Mountain Project
+  id.
+
+Result: **4,914 parent areas admitted**, covering **27,366 shown sections**:
+17 with a directory id, 7 with a directory name, 3,561 with a unique sitemap
+name, 957 with an ambiguous name (no id attached) and 372 on their own source
+page only. The ledger is `reports/climbing/parent-admission.json`.
+
+A merge target must now ship (tier 1 verified, tier 2 OSM-only or tier 3
+admitted). A hidden parent would take the child's styles off the map, so the
+child keeps its own point; the merge ledger counts those as
+`keptForHiddenParent`.
+
 ### Named gap: multi-pitch and ice
 
 Multi-pitch cannot be inferred from an area type. Mountain Project does not
@@ -379,7 +423,7 @@ accepts is the OpenStreetMap `climbing:multipitch` tag, and every tier-2 row
 that carries it is already shown. Multi-pitch therefore stays at 514 points
 and does not grow with the recovery.
 
-Ice grew from 215 to 255 points: the merge kept ice weights on the parent, and
+Ice grew from 215 to 366 points: the merge kept ice weights on the parent, and
 recovery exposed 57 numeric-key rows whose only missing evidence was the
 unchecked area page. The 692 ice rows still held back have no Mountain Project
 id, so no exact directory page exists for them. The next harvest must target

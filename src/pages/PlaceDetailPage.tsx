@@ -17,6 +17,7 @@ import {
   loadClimbingSpotChildren,
   loadClimbingSpotTrail,
   OSM_ONLY_LABEL,
+  SOURCE_ONLY_LABEL,
   SPOT_COORDINATE_LABELS,
   spotDisciplineDetail,
   spotDisciplineSummary,
@@ -383,6 +384,27 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
             No guidebook or area page is recorded for this place. Its location
             comes from the OpenStreetMap element under ODbL. It is not checked
             for access.
+          </span>
+        </p>
+      ) : null}
+
+      {spot.sourceTier === 3 ? (
+        <p className="osm-only">
+          <span className="osm-only__badge">{SOURCE_ONLY_LABEL}</span>
+          {spot.sourceUrl ? (
+            <a
+              href={spot.sourceUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="spot-verification__source"
+            >
+              Climbing source page <Icon name="arrow" size={12} />
+            </a>
+          ) : null}
+          <span>
+            This area is the parent of places that are shown. It is listed from
+            its own source page; no access check is recorded for the parent
+            itself.
           </span>
         </p>
       ) : null}

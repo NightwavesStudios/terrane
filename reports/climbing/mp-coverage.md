@@ -9,10 +9,10 @@ Rule: A row and a mirrored directory area match when they are in the same countr
 - Directory areas: **83,062** (published area sitemap)
 - Directory areas with a mirrored name, point and type: **34,992**
 - Published rows: **49,430**
-- Rows with a Mountain Project id: **29,720**
+- Rows with a Mountain Project id: **33,287**
 - Rows matched by name and location in the committed ledger: **55** (0 new this pass)
-- Rows with no Mountain Project id: **19,710**
-- Directory areas with no row: **53,661**
+- Rows with no Mountain Project id: **16,143**
+- Directory areas with no row: **50,105**
 - Directory areas with no mirrored country: **48,480**
 
 ## Per-country coverage
@@ -21,7 +21,7 @@ The country column comes from the OpenBeta mirror. A directory area with no mirr
 
 | Country | Rows | Mirrored MP directory areas | Rows with an MP id | Matched by name + location | Rows without an MP id | Directory areas with no row |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| United States of America | 37866 | 34992 | 29720 | 55 | 8146 | 5272 |
+| United States of America | 37866 | 34992 | 33287 | 3623 | 4579 | 5272 |
 | Albania | 1 | 0 | 0 | 0 | 1 | 0 |
 | Andorra | 2 | 0 | 0 | 0 | 2 | 0 |
 | Argentina | 11 | 0 | 0 | 0 | 11 | 0 |
