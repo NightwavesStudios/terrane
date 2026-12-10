@@ -8,7 +8,9 @@ import {
 import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { ALL_PEAKS } from "../data/catalogue";
+import { ALPINE_COUNT } from "./alpine";
 import { CATALOGUE_COUNTS } from "./catalogueCounts";
+import { FERRATA_COUNT } from "./ferrata";
 import { PEAK_AREAS } from "./peakAreas";
 
 interface VerificationReport {
@@ -93,7 +95,11 @@ describe("catalogue-wide POI verification", () => {
     }
     expect(report.totals.published).toBeGreaterThan(70_000);
     expect(report.totals.quarantined).toBeGreaterThan(0);
-    expect(report.samples.published).toHaveLength(6);
+    /* One spot check per shipped family, including the via ferrata and alpine
+       catalogues that replaced the old via-ferrata activity layer. */
+    expect(
+      report.samples.published.map((sample) => sample.category).sort(),
+    ).toEqual(["activity", "alpine", "cave", "climbing", "ferrata", "peak", "trail"]);
     expect(report.samples.quarantined.length).toBeGreaterThanOrEqual(3);
   });
 
@@ -118,6 +124,8 @@ describe("catalogue-wide POI verification", () => {
       CATALOGUE_COUNTS.cave,
     );
     expect(ALL_PEAKS).toHaveLength(report.categories.peaks.published);
+    expect(report.categories.ferrata.published).toBe(FERRATA_COUNT);
+    expect(report.categories.alpine.published).toBe(ALPINE_COUNT);
     expect(PEAK_AREAS.length).toBeLessThanOrEqual(
       report.categories.ranges.seen,
     );

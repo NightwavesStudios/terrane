@@ -1,36 +1,36 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "rulesVersion": 1,
   "method": "Deterministic evidence gate over the source snapshots and generated audit shards. The activity bundles are regenerated from accepted records; climbing, cave and summit rules are evaluated over their audited rows. No source is fetched.",
   "totals": {
-    "seen": 163806,
-    "published": 88886,
-    "quarantined": 74920
+    "seen": 157178,
+    "published": 82265,
+    "quarantined": 74913
   },
   "categories": {
     "climbing": {
       "seen": 49653,
       "published": 49430,
       "quarantined": 223,
-      "verified": 461,
-      "recorded": 56578,
+      "verified": 451,
+      "recorded": 49430,
       "sourceOnly": 0,
       "reasons": {
         "climbing:known_closure_or_no_access": 44,
-        "climbing:blocked_by_source_rule": 121,
+        "climbing:blocked_by_source_rule": 114,
         "climbing:parent_known_closure_or_no_access": 47,
         "climbing:synthetic_source_record": 14,
         "climbing:no_activity_evidence": 4
       }
     },
     "activities": {
-      "seen": 29101,
-      "published": 29089,
+      "seen": 27104,
+      "published": 27092,
       "quarantined": 12,
-      "curated": 1132,
-      "generated": 27957,
-      "countries": 141,
+      "curated": 990,
+      "generated": 26102,
+      "countries": 139,
       "reasons": {
         "activity:generic_activity_name": 4,
         "activity:generic_feature_name": 7,
@@ -64,6 +64,18 @@
       "published": 291,
       "quarantined": 0,
       "reasons": {}
+    },
+    "ferrata": {
+      "seen": 2061,
+      "published": 2061,
+      "quarantined": 0,
+      "reasons": {}
+    },
+    "alpine": {
+      "seen": 463,
+      "published": 463,
+      "quarantined": 0,
+      "reasons": {}
     }
   },
   "reasons": {
@@ -71,7 +83,7 @@
     "cave:cave_name_or_feature_invalid": 22038,
     "cave:cave_identity_needs_review": 7317,
     "peak:no_ascent_activity": 3888,
-    "climbing:blocked_by_source_rule": 121,
+    "climbing:blocked_by_source_rule": 114,
     "climbing:parent_known_closure_or_no_access": 47,
     "climbing:known_closure_or_no_access": 44,
     "cave:cave_sensitive": 15,
@@ -100,11 +112,18 @@
         "sourceUrl": "https://en.wikipedia.org/wiki/West_Coast_Trail"
       },
       {
-        "category": "via ferrata",
+        "category": "ferrata",
         "id": "via-ferrata-ivano-dibona",
         "name": "Via Ferrata Ivano Dibona",
-        "evidence": "OpenStreetMap via ferrata structure (audit source) (osm_via_ferrata_structure)",
-        "sourceUrl": null
+        "evidence": "OpenStreetMap osm:highway=via_ferrata (corroborated)",
+        "sourceUrl": "https://www.openstreetmap.org/way/364799965"
+      },
+      {
+        "category": "alpine",
+        "id": "denali",
+        "name": "Denali",
+        "evidence": "Wikidata summit item Q130018 OpenBeta documented routes (verified)",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Denali"
       },
       {
         "category": "climbing",
@@ -158,34 +177,31 @@
     "activityQuarantinedAbsentFromBundles": 12,
     "activityQuarantinedAbsentFromIndex": 12,
     "activityQuarantineLeaks": 0,
-    "climbingRowsInSourceShards": 56808,
-    "climbingPublishedRows": 56578,
-    "climbingQuarantinedRowsRetainedForAudit": 230,
+    "climbingRowsInSourceShards": 49653,
+    "climbingPublishedRows": 49430,
+    "climbingQuarantinedRowsRetainedForAudit": 223,
     "caveQuarantinedSystems": 70776,
-    "peakQuarantinedObjectives": 3902
+    "peakQuarantinedObjectives": 3902,
+    "ferrataCatalogueRows": 2061,
+    "alpineCatalogueRows": 463
   },
   "rules": {
     "climbing": "Published rows must be verified by an exact English Wikipedia article plus a Wikidata point within 2 km in a climbing-area or climbable-landform category, carry a recorded OpenBeta climb, be an activity container with a published child, or be a source-only row with a numeric Mountain Project directory id. Synthetic OpenBeta UUID leaves with no recorded or child activity, known closures, facility/tour products and unusable rows are quarantined.",
     "activities": "A published activity place needs a specific place name (not a tag token or a generic feature class), at least one supported activity, a usable coordinate, and activity evidence: an OpenStreetMap tag that directly encodes the activity for generated records, a Wikipedia/official/specialist source for curated records, or a mapped via ferrata structure. Generic water bodies, settlements, unnamed features, facilities and bookings are quarantined, never published.",
     "caves": "A published cave system needs a specific non-generic name, a stable OSM element or Wikidata/Wikipedia identity, and positive public-access evidence (Wikidata show-cave class or explicit visitor text). Generic, unnamed, non-cave, duplicate, sensitive and access-unknown/closed systems are quarantined.",
     "peaks": "A published summit needs a specific name, a usable coordinate and a named publisher-list or Wikidata source. The range index is derived from those sourced summits; it is not an independent POI and no surveyed boundary is claimed.",
-    "ranges": "A published range is a label shared by at least two sourced, mapped summits. It has no separate source or boundary claim; quarantining a summit removes it from the derived range membership."
+    "ranges": "A published range is a label shared by at least two sourced, mapped summits. It has no separate source or boundary claim; quarantining a summit removes it from the derived range membership.",
+    "ferrata": "A published via ferrata route has an id, a name, a point and OpenStreetMap ferrata evidence. The via ferrata build gate (validate:ferrata) holds the field rules; this gate re-reads the same shards through the client loader rules and spot-checks one route.",
+    "alpine": "A published alpine objective has an id, a name, a point, a Wikidata mountain identity and at least one documented ascent. The alpine build gate (validate:alpine) holds the field rules; this gate re-reads the same objective shards through the client loader rules and spot-checks one objective."
   },
-  "regressions": [
-    {
-      "kind": "quarantine_count_rise",
-      "previous": 74837,
-      "current": 74920,
-      "delta": 83,
-      "note": "More records were quarantined than in the previous run."
-    }
-  ],
+  "regressions": [],
   "limitations": [
     "The gate is deterministic source triage, not a field visit, legal-access check, route guide or safety rating.",
     "Climbing identity verification is exact-title Wikipedia/Wikidata evidence; source-only numeric Mountain Project rows are directory evidence, not route counts.",
     "Cave public access is Wikidata show-cave class or explicit visitor text; it is not a current opening-hours check.",
     "Activity evidence for generated records is the OpenStreetMap tag that encodes the activity; it is not a field check. Curated records use Wikipedia, official or specialist sources.",
     "A quarantined record remains in its raw source and, for climbing/caves, in the audit shard with code 0 so the decision is reproducible; the client loads only the published set.",
-    "Peaks are a sourced summit index; mountain ranges are labels shared by at least two sourced summits, not surveyed boundaries."
+    "Peaks are a sourced summit index; mountain ranges are labels shared by at least two sourced summits, not surveyed boundaries.",
+    "Via ferrata and alpine rows are admitted by their own build gates (validate:ferrata, validate:alpine). This gate re-reads the same shards through the client loader rules and spot-checks one record of each; it does not re-derive their field evidence."
   ]
 }

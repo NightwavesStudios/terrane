@@ -280,9 +280,11 @@ npm run audit:caves
 ```
 
 `verify:pois` reads committed sources and regenerates activity bundles. It is
-deterministic and fast enough for CI. `--fail-on-regression` compares against
-the last committed `data/poi-verification-report.json`, so a fresh CI checkout
-still catches a published-count drop or quarantine rise. The live audits are
+deterministic and fast enough for CI. Its totals include the via ferrata and
+alpine catalogues, which it reads through the client loader rules.
+`--fail-on-regression` compares against the last committed
+`data/poi-verification-report.json`, so a fresh CI checkout still catches a
+published-count drop or quarantine rise. The live audits are
 deliberately not in the general CI path because they re-fetch thousands of
 sources.
 

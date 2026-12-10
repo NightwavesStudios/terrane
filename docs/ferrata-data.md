@@ -16,6 +16,11 @@ holds the counts and the sources. There is no second ferrata source: the older
 via-ferrata rows in `data/activity-osm-places.json` and their generated activity
 outputs are no longer shipped. That source file stays for the audit trail.
 
+The catalogue-wide POI gate (`npm run verify:pois`) reads these shards through
+the same row rules as the client loader, counts them in its totals and
+spot-checks one published route against its OpenStreetMap element. The field
+rules stay in `npm run validate:ferrata`.
+
 Licence: OpenStreetMap data is ODbL 1.0 (© OpenStreetMap contributors). The SAT
 Trentino extract is ODbL 1.0. The source table below has the links.
 

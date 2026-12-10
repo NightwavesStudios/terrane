@@ -12,7 +12,9 @@
  * It does not fetch or change the raw source snapshots. Climbing, cave and
  * summit identity/access audits remain their own scripts; this run verifies
  * that their published sets satisfy the catalogue rule and checks that no
- * quarantined activity record reaches a client payload.
+ * quarantined activity record reaches a client payload. The via ferrata and
+ * alpine catalogues are read through the client loader's row rules, so their
+ * published counts are part of the totals and a broken shard fails the gate.
  *
  * Usage:
  *   node scripts/verify-poi-catalogue.mjs
@@ -31,6 +33,10 @@ import {
   activityVerdict,
 } from "./lib/poi-evidence.mjs";
 import { auditClimbingRows } from "./lib/climbing-audit.mjs";
+import {
+  loadAlpineCatalogue,
+  loadFerrataCatalogue,
+} from "./lib/ferrata-alpine-catalogue.mjs";
 import {
   formatNumber,
   importBundledModule,
@@ -66,6 +72,10 @@ const CATEGORY_RULES = {
     "A published summit needs a specific name, a usable coordinate and a named publisher-list or Wikidata source. The range index is derived from those sourced summits; it is not an independent POI and no surveyed boundary is claimed.",
   ranges:
     "A published range is a label shared by at least two sourced, mapped summits. It has no separate source or boundary claim; quarantining a summit removes it from the derived range membership.",
+  ferrata:
+    "A published via ferrata route has an id, a name, a point and OpenStreetMap ferrata evidence. The via ferrata build gate (validate:ferrata) holds the field rules; this gate re-reads the same shards through the client loader rules and spot-checks one route.",
+  alpine:
+    "A published alpine objective has an id, a name, a point, a Wikidata mountain identity and at least one documented ascent. The alpine build gate (validate:alpine) holds the field rules; this gate re-reads the same objective shards through the client loader rules and spot-checks one objective.",
 };
 
 function climbingReason(row, result, parentKeysWithChildren) {
@@ -470,6 +480,22 @@ async function main() {
     reasons: countReasons(caves.records, "cave"),
   };
 
+  const ferrata = await loadFerrataCatalogue(ROOT);
+  const ferrataCounts = {
+    seen: ferrata.routes.length,
+    published: ferrata.routes.length,
+    quarantined: 0,
+    reasons: {},
+  };
+
+  const alpine = await loadAlpineCatalogue(ROOT);
+  const alpineCounts = {
+    seen: alpine.objectives.length,
+    published: alpine.objectives.length,
+    quarantined: 0,
+    reasons: {},
+  };
+
   const peakModule = await loadPeaks();
   const peakData = loadPeakData(peakModule);
   const { peakRecords, rangeRecords } = peakData;
@@ -488,19 +514,25 @@ async function main() {
       activityCounts.seen +
       caveCounts.seen +
       peakCounts.seen +
-      rangeCounts.seen,
+      rangeCounts.seen +
+      ferrataCounts.seen +
+      alpineCounts.seen,
     published:
       climbingCounts.published +
       activityCounts.published +
       caveCounts.published +
       peakCounts.published +
-      rangeCounts.published,
+      rangeCounts.published +
+      ferrataCounts.published +
+      alpineCounts.published,
     quarantined:
       climbingCounts.quarantined +
       activityCounts.quarantined +
       caveCounts.quarantined +
       peakCounts.quarantined +
-      rangeCounts.quarantined,
+      rangeCounts.quarantined +
+      ferrataCounts.quarantined +
+      alpineCounts.quarantined,
   };
   if (totals.seen !== totals.published + totals.quarantined) {
     throw new Error(
@@ -535,7 +567,65 @@ async function main() {
   };
   addActivitySample("boundary-waters-canoe-area-wilderness", "activity");
   addActivitySample("west-coast-trail", "trail");
-  addActivitySample("via-ferrata-ivano-dibona", "via ferrata");
+
+  /* The old via-ferrata activity row is gone from the activity layer; the
+     route itself now ships in the ferrata catalogue. The two new catalogues
+     each resolve one published record, so a broken shard or loader rule fails
+     the gate instead of passing on a smaller sample. */
+  const ferrataRoute = ferrata.routes.find(
+    (route) => route.slug === "via-ferrata-ivano-dibona",
+  );
+  if (!ferrataRoute) {
+    throw new Error(
+      "Expected published ferrata via-ferrata-ivano-dibona was not found.",
+    );
+  }
+  if (!ferrataRoute.osm) {
+    throw new Error(
+      `Ferrata spot check ${ferrataRoute.slug} has no OSM element to cite.`,
+    );
+  }
+  samples.published.push({
+    category: "ferrata",
+    id: ferrataRoute.slug,
+    name: ferrataRoute.name,
+    evidence: `OpenStreetMap ${ferrataRoute.evidence.join(", ")} (${ferrataRoute.verification})`,
+    sourceUrl: `https://www.openstreetmap.org/${ferrataRoute.osm.type}/${ferrataRoute.osm.id}`,
+  });
+
+  const alpineObjective = alpine.objectives.find(
+    (objective) => objective.slug === "denali",
+  );
+  if (!alpineObjective) {
+    throw new Error("Expected published alpine objective denali was not found.");
+  }
+  const alpineSourceUrl =
+    alpineObjective.wikipedia ??
+    (alpineObjective.qid
+      ? `https://www.wikidata.org/wiki/${alpineObjective.qid}`
+      : null);
+  if (!alpineSourceUrl) {
+    throw new Error(
+      `Alpine spot check ${alpineObjective.slug} has no source page to cite.`,
+    );
+  }
+  samples.published.push({
+    category: "alpine",
+    id: alpineObjective.slug,
+    name: alpineObjective.name,
+    evidence: [
+      alpineObjective.qid
+        ? `Wikidata summit item ${alpineObjective.qid}`
+        : null,
+      alpineObjective.sources.includes("openbeta")
+        ? "OpenBeta documented routes"
+        : null,
+      `(${alpineObjective.verification})`,
+    ]
+      .filter(Boolean)
+      .join(" "),
+    sourceUrl: alpineSourceUrl,
+  });
 
   const castleton = climbing.rows.find((row) => row[0] === "Castleton Tower");
   if (castleton) {
@@ -614,6 +704,8 @@ async function main() {
       caves: caveCounts,
       peaks: peakCounts,
       ranges: rangeCounts,
+      ferrata: ferrataCounts,
+      alpine: alpineCounts,
     },
     reasons: mergeCounts(
       climbingCounts.reasons,
@@ -634,6 +726,8 @@ async function main() {
       climbingQuarantinedRowsRetainedForAudit: quarantinedClimbing.length,
       caveQuarantinedSystems: caveCounts.quarantined,
       peakQuarantinedObjectives: peakCounts.quarantined,
+      ferrataCatalogueRows: ferrata.routes.length,
+      alpineCatalogueRows: alpine.objectives.length,
     },
     rules,
     regressions,
@@ -644,6 +738,7 @@ async function main() {
       "Activity evidence for generated records is the OpenStreetMap tag that encodes the activity; it is not a field check. Curated records use Wikipedia, official or specialist sources.",
       "A quarantined record remains in its raw source and, for climbing/caves, in the audit shard with code 0 so the decision is reproducible; the client loads only the published set.",
       "Peaks are a sourced summit index; mountain ranges are labels shared by at least two sourced summits, not surveyed boundaries.",
+      "Via ferrata and alpine rows are admitted by their own build gates (validate:ferrata, validate:alpine). This gate re-reads the same shards through the client loader rules and spot-checks one record of each; it does not re-derive their field evidence.",
     ],
   };
 

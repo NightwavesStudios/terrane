@@ -332,16 +332,43 @@ the activity bundles from accepted records, and writes:
   is large; the weekly workflow uploads it as an artifact).
 - `data/poi-verification-report.json` — totals, reasons, samples and regressions.
 
-The last report (gate re-run 8 Dec 2026; source snapshots 3–7 Dec) covers
-**159,625 source records**, publishing **83,842** and quarantining **75,783**:
+The last report (gate re-run 10 Dec 2026; source snapshots 3–9 Dec) covers
+**157,178 source records**, publishing **82,265** and quarantining **74,913**:
 
-| Group | Seen | Source-admitted | Doability-shipped |
+| Group | Seen | Source-admitted | Quarantined |
 |---|---:|---:|---:|
-| Climbing | 52,627 | 51,534 | 17,342 |
-| Activities | 29,101 | 29,089 | 5,189 |
-| Caves | 71,278 systems | 502 | 33 |
-| Peaks | 6,328 | 2,426 peak activities | 62 |
-| Ranges | 291 | 291 | 5 |
+| Climbing | 49,653 | 49,430 | 223 |
+| Activities | 27,104 | 27,092 | 12 |
+| Caves | 71,278 systems | 502 | 70,776 |
+| Peaks | 6,328 | 2,426 | 3,902 |
+| Ranges | 291 | 291 | 0 |
+| Via ferrata | 2,061 | 2,061 | 0 |
+| Alpine | 463 | 463 | 0 |
+| **Total** | **157,178** | **82,265** | **74,913** |
+
+The via ferrata and alpine catalogues are read from their committed shards
+through the same row rules as their client loaders, so their published rows are
+part of the totals and a broken shard fails the gate. Each one is spot-checked
+against a source page (`via-ferrata-ivano-dibona` at its OpenStreetMap way,
+`denali` at its Wikipedia and Wikidata record). Their field rules stay in
+`validate:ferrata` and `validate:alpine`; this gate does not re-derive them.
+
+Doability is a separate gate. Its shipped counts live in
+`public/data/verification.json`, and the source-admission numbers above are not
+the same measure.
+
+### Baseline for `--fail-on-regression`
+
+The committed report is the baseline. The 10 Dec 2026 report also repairs a stale
+baseline: the previous totals (88,886 published / 163,806 seen / 74,920
+quarantined) did not match that report's own categories (81,738 / 156,651 /
+74,913), because a totals block survived a later category-only run.
+
+The published total therefore falls by 6,621 overall, and no place is lost
+silently: **7,148** is the correction of the stale total, **1,997** is the removal
+of the old via-ferrata activity rows (1,855 OpenStreetMap rows and 142 curated
+places), and **2,524** comes back from the two new catalogues (2,061 via ferrata
+routes and 463 alpine objectives). Quarantines did not rise.
 
 The gate is **deterministic source triage**, not a field visit, legal-access
 check, route guide or safety rating. Its limitations are printed in the report

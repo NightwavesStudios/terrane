@@ -1,34 +1,17 @@
 import alpineCatalog from "../data/alpine/catalog.json";
 import alpMeta from "../data/alpine/meta.json";
+import {
+  alpineObjectivesFromItems,
+  type AlpineObjective,
+} from "./catalogueRows";
 import type { DataSource } from "./ferrata";
 import { distanceKm } from "./geo";
 
 /**
- * One published alpine objective: a mountain or wall with at least one
- * documented ascent. It is not a crag and it is not a route.
+ * The alpine loader. Objective rules live in `catalogueRows.ts` so the POI
+ * gate checks the same objectives this loader serves.
  */
-export interface AlpineObjective {
-  id: string;
-  slug: string;
-  qid: string | null;
-  name: string;
-  country: string;
-  region: string;
-  range: string;
-  lat: number;
-  lon: number;
-  elevation: number | null;
-  prominence: number | null;
-  /** Existing catalogue place slug named by the source, when one exists. */
-  place: string | null;
-  score: number;
-  tier: string;
-  verification: string;
-  firstAscent: string | null;
-  routes: number;
-  sources: string[];
-  wikipedia: string | null;
-}
+export type { AlpineObjective };
 
 /** One documented ascent line on an alpine objective. */
 export interface AlpineRoute {
@@ -91,43 +74,6 @@ function text(value: unknown): string | null {
   return typeof value === "string" && value ? value : null;
 }
 
-function toObjective(
-  slug: string,
-  raw: Partial<AlpineObjective> & Record<string, unknown>,
-): AlpineObjective | undefined {
-  if (
-    typeof raw.id !== "string" ||
-    typeof raw.name !== "string" ||
-    !finite(raw.lat) ||
-    !finite(raw.lon)
-  ) {
-    return undefined;
-  }
-  return {
-    id: raw.id,
-    slug: typeof raw.slug === "string" && raw.slug ? raw.slug : slug,
-    qid: text(raw.qid),
-    name: raw.name,
-    country: typeof raw.country === "string" ? raw.country : "",
-    region: typeof raw.region === "string" ? raw.region : "",
-    range: typeof raw.range === "string" ? raw.range : "",
-    lat: raw.lat,
-    lon: raw.lon,
-    elevation: finite(raw.elevation) ? raw.elevation : null,
-    prominence: finite(raw.prominence) ? raw.prominence : null,
-    place: text(raw.place),
-    score: finite(raw.score) ? raw.score : 0,
-    tier: typeof raw.tier === "string" ? raw.tier : "",
-    verification: typeof raw.verification === "string" ? raw.verification : "",
-    firstAscent: text(raw.firstAscent),
-    routes: finite(raw.routes) ? raw.routes : 0,
-    sources: Array.isArray(raw.sources)
-      ? raw.sources.filter((entry): entry is string => typeof entry === "string")
-      : [],
-    wikipedia: text(raw.wikipedia),
-  };
-}
-
 function toRoute(
   id: string,
   raw: Partial<AlpineRoute> & Record<string, unknown>,
@@ -166,10 +112,7 @@ function loadObjectiveShard(shardPath: string): Promise<AlpineObjective[]> {
     if (!importer) return [];
     try {
       const shard = await importer();
-      return Object.entries(shard.items ?? {}).flatMap(([slug, raw]) => {
-        const objective = toObjective(slug, raw);
-        return objective ? [objective] : [];
-      });
+      return alpineObjectivesFromItems(shard.items);
     } catch {
       return [];
     }
