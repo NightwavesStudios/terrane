@@ -132,6 +132,18 @@ function sortStyles(totals) {
     .sort((left, right) => right[1] - left[1] || left[0].localeCompare(right[0]));
 }
 
+/** The map places only a precise point; a whole-degree default is not placed. */
+function placeable(row) {
+  return (
+    row[10] !== 0 &&
+    row[17] === 1 &&
+    Number.isFinite(row[4]) &&
+    Number.isFinite(row[5]) &&
+    !(row[4] === 0 && row[5] === 0) &&
+    !(Number.isInteger(row[4]) && Number.isInteger(row[5]))
+  );
+}
+
 const rows = loadRows();
 for (const row of rows) while (row.length < 18) row.push(null);
 const verified = new Set(
@@ -235,6 +247,12 @@ const mergedRows = ledger.reduce((sum, entry) => sum + entry.merged.length, 0);
 if (!mergedRows && existsSync(REPORT_FILE)) {
   const previous = JSON.parse(readFileSync(REPORT_FILE, "utf8"));
   if ((previous.counts?.merged ?? 0) > 0) {
+    /* Keep the audit trail, but keep its drawn total true to the globe. */
+    const drawnAfter = rows.filter(placeable).length;
+    if (previous.counts.drawnAfter !== drawnAfter) {
+      previous.counts.drawnAfter = drawnAfter;
+      writeJsonFile(REPORT_FILE, previous);
+    }
     console.log(
       `No new duplicate to merge: ${pointsAfter.toLocaleString("en-US")} map ` +
         "points already have one row per crag.",
@@ -253,7 +271,7 @@ const payload = {
     pointsBefore,
     pointsAfter,
     drawnBefore,
-    drawnAfter: pointsAfter,
+    drawnAfter: rows.filter(placeable).length,
     radiusM: RADIUS_M,
   },
   groups: ledger,
