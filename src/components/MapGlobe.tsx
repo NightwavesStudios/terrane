@@ -27,6 +27,7 @@ import {
   worldZoom,
   type GeoBounds,
 } from "../lib/camera";
+import { markerClick } from "../lib/markerClick";
 import { buildPoiFeatures, type PoiKind } from "../map/poiFeatures";
 import {
   POI_PIE_PIXEL_RATIO,
@@ -326,9 +327,8 @@ interface Props {
   location?: UserLocation | null;
   units?: Units;
   onSelect?: (kind: "peak" | "spot", slug: string) => void;
-  onOpenPeak?: (slug: string) => void;
-  onOpenFerrata?: (slug: string) => void;
-  onOpenAlpine?: (slug: string) => void;
+  /** The page of one place. Only a second click on its marker asks for it. */
+  onOpenPlace?: (kind: PoiKind, slug: string) => void;
 }
 
 export default function MapGlobe({
@@ -345,16 +345,12 @@ export default function MapGlobe({
   location = null,
   units = "imperial",
   onSelect,
-  onOpenPeak,
-  onOpenFerrata,
-  onOpenAlpine,
+  onOpenPlace,
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
-  const onOpenPeakRef = useRef(onOpenPeak);
-  const onOpenFerrataRef = useRef(onOpenFerrata);
-  const onOpenAlpineRef = useRef(onOpenAlpine);
+  const onOpenPlaceRef = useRef(onOpenPlace);
   const unitsRef = useRef(units);
   unitsRef.current = units;
   const [failed, setFailed] = useState(false);
@@ -377,16 +373,8 @@ export default function MapGlobe({
   }, [onSelect]);
 
   useEffect(() => {
-    onOpenPeakRef.current = onOpenPeak;
-  }, [onOpenPeak]);
-
-  useEffect(() => {
-    onOpenFerrataRef.current = onOpenFerrata;
-  }, [onOpenFerrata]);
-
-  useEffect(() => {
-    onOpenAlpineRef.current = onOpenAlpine;
-  }, [onOpenAlpine]);
+    onOpenPlaceRef.current = onOpenPlace;
+  }, [onOpenPlace]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -503,41 +491,65 @@ export default function MapGlobe({
     let failTimer: number | undefined;
 
     function addInteractions(liveMap: MapLibreMap) {
-      function selectLocation(
-        kind: "peak" | "spot",
-        slug: string | undefined,
+      /* The marker a first click is waiting on. One click selects, the second
+         click on that same marker opens the page, at every zoom. */
+      let armedMarker: string | null = null;
+      /* One mouse gesture can reach the map as two click events at the same
+         point. The second is not a second click by the reader, so it must not
+         count as one: it would clear the marker the first click just armed. */
+      let lastClick: { time: number; x: number; y: number } | null = null;
+
+      function focusPlace(coordinates: [number, number] | undefined) {
+        if (!coordinates) return;
+        const reducedMotion = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
+        const center: [number, number] = [coordinates[0], coordinates[1]];
+        const currentZoom = liveMap.getZoom();
+        /* A click may hold the view or move closer, never pull it out. */
+        const zoom = selectionZoom(
+          currentZoom,
+          peakFocusZoom(currentZoom),
+        );
+        const padding = peakFocusPadding(window.innerWidth);
+        liveMap.stop();
+        if (reducedMotion) {
+          liveMap.jumpTo({ center, zoom });
+        } else {
+          liveMap.flyTo({
+            center,
+            zoom,
+            pitch: 30,
+            bearing: liveMap.getBearing(),
+            padding,
+            curve: 1.25,
+            duration: 900,
+            essential: true,
+          });
+        }
+      }
+
+      /**
+       * The one rule for every marker: the first click moves to the place and
+       * opens its card, the second click on the same marker opens its page. A
+       * single click never opens a page.
+       */
+      function activateMarker(
+        kind: PoiKind,
+        slug: string,
         coordinates: [number, number] | undefined,
       ) {
-        if (coordinates) {
-          const reducedMotion = window.matchMedia(
-            "(prefers-reduced-motion: reduce)",
-          ).matches;
-          const center: [number, number] = [coordinates[0], coordinates[1]];
-          const currentZoom = liveMap.getZoom();
-          /* A click may hold the view or move closer, never pull it out. */
-          const zoom = selectionZoom(
-            currentZoom,
-            peakFocusZoom(currentZoom),
-          );
-          const padding = peakFocusPadding(window.innerWidth);
-          liveMap.stop();
-          if (reducedMotion) {
-            liveMap.jumpTo({ center, zoom });
-          } else {
-            liveMap.flyTo({
-              center,
-              zoom,
-              pitch: 30,
-              bearing: liveMap.getBearing(),
-              padding,
-              curve: 1.25,
-              duration: 900,
-              essential: true,
-            });
-          }
+        const click = markerClick(armedMarker, kind, slug);
+        armedMarker = click.next;
+        if (click.action === "open") {
+          onOpenPlaceRef.current?.(kind, slug);
+          return;
         }
-
-        if (slug) onSelectRef.current?.(kind, slug);
+        focusPlace(coordinates);
+        /* A via ferrata route and an alpine objective have a page but no place
+           card, so their first click only moves the camera to them. */
+        if (kind === "ferrata" || kind === "alpine") return;
+        onSelectRef.current?.(kind, slug);
       }
 
       function moveToCluster(
@@ -634,10 +646,22 @@ export default function MapGlobe({
       }
 
       liveMap.on("click", (event) => {
+        const now = performance.now();
+        if (
+          lastClick &&
+          now - lastClick.time < 500 &&
+          Math.hypot(lastClick.x - event.point.x, lastClick.y - event.point.y) < 4
+        ) {
+          return;
+        }
+        lastClick = { time: now, x: event.point.x, y: event.point.y };
+
         const cluster = liveMap.queryRenderedFeatures(event.point, {
           layers: [POI_CLUSTERS, POI_CLUSTER_PIE],
         })[0];
         if (cluster) {
+          /* A group is not a place, so it clears any pending second click. */
+          armedMarker = null;
           /* A group may hold the view or move closer, never pull it out. */
           const source = liveMap.getSource(POI_SOURCE) as
             | GeoJSONSource
@@ -667,9 +691,7 @@ export default function MapGlobe({
             hit.geometry as { coordinates?: [number, number] } | undefined
           )?.coordinates;
           if (slug && kind) {
-            if (kind === "ferrata") onOpenFerrataRef.current?.(slug);
-            else if (kind === "alpine") onOpenAlpineRef.current?.(slug);
-            else selectLocation(kind, slug, coordinates);
+            activateMarker(kind, slug, coordinates);
             return;
           }
         }
@@ -678,9 +700,16 @@ export default function MapGlobe({
           layers: [POI_PEAK_LABELS],
         })[0];
         const peakSlug = peakLabel?.properties?.slug as string | undefined;
-        if (peakSlug && onOpenPeakRef.current) {
-          onOpenPeakRef.current(peakSlug);
+        const peakCoordinates = (
+          peakLabel?.geometry as { coordinates?: [number, number] } | undefined
+        )?.coordinates;
+        if (peakSlug) {
+          activateMarker("peak", peakSlug, peakCoordinates);
+          return;
         }
+
+        /* A click on empty ground clears the pending marker. */
+        armedMarker = null;
       });
     }
 

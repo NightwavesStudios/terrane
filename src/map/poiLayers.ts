@@ -49,6 +49,19 @@ const POI_CLUSTER_RADIUS = 24;
 /** From this zoom up every place is drawn as its own dot. */
 export const POI_CLUSTER_MAX_ZOOM = 12;
 
+/**
+ * A single place is one marker of this diameter at every zoom.
+ *
+ * Below the clustering ceiling a place outside every group is still drawn as
+ * its own dot, so no zoom band can hide it. The size is a constant, not a
+ * zoom ramp: a place never grows into a group or shrinks into a speck when the
+ * reader takes the next step. Only the grouping changes with zoom.
+ */
+export const POI_PLACE_DIAMETER = 9;
+
+/** The circle radius that draws the dot at `POI_PLACE_DIAMETER`, stroke included. */
+export const POI_PLACE_RADIUS = (POI_PLACE_DIAMETER - 0.6) / 2;
+
 /* Every climbing place is one colour. A place in several disciplines is one
    split marker of shades of that colour, so no discipline owns a colour and
    the legend has nothing to list but the family. */
@@ -112,8 +125,9 @@ function pointer(map: MapLibreMap, layer: string) {
 
 /**
  * Create the source and its layers once, then replace the data on every update.
- * Clusters are drawn below `POI_CLUSTER_MAX_ZOOM` and single places at and
- * above it, so the two states never overlap and no place falls between them.
+ * Clusters are drawn below `POI_CLUSTER_MAX_ZOOM` and single places at every
+ * zoom, so the two states never overlap and no place falls between them: below
+ * the ceiling a place is inside a group or drawn as its own dot, never absent.
  */
 export function ensurePoiLayers(
   map: MapLibreMap,
@@ -224,16 +238,20 @@ export function ensurePoiLayers(
 
   /* One climbing place is one solid circle in the one climbing colour; every
      other family uses its category colour. The radius is the same at every
-     zoom, so two lone places never look like different kinds of place. */
+     zoom, and the layer has no zoom floor, so a lone place outside every group
+     draws at world view just as it does up close. */
   map.addLayer({
     id: POI_POINTS,
     type: "circle",
     source: POI_SOURCE,
-    minzoom: POI_CLUSTER_MAX_ZOOM,
-    filter: ["!=", ["get", "split"], 1],
+    filter: [
+      "all",
+      ["!", ["has", "point_count"]],
+      ["!=", ["get", "split"], 1],
+    ],
     paint: {
       "circle-color": POI_POINT_COLOR,
-      "circle-radius": 3.6,
+      "circle-radius": POI_PLACE_RADIUS,
       "circle-stroke-width": 0.6,
       "circle-stroke-color": "rgba(5, 7, 12, 0.85)",
       "circle-opacity": 0.94,
@@ -242,39 +260,33 @@ export function ensurePoiLayers(
 
   /* More than one climbing discipline is still one place: one generated pie
      image per share split, in shades of the climbing colour, asked for by name
-     the first time it is drawn. The size stays in the same class as a solid
-     dot. */
+     the first time it is drawn. It draws at the same diameter as a solid dot,
+     at every zoom and with no zoom floor, so a place with two disciplines is
+     never smaller or later than a place with one. */
   map.addLayer({
     id: POI_SPLIT_POINTS,
     type: "symbol",
     source: POI_SOURCE,
-    minzoom: POI_CLUSTER_MAX_ZOOM,
-    filter: ["==", ["get", "split"], 1],
+    filter: [
+      "all",
+      ["!", ["has", "point_count"]],
+      ["==", ["get", "split"], 1],
+    ],
     layout: {
       "icon-image": ["get", "marker"],
-      "icon-size": [
-        "interpolate",
-        ["linear"],
-        ["zoom"],
-        POI_CLUSTER_MAX_ZOOM,
-        spotMarkerIconSize(9),
-        14,
-        spotMarkerIconSize(11),
-        16,
-        spotMarkerIconSize(13),
-      ],
+      "icon-size": spotMarkerIconSize(POI_PLACE_DIAMETER),
       "icon-allow-overlap": true,
       "icon-ignore-placement": true,
       "icon-padding": 0,
     },
   });
 
-  /* A marker is deliberately small, but the discovery target should not be. */
+  /* A marker is deliberately small, but the discovery target should not be,
+     and it covers the same places at every zoom. */
   map.addLayer({
     id: POI_HIT,
     type: "circle",
     source: POI_SOURCE,
-    minzoom: POI_CLUSTER_MAX_ZOOM,
     filter: ["!", ["has", "point_count"]],
     paint: {
       "circle-color": "rgba(5, 7, 12, 0.01)",

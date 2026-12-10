@@ -640,6 +640,12 @@ the place card and place page paint the same segments. The disciplines are named
 on the place's page, under "Share of this area", which is where a reader learns
 them now that the marker is one colour.
 
+A single place draws at one constant diameter (`POI_PLACE_DIAMETER`) at every
+zoom, with no zoom floor on its layer. Below the clustering ceiling it is drawn
+as its own dot whenever it is outside every group, so only the grouping changes
+with zoom. The first click on a marker moves to the place and opens its card; a
+second click on that marker opens the page.
+
 The split is drawn as a generated pie image per share split, in the same way as
 the group pies. MapLibre asks for `spot-marker-<codes>/<percents>` the first
 time that split is drawn, and the image is cached after that, so only splits on

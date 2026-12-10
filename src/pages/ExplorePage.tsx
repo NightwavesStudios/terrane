@@ -447,9 +447,19 @@ export default function ExplorePage() {
             setFocus(null);
             setSelected({ kind, slug });
           }}
-          onOpenPeak={(slug) => navigate(`/peaks/${slug}`)}
-          onOpenFerrata={(slug) => navigate(`/ferrata/${slug}`)}
-          onOpenAlpine={(slug) => navigate(`/alpine/${slug}`)}
+          /* Only a second click on a marker reaches here, and every kind of
+             place opens its own page from its own marker the same way. */
+          onOpenPlace={(kind, slug) => {
+            const section =
+              kind === "peak"
+                ? "peaks"
+                : kind === "spot"
+                  ? "places"
+                  : kind === "ferrata"
+                    ? "ferrata"
+                    : "alpine";
+            navigate(`/${section}/${slug}`);
+          }}
         />
       </Suspense>
       <div className="globe-veil" aria-hidden="true" />

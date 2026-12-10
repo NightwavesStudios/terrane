@@ -106,10 +106,17 @@ smaller base where every visible record can be defended from its own source.
 The map has one grouping rule at every zoom. Every climbing place and summit
 lives in one clustered source, so a numbered group counts every place under its
 circle whatever family or tier it belongs to, and it is drawn as a pie of the
-categories inside it. A place outside every group is its own dot. Detail pages
-carry outbound links to Wikipedia, Mountain Project and Recreation.gov where
-applicable, so a record is a starting point for the reader's own planning rather
-than a dead end.
+categories inside it. A place outside every group is its own dot. No place waits
+for a later zoom: the split is the clustering radius, not a zoom band, and a
+single place draws at one constant size at every zoom. Detail pages carry
+outbound links to Wikipedia,
+Mountain Project and Recreation.gov where applicable, so a record is a starting
+point for the reader's own planning rather than a dead end.
+
+The first click on a place marker never opens its page. It moves the camera to
+the place and opens the place card, or only moves the camera where no card
+exists. A second click on that same marker, or the link on the card, opens the
+page. A click never pulls the camera out.
 
 ## Candidate and publication pipeline
 
