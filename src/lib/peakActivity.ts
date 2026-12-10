@@ -8,8 +8,8 @@ import type { Peak, PeakActivityId } from "../types/geography";
  * when a source states what a person does there:
  *
  * - a source-stated standard route (`hike`, `scramble`, `mountaineering`), or
- * - membership in a publisher ascent list, which defines the summit as a
- *   peak-bagging objective even though it says nothing about the route.
+ * - a publisher summit roster, which defines the summit as a peak-bagging
+ *   objective even though it says nothing about the route.
  *
  * A bare Wikidata summit with neither is an identity record, not a POI, and
  * stays out of the published layer.
@@ -40,7 +40,7 @@ export const PEAK_ACTIVITY_OPTIONS: PeakActivityOption[] = [
     id: "peak-bagging",
     label: "Peak bagging",
     summary:
-      "A publisher ascent list defines the summit as an objective; the route character is not recorded.",
+      "A publisher summit roster defines the summit as an objective; the route character is not recorded.",
   },
 ];
 
@@ -69,15 +69,15 @@ const PEAK_ACTIVITY_LABELS = new Map(
 /**
  * The activity a peak record can support.
  *
- * A source-stated route is stronger evidence than list membership, so it wins
- * when both exist. A record with neither returns null; callers must not invent
- * an activity for it.
+ * A source-stated route is stronger evidence than roster membership, so it
+ * wins when both exist. A record with neither returns null; callers must not
+ * invent an activity for it.
  */
 export function peakActivityId(
-  peak: Pick<Peak, "ascent" | "listIds">,
+  peak: Pick<Peak, "ascent" | "rosterObjective">,
 ): PeakActivityId | null {
   if (peak.ascent) return peak.ascent;
-  if (peak.listIds && peak.listIds.length > 0) return "peak-bagging";
+  if (peak.rosterObjective) return "peak-bagging";
   return null;
 }
 
@@ -88,20 +88,21 @@ export function peakActivityLabel(
 }
 
 /**
- * How the activity is established: a source-stated route or a publisher list.
- * The UI must be able to say which, because a list does not grade a route.
+ * How the activity is established: a source-stated route or a publisher
+ * roster. The UI must be able to say which, because a roster does not grade a
+ * route.
  */
 export function peakActivityBasis(
-  peak: Pick<Peak, "ascent" | "listIds">,
-): "route" | "list" | null {
+  peak: Pick<Peak, "ascent" | "rosterObjective">,
+): "route" | "roster" | null {
   if (peak.ascent) return "route";
-  if (peak.listIds && peak.listIds.length > 0) return "list";
+  if (peak.rosterObjective) return "roster";
   return null;
 }
 
 /** True when the record carries enough evidence to publish as a peak activity. */
 export function isPeakActivity(
-  peak: Pick<Peak, "ascent" | "listIds">,
+  peak: Pick<Peak, "ascent" | "rosterObjective">,
 ): boolean {
   return peakActivityId(peak) !== null;
 }

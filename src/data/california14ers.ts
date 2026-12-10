@@ -3,7 +3,7 @@ import type { Peak } from "../types/geography";
 /**
  * California's 14,000-foot summits under a single, stated rule.
  *
- * There is no one California club roster comparable to the AMC or CMC lists.
+ * There is no one California club roster comparable to the AMC or CMC rosters.
  * This edition uses the complete Wikipedia table and its explicit rule:
  * summits at or above 14,000 ft with at least 300 ft of clean prominence.
  * The table's elevations, prominences and coordinates are the source facts;
@@ -24,7 +24,6 @@ export const CALIFORNIA_14ERS_PEAKS: Peak[] = [
   lat: 36.5786,
   lon: -118.292,
   isHighpoint: true,
-  rank: 1,
   sourceUrl: "https://en.wikipedia.org/wiki/Mount_Whitney",
   elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
   },
@@ -40,7 +39,6 @@ export const CALIFORNIA_14ERS_PEAKS: Peak[] = [
   lat: 36.6559,
   lon: -118.3111,
   isHighpoint: false,
-  rank: 2,
   sourceUrl: "https://en.wikipedia.org/wiki/Mount_Williamson",
   elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
   },
@@ -56,7 +54,6 @@ export const CALIFORNIA_14ERS_PEAKS: Peak[] = [
   lat: 37.6341,
   lon: -118.2557,
   isHighpoint: false,
-  rank: 3,
   sourceUrl: "https://en.wikipedia.org/wiki/White_Mountain_Peak",
   elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
   },
@@ -72,7 +69,6 @@ export const CALIFORNIA_14ERS_PEAKS: Peak[] = [
   lat: 37.0943,
   lon: -118.5145,
   isHighpoint: false,
-  rank: 4,
   sourceUrl: "https://en.wikipedia.org/wiki/North_Palisade",
   elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
   },
@@ -88,7 +84,6 @@ export const CALIFORNIA_14ERS_PEAKS: Peak[] = [
   lat: 41.4092,
   lon: -122.1949,
   isHighpoint: false,
-  rank: 5,
   sourceUrl: "https://en.wikipedia.org/wiki/Mount_Shasta",
   elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
   },
@@ -104,7 +99,6 @@ export const CALIFORNIA_14ERS_PEAKS: Peak[] = [
   lat: 37.096,
   lon: -118.5032,
   isHighpoint: false,
-  rank: 6,
   sourceUrl: "https://en.wikipedia.org/wiki/Mount_Sill",
   elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
   },
@@ -120,7 +114,6 @@ export const CALIFORNIA_14ERS_PEAKS: Peak[] = [
   lat: 36.5901,
   lon: -118.2908,
   isHighpoint: false,
-  rank: 7,
   sourceUrl: "https://en.wikipedia.org/wiki/Mount_Russell_(California)",
   elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
   },
@@ -136,7 +129,6 @@ export const CALIFORNIA_14ERS_PEAKS: Peak[] = [
   lat: 37.0209,
   lon: -118.4224,
   isHighpoint: false,
-  rank: 8,
   sourceUrl: "https://en.wikipedia.org/wiki/Split_Mountain_(California)",
   elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
   },
@@ -152,7 +144,6 @@ export const CALIFORNIA_14ERS_PEAKS: Peak[] = [
   lat: 36.5234,
   lon: -118.2395,
   isHighpoint: false,
-  rank: 9,
   sourceUrl: "https://en.wikipedia.org/wiki/Mount_Langley",
   elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
   },
@@ -168,7 +159,6 @@ export const CALIFORNIA_14ERS_PEAKS: Peak[] = [
   lat: 36.6556,
   lon: -118.337,
   isHighpoint: false,
-  rank: 10,
   sourceUrl: "https://en.wikipedia.org/wiki/Mount_Tyndall",
   elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
   },
@@ -184,7 +174,6 @@ export const CALIFORNIA_14ERS_PEAKS: Peak[] = [
   lat: 36.5647,
   lon: -118.2913,
   isHighpoint: false,
-  rank: 11,
   sourceUrl: "https://en.wikipedia.org/wiki/Mount_Muir",
   elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
   },
@@ -200,31 +189,8 @@ export const CALIFORNIA_14ERS_PEAKS: Peak[] = [
   lat: 37.0702,
   lon: -118.4691,
   isHighpoint: false,
-  rank: 12,
   sourceUrl: "https://en.wikipedia.org/wiki/Middle_Palisade",
   elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
   },
 ];
 
-export const CALIFORNIA_14ERS_LIST = {
-  id: "california14ers",
-  slug: "california-14ers",
-  title: "California 14ers",
-  publisher: "California 14ers (elevation-defined)",
-  publisherUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
-  edition: "12 summits at or above 14,000 ft with at least 300 ft of prominence",
-  version: "ca14ers-2026-11",
-  sourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
-  elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_California_14,000-foot_summits",
-  license: "Membership and facts: Wikipedia list (CC BY-SA 4.0), checked 28 November 2026.",
-  description: "The twelve California summits at or above 14,000 feet with at least 300 feet of clean prominence. This is an elevation/prominence list, not a single club award.",
-  rules: "Climb the twelve California summits that reach 14,000 ft and clear 300 ft of clean prominence. Subpeaks below that prominence threshold are not separate entries, and no single club owns this definition.",
-  shortName: "CA 14ers",
-  region: "California, United States",
-  searchTerms: [
-    "california",
-    "sierra nevada",
-    "fourteeners",
-  ],
-  peaks: CALIFORNIA_14ERS_PEAKS,
-};

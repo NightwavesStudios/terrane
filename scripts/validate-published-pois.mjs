@@ -55,10 +55,10 @@ const SOURCE_DEFINITIONS = [
   {
     category: "peaks",
     family: "peak",
-    id: "publisher-lists-wikidata",
-    label: "Publisher peak lists and Wikidata summit items",
+    id: "publisher-rosters-wikidata",
+    label: "Publisher summit rosters and Wikidata summit items",
     datasetUrl: "https://www.wikidata.org",
-    citation: "Publisher list source URL, elevation source or OSM/Wikidata record",
+    citation: "Publisher roster source URL, elevation source or OSM/Wikidata record",
   },
 ];
 
@@ -131,7 +131,7 @@ export function buildPublishReport({
         hierarchyContainer:
           "An OpenBeta hierarchy node with published children is a browse node, not a destination; it may lack a coordinate and is counted separately.",
         unplaceablePeak:
-          "A publisher-list sub-summit with no published coordinate is kept out of the shipped peak catalogue and counted as rejected.",
+          "A publisher-roster sub-summit with no published coordinate is kept out of the shipped peak catalogue and counted as rejected.",
       },
       citationKinds:
         "Every shipped record cites an exact page: an activity place its Wikipedia, OpenStreetMap, Wikidata, operator or land-manager URL; a climbing row its Mountain Project area page, exact OpenBeta area page, or exact Wikipedia article; a cave its OSM element, Wikipedia article or Wikidata item; a summit its publisher list, elevation source or OSM/Wikidata record. A row with no such page is quarantined.",

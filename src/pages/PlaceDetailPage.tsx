@@ -8,7 +8,7 @@ import PageHeader from "../components/PageHeader";
 import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import SpotBreadcrumbs from "../components/SpotBreadcrumbs";
-import { getListsForPlace, getPlace } from "../data/catalogue";
+import { getPlace } from "../data/catalogue";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { fetchApprovedPlace } from "../lib/api";
 import {
@@ -52,7 +52,7 @@ const COVERAGE_LABELS: Record<PlaceCoverage, string> = {
 const COVERAGE_NOTES: Record<PlaceCoverage, string> = {
   verified: "The place identity and boundary come from an official source.",
   community: "Imported or contributed; not an official boundary.",
-  stub: "The place exists, but no route list has been sourced yet.",
+  stub: "The place exists, but no route has been sourced yet.",
   restricted: "Exact location is withheld for a sensitive site.",
 };
 
@@ -64,7 +64,6 @@ const SPOT_KIND_LABELS = {
 
 /** The verified and moderated place records that predate the spot catalogue. */
 function PlaceRecord({ place }: { place: Place }) {
-  const lists = getListsForPlace(place.slug);
   const coordinates =
     typeof place.lat === "number" && typeof place.lon === "number"
       ? `${place.lat.toFixed(4)}, ${place.lon.toFixed(4)}`
@@ -123,39 +122,6 @@ function PlaceRecord({ place }: { place: Place }) {
               .map(([key, value]) => `${key}: ${value}`)
               .join(" · ")}
           </p>
-        ) : null}
-      </section>
-
-      <section className="data-card" aria-labelledby="place-lists-title">
-        <p className="eyebrow">Lists</p>
-        <h2 id="place-lists-title">
-          {lists.length
-            ? `${lists.length} curated ${lists.length === 1 ? "list" : "lists"}.`
-            : "No route list yet."}
-        </h2>
-        <p>
-          Routes are published through lists, each with its own selection rules.
-        </p>
-        {lists.length ? (
-          <div className="list-index">
-            {lists.map((list) => (
-              <Link
-                to={`/lists/${list.slug}`}
-                className="list-index__row"
-                key={list.id}
-              >
-                <div className="list-index__main">
-                  <p className="eyebrow">
-                    {list.publisher} · {list.edition}
-                  </p>
-                  <h2>{list.title}</h2>
-                  <p>{list.description}</p>
-                  <span className="list-index__meta">Publisher list</span>
-                </div>
-                <Icon name="arrow" size={18} />
-              </Link>
-            ))}
-          </div>
         ) : null}
       </section>
 

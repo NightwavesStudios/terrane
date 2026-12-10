@@ -8,7 +8,6 @@ import { NE67_PEAKS } from "./newengland67";
  * catalogue records. The remaining 33 additions use the AMC order and
  * elevations, with USGS GNIS/Wikipedia coordinates.
  */
-export const NEW_ENGLAND_100_ID = "newengland100";
 
 export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
   {
@@ -20,7 +19,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Sandwich Range",
     lat: 43.9004635,
     lon: -71.4979157,
-    rank: 68,
     sourceUrl: "https://en.wikipedia.org/wiki/Sandwich_Mountain",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -34,7 +32,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Brother Range",
     lat: 45.9441131,
     lon: -69.0021426,
-    rank: 69,
     sourceUrl: "https://en.wikipedia.org/wiki/South_Brother",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -48,7 +45,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Boundary Mountains",
     lat: 45.2914208,
     lon: -70.7092693,
-    rank: 70,
     sourceUrl:
       "https://en.wikipedia.org/wiki/Snow_Mountain_(Franklin_County,_Maine)",
     elevationSourceUrl:
@@ -63,7 +59,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Green Mountains",
     lat: 43.6395036,
     lon: -72.8362132,
-    rank: 71,
     sourceUrl: "https://en.wikipedia.org/wiki/Pico_Peak",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -77,7 +72,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "White Mountains",
     lat: 44.5146604,
     lon: -71.4082607,
-    rank: 72,
     sourceUrl: "https://en.wikipedia.org/wiki/The_Bulge",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -91,7 +85,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Green Mountains",
     lat: 43.0862572,
     lon: -72.9248856,
-    rank: 73,
     sourceUrl: "https://en.wikipedia.org/wiki/Stratton_Mountain",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -105,7 +98,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "White Mountains",
     lat: 44.1225582,
     lon: -71.4047974,
-    rank: 74,
     sourceUrl: "https://en.wikipedia.org/wiki/Mount_Nancy",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -119,7 +111,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "White Mountains",
     lat: 44.5180243,
     lon: -71.4000978,
-    rank: 75,
     sourceUrl: "https://en.wikipedia.org/wiki/The_Horn_(New_Hampshire)",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -133,7 +124,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Pliny Range",
     lat: 44.4616068,
     lon: -71.3818967,
-    rank: 76,
     sourceUrl: "https://en.wikipedia.org/wiki/Mount_Weeks",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -147,7 +137,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Pliny Range",
     lat: 44.44233,
     lon: -71.38833,
-    rank: 77,
     sourceUrl: "https://en.wikipedia.org/wiki/South_Weeks",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -161,7 +150,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Mahoosuc Range",
     lat: 44.5028034,
     lon: -70.9992935,
-    rank: 78,
     sourceUrl: "https://en.wikipedia.org/wiki/Goose_Eye_Mountain",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -175,7 +163,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Pemigewasset Wilderness",
     lat: 44.1030664,
     lon: -71.4346527,
-    rank: 79,
     sourceUrl: "https://en.wikipedia.org/wiki/Vose_Spur",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -189,7 +176,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Baxter State Park",
     lat: 45.9621706,
     lon: -68.9747299,
-    rank: 80,
     sourceUrl: "https://en.wikipedia.org/wiki/Fort_Mountain_(Maine)",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -203,7 +189,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Green Mountains",
     lat: 44.9241015,
     lon: -72.5256907,
-    rank: 81,
     sourceUrl: "https://en.wikipedia.org/wiki/Jay_Peak_(Vermont)",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -217,7 +202,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Boundary Mountains",
     lat: 45.2361057,
     lon: -70.8183368,
-    rank: 82,
     sourceUrl:
       "https://en.wikipedia.org/wiki/White_Cap_Mountain_(Franklin_County,_Maine)",
     elevationSourceUrl:
@@ -232,7 +216,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Boundary Mountains",
     lat: 45.26698,
     lon: -70.84121,
-    rank: 83,
     sourceUrl: "https://en.wikipedia.org/wiki/Boundary_Peak_(Maine)",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -246,7 +229,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Green Mountains",
     lat: 43.1659133,
     lon: -73.1173951,
-    rank: 84,
     sourceUrl: "https://en.wikipedia.org/wiki/Equinox_Mountain",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -260,7 +242,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Green Mountains",
     lat: 43.5954453,
     lon: -72.8454059,
-    rank: 85,
     sourceUrl: "https://en.wikipedia.org/wiki/Mendon_Peak",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -274,7 +255,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Sandwich Range",
     lat: 43.9542735,
     lon: -71.4352909,
-    rank: 86,
     sourceUrl: "https://en.wikipedia.org/wiki/The_Sleepers_(New_Hampshire)",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -288,7 +268,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Green Mountains",
     lat: 44.0021521,
     lon: -72.9416037,
-    rank: 87,
     sourceUrl: "https://en.wikipedia.org/wiki/Bread_Loaf_Mountain_(Vermont)",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -302,7 +281,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Twin Range",
     lat: 44.222888,
     lon: -71.561533,
-    rank: 88,
     sourceUrl: "https://en.wikipedia.org/wiki/Nubble_Peak",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -316,7 +294,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Bigelow Range",
     lat: 45.145071,
     lon: -70.3231147,
-    rank: 89,
     sourceUrl: "https://en.wikipedia.org/wiki/Mount_Bigelow_(Maine)",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -330,7 +307,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Baxter State Park",
     lat: 45.9337006,
     lon: -69.0091601,
-    rank: 90,
     sourceUrl: "https://en.wikipedia.org/wiki/Mount_Coe",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -344,7 +320,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Boundary Mountains",
     lat: 45.1217808,
     lon: -70.5996694,
-    rank: 91,
     sourceUrl: "https://en.wikipedia.org/wiki/East_Kennebago_Mountain",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -358,7 +333,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Green Mountains",
     lat: 44.0047016,
     lon: -72.9256359,
-    rank: 92,
     sourceUrl: "https://en.wikipedia.org/wiki/Mount_Wilson_(Vermont)",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -372,7 +346,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Green Mountains",
     lat: 44.9152322,
     lon: -72.5405643,
-    rank: 93,
     sourceUrl: "https://en.wikipedia.org/wiki/Big_Jay",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -386,7 +359,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Boundary Mountains",
     lat: 45.1694064,
     lon: -70.8268393,
-    rank: 94,
     sourceUrl:
       "https://en.wikipedia.org/wiki/Snow_Mountain_(Oxford_County,_Maine)",
     elevationSourceUrl:
@@ -401,7 +373,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Mahoosuc Range",
     lat: 44.6091738,
     lon: -70.8923928,
-    rank: 95,
     sourceUrl: "https://en.wikipedia.org/wiki/Baldpate_Mountain_(Maine)",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -415,7 +386,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Boundary Mountains",
     lat: 45.2225768,
     lon: -70.8157749,
-    rank: 96,
     sourceUrl: "https://en.wikipedia.org/wiki/Kennebago_Divide",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -429,7 +399,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "White Mountains",
     lat: 44.0291171,
     lon: -71.5943792,
-    rank: 97,
     sourceUrl: "https://en.wikipedia.org/wiki/Scar_Ridge",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -443,7 +412,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Mahoosuc Range",
     lat: 44.7725395,
     lon: -70.774461,
-    rank: 98,
     sourceUrl:
       "https://en.wikipedia.org/wiki/Elephant_Mountain_(Oxford_County,_Maine)",
     elevationSourceUrl:
@@ -458,7 +426,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Taconic Mountains",
     lat: 43.3092317,
     lon: -73.0281585,
-    rank: 99,
     sourceUrl: "https://en.wikipedia.org/wiki/Dorset_Mountain",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -472,7 +439,6 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
     range: "Kinsman Range",
     lat: 44.1499416,
     lon: -71.7102279,
-    rank: 100,
     sourceUrl: "https://en.wikipedia.org/wiki/The_Cannon_Balls",
     elevationSourceUrl:
       "https://www.amc4000footer.org/newenglandhundredhighest.html",
@@ -480,44 +446,7 @@ export const NEW_ENGLAND_100_ADDITIONS: Peak[] = [
 ];
 
 export const NEHH_PEAKS: Peak[] = [
-  ...NE67_PEAKS.map((peak, index) => ({
-    ...peak,
-    rank: index + 1,
-    listIds: [NEW_ENGLAND_100_ID],
-    listRanks: { [NEW_ENGLAND_100_ID]: index + 1 },
-  })),
-  ...NEW_ENGLAND_100_ADDITIONS.map((peak) => ({
-    ...peak,
-    listIds: [NEW_ENGLAND_100_ID],
-    listRanks: { [NEW_ENGLAND_100_ID]: peak.rank! },
-  })),
+  ...NE67_PEAKS,
+  ...NEW_ENGLAND_100_ADDITIONS,
 ];
 
-export const NEHH_LIST = {
-  id: NEW_ENGLAND_100_ID,
-  slug: "new-england-100",
-  title: "New England Hundred Highest",
-  publisher: "Appalachian Mountain Club",
-  publisherUrl: "https://www.amc4000footer.org/",
-  edition: "AMC New England Hundred Highest",
-  version: "amc-nehh-2026",
-  sourceUrl: "https://www.amc4000footer.org/newenglandhundredhighest.html",
-  elevationSourceUrl:
-    "https://en.wikipedia.org/wiki/List_of_New_England_Hundred_Highest",
-  license:
-    "List membership: AMC. Elevations and coordinates: Wikipedia, USGS GNIS and 4000footers.com.",
-  description:
-    "The 100 highest New England summits, published by the Appalachian Mountain Club, with 200 feet of optimistic prominence.",
-  rules:
-    "Summit all 100 AMC New England Hundred Highest peaks. The list contains every New England 67 summit; those peaks share one catalogue record and keep ranks for each list.",
-  shortName: "NE 100",
-  region: "New England, United States",
-  searchTerms: [
-    "new england",
-    "new england hundred highest",
-    "maine",
-    "vermont",
-    "new hampshire",
-  ],
-  peaks: NEHH_PEAKS,
-};

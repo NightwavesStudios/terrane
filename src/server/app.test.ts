@@ -16,10 +16,6 @@ const user: Profile = {
 
 function emptyRecord(): RecordData {
   return {
-    startedLists: [],
-    listStarts: {},
-    badges: [],
-    listCompletions: [],
     trips: [],
   };
 }
@@ -27,15 +23,15 @@ function emptyRecord(): RecordData {
 function recordWithTrip(): RecordData {
   return {
     ...emptyRecord(),
-    startedLists: ["nh48"],
-    listStarts: {
-      nh48: {
-        version: "2026",
-        edition: "2026",
-        peakSlugs: ["mount-mansfield"],
-        startedAt: "2024-07-01T10:00:00.000Z",
+    userLists: [
+      {
+        id: "wishlist",
+        title: "New England",
+        objectiveSlugs: ["mount-mansfield"],
+        createdAt: "2024-07-01T10:00:00.000Z",
+        updatedAt: "2024-07-01T10:00:00.000Z",
       },
-    },
+    ],
     trips: [
       {
         id: "trip-1",
@@ -139,11 +135,11 @@ describe("record API", () => {
     const loaded = await call("/api/me");
     const body = (await loaded.json()) as {
       revision: number;
-      record: { trips: { title: string }[]; startedLists: string[] };
+      record: { trips: { title: string }[]; userLists: { title: string }[] };
     };
     expect(body.revision).toBe(1);
     expect(body.record.trips[0].title).toBe("Washington");
-    expect(body.record.startedLists).toEqual(["nh48"]);
+    expect(body.record.userLists[0].title).toBe("New England");
   });
 
   it("rejects a stale revision without overwriting the record", async () => {

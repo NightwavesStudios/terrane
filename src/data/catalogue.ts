@@ -1,66 +1,35 @@
 import type {
   Catalogue,
-  CatalogueList,
   Objective,
   Place,
   Provenance,
-  RouteListSeed,
 } from "../types/catalogue";
 import type { Peak, PeakActivityId } from "../types/geography";
-import {
-  isPeakActivity,
-  peakActivityId,
-} from "../lib/peakActivity";
-import { LIST_SEEDS, type MountainList } from "./lists";
+import { isPeakActivity, peakActivityId } from "../lib/peakActivity";
+import { SUMMIT_ROSTER_PEAKS } from "./summits";
 import { isDoabilityVerified } from "../lib/doabilityStatus";
 import { WORLD_SUMMIT_PEAKS } from "./worldSummits";
-import {
-  TENSLEEP_LIST,
-  TENSLEEP_PLACE,
-  TENSLEEP_ROUTES,
-} from "./tensleep";
-
-/** A published peak list as membership input: metadata plus ordered peak slugs. */
-export interface ListSeed extends Omit<MountainList, "peaks"> {
-  peakSlugs: string[];
-}
+import { TENSLEEP_PLACE, TENSLEEP_ROUTES } from "./tensleep";
 
 /**
- * Collapse list entries into one catalogue record per physical summit.
+ * Collapse every source group into one catalogue record per physical summit.
  *
- * The same summit can appear on several publisher lists. Its lists and ranks
- * are memberships, not duplicate peaks: search, logging, the globe and the peak
- * page must all use the same record.
+ * The same summit can appear in several publisher rosters and in the global
+ * index. Those are source records, not duplicate peaks: search, the globe and
+ * the peak page must all use the same record.
  */
-export function buildPeakCatalogue(lists: readonly MountainList[]): Peak[] {
+export function mergePeakRecords(groups: readonly (readonly Peak[])[]): Peak[] {
   const bySlug = new Map<string, Peak>();
 
-  for (const list of lists) {
-    for (const entry of list.peaks) {
+  for (const group of groups) {
+    for (const entry of group) {
       const existing = bySlug.get(entry.slug);
       if (!existing) {
-        bySlug.set(entry.slug, {
-          ...entry,
-          listIds: [...new Set([...(entry.listIds ?? []), list.id])],
-          listRanks:
-            entry.rank === undefined ? undefined : { [list.id]: entry.rank },
-        });
+        bySlug.set(entry.slug, { ...entry });
         continue;
       }
 
-      existing.listIds = [
-        ...new Set([
-          ...(existing.listIds ?? []),
-          ...(entry.listIds ?? []),
-          list.id,
-        ]),
-      ];
-      if (entry.rank !== undefined) {
-        existing.listRanks = {
-          ...(existing.listRanks ?? {}),
-          [list.id]: entry.rank,
-        };
-      }
+      existing.rosterObjective ??= entry.rosterObjective;
 
       // Keep the first complete fact for shared peaks; fill only what is missing.
       existing.elevationFt ??= entry.elevationFt;
@@ -75,6 +44,9 @@ export function buildPeakCatalogue(lists: readonly MountainList[]): Peak[] {
       existing.sourceUrl ??= entry.sourceUrl;
       existing.elevationSourceUrl ??= entry.elevationSourceUrl;
       existing.osmUrl ??= entry.osmUrl;
+      existing.ascent ??= entry.ascent;
+      existing.ascentLabel ??= entry.ascentLabel;
+      existing.ascentSourceUrl ??= entry.ascentSourceUrl;
     }
   }
 
@@ -124,45 +96,16 @@ function objectiveFor(peak: Peak): Objective {
 }
 
 /**
- * Resolve ordered membership slugs against the objective index.
+ * Build the catalogue from a peak pool and the sourced non-peak records.
  *
- * Deterministic rules: empty slugs are ignored; a repeated slug keeps its first
- * position; a slug with no objective is dropped rather than rendered as a
- * broken row.
- */
-export function resolveObjectiveSlugs(
-  slugs: readonly string[],
-  objectives: ReadonlyMap<string, Objective>,
-): string[] {
-  const seen = new Set<string>();
-  const resolved: string[] = [];
-
-  for (const slug of slugs) {
-    if (!slug || seen.has(slug) || !objectives.has(slug)) continue;
-    seen.add(slug);
-    resolved.push(slug);
-  }
-
-  return resolved;
-}
-
-function listMetadata(seed: ListSeed): Omit<ListSeed, "peakSlugs"> {
-  const copy: Partial<ListSeed> = { ...seed };
-  delete copy.peakSlugs;
-  return copy as Omit<ListSeed, "peakSlugs">;
-}
-
-/**
- * Build the peak catalogue from a peak pool and ordered list memberships.
- *
- * Peaks are deduplicated by slug, first occurrence wins. Every list is built
- * from its `peakSlugs`; a missing objective is dropped, a duplicate is ignored
- * and an empty list is valid.
+ * Peaks are deduplicated by slug, first occurrence wins. A non-peak place
+ * whose slug is empty or collides with a peak is dropped rather than
+ * shadowing a summit. An objective whose place is absent is dropped too.
  */
 export function buildCatalogue(
   peaks: readonly Peak[],
-  lists: readonly ListSeed[] = [],
   additionalPlaces: readonly Place[] = [],
+  additionalObjectives: readonly Objective[] = [],
 ): Catalogue {
   const unique: Peak[] = [];
   const seen = new Set<string>();
@@ -175,13 +118,6 @@ export function buildCatalogue(
 
   const peakPlaces = unique.map(placeFor);
   const objectives = unique.map(objectiveFor);
-  const objectiveBySlug = new Map(
-    objectives.map((objective) => [objective.slug, objective]),
-  );
-
-  /* Non-peak places share the catalogue namespace with peak places. A place
-     whose slug is empty or collides with a peak is dropped rather than
-     shadowing a summit or creating a duplicate route. */
   const placeSlugs = new Set(peakPlaces.map((place) => place.slug));
   const extraPlaces: Place[] = [];
   for (const place of additionalPlaces) {
@@ -190,111 +126,15 @@ export function buildCatalogue(
     extraPlaces.push(place);
   }
 
-  const catalogueLists: CatalogueList[] = lists.map((seed) => {
-    const objectiveSlugs = resolveObjectiveSlugs(seed.peakSlugs, objectiveBySlug);
-    const listObjectives = objectiveSlugs.map(
-      (slug) => objectiveBySlug.get(slug) as Objective,
-    );
-    // A shared peak has a different rank in each publisher list. The list view
-    // carries that list's rank, not the rank from whichever list saw it first.
-    const listPeaks = listObjectives.flatMap((objective) => {
-      const peak = objective.peak;
-      if (!peak) return [];
-      return [{ ...peak, rank: peak.listRanks?.[seed.id] ?? peak.rank }];
-    });
-
-    return {
-      ...listMetadata(seed),
-      subject: "peak",
-      objectiveSlugs,
-      objectives: listObjectives,
-      peaks: listPeaks,
-    };
-  });
-
-  return { places: [...peakPlaces, ...extraPlaces], objectives, lists: catalogueLists };
-}
-
-export interface UnifiedCatalogueInput {
-  peaks: readonly Peak[];
-  lists: readonly ListSeed[];
-  places?: readonly Place[];
-  objectives?: readonly Objective[];
-  routeLists?: readonly RouteListSeed[];
-}
-
-/**
- * Build the complete catalogue: peak lists first, then sourced non-peak
- * objectives and their curated lists. Route lists never receive a peak-shaped
- * projection; their membership is objective slugs, and progress is per subject.
- */
-export function buildUnifiedCatalogue(input: UnifiedCatalogueInput): Catalogue {
-  const base = buildCatalogue(input.peaks, input.lists, input.places);
-  const placeSlugs = new Set(base.places.map((place) => place.slug));
-  const objectives = [...base.objectives];
-  const objectiveBySlug = new Map(
-    objectives.map((objective) => [objective.slug, objective]),
-  );
-
-  for (const objective of input.objectives ?? []) {
-    if (!objective.slug || objectiveBySlug.has(objective.slug)) continue;
+  const objectiveSlugs = new Set(objectives.map((objective) => objective.slug));
+  for (const objective of additionalObjectives) {
+    if (!objective.slug || objectiveSlugs.has(objective.slug)) continue;
     if (!objective.placeSlug || !placeSlugs.has(objective.placeSlug)) continue;
-    objectiveBySlug.set(objective.slug, objective);
+    objectiveSlugs.add(objective.slug);
     objectives.push(objective);
   }
 
-  const routeObjectiveSlugs = new Set(
-    objectives
-      .filter((objective) => objective.kind !== "summit")
-      .map((objective) => objective.slug),
-  );
-
-  const routeLists: CatalogueList[] = (input.routeLists ?? []).map((seed) => {
-    const objectiveSlugs = resolveObjectiveSlugs(
-      seed.objectiveSlugs,
-      objectiveBySlug,
-    ).filter((slug) => routeObjectiveSlugs.has(slug));
-    const listObjectives = objectiveSlugs.map(
-      (slug) => objectiveBySlug.get(slug) as Objective,
-    );
-
-    return {
-      ...seed,
-      subject: "route",
-      objectiveSlugs,
-      objectives: listObjectives,
-      peaks: [],
-    };
-  });
-
-  return {
-    places: base.places,
-    objectives,
-    lists: [...base.lists, ...routeLists],
-  };
-}
-
-function peakListSeeds(seeds: readonly MountainList[]): ListSeed[] {
-  return seeds.map((seed) => {
-    const metadata: Partial<MountainList> = { ...seed };
-    delete metadata.peaks;
-    return {
-      ...(metadata as Omit<MountainList, "peaks">),
-      peakSlugs: seed.peaks.map((peak) => peak.slug),
-    };
-  });
-}
-
-/** Build the runtime catalogue from the raw publisher-list seeds. */
-export function catalogueFromSeeds(
-  seeds: readonly MountainList[],
-  additionalPlaces: readonly Place[] = [],
-): Catalogue {
-  return buildCatalogue(
-    buildPeakCatalogue(seeds),
-    peakListSeeds(seeds),
-    additionalPlaces,
-  );
+  return { places: [...peakPlaces, ...extraPlaces], objectives };
 }
 
 /** A summit ships only with a real, in-range coordinate. */
@@ -308,17 +148,19 @@ function hasPublishedCoordinate(peak: Peak): boolean {
   );
 }
 
-const SEED_PEAKS: Peak[] = [
-  ...buildPeakCatalogue(LIST_SEEDS),
-  ...WORLD_SUMMIT_PEAKS,
-];
+/* Publisher rosters first, so a roster record wins an identity, then the global
+   index of mountains no roster names. */
+const SEED_PEAKS: Peak[] = mergePeakRecords([
+  SUMMIT_ROSTER_PEAKS,
+  WORLD_SUMMIT_PEAKS,
+]);
 
 /**
  * A published summit must name an activity, not only a mountain.
  *
- * Publisher-list membership is a peak-bagging objective. A global-index
- * summit needs a source-stated standard route. A bare Wikidata identity has
- * neither, so it stays in the raw source snapshot and out of the catalogue.
+ * A publisher roster states a peak-bagging objective. A global-index summit
+ * needs a source-stated standard route. A bare Wikidata identity has neither,
+ * so it stays in the raw source snapshot and out of the catalogue.
  */
 const ACTIVITY_PEAKS: Peak[] = SEED_PEAKS.filter(isPeakActivity);
 
@@ -328,11 +170,11 @@ export const IDENTITY_ONLY_PEAKS: Peak[] = SEED_PEAKS.filter(
 );
 
 /**
- * Publisher-list sub-summits that publish no coordinate.
+ * Publisher-roster sub-summits that publish no coordinate.
  *
  * They stay here as the exclusion list the verification report counts, but they
  * are not shipped: a summit the catalogue cannot place is not a discoverable
- * POI. Their publisher list keeps the raw membership.
+ * POI.
  */
 export const UNPLACEABLE_PEAKS: Peak[] = ACTIVITY_PEAKS.filter(
   (peak) => !hasPublishedCoordinate(peak),
@@ -343,47 +185,27 @@ export const UNPLACEABLE_PEAKS: Peak[] = ACTIVITY_PEAKS.filter(
  * verifier reads this so a discarded summit can be reconsidered on a later
  * run; the app and its count surfaces read the gated `CATALOGUE` below.
  */
-const SOURCE_CATALOGUE: Catalogue = buildUnifiedCatalogue({
-  // Publisher-list objectives first, so an existing identity always wins, then
-  // the global index of mountains no list covers. Identity-only summits never
-  // enter the published catalogue.
-  peaks: ACTIVITY_PEAKS.filter(hasPublishedCoordinate),
-  lists: peakListSeeds(LIST_SEEDS),
-  places: [TENSLEEP_PLACE],
-  objectives: TENSLEEP_ROUTES,
-  routeLists: [TENSLEEP_LIST],
-});
+const SOURCE_CATALOGUE: Catalogue = buildCatalogue(
+  ACTIVITY_PEAKS.filter(hasPublishedCoordinate),
+  [TENSLEEP_PLACE],
+  TENSLEEP_ROUTES,
+);
 
 export const ALL_PEAKS: Peak[] = SOURCE_CATALOGUE.objectives.flatMap(
   (objective) => (objective.peak ? [objective.peak] : []),
 );
 
-/** Source-level lists, before the doability gate. For verifiers and audits. */
-export const ALL_LISTS = SOURCE_CATALOGUE.lists;
-
-/** Source-level lookups, used only by audits and source-integrity tests. */
+/** Source-level lookup, used only by audits and source-integrity tests. */
 export function getSourcePeak(slug: string): Peak | undefined {
   return ALL_PEAKS.find((peak) => peak.slug === slug);
 }
 
-export function getSourceList(idOrSlug: string) {
-  return ALL_LISTS.find(
-    (list) => list.slug === idOrSlug || list.id === idOrSlug,
-  );
-}
-
-export function getSourceListForPeak(peak: Peak) {
-  return ALL_LISTS.filter((list) => list.objectiveSlugs.includes(peak.slug));
-}
-
 /** Only a summit with a positive doability verdict is shipped. */
-export const CATALOGUE: Catalogue = buildUnifiedCatalogue({
-  peaks: ALL_PEAKS.filter((peak) => isDoabilityVerified("peak", peak.slug)),
-  lists: peakListSeeds(LIST_SEEDS),
-  places: [TENSLEEP_PLACE],
-  objectives: TENSLEEP_ROUTES,
-  routeLists: [TENSLEEP_LIST],
-});
+export const CATALOGUE: Catalogue = buildCatalogue(
+  ALL_PEAKS.filter((peak) => isDoabilityVerified("peak", peak.slug)),
+  [TENSLEEP_PLACE],
+  TENSLEEP_ROUTES,
+);
 
 /** Peak-shaped projection of the shipped catalogue. */
 export const PEAKS: Peak[] = CATALOGUE.objectives.flatMap((objective) =>
@@ -480,7 +302,6 @@ export const PEAK_ACTIVITY_COUNTS = {
 export const ROUTE_OBJECTIVES: Objective[] = CATALOGUE.objectives.filter(
   (objective) => objective.kind !== "summit",
 );
-export const LISTS: CatalogueList[] = CATALOGUE.lists;
 /** Published verified non-peak places; the global spot layer is loaded separately. */
 export const PLACES: Place[] = CATALOGUE.places.filter(
   (place) => place.kind !== "peak",
@@ -493,8 +314,6 @@ export const OBJECTIVE_BY_SLUG = new Map(
 export const PLACE_BY_SLUG = new Map(
   CATALOGUE.places.map((place) => [place.slug, place]),
 );
-export const LIST_BY_ID = new Map(LISTS.map((list) => [list.id, list]));
-export const LIST_BY_SLUG = new Map(LISTS.map((list) => [list.slug, list]));
 export const OBJECTIVE_NAMES = new Map(
   CATALOGUE.objectives.map((objective) => [objective.slug, objective.name]),
 );
@@ -511,49 +330,8 @@ export function getPlace(slug: string): Place | undefined {
   return PLACE_BY_SLUG.get(slug);
 }
 
-export function getList(slug: string): CatalogueList | undefined {
-  return LIST_BY_SLUG.get(slug) ?? LIST_BY_ID.get(slug);
-}
-
-/** Membership is read from the lists, not from a peak's denormalised listIds. */
-export function getListForPeak(peak: Peak): CatalogueList[] {
-  return LISTS.filter(
-    (list) => list.subject === "peak" && list.objectiveSlugs.includes(peak.slug),
-  );
-}
-
-export function getListsForPlace(placeSlug: string): CatalogueList[] {
-  return LISTS.filter((list) =>
-    list.objectives.some((objective) => objective.placeSlug === placeSlug),
-  );
-}
-
 export function getObjectivesForPlace(placeSlug: string): Objective[] {
   return CATALOGUE.objectives.filter(
     (objective) => objective.placeSlug === placeSlug,
   );
-}
-
-export function listShortName(
-  list: Pick<CatalogueList, "shortName" | "title">,
-): string {
-  return list.shortName ?? list.title;
-}
-
-export function peakRankInList(
-  peak: Peak,
-  listId: string | undefined,
-): number | undefined {
-  return listId ? (peak.listRanks?.[listId] ?? peak.rank) : peak.rank;
-}
-
-export function peakListLabel(peak: Peak): string {
-  return getListForPeak(peak)
-    .map((list) => listShortName(list))
-    .join(" · ");
-}
-
-/** A short provenance label for a summit row, list membership or not. */
-export function peakContextLabel(peak: Peak): string {
-  return peakListLabel(peak) || "Global summit index";
 }

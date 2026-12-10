@@ -69,7 +69,7 @@ const CATEGORY_RULES = {
   caves:
     "A published cave system needs a specific non-generic name, a stable OSM element or Wikidata/Wikipedia identity, and positive public-access evidence (Wikidata show-cave class or explicit visitor text). Generic, unnamed, non-cave, duplicate, sensitive and access-unknown/closed systems are quarantined.",
   peaks:
-    "A published summit needs a specific name, a usable coordinate and a named publisher-list or Wikidata source. The range index is derived from those sourced summits; it is not an independent POI and no surveyed boundary is claimed.",
+    "A published summit needs a specific name, a usable coordinate and a named publisher roster or Wikidata source. The range index is derived from those sourced summits; it is not an independent POI and no surveyed boundary is claimed.",
   ranges:
     "A published range is a label shared by at least two sourced, mapped summits. It has no separate source or boundary claim; quarantining a summit removes it from the derived range membership.",
   ferrata:
@@ -222,7 +222,7 @@ function genericPeakNameReason(name) {
 function loadPeakData(module) {
   const peakRecords = [];
   const rangeRecords = [];
-  /* Excluded summits stay in the audit counts: publisher-list sub-summits with
+  /* Excluded summits stay in the audit counts: publisher-roster sub-summits with
      no coordinate, and global-index identities with no ascent activity. */
   const excludedPeaks = [];
   for (const peak of module.UNPLACEABLE_PEAKS ?? []) {
@@ -258,8 +258,8 @@ function loadPeakData(module) {
           ? "no_named_source"
           : coordinateMissing
             ? "named_source_coordinate_unknown"
-            : (peak.listIds?.length ?? 0) > 0
-              ? "publisher_list_and_named_source"
+            : peak.rosterObjective
+              ? "publisher_roster_and_named_source"
               : "wikidata_summit_index";
     peakRecords.push([peak.slug, published ? 1 : 0, reason]);
     return { peak, published, reason, evidence };

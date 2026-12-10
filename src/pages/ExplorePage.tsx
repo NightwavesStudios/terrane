@@ -10,11 +10,7 @@ import {
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
-import {
-  PEAK_RECORDS,
-  getPeakRecord,
-  peakListLabel,
-} from "../data/catalogue";
+import { PEAK_RECORDS, getPeakRecord } from "../data/catalogue";
 import {
   CATALOGUE_COUNTS,
   catalogueDisciplineCount,
@@ -1109,12 +1105,6 @@ export default function ExplorePage() {
           </button>
           <p className="eyebrow">
             {peakActivityLabel(peakActivityId(selectedPeak)) || "Summit record"}
-            {peakListLabel(selectedPeak)
-              ? ` · ${peakListLabel(selectedPeak)}`
-              : ""}
-            {typeof selectedPeak.rank === "number"
-              ? ` · #${selectedPeak.rank}`
-              : ""}
           </p>
           <h2>{selectedPeak.name}</h2>
           <p className="globe-preview__meta">

@@ -1194,7 +1194,7 @@ async function main() {
     "",
     `## Retained reference-only surfaces`,
     "",
-    `No summit without a live exact doability source is exposed as a doable place on the map, in the summit catalogue, in search, in publisher-list rows or at a direct detail URL. Publisher-list records at /lists/:slug remain available as explicitly labelled publisher metadata, not as activity places: they render verified members only, and an empty list shows "All 0 peaks" with the non-doable note and no member links. Wikipedia, Wikidata and OpenStreetMap are discovery/identity candidates only. Range pages are built from verified summits only.`,
+    `No summit without a live exact doability source is exposed as a doable place on the map, in the summit catalogue, in search or at a direct detail URL. A summit named by a publisher roster is an ordinary peak record with its own source URL, not a separate list surface, and it ships only when it passes the same gate. Wikipedia, Wikidata and OpenStreetMap are discovery/identity candidates only. Range pages are built from verified summits only.`,
     "",
     `## Top failure reasons`,
     "",

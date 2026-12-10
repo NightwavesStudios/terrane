@@ -5,7 +5,7 @@ import { peakActivityId } from "../lib/peakActivity";
 /**
  * Catalogue tiers for a summit, not a second catalogue.
  *
- * The catalogue mixes publisher-list objectives with a global Wikidata
+ * The catalogue mixes publisher-roster objectives with a global Wikidata
  * index. Most British and north-eastern US hills have low prominence, while
  * the global layer adds thousands of mountains worldwide. The tier records
  * that difference on the feature; the map draws every tier in the one

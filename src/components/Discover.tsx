@@ -8,13 +8,7 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import {
-  LISTS,
-  PEAKS,
-  PEAK_RECORDS,
-  peakContextLabel,
-  peakListLabel,
-} from "../data/catalogue";
+import { PEAKS, PEAK_RECORDS } from "../data/catalogue";
 import {
   activityLabel,
   activitySearchEntryText,
@@ -55,13 +49,6 @@ import { useRecord } from "../state/RecordContext";
 import type { Peak } from "../types/geography";
 import Icon from "./Icon";
 
-/** Region and search terms per list, so a peak only matches its own lists. */
-const LIST_TERMS = new Map(
-  LISTS.map((list) => [
-    list.id,
-    [list.region, ...(list.searchTerms ?? [])].filter(Boolean),
-  ]),
-);
 function matchingSpots(
   term: string,
   spots: ClimbingSpot[] | null,
@@ -119,16 +106,11 @@ function matchingPeaks(term: string): Peak[] {
   const query = term.trim().toLowerCase();
   if (!query) return [];
   return PEAK_RECORDS.filter((peak) => {
-    const listTerms = (peak.listIds ?? []).flatMap(
-      (id) => LIST_TERMS.get(id) ?? [],
-    );
     return [
       peak.name,
       peak.range,
       peak.location,
-      peakListLabel(peak),
       ascentStyleLabel(peak.ascent),
-      ...listTerms,
     ]
       .filter(Boolean)
       .some((value) => value!.toLowerCase().includes(query));
@@ -575,9 +557,7 @@ export default function Discover({
                         <span>
                           <strong>{peak.name}</strong>
                           <small>
-                            {[ascentStyleLabel(peak.ascent), peakContextLabel(peak)]
-                              .filter(Boolean)
-                              .join(" · ")}{" "}
+                            {ascentStyleLabel(peak.ascent)}{" "}
                             ·{" "}
                             {formatElevation(
                               peak.elevationM,
@@ -596,33 +576,6 @@ export default function Discover({
 
               {!term.trim() ? (
                 <>
-                  <p className="discover-kicker">Go straight to a list</p>
-                  <div className="discover-lists">
-                    {LISTS.map((list) => {
-                      const routes = list.subject === "route";
-                      const members = routes
-                        ? list.objectives.length
-                        : list.peaks.length;
-                      return (
-                        <Link
-                          key={list.id}
-                          to={`/lists/${list.slug}`}
-                          className="discover-list"
-                          onClick={() => setOpen(false)}
-                        >
-                          <span>{list.title}</span>
-                          <small>
-                            {routes
-                              ? `${members} routes`
-                              : `${members} published ${
-                                  members === 1 ? "peak" : "peaks"
-                                }`}
-                          </small>
-                          <Icon name="arrow" size={15} />
-                        </Link>
-                      );
-                    })}
-                  </div>
                   {nearActive ? null : (
                     <p className="discover-kicker">A few high places</p>
                   )}
@@ -682,7 +635,6 @@ export default function Discover({
                           <small>
                             {[
                               ascentStyleLabel(peak.ascent),
-                              peakContextLabel(peak),
                               peak.range,
                             ]
                               .filter(Boolean)
@@ -709,10 +661,7 @@ export default function Discover({
                       <span>
                         <strong>{peak.name}</strong>
                         <small>
-                          {[
-                            ascentStyleLabel(peak.ascent),
-                            peakContextLabel(peak),
-                          ]
+                          {[ascentStyleLabel(peak.ascent)]
                             .filter(Boolean)
                             .join(" · ")}{" "}
                           ·{" "}
@@ -921,9 +870,7 @@ export default function Discover({
                 {activityIndex === null
                   ? "loading activity places"
                   : `${activityIndex.length.toLocaleString("en-US")} activity places`}{" "}
-                · {PEAK_AREAS.length} areas ·{" "}
-                {LISTS.filter((list) => list.subject === "peak").length} peak
-                lists
+                · {PEAK_AREAS.length} areas
               </span>
               <span className="discover-keys">
                 <kbd>esc</kbd> close

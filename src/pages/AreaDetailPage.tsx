@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
-import { LIST_BY_ID, listShortName, peakListLabel } from "../data/catalogue";
 import { formatElevation } from "../lib/format";
 import {
   PEAK_AREA_BY_SLUG,
@@ -47,11 +46,6 @@ export default function AreaDetailPage() {
   );
   const shown = members.slice(0, visible);
   const highest = members[0];
-  const lists = [
-    ...new Set(members.flatMap((peak) => peak.listIds ?? [])),
-  ]
-    .map((id) => LIST_BY_ID.get(id))
-    .filter((list) => list !== undefined);
 
   return (
     <div className="content-page content-page--detail">
@@ -82,10 +76,6 @@ export default function AreaDetailPage() {
           <dt>Highest</dt>
           <dd>{highest?.name ?? "Unknown"}</dd>
         </div>
-        <div>
-          <dt>Lists</dt>
-          <dd>{lists.length}</dd>
-        </div>
       </dl>
 
       <section
@@ -105,7 +95,6 @@ export default function AreaDetailPage() {
               <span>
                 <strong>{peak.name}</strong>
                 <small>
-                  {peakListLabel(peak)} ·{" "}
                   {formatElevation(
                     peak.elevationM,
                     units,
@@ -129,24 +118,6 @@ export default function AreaDetailPage() {
           </div>
         ) : null}
       </section>
-
-      {lists.length ? (
-        <section className="peak-section" aria-labelledby="range-lists-title">
-          <div className="peak-section__head">
-            <h2 id="range-lists-title">Lists</h2>
-            <span>
-              {lists.length} {lists.length === 1 ? "list" : "lists"}
-            </span>
-          </div>
-          <div className="peak-sources__links">
-            {lists.map((list) => (
-              <Link key={list.id} to={`/lists/${list.slug}`}>
-                {listShortName(list)} <span aria-hidden="true">→</span>
-              </Link>
-            ))}
-          </div>
-        </section>
-      ) : null}
 
       <section className="peak-section" aria-label="Outside Terrane">
         <div className="peak-section__head">

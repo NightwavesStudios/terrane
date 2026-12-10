@@ -7,7 +7,7 @@ import type { AscentStyle, Peak } from "../types/geography";
  * Source: Wikidata (CC0 1.0). 4,853 mountains
  * with a recorded prominence of at least 300 m, a
  * coordinate, an elevation and a country, after excluding the peaks already
- * published from publisher lists.
+ * published from publisher rosters.
  *
  * The ascent bucket comes from the English Wikipedia `easiest_route` field and
  * is only set when that field names a route character. 1,228

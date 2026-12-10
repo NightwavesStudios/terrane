@@ -133,10 +133,15 @@ describe("passkey account API", () => {
       body: JSON.stringify({
         revision: 0,
         record: {
-          startedLists: ["nh48"],
-          listStarts: {},
-          badges: [],
-          listCompletions: [],
+          userLists: [
+            {
+              id: "wishlist",
+              title: "New England",
+              objectiveSlugs: [],
+              createdAt: "2026-06-01T12:00:00.000Z",
+              updatedAt: "2026-06-01T12:00:00.000Z",
+            },
+          ],
           trips: [],
         },
       }),
@@ -163,7 +168,7 @@ describe("passkey account API", () => {
     const returning = await call("/api/me", { headers: { Cookie: session } });
     expect(await returning.json()).toMatchObject({
       revision: 1,
-      record: { startedLists: ["nh48"] },
+      record: { userLists: [{ title: "New England" }] },
     });
   });
 

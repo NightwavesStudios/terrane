@@ -8,7 +8,6 @@ import { ACTIVITY_GROUP_DEFINITIONS } from "../types/activity";
 import { ACTIVITY_PHOTOS_META } from "../data/activityPhotos";
 import trailMetaRaw from "../../data/activity-trails-meta.json";
 import {
-  LISTS,
   PEAKS,
   PEAK_ACTIVITY_COUNTS,
   PLACES,
@@ -98,7 +97,7 @@ export default function DataPage() {
     ["With a source link", coverage.source],
     ["With a source-stated ascent route", coverage.ascent],
     [
-      "With a publisher-list peak-bagging objective",
+      "With a publisher-roster peak-bagging objective",
       PEAK_ACTIVITY_COUNTS.byActivity["peak-bagging"],
     ],
   ];
@@ -111,7 +110,7 @@ export default function DataPage() {
             Data &amp; <span className="display-italic">sources.</span>
           </>
         }
-        description="Where every list, place, height and coordinate came from."
+        description="Where every place, height and coordinate came from."
       />
 
       <div className="data-layout">
@@ -173,10 +172,10 @@ export default function DataPage() {
                 <td data-label="Records">
                   {PEAKS.length.toLocaleString("en-US")}
                 </td>
-                <td data-label="Source">Publisher lists · Wikidata · source-stated ascent routes</td>
+                <td data-label="Source">Publisher rosters · Wikidata · source-stated ascent routes</td>
                 <td data-label="What it is">
                   Peak activities with a source-stated ascent route or a
-                  publisher-list peak-bagging objective; identity-only summits
+                  publisher-roster peak-bagging objective; identity-only summits
                   are excluded
                 </td>
               </tr>
@@ -219,7 +218,7 @@ export default function DataPage() {
             {CATALOGUE_COUNTS.activity.toLocaleString("en-US")} activity places.
           </p>
           <p className="page-footnote">
-            A climbing area is a location, not a route list. A cave record is a
+            A climbing area is a location, not a route. A cave record is a
             public-access cave, not a survey or an opening-hours check. A summit
             is a sourced objective; the global index is an index, not a complete
             world catalogue. An activity place is a source-backed destination
@@ -231,7 +230,7 @@ export default function DataPage() {
             places carry a photograph of the place itself; the rest show no
             image rather than a category illustration. The global Search link
             searches all activity places, peak activities, climbing areas,
-            caves, ranges and lists.
+            caves and ranges.
           </p>
           <p className="page-footnote">
             {TRAIL_META.trails.toLocaleString("en-US")} activity places also
@@ -298,7 +297,7 @@ export default function DataPage() {
           <p className="page-footnote">
             Caves and peak activities use different admission rules. A cave is
             published when its public-access evidence is acceptable; a peak
-            activity is published when a publisher list states a peak-bagging
+            activity is published when a publisher roster states a peak-bagging
             objective or a source states an ascent route. Cave records remain
             public-access evidence, not a current opening-hours check, and a
             peak activity record is not a promise that a route or access
@@ -369,55 +368,6 @@ export default function DataPage() {
         </section>
 
         <section className="data-card">
-          <p className="eyebrow">The published lists</p>
-          <h2>{LISTS.length} lists, distinct rule sets.</h2>
-          <table className="source-table">
-            <thead>
-              <tr>
-                <th scope="col">List</th>
-                <th scope="col">Published members</th>
-                <th scope="col">Publisher / edition</th>
-                <th scope="col">Rule note</th>
-              </tr>
-            </thead>
-            <tbody>
-              {LISTS.map((list) => (
-                <tr key={list.id}>
-                  <th scope="row">
-                    <Link to={`/lists/${list.slug}`}>{list.title}</Link>
-                    <br />
-                    <small>
-                      {list.subject === "route" ? "Route list" : "Peak list"}
-                    </small>
-                  </th>
-                  <td data-label="Published members">
-                    {list.objectives.length}
-                  </td>
-                  <td data-label="Publisher">
-                    <a href={list.sourceUrl} target="_blank" rel="noreferrer">
-                      {list.publisher}
-                    </a>
-                    <br />
-                    {list.edition}
-                    {list.license ? (
-                      <>
-                        <br />
-                        <small>{list.license}</small>
-                      </>
-                    ) : null}
-                  </td>
-                  <td data-label="Rule note">{list.rules}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-          <p>
-            Terrane is not the official record for any publisher list;
-            membership and rules belong to the publisher.
-          </p>
-        </section>
-
-        <section className="data-card">
           <p className="eyebrow">Peak activity coverage</p>
           <h2>
             {PEAKS.length.toLocaleString("en-US")} published peak activities,{" "}
@@ -425,14 +375,14 @@ export default function DataPage() {
           </h2>
           <p>
             A published peak activity is a named summit plus a source-stated
-            ascent route or a publisher-list peak-bagging objective.{" "}
+            ascent route or a publisher-roster peak-bagging objective.{" "}
             {PEAK_ACTIVITY_COUNTS.byActivity.hike.toLocaleString("en-US")} are
             hikes, {PEAK_ACTIVITY_COUNTS.byActivity.scramble.toLocaleString("en-US")}{" "}
             scrambles,{" "}
             {PEAK_ACTIVITY_COUNTS.byActivity.mountaineering.toLocaleString("en-US")}{" "}
             mountaineering routes and{" "}
             {PEAK_ACTIVITY_COUNTS.byActivity["peak-bagging"].toLocaleString("en-US")}{" "}
-            are publisher-list peak-bagging objectives. Summits with no
+            are publisher-roster peak-bagging objectives. Summits with no
             source-stated ascent activity are identity-only and stay out of the
             published layer. Every shipped peak activity carries a source page.
           </p>
@@ -704,7 +654,7 @@ export default function DataPage() {
             world inventory of every trail, river or break. The global summit
             identity index is not a published peak layer: only{" "}
             {CATALOGUE_COUNTS.peak.toLocaleString("en-US")} peak activities
-            carry a source-stated ascent or list objective. The build still has
+            carry a source-stated ascent or roster objective. The build still has
             no complete route databases for bouldering, ice and mixed,
             scrambling or cave exploration, and no sourced camping or
             natural-landmark layers. Source candidates that failed the doability

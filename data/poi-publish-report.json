@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T17:12:42.620Z",
+  "generatedAt": "2026-12-10T17:23:47.873Z",
   "command": "npm run publish:pois",
   "rules": {
     "identity": "Every shipped record needs a non-empty id and name, a known activity type, finite in-range coordinates that are not 0,0, a recorded verification method and source, and at least one resolvable public source page. A bare dataset id is not a citation.",
     "duplicates": "An id may appear once; the same normalized name at the same point may not ship twice.",
     "exceptions": {
       "hierarchyContainer": "An OpenBeta hierarchy node with published children is a browse node, not a destination; it may lack a coordinate and is counted separately.",
-      "unplaceablePeak": "A publisher-list sub-summit with no published coordinate is kept out of the shipped peak catalogue and counted as rejected."
+      "unplaceablePeak": "A publisher-roster sub-summit with no published coordinate is kept out of the shipped peak catalogue and counted as rejected."
     },
     "citationKinds": "Every shipped record cites an exact page: an activity place its Wikipedia, OpenStreetMap, Wikidata, operator or land-manager URL; a climbing row its Mountain Project area page, exact OpenBeta area page, or exact Wikipedia article; a cave its OSM element, Wikipedia article or Wikidata item; a summit its publisher list, elevation source or OSM/Wikidata record. A row with no such page is quarantined."
   },
@@ -115,10 +115,10 @@
       }
     },
     {
-      "id": "publisher-lists-wikidata",
-      "label": "Publisher peak lists and Wikidata summit items",
+      "id": "publisher-rosters-wikidata",
+      "label": "Publisher summit rosters and Wikidata summit items",
       "datasetUrl": "https://www.wikidata.org",
-      "citation": "Publisher list source URL, elevation source or OSM/Wikidata record",
+      "citation": "Publisher roster source URL, elevation source or OSM/Wikidata record",
       "fetched": 6328,
       "accepted": 2426,
       "rejected": 3902,

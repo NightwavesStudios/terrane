@@ -9,7 +9,6 @@ import DataPage from "./pages/DataPage";
 import ExperiencesPage from "./pages/ExperiencesPage";
 import ExplorePage from "./pages/ExplorePage";
 import FerrataDetailPage from "./pages/FerrataDetailPage";
-import ListDetailPage from "./pages/ListDetailPage";
 import ModerationPage from "./pages/ModerationPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import PeakDetailPage from "./pages/PeakDetailPage";
@@ -63,13 +62,12 @@ export function AppRoutes() {
             <Route path="caves" element={<PlacesPage key="caves" initialTab="caves" />} />
             <Route path="caves/:slug" element={<CaveDetailPage />} />
             <Route path="moderation" element={<ModerationPage />} />
-            {/* Saved is an account state, not a 404. Both URLs show the lists
-                when signed in and the sign-in prompt when signed out. */}
+            {/* Saved is an account state, not a 404. Both URLs show the saved
+                places when signed in and the sign-in prompt when signed out. */}
             <Route path="saved" element={<SavedPage />} />
             <Route path="collections" element={<SavedPage />} />
-            {/* The publisher-list index is retired; list records keep their pages. */}
-            <Route path="lists" element={<Navigate to="/places" replace />} />
-            <Route path="lists/:slug" element={<ListDetailPage />} />
+            {/* Publisher lists are retired; old list links go to the peaks. */}
+            <Route path="lists/*" element={<Navigate to="/peaks" replace />} />
             {/* Retired personal-record URLs now return to discovery. */}
             <Route path="log" element={<Navigate to="/" replace />} />
             <Route path="import" element={<Navigate to="/" replace />} />

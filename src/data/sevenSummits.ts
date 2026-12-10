@@ -4,8 +4,8 @@ import type { Peak } from "../types/geography";
  * The Seven Summits, in both definitions that matter.
  *
  * The Bass edition uses Kosciuszko for the Australian continent; the Messner
- * edition uses Puncak Jaya (Carstensz Pyramid). Six summits are shared. Terrane
- * publishes both lists rather than silently choosing one definition.
+ * edition uses Puncak Jaya (Carstensz Pyramid). Six summits are shared and keep
+ * one record; Terrane states both definitions rather than choosing one.
  * Coordinates, heights and the island-continent distinction follow the
  * Wikipedia Seven Summits table; the publisher is the challenge, not a club.
  */
@@ -132,85 +132,3 @@ export const SEVEN_SUMMITS_PEAKS: Peak[] = [
   },
 ];
 
-const BY_SLUG = new Map(SEVEN_SUMMITS_PEAKS.map((peak) => [peak.slug, peak]));
-
-function sevenList(id: string, slugs: string[]): Peak[] {
-  return slugs
-    .map((slug) => BY_SLUG.get(slug))
-    .filter((peak): peak is Peak => Boolean(peak))
-    .sort((a, b) => b.elevationM - a.elevationM)
-    .map((peak, index) => ({
-      ...peak,
-      rank: index + 1,
-      listIds: [id],
-      listRanks: { [id]: index + 1 },
-    }));
-}
-
-export const SEVEN_SUMMITS_BASS_ID = "seven-summits-bass";
-export const SEVEN_SUMMITS_MESSNER_ID = "seven-summits-messner";
-
-export const SEVEN_SUMMITS_BASS_PEAKS = sevenList(SEVEN_SUMMITS_BASS_ID, [
-  "mount-everest",
-  "aconcagua",
-  "denali",
-  "kilimanjaro",
-  "mount-elbrus",
-  "vinson-massif",
-  "mount-kosciuszko",
-]);
-
-export const SEVEN_SUMMITS_MESSNER_PEAKS = sevenList(SEVEN_SUMMITS_MESSNER_ID, [
-  "mount-everest",
-  "aconcagua",
-  "denali",
-  "kilimanjaro",
-  "mount-elbrus",
-  "vinson-massif",
-  "puncak-jaya",
-]);
-
-const COMMON = {
-  publisher: "Seven Summits",
-  publisherUrl: "https://en.wikipedia.org/wiki/Seven_Summits",
-  sourceUrl: "https://en.wikipedia.org/wiki/Seven_Summits",
-  elevationSourceUrl: "https://en.wikipedia.org/wiki/Seven_Summits",
-  license: "Wikipedia data CC BY-SA 4.0",
-  region: "Seven continents",
-  searchTerms: [
-    "seven summits",
-    "seven continents",
-    "continental highpoints",
-    "world",
-  ],
-};
-
-export const SEVEN_SUMMITS_BASS_LIST = {
-  ...COMMON,
-  id: SEVEN_SUMMITS_BASS_ID,
-  slug: "seven-summits-bass",
-  title: "Seven Summits (Bass)",
-  edition: "Bass edition · Kosciuszko",
-  version: "seven-summits-bass-2026",
-  description:
-    "The seven continental highpoints using the Bass definition, with Kosciuszko as the Australian summit.",
-  rules:
-    "Summit the highest point on each of the seven continents using the Bass definition: Kosciuszko for Australia. The Messner definition substitutes Puncak Jaya; Terrane publishes both lists rather than hiding the difference.",
-  shortName: "7 Summits (Bass)",
-  peaks: SEVEN_SUMMITS_BASS_PEAKS,
-};
-
-export const SEVEN_SUMMITS_MESSNER_LIST = {
-  ...COMMON,
-  id: SEVEN_SUMMITS_MESSNER_ID,
-  slug: "seven-summits-messner",
-  title: "Seven Summits (Messner)",
-  edition: "Messner edition · Puncak Jaya",
-  version: "seven-summits-messner-2026",
-  description:
-    "The seven continental highpoints using the Messner definition, with Puncak Jaya (Carstensz Pyramid) as the Australian summit.",
-  rules:
-    "Summit the highest point on each of the seven continents using the Messner definition: Puncak Jaya for Australia. The Bass definition substitutes Kosciuszko; Terrane publishes both lists rather than hiding the difference.",
-  shortName: "7 Summits (Messner)",
-  peaks: SEVEN_SUMMITS_MESSNER_PEAKS,
-};

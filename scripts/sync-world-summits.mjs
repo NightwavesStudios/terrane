@@ -1,7 +1,7 @@
 /**
  * Build the global summit layer from Wikidata.
  *
- * The published catalogue used to be only complete publisher lists, most of
+ * The published catalogue used to be only complete publisher rosters, most of
  * them British or north-eastern US hills. This pass adds the mountains an open
  * source actually indexes worldwide: every Wikidata mountain with a recorded
  * prominence of at least 300 m and a usable coordinate, elevation and country.
@@ -432,18 +432,18 @@ async function loadProjectModules() {
     logLevel: "silent",
   });
   try {
-    const [catalogue, lists, discovery, ascent, { slugify }] = await Promise.all([
+    const [catalogue, summits, discovery, ascent, { slugify }] = await Promise.all([
       server.ssrLoadModule("/src/data/catalogue.ts"),
-      server.ssrLoadModule("/src/data/lists.ts"),
+      server.ssrLoadModule("/src/data/summits.ts"),
       server.ssrLoadModule("/src/lib/mountainDiscovery.ts"),
       server.ssrLoadModule("/src/lib/ascent.ts"),
       server.ssrLoadModule("/src/lib/slugify.ts"),
     ]);
     return {
-      // Compare against the publisher-list identities only. After the world
+      // Compare against the publisher-roster identities only. After the world
       // layer ships, PEAKS includes it, and re-running the sync must not reject
       // every record as an existing peak.
-      peaks: catalogue.buildPeakCatalogue(lists.LIST_SEEDS),
+      peaks: catalogue.mergePeakRecords([summits.SUMMIT_ROSTER_PEAKS]),
       matchExistingMountain: discovery.matchExistingMountain,
       classifyAscentRoute: ascent.classifyAscentRoute,
       cleanRouteText: ascent.cleanRouteText,
@@ -491,7 +491,7 @@ function moduleSource(records, meta) {
  * Source: Wikidata (CC0 1.0). ${meta.count.toLocaleString("en-US")} mountains
  * with a recorded prominence of at least ${meta.minimumProminenceM} m, a
  * coordinate, an elevation and a country, after excluding the peaks already
- * published from publisher lists.
+ * published from publisher rosters.
  *
  * The ascent bucket comes from the English Wikipedia \`easiest_route\` field and
  * is only set when that field names a route character. ${meta.withRoute.toLocaleString("en-US")}

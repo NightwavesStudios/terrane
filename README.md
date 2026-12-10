@@ -11,7 +11,7 @@ and shows that the activity or visit is possible, with no closure or no-access
 signal. Records without that evidence are not rendered at all, and a bare
 dataset id is never accepted as a citation. Uncertainty is not labelled as a
 place any more; it is retained only in the audit trail and removed from search,
-lists, counts, map layers and detail routes.
+counts, map layers and detail routes.
 
 ## Current catalogue
 
@@ -31,11 +31,11 @@ Their per-record reasons and evidence URLs are in
 |---|---:|---:|---|
 | Climbing areas | 28,966 | 56,578 audited | OpenBeta locations with hierarchy, discipline totals and an exact source page. 7,155 sub-area rows are folded into their parent crag. 15,508 rows were recovered on an exact Mountain Project area id and slug from the published area sitemap; 12,191 stay held back because they have no Mountain Project id (11,492), a slug that names another place (385) or an id without a slug (314). OSM-only rows ship with their badge, including the 360 map points with no live access verdict. Sections keep their page but have no map point: the hierarchy fold and the near-duplicate merge give each crag one point and add its sections' styles to it. 9,160 map-point rows ship; 9,127 are drawn (33 have only a whole-degree coordinate). The International Mountain Project directory adds 28 source-only rows in its first batch. |
 | Caves | 33 systems | 502 audited systems | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence. All 33 have an official, operator or land-manager page confirming visitor access. 469 systems failed, including Russell Cave, because the access gate found no positive public-entry evidence. Caving uses this same set, not a copy. |
-| Peak activities | 62 | 2,426 admitted | 23 publisher peak lists plus the Wikidata summit index. The 62 shipped records each have an exact summit page that confirms the objective; 2,364 failed, mostly with no doability source. 3,888 identity-only summits and 14 UIAA sub-summits with no coordinate stay out before the gate. |
+| Peak activities | 62 | 2,426 admitted | 23 publisher summit rosters plus the Wikidata summit index. The 62 shipped records each have an exact summit page that confirms the objective; 2,364 failed, mostly with no doability source. 3,888 identity-only summits and 14 UIAA sub-summits with no coordinate stay out before the gate. |
 | Mountain ranges | 5 | 291 | Derived browse groupings from the shipped peak activities; not independent boundaries. |
 | Activity places | 5,189 | 29,089 admitted | 34 filter disciplines across seven map categories; 5,189 places have an official/operator/land-manager page that names the activity. 23,900 failed; cycling, air, water, snow and horse-riding carry most of the retained set. Caving is a view of the cave layer. |
 | Trail lines | 1,407 | 1,407 | Clickable OpenStreetMap geometry for retained hiking, trail-running, mountain-biking and snow places. A line is not another POI record. |
-| Route objectives | 12 | 12 | One editorial Tensleep Canyon list from a USFS inventory. |
+| Route objectives | 12 | 12 | One editorial Tensleep Canyon selection from a USFS inventory. |
 
 Records rejected by the deterministic source gate or the doability gate are
 retained for reproducibility in the source audit, but they do not appear in
@@ -154,7 +154,7 @@ The run is offline, deterministic and has no manual JSON step. It fails with a
 non-zero exit and the offending ids if any shipped record has no id or name, an
 unknown activity type, a missing or out-of-range coordinate, a duplicate
 identity, or no resolvable source citation. A record that cannot be placed is
-not shipped: the 14 UIAA sub-summits whose publisher list gives no coordinate
+not shipped: the 14 UIAA sub-summits whose publisher roster gives no coordinate
 stay out of the peak catalogue and are counted as rejected. Three OpenBeta
 hierarchy containers have no coordinate of their own; they are browse nodes
 with published children and are counted separately rather than presented as

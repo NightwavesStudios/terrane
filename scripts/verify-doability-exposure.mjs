@@ -180,17 +180,9 @@ const summary = {
   gated,
   surfaces: {
     map: gated,
-    lists: gated,
     search: gated,
     detailRoutes: gated,
-    referenceOnlySurfaces: [
-      {
-        surface: "publisher-list records",
-        routes: "/lists/:slug",
-        reason:
-          "Publisher metadata, not a place. Only verified members are listed; an empty list shows its publisher record with 'All 0 peaks' and a non-doable note, and never links an unverified summit.",
-      },
-    ],
+    referenceOnlySurfaces: [],
   },
   gate: {
     manifest: "public/data/verification.json",
@@ -228,7 +220,7 @@ for (const kind of ["activity", "climbing", "cave", "peak"]) {
       kind
     ].toLocaleString("en-US")} source records; ${summary.unverified[
       kind
-    ].toLocaleString("en-US")} unverified are gated out of the map, lists, search and detail routes`,
+    ].toLocaleString("en-US")} unverified are gated out of the map, search and detail routes`,
   );
   for (const sample of summary.samples[kind]) {
     console.log(`    hidden ${sample.key}: ${sample.reason}`);

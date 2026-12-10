@@ -85,7 +85,7 @@ not a product surface.
 
 - `/` — globe, Discover search and nearby suggestions.
 - `/climbing` — climbing areas with style, evidence, country and hierarchy filters.
-- `/summits` — published peak activities and publisher-list filters.
+- `/summits` — published peak activities with activity and range filters.
 - `/caves` — 33 public-access cave systems with an exact visitor-access page.
 - `/activities/climbing`, `/activities/mountains-trails`, `/activities/caving`,
   `/activities/water`, `/activities/cycling-riding`,
@@ -113,7 +113,7 @@ stay under All until a research pass classifies or removes them.
 | Peak activities | 62 | A named summit plus an exact summit page confirming the objective. 2,364 failed; 3,888 identity-only summits and 14 unplaced UIAA sub-summits stay out before the gate. 5 derived ranges. |
 | Activity places | 5,189 | 34 disciplines across seven categories; each place has an official/operator/land-manager page naming the activity. 23,900 failed closed. Caving is a view of the cave layer, not a duplicate set. |
 | Trail lines | 1,407 | Clickable OpenStreetMap geometry for retained hiking, trail-running, mountain-biking and snow places, plus the 14-state Appalachian Trail as one route. Lines are not extra POIs. |
-| Tensleep routes | 12 | One sourced editorial route list; not a route catalogue. |
+| Tensleep routes | 12 | One sourced editorial selection; not a route catalogue. |
 
 The climbing layer is the clearest example of the gate: the broad source index
 is kept for audit and rescanning, but only rows with their own positive access
@@ -211,7 +211,7 @@ facilities stay out unless they are a sourced access fact on an existing place.
 ## Architecture
 
 - React + TypeScript SPA, Vite, MapLibre.
-- Peak and list data are compiled from `src/data/catalogue.ts`.
+- Peak data is compiled from `src/data/catalogue.ts`.
 - Climbing, cave, summit-index and activity snapshots are generated JSON
   shards; the client loads only the published set.
 - D1 stores accounts, saved lists, contributions, candidate staging and

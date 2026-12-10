@@ -1,8 +1,7 @@
 import { z } from "zod";
-import { CATALOGUE, LISTS, PEAKS } from "../data/catalogue";
+import { CATALOGUE, PEAKS } from "../data/catalogue";
 import type { RecordData } from "../types/account";
 
-const LIST_IDS = new Set(LISTS.map((list) => list.id));
 const PEAK_SLUGS = new Set(PEAKS.map((peak) => peak.slug));
 const OBJECTIVE_SLUGS = new Set(
   CATALOGUE.objectives.map((objective) => objective.slug),
@@ -72,21 +71,6 @@ const tripSchema = z.object({
   updatedAt: z.string().regex(ISO),
 });
 
-const listStartSchema = z.object({
-  version: z.string().min(1).max(80),
-  edition: z.string().min(1).max(120),
-  peakSlugs: z.array(z.string().min(1).max(160)).max(500),
-  memberSlugs: z.array(z.string().min(1).max(160)).max(500).optional(),
-  startedAt: z.string().regex(ISO),
-});
-
-const badgeSchema = z.object({
-  badgeId: z.string().min(1).max(80),
-  criteriaVersion: z.number().int().min(1).max(100),
-  earnedAt: z.string().regex(ISO),
-  sourceTripId: z.string().min(1).max(120).optional(),
-});
-
 const savedLocationSchema = z.object({
   kind: z.enum(["spot", "cave", "place"]),
   slug: z.string().min(1).max(160),
@@ -103,23 +87,8 @@ const userListSchema = z.object({
   updatedAt: z.string().regex(ISO),
 });
 
-const completionSchema = z.object({
-  id: z.string().min(1).max(120),
-  listId: z.string().min(1).max(80),
-  listVersion: z.string().min(1).max(80),
-  edition: z.string().min(1).max(120),
-  completedAt: z.string().regex(ISO),
-  peakSlugs: z.array(z.string().min(1).max(160)).max(500),
-  memberSlugs: z.array(z.string().min(1).max(160)).max(500).optional(),
-  evidenceTripId: z.string().min(1).max(120).optional(),
-});
-
 export const recordDataSchema = z
   .object({
-    startedLists: z.array(z.string().min(1).max(80)).max(20),
-    listStarts: z.record(z.string(), listStartSchema),
-    badges: z.array(badgeSchema).max(40),
-    listCompletions: z.array(completionSchema).max(20),
     userLists: z.array(userListSchema).max(50).optional(),
     trips: z.array(tripSchema).max(500),
   })
@@ -210,72 +179,6 @@ export const recordDataSchema = z
           });
         }
         seenObjectives.add(objective.slug);
-      }
-    }
-
-    for (const listId of record.startedLists) {
-      if (!LIST_IDS.has(listId)) {
-        ctx.addIssue({
-          code: "custom",
-          path: ["startedLists"],
-          message: `Unknown list: ${listId}`,
-        });
-      }
-    }
-
-    for (const [listId, start] of Object.entries(record.listStarts)) {
-      if (!LIST_IDS.has(listId)) {
-        ctx.addIssue({
-          code: "custom",
-          path: ["listStarts", listId],
-          message: `Unknown list: ${listId}`,
-        });
-      }
-      for (const slug of start.peakSlugs) {
-        if (!PEAK_SLUGS.has(slug)) {
-          ctx.addIssue({
-            code: "custom",
-            path: ["listStarts", listId, "peakSlugs"],
-            message: `Unknown peak: ${slug}`,
-          });
-        }
-      }
-      for (const slug of start.memberSlugs ?? []) {
-        if (!OBJECTIVE_SLUGS.has(slug)) {
-          ctx.addIssue({
-            code: "custom",
-            path: ["listStarts", listId, "memberSlugs"],
-            message: `Unknown objective: ${slug}`,
-          });
-        }
-      }
-    }
-
-    for (const completion of record.listCompletions) {
-      if (!LIST_IDS.has(completion.listId)) {
-        ctx.addIssue({
-          code: "custom",
-          path: ["listCompletions", completion.listId],
-          message: `Unknown list: ${completion.listId}`,
-        });
-      }
-      for (const slug of completion.peakSlugs) {
-        if (!PEAK_SLUGS.has(slug)) {
-          ctx.addIssue({
-            code: "custom",
-            path: ["listCompletions", completion.listId, "peakSlugs"],
-            message: `Unknown peak: ${slug}`,
-          });
-        }
-      }
-      for (const slug of completion.memberSlugs ?? []) {
-        if (!OBJECTIVE_SLUGS.has(slug)) {
-          ctx.addIssue({
-            code: "custom",
-            path: ["listCompletions", completion.listId, "memberSlugs"],
-            message: `Unknown objective: ${slug}`,
-          });
-        }
       }
     }
 

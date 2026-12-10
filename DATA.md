@@ -16,7 +16,7 @@ are dated **3–7 December 2026**; the exact date is repeated per dataset below.
   the three climbing areas and fourteen source summit objectives without one
   stay explicitly unplaced. A summit is a place, not an activity: it is
   published only as a peak activity with a source-stated ascent route or a
-  publisher-list peak-bagging objective. Unknown fields stay unknown; no
+  publisher-roster peak-bagging objective. Unknown fields stay unknown; no
   elevation, prominence, coordinate, activity or access claim is invented to
   complete a record.
 - A source is stored per record and linked in the UI. Aggregate counts are
@@ -56,7 +56,7 @@ These words are used precisely throughout the catalogue and the UI:
 | **Evidence-gated** | A deterministic source rule accepts the record: a specific name, usable coordinate and an activity-encoding OSM tag, or a publisher/specialist source. | Activity places, caves, summits |
 | **Independent** | A named reference, encyclopaedia, specialist or official source describes the activity place. Rendered as "independent source". | Activity places |
 | **Source-tagged** | OpenStreetMap maps the activity at the place (an activity tag, mapped route or via ferrata structure) and no independent source describes it. Rendered as "source-tagged (OpenStreetMap)". | Activity places |
-| **Peak activity** | A named summit plus a source-stated ascent route (hike, scramble or mountaineering) or membership in a published ascent list (peak bagging). A list states the objective, not a route character. | Peaks |
+| **Peak activity** | A named summit plus a source-stated ascent route (hike, scramble or mountaineering) or membership in a publisher roster (peak bagging). A roster states the objective, not a route character. | Peaks |
 | **Quarantined** | The record failed identity, admission, access or duplicate rules. It remains in the raw source/audit shard for reproducibility but is absent from bundles, search and direct routes. | All layers |
 
 Source-only is not counted as verified and no longer ships. The climbing source
@@ -84,7 +84,7 @@ labelled and left visible.
 | Via ferrata routes (new catalogue) | **3,985** discovered | **2,061** | OpenStreetMap via Geofabrik; SAT Trentino | ODbL 1.0 | 9 Dec 2026 |
 | Alpine objectives (new catalogue) | **442,506** candidates | **463** objectives, **1,331** routes | Wikidata + OpenBeta + Wikipedia | CC0 1.0 / CC BY-SA 4.0 | 9 Dec 2026 |
 | Cave systems | **502** systems / **554** entrances | **33** systems | OpenStreetMap via Cave World Map + Wikidata show caves | ODbL 1.0 / CC0 1.0 | 4 Dec 2026; doability 8 Dec 2026 |
-| Peak activities | **2,426** published from **6,328** source summit records (1,461 publisher-list peak-bagging objectives + 965 route-stated Wikidata-index summits; 14 UIAA sub-summits have no published coordinate and 3,888 identity-only summits have no source-stated activity, so all 3,902 stay quarantined) | **62** | 23 publisher lists + Wikidata + source-stated easiest routes | Publisher terms / CC0 1.0 / CC BY-SA 4.0 | 3 Dec 2026; doability 8 Dec 2026 |
+| Peak activities | **2,426** published from **6,328** source summit records (1,461 publisher-roster peak-bagging objectives + 965 route-stated Wikidata-index summits; 14 UIAA sub-summits have no published coordinate and 3,888 identity-only summits have no source-stated activity, so all 3,902 stay quarantined) | **62** | 23 publisher summit rosters + Wikidata + source-stated easiest routes | Publisher terms / CC0 1.0 / CC BY-SA 4.0 | 3 Dec 2026; doability 8 Dec 2026 |
 | Mountain ranges | **291** derived labels | **5** | Published peak-activity range names | As the summit sources | 3 Dec 2026 |
 | Activity places | **27,092** (990 curated + 26,114 published generated; 12 generated quarantined) | **5,027** | Wikipedia/OSM/official curated sources + OpenStreetMap + OpenSkiData | CC BY-SA 4.0 / ODbL 1.0 / source terms | 10 Dec 2026 |
 | Tensleep routes | **12** routes | USFS Bighorn climbing inventory | Public-domain US government data | Manual edition |
@@ -105,7 +105,7 @@ The **shipped map total** is **16,560**:
 
 The source-admission report still counts **83,842 accepted records** (including
 291 derived ranges), but acceptance is not visibility. The **60,183** records
-without a positive doability verdict are absent from map, search, lists and
+without a positive doability verdict are absent from map, search and
 direct routes: 35,285 climbing areas, 22,065 activity places, 469 cave systems
 and 2,364 peak activities. Every removal has a per-record reason, evidence URL
 and timestamp in `data/poi-doability-prune-report.json`.
@@ -281,13 +281,12 @@ The run writes:
   reason, evidence URL and timestamp;
 - `data/poi-shipped-report.json` — the shipped-gate self-check;
 - `public/data/verification.json` — the gate manifest. It is the visibility
-  contract for every map, search, list, count and detail surface.
+  contract for every map, search, count and detail surface.
 
 Checks are cached for seven days in `data/doability-cache.json` (a URL cache;
 a cold checkout seeds it from `data/poi-doability-evidence.json`),
 not committed). A second run reuses fresh verdicts; `--force` rechecks every
-accepted URL. Summit candidates also get a page-title identity check cached in
-the same file, so a shared park, massif or list page cannot verify an unrelated
+accepted URL. Summit candidates also get a page-title identity check cached in the same file, so a shared park, massif or roundup page cannot verify an unrelated
 peak. The 8 December 2026 recheck evaluated **84,644** records and shipped
 **22,626** (5,189 activities, 17,342 climbing areas, 33 caves, 62 peak
 activities); it made 5,196 live checks and reused 19,824 cached checks. The
@@ -301,8 +300,9 @@ eligible source, 70 whose candidate page was not a doability page, 46 blocked,
 35 identity-only, 30 name-mismatched, 5 search-only, 1 unreachable and 1 dead.
 They are absent from the peak layer. The 3,888 identity-only summits never
 enter it and are counted separately in the source-admission report.
-Publisher-list records remain as publisher metadata, not places; they list only
-shipped members and show `All 0 peaks` when none pass. The operator weekly
+A summit that a publisher roster names is an ordinary peak record with its own
+source URL; it is published only when it passes the same doability gate as every
+other peak activity. The operator weekly
 command is:
 
 ```bash
@@ -430,22 +430,23 @@ access and conditions must be checked.
 
 ### Summit admission
 
-A summit needs a specific name, a named publisher-list or Wikidata source, and a
+A summit needs a specific name, a named publisher-roster or Wikidata source, and a
 usable coordinate or an explicitly unknown one. A range is a derived label
 shared by at least two sourced, mapped summits; it is not an independent
 boundary survey.
 
 ## Peaks and summits
 
-### Publisher peak lists
+### Publisher summit rosters
 
-The catalogue has **23 complete publisher peak lists** with **1,764
-memberships** over **1,475 unique objectives**. A summit can belong to several
-lists and keeps one record. Ranks are the publisher's order; Terrane does not
-grant finisher status. A 24th list, the twelve-route Tensleep editorial list, is
-a route list rather than a peak list.
+Peak records come from **23 named publisher rosters** with **1,764 roster
+entries** over **1,475 unique objectives**. A summit named by several rosters
+keeps one record. Terrane does not offer a lists feature: there is no list page,
+no list progress and no finisher status. A roster only establishes the summit as
+a peak-bagging objective and names its facts; the record is published as an
+ordinary peak activity with its own source URL.
 
-| List | Members | Membership / rules source | Facts source |
+| Roster | Summit records | Membership / rules source | Facts source |
 |---|---:|---|---|
 | New Hampshire 48 | 48 | [Appalachian Mountain Club](https://www.amc4000footer.org/whitemountainfourk.html), 2026 | [NH48.info](https://nh48.info/catalog), citing USGS GNIS and OpenStreetMap |
 | Colorado 14ers | 58 | [14ers.com](https://www.14ers.com/14ers) | 14ers.com peak pages; NGS 2024 elevations via [5280](https://5280.com/the-revised-list-of-colorados-14000-foot-peaks-by-elevation) |
@@ -471,17 +472,18 @@ a route list rather than a peak list.
 | Seven Second Summits (Messner) | 7 | Wikipedia | Wikipedia |
 | Eight-thousanders | 14 | UIAA recognition | Wikipedia list and linked summit articles |
 
-Memberships are edition-based and reviewed manually at each publisher edition
-and at least quarterly. Cross-list duplicates collapse onto one record. The 50
-state highpoints include named high points that are not summits (Ebright
-Azimuth, Britton Hill and others); they remain the official state highpoint and
-keep the published name. The Colorado list is the 58 named fourteeners, not a
-single prominence rule: 53 clear 300 feet and the Colorado Mountain Club
-recognises 54 for completion. Catskill Graham and Doubletop are closed and
-absent; the current 33-peak roster is published. The UIAA list deliberately
-includes sub-summits; a sub-summit whose only published coordinate belongs to
-its parent massif stays unmapped rather than being stacked on the parent point.
-Both continent definitions are published side by side so the choice is visible.
+Rosters are edition-based and reviewed manually at each publisher edition and
+at least quarterly. A summit that several rosters name collapses onto one
+record. The 50 state highpoints include named high points that are not summits
+(Ebright Azimuth, Britton Hill and others); they remain the official state
+highpoint and keep the published name. The Colorado roster is the 58 named
+fourteeners, not a single prominence rule: 53 clear 300 feet and the Colorado
+Mountain Club recognises 54 for completion. Catskill Graham and Doubletop are
+closed and absent; the current 33-peak roster is the source. The UIAA roster
+deliberately includes sub-summits; a sub-summit whose only published coordinate
+belongs to its parent massif stays unmapped rather than being stacked on the
+parent point. Both continent definitions are published side by side, one record
+per summit, so the difference is visible.
 
 ### Global summit index
 
@@ -499,10 +501,10 @@ prominence bands (1,000 m+, 500–1,000 m, 300–500 m) because a single query o
 every qualifying mountain exceeds Wikidata Query Service's 60-second limit.
 
 The combined source summit catalogue has **6,328 objectives**. **2,426 are
-published peak activities**: 1,461 publisher-list peak-bagging objectives and
+published peak activities**: 1,461 publisher-roster peak-bagging objectives and
 965 global-index summits with a source-stated route. The other **3,902** stay
 quarantined: 3,888 identity-only global-index summits with no activity and 14
-publisher-list sub-summits with no usable coordinate. **1,228** global-index
+publisher-roster sub-summits with no usable coordinate. **1,228** global-index
 records keep a Wikipedia easiest-route description; **965** are classified from
 it: **370 hike**, **228 scramble**, **367 mountaineering**. A blank or ambiguous
 description stays unknown, and only those 965 route-stated summits are
@@ -951,7 +953,7 @@ South by Cycle route in Finland), keeping their mountain-biking or cycling
 membership. Filling the remaining slots requires a new source and the same
 admission gate; a zero is not a claim that the activity does not exist.
 
-## Tensleep route list
+## Tensleep route selection
 
 Twelve routes across twelve normalized walls, selected from the U.S. Forest
 Service Bighorn climbing inventory and placed on the official USFS Tensleep
@@ -1015,7 +1017,7 @@ a visual or licensing review.
 | Caves | 4 Dec 2026 | 60 days | Cave World Map + show-cave access audit |
 | Activity places | 6 Dec 2026 | 60 days | OSM/OpenSkiData source audit + live sample |
 | Global summits | 3 Dec 2026 | Manual quarterly review | Wikidata prominence/coordinate qualification |
-| Publisher peak lists | Per edition | Manual per edition / quarterly | Publisher membership and facts |
+| Publisher summit rosters | Per edition | Manual per edition / quarterly | Publisher roster membership and facts |
 | Photographs | 4–5 Dec 2026 | Weekly integrity check | Commons file titles + local assets + HEAD sample |
 
 Every place source carries a checked date where one is known. The UI marks a
@@ -1124,7 +1126,7 @@ npm run build
 | [Georgia Appalachian Trail Club](https://georgia-atclub.org/for-hikers/georgia-4000/) | Georgia 4,000 membership and elevations | Publisher terms | Manual per edition |
 | [Highpointers Club](https://highpointers.org/us-highpoint-guide) | 50 state highpoints membership | Publisher terms | Manual per edition |
 | [UIAA](https://www.theuiaa.org/4000-alps/) | Alpine 4000ers and eight-thousanders recognition | Publisher terms | Manual per edition |
-| [Wikipedia](https://en.wikipedia.org/) | Several list rosters, route descriptions, summit/place articles, show-cave evidence | CC BY-SA 4.0 | Exact-title/API checks; source link per record |
+| [Wikipedia](https://en.wikipedia.org/) | Several publisher rosters, route descriptions, summit/place articles, show-cave evidence | CC BY-SA 4.0 | Exact-title/API checks; source link per record |
 | [Wikidata](https://query.wikidata.org/sparql) | Global summit index, show caves, climbing identity, Commons image ids | CC0 1.0 | SPARQL snapshots; per-record QID where present |
 | [OpenBeta](https://api.openbeta.io/) | Climbing area names, hierarchy, coordinates, discipline totals, MP ids | CC0 1.0 | Paginated GraphQL; admission audit |
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) | Cave entrances, activity features and routes, curated place elements | ODbL 1.0 | Overpass/API re-fetch; exact element URL per generated record |
@@ -1156,8 +1158,8 @@ npm run build
 
 | File | Contents |
 |---|---|
-| `src/data/catalogue.ts` | Publisher list records, summit merge and catalogue projections |
-| `src/data/{nh48,co14ers,munros,corbetts,donalds,wainwrights,furths,grahams,adk46,catskills,newengland67,newengland100,northeast115,georgia4000,sevenSummits,sevenSecondSummits,california14ers,stateHighpoints,uiaa4000,eightThousanders,volcanicSeven}.ts` | Publisher peak-list source records |
+| `src/data/catalogue.ts` | Summit records, merge and catalogue projections |
+| `src/data/{nh48,co14ers,munros,corbetts,donalds,wainwrights,furths,grahams,adk46,catskills,newengland67,newengland100,georgia4000,sevenSummits,sevenSecondSummits,california14ers,stateHighpoints,uiaa4000,eightThousanders,volcanicSeven}.ts` | Publisher-roster summit source records |
 | `src/data/worldSummits.ts` | Generated 4,853-record Wikidata summit index; report alongside |
 | `data/world-summits.json` | Snapshot used to generate the index |
 | `data/climbing-spots/*.json` | 32 climbing source/audit shards; meta in `src/data/climbingSpotsMeta.ts` |
@@ -1176,7 +1178,7 @@ npm run build
 | `data/mountain-candidates.json` | Private mountain review queue |
 | `data/mountain-discovery-report.json` | Candidate qualification/rejection report |
 | `data/poi-verification-report.json` | Catalogue-wide gate totals, reasons, samples, regressions |
-| `src/data/tensleep.ts` | Twelve-route editorial list |
+| `src/data/tensleep.ts` | Twelve-route editorial selection and its place record |
 
 ## Reliability questions to settle
 

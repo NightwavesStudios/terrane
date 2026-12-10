@@ -7,7 +7,7 @@ import { SEVEN_SECOND_SUMMITS_PEAKS } from "./sevenSecondSummits";
  * continents. This is a recognised challenge rather than a club award, so the
  * roster and facts follow the Wikipedia Volcanic Seven Summits table. The
  * three members that already exist in Terrane — Kilimanjaro, Mount Elbrus and
- * Ojos del Salado — keep their existing slugs and records; this list adds
+ * Ojos del Salado — keep their existing slugs and records; the roster adds
  * four new volcano records and never duplicates an existing summit.
  */
 const NEW_PEAKS: Peak[] = [
@@ -93,39 +93,6 @@ export const VOLCANIC_SEVEN_PEAKS: Peak[] = MEMBER_SLUGS.map((slug) => {
   if (!peak) throw new Error(`Missing Volcanic Seven member: ${slug}`);
   return {
     ...peak,
-    listIds: ["volcanic-seven"],
     elevationSourceUrl: "https://en.wikipedia.org/wiki/Volcanic_Seven_Summits",
   };
-})
-  .sort((a, b) => b.elevationM - a.elevationM)
-  .map((peak, index) => ({
-    ...peak,
-    rank: index + 1,
-    listRanks: { "volcanic-seven": index + 1 },
-  }));
-
-export const VOLCANIC_SEVEN_LIST = {
-  id: "volcanic-seven",
-  slug: "volcanic-seven",
-  title: "Volcanic Seven Summits",
-  publisher: "Volcanic Seven Summits",
-  publisherUrl: "https://en.wikipedia.org/wiki/Volcanic_Seven_Summits",
-  edition: "Seven continents · highest volcano",
-  version: "volcanic-seven-2026",
-  sourceUrl: "https://en.wikipedia.org/wiki/Volcanic_Seven_Summits",
-  elevationSourceUrl: "https://en.wikipedia.org/wiki/Volcanic_Seven_Summits",
-  license: "Wikipedia data CC BY-SA 4.0",
-  description:
-    "The highest volcano on each of the seven continents, from Ojos del Salado to Mount Sidley. The Volcanic Seven is a recognised challenge; Terrane uses the published table and reuses Kilimanjaro, Mount Elbrus and Ojos del Salado where they already exist.",
-  rules:
-    "Climb the highest volcano on each of the seven continents. The roster follows the Volcanic Seven Summits table: Ojos del Salado, Kilimanjaro, Mount Elbrus, Pico de Orizaba, Damavand, Mount Giluwe and Mount Sidley.",
-  shortName: "Volcanic Seven",
-  region: "Seven continents",
-  searchTerms: [
-    "volcanic seven",
-    "volcanoes",
-    "seven continents",
-    "continental volcanoes",
-  ],
-  peaks: VOLCANIC_SEVEN_PEAKS,
-};
+});

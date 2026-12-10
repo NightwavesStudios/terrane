@@ -3,26 +3,13 @@ import type { Peak } from "../types/geography";
 /**
  * The 48 New Hampshire 4,000-footers.
  *
- * Identity and list membership follow the AMC New Hampshire 4,000-Footer
- * list. Coordinates, elevations and prominence are facts from the NH48.info
+ * Peak identity follows the AMC New Hampshire 4,000-Footer roster.
+ * Coordinates, elevations and prominence are facts from the NH48.info
  * catalog; the catalog cites USGS GNIS and OpenStreetMap for each peak.
  * Elevations are stored in metres and rendered in the user's units. This is
  * seed data for the local NH 48 catalogue, not a global inventory.
  */
-export const NH48_LIST = {
-  id: "nh48",
-  slug: "nh48",
-  title: "New Hampshire 48",
-  publisher: "Appalachian Mountain Club",
-  publisherUrl: "https://www.outdoors.org/resources/itineraries/4000-footers",
-  edition: "2026 edition",
-  version: "amc-2026",
-  sourceUrl: "https://www.amc4000footer.org/whitemountainfourk.html",
-  description:
-    "The 48 New Hampshire peaks above 4,000 feet, published by the Appalachian Mountain Club.",
-  rules:
-    "Summit all 48 required peaks. Self-reported history counts.",
-  peaks: [
+const RAW_PEAKS: Peak[] = [
   {
     "slug": "bondcliff",
     "name": "Bondcliff",
@@ -34,7 +21,6 @@ export const NH48_LIST = {
     "lat": 44.14065,
     "lon": -71.54062,
     "isHighpoint": false,
-    "rank": 1,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730899"
   },
@@ -49,7 +35,6 @@ export const NH48_LIST = {
     "lat": 44.15661,
     "lon": -71.6988,
     "isHighpoint": false,
-    "rank": 2,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357731219"
   },
@@ -64,7 +49,6 @@ export const NH48_LIST = {
     "lat": 44.26734,
     "lon": -71.17926,
     "isHighpoint": false,
-    "rank": 3,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357729779"
   },
@@ -79,7 +63,6 @@ export const NH48_LIST = {
     "lat": 44.30311,
     "lon": -71.16781,
     "isHighpoint": false,
-    "rank": 4,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730372"
   },
@@ -94,7 +77,6 @@ export const NH48_LIST = {
     "lat": 43.96471,
     "lon": -71.43995,
     "isHighpoint": false,
-    "rank": 5,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/1331579182"
   },
@@ -109,7 +91,6 @@ export const NH48_LIST = {
     "lat": 44.32056,
     "lon": -71.29139,
     "isHighpoint": false,
-    "rank": 6,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357729530"
   },
@@ -124,7 +105,6 @@ export const NH48_LIST = {
     "lat": 44.09365,
     "lon": -71.4467,
     "isHighpoint": false,
-    "rank": 7,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357729772"
   },
@@ -139,7 +119,6 @@ export const NH48_LIST = {
     "lat": 44.24073,
     "lon": -71.35018,
     "isHighpoint": false,
-    "rank": 8,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357729959"
   },
@@ -154,7 +133,6 @@ export const NH48_LIST = {
     "lat": 44.19614,
     "lon": -71.4331,
     "isHighpoint": false,
-    "rank": 9,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357731135"
   },
@@ -169,7 +147,6 @@ export const NH48_LIST = {
     "lat": 44.18726,
     "lon": -71.61068,
     "isHighpoint": false,
-    "rank": 10,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730032"
   },
@@ -184,7 +161,6 @@ export const NH48_LIST = {
     "lat": 44.22172,
     "lon": -71.51202,
     "isHighpoint": false,
-    "rank": 11,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730096"
   },
@@ -199,7 +175,6 @@ export const NH48_LIST = {
     "lat": 44.08368,
     "lon": -71.49369,
     "isHighpoint": false,
-    "rank": 12,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730099"
   },
@@ -214,7 +189,6 @@ export const NH48_LIST = {
     "lat": 44.21479,
     "lon": -71.30924,
     "isHighpoint": false,
-    "rank": 13,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730186"
   },
@@ -229,7 +203,6 @@ export const NH48_LIST = {
     "lat": 44.20333,
     "lon": -71.37583,
     "isHighpoint": false,
-    "rank": 14,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730193"
   },
@@ -244,7 +217,6 @@ export const NH48_LIST = {
     "lat": 44.30417,
     "lon": -71.31667,
     "isHighpoint": false,
-    "rank": 15,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730203"
   },
@@ -259,7 +231,6 @@ export const NH48_LIST = {
     "lat": 44.16028,
     "lon": -71.64417,
     "isHighpoint": false,
-    "rank": 16,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730240"
   },
@@ -274,7 +245,6 @@ export const NH48_LIST = {
     "lat": 44.11589,
     "lon": -71.64203,
     "isHighpoint": false,
-    "rank": 17,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730264"
   },
@@ -289,7 +259,6 @@ export const NH48_LIST = {
     "lat": 44.14833,
     "lon": -71.64444,
     "isHighpoint": false,
-    "rank": 18,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730273"
   },
@@ -304,7 +273,6 @@ export const NH48_LIST = {
     "lat": 44.32833,
     "lon": -71.27667,
     "isHighpoint": false,
-    "rank": 19,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730333"
   },
@@ -319,7 +287,6 @@ export const NH48_LIST = {
     "lat": 44.25537,
     "lon": -71.32154,
     "isHighpoint": false,
-    "rank": 20,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730406"
   },
@@ -334,7 +301,6 @@ export const NH48_LIST = {
     "lat": 44.02472,
     "lon": -71.8303,
     "isHighpoint": false,
-    "rank": 21,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730416"
   },
@@ -349,7 +315,6 @@ export const NH48_LIST = {
     "lat": 44.34064,
     "lon": -71.13185,
     "isHighpoint": false,
-    "rank": 22,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730423"
   },
@@ -364,7 +329,6 @@ export const NH48_LIST = {
     "lat": 43.95417,
     "lon": -71.38111,
     "isHighpoint": false,
-    "rank": 23,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730531"
   },
@@ -379,7 +343,6 @@ export const NH48_LIST = {
     "lat": 44.22694,
     "lon": -71.36528,
     "isHighpoint": false,
-    "rank": 24,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730582"
   },
@@ -394,7 +357,6 @@ export const NH48_LIST = {
     "lat": 43.96667,
     "lon": -71.55667,
     "isHighpoint": false,
-    "rank": 25,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730887"
   },
@@ -409,7 +371,6 @@ export const NH48_LIST = {
     "lat": 44.21052,
     "lon": -71.44606,
     "isHighpoint": false,
-    "rank": 26,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730949"
   },
@@ -424,7 +385,6 @@ export const NH48_LIST = {
     "lat": 44.2705,
     "lon": -71.30325,
     "isHighpoint": true,
-    "rank": 27,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/2432687944"
   },
@@ -439,7 +399,6 @@ export const NH48_LIST = {
     "lat": 44.43283,
     "lon": -71.41702,
     "isHighpoint": false,
-    "rank": 28,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357728727"
   },
@@ -454,7 +413,6 @@ export const NH48_LIST = {
     "lat": 43.93395,
     "lon": -71.40591,
     "isHighpoint": false,
-    "rank": 29,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/3283228471"
   },
@@ -469,7 +427,6 @@ export const NH48_LIST = {
     "lat": 44.18353,
     "lon": -71.42074,
     "isHighpoint": false,
-    "rank": 30,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357731065"
   },
@@ -484,7 +441,6 @@ export const NH48_LIST = {
     "lat": 43.97314,
     "lon": -71.44288,
     "isHighpoint": false,
-    "rank": 31,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/1331580889"
   },
@@ -499,7 +455,6 @@ export const NH48_LIST = {
     "lat": 44.20256,
     "lon": -71.55786,
     "isHighpoint": false,
-    "rank": 32,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730481"
   },
@@ -514,7 +469,6 @@ export const NH48_LIST = {
     "lat": 44.14449,
     "lon": -71.60493,
     "isHighpoint": false,
-    "rank": 33,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357725208"
   },
@@ -529,7 +483,6 @@ export const NH48_LIST = {
     "lat": 44.28978,
     "lon": -71.17664,
     "isHighpoint": false,
-    "rank": 34,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730765"
   },
@@ -544,7 +497,6 @@ export const NH48_LIST = {
     "lat": 44.123,
     "lon": -71.73667,
     "isHighpoint": false,
-    "rank": 35,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730786"
   },
@@ -559,7 +511,6 @@ export const NH48_LIST = {
     "lat": 44.18756,
     "lon": -71.5548,
     "isHighpoint": false,
-    "rank": 36,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730793"
   },
@@ -574,7 +525,6 @@ export const NH48_LIST = {
     "lat": 44.15473,
     "lon": -71.54351,
     "isHighpoint": false,
-    "rank": 37,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/1348521471"
   },
@@ -589,7 +539,6 @@ export const NH48_LIST = {
     "lat": 44.25902,
     "lon": -71.20166,
     "isHighpoint": false,
-    "rank": 38,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730295"
   },
@@ -604,7 +553,6 @@ export const NH48_LIST = {
     "lat": 44.17967,
     "lon": -71.52133,
     "isHighpoint": false,
-    "rank": 39,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/4898022477"
   },
@@ -619,7 +567,6 @@ export const NH48_LIST = {
     "lat": 44.18528,
     "lon": -71.57361,
     "isHighpoint": false,
-    "rank": 40,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357731142"
   },
@@ -634,7 +581,6 @@ export const NH48_LIST = {
     "lat": 44.15306,
     "lon": -71.53,
     "isHighpoint": false,
-    "rank": 41,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357729724"
   },
@@ -649,7 +595,6 @@ export const NH48_LIST = {
     "lat": 44.506,
     "lon": -71.41433,
     "isHighpoint": false,
-    "rank": 42,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357718717"
   },
@@ -664,7 +609,6 @@ export const NH48_LIST = {
     "lat": 44.10889,
     "lon": -71.62778,
     "isHighpoint": false,
-    "rank": 43,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730004"
   },
@@ -679,7 +623,6 @@ export const NH48_LIST = {
     "lat": 44.07333,
     "lon": -71.48722,
     "isHighpoint": false,
-    "rank": 44,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/5769106492"
   },
@@ -694,7 +637,6 @@ export const NH48_LIST = {
     "lat": 44.00161,
     "lon": -71.53561,
     "isHighpoint": false,
-    "rank": 45,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730514"
   },
@@ -709,7 +651,6 @@ export const NH48_LIST = {
     "lat": 44.00611,
     "lon": -71.52028,
     "isHighpoint": false,
-    "rank": 46,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357729942"
   },
@@ -724,7 +665,6 @@ export const NH48_LIST = {
     "lat": 44.13344,
     "lon": -71.73684,
     "isHighpoint": false,
-    "rank": 47,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/357730474"
   },
@@ -739,20 +679,20 @@ export const NH48_LIST = {
     "lat": 44.24945,
     "lon": -71.22355,
     "isHighpoint": false,
-    "rank": 48,
     "sourceUrl": "https://nh48.info/catalog",
     "osmUrl": "https://www.openstreetmap.org/node/5550578026"
   }
-],
-} as const;
+];
 
-export const NH48_PEAKS: Peak[] = [...NH48_LIST.peaks]
-  .sort((a, b) => b.elevationFt - a.elevationFt)
-  .map((peak, index) => ({
+export const NH48_PEAKS: Peak[] = RAW_PEAKS
+  .slice()
+  .sort((a, b) =>
+    (b.elevationFt ?? b.elevationM * 3.28084) -
+    (a.elevationFt ?? a.elevationM * 3.28084),
+  )
+  .map((peak) => ({
     ...peak,
-    rank: index + 1,
     location: "New Hampshire, United States",
-    listIds: [NH48_LIST.id],
   }));
 
 export const NH48_BY_SLUG = new Map(NH48_PEAKS.map((peak) => [peak.slug, peak]));

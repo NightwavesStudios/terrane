@@ -91,7 +91,7 @@ export interface Place {
   bbox?: [number, number, number, number];
   /** Empty means unknown, not "no climbing". */
   disciplines: Discipline[];
-  /** How the place record is sourced; routes are covered separately by lists. */
+  /** How the place record is sourced; routes are separate objectives. */
   coverage: PlaceCoverage;
   summary?: string;
   /** Sourced, displayable facts such as a recorded climb count. */
@@ -119,43 +119,7 @@ export interface Objective {
   sources: Provenance[];
 }
 
-export interface MountainListMetadata {
-  id: string;
-  slug: string;
-  title: string;
-  publisher: string;
-  publisherUrl: string;
-  edition: string;
-  version: string;
-  sourceUrl: string;
-  elevationSourceUrl?: string;
-  license?: string;
-  description: string;
-  rules: string;
-  shortName?: string;
-  region?: string;
-  searchTerms?: string[];
-}
-
-export interface CatalogueList extends MountainListMetadata {
-  /** Peak lists and route lists share progress, editions and snapshots. */
-  subject: "peak" | "route";
-  /** Ordered membership: the list's source of truth. */
-  objectiveSlugs: string[];
-  /** Objectives in membership order, derived from objectiveSlugs. */
-  objectives: Objective[];
-  /** Peak-shaped view in membership order; empty for route lists. */
-  peaks: Peak[];
-}
-
-/** Input for a curated route list. Membership is ordered objective slugs. */
-export interface RouteListSeed extends MountainListMetadata {
-  subject: "route";
-  objectiveSlugs: string[];
-}
-
 export interface Catalogue {
   places: Place[];
   objectives: Objective[];
-  lists: CatalogueList[];
 }

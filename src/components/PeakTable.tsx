@@ -1,9 +1,5 @@
 import { Link } from "react-router-dom";
-import {
-  peakContextLabel,
-  peakEvidenceTier,
-  type PeakEvidenceTier,
-} from "../data/catalogue";
+import { peakEvidenceTier, type PeakEvidenceTier } from "../data/catalogue";
 import { peakActivityId, peakActivityLabel } from "../lib/peakActivity";
 import { formatDistance, formatElevation, type Units } from "../lib/format";
 import { distanceKm } from "../lib/geo";
@@ -23,7 +19,7 @@ const EVIDENCE_LABELS: Record<PeakEvidenceTier, string> = {
   identity: "Identity record",
 };
 
-export default function PeakTable({ peaks, units, limit, label = "Peak list" }: Props) {
+export default function PeakTable({ peaks, units, limit, label = "Peaks" }: Props) {
   const { location } = useUserLocation();
   const rows = limit ? peaks.slice(0, limit) : peaks;
 
@@ -69,7 +65,6 @@ export default function PeakTable({ peaks, units, limit, label = "Peak list" }: 
                 {[
                   peakActivityLabel(peakActivityId(peak)) ||
                     "Activity not recorded",
-                  peakContextLabel(peak),
                   away ? `${away} away` : "",
                 ]
                   .filter(Boolean)

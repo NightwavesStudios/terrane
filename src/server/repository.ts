@@ -72,10 +72,6 @@ export interface Repository {
 export function emptyRecord(profile: Profile): RecordState {
   return {
     profile,
-    startedLists: [],
-    listStarts: {},
-    badges: [],
-    listCompletions: [],
     userLists: [],
     trips: [],
   };

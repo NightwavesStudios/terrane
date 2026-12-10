@@ -522,7 +522,7 @@ export default function PlacesPage({
             records. A source-only row carries its badge and ranks below a
             verified row; nothing is dropped for being weak.{" "}
             {count(PEAK_ACTIVITY_COUNTS.byActivity["peak-bagging"])}{" "}
-            peak activities are list objectives and{" "}
+            peak activities are roster objectives and{" "}
             {count(PEAK_ACTIVITY_COUNTS.byActivity.hike + PEAK_ACTIVITY_COUNTS.byActivity.scramble + PEAK_ACTIVITY_COUNTS.byActivity.mountaineering)}{" "}
             are route-stated.{" "}
             <Link to="/areas">Browse by mountain range</Link>.{" "}

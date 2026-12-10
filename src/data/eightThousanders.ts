@@ -3,10 +3,10 @@ import type { Peak } from "../types/geography";
 /**
  * The fourteen UIAA-recognised eight-thousanders.
  *
- * Membership follows the UIAA's 14-peak list. Heights, prominence and country
+ * The roster follows the UIAA's 14-peak table. Heights, prominence and country
  * are from the Wikipedia eight-thousanders table; coordinates come from the
  * linked Wikipedia summit articles. Everest and K2 already exist in the
- * catalogue, so they keep their existing records and gain this membership.
+ * catalogue, so they keep their existing records and gain this source record.
  */
 export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
   {
@@ -21,7 +21,6 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     lat: 27.98833333,
     lon: 86.92527778,
     isHighpoint: true,
-    rank: 1,
     sourceUrl: "https://en.wikipedia.org/wiki/Mount_Everest",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
@@ -36,7 +35,6 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     range: "Karakoram",
     lat: 35.8825,
     lon: 76.51333333,
-    rank: 2,
     sourceUrl: "https://en.wikipedia.org/wiki/K2",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
@@ -51,7 +49,6 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     range: "Himalayas",
     lat: 27.7025,
     lon: 88.14666667,
-    rank: 3,
     sourceUrl: "https://en.wikipedia.org/wiki/Kangchenjunga",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
@@ -66,7 +63,6 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     range: "Himalayas",
     lat: 27.9617,
     lon: 86.9333,
-    rank: 4,
     sourceUrl: "https://en.wikipedia.org/wiki/Lhotse",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
@@ -81,7 +77,6 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     range: "Himalayas",
     lat: 27.88972222,
     lon: 87.08888889,
-    rank: 5,
     sourceUrl: "https://en.wikipedia.org/wiki/Makalu",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
@@ -96,7 +91,6 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     range: "Himalayas",
     lat: 28.09416667,
     lon: 86.66083333,
-    rank: 6,
     sourceUrl: "https://en.wikipedia.org/wiki/Cho_Oyu",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
@@ -111,7 +105,6 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     range: "Himalayas",
     lat: 28.69611111,
     lon: 83.49527778,
-    rank: 7,
     sourceUrl: "https://en.wikipedia.org/wiki/Dhaulagiri",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
@@ -126,7 +119,6 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     range: "Himalayas",
     lat: 28.54944444,
     lon: 84.56194444,
-    rank: 8,
     sourceUrl: "https://en.wikipedia.org/wiki/Manaslu",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
@@ -141,7 +133,6 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     range: "Himalayas",
     lat: 35.2375,
     lon: 74.58916667,
-    rank: 9,
     sourceUrl: "https://en.wikipedia.org/wiki/Nanga_Parbat",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
@@ -156,7 +147,6 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     range: "Himalayas",
     lat: 28.59611111,
     lon: 83.82027778,
-    rank: 10,
     sourceUrl: "https://en.wikipedia.org/wiki/Annapurna",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
@@ -171,7 +161,6 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     range: "Karakoram",
     lat: 35.72444444,
     lon: 76.69638889,
-    rank: 11,
     sourceUrl: "https://en.wikipedia.org/wiki/Gasherbrum_I",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
@@ -186,7 +175,6 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     range: "Karakoram",
     lat: 35.81361111,
     lon: 76.56527778,
-    rank: 12,
     sourceUrl: "https://en.wikipedia.org/wiki/Broad_Peak",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
@@ -201,7 +189,6 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     range: "Karakoram",
     lat: 35.75833333,
     lon: 76.65333333,
-    rank: 13,
     sourceUrl: "https://en.wikipedia.org/wiki/Gasherbrum_II",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
@@ -216,30 +203,8 @@ export const EIGHT_THOUSANDERS_PEAKS: Peak[] = [
     range: "Himalayas",
     lat: 28.35222222,
     lon: 85.77972222,
-    rank: 14,
     sourceUrl: "https://en.wikipedia.org/wiki/Shishapangma",
     elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
   },
 ];
 
-export const EIGHT_THOUSANDERS_LIST = {
-  id: "eight-thousanders",
-  slug: "eight-thousanders",
-  title: "Eight-thousanders",
-  publisher: "UIAA",
-  publisherUrl: "https://www.theuiaa.org/",
-  edition: "The 14 peaks above 8,000 metres",
-  version: "uiaa-8000ers-2026-11",
-  sourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
-  elevationSourceUrl: "https://en.wikipedia.org/wiki/List_of_eight-thousanders",
-  license:
-    "Membership: UIAA-recognised 14. Heights, prominence and countries: Wikipedia list (CC BY-SA 4.0). Coordinates: linked Wikipedia summit articles.",
-  description:
-    "The fourteen mountains on Earth above 8,000 metres, as recognised by the UIAA. Everest and K2 reuse their existing catalogue records; the other twelve are new.",
-  rules:
-    "Climb all fourteen UIAA-recognised eight-thousanders. This is a mountaineering catalogue, not a finisher award; no subsidiary summit is substituted for a main peak.",
-  shortName: "8,000ers",
-  region: "Himalaya and Karakoram",
-  searchTerms: ["8000ers", "eight thousanders", "himalaya", "karakoram"],
-  peaks: EIGHT_THOUSANDERS_PEAKS,
-};

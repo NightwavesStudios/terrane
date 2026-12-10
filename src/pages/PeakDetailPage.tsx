@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
-import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
@@ -10,10 +9,8 @@ import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import {
   PEAK_RECORDS,
   canonicalPeakSlug,
-  getListForPeak,
   getPeakRecord,
   peakEvidenceTier,
-  peakRankInList,
 } from "../data/catalogue";
 import { peakDoabilitySource } from "../lib/verifiedPeaks";
 import { ascentStyleLabel } from "../lib/ascent";
@@ -63,7 +60,7 @@ function summitAbout(
   },
   country: string,
   region: string,
-  listCount: number,
+  rosterObjective: boolean,
   units: "metric" | "imperial",
 ): string {
   const elevation = formatElevation(
@@ -77,57 +74,11 @@ function summitAbout(
     .filter((value): value is string => Boolean(value && value !== "Not recorded"))
     .join(", ");
   const range = peak.range ? ` in the ${peak.range}` : "";
-  const lists =
-    listCount === 0
-      ? "It is indexed in the global summit catalogue."
-      : `It appears on ${listCount} publisher ${listCount === 1 ? "list" : "lists"} in this catalogue.`;
+  const context = rosterObjective
+    ? "A publisher summit roster states it as an ascent objective."
+    : "It is indexed in the global summit catalogue.";
   const article = /^(?:8|11|18)/.test(elevation) ? "an" : "a";
-  return `${peak.name} is ${article} ${elevation} summit${range}${where ? `${peak.range ? "," : " in"} ${where}` : ""}. ${lists} This is a source-derived orientation, not a guide to the route, access or conditions.`;
-}
-
-function sourceLabel(listId: string | undefined): string {
-  switch (listId) {
-    case "nh48":
-      return "NH48.info catalog";
-    case "co14ers":
-      return "14ers.com peak page";
-    case "munros":
-    case "corbetts":
-    case "donalds":
-    case "wainwrights":
-    case "furths":
-    case "grahams":
-      return "DoBIH record";
-    case "adk46":
-      return "Wikipedia peak article";
-    case "catskill3500":
-      return "Catskill Hiker peak page";
-    case "newengland67":
-    case "newengland100":
-      return "Wikipedia peak article";
-    case "northeast115":
-      return "Source list record";
-    case "georgia4000":
-      return "Georgia Appalachian Trail Club peak list";
-    case "seven-summits-bass":
-    case "seven-summits-messner":
-      return "Wikipedia Seven Summits article";
-    case "california14ers":
-      return "Wikipedia California 14ers list";
-    case "state-highpoints":
-      return "Highpointers Club state highpoint guide";
-    case "uiaa4000":
-      return "UIAA 4,000m Alps list";
-    case "seven-second-summits-bass":
-    case "seven-second-summits-messner":
-      return "Wikipedia Seven Second Summits article";
-    case "volcanic-seven":
-      return "Wikipedia Volcanic Seven Summits article";
-    case "eight-thousanders":
-      return "Wikipedia eight-thousanders list";
-    default:
-      return "Catalogue record";
-  }
+  return `${peak.name} is ${article} ${elevation} summit${range}${where ? `${peak.range ? "," : " in"} ${where}` : ""}. ${context} This is a source-derived orientation, not a guide to the route, access or conditions.`;
 }
 
 const EVIDENCE_LABELS = {
@@ -182,21 +133,19 @@ export default function PeakDetailPage() {
   }
 
   const tier = peakEvidenceTier(peak);
-  const lists = getListForPeak(peak);
   const activity = peakActivityId(peak);
   const activityLabel = peakActivityLabel(activity);
   const activityBasis = peakActivityBasis(peak);
   const area = areaForPeak(peak);
-  const primaryList = lists[0];
-  const primaryRank = peakRankInList(peak, primaryList?.id);
-  const sourceHref = doabilitySource?.url ?? peak.sourceUrl ?? primaryList?.sourceUrl;
-  /* The label must describe the URL it is attached to: a live source with no
-     label never borrows a publisher-list name. */
+  const sourceHref = doabilitySource?.url ?? peak.sourceUrl;
+  /* The label must describe the URL it is attached to. */
   const sourceName = doabilitySource
     ? `${doabilitySource.label ?? "Source page"}`
-    : primaryList
-      ? sourceLabel(primaryList.id)
-      : "Wikidata item";
+    : peak.sourceUrl?.includes("wikipedia.org")
+      ? "Wikipedia article"
+      : peak.sourceUrl
+        ? "Source record"
+        : "Wikidata item";
   const directionsHref = `https://www.google.com/maps/dir/?api=1&destination=${peak.lat},${peak.lon}`;
   const coordinates =
     typeof peak.lat === "number" && typeof peak.lon === "number"
@@ -210,7 +159,7 @@ export default function PeakDetailPage() {
   const recreation = recreationSearchUrl(peak.name, country);
   const aboutText = peak.description
     ? peak.description
-    : summitAbout(peak, country, region, lists.length, units);
+    : summitAbout(peak, country, region, Boolean(peak.rosterObjective), units);
 
   return (
     <div className="content-page content-page--detail">
@@ -227,13 +176,9 @@ export default function PeakDetailPage() {
           <div className="peak-hero__intro">
             <p className="eyebrow">
               {activityLabel ? `${activityLabel} · ` : "Summit record · "}
-              {primaryList?.title ?? "Source-stated route"}
-              {typeof primaryRank === "number" ? (
-                <>
-                  {" "}
-                  <span aria-hidden="true">·</span> #{primaryRank}
-                </>
-              ) : null}
+              {peak.rosterObjective
+                ? "Publisher roster objective"
+                : "Source-stated route"}
             </p>
             <h1>{peak.name}</h1>
             {tier === "verified" ? null : (
@@ -250,11 +195,6 @@ export default function PeakDetailPage() {
               <SaveButton
                 target={{ kind: "peak", slug: peak.slug, name: peak.name }}
               />
-              {primaryList ? (
-                <Link to={`/lists/${primaryList.slug}`} className="button">
-                  <Icon name="list" size={16} /> Open list
-                </Link>
-              ) : null}
             </div>
           </div>
         </header>
@@ -317,8 +257,8 @@ export default function PeakDetailPage() {
                 ? ascentStyleLabel(peak.ascent)
                 : peak.ascentLabel
                   ? "Not classified"
-                  : activityBasis === "list"
-                    ? "Not recorded (list objective)"
+                  : activityBasis === "roster"
+                    ? "Not recorded (roster objective)"
                     : "Not recorded"}
             </dd>
           </div>
@@ -354,8 +294,8 @@ export default function PeakDetailPage() {
           <p className="poi-about__pending">
             {tier === "identity"
               ? "This is an identity record: a source names the summit and its coordinate. No ascent route or activity is recorded, so none is claimed."
-              : activityBasis === "list"
-                ? `Activity: ${activityLabel}. The publisher list defines this summit as an ascent objective; it does not state a route character, grade or access.`
+              : activityBasis === "roster"
+                ? `Activity: ${activityLabel}. The publisher roster defines this summit as an ascent objective; it does not state a route character, grade or access.`
                 : `Activity: ${activityLabel}, from the source's standard-route description. That is a route character, not a conditions report.`}
           </p>
           <p className="poi-about__pending">
@@ -375,38 +315,16 @@ export default function PeakDetailPage() {
           <div className="peak-body__main">
             <section className="peak-section">
               <div className="peak-section__head">
-                <h2>Lists</h2>
-                {lists.length ? (
-                  <span>
-                    {lists.length} {lists.length === 1 ? "list" : "lists"}
-                  </span>
-                ) : (
-                  <span>Global index</span>
-                )}
+                <h2>Source record</h2>
+                <span>
+                  {peak.rosterObjective ? "Publisher roster" : "Global index"}
+                </span>
               </div>
-              {!lists.length ? (
-                <p className="detail-copy">
-                  No publisher list includes this summit. It comes from the
-                  global Wikidata summit index.
-                </p>
-              ) : null}
-              <div className="peak-list-rows">
-                {lists.map((list) => (
-                  <Link
-                    to={`/lists/${list.slug}`}
-                    className="peak-list-row"
-                    key={list.id}
-                  >
-                    <div className="peak-list-row__copy">
-                      <strong>{list.title}</strong>
-                      <p>
-                        {list.publisher} · {list.edition}
-                      </p>
-                    </div>
-                    <Icon name="arrow" size={16} />
-                  </Link>
-                ))}
-              </div>
+              <p className="detail-copy">
+                {peak.rosterObjective
+                  ? "This summit is published from a named publisher roster. Terrane records the objective; it does not grant membership or a finisher number."
+                  : "This summit comes from the global Wikidata summit index with a source-stated standard route. The index is reach, not a survey."}
+              </p>
             </section>
           </div>
 
@@ -424,7 +342,7 @@ export default function PeakDetailPage() {
                     ]
                   : []
               }
-              note="Terrane records the summit, its activity and its publisher lists. Route grades, beta, access and conditions stay with the source."
+              note="Terrane records the summit and its activity. Route grades, beta, access and conditions stay with the source."
             />
           </aside>
         </div>
@@ -440,8 +358,6 @@ export default function PeakDetailPage() {
               ) : (
                 sourceName
               )}
-              {primaryList ? ` · ${primaryList.publisher}, ${primaryList.edition}` : " · Wikidata summit index"}
-              {primaryList?.license ? ` · ${primaryList.license}` : " · CC0 1.0"}
             </p>
             <div className="peak-sources__links">
               {peak.elevationSourceUrl ? (
@@ -478,8 +394,8 @@ export default function PeakDetailPage() {
             <p>
               {doabilitySource?.checkedAt
                 ? `${doabilitySource.class.replaceAll("_", " ")} · source checked ${new Date(doabilitySource.checkedAt).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}`
-                : primaryList
-                  ? "Publisher-list membership · identity only"
+                : peak.rosterObjective
+                  ? "Publisher roster record · identity only"
                   : "Wikidata identity item · not a survey"}
             </p>
             <p className="poi-source__note">

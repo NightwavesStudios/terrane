@@ -4,13 +4,12 @@ import { NH48_BY_SLUG } from "./nh48";
 /**
  * The AMC New England 67.
  *
- * Membership follows the Appalachian Mountain Club's New England Four
+ * The roster follows the Appalachian Mountain Club's New England Four
  * Thousand Footer list: 48 New Hampshire peaks, 14 in Maine and 5 in Vermont.
  * Shared New Hampshire records come from the NH 48 catalogue; the Maine and
  * Vermont additions use 4000footers.com's AMC edition elevations and
- * GNIS/Wikipedia coordinates. Ranks are the publisher's order.
+ * GNIS/Wikipedia coordinates.
  */
-export const NEW_ENGLAND_67_ID = "newengland67";
 
 export const NEW_ENGLAND_67_ADDITIONS: Peak[] = [
   {
@@ -375,35 +374,9 @@ const AMC_ORDER = [
   "mount-tecumseh",
 ];
 
-export const NE67_PEAKS: Peak[] = AMC_ORDER.map((slug, index) => {
+export const NE67_PEAKS: Peak[] = AMC_ORDER.map((slug) => {
   const peak = NH48_BY_SLUG.get(slug) ?? ADDITIONS_BY_SLUG.get(slug);
   if (!peak) throw new Error(`New England 67 is missing ${slug}`);
-  return {
-    ...peak,
-    rank: index + 1,
-    listIds: [NEW_ENGLAND_67_ID],
-    listRanks: { [NEW_ENGLAND_67_ID]: index + 1 },
-  };
+  return peak;
 });
 
-export const NE67_LIST = {
-  id: NEW_ENGLAND_67_ID,
-  slug: "new-england-67",
-  title: "New England 67",
-  publisher: "Appalachian Mountain Club",
-  publisherUrl: "https://www.amc4000footer.org/",
-  edition: "AMC New England Four Thousand Footers",
-  version: "amc-ne67-2026",
-  sourceUrl: "https://www.amc4000footer.org/newenglandfourk.html",
-  elevationSourceUrl: "http://4000footers.com/ne.shtml",
-  license:
-    "List membership: AMC. Elevations: 4000footers.com. Coordinates: USGS GNIS and Wikipedia.",
-  description:
-    "The 67 New England summits above 4,000 feet recognised by the Appalachian Mountain Club: 48 in New Hampshire, 14 in Maine and 5 in Vermont.",
-  rules:
-    "Summit all 67 AMC New England Four Thousand Footers. The list is a superset of the NH 48 and shares those summit records; ranks are list-specific.",
-  shortName: "NE 67",
-  region: "New England, United States",
-  searchTerms: ["new england", "maine", "vermont", "white mountains"],
-  peaks: NE67_PEAKS,
-};

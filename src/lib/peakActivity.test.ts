@@ -22,14 +22,14 @@ import {
 
 describe("peak activities", () => {
   it("reads a source-stated route before list membership", () => {
-    expect(peakActivityId({ ascent: "hike", listIds: ["munros"] })).toBe("hike");
+    expect(peakActivityId({ ascent: "hike", rosterObjective: true })).toBe("hike");
     expect(peakActivityId({ ascent: "scramble" })).toBe("scramble");
-    expect(peakActivityId({ listIds: ["munros"] })).toBe("peak-bagging");
+    expect(peakActivityId({ rosterObjective: true })).toBe("peak-bagging");
     expect(peakActivityId({})).toBeNull();
-    expect(peakActivityBasis({ ascent: "hike", listIds: ["munros"] })).toBe(
+    expect(peakActivityBasis({ ascent: "hike", rosterObjective: true })).toBe(
       "route",
     );
-    expect(peakActivityBasis({ listIds: ["munros"] })).toBe("list");
+    expect(peakActivityBasis({ rosterObjective: true })).toBe("roster");
     expect(peakActivityBasis({})).toBeNull();
   });
 

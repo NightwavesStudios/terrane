@@ -136,13 +136,13 @@ The same anatomy applies to every POI:
 - **Cave:** hero, country/coordinate/access facts, About the cave from the
   sourced description, official site/Wikipedia/directions actions, compact
   source footer. Do not turn the legal caveat into a tab.
-- **Peak activity:** hero with the activity and its list or route context,
+- **Peak activity:** hero with the activity and its source context,
   elevation/prominence/range/coordinate facts, the activity basis (a publisher
-  list objective or a source-stated route), About the peak when editorial copy
+  roster objective or a source-stated route), About the peak when editorial copy
   exists, map/source actions, compact source footer. Say “Peak bagging” when the
-  list states no route; never present the list as a route grade.
-- **Mountain range:** name, member peak activities, map/list actions; no
-  invented boundary or access claim.
+  roster states no route; never present the roster as a route grade.
+- **Mountain range:** name, member peak activities, map actions; no invented
+  boundary or access claim.
 
 ## 7. Writing and accessibility checks
 

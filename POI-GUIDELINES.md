@@ -83,7 +83,7 @@ is not rendered as a map POI.
 | Generic or placeholder | There is no discoverable place to send a reader to | `Unknown`, `N/A`, `TBD`, a blank name, a name that is only an ID |
 | Facility-like access point | A put-in, trailhead, parking area or slipway is a way into an area, not the area itself | "Put-in", "boat ramp", "parking", "access point" |
 | Mechanical-access summit | A cable car, funicular, chairlift or road drive is travel to the summit, not an ascent activity | Mount Tai (source route `Cable Car`), Niesen (source route `Niesenbahn`) |
-| Identity-only summit | A name and a coordinate do not name an activity; a bare Wikidata mountain is not a POI | 3,888 global-index summits with no publisher list and no source-stated route |
+| Identity-only summit | A name and a coordinate do not name an activity; a bare Wikidata mountain is not a POI | 3,888 global-index summits with no publisher roster and no source-stated route |
 | Duplicate identity | It fragments search and double-counts one place | two records for Scudders Falls |
 | Unsourced access claim | A trail on a map is not a right of way | a route across private land with no public-access evidence |
 | Sensitive cave | Publishing an exact location can damage the site or endanger users | a cave suppressed by the cave audit as sensitive |
@@ -112,8 +112,8 @@ rules are category-specific:
   entrance or opening hours alone are not enough; sensitive records stay
   suppressed.
 - **Peak activities:** a summit is published only as a peak activity under
-  section 9. Publisher-list membership establishes peak bagging, not a route or
-  access. A source-stated route establishes the activity, not a right of way. A
+  section 9. Publisher-roster membership establishes peak bagging, not a route
+  or access. A source-stated route establishes the activity, not a right of way. A
   cable car, funicular, chairlift or road drive is not an ascent activity, and
   the page must not imply access.
 - **Future categories:** legal access is checked before a source is adopted,
@@ -215,7 +215,7 @@ make a map cluster look tidy.
 | `independent` | An activity place with a named reference, encyclopaedia, specialist or official source that describes the place | Show the source and checked date; call it independent source evidence, not a field check |
 | `source-tagged` | An activity place mapped in OpenStreetMap with an activity-encoding tag, route or via ferrata structure, and no independent source | Say “source-tagged (OpenStreetMap)”; never call it verified |
 | `route-stated` | A summit with a source-stated standard route (hike, scramble or mountaineering) | Show the activity and the route source; call it a route character, not a field check |
-| `list-objective` | A summit on a publisher ascent list with no route character recorded | Show “Peak bagging”; state that the route character is not recorded |
+| `list-objective` | A summit on a publisher roster with no route character recorded | Show “Peak bagging”; state that the route character is not recorded |
 | `quarantined` | Failed a hard rule | No public page, bundle or search entry; keep the audit reason |
 
 No tier means "legal right of way", "open today", "safe", "bookable" or
@@ -228,7 +228,7 @@ No tier means "legal right of way", "open today", "safe", "bookable" or
 | `name` | Specific, searchable place name |
 | `slug` | Stable, unique, lower-case words |
 | `activities` | One or more known activities; the first is primary |
-| `activity` | For a peak: `hike`, `scramble`, `mountaineering` or `peak-bagging`, with the list or route source that establishes it |
+| `activity` | For a peak: `hike`, `scramble`, `mountaineering` or `peak-bagging`, with the roster or route source that establishes it |
 | `country` | Named country (or a sourced cross-border value) |
 | `region` | Named source region; unknown is allowed only with a reason |
 | `lat`, `lon` | Usable, non-zero, in-range point; a whole-degree or missing point is not used for distance |
@@ -268,8 +268,8 @@ bundles and the canonical source shards; it never edits data.
   52,627 source rows; 502 cave systems / 554 entrances from 72,951 cave rows
   (39 show caves, 459 other public-access caves and 4 guided caving records,
   each in one primary discipline); **2,426 published peak activities** from
-  6,328 source summit records (1,461 publisher-list peak-bagging objectives and
-  965 route-stated world-index summits; 14 unplaced and 3,888 identity-only
+  6,328 source summit records (1,461 publisher-roster peak-bagging objectives
+  and 965 route-stated world-index summits; 14 unplaced and 3,888 identity-only
   records quarantined) and **291 derived mountain ranges**.
 - 2,391 same-activity pairs in 707 clusters under 100 m, reported for review.
   The largest cluster has 44 records; most are distinct dive sculptures,
@@ -304,19 +304,19 @@ catalogue does not publish bare mountain identities.
 A peak record is published only when all of these hold:
 
 1. It passes the general admission test in section 2 and has a usable
-   coordinate. A publisher-list member the source cannot place stays unplaced
+   coordinate. A publisher-roster member the source cannot place stays unplaced
    and is not published.
-2. At least one activity is established by the record or its list:
+2. At least one activity is established by the record or its roster:
    - **hike** — the record's own standard-route field says a walked route,
      track, trail or footpath;
    - **scramble** — the field says hands-on rock, easy steps or a short rope;
    - **mountaineering** — the field says snow, ice, glacier or technical alpine
      ground;
-   - **peak bagging** — a published ascent list whose rules define the summit
-     as an objective. The list is evidence of the objective, not of a route
+   - **peak bagging** — a publisher roster whose rules define the summit as an
+     objective. The roster is evidence of the objective, not of a route
      character.
 3. The activity is a source statement, not an inference from elevation,
-   prominence, name, map presence or a list's prestige.
+   prominence, name, map presence or a roster's prestige.
 4. A summit whose only recorded access is mechanical — cable car, funicular,
    chairlift or a road drive — is not a peak activity. Quarantine it; never
    relabel the ride as a hike.
@@ -337,12 +337,12 @@ A peak record is published only when all of these hold:
 
 ### 9.3 Removal and additions
 
-- An identity-only summit (no source-stated route, no publisher list) is
+- An identity-only summit (no source-stated route, no publisher roster) is
   quarantined from the published layer with reason `no_ascent_activity`. It
   stays in the raw source snapshot and the audit count; it is not deleted from
   the source.
-- A publisher-list member with a usable coordinate is admitted as peak bagging
-  even when the list states no route. The list's own rules are the activity
+- A publisher-roster member with a usable coordinate is admitted as peak bagging
+  even when the roster states no route. The roster's own rules are the activity
   evidence.
 - A global-index summit is admitted only with a source-stated route. A new
   Wikidata coordinate or a higher prominence is not an addition; a new
@@ -353,8 +353,8 @@ A peak record is published only when all of these hold:
 ### 9.4 Current boundary
 
 The 7 December 2026 pass evaluated **6,328** source summit records: **2,426
-published peak activities** (965 route-stated and 1,461 publisher-list
-peak-bagging objectives), **14 unplaced** publisher-list members and **3,888
+published peak activities** (965 route-stated and 1,461 publisher-roster
+peak-bagging objectives), **14 unplaced** publisher-roster members and **3,888
 identity-only** global-index summits quarantined with reason
 `no_ascent_activity`. **60** published peak activities pass the live exact
 doability check. Three previously verified records — Mount Tai, Niesen and

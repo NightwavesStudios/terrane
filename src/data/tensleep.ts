@@ -1,4 +1,4 @@
-import type { Objective, Place, RouteListSeed } from "../types/catalogue";
+import type { Objective, Place } from "../types/catalogue";
 
 const INVENTORY_SERVICE =
   "https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/Bighorn_Climbing_Inventory_3_view/FeatureServer/0";
@@ -202,23 +202,3 @@ export const TENSLEEP_ROUTES: Objective[] = [
   }),
 ];
 
-export const TENSLEEP_LIST: RouteListSeed = {
-  id: "tensleep-editorial",
-  slug: "tensleep-editorial",
-  title: "Tensleep Canyon: Editor's Selection",
-  publisher: "Terrane",
-  publisherUrl: "https://terrane-r2d2.vercel.app/about/data",
-  edition: "2026",
-  version: "2026.1",
-  sourceUrl: INVENTORY_SERVICE,
-  license: "U.S. federal government data; selection by Terrane",
-  description:
-    "Twelve routes across twelve walls, selected for canyon spread and a 5.5–5.12c range. An editorial list, not a complete inventory.",
-  rules:
-    "One route per normalized wall. Sport or trad only. No route with a recorded raptor or sensitive-plant note. Names and grades exactly as recorded in the USFS Bighorn climbing inventory. This is an editorial selection, not a claim that every Tensleep route is present.",
-  shortName: "Tensleep Select",
-  region: "Wyoming, United States",
-  searchTerms: ["tensleep", "bighorn", "wyoming"],
-  subject: "route",
-  objectiveSlugs: TENSLEEP_ROUTES.map((objective) => objective.slug),
-};

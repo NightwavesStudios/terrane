@@ -14,12 +14,6 @@
       "cave": true,
       "peak": true
     },
-    "lists": {
-      "activity": true,
-      "climbing": true,
-      "cave": true,
-      "peak": true
-    },
     "search": {
       "activity": true,
       "climbing": true,
@@ -32,13 +26,7 @@
       "cave": true,
       "peak": true
     },
-    "referenceOnlySurfaces": [
-      {
-        "surface": "publisher-list records",
-        "routes": "/lists/:slug",
-        "reason": "Publisher metadata, not a place. Only verified members are listed; an empty list shows its publisher record with 'All 0 peaks' and a non-doable note, and never links an unverified summit."
-      }
-    ]
+    "referenceOnlySurfaces": []
   },
   "gate": {
     "manifest": "public/data/verification.json",

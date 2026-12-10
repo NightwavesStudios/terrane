@@ -1112,78 +1112,8 @@ body {
   color: var(--faint);
 }
 
-/* ── list detail summary ──────────────────────────────────── */
-
 .content-page--detail .back-link {
   margin-bottom: 22px;
-}
-
-.list-notes {
-  margin-top: 18px;
-  border-bottom: 1px solid var(--line);
-}
-
-.list-notes summary {
-  display: flex;
-  min-height: 48px;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  cursor: pointer;
-  list-style: none;
-  color: var(--paper-dim);
-  font-size: 12px;
-}
-
-.list-notes summary::-webkit-details-marker {
-  display: none;
-}
-
-.list-notes summary span {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.list-notes summary span::before {
-  content: "+";
-  color: var(--copper);
-  font: 14px var(--mono);
-}
-
-.list-notes[open] summary span::before {
-  content: "−";
-}
-
-.list-notes summary small {
-  color: var(--faint);
-  font: 8px var(--mono);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.list-notes__body {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 26px;
-  padding: 2px 0 20px;
-}
-
-.list-notes__body .eyebrow {
-  margin-bottom: 7px;
-}
-
-.list-notes__body p:not(.eyebrow) {
-  margin: 0;
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.65;
-}
-
-.list-notes__body a {
-  color: var(--paper-dim);
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 .style-list {
@@ -1933,10 +1863,6 @@ body {
   .auth-card {
     width: 100%;
     max-width: 520px;
-  }
-
-  .list-notes__body {
-    gap: 18px;
   }
 
   .peak-table__head,

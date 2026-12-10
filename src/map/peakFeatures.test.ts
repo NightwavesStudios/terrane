@@ -24,18 +24,6 @@ describe("buildPeakFeatures", () => {
     );
   });
 
-  it("does not duplicate a peak shared by several lists", () => {
-    const features = buildPeakFeatures(PEAKS);
-    const shared = PEAKS.filter((peak) => (peak.listIds?.length ?? 0) > 1);
-    expect(shared.length).toBeGreaterThan(0);
-    for (const peak of shared) {
-      expect(getPeak(peak.slug)?.listIds?.length).toBeGreaterThan(1);
-      expect(
-        features.filter((feature) => feature.properties.slug === peak.slug),
-      ).toHaveLength(1);
-    }
-  });
-
   it("tiers every mapped summit, keeping the notable ones at world zoom", () => {
     const features = buildPeakFeatures(PEAKS);
     const counts = new Map<string, number>();

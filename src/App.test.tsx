@@ -2,13 +2,7 @@ import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter } from "react-router-dom";
 import { AppRoutes } from "./App";
-import {
-  getList,
-  getObjective,
-  LISTS,
-  PEAKS,
-  PEAK_RECORDS,
-} from "./data/catalogue";
+import { PEAKS, PEAK_RECORDS } from "./data/catalogue";
 import verification from "../public/data/verification.json";
 import { CATALOGUE_COUNTS } from "./lib/catalogueCounts";
 import { PEAK_AREAS } from "./lib/peakAreas";
@@ -67,33 +61,27 @@ describe("App", () => {
     expect(legacy).not.toContain("Off the map");
   });
 
-  it("retires the lists index but keeps each list's own page", () => {
-    const detail = renderAt("/lists/nh48");
-    expect(detail).not.toContain('href="/lists"');
-    expect(detail).toContain('href="/summits"');
-    expect(detail).not.toContain('href="/progress"');
+  it("does not render a list page for an old list URL", () => {
+    /* The route redirects to /peaks in the browser. Static rendering cannot
+       follow a Navigate effect, so this asserts the shell renders and no list
+       page or 404 appears; the browser check follows the redirect. */
+    for (const path of ["/lists", "/lists/nh48", "/lists/munros"]) {
+      const html = renderAt(path);
+      expect(html, path).toContain("Skip to content");
+      expect(html, path).not.toContain("404 / Off the map");
+      expect(html, path).not.toContain('href="/lists');
+      expect(html, path).not.toContain("published peak");
+    }
   });
 
-  it("serves doability-verified peak pages and list memberships", () => {
-    const list = LISTS.find((candidate) => candidate.id === "newengland67");
-    expect(list).toBeDefined();
-    expect(list!.peaks.length).toBeGreaterThan(0);
-    expect(list!.peaks.length).toBeLessThan(67);
+  it("serves a doability-verified peak page", () => {
+    const peak = PEAKS.find((candidate) => peakDoabilitySource(candidate.slug));
+    expect(peak).toBeDefined();
 
-    const first = list!.peaks[0].slug;
-    const objective = getObjective(first);
-    expect(objective?.kind).toBe("summit");
-    expect(objective?.peak).toBeDefined();
-
-    const peakHtml = renderAt(`/peaks/${first}`);
-    expect(peakHtml).toContain(objective!.name);
-    expect(peakHtml).toContain(list!.title);
-
-    const listHtml = renderAt(`/lists/${list!.slug}`);
-    expect(listHtml).toContain(`${list!.peaks.length} published peak`);
-    for (const peak of list!.peaks.slice(0, 3)) {
-      expect(listHtml).toContain(`/peaks/${peak.slug}`);
-    }
+    const peakHtml = renderAt(`/peaks/${peak!.slug}`);
+    expect(peakHtml).toContain(peak!.name.replaceAll("&", "&amp;"));
+    expect(peakHtml).toContain("Plan the climb.");
+    expect(peakHtml).not.toContain('href="/lists');
   });
 
   it("builds area pages from source range members", () => {
@@ -165,41 +153,6 @@ describe("App", () => {
       expect(html).not.toContain("No record yet");
       expect(html).not.toContain("Log a climb");
       expect(html).toContain("Skip to content");
-    }
-  });
-
-  it("shows only doability-verified members in a publisher list", () => {
-    const html = renderAt("/lists/nh48");
-
-    expect(html).toContain("The");
-    expect(html).toContain("New Hampshire 48.");
-    /* All 48 source names are still in the publisher record, but none of them
-       passed the current access gate, so no peak is shown as a place. */
-    expect(html).toContain("0 published peaks");
-    expect(html).not.toContain("/peaks/mount-tecumseh");
-  });
-
-  it("renders every published list with its source members", () => {
-    for (const list of LISTS) {
-      const html = renderAt(`/lists/${list.slug}`);
-      const unit = list.subject === "route" ? "routes" : "peaks";
-
-      expect(html, list.id).toContain(
-        list.subject === "route" ? "Tensleep Canyon: Editor" : list.title,
-      );
-      if (list.subject === "route") {
-        expect(html, list.id).toContain(`All ${list.objectives.length} ${unit}`);
-        expect(html, list.id).toContain(list.objectives[0].name);
-        expect(html, list.id).toContain(
-          `/places/${list.objectives[0].placeSlug}`,
-        );
-      } else {
-        const members = list.peaks;
-        expect(html, list.id).toContain(`${members.length} published peak`);
-        if (members.length) {
-          expect(html, list.id).toContain(`/peaks/${members[0].slug}`);
-        }
-      }
     }
   });
 
@@ -326,23 +279,15 @@ describe("App", () => {
     expect(data).not.toContain("source-verified");
   });
 
-  it("renders the Tensleep route list and its place source hub", () => {
-    const listHtml = renderAt("/lists/tensleep-editorial");
-    expect(listHtml).toContain("Tensleep Canyon: Editor");
-    expect(listHtml).toContain("All 12 routes");
-    expect(listHtml).toContain("Testify");
-    expect(listHtml).toContain("5.10c");
-    expect(listHtml).toContain("/places/tensleep-canyon");
-    expect(listHtml).toContain("USFS Bighorn climbing inventory");
-
+  it("renders the Tensleep place and its route source hub", () => {
     const placeHtml = renderAt("/places/tensleep-canyon");
     expect(placeHtml).toContain("Tensleep Canyon");
     expect(placeHtml).toContain("Verified place");
     expect(placeHtml).toContain("Tensleep Project Area boundary");
-    expect(placeHtml).toContain("Tensleep Canyon: Editor");
+    expect(placeHtml).toContain("USFS Bighorn climbing inventory");
   });
 
-  it("renders the account surface and all list sources", () => {
+  it("renders the account surface and the data sources", () => {
     const signIn = renderAt("/signin");
     expect(signIn).toContain("Passkey account");
     expect(signIn).toContain("Create account");
@@ -352,96 +297,6 @@ describe("App", () => {
     expect(data).toContain("Data &amp;");
     expect(data).toContain("NH48.info catalog");
     expect(data).toContain("OpenStreetMap");
-    expect(data).toContain("58 named summits");
-  });
-
-  it("shows verified members in publisher lists", () => {
-    for (const slug of ["new-england-67", "georgia-4000", "co14ers"]) {
-      const list = getList(slug)!;
-      const members = list.peaks;
-      const html = renderAt(`/lists/${slug}`);
-      expect(html, slug).toContain(`${members.length} published peak`);
-      if (members.length) {
-        expect(html, slug).toContain(`/peaks/${members[0].slug}`);
-      }
-    }
-  });
-
-  it("shows source members in the Scottish and English lists", () => {
-    for (const slug of ["corbetts", "donalds", "wainwrights", "furths", "grahams"]) {
-      const list = getList(slug)!;
-      const html = renderAt(`/lists/${slug}`);
-      expect(html, slug).toContain(`${list.peaks.length} published peak`);
-    }
-  });
-
-  it("shows source California, state-highpoint and UIAA members", () => {
-    for (const slug of ["california-14ers", "state-highpoints", "uiaa-4000"]) {
-      const list = getList(slug)!;
-      const members = list.peaks;
-      const html = renderAt(`/lists/${slug}`);
-      expect(html, slug).toContain(`${members.length} published peak`);
-      if (members.length) {
-        expect(html, slug).toContain(`/peaks/${members[0].slug}`);
-      }
-    }
-  });
-
-  it("shows both Seven Second Summits definitions", () => {
-    for (const slug of ["seven-second-summits-bass", "seven-second-summits-messner"]) {
-      const list = getList(slug)!;
-      const html = renderAt(`/lists/${slug}`);
-      expect(html).toContain(`${list.peaks.length} published peak`);
-      for (const member of list.peaks.slice(0, 2)) {
-        expect(html).toContain(`/peaks/${member.slug}`);
-      }
-    }
-  });
-
-  it("shows the eight-thousanders list", () => {
-    const list = getList("eight-thousanders")!;
-    const html = renderAt("/lists/eight-thousanders");
-    expect(html).toContain(`${list.peaks.length} published peak`);
-    for (const member of list.peaks.slice(0, 3)) {
-      expect(html).toContain(`/peaks/${member.slug}`);
-    }
-  });
-
-  it("shows the Seven Summits variants and the Volcanic Seven", () => {
-    for (const slug of ["seven-summits-bass", "seven-summits-messner", "volcanic-seven"]) {
-      const list = getList(slug)!;
-      const html = renderAt(`/lists/${slug}`);
-      expect(html).toContain(`${list.peaks.length} published peak`);
-      if (list.peaks.length) {
-        expect(html).toContain(`/peaks/${list.peaks[0].slug}`);
-      }
-    }
-  });
-
-  it("keeps the Colorado list's 58-name rule visible", () => {
-    const html = renderAt("/lists/co14ers");
-    expect(html).toContain("0 published peaks");
-    expect(html).toContain("Colorado Mountain Club recognises 54");
-    expect(html).not.toContain("/peaks/mount-elbert");
-  });
-
-  it("links a shared source peak from every list that contains it", () => {
-    const shared = PEAKS.find((peak) => (peak.listIds?.length ?? 0) >= 2);
-    expect(shared).toBeDefined();
-    const lists = (shared!.listIds ?? [])
-      .map((id) => LISTS.find((candidate) => candidate.id === id))
-      .filter((list): list is NonNullable<typeof list> => Boolean(list));
-    expect(lists.length).toBeGreaterThanOrEqual(2);
-
-    for (const list of lists) {
-      const html = renderAt(`/lists/${list.slug}`);
-      expect(html, list.id).toContain(`/peaks/${shared!.slug}`);
-    }
-
-    const sharedPage = renderAt(`/peaks/${shared!.slug}`);
-    for (const list of lists) {
-      expect(sharedPage).toContain(list.title);
-    }
   });
 
   it("publishes Everest and Half Dome with an evidence badge", () => {

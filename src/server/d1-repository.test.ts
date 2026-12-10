@@ -24,17 +24,15 @@ const profile: Profile = {
 
 function record(): RecordData {
   return {
-    startedLists: ["nh48"],
-    listStarts: {
-      nh48: {
-        version: "2026",
-        edition: "2026",
-        peakSlugs: ["mount-washington"],
-        startedAt: "2024-07-01T10:00:00.000Z",
+    userLists: [
+      {
+        id: "wishlist",
+        title: "White Mountains",
+        objectiveSlugs: ["mount-washington"],
+        createdAt: "2024-07-01T10:00:00.000Z",
+        updatedAt: "2024-07-01T10:00:00.000Z",
       },
-    },
-    badges: [],
-    listCompletions: [],
+    ],
     trips: [
       {
         id: "trip-1",
@@ -85,7 +83,10 @@ describe("D1Repository", () => {
     const loaded = await repo.getRecord(created);
     expect(loaded.revision).toBe(1);
     expect(loaded.record.trips[0].title).toBe("Washington");
-    expect(loaded.record.startedLists).toEqual(["nh48"]);
+    expect(loaded.record.userLists?.[0].title).toBe("White Mountains");
+    expect(loaded.record.userLists?.[0].objectiveSlugs).toEqual([
+      "mount-washington",
+    ]);
   });
 
   it("refuses a stale write and keeps the stored copy", async () => {

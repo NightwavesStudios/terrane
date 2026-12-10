@@ -112,7 +112,7 @@ the committed `data/poi-doability-evidence.json` map, the JSON/Markdown report
 and `data/poi-doability-prune-report.json` (one row per removed record with id,
 type, reason, evidence URL and timestamp), writes the gate manifest, rebuilds
 the gated activity payloads and runs `verify:shipped`. Peak sources also pass a
-page-title identity check, so a shared park, massif or list page cannot verify
+page-title identity check, so a shared park, massif or roundup page cannot verify
 a different peak. `verify:doability-exposure` compares source and shipped sets
 and prints unverified examples with reasons. `verify:shipped` fails unless
 every public activity chunk, climbing shard, cave system and peak matches the
@@ -290,13 +290,13 @@ sources.
 
 ## Data change procedures
 
-### Publisher lists and peak-activity facts
+### Peak rosters and peak-activity facts
 
-1. Update the seed in `src/data/*.ts` and register the list in
-   `src/data/lists.ts`.
-2. Keep the publisher, edition, version, rules, licence and source URL explicit.
-3. Update the list provenance in [DATA.md](DATA.md).
-4. Update a contract test. A list change must fail on count, duplicate slug or
+1. Update the source records in `src/data/*.ts`.
+2. Keep the publisher, edition, rules, licence and source URL explicit on each
+   record.
+3. Update the source provenance in [DATA.md](DATA.md).
+4. Update a contract test. A roster change must fail on count, duplicate slug or
    missing provenance.
 5. Run tests, typecheck and build.
 

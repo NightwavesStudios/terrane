@@ -1,9 +1,5 @@
 import { describe, expect, it } from "vitest";
-import {
-  TENSLEEP_LIST,
-  TENSLEEP_PLACE,
-  TENSLEEP_ROUTES,
-} from "./tensleep";
+import { TENSLEEP_PLACE, TENSLEEP_ROUTES } from "./tensleep";
 
 describe("Tensleep editorial data", () => {
   it("keeps one route per normalized wall and a unique slug per route", () => {
@@ -42,21 +38,10 @@ describe("Tensleep editorial data", () => {
     expect(TENSLEEP_PLACE.disciplines).toContain("trad");
   });
 
-  it("publishes an editorial list, not a completeness claim", () => {
-    expect(TENSLEEP_LIST.subject).toBe("route");
-    expect(TENSLEEP_LIST.objectiveSlugs).toEqual(
-      TENSLEEP_ROUTES.map((route) => route.slug),
-    );
-    expect(TENSLEEP_LIST.objectiveSlugs).toHaveLength(12);
-    expect(TENSLEEP_LIST.rules.toLowerCase()).toContain("editorial selection");
-    expect(TENSLEEP_LIST.rules.toLowerCase()).toContain("not a claim");
-  });
-
   it("never cites Mountain Project", () => {
     const serialized = JSON.stringify({
       place: TENSLEEP_PLACE,
       routes: TENSLEEP_ROUTES,
-      list: TENSLEEP_LIST,
     }).toLowerCase();
     expect(serialized).not.toContain("mountainproject");
     expect(serialized).not.toContain("mountain project");
