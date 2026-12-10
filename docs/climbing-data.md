@@ -230,8 +230,8 @@ closed parent, 44 known closures, 14 synthetic source rows, 4 with no activity
 evidence and 3 placeholder names. `reports/climbing/app-catalogue.json` holds
 the counts for the current build.
 
-The site shows 9,132 of them as map points (864 tier 1, 7,445 tier 2 and 823
-tier 3 parent areas). The globe places 9,099 of those rows; 33 whole-degree
+The site shows 9,160 of them as map points (892 tier 1, 7,445 tier 2 and 823
+tier 3 parent areas). The globe places 9,127 of those rows; 33 whole-degree
 source points keep a page and a count but no marker. The other published rows
 are sections: they keep their page but are not map points and are not counted.
 The four
@@ -245,7 +245,7 @@ activity counts on the site come from that set:
 | Ice | 219 | `ice`, `mixed` |
 
 These are "areas you can do X" counts. Each area counts once per activity, so
-no count can exceed the 9,132 shown map points, and none of them is a share.
+no count can exceed the 9,160 shown map points, and none of them is a share.
 
 Two runs of `apply-spots.mjs` write byte-identical shards, meta and report.
 With the merge, attach and recovery stages fixed, two consecutive spot builds
@@ -272,9 +272,9 @@ The ingest writes the tier on every row (`row[14]`). The audit accepts either
 host as the source page and blocks a row only when neither exists. No row is
 blocked for a missing source URL any more.
 
-The rendered set is 9,132 map points: 864 tier 1 (504 with a live verdict and
-360 listed OSM-only), 7,445 tier 2 and 823 tier 3, out of 49,430 published. Of
-those, **9,099 are drawn**: the other 33 have only a whole-degree coordinate,
+The rendered set is 9,160 map points: 892 tier 1 (504 with a live verdict,
+360 listed OSM-only and 28 from the International harvest), 7,445 tier 2 and
+823 tier 3, out of 49,458 published. Of those, **9,127 are drawn**: the other 33 have only a whole-degree coordinate,
 so they keep their page and their count but are not placed on the globe. The
 remaining 40,298 published rows are sections with a page but no map point. 223
 rows stay blocked: 111 duplicate identity, 47 parent closure, 44 known closure,
@@ -382,11 +382,48 @@ type. No route name, grade, description or photograph is read or stored.
   discipline is inferred from area type.
 
 **34,992** directory areas have a mirrored name, point and type; **48,480** are
-listed without a country. **29,720** of 49,430 rows carry a Mountain Project
-id, 55 of them by this name-plus-location match (the rest came from OpenBeta).
-**53,661** directory areas have no row. `reports/climbing/mp-coverage.md` has
-the per-country table: rows, mirrored directory areas, matched, unmatched on
-our side and unmatched on theirs, plus the countries with thin coverage.
+listed without a country. **33,540** of 49,458 rows carry a Mountain Project
+id, 55 of them by this name-plus-location match (the rest came from OpenBeta
+or the International harvest below). **49,854** directory areas have no row.
+`reports/climbing/mp-coverage.md` has the per-country table: rows, mirrored
+directory areas, matched, unmatched on our side and unmatched on theirs, plus
+the countries with thin coverage.
+
+### International directory (second source)
+
+The sitemap is global, but the OpenBeta mirror behind the name-plus-point match
+is US-only. `scripts/climbing/fetch-mp-international.mjs` walks the public
+International area pages from a continent root, and
+`scripts/climbing/apply-mp-international.mjs` turns the facts into normal rows.
+
+- Directory fields only: id, name, slug, point, breadcrumb and child links. No
+  route, grade, description, photograph or topo is read or stored.
+- robots.txt is read first and its `Crawl-delay` is obeyed: **60 seconds per
+  page** today. Every page is cached under `.cache/mp-international/`. The
+  queue and facts live in `data/climbing/mp-international-ledger.json`, so a
+  later run continues where the last one stopped.
+- A batch is `npm run climbing:mp-intl -- --limit 30`. Batch 1 took **31m 15s**
+  for 30 pages. It covered Italy and the Dolomites: 28 areas with facts, 28
+  rows added, 0 matched to an existing crag, and 132 pages left queued.
+- An area matches a published row by Mountain Project id, then by normalized
+  name within 200 m. Only a miss becomes a row, so a crag never gets a second
+  point. A new row is tier 1, source-only (code 3, no invented access verdict),
+  map point 1, and takes the normal badge and lower rank.
+- The page does not publish an area-type field. The row kind comes from the
+  child list and the name (`area`, `crag`, `boulder_area`); the report labels
+  this as derived.
+- After each batch run `climbing:fold`, `climbing:dedupe`,
+  `audit:climbing-spots`, `check-spot-counts --write`, then
+  `climbing:mp-intl:apply -- --report`.
+
+Result of batch 1: **28 new map points, 0 matched**; published rows 49,430 →
+49,458; map points 9,132 → 9,160; drawn markers 9,099 → 9,127; 28 tier-1
+source-only rows. `reports/climbing/mp-international.md` has the per-country
+table and the 21 countries that are still thin, with the reason.
+
+At about 62 seconds per page, the 23,924 Europe areas need about 17 days of
+requests. A 30-page batch takes about 31 minutes, so the crawl is the limit,
+not the build.
 
 ### Hierarchy fold: one map point per crag
 

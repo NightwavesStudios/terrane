@@ -4,12 +4,12 @@
   "rule": "A row and a mirrored directory area match when they are in the same country, their normalized names are identical, and their points are at most 300 m apart. One directory id attaches to at most one row; the nearest candidate wins.",
   "directoryEntries": 83062,
   "mirroredEntries": 34992,
-  "rows": 49430,
-  "rowsWithMpId": 33512,
+  "rows": 49458,
+  "rowsWithMpId": 33540,
   "rowsWithoutMpId": 15918,
   "matchedByDirectory": 55,
-  "directoryEntriesWithoutRow": 49882,
-  "rowsOnListedDirectoryArea": 33180,
+  "directoryEntriesWithoutRow": 49854,
+  "rowsOnListedDirectoryArea": 33208,
   "directoryAreasWithoutCountry": 48480,
   "thinCoverage": [
     {
@@ -42,10 +42,10 @@
     },
     {
       "country": "Italy",
-      "rows": 730,
-      "rowsWithMpId": 0,
+      "rows": 758,
+      "rowsWithMpId": 28,
       "rowsWithoutMpId": 730,
-      "mpIdShare": 0
+      "mpIdShare": 0.037
     },
     {
       "country": "Czechia",
@@ -169,6 +169,15 @@
       "rowsWithoutMpId": 4354,
       "matchedByDirectory": 3848,
       "directoryEntriesWithoutRow": 5272
+    },
+    {
+      "country": "Italy",
+      "directoryEntries": 0,
+      "rows": 758,
+      "rowsWithMpId": 28,
+      "rowsWithoutMpId": 730,
+      "matchedByDirectory": 28,
+      "directoryEntriesWithoutRow": 0
     },
     {
       "country": "Albania",
@@ -482,15 +491,6 @@
       "rows": 8,
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 8,
-      "matchedByDirectory": 0,
-      "directoryEntriesWithoutRow": 0
-    },
-    {
-      "country": "Italy",
-      "directoryEntries": 0,
-      "rows": 730,
-      "rowsWithMpId": 0,
-      "rowsWithoutMpId": 730,
       "matchedByDirectory": 0,
       "directoryEntriesWithoutRow": 0
     },

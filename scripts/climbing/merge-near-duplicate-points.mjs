@@ -247,12 +247,6 @@ const mergedRows = ledger.reduce((sum, entry) => sum + entry.merged.length, 0);
 if (!mergedRows && existsSync(REPORT_FILE)) {
   const previous = JSON.parse(readFileSync(REPORT_FILE, "utf8"));
   if ((previous.counts?.merged ?? 0) > 0) {
-    /* Keep the audit trail, but keep its drawn total true to the globe. */
-    const drawnAfter = rows.filter(placeable).length;
-    if (previous.counts.drawnAfter !== drawnAfter) {
-      previous.counts.drawnAfter = drawnAfter;
-      writeJsonFile(REPORT_FILE, previous);
-    }
     console.log(
       `No new duplicate to merge: ${pointsAfter.toLocaleString("en-US")} map ` +
         "points already have one row per crag.",

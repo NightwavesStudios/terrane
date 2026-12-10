@@ -41,7 +41,7 @@ const COUNTS: DoabilityManifest["counts"] = verification.counts;
  * the drawn rows fails the suite.
  */
 export const CLIMBING_LAYER_COUNTS = {
-  mapPoints: 9_099,
+  mapPoints: 9_127,
   ferrata: ferrataCatalog.count,
   alpine: alpineCatalog.count,
   activityPlaces: ACTIVITY_GROUP_COUNTS.climbing,

@@ -8,11 +8,11 @@ Rule: A row and a mirrored directory area match when they are in the same countr
 
 - Directory areas: **83,062** (published area sitemap)
 - Directory areas with a mirrored name, point and type: **34,992**
-- Published rows: **49,430**
-- Rows with a Mountain Project id: **33,512**
+- Published rows: **49,458**
+- Rows with a Mountain Project id: **33,540**
 - Rows matched by name and location in the committed ledger: **55** (0 new this pass)
 - Rows with no Mountain Project id: **15,918**
-- Directory areas with no row: **49,882**
+- Directory areas with no row: **49,854**
 - Directory areas with no mirrored country: **48,480**
 
 ## Per-country coverage
@@ -22,6 +22,7 @@ The country column comes from the OpenBeta mirror. A directory area with no mirr
 | Country | Rows | Mirrored MP directory areas | Rows with an MP id | Matched by name + location | Rows without an MP id | Directory areas with no row |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | United States of America | 37866 | 34992 | 33512 | 3848 | 4354 | 5272 |
+| Italy | 758 | 0 | 28 | 28 | 730 | 0 |
 | Albania | 1 | 0 | 0 | 0 | 1 | 0 |
 | Andorra | 2 | 0 | 0 | 0 | 2 | 0 |
 | Argentina | 11 | 0 | 0 | 0 | 11 | 0 |
@@ -57,7 +58,6 @@ The country column comes from the OpenBeta mirror. A directory area with no mirr
 | India | 16 | 0 | 0 | 0 | 16 | 0 |
 | Ireland | 6 | 0 | 0 | 0 | 6 | 0 |
 | Israel | 8 | 0 | 0 | 0 | 8 | 0 |
-| Italy | 730 | 0 | 0 | 0 | 730 | 0 |
 | Japan | 2 | 0 | 0 | 0 | 2 | 0 |
 | Kazakhstan | 3 | 0 | 0 | 0 | 3 | 0 |
 | Lao People's Democratic Republic | 12 | 0 | 0 | 0 | 12 | 0 |
@@ -100,7 +100,7 @@ Countries with at least 40 rows where fewer than a quarter of them carry a Mount
 | Germany | 1494 | 0 | 1494 | 0.0% |
 | France | 1191 | 0 | 1191 | 0.0% |
 | Poland | 1171 | 0 | 1171 | 0.0% |
-| Italy | 730 | 0 | 730 | 0.0% |
+| Italy | 758 | 28 | 730 | 3.7% |
 | Czechia | 723 | 0 | 723 | 0.0% |
 | Switzerland | 624 | 0 | 624 | 0.0% |
 | Austria | 497 | 0 | 497 | 0.0% |
