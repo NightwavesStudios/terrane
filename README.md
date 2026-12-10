@@ -15,11 +15,11 @@ dataset id is never accepted as a citation.
 
 The climbing source snapshot holds **49,592 audited rows**. The doability gate
 ships **28,966 climbing areas**: published rows with hierarchy, discipline totals
-and an exact source page. 9,102 rows own a map point and **9,102 are drawn**. A crag's sections keep their page and add
+and an exact source page. 9,183 rows own a map point and **9,183 are drawn**. A crag's sections keep their page and add
 their styles to the crag, so the map counts each crag once.
 
 On top of the crag layer sit **2,061 via ferrata routes** and **463 alpine
-objectives**, each with its own page and point. That is **11,626 climbing places**
+objectives**, each with its own page and point. That is **11,707 climbing places**
 on the globe. The summit layer publishes **6,314 summit pages**: 62 verified peak
 activities, 2,364 source-only peak activities and 3,888 identity-only summit
 records. The whole catalogue is **17,947 places**.

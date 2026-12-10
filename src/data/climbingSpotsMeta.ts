@@ -45,8 +45,8 @@ export const CLIMBING_SPOTS_META = {
   /* A whole-degree source point is a regional default, not a surveyed crag;
      0,0 is treated as missing. The records stay in the catalogue, but neither
      class is used for distance or globe placement. */
-  mappedCoordinates: 49540,
-  coarseCoordinates: 112,
+  mappedCoordinates: 49573,
+  coarseCoordinates: 79,
   missingCoordinates: 0,
   countries: 68,
   bucketCount: 32,

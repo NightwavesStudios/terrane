@@ -71,7 +71,7 @@ renders.
 | Dataset | Source-admitted | Shipped | Primary source | Licence | Snapshot/check date |
 |---|---:|---:|---|---|---|
 | Climbing areas | **49,592** audited rows | **28,966** rows | OpenBeta GraphQL API; exact Mountain Project/OpenBeta pages | CC0 1.0 | 10 Dec 2026 |
-| Crag map points | **9,102** map points | **9,102** drawn | Same climbing shards | CC0 1.0 | 10 Dec 2026 |
+| Crag map points | **9,183** map points | **9,183** drawn | Same climbing shards | CC0 1.0 | 10 Dec 2026 |
 | Via ferrata routes | **3,985** discovered | **2,061** | OpenStreetMap via Geofabrik; SAT Trentino | ODbL 1.0 | 9 Dec 2026 |
 | Alpine objectives | **442,506** candidates | **463** objectives, **1,331** routes | Wikidata + OpenBeta + Wikipedia | CC0 1.0 / CC BY-SA 4.0 | 9 Dec 2026 |
 | Peak activities | **2,426** published from **6,328** source summit records (1,461 publisher-roster peak-bagging objectives + 965 route-stated Wikidata-index summits; 14 UIAA sub-summits have no published coordinate and 3,888 identity-only summits have no source-stated activity, so all 3,902 stay quarantined) | **62** verified, **2,364** source-only | 23 publisher summit rosters + Wikidata + source-stated easiest routes | Publisher terms / CC0 1.0 / CC BY-SA 4.0 | 3 Dec 2026 |
@@ -86,7 +86,7 @@ renders.
 The **shipped map total** is **17,947 places**:
 
 ```
-11,626 climbing places  (9,102 crag markers + 2,061 ferrata + 463 alpine)
+11,707 climbing places  (9,183 crag markers + 2,061 ferrata + 463 alpine)
 + 6,314 summit pages
 = 17,947
 ```
@@ -235,7 +235,7 @@ separate record. Five ranges have a published range page.
 > **10 December 2026:** the app catalogue merged 7,155 sub-areas, boulders and
 > single-problem rows into their parent crags and recovered 15,508 rows on an
 > exact Mountain Project area id and slug from the published area sitemap. The
-> app now shows **9,102** climbing map points, all **9,102** drawn. Sections
+> app now shows **9,183** climbing map points, all **9,183** drawn. Sections
 > keep their page but have no map point; their styles count on the crag. A
 > near-duplicate pass merged 142 of 266 same-named points within 200 m, and the
 > 360 tier-1 points with no access verdict now ship with the OSM-only badge. The
@@ -266,7 +266,7 @@ served to the app with gzip; the meta file is generated at
   (`openbeta.io/area/<uuid>`). For the rows without a Mountain Project id or
   verified Wikipedia article, that page is the record's citation; no row ships
   with only a dataset id.
-- 9,102 map points; every one has a mapped source coordinate and is drawn.
+- 9,183 map points; every one has a mapped source coordinate and is drawn.
 - 49,458 rows have a region; the rest keep the field blank rather than guessed.
 - Mountain Project's published 83,635 areas mean the direct ids cover about 46%
   of its area count, not all of it. Mountain Project's terms prohibit crawling,

@@ -272,9 +272,9 @@ describe("climbing spot catalogue", () => {
       coordinates.mapped + coordinates.coarse + coordinates.missing,
     ).toBe(CLIMBING_SPOTS_META.count);
 
-    /* A whole-degree point is a source default across the snapshot, not an
-       accident of one row; the page relies on this count. */
-    expect(coordinates.coarse).toBeGreaterThan(100);
+    /* The audit fixes replaced 33 whole-degree map points and left 79 coarse
+       source rows, all sections; the page relies on this count. */
+    expect(coordinates.coarse).toBe(79);
     expect(coordinates.missing).toBeLessThan(10);
   });
 
