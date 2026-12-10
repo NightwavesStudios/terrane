@@ -586,7 +586,7 @@ export default function ExplorePage() {
   return (
     <section
       className="home"
-      aria-label="Terrane globe, summits, climbing areas, caves and outdoor places"
+      aria-label="Terrane globe, summits, climbing places, caves and outdoor places"
     >
       <Suspense fallback={<div className="globe" aria-hidden="true" />}>
         <Globe
@@ -818,7 +818,7 @@ export default function ExplorePage() {
                     ) : null}
                     {group.id === "climbing" ? (
                       <p className="globe-category__note">
-                        Counts are map points. The OSM only badge marks
+                        Counts are map points. The Map data only badge marks
                         OpenStreetMap data with no access check.
                       </p>
                     ) : null}
@@ -863,7 +863,7 @@ export default function ExplorePage() {
         ) : null}
         {spotsLoading ? (
           <p className="map-data-status" role="status">
-            Loading climbing areas…
+            Loading climbing places…
           </p>
         ) : null}
         {spotsError ? (

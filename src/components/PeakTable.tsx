@@ -15,8 +15,8 @@ interface Props {
 
 const EVIDENCE_LABELS: Record<PeakEvidenceTier, string> = {
   verified: "Verified source",
-  source: "Source only",
-  identity: "Identity record",
+  source: "Not checked yet",
+  identity: "Name and position only",
 };
 
 export default function PeakTable({ peaks, units, limit, label = "Peaks" }: Props) {

@@ -110,7 +110,7 @@ export default function CollectionsPage() {
             Your <span className="display-italic">lists.</span>
           </>
         }
-        description="A wishlist or plan drawn from catalogue objectives, climbing areas, caves and places."
+        description="A wishlist or plan drawn from catalogue objectives, climbing places, caves and places."
         aside={
           <div className="status-card">
             <span className="status-card__label">Lists</span>

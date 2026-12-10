@@ -196,7 +196,7 @@ describe("App", () => {
     expect(summits).toContain('href="/climbing"');
 
     const lookup = renderAt("/places/griffin-falls-105923472");
-    expect(lookup).toContain("Climbing areas / Loading");
+    expect(lookup).toContain("Climbing places / Loading");
     expect(lookup).toContain("griffin-falls-105923472");
   });
 
@@ -302,11 +302,11 @@ describe("App", () => {
   it("publishes Everest and Half Dome with an evidence badge", () => {
     const everest = renderAt("/peaks/mount-everest");
     expect(everest).toContain("Mount Everest");
-    expect(everest).toContain("Source only");
+    expect(everest).toContain("Not checked yet");
 
     const halfDome = renderAt("/peaks/half-dome");
     expect(halfDome).toContain("Half Dome");
-    expect(halfDome).toContain("Identity record");
+    expect(halfDome).toContain("Name and position only");
     expect(halfDome).toContain("No ascent route or activity is recorded");
   });
 

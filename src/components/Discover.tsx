@@ -451,7 +451,7 @@ export default function Discover({
                     setMessage("");
                   }}
                   placeholder="Search a place, peak or range"
-                  aria-label="Search summits, climbing areas, caves, activity places, ranges and lists"
+                  aria-label="Search summits, climbing places, caves, activity places, ranges and lists"
                   spellCheck={false}
                   autoComplete="off"
                 />
@@ -487,7 +487,7 @@ export default function Discover({
                 disabled={status === "locating"}
                 title={
                   location
-                    ? "Sort climbing areas, summits and caves by distance from you"
+                    ? "Sort climbing places, summits and caves by distance from you"
                     : "Use this browser's location for this session only"
                 }
               >
@@ -505,7 +505,7 @@ export default function Discover({
                         status === "unavailable" ||
                         status === "error"
                       ? "Location is unavailable"
-                      : "Turn on location for nearby climbing areas"}
+                      : "Turn on location for nearby climbing places"}
               </span>
             </div>
 
@@ -737,7 +737,7 @@ export default function Discover({
 
               {spotResults.length ? (
                 <>
-                  <p className="discover-kicker">Climbing areas</p>
+                  <p className="discover-kicker">Climbing places</p>
                   <div className="discover-results">
                     {spotResults.map((spot) => (
                       <button
@@ -804,11 +804,11 @@ export default function Discover({
                     className="discover-list"
                     onClick={() => setOpen(false)}
                   >
-                    <span>All climbing records</span>
+                    <span>All climbing places</span>
                     <small>
                       {spots === null
                         ? "Loading the index"
-                        : `${spots.length.toLocaleString("en-US")} records`}
+                        : `${CATALOGUE_COUNTS.climbing.toLocaleString("en-US")} places`}
                     </small>
                     <Icon name="arrow" size={15} />
                   </Link>

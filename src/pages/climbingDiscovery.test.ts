@@ -203,7 +203,7 @@ describe("rendered climbing discovery", () => {
     expect(rowNames(page)).toEqual(["Bastion Fixture", "Aiguille Fixture"]);
     const badges = [...page.querySelectorAll(".osm-only__badge")];
     expect(badges).toHaveLength(1);
-    expect(badges[0].textContent).toBe("OSM only");
+    expect(badges[0].textContent).toBe("Map data only");
     expect(
       page.querySelector('a[href="/places/aiguille-fixture-100001"]'),
     ).not.toBeNull();
@@ -223,7 +223,7 @@ describe("rendered climbing discovery", () => {
     );
     expect(rowNames(page)).toEqual(["Bastion Fixture"]);
     expect(page.querySelectorAll(".osm-only__badge")).toHaveLength(0);
-    expect(page.textContent).toContain("Showing 1 of 1 climbing places");
+    expect(page.textContent).toContain("Showing 1 of 1 entries");
 
     /* All restores the OSM-only row; the filter never deletes it. */
     const allTab = buttonByText(page, "All 2");
@@ -276,6 +276,6 @@ describe("rendered climbing discovery", () => {
     expectCount("Ice", 247);
 
     /* The panel states the badge rule in the same view. */
-    expect(page.textContent).toContain("OSM only badge");
+    expect(page.textContent).toContain("Map data only badge");
   }, 60_000);
 });

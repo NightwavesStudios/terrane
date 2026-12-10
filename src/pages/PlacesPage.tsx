@@ -28,7 +28,7 @@ import {
   countSpotsByCountry,
   countSpotsByDiscipline,
   loadClimbingSpots,
-  mapPointSpots,
+  OSM_ONLY_LABEL,
   rankSpotsByEvidence,
   rankSpotsForSearch,
   showsOsmOnlyBadge,
@@ -319,15 +319,11 @@ export default function PlacesPage({
       : rankSpotsByEvidence(byDiscipline);
   }, [inScope, discipline, deferredQuery]);
 
-  /* The map count is the row set the globe draws; the catalogue also lists
-     a crag's sections, which have a page but no point of their own. */
-  const mapPointCount = useMemo(
-    () => mapPointSpots(spots ?? []).length,
-    [spots],
-  );
+  /* The list also holds a crag's own sections, which have a page but no map
+     point. They are entries in the list, not extra places on the globe. */
   const spotNote = spots
-    ? `${count(spots.length)} climbing records, ${count(mapPointCount)} with their own map point.`
-    : `${count(CATALOGUE_COUNTS.climbing)} drawn climbing places: crag points, ferrata routes and alpine objectives.`;
+    ? "The list also holds a crag's own sections, which have no map point."
+    : `${count(CATALOGUE_COUNTS.climbing)} climbing places on the globe: crag points, ferrata routes and alpine objectives.`;
 
   /* Caving is served by the cave catalogue, not duplicated as a second set
      of activity records. Each system has one primary caving discipline:
@@ -399,13 +395,7 @@ export default function PlacesPage({
   const tabPhoto = PLACES_TAB_PHOTOS[tab];
   /* The result line is always shown once the data arrives, so a filtered or
      paged list never looks like the whole catalogue. */
-  const spotNoun = deferredQuery.trim()
-    ? "matches"
-    : scope === "all"
-      ? "climbing places"
-      : country !== "all" || discipline !== "all" || doability !== "all"
-        ? "climbing places"
-        : "top-level climbing places";
+  const spotNoun = deferredQuery.trim() ? "matches" : "entries";
   const spotVisible = Math.min(visible, filtered.length);
   const caveNoun = isCaving
     ? caveFiltered.length === 1
@@ -849,8 +839,8 @@ export default function PlacesPage({
 
             <p className="place-tabs__note">
               A place can have more than one style, so style counts can exceed
-              the total; All counts each area once. An OSM only badge means the
-              record comes from OpenStreetMap and access was not checked.
+              the total; All counts each place once. A Map data only badge means
+              the record comes from OpenStreetMap and access was not checked.
             </p>
 
             {spots ? (
@@ -924,7 +914,9 @@ export default function PlacesPage({
                           </span>
                         )}
                         {showsOsmOnlyBadge(spot) ? (
-                          <span className="osm-only__badge">OSM only</span>
+                          <span className="osm-only__badge">
+                            {OSM_ONLY_LABEL}
+                          </span>
                         ) : null}
                         {style ? (
                           <span className="list-index__meta list-index__style">

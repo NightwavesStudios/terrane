@@ -14,14 +14,14 @@ export default function SpotBreadcrumbs({
 }) {
   return (
     <nav className="spot-breadcrumbs" aria-label="Breadcrumb">
-      <Link to="/climbing">Climbing areas</Link>
+      <Link to="/climbing">Climbing places</Link>
       <span className="spot-breadcrumbs__part">
         <span className="spot-breadcrumbs__sep" aria-hidden="true">
           ›
         </span>
         <Link
           to={`/climbing?country=${encodeURIComponent(spot.country)}`}
-          title={`Climbing areas in ${spot.country}`}
+          title={`Climbing places in ${spot.country}`}
         >
           {spot.country}
         </Link>

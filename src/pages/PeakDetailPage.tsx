@@ -83,8 +83,8 @@ function summitAbout(
 
 const EVIDENCE_LABELS = {
   verified: "Verified source",
-  source: "Source only",
-  identity: "Identity record",
+  source: "Not checked yet",
+  identity: "Name and position only",
 } as const;
 
 export default function PeakDetailPage() {

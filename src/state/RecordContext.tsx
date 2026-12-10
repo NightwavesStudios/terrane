@@ -56,6 +56,8 @@ interface RecordContextValue {
   userLists: UserList[];
   hydrated: boolean;
   mode: Mode;
+  /** False when this site has no account service, so no sign-in is offered. */
+  accountsAvailable: boolean;
   isModerator: boolean;
   syncState: SyncState;
   syncError: string;
@@ -143,6 +145,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
   const [mode, setMode] = useState<Mode>("guest");
   const [isModerator, setIsModerator] = useState(false);
   const [hydrated, setHydrated] = useState(false);
+  const [accountsAvailable, setAccountsAvailable] = useState(true);
   const [syncState, setSyncState] = useState<SyncState>("idle");
   const [syncError, setSyncError] = useState("");
   const [saveTick, setSaveTick] = useState(0);
@@ -174,6 +177,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       try {
         const account = await fetchAccount();
         if (cancelled) return;
+        setAccountsAvailable(true);
         if (!account) {
           setMode("guest");
           setIsModerator(false);
@@ -198,6 +202,9 @@ export function RecordProvider({ children }: { children: ReactNode }) {
         setSyncState("saved");
       } catch (error) {
         if (cancelled) return;
+        if (error instanceof ApiError && error.status === 404) {
+          setAccountsAvailable(false);
+        }
         if (error instanceof ApiError && (error.status === 401 || error.status === 404)) {
           setMode("guest");
           setIsModerator(false);
@@ -449,6 +456,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       userLists: state.userLists,
       hydrated,
       mode,
+      accountsAvailable,
       isModerator,
       syncState,
       syncError,
@@ -467,6 +475,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       units,
       hydrated,
       mode,
+      accountsAvailable,
       isModerator,
       syncState,
       syncError,

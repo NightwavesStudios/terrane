@@ -78,12 +78,21 @@ export function loadFerrataRoutes(): Promise<FerrataRoute[]> {
   return allPromise;
 }
 
+/**
+ * Addresses that were shared with a typo still land on the route they name.
+ * The right side is the published slug.
+ */
+const SLUG_ALIASES: Record<string, string> = {
+  "1-jagaseerunde": "1-jagerseerunde",
+};
+
 /** One route by its stable slug; reads only that slug's shard. */
 export async function loadFerrataRoute(
   slug: string,
 ): Promise<FerrataRoute | undefined> {
-  const shardPath = SHARDS[slug.slice(0, 1).toLowerCase()];
+  const target = SLUG_ALIASES[slug] ?? slug;
+  const shardPath = SHARDS[target.slice(0, 1).toLowerCase()];
   if (!shardPath) return undefined;
   const rows = await loadShard(shardPath);
-  return rows.find((route) => route.slug === slug);
+  return rows.find((route) => route.slug === target);
 }

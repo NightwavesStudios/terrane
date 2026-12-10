@@ -29,7 +29,7 @@ function initials(name: string): string {
 }
 
 export default function PrimaryNav() {
-  const { profile } = useRecord();
+  const { profile, accountsAvailable } = useRecord();
   const { pathname } = useLocation();
   const accountHref = profile ? "/settings" : "/signin?mode=signin";
   const onSignIn = pathname === "/signin";
@@ -76,7 +76,7 @@ export default function PrimaryNav() {
 
         <div className="header-actions">
           {!onSignIn ? <UnitsToggle /> : null}
-          {!onSignIn ? (
+          {!onSignIn && accountsAvailable ? (
             <NavLink
               to={accountHref}
               className="account-chip"

@@ -77,11 +77,11 @@ export type SpotVerification = "verified" | "recorded" | "source";
 export const SPOT_VERIFICATION_LABELS: Record<SpotVerification, string> = {
   verified: "Verified",
   recorded: "Recorded climbs",
-  source: "Source only",
+  source: "Not checked yet",
 };
 
 /** Label for a row that cites only its OpenStreetMap element page. */
-export const OSM_ONLY_LABEL = "OSM only";
+export const OSM_ONLY_LABEL = "Map data only";
 
 /**
  * True when a row ships without a live access check.
@@ -89,7 +89,7 @@ export const OSM_ONLY_LABEL = "OSM only";
  * A tier-2 row cites its OpenStreetMap element; a tier-1 row keeps its own
  * source page. Both are listed and rank below a verified row, and neither
  * claims an access check it did not pass. A tier-3 parent already has the
- * "Source only" badge, so it is not labelled twice.
+ * "Not checked yet" badge, so it is not labelled twice.
  */
 export function showsOsmOnlyBadge(spot: {
   doabilityVerified: boolean;
@@ -102,7 +102,7 @@ export function showsOsmOnlyBadge(spot: {
  * Label for a parent area admitted on its own source page because its
  * sections ship: no access check of its own is recorded.
  */
-export const SOURCE_ONLY_LABEL = "Source only";
+export const SOURCE_ONLY_LABEL = "Not checked yet";
 
 /**
  * How a shown row is evidenced in discovery.
