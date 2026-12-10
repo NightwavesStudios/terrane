@@ -1,0 +1,120 @@
+#!/usr/bin/env node
+/**
+ * The one list of CI steps, and the runner that executes it.
+ *
+ * `.github/workflows/ci.yml` calls `npm run check`, and `npm run check` runs
+ * this list in order. The workflow and the local command therefore cannot
+ * drift: there is only one list.
+ *
+ * The list starts after the environment steps, which are setup and not checks:
+ * the checkout, the Node install and `npm ci`. CI runs those before
+ * `npm run check`; running `npm ci` inside the list would delete the installed
+ * modules halfway through the run.
+ *
+ * The runner stops at the first failing step and exits non-zero.
+ *
+ * Usage:
+ *   npm run check                 # run every step, stop on the first failure
+ *   npm run check -- --list       # print the list and run nothing
+ *   npm run check -- --from 5     # start at step 5 (a one-based index)
+ */
+import { spawnSync } from "node:child_process";
+import path from "node:path";
+import process from "node:process";
+import { pathToFileURL } from "node:url";
+
+/** One entry per step in .github/workflows/ci.yml, in workflow order. */
+export const CI_STEPS = [
+  {
+    name: "Check data freshness",
+    run: "npm run check:data-fresh",
+  },
+  {
+    name: "Clear the Overpass cache (cold-cache path)",
+    run: "rm -rf /tmp/terrane-activity-pois",
+  },
+  {
+    name: "Scan every activity source record from a cold cache",
+    run: "node scripts/scan-activity-catalogue.mjs",
+  },
+  {
+    name: "Verify one live activity record from a cold cache",
+    run: "node scripts/verify-activity-sample.mjs --target 1",
+  },
+  {
+    name: "Apply the deterministic POI gate",
+    run: "npm run verify:pois -- --fail-on-regression",
+  },
+  {
+    name: "Reapply the committed doability gate",
+    run: "npm run gate:apply",
+  },
+  {
+    name: "Validate the shipped POI payloads",
+    run: "npm run validate:published",
+  },
+  {
+    name: "Enforce the POI admission guidelines",
+    run: "npm run check:guidelines",
+  },
+  {
+    name: "Verify the committed trail geometry",
+    run: "npm run verify:trails",
+  },
+  {
+    name: "Run the test suite",
+    run: "npm test",
+  },
+  {
+    name: "Build the app",
+    run: "npm run build",
+  },
+];
+
+export function runSteps(steps) {
+  for (let index = 0; index < steps.length; index += 1) {
+    const step = steps[index];
+    console.log(`\n=== [${index + 1}/${steps.length}] ${step.name} ===`);
+    console.log(`$ ${step.run}`);
+    const result = spawnSync(step.run, {
+      shell: true,
+      stdio: "inherit",
+      cwd: process.cwd(),
+      env: process.env,
+    });
+    if (result.error) {
+      console.error(`\nCheck failed to start at step ${index + 1} (${step.name}): ${result.error.message}`);
+      return 1;
+    }
+    if (result.status !== 0) {
+      console.error(`\nCheck failed at step ${index + 1} of ${steps.length}: ${step.name}`);
+      return result.status ?? 1;
+    }
+  }
+  console.log(`\nAll ${steps.length} checks passed.`);
+  return 0;
+}
+
+const isMain =
+  process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+
+if (isMain) {
+  const args = process.argv.slice(2);
+  if (args.includes("--list")) {
+    for (const [index, step] of CI_STEPS.entries()) {
+      console.log(`${index + 1}. ${step.name}: ${step.run}`);
+    }
+    process.exit(0);
+  }
+  const from = args.indexOf("--from");
+  let steps = CI_STEPS;
+  if (from !== -1) {
+    const start = Number(args[from + 1]);
+    if (!Number.isInteger(start) || start < 1 || start > CI_STEPS.length) {
+      console.error(`--from needs a step number between 1 and ${CI_STEPS.length}`);
+      process.exit(2);
+    }
+    steps = CI_STEPS.slice(start - 1);
+  }
+  process.exit(runSteps(steps));
+}

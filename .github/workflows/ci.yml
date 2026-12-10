@@ -26,21 +26,9 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - name: Clear the Overpass cache (cold-cache path)
-        run: rm -rf /tmp/terrane-activity-pois
-      - name: Scan every activity source record from a cold cache
-        run: node scripts/scan-activity-catalogue.mjs
-      - name: Verify one live activity record from a cold cache
-        run: node scripts/verify-activity-sample.mjs --target 1
-      - name: Apply the deterministic POI gate
-        run: npm run verify:pois -- --fail-on-regression
-      - name: Reapply the committed doability gate
-        run: npm run gate:apply
-      - name: Validate the shipped POI payloads
-        run: npm run validate:published
-      - name: Enforce the POI admission guidelines
-        run: npm run check:guidelines
-      - name: Verify the committed trail geometry
-        run: npm run verify:trails
-      - run: npm test
-      - run: npm run build
+      # The checks themselves live in one list, `CI_STEPS` in
+      # scripts/ci-steps.mjs. This workflow and the local `npm run check`
+      # command both read that list, in the same order, so the two cannot
+      # drift. Add or reorder a check there, never here.
+      - name: Run every check in the shared CI list
+        run: npm run check

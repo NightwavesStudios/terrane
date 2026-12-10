@@ -47,6 +47,8 @@
     "alpine:build": "python3 scripts/alpine/run.py build",
     "alpine:all": "python3 scripts/alpine/run.py all",
     "validate:alpine": "node scripts/alpine/validate-alpine.mjs",
+    "check": "node scripts/ci-steps.mjs",
+    "check:data-fresh": "node scripts/check-data-fresh.mjs",
     "typecheck": "tsc -b",
     "validate": "node scripts/build-place-index.mjs && node scripts/build-guide.mjs && node scripts/build-collections.mjs && node scripts/build-manifest.mjs && node scripts/validate-data.mjs && node scripts/climbing/validate-climbing.mjs && node scripts/ferrata/validate-ferrata.mjs && node scripts/alpine/validate-alpine.mjs",
     "climbing:openbeta": "python3 scripts/climbing/run.py openbeta",
