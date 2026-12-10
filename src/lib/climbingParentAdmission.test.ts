@@ -124,12 +124,17 @@ describe("parent admission", () => {
     expect(result.counts.sitemapUnique).toBe(1);
   });
 
-  it("keeps a parent with fewer than two shown sections hidden", () => {
+  it("admits a crag with one shipped section and keeps a childless crag hidden", () => {
     const parent = row({ 0: "Lonely Crag", 6: "a" }, 10);
     const only = row({ 15: "105000001" }, 11);
     const result = family(parent, [only]);
-    expect(result.counts.admitted).toBe(0);
-    expect(parent[14]).toBe(1);
+    expect(result.counts.admitted).toBe(1);
+    expect(parent[14]).toBe(PARENT_SOURCE_TIER);
+
+    const empty = row({ 0: "No Sections", 6: "a" }, 12);
+    const second = family(empty, [], { shown: [] });
+    expect(second.counts.admitted).toBe(0);
+    expect(empty[14]).toBe(1);
   });
 
   it("normalizes word order, so Palisades, The equals The Palisades", () => {

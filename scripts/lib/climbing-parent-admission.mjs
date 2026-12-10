@@ -82,13 +82,23 @@ function mirrorMatch(row, mirrored) {
  * already ships is left alone. A parent below the two-child threshold is left
  * alone, so a single lucky child does not pull in a region.
  */
-export function admitParentRows({ rows, shownKeys, directory = [], sitemap = [] }) {
+export function admitParentRows({
+  rows,
+  shownKeys,
+  directory = [],
+  sitemap = [],
+  cragByKey = new Map(),
+}) {
   const byKey = new Map(rows.map((row) => [String(row[1]), row]));
   const index = buildNameIndex(directory, sitemap);
   const children = new Map();
   for (const row of rows) {
     if (row[10] === 0) continue;
-    const parentKey = row[7] === null ? null : String(row[7]);
+    /* After the hierarchy fold, a section's evidence belongs to its crag, not
+       to its immediate parent (which may itself be a section). */
+    const parentKey =
+      cragByKey.get(String(row[1])) ??
+      (row[7] === null ? null : String(row[7]));
     if (!parentKey || !byKey.has(parentKey)) continue;
     const list = children.get(parentKey) ?? [];
     list.push(row);
@@ -122,7 +132,9 @@ export function admitParentRows({ rows, shownKeys, directory = [], sitemap = [] 
     const parent = byKey.get(parentKey);
     if (!parent || parent[10] === 0 || isShown(parent)) continue;
     const shownKids = kids.filter(isSection);
-    if (shownKids.length < 2) continue;
+    /* One shipped section is enough: the crag is the point that section
+       belongs to, and without it the section has no point above it. */
+    if (shownKids.length < 1) continue;
     counts.families += 1;
     counts.shownChildren += shownKids.length;
 

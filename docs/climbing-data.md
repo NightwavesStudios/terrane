@@ -222,19 +222,20 @@ closed parent, 44 known closures, 14 synthetic source rows, 4 with no activity
 evidence and 3 placeholder names. `reports/climbing/app-catalogue.json` holds
 the counts for the current build.
 
-The site shows 42,174 of them (28,966 tier 1, 8,294 tier 2 and 4,914 tier 3
-parent areas; see "Parent admission" below). The four
+The site shows 8,914 of them as map points (504 tier 1, 7,587 tier 2 and 823
+tier 3 parent areas). The other published rows are sections: they keep their
+page but are not map points and are not counted. The four
 activity counts on the site come from that set:
 
 | Activity | Places | Source styles folded in |
 | --- | ---: | --- |
-| Bouldering | 19,570 | `bouldering`, deep-water solo |
-| Single-Pitched Climbing | 25,594 | `sport`, `trad`, top rope |
+| Bouldering | 2,872 | `bouldering`, deep-water solo |
+| Single-Pitched Climbing | 6,603 | `sport`, `trad`, top rope |
 | Multi-Pitch Climbing | 514 | `multipitch` (OSM tag), aid |
-| Ice | 366 | `ice`, `mixed` |
+| Ice | 151 | `ice`, `mixed` |
 
 These are "areas you can do X" counts. Each area counts once per activity, so
-no count can exceed the 42,174 shown areas, and none of them is a share.
+no count can exceed the 8,914 shown map points, and none of them is a share.
 
 Two runs of `apply-spots.mjs` write byte-identical shards, meta and report.
 With the merge, attach and recovery stages fixed, two consecutive spot builds
@@ -259,9 +260,9 @@ The ingest writes the tier on every row (`row[14]`). The audit accepts either
 host as the source page and blocks a row only when neither exists. No row is
 blocked for a missing source URL any more.
 
-The rendered set is 42,174 places: 28,966 tier 1, 8,294 tier 2 and 4,914 tier 3,
-out of 49,430 published (41,136 tier 1, 8,294 tier 2, 4,914 tier 3). 223 rows
-stay blocked: 111
+The rendered set is 8,914 map points: 504 tier 1, 7,587 tier 2 and 823 tier 3,
+out of 49,430 published. The other 40,156 published rows are sections with a
+page but no map point. 223 rows stay blocked: 111
 duplicate identity, 47 parent closure, 44 known closure, 14 synthetic source
 record, 4 no activity evidence, 3 placeholder name.
 
@@ -373,6 +374,44 @@ id, 55 of them by this name-plus-location match (the rest came from OpenBeta).
 the per-country table: rows, mirrored directory areas, matched, unmatched on
 our side and unmatched on theirs, plus the countries with thin coverage.
 
+### Hierarchy fold: one map point per crag
+
+The hierarchy edge is the truth. A published row whose parent is a published
+climbing place is a section of that place, with **no distance limit, no name
+test and no climb-count test**. It keeps its page and its own styles, loses its
+map point, and its styles add to the crag. The crag is the highest ancestor
+whose own parent is a region, state or country. A region, state or country row
+is never a climbing point.
+
+A region is a root whose name is its own region breadcrumb (Georgia,
+California), a row whose name equals its region, or a row named like an
+administrative area (Area, Region, Metro, County, State, Country, Province)
+whose parent is a root or another region. A root named High Sierra is a
+climbing area, not an administrative row.
+
+Worked example, exactly as the source reads it:
+
+```
+United States › Georgia › Metro-Atlanta Area › Palisades, The › Trump's Wall Area
+```
+
+Georgia is a state, Metro-Atlanta Area is a region, Palisades, The is the crag,
+and Trump's Wall Area is a section. The map shows one point at the Palisades;
+Trump's Wall Area keeps its page.
+
+Map points within 0.25° of each family, before and after:
+
+| Family | Before | After |
+| --- | ---: | ---: |
+| Palisades, The (Atlanta) | 69 | 17 |
+| Palisades & Surrounding Peaks (Sierra) | 194 | 2 |
+| Chopping Block | 527 | 13 |
+| Middle Earth (High Desert) | 271 | 1 |
+
+Result: **9,274 published map points**, 39,952 sections under 1,079 crags and
+204 region rows without a point. 8,914 map points ship. The ledger is
+`reports/climbing/hierarchy-fold.json`.
+
 ### Parent admission (tier 3)
 
 A parent row can be published and still not ship: it has no access verdict of
@@ -423,7 +462,7 @@ accepts is the OpenStreetMap `climbing:multipitch` tag, and every tier-2 row
 that carries it is already shown. Multi-pitch therefore stays at 514 points
 and does not grow with the recovery.
 
-Ice grew from 215 to 366 points: the merge kept ice weights on the parent, and
+Ice is 151 map points: the hierarchy fold kept ice weights on the crag, and
 recovery exposed 57 numeric-key rows whose only missing evidence was the
 unchecked area page. The 692 ice rows still held back have no Mountain Project
 id, so no exact directory page exists for them. The next harvest must target

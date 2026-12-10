@@ -18,6 +18,7 @@ function spot(overrides: Partial<ClimbingSpot> = {}): ClimbingSpot {
     doabilitySource: null,
     climbTotal: 0,
     hasRecordedClimbs: false,
+    mapPoint: true,
     kind: "crag",
     parentKey: null,
     childBuckets: [],

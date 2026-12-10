@@ -1,0 +1,183 @@
+/**
+ * Fold the published hierarchy into one map point per crag.
+ *
+ * The hierarchy edge is the truth. A row whose parent is a published climbing
+ * place is a section of that place, whatever its name, distance or climb count.
+ * Sections keep their page and their own styles; they lose their map point, and
+ * their styles add to the crag so the "areas you can X" totals stay honest.
+ *
+ * The crag is the highest ancestor that is still a climbing place: its own
+ * parent is a region, state or country. A region is a root row, a row whose
+ * name is its own region breadcrumb (a state), or a row named like an
+ * administrative area whose parent is a root or another region. A region never
+ * becomes a climbing point.
+ */
+
+const REGION_NAME_RE =
+  /(?:^|\s)(?:area|region|metro|metropolitan|county|state|country|province)$/i;
+
+export function normalizedName(name) {
+  return String(name ?? "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+/**
+ * Mark the rows that are regions, states or countries rather than crags.
+ * A root is a region. A row whose name equals its region breadcrumb is a
+ * state. A row named like an administrative area is a region when its parent
+ * is a root or another region.
+ */
+export function regionKeys(rows) {
+  const byKey = new Map(rows.map((row) => [String(row[1]), row]));
+  const regions = new Set();
+  const isRegion = (row) => regions.has(String(row[1]));
+  /* Roots first, then walk down so a child can see its parent's class. */
+  const ordered = [...rows].sort(
+    (left, right) => depthOf(left, byKey) - depthOf(right, byKey),
+  );
+  for (const row of ordered) {
+    const key = String(row[1]);
+    const parent = row[7] === null ? null : byKey.get(String(row[7]));
+    const name = normalizedName(row[0]);
+    const region = normalizedName(row[3]);
+    /* A root is a state or country only when its name is its own region
+       breadcrumb (Georgia, California). A root named High Sierra is a
+       climbing area, not an administrative row. */
+    if (!parent) {
+      if (name && name === region) regions.add(key);
+      continue;
+    }
+    if (name && name === region) {
+      regions.add(key);
+      continue;
+    }
+    if (
+      REGION_NAME_RE.test(String(row[0]).trim()) &&
+      (isRegion(parent) || parent[7] === null)
+    ) {
+      regions.add(key);
+    }
+  }
+  return regions;
+}
+
+function depthOf(row, byKey) {
+  let depth = 0;
+  let cursor = row;
+  const seen = new Set();
+  while (cursor?.[7] !== null && cursor?.[7] !== undefined) {
+    const key = String(cursor[1]);
+    if (seen.has(key)) break;
+    seen.add(key);
+    cursor = byKey.get(String(cursor[7]));
+    if (!cursor) break;
+    depth += 1;
+  }
+  return depth;
+}
+
+/**
+ * The crag a row belongs to: the highest ancestor below the topmost region.
+ * Returns the row itself when it is already that crag, and null for a region.
+ */
+export function cragOf(row, byKey, regions) {
+  if (regions.has(String(row[1]))) return null;
+  let crag = row;
+  let cursor = row;
+  const seen = new Set();
+  while (cursor?.[7] !== null && cursor?.[7] !== undefined) {
+    const parent = byKey.get(String(cursor[7]));
+    if (!parent) break;
+    if (regions.has(String(parent[1]))) break;
+    if (seen.has(String(parent[1]))) break;
+    seen.add(String(parent[1]));
+    crag = parent;
+    cursor = parent;
+  }
+  return crag;
+}
+
+/**
+ * Set field 17 (`mapPoint`) on every published row and add each section's
+ * styles to its crag. The child keeps its own styles for its page.
+ */
+export function foldHierarchy(rows, base = new Map()) {
+  const byKey = new Map(rows.map((row) => [String(row[1]), row]));
+  /* Keep each row's own styles once, so a second run adds the same sections
+     to the same crag instead of counting them twice. */
+  for (const row of rows) {
+    const key = String(row[1]);
+    if (!base.has(key)) base.set(key, (row[9] ?? []).map(([s, c]) => [s, c]));
+  }
+  const regions = regionKeys(rows.filter((row) => row[10] !== 0));
+  const additions = new Map();
+  const sections = [];
+  let regionRows = 0;
+  let sectionRows = 0;
+  let cragRows = 0;
+
+  for (const row of rows) {
+    while (row.length < 18) row.push(null);
+    if (row[10] === 0) {
+      row[17] = 0;
+      continue;
+    }
+    if (regions.has(String(row[1]))) {
+      row[17] = 0;
+      regionRows += 1;
+      continue;
+    }
+    const crag = cragOf(row, byKey, regions);
+    if (!crag || String(crag[1]) === String(row[1])) {
+      row[17] = 1;
+      cragRows += 1;
+      continue;
+    }
+    row[17] = 0;
+    sectionRows += 1;
+    const totals = additions.get(String(crag[1])) ?? {};
+    for (const [style, count] of base.get(String(row[1])) ?? []) {
+      totals[style] = (totals[style] ?? 0) + (Number(count) || 0);
+    }
+    additions.set(String(crag[1]), totals);
+    sections.push({
+      key: String(row[1]),
+      name: row[0],
+      cragKey: String(crag[1]),
+      cragName: crag[0],
+    });
+  }
+
+  for (const [cragKey, added] of additions) {
+    const crag = byKey.get(cragKey);
+    if (!crag) continue;
+    const totals = {};
+    for (const [style, count] of base.get(cragKey) ?? []) {
+      totals[style] = (totals[style] ?? 0) + count;
+    }
+    for (const [style, count] of Object.entries(added)) {
+      totals[style] = (totals[style] ?? 0) + count;
+    }
+    crag[9] = Object.entries(totals)
+      .filter(([, count]) => count > 0)
+      .sort((left, right) => right[1] - left[1] || left[0].localeCompare(right[0]));
+  }
+
+  sections.sort((left, right) => left.key.localeCompare(right.key));
+  return {
+    regions,
+    additions,
+    sections,
+    counts: {
+      mapPoints: cragRows,
+      sections: sectionRows,
+      regions: regionRows,
+      cragsWithSections: additions.size,
+    },
+  };
+}

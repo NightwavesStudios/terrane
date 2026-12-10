@@ -40,6 +40,7 @@ type RawSpot = [
   sourceTier: 1 | 2 | 3 | null,
   mpId: string | null,
   mpAreaType: string | null,
+  mapPoint: 0 | 1,
 ];
 
 const directory = path.join(process.cwd(), "data", "climbing-spots");
@@ -98,7 +99,8 @@ describe("climbing spot catalogue", () => {
           openBetaUrl,
           sourceTier,
         ] = row;
-        if (row.length !== 17) return `${key}: wrong field count`;
+        if (row.length !== 18) return `${key}: wrong field count`;
+        if (row[17] !== 0 && row[17] !== 1) return `${key}: bad map point flag`;
         if (!name || name.trim() !== name) return `${key}: bad name`;
         if (!/^(?:\d+|ob[0-9a-f]{12})$/.test(key)) return `${key}: bad key`;
         if (!country) return `${key}: missing country`;
@@ -356,7 +358,9 @@ describe("climbing spot catalogue", () => {
       return 2 * 6_371_000 * Math.asin(Math.sqrt(Math.min(1, h)));
     };
     for (const row of published) {
-      if (row[6] !== "b") continue;
+      /* A section keeps its page but has no map point, so it is not a point
+         beside its parent. */
+      if (row[6] !== "b" || row[17] === 0) continue;
       const parent = byKey.get(row[7] ?? "");
       if (parent && metres(row, parent) <= 2_000) {
         problems.push(`${row[1]}: a boulder row is still its own point`);

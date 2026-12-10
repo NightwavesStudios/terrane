@@ -38,7 +38,7 @@ export const CLIMBING_SPOTS_META = {
   mountainProjectLinked: 29665,
   openBetaLinked: 41136,
   osmElementLinked: 8294,
-  tier1: 36222,
+  tier1: 35940,
   tier2: 8294,
   withDisciplines: 49430,
   withRegion: 41706,

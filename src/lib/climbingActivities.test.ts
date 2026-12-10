@@ -21,10 +21,10 @@ import { SPOT_DISCIPLINE_LABELS } from "./climbingSpots";
  * labelled "OSM only"). These numbers are the ones the site renders.
  */
 const EXPECTED = {
-  bouldering: 19_570,
-  "single-pitch-climbing": 25_594,
-  "multi-pitch-climbing": 514,
-  "ice-climbing": 366,
+  bouldering: 2_872,
+  "single-pitch-climbing": 6_603,
+  "multi-pitch-climbing": 471,
+  "ice-climbing": 151,
 } as const;
 
 const ROOT = process.cwd();
@@ -49,6 +49,9 @@ type RawSpot = [
   recorded?: number,
   sourceUrl?: string | null,
   sourceTier?: number | null,
+  mpId?: string | null,
+  mpAreaType?: string | null,
+  mapPoint?: 0 | 1 | null,
 ];
 
 const buckets: RawSpot[][] = Array.from({ length: 32 }, (_, bucket) =>
@@ -63,6 +66,7 @@ const rows = buckets.flat();
 const shown = rows.filter(
   (row) =>
     row[10] !== 0 &&
+    row[17] !== 0 &&
     (row[14] === 2 || row[14] === 3 || verified.has(String(row[1]))),
 );
 
@@ -90,15 +94,16 @@ describe("climbing activities", () => {
     for (const [activity, expected] of Object.entries(EXPECTED)) {
       expect(counts.get(activity as never) ?? 0, activity).toBe(expected);
     }
-    expect(shown.length).toBeGreaterThan(20_000);
+    /* One point per crag: sections keep their page but are not counted. */
+    expect(shown.length).toBeGreaterThan(8_000);
   });
 
   it("returns the OSM-only rows at tier 2 with their own citation", () => {
     const tier2 = shown.filter((row) => row[14] === 2);
-    expect(tier2.length).toBe(8_294);
+    expect(tier2.length).toBe(7_587);
     /* Parent areas admitted on their own source page, because their sections
        already ship. They are not access-checked and are not tier 1. */
-    expect(rows.filter((row) => row[14] === 3).length).toBe(4_914);
+    expect(rows.filter((row) => row[14] === 3).length).toBe(5_196);
     for (const row of tier2) {
       expect(String(row[13])).toMatch(
         /^https:\/\/(?:www\.)?openstreetmap\.org\/(?:node|way|relation)\/\d+$/,

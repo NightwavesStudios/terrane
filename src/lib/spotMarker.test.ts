@@ -44,6 +44,9 @@ type RawSpot = [
   recorded?: number,
   sourceUrl?: string | null,
   sourceTier?: number | null,
+  mpId?: string | null,
+  mpAreaType?: string | null,
+  mapPoint?: 0 | 1 | null,
 ];
 
 const rows: RawSpot[] = Array.from({ length: 32 }, (_, bucket) =>
@@ -58,6 +61,7 @@ const rows: RawSpot[] = Array.from({ length: 32 }, (_, bucket) =>
 const shown = rows.filter(
   (row) =>
     row[10] !== 0 &&
+    row[17] !== 0 &&
     (row[14] === 2 || row[14] === 3 || verified.has(String(row[1]))),
 );
 
@@ -180,7 +184,7 @@ describe("the marker split equals the place pie split", () => {
       }
     }
     /* The check is only meaningful with real multi-discipline places in it. */
-    expect(multiDiscipline).toBeGreaterThan(1_000);
+    expect(multiDiscipline).toBeGreaterThan(500);
     expect(split).toBe(0);
   });
 });

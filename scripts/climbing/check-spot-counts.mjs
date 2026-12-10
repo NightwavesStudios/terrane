@@ -47,6 +47,8 @@ for (let bucket = 0; bucket < 32; bucket += 1) {
   for (const row of rows) {
     if (row[10] === 0) continue;
     published += 1;
+    /* A section of a crag keeps its page but is not a map point or a count. */
+    if (row[17] === 0) continue;
     const tier2 = row[14] === 2;
     const tier3 = row[14] === 3;
     if (!tier2 && !tier3 && !verified.has(String(row[1]))) continue;
@@ -93,6 +95,7 @@ const result = {
   source: "src/data/climbing (OpenBeta area tree + 439 Geofabrik extracts)",
   auditedPublished: published,
   listed: shown,
+  mapPoints: shown,
   tier1Shown,
   tier2Shown,
   tier3Shown,

@@ -15,6 +15,7 @@
  */
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
+import { cragOf, regionKeys } from "../lib/climbing-hierarchy.mjs";
 import { admitParentRows } from "../lib/climbing-parent-admission.mjs";
 import { loadRows, writeJsonFile, writeShards } from "../lib/climbing-spot-shards.mjs";
 
@@ -33,12 +34,23 @@ const sitemap = JSON.parse(
 ).areas;
 
 const rows = loadRows();
-for (const row of rows) while (row.length < 17) row.push(null);
+for (const row of rows) while (row.length < 18) row.push(null);
+const byKey = new Map(rows.map((row) => [String(row[1]), row]));
+const regions = regionKeys(rows.filter((row) => row[10] !== 0));
+const cragByKey = new Map();
+for (const row of rows) {
+  if (row[10] === 0 || row[17] !== 0) continue;
+  const crag = cragOf(row, byKey, regions);
+  if (crag && String(crag[1]) !== String(row[1])) {
+    cragByKey.set(String(row[1]), String(crag[1]));
+  }
+}
 const { admitted, ambiguous, counts } = admitParentRows({
   rows,
   shownKeys,
   directory,
   sitemap,
+  cragByKey,
 });
 
 writeShards(rows);

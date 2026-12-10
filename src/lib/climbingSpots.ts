@@ -170,6 +170,11 @@ export interface ClimbingSpot {
   mountainProjectId: string | null;
   /** Mountain Project area type: area, crag or boulder area. */
   mountainProjectType?: string | null;
+  /**
+   * False for a section of a crag: it keeps its page, but it is not a map
+   * point and it is not counted in the "areas you can X" totals.
+   */
+  mapPoint: boolean;
   mountainProjectUrl: string;
   /** Exact OpenBeta area page for a row without a Mountain Project id. */
   openBetaUrl: string | null;
@@ -207,6 +212,7 @@ type RawSpot = [
   sourceTier?: 1 | 2 | 3 | null,
   mpId?: string | null,
   mpAreaType?: string | null,
+  mapPoint?: 0 | 1 | null,
 ];
 
 const DATA_ROOT = "/data/climbing-spots";
@@ -299,6 +305,7 @@ function toSpot(row: RawSpot): ClimbingSpot {
     sourceTier,
     mpId,
     mpAreaType,
+    mapPoint,
   ] = row;
   /* Keep the URL derived from the source name so existing links keep working;
      only the label shown on screen is decoded. */
@@ -353,6 +360,7 @@ function toSpot(row: RawSpot): ClimbingSpot {
       typeof mpAreaType === "string" && mpAreaType.length > 0
         ? mpAreaType
         : null,
+    mapPoint: mapPoint !== 0,
     mountainProjectUrl: mountainProjectUrl(
       name,
       /^\d+$/.test(key) ? key : typeof mpId === "string" ? mpId : key,
@@ -391,7 +399,8 @@ function loadBucket(bucket: number): Promise<RawSpot[]> {
       rows.filter(
         (row) =>
           row[10] !== 0 &&
-          (row[14] === 2 ||
+          (row[17] === 0 ||
+            row[14] === 2 ||
             row[14] === 3 ||
             isDoabilityVerified("climbing", String(row[1]))),
       ),
@@ -413,6 +422,8 @@ export function loadClimbingSpots(): Promise<ClimbingSpot[]> {
       buckets
         .flat()
         .map(toSpot)
+        /* A section keeps its page but is not a map point or a count. */
+        .filter((spot) => spot.mapPoint)
         .sort((a, b) => collator.compare(a.name, b.name)),
     )
     .catch((error: unknown) => {
