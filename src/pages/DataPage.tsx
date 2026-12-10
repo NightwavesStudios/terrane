@@ -261,7 +261,6 @@ export default function DataPage() {
                       <a href={source.docsUrl} target="_blank" rel="noreferrer">
                         {source.label}
                       </a>
-                      <small>{source.keyEnv}</small>
                     </td>
                     <td>{status}</td>
                     <td>{count.toLocaleString("en-US")}</td>
@@ -271,9 +270,8 @@ export default function DataPage() {
             </tbody>
           </table>
           <p className="page-footnote">
-            Keys come from MOUNTAIN_PROJECT_API_KEY, MTB_PROJECT_API_KEY,
-            POWDER_PROJECT_API_KEY, HIKING_PROJECT_API_KEY and
-            TRAIL_RUN_PROJECT_API_KEY. The API was deprecated in 2020.
+            The API was deprecated in 2020, so no record is copied from these
+            sources.
           </p>
         </section>
 
@@ -322,67 +320,11 @@ export default function DataPage() {
             </Link>
           </div>
           <h2>Where the fields come from.</h2>
-          <table className="source-table">
-            <thead>
-              <tr>
-                <th scope="col">Field</th>
-                <th scope="col">NH 48</th>
-                <th scope="col">Colorado 14ers</th>
-                <th scope="col">Munros</th>
-                <th scope="col">ADK 46</th>
-                <th scope="col">Catskills</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Name</th>
-                <td data-label="NH 48">NH48.info catalog</td>
-                <td data-label="Colorado 14ers">
-                  14ers.com; NGS 2024 name changes reflected
-                </td>
-                <td data-label="Munros">DoBIH v18</td>
-                <td data-label="ADK 46">Wikipedia / Adirondack 46ers</td>
-                <td data-label="Catskills">Catskill Hiker / 3500 Club</td>
-              </tr>
-              <tr>
-                <th scope="row">Coordinates</th>
-                <td data-label="NH 48">OpenStreetMap via NH48.info</td>
-                <td data-label="Colorado 14ers">14ers.com peak pages</td>
-                <td data-label="Munros">DoBIH v18 latitude/longitude</td>
-                <td data-label="ADK 46">Wikipedia coordinates</td>
-                <td data-label="Catskills">Catskill Hiker coordinates</td>
-              </tr>
-              <tr>
-                <th scope="row">Elevation</th>
-                <td data-label="NH 48">USGS GNIS via NH48.info</td>
-                <td data-label="Colorado 14ers">NGS 2024 / 5280 table</td>
-                <td data-label="Munros">DoBIH v18 height</td>
-                <td data-label="ADK 46">Club/Wikipedia height</td>
-                <td data-label="Catskills">Catskill Hiker height</td>
-              </tr>
-              <tr>
-                <th scope="row">Prominence</th>
-                <td data-label="NH 48">USGS GNIS via NH48.info</td>
-                <td data-label="Colorado 14ers">14ers.com peak pages</td>
-                <td data-label="Munros">DoBIH v18 drop</td>
-                <td data-label="ADK 46">Wikipedia prominence</td>
-                <td data-label="Catskills">Not supplied</td>
-              </tr>
-              <tr>
-                <th scope="row">Membership</th>
-                <td data-label="NH 48">AMC, 2026 edition</td>
-                <td data-label="Colorado 14ers">
-                  14ers.com named list; CMC 54 noted
-                </td>
-                <td data-label="Munros">SMC 282 list</td>
-                <td data-label="ADK 46">Adirondack 46ers</td>
-                <td data-label="Catskills">3500 Club 33 current</td>
-              </tr>
-            </tbody>
-          </table>
-          <p className="page-footnote">
-            Each peak page links its source. Sub-summits whose only coordinate
-            belongs to a parent article stay unmapped.
+          <p>
+            Names, heights and coordinates come from the NH48.info catalog,
+            14ers.com, DoBIH v18, the Adirondack 46ers and the 3500 Club. Each
+            peak page links its own source. A sub-summit whose only coordinate
+            belongs to a parent article stays unmapped.
           </p>
         </section>
 

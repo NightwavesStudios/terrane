@@ -450,7 +450,7 @@ export default function Discover({
                     setTerm(event.target.value);
                     setMessage("");
                   }}
-                  placeholder="Search a summit, climbing area, cave, activity, range or list"
+                  placeholder="Search a place, peak or range"
                   aria-label="Search summits, climbing areas, caves, activity places, ranges and lists"
                   spellCheck={false}
                   autoComplete="off"
@@ -804,11 +804,11 @@ export default function Discover({
                     className="discover-list"
                     onClick={() => setOpen(false)}
                   >
-                    <span>All climbing places</span>
+                    <span>All climbing records</span>
                     <small>
                       {spots === null
                         ? "Loading the index"
-                        : `${spots.length.toLocaleString("en-US")} locations`}
+                        : `${spots.length.toLocaleString("en-US")} records`}
                     </small>
                     <Icon name="arrow" size={15} />
                   </Link>
@@ -859,18 +859,10 @@ export default function Discover({
             <div className="discover-foot">
               <span>
                 {PEAK_RECORDS.length.toLocaleString("en-US")} peaks ·{" "}
-                {spots === null
-                  ? "loading spots"
-                  : `${spots.length.toLocaleString("en-US")} spots`}{" "}
-                ·{" "}
-                {caves === null
-                  ? "loading caves"
-                  : `${caves.length.toLocaleString("en-US")} caves`}{" "}
-                ·{" "}
-                {activityIndex === null
-                  ? "loading activity places"
-                  : `${activityIndex.length.toLocaleString("en-US")} activity places`}{" "}
-                · {PEAK_AREAS.length} areas
+                {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")} climbing
+                places · {CATALOGUE_COUNTS.cave.toLocaleString("en-US")} caves ·{" "}
+                {CATALOGUE_COUNTS.activity.toLocaleString("en-US")} activity
+                places · {PEAK_AREAS.length} ranges
               </span>
               <span className="discover-keys">
                 <kbd>esc</kbd> close

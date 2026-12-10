@@ -24,10 +24,7 @@ import {
 import { trailProjectLinks } from "../lib/trailProjects";
 import { formatDistance } from "../lib/format";
 import { useRecord } from "../state/RecordContext";
-import {
-  ACTIVITY_VERIFICATION_LABELS,
-  type ActivityPlace,
-} from "../types/activity";
+import type { ActivityPlace } from "../types/activity";
 import type { SourcePhoto } from "../types/photos";
 
 interface Action {
@@ -308,7 +305,7 @@ export default function ActivityDetailPage() {
           {place.editorial ? (
             <span className="poi-badge">Curated note</span>
           ) : (
-            <span className="poi-badge poi-badge--quiet">Source note</span>
+            <span className="poi-badge poi-badge--quiet">From the source</span>
           )}
         </div>
         <p className="poi-about__copy">{place.summary}</p>
@@ -412,11 +409,8 @@ export default function ActivityDetailPage() {
         <div>
           <p className="eyebrow">Checked</p>
           <p>
-            {place.verification?.source ?? place.sources[0]?.label ?? "A named source"}
-            {place.verification
-              ? ` · ${ACTIVITY_VERIFICATION_LABELS[place.verification.status]}`
-              : ""}{" "}
-            · {place.checkedAt}
+            {place.sources[0]?.label ?? "A named source"} · checked{" "}
+            {place.checkedAt}
           </p>
           <p className="poi-source__note">
             Access and conditions can change. Check the official source.

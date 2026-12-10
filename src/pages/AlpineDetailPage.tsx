@@ -43,6 +43,17 @@ function routeLength(value: number | null): string {
     : "";
 }
 
+const SOURCE_NAMES: Record<string, string> = {
+  wikidata: "Wikidata",
+  openbeta: "OpenBeta",
+  osm: "OpenStreetMap",
+  wikipedia: "Wikipedia",
+};
+
+function sourceName(id: string): string {
+  return SOURCE_NAMES[id] ?? id;
+}
+
 function verificationLabel(value: string): string {
   if (value === "verified") return "Verified";
   if (value === "corroborated") return "Two sources";
@@ -130,11 +141,11 @@ function AlpineRecord({
       </section>
 
       <section className="data-card" aria-labelledby="alpine-routes-title">
-        <p className="eyebrow">Documented routes</p>
+        <p className="eyebrow">Routes</p>
         <h2 id="alpine-routes-title">
           {routes.length
-            ? `${routes.length} route${routes.length === 1 ? "" : "s"}`
-            : "No route is documented"}
+            ? `${routes.length} documented route${routes.length === 1 ? "" : "s"}`
+            : "No route is documented yet."}
         </h2>
         {routes.length ? (
           <div className="spot-children">
@@ -177,11 +188,7 @@ function AlpineRecord({
               );
             })}
           </div>
-        ) : (
-          <p className="detail-copy">
-            No ascent route for this objective is documented yet.
-          </p>
-        )}
+        ) : null}
       </section>
 
       <section className="data-card" aria-labelledby="alpine-sources-title">
@@ -214,8 +221,8 @@ function AlpineRecord({
         </div>
         <p className="page-footnote">
           {objective.sources.length
-            ? `Catalogue sources: ${objective.sources.join(" · ")}.`
-            : "No catalogue source is recorded for this objective."}
+            ? `Source: ${objective.sources.map(sourceName).join(" · ")}.`
+            : "No source is recorded for this objective."}
         </p>
       </section>
     </div>

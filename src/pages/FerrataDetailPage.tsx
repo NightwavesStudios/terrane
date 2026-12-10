@@ -119,7 +119,7 @@ function FerrataRecord({ route }: { route: FerrataRoute }) {
         <p className="eyebrow">The route</p>
         <div className="poi-section-head">
           <h2 id="ferrata-about-title">About this route</h2>
-          <span className="poi-badge poi-badge--quiet">Source note</span>
+          <span className="poi-badge poi-badge--quiet">From the source</span>
         </div>
         {route.description ? (
           <p className="detail-copy">{route.description}</p>
@@ -139,12 +139,7 @@ function FerrataRecord({ route }: { route: FerrataRoute }) {
           A mapped line is not a safety check. Confirm the grade, equipment,
           closure and current conditions with a current guide before you go.
         </p>
-        {route.evidence.length ? (
-          <>
-            <h3>Source evidence</h3>
-            <p className="page-footnote">{route.evidence.join(" · ")}</p>
-          </>
-        ) : null}
+
       </section>
 
       <section className="data-card" aria-labelledby="ferrata-links-title">

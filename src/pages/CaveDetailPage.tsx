@@ -177,7 +177,7 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
       <section className="data-card" aria-labelledby="cave-detail-title">
         <div className="poi-section-head">
           <h2 id="cave-detail-title">About this cave</h2>
-          <span className="poi-badge poi-badge--quiet">Source note</span>
+          <span className="poi-badge poi-badge--quiet">From the source</span>
         </div>
         <p className="detail-copy">
           {description ??
