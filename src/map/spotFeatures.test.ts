@@ -6,6 +6,7 @@ function spot(overrides: Partial<ClimbingSpot> = {}): ClimbingSpot {
   return {
     slug: "griffin-falls-105923472",
     name: "Griffin Falls",
+    sectorLabel: false,
     key: "105923472",
     country: "USA",
     region: "Montana",

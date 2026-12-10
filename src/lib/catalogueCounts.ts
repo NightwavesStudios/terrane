@@ -11,9 +11,19 @@ import {
   ACTIVITY_GROUP_COUNTS,
   activityDisciplineCount,
 } from "../data/activityPlaces";
-import { PEAKS } from "../data/catalogue";
+import {
+  IDENTITY_PEAK_RECORDS,
+  PEAKS,
+  PEAK_RECORDS,
+  SOURCE_ONLY_PEAKS,
+} from "../data/catalogue";
 import ferrataCatalog from "../data/ferrata/catalog.json";
-import type { ActivityGroupId, ActivityId } from "../types/activity";
+import {
+  ACTIVITY_GROUP_DEFINITIONS,
+  type ActivityGroupId,
+  type ActivityGroupDefinition,
+  type ActivityId,
+} from "../types/activity";
 import type { PeakActivityId } from "../types/geography";
 import type { DoabilityManifest } from "./doability";
 import { isDoabilityVerified } from "./doabilityStatus";
@@ -59,15 +69,35 @@ export const CATALOGUE_COUNTS = {
   climbing: CLIMBING_TOTAL,
   activity: COUNTS.activity.verified,
   cave: COUNTS.cave.verified,
-  /** Published peak activities, not every identity in the source index. */
-  peak: PEAKS.length,
+  /** Every published summit page: verified, source-only and identity records. */
+  peak: PEAK_RECORDS.length,
+  /** The subset with a positive access verdict. */
+  peakVerified: PEAKS.length,
+  /** Peak activities kept with a source page but no access verdict. */
+  peakSourceOnly: SOURCE_ONLY_PEAKS.length,
+  /** Identity-only summit records with a source and a coordinate. */
+  peakIdentity: IDENTITY_PEAK_RECORDS.length,
   total:
     CLIMBING_TOTAL +
     COUNTS.activity.verified +
     COUNTS.cave.verified +
-    PEAKS.length,
+    PEAK_RECORDS.length,
   verified: COUNTS.totals.verified,
 } as const;
+
+/**
+ * The activity groups that hold at least one place.
+ *
+ * A zero row is noise, not structure: "Climbing 0 places" named the climbing
+ * catalogue under a second, empty group, and caving has its own cave tab, so a
+ * "Caving 33 places" row counted the same caves twice. The taxonomy keeps both
+ * categories; the surfaces that list groups only list the groups that own
+ * activity places.
+ */
+export const CATALOGUE_GROUPS: readonly ActivityGroupDefinition[] =
+  ACTIVITY_GROUP_DEFINITIONS.filter(
+    (group) => catalogueActivityCount(group.id) > 0,
+  );
 
 /** Source-admitted activity places in one category, excluding cave/peak layers. */
 export function catalogueActivityCount(group: ActivityGroupId): number {
@@ -138,7 +168,9 @@ export function catalogueVerifiedGroupCount(group: ActivityGroupId): number {
     return CATALOGUE_COUNTS.climbing;
   }
   if (group === "mountains-trails") {
-    return COUNTS.peak.verified + verifiedActivityCount(group);
+    /* The map draws every published summit page, so this row counts them all;
+       the verified count stays available as a separate figure. */
+    return PEAK_RECORDS.length + verifiedActivityCount(group);
   }
   if (group === "caving") {
     return COUNTS.cave.verified;

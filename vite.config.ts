@@ -7,6 +7,7 @@ import react from "@vitejs/plugin-react";
 import { defineConfig, type Plugin } from "vite";
 import { createApp } from "./src/server/app";
 import { MemoryRepository } from "./src/server/memory-repository";
+import { buildRobots, buildSitemap } from "./scripts/sitemap";
 
 const appOrigin = process.env.APP_ORIGIN ?? "http://localhost:3001";
 const api = createApp({
@@ -112,6 +113,59 @@ function gzippedCatalogues(): Plugin {
   };
 }
 
+let siteFiles: Promise<{ sitemap: string; robots: string }> | null = null;
+
+function sitemapFiles(): Promise<{ sitemap: string; robots: string }> {
+  if (!siteFiles) {
+    siteFiles = buildSitemap().then(({ xml, counts }) => {
+      console.log(`sitemap.xml: ${counts.total} URLs`);
+      return { sitemap: xml, robots: buildRobots() };
+    });
+    siteFiles.catch(() => {
+      siteFiles = null;
+    });
+  }
+  return siteFiles;
+}
+
+/**
+ * robots.txt and sitemap.xml are generated from the shipped data, in the build
+ * and in the dev server. A rewrite cannot answer them with the app HTML, and a
+ * refreshed catalogue cannot leave them behind.
+ */
+function siteFilesPlugin(): Plugin {
+  return {
+    name: "terrane-site-files",
+    configureServer(server) {
+      server.middlewares.use((request, response, next) => {
+        const url = (request.url ?? "").split("?")[0];
+        if (url !== "/sitemap.xml" && url !== "/robots.txt") {
+          next();
+          return;
+        }
+        sitemapFiles()
+          .then((files) => {
+            response.statusCode = 200;
+            response.setHeader(
+              "content-type",
+              url === "/robots.txt"
+                ? "text/plain; charset=utf-8"
+                : "application/xml; charset=utf-8",
+            );
+            response.setHeader("cache-control", "no-cache");
+            response.end(url === "/robots.txt" ? files.robots : files.sitemap);
+          })
+          .catch(next);
+      });
+    },
+    async generateBundle() {
+      const files = await sitemapFiles();
+      this.emitFile({ type: "asset", fileName: "sitemap.xml", source: files.sitemap });
+      this.emitFile({ type: "asset", fileName: "robots.txt", source: files.robots });
+    },
+  };
+}
+
 export default defineConfig({
   build: {
     /* MapLibre is a lazy 1 MB chunk (292 kB gzip) requested only after the
@@ -131,6 +185,7 @@ export default defineConfig({
   plugins: [
     react(),
     gzippedCatalogues(),
+    siteFilesPlugin(),
     {
       name: "terrane-api",
       configureServer(server) {

@@ -6,6 +6,7 @@ import { ACTIVITY_GROUP_COUNTS } from "../data/activityPlaces";
 import { ALPINE_COUNT } from "../lib/alpine";
 import { areaCounts, spotSlices } from "../lib/climbingActivities";
 import {
+  countSpotsByCountry,
   loadClimbingSpot,
   loadClimbingSpots,
   mapPointSpots,
@@ -97,6 +98,25 @@ describe("climbing map points", () => {
       multi: counts.get("multi-pitch-climbing") ?? 0,
       ice: counts.get("ice-climbing") ?? 0,
     }).toEqual({ bouldering: 3_055, single: 6_681, multi: 463, ice: 219 });
+  }, 60_000);
+
+  it("country totals add up to the catalogue total", async () => {
+    const rows = await loadClimbingSpots();
+    const points = mapPointSpots(rows);
+    const countries = countSpotsByCountry(points);
+
+    /* The country list counts the rows the catalogue counts: one per map
+       point. Counting only the top-level rows left it 1,536 rows short and
+       put the United States below Germany, France and Poland. */
+    expect(points).toHaveLength(9_132);
+    expect(
+      countries.reduce((total, [, count]) => total + count, 0),
+    ).toBe(points.length);
+    expect(countries[0][0]).toBe("United States");
+    expect(countries[0][1]).toBe(1_644);
+    expect(countries.reduce((total, [, count]) => total + count, 0)).toBe(
+      CLIMBING_LAYER_COUNTS.mapPoints + 33,
+    );
   }, 60_000);
 
   it("sums every drawn place's pie shares to one", async () => {

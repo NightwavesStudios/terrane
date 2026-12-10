@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
@@ -7,7 +7,14 @@ import PageHeader from "../components/PageHeader";
 import PlanBlock from "../components/PlanBlock";
 import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
-import { PEAKS, getListForPeak, getPeak, peakRankInList } from "../data/catalogue";
+import {
+  PEAK_RECORDS,
+  canonicalPeakSlug,
+  getListForPeak,
+  getPeakRecord,
+  peakEvidenceTier,
+  peakRankInList,
+} from "../data/catalogue";
 import { peakDoabilitySource } from "../lib/verifiedPeaks";
 import { ascentStyleLabel } from "../lib/ascent";
 import {
@@ -123,10 +130,17 @@ function sourceLabel(listId: string | undefined): string {
   }
 }
 
+const EVIDENCE_LABELS = {
+  verified: "Verified source",
+  source: "Source only",
+  identity: "Identity record",
+} as const;
+
 export default function PeakDetailPage() {
   const { slug = "" } = useParams();
-  const peak = getPeak(slug);
-  const doabilitySource = peakDoabilitySource(slug);
+  const canonical = canonicalPeakSlug(slug);
+  const peak = getPeakRecord(slug);
+  const doabilitySource = peakDoabilitySource(peak?.slug ?? slug);
   const { units } = useRecord();
   const [photo, setPhoto] = useState<SourcePhoto | null>(null);
 
@@ -146,21 +160,28 @@ export default function PeakDetailPage() {
     return (
       <div className="content-page">
         <PageHeader
-          eyebrow="Peak activities / Not found"
+          eyebrow="Peaks / Not found"
           title={
             <>
-              No peak <span className="display-italic">activity.</span>
+              No peak <span className="display-italic">record.</span>
             </>
           }
-          description={`“${slug}” is not one of the ${PEAKS.length.toLocaleString("en-US")} published peak activities.`}
+          description={`“${slug}” is not one of the ${PEAK_RECORDS.length.toLocaleString("en-US")} published summit records.`}
         />
         <Link to="/summits" className="text-link">
-          Back to all peak activities <span aria-hidden="true">→</span>
+          Back to all peaks <span aria-hidden="true">→</span>
         </Link>
       </div>
     );
   }
 
+  /* A known short URL redirects to the canonical page instead of serving two
+     copies of one summit. */
+  if (canonical && canonical !== slug) {
+    return <Navigate to={`/peaks/${canonical}`} replace />;
+  }
+
+  const tier = peakEvidenceTier(peak);
   const lists = getListForPeak(peak);
   const activity = peakActivityId(peak);
   const activityLabel = peakActivityLabel(activity);
@@ -194,7 +215,7 @@ export default function PeakDetailPage() {
   return (
     <div className="content-page content-page--detail">
       <nav className="spot-breadcrumbs" aria-label="Breadcrumb">
-        <Link to="/summits">Peak activities</Link>
+        <Link to="/summits">Peaks</Link>
         <span className="spot-breadcrumbs__part">
           <span className="spot-breadcrumbs__sep" aria-hidden="true">›</span>
           <span aria-current="page">{peak.name}</span>
@@ -205,7 +226,7 @@ export default function PeakDetailPage() {
         <header className="peak-hero">
           <div className="peak-hero__intro">
             <p className="eyebrow">
-              {activityLabel ? `${activityLabel} · ` : ""}
+              {activityLabel ? `${activityLabel} · ` : "Summit record · "}
               {primaryList?.title ?? "Source-stated route"}
               {typeof primaryRank === "number" ? (
                 <>
@@ -215,6 +236,13 @@ export default function PeakDetailPage() {
               ) : null}
             </p>
             <h1>{peak.name}</h1>
+            {tier === "verified" ? null : (
+              <p>
+                <span className="poi-badge poi-badge--quiet">
+                  {EVIDENCE_LABELS[tier]}
+                </span>
+              </p>
+            )}
           </div>
 
           <div className="peak-hero__aside">
@@ -262,7 +290,7 @@ export default function PeakDetailPage() {
         <dl className="peak-facts" aria-label={`${peak.name} facts`}>
           <div>
             <dt>Activity</dt>
-            <dd>{activityLabel}</dd>
+            <dd>{activityLabel || "Not recorded"}</dd>
           </div>
           <div>
             <dt>Country</dt>
@@ -318,24 +346,28 @@ export default function PeakDetailPage() {
           <div className="poi-section-head">
             <p className="eyebrow">The activity</p>
             <h2 id="peak-about-title">About this peak activity</h2>
-            <span className="poi-badge poi-badge--quiet">Source note</span>
+            <span className="poi-badge poi-badge--quiet">
+              {EVIDENCE_LABELS[tier]} note
+            </span>
           </div>
           <p className="poi-about__copy">{aboutText}</p>
           <p className="poi-about__pending">
-            {activityBasis === "list"
-              ? `Activity: ${activityLabel}. The publisher list defines this summit as an ascent objective; it does not state a route character, grade or access.`
-              : `Activity: ${activityLabel}, from the source's standard-route description. That is a route character, not a conditions report.`}
+            {tier === "identity"
+              ? "This is an identity record: a source names the summit and its coordinate. No ascent route or activity is recorded, so none is claimed."
+              : activityBasis === "list"
+                ? `Activity: ${activityLabel}. The publisher list defines this summit as an ascent objective; it does not state a route character, grade or access.`
+                : `Activity: ${activityLabel}, from the source's standard-route description. That is a route character, not a conditions report.`}
           </p>
           <p className="poi-about__pending">
             This is a source-derived orientation, not a human-written guide.
             Route grades, access and conditions stay with the linked source.
           </p>
           <p className="poi-about__pending">
-            This peak activity is published from its source record. The linked
-            source establishes the summit and activity; it is not a route
-            guide, a conditions report or a guarantee of legal access. Confirm
-            routes, closures and permission with the land manager or guidebook
-            before travelling.
+            This summit is published from its source record. The linked source
+            establishes the summit and its coordinate; it is not a route guide,
+            a conditions report or a guarantee of legal access. Confirm routes,
+            closures and permission with the land manager or guidebook before
+            travelling.
           </p>
         </section>
 

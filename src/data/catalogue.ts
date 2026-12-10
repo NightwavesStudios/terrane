@@ -390,6 +390,70 @@ export const PEAKS: Peak[] = CATALOGUE.objectives.flatMap((objective) =>
   objective.peak ? [objective.peak] : [],
 );
 
+/**
+ * The published summit layer: every named peak with a source record.
+ *
+ * A positive doability verdict still decides the verified tier, and it is still
+ * the only way to a "verified" badge. It is no longer the only way to a page.
+ * Chris's rule for weak places already governs the climbing layer: keep the
+ * source-backed record, badge what it is, and rank it below the checked rows.
+ * Summits now follow the same rule, so a famous peak whose access page the
+ * verifier could not open is visible as "Source only" instead of missing.
+ *
+ * Tier order is the ranking: verified peak activities first, then source-only
+ * peak activities, then identity-only summit records.
+ */
+export const SOURCE_ONLY_PEAKS: Peak[] = ALL_PEAKS.filter(
+  (peak) => !isDoabilityVerified("peak", peak.slug),
+).sort((a, b) => a.name.localeCompare(b.name));
+
+/** Identity-only summits with a published coordinate. No activity is claimed. */
+export const IDENTITY_PEAK_RECORDS: Peak[] = IDENTITY_ONLY_PEAKS.filter(
+  hasPublishedCoordinate,
+).sort((a, b) => a.name.localeCompare(b.name));
+
+/** Every summit that has a real page, in ranking order. */
+export const PEAK_RECORDS: Peak[] = [
+  ...PEAKS,
+  ...SOURCE_ONLY_PEAKS,
+  ...IDENTITY_PEAK_RECORDS,
+];
+
+export const PEAK_RECORD_BY_SLUG = new Map(
+  PEAK_RECORDS.map((peak) => [peak.slug, peak]),
+);
+
+/**
+ * Old or shortened summit URLs that must keep working. A key resolves to the
+ * canonical slug; the page redirects rather than serving two copies.
+ */
+export const PEAK_SLUG_ALIASES: Record<string, string> = {
+  everest: "mount-everest",
+};
+
+export type PeakEvidenceTier = "verified" | "source" | "identity";
+
+/** How a published summit record is evidenced. Never claims a check it lacks. */
+export function peakEvidenceTier(peak: Peak): PeakEvidenceTier {
+  if (isDoabilityVerified("peak", peak.slug)) return "verified";
+  return isPeakActivity(peak) ? "source" : "identity";
+}
+
+/** A published summit page by slug, following the known short aliases. */
+export function getPeakRecord(slug: string): Peak | undefined {
+  return (
+    PEAK_RECORD_BY_SLUG.get(slug) ??
+    PEAK_RECORD_BY_SLUG.get(PEAK_SLUG_ALIASES[slug] ?? "")
+  );
+}
+
+/** The canonical slug for a published summit URL, or null for a 404. */
+export function canonicalPeakSlug(slug: string): string | null {
+  if (PEAK_RECORD_BY_SLUG.has(slug)) return slug;
+  const alias = PEAK_SLUG_ALIASES[slug];
+  return alias && PEAK_RECORD_BY_SLUG.has(alias) ? alias : null;
+}
+
 const peakActivityCounts: Record<PeakActivityId, number> = {
   hike: 0,
   scramble: 0,
@@ -407,6 +471,10 @@ export const PEAK_ACTIVITY_COUNTS = {
   published: PEAKS.length,
   unplaceable: UNPLACEABLE_PEAKS.length,
   identityOnly: IDENTITY_ONLY_PEAKS.length,
+  /** Published peak activities without a positive access verdict. */
+  sourceOnly: SOURCE_ONLY_PEAKS.length,
+  /** Every summit page: verified + source-only activities + identity records. */
+  records: PEAK_RECORDS.length,
   byActivity: peakActivityCounts,
 } as const;
 export const ROUTE_OBJECTIVES: Objective[] = CATALOGUE.objectives.filter(

@@ -62,6 +62,7 @@ function makeSpot(input: {
   return {
     slug: `${slug}-${input.key}`,
     name: input.name,
+    sectorLabel: false,
     key: input.key,
     country: "Testland",
     region: "",
@@ -222,7 +223,7 @@ describe("rendered climbing discovery", () => {
     );
     expect(rowNames(page)).toEqual(["Bastion Fixture"]);
     expect(page.querySelectorAll(".osm-only__badge")).toHaveLength(0);
-    expect(page.textContent).toContain("Showing 1 of 1 climbing areas");
+    expect(page.textContent).toContain("Showing 1 of 1 climbing places");
 
     /* All restores the OSM-only row; the filter never deletes it. */
     const allTab = buttonByText(page, "All 2");

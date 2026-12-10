@@ -5,7 +5,6 @@ import AlpineDetailPage from "./pages/AlpineDetailPage";
 import AreaDetailPage from "./pages/AreaDetailPage";
 import AreasPage from "./pages/AreasPage";
 import CaveDetailPage from "./pages/CaveDetailPage";
-import CollectionsPage from "./pages/CollectionsPage";
 import DataPage from "./pages/DataPage";
 import ExperiencesPage from "./pages/ExperiencesPage";
 import ExplorePage from "./pages/ExplorePage";
@@ -16,6 +15,7 @@ import NotFoundPage from "./pages/NotFoundPage";
 import PeakDetailPage from "./pages/PeakDetailPage";
 import PlaceDetailPage from "./pages/PlaceDetailPage";
 import PlacesPage from "./pages/PlacesPage";
+import SavedPage from "./pages/SavedPage";
 import SettingsPage from "./pages/SettingsPage";
 import SignInPage from "./pages/SignInPage";
 import TrailDetailPage from "./pages/TrailDetailPage";
@@ -63,7 +63,10 @@ export function AppRoutes() {
             <Route path="caves" element={<PlacesPage key="caves" initialTab="caves" />} />
             <Route path="caves/:slug" element={<CaveDetailPage />} />
             <Route path="moderation" element={<ModerationPage />} />
-            <Route path="collections" element={<CollectionsPage />} />
+            {/* Saved is an account state, not a 404. Both URLs show the lists
+                when signed in and the sign-in prompt when signed out. */}
+            <Route path="saved" element={<SavedPage />} />
+            <Route path="collections" element={<SavedPage />} />
             {/* The publisher-list index is retired; list records keep their pages. */}
             <Route path="lists" element={<Navigate to="/places" replace />} />
             <Route path="lists/:slug" element={<ListDetailPage />} />

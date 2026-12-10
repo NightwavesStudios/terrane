@@ -7,19 +7,14 @@ import {
   getObjective,
   LISTS,
   PEAKS,
-  PEAK_ACTIVITY_COUNTS,
+  PEAK_RECORDS,
 } from "./data/catalogue";
 import verification from "../public/data/verification.json";
 import { CATALOGUE_COUNTS } from "./lib/catalogueCounts";
 import { PEAK_AREAS } from "./lib/peakAreas";
 import { peakDoabilitySource } from "./lib/verifiedPeaks";
 
-const PEAK_LIST_COUNT = LISTS.filter((list) => list.subject === "peak").length;
-const ROUTE_STATED_COUNT =
-  PEAK_ACTIVITY_COUNTS.byActivity.hike +
-  PEAK_ACTIVITY_COUNTS.byActivity.scramble +
-  PEAK_ACTIVITY_COUNTS.byActivity.mountaineering;
-const SUMMIT_NOTE = `${PEAKS.length.toLocaleString("en-US")} peak activities, each with a positive access verdict. Every shipped record is a summit plus a source-stated ascent route or a publisher-list peak-bagging objective: ${PEAK_LIST_COUNT} publisher lists supply ${PEAK_ACTIVITY_COUNTS.byActivity["peak-bagging"].toLocaleString("en-US")} peak-bagging objectives and ${ROUTE_STATED_COUNT.toLocaleString("en-US")} are route-stated. ${PEAK_ACTIVITY_COUNTS.identityOnly.toLocaleString("en-US")} identity-only summits and ${PEAK_ACTIVITY_COUNTS.unplaceable.toLocaleString("en-US")} unplaced publisher-list sub-summits are excluded, and the rest are withheld until a source positively confirms access.`;
+const SUMMIT_NOTE = `${CATALOGUE_COUNTS.peak.toLocaleString("en-US")} peaks: ${CATALOGUE_COUNTS.peakVerified.toLocaleString("en-US")} verified peak activities, ${CATALOGUE_COUNTS.peakSourceOnly.toLocaleString("en-US")} peak activities kept with their source record but without an access verdict, and ${CATALOGUE_COUNTS.peakIdentity.toLocaleString("en-US")} identity-only summit records.`;
 const activitySeen = verification.counts.activity.byDiscipline as Record<
   string,
   { seen: number; verified: number }
@@ -43,7 +38,9 @@ describe("App", () => {
 
     expect(html).toContain("Explore");
     expect(html).toContain("Places");
-    expect(html).toContain("Experiences");
+    /* Experiences has no published content, so it is not in the main nav. */
+    expect(html).not.toContain('href="/experiences"');
+    expect(html).toContain('href="/saved"');
     expect(html).toContain("Saved");
     expect(html).not.toContain('href="/lists"');
     expect(html).not.toContain('href="/progress"');
@@ -51,14 +48,23 @@ describe("App", () => {
     expect(html).not.toContain('href="/crags"');
     expect(html).toContain('href="/places"');
     expect(html).toContain("K2");
-    expect(html).toContain("positive access verdict");
   });
 
-  it("renders the Experiences placeholder without inventing an itinerary", () => {
+  it("keeps the Experiences route working without a nav entry", () => {
     const html = renderAt("/experiences");
     expect(html).toContain("The catalogue is the base.");
     expect(html).toContain("None are published yet.");
     expect(html).toContain('href="/places"');
+  });
+
+  it("renders Saved as an account state, never the 404 page", () => {
+    const saved = renderAt("/saved");
+    expect(saved).not.toContain("Off the map");
+    expect(saved).not.toContain("404");
+    expect(saved).toContain("Skip to content");
+
+    const legacy = renderAt("/collections");
+    expect(legacy).not.toContain("Off the map");
   });
 
   it("retires the lists index but keeps each list's own page", () => {
@@ -130,9 +136,9 @@ describe("App", () => {
     expect(home).not.toContain("/crags");
 
     const catalogue = renderAt("/catalogue");
-    expect(catalogue).toContain("<h1>Peak activities");
+    expect(catalogue).toContain("<h1>Peaks");
     expect(catalogue).toContain(SUMMIT_NOTE);
-    expect(catalogue).toContain("Peak activities");
+    expect(catalogue).toContain("Peaks");
     expect(catalogue).toContain("Climbing places");
     expect(catalogue).toContain("K2");
     expect(catalogue).toContain("Liridon");
@@ -224,9 +230,14 @@ describe("App", () => {
     expect(climbing).toContain('href="/summits"');
 
     const summits = renderAt("/summits");
-    expect(summits).toContain("<h1>Peak activities");
+    expect(summits).toContain("<h1>Peaks");
+    /* The rank column numbers the rows on screen: 1, 2, 3. */
+    const ranks = [...summits.matchAll(/class="peak-row__rank" role="cell">(\d+)</g)].map(
+      (match) => Number(match[1]),
+    );
+    expect(ranks.slice(0, 10)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
     expect(summits).toContain(
-      `Showing ${Math.min(120, PEAKS.length).toLocaleString("en-US")} of ${PEAKS.length.toLocaleString("en-US")} peak activities`,
+      `Showing ${Math.min(120, PEAK_RECORDS.length).toLocaleString("en-US")} of ${PEAK_RECORDS.length.toLocaleString("en-US")} peaks`,
     );
     expect(summits).not.toContain("Doability verified");
     expect(summits).toContain('href="/climbing"');
@@ -270,7 +281,10 @@ describe("App", () => {
     expect(caving).toContain("<h1>Caving");
     expect(caving).toContain("Show Caves");
     expect(caving).toContain("Loading the caving index");
-    expect(caving).toContain(`Caving <span>${CATALOGUE_COUNTS.cave}</span>`);
+    /* Caving is the cave catalogue: one Caves tab, not a second group that
+       counts the same caves again. */
+    expect(caving).toContain(`Caves <span>${CATALOGUE_COUNTS.cave}</span>`);
+    expect(caving).not.toContain(`Caving <span>${CATALOGUE_COUNTS.cave}</span>`);
     expect(caving).toContain(
       `Show Caves <small>${verification.counts.cave.byDiscipline["show-caves"].verified}</small>`,
     );
@@ -430,6 +444,17 @@ describe("App", () => {
     }
   });
 
+  it("publishes Everest and Half Dome with an evidence badge", () => {
+    const everest = renderAt("/peaks/mount-everest");
+    expect(everest).toContain("Mount Everest");
+    expect(everest).toContain("Source only");
+
+    const halfDome = renderAt("/peaks/half-dome");
+    expect(halfDome).toContain("Half Dome");
+    expect(halfDome).toContain("Identity record");
+    expect(halfDome).toContain("No ascent route or activity is recorded");
+  });
+
   it("renders an exact source page on every summit URL", () => {
     const sourced = PEAKS.find((peak) => peak.slug === "mount-mansfield")!;
     const source = peakDoabilitySource(sourced.slug)!;
@@ -439,8 +464,8 @@ describe("App", () => {
     expect(page).toContain(source.url);
     expect(page).toContain("Plan the climb.");
 
-    const unsourced = renderAt("/peaks/mount-marcy");
-    expect(unsourced).toContain("mount-marcy");
+    const unsourced = renderAt("/peaks/no-such-summit");
+    expect(unsourced).toContain("no-such-summit");
     expect(unsourced).toContain("not one of the");
     expect(unsourced).not.toContain("Plan the climb.");
   });

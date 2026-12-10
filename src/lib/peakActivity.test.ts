@@ -1,11 +1,17 @@
 import { describe, expect, it } from "vitest";
 import {
   ALL_PEAKS,
+  canonicalPeakSlug,
   getObjective,
   getPeak,
+  getPeakRecord,
   IDENTITY_ONLY_PEAKS,
+  IDENTITY_PEAK_RECORDS,
   PEAKS,
   PEAK_ACTIVITY_COUNTS,
+  peakEvidenceTier,
+  PEAK_RECORDS,
+  SOURCE_ONLY_PEAKS,
 } from "../data/catalogue";
 import {
   isPeakActivity,
@@ -51,6 +57,29 @@ describe("peak activities", () => {
         PEAK_ACTIVITY_COUNTS.unplaceable +
         PEAK_ACTIVITY_COUNTS.identityOnly,
     );
+  });
+
+  it("gives every source-backed summit a page, ranked by evidence", () => {
+    /* The source-only tier keeps a named peak visible without claiming a
+       check it did not pass, and the identity tier keeps its own badge. */
+    expect(PEAK_RECORDS).toHaveLength(
+      PEAKS.length + SOURCE_ONLY_PEAKS.length + IDENTITY_PEAK_RECORDS.length,
+    );
+    expect(peakEvidenceTier(getPeakRecord("k2")!)).toBe("verified");
+    expect(peakEvidenceTier(getPeakRecord("mount-everest")!)).toBe("source");
+    expect(peakEvidenceTier(getPeakRecord("half-dome")!)).toBe("identity");
+
+    /* Half Dome and Everest are famous and must not be invisible. */
+    expect(getPeakRecord("half-dome")?.name).toBe("Half Dome");
+    expect(getPeakRecord("mount-everest")?.name).toBe("Mount Everest");
+    expect(canonicalPeakSlug("everest")).toBe("mount-everest");
+    expect(canonicalPeakSlug("half-dome")).toBe("half-dome");
+    expect(canonicalPeakSlug("no-such-summit")).toBeNull();
+
+    /* A verified record is still first in the shared ranking order. */
+    const tiers = PEAK_RECORDS.map(peakEvidenceTier);
+    expect(tiers.indexOf("verified")).toBeLessThan(tiers.indexOf("source"));
+    expect(tiers.indexOf("source")).toBeLessThan(tiers.indexOf("identity"));
   });
 
   it("removes mechanical-access and identity-only summits from the layer", () => {

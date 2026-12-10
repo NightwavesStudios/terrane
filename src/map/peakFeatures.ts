@@ -1,6 +1,6 @@
 import type { Peak, PeakActivityId } from "../types/geography";
 import { isDoabilityVerified } from "../lib/doabilityStatus";
-import { isPeakActivity, peakActivityId } from "../lib/peakActivity";
+import { peakActivityId } from "../lib/peakActivity";
 
 /**
  * Rendering tiers for the globe, not a second catalogue.
@@ -63,7 +63,8 @@ export interface PeakFeature {
     elevationFt?: number;
     prominenceM?: number;
     tier: PeakMapTier;
-    activity: PeakActivityId;
+    /** Null for an identity-only summit record; no activity is invented. */
+    activity: PeakActivityId | null;
     verified: boolean;
   };
   geometry: {
@@ -81,9 +82,7 @@ export function buildPeakFeatures(peaks: Peak[]): PeakFeature[] {
   return peaks
     .filter(
       (peak) =>
-        typeof peak.lat === "number" &&
-        typeof peak.lon === "number" &&
-        isPeakActivity(peak),
+        typeof peak.lat === "number" && typeof peak.lon === "number",
     )
     .map((peak) => ({
       type: "Feature" as const,
@@ -94,7 +93,7 @@ export function buildPeakFeatures(peaks: Peak[]): PeakFeature[] {
         elevationFt: peak.elevationFt,
         prominenceM: peak.prominenceM,
         tier: peakMapTier(peak),
-        activity: peakActivityId(peak) as PeakActivityId,
+        activity: peakActivityId(peak),
         verified: isDoabilityVerified("peak", peak.slug),
       },
       geometry: {

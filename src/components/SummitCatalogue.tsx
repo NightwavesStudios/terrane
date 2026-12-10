@@ -2,7 +2,13 @@ import { useEffect, useMemo, useState } from "react";
 import EmptyState from "./EmptyState";
 import PeakTable from "./PeakTable";
 import SearchField from "./SearchField";
-import { LISTS, PEAKS, listShortName, peakListLabel } from "../data/catalogue";
+import {
+  LISTS,
+  PEAK_RECORDS,
+  listShortName,
+  peakEvidenceTier,
+  peakListLabel,
+} from "../data/catalogue";
 import {
   PEAK_ACTIVITY_OPTIONS,
   peakActivityId,
@@ -16,8 +22,9 @@ const listFilters = peakLists.map((list) => ({
   id: list.id,
   label: listShortName(list),
 }));
+const TIER_ORDER = { verified: 0, source: 1, identity: 2 } as const;
 
-/** The sourced summit layer, shown as a tab of the combined places catalogue. */
+/** The summit layer, shown as a tab of the combined places catalogue. */
 export default function SummitCatalogue() {
   const { units } = useRecord();
   const [query, setQuery] = useState("");
@@ -29,7 +36,7 @@ export default function SummitCatalogue() {
   const activityCounts = useMemo(() => {
     const counts: Record<string, number> = {};
     for (const option of PEAK_ACTIVITY_OPTIONS) counts[option.id] = 0;
-    for (const peak of PEAKS) {
+    for (const peak of PEAK_RECORDS) {
       const id = peakActivityId(peak);
       if (id) counts[id] += 1;
     }
@@ -38,7 +45,7 @@ export default function SummitCatalogue() {
 
   const peaks = useMemo(() => {
     const term = query.trim().toLowerCase();
-    const filtered = PEAKS.filter((peak) => {
+    const filtered = PEAK_RECORDS.filter((peak) => {
       const matches =
         !term ||
         peak.name.toLowerCase().includes(term) ||
@@ -54,6 +61,11 @@ export default function SummitCatalogue() {
     });
 
     return [...filtered].sort((a, b) => {
+      /* A checked summit ranks above a source-only one, and an identity record
+         ranks last. The chosen sort decides inside each evidence tier. */
+      const tier =
+        TIER_ORDER[peakEvidenceTier(a)] - TIER_ORDER[peakEvidenceTier(b)];
+      if (tier) return tier;
       if (sort === "name") return a.name.localeCompare(b.name);
       return (
         (b.elevationFt ?? b.elevationM * 3.28084) -
@@ -66,6 +78,12 @@ export default function SummitCatalogue() {
     setVisible(PAGE_SIZE);
   }, [query, filter, activity, sort]);
 
+  const tierCounts = useMemo(() => {
+    const counts = { verified: 0, source: 0, identity: 0 };
+    for (const peak of PEAK_RECORDS) counts[peakEvidenceTier(peak)] += 1;
+    return counts;
+  }, []);
+
   return (
     <>
       <section
@@ -73,7 +91,7 @@ export default function SummitCatalogue() {
         aria-label="Catalogue discovery controls"
       >
         <SearchField
-          label="Search the peak activities"
+          label="Search the peaks"
           placeholder="Search a peak, range, list or activity"
           onChange={setQuery}
           onSubmit={setQuery}
@@ -85,7 +103,7 @@ export default function SummitCatalogue() {
             value={filter}
             onChange={(event) => setFilter(event.target.value)}
           >
-            <option value="all">All peak activities</option>
+            <option value="all">All peaks</option>
             <optgroup label="Publisher lists">
               {listFilters.map((item) => (
                 <option key={item.id} value={item.id}>
@@ -124,9 +142,14 @@ export default function SummitCatalogue() {
         <span>
           Showing {Math.min(visible, peaks.length).toLocaleString("en-US")} of{" "}
           {peaks.length.toLocaleString("en-US")}{" "}
-          {peaks.length === 1 ? "peak activity" : "peak activities"}
+          {peaks.length === 1 ? "peak" : "peaks"}
         </span>
-        <span>{PEAKS.length.toLocaleString("en-US")} published</span>
+        <span>
+          {PEAK_RECORDS.length.toLocaleString("en-US")} published ·{" "}
+          {tierCounts.verified.toLocaleString("en-US")} verified ·{" "}
+          {tierCounts.source.toLocaleString("en-US")} source only ·{" "}
+          {tierCounts.identity.toLocaleString("en-US")} identity records
+        </span>
       </div>
 
       {peaks.length ? (
@@ -146,8 +169,8 @@ export default function SummitCatalogue() {
         </>
       ) : (
         <EmptyState
-          eyebrow="No matching peak activities"
-          title="No peak activity matches that filter."
+          eyebrow="No matching peaks"
+          title="No peak matches that filter."
           description="Try another name, clear the search, or show the full catalogue."
         >
           <button
@@ -159,7 +182,7 @@ export default function SummitCatalogue() {
               setActivity("all");
             }}
           >
-            Show all {PEAKS.length.toLocaleString("en-US")} peak activities{" "}
+            Show all {PEAK_RECORDS.length.toLocaleString("en-US")} peaks{" "}
             <span aria-hidden="true">→</span>
           </button>
         </EmptyState>

@@ -8,18 +8,25 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { LISTS, PEAKS, peakContextLabel, peakListLabel } from "../data/catalogue";
+import {
+  LISTS,
+  PEAKS,
+  PEAK_RECORDS,
+  peakContextLabel,
+  peakListLabel,
+} from "../data/catalogue";
 import {
   activityLabel,
   activitySearchEntryText,
   loadActivitySearch,
   normalizeSearchText,
 } from "../data/activityPlaces";
-import { catalogueGroupTabCount } from "../lib/catalogueCounts";
 import {
-  ACTIVITY_GROUP_DEFINITIONS,
-  type ActivitySearchEntry,
-} from "../types/activity";
+  CATALOGUE_COUNTS,
+  CATALOGUE_GROUPS,
+  catalogueGroupTabCount,
+} from "../lib/catalogueCounts";
+import type { ActivitySearchEntry } from "../types/activity";
 import { ascentStyleLabel } from "../lib/ascent";
 import type { CaveSystem } from "../lib/caves";
 import {
@@ -111,7 +118,7 @@ function matchingActivities(
 function matchingPeaks(term: string): Peak[] {
   const query = term.trim().toLowerCase();
   if (!query) return [];
-  return PEAKS.filter((peak) => {
+  return PEAK_RECORDS.filter((peak) => {
     const listTerms = (peak.listIds ?? []).flatMap(
       (id) => LIST_TERMS.get(id) ?? [],
     );
@@ -848,7 +855,7 @@ export default function Discover({
                     className="discover-list"
                     onClick={() => setOpen(false)}
                   >
-                    <span>All climbing areas</span>
+                    <span>All climbing places</span>
                     <small>
                       {spots === null
                         ? "Loading the index"
@@ -869,7 +876,19 @@ export default function Discover({
                     </small>
                     <Icon name="arrow" size={15} />
                   </Link>
-                  {ACTIVITY_GROUP_DEFINITIONS.map((group) => (
+                  <Link
+                    to="/summits"
+                    className="discover-list"
+                    onClick={() => setOpen(false)}
+                  >
+                    <span>Peaks</span>
+                    <small>
+                      {CATALOGUE_COUNTS.peak.toLocaleString("en-US")} peak
+                      records
+                    </small>
+                    <Icon name="arrow" size={15} />
+                  </Link>
+                  {CATALOGUE_GROUPS.map((group) => (
                     <Link
                       key={group.id}
                       to={`/activities/${group.id}`}
@@ -890,7 +909,7 @@ export default function Discover({
 
             <div className="discover-foot">
               <span>
-                {PEAKS.length.toLocaleString("en-US")} peak activities ·{" "}
+                {PEAK_RECORDS.length.toLocaleString("en-US")} peaks ·{" "}
                 {spots === null
                   ? "loading spots"
                   : `${spots.length.toLocaleString("en-US")} spots`}{" "}

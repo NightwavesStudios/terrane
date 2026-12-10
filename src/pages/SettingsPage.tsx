@@ -173,7 +173,7 @@ export default function SettingsPage() {
             <button type="submit" className="button button--bright">
               Save profile
             </button>
-            <Link to="/collections" className="button">
+            <Link to="/saved" className="button">
               Back to saved lists
             </Link>
           </div>
@@ -261,7 +261,7 @@ export default function SettingsPage() {
               with your account and never changes public data.
             </p>
             <div className="form-actions">
-              <Link to="/collections" className="button">
+              <Link to="/saved" className="button">
                 Open collections
               </Link>
             </div>

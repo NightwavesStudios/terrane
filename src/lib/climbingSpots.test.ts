@@ -10,9 +10,11 @@ import {
   climbingSpotKeyFromSlug,
   climbingSpotSlug,
   coordinateQualityOf,
+  countSpotsByCountry,
   countSpotsByDiscipline,
   mountainProjectUrl,
   rankSpotsByEvidence,
+  rankSpotsForSearch,
   showsOsmOnlyBadge,
   spotDisciplineSummary,
   spotEvidenceOf,
@@ -685,6 +687,74 @@ describe("climbing spot catalogue", () => {
       spotRegionParts({ region: "Colorado › Boulder › Flatirons › North" } as ClimbingSpot),
     ).toEqual(["Colorado", "Boulder", "Flatirons", "North"]);
     expect(spotRegionParts({ region: "" } as ClimbingSpot)).toEqual([]);
+  });
+
+  it("strips a letter sector label from the display name only", () => {
+    expect(cleanSourceName("B. Yosemite Crack Zone")).toBe("Yosemite Crack Zone");
+    expect(cleanSourceName("A. 1st Roadside Pullout")).toBe(
+      "1st Roadside Pullout",
+    );
+    expect(cleanSourceName("Yosemite Valley")).toBe("Yosemite Valley");
+    /* The slug still comes from the raw source name, so the URL is unchanged. */
+    expect(climbingSpotSlug("B. Yosemite Crack Zone", "105827948")).toBe(
+      "b-yosemite-crack-zone-105827948",
+    );
+  });
+
+  it("ranks a parent area above its sectors in search results", () => {
+    const make = (
+      key: string,
+      name: string,
+      parentKey: string | null,
+      sectorLabel: boolean,
+      doabilityVerified: boolean,
+    ) =>
+      ({
+        key,
+        name,
+        parentKey,
+        sectorLabel,
+        doabilityVerified,
+      }) as ClimbingSpot;
+
+    const valley = make("valley", "Yosemite Valley", null, false, false);
+    const bouldering = make(
+      "bouldering",
+      "Yosemite Valley Bouldering",
+      "valley",
+      false,
+      true,
+    );
+    const sector = make(
+      "sector",
+      "Yosemite Crack Zone",
+      "other-crag",
+      true,
+      true,
+    );
+
+    expect(rankSpotsForSearch([sector, bouldering, valley]).map((s) => s.key)).toEqual(
+      ["valley", "bouldering", "sector"],
+    );
+    /* Browsing keeps the evidence ranking. */
+    expect(rankSpotsByEvidence([valley, bouldering]).map((s) => s.key)).toEqual([
+      "bouldering",
+      "valley",
+    ]);
+  });
+
+  it("counts one map point per country row", () => {
+    const rows = [
+      { country: "United States", mapPoint: true },
+      { country: "United States", mapPoint: true },
+      { country: "Germany", mapPoint: true },
+      /* A section keeps its page but is not a country's map point. */
+      { country: "Germany", mapPoint: false },
+    ];
+    expect(countSpotsByCountry(rows)).toEqual([
+      ["United States", 2],
+      ["Germany", 1],
+    ]);
   });
 
   it("keeps known places and excludes the country node", () => {

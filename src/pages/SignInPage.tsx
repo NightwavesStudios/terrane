@@ -119,7 +119,8 @@ export default function SignInPage() {
     return <Navigate to={target} replace />;
   }
 
-  const title = target.startsWith("/collections") ? (
+  const title =
+    target.startsWith("/saved") || target.startsWith("/collections") ? (
     <>
       Your saved <span className="display-italic">lists.</span>
     </>

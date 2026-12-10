@@ -1,5 +1,9 @@
 import { Link } from "react-router-dom";
-import { peakContextLabel } from "../data/catalogue";
+import {
+  peakContextLabel,
+  peakEvidenceTier,
+  type PeakEvidenceTier,
+} from "../data/catalogue";
 import { peakActivityId, peakActivityLabel } from "../lib/peakActivity";
 import { formatDistance, formatElevation, type Units } from "../lib/format";
 import { distanceKm } from "../lib/geo";
@@ -12,6 +16,12 @@ interface Props {
   limit?: number;
   label?: string;
 }
+
+const EVIDENCE_LABELS: Record<PeakEvidenceTier, string> = {
+  verified: "Verified source",
+  source: "Source only",
+  identity: "Identity record",
+};
 
 export default function PeakTable({ peaks, units, limit, label = "Peak list" }: Props) {
   const { location } = useUserLocation();
@@ -35,6 +45,7 @@ export default function PeakTable({ peaks, units, limit, label = "Peak list" }: 
                 units,
               )
             : null;
+        const tier = peakEvidenceTier(peak);
         return (
           <Link
             key={peak.slug}
@@ -42,13 +53,22 @@ export default function PeakTable({ peaks, units, limit, label = "Peak list" }: 
             className="peak-row"
             role="row"
           >
+            {/* The row number is the number of the row shown, never a source
+                rank: a filtered table must not read 1, 3, 4, 6. */}
             <span className="peak-row__rank" role="cell">
-              {peak.rank ?? index + 1}
+              {index + 1}
             </span>
             <span className="peak-row__name" role="cell">
-              {peak.name} <small>
+              {peak.name}{" "}
+              {tier === "verified" ? null : (
+                <span className="poi-badge poi-badge--quiet">
+                  {EVIDENCE_LABELS[tier]}
+                </span>
+              )}{" "}
+              <small>
                 {[
-                  peakActivityLabel(peakActivityId(peak)),
+                  peakActivityLabel(peakActivityId(peak)) ||
+                    "Activity not recorded",
                   peakContextLabel(peak),
                   away ? `${away} away` : "",
                 ]

@@ -10,11 +10,12 @@ interface NavItem {
   icon: IconName;
 }
 
+/* Experiences has no published content yet, so it stays off the main nav
+   until it does. Its route and its page still work when linked directly. */
 const items: NavItem[] = [
   { to: "/", label: "Explore", icon: "compass" },
   { to: "/places", label: "Places", icon: "pin" },
-  { to: "/experiences", label: "Experiences", icon: "route" },
-  { to: "/collections", label: "Saved", icon: "star" },
+  { to: "/saved", label: "Saved", icon: "star" },
 ];
 
 function linkClass({ isActive }: { isActive: boolean }) {
@@ -104,15 +105,11 @@ export default function PrimaryNav() {
           <Icon name="pin" size={20} />
           <span>Places</span>
         </NavLink>
-        <NavLink to="/experiences" className={linkClass}>
-          <Icon name="route" size={20} />
-          <span>Experiences</span>
-        </NavLink>
         <Link to="/?search=1" className="nav-link nav-link--search-mobile">
           <Icon name="search" size={20} />
           <span>Search</span>
         </Link>
-        <NavLink to="/collections" className={linkClass}>
+        <NavLink to="/saved" className={linkClass}>
           <Icon name="star" size={20} />
           <span>Saved</span>
         </NavLink>

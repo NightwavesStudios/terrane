@@ -152,7 +152,7 @@ export default function SaveButton({ target }: { target: SaveTarget }) {
           </form>
           <Link
             className="save-pop__manage"
-            to="/collections"
+            to="/saved"
             onClick={() => setOpen(false)}
           >
             Manage lists

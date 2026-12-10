@@ -10,7 +10,11 @@ import {
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
-import { PEAKS, getPeak, peakListLabel } from "../data/catalogue";
+import {
+  PEAK_RECORDS,
+  getPeakRecord,
+  peakListLabel,
+} from "../data/catalogue";
 import {
   CATALOGUE_COUNTS,
   catalogueDisciplineCount,
@@ -396,12 +400,12 @@ export default function ExplorePage() {
     (alpine?.length ?? 0) > 0;
   const mapPeaks = useMemo(
     () =>
-      PEAKS.filter((peak) => {
+      PEAK_RECORDS.filter((peak) => {
         const activity = peakActivityId(peak);
-        return (
-          activity !== null &&
-          !hiddenDisciplines.has(PEAK_ACTIVITY_DISCIPLINE[activity])
-        );
+        /* An identity record has no discipline to hide, so only the category
+           toggle controls it. A peak activity follows its own discipline. */
+        if (activity === null) return true;
+        return !hiddenDisciplines.has(PEAK_ACTIVITY_DISCIPLINE[activity]);
       }),
     [hiddenDisciplines],
   );
@@ -534,7 +538,7 @@ export default function ExplorePage() {
     [caves],
   );
   const selectedPeak =
-    selected?.kind === "peak" ? getPeak(selected.slug) : undefined;
+    selected?.kind === "peak" ? getPeakRecord(selected.slug) : undefined;
   const selectedSpot =
     selected?.kind === "spot" ? spotsBySlug.get(selected.slug) : undefined;
   const selectedCave =
@@ -910,11 +914,10 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${PEAKS.length.toLocaleString("en-US")} peak activities, ${climbingAreaCount.toLocaleString("en-US")} climbing places, ${caveCount.toLocaleString("en-US")} caves, and ${activityCount.toLocaleString("en-US")} activity places`}
+        aria-label={`${PEAK_RECORDS.length.toLocaleString("en-US")} peaks, ${climbingAreaCount.toLocaleString("en-US")} climbing places, ${caveCount.toLocaleString("en-US")} caves, and ${activityCount.toLocaleString("en-US")} activity places`}
       >
         <Link to="/explore?category=summits">
-          <strong>{PEAKS.length.toLocaleString("en-US")}</strong> peak
-          activities
+          <strong>{PEAK_RECORDS.length.toLocaleString("en-US")}</strong> peaks
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/explore?category=climbing">
@@ -1106,7 +1109,7 @@ export default function ExplorePage() {
             ×
           </button>
           <p className="eyebrow">
-            {peakActivityLabel(peakActivityId(selectedPeak))}
+            {peakActivityLabel(peakActivityId(selectedPeak)) || "Summit record"}
             {peakListLabel(selectedPeak)
               ? ` · ${peakListLabel(selectedPeak)}`
               : ""}

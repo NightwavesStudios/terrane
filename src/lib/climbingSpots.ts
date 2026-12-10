@@ -134,6 +134,71 @@ export function rankSpotsByEvidence<
   );
 }
 
+/**
+ * Search ranking: a parent area above its own sectors, before evidence.
+ *
+ * A search result list is read as relevance, not as a directory. A sector of
+ * another crag that happens to share the word (`B. Yosemite Crack Zone` under
+ * East Animas) must not outrank the area the reader named (`Yosemite Valley`).
+ * A declared ancestor always sorts above its descendant, and a letter-labelled
+ * sector sorts below a plain place name. Verified rows still win between two
+ * otherwise equal places, and the stable sort keeps name order inside a tier.
+ */
+export function rankSpotsForSearch<
+  T extends {
+    key: string;
+    parentKey: string | null;
+    sectorLabel: boolean;
+    doabilityVerified: boolean;
+  },
+>(spots: readonly T[]): T[] {
+  const byKey = new Map(spots.map((spot) => [spot.key, spot]));
+  const ancestorCache = new Map<string, Set<string>>();
+
+  function ancestorsOf(spot: T): Set<string> {
+    const cached = ancestorCache.get(spot.key);
+    if (cached) return cached;
+    const trail = new Set<string>();
+    let parentKey = spot.parentKey;
+    while (parentKey && !trail.has(parentKey) && trail.size < 64) {
+      trail.add(parentKey);
+      parentKey = byKey.get(parentKey)?.parentKey ?? null;
+    }
+    ancestorCache.set(spot.key, trail);
+    return trail;
+  }
+
+  return [...spots].sort((left, right) => {
+    if (left.sectorLabel !== right.sectorLabel) {
+      return left.sectorLabel ? 1 : -1;
+    }
+    /* Left is an ancestor of right: the parent area goes first. */
+    if (ancestorsOf(right).has(left.key)) return -1;
+    if (ancestorsOf(left).has(right.key)) return 1;
+    return Number(right.doabilityVerified) - Number(left.doabilityVerified);
+  });
+}
+
+/**
+ * Map points per country, heaviest first.
+ *
+ * This counts the same rows the catalogue calls map points: one per place,
+ * not one per section. It is the number the country list shows, so the option
+ * totals add up to the catalogue total.
+ */
+export function countSpotsByCountry(
+  spots: readonly { country: string; mapPoint: boolean }[],
+): [string, number][] {
+  const counts = new Map<string, number>();
+  for (const spot of spots) {
+    if (!spot.mapPoint) continue;
+    counts.set(spot.country, (counts.get(spot.country) ?? 0) + 1);
+  }
+  return [...counts.entries()].sort(
+    (a, b) => b[1] - a[1] || a[0].localeCompare(b[0]),
+  );
+}
+
 export const SPOT_COORDINATE_LABELS: Record<SpotCoordinateQuality, string> = {
   mapped: "Mapped location",
   coarse: "Approximate source location",
@@ -160,6 +225,8 @@ export function coordinateQualityOf(
 export interface ClimbingSpot {
   slug: string;
   name: string;
+  /** The source name carried a letter sector label (`B. Yosemite Crack Zone`). */
+  sectorLabel: boolean;
   key: string;
   country: string;
   region: string;
@@ -296,6 +363,11 @@ export function cleanSourceName(value: string): string {
   const cleaned = decoded
     .replace(/^[-–—•*]+\s*|\s*[-–—•*]+$/g, "")
     .replace(/^\d+\.\s+/, "")
+    /* OpenBeta sections under a crag carry a letter prefix (`A. Main Area`,
+       `B. Yosemite Crack Zone`). It is a sector label, not part of the name,
+       so it is stripped from the display label only. The slug still comes
+       from the raw source name, so every existing link keeps working. */
+    .replace(/^[A-Z]\.\s+/, "")
     .replace(/\s+/g, " ")
     .trim();
   return moveTrailingArticle(cleaned || decoded);
@@ -311,6 +383,11 @@ export function cleanSourceName(value: string): string {
  */
 export function moveTrailingArticle(name: string): string {
   return name.replace(/^(.+),\s+The$/i, "The $1");
+}
+
+/** True when a raw source name starts with a letter sector label. */
+export function hasSectorLabel(name: string): boolean {
+  return /^[A-Z]\.\s/.test(name);
 }
 
 function toSpot(row: RawSpot): ClimbingSpot {
@@ -356,6 +433,7 @@ function toSpot(row: RawSpot): ClimbingSpot {
   return {
     slug: climbingSpotSlug(name, key),
     name: displayName,
+    sectorLabel: hasSectorLabel(name),
     key,
     country: displayCountry,
     region,

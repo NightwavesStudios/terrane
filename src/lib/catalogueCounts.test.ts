@@ -10,6 +10,7 @@ import { isDoabilityVerified } from "./doabilityStatus";
 import { peakActivityId } from "./peakActivity";
 import {
   CATALOGUE_COUNTS,
+  CATALOGUE_GROUPS,
   CLIMBING_LAYER_COUNTS,
   catalogueGroupTabCount,
   catalogueVerifiedDisciplineCount,
@@ -95,6 +96,30 @@ describe("catalogue counts", () => {
       0,
     );
     expect(layerTotal).toBe(CATALOGUE_COUNTS.total);
+  });
+
+  it("lists no empty group and makes the summary arithmetic match the tabs", () => {
+    const groupIds = CATALOGUE_GROUPS.map((group) => group.id);
+    /* Climbing has no activity places and caving has its own cave tab, so
+       neither is a second place group. */
+    expect(groupIds).not.toContain("climbing");
+    expect(groupIds).not.toContain("caving");
+    for (const group of CATALOGUE_GROUPS) {
+      expect(catalogueGroupTabCount(group.id), group.id).toBeGreaterThan(0);
+    }
+
+    /* The sentence and the tabs list the same four totals. */
+    const activityPlaces = CATALOGUE_GROUPS.reduce(
+      (total, group) => total + catalogueGroupTabCount(group.id),
+      0,
+    );
+    expect(activityPlaces).toBe(CATALOGUE_COUNTS.activity);
+    expect(
+      CATALOGUE_COUNTS.climbing +
+        activityPlaces +
+        CATALOGUE_COUNTS.cave +
+        CATALOGUE_COUNTS.peak,
+    ).toBe(CATALOGUE_COUNTS.total);
   });
 
   it("uses the cave layer for caving tabs", () => {
