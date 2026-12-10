@@ -8,7 +8,7 @@ Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached u
 - Areas with a usable point: **28**
 - Directory ids with a row: **28**
 - Rows added by this source: **28**
-- New rows that still carry a map point: **28**
+- New rows that still carry a map point: **1**
 - Matched to an existing crag: **0**
 - Queue remaining: **132**
 
@@ -18,7 +18,7 @@ Last batch: 1, 30 pages in 1875s, 30 network and 0 cache.
 
 | Country | Directory areas | Rows now | Map points | Rows added |
 | --- | ---: | ---: | ---: | ---: |
-| Italy | 28 | 28 | 28 | 28 |
+| Italy | 28 | 28 | 1 | 28 |
 
 ## Countries still thin
 

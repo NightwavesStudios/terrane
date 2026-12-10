@@ -8,13 +8,18 @@
  *
  * The crag is the highest ancestor that is still a climbing place: its own
  * parent is a region, state or country. A region is a root row, a row whose
- * name is its own region breadcrumb (a state), or a row named like an
- * administrative area whose parent is a root or another region. A region never
- * becomes a climbing point.
+ * name is its own region breadcrumb (a state), or a row named with an
+ * administrative word (metro, county, province, region) whose parent is a root
+ * or another region. A region never becomes a climbing point.
+ *
+ * "Area" alone is not an administrative word. A crag can be named
+ * "Bob Callan Trail - Bridge Area" or "Trump's Wall Area"; those are climbing
+ * places, not regions. "Country" alone is not one either: "Wine Country" is a
+ * climbing area. A real country is caught by the breadcrumb rule.
  */
 
 const REGION_NAME_RE =
-  /(?:^|\s)(?:area|region|metro|metropolitan|county|state|country|province)$/i;
+  /(?:^|[\s-])(?:metro|metropolitan|county|province|region)(?:$|[\s-])/i;
 
 export function normalizedName(name) {
   return String(name ?? "")

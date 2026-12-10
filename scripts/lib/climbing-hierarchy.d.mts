@@ -20,4 +20,7 @@ export interface HierarchyFoldResult {
   };
 }
 
-export function foldHierarchy(rows: unknown[][]): HierarchyFoldResult;
+export function foldHierarchy(
+  rows: unknown[][],
+  base?: Map<string, [string, number][]>,
+): HierarchyFoldResult;

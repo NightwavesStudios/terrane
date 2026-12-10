@@ -8,6 +8,7 @@
  */
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
+import { regionKeys } from "../lib/climbing-hierarchy.mjs";
 
 const root = process.cwd();
 const read = (path) => JSON.parse(readFileSync(join(root, path), "utf8"));
@@ -186,6 +187,47 @@ check(
   ) < 8_000_000,
   "shards are small",
 );
+
+/* One point per crag family: a published map point must not sit under a
+   published climbing place. A point may have a region, state or country
+   parent; that parent is not a climbing place. This is the guard for the
+   folded catalogue, which is separate from the older `src/data` catalogue. */
+if (existsSync(join(root, "data/climbing-spots"))) {
+  const spotRows = [];
+  for (const name of readdirSync(join(root, "data/climbing-spots"))) {
+    if (/^\d+\.json$/.test(name)) {
+      spotRows.push(...read(`data/climbing-spots/${name}`));
+    }
+  }
+  const spots = spotRows.filter((row) => row[10] !== 0);
+  const spotByKey = new Map(spots.map((row) => [String(row[1]), row]));
+  const spotRegions = regionKeys(spots);
+  let nestedPoints = 0;
+  const nestedSamples = [];
+  for (const row of spots) {
+    if (row[17] !== 1) continue;
+    let cursor = row[7];
+    const seen = new Set();
+    while (cursor && !seen.has(String(cursor))) {
+      const parent = spotByKey.get(String(cursor));
+      if (!parent) break;
+      seen.add(String(cursor));
+      if (!spotRegions.has(String(parent[1]))) {
+        nestedPoints += 1;
+        if (nestedSamples.length < 5) nestedSamples.push(row[0]);
+        break;
+      }
+      cursor = parent[7];
+    }
+  }
+  check(
+    "no published map point sits under a climbing place",
+    nestedPoints === 0,
+    nestedPoints === 0
+      ? `${spots.filter((row) => row[17] === 1).length} points`
+      : `${nestedPoints} nested (${nestedSamples.join(", ")})`,
+  );
+}
 
 if (existsSync(join(root, LINKS))) {
   const links = read(LINKS);

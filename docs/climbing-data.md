@@ -222,30 +222,31 @@ What the audit does, unchanged from the OpenBeta sync:
   public-access source). A tier-2 row is listed from its OpenStreetMap element
   page and skips that manifest; the approved decision below covers it.
 
-Result on 2026-12-10: 49,430 published (41,136 tier 1, 8,294 tier 2 and 4,914
-tier 3 parent areas), 223
+Result on 2026-12-10: 49,458 published (35,968 tier 1, 8,294 tier 2 and 5,196
+tier 3 rows), 223
 blocked, after 7,155 sector, sub-area, boulder and single-problem rows were
 folded into their parents. Blocked: 111 duplicate identities, 47 children of a
 closed parent, 44 known closures, 14 synthetic source rows, 4 with no activity
 evidence and 3 placeholder names. `reports/climbing/app-catalogue.json` holds
 the counts for the current build.
 
-The site shows 9,160 of them as map points (892 tier 1, 7,445 tier 2 and 823
-tier 3 parent areas). The globe places 9,127 of those rows; 33 whole-degree
-source points keep a page and a count but no marker. The other published rows
-are sections: they keep their page but are not map points and are not counted.
+The site shows 8,839 of them as map points (695 tier 1, 7,445 tier 2 and 699
+tier 3). The globe places 8,806 of those rows; 33 whole-degree
+source points keep a page and a count but no marker. The other 40,482 published
+rows are sections: they keep their page but are not map points and are not
+counted.
 The four
 activity counts on the site come from that set:
 
 | Activity | Places | Source styles folded in |
 | --- | ---: | --- |
-| Bouldering | 3,055 | `bouldering`, deep-water solo |
-| Single-Pitched Climbing | 6,681 | `sport`, `trad`, top rope |
+| Bouldering | 2,911 | `bouldering`, deep-water solo |
+| Single-Pitched Climbing | 6,475 | `sport`, `trad`, top rope |
 | Multi-Pitch Climbing | 463 | `multipitch` (OSM tag), aid |
-| Ice | 219 | `ice`, `mixed` |
+| Ice | 220 | `ice`, `mixed` |
 
 These are "areas you can do X" counts. Each area counts once per activity, so
-no count can exceed the 9,160 shown map points, and none of them is a share.
+no count can exceed the 8,839 shown map points, and none of them is a share.
 
 Two runs of `apply-spots.mjs` write byte-identical shards, meta and report.
 With the merge, attach and recovery stages fixed, two consecutive spot builds
@@ -272,11 +273,10 @@ The ingest writes the tier on every row (`row[14]`). The audit accepts either
 host as the source page and blocks a row only when neither exists. No row is
 blocked for a missing source URL any more.
 
-The rendered set is 9,160 map points: 892 tier 1 (504 with a live verdict,
-360 listed OSM-only and 28 from the International harvest), 7,445 tier 2 and
-823 tier 3, out of 49,458 published. Of those, **9,127 are drawn**: the other 33 have only a whole-degree coordinate,
+The rendered set is 8,839 map points: 695 tier 1, 7,445 tier 2 and 699 tier 3,
+out of 49,458 published. Of those, **8,806 are drawn**: the other 33 have only a whole-degree coordinate,
 so they keep their page and their count but are not placed on the globe. The
-remaining 40,298 published rows are sections with a page but no map point. 223
+remaining 40,482 published rows are sections with a page but no map point. 223
 rows stay blocked: 111 duplicate identity, 47 parent closure, 44 known closure,
 14 synthetic source record, 4 no activity evidence, 3 placeholder name.
 
@@ -412,14 +412,20 @@ International area pages from a continent root, and
 - The page does not publish an area-type field. The row kind comes from the
   child list and the name (`area`, `crag`, `boulder_area`); the report labels
   this as derived.
-- After each batch run `climbing:fold`, `climbing:dedupe`,
-  `audit:climbing-spots`, `check-spot-counts --write`, then
-  `climbing:mp-intl:apply -- --report`.
+- After each batch run `climbing:mp-intl:apply`, `climbing:dedupe`,
+  `audit:climbing-spots`, `climbing:finalize`, `check-spot-counts --write`,
+  then `climbing:mp-intl:apply -- --report`.
+- A published directory parent becomes the row's hierarchy parent. The final
+  fold uses that edge, so a late-added parent cannot leave its children holding
+  the pins.
 
-Result of batch 1: **28 new map points, 0 matched**; published rows 49,430 →
-49,458; map points 9,132 → 9,160; drawn markers 9,099 → 9,127; 28 tier-1
-source-only rows. `reports/climbing/mp-international.md` has the per-country
-table and the 21 countries that are still thin, with the reason.
+Result of batch 1: **28 rows added, 0 matched**; published rows 49,430 →
+49,458. The final hierarchy pass folds 27 of the 28 into the Dolomites, so this
+source keeps **1 family point** (Dolomites) and adds **27 sections**. Across the
+whole catalogue the same pass moved **397 rows** (382 distinct-coordinate and
+15 exact-coordinate sections) and gave **76 crags** the point. Map points are
+now 8,839 and 8,806 are drawn. `reports/climbing/mp-international.md` has the
+per-country table and the 21 countries that are still thin, with the reason.
 
 At about 62 seconds per page, the 23,924 Europe areas need about 17 days of
 requests. A 30-page batch takes about 31 minutes, so the crawl is the limit,
@@ -435,10 +441,13 @@ whose own parent is a region, state or country. A region, state or country row
 is never a climbing point.
 
 A region is a root whose name is its own region breadcrumb (Georgia,
-California), a row whose name equals its region, or a row named like an
-administrative area (Area, Region, Metro, County, State, Country, Province)
-whose parent is a root or another region. A root named High Sierra is a
-climbing area, not an administrative row.
+California), a row whose name equals its region, or a row named with an
+administrative word (Metro, Region, County, Province) whose parent is a root or
+another region. A root named High Sierra is a climbing area, not an
+administrative row. "Area" and "Country" alone are not administrative words: a
+crag can be named "Bob Callan Trail - Bridge Area" or "Wine Country", and
+those rows keep the family point. A real state or country is caught by the
+breadcrumb rule.
 
 Worked example, exactly as the source reads it:
 
@@ -459,9 +468,30 @@ Map points within 0.25° of each family, before and after:
 | Chopping Block | 527 | 13 |
 | Middle Earth (High Desert) | 271 | 1 |
 
-Result: **9,274 published map points**, 39,952 sections under 1,079 crags and
-204 region rows without a point, before the near-duplicate pass below. The fold
-ledger is `reports/climbing/hierarchy-fold.json`.
+First-pass result: **9,274 published map points**, 39,952 sections under 1,079
+crags and 204 region rows without a point, before the near-duplicate pass and
+late parent admission below. The first-pass ledger is
+`reports/climbing/hierarchy-fold.json`.
+
+### Final hierarchy pass
+
+The first fold can run before a parent row exists. Parent admission and the
+International apply can add a parent later, and the children then keep the
+pins. `npm run climbing:finalize` runs after every pass that can add or
+re-parent rows. It uses the same `foldHierarchy` rule and the final edges, so
+the crag takes the point back from its sections.
+
+The pass is idempotent: a second run with no moved row leaves the shards and
+`reports/climbing/hierarchy-final.json` unchanged.
+
+Result on 2026-12-10: **9,160 → 8,839 map points**, **40,161 → 40,482
+sections**, **81 families changed**. 397 rows became sections (382 with a
+distinct coordinate, 15 sharing their parent's exact coordinate) and 76 crags
+gained the point. Bob Callan Trail - Bridge Area now holds one point; Smyrna
+Wall, Bridge Block and Teddy's Rock keep their pages and become sections.
+
+`npm run validate:climbing` fails if any published map point has a published
+climbing ancestor. A point may still have a region, state or country parent.
 
 ### Near-duplicate points
 

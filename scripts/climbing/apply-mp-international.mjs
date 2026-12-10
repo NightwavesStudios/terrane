@@ -3,9 +3,11 @@
  * Turn harvested International directory facts into catalogue rows.
  *
  * Every area becomes a normal 18-field climbing row: numeric Mountain Project
- * key, tier-1 area page, source-only evidence (no invented access verdict),
- * map point 1. The same audit, hierarchy fold, near-duplicate merge and count
- * scripts run afterwards; there is no parallel row format.
+ * key, tier-1 area page, source-only evidence (no invented access verdict).
+ * A parent area that is published becomes the row's hierarchy parent, so the
+ * final fold gives the family one point on its crag. The same audit, hierarchy
+ * fold, near-duplicate merge and count scripts run afterwards; there is no
+ * parallel row format.
  *
  * An area is matched before a row is added:
  *   1. a published row with the same Mountain Project id;
@@ -19,6 +21,7 @@
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import {
+  bucketOf,
   distanceMeters,
   loadRows,
   normalizedName,
@@ -77,6 +80,7 @@ for (const row of published) {
 
 let addedThisPass = 0;
 let matchedThisPass = 0;
+let parentedThisPass = 0;
 const addedCountries = {};
 if (!reportOnly) {
   for (const area of areas) {
@@ -116,7 +120,27 @@ if (!reportOnly) {
     addedCountries[area.country ?? ""] = (addedCountries[area.country ?? ""] ?? 0) + 1;
     addedThisPass += 1;
   }
-  if (addedThisPass || matchedThisPass) {
+  /* A published directory parent is the hierarchy edge. The final fold uses
+     it; without it a late-added parent can never take the point back from its
+     children. Link only rows this source added, and only to published rows. */
+  for (const area of areas) {
+    const id = String(area.id);
+    if (!applied.added.includes(id)) continue;
+    const row = byKey.get(id);
+    if (!row || row[10] === 0) continue;
+    const parentId = area.parentId ? String(area.parentId) : null;
+    if (!parentId || parentId === id) continue;
+    const parent = byKey.get(parentId);
+    if (!parent || parent[10] === 0) continue;
+    if (String(row[7]) !== parentId) {
+      row[7] = parentId;
+      parentedThisPass += 1;
+    }
+    parent[8] = Array.isArray(parent[8]) ? parent[8] : [];
+    const bucket = bucketOf(String(row[1]));
+    if (!parent[8].includes(bucket)) parent[8].push(bucket);
+  }
+  if (addedThisPass || matchedThisPass || parentedThisPass) {
     writeShards(rows);
     applied.batches.push({
       at: new Date().toISOString(),
@@ -282,6 +306,6 @@ writeFileSync(REPORT_MD, `${lines.join("\n")}\n`, "utf8");
 console.log(
   `International directory: ${report.directoryAreas.toLocaleString("en-US")} areas with facts; ` +
     `${directoryRowIds.size.toLocaleString("en-US")} ids have a row; ` +
-    `${addedThisPass} added and ${matchedThisPass} matched this pass; ` +
-    `${addedPoints.length.toLocaleString("en-US")} new rows carry a map point.`,
+    `${addedThisPass} added, ${matchedThisPass} matched and ${parentedThisPass} parent links set this pass; ` +
+    `${addedPoints.length.toLocaleString("en-US")} new rows carry a map point after the final fold.`,
 );

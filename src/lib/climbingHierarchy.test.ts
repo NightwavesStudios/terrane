@@ -131,6 +131,80 @@ describe("hierarchy fold", () => {
     expect(regions.has("ob000000000022")).toBe(true);
     expect(cragOf(rows[1], new Map(rows.map((entry) => [entry[1], entry])), regions)).toBeNull();
   });
+
+  it("moves the point to a crag admitted after the first fold", () => {
+    const rows = [
+      row("Georgia", "ob000000000031", null, "Georgia"),
+      row("Metro-Atlanta Area", "ob000000000032", "ob000000000031", "Georgia"),
+      row("Bob Callan Trail - Bridge Area", "ob000000000033", "ob000000000032", "Georgia"),
+      row("Smyrna Wall", "ob000000000034", "ob000000000033", "Georgia"),
+      row("Bridge Block", "ob000000000035", "ob000000000033", "Georgia"),
+      row("Teddy's Rock", "ob000000000036", "ob000000000033", "Georgia"),
+    ];
+    /* These are the stale pins the bug left on the sectors. */
+    for (const entry of rows.slice(3)) entry[17] = 1;
+    const result = foldHierarchy(rows);
+    const byKey = new Map(rows.map((entry) => [entry[1], entry]));
+    expect(byKey.get("ob000000000033")![17]).toBe(1);
+    expect(byKey.get("ob000000000034")![17]).toBe(0);
+    expect(byKey.get("ob000000000035")![17]).toBe(0);
+    expect(byKey.get("ob000000000036")![17]).toBe(0);
+    expect(result.counts.mapPoints).toBe(1);
+    expect(result.counts.sections).toBe(3);
+  });
+
+  it("treats Area and Country in a climbing name as a climbing place", () => {
+    const rows = [
+      row("Georgia", "ob000000000041", null, "Georgia"),
+      row("Metro-Atlanta Area", "ob000000000042", "ob000000000041", "Georgia"),
+      row("Bob Callan Trail - Bridge Area", "ob000000000043", "ob000000000042", "Georgia"),
+      row("Wine Country", "ob000000000044", "ob000000000042", "Georgia"),
+    ];
+    const regions = regionKeys(rows);
+    expect(regions.has("ob000000000042")).toBe(true);
+    expect(regions.has("ob000000000043")).toBe(false);
+    expect(regions.has("ob000000000044")).toBe(false);
+    const byKey = new Map(rows.map((entry) => [entry[1], entry]));
+    expect(cragOf(rows[2], byKey, regions)?.[1]).toBe("ob000000000043");
+    expect(cragOf(rows[3], byKey, regions)?.[1]).toBe("ob000000000044");
+  });
+
+  it("folds an exact-coordinate sector into its parent", () => {
+    const rows = [
+      row("Georgia", "ob000000000051", null, "Georgia"),
+      row("Metro-Atlanta Area", "ob000000000052", "ob000000000051", "Georgia"),
+      row("Tre Cime Group", "ob000000000053", "ob000000000052", "Georgia"),
+      row("Via Ferrata", "ob000000000054", "ob000000000053", "Georgia"),
+    ];
+    for (const entry of rows.slice(2)) {
+      entry[4] = 46.6117;
+      entry[5] = 12.2923;
+      entry[17] = 1;
+    }
+    const result = foldHierarchy(rows);
+    const byKey = new Map(rows.map((entry) => [entry[1], entry]));
+    expect(byKey.get("ob000000000053")![17]).toBe(1);
+    expect(byKey.get("ob000000000054")![17]).toBe(0);
+    expect(result.counts.mapPoints).toBe(1);
+    expect(result.counts.sections).toBe(1);
+  });
+
+  it("is idempotent with the same style base", () => {
+    const rows = [
+      row("Georgia", "ob000000000061", null, "Georgia"),
+      row("Metro-Atlanta Area", "ob000000000062", "ob000000000061", "Georgia"),
+      row("Bob Callan Trail - Bridge Area", "ob000000000063", "ob000000000062", "Georgia"),
+      row("Smyrna Wall", "ob000000000064", "ob000000000063", "Georgia", [
+        ["sport", 4],
+      ]),
+    ];
+    const base = new Map<string, [string, number][]>();
+    const first = foldHierarchy(rows, base);
+    const firstStyles = JSON.stringify(rows.map((entry) => entry[9]));
+    const second = foldHierarchy(rows, base);
+    expect(second.counts).toEqual(first.counts);
+    expect(JSON.stringify(rows.map((entry) => entry[9]))).toBe(firstStyles);
+  });
 });
 
 describe("committed Palisades hierarchy", () => {
