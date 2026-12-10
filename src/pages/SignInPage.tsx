@@ -7,6 +7,7 @@ import {
   signInWithRecovery,
   type CreatedAccount,
 } from "../lib/api";
+import PageHeader from "../components/PageHeader";
 import { useRecord } from "../state/RecordContext";
 
 function safeTarget(value: string | null): string {
@@ -37,7 +38,7 @@ function messageFor(error: unknown): string {
 }
 
 export default function SignInPage() {
-  const { profile, hydrated } = useRecord();
+  const { profile, hydrated, accountsAvailable } = useRecord();
   const [params] = useSearchParams();
   const target = safeTarget(params.get("returnTo"));
   const supportsPasskeys =
@@ -124,6 +125,30 @@ export default function SignInPage() {
 
   if (profile && !created) {
     return <Navigate to={target} replace />;
+  }
+
+  /* A site with no account service says so, in the same words as the saved
+     page, instead of showing a form that cannot work. The form stays for a
+     site with a service. */
+  if (!accountsAvailable) {
+    return (
+      <div className="content-page">
+        <PageHeader
+          eyebrow="Account"
+          title={
+            <>
+              Accounts are not <span className="display-italic">available.</span>
+            </>
+          }
+          description="Accounts are not available on this site yet. The catalogue, the map and every place page stay open without one."
+        />
+        <div className="form-actions">
+          <Link to="/places" className="button button--bright">
+            Browse places
+          </Link>
+        </div>
+      </div>
+    );
   }
 
   const title =
