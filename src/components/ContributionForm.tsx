@@ -8,7 +8,7 @@ type Props =
   | { mode: "correction"; targetSlug: string; targetName: string };
 
 export default function ContributionForm(props: Props) {
-  const { profile } = useRecord();
+  const { profile, accountsAvailable } = useRecord();
   const [kind, setKind] = useState<"correction" | "access">("correction");
   const [name, setName] = useState("");
   const [region, setRegion] = useState("");
@@ -68,6 +68,9 @@ export default function ContributionForm(props: Props) {
   }
 
   if (!profile) {
+    /* The signed-out card only offers sign-in, so a site with no account
+       service shows nothing here. */
+    if (!accountsAvailable) return null;
     return (
       <section className="data-card" aria-labelledby="contribution-title">
         <p className="eyebrow">Contribute</p>

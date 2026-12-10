@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { listHasTarget, listToggledTarget } from "../lib/savedLocations";
 import { useRecord } from "../state/RecordContext";
 import type { SaveTarget } from "../types/record";
@@ -14,11 +14,11 @@ export default function SaveButton({ target }: { target: SaveTarget }) {
   const {
     profile,
     hydrated,
+    accountsAvailable,
     userLists,
     createUserList,
     updateUserList,
   } = useRecord();
-  const route = useLocation();
   const [open, setOpen] = useState(false);
   const [draft, setDraft] = useState("");
   const wrap = useRef<HTMLDivElement>(null);
@@ -51,8 +51,11 @@ export default function SaveButton({ target }: { target: SaveTarget }) {
     );
   }
 
+  /* No account service means no save action to offer. */
+  if (!accountsAvailable) return null;
+
   if (!profile) {
-    const returnTo = `${route.pathname}${route.search}`;
+    const returnTo = `${window.location.pathname}${window.location.search}`;
     return (
       <Link
         className="button save-button"

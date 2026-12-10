@@ -12,7 +12,7 @@ import CollectionsPage from "./CollectionsPage";
  * not a lost page.
  */
 export default function SavedPage() {
-  const { profile, hydrated } = useRecord();
+  const { profile, hydrated, accountsAvailable } = useRecord();
 
   if (!hydrated) return <div className="content-page" aria-busy="true" />;
   if (profile) return <CollectionsPage />;
@@ -41,9 +41,14 @@ export default function SavedPage() {
             and every place page stay open without one.
           </p>
           <div className="page-header__actions">
-            <Link to="/signin?returnTo=%2Fsaved" className="button button--bright">
-              Sign in
-            </Link>
+            {accountsAvailable ? (
+              <Link
+                to="/signin?returnTo=%2Fsaved"
+                className="button button--bright"
+              >
+                Sign in
+              </Link>
+            ) : null}
             <Link to="/places" className="button">
               Browse places
             </Link>
