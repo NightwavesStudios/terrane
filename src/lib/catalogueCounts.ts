@@ -24,7 +24,7 @@ import { peakActivityId } from "./peakActivity";
  * catalogues fails the suite.
  */
 export const CLIMBING_LAYER_COUNTS = {
-  mapPoints: 9_183,
+  mapPoints: 9_182,
   ferrata: ferrataCatalog.count,
   alpine: alpineCatalog.count,
 } as const;

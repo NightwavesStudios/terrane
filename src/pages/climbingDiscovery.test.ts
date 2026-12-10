@@ -271,7 +271,7 @@ describe("rendered climbing discovery", () => {
       );
     };
     expectCount("Bouldering", 3_066);
-    expectCount("Single-Pitched Climbing", 6_690);
+    expectCount("Single-Pitched Climbing", 6_689);
     expectCount("Multi-Pitch Climbing", 463);
     expectCount("Ice", 247);
 

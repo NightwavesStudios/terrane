@@ -29,6 +29,7 @@ import {
   writeJsonFile,
   writeShards,
 } from "../lib/climbing-spot-shards.mjs";
+import { loadCoordinateAllowlist } from "../lib/climbing-coordinate-guard.mjs";
 
 const REPORT_FILE = "reports/climbing/hierarchy-final.json";
 const BASE_FILE = "data/climbing/hierarchy-base.json";
@@ -76,7 +77,7 @@ const beforeCounts = {
   ).length,
 };
 
-const result = foldHierarchy(rows, base);
+const result = foldHierarchy(rows, base, { allowlist: loadCoordinateAllowlist() });
 const afterPublished = rows.filter((row) => row[10] !== 0);
 const afterPoint = new Map();
 const afterCrag = new Map();
@@ -186,7 +187,7 @@ const landManagerFamilies = beforeLandManagers.map((row) => {
 const report = {
   generatedAt: new Date().toISOString().slice(0, 10),
   rule:
-    "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. This pass runs after every pass that can add or re-parent rows.",
+    "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   counts: {
     publishedRows: afterPublished.length,
     mapPointsBefore: beforeCounts.mapPoints,
@@ -201,9 +202,11 @@ const report = {
     familiesChanged: families.size,
     movedToSection: moved.length,
     gainedPoint: gained.length,
+    suppressedRegionalDefaults: result.counts.suppressedRegionalDefaults,
     exactCoordinateSiblings: exactSiblings.length,
     distinctCoordinateSections: moved.length - exactSiblings.length,
   },
+  suppressedRegionalDefaults: result.suppressed,
   landManagerFamilies,
   families: [...families.values()].sort(
     (left, right) =>
@@ -246,6 +249,7 @@ console.log(
     `${report.counts.sectionsAfter.toLocaleString("en-US")} sections, ` +
     `${families.size.toLocaleString("en-US")} families changed ` +
     `(${moved.length} rows became sections, ${gained.length} crags gained a point, ` +
+    `${result.counts.suppressedRegionalDefaults} regional-default pins suppressed, ` +
     `${exactSiblings.length} exact-coordinate siblings).`,
 );
 

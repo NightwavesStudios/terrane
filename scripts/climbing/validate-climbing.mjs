@@ -9,6 +9,10 @@
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { isLandManagerName, regionKeys } from "../lib/climbing-hierarchy.mjs";
+import {
+  falsePins,
+  loadCoordinateAllowlist,
+} from "../lib/climbing-coordinate-guard.mjs";
 
 const root = process.cwd();
 const read = (path) => JSON.parse(readFileSync(join(root, path), "utf8"));
@@ -248,6 +252,21 @@ if (existsSync(join(root, "data/climbing-spots"))) {
     landManagerPoints === 0
       ? "land managers have no point"
       : `${landManagerPoints} points (${landManagerSamples.join(", ")})`,
+  );
+
+  /* A whole-degree point or a point with a zero decimal is a regional
+     default, not a crag pin. A source-exact point may pass when the row is
+     listed with its source URL and both numbers in the allowlist. */
+  const regionalDefaultPins = falsePins(spots, loadCoordinateAllowlist(root));
+  check(
+    "no published map point uses a regional-default coordinate",
+    regionalDefaultPins.length === 0,
+    regionalDefaultPins.length === 0
+      ? `${spots.filter((row) => row[17] === 1).length} points, all source points`
+      : `${regionalDefaultPins.length} points (${regionalDefaultPins
+          .slice(0, 5)
+          .map((row) => `${row[0]} ${row[4]},${row[5]}`)
+          .join("; ")})`,
   );
 }
 

@@ -24,6 +24,11 @@
  * child is a standalone crag named after the land unit, so it keeps its point.
  */
 
+import {
+  isRegionalDefaultPoint,
+  sourceGivesExactPoint,
+} from "./climbing-coordinate-guard.mjs";
+
 const REGION_NAME_RE =
   /(?:^|[\s-])(?:metro|metropolitan|county|province|region)(?:$|[\s-])/i;
 
@@ -158,7 +163,8 @@ export function cragOf(row, byKey, regions) {
  * Set field 17 (`mapPoint`) on every published row and add each section's
  * styles to its crag. The child keeps its own styles for its page.
  */
-export function foldHierarchy(rows, base = new Map()) {
+export function foldHierarchy(rows, base = new Map(), options = {}) {
+  const allowlist = options.allowlist ?? {};
   const byKey = new Map(rows.map((row) => [String(row[1]), row]));
   /* Keep each row's own styles once, so a second run adds the same sections
      to the same crag instead of counting them twice. */
@@ -172,6 +178,7 @@ export function foldHierarchy(rows, base = new Map()) {
   let regionRows = 0;
   let sectionRows = 0;
   let cragRows = 0;
+  const suppressed = [];
 
   for (const row of rows) {
     while (row.length < 18) row.push(null);
@@ -186,6 +193,23 @@ export function foldHierarchy(rows, base = new Map()) {
     }
     const crag = cragOf(row, byKey, regions);
     if (!crag || String(crag[1]) === String(row[1])) {
+      /* A regional-default point is not a crag pin. Keep the row published
+         and give it no point; only a source-exact allowlist entry passes. */
+      if (
+        isRegionalDefaultPoint(row[4], row[5]) &&
+        !sourceGivesExactPoint(row, allowlist)
+      ) {
+        row[17] = 0;
+        sectionRows += 1;
+        suppressed.push({
+          key: String(row[1]),
+          name: row[0],
+          lat: row[4],
+          lon: row[5],
+          sourceUrl: row[13] ?? null,
+        });
+        continue;
+      }
       row[17] = 1;
       cragRows += 1;
       continue;
@@ -230,6 +254,8 @@ export function foldHierarchy(rows, base = new Map()) {
       sections: sectionRows,
       regions: regionRows,
       cragsWithSections: additions.size,
+      suppressedRegionalDefaults: suppressed.length,
     },
+    suppressed,
   };
 }

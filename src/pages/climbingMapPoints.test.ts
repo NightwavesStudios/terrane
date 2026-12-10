@@ -86,8 +86,8 @@ describe("climbing map points", () => {
     );
     expect(unplaceable).toHaveLength(0);
     expect(features).toHaveLength(points.length - unplaceable.length);
-    expect(features).toHaveLength(9_183);
-    expect(points.length).toBe(9_183);
+    expect(features).toHaveLength(9_182);
+    expect(points.length).toBe(9_182);
 
     const counts = areaCounts(points);
     expect({
@@ -95,7 +95,7 @@ describe("climbing map points", () => {
       single: counts.get("single-pitch-climbing") ?? 0,
       multi: counts.get("multi-pitch-climbing") ?? 0,
       ice: counts.get("ice-climbing") ?? 0,
-    }).toEqual({ bouldering: 3_066, single: 6_690, multi: 463, ice: 247 });
+    }).toEqual({ bouldering: 3_066, single: 6_689, multi: 463, ice: 247 });
   }, 60_000);
 
   it("country totals add up to the catalogue total", async () => {
@@ -106,7 +106,7 @@ describe("climbing map points", () => {
     /* The country list counts the rows the catalogue counts: one per map
        point. Counting only the top-level rows left it 1,536 rows short and
        put the United States below Germany, France and Poland. */
-    expect(points).toHaveLength(9_183);
+    expect(points).toHaveLength(9_182);
     expect(
       countries.reduce((total, [, count]) => total + count, 0),
     ).toBe(points.length);
