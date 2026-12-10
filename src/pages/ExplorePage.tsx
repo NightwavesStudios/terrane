@@ -34,10 +34,13 @@ import {
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
 import {
   activityLabel,
-  siteSlices,
   SPOT_DISCIPLINE_TO_ACTIVITY,
   spotActivities,
 } from "../lib/climbingActivities";
+import {
+  CLIMBING_MARKER_COLORS,
+  CLIMBING_MARKER_DISCIPLINES,
+} from "../lib/spotMarker";
 import {
   loadClimbingSpots,
   spotDisciplineSummary,
@@ -113,53 +116,30 @@ function count(value: number): string {
   return value.toLocaleString("en-US");
 }
 
-const CLIMBING_SHARE_COLORS = ["#e39b73", "#8bc9a5", "#b9a7e6", "#5cb7d8"];
-
 /**
- * The site-wide climbing pie: summed weights per discipline, so one spot with
- * four disciplines cannot fill four slices. The discipline row counts above
- * stay the unweighted "areas you can do X" number.
+ * The four marker colours. A split marker shows how much of a place each
+ * discipline holds, so the legend names the colours the map draws in.
  */
-function ClimbingShare({ spots }: { spots: ClimbingSpot[] }) {
-  const slices = useMemo(() => siteSlices(spots), [spots]);
-  if (!slices.length) return null;
-  let cursor = 0;
-  const stops = slices
-    .map((slice, index) => {
-      const from = cursor * 100;
-      cursor += slice.share;
-      return `${CLIMBING_SHARE_COLORS[index % CLIMBING_SHARE_COLORS.length]} ${from.toFixed(2)}% ${(cursor * 100).toFixed(2)}%`;
-    })
-    .join(", ");
+function ClimbingMarkerLegend() {
   return (
-    <div className="climbing-share">
-      <div className="climbing-share__head">
-        <span
-          className="climbing-share__pie"
-          style={{ background: `conic-gradient(${stops})` }}
-          aria-hidden="true"
-        />
-        <div>
-          <strong>Share of climbing</strong>
-          <p>Weighted by the routes and problems each area records.</p>
-        </div>
-      </div>
-      <ul className="climbing-share__legend">
-        {slices.map((slice, index) => (
-          <li key={slice.key}>
+    <div className="climbing-legend" role="group" aria-label="Map marker colours">
+      <span className="climbing-legend__title">Marker colours</span>
+      <ul className="climbing-legend__list">
+        {CLIMBING_MARKER_DISCIPLINES.map((discipline) => (
+          <li key={discipline}>
             <span
-              className="climbing-share__dot"
-              style={{
-                background:
-                  CLIMBING_SHARE_COLORS[index % CLIMBING_SHARE_COLORS.length],
-              }}
+              className="climbing-legend__dot"
+              style={{ background: CLIMBING_MARKER_COLORS[discipline] }}
               aria-hidden="true"
             />
-            {activityLabel(slice.key)}{" "}
-            <small>{Math.round(slice.share * 100)}%</small>
+            {activityLabel(discipline)}
           </li>
         ))}
       </ul>
+      <p className="climbing-legend__note">
+        One discipline is one solid dot. More than one is drawn split, in the
+        same shares as that place's own pie.
+      </p>
     </div>
   );
 }
@@ -786,7 +766,7 @@ export default function ExplorePage() {
                       );
                     })}
                     {group.id === "climbing" ? (
-                      <ClimbingShare spots={spots ?? []} />
+                      <ClimbingMarkerLegend />
                     ) : null}
                     {group.id === "climbing" ? (
                       <p className="globe-category__note">

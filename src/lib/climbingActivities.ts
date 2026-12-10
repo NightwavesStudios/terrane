@@ -101,25 +101,6 @@ export function spotSlices(
 }
 
 /**
- * The site-wide pie: the sum of every spot's weight per discipline over the
- * sum of all weights. A crag with four disciplines therefore contributes its
- * route counts once, not one full slice per discipline.
- */
-export function siteSlices(
-  spots: Iterable<{ disciplines: Iterable<{ id: string; count: number }> }>,
-): DisciplineSlice[] {
-  const totals = new Map<ActivityId, number>();
-  for (const spot of spots) {
-    for (const entry of spotWeights(spot.disciplines)) {
-      totals.set(entry.key, (totals.get(entry.key) ?? 0) + entry.weight);
-    }
-  }
-  return sliceShares(
-    [...totals.entries()].map(([key, weight]) => ({ key, weight })),
-  );
-}
-
-/**
  * The headline number per discipline: spots where the discipline appears at
  * all, whatever its weight. This is deliberately not the pie share.
  */

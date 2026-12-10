@@ -4611,32 +4611,50 @@ body {
   font: 8.5px/1.45 var(--mono);
 }
 
-/* Site-wide climbing pie: summed weights, not one slice per area. */
-.climbing-share {
+/* The four marker colours, in the climbing panel. */
+.climbing-legend {
   margin: 4px 8px 6px 14px;
   padding: 8px;
   border-left: 1px solid rgba(237, 239, 245, 0.1);
 }
 
-.climbing-share__head {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-}
-
-.climbing-share__head strong {
+.climbing-legend__title {
   display: block;
   color: rgba(237, 239, 245, 0.78);
   font: 600 9.5px/1.3 var(--body);
 }
 
-.climbing-share__head p {
-  margin: 1px 0 0;
-  color: rgba(237, 239, 245, 0.34);
-  font: 8.5px/1.4 var(--mono);
+.climbing-legend__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
 }
 
-.climbing-share__pie,
+.climbing-legend__list li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: rgba(237, 239, 245, 0.72);
+  font: 9.5px/1.4 var(--mono);
+}
+
+.climbing-legend__dot {
+  width: 9px;
+  height: 9px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(5, 7, 12, 0.8);
+}
+
+.climbing-legend__note {
+  margin: 6px 0 0;
+  color: rgba(237, 239, 245, 0.42);
+  font: 9px/1.45 var(--mono);
+}
+
 .spot-share__pie {
   width: 30px;
   height: 30px;
@@ -4645,7 +4663,6 @@ body {
   box-shadow: inset 0 0 0 1px rgba(237, 239, 245, 0.12);
 }
 
-.climbing-share__legend,
 .spot-share__legend {
   display: grid;
   gap: 3px;
@@ -4654,7 +4671,6 @@ body {
   list-style: none;
 }
 
-.climbing-share__legend li,
 .spot-share__legend li {
   display: flex;
   align-items: center;
@@ -4663,18 +4679,32 @@ body {
   font: 8.5px/1.3 var(--mono);
 }
 
-.climbing-share__legend small,
 .spot-share__legend small {
   margin-left: auto;
   color: rgba(237, 239, 245, 0.44);
 }
 
-.climbing-share__dot,
 .spot-share__dot {
   width: 6px;
   height: 6px;
   flex: 0 0 auto;
   border-radius: 50%;
+}
+
+/* The marker swatch in a place card row: solid for one discipline, split for
+   more, in the same colours and shares as the map marker. */
+.list-index__style {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.list-index__marker {
+  width: 9px;
+  height: 9px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(5, 7, 12, 0.8);
 }
 
 /* A tier-2 row cites only its OpenStreetMap element page. */
@@ -4727,6 +4757,21 @@ body {
   .activity-legend {
     width: 100%;
     max-height: min(54vh, 460px);
+  }
+
+  /* A phone reads the legend at arm's length, so the swatch and the label
+     grow and the list wraps to as many lines as it needs. */
+  .climbing-legend__list li {
+    font-size: 11px;
+  }
+
+  .climbing-legend__dot {
+    width: 11px;
+    height: 11px;
+  }
+
+  .climbing-legend__note {
+    font-size: 10px;
   }
 }
 

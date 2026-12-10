@@ -3,7 +3,6 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   areaCounts,
-  siteSlices,
   sliceShares,
   spotActivities,
   SPOT_DISCIPLINE_TO_ACTIVITY,
@@ -144,13 +143,6 @@ describe("weighted disciplines", () => {
     }
   });
 
-  it("sums the site-wide pie to 1", () => {
-    const slices = siteSlices(spots());
-    expect(slices.length).toBeGreaterThan(0);
-    const total = slices.reduce((sum, slice) => sum + slice.share, 0);
-    expect(total).toBeCloseTo(1, 10);
-  });
-
   it("counts at least as many areas you can do X as areas where X leads", () => {
     const counts = areaCounts(spots());
     const primary = new Map<string, number>();
@@ -162,16 +154,5 @@ describe("weighted disciplines", () => {
     for (const [activity, total] of counts) {
       expect(total).toBeGreaterThanOrEqual(primary.get(activity) ?? 0);
     }
-  });
-
-  it("keeps the two numbers distinct in the data", () => {
-    const counts = areaCounts(spots());
-    const shares = siteSlices(spots());
-    expect(counts.get("multi-pitch-climbing")).toBe(EXPECTED["multi-pitch-climbing"]);
-    const multiShare = shares.find(
-      (slice) => slice.key === "multi-pitch-climbing",
-    )?.share;
-    expect(multiShare).toBeGreaterThan(0);
-    expect(multiShare).toBeLessThan(0.01);
   });
 });

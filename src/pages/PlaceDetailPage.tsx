@@ -25,7 +25,11 @@ import {
   type ClimbingSpot,
   type ClimbingSpotKind,
 } from "../lib/climbingSpots";
-import { activityLabel, spotSlices } from "../lib/climbingActivities";
+import { activityLabel } from "../lib/climbingActivities";
+import {
+  spotMarkerBackground,
+  spotMarkerSegments,
+} from "../lib/spotMarker";
 import { disciplineLabel } from "../lib/disciplines";
 import {
   recreationSearchUrl,
@@ -237,41 +241,37 @@ function climbingAbout(spot: ClimbingSpot): string {
 
 /**
  * The spot's own pie: its weights divided by their own sum, so the slices sum
- * to 100% for this place. A single-discipline spot needs no pie.
+ * to 100% for this place. The colours are the map marker's colours and the
+ * splits are the marker's splits, so the page and the map agree. A place with
+ * one discipline shows the solid marker colour instead of a pie.
  */
 function SpotSharePie({ spot }: { spot: ClimbingSpot }) {
-  const slices = spotSlices(spot.disciplines);
-  if (slices.length < 2) return null;
-  let cursor = 0;
-  const stops = slices
-    .map((slice, index) => {
-      const from = cursor * 100;
-      cursor += slice.share;
-      return `${SPOT_SHARE_COLORS[index % SPOT_SHARE_COLORS.length]} ${from.toFixed(2)}% ${(cursor * 100).toFixed(2)}%`;
-    })
-    .join(", ");
+  const segments = spotMarkerSegments(spot.disciplines);
+  if (!segments.length) return null;
   return (
     <section className="spot-share" aria-label="Share of this area's climbing">
       <span
         className="spot-share__pie"
-        style={{ background: `conic-gradient(${stops})` }}
+        style={{ background: spotMarkerBackground(segments) }}
         aria-hidden="true"
       />
       <div>
         <h2>Share of this area</h2>
-        <p>Weighted by the routes or problems each discipline records.</p>
+        <p>
+          {segments.length === 1
+            ? "One discipline is recorded, so the map marker is one solid colour."
+            : "Weighted by the routes or problems each discipline records."}
+        </p>
         <ul className="spot-share__legend">
-          {slices.map((slice, index) => (
-            <li key={slice.key}>
+          {segments.map((segment) => (
+            <li key={segment.key}>
               <span
                 className="spot-share__dot"
-                style={{
-                  background: SPOT_SHARE_COLORS[index % SPOT_SHARE_COLORS.length],
-                }}
+                style={{ background: segment.color }}
                 aria-hidden="true"
               />
-              {activityLabel(slice.key)}{" "}
-              <small>{Math.round(slice.share * 100)}%</small>
+              {activityLabel(segment.key)}{" "}
+              <small>{segment.percent}%</small>
             </li>
           ))}
         </ul>
@@ -279,8 +279,6 @@ function SpotSharePie({ spot }: { spot: ClimbingSpot }) {
     </section>
   );
 }
-
-const SPOT_SHARE_COLORS = ["#e39b73", "#8bc9a5", "#b9a7e6", "#5cb7d8"];
 
 /** A generated, location-only climbing spot with an outbound Mountain link. */
 function SpotRecord({ spot }: { spot: ClimbingSpot }) {

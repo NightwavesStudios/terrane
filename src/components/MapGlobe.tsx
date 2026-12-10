@@ -54,6 +54,12 @@ import { buildCaveFeatures } from "../map/caveFeatures";
 import { buildTrailFeatures } from "../map/trailFeatures";
 import { buildPeakFeatures, PEAK_MAP_TIERS } from "../map/peakFeatures";
 import { buildSpotFeatures, SPOT_MAP_TIERS } from "../map/spotFeatures";
+import { SPOT_MARKER_PREFIX, SPOT_MARKER_PIXEL_RATIO, spotMarkerIconSize, spotMarkerImage } from "../map/spotMarkerIcon";
+import {
+  CLIMBING_MARKER_COLORS,
+  CLIMBING_MARKER_DISCIPLINES,
+  CLIMBING_MARKER_FALLBACK,
+} from "../lib/spotMarker";
 import { createStyle, peakLabelField } from "../map/style";
 import { buildUserLocationFeatures } from "../map/userLocation";
 
@@ -114,6 +120,7 @@ const SPOT_LAYERS = SPOT_MAP_TIERS.flatMap((tier) => [
   `spot-clusters-${tier.id}`,
   `spot-cluster-count-${tier.id}`,
   `spot-points-${tier.id}`,
+  `spot-split-${tier.id}`,
   `spot-hit-${tier.id}`,
 ]);
 
@@ -312,6 +319,20 @@ function poiPointPaint(color: string, radius: number): never {
     "circle-opacity": 0.94,
   } as unknown as never;
 }
+
+/* The solid marker colour of a one-discipline spot. The four colours live in
+   `lib/spotMarker`, so the map, the legend, the card and the page read one
+   list; a spot whose styles fold into none of the four keeps the climbing
+   category colour instead of inventing a fifth discipline. */
+const SPOT_LEAD_COLOR = [
+  "match",
+  ["get", "lead"],
+  ...CLIMBING_MARKER_DISCIPLINES.flatMap((discipline) => [
+    discipline,
+    CLIMBING_MARKER_COLORS[discipline],
+  ]),
+  CLIMBING_MARKER_FALLBACK,
+] as unknown as never;
 
 function activityLayerIds(group: ActivityGroupId) {
   return {
@@ -545,6 +566,7 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
     const clusterLayer = `spot-clusters-${tier.id}`;
     const countLayer = `spot-cluster-count-${tier.id}`;
     const pointLayer = `spot-points-${tier.id}`;
+    const splitLayer = `spot-split-${tier.id}`;
     const hitLayer = `spot-hit-${tier.id}`;
 
     map.addLayer(
@@ -598,14 +620,64 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
       before,
     );
 
+    /* One discipline is one solid circle in that discipline's colour. This is
+       the whole marker for most places, and a circle is the cheapest thing a
+       GPU can draw, so the bulk of the layer stays as it was. */
     map.addLayer(
       {
         id: pointLayer,
         type: "circle",
         source: sourceId,
         minzoom: pointMinzoom,
-        filter: ["!", ["has", "point_count"]],
-        paint: poiPointPaint("#e39b73", tier.id === "detail" ? 2.4 : 3.4),
+        filter: [
+          "all",
+          ["!", ["has", "point_count"]],
+          ["==", ["get", "split"], 0],
+        ],
+        paint: {
+          "circle-color": SPOT_LEAD_COLOR,
+          "circle-radius": tier.id === "detail" ? 2.6 : 3.6,
+          "circle-stroke-width": 0.6,
+          "circle-stroke-color": "rgba(5, 7, 12, 0.85)",
+          "circle-opacity": 0.94,
+        },
+      },
+      before,
+    );
+
+    /* More than one discipline is one generated pie image per share split,
+       asked for by name the first time it is drawn. The icon is generated at
+       the zoom levels where points are visible at all — from the first
+       unclustered zoom, not at the world view where points are inside a
+       cluster. */
+    map.addLayer(
+      {
+        id: splitLayer,
+        type: "symbol",
+        source: sourceId,
+        minzoom: pointMinzoom,
+        filter: [
+          "all",
+          ["!", ["has", "point_count"]],
+          ["==", ["get", "split"], 1],
+        ],
+        layout: {
+          "icon-image": ["get", "marker"],
+          "icon-size": [
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            4,
+            spotMarkerIconSize(9),
+            9,
+            spotMarkerIconSize(11),
+            13,
+            spotMarkerIconSize(13),
+          ],
+          "icon-allow-overlap": true,
+          "icon-ignore-placement": true,
+          "icon-padding": 0,
+        },
       },
       before,
     );
@@ -625,7 +697,7 @@ function ensureSpotLayers(map: MapLibreMap, spots: ClimbingSpot[]) {
       before,
     );
 
-    for (const layer of [clusterLayer, hitLayer]) {
+            for (const layer of [clusterLayer, splitLayer, hitLayer]) {
       map.on("mouseenter", layer, () => {
         map.getCanvas().style.cursor = "pointer";
       });
@@ -2513,7 +2585,21 @@ export default function MapGlobe({
         applyTerrain(liveMap);
         /* World clusters are pies of their categories. MapLibre asks for the
            icon by its mask name; generate it the first time it is needed. */
+        /* A split that fails to draw is not asked for again: MapLibre repeats
+           a missing image on every frame it is visible. */
+        const attemptedMarkers = new Set<string>();
         liveMap.setMissingStyleImageResolver((id) => {
+          if (id.startsWith(SPOT_MARKER_PREFIX)) {
+            if (attemptedMarkers.has(id)) return;
+            attemptedMarkers.add(id);
+            const marker = spotMarkerImage(id);
+            if (marker) {
+              liveMap.addImage(id, marker, {
+                pixelRatio: SPOT_MARKER_PIXEL_RATIO,
+              });
+            }
+            return;
+          }
           if (!id.startsWith(OVERVIEW_PIE_PREFIX)) return;
           const image = overviewPieImage(id.slice(OVERVIEW_PIE_PREFIX.length));
           if (image) {

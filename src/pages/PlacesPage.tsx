@@ -35,6 +35,10 @@ import {
   type ClimbingSpot,
   type SpotDiscipline,
 } from "../lib/climbingSpots";
+import {
+  spotMarkerBackground,
+  spotMarkerSegments,
+} from "../lib/spotMarker";
 import { formatAccuracy, formatDistance } from "../lib/format";
 import { distanceKm } from "../lib/geo";
 import { useUserLocation } from "../state/LocationContext";
@@ -935,7 +939,18 @@ export default function PlacesPage({
                           <span className="osm-only__badge">OSM only</span>
                         ) : null}
                         {style ? (
-                          <span className="list-index__meta">{style}</span>
+                          <span className="list-index__meta list-index__style">
+                            <span
+                              className="list-index__marker"
+                              style={{
+                                background: spotMarkerBackground(
+                                  spotMarkerSegments(spot.disciplines),
+                                ),
+                              }}
+                              aria-hidden="true"
+                            />
+                            {style}
+                          </span>
                         ) : null}
                         {facts ? (
                           <span className="list-index__meta">{facts}</span>

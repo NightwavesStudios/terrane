@@ -293,12 +293,40 @@ discipline is present, the weight is 1. `src/lib/climbingActivities.ts` folds
 the styles into the four activities and exposes two separate numbers:
 
 - **Areas you can do X** counts each spot once when X appears at all. This is
-  the headline count on every discipline row.
-- **Share of climbing** divides summed weights by the summed total, so a crag
-  with four disciplines cannot fill four slices. Each spot's own pie divides
-  its own weights by their own sum and always totals 100%.
+  the headline count on every discipline row. It is the only site-wide number:
+  there is no site-wide share, so the panel cannot suggest that one aggregation
+  is the climbing world's split.
+- **A spot's own pie**, on its page and its card, divides its own weights by
+  their own sum and always totals 100%.
 
 Current counts and shares are in `reports/climbing/app-catalogue.json`.
+
+## Marker colours
+
+A climbing point on the map is drawn in one colour per discipline it records.
+The four colours are four entries of the Okabe–Ito colour-blind safe palette,
+chosen to stay distinct under protanopia, deuteranopia and tritanopia and to
+read on the blue-hour basemap:
+
+| Discipline | Colour |
+| --- | --- |
+| Bouldering | `#e69f00` amber |
+| Single-Pitched Climbing | `#56b4e9` sky blue |
+| Multi-Pitch Climbing | `#009e73` green |
+| Ice | `#cc79a7` pink |
+
+A spot with one discipline is a solid dot in that colour. A spot with more than
+one is split into wedges by the same weights, and in the same order, as its own
+pie: `src/lib/spotMarker.ts` calls `spotSlices` and does no weighting of its
+own, and the place card and place page paint the same segments. A style outside
+the four (the source's `alpine` and `snow`) keeps the neutral climbing colour
+`#e39b73`.
+
+The split is drawn as a generated pie image per share split, in the same way as
+the world-view cluster pies. MapLibre asks for `spot-marker-<codes>/<percents>`
+the first time that split is drawn, and the image is cached after that, so only
+splits on screen cost anything. A cluster keeps its existing count circle: a
+cluster holds many places, so it has no single share to draw.
 
 ## Known gaps
 

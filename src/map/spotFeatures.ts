@@ -4,6 +4,11 @@ import {
   spotRoleLabel,
   type ClimbingSpot,
 } from "../lib/climbingSpots";
+import {
+  spotMarkerIconKey,
+  spotMarkerLead,
+  spotMarkerSegments,
+} from "../lib/spotMarker";
 
 /**
  * Rendering tiers keep the globe selective without deleting records.
@@ -50,6 +55,12 @@ export interface SpotFeature {
     role: string;
     /** Passed the live exact doability check, not merely source-admitted. */
     verified: boolean;
+    /** Heaviest discipline: the solid colour of a one-discipline marker. */
+    lead: string;
+    /** 1 when the marker needs more than one colour, 0 otherwise. */
+    split: 0 | 1;
+    /** Icon id for a split marker; empty for a solid one. */
+    marker: string;
   };
   geometry: {
     type: "Point";
@@ -121,6 +132,10 @@ export function buildSpotFeatures(spots: ClimbingSpot[]): SpotFeature[] {
         tier = "detail";
       }
 
+      /* The marker's segments are the spot's own pie, from the same function
+         the place page draws, so the map and the card cannot disagree. */
+      const segments = spotMarkerSegments(spot.disciplines);
+
       return {
         type: "Feature" as const,
         properties: {
@@ -135,6 +150,9 @@ export function buildSpotFeatures(spots: ClimbingSpot[]): SpotFeature[] {
           descendants,
           role: spotRoleLabel(spot, hierarchy),
           verified: spot.doabilityVerified,
+          lead: spotMarkerLead(segments),
+          split: segments.length > 1 ? 1 : 0,
+          marker: segments.length > 1 ? spotMarkerIconKey(segments) : "",
         },
         geometry: {
           type: "Point" as const,
