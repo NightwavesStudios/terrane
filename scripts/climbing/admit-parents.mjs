@@ -13,7 +13,7 @@
  *
  * Usage: node scripts/climbing/admit-parents.mjs
  */
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { admitParentRows } from "../lib/climbing-parent-admission.mjs";
 import { loadRows, writeJsonFile, writeShards } from "../lib/climbing-spot-shards.mjs";
@@ -42,14 +42,54 @@ const { admitted, ambiguous, counts } = admitParentRows({
 });
 
 writeShards(rows);
-writeJsonFile(REPORT_FILE, {
+
+/* The ledger is cumulative: a second pass finds nothing new, so it must keep
+   the first pass's rows and write a byte-identical file. */
+const prior = existsSync(path.join(process.cwd(), REPORT_FILE))
+  ? JSON.parse(readFileSync(path.join(process.cwd(), REPORT_FILE), "utf8"))
+  : { rows: [] };
+const ledger = new Map((prior.rows ?? []).map((entry) => [entry.key, entry]));
+for (const entry of admitted) ledger.set(entry.key, entry);
+const rowsOut = [...ledger.values()].sort((left, right) =>
+  left.key.localeCompare(right.key),
+);
+const cumulative = {
+  families: rowsOut.length,
+  admitted: rowsOut.length,
+  directoryId: 0,
+  directoryName: 0,
+  sitemapUnique: 0,
+  sitemapAmbiguous: 0,
+  ownSource: 0,
+  shownChildren: 0,
+};
+for (const entry of rowsOut) {
+  if (entry.evidence === "directory id") cumulative.directoryId += 1;
+  else if (entry.evidence === "directory name") cumulative.directoryName += 1;
+  else if (entry.evidence === "sitemap name") cumulative.sitemapUnique += 1;
+  else if (entry.evidence.startsWith("own source (")) cumulative.sitemapAmbiguous += 1;
+  else cumulative.ownSource += 1;
+  cumulative.shownChildren += entry.shownChildren ?? 0;
+}
+const report = {
   generatedAt: new Date().toISOString().slice(0, 10),
   rule:
     "A published parent row that does not ship, and that holds at least two published direct children that do ship, is admitted at tier 3 (source only). It keeps its own name, point, styles and citation. A Mountain Project id and area type attach from the mirrored directory, or from a sitemap name that is unique. An ambiguous sitemap name attaches no id.",
-  counts,
-  ambiguous,
-  rows: admitted,
-});
+  counts: cumulative,
+  ambiguous:
+    prior.ambiguous?.length && admitted.length === 0
+      ? prior.ambiguous
+      : ambiguous,
+  rows: rowsOut,
+};
+const text = `${JSON.stringify(report, null, 2)}\n`;
+let previous = "";
+try {
+  previous = readFileSync(path.join(process.cwd(), REPORT_FILE), "utf8");
+} catch {
+  previous = "";
+}
+if (previous !== text) writeJsonFile(REPORT_FILE, report);
 console.log(
   `Admitted ${counts.admitted.toLocaleString("en-US")} parent rows of ` +
     `${counts.families.toLocaleString("en-US")} section families ` +
