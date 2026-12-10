@@ -5,8 +5,8 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 49785,
-    "published": 49562,
+    "checked": 49815,
+    "published": 49592,
     "blocked": 223,
     "blockedByReason": {
       "duplicate_identity": 111,
@@ -27,9 +27,9 @@
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 1,
     "accessWordingReview": 8,
-    "activityUnresolved": 132,
+    "activityUnresolved": 162,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 131,
+      "source_only_no_activity": 161,
       "facility_like_name_without_activity": 1
     },
     "samples": {
@@ -119,9 +119,9 @@
         }
       ],
       "activityUnresolved": {
-        "count": 136,
+        "count": 166,
         "byReason": {
-          "source_only_no_activity": 131,
+          "source_only_no_activity": 161,
           "facility_like_name_without_activity": 1
         },
         "samples": [
@@ -257,15 +257,15 @@
     ]
   },
   "counts": {
-    "total": 49785,
-    "published": 49562,
+    "total": 49815,
+    "published": 49592,
     "duplicateSuppressed": 111,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49430,
     "activityContainers": 0,
-    "sourceOnly": 132,
+    "sourceOnly": 162,
     "suppressed": 223,
     "evidenceBlocked": 4,
     "admissionBlocked": 105,
@@ -275,21 +275,21 @@
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 91,
-    "activityUnresolved": 132,
+    "activityUnresolved": 162,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 1,
     "accessWordingReview": 8,
     "roots": 7597,
-    "mountainProjectLinked": 29797,
+    "mountainProjectLinked": 29827,
     "openBetaLinked": 41136,
     "osmELEMENTLinked": 8294,
-    "tier1": 36072,
+    "tier1": 36102,
     "tier2": 8294,
     "tier3": 5196,
     "withDisciplines": 49430,
-    "withRegion": 41838,
-    "mappedCoordinates": 49418,
+    "withRegion": 41868,
+    "mappedCoordinates": 49448,
     "coarseCoordinates": 144,
     "missingCoordinates": 0,
     "countries": 68
@@ -309,7 +309,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 132,
+      "activityUnresolvedPublished": 162,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 0,
@@ -334,8 +334,8 @@
     "verified": 451,
     "recorded": 49430,
     "activityContainers": 0,
-    "sourceOnly": 132,
-    "activityUnresolved": 132,
+    "sourceOnly": 162,
+    "activityUnresolved": 162,
     "blocked": 223,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
@@ -1210,6 +1210,12 @@
         "parentKey": "105967163"
       },
       {
+        "key": "108087073",
+        "name": "Torre Trieste",
+        "country": "Italy",
+        "parentKey": "108084091"
+      },
+      {
         "key": "109768353",
         "name": "Torre Luisa",
         "country": "Italy",
@@ -1246,6 +1252,12 @@
         "parentKey": "126763480"
       },
       {
+        "key": "115340642",
+        "name": "Monte Agner",
+        "country": "Italy",
+        "parentKey": "107377764"
+      },
+      {
         "key": "123107106",
         "name": "Recktor Pfeiler",
         "country": "Italy",
@@ -1270,22 +1282,10 @@
         "parentKey": "107055065"
       },
       {
-        "key": "126674531",
-        "name": "East Face",
+        "key": "124970435",
+        "name": "Tognazza",
         "country": "Italy",
-        "parentKey": "108281481"
-      },
-      {
-        "key": "126860899",
-        "name": "Punta Dallago",
-        "country": "Italy",
-        "parentKey": "107055681"
-      },
-      {
-        "key": "106502660",
-        "name": "Torre Barancio",
-        "country": "Italy",
-        "parentKey": "108094264"
+        "parentKey": "107377764"
       }
     ],
     "quarantinedWithoutDirectoryIdentity": [

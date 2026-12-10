@@ -2,18 +2,18 @@
   "generatedAt": "2026-12-10",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 134,
-  "directoryAreas": 132,
-  "queueRemaining": 134,
-  "batchesSoFar": 4,
+  "areasSeen": 164,
+  "directoryAreas": 162,
+  "queueRemaining": 125,
+  "batchesSoFar": 5,
   "lastBatch": {
-    "number": 4,
+    "number": 5,
     "roots": [
       "106660030"
     ],
-    "startedAt": "2026-12-10T19:27:52.625Z",
-    "finishedAt": "2026-12-10T19:58:07.602Z",
-    "durationSeconds": 1815,
+    "startedAt": "2026-12-10T20:04:23.188Z",
+    "finishedAt": "2026-12-10T20:34:41.898Z",
+    "durationSeconds": 1819,
     "pagesProcessed": 30,
     "networkFetches": 30,
     "cacheHits": 0,
@@ -22,25 +22,25 @@
     "countriesTouched": [
       "Italy"
     ],
-    "queueRemaining": 134
+    "queueRemaining": 125
   },
   "coverage": {
-    "directoryIdsWithRow": 132,
-    "rowsAdded": 132,
+    "directoryIdsWithRow": 162,
+    "rowsAdded": 162,
     "matchedByMpIdOrLocation": 0,
-    "addedRowsStillPresent": 132,
+    "addedRowsStillPresent": 162,
     "addedRowsWithMapPoint": 1,
-    "addedRowsMergedOrBlocked": 131,
+    "addedRowsMergedOrBlocked": 161,
     "addedThisPass": 0,
     "matchedThisPass": 0
   },
   "countries": [
     {
       "country": "Italy",
-      "directoryAreas": 132,
-      "rows": 132,
+      "directoryAreas": 162,
+      "rows": 162,
       "mapPoints": 1,
-      "added": 132
+      "added": 162
     }
   ],
   "stillThin": [
@@ -90,8 +90,8 @@
       "rowsWithMpId": 72,
       "rowsWithoutMpId": 730,
       "mpIdShare": 0.09,
-      "harvestedAreas": 132,
-      "rowsNow": 862,
+      "harvestedAreas": 162,
+      "rowsNow": 892,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -298,6 +298,16 @@
       "at": "2026-12-10T20:00:07.992Z",
       "batch": 4,
       "directoryAreas": 132,
+      "added": 30,
+      "matched": 0,
+      "addedCountries": {
+        "Italy": 30
+      }
+    },
+    {
+      "at": "2026-12-10T20:35:43.600Z",
+      "batch": 5,
+      "directoryAreas": 162,
       "added": 30,
       "matched": 0,
       "addedCountries": {
