@@ -214,28 +214,32 @@ What the audit does, unchanged from the OpenBeta sync:
   public-access source). A tier-2 row is listed from its OpenStreetMap element
   page and skips that manifest; the approved decision below covers it.
 
-Result on 2026-12-09: 56,578 published (47,653 tier 1 and 9,155 tier 2), 230
-blocked. Blocked: 118 duplicate identities, 47 children of a closed parent, 44
-known closures, 14 synthetic source rows, 4 with no activity evidence and 3
-placeholder names. `reports/climbing/app-catalogue.json` holds the counts for
-the current build.
+Result on 2026-12-10: 49,430 published (41,136 tier 1 and 8,294 tier 2), 223
+blocked, after 7,155 sector, sub-area, boulder and single-problem rows were
+folded into their parents. Blocked: 111 duplicate identities, 47 children of a
+closed parent, 44 known closures, 14 synthetic source rows, 4 with no activity
+evidence and 3 placeholder names. `reports/climbing/app-catalogue.json` holds
+the counts for the current build.
 
-The site shows 23,035 of them (13,966 tier 1 and 9,069 tier 2). The four
+The site shows 37,260 of them (28,966 tier 1 and 8,294 tier 2). The four
 activity counts on the site come from that set:
 
 | Activity | Places | Source styles folded in |
 | --- | ---: | --- |
-| Bouldering | 8,039 | `bouldering`, deep-water solo |
-| Single-Pitched Climbing | 16,129 | `sport`, `trad`, top rope |
-| Multi-Pitch Climbing | 523 | `multipitch` (OSM tag), aid |
-| Ice | 215 | `ice`, `mixed` |
+| Bouldering | 16,270 | `bouldering`, deep-water solo |
+| Single-Pitched Climbing | 22,488 | `sport`, `trad`, top rope |
+| Multi-Pitch Climbing | 514 | `multipitch` (OSM tag), aid |
+| Ice | 255 | `ice`, `mixed` |
 
 These are "areas you can do X" counts. Each area counts once per activity, so
-no count can exceed the 23,035 shown areas, and none of them is a share.
+no count can exceed the 37,260 shown areas, and none of them is a share.
 
 Two runs of `apply-spots.mjs` write byte-identical shards, meta and report.
-`reports/climbing/app-catalogue.json` records the counts and the blocked rows
-for this build.
+With the merge, attach and recovery stages fixed, two consecutive spot builds
+are also byte-identical: the merge ledger, the Mountain Project match ledger
+and the recovery report are committed inputs, so the second run has nothing to
+change. `reports/climbing/app-catalogue.json` records the counts and the
+blocked rows for this build.
 
 ## Citation tiers and weighted disciplines
 
@@ -253,8 +257,8 @@ The ingest writes the tier on every row (`row[14]`). The audit accepts either
 host as the source page and blocks a row only when neither exists. No row is
 blocked for a missing source URL any more.
 
-The rendered set is 23,035 places: 13,966 tier 1 and 9,069 tier 2, out of
-56,578 published (47,653 tier 1, 9,155 tier 2). 230 rows stay blocked: 118
+The rendered set is 37,260 places: 28,966 tier 1 and 8,294 tier 2, out of
+49,430 published (41,136 tier 1, 8,294 tier 2). 223 rows stay blocked: 111
 duplicate identity, 47 parent closure, 44 known closure, 14 synthetic source
 record, 4 no activity evidence, 3 placeholder name.
 
@@ -267,9 +271,120 @@ evidence sit at depth 1 with no parent. The rule now identifies a country by
 its kind. Every other place at depth 1 is kept; US state rows at depth 2 stay
 excluded.
 
-Multi-pitch evidence now resolves as 553 = 523 shown + 1 duplicate identity
-blocked + 29 source rows still `unconfirmed` by the export (their hierarchy is
-unresolved).
+Multi-pitch evidence resolves as 553 OSM entities: 514 shown points after the
+merge folded 9 multipitch child rows into parents that already carried the
+style, 1 duplicate identity blocked and 38 rows outside the published set.
+Multi-pitch is still OSM-only; see the named gap below.
+
+## One point per crag
+
+The catalogue used to list a sector, a sub-area, a boulder and a single problem
+beside the crag that contains them. They are now one point. The rule is in
+`scripts/climbing/merge-subareas.mjs` and is deliberately narrow and auditable:
+
+| Rule | Child | Parent | Distance | Name |
+| --- | --- | --- | ---: | --- |
+| `boulder` | kind `boulder_area` | any published place | ≤ 2,000 m | any |
+| `single_problem` | leaf, exactly 1 recorded climb | any published place | ≤ 300 m | any |
+| `sector_or_sub_area` | leaf | any published place | ≤ 300 m | normalized child name contains the parent name or is contained by it |
+
+"Leaf" means the child has no published children of its own. A merge walks up
+to the nearest surviving ancestor, so a boulder inside a sector inside a crag
+lands on the crag. The child's styles add to the survivor's weights; the
+routes are still counted, on the point a person would go to.
+
+A true parent that is a different climbing place keeps its own point. A crag
+inside a mountain is not folded unless its name is the mountain's name (or is
+contained by it) and it is a leaf within 300 m. A group row with published
+children is never folded, because it is not a sector.
+
+The merge runs after the audit as well, because the audit can unblock a parent;
+it repeats until a pass finds no merge. A parent that shares its normalized
+name and point with another row is never a merge target, so a pass cannot
+strand styles on a copy the audit may drop as a duplicate identity.
+
+Result: **7,155 rows merged into 3,441 parents** (878 sector or sub-area, 5,180
+single-problem, 1,097 boulder). Published rows fell from 56,578 to 49,430.
+Top-level areas are 7,738, three more than before because the re-audit
+unblocked six rows and three of them are roots; no root was merged. Every
+merged key, its target, rule, distance and weights are in
+`reports/climbing/merges.json`; no row is dropped silently. Two rows merged
+into a parent that a later audit pass blocked as a duplicate identity of the
+same named point; both remain recorded in the ledger.
+
+## Showing the hidden rows
+
+About 33,500 published rows never reached the site because the live doability
+manifest held no positive verdict for them. Per reason:
+
+| Reason the row was held back | Rows | What it means |
+| --- | ---: | --- |
+| `recorded_climbs_below_minimum` | 22,814 | The row has recorded climbs but fewer than five, so it never entered the live expansion batch. This is an internal batch threshold, not access evidence. |
+| `no_doability_source` | 9,397 | No exact, accepted doability page; usually only the OpenBeta UUID page, which is a client-rendered shell. |
+| `source_blocked` | 1,224 | The exact source page was rate-limited or blocked during the live run. |
+| `source_dead` | 60 | The exact source page returned 404. |
+| `no_doability_verdict_recorded` | 48 | No verdict row for the key. |
+
+A total of **5,844 of those rows were folded into a parent** by the merge rule,
+so they no longer need their own verdict. **15,508 rows were recovered** on
+exact Mountain Project area evidence, and **12,191 are still held back**:
+11,492 have no Mountain Project id at all, 385 have an id whose slug does not
+name the place, and 314 have an id that the directory lists without a slug.
+
+Recovery evidence is the Mountain Project published area sitemap: one URL per
+area, with its id and slug. A row is recovered only when its id is listed and
+the slug names the same place. All 15,508 rows recovered this way. An earlier partial pass also
+rechecked 862 exact area pages with HEAD, before the sitemap became the primary
+evidence; those rows are inside the 15,508. The verdict is written into the same
+manifest and evidence file the live verifier writes, so
+`npm run verify:doability` reproduces it through the same registry. No access
+page is invented and the gate is not removed. The per-reason and per-country
+detail is in `reports/climbing/recovery.json`.
+
+Tier-2 rows need no manifest verdict: they cite their exact OpenStreetMap
+element page, carry the "OSM only" badge and rank below a verified row. The
+build gate now ships them, which it previously did not; the client loader
+already had the rule. That is why the built site and the rendered counts
+agree at 8,294 OSM-only rows.
+
+## Mountain Project directory
+
+Mountain Project is used as a directory only: area id, name, location and area
+type. No route name, grade, description or photograph is read or stored.
+
+- `scripts/climbing/fetch-mp-directory.mjs` fetches the published XML sitemap
+  index and the 84 area sitemaps. It stores `data/climbing/mp-areas.json`:
+  **83,062 area ids and slugs**. It reads no area page.
+- `scripts/climbing/attach-mountain-project.mjs` uses the OpenBeta (CC0 1.0)
+  mirror for name, point and area type, because the sitemap has no coordinate.
+  It matches a row to a directory area only when the country is the same, the
+  normalized names are identical and the points are at most 300 m apart; one
+  id attaches to at most one row and the nearest candidate wins. A boulder-
+  typed area adds `bouldering` when our own source recorded no style; no other
+  discipline is inferred from area type.
+
+**34,992** directory areas have a mirrored name, point and type; **48,480** are
+listed without a country. **29,720** of 49,430 rows carry a Mountain Project
+id, 55 of them by this name-plus-location match (the rest came from OpenBeta).
+**53,661** directory areas have no row. `reports/climbing/mp-coverage.md` has
+the per-country table: rows, mirrored directory areas, matched, unmatched on
+our side and unmatched on theirs, plus the countries with thin coverage.
+
+### Named gap: multi-pitch and ice
+
+Multi-pitch cannot be inferred from an area type. Mountain Project does not
+publish a pitch count at area level and its directory has no multi-pitch type;
+OpenBeta has no pitch distribution either. The only evidence the catalogue
+accepts is the OpenStreetMap `climbing:multipitch` tag, and every tier-2 row
+that carries it is already shown. Multi-pitch therefore stays at 514 points
+and does not grow with the recovery.
+
+Ice grew from 215 to 255 points: the merge kept ice weights on the parent, and
+recovery exposed 57 numeric-key rows whose only missing evidence was the
+unchecked area page. The 692 ice rows still held back have no Mountain Project
+id, so no exact directory page exists for them. The next harvest must target
+OSM `climbing:ice` and `climbing:multipitch` tags and national ice inventories
+rather than Mountain Project area types.
 
 ### Approved decision: tier-2 rows do not pass the doability manifest
 
@@ -331,6 +446,8 @@ cluster holds many places, so it has no single share to draw.
 ## Known gaps
 
 - OpenBeta has no pitch distribution at area level; multi-pitch is OSM-only.
+  Mountain Project's area directory does not type multi-pitch either, so the
+  merge and the Mountain Project pass cannot close this gap.
 - The OpenBeta Parquet export has no pitch column and truncates `pathTokens`.
 - OpenBeta's raw route files are unavailable.
 - Mountain Project, theCrag and 27 Crags have no authorized bulk access here.

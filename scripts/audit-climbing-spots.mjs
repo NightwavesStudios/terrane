@@ -66,6 +66,27 @@ async function main() {
     VERIFICATION,
     `${JSON.stringify(verification, null, 2)}\n`,
   );
+  /* The catalogue-wide report keeps its climbing totals beside the same
+     published/quarantined split. A merge changes both, so both follow. */
+  const poiReportFile = "data/poi-verification-report.json";
+  try {
+    const poiReport = JSON.parse(await readFile(poiReportFile, "utf8"));
+    const climbing = poiReport.categories?.climbing;
+    if (climbing) {
+      poiReport.categories.climbing = {
+        ...climbing,
+        published: counts.published,
+        quarantined: counts.suppressed,
+        seen: counts.published + counts.suppressed,
+      };
+      await writeFile(
+        poiReportFile,
+        `${JSON.stringify(poiReport, null, 2)}\n`,
+      );
+    }
+  } catch {
+    /* A first sync may not have written the catalogue-wide report yet. */
+  }
   const verificationReport = "data/climbing-verification-report.json";
   try {
     const report = JSON.parse(await readFile(verificationReport, "utf8"));

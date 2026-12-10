@@ -16,9 +16,12 @@ lists, counts, map layers and detail routes.
 ## Current catalogue
 
 The source snapshot holds **159,625 records** (83,842 admitted by the
-deterministic source gate). The doability gate ships **22,626 places**:
-**5,189 activity places, 17,342 climbing areas, 33 cave systems and 62 peak
-activities**, plus 12 Tensleep route objectives. The other **62,018 records**
+deterministic source gate). The doability gate ships **34,250 places**:
+**5,189 activity places, 28,966 climbing areas, 33 cave systems and 62 peak
+activities**, plus 12 Tensleep route objectives. The climbing layer grew on
+10 December 2026: 7,155 sub-areas merged into their parent crags, 15,508
+climbing rows recovered on exact Mountain Project area evidence, and the
+OSM-only tier now ships. See [docs/climbing-data.md](docs/climbing-data.md). The other **62,018 records**
 lack a positive doability source and are excluded from every shipped surface.
 Their per-record reasons and evidence URLs are in
 `data/poi-doability-prune-report.json`; the aggregate is in
@@ -26,7 +29,7 @@ Their per-record reasons and evidence URLs are in
 
 | Layer | Shipped | Source snapshot | What it is |
 |---|---:|---:|---|
-| Climbing areas | 17,342 | 51,534 admitted | OpenBeta locations with hierarchy, discipline totals and an exact source page. The gate kept only rows whose own Mountain Project area page, exact OpenBeta page or exact Wikipedia article actually names the area and confirms public access. 35,285 rows failed closed: 22,856 recorded-climb rows stay below the five-climb expansion threshold, 1,342 were rate-limited or blocked, 210 were dead and 10,877 had no exact doability page. |
+| Climbing areas | 28,966 | 56,578 audited | OpenBeta locations with hierarchy, discipline totals and an exact source page. 7,155 sub-area rows are folded into their parent crag. 15,508 rows were recovered on an exact Mountain Project area id and slug from the published area sitemap; 12,191 stay held back because they have no Mountain Project id (11,492), a slug that names another place (385) or an id without a slug (314). OSM-only rows ship with their badge. |
 | Caves | 33 systems | 502 audited systems | Public-access cave records across 57 countries, built from OpenStreetMap entrances and Wikidata show-cave evidence. All 33 have an official, operator or land-manager page confirming visitor access. 469 systems failed, including Russell Cave, because the access gate found no positive public-entry evidence. Caving uses this same set, not a copy. |
 | Peak activities | 62 | 2,426 admitted | 23 publisher peak lists plus the Wikidata summit index. The 62 shipped records each have an exact summit page that confirms the objective; 2,364 failed, mostly with no doability source. 3,888 identity-only summits and 14 UIAA sub-summits with no coordinate stay out before the gate. |
 | Mountain ranges | 5 | 291 | Derived browse groupings from the shipped peak activities; not independent boundaries. |

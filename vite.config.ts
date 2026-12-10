@@ -38,11 +38,21 @@ const VERIFIED_KEYS: Record<string, Set<string>> = {
  * A catalogue shard is shipped only for records with a positive doability
  * verdict. This is the server/build half of the gate; the client loaders check
  * the same manifest again so a stale shard cannot bypass it.
+ *
+ * A climbing tier-2 row is listed from its exact OpenStreetMap element page and
+ * is shipped labelled "OSM only"; it never claims a doability verdict. The
+ * client loader applies the same rule, so a row cannot be shown twice as
+ * stricter than it is.
  */
 function gatedCatalogueRows(route: string, rows: unknown[][]): unknown[][] {
   const verified = VERIFIED_KEYS[route];
   if (!verified) return [];
-  return rows.filter((row) => verified.has(String(route === "caves" ? row[19] : row[1])));
+  if (route === "climbing-spots") {
+    return rows.filter(
+      (row) => row[10] !== 0 && (row[14] === 2 || verified.has(String(row[1]))),
+    );
+  }
+  return rows.filter((row) => verified.has(String(row[19])));
 }
 
 /**

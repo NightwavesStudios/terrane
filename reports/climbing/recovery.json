@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-10",
+  "selection": "Published tier-1 rows with no positive doability verdict and a numeric Mountain Project id. The area id must be listed in Mountain Project's published area sitemap and its slug must name the same place.",
+  "evidence": "Mountain Project published area sitemap: area id and slug only. No page body, route, grade, description or photograph is read or stored.",
+  "directory": {
+    "file": "data/climbing/mp-areas.json",
+    "count": 83062,
+    "generatedAt": "2026-12-10"
+  },
+  "hiddenBefore": 12170,
+  "heldBackByReason": {
+    "no_doability_source": 8921,
+    "recorded_climbs_below_minimum": 3078,
+    "source_blocked": 64,
+    "source_dead": 59,
+    "no_doability_verdict_recorded": 48
+  },
+  "hiddenWithMpId": 699,
+  "hiddenWithoutMpId": 11471,
+  "recovered": 0,
+  "recoveredByCountry": {},
+  "stillHeldBackWithoutMpId": 11471,
+  "stillHeldBackReasons": {
+    "no_doability_source": 8921,
+    "recorded_climbs_below_minimum": 2502,
+    "no_doability_verdict_recorded": 48
+  },
+  "failures": {
+    "name_mismatch": 385,
+    "listed_without_slug": 314
+  }
+}

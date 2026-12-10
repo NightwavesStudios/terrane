@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "source": "OpenBeta + English Wikipedia/Wikidata + admission audit",
   "method": "Every source row is classified. Published rows must be a real climbing place with a public source page (an exact Mountain Project area id or an exact Wikipedia article); known closure/private/no-access and facility/tour-product rows are blocked; numeric source-only rows stay published with the activity gap stated; unverified OpenBeta UUID rows with no per-record page are quarantined rather than shown without a citation. Verified requires an exact article title, a Wikidata point within 2 km, a non-settlement item and a climbing-area or climbable-landform category. Recorded means OpenBeta aggregates at least one climb under the area or a descendant.",
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 56808,
-    "published": 56578,
-    "blocked": 230,
+    "checked": 49653,
+    "published": 49430,
+    "blocked": 223,
     "blockedByReason": {
-      "duplicate_identity": 118,
+      "duplicate_identity": 111,
       "known_closure_or_no_access": 44,
       "no_activity_evidence": 4,
       "parent_known_closure_or_no_access": 47,
@@ -21,17 +21,17 @@
     "facilityOrTourPublished": 0,
     "knownClosureOrNoAccessPublished": 0,
     "evidenceBlocked": 4,
-    "facilityContainersRetained": 129,
+    "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "facilityContainersBlocked": 0,
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 0,
-    "accessWordingReview": 9,
+    "accessWordingReview": 8,
     "activityUnresolved": 0,
     "activityUnresolvedByReason": {},
     "samples": {
       "blockedByReason": {
-        "duplicate_identity": 118,
+        "duplicate_identity": 111,
         "known_closure_or_no_access": 44,
         "no_activity_evidence": 4,
         "parent_known_closure_or_no_access": 47,
@@ -106,14 +106,6 @@
           "labels": [
             "illegal"
           ]
-        },
-        {
-          "key": "119807201",
-          "name": "Trespass Tower",
-          "country": "United States of America",
-          "labels": [
-            "trespass"
-          ]
         }
       ],
       "activityUnresolved": {
@@ -156,16 +148,16 @@
     ]
   },
   "counts": {
-    "total": 56808,
-    "published": 56578,
-    "duplicateSuppressed": 118,
-    "verified": 461,
-    "verificationIdentities": 461,
+    "total": 49653,
+    "published": 49430,
+    "duplicateSuppressed": 111,
+    "verified": 451,
+    "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
-    "recorded": 56578,
+    "recorded": 49430,
     "activityContainers": 0,
     "sourceOnly": 0,
-    "suppressed": 230,
+    "suppressed": 223,
     "evidenceBlocked": 4,
     "admissionBlocked": 105,
     "facilityBlocked": 0,
@@ -175,20 +167,20 @@
     "noSourceUrl": 0,
     "closureBlocked": 91,
     "activityUnresolved": 0,
-    "facilityContainersRetained": 129,
+    "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 0,
-    "accessWordingReview": 9,
-    "roots": 7735,
-    "mountainProjectLinked": 34914,
-    "openBetaLinked": 47509,
-    "osmELEMENTLinked": 9069,
-    "tier1": 47509,
-    "tier2": 9069,
-    "withDisciplines": 56578,
-    "withRegion": 48116,
-    "mappedCoordinates": 56375,
-    "coarseCoordinates": 203,
+    "accessWordingReview": 8,
+    "roots": 7738,
+    "mountainProjectLinked": 29665,
+    "openBetaLinked": 41136,
+    "osmELEMENTLinked": 8294,
+    "tier1": 41136,
+    "tier2": 8294,
+    "withDisciplines": 49430,
+    "withRegion": 41706,
+    "mappedCoordinates": 49286,
+    "coarseCoordinates": 144,
     "missingCoordinates": 0,
     "countries": 68
   },
@@ -208,13 +200,13 @@
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
       "activityUnresolvedPublished": 0,
-      "facilityContainersRetained": 129,
+      "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 0,
       "reparentedChildren": 0,
       "publishedWithoutSourceUrl": 0,
       "unresolvedFacilityNames": 0,
-      "accessWordingReview": 9,
+      "accessWordingReview": 8,
       "verifiedBlocked": 0
     },
     "notes": [
@@ -229,18 +221,18 @@
     ]
   },
   "publishedClasses": {
-    "verified": 461,
-    "recorded": 56578,
+    "verified": 451,
+    "recorded": 49430,
     "activityContainers": 0,
     "sourceOnly": 0,
     "activityUnresolved": 0,
-    "blocked": 230,
+    "blocked": 223,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
   },
   "suppressed": {
     "reasons": {
-      "duplicate_identity": 118,
+      "duplicate_identity": 111,
       "known_closure_or_no_access": 44,
       "no_activity_evidence": 4,
       "parent_known_closure_or_no_access": 47,
@@ -286,7 +278,6 @@
       "107382429": "duplicate_identity",
       "107402094": "known_closure_or_no_access",
       "107477209": "known_closure_or_no_access",
-      "107596235": "duplicate_identity",
       "107618002": "duplicate_identity",
       "108142198": "known_closure_or_no_access",
       "108142202": "known_closure_or_no_access",
@@ -322,7 +313,6 @@
       "119113582": "duplicate_identity",
       "119154830": "known_closure_or_no_access",
       "120037303": "duplicate_identity",
-      "120093853": "duplicate_identity",
       "120459417": "duplicate_identity",
       "121240008": "duplicate_identity",
       "121877312": "placeholder_name",
@@ -398,7 +388,6 @@
       "ob72f2752d0034": "known_closure_or_no_access",
       "ob7567ed31e638": "duplicate_identity",
       "ob7a95cfcf1b3b": "duplicate_identity",
-      "ob7b9130d9b9e1": "duplicate_identity",
       "ob7bcdf219c504": "duplicate_identity",
       "ob7bdd304f0ac5": "duplicate_identity",
       "ob7e4680f2d42c": "duplicate_identity",
@@ -410,14 +399,12 @@
       "ob8cae6cf15850": "synthetic_source_record",
       "ob8d5cf03163fa": "known_closure_or_no_access",
       "ob8e229fc9ba7c": "parent_known_closure_or_no_access",
-      "ob8ea3fe1cab7a": "duplicate_identity",
       "ob90fc213d2c74": "duplicate_identity",
       "ob924312e3abac": "duplicate_identity",
       "ob92b24ce3bada": "duplicate_identity",
       "ob969e1db839b3": "parent_known_closure_or_no_access",
       "ob9995eb1bc7a0": "duplicate_identity",
       "ob9a86a5cacfde": "duplicate_identity",
-      "ob9e1074719792": "duplicate_identity",
       "ob9fa1f34e3f7c": "duplicate_identity",
       "oba15db8209836": "duplicate_identity",
       "oba396cbcadb1b": "duplicate_identity",
@@ -427,7 +414,6 @@
       "oba681b57dc3a1": "duplicate_identity",
       "oba727fe9afac8": "no_activity_evidence",
       "oba7c2eb46d27e": "duplicate_identity",
-      "oba9003bdc073f": "duplicate_identity",
       "oba9c17b1e7123": "no_activity_evidence",
       "obb056c10a3516": "duplicate_identity",
       "obb1dee1cdf62a": "duplicate_identity",
@@ -440,7 +426,6 @@
       "obbd6e44db27c3": "duplicate_identity",
       "obbee25af2dae7": "known_closure_or_no_access",
       "obbf4373cc2f22": "duplicate_identity",
-      "obc03b37b705ed": "duplicate_identity",
       "obc19e23203117": "parent_known_closure_or_no_access",
       "obc68bc3035336": "duplicate_identity",
       "obc72287c2e25c": "duplicate_identity",
@@ -480,14 +465,14 @@
       "obfde91645175d": "duplicate_identity"
     },
     "byCountry": {
-      "United States of America": 103,
+      "United States of America": 101,
       "Switzerland": 69,
-      "Canada": 41,
-      "Austria": 9,
-      "Italy": 2,
+      "Canada": 39,
+      "Austria": 7,
       "Norway": 2,
       "Czechia": 1,
       "France": 1,
+      "Italy": 1,
       "South Africa": 1,
       "Spain": 1
     },
@@ -815,7 +800,7 @@
     ]
   },
   "duplicates": {
-    "suppressed": 118,
+    "suppressed": 111,
     "publishedGroups": 0,
     "samples": [
       {
@@ -885,12 +870,6 @@
         "survivorName": "Masso 25 Deliverance"
       },
       {
-        "key": "ob7b9130d9b9e1",
-        "name": "Trans",
-        "survivorKey": "ob3d09b9c139a6",
-        "survivorName": "Trans"
-      },
-      {
         "key": "obe2846ee1c764",
         "name": "Masso 11 Rah Plats Plats",
         "survivorKey": "ob1525f19df90c",
@@ -927,16 +906,22 @@
         "survivorName": "Selection Door"
       },
       {
-        "key": "ob8ea3fe1cab7a",
-        "name": "Klettergarten Nofels: Hauptwand",
-        "survivorKey": "ob22fcc263b234",
-        "survivorName": "Klettergarten Nofels: Hauptwand"
-      },
-      {
         "key": "114071643",
         "name": "Crane, The",
         "survivorKey": "ob449373c3dc3b",
         "survivorName": "Crane, The"
+      },
+      {
+        "key": "ob569c4fc3d02e",
+        "name": "Jim's nook trav's",
+        "survivorKey": "ob6a4855f9e4af",
+        "survivorName": "Jim's nook trav's"
+      },
+      {
+        "key": "ob924312e3abac",
+        "name": "Autopilot",
+        "survivorKey": "ob6ffd937d10c3",
+        "survivorName": "Autopilot"
       }
     ],
     "note": "Same normalized name at the same point, regardless of parent or kind. The strongest record survives and children of a suppressed row are reparented; identity duplicates are never counted as published places."
@@ -1062,10 +1047,10 @@
         "article": "Franklin Butte"
       },
       {
-        "key": "114423617",
-        "name": "Big Kangaroo",
+        "key": "ob1d8496a1356c",
+        "name": "Point Mugu",
         "country": "United States of America",
-        "article": "Big Kangaroo"
+        "article": "Point Mugu"
       }
     ],
     "blocked": []

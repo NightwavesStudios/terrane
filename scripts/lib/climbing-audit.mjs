@@ -198,6 +198,13 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
   const records = verification?.records ?? {};
   const verificationKeys = Object.keys(records);
   const sourceRows = rows.map((row) => row.slice(0, 10));
+  /* Fields 15-16 carry the Mountain Project directory attachment. They are
+     not audit inputs, but a re-audit must not drop them. */
+  const extrasByKey = new Map(
+    rows
+      .filter((row) => row.length > 15)
+      .map((row) => [row[1], [row[15] ?? null, row[16] ?? null]]),
+  );
   /* The OpenBeta area page the sync attached to a synthetic-key row. Older
      shards have no such field; the audit then keeps the row only if it is
      independently verified or has a numeric Mountain Project id. */
@@ -360,6 +367,7 @@ export function auditClimbingRows(rows, verification, { today } = {}) {
       recorded ? 1 : 0,
       sourcePageByKey.get(key) ?? null,
       tierByKey.get(key) ?? null,
+      ...(extrasByKey.get(key) ?? [null, null]),
     ];
   });
 

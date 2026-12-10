@@ -162,6 +162,8 @@ export interface ClimbingSpot {
   /** Sourced climbing styles with at least one recorded climb, highest first. */
   disciplines: SpotDisciplineCount[];
   mountainProjectId: string | null;
+  /** Mountain Project area type: area, crag or boulder area. */
+  mountainProjectType?: string | null;
   mountainProjectUrl: string;
   /** Exact OpenBeta area page for a row without a Mountain Project id. */
   openBetaUrl: string | null;
@@ -194,6 +196,8 @@ type RawSpot = [
   hasRecorded: 0 | 1,
   openBetaUrl?: string | null,
   sourceTier?: 1 | 2 | null,
+  mpId?: string | null,
+  mpAreaType?: string | null,
 ];
 
 const DATA_ROOT = "/data/climbing-spots";
@@ -284,6 +288,8 @@ function toSpot(row: RawSpot): ClimbingSpot {
     hasRecorded,
     openBetaUrl,
     sourceTier,
+    mpId,
+    mpAreaType,
   ] = row;
   /* Keep the URL derived from the source name so existing links keep working;
      only the label shown on screen is decoded. */
@@ -332,8 +338,16 @@ function toSpot(row: RawSpot): ClimbingSpot {
     parentKey,
     childBuckets,
     disciplines: parsedDisciplines,
-    mountainProjectId: /^\d+$/.test(key) ? key : null,
-    mountainProjectUrl: mountainProjectUrl(name, key),
+    mountainProjectId:
+      /^\d+$/.test(key) ? key : typeof mpId === "string" ? mpId : null,
+    mountainProjectType:
+      typeof mpAreaType === "string" && mpAreaType.length > 0
+        ? mpAreaType
+        : null,
+    mountainProjectUrl: mountainProjectUrl(
+      name,
+      /^\d+$/.test(key) ? key : typeof mpId === "string" ? mpId : key,
+    ),
     openBetaUrl:
       typeof openBetaUrl === "string" &&
       /^https:\/\/openbeta\.io\/area\/[0-9a-f-]{36}$/i.test(openBetaUrl)

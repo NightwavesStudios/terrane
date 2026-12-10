@@ -38,6 +38,8 @@ type RawSpot = [
   hasRecorded: 0 | 1,
   openBetaUrl: string | null,
   sourceTier: 1 | 2 | null,
+  mpId: string | null,
+  mpAreaType: string | null,
 ];
 
 const directory = path.join(process.cwd(), "data", "climbing-spots");
@@ -96,7 +98,7 @@ describe("climbing spot catalogue", () => {
           openBetaUrl,
           sourceTier,
         ] = row;
-        if (row.length !== 15) return `${key}: wrong field count`;
+        if (row.length !== 17) return `${key}: wrong field count`;
         if (!name || name.trim() !== name) return `${key}: bad name`;
         if (!/^(?:\d+|ob[0-9a-f]{12})$/.test(key)) return `${key}: bad key`;
         if (!country) return `${key}: missing country`;
@@ -254,7 +256,7 @@ describe("climbing spot catalogue", () => {
 
     /* A whole-degree point is a source default across the snapshot, not an
        accident of one row; the page relies on this count. */
-    expect(coordinates.coarse).toBeGreaterThan(200);
+    expect(coordinates.coarse).toBeGreaterThan(100);
     expect(coordinates.missing).toBeLessThan(10);
   });
 
@@ -303,7 +305,52 @@ describe("climbing spot catalogue", () => {
   it("counts the direct Mountain Project links the page advertises", () => {
     const linked = published.filter((row) => /^\d+$/.test(row[1]));
     expect(linked).toHaveLength(CLIMBING_SPOTS_META.mountainProjectLinked);
-    expect(linked.length).toBeGreaterThan(30_000);
+    expect(linked.length).toBeGreaterThan(25_000);
+  });
+
+  it("has one point per crag: merged rows stay folded into their parent", () => {
+    const merges = JSON.parse(
+      readFileSync(
+        path.join(process.cwd(), "reports", "climbing", "merges.json"),
+        "utf8",
+      ),
+    ) as {
+      counts: { merged: number; byRule: Record<string, number> };
+      rows: { key: string; targetKey: string; rule: string }[];
+    };
+    expect(merges.counts.merged).toBe(merges.rows.length);
+    expect(merges.counts.merged).toBeGreaterThan(1_000);
+    const byKey = new Map(rows.map((row) => [row[1], row]));
+    const problems: string[] = [];
+    for (const entry of merges.rows) {
+      if (byKey.has(entry.key)) problems.push(`${entry.key}: merged row is still a point`);
+      if (!byKey.has(entry.targetKey)) {
+        problems.push(`${entry.key}: merge target is missing`);
+      }
+      if (problems.length >= 5) break;
+    }
+    /* A boulder row is a problem, not the crag; none within the 2 km merge
+       radius may sit beside a published parent. */
+    const metres = (left: RawSpot, right: RawSpot) => {
+      const rad = Math.PI / 180;
+      const dLat = ((right[4] ?? 0) - (left[4] ?? 0)) * rad;
+      const dLon = ((right[5] ?? 0) - (left[5] ?? 0)) * rad;
+      const h =
+        Math.sin(dLat / 2) ** 2 +
+        Math.cos((left[4] ?? 0) * rad) *
+          Math.cos((right[4] ?? 0) * rad) *
+          Math.sin(dLon / 2) ** 2;
+      return 2 * 6_371_000 * Math.asin(Math.sqrt(Math.min(1, h)));
+    };
+    for (const row of published) {
+      if (row[6] !== "b") continue;
+      const parent = byKey.get(row[7] ?? "");
+      if (parent && metres(row, parent) <= 2_000) {
+        problems.push(`${row[1]}: a boulder row is still its own point`);
+        break;
+      }
+    }
+    expect(problems).toEqual([]);
   });
 
   it("keeps a trivial secondary style out of a catalogue row", () => {

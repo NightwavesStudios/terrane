@@ -63,8 +63,7 @@ enter the live expansion batch; smaller rows remain in the audit with
 ## Source totals and shipped totals
 
 These are the deterministic source-admission totals beside the doability-gated
-set the app renders. **22,626** records ship: 5,189 activity places, 17,342
-climbing areas, 33 cave systems and 62 peak activities. The other 62,018
+set the app renders. **34,250** records ship: 5,189 activity places, 28,966 climbing areas, 33 cave systems and 62 peak activities. The other 62,018
 source records failed the gate and are absent from every shipped surface, not
 labelled and left visible.
 
@@ -82,14 +81,14 @@ labelled and left visible.
 | Mountain discovery queue | **0 published** / 350 candidates | Wikidata | CC0 1.0 | 30 Nov 2026 |
 | Community places | Pending moderation | Contributor public URL | CC0 1.0 | On submission |
 
-The **shipped map total** is **22,626**:
+The **shipped map total** is **34,252**:
 
 ```
-17,342 climbing areas
+28,966 climbing areas
 + 5,189 activity places
 +    33 caves
 +    62 peak activities
-= 22,626
+= 34,250
 ```
 
 The source-admission report still counts **83,842 accepted records** (including
@@ -478,6 +477,14 @@ are excluded from the map's "All outdoor places" total. A range label disappears
 when fewer than two published peaks carry it; it is not a separate record.
 
 ## Climbing areas
+
+> **10 December 2026:** the app catalogue merged 7,155 sub-areas, boulders and
+> single-problem rows into their parent crags and recovered 15,508 rows on an
+> exact Mountain Project area id and slug from the published area sitemap. The
+> app now shows **37,260** climbing points: 28,966 verified tier 1 and 8,294
+> OSM-only. The source-admission figures below describe the 7 December snapshot
+> before those passes. The rule and the per-reason recovery are in
+> [`docs/climbing-data.md`](docs/climbing-data.md).
 
 | Field | Source and collection |
 |---|---|

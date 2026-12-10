@@ -268,10 +268,10 @@ describe("rendered climbing discovery", () => {
         value.toLocaleString("en-US"),
       );
     };
-    expectCount("Bouldering", 8_039);
-    expectCount("Single-Pitched Climbing", 16_129);
-    expectCount("Multi-Pitch Climbing", 523);
-    expectCount("Ice", 215);
+    expectCount("Bouldering", 16_270);
+    expectCount("Single-Pitched Climbing", 22_488);
+    expectCount("Multi-Pitch Climbing", 514);
+    expectCount("Ice", 255);
 
     /* The panel states the badge rule in the same view. */
     expect(page.textContent).toContain("OSM only badge");
