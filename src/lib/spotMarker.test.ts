@@ -3,8 +3,9 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { spotSlices } from "./climbingActivities";
 import {
-  CLIMBING_MARKER_COLORS,
-  CLIMBING_MARKER_FALLBACK,
+  CLIMBING_MARKER_COLOR,
+  CLIMBING_MARKER_SHADES,
+  climbingMarkerShade,
   spotMarkerBackground,
   spotMarkerColor,
   spotMarkerIconKey,
@@ -70,19 +71,27 @@ function styles(row: RawSpot) {
 }
 
 describe("climbing marker colours", () => {
-  it("gives each of the four disciplines its own fixed colour", () => {
-    expect(Object.values(CLIMBING_MARKER_COLORS)).toEqual([
-      "#e69f00",
-      "#56b4e9",
-      "#009e73",
-      "#cc79a7",
-    ]);
-    expect(spotMarkerColor("bouldering")).toBe("#e69f00");
-    expect(spotMarkerColor("single-pitch-climbing")).toBe("#56b4e9");
-    expect(spotMarkerColor("multi-pitch-climbing")).toBe("#009e73");
-    expect(spotMarkerColor("ice-climbing")).toBe("#cc79a7");
-    /* A style outside the four keeps the neutral climbing colour. */
-    expect(spotMarkerColor("alpine-climbing")).toBe(CLIMBING_MARKER_FALLBACK);
+  it("gives every climbing discipline the one climbing colour", () => {
+    expect(CLIMBING_MARKER_COLOR).toBe("#e39b73");
+    for (const discipline of [
+      "bouldering",
+      "single-pitch-climbing",
+      "multi-pitch-climbing",
+      "ice-climbing",
+      /* A style outside the four is still a climbing place. */
+      "alpine-climbing",
+    ]) {
+      expect(spotMarkerColor(discipline)).toBe(CLIMBING_MARKER_COLOR);
+    }
+    /* A split marker repeats that one colour in shades, heaviest first, so a
+       place never changes family when it records a second discipline. */
+    expect(CLIMBING_MARKER_SHADES[0]).toBe(CLIMBING_MARKER_COLOR);
+    expect(new Set(CLIMBING_MARKER_SHADES).size).toBe(
+      CLIMBING_MARKER_SHADES.length,
+    );
+    expect(climbingMarkerShade(0)).toBe(CLIMBING_MARKER_COLOR);
+    /* More slices than shades keeps the climbing colour, never a new one. */
+    expect(climbingMarkerShade(99)).toBe(CLIMBING_MARKER_COLOR);
   });
 });
 
@@ -91,12 +100,10 @@ describe("climbing marker segments", () => {
     const segments = spotMarkerSegments([{ id: "ice", count: 12 }]);
     expect(segments).toHaveLength(1);
     expect(segments[0].key).toBe("ice-climbing");
-    expect(segments[0].color).toBe(CLIMBING_MARKER_COLORS["ice-climbing"]);
+    expect(segments[0].color).toBe(CLIMBING_MARKER_COLOR);
     expect(segments[0].percent).toBe(100);
     expect(spotMarkerLead(segments)).toBe("ice-climbing");
-    expect(spotMarkerBackground(segments)).toBe(
-      CLIMBING_MARKER_COLORS["ice-climbing"],
-    );
+    expect(spotMarkerBackground(segments)).toBe(CLIMBING_MARKER_COLOR);
   });
 
   it("splits a two-discipline place in the right proportions", () => {
@@ -110,9 +117,10 @@ describe("climbing marker segments", () => {
       "bouldering",
       "single-pitch-climbing",
     ]);
+    /* Two disciplines are two shades of the one climbing colour. */
     expect(segments.map((segment) => segment.color)).toEqual([
-      CLIMBING_MARKER_COLORS.bouldering,
-      CLIMBING_MARKER_COLORS["single-pitch-climbing"],
+      climbingMarkerShade(0),
+      climbingMarkerShade(1),
     ]);
     expect(segments[0].share).toBeCloseTo(50 / 52, 10);
     expect(segments[1].share).toBeCloseTo(2 / 52, 10);
@@ -123,7 +131,7 @@ describe("climbing marker segments", () => {
        numbers are the true weights, so the arc is 50/52 of the circle. */
     expect(spotMarkerIconKey(segments)).toBe("spot-marker-bs/50-2");
     expect(spotMarkerBackground(segments)).toBe(
-      "conic-gradient(#e69f00 0% 96.1538%, #56b4e9 96.1538% 100%)",
+      "conic-gradient(#e39b73 0% 96.1538%, #f8dcc8 96.1538% 100%)",
     );
   });
 
@@ -140,7 +148,7 @@ describe("climbing marker segments", () => {
     expect(segments[0].percent).toBe(99.8);
     expect(spotMarkerIconKey(segments)).toBe("spot-marker-si/399-1");
     expect(spotMarkerBackground(segments)).toBe(
-      "conic-gradient(#56b4e9 0% 99.75%, #cc79a7 99.75% 100%)",
+      "conic-gradient(#e39b73 0% 99.75%, #f8dcc8 99.75% 100%)",
     );
   });
 
@@ -174,7 +182,7 @@ describe("the marker split equals the place pie split", () => {
       marker.forEach((segment, index) => {
         expect(segment.share).toBe(pie[index].share);
         expect(segment.weight).toBe(pie[index].weight);
-        expect(segment.color).toBe(spotMarkerColor(pie[index].key));
+        expect(segment.color).toBe(climbingMarkerShade(index));
         expect(segment.percent).toBe(Math.round(segment.share * 1000) / 10);
       });
       if (marker.length > 1) {

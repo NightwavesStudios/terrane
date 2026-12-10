@@ -1,5 +1,6 @@
 // @vitest-environment jsdom
 import { describe, expect, it, vi } from "vitest";
+import { climbingMarkerShade } from "../lib/spotMarker";
 import { spotMarkerImage } from "./spotMarkerIcon";
 
 /**
@@ -62,7 +63,11 @@ describe("split marker image", () => {
   it("draws one wedge per discipline, in the marker's own order", () => {
     const wedges = stubCanvas();
     expect(spotMarkerImage("spot-marker-bs/50-2")).not.toBeNull();
-    expect(wedges.map((wedge) => wedge.color)).toEqual(["#e69f00", "#56b4e9"]);
+    /* One climbing colour, split into its first two shades: not two families. */
+    expect(wedges.map((wedge) => wedge.color)).toEqual([
+      climbingMarkerShade(0),
+      climbingMarkerShade(1),
+    ]);
     const total = wedges.reduce((sum, wedge) => sum + wedge.sweep, 0);
     expect(total).toBeCloseTo(Math.PI * 2, 6);
     expect(wedges[0].sweep / total).toBeCloseTo(50 / 52, 10);
@@ -73,9 +78,9 @@ describe("split marker image", () => {
     const wedges = stubCanvas();
     expect(spotMarkerImage("spot-marker-smx/2-1-1")).not.toBeNull();
     expect(wedges.map((wedge) => wedge.color)).toEqual([
-      "#56b4e9",
-      "#009e73",
-      "#e39b73",
+      climbingMarkerShade(0),
+      climbingMarkerShade(1),
+      climbingMarkerShade(2),
     ]);
     const total = wedges.reduce((sum, wedge) => sum + wedge.sweep, 0);
     expect(

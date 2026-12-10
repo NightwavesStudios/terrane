@@ -39,8 +39,7 @@ import {
 } from "../lib/climbingActivities";
 import {
   CLIMBING_LAYER_COLORS,
-  CLIMBING_MARKER_COLORS,
-  CLIMBING_MARKER_DISCIPLINES,
+  CLIMBING_MARKER_COLOR,
 } from "../lib/spotMarker";
 import { loadAlpineObjectives, type AlpineObjective } from "../lib/alpine";
 import { loadFerrataRoutes, type FerrataRoute } from "../lib/ferrata";
@@ -123,24 +122,24 @@ function count(value: number): string {
 }
 
 /**
- * The four marker colours. A split marker shows how much of a place each
- * discipline holds, so the legend names the colours the map draws in.
+ * The marker key: one climbing colour for every climbing place, plus the two
+ * catalogue layers that keep a colour of their own. A place in more than one
+ * discipline is one split marker of shades, so no discipline has a colour to
+ * list here; the place's own page names them.
  */
 function ClimbingMarkerLegend() {
   return (
     <div className="climbing-legend" role="group" aria-label="Map marker colours">
       <span className="climbing-legend__title">Marker colours</span>
       <ul className="climbing-legend__list">
-        {CLIMBING_MARKER_DISCIPLINES.map((discipline) => (
-          <li key={discipline}>
-            <span
-              className="climbing-legend__dot"
-              style={{ background: CLIMBING_MARKER_COLORS[discipline] }}
-              aria-hidden="true"
-            />
-            {activityLabel(discipline)}
-          </li>
-        ))}
+        <li>
+          <span
+            className="climbing-legend__dot"
+            style={{ background: CLIMBING_MARKER_COLOR }}
+            aria-hidden="true"
+          />
+          Climbing
+        </li>
         <li>
           <span
             className="climbing-legend__dot"
@@ -159,9 +158,9 @@ function ClimbingMarkerLegend() {
         </li>
       </ul>
       <p className="climbing-legend__note">
-        One discipline is one solid dot. More than one is drawn split, in the
-        same shares as that place's own pie. Ferrata routes and alpine
-        objectives are always a single point of their own.
+        One climbing place is one colour, whatever its disciplines. A place in
+        two or three is one marker split into shades of it; its page lists the
+        disciplines and their shares.
       </p>
     </div>
   );

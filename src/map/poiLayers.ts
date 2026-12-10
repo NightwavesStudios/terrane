@@ -2,9 +2,7 @@ import type { GeoJSONSource, Map as MapLibreMap } from "maplibre-gl";
 import type { Units } from "../lib/format";
 import {
   CLIMBING_LAYER_COLORS,
-  CLIMBING_MARKER_COLORS,
-  CLIMBING_MARKER_DISCIPLINES,
-  CLIMBING_MARKER_FALLBACK,
+  CLIMBING_MARKER_COLOR,
 } from "../lib/spotMarker";
 import { ACTIVITY_GROUP_DEFINITIONS } from "../types/activity";
 import { POI_CATEGORIES, type PoiFeature } from "./poiFeatures";
@@ -50,7 +48,7 @@ export const POI_LAYERS = [
 export const POI_CLUSTER_LAYERS = [POI_CLUSTERS, POI_CLUSTER_PIE] as const;
 
 /** Places closer than this many screen pixels share one group. */
-const POI_CLUSTER_RADIUS = 48;
+const POI_CLUSTER_RADIUS = 24;
 /** From this zoom up every place is drawn as its own dot. */
 export const POI_CLUSTER_MAX_ZOOM = 12;
 
@@ -58,27 +56,14 @@ const ACTIVITY_COLORS = Object.fromEntries(
   ACTIVITY_GROUP_DEFINITIONS.map((group) => [group.id, group.color]),
 ) as Record<string, string>;
 
-/* The solid marker colour of a one-discipline spot. The four colours live in
-   `lib/spotMarker`, so the map, the legend, the card and the page read one
-   list; a spot whose styles fold into none of the four keeps the climbing
-   category colour instead of inventing a fifth discipline. */
-const SPOT_LEAD_COLOR = [
-  "match",
-  ["get", "lead"],
-  ...CLIMBING_MARKER_DISCIPLINES.flatMap((discipline) => [
-    discipline,
-    CLIMBING_MARKER_COLORS[discipline],
-  ]),
-  CLIMBING_MARKER_FALLBACK,
-] as unknown as never;
-
-/* A climbing point keeps its discipline colour; every other place uses its
-   category colour. One colour rule for a lone dot at every zoom. */
+/* Every climbing place is one colour. A place in several disciplines is one
+   split marker of shades of that colour, so no discipline owns a colour and
+   the legend has nothing to list but the family. */
 const POI_POINT_COLOR = [
   "match",
   ["get", "category"],
   "spot",
-  SPOT_LEAD_COLOR,
+  CLIMBING_MARKER_COLOR,
   "ferrata",
   CLIMBING_LAYER_COLORS.ferrata,
   "alpine",
@@ -234,11 +219,20 @@ export function ensurePoiLayers(
         11,
       ],
       "text-allow-overlap": true,
+      /* Where two groups touch, the larger one draws its number last, so the
+         big count stays readable and the small one gives way. */
+      "symbol-sort-key": ["get", "point_count"],
     },
-    paint: { "text-color": "#05070c" },
+    /* A halo keeps a number legible where two groups touch, as they can on a
+       crowded range at world zoom. */
+    paint: {
+      "text-color": "#05070c",
+      "text-halo-color": "rgba(247, 244, 236, 0.65)",
+      "text-halo-width": 1.4,
+    },
   });
 
-  /* One discipline is one solid circle in that discipline's colour; every
+  /* One climbing place is one solid circle in the one climbing colour; every
      other family uses its category colour. The radius is the same at every
      zoom, so two lone places never look like different kinds of place. */
   map.addLayer({
@@ -256,9 +250,10 @@ export function ensurePoiLayers(
     },
   });
 
-  /* More than one climbing discipline is one generated pie image per share
-     split, asked for by name the first time it is drawn. The size stays in the
-     same class as a solid dot. */
+  /* More than one climbing discipline is still one place: one generated pie
+     image per share split, in shades of the climbing colour, asked for by name
+     the first time it is drawn. The size stays in the same class as a solid
+     dot. */
   map.addLayer({
     id: POI_SPLIT_POINTS,
     type: "symbol",

@@ -2,21 +2,9 @@ import type { ActivityId } from "../types/activity";
 import { spotSlices } from "./climbingActivities";
 
 /**
- * The four climbing disciplines a map marker can paint, and their colours.
- *
- * The colours are four entries of the Okabe–Ito palette, chosen because a
- * reader with any common colour-vision deficiency can still tell them apart
- * (protanopia, deuteranopia and tritanopia are all covered by that palette).
- * They are also light enough to read on the blue-hour basemap:
- *
- *   bouldering    #e69f00  amber
- *   single-pitch  #56b4e9  sky blue
- *   multi-pitch   #009e73  green
- *   ice           #cc79a7  pink
- *
- * Anything a spot records outside these four (the source's `alpine` and `snow`
- * styles fold into the site's alpine activity) keeps the neutral climbing
- * colour, so an uncoloured wedge never pretends to be one of the four.
+ * The four climbing disciplines a place can record. They keep their names and
+ * their order, because the place page lists them and a marker's slices follow
+ * that order. They no longer have a colour each.
  */
 export const CLIMBING_MARKER_DISCIPLINES = [
   "bouldering",
@@ -28,21 +16,36 @@ export const CLIMBING_MARKER_DISCIPLINES = [
 export type ClimbingMarkerDiscipline =
   (typeof CLIMBING_MARKER_DISCIPLINES)[number];
 
-export const CLIMBING_MARKER_COLORS: Record<ClimbingMarkerDiscipline, string> = {
-  bouldering: "#e69f00",
-  "single-pitch-climbing": "#56b4e9",
-  "multi-pitch-climbing": "#009e73",
-  "ice-climbing": "#cc79a7",
-};
-
-/** The climbing category's own colour: a style outside the four, or none. */
-export const CLIMBING_MARKER_FALLBACK = "#e39b73";
+/**
+ * The one climbing colour. Every climbing place draws in it, on the map and in
+ * a group pie.
+ */
+export const CLIMBING_MARKER_COLOR = "#e39b73";
 
 /**
- * The two catalogue layers beside the four spot disciplines. Both are
- * separate Okabe–Ito colours, distinct from the four above and from the
- * neutral: a ferrata route and an alpine objective never borrow a crag's
- * colour, because each is its own point.
+ * The shades a split marker uses: the climbing colour first, then a lighter and
+ * a darker one. A place with two disciplines is one marker of two slices, and a
+ * place with three or four is one marker of that many slices — never one
+ * marker per discipline. The shades keep the marker one colour at a glance, so
+ * no legend has to name six of them; the place's page names its disciplines and
+ * their shares.
+ */
+export const CLIMBING_MARKER_SHADES = [
+  CLIMBING_MARKER_COLOR,
+  "#f8dcc8",
+  "#a05a32",
+  "#fdf0e6",
+] as const;
+
+/** The shade of one slice of a split marker, by its position. */
+export function climbingMarkerShade(index: number): string {
+  return CLIMBING_MARKER_SHADES[index] ?? CLIMBING_MARKER_COLOR;
+}
+
+/**
+ * The two catalogue layers beside the crags. Both keep their own colour: a
+ * ferrata route and an alpine objective are their own points, not a crag, and
+ * the group pie shows them beside the climbing colour.
  */
 export const CLIMBING_LAYER_COLORS = {
   ferrata: "#0072b2",
@@ -73,25 +76,17 @@ export interface MarkerSegment {
   percent: number;
 }
 
-/** The colour of one activity on a marker, card or pie. */
-export function spotMarkerColor(key: string): string {
-  return (
-    CLIMBING_MARKER_COLORS[key as ClimbingMarkerDiscipline] ??
-    CLIMBING_MARKER_FALLBACK
-  );
+/**
+ * The colour of one climbing activity. Every discipline answers with the one
+ * climbing colour; a slice's shade comes from its position in the marker.
+ */
+export function spotMarkerColor(_key: string): string {
+  return CLIMBING_MARKER_COLOR;
 }
 
 /** The short code the icon id uses for one activity. */
 export function spotMarkerCode(key: string): string {
   return MARKER_CODES[key as ClimbingMarkerDiscipline] ?? OTHER_CODE;
-}
-
-/** The colour for a code used in a generated marker icon id. */
-export function spotMarkerCodeColor(code: string): string {
-  const discipline = CLIMBING_MARKER_DISCIPLINES.find(
-    (key) => MARKER_CODES[key] === code,
-  );
-  return discipline ? CLIMBING_MARKER_COLORS[discipline] : CLIMBING_MARKER_FALLBACK;
 }
 
 /** One rounding at the end, in percent, for the printed legend. */
@@ -110,9 +105,9 @@ export function sharePercent(share: number): number {
 export function spotMarkerSegments(
   styles: Iterable<{ id: string; count: number }>,
 ): MarkerSegment[] {
-  return spotSlices(styles).map((slice) => ({
+  return spotSlices(styles).map((slice, index) => ({
     key: slice.key,
-    color: spotMarkerColor(slice.key),
+    color: climbingMarkerShade(index),
     weight: slice.weight,
     share: slice.share,
     percent: sharePercent(slice.share),
@@ -153,7 +148,7 @@ export function spotMarkerIconKey(segments: readonly MarkerSegment[]): string {
 export function spotMarkerBackground(
   segments: readonly MarkerSegment[],
 ): string {
-  if (!segments.length) return CLIMBING_MARKER_FALLBACK;
+  if (!segments.length) return CLIMBING_MARKER_COLOR;
   if (segments.length === 1) return segments[0].color;
   let cursor = 0;
   const stops = segments.map((segment) => {

@@ -1,5 +1,8 @@
 import { ACTIVITY_GROUP_DEFINITIONS } from "../types/activity";
-import { CLIMBING_LAYER_COLORS } from "../lib/spotMarker";
+import {
+  CLIMBING_LAYER_COLORS,
+  CLIMBING_MARKER_COLOR,
+} from "../lib/spotMarker";
 import { POI_CATEGORIES, type PoiCategory } from "./poiFeatures";
 
 /**
@@ -31,7 +34,7 @@ const CATEGORY_COLORS = Object.fromEntries(
 ) as Record<string, string>;
 
 CATEGORY_COLORS.peak = "#cfe6d5";
-CATEGORY_COLORS.spot = "#e39b73";
+CATEGORY_COLORS.spot = CLIMBING_MARKER_COLOR;
 CATEGORY_COLORS.cave = "#b9a7e6";
 CATEGORY_COLORS.ferrata = CLIMBING_LAYER_COLORS.ferrata;
 CATEGORY_COLORS.alpine = CLIMBING_LAYER_COLORS.alpine;

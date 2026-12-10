@@ -1,13 +1,13 @@
-import { SPOT_MARKER_PREFIX, spotMarkerCodeColor } from "../lib/spotMarker";
+import { SPOT_MARKER_PREFIX, climbingMarkerShade } from "../lib/spotMarker";
 
 export { SPOT_MARKER_PREFIX };
 
 /**
  * Split markers for climbing spots.
  *
- * The spot layers are separate clustered GeoJSON sources, and a single-discipline
- * place is still one circle in its discipline colour. A place with more than one
- * discipline cannot be drawn as a circle, so its marker is a small pie image,
+ * A single-discipline place is one circle in the one climbing colour. A place
+ * with more than one discipline is still one place, so its marker is a small
+ * pie image of that many shades of the same colour,
  * generated the first time MapLibre asks for that exact share split — the same
  * technique the world-view cluster pies already use. Nothing is pre-rendered:
  * a split that never comes into view never becomes an image, so thousands of
@@ -82,7 +82,7 @@ export function spotMarkerImage(id: string): ImageData | null {
   drawMarker(
     context,
     size,
-    codes.map((code) => spotMarkerCodeColor(code)),
+    codes.map((_, index) => climbingMarkerShade(index)),
     percents,
   );
   return context.getImageData(0, 0, size, size);

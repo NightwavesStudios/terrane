@@ -604,24 +604,19 @@ Current counts and shares are in `reports/climbing/app-catalogue.json`.
 
 ## Marker colours
 
-A climbing point on the map is drawn in one colour per discipline it records.
-The four colours are four entries of the Okabe–Ito colour-blind safe palette,
-chosen to stay distinct under protanopia, deuteranopia and tritanopia and to
-read on the blue-hour basemap:
+Every climbing place on the map is drawn in one colour, `#e39b73`. Disciplines
+have no colour of their own, so the marker key lists the climbing family once.
+Via ferrata routes (`#0072b2`) and alpine objectives (`#f0e442`) keep a colour
+each: they are their own catalogues, not crags, and a group pie shows them beside
+the climbing colour. A group never splits climbing into disciplines.
 
-| Discipline | Colour |
-| --- | --- |
-| Bouldering | `#e69f00` amber |
-| Single-Pitched Climbing | `#56b4e9` sky blue |
-| Multi-Pitch Climbing | `#009e73` green |
-| Ice | `#cc79a7` pink |
-
-A spot with one discipline is a solid dot in that colour. A spot with more than
-one is split into wedges by the same weights, and in the same order, as its own
-pie: `src/lib/spotMarker.ts` calls `spotSlices` and does no weighting of its
-own, and the place card and place page paint the same segments. A style outside
-the four (the source's `alpine` and `snow`) keeps the neutral climbing colour
-`#e39b73`.
+A spot with one discipline is a solid dot in that colour. A spot with two or
+three is still one place, drawn as one marker of that many shades of the same
+colour, in the same weights and the same order as its own pie:
+`src/lib/spotMarker.ts` calls `spotSlices` and does no weighting of its own, and
+the place card and place page paint the same segments. The disciplines are named
+on the place's page, under "Share of this area", which is where a reader learns
+them now that the marker is one colour.
 
 The split is drawn as a generated pie image per share split, in the same way as
 the group pies. MapLibre asks for `spot-marker-<codes>/<percents>` the first
