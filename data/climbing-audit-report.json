@@ -5,8 +5,8 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 49843,
-    "published": 49620,
+    "checked": 49874,
+    "published": 49651,
     "blocked": 223,
     "blockedByReason": {
       "duplicate_identity": 111,
@@ -27,9 +27,9 @@
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 1,
     "accessWordingReview": 8,
-    "activityUnresolved": 190,
+    "activityUnresolved": 221,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 189,
+      "source_only_no_activity": 220,
       "facility_like_name_without_activity": 1
     },
     "samples": {
@@ -119,9 +119,9 @@
         }
       ],
       "activityUnresolved": {
-        "count": 194,
+        "count": 225,
         "byReason": {
-          "source_only_no_activity": 189,
+          "source_only_no_activity": 220,
           "facility_like_name_without_activity": 1
         },
         "samples": [
@@ -158,6 +158,12 @@
           {
             "key": "105967455",
             "name": "Passo Pordoi Area",
+            "country": "Italy",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105967477",
+            "name": "Sass Da Ciampac",
             "country": "Italy",
             "reason": "source_only_no_activity"
           },
@@ -238,12 +244,6 @@
             "name": "Sella Group",
             "country": "Italy",
             "reason": "source_only_no_activity"
-          },
-          {
-            "key": "107010346",
-            "name": "Corvara to Arraba area (East side)",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
           }
         ],
         "note": "These rows remain published as source-only with their activity gap stated. They are not counted as activity-verified."
@@ -257,15 +257,15 @@
     ]
   },
   "counts": {
-    "total": 49843,
-    "published": 49620,
+    "total": 49874,
+    "published": 49651,
     "duplicateSuppressed": 111,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49430,
     "activityContainers": 0,
-    "sourceOnly": 190,
+    "sourceOnly": 221,
     "suppressed": 223,
     "evidenceBlocked": 4,
     "admissionBlocked": 105,
@@ -275,21 +275,21 @@
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 91,
-    "activityUnresolved": 190,
+    "activityUnresolved": 221,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 1,
     "accessWordingReview": 8,
     "roots": 7597,
-    "mountainProjectLinked": 29855,
+    "mountainProjectLinked": 29886,
     "openBetaLinked": 41136,
     "osmELEMENTLinked": 8294,
-    "tier1": 36130,
+    "tier1": 36161,
     "tier2": 8294,
     "tier3": 5196,
     "withDisciplines": 49430,
-    "withRegion": 41896,
-    "mappedCoordinates": 49476,
+    "withRegion": 41927,
+    "mappedCoordinates": 49507,
     "coarseCoordinates": 144,
     "missingCoordinates": 0,
     "countries": 68
@@ -309,7 +309,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 190,
+      "activityUnresolvedPublished": 221,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 0,
@@ -334,8 +334,8 @@
     "verified": 451,
     "recorded": 49430,
     "activityContainers": 0,
-    "sourceOnly": 190,
-    "activityUnresolved": 190,
+    "sourceOnly": 221,
+    "activityUnresolved": 221,
     "blocked": 223,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
@@ -1180,6 +1180,12 @@
         "parentKey": "105967455"
       },
       {
+        "key": "126561088",
+        "name": "Section C",
+        "country": "Italy",
+        "parentKey": "126561033"
+      },
+      {
         "key": "126763424",
         "name": "Punte di Fanes and Lagazuoi grande",
         "country": "Italy",
@@ -1216,10 +1222,34 @@
         "parentKey": "108084091"
       },
       {
+        "key": "109766337",
+        "name": "Torre Innerkofler",
+        "country": "Italy",
+        "parentKey": "109469189"
+      },
+      {
         "key": "109768353",
         "name": "Torre Luisa",
         "country": "Italy",
         "parentKey": "107055681"
+      },
+      {
+        "key": "109769729",
+        "name": "Sorapiss and Antelao Group",
+        "country": "Italy",
+        "parentKey": "105967163"
+      },
+      {
+        "key": "109775393",
+        "name": "Via Ferrata",
+        "country": "Italy",
+        "parentKey": "109765733"
+      },
+      {
+        "key": "109795681",
+        "name": "Via Ferrata",
+        "country": "Italy",
+        "parentKey": "109769729"
       },
       {
         "key": "122810497",
@@ -1256,36 +1286,6 @@
         "name": "Pyramide des Col dei Bos",
         "country": "Italy",
         "parentKey": "126763480"
-      },
-      {
-        "key": "115340642",
-        "name": "Monte Agner",
-        "country": "Italy",
-        "parentKey": "107377764"
-      },
-      {
-        "key": "123107106",
-        "name": "Recktor Pfeiler",
-        "country": "Italy",
-        "parentKey": "108364633"
-      },
-      {
-        "key": "126763458",
-        "name": "Sasso Della Croce, Fanis north and Conturines",
-        "country": "Italy",
-        "parentKey": "107055065"
-      },
-      {
-        "key": "107010339",
-        "name": "Sella Group",
-        "country": "Italy",
-        "parentKey": "105967163"
-      },
-      {
-        "key": "108341763",
-        "name": "Piera Longia",
-        "country": "Italy",
-        "parentKey": "108090006"
       }
     ],
     "quarantinedWithoutDirectoryIdentity": [

@@ -2,226 +2,247 @@
   "generatedAt": "2026-12-10",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 49620,
-    "mapPointsBefore": 9170,
+    "publishedRows": 49651,
+    "mapPointsBefore": 9173,
     "mapPointsAfter": 9142,
-    "drawnBefore": 9137,
+    "drawnBefore": 9140,
     "drawnAfter": 9109,
-    "sectionsBefore": 40253,
-    "sectionsAfter": 40281,
+    "sectionsBefore": 40281,
+    "sectionsAfter": 40312,
     "regions": 197,
     "familiesChanged": 1,
-    "movedToSection": 28,
+    "movedToSection": 31,
     "gainedPoint": 0,
-    "exactCoordinateSiblings": 5,
-    "distinctCoordinateSections": 23
+    "exactCoordinateSiblings": 6,
+    "distinctCoordinateSections": 25
   },
   "landManagerFamilies": [],
   "families": [
     {
       "key": "105967163",
       "name": "Dolomites",
-      "beforeMapPoints": 29,
+      "beforeMapPoints": 32,
       "afterMapPoints": 1,
-      "changedRows": 28
+      "changedRows": 31
     }
   ],
   "moved": [
     {
-      "name": "Cirgruppe",
-      "key": "108366709",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Citta dei Sassi/ Steinerne Stadt",
-      "key": "109454683",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Gran Piz da Cir (Grosse Cirspitze)",
-      "key": "108366735",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Grande Fermeda (Grosse Fermeda)",
-      "key": "108090252",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Michl-Martl Stoan (Sector 1)",
-      "key": "122832452",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Moiazza Group",
-      "key": "109453253",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Odla dI Cisles",
-      "key": "108457269",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Odle Group (Geisler or Cirgruppe)",
-      "key": "108090006",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Pala delle Masenade",
-      "key": "109453269",
+      "name": "Bosconero and Mezzodi Group",
+      "key": "109769717",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Piccola Fermeda (Kleine Fermeda)",
-      "key": "108090151",
+      "name": "Brenta Group",
+      "key": "109765733",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Piera Longia",
-      "key": "108341763",
+      "name": "Campanile Basso",
+      "key": "113756379",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Punta Delle Cinque Dita",
-      "key": "105967815",
+      "name": "Cima d'Ambiez",
+      "key": "115364648",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Corna Rossa",
+      "key": "201445391",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Crozzet del Rifugio",
+      "key": "124685346",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Denti d'Ambiez",
+      "key": "124920360",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Dito di Dio (Finger of God).",
+      "key": "109500313",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Il Masso",
+      "key": "124705753",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Maerins",
+      "key": "201628139",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Marmolada Group",
+      "key": "109768336",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Passo Fedaia Slabs",
+      "key": "126561033",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pelmo Group",
+      "key": "109769714",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Punta Ombretta",
+      "key": "113455709",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Punta Rocca",
+      "key": "203826868",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Salame del Sassolungo (Salamiturm)",
+      "key": "109500274",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Sasso Annalisa (Sector 5)",
-      "key": "122850436",
+      "name": "Sass Da Ciampac",
+      "key": "105967477",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sasso Cucchi (Sector 6)",
-      "key": "122850548",
+      "name": "Schiara Group",
+      "key": "109769657",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sasso della Malga (Sector 2)",
-      "key": "122832483",
+      "name": "Section A",
+      "key": "126561047",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sasso della Palestra (Sector 4)",
-      "key": "122832644",
+      "name": "Section B",
+      "key": "126561076",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sasso delle Ortiche (Sector 3)",
-      "key": "122810497",
+      "name": "Section C",
+      "key": "126561088",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sasso Levante Grohmann (Grohmannspitze)",
-      "key": "109500251",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Sasso Murdok (Sector 8)",
-      "key": "122850668",
+      "name": "Sorapiss and Antelao Group",
+      "key": "109769729",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sasso Piccolo Cervino (Sector 11)",
-      "key": "122850713",
+      "name": "Torre d'Ambiez",
+      "key": "124919860",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sasso Renato (Aspirante - Sector 7)",
-      "key": "122810542",
+      "name": "Torre Demetz (2.800m)",
+      "key": "121156677",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sassolungo (Langkolfel) group",
-      "key": "109469189",
+      "name": "Torre Firenze",
+      "key": "108346012",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sector Sasso Gabriel (Sector 10)",
-      "key": "117345616",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sector Spasso Spaccato (Sector 9)",
-      "key": "117345603",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Torre Venezia",
-      "key": "109753359",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Via Ferrata",
-      "key": "109775404",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Via Ferrata",
-      "key": "109769709",
+      "name": "Torre Innerkofler",
+      "key": "109766337",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": true
     },
     {
       "name": "Via Ferrata",
-      "key": "108277712",
+      "key": "109775393",
       "cragKey": "105967163",
       "cragName": "Dolomites",
       "exactCoordinateSibling": false
+    },
+    {
+      "name": "Via Ferrata",
+      "key": "109795681",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Via Ferrata",
+      "key": "109795500",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Via Ferrata",
+      "key": "109775546",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Via Ferrata",
+      "key": "109766333",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
+      "exactCoordinateSibling": true
     }
   ],
   "gained": []
