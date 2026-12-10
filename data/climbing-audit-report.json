@@ -5,8 +5,8 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 49815,
-    "published": 49592,
+    "checked": 49843,
+    "published": 49620,
     "blocked": 223,
     "blockedByReason": {
       "duplicate_identity": 111,
@@ -27,9 +27,9 @@
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 1,
     "accessWordingReview": 8,
-    "activityUnresolved": 162,
+    "activityUnresolved": 190,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 161,
+      "source_only_no_activity": 189,
       "facility_like_name_without_activity": 1
     },
     "samples": {
@@ -119,9 +119,9 @@
         }
       ],
       "activityUnresolved": {
-        "count": 166,
+        "count": 194,
         "byReason": {
-          "source_only_no_activity": 161,
+          "source_only_no_activity": 189,
           "facility_like_name_without_activity": 1
         },
         "samples": [
@@ -158,6 +158,12 @@
           {
             "key": "105967455",
             "name": "Passo Pordoi Area",
+            "country": "Italy",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105967815",
+            "name": "Punta Delle Cinque Dita",
             "country": "Italy",
             "reason": "source_only_no_activity"
           },
@@ -238,12 +244,6 @@
             "name": "Corvara to Arraba area (East side)",
             "country": "Italy",
             "reason": "source_only_no_activity"
-          },
-          {
-            "key": "107055065",
-            "name": "Lagazuoi , Fanis and Conturines Group",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
           }
         ],
         "note": "These rows remain published as source-only with their activity gap stated. They are not counted as activity-verified."
@@ -257,15 +257,15 @@
     ]
   },
   "counts": {
-    "total": 49815,
-    "published": 49592,
+    "total": 49843,
+    "published": 49620,
     "duplicateSuppressed": 111,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49430,
     "activityContainers": 0,
-    "sourceOnly": 162,
+    "sourceOnly": 190,
     "suppressed": 223,
     "evidenceBlocked": 4,
     "admissionBlocked": 105,
@@ -275,21 +275,21 @@
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 91,
-    "activityUnresolved": 162,
+    "activityUnresolved": 190,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 1,
     "accessWordingReview": 8,
     "roots": 7597,
-    "mountainProjectLinked": 29827,
+    "mountainProjectLinked": 29855,
     "openBetaLinked": 41136,
     "osmELEMENTLinked": 8294,
-    "tier1": 36102,
+    "tier1": 36130,
     "tier2": 8294,
     "tier3": 5196,
     "withDisciplines": 49430,
-    "withRegion": 41868,
-    "mappedCoordinates": 49448,
+    "withRegion": 41896,
+    "mappedCoordinates": 49476,
     "coarseCoordinates": 144,
     "missingCoordinates": 0,
     "countries": 68
@@ -309,7 +309,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 162,
+      "activityUnresolvedPublished": 190,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 0,
@@ -334,8 +334,8 @@
     "verified": 451,
     "recorded": 49430,
     "activityContainers": 0,
-    "sourceOnly": 162,
-    "activityUnresolved": 162,
+    "sourceOnly": 190,
+    "activityUnresolved": 190,
     "blocked": 223,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
@@ -1222,6 +1222,12 @@
         "parentKey": "107055681"
       },
       {
+        "key": "122810497",
+        "name": "Sasso delle Ortiche (Sector 3)",
+        "country": "Italy",
+        "parentKey": "109454683"
+      },
+      {
         "key": "126674561",
         "name": "West Face",
         "country": "Italy",
@@ -1276,16 +1282,10 @@
         "parentKey": "105967163"
       },
       {
-        "key": "109764675",
-        "name": "Via Ferrata",
+        "key": "108341763",
+        "name": "Piera Longia",
         "country": "Italy",
-        "parentKey": "107055065"
-      },
-      {
-        "key": "124970435",
-        "name": "Tognazza",
-        "country": "Italy",
-        "parentKey": "107377764"
+        "parentKey": "108090006"
       }
     ],
     "quarantinedWithoutDirectoryIdentity": [
