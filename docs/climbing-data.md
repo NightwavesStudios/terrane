@@ -504,8 +504,9 @@ pass then moved 59 family points from parks and forests to 362 crags below
 them: map points 8,839 → 9,142, drawn 8,806 → 9,109, sections 40,526 → 40,163,
 421 families changed. Batch 3 then added 30 sections, so sections are 40,193. Yosemite National Park now holds no point; Yosemite
 Valley holds its own point and its four child sections hold none. The 59
-families are listed before and after in `reports/climbing/hierarchy-final.json`
-under `landManagerFamilies`.
+families are listed before and after in
+`reports/climbing/land-manager-families.json` (table:
+`reports/climbing/land-manager-families.md`).
 
 `npm run validate:climbing` fails if any published map point has a published
 climbing ancestor. A point may still have a region, state or country parent.
