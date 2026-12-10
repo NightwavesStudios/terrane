@@ -1,28 +1,14 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import ActivityCatalogue from "../components/ActivityCatalogue";
 import ContributionForm from "../components/ContributionForm";
 import EmptyState from "../components/EmptyState";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import SummitCatalogue from "../components/SummitCatalogue";
-import { CAVES_META } from "../data/cavesMeta";
 import { PLACES_TAB_PHOTOS, type PlacesTab } from "../data/tabPhotos";
-import { activityDisciplineOptions } from "../data/activityPlaces";
-import {
-  ACTIVITY_GROUPS,
-  ACTIVITY_GROUP_DEFINITIONS,
-  type ActivityGroupId,
-} from "../types/activity";
 import DoabilityBanner from "../components/DoabilityBanner";
-import verification from "../../public/data/verification.json";
-import { loadCaveSystems, type CaveSystem } from "../lib/caves";
-import {
-  CATALOGUE_COUNTS,
-  CATALOGUE_GROUPS,
-  catalogueGroupTabCount,
-} from "../lib/catalogueCounts";
+import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
 import {
   buildSpotHierarchyStats,
   countSpotsByCountry,
@@ -54,20 +40,9 @@ type CatalogueTab = PlacesTab;
 
 const TAB_PATHS: Record<CatalogueTab, string> = {
   spots: "/climbing",
-  caves: "/caves",
   summits: "/summits",
-  climbing: "/activities/climbing",
-  "mountains-trails": "/activities/mountains-trails",
-  caving: "/activities/caving",
-  water: "/activities/water",
-  "cycling-riding": "/activities/cycling-riding",
-  "snow-ice": "/activities/snow-ice",
-  air: "/activities/air",
+  climbing: "/climbing",
 };
-
-function isActivityGroupId(value: string | null): value is ActivityGroupId {
-  return ACTIVITY_GROUPS.some((group) => group === value);
-}
 
 function count(value: number): string {
   return value.toLocaleString("en-US");
@@ -84,10 +59,9 @@ function doabilityFromParam(value: string | null): DoabilityFilter {
 }
 
 /**
- * The combined catalogue: worldwide climbing locations, mapped cave records,
- * the sourced summit layer and the curated activity layer on one surface.
- * `/catalogue` and `/peaks` open the summit tab; `/places` opens climbing areas,
- * `/caves` opens entrances and `/activities` opens the activity layer.
+ * The combined catalogue: worldwide climbing places and the sourced summit
+ * layer on one surface. `/catalogue` and `/peaks` open the summit tab;
+ * `/places` opens the climbing areas.
  */
 export default function PlacesPage({
   initialTab = "spots",
@@ -97,12 +71,7 @@ export default function PlacesPage({
   const [params, setParams] = useSearchParams();
   const requested = params.get("tab");
   const tab: CatalogueTab =
-    requested === "summits" ||
-    requested === "spots" ||
-    requested === "caves" ||
-    isActivityGroupId(requested)
-      ? requested
-      : initialTab;
+    requested === "summits" || requested === "spots" ? requested : initialTab;
 
   const [spots, setSpots] = useState<ClimbingSpot[] | null>(null);
   const [error, setError] = useState("");
@@ -118,6 +87,13 @@ export default function PlacesPage({
   );
   const [visible, setVisible] = useState(PAGE_SIZE);
   const deferredQuery = useDeferredValue(query);
+  const { units } = useRecord();
+  const {
+    location,
+    status,
+    error: locationError,
+    locate,
+  } = useUserLocation();
 
   /* A country link is a starting filter, while the select stays session-local.
      Follow the URL when it changes, so Back to an unfiltered URL also clears
@@ -126,23 +102,6 @@ export default function PlacesPage({
     if (tab !== "spots") return;
     setCountry(requestedCountry ?? "all");
   }, [requestedCountry, tab]);
-
-  const [caves, setCaves] = useState<CaveSystem[] | null>(null);
-  const [caveError, setCaveError] = useState("");
-  const [caveQuery, setCaveQuery] = useState("");
-  const [caveCountry, setCaveCountry] = useState("all");
-  const [caveDiscipline, setCaveDiscipline] = useState<
-    "all" | "show-caves" | "guided-caving"
-  >("all");
-  const [caveVisible, setCaveVisible] = useState(PAGE_SIZE);
-  const deferredCaveQuery = useDeferredValue(caveQuery);
-  const { units } = useRecord();
-  const {
-    location,
-    status,
-    error: locationError,
-    locate,
-  } = useUserLocation();
 
   function awayFor(lat: number | null, lon: number | null): string | null {
     if (!location || lat === null || lon === null) return null;
@@ -185,27 +144,6 @@ export default function PlacesPage({
   }, [tab, spots, error]);
 
   useEffect(() => {
-    if ((tab !== "caves" && tab !== "caving") || caves || caveError) return;
-    let cancelled = false;
-    loadCaveSystems()
-      .then((rows) => {
-        if (!cancelled) setCaves(rows);
-      })
-      .catch((caught: unknown) => {
-        if (!cancelled) {
-          setCaveError(
-            caught instanceof Error
-              ? caught.message
-              : "The cave entrance index could not be loaded.",
-          );
-        }
-      });
-    return () => {
-      cancelled = true;
-    };
-  }, [tab, caves, caveError]);
-
-  useEffect(() => {
     setVisible(PAGE_SIZE);
   }, [deferredQuery, country, scope, discipline, doability, tab]);
 
@@ -227,14 +165,6 @@ export default function PlacesPage({
       setParams(nextParams, { replace: true });
     }
   }, [requestedDoability]);
-
-  useEffect(() => {
-    setCaveVisible(PAGE_SIZE);
-  }, [deferredCaveQuery, caveCountry, caveDiscipline, tab]);
-
-  useEffect(() => {
-    setCaveDiscipline("all");
-  }, [tab]);
 
   /* A country total is the size of that country in the catalogue: one per map
      point, not one per section and not only the top-level rows. Counting the
@@ -325,85 +255,16 @@ export default function PlacesPage({
     ? "The list also holds a crag's own sections, which have no map point."
     : `${count(CATALOGUE_COUNTS.climbing)} climbing places on the globe: crag points, ferrata routes and alpine objectives.`;
 
-  /* Caving is served by the cave catalogue, not duplicated as a second set
-     of activity records. Each system has one primary caving discipline:
-     verified destination (show cave) or other public-access cave. */
-  const cavePool = useMemo(() => {
-    if (!caves) return [] as CaveSystem[];
-    if (tab !== "caving" || caveDiscipline === "all") return caves;
-    return caves.filter((cave) =>
-      caveDiscipline === "show-caves"
-        ? cave.auditClass === "verified_destination"
-        : cave.auditClass === "guided_caving",
-    );
-  }, [caves, tab, caveDiscipline]);
-  /* Public-access caves with no show-cave or guided operation have no row in
-     this taxonomy yet. They stay in All and are reported, never relabelled. */
-  const publicAccessCaveCount =
-    caves?.filter((cave) => cave.auditClass === "verified_cave").length ??
-    verification.counts.cave.byDiscipline["public-access-caves"].verified;
-
-  /* As with climbing, a country option must not advertise caves the current
-     search or discipline filter cannot show. The chosen country stays listed. */
-  const caveCountries = useMemo(() => {
-    if (!caves) return [] as [string, number][];
-    const needle = deferredCaveQuery.trim().toLowerCase();
-    const counts = new Map<string, number>();
-    for (const cave of cavePool) {
-      if (needle && !cave.searchText.includes(needle)) continue;
-      counts.set(cave.country, (counts.get(cave.country) ?? 0) + 1);
-    }
-    if (caveCountry !== "all" && !counts.has(caveCountry)) {
-      counts.set(caveCountry, 0);
-    }
-    return [...counts.entries()].sort(
-      (a, b) => b[1] - a[1] || a[0].localeCompare(b[0]),
-    );
-  }, [caves, cavePool, deferredCaveQuery, caveCountry]);
-
-  const caveFiltered = useMemo(() => {
-    const needle = deferredCaveQuery.trim().toLowerCase();
-    return cavePool.filter((cave) => {
-      if (caveCountry !== "all" && cave.country !== caveCountry) return false;
-      return !needle || cave.searchText.includes(needle);
-    });
-  }, [cavePool, caveCountry, deferredCaveQuery]);
-
-  const isCaves = tab === "caves";
-  const isCaving = tab === "caving";
-  const isCaveBrowse = isCaves || isCaving;
   const isSummits = tab === "summits";
-  const isActivityGroup = isActivityGroupId(tab);
-  const activityGroup: ActivityGroupId | null = isActivityGroup ? tab : null;
-  const activityGroupDefinition = ACTIVITY_GROUP_DEFINITIONS.find(
-    (group) => group.id === activityGroup,
-  );
-  const categoryTitle = activityGroupDefinition
-    ? activityGroupDefinition.label
-    : isCaves
-      ? "Caves"
-      : isSummits
-        ? "Peaks"
-        : "Climbing places";
-  const categoryDescription = activityGroupDefinition
-    ? activityGroupDefinition.summary
-    : isCaves
-      ? "Public-access caves with mapped entrances and an access source."
-      : isSummits
-        ? "Peaks with a source record and a coordinate, checked records first."
-        : "Climbing places by country and style, with separate via ferrata and alpine pages.";
+  const categoryTitle = isSummits ? "Peaks" : "Climbing places";
+  const categoryDescription = isSummits
+    ? "Peaks with a source record and a coordinate, checked records first."
+    : "Climbing places by country and style, with separate via ferrata and alpine pages.";
   const tabPhoto = PLACES_TAB_PHOTOS[tab];
   /* The result line is always shown once the data arrives, so a filtered or
      paged list never looks like the whole catalogue. */
   const spotNoun = deferredQuery.trim() ? "matches" : "entries";
   const spotVisible = Math.min(visible, filtered.length);
-  const caveNoun = isCaving
-    ? caveFiltered.length === 1
-      ? "caving place"
-      : "caving places"
-    : caveFiltered.length === 1
-      ? "cave record"
-      : "cave records";
   const distanceNote = (
     <span className="results-meta__distance">
       {location
@@ -448,30 +309,12 @@ export default function PlacesPage({
           Climbing places <span>{count(CATALOGUE_COUNTS.climbing)}</span>
         </Link>
         <Link
-          to={TAB_PATHS.caves}
-          className={`place-tab${tab === "caves" ? " place-tab--active" : ""}`}
-          aria-current={tab === "caves" ? "page" : undefined}
-        >
-          Caves <span>{count(CATALOGUE_COUNTS.cave)}</span>
-        </Link>
-        <Link
           to={TAB_PATHS.summits}
           className={`place-tab${tab === "summits" ? " place-tab--active" : ""}`}
           aria-current={tab === "summits" ? "page" : undefined}
         >
           Peaks <span>{count(CATALOGUE_COUNTS.peak)}</span>
         </Link>
-        {CATALOGUE_GROUPS.map((group) => (
-          <Link
-            key={group.id}
-            to={TAB_PATHS[group.id]}
-            className={`place-tab${tab === group.id ? " place-tab--active" : ""}`}
-            aria-current={tab === group.id ? "page" : undefined}
-          >
-            {group.label}{" "}
-            <span>{count(catalogueGroupTabCount(group.id))}</span>
-          </Link>
-        ))}
       </nav>
 
       <DoabilityBanner compact />
@@ -488,31 +331,6 @@ export default function PlacesPage({
             <Link to="/areas">Browse by mountain range</Link>.{" "}
             <Link to="/explore?category=summits">View peaks on the globe</Link>.
           </>
-        ) : activityGroup === "caving" ? (
-          <>
-            {count(caves?.length ?? CATALOGUE_COUNTS.cave)} cave systems, from{" "}
-            {count(CAVES_META.publishedSystems)} public-access records.{" "}
-            <Link to="/explore?category=caving">
-              View caving on the globe
-            </Link>.
-          </>
-        ) : activityGroup ? (
-          <>
-            {count(catalogueGroupTabCount(activityGroup))}{" "}
-            {activityGroupDefinition?.label.toLowerCase()}{" "}
-            {catalogueGroupTabCount(activityGroup) === 1 ? "place" : "places"}{" "}
-            in {activityDisciplineOptions(activityGroup).length} disciplines.
-            Empty disciplines stay in the filter until they have places.{" "}
-            <Link to={`/explore?category=${activityGroup}`}>
-              View {activityGroupDefinition?.label.toLowerCase()} on the globe
-            </Link>.
-          </>
-        ) : isCaves ? (
-          <>
-            {count(caves?.length ?? CATALOGUE_COUNTS.cave)} caves with a
-            public-access source, grouped by entrance.{" "}
-            <Link to="/explore?category=caves">View caves on the globe</Link>.{" "}
-          </>
         ) : (
           <>
             {spotNote}{" "}
@@ -526,213 +344,6 @@ export default function PlacesPage({
 
       {isSummits ? (
         <SummitCatalogue />
-      ) : activityGroup && !isCaving ? (
-        <ActivityCatalogue key={activityGroup} group={activityGroup} />
-      ) : isCaveBrowse ? (
-        <>
-          <section
-            className="place-controls"
-            aria-label={isCaving ? "Filter caving places" : "Filter caves"}
-          >
-            <div className="place-filters">
-              <label className="form-field">
-                <span>Search</span>
-                <input
-                  type="search"
-                  value={caveQuery}
-                  onChange={(event) => setCaveQuery(event.target.value)}
-                  placeholder="Name or country"
-                  aria-label="Search caves by name or country"
-                />
-              </label>
-              <label className="form-field">
-                <span>Country</span>
-                <select
-                  value={caveCountry}
-                  onChange={(event) => setCaveCountry(event.target.value)}
-                >
-                  <option value="all">All countries</option>
-                  {caveCountries.map(([name, total]) => (
-                    <option key={name} value={name}>
-                      {name} ({count(total)})
-                    </option>
-                  ))}
-                </select>
-              </label>
-            </div>
-            {isCaving ? (
-              <div
-                className="place-styles"
-                role="group"
-                aria-label="Filter caving places by discipline"
-              >
-                <span className="eyebrow">Discipline</span>
-                <button
-                  type="button"
-                  className={`type-tab${caveDiscipline === "all" ? " type-tab--active" : ""}`}
-                  aria-pressed={caveDiscipline === "all"}
-                  onClick={() => setCaveDiscipline("all")}
-                >
-                  All <small>{count(caves?.length ?? CATALOGUE_COUNTS.cave)}</small>
-                </button>
-                <button
-                  type="button"
-                  className={`type-tab${caveDiscipline === "show-caves" ? " type-tab--active" : ""}`}
-                  aria-pressed={caveDiscipline === "show-caves"}
-                  onClick={() => setCaveDiscipline("show-caves")}
-                >
-                  Show Caves{" "}
-                  <small>
-                    {count(
-                      caves?.filter(
-                        (cave) => cave.auditClass === "verified_destination",
-                      ).length ??
-                        verification.counts.cave.byDiscipline["show-caves"]
-                          .verified,
-                    )}
-                  </small>
-                </button>
-                <button
-                  type="button"
-                  className={`type-tab${caveDiscipline === "guided-caving" ? " type-tab--active" : ""}`}
-                  aria-pressed={caveDiscipline === "guided-caving"}
-                  onClick={() => setCaveDiscipline("guided-caving")}
-                >
-                  Guided Caves{" "}
-                  <small>
-                    {count(
-                      caves?.filter((cave) => cave.auditClass === "guided_caving")
-                        .length ??
-                        verification.counts.cave.byDiscipline["guided-caving"]
-                          .verified,
-                    )}
-                  </small>
-                </button>
-              </div>
-            ) : null}
-            {isCaving && publicAccessCaveCount ? (
-              <p className="place-tabs__note">
-                {count(publicAccessCaveCount)} other public-access caves stay
-                under All. They have public-access evidence, but no show-cave or
-                guided operation is recorded.
-              </p>
-            ) : null}
-            {caves ? (
-              <div className="results-meta">
-                <span>
-                  Showing {count(Math.min(caveVisible, caveFiltered.length))} of{" "}
-                  {count(caveFiltered.length)}{" "}
-                  {caveNoun}
-                </span>
-                {distanceNote}
-              </div>
-            ) : null}
-          </section>
-
-          {caveError ? (
-            <p className="place-status" role="alert">
-              The cave index could not load. {caveError}
-            </p>
-          ) : null}
-
-          {!caves && !caveError ? (
-            <p className="place-status">
-              {isCaving ? "Loading the caving index…" : "Loading the cave index…"}
-            </p>
-          ) : null}
-
-          {caves && caveFiltered.length ? (
-            <>
-              <div className="list-index place-list">
-                {caveFiltered.slice(0, caveVisible).map((cave) => {
-                  const away = awayFor(cave.lat, cave.lon);
-                  const meta = [
-                    cave.elevationM !== null
-                      ? `${cave.elevationM.toLocaleString("en-US")} m`
-                      : "",
-                    away ? `${away} away` : "",
-                  ]
-                    .filter(Boolean)
-                    .join(" · ");
-                  return (
-                    <Link
-                      to={`/caves/${cave.slug}`}
-                      className="list-index__row"
-                      key={cave.key}
-                    >
-                      <div className="list-index__main">
-                        <h2>{cave.name}</h2>
-                        <p>
-                          {cave.country}
-                          {cave.primary.altNames.length
-                            ? ` · also ${cave.primary.altNames[0]}`
-                            : ""}
-                        </p>
-                      </div>
-                      <div className="list-index__progress">
-                        <span className="list-index__meta">
-                          {cave.entrances.length === 1
-                            ? "1 mapped entrance"
-                            : `${cave.entrances.length} mapped entrances`}
-                        </span>
-                        {meta ? (
-                          <small className="list-index__meta">{meta}</small>
-                        ) : null}
-                      </div>
-                      <Icon name="arrow" size={18} />
-                    </Link>
-                  );
-                })}
-              </div>
-              {caveFiltered.length > caveVisible ? (
-                <div className="form-actions">
-                  <button
-                    type="button"
-                    className="button"
-                    onClick={() =>
-                      setCaveVisible((current) => current + PAGE_SIZE)
-                    }
-                  >
-                    Show{" "}
-                    {Math.min(PAGE_SIZE, caveFiltered.length - caveVisible)}{" "}
-                    more
-                  </button>
-                </div>
-              ) : null}
-            </>
-          ) : null}
-
-          {caves && !caveFiltered.length ? (
-            <EmptyState
-              icon="compass"
-              eyebrow="No matches"
-              title={
-                isCaving && caveDiscipline === "guided-caving"
-                  ? "No guided caving record matches that search."
-                  : "No cave matches that search."
-              }
-              description="Try a country, a region or a shorter name."
-            >
-              <button
-                type="button"
-                className="button"
-                onClick={() => {
-                  setCaveQuery("");
-                  setCaveCountry("all");
-                  setCaveDiscipline("all");
-                }}
-              >
-                Clear filters
-              </button>
-            </EmptyState>
-          ) : null}
-
-          <p className="page-footnote">
-            {isCaving
-              ? `${caves?.length ?? CATALOGUE_COUNTS.cave} cave systems from public-access records. Public-access evidence is not a booking or a current opening check; confirm with the operator and go with trained cavers.`
-              : "Public-access evidence is not a booking or a current opening check. Confirm with the operator and go with trained cavers."}
-          </p>
-        </>
       ) : (
         <>
           <section className="place-controls" aria-label="Filter climbing places">

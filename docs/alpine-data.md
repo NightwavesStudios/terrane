@@ -19,10 +19,9 @@ source, and no older alpine activity rows are shipped. When an objective matches
 an existing peak record by name and coordinates, its page links to that peak
 page instead of creating a second record of the same mountain.
 
-The catalogue-wide POI gate (`npm run verify:pois`) reads these shards through
-the same row rules as the client loader, counts them in its totals and
-spot-checks one published objective against its Wikidata item and Wikipedia
-page. The field rules stay in `npm run validate:alpine`.
+`npm run validate:alpine` reads these shards through the same row rules as the
+client loader and spot-checks one published objective against its Wikidata item
+and Wikipedia page.
 
 Licences: Wikidata is CC0 1.0, OpenBeta is CC0 1.0, and Wikipedia text is
 CC BY-SA 4.0. The source table below has the links.

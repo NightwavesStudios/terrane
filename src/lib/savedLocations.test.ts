@@ -60,8 +60,8 @@ describe("saved locations", () => {
     ).toEqual([{ kind: "place", slug: "tensleep-canyon", name: "Tensleep Canyon" }]);
   });
 
-  it("links caves and places to their own pages", () => {
-    expect(savedLocationHref({ kind: "cave", slug: "skocjan" })).toBe("/caves/skocjan");
+  it("links climbing places to their pages and sends a retired cave to the catalogue", () => {
+    expect(savedLocationHref({ kind: "cave", slug: "skocjan" })).toBe("/climbing");
     expect(savedLocationHref({ kind: "spot", slug: "rumney" })).toBe("/places/rumney");
     expect(savedLocationHref({ kind: "place", slug: "tensleep" })).toBe("/places/tensleep");
   });

@@ -1,4 +1,3 @@
-import type { ActivityId } from "../types/activity";
 import type { Peak, PeakActivityId } from "../types/geography";
 
 /**
@@ -43,24 +42,6 @@ export const PEAK_ACTIVITY_OPTIONS: PeakActivityOption[] = [
       "A publisher summit roster defines the summit as an objective; the route character is not recorded.",
   },
 ];
-
-/** The activity-place discipline a published peak is counted under. */
-export const PEAK_ACTIVITY_DISCIPLINE: Record<PeakActivityId, ActivityId> = {
-  hike: "hiking",
-  scramble: "scrambling",
-  mountaineering: "mountaineering",
-  "peak-bagging": "peak-bagging",
-};
-
-/** The peak activity a mountains-and-trails discipline can contain. */
-export const PEAK_DISCIPLINE_ACTIVITY: Partial<
-  Record<ActivityId, PeakActivityId>
-> = {
-  hiking: "hike",
-  scrambling: "scramble",
-  mountaineering: "mountaineering",
-  "peak-bagging": "peak-bagging",
-};
 
 const PEAK_ACTIVITY_LABELS = new Map(
   PEAK_ACTIVITY_OPTIONS.map((option) => [option.id, option.label]),

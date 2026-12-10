@@ -110,7 +110,7 @@ export default function CollectionsPage() {
             Your <span className="display-italic">lists.</span>
           </>
         }
-        description="A wishlist or plan drawn from catalogue objectives, climbing places, caves and places."
+        description="A wishlist or plan drawn from catalogue objectives and climbing places."
         aside={
           <div className="status-card">
             <span className="status-card__label">Lists</span>
@@ -290,8 +290,8 @@ export default function CollectionsPage() {
           <p className="eyebrow">Nothing yet</p>
           <h2>Build the first list.</h2>
           <p>
-            Search for a peak or route above, or save a climbing area, cave or
-            place from its page, and give the collection a title.
+            Search for a peak or route above, or save a climbing area or place
+            from its page, and give the collection a title.
           </p>
         </section>
       )}

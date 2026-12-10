@@ -4,7 +4,6 @@ import {
   CLIMBING_LAYER_COLORS,
   CLIMBING_MARKER_COLOR,
 } from "../lib/spotMarker";
-import { ACTIVITY_GROUP_DEFINITIONS } from "../types/activity";
 import { POI_CATEGORIES, type PoiFeature } from "./poiFeatures";
 import {
   POI_PIE_PREFIX,
@@ -31,7 +30,6 @@ export const POI_POINTS = "poi-points";
 export const POI_SPLIT_POINTS = "poi-split-points";
 export const POI_HIT = "poi-hit";
 export const POI_PEAK_LABELS = "poi-peak-labels";
-export const POI_PLACE_LABELS = "poi-place-labels";
 
 export const POI_LAYERS = [
   POI_CLUSTERS,
@@ -41,7 +39,6 @@ export const POI_LAYERS = [
   POI_SPLIT_POINTS,
   POI_HIT,
   POI_PEAK_LABELS,
-  POI_PLACE_LABELS,
 ] as const;
 
 /** Layers a click asks for a group first. */
@@ -51,10 +48,6 @@ export const POI_CLUSTER_LAYERS = [POI_CLUSTERS, POI_CLUSTER_PIE] as const;
 const POI_CLUSTER_RADIUS = 24;
 /** From this zoom up every place is drawn as its own dot. */
 export const POI_CLUSTER_MAX_ZOOM = 12;
-
-const ACTIVITY_COLORS = Object.fromEntries(
-  ACTIVITY_GROUP_DEFINITIONS.map((group) => [group.id, group.color]),
-) as Record<string, string>;
 
 /* Every climbing place is one colour. A place in several disciplines is one
    split marker of shades of that colour, so no discipline owns a colour and
@@ -70,9 +63,6 @@ const POI_POINT_COLOR = [
   CLIMBING_LAYER_COLORS.alpine,
   "peak",
   poiCategoryColor("peak"),
-  "cave",
-  poiCategoryColor("cave"),
-  ...Object.entries(ACTIVITY_COLORS).flatMap(([group, color]) => [group, color]),
   poiCategoryColor("spot"),
 ] as unknown as never;
 
@@ -327,35 +317,11 @@ export function ensurePoiLayers(
     },
   });
 
-  map.addLayer({
-    id: POI_PLACE_LABELS,
-    type: "symbol",
-    source: POI_SOURCE,
-    minzoom: Math.max(POI_CLUSTER_MAX_ZOOM, 8),
-    filter: ["==", ["get", "kind"], "activity"],
-    layout: {
-      "text-field": ["get", "name"],
-      "text-font": ["Noto Sans Regular"],
-      "text-size": ["interpolate", ["linear"], ["zoom"], 8, 9, 13, 11],
-      "text-anchor": "top",
-      "text-offset": [0, 0.45],
-      "text-max-width": 9,
-      "text-padding": 5,
-      "text-optional": true,
-    },
-    paint: {
-      "text-color": "#d9e7ee",
-      "text-halo-color": "#04070c",
-      "text-halo-width": 1.1,
-    },
-  });
-
   for (const layer of [
     POI_CLUSTERS,
     POI_CLUSTER_PIE,
     POI_HIT,
     POI_PEAK_LABELS,
-    POI_PLACE_LABELS,
   ]) {
     pointer(map, layer);
   }

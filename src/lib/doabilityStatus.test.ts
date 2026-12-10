@@ -14,25 +14,19 @@ describe("doability status", () => {
     expect(DOABILITY_COUNTS.climbing.verified).toBe(
       verification.counts.climbing.verified,
     );
-    expect(DOABILITY_COUNTS.activity.verified).toBe(
-      verification.counts.activity.verified,
+    expect(DOABILITY_COUNTS.peak.verified).toBe(
+      verification.counts.peak.verified,
     );
   });
 
   it("verifies listed keys and fails closed for every other key", () => {
     const climbing = verification.verified.climbing[0];
-    const activity = verification.verified.activity[0];
-    const cave = verification.verified.cave[0];
     const peak = verification.verified.peak[0];
 
     expect(isDoabilityVerified("climbing", climbing)).toBe(true);
-    expect(isDoabilityVerified("activity", activity)).toBe(true);
-    expect(isDoabilityVerified("cave", cave)).toBe(true);
     expect(isDoabilityVerified("peak", peak)).toBe(true);
 
     expect(isDoabilityVerified("climbing", `${climbing}-missing`)).toBe(false);
-    expect(isDoabilityVerified("activity", "not-a-place")).toBe(false);
-    expect(isDoabilityVerified("cave", "")).toBe(false);
     expect(isDoabilityVerified("peak", "not-a-summit")).toBe(false);
   });
 

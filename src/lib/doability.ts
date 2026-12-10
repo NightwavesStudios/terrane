@@ -10,7 +10,7 @@
  * doability records rather than treating an unverified catalogue as safe.
  */
 
-export type DoabilityKind = "activity" | "climbing" | "cave" | "peak";
+export type DoabilityKind = "climbing" | "peak";
 
 export interface DoabilitySummary {
   seen: number;
@@ -57,30 +57,11 @@ interface LoadedDoability {
 
 let manifestPromise: Promise<LoadedDoability> | null = null;
 
-interface LegacyDoabilityCounts {
-  activities?: DoabilitySummary;
-  climbing?: DoabilitySummary;
-  caves?: DoabilitySummary;
-  peaks?: DoabilitySummary;
-}
-
-/** Accept manifests written before the category keys were singularised. */
-function normalizeCounts(raw: DoabilityManifest): void {
-  const counts = raw.counts as DoabilityManifest["counts"] & LegacyDoabilityCounts;
-  if (!counts) return;
-  if (counts.activities) counts.activity = counts.activities;
-  if (counts.caves) counts.cave = counts.caves;
-  if (counts.peaks) counts.peak = counts.peaks;
-}
-
 function buildSets(raw: DoabilityManifest): LoadedDoability {
-  normalizeCounts(raw);
   return {
     raw,
     sets: {
-      activity: new Set(raw.verified?.activity ?? []),
       climbing: new Set(raw.verified?.climbing ?? []),
-      cave: new Set(raw.verified?.cave ?? []),
       peak: new Set(raw.verified?.peak ?? []),
     },
   };

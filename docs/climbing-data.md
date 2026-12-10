@@ -154,11 +154,9 @@ season, closure or conditions.
 ## Commands
 
 ```bash
-npm run climbing:baseline   # audit what exists before an import
 npm run climbing:openbeta   # walk and cache the area tree, fetch the Parquet check
 npm run climbing:osm        # the world pass, resumable, one extract on disk at a time
 npm run climbing:build      # canonical + verify + export + reports
-npm run climbing:all
 npm run validate:climbing
 ```
 
@@ -207,7 +205,6 @@ snapshot. Source version: the 439-extract store built on 2026-12-09.
 ```bash
 python3 scripts/climbing/app_spots.py   # store -> spot source rows
 node scripts/climbing/apply-spots.mjs   # audit, shards, meta, report, prunes
-node scripts/climbing/publish-pois.mjs  # bundles, doability gate, validators
 node scripts/climbing/check-spot-counts.mjs --write
 ```
 
@@ -353,10 +350,10 @@ Recovery evidence is the Mountain Project published area sitemap: one URL per
 area, with its id and slug. A row is recovered only when its id is listed and
 the slug names the same place. All 15,508 rows recovered this way. An earlier partial pass also
 rechecked 862 exact area pages with HEAD, before the sitemap became the primary
-evidence; those rows are inside the 15,508. The verdict is written into the same
-manifest and evidence file the live verifier writes, so
-`npm run verify:doability` reproduces it through the same registry. No access
-page is invented and the gate is not removed. The per-reason and per-country
+evidence; those rows are inside the 15,508. The verdict is written into the committed
+manifest `public/data/verification.json`. The live verifier that produced it now
+lives on the branch `backup/activity-data-2026-12-10`. No access page is invented
+and the gate is not removed. The per-reason and per-country
 detail is in `reports/climbing/recovery.json`.
 
 Tier-2 rows need no manifest verdict: they cite their exact OpenStreetMap

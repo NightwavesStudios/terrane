@@ -1,57 +1,12 @@
 import { Link } from "react-router-dom";
-import adventureAccessRaw from "../../data/adventure-projects-access.json";
 import PageHeader from "../components/PageHeader";
-import { ACTIVITY_META } from "../data/activityPlaces";
-import { ACTIVITY_GROUP_DEFINITIONS } from "../types/activity";
-import { ACTIVITY_PHOTOS_META } from "../data/activityPhotos";
-import trailMetaRaw from "../../data/activity-trails-meta.json";
 import { PEAKS, PEAK_ACTIVITY_COUNTS, PLACES } from "../data/catalogue";
-import { CAVES_META } from "../data/cavesMeta";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import DoabilityBanner from "../components/DoabilityBanner";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
 import { PEAK_AREAS } from "../lib/peakAreas";
-import { CATALOGUE_COUNTS, catalogueGroupTabCount } from "../lib/catalogueCounts";
-
-const ADVENTURE_ACCESS = adventureAccessRaw as {
-  checkedAt: string;
-  sources: Array<{
-    id: string;
-    label: string;
-    docsUrl: string;
-    endpoint: string;
-    keyEnv: string;
-    keyPresent: boolean;
-    access: string;
-    recordCount: number;
-    response: { status: number; statusText: string } | null;
-    note: string;
-  }>;
-};
-
-const ADVENTURE_ACCESS_LABELS: Record<string, string> = {
-  available: "Key accepted",
-  "credential-required": "Credential required",
-  forbidden: "Forbidden",
-  "endpoint-retired": "Endpoint retired",
-  "rate-limited": "Rate limited",
-  "network-error": "Network error",
-  "unexpected-response": "Unexpected response",
-};
-
-const TRAIL_META = trailMetaRaw as {
-  checkedAt: string;
-  trails: number;
-  routes: number;
-  points: number;
-  route: {
-    slug: string;
-    name: string;
-    states: number;
-    distanceKm: number;
-  } | null;
-};
+import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
 
 export default function DataPage() {
   const placeSources = PLACES.flatMap((place) => place.sources);
@@ -104,19 +59,11 @@ export default function DataPage() {
       <div className="data-layout">
         <section className="data-card" id="catalogue-overview" aria-labelledby="catalogue-overview">
           <p className="eyebrow">Catalogue</p>
-          <h2 id="catalogue-overview">Four kinds of place.</h2>
+          <h2 id="catalogue-overview">Two kinds of place.</h2>
           <DoabilityBanner />
           <p className="page-footnote">
-            The counts describe the published catalogue. Every source check is
-            in the{" "}
-            <a
-              href={`${import.meta.env.BASE_URL}data/poi-doability-report.md`}
-              target="_blank"
-              rel="noreferrer"
-            >
-              source report
-            </a>
-            .
+            The counts describe the published catalogue. Every record is checked
+            against an exact source page before it is published.
           </p>
           <table className="source-table">
             <thead>
@@ -142,16 +89,6 @@ export default function DataPage() {
               </tr>
               <tr>
                 <th scope="row">
-                  <Link to="/caves">Caves</Link>
-                </th>
-                <td data-label="Records">
-                  {CATALOGUE_COUNTS.cave.toLocaleString("en-US")}
-                </td>
-                <td data-label="Source">OpenStreetMap · Wikidata</td>
-                <td data-label="What it is">Public-access caves with mapped entrances</td>
-              </tr>
-              <tr>
-                <th scope="row">
                   <Link to="/summits">Peaks</Link>
                 </th>
                 <td data-label="Records">
@@ -164,50 +101,8 @@ export default function DataPage() {
                   Summits with a source-stated route or a roster objective
                 </td>
               </tr>
-              <tr>
-                <th scope="row">
-                  <Link to="/activities">Outdoor activity places</Link>
-                </th>
-                <td data-label="Records">
-                  {CATALOGUE_COUNTS.activity.toLocaleString("en-US")}
-                </td>
-                <td data-label="Source">
-                  Named public sources · checked {ACTIVITY_META.checkedAt}
-                </td>
-                <td data-label="What it is">
-                  Seven activity categories, from climbing to air sports. Each
-                  place is independent or source-tagged (OpenStreetMap). Caving
-                  is a view of the cave layer, not a second copy.
-                </td>
-              </tr>
             </tbody>
           </table>
-          <p className="page-footnote">
-            Activity places by category:{" "}
-            {ACTIVITY_GROUP_DEFINITIONS.map(
-              (group) =>
-                `${group.label} ${catalogueGroupTabCount(group.id).toLocaleString("en-US")}`,
-            ).join(" · ")}
-            . Climbing places and peaks are separate layers, so they are not
-            part of this breakdown.
-          </p>
-          <p className="page-footnote">
-            {ACTIVITY_PHOTOS_META.count.toLocaleString("en-US")} activity places
-            have a photograph of the place; the rest show no image.{" "}
-            {TRAIL_META.trails.toLocaleString("en-US")} places also carry a
-            clickable OpenStreetMap trail line (ODbL 1.0).
-            {TRAIL_META.route ? (
-              <>
-                {" "}
-                The{" "}
-                <Link to={`/trails/${TRAIL_META.route.slug}`}>
-                  {TRAIL_META.route.name}
-                </Link>{" "}
-                is one line across {TRAIL_META.route.states} states, not a
-                state-by-state count.
-              </>
-            ) : null}
-          </p>
         </section>
 
         <section className="data-card" id="doability">
@@ -219,60 +114,7 @@ export default function DataPage() {
             an operator site. Wikipedia, Wikidata and OpenStreetMap confirm
             identity only.
           </p>
-          <p>
-            Records without a positive check are withheld. The weekly report
-            lists dead, blocked, closed and private sources so they can be
-            repaired.
-          </p>
-          <pre className="data-command">
-            <code>npm run verify:doability</code>
-          </pre>
-        </section>
-
-        <section className="data-card" id="adventure-projects">
-          <p className="eyebrow">Adventure Projects</p>
-          <h2>Five sources, no shared records.</h2>
-          <p>
-            A live probe on {ADVENTURE_ACCESS.checkedAt.slice(0, 10)} called the
-            documented API for each source.{" "}
-            {ADVENTURE_ACCESS.sources.some((source) => source.keyPresent)
-              ? `${ADVENTURE_ACCESS.sources.filter((source) => source.keyPresent).length} of ${ADVENTURE_ACCESS.sources.length} keys were present.`
-              : "No key is present in this build, so each endpoint returned an access error."}{" "}
-            These are API results, not counts borrowed from another dataset.
-          </p>
-          <table className="source-table">
-            <thead>
-              <tr>
-                <th>Source</th>
-                <th>API result</th>
-                <th>Ingested</th>
-              </tr>
-            </thead>
-            <tbody>
-              {ADVENTURE_ACCESS.sources.map((source) => {
-                const count =
-                  ACTIVITY_META.adventureProjectCounts[source.id] ?? 0;
-                const status = source.response
-                  ? `${source.response.status} ${ADVENTURE_ACCESS_LABELS[source.access] ?? source.access}`
-                  : ADVENTURE_ACCESS_LABELS[source.access] ?? source.access;
-                return (
-                  <tr key={source.id}>
-                    <td>
-                      <a href={source.docsUrl} target="_blank" rel="noreferrer">
-                        {source.label}
-                      </a>
-                    </td>
-                    <td>{status}</td>
-                    <td>{count.toLocaleString("en-US")}</td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-          <p className="page-footnote">
-            The API was deprecated in 2020, so no record is copied from these
-            sources.
-          </p>
+          <p>Records without a positive check are withheld.</p>
         </section>
 
         <section className="data-card">
@@ -362,34 +204,6 @@ export default function DataPage() {
           </div>
         </section>
 
-        <section className="data-card">
-          <p className="eyebrow">Caves</p>
-          <h2>
-            {CATALOGUE_COUNTS.cave.toLocaleString("en-US")} caves open to the
-            public.
-          </h2>
-          <p>
-            Generated from OpenStreetMap&apos;s{" "}
-            <code>natural=cave_entrance</code> records via{" "}
-            <a href={CAVES_META.sourceUrl} target="_blank" rel="noreferrer">
-              Cave World Map&apos;s monthly extract
-            </a>
-            , published under {CAVES_META.license}. Public access is checked
-            against Wikidata and visitor text, checked{" "}
-            {CAVES_META.accessCheckedAt}.
-          </p>
-          <p>
-            Entrances share a record by Wikipedia item or by name within 2 km in
-            one country. This is an index: no difficulty, length or depth, and no
-            claim that a cave is open today.
-          </p>
-          <div className="form-actions">
-            <Link to="/caves" className="button">
-              Open the caves
-            </Link>
-          </div>
-        </section>
-
         <section className="data-card" aria-labelledby="reliability-title">
           <p className="eyebrow">Known gaps</p>
           <h2 id="reliability-title">Unknown stays unknown.</h2>
@@ -401,8 +215,7 @@ export default function DataPage() {
             The global summit identity index is not a published peak layer: only{" "}
             {CATALOGUE_COUNTS.peak.toLocaleString("en-US")} peak activities carry
             a source-stated ascent or roster objective. There are no complete
-            route databases for bouldering, ice and mixed, scrambling or cave
-            exploration, and no camping or natural-landmark layers.
+            route databases for bouldering, ice and mixed, or scrambling.
           </p>
           <dl className="peak-facts">
             {(["current", "aging", "stale", "unknown"] as const).map((value) => (

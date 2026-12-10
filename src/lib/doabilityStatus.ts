@@ -12,9 +12,7 @@ import type { DoabilityKind, DoabilityManifest } from "./doability";
 const manifest = verification as unknown as DoabilityManifest;
 
 const verifiedSets: Record<DoabilityKind, ReadonlySet<string>> = {
-  activity: new Set(manifest.verified?.activity ?? []),
   climbing: new Set(manifest.verified?.climbing ?? []),
-  cave: new Set(manifest.verified?.cave ?? []),
   peak: new Set(manifest.verified?.peak ?? []),
 };
 

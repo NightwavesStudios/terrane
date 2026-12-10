@@ -12,14 +12,13 @@ missing. The numbers live in `src/data/ferrata/meta.json` and
 
 The app loads this catalogue from `src/data/ferrata/` at runtime. `catalog.json`
 lists the shards, `routes/<key>.json` holds the published routes, and `meta.json`
-holds the counts and the sources. There is no second ferrata source: the older
-via-ferrata rows in `data/activity-osm-places.json` and their generated activity
-outputs are no longer shipped. That source file stays for the audit trail.
+holds the counts and the sources. There is no second ferrata source. The older via-ferrata activity rows are no
+longer shipped; they and their data remain unchanged on the branch
+`backup/activity-data-2026-12-10`.
 
-The catalogue-wide POI gate (`npm run verify:pois`) reads these shards through
-the same row rules as the client loader, counts them in its totals and
-spot-checks one published route against its OpenStreetMap element. The field
-rules stay in `npm run validate:ferrata`.
+`npm run validate:ferrata` reads these shards through the same row rules as the
+client loader and spot-checks one published route against its OpenStreetMap
+element.
 
 Licence: OpenStreetMap data is ODbL 1.0 (© OpenStreetMap contributors). The SAT
 Trentino extract is ODbL 1.0. The source table below has the links.

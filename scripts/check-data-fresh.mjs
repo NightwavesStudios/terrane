@@ -31,37 +31,27 @@ const DAY = 24 * 60 * 60 * 1000;
 /** Raw `data/` inputs -> the built or shipped file they produce. */
 const CHECKS = [
   {
-    name: "Activity places",
-    stage: "built",
-    raw: [
-      "data/activity-places.json",
-      "data/activity-osm-places.json",
-      "data/activity-meta.json",
-    ],
-    generated: ["public/data/activity/mountains-trails/0.json"],
-  },
-  {
     name: "Climbing spots",
     stage: "shipped",
     raw: ["data/climbing-verification.json", "data/climbing-audit-report.json"],
     generated: ["src/data/climbingSpotsMeta.ts"],
   },
   {
-    name: "Caves",
+    name: "Peaks",
     stage: "shipped",
-    raw: ["data/cave-access.json", "data/cave-audit-report.json"],
-    generated: ["src/data/cavesMeta.ts"],
-  },
-  {
-    name: "Doability manifest",
-    stage: "built",
-    raw: ["data/poi-doability-report.json"],
-    generated: ["public/data/verification.json"],
+    raw: ["data/world-summits.json", "data/world-summits-report.json"],
+    generated: ["src/data/worldSummits.ts"],
   },
 ];
 
 /** Datasets with no committed raw snapshot to compare against. */
 const NOT_COMPARED = [
+  {
+    name: "Doability manifest",
+    generated: "public/data/verification.json",
+    reason:
+      "its raw POI report left main with the activity catalogue; the climbing set is checked against data/climbing-verification.json",
+  },
   {
     name: "Climbing hierarchy export",
     generated: "src/data/climbing/",
@@ -96,7 +86,10 @@ function declaredDate(file) {
     }
     return null;
   }
-  const match = new RegExp(`(?:${DATE_KEYS.join("|")})\\s*:\\s*"([^"]+)"`).exec(text);
+  /* The key may be quoted in a generated TS file ("checkedAt": "..."). */
+  const match = new RegExp(
+    `(?:${DATE_KEYS.join("|")})"?\\s*:\\s*"([^"]+)"`,
+  ).exec(text);
   return match ? match[1].trim() : null;
 }
 

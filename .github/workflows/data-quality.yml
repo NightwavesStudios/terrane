@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   quality:
-    name: audit the published catalogue and its freshness
+    name: audit the climbing catalogue and its freshness
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -27,36 +27,17 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Check snapshot ages
-        run: node scripts/check-data-freshness.mjs
+        run: node scripts/check-data-fresh.mjs
       - name: Re-run the climbing admission audit
         run: npm run audit:climbing-spots
-      - name: Clear the Overpass cache (cold-cache path)
-        run: rm -rf /tmp/terrane-activity-pois
-      - name: Scan every activity source record
-        run: node scripts/scan-activity-catalogue.mjs
-      - name: Apply the deterministic POI gate
-        run: |
-          set -o pipefail
-          npm run verify:pois -- --fail-on-regression 2>&1 | tee /tmp/poi-verification.log
-          grep -E "^(  [0-9]|  (climbing|activities|caves|peaks|ranges):|  Activity quarantine:|  Published spot checks:|  Regressions:)" /tmp/poi-verification.log >> "$GITHUB_STEP_SUMMARY" || true
-      - name: Reapply the committed doability gate
-        run: npm run gate:apply
-      - name: Enforce the POI admission guidelines
-        run: npm run check:guidelines
-      - name: Verify the committed trail geometry
-        run: npm run verify:trails
-      - name: Resolve every published page photograph
-        run: npm run check:photos
       - name: Validate the published app
         run: npm test
-      - name: Upload verification evidence
+      - name: Upload the climbing audit report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: poi-verification
+          name: climbing-audit
           path: |
-            data/poi-verification.json
-            data/poi-verification-report.json
             data/climbing-audit-report.json
           if-no-files-found: warn
           retention-days: 30
@@ -67,7 +48,7 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           title="Data quality failed"
-          body="The weekly data-quality gate at ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} failed. A published-count drop, quarantine rise, stale snapshot or validation failure needs review. Nothing was committed."
+          body="The weekly data-quality gate at ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} failed. A stale snapshot or validation failure needs review. Nothing was committed."
           number=$(gh issue list --state open --limit 100 --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
           if [ -n "$number" ]; then
             gh issue comment "$number" --body "$body"

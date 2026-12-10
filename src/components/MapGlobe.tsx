@@ -8,13 +8,10 @@ import {
   type GeoJSONSource,
   type IControl,
 } from "maplibre-gl";
-import type { CaveSystem } from "../lib/caves";
 import type { AlpineObjective } from "../lib/alpine";
 import type { ClimbingSpot, SpotDiscipline } from "../lib/climbingSpots";
 import type { FerrataRoute } from "../lib/ferrata";
-import type { ActivityGroupId, ActivityMapPlace } from "../types/activity";
 import type { Peak } from "../types/geography";
-import type { TrailGeometry, TrailRoute } from "../lib/activityTrails";
 import type { UserLocation } from "../types/location";
 import type { Units } from "../lib/format";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
@@ -43,10 +40,8 @@ import {
   POI_CLUSTERS,
   POI_HIT,
   POI_PEAK_LABELS,
-  POI_PLACE_LABELS,
   POI_SOURCE,
 } from "../map/poiLayers";
-import { buildTrailFeatures } from "../map/trailFeatures";
 import { SPOT_MARKER_PREFIX, SPOT_MARKER_PIXEL_RATIO, spotMarkerImage } from "../map/spotMarkerIcon";
 import { createStyle } from "../map/style";
 import { buildUserLocationFeatures } from "../map/userLocation";
@@ -76,25 +71,6 @@ function terrainExaggeration(zoom: number): number {
   }
   return stops[stops.length - 1][1];
 }
-
-const NO_TRAILS: TrailGeometry[] = [];
-const NO_ROUTES: TrailRoute[] = [];
-
-const TRAIL_SOURCE = "activity-trails";
-
-const TRAIL_DIFFICULTY_PAINT = [
-  "match",
-  ["get", "difficulty"],
-  "easy",
-  "#79c68a",
-  "intermediate",
-  "#63a9dd",
-  "advanced",
-  "#d8b567",
-  "expert",
-  "#d97272",
-  "#b9a7e6",
-] as const;
 
 const USER_LOCATION_LAYERS = [
   "user-location-accuracy",
@@ -195,106 +171,6 @@ function ensureUserLocationLayers(
       "text-halo-color": "#05070c",
       "text-halo-width": 2,
     },
-  });
-}
-
-/**
- * Trail lines: the point stays the published place, the line is OpenStreetMap
- * evidence for where the trail goes. Lines never cluster; they sit below the
- * point stack so a marker is never hidden under a route.
- */
-function ensureTrailLayers(
-  map: MapLibreMap,
-  trails: readonly TrailGeometry[],
-  routes: readonly TrailRoute[],
-) {
-  const data = {
-    type: "FeatureCollection" as const,
-    features: buildTrailFeatures(trails, routes),
-  };
-  const existing = map.getSource(TRAIL_SOURCE) as GeoJSONSource | undefined;
-  if (existing) {
-    existing.setData(data);
-    return;
-  }
-  if (!data.features.length) return;
-
-  map.addSource(TRAIL_SOURCE, { type: "geojson", data });
-  const before = map.getLayer(POI_CLUSTERS) ? POI_CLUSTERS : undefined;
-
-  map.addLayer(
-    {
-      id: "activity-trail-casing",
-      type: "line",
-      source: TRAIL_SOURCE,
-      layout: { "line-cap": "round", "line-join": "round" },
-      paint: {
-        "line-color": "rgba(4, 8, 13, 0.8)",
-        "line-width": [
-          "interpolate",
-          ["linear"],
-          ["zoom"],
-          2,
-          2.5,
-          6,
-          4,
-          10,
-          5.5,
-          14,
-          7,
-        ],
-        "line-opacity": 0.9,
-      },
-    },
-    before,
-  );
-
-  map.addLayer(
-    {
-      id: "activity-trail-line",
-      type: "line",
-      source: TRAIL_SOURCE,
-      layout: { "line-cap": "round", "line-join": "round" },
-      paint: {
-        "line-color": TRAIL_DIFFICULTY_PAINT as unknown as never,
-        "line-width": [
-          "interpolate",
-          ["linear"],
-          ["zoom"],
-          2,
-          1.4,
-          6,
-          2.2,
-          10,
-          3.2,
-          14,
-          4.2,
-        ],
-        "line-opacity": 0.96,
-      },
-    },
-    before,
-  );
-
-  map.addLayer(
-    {
-      id: "activity-trail-hit",
-      type: "line",
-      source: TRAIL_SOURCE,
-      layout: { "line-cap": "round", "line-join": "round" },
-      paint: {
-        "line-color": "rgba(5, 7, 12, 0.01)",
-        "line-width": 16,
-      },
-    },
-    before,
-  );
-
-  map.on("mouseenter", "activity-trail-hit", () => {
-    map.getCanvas().style.cursor = "pointer";
-  });
-  map.on("mouseleave", "activity-trail-hit", () => {
-    map.getCanvas().style.cursor = "";
   });
 }
 
@@ -440,25 +316,16 @@ interface Props {
   spots?: ClimbingSpot[];
   ferrata?: readonly FerrataRoute[];
   alpine?: readonly AlpineObjective[];
-  caves?: CaveSystem[];
-  activities?: Partial<Record<ActivityGroupId, readonly ActivityMapPlace[]>>;
-  trails?: readonly TrailGeometry[];
-  routes?: readonly TrailRoute[];
   showPeaks?: boolean;
   showSpots?: boolean;
   showFerrata?: boolean;
   showAlpine?: boolean;
-  showCaves?: boolean;
-  showActivities?: boolean;
   /** When set, only climbing spots with one of these styles are drawn. */
   visibleSpotDisciplines?: readonly SpotDiscipline[] | null;
   focus?: GlobeFocus | null;
   location?: UserLocation | null;
   units?: Units;
-  onSelect?: (
-    kind: "peak" | "spot" | "cave" | "activity" | "route",
-    slug: string,
-  ) => void;
+  onSelect?: (kind: "peak" | "spot", slug: string) => void;
   onOpenPeak?: (slug: string) => void;
   onOpenFerrata?: (slug: string) => void;
   onOpenAlpine?: (slug: string) => void;
@@ -469,16 +336,10 @@ export default function MapGlobe({
   spots = [],
   ferrata = [],
   alpine = [],
-  caves = [],
-  activities = {},
-  trails = NO_TRAILS,
-  routes = NO_ROUTES,
   showPeaks = true,
   showSpots = true,
   showFerrata = false,
   showAlpine = false,
-  showCaves = false,
-  showActivities = true,
   visibleSpotDisciplines = null,
   focus = null,
   location = null,
@@ -542,27 +403,12 @@ export default function MapGlobe({
   const poiFeatures = useMemo(
     () =>
       buildPoiFeatures({
-        activities: showActivities ? activities : {},
         peaks: showPeaks ? peaks : [],
         spots: showSpots ? filteredSpots : [],
-        caves: showCaves ? caves : [],
         ferrata: showFerrata ? ferrata : [],
         alpine: showAlpine ? alpine : [],
       }),
-    [
-      activities,
-      peaks,
-      filteredSpots,
-      caves,
-      ferrata,
-      alpine,
-      showActivities,
-      showPeaks,
-      showSpots,
-      showCaves,
-      showFerrata,
-      showAlpine,
-    ],
+    [peaks, filteredSpots, ferrata, alpine, showPeaks, showSpots, showFerrata, showAlpine],
   );
 
   useEffect(() => {
@@ -574,16 +420,6 @@ export default function MapGlobe({
       if (import.meta.env.DEV) console.error("Terrane POI layers", error);
     }
   }, [mapReady, poiFeatures]);
-
-  useEffect(() => {
-    const liveMap = mapRef.current;
-    if (!liveMap || !mapReady) return;
-    try {
-      ensureTrailLayers(liveMap, trails, routes);
-    } catch (error) {
-      if (import.meta.env.DEV) console.error("Terrane trail layers", error);
-    }
-  }, [mapReady, retryKey, trails, routes]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -668,7 +504,7 @@ export default function MapGlobe({
 
     function addInteractions(liveMap: MapLibreMap) {
       function selectLocation(
-        kind: "peak" | "spot" | "cave" | "activity" | "route",
+        kind: "peak" | "spot",
         slug: string | undefined,
         coordinates: [number, number] | undefined,
       ) {
@@ -844,34 +680,6 @@ export default function MapGlobe({
         const peakSlug = peakLabel?.properties?.slug as string | undefined;
         if (peakSlug && onOpenPeakRef.current) {
           onOpenPeakRef.current(peakSlug);
-          return;
-        }
-
-        const placeLabel = liveMap.queryRenderedFeatures(event.point, {
-          layers: [POI_PLACE_LABELS],
-        })[0];
-        const placeSlug = placeLabel?.properties?.slug as string | undefined;
-        const placeCoordinates = (
-          placeLabel?.geometry as { coordinates?: [number, number] } | undefined
-        )?.coordinates;
-        if (placeSlug) {
-          selectLocation("activity", placeSlug, placeCoordinates);
-          return;
-        }
-
-        if (liveMap.getLayer("activity-trail-hit")) {
-          const trailHit = liveMap.queryRenderedFeatures(event.point, {
-            layers: ["activity-trail-hit"],
-          })[0];
-          const trailSlug = trailHit?.properties?.slug as string | undefined;
-          if (trailSlug) {
-            const trailKind = trailHit?.properties?.kind as string | undefined;
-            onSelectRef.current?.(
-              trailKind === "route" ? "route" : "activity",
-              trailSlug,
-            );
-            return;
-          }
         }
       });
     }

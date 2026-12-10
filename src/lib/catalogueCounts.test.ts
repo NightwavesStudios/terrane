@@ -1,131 +1,65 @@
 import { describe, expect, it } from "vitest";
 import verification from "../../public/data/verification.json";
+import alpineCatalog from "../data/alpine/catalog.json";
 import {
-  ACTIVITY_GROUP_ACTIVITY_COUNTS,
-  ACTIVITY_GROUP_COUNTS,
-} from "../data/activityPlaces";
-import { PEAKS } from "../data/catalogue";
-import { ACTIVITY_GROUPS } from "../types/activity";
-import { isDoabilityVerified } from "./doabilityStatus";
-import { peakActivityId } from "./peakActivity";
+  IDENTITY_PEAK_RECORDS,
+  PEAKS,
+  PEAK_RECORDS,
+  SOURCE_ONLY_PEAKS,
+} from "../data/catalogue";
+import ferrataCatalog from "../data/ferrata/catalog.json";
 import {
   CATALOGUE_COUNTS,
-  CATALOGUE_GROUPS,
   CLIMBING_LAYER_COUNTS,
-  catalogueGroupTabCount,
-  catalogueVerifiedDisciplineCount,
-  catalogueVerifiedGroupCount,
+  verifiedPeakActivityCount,
 } from "./catalogueCounts";
+import { PEAK_ACTIVITY_OPTIONS, peakActivityId } from "./peakActivity";
 
 describe("catalogue counts", () => {
-  it("counts exactly the verified records that ship", () => {
-    expect(CATALOGUE_COUNTS.verified).toBe(
-      verification.counts.totals.verified,
-    );
+  it("counts the climbing layers the globe draws", () => {
+    expect(CLIMBING_LAYER_COUNTS.ferrata).toBe(ferrataCatalog.count);
+    expect(CLIMBING_LAYER_COUNTS.alpine).toBe(alpineCatalog.count);
     expect(CATALOGUE_COUNTS.climbing).toBe(
       CLIMBING_LAYER_COUNTS.mapPoints +
         CLIMBING_LAYER_COUNTS.ferrata +
-        CLIMBING_LAYER_COUNTS.alpine +
-        CLIMBING_LAYER_COUNTS.activityPlaces,
-    );
-    expect(CATALOGUE_COUNTS.activity).toBe(verification.counts.activity.verified);
-    expect(catalogueVerifiedGroupCount("caving")).toBe(
-      verification.counts.cave.verified,
+        CLIMBING_LAYER_COUNTS.alpine,
     );
   });
 
-  it("counts verified disciplines from the verified catalogue, never from all records", () => {
-    expect(catalogueVerifiedDisciplineCount("caving", "show-caves")).toBe(
-      verification.counts.cave.byDiscipline["show-caves"].verified,
+  it("counts every published summit page and no other record", () => {
+    expect(CATALOGUE_COUNTS.peak).toBe(PEAK_RECORDS.length);
+    expect(
+      CATALOGUE_COUNTS.peakVerified +
+        CATALOGUE_COUNTS.peakSourceOnly +
+        CATALOGUE_COUNTS.peakIdentity,
+    ).toBe(CATALOGUE_COUNTS.peak);
+    expect(CATALOGUE_COUNTS.peakVerified).toBe(PEAKS.length);
+    expect(CATALOGUE_COUNTS.peakSourceOnly).toBe(SOURCE_ONLY_PEAKS.length);
+    expect(CATALOGUE_COUNTS.peakIdentity).toBe(IDENTITY_PEAK_RECORDS.length);
+    expect(CATALOGUE_COUNTS.total).toBe(
+      CATALOGUE_COUNTS.climbing + CATALOGUE_COUNTS.peak,
     );
-    const verifiedPeakBagging = PEAKS.filter(
-      (peak) =>
-        peakActivityId(peak) === "peak-bagging" &&
-        isDoabilityVerified("peak", peak.slug),
+  });
+
+  it("counts the verified peak activities from the summit gate", () => {
+    const verified = PEAK_RECORDS.filter(
+      (peak) => peakActivityId(peak) !== null,
     ).length;
-    expect(
-      catalogueVerifiedDisciplineCount("mountains-trails", "peak-bagging"),
-    ).toBe(verifiedPeakBagging);
-    expect(
-      catalogueVerifiedDisciplineCount("climbing", "via-ferrata"),
-    ).toBe(CLIMBING_LAYER_COUNTS.ferrata);
-    expect(
-      catalogueVerifiedDisciplineCount("climbing", "alpine-climbing"),
-    ).toBe(CLIMBING_LAYER_COUNTS.alpine);
-  });
-
-  it("counts activity tabs and disciplines as the places they control", () => {
-    for (const group of ACTIVITY_GROUPS) {
-      if (group === "caving") continue;
-      expect(catalogueGroupTabCount(group), group).toBe(
-        ACTIVITY_GROUP_COUNTS[group],
-      );
-    }
-    expect(
-      ACTIVITY_GROUPS.reduce(
-        (total, group) => total + catalogueGroupTabCount(group),
-        0,
-      ),
-    ).toBe(CATALOGUE_COUNTS.activity + CATALOGUE_COUNTS.cave);
-
-    /* Membership counts, not a primary-discipline partition: 60 places carry
-       backpacking and 274 carry cross-country skiing, even though the gate
-       records them under their first discipline. */
-    expect(
-      catalogueVerifiedDisciplineCount("mountains-trails", "backpacking"),
-    ).toBe(
-      ACTIVITY_GROUP_ACTIVITY_COUNTS["mountains-trails"].backpacking ?? 0,
-    );
-    expect(
-      catalogueVerifiedDisciplineCount("snow-ice", "cross-country-skiing"),
-    ).toBe(
-      ACTIVITY_GROUP_ACTIVITY_COUNTS["snow-ice"]["cross-country-skiing"] ??
-        0,
-    );
-  });
-
-  it("sums the map layer rows to the mapped total", () => {
-    expect(
-      catalogueVerifiedGroupCount("climbing"),
-    ).toBe(CATALOGUE_COUNTS.climbing + catalogueGroupTabCount("climbing"));
-    expect(catalogueVerifiedGroupCount("mountains-trails")).toBe(
-      CATALOGUE_COUNTS.peak + catalogueGroupTabCount("mountains-trails"),
-    );
-    const layerTotal = ACTIVITY_GROUPS.reduce(
-      (total, group) => total + catalogueVerifiedGroupCount(group),
+    const counted = PEAK_ACTIVITY_OPTIONS.reduce(
+      (total, option) => total + verifiedPeakActivityCount(option.id),
       0,
     );
-    expect(layerTotal).toBe(CATALOGUE_COUNTS.total);
+    /* Every published peak activity is counted once, under its own activity. */
+    expect(counted).toBe(CATALOGUE_COUNTS.peakVerified);
+    expect(verified).toBeGreaterThan(0);
   });
 
-  it("lists no empty group and makes the summary arithmetic match the tabs", () => {
-    const groupIds = CATALOGUE_GROUPS.map((group) => group.id);
-    /* Climbing has no activity places and caving has its own cave tab, so
-       neither is a second place group. */
-    expect(groupIds).not.toContain("climbing");
-    expect(groupIds).not.toContain("caving");
-    for (const group of CATALOGUE_GROUPS) {
-      expect(catalogueGroupTabCount(group.id), group.id).toBeGreaterThan(0);
-    }
-
-    /* The sentence and the tabs list the same four totals. */
-    const activityPlaces = CATALOGUE_GROUPS.reduce(
-      (total, group) => total + catalogueGroupTabCount(group.id),
-      0,
+  it("keeps the climbing manifest set equal to its own count", () => {
+    expect(verification.verified.climbing.length).toBe(
+      verification.counts.climbing.verified,
     );
-    expect(activityPlaces).toBe(CATALOGUE_COUNTS.activity);
-    expect(
-      CATALOGUE_COUNTS.climbing +
-        activityPlaces +
-        CATALOGUE_COUNTS.cave +
-        CATALOGUE_COUNTS.peak,
-    ).toBe(CATALOGUE_COUNTS.total);
-  });
-
-  it("uses the cave layer for caving tabs", () => {
-    expect(catalogueGroupTabCount("caving")).toBe(CATALOGUE_COUNTS.cave);
-    expect(catalogueVerifiedGroupCount("caving")).toBe(
-      catalogueGroupTabCount("caving"),
+    expect(verification.verified.peak.length).toBe(
+      verification.counts.peak.verified,
     );
   });
 });

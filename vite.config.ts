@@ -21,7 +21,6 @@ const api = createApp({
 const apiListener = getRequestListener(api.fetch);
 const CATALOGUE_DIRS = [
   { route: "climbing-spots", directory: path.resolve("data/climbing-spots") },
-  { route: "caves", directory: path.resolve("data/caves") },
 ];
 const DOABILITY_GATE = JSON.parse(
   readFileSync(path.resolve("public/data/verification.json"), "utf8"),
@@ -29,9 +28,6 @@ const DOABILITY_GATE = JSON.parse(
 const VERIFIED_KEYS: Record<string, Set<string>> = {
   "climbing-spots": new Set(
     (DOABILITY_GATE.verified?.climbing ?? []).map((key: string) => String(key)),
-  ),
-  caves: new Set(
-    (DOABILITY_GATE.verified?.cave ?? []).map((key: string) => String(key)),
   ),
 };
 
@@ -46,19 +42,14 @@ const VERIFIED_KEYS: Record<string, Set<string>> = {
  * rule, so a row cannot be hidden by the build but listed by the app.
  */
 function gatedCatalogueRows(route: string, rows: unknown[][]): unknown[][] {
-  const verified = VERIFIED_KEYS[route];
-  if (!verified) return [];
-  if (route === "climbing-spots") {
-    return rows.filter((row) => row[10] !== 0);
-  }
-  return rows.filter((row) => verified.has(String(row[19])));
+  if (!VERIFIED_KEYS[route]) return [];
+  return rows.filter((row) => row[10] !== 0);
 }
 
 /**
  * The catalogues are text in the repository and compressed shards in the app.
- * The spot index is 9 MB of text with its discipline totals; the cave layer
- * adds 13 MB of text and is loaded only when its tab, layer or search is used. Keep
- * the diffable text in git and serve compressed shards in development and
+ * The spot index is 9 MB of text with its discipline totals. Keep the
+ * diffable text in git and serve compressed shards in development and
  * production.
  */
 function gzippedCatalogues(): Plugin {

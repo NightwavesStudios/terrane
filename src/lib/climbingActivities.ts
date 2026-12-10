@@ -1,21 +1,34 @@
-import { ACTIVITY_DEFINITIONS, type ActivityId } from "../types/activity";
-
 /**
- * The climbing spot styles folded into the activity catalogue's ids.
+ * The climbing spot styles folded into the climbing disciplines.
  *
- * A spot carries source styles; the four climbing activities are the product
- * view of them. Several styles fold into one activity, and a spot that carries
- * two of them still counts once, so this map is the only place the fold is
- * defined. `ExplorePage` counts the map layer with it, and the catalogue test
- * checks the four rendered numbers with it.
+ * A spot carries source styles; the disciplines are the product view of them.
+ * Several styles fold into one discipline, and a spot that carries two of them
+ * still counts once, so this map is the only place the fold is defined.
+ * `ExplorePage` counts the map layer with it, and the catalogue test checks the
+ * rendered numbers with it.
  *
  * Source, 2026-12-09: the 439-extract hierarchy export in `src/data/climbing/`,
  * mapped into `data/climbing-spots/` and audited by
  * `scripts/climbing/apply-spots.mjs`. A style is present only when the source
  * states it: an OpenBeta aggregate for that style, or an OSM tag.
  */
+export type ClimbingActivityId =
+  | "bouldering"
+  | "single-pitch-climbing"
+  | "multi-pitch-climbing"
+  | "ice-climbing"
+  | "alpine-climbing";
+
+export const CLIMBING_ACTIVITY_LABELS: Record<ClimbingActivityId, string> = {
+  bouldering: "Bouldering",
+  "single-pitch-climbing": "Single-pitched climbing",
+  "multi-pitch-climbing": "Multi-pitch climbing",
+  "ice-climbing": "Ice",
+  "alpine-climbing": "Alpine",
+};
+
 export const SPOT_DISCIPLINE_TO_ACTIVITY: Partial<
-  Record<string, ActivityId>
+  Record<string, ClimbingActivityId>
 > = {
   sport: "single-pitch-climbing",
   trad: "single-pitch-climbing",
@@ -33,8 +46,8 @@ export const SPOT_DISCIPLINE_TO_ACTIVITY: Partial<
 /** The activities a spot belongs to, once each, from its recorded styles. */
 export function spotActivities(
   styles: Iterable<{ id: string; count: number }>,
-): ActivityId[] {
-  const activities = new Set<ActivityId>();
+): ClimbingActivityId[] {
+  const activities = new Set<ClimbingActivityId>();
   for (const style of styles) {
     if (!(style.count > 0)) continue;
     const activity = SPOT_DISCIPLINE_TO_ACTIVITY[style.id];
@@ -44,10 +57,8 @@ export function spotActivities(
 }
 
 /** Published label for one activity id, or the id when it has no definition. */
-export function activityLabel(id: ActivityId): string {
-  return (
-    ACTIVITY_DEFINITIONS.find((definition) => definition.id === id)?.label ?? id
-  );
+export function activityLabel(id: ClimbingActivityId): string {
+  return CLIMBING_ACTIVITY_LABELS[id] ?? id;
 }
 
 /**
@@ -60,7 +71,7 @@ export function activityLabel(id: ActivityId): string {
  * for one presence claim.
  */
 export interface DisciplineWeight {
-  key: ActivityId;
+  key: ClimbingActivityId;
   weight: number;
 }
 
@@ -73,7 +84,7 @@ export interface DisciplineSlice extends DisciplineWeight {
 export function spotWeights(
   styles: Iterable<{ id: string; count: number }>,
 ): DisciplineWeight[] {
-  const totals = new Map<ActivityId, number>();
+  const totals = new Map<ClimbingActivityId, number>();
   for (const style of styles) {
     if (!(style.count > 0)) continue;
     const activity = SPOT_DISCIPLINE_TO_ACTIVITY[style.id];
@@ -106,8 +117,8 @@ export function spotSlices(
  */
 export function areaCounts(
   spots: Iterable<{ disciplines: Iterable<{ id: string; count: number }> }>,
-): Map<ActivityId, number> {
-  const counts = new Map<ActivityId, number>();
+): Map<ClimbingActivityId, number> {
+  const counts = new Map<ClimbingActivityId, number>();
   for (const spot of spots) {
     for (const activity of spotActivities(spot.disciplines)) {
       counts.set(activity, (counts.get(activity) ?? 0) + 1);

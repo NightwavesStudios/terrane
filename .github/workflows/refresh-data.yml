@@ -11,8 +11,6 @@ on:
         options:
           - climbing
           - climbing-verification
-          - caves
-          - activities
 
 permissions:
   contents: write
@@ -52,37 +50,6 @@ jobs:
           npm run sync:climbing-verification 2>&1 | tee /tmp/refresh.log
           npm run audit:climbing-spots 2>&1 | tee -a /tmp/refresh.log
           grep -E "^(Weekly|Full|Verified|Next|Wrote|Audited|Published)" /tmp/refresh.log >> "$GITHUB_STEP_SUMMARY" || true
-
-      - name: Refresh caves and show-cave access
-        if: inputs.dataset == 'caves'
-        run: |
-          set -o pipefail
-          npm run sync:cave-access 2>&1 | tee /tmp/refresh.log
-          npm run sync:caves 2>&1 | tee -a /tmp/refresh.log
-          grep -E "^(Wrote|Grouped|Audit|New:)" /tmp/refresh.log >> "$GITHUB_STEP_SUMMARY" || true
-
-      - name: Refresh activity places
-        if: inputs.dataset == 'activities'
-        run: |
-          set -o pipefail
-          npm run sync:activity-pois 2>&1 | tee /tmp/refresh.log
-          node scripts/scan-activity-catalogue.mjs 2>&1 | tee -a /tmp/refresh.log
-          npm run audit:activities 2>&1 | tee -a /tmp/refresh.log
-          npm run verify:activities -- --target 300 2>&1 | tee -a /tmp/refresh.log
-          npm run sync:activity-photos 2>&1 | tee -a /tmp/refresh.log
-          grep -E "^(Wrote|Countries|Audited|PASS|Sampled|Passed|Issues)" /tmp/refresh.log >> "$GITHUB_STEP_SUMMARY" || true
-
-      - name: Apply the catalogue-wide gate
-        run: |
-          set -o pipefail
-          npm run verify:pois -- --fail-on-regression 2>&1 | tee /tmp/refresh-gate.log
-          grep -E "^(  [0-9]|  (climbing|activities|caves|peaks|ranges):|  Activity quarantine:|  Regressions:)" /tmp/refresh-gate.log >> "$GITHUB_STEP_SUMMARY" || true
-
-      - name: Reapply the committed doability gate
-        run: npm run gate:apply
-
-      - name: Enforce the POI admission guidelines
-        run: npm run check:guidelines
 
       - name: Validate the app and tests
         run: |

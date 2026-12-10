@@ -20,7 +20,6 @@ export const DISCIPLINES = [
   "boulder",
   "ice",
   "mixed",
-  "cave",
 ] as const;
 
 export type Discipline = (typeof DISCIPLINES)[number];
@@ -32,7 +31,6 @@ export const PLACE_KINDS = [
   "area",
   "crag",
   "boulder_area",
-  "cave_system",
   "peak",
 ] as const;
 
@@ -53,7 +51,6 @@ export const OBJECTIVE_KINDS = [
   "scramble",
   "route",
   "boulder_problem",
-  "cave_trip",
 ] as const;
 
 export type ObjectiveKind = (typeof OBJECTIVE_KINDS)[number];

@@ -6,13 +6,6 @@ const manifest = {
   generatedAt: "2026-12-06T00:00:00.000Z",
   definition: "test",
   counts: {
-    activity: {
-      seen: 2,
-      verified: 1,
-      unverified: 1,
-      byDiscipline: {},
-      reasons: {},
-    },
     climbing: {
       seen: 2,
       verified: 1,
@@ -20,14 +13,11 @@ const manifest = {
       byDiscipline: {},
       reasons: {},
     },
-    cave: { seen: 1, verified: 0, unverified: 1, byDiscipline: {}, reasons: {} },
     peak: { seen: 1, verified: 0, unverified: 1, byDiscipline: {}, reasons: {} },
-    totals: { seen: 6, verified: 2, unverified: 4 },
+    totals: { seen: 3, verified: 1, unverified: 2 },
   },
   verified: {
-    activity: ["verified-trail"],
     climbing: ["123"],
-    cave: [],
     peak: [],
   },
   reasons: {},
@@ -51,11 +41,11 @@ describe("doability client gate", () => {
       await import("./doability");
 
     expect(
-      await filterDoability("activity", ["verified-trail", "osm-only"], (key) => key),
-    ).toEqual(["verified-trail"]);
+      await filterDoability("climbing", ["123", "456"], (key) => key),
+    ).toEqual(["123"]);
     expect(await isDoabilityVerifiedKey("climbing", "123")).toBe(true);
     expect(await isDoabilityVerifiedKey("climbing", "456")).toBe(false);
-    expect((await loadDoability()).raw.counts.totals.verified).toBe(2);
+    expect((await loadDoability()).raw.counts.totals.verified).toBe(1);
   });
 
   it("fails closed when the manifest is unavailable", async () => {

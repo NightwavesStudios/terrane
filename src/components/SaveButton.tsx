@@ -6,7 +6,7 @@ import type { SaveTarget } from "../types/record";
 import Icon from "./Icon";
 
 /**
- * Add a peak, climbing spot, cave or place to a private list. Signed-in
+ * Add a peak or a climbing place to a private list. Signed-in
  * climbers choose a list; a first-time save creates "Want to go". Peaks are
  * stored as objective slugs so the saved membership stays stable.
  */

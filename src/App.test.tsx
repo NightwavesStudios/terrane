@@ -3,21 +3,11 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter } from "react-router-dom";
 import { AppRoutes } from "./App";
 import { PEAKS, PEAK_RECORDS } from "./data/catalogue";
-import verification from "../public/data/verification.json";
 import { CATALOGUE_COUNTS } from "./lib/catalogueCounts";
 import { PEAK_AREAS } from "./lib/peakAreas";
 import { peakDoabilitySource } from "./lib/verifiedPeaks";
 
 const SUMMIT_NOTE = `${CATALOGUE_COUNTS.peak.toLocaleString("en-US")} peaks: ${CATALOGUE_COUNTS.peakVerified.toLocaleString("en-US")} verified peak activities, ${CATALOGUE_COUNTS.peakSourceOnly.toLocaleString("en-US")} peak activities kept with their source record but without an access verdict, and ${CATALOGUE_COUNTS.peakIdentity.toLocaleString("en-US")} identity-only summit records.`;
-const activitySeen = verification.counts.activity.byDiscipline as Record<
-  string,
-  { seen: number; verified: number }
->;
-const seenIn = (...disciplines: string[]) =>
-  disciplines.reduce(
-    (total, discipline) => total + (activitySeen[discipline]?.verified ?? 0),
-    0,
-  );
 function renderAt(path: string) {
   return renderToStaticMarkup(
     <MemoryRouter initialEntries={[path]}>
@@ -44,11 +34,12 @@ describe("App", () => {
     expect(html).toContain("K2");
   });
 
-  it("keeps the Experiences route working without a nav entry", () => {
-    const html = renderAt("/experiences");
-    expect(html).toContain("The catalogue is the base.");
-    expect(html).toContain("None are published yet.");
-    expect(html).toContain('href="/places"');
+  it("sends retired activity, cave and trail URLs to the catalogue", () => {
+    for (const path of ["/caves", "/caves/son-doong", "/activities", "/activities/water", "/trails/appalachian-trail", "/experiences"]) {
+      const html = renderAt(path);
+      expect(html, path).not.toContain("Off the map");
+      expect(html, path).toContain("Skip to content");
+    }
   });
 
   it("renders Saved as an account state, never the 404 page", () => {
@@ -142,7 +133,7 @@ describe("App", () => {
 
     const data = renderAt("/about/data");
     expect(data).toContain("OpenBeta");
-    expect(data).toContain("Mountain Project");
+    expect(data).toContain("Climbing places");
     expect(data).not.toContain("crag pilot");
     expect(data).toContain("Ice &amp; mixed");
   });
@@ -159,8 +150,9 @@ describe("App", () => {
   it("renders the combined places index and a climbing area lookup", () => {
     const index = renderAt("/places");
     expect(index).toContain("<h1>Climbing places");
-    expect(index).toContain("Mountains &amp; Trails");
     expect(index).toContain("Source-backed outdoor catalogue");
+    expect(index).not.toContain("Mountains &amp; Trails");
+    expect(index).not.toContain("Caves");
     expect(index).toContain("Style");
     expect(index).toContain("All countries");
     expect(index).toContain(
@@ -171,11 +163,6 @@ describe("App", () => {
     expect(index).toContain(
       "commons.wikimedia.org/wiki/File:Climbing_in_Yosemite_Valley_-_01.jpg",
     );
-
-    const caves = renderAt("/caves");
-    expect(caves).toContain("Hang Son Doong, Vietnam");
-    expect(caves).toContain("Dave Bunnell");
-    expect(caves).toContain("CC BY-SA 4.0");
 
     const climbing = renderAt("/climbing");
     expect(climbing).toContain("<h1>Climbing places");
@@ -198,85 +185,6 @@ describe("App", () => {
     const lookup = renderAt("/places/griffin-falls-105923472");
     expect(lookup).toContain("Climbing places / Loading");
     expect(lookup).toContain("griffin-falls-105923472");
-  });
-
-  it("renders the activity categories and their details", () => {
-    const index = renderAt("/activities");
-    expect(index).toContain("<h1>Water");
-    expect(index).toContain("Kayaking");
-    expect(index).toContain("Stand-up Paddleboarding");
-    expect(index).toContain("checked 2026-12-06");
-    expect(index).not.toContain("Activities <");
-    expect(index).toContain(
-      seenIn(
-        "kayaking",
-        "canoeing",
-        "rafting",
-        "tubing",
-        "stand-up-paddleboarding",
-        "canyoning",
-        "surfing",
-        "scuba-diving",
-        "freediving",
-        "snorkeling",
-        "open-water-swimming",
-      ).toLocaleString("en-US"),
-    );
-
-    const climbing = renderAt("/activities/climbing");
-    expect(climbing).toContain("<h1>Climbing");
-    expect(climbing).toContain("Via Ferrata");
-    expect(climbing).toContain("Bouldering");
-    expect(climbing).toContain("Single-Pitched Climbing");
-    expect(climbing).toContain("Multi-Pitch Climbing");
-
-    const caving = renderAt("/activities/caving");
-    expect(caving).toContain("<h1>Caving");
-    expect(caving).toContain("Show Caves");
-    expect(caving).toContain("Loading the caving index");
-    /* Caving is the cave catalogue: one Caves tab, not a second group that
-       counts the same caves again. */
-    expect(caving).toContain(`Caves <span>${CATALOGUE_COUNTS.cave}</span>`);
-    expect(caving).not.toContain(`Caving <span>${CATALOGUE_COUNTS.cave}</span>`);
-    expect(caving).toContain(
-      `Show Caves <small>${verification.counts.cave.byDiscipline["show-caves"].verified}</small>`,
-    );
-    expect(caving).toContain(
-      `Guided Caves <small>${verification.counts.cave.byDiscipline["guided-caving"].verified}</small>`,
-    );
-    expect(caving).toContain("other public-access caves stay");
-    expect(caving).not.toContain("Source-only");
-
-    const air = renderAt("/activities/air");
-    expect(air).toContain("<h1>Air Sports");
-    expect(air).toContain("Paragliding");
-    expect(air).toContain("Hang gliding");
-    expect(air).toContain("Loading the air sports index");
-    expect(air).toContain(
-      `Air Sports <span>${seenIn("paragliding", "hang-gliding").toLocaleString("en-US")}</span>`,
-    );
-
-    const snow = renderAt("/activities/snow-ice");
-    expect(snow).toContain("<h1>Snow &amp; Ice");
-    expect(snow).toContain("Downhill Skiing");
-    expect(snow).toContain("Backcountry Skiing");
-    expect(snow).toContain("Snowboarding");
-    expect(snow).toContain("Cross-country Skiing");
-    expect(snow).toContain("Snowshoeing");
-    expect(snow).not.toContain("Ski touring");
-    expect(snow).not.toContain("Winter mountaineering");
-    expect(snow).not.toContain("Sledding");
-
-    const detail = renderAt("/activities/gauley-river");
-    expect(detail).toContain("Loading this place.");
-    expect(detail).toContain("Loading this place.");
-    expect(detail).not.toContain("Activities</dt>");
-
-    const data = renderAt("/about/data");
-    expect(data).toContain("Outdoor activity places");
-    expect(data).toContain("Named public sources");
-    expect(data).toContain("source-tagged (OpenStreetMap)");
-    expect(data).not.toContain("source-verified");
   });
 
   it("renders the Tensleep place and its route source hub", () => {

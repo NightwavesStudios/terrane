@@ -1,21 +1,14 @@
 /**
  * The shared place architecture.
  *
- * This is a contract, not a catalogue import. Existing peak, climbing-spot and
- * cave records keep their current loaders and pages; new disciplines can use
- * this model without forcing a mountain, trail, campsite and waterfall into the
- * same fields. A place may belong to several disciplines while remaining one
- * canonical identity.
+ * This is a contract, not a catalogue import. Existing peak and climbing-spot
+ * records keep their current loaders and pages. A place may belong to several
+ * disciplines while remaining one canonical identity.
  */
 
 export const PLACE_DISCIPLINES = [
   "climbing",
   "mountaineering",
-  "hiking",
-  "camping",
-  "caving",
-  "water",
-  "natural_landmark",
 ] as const;
 
 export type PlaceDiscipline = (typeof PLACE_DISCIPLINES)[number];
@@ -201,51 +194,6 @@ export interface PlaceAttributes {
       | "technical_approach"
       | "mountaineering"
     )[];
-  };
-  trail?: {
-    systemId?: string;
-    distanceKm?: number;
-    ascentM?: number;
-    routeType?: "loop" | "out_and_back" | "point_to_point" | "traverse";
-    surface?: string;
-    season?: string;
-  };
-  camping?: {
-    kind?:
-      | "campsite"
-      | "campground"
-      | "backcountry"
-      | "dispersed"
-      | "hut"
-      | "shelter"
-      | "bothy"
-      | "overnight_stop";
-    capacity?: number;
-    reservation?: string;
-    water?: string;
-    toilet?: string;
-    fee?: string;
-  };
-  cave?: {
-    systemId?: string;
-    caveType?: string;
-    entranceCount?: number;
-    lengthM?: number;
-    depthM?: number;
-    visitorTags?: string[];
-  };
-  water?: {
-    craft?: string[];
-    difficultyClass?: string;
-    gradientMPerKm?: number;
-    putInId?: string;
-    takeOutId?: string;
-    riverSectionId?: string;
-  };
-  naturalLandmark?: {
-    featureType?: string;
-    heightM?: number;
-    areaHa?: number;
   };
   /** Fields the source publishes but the model does not yet type. */
   unsupported?: Record<string, string | number | boolean | null>;

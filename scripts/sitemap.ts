@@ -7,23 +7,19 @@
  * leaves. It runs in the Vite build and in the dev server, so the file cannot
  * go stale between a data refresh and a page.
  *
- * Scope: one URL per page a visitor can open without an account. Climbing
- * sections that live under a crag keep their pages but are not listed: the
- * catalogue counts a crag once, and the sitemap lists the same map points.
+ * Scope: one URL per page a visitor can open without an account, for the two
+ * sections the site publishes: climbing (crags, via ferrata, alpine) and
+ * summits. Climbing sections that live under a crag keep their pages but are
+ * not listed: the catalogue counts a crag once, and the sitemap lists the same
+ * map points.
  */
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
-import verification from "../public/data/verification.json";
 import { PEAK_RECORDS } from "../src/data/catalogue";
-import {
-  caveAccessClassForCode,
-  caveAuditClassForCode,
-} from "../src/lib/caveAudit";
 import {
   alpineObjectiveFromItem,
   ferrataRouteFromItem,
 } from "../src/lib/catalogueRows";
-import { caveSlug } from "../src/lib/caves";
 import { climbingSpotSlug } from "../src/lib/climbingSpots";
 
 const ROOT = process.cwd();
@@ -40,30 +36,14 @@ export const FIXED_PATHS = [
   "/explore",
   "/places",
   "/climbing",
-  "/caves",
   "/summits",
   "/catalogue",
   "/peaks",
   "/areas",
-  "/activities",
-  "/activities/climbing",
-  "/activities/mountains-trails",
-  "/activities/caving",
-  "/activities/water",
-  "/activities/cycling-riding",
-  "/activities/snow-ice",
-  "/activities/air",
-  "/experiences",
   "/about/data",
 ] as const;
 
 type RawSpot = [name: string, key: string, ...rest: unknown[]];
-type RawCave = [
-  name: string,
-  key: string,
-  country: string,
-  ...rest: unknown[],
-];
 
 function numericFiles(names: string[]): string[] {
   return names
@@ -86,64 +66,6 @@ async function climbingPaths(): Promise<string[]> {
     }
   }
   return paths;
-}
-
-/** Cave system URLs: the same grouping, gate and slug the cave page uses. */
-async function cavePaths(): Promise<string[]> {
-  const directory = path.join(ROOT, "data", "caves");
-  const verified = new Set(
-    ((verification as { verified?: { cave?: string[] } }).verified?.cave ?? []).map(
-      (key) => String(key),
-    ),
-  );
-  const collator = new Intl.Collator("en", { sensitivity: "base" });
-  const groups = new Map<string, RawCave[]>();
-
-  for (const name of numericFiles(await readdir(directory))) {
-    const raw = await readFile(path.join(directory, name), "utf8");
-    const rows = JSON.parse(raw) as RawCave[];
-    for (const row of rows) {
-      const audit = caveAuditClassForCode(row[22] as number);
-      const access = caveAccessClassForCode(row[23] as number);
-      const systemKey = String(row[19]);
-      if (!audit.published || !access.published || !verified.has(systemKey)) {
-        continue;
-      }
-      const members = groups.get(systemKey) ?? [];
-      members.push(row);
-      groups.set(systemKey, members);
-    }
-  }
-
-  const paths: string[] = [];
-  for (const [systemKey, members] of groups) {
-    members.sort((left, right) => {
-      if (left[1] === systemKey && right[1] !== systemKey) return -1;
-      if (right[1] === systemKey && left[1] !== systemKey) return 1;
-      return (
-        collator.compare(left[0] || "Unnamed cave", right[0] || "Unnamed cave") ||
-        collator.compare(left[1], right[1])
-      );
-    });
-    const primary = members[0];
-    const name = String(primary[21] || primary[0] || "Unnamed cave");
-    paths.push(`/caves/${caveSlug(name, systemKey)}`);
-  }
-  return paths;
-}
-
-async function trailPaths(): Promise<string[]> {
-  const raw = await readFile(
-    path.join(ROOT, "public", "data", "activity", "trails.json"),
-    "utf8",
-  );
-  const catalogue = JSON.parse(raw) as {
-    trails?: { slug?: string }[];
-    routes?: { slug?: string }[];
-  };
-  return [...(catalogue.trails ?? []), ...(catalogue.routes ?? [])].flatMap(
-    (trail) => (trail.slug ? [`/trails/${trail.slug}`] : []),
-  );
 }
 
 async function ferrataPaths(): Promise<string[]> {
@@ -184,8 +106,6 @@ export interface SitemapCounts {
   fixed: number;
   climbing: number;
   peaks: number;
-  caves: number;
-  trails: number;
   ferrata: number;
   alpine: number;
   total: number;
@@ -210,8 +130,6 @@ export async function buildSitemap(): Promise<{
     fixed: [...FIXED_PATHS] as string[],
     climbing: await climbingPaths(),
     peaks: PEAK_RECORDS.map((peak) => `/peaks/${peak.slug}`),
-    caves: await cavePaths(),
-    trails: await trailPaths(),
     ferrata: await ferrataPaths(),
     alpine: await alpinePaths(),
   };
@@ -224,8 +142,6 @@ export async function buildSitemap(): Promise<{
     fixed: groups.fixed.length,
     climbing: groups.climbing.length,
     peaks: groups.peaks.length,
-    caves: groups.caves.length,
-    trails: groups.trails.length,
     ferrata: groups.ferrata.length,
     alpine: groups.alpine.length,
     total: paths.length,
@@ -260,8 +176,6 @@ export function sitemapSummary(counts: SitemapCounts): string {
     `${counts.fixed} fixed routes`,
     `${counts.climbing} climbing places`,
     `${counts.peaks} peaks`,
-    `${counts.caves} caves`,
-    `${counts.trails} trails`,
     `${counts.ferrata} ferrata routes`,
     `${counts.alpine} alpine objectives`,
   ].join(" · ");

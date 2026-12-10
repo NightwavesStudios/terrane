@@ -54,10 +54,14 @@ export function listToggledTarget(
   };
 }
 
+/**
+ * The page a saved location opens. A cave saved before the cave catalogue left
+ * main has no page, so it opens the climbing catalogue rather than a 404.
+ */
 export function savedLocationHref(
   location: Pick<SavedLocation, "kind" | "slug">,
 ): string {
   return location.kind === "cave"
-    ? `/caves/${location.slug}`
+    ? "/climbing"
     : `/places/${location.slug}`;
 }

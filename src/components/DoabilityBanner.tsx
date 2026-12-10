@@ -4,7 +4,7 @@ import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
 /**
  * A short statement of the catalogue's scope.
  *
- * The four totals are the four place groups the tabs list, so the sentence and
+ * The two totals are the two place groups the tabs list, so the sentence and
  * the tabs below it always add up to the same number. A peak page can be a
  * verified activity, an activity with only a source record or an identity
  * record; the split is named here instead of being hidden behind one count.
@@ -14,9 +14,7 @@ export default function DoabilityBanner({ compact = false }: { compact?: boolean
     <p className={`doability-banner${compact ? " doability-banner--compact" : ""}`}>
       <strong>Source-backed outdoor catalogue.</strong>{" "}
       {CATALOGUE_COUNTS.total.toLocaleString("en-US")} mapped places:{" "}
-      {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")} climbing places,{" "}
-      {CATALOGUE_COUNTS.activity.toLocaleString("en-US")} activity places,{" "}
-      {CATALOGUE_COUNTS.cave.toLocaleString("en-US")} caves and{" "}
+      {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")} climbing places and{" "}
       {CATALOGUE_COUNTS.peak.toLocaleString("en-US")} peaks (
       {CATALOGUE_COUNTS.peakVerified.toLocaleString("en-US")} verified peak
       activities,{" "}

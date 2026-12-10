@@ -2,7 +2,6 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { ACTIVITY_GROUP_COUNTS } from "../data/activityPlaces";
 import { ALPINE_COUNT } from "../lib/alpine";
 import { areaCounts, spotSlices } from "../lib/climbingActivities";
 import {
@@ -14,7 +13,6 @@ import {
 import {
   CATALOGUE_COUNTS,
   CLIMBING_LAYER_COUNTS,
-  catalogueVerifiedGroupCount,
 } from "../lib/catalogueCounts";
 import { FERRATA_COUNT } from "../lib/ferrata";
 import { buildSpotFeatures } from "../map/spotFeatures";
@@ -141,21 +139,10 @@ describe("climbing map points", () => {
     expect(CLIMBING_LAYER_COUNTS.mapPoints).toBe(placed.length);
     expect(CLIMBING_LAYER_COUNTS.ferrata).toBe(FERRATA_COUNT);
     expect(CLIMBING_LAYER_COUNTS.alpine).toBe(ALPINE_COUNT);
-    expect(CLIMBING_LAYER_COUNTS.activityPlaces).toBe(
-      ACTIVITY_GROUP_COUNTS.climbing,
-    );
     expect(
       CATALOGUE_COUNTS.climbing,
-      "drawn crag points + ferrata routes + alpine objectives + climbing activity places",
-    ).toBe(
-      placed.length +
-        FERRATA_COUNT +
-        ALPINE_COUNT +
-        ACTIVITY_GROUP_COUNTS.climbing,
-    );
-    expect(catalogueVerifiedGroupCount("climbing")).toBe(
-      CATALOGUE_COUNTS.climbing,
-    );
+      "drawn crag points + ferrata routes + alpine objectives",
+    ).toBe(placed.length + FERRATA_COUNT + ALPINE_COUNT);
   }, 60_000);
 
   it("keeps a section reachable by its slug", async () => {

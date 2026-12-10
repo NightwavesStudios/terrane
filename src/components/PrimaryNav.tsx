@@ -33,18 +33,14 @@ export default function PrimaryNav() {
   const { pathname } = useLocation();
   const accountHref = profile ? "/settings" : "/signin?mode=signin";
   const onSignIn = pathname === "/signin";
-  const onCaves = pathname === "/caves" || pathname.startsWith("/caves/");
   const onPlacesSurface =
-    onCaves ||
     pathname === "/climbing" ||
     pathname === "/summits" ||
     pathname === "/catalogue" ||
     pathname === "/areas" ||
     pathname.startsWith("/areas/") ||
     pathname === "/peaks" ||
-    pathname.startsWith("/peaks/") ||
-    pathname === "/activities" ||
-    pathname.startsWith("/activities/");
+    pathname.startsWith("/peaks/");
   return (
     <>
       <header className="primary-header">

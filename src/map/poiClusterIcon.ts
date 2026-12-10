@@ -1,4 +1,3 @@
-import { ACTIVITY_GROUP_DEFINITIONS } from "../types/activity";
 import {
   CLIMBING_LAYER_COLORS,
   CLIMBING_MARKER_COLOR,
@@ -29,15 +28,12 @@ export function poiPieIconSize(diameter: number): number {
   return diameter / ICON_SIZE;
 }
 
-const CATEGORY_COLORS = Object.fromEntries(
-  ACTIVITY_GROUP_DEFINITIONS.map((group) => [group.id, group.color]),
-) as Record<string, string>;
-
-CATEGORY_COLORS.peak = "#cfe6d5";
-CATEGORY_COLORS.spot = CLIMBING_MARKER_COLOR;
-CATEGORY_COLORS.cave = "#b9a7e6";
-CATEGORY_COLORS.ferrata = CLIMBING_LAYER_COLORS.ferrata;
-CATEGORY_COLORS.alpine = CLIMBING_LAYER_COLORS.alpine;
+const CATEGORY_COLORS: Record<string, string> = {
+  peak: "#cfe6d5",
+  spot: CLIMBING_MARKER_COLOR,
+  ferrata: CLIMBING_LAYER_COLORS.ferrata,
+  alpine: CLIMBING_LAYER_COLORS.alpine,
+};
 
 export function poiCategoryColor(category: PoiCategory): string {
   return CATEGORY_COLORS[category] ?? "#cfe0e8";

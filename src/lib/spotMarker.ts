@@ -1,5 +1,7 @@
-import type { ActivityId } from "../types/activity";
-import { spotSlices } from "./climbingActivities";
+import {
+  spotSlices,
+  type ClimbingActivityId,
+} from "./climbingActivities";
 
 /**
  * The four climbing disciplines a place can record. They keep their names and
@@ -64,7 +66,7 @@ const OTHER_CODE = "x";
 
 /** A wedge of a marker: one discipline, with its colour and its share. */
 export interface MarkerSegment {
-  key: ActivityId;
+  key: ClimbingActivityId;
   color: string;
   weight: number;
   /** The spot pie's own share, in 0 to 1. */

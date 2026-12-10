@@ -1,4 +1,3 @@
-import type { CaveSystem } from "./caves";
 import { coordinateQualityOf, type ClimbingSpot } from "./climbingSpots";
 import { distanceKm } from "./geo";
 import type { Peak } from "../types/geography";
@@ -88,7 +87,7 @@ export function sortByDistance<T>(
     .map((entry) => entry.item);
 }
 
-/** Coordinate accessors for the three catalogue record types. */
+/** Coordinate accessors for the two catalogue record types. */
 export function peakPoint(peak: Peak) {
   return { lat: peak.lat, lon: peak.lon };
 }
@@ -99,8 +98,4 @@ export function spotPoint(spot: ClimbingSpot) {
   return coordinateQualityOf(spot.lat, spot.lon) === "mapped"
     ? { lat: spot.lat as number, lon: spot.lon as number }
     : null;
-}
-
-export function cavePoint(cave: CaveSystem) {
-  return { lat: cave.lat, lon: cave.lon };
 }
