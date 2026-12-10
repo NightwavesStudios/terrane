@@ -11,6 +11,17 @@ three routes under that objective, never three mountains.
 The numbers live in `src/data/alpine/meta.json` and `reports/alpine/`, never in
 prose that can go stale.
 
+## Shipped in the app
+
+The app loads this catalogue from `src/data/alpine/` at runtime: `catalog.json`,
+`objectives/<key>.json` and `routes/<key>.json`. There is no second alpine
+source, and no older alpine activity rows are shipped. When an objective matches
+an existing peak record by name and coordinates, its page links to that peak
+page instead of creating a second record of the same mountain.
+
+Licences: Wikidata is CC0 1.0, OpenBeta is CC0 1.0, and Wikipedia text is
+CC BY-SA 4.0. The source table below has the links.
+
 ## Sources
 
 | Source | Role | Licence | Method |

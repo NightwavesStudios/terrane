@@ -108,7 +108,9 @@ describe("activity places", () => {
     expect(ACTIVITY_META.countries).toBeGreaterThanOrEqual(40);
     expect(ACTIVITY_META.generatedCount).toBeGreaterThan(0);
 
-    expect(ACTIVITY_GROUP_COUNTS.climbing).toBeGreaterThan(100);
+    /* Via ferrata is no longer an activity layer. The Climbing category is
+       drawn from the crag, ferrata and alpine catalogues, not these bundles. */
+    expect(ACTIVITY_GROUP_COUNTS.climbing).toBe(0);
     expect(ACTIVITY_GROUP_COUNTS["mountains-trails"]).toBeGreaterThan(200);
     expect(ACTIVITY_GROUP_COUNTS.water).toBeGreaterThan(300);
     expect(ACTIVITY_GROUP_COUNTS["cycling-riding"]).toBeGreaterThan(1_000);

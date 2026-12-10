@@ -38,9 +38,12 @@ import {
   SPOT_DISCIPLINE_TO_ACTIVITY,
 } from "../lib/climbingActivities";
 import {
+  CLIMBING_LAYER_COLORS,
   CLIMBING_MARKER_COLORS,
   CLIMBING_MARKER_DISCIPLINES,
 } from "../lib/spotMarker";
+import { loadAlpineObjectives, type AlpineObjective } from "../lib/alpine";
+import { loadFerrataRoutes, type FerrataRoute } from "../lib/ferrata";
 import {
   loadClimbingSpots,
   mapPointSpots,
@@ -112,6 +115,8 @@ const CLIMBING_SPOT_DISCIPLINES = activityDisciplineOptions("climbing").filter(
 );
 
 const ALL_PLACE_COUNT = CATALOGUE_COUNTS.total;
+const NO_FERRATA: readonly FerrataRoute[] = [];
+const NO_ALPINE: readonly AlpineObjective[] = [];
 
 function count(value: number): string {
   return value.toLocaleString("en-US");
@@ -136,10 +141,27 @@ function ClimbingMarkerLegend() {
             {activityLabel(discipline)}
           </li>
         ))}
+        <li>
+          <span
+            className="climbing-legend__dot"
+            style={{ background: CLIMBING_LAYER_COLORS.ferrata }}
+            aria-hidden="true"
+          />
+          {activityLabel("via-ferrata")}
+        </li>
+        <li>
+          <span
+            className="climbing-legend__dot"
+            style={{ background: CLIMBING_LAYER_COLORS.alpine }}
+            aria-hidden="true"
+          />
+          {activityLabel("alpine-climbing")}
+        </li>
       </ul>
       <p className="climbing-legend__note">
         One discipline is one solid dot. More than one is drawn split, in the
-        same shares as that place's own pie.
+        same shares as that place's own pie. Ferrata routes and alpine
+        objectives are always a single point of their own.
       </p>
     </div>
   );
@@ -181,7 +203,10 @@ export default function ExplorePage() {
     >(),
   );
   const [focus, setFocus] = useState<AreaFocus | null>(null);
+  const [ferrata, setFerrata] = useState<FerrataRoute[] | null>(null);
+  const [alpine, setAlpine] = useState<AlpineObjective[] | null>(null);
   const cavesRequested = useRef(false);
+  const climbingCatalogueRequested = useRef(false);
   const spotsRequested = useRef(false);
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
@@ -231,6 +256,26 @@ export default function ExplorePage() {
   useEffect(() => {
     if (visibleGroups.has("climbing")) requestSpots();
   }, [requestSpots, visibleGroups]);
+
+  /* Both catalogue layers are one download behind the Climbing group. They
+     keep their own points and counts, and never merge into a crag row. */
+  const requestClimbingCatalogue = useCallback(() => {
+    if (climbingCatalogueRequested.current) return;
+    climbingCatalogueRequested.current = true;
+    Promise.all([loadFerrataRoutes(), loadAlpineObjectives()])
+      .then(([routes, objectives]) => {
+        setFerrata(routes);
+        setAlpine(objectives);
+      })
+      .catch(() => {
+        setFerrata([]);
+        setAlpine([]);
+      });
+  }, []);
+
+  useEffect(() => {
+    if (visibleGroups.has("climbing")) requestClimbingCatalogue();
+  }, [requestClimbingCatalogue, visibleGroups]);
 
   useEffect(() => {
     let cancelled = false;
@@ -316,7 +361,10 @@ export default function ExplorePage() {
   ): number | null {
     if (group === "climbing") {
       if (discipline === "via-ferrata") {
-        return catalogueDisciplineCount(group, discipline);
+        return ferrata === null ? null : ferrata.length;
+      }
+      if (discipline === "alpine-climbing") {
+        return alpine === null ? null : alpine.length;
       }
       if (spots === null) return null;
       return spotActivityCounts.get(discipline) ?? 0;
@@ -338,6 +386,14 @@ export default function ExplorePage() {
   const showSpots =
     visibleGroups.has("climbing") &&
     (visibleSpotDisciplines === null || visibleSpotDisciplines.length > 0);
+  const showFerrata =
+    visibleGroups.has("climbing") &&
+    !hiddenDisciplines.has("via-ferrata") &&
+    (ferrata?.length ?? 0) > 0;
+  const showAlpine =
+    visibleGroups.has("climbing") &&
+    !hiddenDisciplines.has("alpine-climbing") &&
+    (alpine?.length ?? 0) > 0;
   const mapPeaks = useMemo(
     () =>
       PEAKS.filter((peak) => {
@@ -539,6 +595,10 @@ export default function ExplorePage() {
         <Globe
           peaks={mapPeaks}
           spots={mapSpots}
+          ferrata={ferrata ?? NO_FERRATA}
+          alpine={alpine ?? NO_ALPINE}
+          showFerrata={showFerrata}
+          showAlpine={showAlpine}
           caves={mapCaves}
           activities={mapActivityData}
           trails={mapTrails}
@@ -557,6 +617,8 @@ export default function ExplorePage() {
             setSelected({ kind, slug });
           }}
           onOpenPeak={(slug) => navigate(`/peaks/${slug}`)}
+          onOpenFerrata={(slug) => navigate(`/ferrata/${slug}`)}
+          onOpenAlpine={(slug) => navigate(`/alpine/${slug}`)}
         />
       </Suspense>
       <div className="globe-veil" aria-hidden="true" />
@@ -848,7 +910,7 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${PEAKS.length.toLocaleString("en-US")} peak activities, ${climbingAreaCount.toLocaleString("en-US")} climbing areas, ${caveCount.toLocaleString("en-US")} caves, and ${activityCount.toLocaleString("en-US")} activity places`}
+        aria-label={`${PEAKS.length.toLocaleString("en-US")} peak activities, ${climbingAreaCount.toLocaleString("en-US")} climbing places, ${caveCount.toLocaleString("en-US")} caves, and ${activityCount.toLocaleString("en-US")} activity places`}
       >
         <Link to="/explore?category=summits">
           <strong>{PEAKS.length.toLocaleString("en-US")}</strong> peak
@@ -857,7 +919,7 @@ export default function ExplorePage() {
         <span aria-hidden="true">/</span>
         <Link to="/explore?category=climbing">
           <strong>{climbingAreaCount.toLocaleString("en-US")}</strong> climbing
-          areas
+          places
         </Link>
         <span aria-hidden="true">/</span>
         <Link to="/explore?category=caves">

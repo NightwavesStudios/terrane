@@ -1,6 +1,7 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import AppShell from "./components/AppShell";
 import ActivityDetailPage from "./pages/ActivityDetailPage";
+import AlpineDetailPage from "./pages/AlpineDetailPage";
 import AreaDetailPage from "./pages/AreaDetailPage";
 import AreasPage from "./pages/AreasPage";
 import CaveDetailPage from "./pages/CaveDetailPage";
@@ -8,6 +9,7 @@ import CollectionsPage from "./pages/CollectionsPage";
 import DataPage from "./pages/DataPage";
 import ExperiencesPage from "./pages/ExperiencesPage";
 import ExplorePage from "./pages/ExplorePage";
+import FerrataDetailPage from "./pages/FerrataDetailPage";
 import ListDetailPage from "./pages/ListDetailPage";
 import ModerationPage from "./pages/ModerationPage";
 import NotFoundPage from "./pages/NotFoundPage";
@@ -38,6 +40,8 @@ export function AppRoutes() {
             <Route path="summits" element={<PlacesPage key="summits" initialTab="summits" />} />
             <Route path="places" element={<PlacesPage key="places" />} />
             <Route path="places/:slug" element={<PlaceDetailPage />} />
+            <Route path="ferrata/:slug" element={<FerrataDetailPage />} />
+            <Route path="alpine/:slug" element={<AlpineDetailPage />} />
             <Route path="experiences" element={<ExperiencesPage />} />
             <Route path="activities" element={<PlacesPage key="activities" initialTab="water" />} />
             <Route path="activities/climbing" element={<PlacesPage key="climbing-activities" initialTab="climbing" />} />

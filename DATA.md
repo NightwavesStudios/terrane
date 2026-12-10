@@ -37,6 +37,12 @@ are dated **3–7 December 2026**; the exact date is repeated per dataset below.
 - Counts are allowed to be incomplete, but they must be honest about what they
   count. Discipline counts are membership counts, not disjoint place counts.
 
+The old via-ferrata activity places are no longer shipped. The app draws the
+2,061 routes in `src/data/ferrata/` (ODbL 1.0) and the 463 objectives in
+`src/data/alpine/` (Wikidata and OpenBeta CC0 1.0, Wikipedia CC BY-SA 4.0)
+beside the doability-gated set; those two catalogues are not part of the 34,088
+manifest total.
+
 ## Confidence vocabulary
 
 These words are used precisely throughout the catalogue and the UI:
@@ -63,38 +69,43 @@ enter the live expansion batch; smaller rows remain in the audit with
 ## Source totals and shipped totals
 
 These are the deterministic source-admission totals beside the doability-gated
-set the app renders. **34,250** records ship: 5,189 activity places, 28,966 climbing areas, 33 cave systems and 62 peak activities. The other 62,018
-source records failed the gate and are absent from every shipped surface, not
+set the app renders. **34,088 gate records** remain in the manifest: 5,027
+activity places, 28,966 climbing records, 33 cave systems and 62 peak
+activities. The climbing layer the map draws is **11,438 places**: 8,914 crag
+points, 2,061 ferrata routes and 463 alpine objectives. The other 60,183 source
+records failed the gate and are absent from every shipped surface, not
 labelled and left visible.
 
 | Dataset | Source-admitted | Shipped | Primary source | Licence | Snapshot/check date |
 |---|---:|---:|---|---|---|
 | Climbing areas | **51,534** | **17,342** | OpenBeta GraphQL API; exact Mountain Project/OpenBeta pages | CC0 1.0 | 7 Dec 2026; doability 8 Dec 2026 |
-| Via ferrata activity places | included in the Climbing-category activities | **162** | OpenStreetMap + curated sources | ODbL 1.0 / source terms | 6 Dec 2026 |
+| Via ferrata activity places (old layer) | removed from the activity layer | **0** | OpenStreetMap + curated sources | ODbL 1.0 / source terms | 6 Dec 2026 |
+| Via ferrata routes (new catalogue) | **3,985** discovered | **2,061** | OpenStreetMap via Geofabrik; SAT Trentino | ODbL 1.0 | 9 Dec 2026 |
+| Alpine objectives (new catalogue) | **442,506** candidates | **463** objectives, **1,331** routes | Wikidata + OpenBeta + Wikipedia | CC0 1.0 / CC BY-SA 4.0 | 9 Dec 2026 |
 | Cave systems | **502** systems / **554** entrances | **33** systems | OpenStreetMap via Cave World Map + Wikidata show caves | ODbL 1.0 / CC0 1.0 | 4 Dec 2026; doability 8 Dec 2026 |
 | Peak activities | **2,426** published from **6,328** source summit records (1,461 publisher-list peak-bagging objectives + 965 route-stated Wikidata-index summits; 14 UIAA sub-summits have no published coordinate and 3,888 identity-only summits have no source-stated activity, so all 3,902 stay quarantined) | **62** | 23 publisher lists + Wikidata + source-stated easiest routes | Publisher terms / CC0 1.0 / CC BY-SA 4.0 | 3 Dec 2026; doability 8 Dec 2026 |
 | Mountain ranges | **291** derived labels | **5** | Published peak-activity range names | As the summit sources | 3 Dec 2026 |
-| Activity places | **29,089** (1,132 curated + 27,957 published generated; 12 generated quarantined) | **5,189** | Wikipedia/OSM/official curated sources + OpenStreetMap + OpenSkiData | CC BY-SA 4.0 / ODbL 1.0 / source terms | 6 Dec 2026 |
+| Activity places | **27,092** (990 curated + 26,114 published generated; 12 generated quarantined) | **5,027** | Wikipedia/OSM/official curated sources + OpenStreetMap + OpenSkiData | CC BY-SA 4.0 / ODbL 1.0 / source terms | 10 Dec 2026 |
 | Tensleep routes | **12** routes | USFS Bighorn climbing inventory | Public-domain US government data | Manual edition |
 | Place photographs | **6,141** credited images | Wikimedia Commons | Free licences | 4–5 Dec 2026 |
 | Places-tab editorial photographs | **8 distinct files / 9 slots** | Wikimedia Commons | Free licences | 5 Dec 2026 |
 | Mountain discovery queue | **0 published** / 350 candidates | Wikidata | CC0 1.0 | 30 Nov 2026 |
 | Community places | Pending moderation | Contributor public URL | CC0 1.0 | On submission |
 
-The **shipped map total** is **34,252**:
+The **shipped map total** is **16,560**:
 
 ```
-28,966 climbing areas
-+ 5,189 activity places
-+    33 caves
-+    62 peak activities
-= 34,250
+11,438 climbing places  (8,914 crag points + 2,061 ferrata + 463 alpine)
++  5,027 activity places
++     33 caves
++     62 peak activities
+= 16,560
 ```
 
 The source-admission report still counts **83,842 accepted records** (including
-291 derived ranges), but acceptance is not visibility. The **62,018** records
+291 derived ranges), but acceptance is not visibility. The **60,183** records
 without a positive doability verdict are absent from map, search, lists and
-direct routes: 35,285 climbing areas, 23,900 activity places, 469 cave systems
+direct routes: 35,285 climbing areas, 22,065 activity places, 469 cave systems
 and 2,364 peak activities. Every removal has a per-record reason, evidence URL
 and timestamp in `data/poi-doability-prune-report.json`.
 
@@ -163,7 +174,7 @@ metadata.
 
 | Category | Category total | What the total contains |
 |---|---:|---|
-| Climbing | **53,531** | 51,534 OpenBeta climbing areas + 1,997 via ferrata activity places |
+| Climbing | **11,438** | 8,914 drawn crag points + 2,061 ferrata routes + 463 alpine objectives |
 | Mountains & Trails | **4,147** | 2,426 published peak activities + 1,721 hiking, trekking, scrambling, mountaineering and trail-running activity places |
 | Caving | **502** | 502 public-access cave systems: 39 show caves, 459 other public-access caves and 4 guided caving records, each counted once in the cave layer |
 | Paddling | **4,403** | kayaking (including whitewater), canoeing, rafting, stand-up paddleboarding and tubing activity places |
@@ -174,9 +185,9 @@ metadata.
 
 **Discipline counts rendered in the legend:**
 
-- **Climbing (8):** Sport climbing 24,689 · Trad climbing 18,642 ·
-  Bouldering 25,183 · Alpine climbing 3,179 · Ice climbing 733 ·
-  Mixed climbing 440 · Big wall climbing 1,750 · Via ferrata 1,997.
+- **Climbing (6):** Bouldering 2,872 · Single-pitch 6,603 · Multi-pitch 471 ·
+  Ice 151 · Via ferrata 2,061 · Alpine 463. These are the drawn points; a crag
+  with more than one style counts in each style row.
 - **Mountains & Trails (7):** Hiking 876 (506 activity places + 370
   hike-classified peak activities) · Backpacking 285 · Trekking 11 · Peak
   bagging 1,461 (62 doability-verified; 1,399 not) · Scrambling 249 (21 + 228) ·
@@ -546,8 +557,9 @@ source records** checked; **51,534 published**:
   so no MP page content is copied.
 
 The 51,534 climbing areas are location-only: no route, grade, description or
-beta is imported. The 1,997 via ferrata places are a separate activity layer
-inside the Climbing category; they are not part of the 51,534 OpenBeta count.
+beta is imported. The 2,061 ferrata routes in `src/data/ferrata/` and the 463
+alpine objectives in `src/data/alpine/` are separate catalogue layers inside
+the Climbing category; they are not part of the 51,534 OpenBeta count.
 
 ## Caves
 
@@ -697,7 +709,6 @@ API; the rest of the snow layer comes from existing OSM piste records.
 
 | Source id | OSM query / evidence | Published discipline (final count) |
 |---|---|---:|
-| `via-ferrata` | `nwr["highway"="via_ferrata"]["name"]` | Via ferrata **1,997** |
 | `whitewater` | `nwr["whitewater"]["name"]`, or `nwr["waterway"="rapids"]["name"]` | Kayaking **3,792** (whitewater folded into kayaking) |
 | `canoe` | `relation["route"="canoe"]["name"]` | Canoeing **555** |
 | `rafting` | `nwr["sport"="rafting"]["name"]` | Rafting **5** |

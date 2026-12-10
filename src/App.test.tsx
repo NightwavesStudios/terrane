@@ -133,7 +133,7 @@ describe("App", () => {
     expect(catalogue).toContain("<h1>Peak activities");
     expect(catalogue).toContain(SUMMIT_NOTE);
     expect(catalogue).toContain("Peak activities");
-    expect(catalogue).toContain("Climbing areas");
+    expect(catalogue).toContain("Climbing places");
     expect(catalogue).toContain("K2");
     expect(catalogue).toContain("Liridon");
     expect(catalogue).toContain("CC BY-SA 4.0");
@@ -199,7 +199,7 @@ describe("App", () => {
 
   it("renders the combined places index and a climbing area lookup", () => {
     const index = renderAt("/places");
-    expect(index).toContain("<h1>Climbing areas");
+    expect(index).toContain("<h1>Climbing places");
     expect(index).toContain("Mountains &amp; Trails");
     expect(index).toContain("Source-backed outdoor catalogue");
     expect(index).toContain("Style");
@@ -219,7 +219,7 @@ describe("App", () => {
     expect(caves).toContain("CC BY-SA 4.0");
 
     const climbing = renderAt("/climbing");
-    expect(climbing).toContain("<h1>Climbing areas");
+    expect(climbing).toContain("<h1>Climbing places");
     expect(climbing).toContain('href="/climbing"');
     expect(climbing).toContain('href="/summits"');
 

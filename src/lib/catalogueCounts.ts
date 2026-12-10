@@ -6,8 +6,13 @@
  * snapshot or an all-record count.
  */
 import verification from "../../public/data/verification.json";
-import { activityDisciplineCount } from "../data/activityPlaces";
+import alpineCatalog from "../data/alpine/catalog.json";
+import {
+  ACTIVITY_GROUP_COUNTS,
+  activityDisciplineCount,
+} from "../data/activityPlaces";
 import { PEAKS } from "../data/catalogue";
+import ferrataCatalog from "../data/ferrata/catalog.json";
 import type { ActivityGroupId, ActivityId } from "../types/activity";
 import type { PeakActivityId } from "../types/geography";
 import type { DoabilityManifest } from "./doability";
@@ -16,6 +21,26 @@ import { verifiedActivityCount } from "./gateCounts";
 import { PEAK_DISCIPLINE_ACTIVITY, peakActivityId } from "./peakActivity";
 
 const COUNTS: DoabilityManifest["counts"] = verification.counts;
+
+/**
+ * The Climbing category is the layers the globe draws, not the doability
+ * manifest. The spot count is the doability-gated map points (one per place,
+ * no sections); `climbingLayerCounts` is checked against the loaded shards and
+ * the built features in `pages/climbingMapPoints.test.ts`, so a change in the
+ * gate, the catalogues or the drawn rows fails the suite.
+ */
+export const CLIMBING_LAYER_COUNTS = {
+  mapPoints: 8_914,
+  ferrata: ferrataCatalog.count,
+  alpine: alpineCatalog.count,
+  activityPlaces: ACTIVITY_GROUP_COUNTS.climbing,
+} as const;
+
+const CLIMBING_TOTAL =
+  CLIMBING_LAYER_COUNTS.mapPoints +
+  CLIMBING_LAYER_COUNTS.ferrata +
+  CLIMBING_LAYER_COUNTS.alpine +
+  CLIMBING_LAYER_COUNTS.activityPlaces;
 
 const verifiedPeakActivityCounts: Record<PeakActivityId, number> = {
   hike: 0,
@@ -30,13 +55,13 @@ for (const peak of PEAKS) {
 }
 
 export const CATALOGUE_COUNTS = {
-  climbing: COUNTS.climbing.verified,
+  climbing: CLIMBING_TOTAL,
   activity: COUNTS.activity.verified,
   cave: COUNTS.cave.verified,
   /** Published peak activities, not every identity in the source index. */
   peak: PEAKS.length,
   total:
-    COUNTS.climbing.verified +
+    CLIMBING_TOTAL +
     COUNTS.activity.verified +
     COUNTS.cave.verified +
     PEAKS.length,
@@ -59,7 +84,7 @@ export function catalogueGroupTabCount(group: ActivityGroupId): number {
  */
 export function catalogueGroupCount(group: ActivityGroupId): number {
   if (group === "climbing") {
-    return CATALOGUE_COUNTS.climbing + catalogueActivityCount(group);
+    return CATALOGUE_COUNTS.climbing;
   }
   if (group === "mountains-trails") {
     return CATALOGUE_COUNTS.peak + catalogueActivityCount(group);
@@ -90,6 +115,10 @@ export function catalogueDisciplineCount(
       (peakActivity ? verifiedPeakActivityCounts[peakActivity] : 0)
     );
   }
+  if (group === "climbing") {
+    if (discipline === "via-ferrata") return CLIMBING_LAYER_COUNTS.ferrata;
+    if (discipline === "alpine-climbing") return CLIMBING_LAYER_COUNTS.alpine;
+  }
   if (group === "caving") {
     return COUNTS.cave.byDiscipline[discipline]?.verified ?? 0;
   }
@@ -105,7 +134,7 @@ export function catalogueDisciplineCount(
  */
 export function catalogueVerifiedGroupCount(group: ActivityGroupId): number {
   if (group === "climbing") {
-    return COUNTS.climbing.verified + verifiedActivityCount(group);
+    return CATALOGUE_COUNTS.climbing;
   }
   if (group === "mountains-trails") {
     return COUNTS.peak.verified + verifiedActivityCount(group);

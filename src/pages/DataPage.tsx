@@ -144,14 +144,14 @@ export default function DataPage() {
             <tbody>
               <tr>
                 <th scope="row">
-                  <Link to="/climbing">Climbing areas</Link>
+                  <Link to="/climbing">Climbing places</Link>
                 </th>
                 <td data-label="Records">
                   {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")}
                 </td>
-                <td data-label="Source">OpenBeta · CC0 1.0</td>
+                <td data-label="Source">OpenBeta · OSM · Wikidata</td>
                 <td data-label="What it is">
-                  Location-only records, each with a positive doability source
+                  Mapped crag points, ferrata routes and alpine objectives
                 </td>
               </tr>
               <tr>
@@ -571,13 +571,19 @@ export default function DataPage() {
         </section>
 
         <section className="data-card">
-          <p className="eyebrow">Climbing areas</p>
+          <p className="eyebrow">Climbing places</p>
           <h2>
             {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")} climbing
-            locations.
+            places on the map.
           </h2>
           <p>
-            Generated from{" "}
+            The count is the three layers the globe draws: the mapped crag
+            points, the published via ferrata routes and the alpine objectives.
+            Ferrata routes keep their own OpenStreetMap element, and alpine
+            objectives link to an existing summit record when one matches.
+          </p>
+          <p>
+            Crag records are generated from{" "}
             <a href={CLIMBING_SPOTS_META.sourceUrl} target="_blank" rel="noreferrer">
               {CLIMBING_SPOTS_META.source}
             </a>
@@ -656,9 +662,9 @@ export default function DataPage() {
           <h2 id="reliability-title">Unknown stays unknown.</h2>
           <p>
             A record is kept when a field is missing; the catalogue marks the gap
-            instead of filling it. The shipped climbing layer contains{" "}
-            {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")} gate-verified
-            areas. A whole-degree point or a 0,0 placeholder keeps its page and
+            instead of filling it. The shipped climbing layers contain{" "}
+            {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")} drawn places. A
+            whole-degree point or a 0,0 placeholder keeps its page and
             hierarchy but is not used for a globe position or distance; only
             records with a usable point drive distance and nearby results.
           </p>

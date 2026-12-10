@@ -8,6 +8,17 @@ This page describes what is collected, how a route is verified, and what is stil
 missing. The numbers live in `src/data/ferrata/meta.json` and
 `reports/ferrata/coverage.md`, never in prose that can go stale.
 
+## Shipped in the app
+
+The app loads this catalogue from `src/data/ferrata/` at runtime. `catalog.json`
+lists the shards, `routes/<key>.json` holds the published routes, and `meta.json`
+holds the counts and the sources. There is no second ferrata source: the older
+via-ferrata rows in `data/activity-osm-places.json` and their generated activity
+outputs are no longer shipped. That source file stays for the audit trail.
+
+Licence: OpenStreetMap data is ODbL 1.0 (© OpenStreetMap contributors). The SAT
+Trentino extract is ODbL 1.0. The source table below has the links.
+
 ## Sources
 
 | Source | Role | Licence | Method |

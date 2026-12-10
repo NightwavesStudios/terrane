@@ -345,7 +345,7 @@ export default function PlacesPage({
   );
   const spotNote = spots
     ? `${count(spots.length)} published climbing records, ${count(mapPointCount)} of them map points. ${count(spotEvidence.identity)} carry an independent Wikipedia identity, ${count(spotEvidence.linked)} link to a Mountain Project record and ${count(spotEvidence.openBeta)} link to their exact OpenBeta area page.`
-    : `${count(CATALOGUE_COUNTS.climbing)} climbing areas with a source page.`;
+    : `${count(CATALOGUE_COUNTS.climbing)} drawn climbing places: crag points, ferrata routes and alpine objectives.`;
 
   /* Caving is served by the cave catalogue, not duplicated as a second set
      of activity records. Each system has one primary caving discipline:
@@ -406,14 +406,14 @@ export default function PlacesPage({
       ? "Caves"
       : isSummits
         ? "Peak activities"
-        : "Climbing areas";
+        : "Climbing places";
   const categoryDescription = activityGroupDefinition
     ? activityGroupDefinition.summary
     : isCaves
       ? "Published public-access cave systems with mapped entrances and access evidence."
       : isSummits
         ? "Published summit activities: a named peak with a source-stated ascent route or a publisher-list peak-bagging objective."
-        : "Source-backed climbing areas with hierarchy, disciplines and an exact source page.";
+        : "Source-backed crags with hierarchy and disciplines, beside the ferrata routes and alpine objectives that have their own points and pages.";
   const tabPhoto = PLACES_TAB_PHOTOS[tab];
   /* The result line is always shown once the data arrives, so a filtered or
      paged list never looks like the whole catalogue. */
@@ -473,7 +473,7 @@ export default function PlacesPage({
           className={`place-tab${tab === "spots" ? " place-tab--active" : ""}`}
           aria-current={tab === "spots" ? "page" : undefined}
         >
-          Climbing areas <span>{count(CATALOGUE_COUNTS.climbing)}</span>
+          Climbing places <span>{count(CATALOGUE_COUNTS.climbing)}</span>
         </Link>
         <Link
           to={TAB_PATHS.caves}
@@ -891,7 +891,7 @@ export default function PlacesPage({
 
           {!spots && !error ? (
             <p className="place-status">
-              Loading {count(CATALOGUE_COUNTS.climbing)} climbing areas…
+              Loading climbing places…
             </p>
           ) : null}
 

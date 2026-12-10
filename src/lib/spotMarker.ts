@@ -38,6 +38,17 @@ export const CLIMBING_MARKER_COLORS: Record<ClimbingMarkerDiscipline, string> = 
 /** The climbing category's own colour: a style outside the four, or none. */
 export const CLIMBING_MARKER_FALLBACK = "#e39b73";
 
+/**
+ * The two catalogue layers beside the four spot disciplines. Both are
+ * separate Okabe–Ito colours, distinct from the four above and from the
+ * neutral: a ferrata route and an alpine objective never borrow a crag's
+ * colour, because each is its own point.
+ */
+export const CLIMBING_LAYER_COLORS = {
+  ferrata: "#0072b2",
+  alpine: "#f0e442",
+} as const;
+
 /** Short code per discipline, so a marker icon id stays a small string. */
 const MARKER_CODES: Record<ClimbingMarkerDiscipline, string> = {
   bouldering: "b",

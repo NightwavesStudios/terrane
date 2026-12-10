@@ -9,7 +9,9 @@ import {
   type IControl,
 } from "maplibre-gl";
 import type { CaveSystem } from "../lib/caves";
+import type { AlpineObjective } from "../lib/alpine";
 import type { ClimbingSpot, SpotDiscipline } from "../lib/climbingSpots";
+import type { FerrataRoute } from "../lib/ferrata";
 import {
   ACTIVITY_DEFINITIONS,
   ACTIVITY_GROUPS,
@@ -57,6 +59,7 @@ import { buildPeakFeatures, PEAK_MAP_TIERS } from "../map/peakFeatures";
 import { buildSpotFeatures, SPOT_MAP_TIERS } from "../map/spotFeatures";
 import { SPOT_MARKER_PREFIX, SPOT_MARKER_PIXEL_RATIO, spotMarkerIconSize, spotMarkerImage } from "../map/spotMarkerIcon";
 import {
+  CLIMBING_LAYER_COLORS,
   CLIMBING_MARKER_COLORS,
   CLIMBING_MARKER_DISCIPLINES,
   CLIMBING_MARKER_FALLBACK,
@@ -1227,6 +1230,121 @@ function ensureDisciplineLayers(
   }
 }
 
+const CLIMBING_CATALOGUE_LAYERS = {
+  ferrata: {
+    source: "ferrata-routes",
+    points: "ferrata-routes-points",
+    hit: "ferrata-routes-hit",
+    color: CLIMBING_LAYER_COLORS.ferrata,
+  },
+  alpine: {
+    source: "alpine-objectives",
+    points: "alpine-objectives-points",
+    hit: "alpine-objectives-hit",
+    color: CLIMBING_LAYER_COLORS.alpine,
+  },
+} as const;
+
+interface ClimbingPointRow {
+  slug: string;
+  name: string;
+  lat: number;
+  lon: number;
+}
+
+function climbingPointCollection(rows: readonly ClimbingPointRow[]) {
+  return {
+    type: "FeatureCollection" as const,
+    features: rows.map((row) => ({
+      type: "Feature" as const,
+      geometry: { type: "Point" as const, coordinates: [row.lon, row.lat] },
+      properties: { slug: row.slug, name: row.name },
+    })),
+  };
+}
+
+/**
+ * Ferrata routes and alpine objectives sit beside the crag points, never
+ * inside them. Neither source clusters: each row is one circle at every zoom,
+ * so a ferrata beside a crag stays visible and cannot hide in a crag count.
+ */
+function ensureClimbingCatalogueLayers(
+  map: MapLibreMap,
+  ferrata: readonly FerrataRoute[],
+  alpine: readonly AlpineObjective[],
+  showFerrata: boolean,
+  showAlpine: boolean,
+) {
+  const layers = [
+    { ...CLIMBING_CATALOGUE_LAYERS.ferrata, rows: ferrata, visible: showFerrata },
+    { ...CLIMBING_CATALOGUE_LAYERS.alpine, rows: alpine, visible: showAlpine },
+  ];
+  const before = map.getLayer(FIRST_PEAK_LAYER) ? FIRST_PEAK_LAYER : undefined;
+  for (const layer of layers) {
+    if (!layer.rows.length) {
+      for (const id of [layer.points, layer.hit]) {
+        if (map.getLayer(id)) {
+          map.setLayoutProperty(id, "visibility", "none");
+        }
+      }
+      continue;
+    }
+    const data = climbingPointCollection(layer.rows);
+    const existing = map.getSource(layer.source) as GeoJSONSource | undefined;
+    if (existing) {
+      existing.setData(data);
+      for (const id of [layer.points, layer.hit]) {
+        if (map.getLayer(id)) {
+          map.setLayoutProperty(
+            id,
+            "visibility",
+            layer.visible ? "visible" : "none",
+          );
+        }
+      }
+      continue;
+    }
+    map.addSource(layer.source, { type: "geojson", data });
+    map.addLayer(
+      {
+        id: layer.points,
+        type: "circle",
+        source: layer.source,
+        layout: { visibility: layer.visible ? "visible" : "none" },
+        paint: {
+          "circle-color": layer.color,
+          "circle-radius": 3.4,
+          "circle-stroke-width": 1,
+          "circle-stroke-color": "#04070c",
+          "circle-opacity": 0.96,
+        },
+      },
+      before,
+    );
+    map.addLayer(
+      {
+        id: layer.hit,
+        type: "circle",
+        source: layer.source,
+        layout: { visibility: layer.visible ? "visible" : "none" },
+        paint: {
+          "circle-color": "rgba(5, 7, 12, 0.01)",
+          "circle-radius": 12,
+        },
+      },
+      before,
+    );
+    for (const id of [layer.points, layer.hit]) {
+      map.on("mouseenter", id, () => {
+        map.getCanvas().style.cursor = "pointer";
+      });
+      map.on("mouseleave", id, () => {
+        map.getCanvas().style.cursor = "";
+      });
+    }
+  }
+}
+
 function ensureActivityLayers(
   map: MapLibreMap,
   group: ActivityGroupId,
@@ -1530,6 +1648,8 @@ interface GlobeFocus {
 interface Props {
   peaks?: Peak[];
   spots?: ClimbingSpot[];
+  ferrata?: readonly FerrataRoute[];
+  alpine?: readonly AlpineObjective[];
   caves?: CaveSystem[];
   activities?: Partial<Record<ActivityGroupId, readonly ActivityMapPlace[]>>;
   trails?: readonly TrailGeometry[];
@@ -1537,6 +1657,8 @@ interface Props {
   activeActivityGroups?: readonly ActivityGroupId[];
   showPeaks?: boolean;
   showSpots?: boolean;
+  showFerrata?: boolean;
+  showAlpine?: boolean;
   showCaves?: boolean;
   showActivities?: boolean;
   /** When set, only climbing spots with one of these styles are drawn. */
@@ -1549,11 +1671,15 @@ interface Props {
     slug: string,
   ) => void;
   onOpenPeak?: (slug: string) => void;
+  onOpenFerrata?: (slug: string) => void;
+  onOpenAlpine?: (slug: string) => void;
 }
 
 export default function MapGlobe({
   peaks = [],
   spots = [],
+  ferrata = [],
+  alpine = [],
   caves = [],
   activities = {},
   trails = NO_TRAILS,
@@ -1561,6 +1687,8 @@ export default function MapGlobe({
   activeActivityGroups = ACTIVITY_GROUP_IDS,
   showPeaks = true,
   showSpots = true,
+  showFerrata = false,
+  showAlpine = false,
   showCaves = false,
   showActivities = true,
   visibleSpotDisciplines = null,
@@ -1569,11 +1697,15 @@ export default function MapGlobe({
   units = "imperial",
   onSelect,
   onOpenPeak,
+  onOpenFerrata,
+  onOpenAlpine,
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
   const onOpenPeakRef = useRef(onOpenPeak);
+  const onOpenFerrataRef = useRef(onOpenFerrata);
+  const onOpenAlpineRef = useRef(onOpenAlpine);
   const unitsRef = useRef(units);
   unitsRef.current = units;
   const [failed, setFailed] = useState(false);
@@ -1601,6 +1733,14 @@ export default function MapGlobe({
   useEffect(() => {
     onOpenPeakRef.current = onOpenPeak;
   }, [onOpenPeak]);
+
+  useEffect(() => {
+    onOpenFerrataRef.current = onOpenFerrata;
+  }, [onOpenFerrata]);
+
+  useEffect(() => {
+    onOpenAlpineRef.current = onOpenAlpine;
+  }, [onOpenAlpine]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -1690,6 +1830,24 @@ export default function MapGlobe({
       }
     }
   }, [mapReady, activities]);
+
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
+    try {
+      ensureClimbingCatalogueLayers(
+        liveMap,
+        ferrata,
+        alpine,
+        showFerrata,
+        showAlpine,
+      );
+    } catch (error) {
+      if (import.meta.env.DEV) {
+        console.error("Terrane climbing catalogue layers", error);
+      }
+    }
+  }, [mapReady, ferrata, alpine, showFerrata, showAlpine]);
 
   useEffect(() => {
     const liveMap = mapRef.current;
@@ -2305,6 +2463,23 @@ export default function MapGlobe({
           )?.coordinates;
           if (spotSlug) {
             selectLocation("spot", spotSlug, spotCoordinates);
+            return;
+          }
+        }
+
+        for (const layer of [
+          { hit: CLIMBING_CATALOGUE_LAYERS.ferrata.hit, ref: onOpenFerrataRef },
+          { hit: CLIMBING_CATALOGUE_LAYERS.alpine.hit, ref: onOpenAlpineRef },
+        ]) {
+          if (!liveMap.getLayer(layer.hit)) continue;
+          const catalogueHit = liveMap.queryRenderedFeatures(event.point, {
+            layers: [layer.hit],
+          })[0];
+          const catalogueSlug = catalogueHit?.properties?.slug as
+            | string
+            | undefined;
+          if (catalogueSlug) {
+            layer.ref.current?.(catalogueSlug);
             return;
           }
         }

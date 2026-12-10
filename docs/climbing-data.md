@@ -9,6 +9,14 @@ This page describes what is collected, how it is verified, and what is still
 missing. The numbers live in `src/data/climbing/meta.json` and
 `reports/climbing/coverage.md`, never in prose that can go stale.
 
+## Ferrata and alpine layers
+
+The climbing map also draws individual via ferrata routes and alpine objectives
+from `src/data/ferrata/` and `src/data/alpine/`. They are separate points and are
+never merged into a crag row. The Via Ferrata and Alpine counts, the Climbing
+category total and the climbing nav totals come from the rows those layers draw.
+The old via-ferrata activity rows are no longer shipped.
+
 ## Sources
 
 | Source | Role | Licence | Method |

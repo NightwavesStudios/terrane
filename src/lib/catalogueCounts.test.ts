@@ -10,6 +10,7 @@ import { isDoabilityVerified } from "./doabilityStatus";
 import { peakActivityId } from "./peakActivity";
 import {
   CATALOGUE_COUNTS,
+  CLIMBING_LAYER_COUNTS,
   catalogueGroupTabCount,
   catalogueVerifiedDisciplineCount,
   catalogueVerifiedGroupCount,
@@ -20,8 +21,12 @@ describe("catalogue counts", () => {
     expect(CATALOGUE_COUNTS.verified).toBe(
       verification.counts.totals.verified,
     );
-    expect(CATALOGUE_COUNTS.total).toBe(CATALOGUE_COUNTS.verified);
-    expect(CATALOGUE_COUNTS.climbing).toBe(verification.counts.climbing.verified);
+    expect(CATALOGUE_COUNTS.climbing).toBe(
+      CLIMBING_LAYER_COUNTS.mapPoints +
+        CLIMBING_LAYER_COUNTS.ferrata +
+        CLIMBING_LAYER_COUNTS.alpine +
+        CLIMBING_LAYER_COUNTS.activityPlaces,
+    );
     expect(CATALOGUE_COUNTS.activity).toBe(verification.counts.activity.verified);
     expect(catalogueVerifiedGroupCount("caving")).toBe(
       verification.counts.cave.verified,
@@ -42,9 +47,10 @@ describe("catalogue counts", () => {
     ).toBe(verifiedPeakBagging);
     expect(
       catalogueVerifiedDisciplineCount("climbing", "via-ferrata"),
-    ).toBe(
-      verification.counts.activity.byDiscipline["via-ferrata"]?.verified ?? 0,
-    );
+    ).toBe(CLIMBING_LAYER_COUNTS.ferrata);
+    expect(
+      catalogueVerifiedDisciplineCount("climbing", "alpine-climbing"),
+    ).toBe(CLIMBING_LAYER_COUNTS.alpine);
   });
 
   it("counts activity tabs and disciplines as the places they control", () => {
