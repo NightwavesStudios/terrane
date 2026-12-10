@@ -8,7 +8,7 @@
  */
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
-import { regionKeys } from "../lib/climbing-hierarchy.mjs";
+import { isLandManagerName, regionKeys } from "../lib/climbing-hierarchy.mjs";
 
 const root = process.cwd();
 const read = (path) => JSON.parse(readFileSync(join(root, path), "utf8"));
@@ -206,18 +206,13 @@ if (existsSync(join(root, "data/climbing-spots"))) {
   const nestedSamples = [];
   for (const row of spots) {
     if (row[17] !== 1) continue;
-    let cursor = row[7];
-    const seen = new Set();
-    while (cursor && !seen.has(String(cursor))) {
-      const parent = spotByKey.get(String(cursor));
-      if (!parent) break;
-      seen.add(String(cursor));
-      if (!spotRegions.has(String(parent[1]))) {
-        nestedPoints += 1;
-        if (nestedSamples.length < 5) nestedSamples.push(row[0]);
-        break;
-      }
-      cursor = parent[7];
+    const parent = row[7] ? spotByKey.get(String(row[7])) : null;
+    /* A point may have a region parent. If that region sits above a crag,
+       the point is still a valid crag below the land manager; the direct
+       parent is what matters. */
+    if (parent && !spotRegions.has(String(parent[1]))) {
+      nestedPoints += 1;
+      if (nestedSamples.length < 5) nestedSamples.push(row[0]);
     }
   }
   check(
@@ -226,6 +221,33 @@ if (existsSync(join(root, "data/climbing-spots"))) {
     nestedPoints === 0
       ? `${spots.filter((row) => row[17] === 1).length} points`
       : `${nestedPoints} nested (${nestedSamples.join(", ")})`,
+  );
+
+  /* A land-manager row with children is administrative: a national park is
+     not a crag, and neither is a forest, wilderness, preserve or state park
+     that contains climbing areas. The point belongs to a climbing place below
+     it. A land-manager row with no published child is a standalone crag named
+     after the land unit, so it may keep its point. */
+  const spotChildKeys = new Set(
+    spots.map((row) => row[7]).filter(Boolean).map(String),
+  );
+  let landManagerPoints = 0;
+  const landManagerSamples = [];
+  for (const row of spots) {
+    if (row[17] !== 1) continue;
+    const bad =
+      spotChildKeys.has(String(row[1])) && isLandManagerName(row[0]);
+    if (bad) {
+      landManagerPoints += 1;
+      if (landManagerSamples.length < 5) landManagerSamples.push(row[0]);
+    }
+  }
+  check(
+    "no land-manager row with children holds a map point",
+    landManagerPoints === 0,
+    landManagerPoints === 0
+      ? "land managers have no point"
+      : `${landManagerPoints} points (${landManagerSamples.join(", ")})`,
   );
 }
 

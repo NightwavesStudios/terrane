@@ -230,9 +230,9 @@ closed parent, 44 known closures, 14 synthetic source rows, 4 with no activity
 evidence and 3 placeholder names. `reports/climbing/app-catalogue.json` holds
 the counts for the current build.
 
-The site shows 8,839 of them as map points (695 tier 1, 7,445 tier 2 and 699
-tier 3). The globe places 8,806 of those rows; 33 whole-degree
-source points keep a page and a count but no marker. The other 40,526 published
+The site shows 9,142 of them as map points (976 tier 1, 7,445 tier 2 and 721
+tier 3). The globe places 9,109 of those rows; 33 whole-degree
+source points keep a page and a count but no marker. The other 40,163 published
 rows are sections: they keep their page but are not map points and are not
 counted.
 The four
@@ -240,13 +240,13 @@ activity counts on the site come from that set:
 
 | Activity | Places | Source styles folded in |
 | --- | ---: | --- |
-| Bouldering | 2,911 | `bouldering`, deep-water solo |
-| Single-Pitched Climbing | 6,475 | `sport`, `trad`, top rope |
+| Bouldering | 3,034 | `bouldering`, deep-water solo |
+| Single-Pitched Climbing | 6,677 | `sport`, `trad`, top rope |
 | Multi-Pitch Climbing | 463 | `multipitch` (OSM tag), aid |
-| Ice | 220 | `ice`, `mixed` |
+| Ice | 247 | `ice`, `mixed` |
 
 These are "areas you can do X" counts. Each area counts once per activity, so
-no count can exceed the 8,839 shown map points, and none of them is a share.
+no count can exceed the 9,142 shown map points, and none of them is a share.
 
 Two runs of `apply-spots.mjs` write byte-identical shards, meta and report.
 With the merge, attach and recovery stages fixed, two consecutive spot builds
@@ -273,10 +273,10 @@ The ingest writes the tier on every row (`row[14]`). The audit accepts either
 host as the source page and blocks a row only when neither exists. No row is
 blocked for a missing source URL any more.
 
-The rendered set is 8,839 map points: 695 tier 1, 7,445 tier 2 and 699 tier 3,
-out of 49,502 published. Of those, **8,806 are drawn**: the other 33 have only a whole-degree coordinate,
+The rendered set is 9,142 map points: 976 tier 1, 7,445 tier 2 and 721 tier 3,
+out of 49,502 published. Of those, **9,109 are drawn**: the other 33 have only a whole-degree coordinate,
 so they keep their page and their count but are not placed on the globe. The
-remaining 40,526 published rows are sections with a page but no map point. 223
+remaining 40,163 published rows are sections with a page but no map point. 223
 rows stay blocked: 111 duplicate identity, 47 parent closure, 44 known closure,
 14 synthetic source record, 4 no activity evidence, 3 placeholder name.
 
@@ -424,7 +424,8 @@ Result after two batches: **72 rows added, 0 matched**; published rows
 pages in 30m 25s, plus 14 areas saved when the cloud runner restarted, for 44
 more rows. Directory areas: 72; queue: 139. The final hierarchy pass folds all
 72 into the Dolomites family: **1 point and 71 sections** (13 exact-coordinate
-siblings). Map points are 8,839 and 8,806 are drawn; sections are 40,526.
+siblings). After the land-manager pass, map points are 9,142 and 9,109 are drawn;
+sections are 40,163.
 `reports/climbing/mp-international.md` has the per-country table and the 21
 countries that are still thin, with the reason.
 
@@ -449,6 +450,13 @@ administrative row. "Area" and "Country" alone are not administrative words: a
 crag can be named "Bob Callan Trail - Bridge Area" or "Wine Country", and
 those rows keep the family point. A real state or country is caught by the
 breadcrumb rule.
+
+A land-manager row at the top of a family is administrative too: a national
+park, state park, forest, wilderness, preserve, reservation or management area
+is not a crag. The point goes to the highest climbing place below it. A park
+nested inside a crag is a section of that crag, not a new family top. A
+land-manager row with no published child is a standalone crag named after the
+land unit, so it keeps its point.
 
 Worked example, exactly as the source reads it:
 
@@ -490,8 +498,13 @@ sections**, **81 families changed**. 397 rows became sections (382 with a
 distinct coordinate, 15 sharing their parent's exact coordinate) and 76 crags
 gained the point. Bob Callan Trail - Bridge Area now holds one point; Smyrna
 Wall, Bridge Block and Teddy's Rock keep their pages and become sections. The
-next International batch added 44 sections and no point; sections are now
-40,526.
+next International batch added 44 sections and no point. The land-manager
+pass then moved 59 family points from parks and forests to 362 crags below
+them: map points 8,839 → 9,142, drawn 8,806 → 9,109, sections 40,526 → 40,163,
+421 families changed. Yosemite National Park now holds no point; Yosemite
+Valley holds its own point and its four child sections hold none. The 59
+families are listed before and after in `reports/climbing/hierarchy-final.json`
+under `landManagerFamilies`.
 
 `npm run validate:climbing` fails if any published map point has a published
 climbing ancestor. A point may still have a region, state or country parent.

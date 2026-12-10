@@ -1,7 +1,12 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { cragOf, foldHierarchy, regionKeys } from "../../scripts/lib/climbing-hierarchy.mjs";
+import {
+  cragOf,
+  foldHierarchy,
+  isLandManagerName,
+  regionKeys,
+} from "../../scripts/lib/climbing-hierarchy.mjs";
 
 /**
  * One map point per crag, from the hierarchy edge.
@@ -187,6 +192,68 @@ describe("hierarchy fold", () => {
     expect(byKey.get("ob000000000054")![17]).toBe(0);
     expect(result.counts.mapPoints).toBe(1);
     expect(result.counts.sections).toBe(1);
+  });
+
+  it("treats a national park with children as administrative", () => {
+    const rows = [
+      row("California", "ob000000000071", null, "California"),
+      row("Yosemite National Park", "ob000000000072", "ob000000000071", "California"),
+      row("Yosemite Valley", "ob000000000073", "ob000000000072", "California"),
+      row("Lower Merced River Canyon", "ob000000000074", "ob000000000073", "California"),
+      row("Valley South Side", "ob000000000075", "ob000000000073", "California"),
+      row("Valley North Side", "ob000000000076", "ob000000000073", "California"),
+      row("Yosemite Valley Bouldering", "ob000000000077", "ob000000000073", "California"),
+      row("Tuolumne Meadows", "ob000000000078", "ob000000000072", "California"),
+    ];
+    const result = foldHierarchy(rows);
+    const byKey = new Map(rows.map((entry) => [entry[1], entry]));
+    expect(result.regions.has("ob000000000072")).toBe(true);
+    expect(byKey.get("ob000000000072")![17]).toBe(0);
+    expect(byKey.get("ob000000000073")![17]).toBe(1);
+    for (const key of ["ob000000000074", "ob000000000075", "ob000000000076", "ob000000000077"]) {
+      expect(byKey.get(key)![17]).toBe(0);
+    }
+    expect(byKey.get("ob000000000078")![17]).toBe(1);
+    expect(result.counts.mapPoints).toBe(2);
+    expect(result.counts.sections).toBe(4);
+  });
+
+  it("keeps a park nested inside a crag as a section", () => {
+    const rows = [
+      row("California", "ob000000000091", null, "California"),
+      row("Boulder", "ob000000000092", "ob000000000091", "California"),
+      row("Eldorado Canyon State Park", "ob000000000093", "ob000000000092", "California"),
+      row("North Rock", "ob000000000094", "ob000000000093", "California"),
+    ];
+    const result = foldHierarchy(rows);
+    const byKey = new Map(rows.map((entry) => [entry[1], entry]));
+    expect(result.regions.has("ob000000000093")).toBe(false);
+    expect(byKey.get("ob000000000092")![17]).toBe(1);
+    expect(byKey.get("ob000000000093")![17]).toBe(0);
+    expect(byKey.get("ob000000000094")![17]).toBe(0);
+  });
+
+  it("keeps a childless park row as a standalone crag", () => {
+    const rows = [
+      row("California", "ob000000000081", null, "California"),
+      row("Myakka State Park Boulder", "ob000000000082", "ob000000000081", "California"),
+    ];
+    const result = foldHierarchy(rows);
+    expect(result.regions.has("ob000000000082")).toBe(false);
+    expect(rows[1][17]).toBe(1);
+    expect(result.counts.mapPoints).toBe(1);
+  });
+
+  it("recognises land-manager names, not every Park or Forest word", () => {
+    expect(isLandManagerName("Yosemite National Park")).toBe(true);
+    expect(isLandManagerName("Joshua Tree National Park")).toBe(true);
+    expect(isLandManagerName("Cloud Peak Wilderness Area")).toBe(true);
+    expect(isLandManagerName("Mt. Hood National Forest")).toBe(true);
+    expect(isLandManagerName("Rapidan Wildlife Management Area")).toBe(true);
+    expect(isLandManagerName("Estes Park Valley")).toBe(false);
+    expect(isLandManagerName("Hyde Park Boulders")).toBe(false);
+    expect(isLandManagerName("Medlock Bridge Park")).toBe(false);
+    expect(isLandManagerName("Wine Country")).toBe(false);
   });
 
   it("is idempotent with the same style base", () => {

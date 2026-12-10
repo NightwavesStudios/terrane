@@ -1,5 +1,7 @@
 export function normalizedName(name: unknown): string;
 
+export function isLandManagerName(name: unknown): boolean;
+
 export function regionKeys(rows: unknown[][]): Set<string>;
 
 export function cragOf(

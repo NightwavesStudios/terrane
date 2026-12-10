@@ -21,10 +21,10 @@ import { SPOT_DISCIPLINE_LABELS } from "./climbingSpots";
  * the ones the site renders.
  */
 const EXPECTED = {
-  bouldering: 2_911,
-  "single-pitch-climbing": 6_475,
+  bouldering: 3_034,
+  "single-pitch-climbing": 6_677,
   "multi-pitch-climbing": 463,
-  "ice-climbing": 220,
+  "ice-climbing": 247,
 } as const;
 
 const ROOT = process.cwd();

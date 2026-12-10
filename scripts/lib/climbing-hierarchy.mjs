@@ -16,10 +16,39 @@
  * "Bob Callan Trail - Bridge Area" or "Trump's Wall Area"; those are climbing
  * places, not regions. "Country" alone is not one either: "Wine Country" is a
  * climbing area. A real country is caught by the breadcrumb rule.
+ *
+ * A land-manager row with published children is administrative too: a national
+ * park, state park, forest, wilderness, preserve, reservation or management
+ * area is a place on the map, not a crag. Its children are the climbing
+ * places, and each child branch keeps its own point. A row with no published
+ * child is a standalone crag named after the land unit, so it keeps its point.
  */
 
 const REGION_NAME_RE =
   /(?:^|[\s-])(?:metro|metropolitan|county|province|region)(?:$|[\s-])/i;
+
+const LAND_MANAGER_RE = new RegExp(
+  [
+    "national\\s+(?:park|forest|monument|wilderness|preserve|seashore|lakeshore|grassland|recreation\\s+area|scenic\\s+area|wildlife\\s+refuge)",
+    "state\\s+(?:park|forest|monument|preserve|natural\\s+area|recreation\\s+area|wildlife\\s+management\\s+area)",
+    "provincial\\s+park",
+    "territorial\\s+park",
+    "wilderness(?:\\s+area)?$",
+    "wildlife\\s+management\\s+area",
+    "management\\s+area",
+    "conservation\\s+(?:area|park)",
+    "natural\\s+area",
+    "scenic\\s+area",
+    "recreation\\s+area",
+    "preserve",
+    "reservation",
+  ].join("|"),
+  "i",
+);
+
+export function isLandManagerName(name) {
+  return LAND_MANAGER_RE.test(String(name ?? "").trim());
+}
 
 export function normalizedName(name) {
   return String(name ?? "")
@@ -41,6 +70,13 @@ export function regionKeys(rows) {
   const byKey = new Map(rows.map((row) => [String(row[1]), row]));
   const regions = new Set();
   const isRegion = (row) => regions.has(String(row[1]));
+  /* A land manager is administrative only when it is a container. */
+  const hasPublishedChild = new Set();
+  for (const row of rows) {
+    if (row[10] !== 0 && row[7] !== null && row[7] !== undefined) {
+      hasPublishedChild.add(String(row[7]));
+    }
+  }
   /* Roots first, then walk down so a child can see its parent's class. */
   const ordered = [...rows].sort(
     (left, right) => depthOf(left, byKey) - depthOf(right, byKey),
@@ -50,6 +86,17 @@ export function regionKeys(rows) {
     const parent = row[7] === null ? null : byKey.get(String(row[7]));
     const name = normalizedName(row[0]);
     const region = normalizedName(row[3]);
+    /* Only a land manager at the top of a family is administrative. One
+       nested inside a crag is a section of that crag, so its own sub-areas
+       must not become new family points. */
+    if (
+      hasPublishedChild.has(key) &&
+      isLandManagerName(row[0]) &&
+      (!parent || isRegion(parent))
+    ) {
+      regions.add(key);
+      continue;
+    }
     /* A root is a state or country only when its name is its own region
        breadcrumb (Georgia, California). A root named High Sierra is a
        climbing area, not an administrative row. */

@@ -18,7 +18,12 @@
  * Usage: node scripts/climbing/finalize-hierarchy.mjs
  */
 import { existsSync, readFileSync } from "node:fs";
-import { cragOf, foldHierarchy, regionKeys } from "../lib/climbing-hierarchy.mjs";
+import {
+  cragOf,
+  foldHierarchy,
+  isLandManagerName,
+  regionKeys,
+} from "../lib/climbing-hierarchy.mjs";
 import {
   loadRows,
   writeJsonFile,
@@ -39,6 +44,18 @@ const base = new Map(
 
 const beforePublished = rows.filter((row) => row[10] !== 0);
 const beforeRegions = regionKeys(beforePublished);
+const beforeChildKeys = new Set(
+  beforePublished.map((row) => row[7]).filter(Boolean).map(String),
+);
+/* The families whose top row is a land manager and currently holds the
+   family point. A land manager nested inside a crag is already a section of
+   that crag and is not a family top. */
+const beforeLandManagers = beforePublished.filter(
+  (row) =>
+    row[17] === 1 &&
+    beforeChildKeys.has(String(row[1])) &&
+    isLandManagerName(row[0]),
+);
 const beforePoint = new Map();
 const beforeCrag = new Map();
 for (const row of beforePublished) {
@@ -139,6 +156,33 @@ for (const row of changed) {
   families.set(familyKey, stats);
 }
 
+const landManagerFamilies = beforeLandManagers.map((row) => {
+  const key = String(row[1]);
+  const afterCrags = afterPublished.filter((child) => {
+    if (child[17] !== 1) return false;
+    let cursor = child[7];
+    const seen = new Set();
+    while (cursor && !seen.has(String(cursor))) {
+      if (String(cursor) === key) return true;
+      seen.add(String(cursor));
+      cursor = byKey.get(String(cursor))?.[7] ?? null;
+    }
+    return false;
+  });
+  return {
+    key,
+    name: row[0],
+    beforeMapPoints: 1,
+    afterMapPoints: afterCrags.length,
+    beforeChildren: beforePublished.filter(
+      (child) => String(child[7]) === key,
+    ).length,
+    afterCragNames: afterCrags
+      .map((child) => child[0])
+      .sort((left, right) => left.localeCompare(right, "en")),
+  };
+});
+
 const report = {
   generatedAt: new Date().toISOString().slice(0, 10),
   rule:
@@ -160,6 +204,7 @@ const report = {
     exactCoordinateSiblings: exactSiblings.length,
     distinctCoordinateSections: moved.length - exactSiblings.length,
   },
+  landManagerFamilies,
   families: [...families.values()].sort(
     (left, right) =>
       right.changedRows - left.changedRows ||

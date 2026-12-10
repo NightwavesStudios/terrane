@@ -71,8 +71,8 @@ enter the live expansion batch; smaller rows remain in the audit with
 These are the deterministic source-admission totals beside the doability-gated
 set the app renders. **34,088 gate records** remain in the manifest: 5,027
 activity places, 28,966 climbing records, 33 cave systems and 62 peak
-activities. The climbing layer the map draws is **11,330 places**: 8,839 crag
-points (8,806 markers on the globe), 2,061 ferrata routes and 463 alpine
+activities. The climbing layer the map draws is **11,633 places**: 9,142 crag
+points (9,109 markers on the globe), 2,061 ferrata routes and 463 alpine
 objectives. The other 60,183 source
 records failed the gate and are absent from every shipped surface, not
 labelled and left visible.
@@ -96,7 +96,7 @@ labelled and left visible.
 The **shipped map total** is **16,560**:
 
 ```
-11,330 climbing places  (8,839 crag points + 2,061 ferrata + 463 alpine)
+11,633 climbing places  (9,142 crag points + 2,061 ferrata + 463 alpine)
 +  5,027 activity places
 +     33 caves
 +     62 peak activities
@@ -175,7 +175,7 @@ metadata.
 
 | Category | Category total | What the total contains |
 |---|---:|---|
-| Climbing | **11,330** | 8,839 crag points (8,806 drawn) + 2,061 ferrata routes + 463 alpine objectives |
+| Climbing | **11,633** | 9,142 crag points (9,109 drawn) + 2,061 ferrata routes + 463 alpine objectives |
 | Mountains & Trails | **4,147** | 2,426 published peak activities + 1,721 hiking, trekking, scrambling, mountaineering and trail-running activity places |
 | Caving | **502** | 502 public-access cave systems: 39 show caves, 459 other public-access caves and 4 guided caving records, each counted once in the cave layer |
 | Paddling | **4,403** | kayaking (including whitewater), canoeing, rafting, stand-up paddleboarding and tubing activity places |
@@ -522,7 +522,7 @@ when fewer than two published peaks carry it; it is not a separate record.
 > **10 December 2026:** the app catalogue merged 7,155 sub-areas, boulders and
 > single-problem rows into their parent crags and recovered 15,508 rows on an
 > exact Mountain Project area id and slug from the published area sitemap. The
-> app now shows **8,839** climbing map points, **8,806** of them drawn. Sections keep their page but
+> app now shows **9,142** climbing map points, **9,109** of them drawn. Sections keep their page but
 > have no map point; their styles count on the crag. A near-duplicate pass
 > merged 142 of 266 same-named points within 200 m, and the 360 tier-1 points
 > with no access verdict now ship with the OSM-only badge. The source-admission figures below describe the 7 December snapshot
