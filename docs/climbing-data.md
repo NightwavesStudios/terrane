@@ -222,7 +222,7 @@ What the audit does, unchanged from the OpenBeta sync:
   public-access source). A tier-2 row is listed from its OpenStreetMap element
   page and skips that manifest; the approved decision below covers it.
 
-Result on 2026-12-10: 49,458 published (35,968 tier 1, 8,294 tier 2 and 5,196
+Result on 2026-12-10: 49,502 published (36,012 tier 1, 8,294 tier 2 and 5,196
 tier 3 rows), 223
 blocked, after 7,155 sector, sub-area, boulder and single-problem rows were
 folded into their parents. Blocked: 111 duplicate identities, 47 children of a
@@ -232,7 +232,7 @@ the counts for the current build.
 
 The site shows 8,839 of them as map points (695 tier 1, 7,445 tier 2 and 699
 tier 3). The globe places 8,806 of those rows; 33 whole-degree
-source points keep a page and a count but no marker. The other 40,482 published
+source points keep a page and a count but no marker. The other 40,526 published
 rows are sections: they keep their page but are not map points and are not
 counted.
 The four
@@ -274,9 +274,9 @@ host as the source page and blocks a row only when neither exists. No row is
 blocked for a missing source URL any more.
 
 The rendered set is 8,839 map points: 695 tier 1, 7,445 tier 2 and 699 tier 3,
-out of 49,458 published. Of those, **8,806 are drawn**: the other 33 have only a whole-degree coordinate,
+out of 49,502 published. Of those, **8,806 are drawn**: the other 33 have only a whole-degree coordinate,
 so they keep their page and their count but are not placed on the globe. The
-remaining 40,482 published rows are sections with a page but no map point. 223
+remaining 40,526 published rows are sections with a page but no map point. 223
 rows stay blocked: 111 duplicate identity, 47 parent closure, 44 known closure,
 14 synthetic source record, 4 no activity evidence, 3 placeholder name.
 
@@ -382,9 +382,9 @@ type. No route name, grade, description or photograph is read or stored.
   discipline is inferred from area type.
 
 **34,992** directory areas have a mirrored name, point and type; **48,480** are
-listed without a country. **33,540** of 49,458 rows carry a Mountain Project
+listed without a country. **33,584** of 49,502 rows carry a Mountain Project
 id, 55 of them by this name-plus-location match (the rest came from OpenBeta
-or the International harvest below). **49,854** directory areas have no row.
+or the International harvest below). **49,810** directory areas have no row.
 `reports/climbing/mp-coverage.md` has the per-country table: rows, mirrored
 directory areas, matched, unmatched on our side and unmatched on theirs, plus
 the countries with thin coverage.
@@ -407,8 +407,8 @@ International area pages from a continent root, and
   rows added, 0 matched to an existing crag, and 132 pages left queued.
 - An area matches a published row by Mountain Project id, then by normalized
   name within 200 m. Only a miss becomes a row, so a crag never gets a second
-  point. A new row is tier 1, source-only (code 3, no invented access verdict),
-  map point 1, and takes the normal badge and lower rank.
+  point. A new row is tier 1, source-only (code 3, no invented access verdict)
+  and takes the normal badge and lower rank; the final fold decides its point.
 - The page does not publish an area-type field. The row kind comes from the
   child list and the name (`area`, `crag`, `boulder_area`); the report labels
   this as derived.
@@ -419,13 +419,14 @@ International area pages from a continent root, and
   fold uses that edge, so a late-added parent cannot leave its children holding
   the pins.
 
-Result of batch 1: **28 rows added, 0 matched**; published rows 49,430 →
-49,458. The final hierarchy pass folds 27 of the 28 into the Dolomites, so this
-source keeps **1 family point** (Dolomites) and adds **27 sections**. Across the
-whole catalogue the same pass moved **397 rows** (382 distinct-coordinate and
-15 exact-coordinate sections) and gave **76 crags** the point. Map points are
-now 8,839 and 8,806 are drawn. `reports/climbing/mp-international.md` has the
-per-country table and the 21 countries that are still thin, with the reason.
+Result after two batches: **72 rows added, 0 matched**; published rows
+49,430 → 49,502. Batch 1 was 30 pages in 31m 15s (28 rows). Batch 2 was 30
+pages in 30m 25s, plus 14 areas saved when the cloud runner restarted, for 44
+more rows. Directory areas: 72; queue: 139. The final hierarchy pass folds all
+72 into the Dolomites family: **1 point and 71 sections** (13 exact-coordinate
+siblings). Map points are 8,839 and 8,806 are drawn; sections are 40,526.
+`reports/climbing/mp-international.md` has the per-country table and the 21
+countries that are still thin, with the reason.
 
 At about 62 seconds per page, the 23,924 Europe areas need about 17 days of
 requests. A 30-page batch takes about 31 minutes, so the crawl is the limit,
@@ -488,7 +489,9 @@ Result on 2026-12-10: **9,160 → 8,839 map points**, **40,161 → 40,482
 sections**, **81 families changed**. 397 rows became sections (382 with a
 distinct coordinate, 15 sharing their parent's exact coordinate) and 76 crags
 gained the point. Bob Callan Trail - Bridge Area now holds one point; Smyrna
-Wall, Bridge Block and Teddy's Rock keep their pages and become sections.
+Wall, Bridge Block and Teddy's Rock keep their pages and become sections. The
+next International batch added 44 sections and no point; sections are now
+40,526.
 
 `npm run validate:climbing` fails if any published map point has a published
 climbing ancestor. A point may still have a region, state or country parent.

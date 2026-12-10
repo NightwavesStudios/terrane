@@ -5,8 +5,8 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 49681,
-    "published": 49458,
+    "checked": 49725,
+    "published": 49502,
     "blocked": 223,
     "blockedByReason": {
       "duplicate_identity": 111,
@@ -25,11 +25,12 @@
     "facilityContainersWithoutActivity": 0,
     "facilityContainersBlocked": 0,
     "reparentedChildren": 0,
-    "unresolvedFacilityNames": 0,
+    "unresolvedFacilityNames": 1,
     "accessWordingReview": 8,
-    "activityUnresolved": 28,
+    "activityUnresolved": 72,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 28
+      "source_only_no_activity": 71,
+      "facility_like_name_without_activity": 1
     },
     "samples": {
       "blockedByReason": {
@@ -43,7 +44,14 @@
       "facilityLeaves": [],
       "blockedFacilityContainers": [],
       "facilityContainersWithoutActivity": [],
-      "unresolvedFacilityNames": [],
+      "unresolvedFacilityNames": [
+        {
+          "key": "124548780",
+          "name": "Pala delle Guide",
+          "kind": "guide",
+          "country": "Italy"
+        }
+      ],
       "accessWordingReview": [
         {
           "key": "105745573",
@@ -111,14 +119,21 @@
         }
       ],
       "activityUnresolved": {
-        "count": 32,
+        "count": 76,
         "byReason": {
-          "source_only_no_activity": 28
+          "source_only_no_activity": 71,
+          "facility_like_name_without_activity": 1
         },
         "samples": [
           {
             "key": "105967163",
             "name": "Dolomites",
+            "country": "Italy",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105967455",
+            "name": "Passo Pordoi Area",
             "country": "Italy",
             "reason": "source_only_no_activity"
           },
@@ -183,6 +198,24 @@
             "reason": "source_only_no_activity"
           },
           {
+            "key": "107010152",
+            "name": "Catinaccio (Rosengarten) Group",
+            "country": "Italy",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "107010339",
+            "name": "Sella Group",
+            "country": "Italy",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "107010346",
+            "name": "Corvara to Arraba area (East side)",
+            "country": "Italy",
+            "reason": "source_only_no_activity"
+          },
+          {
             "key": "107154214",
             "name": "Torre Lusy",
             "country": "Italy",
@@ -195,44 +228,20 @@
             "reason": "source_only_no_activity"
           },
           {
-            "key": "108094264",
-            "name": "Torre Seconda (Second Tower)",
+            "key": "107937960",
+            "name": "Vajolet Towers",
             "country": "Italy",
             "reason": "source_only_no_activity"
           },
           {
-            "key": "108215945",
-            "name": "Torre Romana",
+            "key": "107937968",
+            "name": "Torre Delago",
             "country": "Italy",
             "reason": "source_only_no_activity"
           },
           {
-            "key": "109769597",
-            "name": "Via Ferrata",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "109769641",
-            "name": "Tofana di Mezzo",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "109769740",
-            "name": "Via Ferrata",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "109769753",
-            "name": "Cima Ovest",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "109769758",
-            "name": "Cime Grande",
+            "key": "107937983",
+            "name": "Torre Stabeler",
             "country": "Italy",
             "reason": "source_only_no_activity"
           }
@@ -248,15 +257,15 @@
     ]
   },
   "counts": {
-    "total": 49681,
-    "published": 49458,
+    "total": 49725,
+    "published": 49502,
     "duplicateSuppressed": 111,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49430,
     "activityContainers": 0,
-    "sourceOnly": 28,
+    "sourceOnly": 72,
     "suppressed": 223,
     "evidenceBlocked": 4,
     "admissionBlocked": 105,
@@ -266,21 +275,21 @@
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 91,
-    "activityUnresolved": 28,
+    "activityUnresolved": 72,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
-    "unresolvedFacilityNames": 0,
+    "unresolvedFacilityNames": 1,
     "accessWordingReview": 8,
     "roots": 7597,
-    "mountainProjectLinked": 29693,
+    "mountainProjectLinked": 29737,
     "openBetaLinked": 41136,
     "osmELEMENTLinked": 8294,
-    "tier1": 35968,
+    "tier1": 36012,
     "tier2": 8294,
     "tier3": 5196,
     "withDisciplines": 49430,
-    "withRegion": 41734,
-    "mappedCoordinates": 49314,
+    "withRegion": 41778,
+    "mappedCoordinates": 49358,
     "coarseCoordinates": 144,
     "missingCoordinates": 0,
     "countries": 68
@@ -300,13 +309,13 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 28,
+      "activityUnresolvedPublished": 72,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 0,
       "reparentedChildren": 0,
       "publishedWithoutSourceUrl": 0,
-      "unresolvedFacilityNames": 0,
+      "unresolvedFacilityNames": 1,
       "accessWordingReview": 8,
       "verifiedBlocked": 0
     },
@@ -325,8 +334,8 @@
     "verified": 451,
     "recorded": 49430,
     "activityContainers": 0,
-    "sourceOnly": 28,
-    "activityUnresolved": 28,
+    "sourceOnly": 72,
+    "activityUnresolved": 72,
     "blocked": 223,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
@@ -1159,16 +1168,52 @@
   "sourceOnly": {
     "samples": [
       {
+        "key": "115124064",
+        "name": "Torri Del Pordoi",
+        "country": "Italy",
+        "parentKey": "105967455"
+      },
+      {
+        "key": "201754656",
+        "name": "Bec de Roces",
+        "country": "Italy",
+        "parentKey": "107010346"
+      },
+      {
+        "key": "202036640",
+        "name": "Pala della Ghiaccia",
+        "country": "Italy",
+        "parentKey": "107010152"
+      },
+      {
         "key": "106949345",
         "name": "Torre Quarta Alta",
         "country": "Italy",
         "parentKey": "106502648"
       },
       {
+        "key": "126674561",
+        "name": "West Face",
+        "country": "Italy",
+        "parentKey": "108281481"
+      },
+      {
         "key": "109769762",
         "name": "Cima Piccola",
         "country": "Italy",
         "parentKey": "106200473"
+      },
+      {
+        "key": "107010339",
+        "name": "Sella Group",
+        "country": "Italy",
+        "parentKey": "105967163"
+      },
+      {
+        "key": "126674531",
+        "name": "East Face",
+        "country": "Italy",
+        "parentKey": "108281481"
       },
       {
         "key": "106502660",
@@ -1195,88 +1240,52 @@
         "parentKey": "108094264"
       },
       {
+        "key": "109768326",
+        "name": "Via Ferrata",
+        "country": "Italy",
+        "parentKey": "107010346"
+      },
+      {
+        "key": "126674534",
+        "name": "North Face",
+        "country": "Italy",
+        "parentKey": "108281481"
+      },
+      {
         "key": "106339431",
         "name": "Tofana Group",
         "country": "Italy",
         "parentKey": "105967163"
       },
       {
-        "key": "108215945",
-        "name": "Torre Romana",
-        "country": "Italy",
-        "parentKey": "108094264"
-      },
-      {
-        "key": "109769641",
-        "name": "Tofana di Mezzo",
-        "country": "Italy",
-        "parentKey": "106339431"
-      },
-      {
-        "key": "106513451",
-        "name": "Tofana di Rozes",
-        "country": "Italy",
-        "parentKey": "106339431"
-      },
-      {
-        "key": "109769740",
-        "name": "Via Ferrata",
-        "country": "Italy",
-        "parentKey": "106200473"
-      },
-      {
-        "key": "106947405",
-        "name": "Torre Inglese",
-        "country": "Italy",
-        "parentKey": "106502648"
-      },
-      {
-        "key": "107438637",
-        "name": "Torre Grande, North Summit",
-        "country": "Italy",
-        "parentKey": "106502648"
-      },
-      {
-        "key": "120816465",
-        "name": "Sasso di Colfiére",
-        "country": "Italy",
-        "parentKey": "106339431"
-      },
-      {
-        "key": "106910642",
-        "name": "Torre Grand South Summit",
-        "country": "Italy",
-        "parentKey": "106502648"
-      },
-      {
-        "key": "106502676",
-        "name": "Torre Grande West Summit",
-        "country": "Italy",
-        "parentKey": "106502648"
-      },
-      {
-        "key": "121240471",
-        "name": "Punta Frida",
-        "country": "Italy",
-        "parentKey": "106200473"
-      },
-      {
-        "key": "201728759",
-        "name": "Palestra Rifugio Auronzo",
-        "country": "Italy",
-        "parentKey": "106200473"
-      },
-      {
-        "key": "106502648",
-        "name": "Cinque Torri Group",
+        "key": "107010152",
+        "name": "Catinaccio (Rosengarten) Group",
         "country": "Italy",
         "parentKey": "105967163"
       },
       {
-        "key": "108094264",
-        "name": "Torre Seconda (Second Tower)",
+        "key": "107937960",
+        "name": "Vajolet Towers",
         "country": "Italy",
-        "parentKey": "106502648"
+        "parentKey": "107010152"
+      },
+      {
+        "key": "201866600",
+        "name": "Dirupi di Larsech",
+        "country": "Italy",
+        "parentKey": "107010152"
+      },
+      {
+        "key": "201866664",
+        "name": "Pala Patech & Campanile Gardeccia",
+        "country": "Italy",
+        "parentKey": "201866600"
+      },
+      {
+        "key": "108215945",
+        "name": "Torre Romana",
+        "country": "Italy",
+        "parentKey": "108094264"
       }
     ],
     "quarantinedWithoutDirectoryIdentity": [
