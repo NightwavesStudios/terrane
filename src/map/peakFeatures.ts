@@ -3,15 +3,14 @@ import { isDoabilityVerified } from "../lib/doabilityStatus";
 import { peakActivityId } from "../lib/peakActivity";
 
 /**
- * Rendering tiers for the globe, not a second catalogue.
+ * Catalogue tiers for a summit, not a second catalogue.
  *
  * The catalogue mixes publisher-list objectives with a global Wikidata
  * index. Most British and north-eastern US hills have low prominence, while
- * the global layer adds thousands of mountains worldwide. Drawing every
- * mapped summit at world zoom would still bury the globe in one blob, so a
- * summit's tier decides when it appears: the world view keeps the prominent
- * mountains, the rest arrive as the camera closes in. Search, lists and pages
- * are unaffected.
+ * the global layer adds thousands of mountains worldwide. The tier records
+ * that difference on the feature; the map draws every tier in the one
+ * clustered source from the first zoom, so a group over a range counts the
+ * low hills as well as the big summits. Search, lists and pages are unaffected.
  */
 export type PeakMapTier = "world" | "regional" | "local";
 

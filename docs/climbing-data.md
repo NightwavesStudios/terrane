@@ -557,10 +557,10 @@ the four (the source's `alpine` and `snow`) keeps the neutral climbing colour
 `#e39b73`.
 
 The split is drawn as a generated pie image per share split, in the same way as
-the world-view cluster pies. MapLibre asks for `spot-marker-<codes>/<percents>`
-the first time that split is drawn, and the image is cached after that, so only
-splits on screen cost anything. A cluster keeps its existing count circle: a
-cluster holds many places, so it has no single share to draw.
+the group pies. MapLibre asks for `spot-marker-<codes>/<percents>` the first
+time that split is drawn, and the image is cached after that, so only splits on
+screen cost anything. A group keeps a category pie and its count: a group holds
+many places, so it has no single share of its own to draw.
 
 ## Known gaps
 

@@ -12,13 +12,14 @@ import {
 } from "../lib/spotMarker";
 
 /**
- * Rendering tiers keep the globe selective without deleting records.
+ * A catalogue tier describes where a row sits in the climbing hierarchy.
  *
  * OpenBeta supplies 52,627 source records; 51,573 are published and 973 of
- * those are roots. The roots
- * carry the broad geography; sub-areas arrive as the camera closes in, and a
- * leaf crag or boulder only appears at a local zoom. Every record remains in
- * the catalogue and in search regardless of its tier.
+ * those are roots. A root carries a region, a sub-area sits under it and a
+ * leaf crag or boulder sits under that. The tier stays on the feature as a
+ * description of the row; it no longer decides when the map draws it. The map
+ * puts every tier into one clustered source from the first zoom, so a group
+ * count includes the crags and leaves inside its radius.
  */
 export type SpotMapTier =
   | "major"
@@ -49,6 +50,7 @@ export interface SpotFeature {
     kind: ClimbingSpot["kind"];
     country: string;
     tier: SpotMapTier;
+    /** The tier's nominal zoom. Descriptive: the map draws every tier. */
     minZoom: number;
     isRoot: boolean;
     children: number;
@@ -74,13 +76,13 @@ function tierConfig(tier: SpotMapTier): SpotMapTierConfig {
 }
 
 /**
- * One globe feature per published spot, grouped into zoom tiers.
+ * One globe feature per published spot, tagged with its catalogue tier.
  *
- * Roots are ranked by how many descendants they contain. Leaf records are only
- * in the close-zoom tier. When two roots publish the exact same coordinate, the
- * less significant one is held until the close-zoom tier so the broad map does
- * not draw two identical markers. Both records remain searchable and keep
- * their own pages.
+ * Roots are ranked by how many descendants they contain. When two roots publish
+ * the exact same coordinate, the less significant one is tagged with the
+ * close-zoom tier so the two markers can be told apart; both records are drawn
+ * and both keep their own pages. The map clusters all tiers together, so a
+ * tier never keeps a place off the map.
  */
 export function buildSpotFeatures(spots: ClimbingSpot[]): SpotFeature[] {
   /* The map draws a marker only for a row that owns a map point. A section of

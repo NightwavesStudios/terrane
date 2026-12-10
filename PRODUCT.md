@@ -130,9 +130,12 @@ key is held in this build, and Terrane links out to their own search rather
 than copying anything. A committed collector can ingest API returns once a
 valid source key is supplied.
 
-The map hierarchy is deliberate: one combined cluster at world scale, the seven
-broad categories for two zoom steps at regional scale, then individual points
-and labels. Detail pages carry outbound links to Wikipedia,
+The map has one grouping rule at every zoom. Every place the catalogue draws
+lives in one clustered source, so a numbered group counts every place under its
+circle whatever family or tier it belongs to, and it is drawn as a pie of the
+categories inside it. A place outside every group is its own dot. No place waits
+for a later zoom: the split is the clustering radius, not a zoom band. Detail
+pages carry outbound links to Wikipedia,
 Mountain Project and Recreation.gov where applicable, so a record is a starting
 point for the reader's own planning rather than a dead end.
 

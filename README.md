@@ -52,10 +52,11 @@ credential-gated. No key is present in this build, so no record is copied from
 them. A live access probe and a keyed collector are committed; they refuse to
 substitute another dataset or to label a source-only record as verified.
 
-The globe discloses one hierarchy as the camera closes: one combined cluster
-of summits, crags, caves and activity places at world scale; the seven broad
-activity categories for the next two zoom steps at regional scale; then
-individual points and labels at detail scale. Detail pages link to Wikipedia,
+The globe groups places by one rule at every zoom. Every summit, crag, cave,
+ferrata, alpine objective and activity place is one clustered source, so a
+numbered group counts all the places under its circle and shows a pie of the
+categories inside it; everywhere else a place is its own dot. Labels appear as
+the camera closes. Detail pages link to Wikipedia,
 Mountain Project and Recreation.gov (for U.S. records) where applicable, in
 addition to the matching Adventure Projects search.
 

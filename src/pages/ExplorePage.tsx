@@ -607,7 +607,6 @@ export default function ExplorePage() {
           activities={mapActivityData}
           trails={mapTrails}
           routes={mapRoutes}
-          activeActivityGroups={visibleActivityGroups}
           showPeaks={showPeaks}
           showSpots={showSpots}
           showCaves={showCaves}
