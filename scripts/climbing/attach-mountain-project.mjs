@@ -19,7 +19,7 @@
  *
  * Usage: node scripts/climbing/attach-mountain-project.mjs
  */
-import { existsSync, mkdirSync, readFileSync, readdirSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import {
   distanceMeters,
@@ -290,7 +290,7 @@ const lines = [
     : "No country is below the threshold.",
   "",
 ];
-writeJsonFile(REPORT_MD, lines.join("\n"));
+writeFileSync(REPORT_MD, `${lines.join("\n")}\n`, "utf8");
 
 console.log(
   `Mountain Project directory: ${directory.length.toLocaleString("en-US")} areas; ` +
