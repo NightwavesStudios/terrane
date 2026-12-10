@@ -60,7 +60,7 @@ export default function AreaDetailPage() {
             : "Ranges / Recorded range"
         }
         title={<>{area.name}.</>}
-        description={`${area.count} published peak activities are recorded under this name.`}
+        description={`${area.count} peaks are recorded under this name.`}
       />
 
       <dl className="peak-facts" aria-label={`${area.name} facts`}>
@@ -144,9 +144,8 @@ export default function AreaDetailPage() {
           </a>
         </div>
         <p className="page-footnote">
-          Membership is every published peak activity whose source records
-          “{area.name}” as its range. The centre is the midpoint of the member
-          summits, not a
+          Membership is every peak whose source records “{area.name}” as its
+          range. The centre is the midpoint of the member summits, not a
           surveyed or administrative boundary. Terrane holds no route data.
         </p>
       </section>

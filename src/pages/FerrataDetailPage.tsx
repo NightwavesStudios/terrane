@@ -25,7 +25,7 @@ interface SourceInfo {
 const SOURCES = FERRATA_SOURCES as unknown as readonly SourceInfo[];
 
 function verificationLabel(value: FerrataRoute["verification"]): string {
-  return value === "verified" ? "Verified" : "Corroborated";
+  return value === "verified" ? "Verified" : "Two sources";
 }
 
 function metres(value: number | null): string {
@@ -125,8 +125,8 @@ function FerrataRecord({ route }: { route: FerrataRoute }) {
           <p className="detail-copy">{route.description}</p>
         ) : (
           <p className="detail-copy">
-            A protected climbing route in {route.country}. The source records no
-            written description for it.
+            A protected route in {route.country}. The source has no written
+            description for it.
           </p>
         )}
         {route.access ? (

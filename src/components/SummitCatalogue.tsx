@@ -63,18 +63,9 @@ export default function SummitCatalogue() {
     setVisible(PAGE_SIZE);
   }, [query, activity, sort]);
 
-  const tierCounts = useMemo(() => {
-    const counts = { verified: 0, source: 0, identity: 0 };
-    for (const peak of PEAK_RECORDS) counts[peakEvidenceTier(peak)] += 1;
-    return counts;
-  }, []);
-
   return (
     <>
-      <section
-        className="catalog-toolbar"
-        aria-label="Catalogue discovery controls"
-      >
+      <section className="catalog-toolbar" aria-label="Peak filters">
         <SearchField
           label="Search the peaks"
           placeholder="Search a peak, range or activity"
@@ -112,12 +103,6 @@ export default function SummitCatalogue() {
           {peaks.length.toLocaleString("en-US")}{" "}
           {peaks.length === 1 ? "peak" : "peaks"}
         </span>
-        <span>
-          {PEAK_RECORDS.length.toLocaleString("en-US")} published ·{" "}
-          {tierCounts.verified.toLocaleString("en-US")} verified ·{" "}
-          {tierCounts.source.toLocaleString("en-US")} source only ·{" "}
-          {tierCounts.identity.toLocaleString("en-US")} identity records
-        </span>
       </div>
 
       {peaks.length ? (
@@ -139,7 +124,7 @@ export default function SummitCatalogue() {
         <EmptyState
           eyebrow="No matching peaks"
           title="No peak matches that filter."
-          description="Try another name, clear the search, or show the full catalogue."
+          description="Try another name or show every peak."
         >
           <button
             type="button"

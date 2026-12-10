@@ -21,7 +21,14 @@ function safeTarget(value: string | null): string {
 }
 
 function messageFor(error: unknown): string {
-  if (error instanceof ApiError) return error.message;
+  if (error instanceof ApiError) {
+    /* This mirror has no account service. Say so instead of showing a raw
+       status code, and keep the way back on screen. */
+    if (error.status === 404) {
+      return "Accounts are not available on this site yet.";
+    }
+    return error.message;
+  }
   if (error instanceof DOMException && error.name === "NotAllowedError") {
     return "The passkey prompt was cancelled or timed out.";
   }

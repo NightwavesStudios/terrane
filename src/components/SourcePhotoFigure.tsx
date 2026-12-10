@@ -18,6 +18,13 @@ export default function SourcePhotoFigure({
 
   if (failed) return null;
 
+  /* Some source credits repeat the licence in brackets, and the line prints
+     the licence again. Drop the bracketed copy so it appears once. */
+  const credit = photo.credit.replace(
+    /\s*\((?:published under\s+)?[^)]*(?:CC[ -]|public domain)[^)]*\)\s*$/i,
+    "",
+  );
+
   return (
     <figure
       className={
@@ -38,7 +45,7 @@ export default function SourcePhotoFigure({
         <span>
           {" "}Photo:{" "}
           <a href={photo.filePage} target="_blank" rel="noreferrer">
-            {photo.credit}
+            {credit}
           </a>
           {" · "}
           {photo.licenceUrl ? (

@@ -1,5 +1,6 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import EmptyState from "./EmptyState";
 import { catalogueActivityCount } from "../lib/catalogueCounts";
 import {
   ACTIVITY_META,
@@ -27,15 +28,15 @@ const RECORD_CATALOGUES: Partial<
 > = {
   climbing: {
     href: "/climbing",
-    label: "Browse the climbing area catalogue",
+    label: "Browse climbing places",
   },
   "mountains-trails": {
     href: "/summits",
-    label: "Browse the summit catalogue",
+    label: "Browse peaks",
   },
   caving: {
     href: "/caves",
-    label: "Browse the cave catalogue",
+    label: "Browse caves",
   },
 };
 
@@ -209,15 +210,13 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
 
         <p className="place-tabs__note">
           A place can carry more than one discipline, so the discipline counts
-          can add up to more than the category total; All counts each place
-          once.
+          can exceed the total.
         </p>
 
         {loaded && unclassifiedCount > 0 ? (
           <p className="place-tabs__note">
-            {count(unclassifiedCount)} more places use a source activity that
-            is not one of these disciplines yet. They stay under All until the
-            per-topic research pass classifies or removes them.
+            {count(unclassifiedCount)} places use an activity not listed above;
+            they stay under All.
           </p>
         ) : null}
 
@@ -228,8 +227,7 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
               : `Loading ${count(catalogueActivityCount(group))} ${activityGroupLabel(group).toLowerCase()} places…`}
           </span>
           <span>
-            {count(catalogueActivityCount(group))} places in this category
-            {hasPlaces ? ` · ${count(countries.length)} countries` : ""} ·
+            {hasPlaces ? `${count(countries.length)} countries · ` : ""}
             checked {ACTIVITY_META.checkedAt}
           </span>
         </div>
@@ -259,13 +257,8 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
 
       {loaded && !hasPlaces ? (
         <section className="data-card">
-          <h2>No verified {activityGroupLabel(group).toLowerCase()} places yet.</h2>
-          <p>
-            The category and its {groupActivities.length} disciplines are in
-            place, but no place has passed the source check for this activity
-            layer yet. A record appears only after a public source confirms the
-            activity and the location.
-          </p>
+          <h2>No {activityGroupLabel(group).toLowerCase()} places yet.</h2>
+          <p>No place in this category has a public source yet.</p>
           {recordCatalogue ? (
             <div className="form-actions">
               <Link to={recordCatalogue.href} className="button">
@@ -316,38 +309,36 @@ export default function ActivityCatalogue({ group }: { group: ActivityGroupId })
       ) : null}
 
       {loaded && hasPlaces && !filtered.length ? (
-        <section className="data-card">
-          <h2>No {activityGroupLabel(group).toLowerCase()} place matches that search.</h2>
-          <p>Try another discipline in this category, a country or a shorter name.</p>
-          <div className="form-actions">
-            <button
-              type="button"
-              className="button"
-              onClick={() => {
-                setQuery("");
-                setActivity("all");
-                setCountry("all");
-              }}
-            >
-              Clear filters
-            </button>
-          </div>
-        </section>
+        <EmptyState
+          icon="compass"
+          eyebrow="No matches"
+          title={`No ${activityGroupLabel(group).toLowerCase()} place matches that search.`}
+          description="Try another discipline, a country or a shorter name."
+        >
+          <button
+            type="button"
+            className="button"
+            onClick={() => {
+              setQuery("");
+              setActivity("all");
+              setCountry("all");
+            }}
+          >
+            Clear filters
+          </button>
+        </EmptyState>
       ) : null}
 
       {recordCatalogue && hasPlaces ? (
         <p className="page-footnote">
-          Looking for the place catalogue rather than the activity layer?{" "}
-          <Link to={recordCatalogue.href}>{recordCatalogue.label}</Link>.
+          <Link to={recordCatalogue.href}>{recordCatalogue.label}</Link>. Access
+          and conditions can change, so check the source before you go.
         </p>
-      ) : null}
-
-      <p className="page-footnote">
-        Every {activityGroupLabel(group).toLowerCase()} place is a source-backed
-        outdoor place. Each record carries a checked date because access,
-        permits and conditions can change. These are not route guides and no
-        record is a booking or a guided tour.
-      </p>
+      ) : (
+        <p className="page-footnote">
+          Access and conditions can change, so check the source before you go.
+        </p>
+      )}
     </>
   );
 }

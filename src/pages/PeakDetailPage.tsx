@@ -75,10 +75,10 @@ function summitAbout(
     .join(", ");
   const range = peak.range ? ` in the ${peak.range}` : "";
   const context = rosterObjective
-    ? "A publisher summit roster states it as an ascent objective."
-    : "It is indexed in the global summit catalogue.";
+    ? "A publisher summit roster lists it as an ascent objective."
+    : "It comes from the global summit index.";
   const article = /^(?:8|11|18)/.test(elevation) ? "an" : "a";
-  return `${peak.name} is ${article} ${elevation} summit${range}${where ? `${peak.range ? "," : " in"} ${where}` : ""}. ${context} This is a source-derived orientation, not a guide to the route, access or conditions.`;
+  return `${peak.name} is ${article} ${elevation} summit${range}${where ? `${peak.range ? "," : " in"} ${where}` : ""}. ${context}`;
 }
 
 const EVIDENCE_LABELS = {
@@ -217,10 +217,7 @@ export default function PeakDetailPage() {
             <div className="poi-location-missing">
               <span className="poi-location-panel__label">No mapped summit point</span>
               <strong>Coordinates not recorded</strong>
-              <p>
-                This summit record has no usable coordinate, so the page does not
-                invent a map or distance.
-              </p>
+              <p>No coordinate is recorded, so there is no map or distance.</p>
             </div>
           </div>
         )}
@@ -285,29 +282,15 @@ export default function PeakDetailPage() {
         <section className="poi-about" aria-labelledby="peak-about-title">
           <div className="poi-section-head">
             <p className="eyebrow">The activity</p>
-            <h2 id="peak-about-title">About this peak activity</h2>
-            <span className="poi-badge poi-badge--quiet">
-              {EVIDENCE_LABELS[tier]} note
-            </span>
+            <h2 id="peak-about-title">About this peak</h2>
           </div>
           <p className="poi-about__copy">{aboutText}</p>
           <p className="poi-about__pending">
             {tier === "identity"
-              ? "This is an identity record: a source names the summit and its coordinate. No ascent route or activity is recorded, so none is claimed."
+              ? "A source names this summit and its coordinate. No ascent route or activity is recorded, so none is claimed."
               : activityBasis === "roster"
-                ? `Activity: ${activityLabel}. The publisher roster defines this summit as an ascent objective; it does not state a route character, grade or access.`
-                : `Activity: ${activityLabel}, from the source's standard-route description. That is a route character, not a conditions report.`}
-          </p>
-          <p className="poi-about__pending">
-            This is a source-derived orientation, not a human-written guide.
-            Route grades, access and conditions stay with the linked source.
-          </p>
-          <p className="poi-about__pending">
-            This summit is published from its source record. The linked source
-            establishes the summit and its coordinate; it is not a route guide,
-            a conditions report or a guarantee of legal access. Confirm routes,
-            closures and permission with the land manager or guidebook before
-            travelling.
+                ? `Activity: ${activityLabel}. The roster lists this summit as an ascent objective; it gives no route character, grade or access.`
+                : `Activity: ${activityLabel}, from the source's standard-route description. It is a route character, not a conditions report.`}
           </p>
         </section>
 
@@ -322,8 +305,8 @@ export default function PeakDetailPage() {
               </div>
               <p className="detail-copy">
                 {peak.rosterObjective
-                  ? "This summit is published from a named publisher roster. Terrane records the objective; it does not grant membership or a finisher number."
-                  : "This summit comes from the global Wikidata summit index with a source-stated standard route. The index is reach, not a survey."}
+                  ? "Published from a named publisher roster. Terrane records the objective; it does not grant membership or a finisher number."
+                  : "From the global Wikidata summit index, with a source-stated standard route. The index is reach, not a survey."}
               </p>
             </section>
           </div>
@@ -342,7 +325,7 @@ export default function PeakDetailPage() {
                     ]
                   : []
               }
-              note="Terrane records the summit and its activity. Route grades, beta, access and conditions stay with the source."
+              note="Grades, access and conditions stay with the source."
             />
           </aside>
         </div>
@@ -393,10 +376,10 @@ export default function PeakDetailPage() {
             <p className="eyebrow">Checked</p>
             <p>
               {doabilitySource?.checkedAt
-                ? `${doabilitySource.class.replaceAll("_", " ")} · source checked ${new Date(doabilitySource.checkedAt).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}`
+                ? `Source checked ${new Date(doabilitySource.checkedAt).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}`
                 : peak.rosterObjective
-                  ? "Publisher roster record · identity only"
-                  : "Wikidata identity item · not a survey"}
+                  ? "Publisher list"
+                  : "Wikidata item · not a survey"}
             </p>
             <p className="poi-source__note">
               A peak activity record is not a route guide, an access check or a

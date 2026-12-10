@@ -5077,10 +5077,16 @@ body {
 }
 
 .poi-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 6px;
+  border: 1px solid rgba(139, 201, 165, 0.45);
+  border-radius: 999px;
   color: var(--mint);
-  font: 8px var(--mono);
-  letter-spacing: 0.1em;
+  font: 8px/1.2 var(--mono);
+  letter-spacing: 0.04em;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .poi-badge--quiet {
@@ -5514,15 +5520,12 @@ body {
   align-items: center;
   gap: 6px;
   width: fit-content;
-  padding: 4px 9px;
-  border: 1px solid var(--mint);
+  padding: 2px 6px;
+  border: 1px solid rgba(139, 201, 165, 0.45);
   border-radius: 999px;
-  background: var(--mint-soft);
   color: var(--mint);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  line-height: 1.2;
+  font: 8px/1.2 var(--mono);
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -5536,9 +5539,7 @@ body {
 
 .doability-badge--compact {
   gap: 4px;
-  padding: 2px 7px;
-  font-size: 9px;
-  letter-spacing: 0.06em;
+  padding: 2px 6px;
 }
 
 .spot-verification {

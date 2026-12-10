@@ -8,8 +8,8 @@ export default function NotFoundPage() {
       <EmptyState
         icon="compass"
         eyebrow="404 / Off the map"
-        title="That trail isn't on the map."
-        description="The page you asked for does not exist."
+        title="Page not found."
+        description="The page you asked for is not here."
       >
         <Link to="/" className="text-link">
           Return to Explore <Icon name="arrow" size={16} />

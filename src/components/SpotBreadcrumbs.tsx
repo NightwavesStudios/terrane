@@ -21,7 +21,7 @@ export default function SpotBreadcrumbs({
         </span>
         <Link
           to={`/climbing?country=${encodeURIComponent(spot.country)}`}
-          title={`Browse climbing areas in ${spot.country}`}
+          title={`Climbing areas in ${spot.country}`}
         >
           {spot.country}
         </Link>

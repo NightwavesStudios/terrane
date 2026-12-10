@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import EmptyState from "../components/EmptyState";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import { PEAKS } from "../data/catalogue";
@@ -32,7 +33,7 @@ export default function AreasPage() {
             Mountain <span className="display-italic">ranges.</span>
           </>
         }
-        description={`${PEAK_AREAS.length} source range names grouping ${peakCount.toLocaleString("en-US")} of the ${PEAKS.length.toLocaleString("en-US")} published peak activities. A label from the sources, not a surveyed boundary.`}
+        description={`${PEAK_AREAS.length} range names, grouping ${peakCount.toLocaleString("en-US")} of the ${PEAKS.length.toLocaleString("en-US")} peak activities. Labels from the sources, not surveyed boundaries.`}
       />
 
       <section className="data-card" aria-label="Range index">
@@ -42,7 +43,7 @@ export default function AreasPage() {
             type="search"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Try Cairngorms, Sawatch or Lake District"
+            placeholder="Try Sawatch or Cairngorms"
           />
         </label>
         {areas.length ? (
@@ -69,15 +70,22 @@ export default function AreasPage() {
             ))}
           </div>
         ) : (
-          <p className="detail-copy">
-            No mountain range matches “{query.trim()}”.
-          </p>
+          <EmptyState
+            icon="peak"
+            eyebrow="No matches"
+            title={`No mountain range matches “${query.trim()}”.`}
+            description="Try a shorter name."
+          >
+            <button type="button" className="button" onClick={() => setQuery("")}>
+              Clear search
+            </button>
+          </EmptyState>
         )}
       </section>
 
       <p className="page-footnote">
-        Every range with at least two mapped published peak activities is shown.
-        Some names are publisher section headings, kept as published.{" "}
+        Every range with at least two mapped peaks is shown. Some names are
+        publisher section headings, kept as published.{" "}
         <Link to="/summits" className="text-link">
           Browse the peak activities
         </Link>{" "}

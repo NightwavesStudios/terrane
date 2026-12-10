@@ -40,7 +40,7 @@ function directionsLink(place: ActivityPlace): Action {
   return {
     label: "Get directions",
     href: `https://www.google.com/maps/dir/?api=1&destination=${place.lat},${place.lon}`,
-    note: "Open the mapped point in maps",
+    note: "Open the point in maps",
   };
 }
 
@@ -60,8 +60,7 @@ function pageActions(place: ActivityPlace): Action[] {
     add({
       label: official.label,
       href: official.url,
-      note:
-        "The operator or destination's own page — hours, booking and current access when published",
+      note: "The operator's page for hours and access",
     });
   }
   add(directions);
@@ -80,7 +79,7 @@ function pageActions(place: ActivityPlace): Action[] {
     add({
       label: "Search Wikipedia",
       href: wikipedia,
-      note: "Find an encyclopaedia article, coordinates and background for this name",
+      note: "Background and coordinates",
     });
   }
   const recreation = recreationSearchUrl(place.name, place.country);
@@ -88,7 +87,7 @@ function pageActions(place: ActivityPlace): Action[] {
     add({
       label: "Search Recreation.gov",
       href: recreation,
-      note: "The U.S. federal recreation portal; check official access and permits",
+      note: "U.S. federal recreation site",
     });
   }
   for (const link of links) {
@@ -180,7 +179,6 @@ export default function ActivityDetailPage() {
         <div className="poi-empty" role="status">
           <p className="eyebrow">Outdoor place</p>
           <h1>Loading this place.</h1>
-          <p>Fetching only the category this place belongs to.</p>
         </div>
       </div>
     );
@@ -195,10 +193,6 @@ export default function ActivityDetailPage() {
         <section className="poi-empty" role="alert">
           <p className="eyebrow">Outdoor place</p>
           <h1>This place could not load.</h1>
-          <p>
-            The category data did not arrive, so no record is shown rather than
-            a stale or partial one.
-          </p>
           <p>{error}</p>
           <div className="form-actions">
             <button
@@ -222,11 +216,11 @@ export default function ActivityDetailPage() {
         </Link>
         <section className="poi-empty">
           <p className="eyebrow">Outdoor place</p>
-          <h1>No place has that address.</h1>
-          <p>The slug is not in the outdoor places catalogue.</p>
+          <h1>That place is not here.</h1>
+          <p>It is not in the activity catalogue.</p>
           <div className="form-actions">
             <Link to="/explore" className="button">
-              Browse all outdoor categories
+              Explore the map
             </Link>
           </div>
         </section>
@@ -310,7 +304,7 @@ export default function ActivityDetailPage() {
       <section className="poi-about" aria-labelledby="poi-about-title">
         <div className="poi-section-head">
           <p className="eyebrow">The place</p>
-          <h2 id="poi-about-title">About the area</h2>
+          <h2 id="poi-about-title">About this place</h2>
           {place.editorial ? (
             <span className="poi-badge">Curated note</span>
           ) : (
@@ -320,8 +314,7 @@ export default function ActivityDetailPage() {
         <p className="poi-about__copy">{place.summary}</p>
         {place.editorial ? null : (
           <p className="poi-about__pending">
-            This is a source-derived orientation, not a finished editorial
-            guide. An editor has not written a local note for this place yet.
+            No editor has written a local note yet.
           </p>
         )}
       </section>
@@ -329,8 +322,7 @@ export default function ActivityDetailPage() {
       {trail ? (
         <section className="poi-trail" aria-labelledby="poi-trail-title">
           <div className="poi-section-head">
-            <p className="eyebrow">Trail line</p>
-            <h2 id="poi-trail-title">Follow the trail.</h2>
+            <h2 id="poi-trail-title">Trail line</h2>
             <span className="poi-badge poi-badge--quiet">
               {TRAIL_DIFFICULTY_LABELS[trail.difficulty]}
             </span>
@@ -361,17 +353,15 @@ export default function ActivityDetailPage() {
             </div>
           </dl>
           <p className="poi-action-note">
-            The line is OpenStreetMap geometry under ODbL 1.0. It is not copied
-            from Hiking, MTB, Trail Run or Powder Project; those sites are
-            outbound planning links only.
+            OpenStreetMap line under ODbL 1.0. The project links are planning
+            searches, not copied data.
           </p>
         </section>
       ) : null}
 
       <section className="poi-actions" aria-labelledby="poi-actions-title">
         <div className="poi-section-head">
-          <p className="eyebrow">Make a plan</p>
-          <h2 id="poi-actions-title">Go there.</h2>
+          <h2 id="poi-actions-title">Plan your visit</h2>
         </div>
         <div className="poi-action-grid">
           {actions.map((action, index) => (
@@ -390,11 +380,6 @@ export default function ActivityDetailPage() {
             </a>
           ))}
         </div>
-        <p className="poi-action-note">
-          Access, conditions, prices and opening hours can change. Confirm with
-          the official source before setting out; this page is a discovery
-          record, not a booking or a safety rating.
-        </p>
       </section>
 
       <NearYou lat={place.lat} lon={place.lon} />
@@ -418,7 +403,7 @@ export default function ActivityDetailPage() {
                 )}
                 <small>
                   {source.license}
-                  {sourceHref(source) ? "" : " · identity audit source, not a destination link"}
+                  {sourceHref(source) ? "" : " · map source"}
                 </small>
               </li>
             ))}
@@ -434,8 +419,7 @@ export default function ActivityDetailPage() {
             · {place.checkedAt}
           </p>
           <p className="poi-source__note">
-            Evidence only. A photograph shows appearance, not access, opening
-            hours or conditions.
+            Access and conditions can change. Check the official source.
           </p>
         </div>
       </footer>

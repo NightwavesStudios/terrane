@@ -6,8 +6,8 @@ import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
  *
  * The four totals are the four place groups the tabs list, so the sentence and
  * the tabs below it always add up to the same number. A peak page can be a
- * verified activity, a source-only activity or an identity record; the split is
- * named here instead of being hidden behind one peak count.
+ * verified activity, an activity with only a source record or an identity
+ * record; the split is named here instead of being hidden behind one count.
  */
 export default function DoabilityBanner({ compact = false }: { compact?: boolean }) {
   return (
@@ -20,10 +20,11 @@ export default function DoabilityBanner({ compact = false }: { compact?: boolean
       {CATALOGUE_COUNTS.peak.toLocaleString("en-US")} peaks (
       {CATALOGUE_COUNTS.peakVerified.toLocaleString("en-US")} verified peak
       activities,{" "}
-      {CATALOGUE_COUNTS.peakSourceOnly.toLocaleString("en-US")} source-only peak
-      activities and{" "}
-      {CATALOGUE_COUNTS.peakIdentity.toLocaleString("en-US")} identity records).
-      Access, permits and conditions can change; check the source before you go.{" "}
+      {CATALOGUE_COUNTS.peakSourceOnly.toLocaleString("en-US")} kept with a
+      source record only and{" "}
+      {CATALOGUE_COUNTS.peakIdentity.toLocaleString("en-US")} identity-only
+      summit records).
+      Access and conditions can change; check the source before you go.{" "}
       <Link to="/about/data">Read the collection notes</Link>.
     </p>
   );

@@ -38,9 +38,9 @@ export default function NearYou({ lat, lon }: Props) {
             flies{accuracy ? ` · ${accuracy} accuracy` : ""}.
           </>
         ) : status === "locating" ? (
-          "Reading your location…"
+          "Locating…"
         ) : (
-          "See how far this is from where you are right now."
+          "Distance from you"
         )}
       </span>
       {point ? (

@@ -133,7 +133,6 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
       <NearYou lat={system.lat} lon={system.lon} />
 
       <section className="data-card" aria-labelledby="cave-facts-title">
-        <p className="eyebrow">Cave record</p>
         <h2 id="cave-facts-title">Where it is</h2>
         <dl className="peak-facts">
           <div>
@@ -176,18 +175,16 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
       </section>
 
       <section className="data-card" aria-labelledby="cave-detail-title">
-        <p className="eyebrow">The cave</p>
         <div className="poi-section-head">
           <h2 id="cave-detail-title">About this cave</h2>
           <span className="poi-badge poi-badge--quiet">Source note</span>
         </div>
         <p className="detail-copy">
           {description ??
-            `A cave system in ${system.country} with ${entrances.length} mapped ${entranceWord}. The source records its access as “${system.accessLabel}”. No editor has written a local description for this cave yet.`}
+            `A cave system in ${system.country} with ${entrances.length} mapped ${entranceWord}. The source records its access as “${system.accessLabel}”.`}
         </p>
         <p className="poi-about__pending">
-          This is a source-derived note, not human editorial. Visitor tags and
-          access can change; confirm with the operator or land manager.
+          No editor has written a local note yet.
         </p>
         {visitorFields.length ? (
           <dl className="peak-facts">
@@ -272,20 +269,19 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
           </a>
         </div>
         <p className="page-footnote">
-          Visitor tags may be outdated. An entrance on the map is not permission
-          to enter; check the operator and land manager, and go with trained
-          cavers.
+          An entrance on the map is not permission to enter. Check the operator
+          and land manager, and go with trained cavers.
         </p>
       </section>
 
       <section className="data-card" aria-labelledby="cave-entrances-title">
-        <p className="eyebrow">Entrances</p>
         <h2 id="cave-entrances-title">Mapped {entranceWord}</h2>
-        <p>
-          {entrances.length > 1
-            ? "These entrances share a Wikipedia/Wikidata item, or a name within 2 km. The grouping is derived from the open map; it does not prove the passages connect."
-            : "An unmapped entrance is not evidence that none exists."}
-        </p>
+        {entrances.length > 1 ? (
+          <p>
+            These entrances share a Wikipedia or Wikidata item, or a name within
+            2 km. The grouping does not prove the passages connect.
+          </p>
+        ) : null}
         <div className="spot-children">
           {entrances.map((cave, index) => (
             <div className="spot-child" key={cave.key}>
@@ -350,8 +346,7 @@ function CaveRecord({ page }: { page: CaveSystemPage }) {
           <p className="eyebrow">Checked</p>
           <p>{CAVES_META.generatedAt} · public-access evidence: {system.accessLabel}</p>
           <p className="poi-source__note">
-            An entrance on the map is not permission to enter. Access is
-            evidence from the source, not a current opening check or a booking.
+            Access evidence is not a current opening check.
           </p>
         </div>
       </footer>
@@ -413,7 +408,7 @@ export default function CaveDetailPage() {
         eyebrow="Caves / Not found"
         title={
           <>
-            No cave <span className="display-italic">record.</span>
+            That cave is <span className="display-italic">not here.</span>
           </>
         }
         description={`“${slug}” is not one of the ${CATALOGUE_COUNTS.cave.toLocaleString("en-US")} published cave systems.`}

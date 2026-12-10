@@ -196,15 +196,15 @@ function climbingAbout(spot: ClimbingSpot): string {
     ? `${spot.region.split(" › ")[0]}, ${spot.country}`
     : spot.country;
   const styles = spot.disciplines.length
-    ? `The open record lists ${spotDisciplineDetail(spot)}.`
-    : "The open record carries no style totals.";
+    ? `Recorded styles: ${spotDisciplineDetail(spot)}.`
+    : "No styles are recorded.";
   const identity =
     spot.verification === "verified"
-      ? "Its identity is independently checked against the linked Wikipedia article."
+      ? "The linked Wikipedia article confirms its name."
       : spot.verification === "recorded"
-        ? "Its identity comes from recorded climbs in the OpenBeta hierarchy."
-        : "Its identity comes from the linked climbing source page.";
-  return `A ${kind} in ${where}. ${styles} ${identity} This is orientation from the source, not a route guide or an access check.`;
+        ? "Recorded climbs on OpenBeta confirm its name."
+        : "The linked source page confirms its name.";
+  return `A ${kind} in ${where}. ${styles} ${identity}`;
 }
 
 /**
@@ -227,8 +227,8 @@ function SpotSharePie({ spot }: { spot: ClimbingSpot }) {
         <h2>Share of this area</h2>
         <p>
           {segments.length === 1
-            ? "One discipline is recorded, so the map marker is one solid colour."
-            : "Weighted by the routes or problems each discipline records."}
+            ? "One discipline, so the marker is one colour."
+            : "Weighted by the routes each discipline records."}
         </p>
         <ul className="spot-share__legend">
           {segments.map((segment) => (
@@ -352,8 +352,8 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           ) : null}
           <span>
             {spot.sourceTier === 2
-              ? "No guidebook or area page is recorded for this place. Its location comes from the OpenStreetMap element under ODbL. It is not checked for access."
-              : "No access check is recorded for this place. It is listed from its own source page and ranked below verified places."}
+              ? "Location from OpenStreetMap (ODbL). Access is not checked."
+              : "Listed from its source page. Access is not checked."}
           </span>
         </p>
       ) : null}
@@ -372,9 +372,8 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
             </a>
           ) : null}
           <span>
-            This area is the parent of places that are shown. It is listed from
-            its own source page; no access check is recorded for the parent
-            itself.
+            This parent area is listed from its own source page. Its own access
+            is not checked.
           </span>
         </p>
       ) : null}
@@ -387,8 +386,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
             rel="noreferrer"
             className="spot-verification__source"
           >
-            Source page · {spot.doabilitySource.class}{" "}
-            <Icon name="arrow" size={12} />
+            Source page <Icon name="arrow" size={12} />
           </a>
         </div>
       ) : null}
@@ -406,10 +404,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         <div className="poi-location-missing" aria-label="No mapped location">
           <span className="poi-location-panel__label">No mapped coordinate</span>
           <strong>{coordinates}</strong>
-          <p>
-            The source does not publish a usable point for this record, so there
-            is no map to show. It stays in the hierarchy without a fake centre.
-          </p>
+          <p>No usable point is published, so there is no map to show.</p>
         </div>
       )}
 
@@ -497,29 +492,20 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
 
       <section className="poi-about" aria-labelledby="spot-about-title">
         <div className="poi-section-head">
-          <p className="eyebrow">The place</p>
           <h2 id="spot-about-title">About this climbing area</h2>
-          <span className="poi-badge poi-badge--quiet">Source note</span>
         </div>
         <p className="poi-about__copy">{climbingAbout(spot)}</p>
-        <p className="poi-about__pending">
-          This is an automatically assembled orientation, not a human-written
-          local guide. Route grades, access and conditions stay with the linked
-          source.
-        </p>
       </section>
 
       {spot.coordinateQuality === "coarse" ? (
         <p className="spot-note">
-          OpenBeta publishes only a whole-degree point here (for example 54,
-          -2), so it is kept as source evidence but not used for distance or the
-          globe.
+          OpenBeta gives only a whole-degree point here, so this place is not
+          used for distance or the globe.
         </p>
       ) : spot.coordinateQuality === "missing" ? (
         <p className="spot-note">
-          OpenBeta publishes no usable coordinate here. The record keeps its
-          page and place in the hierarchy but cannot be placed or measured
-          from.
+          OpenBeta gives no usable coordinate here, so this place cannot be
+          mapped or measured.
         </p>
       ) : null}
 
@@ -528,19 +514,14 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           <h2 id="spot-children-title">Sub-areas</h2>
           <span>
             {family === null
-              ? "Reading source"
+              ? "Loading…"
               : `${orderedChildren.length.toLocaleString("en-US")} mapped sub-areas`}
           </span>
         </div>
 
-        {family === null ? (
-          <p className="spot-section__status">Reading the source hierarchy…</p>
-        ) : null}
-
         {family && !orderedChildren.length ? (
           <p className="spot-section__status">
-            OpenBeta records no sub-areas here. That is not evidence that none
-            exist.
+            OpenBeta records no sub-areas here.
           </p>
         ) : null}
 
@@ -608,10 +589,10 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         </div>
         <div>
           <p className="eyebrow">Checked</p>
-          <p>{CLIMBING_SPOTS_META.generatedAt} · OpenBeta hierarchy and activity totals</p>
+          <p>{CLIMBING_SPOTS_META.generatedAt} · OpenBeta area and activity totals</p>
           <p className="poi-source__note">
-            Route grades, access and conditions stay with the linked source.
-            A mapped area is not a route guide or an access guarantee.
+            Grades, access and conditions come from the linked source. This page
+            is not an access guarantee.
           </p>
         </div>
       </footer>
@@ -703,7 +684,7 @@ export default function PlaceDetailPage() {
             No place <span className="display-italic">record.</span>
           </>
         }
-        description={`“${slug}” is not a published place or climbing area.`}
+        description={`No climbing place has the address “${slug}”.`}
       />
       <Link to="/climbing" className="text-link">
         Back to climbing areas <span aria-hidden="true">→</span>

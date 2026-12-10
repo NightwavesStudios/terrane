@@ -2,11 +2,11 @@ import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import ActivityCatalogue from "../components/ActivityCatalogue";
 import ContributionForm from "../components/ContributionForm";
+import EmptyState from "../components/EmptyState";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import SummitCatalogue from "../components/SummitCatalogue";
-import { PEAK_ACTIVITY_COUNTS } from "../data/catalogue";
 import { CAVES_META } from "../data/cavesMeta";
 import { PLACES_TAB_PHOTOS, type PlacesTab } from "../data/tabPhotos";
 import { activityDisciplineOptions } from "../data/activityPlaces";
@@ -319,31 +319,6 @@ export default function PlacesPage({
       : rankSpotsByEvidence(byDiscipline);
   }, [inScope, discipline, deferredQuery]);
 
-  /* Evidence counts describe every record in the loaded catalogue. */
-  const spotEvidence = useMemo(() => {
-    let identity = 0;
-    let recorded = 0;
-    let sourceOnlyIdentity = 0;
-    let linked = 0;
-    let openBeta = 0;
-    let doabilityVerified = 0;
-    for (const spot of spots ?? []) {
-      if (spot.doabilityVerified) doabilityVerified += 1;
-      if (spot.verification === "verified") identity += 1;
-      if (spot.verification === "source") sourceOnlyIdentity += 1;
-      if (spot.hasRecordedClimbs) recorded += 1;
-      if (spot.mountainProjectId !== null) linked += 1;
-      if (spot.openBetaUrl !== null) openBeta += 1;
-    }
-    return {
-      identity,
-      recorded,
-      sourceOnlyIdentity,
-      linked,
-      openBeta,
-      doabilityVerified,
-    };
-  }, [spots]);
   /* The map count is the row set the globe draws; the catalogue also lists
      a crag's sections, which have a page but no point of their own. */
   const mapPointCount = useMemo(
@@ -351,7 +326,7 @@ export default function PlacesPage({
     [spots],
   );
   const spotNote = spots
-    ? `${count(spots.length)} published climbing places, ${count(mapPointCount)} of them map points. ${count(spotEvidence.identity)} carry an independent Wikipedia identity, ${count(spotEvidence.linked)} link to a Mountain Project record and ${count(spotEvidence.openBeta)} link to their exact OpenBeta area page.`
+    ? `${count(spots.length)} climbing records, ${count(mapPointCount)} with their own map point.`
     : `${count(CATALOGUE_COUNTS.climbing)} drawn climbing places: crag points, ferrata routes and alpine objectives.`;
 
   /* Caving is served by the cave catalogue, not duplicated as a second set
@@ -417,10 +392,10 @@ export default function PlacesPage({
   const categoryDescription = activityGroupDefinition
     ? activityGroupDefinition.summary
     : isCaves
-      ? "Published public-access cave systems with mapped entrances and access evidence."
+      ? "Public-access caves with mapped entrances and an access source."
       : isSummits
-        ? "Published summit pages: a verified peak activity, a source-only peak activity, or an identity record with a source and a coordinate. Unverified rows keep their page, carry a badge and rank below the verified ones."
-        : "Source-backed climbing places with hierarchy and disciplines, beside the ferrata routes and alpine objectives that have their own points and pages.";
+        ? "Peaks with a source record and a coordinate, checked records first."
+        : "Climbing places by country and style, with separate via ferrata and alpine pages.";
   const tabPhoto = PLACES_TAB_PHOTOS[tab];
   /* The result line is always shown once the data arrives, so a filtered or
      paged list never looks like the whole catalogue. */
@@ -519,20 +494,14 @@ export default function PlacesPage({
             {count(CATALOGUE_COUNTS.peakSourceOnly)} peak activities kept with
             their source record but without an access verdict, and{" "}
             {count(CATALOGUE_COUNTS.peakIdentity)} identity-only summit
-            records. A source-only row carries its badge and ranks below a
-            verified row; nothing is dropped for being weak.{" "}
-            {count(PEAK_ACTIVITY_COUNTS.byActivity["peak-bagging"])}{" "}
-            peak activities are roster objectives and{" "}
-            {count(PEAK_ACTIVITY_COUNTS.byActivity.hike + PEAK_ACTIVITY_COUNTS.byActivity.scramble + PEAK_ACTIVITY_COUNTS.byActivity.mountaineering)}{" "}
-            are route-stated.{" "}
+            records.{" "}
             <Link to="/areas">Browse by mountain range</Link>.{" "}
             <Link to="/explore?category=summits">View peaks on the globe</Link>.
           </>
         ) : activityGroup === "caving" ? (
           <>
-            {count(caves?.length ?? CATALOGUE_COUNTS.cave)} cave systems with a
-            positive doability verdict, drawn from{" "}
-            {count(CAVES_META.publishedSystems)} public-access source records.{" "}
+            {count(caves?.length ?? CATALOGUE_COUNTS.cave)} cave systems, from{" "}
+            {count(CAVES_META.publishedSystems)} public-access records.{" "}
             <Link to="/explore?category=caving">
               View caving on the globe
             </Link>.
@@ -541,20 +510,17 @@ export default function PlacesPage({
           <>
             {count(catalogueGroupTabCount(activityGroup))}{" "}
             {activityGroupDefinition?.label.toLowerCase()}{" "}
-            {catalogueGroupTabCount(activityGroup) === 1 ? "place" : "places"}.
-            The category has{" "}
-            {activityDisciplineOptions(activityGroup).length}{" "}
-            disciplines; a discipline with no published places yet still appears
-            in the filter, so the structure is visible before collection fills
-            it. Every primary source resolves and mentions its activity.{" "}
+            {catalogueGroupTabCount(activityGroup) === 1 ? "place" : "places"}{" "}
+            in {activityDisciplineOptions(activityGroup).length} disciplines.
+            Empty disciplines stay in the filter until they have places.{" "}
             <Link to={`/explore?category=${activityGroup}`}>
               View {activityGroupDefinition?.label.toLowerCase()} on the globe
             </Link>.
           </>
         ) : isCaves ? (
           <>
-            {count(caves?.length ?? CATALOGUE_COUNTS.cave)} caves, with sourced
-            public access and grouped into entrance records.{" "}
+            {count(caves?.length ?? CATALOGUE_COUNTS.cave)} caves with a
+            public-access source, grouped by entrance.{" "}
             <Link to="/explore?category=caves">View caves on the globe</Link>.{" "}
           </>
         ) : (
@@ -747,18 +713,28 @@ export default function PlacesPage({
           ) : null}
 
           {caves && !caveFiltered.length ? (
-            <section className="data-card">
-              <h2>
-                {isCaving && caveDiscipline === "guided-caving"
+            <EmptyState
+              icon="compass"
+              eyebrow="No matches"
+              title={
+                isCaving && caveDiscipline === "guided-caving"
                   ? "No guided caving record matches that search."
-                  : "No cave matches that search."}
-              </h2>
-              <p>
-                {isCaving && caveDiscipline === "guided-caving"
-                  ? "Guided caving records are cave systems whose source text names an established guided tour, ranger-guided visit or guided caving trip."
-                  : "Try a country, a region or a shorter name."}
-              </p>
-            </section>
+                  : "No cave matches that search."
+              }
+              description="Try a country, a region or a shorter name."
+            >
+              <button
+                type="button"
+                className="button"
+                onClick={() => {
+                  setCaveQuery("");
+                  setCaveCountry("all");
+                  setCaveDiscipline("all");
+                }}
+              >
+                Clear filters
+              </button>
+            </EmptyState>
           ) : null}
 
           <p className="page-footnote">
@@ -872,11 +848,9 @@ export default function PlacesPage({
             </div>
 
             <p className="place-tabs__note">
-              An area can carry more than one style, so the style counts can add
-              up to more than the browse total; All counts each area once. A
-              place marked “OSM only” is listed from its OpenStreetMap element
-              page and is not checked for access; Verified only hides those
-              places, and the default view keeps them.
+              A place can have more than one style, so style counts can exceed
+              the total; All counts each area once. An OSM only badge means the
+              record comes from OpenStreetMap and access was not checked.
             </p>
 
             {spots ? (
@@ -995,31 +969,30 @@ export default function PlacesPage({
           ) : null}
 
           {spots && !filtered.length ? (
-            <section className="data-card">
-              <h2>No climbing place matches these filters.</h2>
-              <p>
-                Try a country, a shorter name or a different style
-                {scope === "top" && !deferredQuery.trim()
-                  ? ", or browse all records to include sub-areas"
-                  : ""}
-                .
-              </p>
-              <div className="form-actions">
-                <button
-                  type="button"
-                  className="button"
-                  onClick={() => {
-                    setQuery("");
-                    setCountry("all");
-                    setDiscipline("all");
-                    setDoability("all");
-                    setScope("top");
-                  }}
-                >
-                  Clear filters
-                </button>
-              </div>
-            </section>
+            <EmptyState
+              icon="compass"
+              eyebrow="No matches"
+              title="No climbing place matches these filters."
+              description={
+                scope === "top" && !deferredQuery.trim()
+                  ? "Try a country, a shorter name or a different style, or browse all records to include sub-areas."
+                  : "Try a country, a shorter name or a different style."
+              }
+            >
+              <button
+                type="button"
+                className="button"
+                onClick={() => {
+                  setQuery("");
+                  setCountry("all");
+                  setDiscipline("all");
+                  setDoability("all");
+                  setScope("top");
+                }}
+              >
+                Clear filters
+              </button>
+            </EmptyState>
           ) : null}
 
           <details className="place-contribute">

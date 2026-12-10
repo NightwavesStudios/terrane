@@ -130,7 +130,7 @@ function count(value: number): string {
 function ClimbingMarkerLegend() {
   return (
     <div className="climbing-legend" role="group" aria-label="Map marker colours">
-      <span className="climbing-legend__title">Marker colours</span>
+      <span className="climbing-legend__title">Map key</span>
       <ul className="climbing-legend__list">
         <li>
           <span
@@ -154,13 +154,12 @@ function ClimbingMarkerLegend() {
             style={{ background: CLIMBING_LAYER_COLORS.alpine }}
             aria-hidden="true"
           />
-          {activityLabel("alpine-climbing")}
+          Alpine
         </li>
       </ul>
       <p className="climbing-legend__note">
-        One climbing place is one colour, whatever its disciplines. A place in
-        two or three is one marker split into shades of it; its page lists the
-        disciplines and their shares.
+        A place with more than one discipline is one marker in shades of the
+        climbing colour.
       </p>
     </div>
   );
@@ -820,8 +819,8 @@ export default function ExplorePage() {
                     ) : null}
                     {group.id === "climbing" ? (
                       <p className="globe-category__note">
-                        Counts use the map points; an OSM only badge marks an
-                        OpenStreetMap source.
+                        Counts are map points. The OSM only badge marks
+                        OpenStreetMap data with no access check.
                       </p>
                     ) : null}
                     {group.id === "caving" ? (
@@ -829,16 +828,15 @@ export default function ExplorePage() {
                         {catalogueDisciplineCount("caving", "show-caves")}{" "}
                         show caves and{" "}
                         {catalogueDisciplineCount("caving", "guided-caving")}{" "}
-                        guided cave records come from the cave layer.{" "}
+                        guided caves. The other{" "}
                         {catalogueDisciplineCount("caving", "public-access-caves")}{" "}
-                        other public-access caves stay in All; they have no
-                        show-cave or guided operation recorded.
+                        public-access caves stay in All.
                       </p>
                     ) : null}
                     {group.id === "air" ? (
                       <p className="globe-category__note">
-                        Mapped OSM paragliding and hang-gliding take-off
-                        points; no operator or official-site list is published.
+                        Mapped paragliding and hang-gliding take-off points
+                        from OpenStreetMap.
                       </p>
                     ) : null}
                   </div>

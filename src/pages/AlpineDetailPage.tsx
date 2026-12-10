@@ -43,6 +43,12 @@ function routeLength(value: number | null): string {
     : "";
 }
 
+function verificationLabel(value: string): string {
+  if (value === "verified") return "Verified";
+  if (value === "corroborated") return "Two sources";
+  return value;
+}
+
 function AlpineRecord({
   objective,
   routes,
@@ -60,7 +66,7 @@ function AlpineRecord({
     ["Elevation", elevationLine(objective.elevation)],
     ["Prominence", elevationLine(objective.prominence)],
     ["First ascent", firstAscentLine(objective.firstAscent)],
-    ["Verification", objective.verification],
+    ["Verification", verificationLabel(objective.verification)],
     ["Documented routes", String(objective.routes)],
   ];
 
@@ -82,7 +88,7 @@ function AlpineRecord({
         actions={
           <div className="page-header__badge-row">
             <span className="poi-badge poi-badge--quiet">
-              {objective.verification}
+              {verificationLabel(objective.verification)}
             </span>
           </div>
         }
@@ -114,11 +120,11 @@ function AlpineRecord({
         </dl>
         {peak ? (
           <p className="page-footnote">
-            This mountain already has a summit record:{" "}
+            This mountain also has a summit page:{" "}
             <Link to={`/peaks/${peak.slug}`} className="text-link">
               {peak.name}
             </Link>
-            . Its alpine routes are listed here, not as a second place record.
+            . Its alpine routes are listed here.
           </p>
         ) : null}
       </section>
@@ -173,15 +179,14 @@ function AlpineRecord({
           </div>
         ) : (
           <p className="detail-copy">
-            The catalogue lists this objective, but no ascent route for it is
-            documented in the route shards.
+            No ascent route for this objective is documented yet.
           </p>
         )}
       </section>
 
       <section className="data-card" aria-labelledby="alpine-sources-title">
         <p className="eyebrow">Sources</p>
-        <h2 id="alpine-sources-title">Check the record</h2>
+        <h2 id="alpine-sources-title">Check the source</h2>
         <div className="form-actions">
           {objective.wikipedia ? (
             <a

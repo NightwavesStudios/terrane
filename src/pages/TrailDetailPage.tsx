@@ -83,7 +83,7 @@ export default function TrailDetailPage() {
         </Link>
         <section className="poi-empty" role={state === "error" ? "alert" : undefined}>
           <p className="eyebrow">Long-distance route</p>
-          <h1>{state === "error" ? "This route could not load." : "No route has that address."}</h1>
+          <h1>{state === "error" ? "This route could not load." : "That route is not here."}</h1>
           <p>
             {state === "error"
               ? error
@@ -107,7 +107,7 @@ export default function TrailDetailPage() {
           {
             label: "Official trail page",
             href: route.website,
-            note: "The managing agency or trail organisation's own page",
+            note: "The trail organisation's page",
           },
         ]
       : []),
@@ -121,14 +121,14 @@ export default function TrailDetailPage() {
           {
             label: "Wikipedia",
             href: wikipedia,
-            note: "Background and the trail's history",
+            note: "Background and history",
           },
         ]
       : []),
     {
       label: "OpenStreetMap relation",
       href: route.sourceUrl,
-      note: "The route geometry used on this page, under ODbL 1.0",
+                note: "The route line on this page",
     },
   ];
 
@@ -191,24 +191,19 @@ export default function TrailDetailPage() {
 
       <section className="poi-about" aria-labelledby="route-about-title">
         <div className="poi-section-head">
-          <p className="eyebrow">The route</p>
-          <h2 id="route-about-title">One line, every state.</h2>
-          <span className="poi-badge poi-badge--quiet">Sourced geometry</span>
+          <h2 id="route-about-title">About this route</h2>
+          <span className="poi-badge poi-badge--quiet">OpenStreetMap</span>
         </div>
         <p className="poi-about__copy">
-          {route.name} is drawn as a single route across{" "}
-          {route.states.length || "its"} states. The line is assembled from the
-          OpenStreetMap route relation, so crossing a state border does not
-          create another place record. Use the official trail page for current
-          closures, permits and shelters; this is a discovery line, not a
-          navigation substitute.
+          One OpenStreetMap line across {route.states.length || "its"} states,
+          not one record per state. Check the official trail page for closures,
+          permits and shelters.
         </p>
       </section>
 
       <section className="poi-actions" aria-labelledby="route-actions-title">
         <div className="poi-section-head">
-          <p className="eyebrow">Make a plan</p>
-          <h2 id="route-actions-title">Go there.</h2>
+          <h2 id="route-actions-title">Plan your visit</h2>
         </div>
         <div className="poi-action-grid">
           {actions.map((action, index) => (
@@ -228,8 +223,7 @@ export default function TrailDetailPage() {
           ))}
         </div>
         <p className="poi-action-note">
-          Hiking, MTB, Trail Run and Powder Project are outbound planning links.
-          Their data is not copied here; the geometry is OpenStreetMap ODbL.
+          Project links are planning searches; the line is OpenStreetMap ODbL.
         </p>
       </section>
 
