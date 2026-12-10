@@ -33,7 +33,6 @@ import {
 } from "../types/activity";
 import { loadCaveSystems, type CaveSystem } from "../lib/caves";
 import {
-  activityLabel,
   areaCounts,
   SPOT_DISCIPLINE_TO_ACTIVITY,
 } from "../lib/climbingActivities";
@@ -146,7 +145,7 @@ function ClimbingMarkerLegend() {
             style={{ background: CLIMBING_LAYER_COLORS.ferrata }}
             aria-hidden="true"
           />
-          {activityLabel("via-ferrata")}
+          Via ferrata
         </li>
         <li>
           <span
