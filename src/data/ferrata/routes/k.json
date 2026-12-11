@@ -1120,45 +1120,22 @@
       47.6881354
      ]
     ]
-   }
-  },
-  "karl-kantner-steig-2": {
-   "id": "ade0aacd-1e2c-552b-b724-19c5ac416e3c",
-   "slug": "karl-kantner-steig-2",
-   "name": "Karl-Kantner-Steig",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.688226,
-   "lon": 15.708813,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "1",
-    "system": "via_ferrata_scale"
    },
-   "lengthM": 12.9,
-   "osm": {
-    "type": "way",
-    "id": 1094646945
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      15.7088473,
-      47.6881839
-     ],
-     [
-      15.7087899,
-      47.6882616
-     ]
-    ]
-   }
+   "foldedRoutes": [
+    {
+     "slug": "karl-kantner-steig-2",
+     "id": "ade0aacd-1e2c-552b-b724-19c5ac416e3c",
+     "name": "Karl-Kantner-Steig",
+     "osm": {
+      "type": "way",
+      "id": 1094646945
+     },
+     "lat": 47.688226,
+     "lon": 15.708813,
+     "verification": "corroborated",
+     "lengthM": 12.9
+    }
+   ]
   },
   "karma-turismo-activo": {
    "id": "44bf2d98-93d3-5f45-b1da-92e98037af5a",
@@ -2597,52 +2574,6 @@
      [
       8.5191456,
       46.6766947
-     ]
-    ]
-   }
-  },
-  "klettersteig-4": {
-   "id": "c4972acd-0b12-59fc-ba8b-18d1906ce874",
-   "slug": "klettersteig-4",
-   "name": "Klettersteig",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.226607,
-   "lon": 11.860911,
-   "verification": "verified",
-   "evidence": [
-    "osm:highway=via_ferrata"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 103.3,
-   "osm": {
-    "type": "way",
-    "id": 446512386
-   },
-   "geometry": {
-    "type": "MultiLineString",
-    "coordinates": [
-     [
-      [
-       11.8614573,
-       47.2264355
-      ],
-      [
-       11.8604539,
-       47.2267836
-      ]
-     ],
-     [
-      [
-       11.8604539,
-       47.2267836
-      ],
-      [
-       11.860295,
-       47.2268328
-      ]
      ]
     ]
    }
@@ -7528,53 +7459,6 @@
     ]
    }
   },
-  "klettersteig-michel": {
-   "id": "8746044b-f104-5855-885c-70ba5805642c",
-   "slug": "klettersteig-michel",
-   "name": "Klettersteig Michel",
-   "country": "Italy",
-   "region": "",
-   "lat": 46.919364,
-   "lon": 11.900578,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata",
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "2+",
-    "system": "via_ferrata_scale"
-   },
-   "lengthM": 131.6,
-   "osm": {
-    "type": "way",
-    "id": 1324394048
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      11.900821,
-      46.9195344
-     ],
-     [
-      11.9004845,
-      46.9194827
-     ],
-     [
-      11.9008245,
-      46.919374
-     ],
-     [
-      11.9001737,
-      46.9190559
-     ]
-    ]
-   }
-  },
   "klettersteig-michel-2": {
    "id": "a91584b9-cd3a-53f1-86c1-bb3a37bafe73",
    "slug": "klettersteig-michel-2",
@@ -7620,7 +7504,22 @@
       46.9199653
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "klettersteig-michel",
+     "id": "8746044b-f104-5855-885c-70ba5805642c",
+     "name": "Klettersteig Michel",
+     "osm": {
+      "type": "way",
+      "id": 1324394048
+     },
+     "lat": 46.919364,
+     "lon": 11.900578,
+     "verification": "corroborated",
+     "lengthM": 131.6
+    }
+   ]
   },
   "klettersteig-mobo-107": {
    "id": "2d6b0d56-6986-53bf-b6a4-7fe70fc8dd07",
@@ -10044,7 +9943,22 @@
       ]
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "klettersteig-4",
+     "id": "c4972acd-0b12-59fc-ba8b-18d1906ce874",
+     "name": "Klettersteig",
+     "osm": {
+      "type": "way",
+      "id": 446512386
+     },
+     "lat": 47.226607,
+     "lon": 11.860911,
+     "verification": "verified",
+     "lengthM": 103.3
+    }
+   ]
   },
   "klettersteig-toblinger-knoten-via-ferrata-torre-di-toblin": {
    "id": "b97b6409-ab13-528a-bbda-aa956ad7d38a",
@@ -10279,46 +10193,22 @@
       47.3419099
      ]
     ]
-   }
-  },
-  "klettersteig-via-kapf-2": {
-   "id": "e5e59cf1-ec87-536a-80b5-c93b4480053b",
-   "slug": "klettersteig-via-kapf-2",
-   "name": "Klettersteig Via Kapf",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.341891,
-   "lon": 9.684371,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata",
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "5",
-    "system": "via_ferrata_scale"
    },
-   "lengthM": 0.0,
-   "osm": {
-    "type": "node",
-    "id": 4195068601
-   },
-   "links": [
+   "foldedRoutes": [
     {
-     "provider": "website",
-     "url": "https://goetzis.at/freizeit/ausflugsziele/kapf-erwandern-und-beklettern/"
+     "slug": "klettersteig-via-kapf-2",
+     "id": "e5e59cf1-ec87-536a-80b5-c93b4480053b",
+     "name": "Klettersteig Via Kapf",
+     "osm": {
+      "type": "node",
+      "id": 4195068601
+     },
+     "lat": 47.341891,
+     "lon": 9.684371,
+     "verification": "corroborated",
+     "lengthM": 0.0
     }
-   ],
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     9.6843708,
-     47.3418909
-    ]
-   }
+   ]
   },
   "klettersteig-via-kessi": {
    "id": "e205b438-3ef4-5871-b24a-63d7447a4480",
@@ -11544,87 +11434,35 @@
       46.660647
      ]
     ]
-   }
-  },
-  "knott-klettersteig-2": {
-   "id": "aa958d12-955d-5663-a068-c1f783a5873f",
-   "slug": "knott-klettersteig-2",
-   "name": "Knott Klettersteig",
-   "country": "Italy",
-   "region": "",
-   "lat": 46.660285,
-   "lon": 10.984597,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 43.8,
-   "osm": {
-    "type": "way",
-    "id": 1193499461
    },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      10.9846276,
-      46.6600894
-     ],
-     [
-      10.9845659,
-      46.6604806
-     ]
-    ]
-   }
-  },
-  "knott-klettersteig-3": {
-   "id": "d7315d87-3019-5983-b1fa-6731f24d9652",
-   "slug": "knott-klettersteig-3",
-   "name": "Knott Klettersteig",
-   "country": "Italy",
-   "region": "",
-   "lat": 46.660101,
-   "lon": 10.98419,
-   "verification": "verified",
-   "evidence": [
-    "osm:highway=via_ferrata"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 112.8,
-   "osm": {
-    "type": "way",
-    "id": 1193499462
-   },
-   "geometry": {
-    "type": "MultiLineString",
-    "coordinates": [
-     [
-      [
-       10.9840674,
-       46.6597834
-      ],
-      [
-       10.9841573,
-       46.660297
-      ]
-     ],
-     [
-      [
-       10.9842394,
-       46.6598703
-      ],
-      [
-       10.9842798,
-       46.6603176
-      ]
-     ]
-    ]
-   }
+   "foldedRoutes": [
+    {
+     "slug": "knott-klettersteig-2",
+     "id": "aa958d12-955d-5663-a068-c1f783a5873f",
+     "name": "Knott Klettersteig",
+     "osm": {
+      "type": "way",
+      "id": 1193499461
+     },
+     "lat": 46.660285,
+     "lon": 10.984597,
+     "verification": "corroborated",
+     "lengthM": 43.8
+    },
+    {
+     "slug": "knott-klettersteig-3",
+     "id": "d7315d87-3019-5983-b1fa-6731f24d9652",
+     "name": "Knott Klettersteig",
+     "osm": {
+      "type": "way",
+      "id": 1193499462
+     },
+     "lat": 46.660101,
+     "lon": 10.98419,
+     "verification": "verified",
+     "lengthM": 112.8
+    }
+   ]
   },
   "knott-klettersteig-variante": {
    "id": "ebff8e86-ed7e-5265-8b01-4034d79d9ba0",

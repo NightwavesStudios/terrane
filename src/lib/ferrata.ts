@@ -1,4 +1,5 @@
 import ferrataCatalog from "../data/ferrata/catalog.json";
+import ferrataFolded from "../data/ferrata/folded.json";
 import ferrataMeta from "../data/ferrata/meta.json";
 import {
   ferrataRoutesFromItems,
@@ -86,11 +87,19 @@ const SLUG_ALIASES: Record<string, string> = {
   "1-jagaseerunde": "1-jagerseerunde",
 };
 
+/**
+ * A folded row no longer has a page of its own, but its address stays live: the
+ * fold pass writes every folded slug here with the parent route it became.
+ */
+const FOLDED_ALIASES: Record<string, string> = (
+  ferrataFolded as { aliases?: Record<string, string> }
+).aliases ?? {};
+
 /** One route by its stable slug; reads only that slug's shard. */
 export async function loadFerrataRoute(
   slug: string,
 ): Promise<FerrataRoute | undefined> {
-  const target = SLUG_ALIASES[slug] ?? slug;
+  const target = SLUG_ALIASES[slug] ?? FOLDED_ALIASES[slug] ?? slug;
   const shardPath = SHARDS[target.slice(0, 1).toLowerCase()];
   if (!shardPath) return undefined;
   const rows = await loadShard(shardPath);

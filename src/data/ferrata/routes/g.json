@@ -1492,41 +1492,22 @@
       47.6834689
      ]
     ]
-   }
-  },
-  "geiler-hengst-2": {
-   "id": "4b520af8-4e08-5bb6-8a7a-49f60a3fae3b",
-   "slug": "geiler-hengst-2",
-   "name": "Geiler Hengst",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.683282,
-   "lon": 14.490538,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 36.3,
-   "osm": {
-    "type": "way",
-    "id": 1509595784
    },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      14.4907602,
-      47.6832701
-     ],
-     [
-      14.4902802,
-      47.6832846
-     ]
-    ]
-   }
+   "foldedRoutes": [
+    {
+     "slug": "geiler-hengst-2",
+     "id": "4b520af8-4e08-5bb6-8a7a-49f60a3fae3b",
+     "name": "Geiler Hengst",
+     "osm": {
+      "type": "way",
+      "id": 1509595784
+     },
+     "lat": 47.683282,
+     "lon": 14.490538,
+     "verification": "corroborated",
+     "lengthM": 36.3
+    }
+   ]
   },
   "geisterdach": {
    "id": "a46e64ef-2ce8-547f-9e8c-037843574cbf",
@@ -1889,160 +1870,48 @@
       ]
      ]
     ]
-   }
-  },
-  "georg-jager-steig-2": {
-   "id": "0edb9ba3-339b-59a3-b4ba-3f88a729de18",
-   "slug": "georg-jager-steig-2",
-   "name": "Georg Jäger-Steig",
-   "country": "Germany",
-   "region": "",
-   "lat": 47.423798,
-   "lon": 10.967962,
-   "verification": "verified",
-   "evidence": [
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "0",
-    "system": "via_ferrata_scale"
    },
-   "lengthM": 61.0,
-   "features": [
-    "bridge"
-   ],
-   "osm": {
-    "type": "way",
-    "id": 1089313018
-   },
-   "geometry": {
-    "type": "MultiLineString",
-    "coordinates": [
-     [
-      [
-       10.9681039,
-       47.4238619
-      ],
-      [
-       10.9681464,
-       47.423876
-      ]
-     ],
-     [
-      [
-       10.9680152,
-       47.4238322
-      ],
-      [
-       10.9681039,
-       47.4238619
-      ]
-     ],
-     [
-      [
-       10.9681464,
-       47.423876
-      ],
-      [
-       10.9682551,
-       47.4237472
-      ]
-     ],
-     [
-      [
-       10.9675493,
-       47.4237231
-      ],
-      [
-       10.9678665,
-       47.423792
-      ]
-     ]
-    ]
-   }
-  },
-  "georg-jager-steig-3": {
-   "id": "1e5c66bb-6484-5b93-b569-f76dbb5f43df",
-   "slug": "georg-jager-steig-3",
-   "name": "Georg Jäger-Steig",
-   "country": "Germany",
-   "region": "",
-   "lat": 47.423305,
-   "lon": 10.965034,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "1",
-    "system": "via_ferrata_scale"
-   },
-   "lengthM": 5.7,
-   "osm": {
-    "type": "way",
-    "id": 1089313022
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      10.9650133,
-      47.4233207
-     ],
-     [
-      10.9650664,
-      47.4232895
-     ]
-    ]
-   }
-  },
-  "georg-jager-steig-4": {
-   "id": "b2fdd445-54c9-5157-bffc-d682a6b7091f",
-   "slug": "georg-jager-steig-4",
-   "name": "Georg Jäger-Steig",
-   "country": "Germany",
-   "region": "",
-   "lat": 47.423539,
-   "lon": 10.965656,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "1",
-    "system": "via_ferrata_scale"
-   },
-   "lengthM": 71.1,
-   "osm": {
-    "type": "way",
-    "id": 1089313020
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      10.9652909,
-      47.4233947
-     ],
-     [
-      10.9656672,
-      47.4236193
-     ],
-     [
-      10.9660493,
-      47.4235049
-     ]
-    ]
-   }
+   "foldedRoutes": [
+    {
+     "slug": "georg-jager-steig-2",
+     "id": "0edb9ba3-339b-59a3-b4ba-3f88a729de18",
+     "name": "Georg Jäger-Steig",
+     "osm": {
+      "type": "way",
+      "id": 1089313018
+     },
+     "lat": 47.423798,
+     "lon": 10.967962,
+     "verification": "verified",
+     "lengthM": 61.0
+    },
+    {
+     "slug": "georg-jager-steig-3",
+     "id": "1e5c66bb-6484-5b93-b569-f76dbb5f43df",
+     "name": "Georg Jäger-Steig",
+     "osm": {
+      "type": "way",
+      "id": 1089313022
+     },
+     "lat": 47.423305,
+     "lon": 10.965034,
+     "verification": "corroborated",
+     "lengthM": 5.7
+    },
+    {
+     "slug": "georg-jager-steig-4",
+     "id": "b2fdd445-54c9-5157-bffc-d682a6b7091f",
+     "name": "Georg Jäger-Steig",
+     "osm": {
+      "type": "way",
+      "id": 1089313020
+     },
+     "lat": 47.423539,
+     "lon": 10.965656,
+     "verification": "corroborated",
+     "lengthM": 71.1
+    }
+   ]
   },
   "gerhard-orasch-steig": {
    "id": "a4c4c755-0964-566c-b124-aacc3bddd3e3",
@@ -2939,44 +2808,6 @@
     ]
    }
   },
-  "gr-priel-nordgrat": {
-   "id": "78982b98-d97a-5f31-b59e-d7ddd16b176f",
-   "slug": "gr-priel-nordgrat",
-   "name": "Gr. Priel Nordgrat",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.720475,
-   "lon": 14.062176,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:climbing=route"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 145.3,
-   "osm": {
-    "type": "way",
-    "id": 861356064
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      14.061639,
-      47.7208339
-     ],
-     [
-      14.0619555,
-      47.720436
-     ],
-     [
-      14.0630324,
-      47.720085
-     ]
-    ]
-   }
-  },
   "gr-priel-nordgrat-2": {
    "id": "a9e912dc-2098-50cc-affc-10761ccf8b24",
    "slug": "gr-priel-nordgrat-2",
@@ -3081,83 +2912,22 @@
       47.7169877
      ]
     ]
-   }
-  },
-  "grafenbergsteig": {
-   "id": "24ca3b39-ba23-55d0-a4f8-30f5223f785c",
-   "slug": "grafenbergsteig",
-   "name": "Grafenbergsteig",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.810841,
-   "lon": 16.01789,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:climbing=route"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 33.3,
-   "osm": {
-    "type": "way",
-    "id": 159041632
    },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      16.0177642,
-      47.8107276
-     ],
-     [
-      16.0179649,
-      47.8109702
-     ]
-    ]
-   }
-  },
-  "grafenbergsteig-2": {
-   "id": "6ea5adcb-f25d-5a75-997a-b23b73f35d1b",
-   "slug": "grafenbergsteig-2",
-   "name": "Grafenbergsteig",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.80944,
-   "lon": 16.017502,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:climbing=route"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 68.0,
-   "osm": {
-    "type": "way",
-    "id": 159041630
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      16.017302,
-      47.809239
-     ],
-     [
-      16.0173227,
-      47.8094607
-     ],
-     [
-      16.0176263,
-      47.8094479
-     ],
-     [
-      16.0177572,
-      47.8096109
-     ]
-    ]
-   }
+   "foldedRoutes": [
+    {
+     "slug": "gr-priel-nordgrat",
+     "id": "78982b98-d97a-5f31-b59e-d7ddd16b176f",
+     "name": "Gr. Priel Nordgrat",
+     "osm": {
+      "type": "way",
+      "id": 861356064
+     },
+     "lat": 47.720475,
+     "lon": 14.062176,
+     "verification": "corroborated",
+     "lengthM": 145.3
+    }
+   ]
   },
   "grafenbergsteig-3": {
    "id": "ed594683-6e4a-5bdc-b7f4-3d995b248772",
@@ -3191,7 +2961,35 @@
       47.8105501
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "grafenbergsteig",
+     "id": "24ca3b39-ba23-55d0-a4f8-30f5223f785c",
+     "name": "Grafenbergsteig",
+     "osm": {
+      "type": "way",
+      "id": 159041632
+     },
+     "lat": 47.810841,
+     "lon": 16.01789,
+     "verification": "corroborated",
+     "lengthM": 33.3
+    },
+    {
+     "slug": "grafenbergsteig-2",
+     "id": "6ea5adcb-f25d-5a75-997a-b23b73f35d1b",
+     "name": "Grafenbergsteig",
+     "osm": {
+      "type": "way",
+      "id": 159041630
+     },
+     "lat": 47.80944,
+     "lon": 16.017502,
+     "verification": "corroborated",
+     "lengthM": 68.0
+    }
+   ]
   },
   "grande-arete": {
    "id": "aed83576-418c-537a-a338-e1aba909ccc8",

@@ -316,40 +316,6 @@
     ]
    }
   },
-  "mala-paklenica": {
-   "id": "ab513fc5-5bf2-57ce-b08f-e5a113df80f0",
-   "slug": "mala-paklenica",
-   "name": "Mala Paklenica",
-   "country": "Croatia",
-   "region": "",
-   "lat": 44.29053,
-   "lon": 15.51237,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:via_ferrata"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 20.1,
-   "osm": {
-    "type": "way",
-    "id": 592299027
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      15.5122742,
-      44.2904793
-     ],
-     [
-      15.512478,
-      44.2905867
-     ]
-    ]
-   }
-  },
   "mala-paklenica-2": {
    "id": "f6cdef4b-a081-5fef-833d-fd0895994afa",
    "slug": "mala-paklenica-2",
@@ -382,7 +348,22 @@
       44.2898965
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "mala-paklenica",
+     "id": "ab513fc5-5bf2-57ce-b08f-e5a113df80f0",
+     "name": "Mala Paklenica",
+     "osm": {
+      "type": "way",
+      "id": 592299027
+     },
+     "lat": 44.29053,
+     "lon": 15.51237,
+     "verification": "corroborated",
+     "lengthM": 20.1
+    }
+   ]
   },
   "malersteig": {
    "id": "ac23c4c2-f10b-5c02-9397-59a0334a6575",
@@ -1181,40 +1162,6 @@
     ]
    }
   },
-  "mauskarspitze-klettersteig-c": {
-   "id": "543c5506-efcc-5555-9dde-24363023e1fa",
-   "slug": "mauskarspitze-klettersteig-c",
-   "name": "Mauskarspitze Klettersteig (C)",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.153704,
-   "lon": 13.046456,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 34.6,
-   "osm": {
-    "type": "way",
-    "id": 1201785631
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      13.0464131,
-      47.1536044
-     ],
-     [
-      13.0464955,
-      47.1537925
-     ]
-    ]
-   }
-  },
   "mauskarspitze-klettersteig-c-2": {
    "id": "a906c261-007c-5226-af3a-c24287349468",
    "slug": "mauskarspitze-klettersteig-c-2",
@@ -1255,7 +1202,22 @@
       47.1541945
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "mauskarspitze-klettersteig-c",
+     "id": "543c5506-efcc-5555-9dde-24363023e1fa",
+     "name": "Mauskarspitze Klettersteig (C)",
+     "osm": {
+      "type": "way",
+      "id": 1201785631
+     },
+     "lat": 47.153704,
+     "lon": 13.046456,
+     "verification": "corroborated",
+     "lengthM": 34.6
+    }
+   ]
   },
   "max-klettersteig": {
    "id": "578b6208-8ab0-5f9d-92d4-a54b7f97d302",

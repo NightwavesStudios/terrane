@@ -2123,44 +2123,6 @@
     ]
    }
   },
-  "rock-metal-climbing-b-c": {
-   "id": "f2299df2-ce25-5287-ba00-e25b32370abf",
-   "slug": "rock-metal-climbing-b-c",
-   "name": "Rock Metal Climbing (B/C)",
-   "country": "Switzerland",
-   "region": "",
-   "lat": 46.453464,
-   "lon": 7.914656,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 43.0,
-   "osm": {
-    "type": "way",
-    "id": 1307900074
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      7.9147598,
-      46.453336
-     ],
-     [
-      7.914809,
-      46.4534493
-     ],
-     [
-      7.9144894,
-      46.4535112
-     ]
-    ]
-   }
-  },
   "rock-metal-climbing-b-c-2": {
    "id": "f3da7bd2-dce9-5718-be3f-87cd4bc8e445",
    "slug": "rock-metal-climbing-b-c-2",
@@ -2197,7 +2159,22 @@
       46.4549688
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "rock-metal-climbing-b-c",
+     "id": "f2299df2-ce25-5287-ba00-e25b32370abf",
+     "name": "Rock Metal Climbing (B/C)",
+     "osm": {
+      "type": "way",
+      "id": 1307900074
+     },
+     "lat": 46.453464,
+     "lon": 7.914656,
+     "verification": "corroborated",
+     "lengthM": 43.0
+    }
+   ]
   },
   "romantikerpromenade": {
    "id": "07cec0af-fc1e-592b-8be5-070a4dcc8146",

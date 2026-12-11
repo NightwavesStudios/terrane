@@ -371,40 +371,6 @@
     ]
    }
   },
-  "eichertsteig": {
-   "id": "940edae6-ea2f-5d4c-bfdc-d88064e4f692",
-   "slug": "eichertsteig",
-   "name": "Eichertsteig",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.809654,
-   "lon": 16.014677,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:climbing=route"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 79.3,
-   "osm": {
-    "type": "way",
-    "id": 387196672
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      16.0146626,
-      47.8093802
-     ],
-     [
-      16.0146919,
-      47.8100046
-     ]
-    ]
-   }
-  },
   "eichertsteig-2": {
    "id": "98a27508-69af-5eb0-a08b-b8131204abbb",
    "slug": "eichertsteig-2",
@@ -445,7 +411,22 @@
       47.8111441
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "eichertsteig",
+     "id": "940edae6-ea2f-5d4c-bfdc-d88064e4f692",
+     "name": "Eichertsteig",
+     "osm": {
+      "type": "way",
+      "id": 387196672
+     },
+     "lat": 47.809654,
+     "lon": 16.014677,
+     "verification": "corroborated",
+     "lengthM": 79.3
+    }
+   ]
   },
   "ein-stuck-vom-himmer": {
    "id": "32a471f4-378c-5230-b680-e709d89abc38",
@@ -849,40 +830,6 @@
     ]
    }
   },
-  "el-chorro-via-ferrata": {
-   "id": "1732d819-395b-5552-a44c-be55e2c7a670",
-   "slug": "el-chorro-via-ferrata",
-   "name": "El Chorro Via Ferrata",
-   "country": "Spain",
-   "region": "",
-   "lat": 36.913043,
-   "lon": -4.762055,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 105.9,
-   "osm": {
-    "type": "way",
-    "id": 704480128
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      -4.7616435,
-      36.9127671
-     ],
-     [
-      -4.7625094,
-      36.9133754
-     ]
-    ]
-   }
-  },
   "el-chorro-via-ferrata-2": {
    "id": "f30ebfb1-7c45-5fdf-9ad6-1045655254bb",
    "slug": "el-chorro-via-ferrata-2",
@@ -968,7 +915,22 @@
       ]
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "el-chorro-via-ferrata",
+     "id": "1732d819-395b-5552-a44c-be55e2c7a670",
+     "name": "El Chorro Via Ferrata",
+     "osm": {
+      "type": "way",
+      "id": 704480128
+     },
+     "lat": 36.913043,
+     "lon": -4.762055,
+     "verification": "corroborated",
+     "lengthM": 105.9
+    }
+   ]
   },
   "el-caliz": {
    "id": "8fb07ca9-9b6b-5ee6-9c07-eaa6bed88186",

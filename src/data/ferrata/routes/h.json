@@ -2310,41 +2310,22 @@
       ]
      ]
     ]
-   }
-  },
-  "hirschinger-klettersteig-b-c-2": {
-   "id": "4bcd6192-1d08-531e-ba4c-68e80872a5e8",
-   "slug": "hirschinger-klettersteig-b-c-2",
-   "name": "Hirschinger-Klettersteig (B/C)",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.157594,
-   "lon": 13.06251,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 37.0,
-   "osm": {
-    "type": "way",
-    "id": 1088599833
    },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      13.0623854,
-      47.1577104
-     ],
-     [
-      13.0625567,
-      47.1574525
-     ]
-    ]
-   }
+   "foldedRoutes": [
+    {
+     "slug": "hirschinger-klettersteig-b-c-2",
+     "id": "4bcd6192-1d08-531e-ba4c-68e80872a5e8",
+     "name": "Hirschinger-Klettersteig (B/C)",
+     "osm": {
+      "type": "way",
+      "id": 1088599833
+     },
+     "lat": 47.157594,
+     "lon": 13.06251,
+     "verification": "corroborated",
+     "lengthM": 37.0
+    }
+   ]
   },
   "hirschinger-klettersteig-c-d": {
    "id": "65c4dd19-4b05-598d-b662-74d061ca3738",
@@ -2926,44 +2907,6 @@
     ]
    }
   },
-  "hohe-mut-klettersteig": {
-   "id": "2f0b8c86-a3d2-5922-b229-3fed0de5c221",
-   "slug": "hohe-mut-klettersteig",
-   "name": "Hohe Mut Klettersteig",
-   "country": "Austria",
-   "region": "",
-   "lat": 46.852071,
-   "lon": 11.029118,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 88.7,
-   "osm": {
-    "type": "way",
-    "id": 1304109749
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      11.029061,
-      46.8523333
-     ],
-     [
-      11.0292015,
-      46.8519913
-     ],
-     [
-      11.0289028,
-      46.8517909
-     ]
-    ]
-   }
-  },
   "hohe-mut-klettersteig-2": {
    "id": "6ad4f37f-ca4c-5bfd-89a8-3d58fabcf461",
    "slug": "hohe-mut-klettersteig-2",
@@ -3008,7 +2951,22 @@
       46.8502671
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "hohe-mut-klettersteig",
+     "id": "2f0b8c86-a3d2-5922-b229-3fed0de5c221",
+     "name": "Hohe Mut Klettersteig",
+     "osm": {
+      "type": "way",
+      "id": 1304109749
+     },
+     "lat": 46.852071,
+     "lon": 11.029118,
+     "verification": "corroborated",
+     "lengthM": 88.7
+    }
+   ]
   },
   "hohe-warte-sudgrat": {
    "id": "2ea84867-a2f5-5cda-8afa-7679d90f5ba1",

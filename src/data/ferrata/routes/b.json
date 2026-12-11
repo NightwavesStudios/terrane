@@ -93,48 +93,6 @@
     ]
    }
   },
-  "bankerl-steig": {
-   "id": "08595c79-21a0-5e04-bf43-609dab9f3847",
-   "slug": "bankerl-steig",
-   "name": "Bankerl-Steig",
-   "country": "Germany",
-   "region": "",
-   "lat": 47.645951,
-   "lon": 12.102651,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "0",
-    "system": "via_ferrata_scale"
-   },
-   "lengthM": 31.3,
-   "description": "Kurze Stelle Metallbrücke mit Stahlseilsicherung",
-   "features": [
-    "bridge"
-   ],
-   "osm": {
-    "type": "way",
-    "id": 305407089
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      12.1028418,
-      47.6459806
-     ],
-     [
-      12.102464,
-      47.6458934
-     ]
-    ]
-   }
-  },
   "bankerl-steig-2": {
    "id": "261f0a61-c9df-5c73-b7a1-7e424ae5ffaa",
    "slug": "bankerl-steig-2",
@@ -172,7 +130,22 @@
       47.6454317
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "bankerl-steig",
+     "id": "08595c79-21a0-5e04-bf43-609dab9f3847",
+     "name": "Bankerl-Steig",
+     "osm": {
+      "type": "way",
+      "id": 305407089
+     },
+     "lat": 47.645951,
+     "lon": 12.102651,
+     "verification": "corroborated",
+     "lengthM": 31.3
+    }
+   ]
   },
   "banzek": {
    "id": "b768fc57-bc15-5e8d-af0b-d5a0aefe7e2b",
@@ -2997,40 +2970,22 @@
       ]
      ]
     ]
-   }
-  },
-  "barenlochsteig-2": {
-   "id": "41157bf6-65f7-5ada-9a60-5c8d984123f5",
-   "slug": "barenlochsteig-2",
-   "name": "Bärenlochsteig",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.70822,
-   "lon": 15.687348,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata",
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "2",
-    "system": "via_ferrata_scale"
    },
-   "lengthM": 0.0,
-   "osm": {
-    "type": "node",
-    "id": 9955208872
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     15.6873479,
-     47.7082204
-    ]
-   }
+   "foldedRoutes": [
+    {
+     "slug": "barenlochsteig-2",
+     "id": "41157bf6-65f7-5ada-9a60-5c8d984123f5",
+     "name": "Bärenlochsteig",
+     "osm": {
+      "type": "node",
+      "id": 9955208872
+     },
+     "lat": 47.70822,
+     "lon": 15.687348,
+     "verification": "corroborated",
+     "lengthM": 0.0
+    }
+   ]
   },
   "barensteig": {
    "id": "8ba80001-7b1d-59f2-a4c2-807b64d0bbef",

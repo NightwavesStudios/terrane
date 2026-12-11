@@ -1,45 +1,6 @@
 {
  "generated": "2026-12-09",
  "items": {
-  "f9": {
-   "id": "68a7f8b5-394c-5573-ac90-63c4567785e9",
-   "slug": "f9",
-   "name": "F9",
-   "country": "Italy",
-   "region": "",
-   "lat": 45.887122,
-   "lon": 11.365764,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata",
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "1",
-    "system": "via_ferrata_scale"
-   },
-   "lengthM": 38.7,
-   "osm": {
-    "type": "way",
-    "id": 1075520934
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      11.3658475,
-      45.8872583
-     ],
-     [
-      11.3657296,
-      45.8869385
-     ]
-    ]
-   }
-  },
   "f9-2": {
    "id": "cb05312e-7f80-5a47-80e6-420c4e6eccec",
    "slug": "f9-2",
@@ -85,7 +46,22 @@
       45.8876174
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "f9",
+     "id": "68a7f8b5-394c-5573-ac90-63c4567785e9",
+     "name": "F9",
+     "osm": {
+      "type": "way",
+      "id": 1075520934
+     },
+     "lat": 45.887122,
+     "lon": 11.365764,
+     "verification": "corroborated",
+     "lengthM": 38.7
+    }
+   ]
   },
   "falesia-del-crot": {
    "id": "0869e0a9-ac47-59a0-9ee7-8c120afa8910",
@@ -4194,41 +4170,22 @@
       46.1397651
      ]
     ]
-   }
-  },
-  "ferrata-de-moiry-2": {
-   "id": "f1706c36-a541-5d99-b5c3-f4f4c855728d",
-   "slug": "ferrata-de-moiry-2",
-   "name": "Ferrata de Moiry",
-   "country": "Switzerland",
-   "region": "",
-   "lat": 46.139355,
-   "lon": 7.573539,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 63.7,
-   "osm": {
-    "type": "way",
-    "id": 1183971631
    },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      7.573579,
-      46.1396401
-     ],
-     [
-      7.5734989,
-      46.13907
-     ]
-    ]
-   }
+   "foldedRoutes": [
+    {
+     "slug": "ferrata-de-moiry-2",
+     "id": "f1706c36-a541-5d99-b5c3-f4f4c855728d",
+     "name": "Ferrata de Moiry",
+     "osm": {
+      "type": "way",
+      "id": 1183971631
+     },
+     "lat": 46.139355,
+     "lon": 7.573539,
+     "verification": "corroborated",
+     "lengthM": 63.7
+    }
+   ]
   },
   "ferrata-de-vallon": {
    "id": "24d00b84-1bdc-5376-9902-e226e5ddbf3f",
@@ -13458,40 +13415,6 @@
     ]
    }
   },
-  "fredsteig": {
-   "id": "4e93b102-e19c-5dc0-9d6a-eb1c2c7f5d8c",
-   "slug": "fredsteig",
-   "name": "Fredsteig",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.810286,
-   "lon": 16.012446,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:climbing=route"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 63.4,
-   "osm": {
-    "type": "way",
-    "id": 293790345
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      16.0123437,
-      47.8099577
-     ],
-     [
-      16.0125379,
-      47.8104509
-     ]
-    ]
-   }
-  },
   "fredsteig-2": {
    "id": "f0bba19c-6c04-5259-8867-51b2115bf641",
    "slug": "fredsteig-2",
@@ -13528,7 +13451,22 @@
       47.8098029
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "fredsteig",
+     "id": "4e93b102-e19c-5dc0-9d6a-eb1c2c7f5d8c",
+     "name": "Fredsteig",
+     "osm": {
+      "type": "way",
+      "id": 293790345
+     },
+     "lat": 47.810286,
+     "lon": 16.012446,
+     "verification": "corroborated",
+     "lengthM": 63.4
+    }
+   ]
   },
   "friedberger-klettersteig": {
    "id": "28d7279b-cffa-542c-b35d-19a6f045efa7",

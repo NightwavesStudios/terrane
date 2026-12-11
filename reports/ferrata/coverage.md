@@ -15,12 +15,12 @@ where it is; it states nothing about access, closures or conditions.
 ## Result
 
 - Discovered canonical routes: **3,985**
-- Published (verified + corroborated): **2,061**
-- Verified: 681
-- Corroborated: 1,380
+- Published (verified + corroborated): **2,018**
+- Verified: 675
+- Corroborated: 1,343
 - Unconfirmed (kept, not published): 1,924
 - Countries with a published route: 13
-- Rows with geometry: 2,061
+- Rows with geometry: 2,018
 - Unnamed rows: 977
 
 ## Build
@@ -30,21 +30,22 @@ where it is; it states nothing about access, closures or conditions.
 - Free ways grouped into routes: 2,136
 - Sections merged onto one named route: 23
 - Second-source rows merged: 0
+- Duplicate rows folded into a parent: 43
 - Match decisions written: 0
 
 ## Country coverage
 
 | Country | Discovered | Published | Verified | Corroborated | Sources |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Austria | 1,220 | 813 | 223 | 590 | osm_ferrata |
-| Italy | 1,021 | 466 | 150 | 316 | osm_ferrata |
-| France | 766 | 241 | 162 | 79 | osm_ferrata |
-| Spain | 207 | 157 | 35 | 122 | osm_ferrata |
-| Germany | 264 | 130 | 29 | 101 | osm_ferrata |
-| Switzerland | 232 | 115 | 37 | 78 | osm_ferrata |
-| Slovenia | 88 | 48 | 19 | 29 | osm_ferrata |
+| Austria | 1,220 | 793 | 220 | 573 | osm_ferrata |
+| Italy | 1,021 | 455 | 149 | 306 | osm_ferrata |
+| France | 766 | 240 | 162 | 78 | osm_ferrata |
+| Spain | 207 | 155 | 35 | 120 | osm_ferrata |
+| Germany | 264 | 126 | 28 | 98 | osm_ferrata |
+| Switzerland | 232 | 113 | 37 | 76 | osm_ferrata |
+| Slovenia | 88 | 47 | 19 | 28 | osm_ferrata |
 | Slovakia | 85 | 46 | 14 | 32 | osm_ferrata |
-| Croatia | 64 | 27 | 3 | 24 | osm_ferrata |
+| Croatia | 64 | 25 | 2 | 23 | osm_ferrata |
 | Romania | 27 | 12 | 6 | 6 | osm_ferrata |
 | Andorra | 5 | 3 | 1 | 2 | osm_ferrata |
 | Poland | 4 | 2 | 2 | 0 | osm_ferrata |
@@ -71,6 +72,7 @@ where it is; it states nothing about access, closures or conditions.
 - The SAT Trentino list is a committed manual extract of the official ODbL register; without it Trentino contributes only its OSM rows.
 - Existence is not access: no row makes a claim about permission, closure or conditions.
 - Grades keep the source system. Numeric and letter values are not converted because no source states an equivalence.
+- Duplicate rows under 200 m: 43 rows that were one route on two rows are folded into their parent; the close pairs that stay two rows are listed with a reason in `reports/ferrata/duplicate-pairs.md`.
 
 ## What is not here
 

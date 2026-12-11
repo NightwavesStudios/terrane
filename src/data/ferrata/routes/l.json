@@ -3408,45 +3408,6 @@
     ]
    }
   },
-  "larchenturm-klettersteig": {
-   "id": "5cc6d6dd-8eb6-5dc1-9b96-eefa56f8c06a",
-   "slug": "larchenturm-klettersteig",
-   "name": "Lärchenturm Klettersteig",
-   "country": "Austria",
-   "region": "",
-   "lat": 46.443059,
-   "lon": 14.387882,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata",
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "3",
-    "system": "via_ferrata_scale"
-   },
-   "lengthM": 42.4,
-   "osm": {
-    "type": "way",
-    "id": 1290503179
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      14.3879405,
-      46.4429084
-     ],
-     [
-      14.3879633,
-      46.4432328
-     ]
-    ]
-   }
-  },
   "larchenturm-klettersteig-2": {
    "id": "9ef324a0-f6c9-517a-aeaa-9176f901b6ab",
    "slug": "larchenturm-klettersteig-2",
@@ -3520,7 +3481,22 @@
       46.4426513
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "larchenturm-klettersteig",
+     "id": "5cc6d6dd-8eb6-5dc1-9b96-eefa56f8c06a",
+     "name": "Lärchenturm Klettersteig",
+     "osm": {
+      "type": "way",
+      "id": 1290503179
+     },
+     "lat": 46.443059,
+     "lon": 14.387882,
+     "verification": "corroborated",
+     "lengthM": 42.4
+    }
+   ]
   },
   "larchkogelgrat": {
    "id": "233127ac-ed96-5922-a478-59915b48523d",

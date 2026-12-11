@@ -68,6 +68,13 @@ One row is one route. The rules, in order:
    mapper left a gap between its sections. The survivor keeps every section as
    its own part of the line, so the gap stays a gap. The count is in
    `reports/ferrata/build.json` as `mergedSamePlace`.
+6. The fold pass takes the duplicates the build still leaves: two rows on one
+   exact coordinate, one name on two rows under 200 m apart, and a row whose
+   whole line lies on another row's line within 25 m. The parent keeps its own
+   name, point, geometry, grade and source; the child stays on it under
+   `foldedRoutes`, and its address resolves to the parent. Two rows with
+   different names are never folded, because they can be two real routes.
+   `reports/ferrata/duplicate-pairs.md` lists every fold and every pair left.
 
 An unnamed section cannot publish. The canonical name must come from a source.
 
@@ -137,7 +144,8 @@ season, closure or conditions.
 npm run ferrata:baseline   # audit what exists before an import
 npm run ferrata:osm        # the yield order: alpine countries first, resumable
 npm run ferrata:sat        # read the committed SAT list
-npm run ferrata:build      # canonical + verify + export + reports
+npm run ferrata:build      # canonical + verify + export + fold + reports
+npm run ferrata:fold       # the duplicate fold pass alone (-- --dry-run to plan)
 npm run ferrata:all
 npm run validate:ferrata
 ```
@@ -190,6 +198,7 @@ Without the SAT seed file, `ferrata:sat` reports 0 rows and the manifest shows
 | `src/data/ferrata/catalog.json` | yes | Index of shards and the published count |
 | `src/data/ferrata/routes/<key>.json` | yes | Published routes, sharded by first slug character |
 | `src/data/ferrata/links.json` | yes | Official and source links |
+| `src/data/ferrata/folded.json` | yes | Folded slug to parent route, so an old address stays live |
 | `src/data/ferrata/meta.json` | yes | Counts, country coverage, source versions, gaps |
 | `reports/ferrata/baseline.md` | yes | Source audit before the import |
 | `reports/ferrata/coverage.md` | yes | Country-by-country coverage and gaps |
@@ -214,4 +223,7 @@ committed files.
   would fill this gap.
 - Grades keep the source scale. A user-facing A–F conversion needs a published
   mapping that this pipeline does not have.
+- Close pairs with different names stay two rows, because a name cannot prove
+  they are one route. `reports/ferrata/duplicate-pairs.md` lists each one and
+  the reason.
 - Counts of 2,500 routes need the official-source phase. OSM alone is smaller.

@@ -105,44 +105,6 @@
     ]
    }
   },
-  "igbulli-steig": {
-   "id": "7aa47174-1a95-5a95-b7d5-2098c0d00dea",
-   "slug": "igbulli-steig",
-   "name": "Igbulli-Steig",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.815654,
-   "lon": 16.032096,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:climbing=route"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 32.8,
-   "osm": {
-    "type": "way",
-    "id": 1375100011
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      16.0321896,
-      47.8155705
-     ],
-     [
-      16.0321729,
-      47.8156732
-     ],
-     [
-      16.0319372,
-      47.8156391
-     ]
-    ]
-   }
-  },
   "igbulli-steig-2": {
    "id": "ad300135-106e-5a32-a1ad-4b77cae5f8f3",
    "slug": "igbulli-steig-2",
@@ -195,7 +157,22 @@
       ]
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "igbulli-steig",
+     "id": "7aa47174-1a95-5a95-b7d5-2098c0d00dea",
+     "name": "Igbulli-Steig",
+     "osm": {
+      "type": "way",
+      "id": 1375100011
+     },
+     "lat": 47.815654,
+     "lon": 16.032096,
+     "verification": "corroborated",
+     "lengthM": 32.8
+    }
+   ]
   },
   "il-lato-b-della-betta": {
    "id": "b59ffa57-990b-5565-a226-3cb3abb2b59a",

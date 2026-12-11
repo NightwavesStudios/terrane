@@ -72,7 +72,7 @@ renders.
 |---|---:|---:|---|---|---|
 | Climbing areas | **49,592** audited rows | **28,966** rows | OpenBeta GraphQL API; exact Mountain Project/OpenBeta pages | CC0 1.0 | 10 Dec 2026 |
 | Crag map points | **9,182** map points | **9,182** drawn | Same climbing shards | CC0 1.0 | 10 Dec 2026 |
-| Via ferrata routes | **3,985** discovered | **2,061** | OpenStreetMap via Geofabrik; SAT Trentino | ODbL 1.0 | 9 Dec 2026 |
+| Via ferrata routes | **3,985** discovered | **2,018** | OpenStreetMap via Geofabrik; SAT Trentino | ODbL 1.0 | 11 Dec 2026 |
 | Alpine objectives | **442,506** candidates | **463** objectives, **1,331** routes | Wikidata + OpenBeta + Wikipedia | CC0 1.0 / CC BY-SA 4.0 | 9 Dec 2026 |
 | Peak activities | **2,426** published from **6,328** source summit records (1,461 publisher-roster peak-bagging objectives + 965 route-stated Wikidata-index summits; 14 UIAA sub-summits have no published coordinate and 3,888 identity-only summits have no source-stated activity, so all 3,902 stay quarantined) | **62** verified, **2,364** source-only | 23 publisher summit rosters + Wikidata + source-stated easiest routes | Publisher terms / CC0 1.0 / CC BY-SA 4.0 | 3 Dec 2026 |
 | Summit pages | **6,328** source summit records | **6,314** pages | As the peak activities | As the peak activities | 10 Dec 2026 |
@@ -83,12 +83,12 @@ renders.
 | Mountain discovery queue | **1,491** qualified | **0 published** / 350 candidates | Wikidata | CC0 1.0 | 30 Nov 2026 |
 | Community places | Pending moderation | **0** | Contributor public URL | CC0 1.0 | On submission |
 
-The **shipped map total** is **17,947 places**:
+The **shipped map total** is **17,977 places**:
 
 ```
-11,706 climbing places  (9,182 crag markers + 2,061 ferrata + 463 alpine)
+11,663 climbing places  (9,182 crag markers + 2,018 ferrata + 463 alpine)
 + 6,314 summit pages
-= 17,947
+= 17,977
 ```
 
 A climbing row whose only coordinate is a whole degree or has a zero decimal
@@ -274,14 +274,14 @@ served to the app with gzip; the meta file is generated at
   so no MP page content is copied.
 
 The 28,966 published climbing rows are location-only: no route, grade,
-description or beta is imported. The 2,061 ferrata routes in `src/data/ferrata/`
+description or beta is imported. The 2,018 ferrata routes in `src/data/ferrata/`
 and the 463 alpine objectives in `src/data/alpine/` are separate catalogue layers
 inside the Climbing category; they are not part of the OpenBeta count.
 
 ### Via ferrata
 
 **3,985** protected routes were discovered from OpenStreetMap (Geofabrik
-extracts) and the SAT Trentino register; **2,061** are published. A route is a
+extracts) and the SAT Trentino register; **2,018** are published. A route is a
 protected climbing line with fixed cables, ladders or rungs, not a crag and not a
 route inventory under a climbing area. Each route keeps its own point, grade
 where the source states one, length where the source states one, and an evidence
@@ -490,7 +490,7 @@ here rather than spread across old plan documents.
    ids remain. The fold suppresses a whole-degree or zero-decimal point, so no
    false pin remains. Which hierarchy or link defects should block publication
    rather than merely label a row?
-3. **Via ferrata and alpine growth.** 2,061 routes and 463 objectives ship. Which
+3. **Via ferrata and alpine growth.** 2,018 routes and 463 objectives ship. Which
    licensed register or harvest should extend them, and how should a changed
    route identity be handled without duplicating a place?
 4. **Source drift.** The climbing audit reads committed snapshots. How often

@@ -1,19 +1,19 @@
 {
  "generated": "2026-12-09",
  "discovered": 3985,
- "published": 2061,
+ "published": 2018,
  "verification": {
-  "verified": 681,
-  "corroborated": 1380,
+  "verified": 675,
+  "corroborated": 1343,
   "unconfirmed": 1924
  },
  "countries": [
   {
    "country": "Austria",
    "discovered": 1220,
-   "published": 813,
-   "verified": 223,
-   "corroborated": 590,
+   "published": 793,
+   "verified": 220,
+   "corroborated": 573,
    "sources": [
     "osm_ferrata"
    ]
@@ -21,9 +21,9 @@
   {
    "country": "Italy",
    "discovered": 1021,
-   "published": 466,
-   "verified": 150,
-   "corroborated": 316,
+   "published": 455,
+   "verified": 149,
+   "corroborated": 306,
    "sources": [
     "osm_ferrata"
    ]
@@ -31,9 +31,9 @@
   {
    "country": "France",
    "discovered": 766,
-   "published": 241,
+   "published": 240,
    "verified": 162,
-   "corroborated": 79,
+   "corroborated": 78,
    "sources": [
     "osm_ferrata"
    ]
@@ -41,9 +41,9 @@
   {
    "country": "Spain",
    "discovered": 207,
-   "published": 157,
+   "published": 155,
    "verified": 35,
-   "corroborated": 122,
+   "corroborated": 120,
    "sources": [
     "osm_ferrata"
    ]
@@ -51,9 +51,9 @@
   {
    "country": "Germany",
    "discovered": 264,
-   "published": 130,
-   "verified": 29,
-   "corroborated": 101,
+   "published": 126,
+   "verified": 28,
+   "corroborated": 98,
    "sources": [
     "osm_ferrata"
    ]
@@ -61,9 +61,9 @@
   {
    "country": "Switzerland",
    "discovered": 232,
-   "published": 115,
+   "published": 113,
    "verified": 37,
-   "corroborated": 78,
+   "corroborated": 76,
    "sources": [
     "osm_ferrata"
    ]
@@ -71,9 +71,9 @@
   {
    "country": "Slovenia",
    "discovered": 88,
-   "published": 48,
+   "published": 47,
    "verified": 19,
-   "corroborated": 29,
+   "corroborated": 28,
    "sources": [
     "osm_ferrata"
    ]
@@ -91,9 +91,9 @@
   {
    "country": "Croatia",
    "discovered": 64,
-   "published": 27,
-   "verified": 3,
-   "corroborated": 24,
+   "published": 25,
+   "verified": 2,
+   "corroborated": 23,
    "sources": [
     "osm_ferrata"
    ]
@@ -142,9 +142,9 @@
  "quality": {
   "unnamed": 977,
   "noCoordinate": 0,
-  "withGeometry": 2061,
+  "withGeometry": 2018,
   "externalLinks": 249,
-  "catalogBytes": 2075559
+  "catalogBytes": 2106002
  },
  "ledger": {
   "planned": 513,
@@ -163,6 +163,7 @@
   "No specialist directory is bulk-reusable. klettersteig.de, Via Peaks, Pick a Peak, Ferrata GO and bergsteigen are link targets, not sources.",
   "The SAT Trentino list is a committed manual extract of the official ODbL register; without it Trentino contributes only its OSM rows.",
   "Existence is not access: no row makes a claim about permission, closure or conditions.",
-  "Grades keep the source system. Numeric and letter values are not converted because no source states an equivalence."
+  "Grades keep the source system. Numeric and letter values are not converted because no source states an equivalence.",
+  "Duplicate rows under 200 m: 43 rows that were one route on two rows are folded into their parent; the close pairs that stay two rows are listed with a reason in `reports/ferrata/duplicate-pairs.md`."
  ]
 }

@@ -22,8 +22,8 @@ if __package__ in (None, ""):
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     __package__ = "ferrata"
 
-from . import assemble, export, osm, report, sat, verify  # noqa: E402
-from .common import DB_PATH, OSM_RAW, REPORTS, ensure_dirs, read_json  # noqa: E402
+from . import assemble, export, fold, osm, report, sat, verify  # noqa: E402
+from .common import DB_PATH, OSM_RAW, OUT_DIR, REPORTS, ensure_dirs, read_json  # noqa: E402
 
 
 def stage_baseline() -> dict:
@@ -59,6 +59,11 @@ def stage_build() -> dict:
     connection = assemble._connect(DB_PATH)
     verification = verify.verify(connection)
     meta = export.export(connection, verification)
+    # The canonical build joins two sections only when they touch and the names
+    # agree. The fold pass takes the certain duplicates the build leaves behind:
+    # one name on two rows, and a row that lies on another row's line.
+    fold.apply()
+    meta = read_json(os.path.join(OUT_DIR, "meta.json"), meta)
     osm_summary = osm.refresh_summary()
     markdown = export.coverage_markdown(meta, build_summary, osm_summary)
     with open(os.path.join(REPORTS, "coverage.md"), "w", encoding="utf-8") as handle:
@@ -78,7 +83,7 @@ def main(argv: list = None) -> int:
     parser = argparse.ArgumentParser(description="Terrane via ferrata route pipeline")
     parser.add_argument(
         "stage",
-        choices=("all", "baseline", "osm", "sat", "build"),
+        choices=("all", "baseline", "osm", "sat", "build", "fold"),
         help="stage to run",
     )
     parser.add_argument("--only", help="comma-separated Geofabrik extract ids")
@@ -86,6 +91,7 @@ def main(argv: list = None) -> int:
     parser.add_argument("--limit", type=int, help="stop after N extracts (calibration)")
     parser.add_argument("--refresh", action="store_true", help="re-fetch cached extracts")
     parser.add_argument("--force", action="store_true", help="re-parse extracts already done")
+    parser.add_argument("--dry-run", action="store_true", help="plan the fold pass, write nothing")
     args = parser.parse_args(argv)
 
     only = [part.strip() for part in (args.only or "").split(",") if part.strip()] or None
@@ -103,6 +109,8 @@ def main(argv: list = None) -> int:
         print(stage_sat())
     elif args.stage == "build":
         stage_build()
+    elif args.stage == "fold":
+        fold.apply(dry_run=args.dry_run)
     else:
         stage_baseline()
         stage_sat()

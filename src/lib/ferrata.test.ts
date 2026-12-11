@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import ferrataFolded from "../data/ferrata/folded.json";
 import {
   FERRATA_COUNT,
   FERRATA_SOURCES,
@@ -9,7 +10,7 @@ import {
 describe("via ferrata catalogue", () => {
   it("loads every published route from the committed shards", async () => {
     const routes = await loadFerrataRoutes();
-    expect(FERRATA_COUNT).toBe(2061);
+    expect(FERRATA_COUNT).toBe(2018);
     expect(routes).toHaveLength(FERRATA_COUNT);
     expect(new Set(routes.map((route) => route.slug)).size).toBe(routes.length);
     expect(FERRATA_SOURCES.map((source) => source.id)).toContain("osm_ferrata");
@@ -22,6 +23,17 @@ describe("via ferrata catalogue", () => {
       expect(route.osm, route.slug).not.toBeNull();
       expect(route.geometry, route.slug).not.toBeNull();
       expect(["verified", "corroborated"]).toContain(route.verification);
+    }
+  }, 60_000);
+
+  it("sends the address of a folded row to its parent route", async () => {
+    const aliases =
+      (ferrataFolded as { aliases?: Record<string, string> }).aliases ?? {};
+    expect(Object.keys(aliases).length).toBeGreaterThan(0);
+
+    for (const [folded, parent] of Object.entries(aliases)) {
+      const route = await loadFerrataRoute(folded);
+      expect(route?.slug, folded).toBe(parent);
     }
   }, 60_000);
 

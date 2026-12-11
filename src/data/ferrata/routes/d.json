@@ -2303,40 +2303,6 @@
     ]
    }
   },
-  "draschgrat": {
-   "id": "13c7a3aa-a468-5dbd-9902-35583fd7825f",
-   "slug": "draschgrat",
-   "name": "Draschgrat",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.83316,
-   "lon": 16.054849,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:climbing=route"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 19.0,
-   "osm": {
-    "type": "way",
-    "id": 1429702749
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      16.0549765,
-      47.8331436
-     ],
-     [
-      16.0547264,
-      47.8331704
-     ]
-    ]
-   }
-  },
   "draschgrat-2": {
    "id": "84b21b9a-ec43-5f7a-aab9-e41de9629bb6",
    "slug": "draschgrat-2",
@@ -2381,7 +2347,22 @@
       47.8331653
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "draschgrat",
+     "id": "13c7a3aa-a468-5dbd-9902-35583fd7825f",
+     "name": "Draschgrat",
+     "osm": {
+      "type": "way",
+      "id": 1429702749
+     },
+     "lat": 47.83316,
+     "lon": 16.054849,
+     "verification": "corroborated",
+     "lengthM": 19.0
+    }
+   ]
   },
   "dreifaltigkeitsfelsen-ks": {
    "id": "8db577c4-de53-549e-a37e-03b97e515408",

@@ -18,16 +18,16 @@ ships **28,966 climbing areas**: published rows with hierarchy, discipline total
 and an exact source page. 9,182 rows own a map point and **9,182 are drawn**. A crag's sections keep their page and add
 their styles to the crag, so the map counts each crag once.
 
-On top of the crag layer sit **2,061 via ferrata routes** and **463 alpine
-objectives**, each with its own page and point. That is **11,706 climbing places**
+On top of the crag layer sit **2,018 via ferrata routes** and **463 alpine
+objectives**, each with its own page and point. That is **11,663 climbing places**
 on the globe. The summit layer publishes **6,314 summit pages**: 62 verified peak
 activities, 2,364 source-only peak activities and 3,888 identity-only summit
-records. The whole catalogue is **17,947 places**.
+records. The whole catalogue is **17,977 places**.
 
 | Layer | Shipped | What it is |
 |---|---:|---|
 | Climbing areas | 28,966 published rows | OpenBeta locations with hierarchy, discipline totals and an exact source page. Sections keep a page but have no map point. OSM-only rows ship with their badge. |
-| Via ferrata routes | 2,061 | Protected climbing lines with fixed cables, ladders or rungs, from OpenStreetMap and the SAT Trentino register. |
+| Via ferrata routes | 2,018 | Protected climbing lines with fixed cables, ladders or rungs, from OpenStreetMap and the SAT Trentino register. |
 | Alpine objectives | 463 | A mountain or wall with at least one documented ascent. |
 | Peaks | 62 verified activities | A named summit plus an exact summit page that confirms the objective. |
 | Summit pages | 6,314 | Verified, source-only and identity-only summit records. Every one has a page and a source. |

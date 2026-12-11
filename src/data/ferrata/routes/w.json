@@ -1614,56 +1614,6 @@
     ]
    }
   },
-  "wienersteig": {
-   "id": "42a83368-510f-5c0d-996b-fb691f093754",
-   "slug": "wienersteig",
-   "name": "Wienersteig",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.810291,
-   "lon": 16.012433,
-   "verification": "verified",
-   "evidence": [
-    "osm:climbing=route"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 82.2,
-   "osm": {
-    "type": "way",
-    "id": 293790344
-   },
-   "geometry": {
-    "type": "MultiLineString",
-    "coordinates": [
-     [
-      [
-       16.0123437,
-       47.8099577
-      ],
-      [
-       16.0121961,
-       47.8100443
-      ],
-      [
-       16.0125379,
-       47.8104509
-      ]
-     ],
-     [
-      [
-       16.0125379,
-       47.8104509
-      ],
-      [
-       16.0126499,
-       47.8105695
-      ]
-     ]
-    ]
-   }
-  },
   "wienersteig-2": {
    "id": "59060652-10bb-5dca-a615-0134df0e84e2",
    "slug": "wienersteig-2",
@@ -1700,7 +1650,22 @@
       47.8098029
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "wienersteig",
+     "id": "42a83368-510f-5c0d-996b-fb691f093754",
+     "name": "Wienersteig",
+     "osm": {
+      "type": "way",
+      "id": 293790344
+     },
+     "lat": 47.810291,
+     "lon": 16.012433,
+     "verification": "verified",
+     "lengthM": 82.2
+    }
+   ]
   },
   "wienersteig-3": {
    "id": "c398900a-1ea8-594a-82b1-d468eff21b1e",
@@ -1783,45 +1748,6 @@
     ]
    }
   },
-  "wildenauersteig": {
-   "id": "3087631a-cda7-5fd5-b188-a2266d4681f8",
-   "slug": "wildenauersteig",
-   "name": "Wildenauersteig",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.810452,
-   "lon": 16.020705,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata",
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "4",
-    "system": "via_ferrata_scale"
-   },
-   "lengthM": 8.5,
-   "osm": {
-    "type": "way",
-    "id": 175788176
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      16.0207585,
-      47.8104391
-     ],
-     [
-      16.0206508,
-      47.810465
-     ]
-    ]
-   }
-  },
   "wildenauersteig-2": {
    "id": "c08b0b99-478c-5ed7-8d68-b780003df8a9",
    "slug": "wildenauersteig-2",
@@ -1865,7 +1791,22 @@
       47.810737
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "wildenauersteig",
+     "id": "3087631a-cda7-5fd5-b188-a2266d4681f8",
+     "name": "Wildenauersteig",
+     "osm": {
+      "type": "way",
+      "id": 175788176
+     },
+     "lat": 47.810452,
+     "lon": 16.020705,
+     "verification": "corroborated",
+     "lengthM": 8.5
+    }
+   ]
   },
   "wildental-klettersteig-av428b": {
    "id": "3ae833c4-2f45-58cb-a41f-5d65e24dc18b",
@@ -1918,57 +1859,6 @@
     ]
    }
   },
-  "wilder-kaiser-steig": {
-   "id": "653ba551-bd35-5461-92ba-5e7699c73fc1",
-   "slug": "wilder-kaiser-steig",
-   "name": "Wilder-Kaiser-Steig",
-   "country": "Austria",
-   "region": "",
-   "lat": 47.54567,
-   "lon": 12.394808,
-   "verification": "verified",
-   "evidence": [
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "0",
-    "system": "via_ferrata_scale"
-   },
-   "lengthM": 32.6,
-   "description": "Wegstück mit Drahtseilsicherung",
-   "osm": {
-    "type": "way",
-    "id": 244442972
-   },
-   "geometry": {
-    "type": "MultiLineString",
-    "coordinates": [
-     [
-      [
-       12.3946524,
-       47.5456344
-      ],
-      [
-       12.3946961,
-       47.5456565
-      ]
-     ],
-     [
-      [
-       12.3946961,
-       47.5456565
-      ],
-      [
-       12.3950559,
-       47.5456952
-      ]
-     ]
-    ]
-   }
-  },
   "wilder-kaiser-steig-2": {
    "id": "848b21ba-36c7-583b-948b-67d34bb84f4f",
    "slug": "wilder-kaiser-steig-2",
@@ -2006,7 +1896,22 @@
       47.5456559
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "wilder-kaiser-steig",
+     "id": "653ba551-bd35-5461-92ba-5e7699c73fc1",
+     "name": "Wilder-Kaiser-Steig",
+     "osm": {
+      "type": "way",
+      "id": 244442972
+     },
+     "lat": 47.54567,
+     "lon": 12.394808,
+     "verification": "verified",
+     "lengthM": 32.6
+    }
+   ]
   },
   "wilder-kaiser-steig-3": {
    "id": "8dfa62c4-1885-541c-8b01-3efba3160e93",

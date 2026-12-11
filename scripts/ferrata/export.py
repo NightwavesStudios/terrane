@@ -351,6 +351,7 @@ def coverage_markdown(meta: dict, build_summary: dict, osm_summary: dict) -> str
         f"- Free ways grouped into routes: {build_summary.get('openstreetmap', {}).get('groups', 0):,}",
         f"- Sections merged onto one named route: {build_summary.get('openstreetmap', {}).get('mergedSamePlace', 0):,}",
         f"- Second-source rows merged: {build_summary.get('mergedOther', 0):,}",
+        f"- Duplicate rows folded into a parent: {meta.get('duplicateFolds', {}).get('rowsFolded', 0):,}",
         f"- Match decisions written: {build_summary.get('matchDecisions', 0):,}",
         "",
         "## Country coverage",

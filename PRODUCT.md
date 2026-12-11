@@ -6,8 +6,8 @@ catalogue is fail-closed: every shipped record has a positive, machine-recorded
 doability verdict with an exact source URL and check timestamp. A record without
 that evidence is not published, counted, mapped or searchable.
 
-Current catalogue: **17,947 places**. That is 28,966 published climbing rows
-drawn as **11,633 climbing places** on the globe (9,109 crag markers, 2,061 via
+Current catalogue: **17,977 places**. That is 28,966 published climbing rows
+drawn as **11,663 climbing places** on the globe (9,182 crag markers, 2,018 via
 ferrata routes and 463 alpine objectives) and **6,314 summit pages**. Of the
 summit pages, 62 are verified peak activities, 2,364 are peak activities kept
 with a source record and 3,888 are identity-only summit records. Counts, sources
@@ -92,8 +92,8 @@ The old Experiences placeholder is retired with them.
 
 | Layer | Shipped | Status |
 |---|---:|---|
-| Climbing areas | 28,966 rows | OpenBeta locations whose own exact Mountain Project/OpenBeta page or exact Wikipedia article confirms public access. 9,142 own a map point; 9,109 are drawn. Sections keep a page and add their styles to the crag. |
-| Via ferrata | 2,061 routes | OpenStreetMap protected lines plus the SAT Trentino register, each with evidence and a point. |
+| Climbing areas | 28,966 rows | OpenBeta locations whose own exact Mountain Project/OpenBeta page or exact Wikipedia article confirms public access. 9,182 own a map point; 9,182 are drawn. Sections keep a page and add their styles to the crag. |
+| Via ferrata | 2,018 routes | OpenStreetMap protected lines plus the SAT Trentino register, each with evidence and a point. |
 | Alpine objectives | 463 | A mountain or wall with a documented first ascent and a source page. |
 | Peaks | 62 verified activities | A named summit plus an exact summit page confirming the objective. 2,364 further peak activities keep their source record, and 3,888 identity-only summit pages stay labelled. 5 derived ranges. |
 | Tensleep routes | 12 | One sourced editorial selection; not a route catalogue. |

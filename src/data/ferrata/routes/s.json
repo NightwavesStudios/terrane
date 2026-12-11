@@ -6181,44 +6181,6 @@
     ]
    }
   },
-  "sentiero-degli-stradini": {
-   "id": "2ee2008d-e233-525d-85bf-5fa8e3089ef0",
-   "slug": "sentiero-degli-stradini",
-   "name": "Sentiero degli stradini",
-   "country": "Italy",
-   "region": "",
-   "lat": 45.949078,
-   "lon": 9.513027,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "0",
-    "system": "via_ferrata_scale"
-   },
-   "lengthM": 11.0,
-   "osm": {
-    "type": "way",
-    "id": 125239633
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      9.5129714,
-      45.9490799
-     ],
-     [
-      9.5131053,
-      45.9490632
-     ]
-    ]
-   }
-  },
   "sentiero-degli-stradini-2": {
    "id": "868bc990-e0b7-598d-a01a-b7be1a9c340e",
    "slug": "sentiero-degli-stradini-2",
@@ -6255,7 +6217,22 @@
       45.9490832
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "sentiero-degli-stradini",
+     "id": "2ee2008d-e233-525d-85bf-5fa8e3089ef0",
+     "name": "Sentiero degli stradini",
+     "osm": {
+      "type": "way",
+      "id": 125239633
+     },
+     "lat": 45.949078,
+     "lon": 9.513027,
+     "verification": "corroborated",
+     "lengthM": 11.0
+    }
+   ]
   },
   "sentiero-degli-stradini-3": {
    "id": "e23803d6-25cb-5d06-9cb0-ccf2c9724f83",

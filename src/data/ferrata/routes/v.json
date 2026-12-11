@@ -1927,39 +1927,6 @@
     ]
    }
   },
-  "via-ferrada-cala-del-moli": {
-   "id": "3eae84d0-cced-5fab-9b7e-ac28ae90a6ff",
-   "slug": "via-ferrada-cala-del-moli",
-   "name": "Via Ferrada Cala del Molí",
-   "country": "Spain",
-   "region": "",
-   "lat": 41.779245,
-   "lon": 3.043245,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata",
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "1",
-    "system": "via_ferrata_scale"
-   },
-   "lengthM": 0.0,
-   "osm": {
-    "type": "node",
-    "id": 4237618878
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.043245,
-     41.779245
-    ]
-   }
-  },
   "via-ferrada-cala-del-moli-2": {
    "id": "48424516-b827-5529-878b-635590a95144",
    "slug": "via-ferrada-cala-del-moli-2",
@@ -2040,7 +2007,22 @@
       41.7793545
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "via-ferrada-cala-del-moli",
+     "id": "3eae84d0-cced-5fab-9b7e-ac28ae90a6ff",
+     "name": "Via Ferrada Cala del Molí",
+     "osm": {
+      "type": "node",
+      "id": 4237618878
+     },
+     "lat": 41.779245,
+     "lon": 3.043245,
+     "verification": "corroborated",
+     "lengthM": 0.0
+    }
+   ]
   },
   "via-ferrada-canal-de-los-olmos": {
    "id": "5810a74f-d25e-54c9-abce-3fdce71c2072",
@@ -3698,84 +3680,22 @@
       43.444942
      ]
     ]
-   }
-  },
-  "via-ferrata-fortica-2": {
-   "id": "f0e9bc7f-6e66-531e-a5fa-5cd7e12e99b8",
-   "slug": "via-ferrata-fortica-2",
-   "name": "Via ferrata \"Fortica\"",
-   "country": "Croatia",
-   "region": "",
-   "lat": 43.446086,
-   "lon": 16.694054,
-   "verification": "verified",
-   "evidence": [
-    "osm:highway=via_ferrata"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 283.4,
-   "access": "customers",
-   "osm": {
-    "type": "way",
-    "id": 633008136
    },
-   "geometry": {
-    "type": "MultiLineString",
-    "coordinates": [
-     [
-      [
-       16.6942949,
-       43.4464332
-      ],
-      [
-       16.6937055,
-       43.4463962
-      ],
-      [
-       16.6937055,
-       43.4461245
-      ]
-     ],
-     [
-      [
-       16.6937055,
-       43.4461245
-      ],
-      [
-       16.6937041,
-       43.4458164
-      ],
-      [
-       16.694026,
-       43.4455072
-      ],
-      [
-       16.6939747,
-       43.445226
-      ],
-      [
-       16.6936491,
-       43.4453042
-      ]
-     ],
-     [
-      [
-       16.6945383,
-       43.4467068
-      ],
-      [
-       16.6946436,
-       43.4465651
-      ],
-      [
-       16.6942949,
-       43.4464332
-      ]
-     ]
-    ]
-   }
+   "foldedRoutes": [
+    {
+     "slug": "via-ferrata-fortica-2",
+     "id": "f0e9bc7f-6e66-531e-a5fa-5cd7e12e99b8",
+     "name": "Via ferrata \"Fortica\"",
+     "osm": {
+      "type": "way",
+      "id": 633008136
+     },
+     "lat": 43.446086,
+     "lon": 16.694054,
+     "verification": "verified",
+     "lengthM": 283.4
+    }
+   ]
   },
   "via-ferrata-gianni-succetti": {
    "id": "ea5f48a0-72c4-52ae-a4af-f00261e4f552",
@@ -5426,44 +5346,6 @@
     ]
    }
   },
-  "via-ferrata-arenazzo": {
-   "id": "b9b2998a-1a4f-5250-85da-4792a0e2d440",
-   "slug": "via-ferrata-arenazzo",
-   "name": "Via Ferrata Arenazzo",
-   "country": "Italy",
-   "region": "",
-   "lat": 40.490386,
-   "lon": 15.675805,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "3",
-    "system": "via_ferrata_scale"
-   },
-   "lengthM": 15.6,
-   "osm": {
-    "type": "way",
-    "id": 1085864124
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      15.6757934,
-      40.4904497
-     ],
-     [
-      15.6758289,
-      40.4903145
-     ]
-    ]
-   }
-  },
   "via-ferrata-arenazzo-2": {
    "id": "fd2b2839-026e-5ac1-b5c3-b80ae7fcbaba",
    "slug": "via-ferrata-arenazzo-2",
@@ -5532,7 +5414,22 @@
       ]
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "via-ferrata-arenazzo",
+     "id": "b9b2998a-1a4f-5250-85da-4792a0e2d440",
+     "name": "Via Ferrata Arenazzo",
+     "osm": {
+      "type": "way",
+      "id": 1085864124
+     },
+     "lat": 40.490386,
+     "lon": 15.675805,
+     "verification": "corroborated",
+     "lengthM": 15.6
+    }
+   ]
   },
   "via-ferrata-balma-negra": {
    "id": "27afb94d-d3d1-5087-bdf3-d07dc8e6fb53",
@@ -6130,46 +6027,22 @@
       44.1724369
      ]
     ]
-   }
-  },
-  "via-ferrata-bec-valletta-3": {
-   "id": "bdcd8225-86d2-5813-b6fe-9de6562a67f5",
-   "slug": "via-ferrata-bec-valletta-3",
-   "name": "Via Ferrata Bec Valletta",
-   "country": "Italy",
-   "region": "",
-   "lat": 44.171815,
-   "lon": 7.609212,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata",
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "2",
-    "system": "via_ferrata_scale"
    },
-   "lengthM": 2.5,
-   "osm": {
-    "type": "way",
-    "id": 1527600958
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      7.609221,
-      44.1718244
-     ],
-     [
-      7.6092034,
-      44.1718059
-     ]
-    ]
-   }
+   "foldedRoutes": [
+    {
+     "slug": "via-ferrata-bec-valletta-3",
+     "id": "bdcd8225-86d2-5813-b6fe-9de6562a67f5",
+     "name": "Via Ferrata Bec Valletta",
+     "osm": {
+      "type": "way",
+      "id": 1527600958
+     },
+     "lat": 44.171815,
+     "lon": 7.609212,
+     "verification": "corroborated",
+     "lengthM": 2.5
+    }
+   ]
   },
   "via-ferrata-belvedere": {
    "id": "9354ed38-8149-540c-8f72-41b1b19ac5dc",
@@ -8352,40 +8225,22 @@
      12.3780578,
      46.6521271
     ]
-   }
-  },
-  "via-ferrata-croda-rossa-2": {
-   "id": "5c1021e7-0baf-52e7-a1c3-60d726f187e2",
-   "slug": "via-ferrata-croda-rossa-2",
-   "name": "Via Ferrata Croda Rossa",
-   "country": "Italy",
-   "region": "",
-   "lat": 46.651442,
-   "lon": 12.378855,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata",
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "2",
-    "system": "via_ferrata_scale"
    },
-   "lengthM": 0.0,
-   "osm": {
-    "type": "node",
-    "id": 6617231900
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     12.378855,
-     46.6514417
-    ]
-   }
+   "foldedRoutes": [
+    {
+     "slug": "via-ferrata-croda-rossa-2",
+     "id": "5c1021e7-0baf-52e7-a1c3-60d726f187e2",
+     "name": "Via Ferrata Croda Rossa",
+     "osm": {
+      "type": "node",
+      "id": 6617231900
+     },
+     "lat": 46.651442,
+     "lon": 12.378855,
+     "verification": "corroborated",
+     "lengthM": 0.0
+    }
+   ]
   },
   "via-ferrata-crench": {
    "id": "8547708e-2796-5b12-ac7e-72b795e37306",
@@ -14318,35 +14173,6 @@
     ]
    }
   },
-  "via-ferrata-des-lacs-robert": {
-   "id": "2e17b33b-71d0-53e0-af67-72acfa7e7c77",
-   "slug": "via-ferrata-des-lacs-robert",
-   "name": "Via Ferrata des Lacs Robert",
-   "country": "France",
-   "region": "",
-   "lat": 45.129837,
-   "lon": 5.910292,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:via_ferrata"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "lengthM": 0.0,
-   "description": "Via Ferrata des Lacs Robert",
-   "osm": {
-    "type": "node",
-    "id": 1949848374
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.9102921,
-     45.129837
-    ]
-   }
-  },
   "via-ferrata-des-lacs-robert-2": {
    "id": "512804fa-80f5-5bbf-87c3-c10134352f14",
    "slug": "via-ferrata-des-lacs-robert-2",
@@ -14392,7 +14218,22 @@
       45.1294427
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "via-ferrata-des-lacs-robert",
+     "id": "2e17b33b-71d0-53e0-af67-72acfa7e7c77",
+     "name": "Via Ferrata des Lacs Robert",
+     "osm": {
+      "type": "node",
+      "id": 1949848374
+     },
+     "lat": 45.129837,
+     "lon": 5.910292,
+     "verification": "corroborated",
+     "lengthM": 0.0
+    }
+   ]
   },
   "via-ferrata-des-orres-la-cascade": {
    "id": "89d3fe1f-bd26-5654-afd6-6e2b62baa5f6",
@@ -14593,49 +14434,6 @@
     ]
    }
   },
-  "via-ferrata-di-casimiro": {
-   "id": "6e6a52dc-94bc-531d-b010-a03315bc0b94",
-   "slug": "via-ferrata-di-casimiro",
-   "name": "Via Ferrata di Casimiro",
-   "country": "Italy",
-   "region": "",
-   "lat": 45.57964,
-   "lon": 7.119758,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata",
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "3",
-    "system": "via_ferrata_scale"
-   },
-   "lengthM": 31.6,
-   "access": "no",
-   "features": [
-    "bridge"
-   ],
-   "osm": {
-    "type": "way",
-    "id": 1414740305
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      7.1199274,
-      45.5797177
-     ],
-     [
-      7.1195878,
-      45.5795617
-     ]
-    ]
-   }
-  },
   "via-ferrata-di-casimiro-2": {
    "id": "8fadbe8f-16f0-5b76-9f38-ae9687164e67",
    "slug": "via-ferrata-di-casimiro-2",
@@ -14714,7 +14512,22 @@
       45.5770986
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "via-ferrata-di-casimiro",
+     "id": "6e6a52dc-94bc-531d-b010-a03315bc0b94",
+     "name": "Via Ferrata di Casimiro",
+     "osm": {
+      "type": "way",
+      "id": 1414740305
+     },
+     "lat": 45.57964,
+     "lon": 7.119758,
+     "verification": "corroborated",
+     "lengthM": 31.6
+    }
+   ]
   },
   "via-ferrata-di-giorre": {
    "id": "b393cd9b-9658-5ff8-8e90-4ed8c2c0a432",
@@ -33672,39 +33485,6 @@
     ]
    }
   },
-  "via-ferrata-zandonella": {
-   "id": "075c4b32-6b01-5e66-867e-f35625d0a60b",
-   "slug": "via-ferrata-zandonella",
-   "name": "Via Ferrata Zandonella",
-   "country": "Italy",
-   "region": "",
-   "lat": 46.645482,
-   "lon": 12.383741,
-   "verification": "corroborated",
-   "evidence": [
-    "osm:highway=via_ferrata",
-    "osm:via_ferrata_scale"
-   ],
-   "sources": [
-    "osm_ferrata"
-   ],
-   "grade": {
-    "raw": "4",
-    "system": "via_ferrata_scale"
-   },
-   "lengthM": 0.0,
-   "osm": {
-    "type": "node",
-    "id": 6617285156
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     12.3837406,
-     46.6454817
-    ]
-   }
-  },
   "via-ferrata-zandonella-2": {
    "id": "51cfee8d-23b0-5866-a40c-5b1a96d83711",
    "slug": "via-ferrata-zandonella-2",
@@ -33829,7 +33609,22 @@
       46.641828
      ]
     ]
-   }
+   },
+   "foldedRoutes": [
+    {
+     "slug": "via-ferrata-zandonella",
+     "id": "075c4b32-6b01-5e66-867e-f35625d0a60b",
+     "name": "Via Ferrata Zandonella",
+     "osm": {
+      "type": "node",
+      "id": 6617285156
+     },
+     "lat": 46.645482,
+     "lon": 12.383741,
+     "verification": "corroborated",
+     "lengthM": 0.0
+    }
+   ]
   },
   "via-ferrata-ecole-du-rocher-capaillan": {
    "id": "1a7453f0-be56-5dc3-9de6-95ae5c780f55",
