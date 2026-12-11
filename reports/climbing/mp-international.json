@@ -2,28 +2,27 @@
   "generatedAt": "2026-12-11",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 1061,
-  "directoryAreas": 1056,
-  "queueRemaining": 86,
-  "batchesSoFar": 36,
+  "areasSeen": 1091,
+  "directoryAreas": 1086,
+  "queueRemaining": 240,
+  "batchesSoFar": 37,
   "lastBatch": {
-    "number": 36,
+    "number": 37,
     "roots": [
       "106660030"
     ],
-    "startedAt": "2026-12-11T13:11:40.908Z",
-    "finishedAt": "2026-12-11T13:41:54.757Z",
+    "startedAt": "2026-12-11T13:44:01.549Z",
+    "finishedAt": "2026-12-11T14:14:15.972Z",
     "durationSeconds": 1814,
     "pagesProcessed": 30,
     "networkFetches": 30,
     "cacheHits": 0,
     "failures": 0,
-    "areasWithFacts": 29,
+    "areasWithFacts": 30,
     "countriesTouched": [
-      "Germany",
-      "Poland"
+      "Germany"
     ],
-    "queueRemaining": 86
+    "queueRemaining": 240
   },
   "coverage": {
     "directoryIdsWithRow": 222,
@@ -52,7 +51,7 @@
     },
     {
       "country": "Germany",
-      "directoryAreas": 8,
+      "directoryAreas": 38,
       "rows": 0,
       "mapPoints": 0,
       "added": 0
@@ -75,7 +74,7 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 1494,
       "mpIdShare": 0,
-      "harvestedAreas": 8,
+      "harvestedAreas": 38,
       "rowsNow": 1494,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
