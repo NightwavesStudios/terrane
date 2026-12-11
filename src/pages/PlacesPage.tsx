@@ -5,9 +5,8 @@ import EmptyState from "../components/EmptyState";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
-import SummitCatalogue from "../components/SummitCatalogue";
-import { PLACES_TAB_PHOTOS, type PlacesTab } from "../data/tabPhotos";
 import DoabilityBanner from "../components/DoabilityBanner";
+import { PLACES_TAB_PHOTOS } from "../data/tabPhotos";
 import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
 import {
   buildSpotHierarchyStats,
@@ -36,13 +35,6 @@ import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
 
 const PAGE_SIZE = 60;
-type CatalogueTab = PlacesTab;
-
-const TAB_PATHS: Record<CatalogueTab, string> = {
-  spots: "/climbing",
-  summits: "/summits",
-  climbing: "/climbing",
-};
 
 function count(value: number): string {
   return value.toLocaleString("en-US");
@@ -59,20 +51,11 @@ function doabilityFromParam(value: string | null): DoabilityFilter {
 }
 
 /**
- * The combined catalogue: worldwide climbing places and the sourced summit
- * layer on one surface. `/catalogue` and `/peaks` open the summit tab;
- * `/places` opens the climbing areas.
+ * The climbing catalogue: every published climbing place, filtered by country,
+ * style and evidence. `/places` and `/climbing` open the same list.
  */
-export default function PlacesPage({
-  initialTab = "spots",
-}: {
-  initialTab?: CatalogueTab;
-}) {
+export default function PlacesPage() {
   const [params, setParams] = useSearchParams();
-  const requested = params.get("tab");
-  const tab: CatalogueTab =
-    requested === "summits" || requested === "spots" ? requested : initialTab;
-
   const [spots, setSpots] = useState<ClimbingSpot[] | null>(null);
   const [error, setError] = useState("");
   const [query, setQuery] = useState("");
@@ -99,9 +82,8 @@ export default function PlacesPage({
      Follow the URL when it changes, so Back to an unfiltered URL also clears
      the country; unrelated query-string edits do not touch it. */
   useEffect(() => {
-    if (tab !== "spots") return;
     setCountry(requestedCountry ?? "all");
-  }, [requestedCountry, tab]);
+  }, [requestedCountry]);
 
   function awayFor(lat: number | null, lon: number | null): string | null {
     if (!location || lat === null || lon === null) return null;
@@ -123,7 +105,7 @@ export default function PlacesPage({
   const accuracy = location ? formatAccuracy(location.accuracyM, units) : "";
 
   useEffect(() => {
-    if (tab !== "spots" || spots || error) return;
+    if (spots || error) return;
     let cancelled = false;
     loadClimbingSpots()
       .then((rows) => {
@@ -141,11 +123,11 @@ export default function PlacesPage({
     return () => {
       cancelled = true;
     };
-  }, [tab, spots, error]);
+  }, [spots, error]);
 
   useEffect(() => {
     setVisible(PAGE_SIZE);
-  }, [deferredQuery, country, scope, discipline, doability, tab]);
+  }, [deferredQuery, country, scope, discipline, doability]);
 
   /* The doability filter is linkable: a reload, a back/forward step or a
      shared URL selects the same tier. An unknown value is removed and falls
@@ -201,7 +183,7 @@ export default function PlacesPage({
     () => new Map((spots ?? []).map((spot) => [spot.key, spot])),
     [spots],
   );
-    /* Everything the current country, scope and search allow, before the
+  /* Everything the current country, scope and search allow, before the
      evidence filter. The filter tabs count from this set, so a tab never
      advertises rows the other tab cannot show. */
   const scopeBase = useMemo(() => {
@@ -254,13 +236,7 @@ export default function PlacesPage({
   const spotNote = spots
     ? "The list also holds a crag's own sections, which have no map point."
     : `${count(CATALOGUE_COUNTS.climbing)} climbing places on the globe: crag points, ferrata routes and alpine objectives.`;
-
-  const isSummits = tab === "summits";
-  const categoryTitle = isSummits ? "Peaks" : "Climbing places";
-  const categoryDescription = isSummits
-    ? "Peaks with a source record and a coordinate, checked records first."
-    : "Climbing places by country and style, with separate via ferrata and alpine pages.";
-  const tabPhoto = PLACES_TAB_PHOTOS[tab];
+  const tabPhoto = PLACES_TAB_PHOTOS.spots;
   /* The result line is always shown once the data arrives, so a filtered or
      paged list never looks like the whole catalogue. */
   const spotNoun = deferredQuery.trim() ? "matches" : "entries";
@@ -290,320 +266,271 @@ export default function PlacesPage({
         eyebrow="Places"
         title={
           <>
-            {categoryTitle}<span className="display-italic">.</span>
+            Climbing places<span className="display-italic">.</span>
           </>
         }
-        description={categoryDescription}
+        description="Climbing places by country and style, with separate via ferrata and alpine pages."
         className="page-header--photo"
-        aside={
-          tabPhoto ? <SourcePhotoFigure key={tab} photo={tabPhoto} /> : undefined
-        }
+        aside={tabPhoto ? <SourcePhotoFigure photo={tabPhoto} /> : undefined}
       />
-
-      <nav className="place-tabs" aria-label="Kinds of place">
-        <Link
-          to={TAB_PATHS.spots}
-          className={`place-tab${tab === "spots" ? " place-tab--active" : ""}`}
-          aria-current={tab === "spots" ? "page" : undefined}
-        >
-          Climbing places <span>{count(CATALOGUE_COUNTS.climbing)}</span>
-        </Link>
-        <Link
-          to={TAB_PATHS.summits}
-          className={`place-tab${tab === "summits" ? " place-tab--active" : ""}`}
-          aria-current={tab === "summits" ? "page" : undefined}
-        >
-          Peaks <span>{count(CATALOGUE_COUNTS.peak)}</span>
-        </Link>
-      </nav>
 
       <DoabilityBanner compact />
 
       <p className="place-tabs__note">
-        {isSummits ? (
-          <>
-            {count(CATALOGUE_COUNTS.peak)} peaks:{" "}
-            {count(CATALOGUE_COUNTS.peakVerified)} verified peak activities,{" "}
-            {count(CATALOGUE_COUNTS.peakSourceOnly)} peak activities kept with
-            their source record but without an access verdict, and{" "}
-            {count(CATALOGUE_COUNTS.peakIdentity)} identity-only summit
-            records.{" "}
-            <Link to="/areas">Browse by mountain range</Link>.{" "}
-            <Link to="/explore?category=summits">View peaks on the globe</Link>.
-          </>
-        ) : (
-          <>
-            {spotNote}{" "}
-            <Link to="/explore?category=climbing">
-              View climbing places on the globe
-            </Link>.{" "}
-          </>
-        )}{" "}
-        <Link to="/about/data">Data and sources</Link>.
+        {spotNote}{" "}
+        <Link to="/explore?category=climbing">
+          View climbing places on the globe
+        </Link>. <Link to="/about/data">Data and sources</Link>.
       </p>
 
-      {isSummits ? (
-        <SummitCatalogue />
-      ) : (
-        <>
-          <section className="place-controls" aria-label="Filter climbing places">
-            <div className="place-filters">
-              <label className="form-field">
-                <span>Search</span>
-                <input
-                  type="search"
-                  value={query}
-                  onChange={(event) => setQuery(event.target.value)}
-                  placeholder="Yosemite, Kalymnos or Squamish"
-                  aria-label="Search climbing places by name or region"
-                />
-              </label>
-              <label className="form-field">
-                <span>Country</span>
-                <select
-                  value={country}
-                  onChange={(event) => setCountry(event.target.value)}
-                >
-                  <option value="all">All countries</option>
-                  {countries.map(([name, total]) => (
-                    <option key={name} value={name}>
-                      {name} ({count(total)})
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <label className="form-field">
-                <span>Browse</span>
-                <select
-                  value={scope}
-                  onChange={(event) =>
-                    setScope(event.target.value === "all" ? "all" : "top")
-                  }
-                >
-                  <option value="top">Top-level areas</option>
-                  <option value="all">All records</option>
-                </select>
-              </label>
-            </div>
-
-            <div
-              className="place-styles"
-              role="group"
-              aria-label="Filter by climbing style"
+      <section className="place-controls" aria-label="Filter climbing places">
+        <div className="place-filters">
+          <label className="form-field">
+            <span>Search</span>
+            <input
+              type="search"
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder="Yosemite, Kalymnos or Squamish"
+              aria-label="Search climbing places by name or region"
+            />
+          </label>
+          <label className="form-field">
+            <span>Country</span>
+            <select
+              value={country}
+              onChange={(event) => setCountry(event.target.value)}
             >
-              <span className="eyebrow">Style</span>
-              <button
-                type="button"
-                className={`type-tab${discipline === "all" ? " type-tab--active" : ""}`}
-                aria-pressed={discipline === "all"}
-                onClick={() => setDiscipline("all")}
-              >
-                All <small>{spots ? count(inScope.length) : "…"}</small>
-              </button>
-              {SPOT_DISCIPLINES.filter(
-                (id) => (disciplineCounts.get(id) ?? 0) > 0 || discipline === id,
-              ).map((id) => (
-                <button
-                  key={id}
-                  type="button"
-                  className={`type-tab${discipline === id ? " type-tab--active" : ""}`}
-                  aria-pressed={discipline === id}
-                  onClick={() => setDiscipline(id)}
-                >
-                  {SPOT_DISCIPLINE_LABELS[id]}{" "}
-                  <small>{count(disciplineCounts.get(id) ?? 0)}</small>
-                </button>
+              <option value="all">All countries</option>
+              {countries.map(([name, total]) => (
+                <option key={name} value={name}>
+                  {name} ({count(total)})
+                </option>
               ))}
-            </div>
-
-            <div
-              className="place-styles"
-              role="group"
-              aria-label="Filter by evidence"
-            >
-              <span className="eyebrow">Evidence</span>
-              <button
-                type="button"
-                className={`type-tab${doability === "all" ? " type-tab--active" : ""}`}
-                aria-pressed={doability === "all"}
-                onClick={() => setDoability("all")}
-              >
-                All <small>{spots ? count(scopeBase.length) : "…"}</small>
-              </button>
-              <button
-                type="button"
-                className={`type-tab${doability === "verified" ? " type-tab--active" : ""}`}
-                aria-pressed={doability === "verified"}
-                onClick={() => setDoability("verified")}
-              >
-                Verified only{" "}
-                <small>
-                  {spots
-                    ? count(
-                        scopeBase.filter((spot) => spot.doabilityVerified)
-                          .length,
-                      )
-                    : "…"}
-                </small>
-              </button>
-            </div>
-
-            <p className="place-tabs__note">
-              A place can have more than one style, so style counts can exceed
-              the total; All counts each place once. A Map data only badge means
-              the record comes from OpenStreetMap and access was not checked.
-            </p>
-
-            {spots ? (
-              <div className="results-meta">
-                <span>
-                  Showing {count(spotVisible)} of {count(filtered.length)}{" "}
-                  {spotNoun}
-                </span>
-                {distanceNote}
-              </div>
-            ) : null}
-          </section>
-
-          {error ? (
-            <p className="place-status" role="alert">
-              The climbing area index could not load. {error}
-            </p>
-          ) : null}
-
-          {!spots && !error ? (
-            <p className="place-status">
-              Loading climbing places…
-            </p>
-          ) : null}
-
-          {spots && filtered.length ? (
-            <>
-              <div className="list-index place-list">
-                {filtered.slice(0, visible).map((spot) => {
-                  const located = spot.coordinateQuality === "mapped";
-                  const away = located ? awayFor(spot.lat, spot.lon) : null;
-                  const stats = hierarchy.get(spot.key);
-                  const parent = spot.parentKey
-                    ? spotsByKey.get(spot.parentKey)
-                    : undefined;
-                  const style = spotStyleLabel(spot);
-                  const facts = [
-                    stats?.descendants
-                      ? `${count(stats.descendants)} sub-areas`
-                      : "",
-                    away ? `${away} away` : "",
-                  ]
-                    .filter(Boolean)
-                    .join(" · ");
-                  return (
-                    <Link
-                      to={`/places/${spot.slug}`}
-                      className="list-index__row"
-                      key={spot.key}
-                    >
-                      <div className="list-index__main">
-                        <h2>{spot.name}</h2>
-                        <p>
-                          {parent ? `Part of ${parent.name} · ` : ""}
-                          {spot.country}
-                          {spot.region ? ` · ${spot.region}` : ""}
-                        </p>
-                      </div>
-                      <div className="list-index__progress">
-                        {spot.verification === "verified" ? (
-                          <span className="list-index__meta">
-                            Wikipedia identity check
-                          </span>
-                        ) : spot.hasRecordedClimbs ? (
-                          <span className="list-index__meta">Recorded climbs</span>
-                        ) : (
-                          <span className="list-index__meta">
-                            {spot.verification === "source"
-                              ? "Source page"
-                              : "Activity in sub-areas"}
-                          </span>
-                        )}
-                        {showsOsmOnlyBadge(spot) ? (
-                          <span className="osm-only__badge">
-                            {OSM_ONLY_LABEL}
-                          </span>
-                        ) : null}
-                        {style ? (
-                          <span className="list-index__meta list-index__style">
-                            <span
-                              className="list-index__marker"
-                              style={{
-                                background: spotMarkerBackground(
-                                  spotMarkerSegments(spot.disciplines),
-                                ),
-                              }}
-                              aria-hidden="true"
-                            />
-                            {style}
-                          </span>
-                        ) : null}
-                        {facts ? (
-                          <span className="list-index__meta">{facts}</span>
-                        ) : null}
-                        {!located ? (
-                          <small>
-                            {SPOT_COORDINATE_LABELS[spot.coordinateQuality]}
-                          </small>
-                        ) : null}
-                      </div>
-                      <Icon name="arrow" size={18} />
-                    </Link>
-                  );
-                })}
-              </div>
-              {filtered.length > visible ? (
-                <div className="form-actions">
-                  <button
-                    type="button"
-                    className="button"
-                    onClick={() => setVisible((current) => current + PAGE_SIZE)}
-                  >
-                    Show {Math.min(PAGE_SIZE, filtered.length - visible)} more
-                  </button>
-                </div>
-              ) : null}
-            </>
-          ) : null}
-
-          {spots && !filtered.length ? (
-            <EmptyState
-              icon="compass"
-              eyebrow="No matches"
-              title="No climbing place matches these filters."
-              description={
-                scope === "top" && !deferredQuery.trim()
-                  ? "Try a country, a shorter name or a different style, or browse all records to include sub-areas."
-                  : "Try a country, a shorter name or a different style."
+            </select>
+          </label>
+          <label className="form-field">
+            <span>Browse</span>
+            <select
+              value={scope}
+              onChange={(event) =>
+                setScope(event.target.value === "all" ? "all" : "top")
               }
             >
+              <option value="top">Top-level areas</option>
+              <option value="all">All records</option>
+            </select>
+          </label>
+        </div>
+
+        <div
+          className="place-styles"
+          role="group"
+          aria-label="Filter by climbing style"
+        >
+          <span className="eyebrow">Style</span>
+          <button
+            type="button"
+            className={`type-tab${discipline === "all" ? " type-tab--active" : ""}`}
+            aria-pressed={discipline === "all"}
+            onClick={() => setDiscipline("all")}
+          >
+            All <small>{spots ? count(inScope.length) : "…"}</small>
+          </button>
+          {SPOT_DISCIPLINES.filter(
+            (id) => (disciplineCounts.get(id) ?? 0) > 0 || discipline === id,
+          ).map((id) => (
+            <button
+              key={id}
+              type="button"
+              className={`type-tab${discipline === id ? " type-tab--active" : ""}`}
+              aria-pressed={discipline === id}
+              onClick={() => setDiscipline(id)}
+            >
+              {SPOT_DISCIPLINE_LABELS[id]}{" "}
+              <small>{count(disciplineCounts.get(id) ?? 0)}</small>
+            </button>
+          ))}
+        </div>
+
+        <div
+          className="place-styles"
+          role="group"
+          aria-label="Filter by evidence"
+        >
+          <span className="eyebrow">Evidence</span>
+          <button
+            type="button"
+            className={`type-tab${doability === "all" ? " type-tab--active" : ""}`}
+            aria-pressed={doability === "all"}
+            onClick={() => setDoability("all")}
+          >
+            All <small>{spots ? count(scopeBase.length) : "…"}</small>
+          </button>
+          <button
+            type="button"
+            className={`type-tab${doability === "verified" ? " type-tab--active" : ""}`}
+            aria-pressed={doability === "verified"}
+            onClick={() => setDoability("verified")}
+          >
+            Verified only{" "}
+            <small>
+              {spots
+                ? count(
+                    scopeBase.filter((spot) => spot.doabilityVerified).length,
+                  )
+                : "…"}
+            </small>
+          </button>
+        </div>
+
+        <p className="place-tabs__note">
+          A place can have more than one style, so style counts can exceed the
+          total; All counts each place once. A Map data only badge means the
+          record comes from OpenStreetMap and access was not checked.
+        </p>
+
+        {spots ? (
+          <div className="results-meta">
+            <span>
+              Showing {count(spotVisible)} of {count(filtered.length)} {spotNoun}
+            </span>
+            {distanceNote}
+          </div>
+        ) : null}
+      </section>
+
+      {error ? (
+        <p className="place-status" role="alert">
+          The climbing area index could not load. {error}
+        </p>
+      ) : null}
+
+      {!spots && !error ? (
+        <p className="place-status">Loading climbing places…</p>
+      ) : null}
+
+      {spots && filtered.length ? (
+        <>
+          <div className="list-index place-list">
+            {filtered.slice(0, visible).map((spot) => {
+              const located = spot.coordinateQuality === "mapped";
+              const away = located ? awayFor(spot.lat, spot.lon) : null;
+              const stats = hierarchy.get(spot.key);
+              const parent = spot.parentKey
+                ? spotsByKey.get(spot.parentKey)
+                : undefined;
+              const style = spotStyleLabel(spot);
+              const facts = [
+                stats?.descendants
+                  ? `${count(stats.descendants)} sub-areas`
+                  : "",
+                away ? `${away} away` : "",
+              ]
+                .filter(Boolean)
+                .join(" · ");
+              return (
+                <Link
+                  to={`/places/${spot.slug}`}
+                  className="list-index__row"
+                  key={spot.key}
+                >
+                  <div className="list-index__main">
+                    <h2>{spot.name}</h2>
+                    <p>
+                      {parent ? `Part of ${parent.name} · ` : ""}
+                      {spot.country}
+                      {spot.region ? ` · ${spot.region}` : ""}
+                    </p>
+                  </div>
+                  <div className="list-index__progress">
+                    {spot.verification === "verified" ? (
+                      <span className="list-index__meta">
+                        Wikipedia identity check
+                      </span>
+                    ) : spot.hasRecordedClimbs ? (
+                      <span className="list-index__meta">Recorded climbs</span>
+                    ) : (
+                      <span className="list-index__meta">
+                        {spot.verification === "source"
+                          ? "Source page"
+                          : "Activity in sub-areas"}
+                      </span>
+                    )}
+                    {showsOsmOnlyBadge(spot) ? (
+                      <span className="osm-only__badge">{OSM_ONLY_LABEL}</span>
+                    ) : null}
+                    {style ? (
+                      <span className="list-index__meta list-index__style">
+                        <span
+                          className="list-index__marker"
+                          style={{
+                            background: spotMarkerBackground(
+                              spotMarkerSegments(spot.disciplines),
+                            ),
+                          }}
+                          aria-hidden="true"
+                        />
+                        {style}
+                      </span>
+                    ) : null}
+                    {facts ? (
+                      <span className="list-index__meta">{facts}</span>
+                    ) : null}
+                    {!located ? (
+                      <small>{SPOT_COORDINATE_LABELS[spot.coordinateQuality]}</small>
+                    ) : null}
+                  </div>
+                  <Icon name="arrow" size={18} />
+                </Link>
+              );
+            })}
+          </div>
+          {filtered.length > visible ? (
+            <div className="form-actions">
               <button
                 type="button"
                 className="button"
-                onClick={() => {
-                  setQuery("");
-                  setCountry("all");
-                  setDiscipline("all");
-                  setDoability("all");
-                  setScope("top");
-                }}
+                onClick={() => setVisible((current) => current + PAGE_SIZE)}
               >
-                Clear filters
+                Show {Math.min(PAGE_SIZE, filtered.length - visible)} more
               </button>
-            </EmptyState>
+            </div>
           ) : null}
-
-          <details className="place-contribute">
-            <summary>Add a missing place</summary>
-            <ContributionForm mode="place" />
-          </details>
         </>
-      )}
+      ) : null}
+
+      {spots && !filtered.length ? (
+        <EmptyState
+          icon="compass"
+          eyebrow="No matches"
+          title="No climbing place matches these filters."
+          description={
+            scope === "top" && !deferredQuery.trim()
+              ? "Try a country, a shorter name or a different style, or browse all records to include sub-areas."
+              : "Try a country, a shorter name or a different style."
+          }
+        >
+          <button
+            type="button"
+            className="button"
+            onClick={() => {
+              setQuery("");
+              setCountry("all");
+              setDiscipline("all");
+              setDoability("all");
+              setScope("top");
+            }}
+          >
+            Clear filters
+          </button>
+        </EmptyState>
+      ) : null}
+
+      <details className="place-contribute">
+        <summary>Add a missing place</summary>
+        <ContributionForm mode="place" />
+      </details>
     </div>
   );
 }

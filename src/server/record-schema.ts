@@ -1,16 +1,12 @@
 import { z } from "zod";
-import { CATALOGUE, PEAKS } from "../data/catalogue";
+import { OBJECTIVE_BY_SLUG } from "../data/places";
 import type { RecordData } from "../types/account";
 
-const PEAK_SLUGS = new Set(PEAKS.map((peak) => peak.slug));
-const OBJECTIVE_SLUGS = new Set(
-  CATALOGUE.objectives.map((objective) => objective.slug),
-);
-const ROUTE_SLUGS = new Set(
-  CATALOGUE.objectives
-    .filter((objective) => objective.kind !== "summit")
-    .map((objective) => objective.slug),
-);
+/* The summit catalogue left main, so a stored trip keeps its peak references as
+   opaque legacy values: the slug shape is checked, but there is no catalogue to
+   check membership against. A list's objective slugs follow the same rule, so
+   an older account still loads and saves. */
+const ROUTE_SLUGS = new Set(OBJECTIVE_BY_SLUG.keys());
 const CLIMB_STYLES = [
   "summit",
   "scramble",
@@ -145,11 +141,11 @@ export const recordDataSchema = z
 
       const seenPeaks = new Set<string>();
       for (const [peakIndex, peak] of trip.peaks.entries()) {
-        if (!PEAK_SLUGS.has(peak.slug)) {
+        if (!peak.slug.trim()) {
           ctx.addIssue({
             code: "custom",
             path: ["trips", index, "peaks", peakIndex, "slug"],
-            message: `Unknown peak: ${peak.slug}`,
+            message: "A peak reference needs a slug.",
           });
         }
         if (seenPeaks.has(peak.slug)) {
@@ -194,11 +190,11 @@ export const recordDataSchema = z
       seenUserLists.add(list.id);
       const seenMembers = new Set<string>();
       for (const [memberIndex, slug] of list.objectiveSlugs.entries()) {
-        if (!OBJECTIVE_SLUGS.has(slug)) {
+        if (!slug.trim()) {
           ctx.addIssue({
             code: "custom",
             path: ["userLists", listIndex, "objectiveSlugs", memberIndex],
-            message: `Unknown objective: ${slug}`,
+            message: "An objective reference needs a slug.",
           });
         }
         if (seenMembers.has(slug)) {

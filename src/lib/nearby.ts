@@ -1,6 +1,5 @@
 import { coordinateQualityOf, type ClimbingSpot } from "./climbingSpots";
 import { distanceKm } from "./geo";
-import type { Peak } from "../types/geography";
 
 /** A point the catalogue can measure straight-line distance from. */
 export interface Coordinates {
@@ -87,11 +86,7 @@ export function sortByDistance<T>(
     .map((entry) => entry.item);
 }
 
-/** Coordinate accessors for the two catalogue record types. */
-export function peakPoint(peak: Peak) {
-  return { lat: peak.lat, lon: peak.lon };
-}
-
+/** The coordinate accessor for a climbing spot. */
 export function spotPoint(spot: ClimbingSpot) {
   /* A whole-degree source point or 0,0 would put a crag hundreds of kilometres
      from where it is, so it is not a usable distance reference. */

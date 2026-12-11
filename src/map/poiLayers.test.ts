@@ -42,7 +42,6 @@ function build() {
   ensurePoiLayers(
     map as unknown as Parameters<typeof ensurePoiLayers>[0],
     [],
-    "imperial",
   );
   const layer = (id: string) => {
     const found = layers.find((entry) => entry.id === id);

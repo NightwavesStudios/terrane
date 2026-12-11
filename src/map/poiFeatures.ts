@@ -1,34 +1,26 @@
 import type { FerrataRoute, AlpineObjective } from "../lib/catalogueRows";
 import type { ClimbingSpot } from "../lib/climbingSpots";
-import type { Peak } from "../types/geography";
-import { buildPeakFeatures } from "./peakFeatures";
 import { buildSpotFeatures } from "./spotFeatures";
 
 /**
  * One map source for every point record the globe draws.
  *
- * The globe used to keep a clustered source per climbing tier and per summit
- * tier. Each source clustered on its own, so a circle saying "4" counted four
- * places of one tier and ignored the crags and summits standing in the same
- * spot. This module builds one feature collection instead: every family and
- * every tier goes in, and the source clusters all of it together. A group
- * number is therefore the real number of places under that circle.
- *
- * `tier` survives on the climbing and summit features as a catalogue
- * description. It no longer decides when a place appears: every row is drawn
- * from the first zoom band, either inside a group or as its own dot.
+ * The globe used to keep a clustered source per climbing tier. Each source
+ * clustered on its own, so a circle saying "4" counted four places of one tier
+ * and ignored the crags standing in the same spot. This module builds one
+ * feature collection instead: every climbing family and every tier goes in,
+ * and the source clusters all of it together. A group number is therefore the
+ * real number of places under that circle.
  */
-export type PoiKind = "peak" | "spot" | "ferrata" | "alpine";
+export type PoiKind = "spot" | "ferrata" | "alpine";
 
-/**
- * Every colour a group can contain. The order is the bit order of a cluster's
+/** Every colour a group can contain. The order is the bit order of a cluster's
  * category mask, so it must stay stable across the layer and the icon resolver
  * that draws the split marker.
  */
-export type PoiCategory = "peak" | "spot" | "ferrata" | "alpine";
+export type PoiCategory = "spot" | "ferrata" | "alpine";
 
 export const POI_CATEGORIES = [
-  "peak",
   "spot",
   "ferrata",
   "alpine",
@@ -54,7 +46,6 @@ export interface PoiFeature {
 }
 
 export interface PoiInput {
-  peaks: readonly Peak[];
   spots: readonly ClimbingSpot[];
   ferrata: readonly FerrataRoute[];
   alpine: readonly AlpineObjective[];
@@ -81,12 +72,10 @@ interface PlacePoint {
 /**
  * Combine every record type into the one clustered layer. A record without a
  * usable coordinate is left off the map rather than placed at zero; its page
- * and its search entry stay. Each feature keeps its own record fields (a
- * summit keeps its elevation, a crag its discipline lead) so the point layers
- * and the labels can style it.
+ * and its search entry stay. Each feature keeps its own record fields (a crag
+ * its discipline lead) so the point layers and the labels can style it.
  */
 export function buildPoiFeatures({
-  peaks,
   spots,
   ferrata,
   alpine,
@@ -112,10 +101,6 @@ export function buildPoiFeatures({
     });
   }
 
-  for (const feature of buildPeakFeatures([...peaks])) {
-    push(feature, "peak", "peak");
-  }
-
   /* Every climbing row that owns a map point, in every tier: the crag, its
      sub-areas and the leaves are all places under the same circle. */
   for (const feature of buildSpotFeatures([...spots])) {
@@ -125,7 +110,11 @@ export function buildPoiFeatures({
   for (const route of ferrata) {
     push(
       {
-        properties: { slug: route.slug, name: route.name, verified: route.verification === "verified" },
+        properties: {
+          slug: route.slug,
+          name: route.name,
+          verified: route.verification === "verified",
+        },
         geometry: { type: "Point", coordinates: [route.lon, route.lat] },
       },
       "ferrata",

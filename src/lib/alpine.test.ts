@@ -1,10 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { PEAKS } from "../data/catalogue";
 import {
   ALPINE_COUNT,
   ALPINE_ROUTE_COUNT,
   ALPINE_SOURCES,
-  alpinePeakMatch,
   loadAlpineObjective,
   loadAlpineObjectives,
   loadAlpineRoutes,
@@ -53,19 +51,4 @@ describe("alpine objective catalogue", () => {
     expect(routes[0].grade).toBe("3rd");
     expect(await loadAlpineObjective("no-such-alpine-objective")).toBeUndefined();
   });
-
-  it("links objectives that already exist as published peaks", async () => {
-    const objectives = await loadAlpineObjectives();
-    const linked = objectives.filter((objective) =>
-      alpinePeakMatch(objective, PEAKS),
-    );
-
-    /* A match means the same normalised mountain name and a source point
-       within 2 km of the existing summit. It links the page instead of
-       inventing a second record for the mountain. */
-    expect(linked.length).toBe(15);
-    for (const objective of linked) {
-      expect(alpinePeakMatch(objective, PEAKS)?.slug, objective.slug).toBeTruthy();
-    }
-  }, 60_000);
 });

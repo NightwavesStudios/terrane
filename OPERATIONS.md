@@ -47,9 +47,10 @@ recovery key in a separate browser context.
 
 The Vercel rewrite sends every non-API path to `index.html` so nested routes
 survive a reload; `/api/*` is deliberately excluded and returns a real 404. Check
-`/`, `/collections`, `/summits`, `/climbing`, `/settings` and `/about/data`
+`/`, `/collections`, `/climbing`, `/places`, `/settings` and `/about/data`
 return HTML, and `/api/me` remains non-HTML 404. The old `/caves`, `/activities`
-and `/trails` URLs redirect to `/climbing`.
+and `/trails` URLs redirect to `/climbing`, and the removed peak URLs
+(`/peaks*`, `/summits`, `/areas*`, `/catalogue`) do the same.
 
 ## Accounts and storage
 
@@ -99,8 +100,8 @@ instead of passing with a warm cache.
 The activity and cave refresh workflow (`curation.yml`) is retired with those
 datasets; it called scripts that are no longer in this repository. The
 `refresh-data.yml` and `data-quality.yml` workflows remain and refresh or
-check the climbing data only. Source refreshes for the rest of the catalogue
-are manual, below.
+check the climbing data only. Source refreshes for the climbing layers are
+manual, below.
 
 ### Data freshness
 
@@ -144,17 +145,6 @@ refresh whose audit or test step failed.
 1. `npm run alpine:wikidata`, `alpine:openbeta` and `alpine:osm` as needed.
 2. `npm run alpine:build`, then `npm run validate:alpine`.
 
-**Peaks**
-
-1. Edit the source records in `src/data/*.ts`.
-2. Keep the publisher, edition, rules, licence and source URL explicit on each
-   record.
-3. Update the source provenance in
-   [docs/data-provenance.md](docs/data-provenance.md).
-4. Update a contract test. A roster change must fail on count, duplicate slug or
-   missing provenance.
-5. Run tests, typecheck and build.
-
 ## Quality commands
 
 ```bash
@@ -191,13 +181,6 @@ lives on `backup/activity-data-2026-12-10`.
 2. Keep every route and objective point, evidence list and source URL.
 3. Do not add a grade, length or first-ascent fact the source does not state.
 4. Run the matching validator and `npm test`.
-
-### Peaks and peak activities
-
-1. A summit is published only when the source states an ascent activity or a
-   publisher roster defines the objective.
-2. Never add a peak back to keep a range count.
-3. Run the contract tests, typecheck and build.
 
 ### Community places and candidates
 

@@ -2,7 +2,7 @@ import { Hono, type Context } from "hono";
 import { deleteCookie, getCookie, setCookie } from "hono/cookie";
 import { z } from "zod";
 import type { RecordData } from "../types/account";
-import { PEAKS, PLACES } from "../data/catalogue";
+import { PLACES } from "../data/places";
 import { slugify } from "../lib/slugify";
 import {
   buildCandidate,
@@ -241,21 +241,13 @@ const EXISTING_PLACE_SLUGS = new Set(PLACES.map((place) => place.slug));
 
 /* The published catalogue is static for the isolate; only approved community
    places change per request. */
-const CATALOGUE_IDENTITIES: KnownIdentity[] = [
-  ...PEAKS.map((peak) => ({
-    id: peak.slug,
-    name: peak.name,
-    lat: peak.lat,
-    lon: peak.lon,
-  })),
-  ...PLACES.map((place) => ({
-    id: place.slug,
-    name: place.name,
-    country: place.country,
-    lat: place.lat,
-    lon: place.lon,
-  })),
-];
+const CATALOGUE_IDENTITIES: KnownIdentity[] = PLACES.map((place) => ({
+  id: place.slug,
+  name: place.name,
+  country: place.country,
+  lat: place.lat,
+  lon: place.lon,
+}));
 
 function knownIdentities(approved: ApprovedPlace[]): KnownIdentity[] {
   return [

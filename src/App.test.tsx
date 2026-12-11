@@ -2,12 +2,8 @@ import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { MemoryRouter } from "react-router-dom";
 import { AppRoutes } from "./App";
-import { PEAKS, PEAK_RECORDS } from "./data/catalogue";
 import { CATALOGUE_COUNTS } from "./lib/catalogueCounts";
-import { PEAK_AREAS } from "./lib/peakAreas";
-import { peakDoabilitySource } from "./lib/verifiedPeaks";
 
-const SUMMIT_NOTE = `${CATALOGUE_COUNTS.peak.toLocaleString("en-US")} peaks: ${CATALOGUE_COUNTS.peakVerified.toLocaleString("en-US")} verified peak activities, ${CATALOGUE_COUNTS.peakSourceOnly.toLocaleString("en-US")} peak activities kept with their source record but without an access verdict, and ${CATALOGUE_COUNTS.peakIdentity.toLocaleString("en-US")} identity-only summit records.`;
 function renderAt(path: string) {
   return renderToStaticMarkup(
     <MemoryRouter initialEntries={[path]}>
@@ -17,8 +13,8 @@ function renderAt(path: string) {
 }
 
 describe("App", () => {
-  it("renders the shell and the merged catalogue", () => {
-    const html = renderAt("/catalogue");
+  it("renders the shell and the climbing catalogue", () => {
+    const html = renderAt("/places");
 
     expect(html).toContain("Explore");
     expect(html).toContain("Places");
@@ -28,17 +24,40 @@ describe("App", () => {
     expect(html).toContain("Saved");
     expect(html).not.toContain('href="/lists"');
     expect(html).not.toContain('href="/progress"');
-    expect(html).toContain(SUMMIT_NOTE);
     expect(html).not.toContain('href="/crags"');
+    expect(html).not.toContain('href="/summits"');
+    expect(html).not.toContain('href="/peaks"');
     expect(html).toContain('href="/places"');
-    expect(html).toContain("K2");
+    expect(html).toContain("Climbing places");
+    expect(html).toContain(
+      CATALOGUE_COUNTS.climbing.toLocaleString("en-US"),
+    );
+    expect(html).not.toContain("<h1>Peaks");
   });
 
-  it("sends retired activity, cave and trail URLs to the catalogue", () => {
-    for (const path of ["/caves", "/caves/son-doong", "/activities", "/activities/water", "/trails/appalachian-trail", "/experiences"]) {
+  it("sends retired section URLs to the climbing catalogue", () => {
+    for (const path of [
+      "/caves",
+      "/caves/son-doong",
+      "/activities",
+      "/activities/water",
+      "/trails/appalachian-trail",
+      "/experiences",
+      "/catalogue",
+      "/peaks",
+      "/peaks/mount-everest",
+      "/summits",
+      "/areas",
+      "/areas/sawatch",
+      "/lists",
+      "/lists/nh48",
+      "/lists/munros",
+    ]) {
       const html = renderAt(path);
       expect(html, path).not.toContain("Off the map");
       expect(html, path).toContain("Skip to content");
+      expect(html, path).not.toContain('href="/peaks');
+      expect(html, path).not.toContain('href="/summits');
     }
   });
 
@@ -52,105 +71,17 @@ describe("App", () => {
     expect(legacy).not.toContain("Off the map");
   });
 
-  it("does not render a list page for an old list URL", () => {
-    /* The route redirects to /peaks in the browser. Static rendering cannot
-       follow a Navigate effect, so this asserts the shell renders and no list
-       page or 404 appears; the browser check follows the redirect. */
-    for (const path of ["/lists", "/lists/nh48", "/lists/munros"]) {
-      const html = renderAt(path);
-      expect(html, path).toContain("Skip to content");
-      expect(html, path).not.toContain("404 / Off the map");
-      expect(html, path).not.toContain('href="/lists');
-      expect(html, path).not.toContain("published peak");
-    }
-  });
-
-  it("serves a doability-verified peak page", () => {
-    const peak = PEAKS.find((candidate) => peakDoabilitySource(candidate.slug));
-    expect(peak).toBeDefined();
-
-    const peakHtml = renderAt(`/peaks/${peak!.slug}`);
-    expect(peakHtml).toContain(peak!.name.replaceAll("&", "&amp;"));
-    expect(peakHtml).toContain("Plan the climb.");
-    expect(peakHtml).not.toContain('href="/lists');
-  });
-
-  it("builds area pages from source range members", () => {
-    const area = PEAK_AREAS.find((candidate) =>
-      PEAKS.some((peak) => peak.range?.trim() === candidate.name),
-    );
-    expect(area).toBeDefined();
-
-    const renderedAreaName = area!.name.replaceAll("&", "&amp;");
-    const index = renderAt("/areas");
-    expect(index).toContain(renderedAreaName);
-    expect(index).toContain(`href="/areas/${area!.slug}"`);
-
-    const member = PEAKS.find(
-      (peak) => peak.range?.trim() === area!.name,
-    );
-    expect(member).toBeDefined();
-
-    const page = renderAt(`/areas/${area!.slug}`);
-    expect(page).toContain(member!.name.replaceAll("&", "&amp;"));
-    expect(page).toContain("not a surveyed or administrative boundary");
-    expect(page).toContain("Search Mountain Project");
-
-    const peakPage = renderAt(`/peaks/${member!.slug}`);
-    expect(peakPage).toContain(`href="/areas/${area!.slug}"`);
-    expect(peakPage).toContain("Plan the climb.");
-
-    const data = renderAt("/about/data");
-    expect(data).toContain("mountain ranges");
-    expect(data).toContain("global summit identity index is not a published peak layer");
-
-    const missing = renderAt("/areas/not-an-area");
-    expect(missing).toContain("No range");
-  });
-
-  it("publishes the combined climbing catalogue", () => {
+  it("publishes the climbing catalogue and the climbing filters", () => {
     const home = renderAt("/");
-    expect(home).toContain("/places");
+    expect(home).toContain("climbing places");
+    expect(home).not.toContain("Peaks");
+    expect(home).not.toContain("Summits");
     expect(home).not.toContain("/catalogue");
     expect(home).not.toContain("/crags");
 
-    const catalogue = renderAt("/catalogue");
-    expect(catalogue).toContain("<h1>Peaks");
-    expect(catalogue).toContain(SUMMIT_NOTE);
-    expect(catalogue).toContain("Peaks");
-    expect(catalogue).toContain("Climbing places");
-    expect(catalogue).toContain("K2");
-    expect(catalogue).toContain("Liridon");
-    expect(catalogue).toContain("CC BY-SA 4.0");
-    expect(catalogue).not.toContain("Rumney");
-
-    const legacyPeaks = renderAt("/peaks");
-    expect(legacyPeaks).toContain(SUMMIT_NOTE);
-
-    const retired = renderAt("/crags");
-    expect(retired).toContain("404 / Off the map");
-    expect(retired).not.toContain("Rumney");
-
-    const data = renderAt("/about/data");
-    expect(data).toContain("OpenBeta");
-    expect(data).toContain("Climbing places");
-    expect(data).not.toContain("crag pilot");
-    expect(data).toContain("Ice &amp; mixed");
-  });
-
-  it("retires the personal-record routes", () => {
-    for (const path of ["/log", "/progress", "/import"]) {
-      const html = renderAt(path);
-      expect(html).not.toContain("No record yet");
-      expect(html).not.toContain("Log a climb");
-      expect(html).toContain("Skip to content");
-    }
-  });
-
-  it("renders the combined places index and a climbing area lookup", () => {
     const index = renderAt("/places");
     expect(index).toContain("<h1>Climbing places");
-    expect(index).toContain("Source-backed outdoor catalogue");
+    expect(index).toContain("Source-backed climbing catalogue");
     expect(index).not.toContain("Mountains &amp; Trails");
     expect(index).not.toContain("Caves");
     expect(index).toContain("Style");
@@ -166,21 +97,9 @@ describe("App", () => {
 
     const climbing = renderAt("/climbing");
     expect(climbing).toContain("<h1>Climbing places");
-    expect(climbing).toContain('href="/climbing"');
-    expect(climbing).toContain('href="/summits"');
-
-    const summits = renderAt("/summits");
-    expect(summits).toContain("<h1>Peaks");
-    /* The rank column numbers the rows on screen: 1, 2, 3. */
-    const ranks = [...summits.matchAll(/class="peak-row__rank" role="cell">(\d+)</g)].map(
-      (match) => Number(match[1]),
-    );
-    expect(ranks.slice(0, 10)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
-    expect(summits).toContain(
-      `Showing ${Math.min(120, PEAK_RECORDS.length).toLocaleString("en-US")} of ${PEAK_RECORDS.length.toLocaleString("en-US")} peaks`,
-    );
-    expect(summits).not.toContain("Doability verified");
-    expect(summits).toContain('href="/climbing"');
+    expect(climbing).toContain('href="/explore?category=climbing"');
+    expect(climbing).not.toContain('href="/summits"');
+    expect(climbing).not.toContain("Peaks");
 
     const lookup = renderAt("/places/griffin-falls-105923472");
     expect(lookup).toContain("Climbing places / Loading");
@@ -203,33 +122,27 @@ describe("App", () => {
 
     const data = renderAt("/about/data");
     expect(data).toContain("Data &amp;");
-    expect(data).toContain("NH48.info catalog");
+    expect(data).toContain("Climbing places");
+    expect(data).toContain("OpenBeta");
     expect(data).toContain("OpenStreetMap");
+    expect(data).toContain("Ice &amp; mixed");
+    expect(data).not.toContain("crag pilot");
+    expect(data).not.toContain("peak activities");
+    expect(data).not.toContain("summit");
   });
 
-  it("publishes Everest and Half Dome with an evidence badge", () => {
-    const everest = renderAt("/peaks/mount-everest");
-    expect(everest).toContain("Mount Everest");
-    expect(everest).toContain("Not checked yet");
-
-    const halfDome = renderAt("/peaks/half-dome");
-    expect(halfDome).toContain("Half Dome");
-    expect(halfDome).toContain("Name and position only");
-    expect(halfDome).toContain("No ascent route or activity is recorded");
+  it("retires the personal-record routes", () => {
+    for (const path of ["/log", "/progress", "/import"]) {
+      const html = renderAt(path);
+      expect(html).not.toContain("No record yet");
+      expect(html).not.toContain("Log a climb");
+      expect(html).toContain("Skip to content");
+    }
   });
 
-  it("renders an exact source page on every summit URL", () => {
-    const sourced = PEAKS.find((peak) => peak.slug === "mount-mansfield")!;
-    const source = peakDoabilitySource(sourced.slug)!;
-    expect(source?.url).toBeTruthy();
-
-    const page = renderAt(`/peaks/${sourced.slug}`);
-    expect(page).toContain(source.url);
-    expect(page).toContain("Plan the climb.");
-
-    const unsourced = renderAt("/peaks/no-such-summit");
-    expect(unsourced).toContain("no-such-summit");
-    expect(unsourced).toContain("not one of the");
-    expect(unsourced).not.toContain("Plan the climb.");
+  it("keeps a genuinely unknown URL on the 404 page", () => {
+    const retired = renderAt("/crags");
+    expect(retired).toContain("404 / Off the map");
+    expect(retired).not.toContain("Rumney");
   });
 });

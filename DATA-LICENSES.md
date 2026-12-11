@@ -11,6 +11,10 @@ The activity catalogue, the cave catalogue and the trail pages left `main` on
 2026-12-10. Their data, sources and licences are preserved on branch
 `backup/activity-data-2026-12-10`.
 
+The Summits layer and its peak pages were removed later. No publisher summit
+roster or peak photograph index ships in the catalogue today; the remaining
+sources are the climbing, via ferrata and alpine sources listed below.
+
 ## Sources
 
 | Source | Used for | Licence | Attribution | Obligation |
@@ -19,12 +23,8 @@ The activity catalogue, the cave catalogue and the trail pages left `main` on
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) via [Geofabrik](https://download.geofabrik.de/) | Climbing areas, crags and boulders | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | © OpenStreetMap contributors | Attribution; share-alike for a derived database. The climbing catalogue mixes OSM rows. |
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) via [Geofabrik](https://download.geofabrik.de/) | Via ferrata routes, sections and grades | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | © OpenStreetMap contributors | Attribution; share-alike for a derived database. The route catalogue mixes OSM rows and grouped sections. |
 | [SAT Trentino](https://www.sat.tn.it/sentieri/catasto/) | Trentino vie ferrate | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | © Società degli Alpinisti Tridentini (SAT) | Attribution; share-alike for a derived database. |
-| [Wikidata](https://www.wikidata.org/) | Alpine objectives, first-ascent statements, mountain ranges and summit identity | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Wikidata contributors (courtesy) | No legal requirement; attribution is good practice. |
-| [Wikimedia Commons](https://commons.wikimedia.org/) | Place photographs | Per file (CC BY, CC BY-SA, CC0 or public domain) | The photographer named on the file page | Credit and licence link on every image; the file page is linked. No image is copied into the repository. |
-
-Peak names, heights and coordinates come from the source each peak page links:
-the NH48.info catalog, 14ers.com, DoBIH v18, the Adirondack 46ers and the 3500
-Club. A page states its own source and checked date; no other roster is copied.
+| [Wikidata](https://www.wikidata.org/) | Alpine objectives, first-ascent statements and climbing identity | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Wikidata contributors (courtesy) | No legal requirement; attribution is good practice. |
+| [Wikimedia Commons](https://commons.wikimedia.org/) | Climbing photographs | Per file (CC BY, CC BY-SA, CC0 or public domain) | The photographer named on the file page | Credit and licence link on every image; the file page is linked. No image is copied into the repository. |
 
 The basemap is [OpenFreeMap](https://openfreemap.org/) vector tiles from
 OpenStreetMap data, with [Mapterhorn](https://mapterhorn.com/) terrain. The map
@@ -35,17 +35,17 @@ ODbL and the tile provider require.
 
 | Source | Why |
 | --- | --- |
-| [Himalayan Database](https://www.himalayandatabase.com/) | The licence grants one personal copy and says the data may not be given or distributed to any other person or entity. It is a manual reference only; no peak, expedition or ascent row from it is stored or published. |
+| [Himalayan Database](https://www.himalayandatabase.com/) | The licence grants one personal copy and says the data may not be given or distributed to any other person or entity. It is a manual reference only; no expedition or ascent row from it is stored or published. |
 | [Camptocamp.org](https://www.camptocamp.org/) | Extracting a substantial part of its topoguide or topographic database for reuse needs prior permission from the association. Link target only. |
 | [American Alpine Club / American Alpine Journal](https://publications.americanalpineclub.org/) | Copyrighted articles and route descriptions. Link target only; no bulk text is copied. |
-| Mountain Project, theCrag, 27 Crags, Peakbagger | No authorized bulk access. A Mountain Project id is stored only when OpenBeta publishes one. |
+| Mountain Project, theCrag, 27 Crags | No authorized bulk access. A Mountain Project id is stored only when OpenBeta publishes one. |
 
 These are recorded here so a later contributor does not add them by accident. A
 licence that forbids redistribution is a hard stop, not a preference.
 
 ## Photographs
 
-The sharded files in `src/data/placePhotos/` and `src/data/climbingPhotos/`
+The sharded files in `src/data/climbingPhotos/`
 store a thumbnail URL, the photographer credit, the licence name and the licence
 URL for each image Commons reports. The page links the credit to the file page
 and the licence to its deed; an image without either is not emitted. Thumbnails

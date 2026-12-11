@@ -15,9 +15,9 @@ prose that can go stale.
 
 The app loads this catalogue from `src/data/alpine/` at runtime: `catalog.json`,
 `objectives/<key>.json` and `routes/<key>.json`. There is no second alpine
-source, and no older alpine activity rows are shipped. When an objective matches
-an existing peak record by name and coordinates, its page links to that peak
-page instead of creating a second record of the same mountain.
+source, and no older alpine activity rows are shipped. Each objective has its
+own page under `/alpine/`. The alpine catalogue does not depend on the peak
+layer, which was removed.
 
 `npm run validate:alpine` reads these shards through the same row rules as the
 client loader and spot-checks one published objective against its Wikidata item

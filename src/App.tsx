@@ -1,14 +1,11 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import AppShell from "./components/AppShell";
 import AlpineDetailPage from "./pages/AlpineDetailPage";
-import AreaDetailPage from "./pages/AreaDetailPage";
-import AreasPage from "./pages/AreasPage";
 import DataPage from "./pages/DataPage";
 import ExplorePage from "./pages/ExplorePage";
 import FerrataDetailPage from "./pages/FerrataDetailPage";
 import ModerationPage from "./pages/ModerationPage";
 import NotFoundPage from "./pages/NotFoundPage";
-import PeakDetailPage from "./pages/PeakDetailPage";
 import PlaceDetailPage from "./pages/PlaceDetailPage";
 import PlacesPage from "./pages/PlacesPage";
 import SavedPage from "./pages/SavedPage";
@@ -25,20 +22,20 @@ export function AppRoutes() {
           <Route element={<AppShell />}>
             <Route index element={<ExplorePage />} />
             <Route path="explore" element={<ExplorePage />} />
-            {/* One catalogue surface. The old peak entry points open its summit tab. */}
-            <Route path="catalogue" element={<PlacesPage initialTab="summits" />} />
-            <Route path="peaks" element={<PlacesPage initialTab="summits" />} />
-            <Route path="peaks/:slug" element={<PeakDetailPage />} />
-            <Route path="areas" element={<AreasPage />} />
-            <Route path="areas/:slug" element={<AreaDetailPage />} />
-            <Route path="climbing" element={<PlacesPage key="climbing" initialTab="spots" />} />
-            <Route path="summits" element={<PlacesPage key="summits" initialTab="summits" />} />
-            <Route path="places" element={<PlacesPage key="places" />} />
+            <Route path="climbing" element={<PlacesPage />} />
+            <Route path="places" element={<PlacesPage />} />
             <Route path="places/:slug" element={<PlaceDetailPage />} />
             <Route path="ferrata/:slug" element={<FerrataDetailPage />} />
             <Route path="alpine/:slug" element={<AlpineDetailPage />} />
-            {/* Caves, activities and trails are retired. Their old URLs land on
-                the climbing places, which are the catalogue that remains. */}
+            {/* The summit layer, its ranges and the old catalogue page are
+                retired. Every peak URL lands on the climbing places, which are
+                the catalogue that remains. */}
+            <Route path="catalogue" element={<Navigate to="/places" replace />} />
+            <Route path="peaks/*" element={<Navigate to="/climbing" replace />} />
+            <Route path="summits/*" element={<Navigate to="/climbing" replace />} />
+            <Route path="areas/*" element={<Navigate to="/climbing" replace />} />
+            {/* Caves, activities and trails are retired too. Their old URLs
+                land on the climbing places. */}
             <Route path="caves/*" element={<Navigate to="/climbing" replace />} />
             <Route path="activities/*" element={<Navigate to="/climbing" replace />} />
             <Route path="trails/*" element={<Navigate to="/climbing" replace />} />
@@ -50,8 +47,9 @@ export function AppRoutes() {
                 places when signed in and the sign-in prompt when signed out. */}
             <Route path="saved" element={<SavedPage />} />
             <Route path="collections" element={<SavedPage />} />
-            {/* Publisher lists are retired; old list links go to the peaks. */}
-            <Route path="lists/*" element={<Navigate to="/peaks" replace />} />
+            {/* Publisher lists are retired; old list links go to the climbing
+                places. */}
+            <Route path="lists/*" element={<Navigate to="/climbing" replace />} />
             {/* Retired personal-record URLs now return to discovery. */}
             <Route path="log" element={<Navigate to="/" replace />} />
             <Route path="import" element={<Navigate to="/" replace />} />

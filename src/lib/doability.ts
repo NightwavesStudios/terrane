@@ -10,7 +10,7 @@
  * doability records rather than treating an unverified catalogue as safe.
  */
 
-export type DoabilityKind = "climbing" | "peak";
+export type DoabilityKind = "climbing";
 
 export interface DoabilitySummary {
   seen: number;
@@ -62,7 +62,6 @@ function buildSets(raw: DoabilityManifest): LoadedDoability {
     raw,
     sets: {
       climbing: new Set(raw.verified?.climbing ?? []),
-      peak: new Set(raw.verified?.peak ?? []),
     },
   };
 }

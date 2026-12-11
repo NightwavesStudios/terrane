@@ -2,9 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import LocationMap from "../components/LocationMap";
 import PageHeader from "../components/PageHeader";
-import { PEAKS } from "../data/catalogue";
 import {
-  alpinePeakMatch,
   loadAlpineObjective,
   loadAlpineRoutes,
   type AlpineObjective,
@@ -13,18 +11,9 @@ import {
 import { formatElevation } from "../lib/format";
 
 /**
- * An alpine objective is a mountain and its documented ascent routes. When the
- * same mountain already has a summit record, this page links to it rather than
- * creating a second record for the same shape.
+ * An alpine objective is a mountain and its documented ascent routes. It has
+ * its own page; it does not depend on a summit page.
  */
-
-/* PEAKS use optional coordinates; the matcher needs an explicit null. */
-const SUMMIT_RECORDS = PEAKS.map((peak) => ({
-  slug: peak.slug,
-  name: peak.name,
-  lat: peak.lat ?? null,
-  lon: peak.lon ?? null,
-}));
 
 function elevationLine(value: number | null): string {
   if (value === null || !Number.isFinite(value)) return "Not recorded";
@@ -68,7 +57,6 @@ function AlpineRecord({
   routes: AlpineRoute[];
 }) {
   const coordinates = `${objective.lat.toFixed(5)}, ${objective.lon.toFixed(5)}`;
-  const peak = alpinePeakMatch(objective, SUMMIT_RECORDS);
   const facts: [string, string][] = [
     ["Country", objective.country],
     ["Region", objective.region || "Not recorded"],
@@ -129,15 +117,6 @@ function AlpineRecord({
             </div>
           ))}
         </dl>
-        {peak ? (
-          <p className="page-footnote">
-            This mountain also has a summit page:{" "}
-            <Link to={`/peaks/${peak.slug}`} className="text-link">
-              {peak.name}
-            </Link>
-            . Its alpine routes are listed here.
-          </p>
-        ) : null}
       </section>
 
       <section className="data-card" aria-labelledby="alpine-routes-title">

@@ -6,7 +6,7 @@ bug.
 | Tree | Holds | Written by | Edited by hand? |
 | --- | --- | --- | --- |
 | `data/` | The raw climbing source: spot snapshots, verification and audit reports, and the hand-reviewed records. | The harvest and audit scripts in `scripts/`, and a person for the hand-reviewed files. | **Yes. This is the tree a person edits.** |
-| `src/data/` | The app's shipped data: climbing shards, via ferrata routes, alpine objectives, summit and photograph records. The app imports or bundles it. | `npm run climbing:build`, `alpine:build`, `ferrata:build` and the other build scripts. | **No** for every generated folder. |
+| `src/data/` | The app's shipped data: climbing shards, via ferrata routes, alpine objectives and climbing photographs. The app imports or bundles it. | `npm run climbing:build`, `alpine:build`, `ferrata:build` and the other build scripts. | **No** for every generated folder. |
 | `public/data/` | Built output served to the browser: the doability manifest, `verification.json`. | The doability gate and `npm run build`. | **No.** |
 
 ## The rule

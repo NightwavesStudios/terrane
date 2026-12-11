@@ -11,9 +11,9 @@
  * `npm run check`; running `npm ci` inside the list would delete the installed
  * modules halfway through the run.
  *
- * The checks cover the two sections the site publishes: climbing (crags, via
- * ferrata and alpine objectives) and summits. The activity, cave and trail
- * pipeline left main for `backup/activity-data-2026-12-10`.
+ * The checks cover the one section the site publishes: climbing (crags, via
+ * ferrata and alpine objectives). The summit, activity, cave and trail
+ * pipelines left main.
  *
  * The runner stops at the first failing step and exits non-zero.
  *
@@ -70,8 +70,8 @@ export const CI_STEPS = [
     run: `node -e "const fs=require('node:fs');const files=['dist/index.html','dist/sitemap.xml','dist/robots.txt','dist-worker/index.js'];const missing=files.filter((file)=>!fs.existsSync(file)||fs.statSync(file).size===0);if(missing.length){console.error('Missing build output: '+missing.join(', '));process.exit(1);}console.log('Build output present: '+files.join(', '));"`,
   },
   {
-    name: "Confirm the sitemap lists climbing and summits only",
-    run: `node -e "const fs=require('node:fs');const xml=fs.readFileSync('dist/sitemap.xml','utf8');const retired=['/caves/','/activities/','/trails/'].filter((part)=>xml.includes(part));if(retired.length){console.error('Retired section in the sitemap: '+retired.join(', '));process.exit(1);}const missing=['/climbing','/summits','/peaks/'].filter((part)=>!xml.includes(part));if(missing.length){console.error('The sitemap is missing '+missing.join(', '));process.exit(1);}console.log('Sitemap scope: climbing places, via ferrata, alpine objectives and peaks.');"`,
+    name: "Confirm the sitemap lists climbing only",
+    run: `node -e "const fs=require('node:fs');const xml=fs.readFileSync('dist/sitemap.xml','utf8');const retired=['/caves/','/activities/','/trails/','/peaks/','/summits','/areas/','/catalogue'].filter((part)=>xml.includes(part));if(retired.length){console.error('Retired section in the sitemap: '+retired.join(', '));process.exit(1);}const missing=['/climbing','/places','/ferrata/','/alpine/'].filter((part)=>!xml.includes(part));if(missing.length){console.error('The sitemap is missing '+missing.join(', '));process.exit(1);}console.log('Sitemap scope: climbing places, via ferrata and alpine objectives.');"`,
   },
 ];
 

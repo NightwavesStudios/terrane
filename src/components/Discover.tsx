@@ -8,38 +8,28 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { PEAKS, PEAK_RECORDS } from "../data/catalogue";
 import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
-import { ascentStyleLabel } from "../lib/ascent";
 import {
   rankSpotsByEvidence,
   SPOT_KIND_LABELS,
   spotDisciplineSummary,
   type ClimbingSpot,
 } from "../lib/climbingSpots";
-import { formatDistance, formatElevation } from "../lib/format";
+import { formatDistance } from "../lib/format";
 import { distanceKm } from "../lib/geo";
 import {
   nearestMatching,
-  peakPoint,
-  sortByDistance,
   spotPoint,
   type Nearby,
 } from "../lib/nearby";
-import {
-  PEAK_AREAS,
-  matchingPeakAreas,
-  type PeakArea,
-} from "../lib/peakAreas";
 import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
-import type { Peak } from "../types/geography";
 import Icon from "./Icon";
 
 function matchingSpots(
   term: string,
   spots: ClimbingSpot[] | null,
-  limit = 6,
+  limit = 8,
 ): ClimbingSpot[] {
   const query = term.trim().toLowerCase();
   if (!query || !spots) return [];
@@ -54,31 +44,12 @@ function matchingSpots(
   return rankSpotsByEvidence(matches).slice(0, limit);
 }
 
-function matchingPeaks(term: string): Peak[] {
-  const query = term.trim().toLowerCase();
-  if (!query) return [];
-  return PEAK_RECORDS.filter((peak) => {
-    return [
-      peak.name,
-      peak.range,
-      peak.location,
-      ascentStyleLabel(peak.ascent),
-    ]
-      .filter(Boolean)
-      .some((value) => value!.toLowerCase().includes(query));
-  });
-}
-
-const featured = PEAKS.slice(0, 8);
-
 export default function Discover({
   spots = null,
-  onLocate,
   initialOpen = false,
   onClose,
 }: {
   spots?: ClimbingSpot[] | null;
-  onLocate?: (area: PeakArea) => void;
   initialOpen?: boolean;
   onClose?: () => void;
 }) {
@@ -94,18 +65,6 @@ export default function Discover({
   const { location, status, locate } = useUserLocation();
   const deferredTerm = useDeferredValue(term);
   const nearActive = location !== null && nearMe;
-  const peakMatches = useMemo(
-    () => matchingPeaks(deferredTerm),
-    [deferredTerm],
-  );
-  const results = useMemo(
-    () =>
-      (nearActive && location
-        ? sortByDistance(location, peakMatches, peakPoint)
-        : peakMatches
-      ).slice(0, 8),
-    [nearActive, location, peakMatches],
-  );
   const spotResults = useMemo(() => {
     const query = deferredTerm.trim().toLowerCase();
     if (!query || spots === null) return [] as ClimbingSpot[];
@@ -115,33 +74,15 @@ export default function Discover({
         spots,
         (spot) => spot.searchText.includes(query),
         spotPoint,
-        6,
+        8,
       ).map((entry) => entry.item);
     }
     return matchingSpots(deferredTerm, spots);
   }, [deferredTerm, spots, nearActive, location]);
-  const areaResults = useMemo(() => {
-    const found = matchingPeakAreas(
-      deferredTerm,
-      nearActive ? Infinity : 4,
-    );
-    const ordered =
-      nearActive && location
-        ? sortByDistance(location, found, (area) => ({
-            lat: area.center[1],
-            lon: area.center[0],
-          }))
-        : found;
-    return ordered.slice(0, 4);
-  }, [deferredTerm, nearActive, location]);
   const nearbySpots = useMemo(() => {
     if (!nearActive || !location || !spots) return [] as Nearby<ClimbingSpot>[];
     return nearestMatching(location, spots, () => true, spotPoint, 6);
   }, [nearActive, location, spots]);
-  const nearbyPeaks = useMemo(() => {
-    if (!nearActive || !location) return [] as Nearby<Peak>[];
-    return nearestMatching(location, PEAKS, () => true, peakPoint, 3);
-  }, [nearActive, location]);
 
   function awayLabel(
     lat: number | null | undefined,
@@ -208,19 +149,9 @@ export default function Discover({
     window.setTimeout(() => triggerRef.current?.focus(), 0);
   }
 
-  function goToPeak(peak: Peak) {
-    setOpen(false);
-    navigate(`/peaks/${peak.slug}`);
-  }
-
   function goToSpot(spot: ClimbingSpot) {
     setOpen(false);
     navigate(`/places/${spot.slug}`);
-  }
-
-  function locateArea(area: PeakArea) {
-    setOpen(false);
-    onLocate?.(area);
   }
 
   function trapFocus(event: ReactKeyboardEvent<HTMLElement>) {
@@ -244,27 +175,17 @@ export default function Discover({
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (results[0]) {
-      goToPeak(results[0]);
-      return;
-    }
-    const spot = matchingSpots(term, spots)[0];
+    const spot = spotResults[0] ?? matchingSpots(term, spots)[0];
     if (spot) {
       goToSpot(spot);
-      return;
-    }
-    const area = matchingPeakAreas(term)[0];
-    if (area) {
-      setOpen(false);
-      navigate(`/areas/${area.slug}`);
       return;
     }
     setMessage(
       term.trim()
         ? spots === null
           ? "The climbing area index is still loading. Try again in a moment."
-          : `No summit, climbing area or mountain range matches “${term.trim()}”. Try a name, country or range.`
-        : "Search by summit, climbing area or mountain range.",
+          : `No climbing place matches “${term.trim()}”. Try a name, country or region.`
+        : "Search by climbing place, country or region.",
     );
   }
 
@@ -278,7 +199,7 @@ export default function Discover({
         aria-label={open ? "Close search" : "Search Terrane"}
         aria-expanded={open}
         aria-haspopup="dialog"
-        title="Search summits, climbing places and ranges (⌘K)"
+        title="Search climbing places (⌘K)"
       >
         <Icon name="search" size={16} />
         <span className="search-open-label">Search</span>
@@ -324,8 +245,8 @@ export default function Discover({
                     setTerm(event.target.value);
                     setMessage("");
                   }}
-                  placeholder="Search a summit, climbing place or range"
-                  aria-label="Search summits, climbing places and mountain ranges"
+                  placeholder="Search a climbing place or region"
+                  aria-label="Search climbing places"
                   spellCheck={false}
                   autoComplete="off"
                 />
@@ -361,7 +282,7 @@ export default function Discover({
                 disabled={status === "locating"}
                 title={
                   location
-                    ? "Sort climbing places, summits and ranges by distance from you"
+                    ? "Sort climbing places by distance from you"
                     : "Use this browser's location for this session only"
                 }
               >
@@ -419,154 +340,22 @@ export default function Discover({
                         : "No mapped climbing area has usable coordinates nearby."}
                     </p>
                   )}
-                  <p className="discover-kicker">Closest summits</p>
-                  <div className="discover-results">
-                    {nearbyPeaks.map(({ item: peak, km }) => (
-                      <button
-                        type="button"
-                        key={peak.slug}
-                        className="discover-result"
-                        onClick={() => goToPeak(peak)}
-                      >
-                        <span>
-                          <strong>{peak.name}</strong>
-                          <small>
-                            {ascentStyleLabel(peak.ascent)}{" "}
-                            ·{" "}
-                            {formatElevation(
-                              peak.elevationM,
-                              units,
-                              peak.elevationFt,
-                            )}{" "}
-                            · {formatDistance(km, units)} away
-                          </small>
-                        </span>
-                        <Icon name="arrow" size={16} />
-                      </button>
-                    ))}
-                  </div>
-                </>
-              ) : null}
-
-              {!term.trim() ? (
-                <>
-                  {nearActive ? null : (
-                    <p className="discover-kicker">A few high places</p>
-                  )}
                 </>
               ) : null}
 
               {term.trim() &&
               spots !== null &&
-              !results.length &&
               !spotResults.length &&
-              !areaResults.length &&
               !message ? (
                 <p className="discover-empty">
-                  No indexed summit, climbing area or mountain range matches
-                  that search.
+                  No indexed climbing place matches that search.
                 </p>
               ) : null}
 
-              {term.trim() &&
-              !results.length &&
-              !spotResults.length &&
-              !areaResults.length &&
-              !message &&
-              spots === null ? (
+              {term.trim() && !spotResults.length && !message && spots === null ? (
                 <p className="discover-empty">
                   Loading the climbing area index…
                 </p>
-              ) : null}
-
-              {results.length ? (
-                <>
-                  <p className="discover-kicker">Summits</p>
-                  <div className="discover-results">
-                    {results.map((peak) => (
-                      <button
-                        type="button"
-                        key={peak.slug}
-                        className="discover-result"
-                        onClick={() => goToPeak(peak)}
-                      >
-                        <span>
-                          <strong>{peak.name}</strong>
-                          <small>
-                            {[
-                              ascentStyleLabel(peak.ascent),
-                              peak.range,
-                            ]
-                              .filter(Boolean)
-                              .join(" · ")}{" "}
-                            ·{" "}
-                            {formatElevation(peak.elevationM, units, peak.elevationFt)}
-                            {awayLabel(peak.lat, peak.lon)}
-                          </small>
-                        </span>
-                        <Icon name="arrow" size={16} />
-                      </button>
-                    ))}
-                  </div>
-                </>
-              ) : !term.trim() && !nearActive ? (
-                <div className="discover-results">
-                  {featured.map((peak) => (
-                    <button
-                      type="button"
-                      key={peak.slug}
-                      className="discover-result"
-                      onClick={() => goToPeak(peak)}
-                    >
-                      <span>
-                        <strong>{peak.name}</strong>
-                        <small>
-                          {[ascentStyleLabel(peak.ascent)]
-                            .filter(Boolean)
-                            .join(" · ")}{" "}
-                          ·{" "}
-                          {formatElevation(peak.elevationM, units, peak.elevationFt)}
-                        </small>
-                      </span>
-                      <Icon name="arrow" size={16} />
-                    </button>
-                  ))}
-                </div>
-              ) : null}
-
-              {areaResults.length ? (
-                <>
-                  <p className="discover-kicker">Mountain ranges</p>
-                  <div className="discover-results">
-                    {areaResults.map((area) => (
-                      <div
-                        key={area.name}
-                        className="discover-result discover-result--area"
-                      >
-                        <Link
-                          to={`/areas/${area.slug}`}
-                          className="discover-result__main"
-                          onClick={() => setOpen(false)}
-                        >
-                          <span>
-                            <strong>{area.name}</strong>
-                            <small>{area.count} peaks · mountain range</small>
-                          </span>
-                          <Icon name="arrow" size={16} />
-                        </Link>
-                        <button
-                          type="button"
-                          className="discover-result__globe"
-                          onClick={() => locateArea(area)}
-                          aria-label={`Show ${area.name} on the globe`}
-                          title="Show on the globe"
-                        >
-                          <Icon name="compass" size={16} />
-                        </button>
-                      </div>
-                    ))}
-                  </div>
-                </>
               ) : null}
 
               {spotResults.length ? (
@@ -615,27 +404,14 @@ export default function Discover({
                     </small>
                     <Icon name="arrow" size={15} />
                   </Link>
-                  <Link
-                    to="/summits"
-                    className="discover-list"
-                    onClick={() => setOpen(false)}
-                  >
-                    <span>Peaks</span>
-                    <small>
-                      {CATALOGUE_COUNTS.peak.toLocaleString("en-US")} peak
-                      records
-                    </small>
-                    <Icon name="arrow" size={15} />
-                  </Link>
                 </div>
               ) : null}
             </div>
 
             <div className="discover-foot">
               <span>
-                {PEAK_RECORDS.length.toLocaleString("en-US")} peaks ·{" "}
                 {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")} climbing
-                places · {PEAK_AREAS.length} ranges
+                places
               </span>
               <span className="discover-keys">
                 <kbd>esc</kbd> close

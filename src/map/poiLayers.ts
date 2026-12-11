@@ -1,5 +1,4 @@
 import type { GeoJSONSource, Map as MapLibreMap } from "maplibre-gl";
-import type { Units } from "../lib/format";
 import {
   CLIMBING_LAYER_COLORS,
   CLIMBING_MARKER_COLOR,
@@ -11,7 +10,6 @@ import {
   poiPieIconSize,
 } from "./poiClusterIcon";
 import { spotMarkerIconSize } from "./spotMarkerIcon";
-import { peakLabelField } from "./style";
 
 /**
  * The one clustered layer stack for every point record.
@@ -29,7 +27,6 @@ export const POI_CLUSTER_COUNT = "poi-cluster-count";
 export const POI_POINTS = "poi-points";
 export const POI_SPLIT_POINTS = "poi-split-points";
 export const POI_HIT = "poi-hit";
-export const POI_PEAK_LABELS = "poi-peak-labels";
 
 export const POI_LAYERS = [
   POI_CLUSTERS,
@@ -38,7 +35,6 @@ export const POI_LAYERS = [
   POI_POINTS,
   POI_SPLIT_POINTS,
   POI_HIT,
-  POI_PEAK_LABELS,
 ] as const;
 
 /** Layers a click asks for a group first. */
@@ -74,8 +70,6 @@ const POI_POINT_COLOR = [
   CLIMBING_LAYER_COLORS.ferrata,
   "alpine",
   CLIMBING_LAYER_COLORS.alpine,
-  "peak",
-  poiCategoryColor("peak"),
   poiCategoryColor("spot"),
 ] as unknown as never;
 
@@ -108,12 +102,6 @@ function clusterCountField(): never {
   return ["get", "point_count_abbreviated"] as unknown as never;
 }
 
-/** Summit labels follow the reader's unit choice. */
-export function applyPoiPeakLabelUnits(map: MapLibreMap, units: Units) {
-  if (!map.getLayer(POI_PEAK_LABELS)) return;
-  map.setLayoutProperty(POI_PEAK_LABELS, "text-field", peakLabelField(units));
-}
-
 function pointer(map: MapLibreMap, layer: string) {
   map.on("mouseenter", layer, () => {
     map.getCanvas().style.cursor = "pointer";
@@ -132,7 +120,6 @@ function pointer(map: MapLibreMap, layer: string) {
 export function ensurePoiLayers(
   map: MapLibreMap,
   features: readonly PoiFeature[],
-  units: Units,
 ) {
   const data = {
     type: "FeatureCollection" as const,
@@ -294,47 +281,7 @@ export function ensurePoiLayers(
     },
   });
 
-  map.addLayer({
-    id: POI_PEAK_LABELS,
-    type: "symbol",
-    source: POI_SOURCE,
-    minzoom: Math.max(POI_CLUSTER_MAX_ZOOM, 8),
-    filter: ["==", ["get", "kind"], "peak"],
-    layout: {
-      "text-field": peakLabelField(units),
-      "text-font": ["Noto Sans Regular"],
-      "text-size": ["interpolate", ["linear"], ["zoom"], 9.5, 9.5, 14, 11],
-      "text-letter-spacing": 0.02,
-      "text-anchor": "top",
-      "text-offset": [0, 0.55],
-      "text-max-width": 8,
-      "text-padding": 5,
-      "text-optional": true,
-      "symbol-sort-key": ["-", ["coalesce", ["get", "prominenceM"], 0]],
-    },
-    paint: {
-      "text-color": "#d7e5ee",
-      "text-halo-color": "#04070c",
-      "text-halo-width": 1.2,
-      "text-halo-blur": 0.5,
-      "text-opacity": [
-        "interpolate",
-        ["linear"],
-        ["zoom"],
-        9.5,
-        0,
-        10.5,
-        0.85,
-      ],
-    },
-  });
-
-  for (const layer of [
-    POI_CLUSTERS,
-    POI_CLUSTER_PIE,
-    POI_HIT,
-    POI_PEAK_LABELS,
-  ]) {
+  for (const layer of [POI_CLUSTERS, POI_CLUSTER_PIE, POI_HIT]) {
     pointer(map, layer);
   }
 }

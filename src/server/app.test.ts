@@ -157,7 +157,7 @@ describe("record API", () => {
     expect(body.record.trips[0].title).toBe("Washington");
   });
 
-  it("rejects a foreign origin and unknown catalogue peaks", async () => {
+  it("rejects a foreign origin and a malformed peak reference", async () => {
     const foreign = await call(
       "/api/record",
       {
@@ -171,7 +171,7 @@ describe("record API", () => {
     expect(foreign.status).toBe(403);
 
     const badPeak = recordWithTrip();
-    badPeak.trips[0].peaks[0].slug = "invented-summit";
+    badPeak.trips[0].peaks[0].slug = "  ";
     const invalid = await call("/api/record", {
       method: "PUT",
       headers: { "Content-Type": "application/json" },

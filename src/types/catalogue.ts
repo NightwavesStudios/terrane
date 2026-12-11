@@ -1,12 +1,9 @@
-import type { Peak, PeakActivityId } from "./geography";
-
 /**
  * The generalised catalogue model.
  *
  * A Place is where something is, an Objective is an activity attached to a
- * place, and an Activity records what a person actually did. The catalogue is the single source of truth for
- * peaks, objectives and list membership; the peak-shaped views in this file are
- * projections of it.
+ * place, and an Activity records what a person actually did. The climbing
+ * catalogue is a set of place records plus the sourced routes under them.
  */
 
 export const DISCIPLINES = [
@@ -31,7 +28,6 @@ export const PLACE_KINDS = [
   "area",
   "crag",
   "boulder_area",
-  "peak",
 ] as const;
 
 export type PlaceKind = (typeof PLACE_KINDS)[number];
@@ -47,7 +43,6 @@ export const PLACE_COVERAGES = [
 export type PlaceCoverage = (typeof PLACE_COVERAGES)[number];
 
 export const OBJECTIVE_KINDS = [
-  "summit",
   "scramble",
   "route",
   "boulder_problem",
@@ -108,10 +103,6 @@ export interface Objective {
   grade?: string;
   pitchCount?: number;
   lengthM?: number;
-  /** The sourced peak record, present when this is a summit objective. */
-  peak?: Peak;
-  /** The activity a summit objective stands for. */
-  activity?: PeakActivityId;
   facts?: Record<string, string | number>;
   sources: Provenance[];
 }

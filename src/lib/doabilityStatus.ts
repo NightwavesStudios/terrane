@@ -13,7 +13,6 @@ const manifest = verification as unknown as DoabilityManifest;
 
 const verifiedSets: Record<DoabilityKind, ReadonlySet<string>> = {
   climbing: new Set(manifest.verified?.climbing ?? []),
-  peak: new Set(manifest.verified?.peak ?? []),
 };
 
 export const DOABILITY_COUNTS = manifest.counts;

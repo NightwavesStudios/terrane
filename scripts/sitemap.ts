@@ -7,15 +7,13 @@
  * leaves. It runs in the Vite build and in the dev server, so the file cannot
  * go stale between a data refresh and a page.
  *
- * Scope: one URL per page a visitor can open without an account, for the two
- * sections the site publishes: climbing (crags, via ferrata, alpine) and
- * summits. Climbing sections that live under a crag keep their pages but are
- * not listed: the catalogue counts a crag once, and the sitemap lists the same
- * map points.
+ * Scope: one URL per page a visitor can open without an account, for the one
+ * section the site publishes: climbing (crags, via ferrata, alpine). Climbing
+ * sections that live under a crag keep their pages but are not listed: the
+ * catalogue counts a crag once, and the sitemap lists the same map points.
  */
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
-import { PEAK_RECORDS } from "../src/data/catalogue";
 import {
   alpineObjectiveFromItem,
   ferrataRouteFromItem,
@@ -36,10 +34,6 @@ export const FIXED_PATHS = [
   "/explore",
   "/places",
   "/climbing",
-  "/summits",
-  "/catalogue",
-  "/peaks",
-  "/areas",
   "/about/data",
 ] as const;
 
@@ -105,7 +99,6 @@ async function alpinePaths(): Promise<string[]> {
 export interface SitemapCounts {
   fixed: number;
   climbing: number;
-  peaks: number;
   ferrata: number;
   alpine: number;
   total: number;
@@ -129,7 +122,6 @@ export async function buildSitemap(): Promise<{
   const groups = {
     fixed: [...FIXED_PATHS] as string[],
     climbing: await climbingPaths(),
-    peaks: PEAK_RECORDS.map((peak) => `/peaks/${peak.slug}`),
     ferrata: await ferrataPaths(),
     alpine: await alpinePaths(),
   };
@@ -141,7 +133,6 @@ export async function buildSitemap(): Promise<{
   const counts: SitemapCounts = {
     fixed: groups.fixed.length,
     climbing: groups.climbing.length,
-    peaks: groups.peaks.length,
     ferrata: groups.ferrata.length,
     alpine: groups.alpine.length,
     total: paths.length,
@@ -175,7 +166,6 @@ export function sitemapSummary(counts: SitemapCounts): string {
     `${counts.total} URLs`,
     `${counts.fixed} fixed routes`,
     `${counts.climbing} climbing places`,
-    `${counts.peaks} peaks`,
     `${counts.ferrata} ferrata routes`,
     `${counts.alpine} alpine objectives`,
   ].join(" · ");

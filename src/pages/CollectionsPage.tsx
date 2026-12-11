@@ -1,17 +1,14 @@
 import { useMemo, useState, type FormEvent } from "react";
 import { Link, Navigate } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
-import { CATALOGUE, OBJECTIVE_BY_SLUG } from "../data/catalogue";
+import { OBJECTIVES, OBJECTIVE_BY_SLUG } from "../data/places";
 import { savedLocationHref } from "../lib/savedLocations";
 import { useRecord } from "../state/RecordContext";
 import type { UserList } from "../types/record";
 
 function objectiveHref(slug: string): string {
   const objective = OBJECTIVE_BY_SLUG.get(slug);
-  if (!objective) return "/places";
-  return objective.kind === "summit"
-    ? `/peaks/${objective.slug}`
-    : `/places/${objective.placeSlug}`;
+  return objective ? `/places/${objective.placeSlug}` : "/places";
 }
 
 export default function CollectionsPage() {
@@ -34,7 +31,7 @@ export default function CollectionsPage() {
   const results = useMemo(() => {
     const needle = query.trim().toLowerCase();
     if (!needle) return [];
-    return CATALOGUE.objectives
+    return OBJECTIVES
       .filter(
         (objective) =>
           !selected.includes(objective.slug) &&
@@ -110,7 +107,7 @@ export default function CollectionsPage() {
             Your <span className="display-italic">lists.</span>
           </>
         }
-        description="A wishlist or plan drawn from catalogue objectives and climbing places."
+        description="A wishlist or plan drawn from climbing places and their routes."
         aside={
           <div className="status-card">
             <span className="status-card__label">Lists</span>
@@ -150,7 +147,7 @@ export default function CollectionsPage() {
               type="search"
               value={query}
               onChange={(event) => setQuery(event.target.value)}
-              placeholder="Search peaks and routes"
+              placeholder="Search routes"
             />
           </label>
           {results.length ? (
@@ -290,8 +287,8 @@ export default function CollectionsPage() {
           <p className="eyebrow">Nothing yet</p>
           <h2>Build the first list.</h2>
           <p>
-            Search for a peak or route above, or save a climbing area or place
-            from its page, and give the collection a title.
+            Search for a route above, or save a climbing area or place from its
+            page, and give the collection a title.
           </p>
         </section>
       )}

@@ -1,27 +1,28 @@
 # Terrane product direction
 
-Terrane is a global discovery surface for climbing and the high places that
-connect to it: crags, via ferrata routes, alpine objectives and summits. The
-catalogue is fail-closed: every shipped record has a positive, machine-recorded
-doability verdict with an exact source URL and check timestamp. A record without
-that evidence is not published, counted, mapped or searchable.
+Terrane is a global discovery surface for climbing: crags, via ferrata routes and
+alpine objectives. The catalogue is fail-closed: every shipped record has a
+positive, machine-recorded doability verdict with an exact source URL and check
+timestamp. A record without that evidence is not published, counted, mapped or
+searchable.
 
-Current catalogue: **17,977 places**. That is 28,966 published climbing rows
-drawn as **11,663 climbing places** on the globe (9,182 crag markers, 2,018 via
-ferrata routes and 463 alpine objectives) and **6,314 summit pages**. Of the
-summit pages, 62 are verified peak activities, 2,364 are peak activities kept
-with a source record and 3,888 are identity-only summit records. Counts, sources
-and rules live in [docs/data-provenance.md](docs/data-provenance.md); this file
+Current catalogue: **11,663 climbing places** on the globe, from **49,652
+published climbing rows** (9,182 crag markers, 2,018 via ferrata routes and 463
+alpine objectives). The source snapshot also holds 40,273 sections, which keep a
+page but no map point; 222 further rows are blocked by the audit. Counts, sources and
+rules live in [docs/data-provenance.md](docs/data-provenance.md); this file
 explains what the product is for and what we deliberately do not build.
 
+The site is climbing-only. The Summits layer and its peak pages were removed,
+and `/peaks`, `/summits`, `/catalogue` and `/areas` now redirect to `/climbing`.
 The activity catalogue (mountains and trails, caving, water, cycling, snow and
 ice, air sports), the cave catalogue and the trail lines were removed from
-`main` on 10 December 2026. That data is old and will be replaced later. It is
-preserved on the branch `backup/activity-data-2026-12-10`.
+`main` earlier. That data is old and will be replaced later. It is preserved on
+the branch `backup/activity-data-2026-12-10`.
 
 ## The core loop
 
-1. **Discover** a crag, a route line or a summit worth pursuing.
+1. **Discover** a crag or a route line worth pursuing.
 2. **Organise** it into saved lists for a future plan.
 3. **Plan** the visit with the source-linked access and planning links.
 
@@ -42,8 +43,8 @@ booking engine.
   place. They are not a route line, a parking spot or a safety claim.
 - **Unknown stays unknown.** Never invent elevation, prominence, access,
   difficulty, opening status or a description to make a page look complete.
-- **One place, one page.** A crag and its sections are one map point; a peak and
-  its summit objective are one canonical page.
+- **One place, one page.** A crag and its sections are one map point and one
+  canonical page.
 - **OpenStreetMap is audit evidence, not the outbound guide.** The OSM element
   stays in the record for re-checking; the page links a specialist, official or
   encyclopaedic destination instead.
@@ -54,9 +55,7 @@ booking engine.
   check and rank discovery candidates. A named moderator approves a community
   candidate and then publishes it in a separate action.
 
-## Two related concepts
-
-### Place
+## One kind of place
 
 A climbing place: a crag, a bouldering area, a via ferrata route or an alpine
 objective. Identity is a stable slug; aliases stay on the same record. A place
@@ -64,38 +63,28 @@ carries a country, a region where the source has one, a point and source-linked
 facts. A crag can also be an area with child crags and sections; the hierarchy
 stays, and only one row per crag becomes a map point.
 
-### Summit
-
-A summit is a place. A published peak record is a **peak activity**: a named
-summit plus at least one ascent activity a person can pursue there (hike,
-scramble, mountaineering or peak bagging). Every peak keeps one canonical
-`/peaks/:slug` page. The catalogue does not publish bare mountain identities
-without saying so: a record with no ascent source is labelled identity-only.
-
 ## Shipped surfaces
 
 - `/` — globe, Discover search and nearby suggestions.
 - `/climbing` — climbing areas with style, evidence, country and hierarchy
   filters.
-- `/summits` — published summit pages with activity and range filters.
-- `/places/:slug`, `/peaks/:slug`, `/ferrata/:slug`, `/alpine/:slug` — crag,
-  summit, via ferrata and alpine detail pages.
-- `/areas/:slug` — mountain range groupings derived from published peaks.
+- `/places`, `/places/:slug`, `/ferrata/:slug`, `/alpine/:slug` — the climbing
+  list, crag, via ferrata and alpine detail pages.
 - `/collections` — private saved lists; `/settings` — profile, security and
   account controls.
 - `/about/data` — the public data summary; `/moderation` — the review queue.
 
-Retired URLs (`/caves`, `/activities/*`, `/trails/*`) redirect to `/climbing`.
-The old Experiences placeholder is retired with them.
+Retired URLs (`/caves`, `/activities/*`, `/trails/*`, `/peaks*`, `/summits`,
+`/areas*`, `/catalogue`) redirect to the climbing catalogue. The old Experiences
+placeholder is retired with them.
 
 ## Current coverage, honestly
 
 | Layer | Shipped | Status |
 |---|---:|---|
-| Climbing areas | 28,966 rows | OpenBeta locations whose own exact Mountain Project/OpenBeta page or exact Wikipedia article confirms public access. 9,182 own a map point; 9,182 are drawn. Sections keep a page and add their styles to the crag. |
+| Climbing rows | 49,652 published | OpenBeta locations whose own exact Mountain Project/OpenBeta page or exact Wikipedia article confirms public access. 9,182 own a map point; 9,182 are drawn. 40,273 sections keep a page and add their styles to the crag. 222 rows are blocked by the audit. |
 | Via ferrata | 2,018 routes | OpenStreetMap protected lines plus the SAT Trentino register, each with evidence and a point. |
 | Alpine objectives | 463 | A mountain or wall with a documented first ascent and a source page. |
-| Peaks | 62 verified activities | A named summit plus an exact summit page confirming the objective. 2,364 further peak activities keep their source record, and 3,888 identity-only summit pages stay labelled. 5 derived ranges. |
 | Tensleep routes | 12 | One sourced editorial selection; not a route catalogue. |
 
 The climbing layer is the clearest example of the gate: the broad source index
@@ -103,13 +92,12 @@ is kept for audit and rescanning, but only rows with their own positive access
 page ship. The goal is not 50,000 records dressed as verified facts; it is a
 smaller base where every visible record can be defended from its own source.
 
-The map has one grouping rule at every zoom. Every climbing place and summit
-lives in one clustered source, so a numbered group counts every place under its
-circle whatever family or tier it belongs to, and it is drawn as a pie of the
-categories inside it. A place outside every group is its own dot. No place waits
-for a later zoom: the split is the clustering radius, not a zoom band, and a
-single place draws at one constant size at every zoom. Detail pages carry
-outbound links to Wikipedia,
+The map has one grouping rule at every zoom. Every climbing place lives in one
+clustered source, so a numbered group counts every place under its circle
+whatever family it belongs to, and it is drawn as a pie of the categories inside
+it. A place outside every group is its own dot. No place waits for a later zoom:
+the split is the clustering radius, not a zoom band, and a single place draws at
+one constant size at every zoom. Detail pages carry outbound links to Wikipedia,
 Mountain Project and Recreation.gov where applicable, so a record is a starting
 point for the reader's own planning rather than a dead end.
 
@@ -162,9 +150,8 @@ facilities stay out unless they are a sourced access fact on an existing place.
 ## Architecture
 
 - React + TypeScript SPA, Vite, MapLibre.
-- Peak data is compiled from `src/data/catalogue.ts`.
-- Climbing, via ferrata, alpine and summit-index snapshots are generated JSON
-  shards; the client loads only the published set.
+- Climbing, via ferrata and alpine snapshots are generated JSON shards; the
+  client loads only the published set.
 - D1 stores accounts, saved lists, contributions, candidate staging and
   published community places. Passkeys are the account primitive.
 - The public catalogue and private saved lists are separate: saving a place
@@ -196,7 +183,7 @@ reasons and whether people save what they discover.
   is independently verified?
 - Which next climbing layer gets a reviewed pilot: route-level data, more via
   ferrata coverage or a regional alpine set?
-- Who reviews climbing and mountain candidates, and at what batch size?
+- Who reviews climbing candidates, and at what batch size?
 - Should public user lists ship before any planning layer, or remain private?
 - Which source and licence budget is acceptable for route-level data?
 - Is production published before a validation cohort uses it?

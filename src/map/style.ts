@@ -1,5 +1,4 @@
 import type { ExpressionSpecification, StyleSpecification } from "maplibre-gl";
-import type { Units } from "../lib/format";
 import {
   CLIMATE,
   FONTS,
@@ -179,29 +178,10 @@ export function createStyle({
 }
 
 /**
- * The label under a catalogue peak. It deliberately reads the catalogue's own
+ * The label under a catalogue place. It deliberately reads the catalogue's own
  * elevation fields, not the basemap's `ele`, so only real Terrane records are
  * labelled on the globe.
  */
-export function peakLabelField(units: Units): ExpressionSpecification {
-  const elevation = [
-    "round",
-    units === "imperial"
-      ? ["coalesce", ["get", "elevationFt"], ["*", ["to-number", ["get", "elevationM"]], 3.28084]]
-      : ["to-number", ["get", "elevationM"]],
-  ];
-
-  return [
-    "format",
-    ["get", "name"],
-    {},
-    "\n",
-    {},
-    ["concat", ["to-string", elevation], units === "imperial" ? " ft" : " m"],
-    { "font-scale": 0.72 },
-  ] as unknown as ExpressionSpecification;
-}
-
 const MAP_STYLE: StyleSpecification = {
   version: 8,
   name: "Terrane Blue Hour",

@@ -10,11 +10,7 @@ import {
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
-import { PEAK_RECORDS, getPeakRecord } from "../data/catalogue";
-import {
-  CATALOGUE_COUNTS,
-  verifiedPeakActivityCount,
-} from "../lib/catalogueCounts";
+import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
 import {
   areaCounts,
   SPOT_DISCIPLINE_TO_ACTIVITY,
@@ -32,38 +28,23 @@ import {
   type ClimbingSpot,
   type SpotDiscipline,
 } from "../lib/climbingSpots";
-import {
-  PEAK_ACTIVITY_OPTIONS,
-  peakActivityId,
-  peakActivityLabel,
-} from "../lib/peakActivity";
-import { formatAccuracy, formatDistance, formatElevation } from "../lib/format";
+import { formatAccuracy, formatDistance } from "../lib/format";
 import { distanceKm } from "../lib/geo";
-import type { PeakArea } from "../lib/peakAreas";
 import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
-import type { GeoBounds } from "../lib/camera";
-import type { PeakActivityId } from "../types/geography";
 
 const Globe = lazy(() => import("../components/MapGlobe"));
 
 type Selection = {
-  kind: "peak" | "spot";
+  kind: "spot";
   slug: string;
 } | null;
-
-interface AreaFocus {
-  bounds: GeoBounds;
-  label: string;
-  count: number;
-  token: number;
-}
 
 const NO_SPOTS: ClimbingSpot[] = [];
 const NO_FERRATA: readonly FerrataRoute[] = [];
 const NO_ALPINE: readonly AlpineObjective[] = [];
 
-type LayerGroupId = "climbing" | "summits";
+type LayerGroupId = "climbing";
 
 interface LayerGroup {
   id: LayerGroupId;
@@ -79,13 +60,6 @@ const LAYER_GROUPS: readonly LayerGroup[] = [
     summary:
       "Crags, bouldering areas, single-pitch and multi-pitch climbing, ice, via ferrata and alpine objectives.",
     color: "#e39b73",
-  },
-  {
-    id: "summits",
-    label: "Summits",
-    summary:
-      "Peaks with a source-stated ascent route or a publisher roster objective.",
-    color: "#8bc9a5",
   },
 ];
 
@@ -205,13 +179,12 @@ export default function ExplorePage() {
   const [spotsLoading, setSpotsLoading] = useState(false);
   const [spotsError, setSpotsError] = useState("");
   const [visibleGroups, setVisibleGroups] = useState<Set<LayerGroupId>>(
-    () => new Set<LayerGroupId>(["climbing", "summits"]),
+    () => new Set<LayerGroupId>(["climbing"]),
   );
   const [expandedGroup, setExpandedGroup] = useState<LayerGroupId | null>(null);
   const [hiddenDisciplines, setHiddenDisciplines] = useState<Set<string>>(
     () => new Set(),
   );
-  const [focus, setFocus] = useState<AreaFocus | null>(null);
   const [ferrata, setFerrata] = useState<FerrataRoute[] | null>(null);
   const [alpine, setAlpine] = useState<AlpineObjective[] | null>(null);
   const climbingCatalogueRequested = useRef(false);
@@ -318,19 +291,6 @@ export default function ExplorePage() {
     !hiddenDisciplines.has("alpine-climbing") &&
     (alpine?.length ?? 0) > 0;
 
-  const mapPeaks = useMemo(
-    () =>
-      PEAK_RECORDS.filter((peak) => {
-        const activity = peakActivityId(peak);
-        /* An identity record has no discipline to hide, so only the category
-           toggle controls it. A peak activity follows its own discipline. */
-        if (activity === null) return true;
-        return !hiddenDisciplines.has(activity);
-      }),
-    [hiddenDisciplines],
-  );
-  const showPeaks = visibleGroups.has("summits") && mapPeaks.length > 0;
-
   function clearCategoryParam() {
     if (!searchParams.has("category")) return;
     const next = new URLSearchParams(searchParams);
@@ -395,26 +355,13 @@ export default function ExplorePage() {
     setExpandedGroup(null);
   }
 
-  function locateArea(area: PeakArea) {
-    setSelected(null);
-    setFocus({
-      bounds: area.bounds,
-      label: area.name,
-      count: area.count,
-      token: Date.now(),
-    });
-  }
-
   const spotsBySlug = useMemo(
     () => new Map(mapSpots.map((spot) => [spot.slug, spot])),
     [mapSpots],
   );
-  const selectedPeak =
-    selected?.kind === "peak" ? getPeakRecord(selected.slug) : undefined;
   const selectedSpot =
     selected?.kind === "spot" ? spotsBySlug.get(selected.slug) : undefined;
   const climbingAreaCount = CATALOGUE_COUNTS.climbing;
-  const peakCount = CATALOGUE_COUNTS.peak;
 
   function awayFrom(lat: number | null, lon: number | null): string {
     if (!location || lat === null || lon === null) return "";
@@ -427,37 +374,30 @@ export default function ExplorePage() {
   return (
     <section
       className="home"
-      aria-label="Terrane globe, summits and climbing places"
+      aria-label="Terrane globe and climbing places"
     >
       <Suspense fallback={<div className="globe" aria-hidden="true" />}>
         <Globe
-          peaks={mapPeaks}
           spots={mapSpots}
           ferrata={ferrata ?? NO_FERRATA}
           alpine={alpine ?? NO_ALPINE}
           showFerrata={showFerrata}
           showAlpine={showAlpine}
-          showPeaks={showPeaks}
           showSpots={showSpots}
           visibleSpotDisciplines={visibleSpotDisciplines}
-          focus={focus}
           location={location}
-          units={units}
           onSelect={(kind, slug) => {
-            setFocus(null);
             setSelected({ kind, slug });
           }}
           /* Only a second click on a marker reaches here, and every kind of
              place opens its own page from its own marker the same way. */
           onOpenPlace={(kind, slug) => {
             const section =
-              kind === "peak"
-                ? "peaks"
-                : kind === "spot"
-                  ? "places"
-                  : kind === "ferrata"
-                    ? "ferrata"
-                    : "alpine";
+              kind === "spot"
+                ? "places"
+                : kind === "ferrata"
+                  ? "ferrata"
+                  : "alpine";
             navigate(`/${section}/${slug}`);
           }}
         />
@@ -516,7 +456,6 @@ export default function ExplorePage() {
         ) : null}
         <Discover
           spots={spots}
-          onLocate={locateArea}
           initialOpen={searchRequested}
           onClose={() => {
             if (!searchRequested) return;
@@ -570,10 +509,7 @@ export default function ExplorePage() {
           {LAYER_GROUPS.map((group) => {
             const expanded = expandedGroup === group.id;
             const groupVisible = visibleGroups.has(group.id);
-            const groupTotal =
-              group.id === "climbing"
-                ? CATALOGUE_COUNTS.climbing
-                : CATALOGUE_COUNTS.peak;
+            const groupTotal = CATALOGUE_COUNTS.climbing;
             return (
               <div
                 className={`globe-category${groupVisible ? " is-on" : ""}`}
@@ -619,12 +555,7 @@ export default function ExplorePage() {
                     {groupDisciplines(group.id).map((discipline) => {
                       const disciplineVisible =
                         groupVisible && !hiddenDisciplines.has(discipline.id);
-                      const disciplineCount =
-                        group.id === "climbing"
-                          ? disciplineTotal(discipline.id)
-                          : verifiedPeakActivityCount(
-                              discipline.id as PeakActivityId,
-                            );
+                      const disciplineCount = disciplineTotal(discipline.id);
                       return (
                         <button
                           type="button"
@@ -657,21 +588,11 @@ export default function ExplorePage() {
                         </button>
                       );
                     })}
-                    {group.id === "climbing" ? (
-                      <ClimbingMarkerLegend />
-                    ) : null}
-                    {group.id === "climbing" ? (
-                      <p className="globe-category__note">
-                        Counts are map points. The Map data only badge marks
-                        OpenStreetMap data with no access check.
-                      </p>
-                    ) : (
-                      <p className="globe-category__note">
-                        Counts are doability-verified peaks. An identity record
-                        has no ascent activity and stays on the globe with the
-                        category.
-                      </p>
-                    )}
+                    <ClimbingMarkerLegend />
+                    <p className="globe-category__note">
+                      Counts are map points. The Map data only badge marks
+                      OpenStreetMap data with no access check.
+                    </p>
                   </div>
                 ) : null}
               </div>
@@ -702,39 +623,13 @@ export default function ExplorePage() {
 
       <div
         className="explore-meta"
-        aria-label={`${PEAK_RECORDS.length.toLocaleString("en-US")} peaks and ${climbingAreaCount.toLocaleString("en-US")} climbing places`}
+        aria-label={`${climbingAreaCount.toLocaleString("en-US")} climbing places`}
       >
-        <Link to="/explore?category=summits">
-          <strong>{peakCount.toLocaleString("en-US")}</strong> peaks
-        </Link>
-        <span aria-hidden="true">/</span>
         <Link to="/explore?category=climbing">
           <strong>{climbingAreaCount.toLocaleString("en-US")}</strong> climbing
           places
         </Link>
       </div>
-
-      {focus ? (
-        <aside
-          className="globe-preview"
-          aria-label={`${focus.label} mountain range`}
-        >
-          <button
-            type="button"
-            className="globe-preview__close"
-            onClick={() => setFocus(null)}
-            aria-label="Close range preview"
-          >
-            ×
-          </button>
-          <p className="eyebrow">Mountain range</p>
-          <h2>{focus.label}</h2>
-          <p className="globe-preview__meta">
-            {focus.count} mapped peaks in this catalogue. This range has no
-            page, so the globe is the record.
-          </p>
-        </aside>
-      ) : null}
 
       {selectedSpot ? (
         <aside
@@ -776,39 +671,6 @@ export default function ExplorePage() {
           </div>
         </aside>
       ) : null}
-
-      {selectedPeak ? (
-        <aside
-          className="globe-preview"
-          aria-label={`${selectedPeak.name} preview`}
-        >
-          <button
-            type="button"
-            className="globe-preview__close"
-            onClick={() => setSelected(null)}
-            aria-label="Close peak preview"
-          >
-            ×
-          </button>
-          <p className="eyebrow">
-            {peakActivityLabel(peakActivityId(selectedPeak)) || "Summit record"}
-          </p>
-          <h2>{selectedPeak.name}</h2>
-          <p className="globe-preview__meta">
-            {formatElevation(
-              selectedPeak.elevationM,
-              units,
-              selectedPeak.elevationFt,
-            )}{" "}
-            · {selectedPeak.range}
-          </p>
-          <div className="globe-preview__actions">
-            <Link to={`/peaks/${selectedPeak.slug}`} className="button">
-              View peak
-            </Link>
-          </div>
-        </aside>
-      ) : null}
     </section>
   );
 }
@@ -818,5 +680,5 @@ function groupDisciplines(
   group: LayerGroupId,
 ): readonly { id: string; label: string; summary: string }[] {
   if (group === "climbing") return CLIMBING_DISCIPLINES;
-  return PEAK_ACTIVITY_OPTIONS;
+  return [];
 }

@@ -11,18 +11,14 @@ do not edit them by hand. See [`DATA.md`](../../DATA.md) for the three-tree rule
 | `climbingSpotsMeta.ts` | The climbing spot source, licence and checked date. | `npm run sync:spots` |
 | `ferrata/` | The via ferrata route export. `catalog.json` indexes the shards; `routes/<key>.json` holds published routes; `links.json` holds external links; `meta.json` holds counts and sources. The app loads this folder at runtime for the ferrata map layer and pages. | `npm run ferrata:build`; see [`docs/ferrata-data.md`](../../docs/ferrata-data.md). |
 | `alpine/` | The alpine objectives and ascent-route export. `catalog.json` indexes the shards; `objectives/<key>.json` holds published mountains; `routes/<key>.json` holds published ascent routes; `links.json` holds Wikidata and Wikipedia links; `meta.json` holds counts, tiers and the gap list. The app loads this folder at runtime for the alpine map layer and pages. | `npm run alpine:build`; see [`docs/alpine-data.md`](../../docs/alpine-data.md). |
-| `placePhotos/` | Summit photographs, sharded by slug hash. Each record keeps the Commons file title, author, licence and thumbnail. | `npm run sync:photos` |
 | `climbingPhotos/` | Climbing photographs, sharded by OpenBeta spot key. | `npm run sync:climbing-photos` |
-| `worldSummits.ts` | The world summit identity index. It is not a published peak layer. | `npm run sync:summits` |
 
 ## Hand-maintained
 
 | File | What it is |
 | --- | --- |
-| `catalogue.ts` | The peak and place records the app renders, built from the summit lists and the doability gate. |
-| `summits.ts`, `nh48.ts`, `adk46.ts`, `catskills.ts`, `co14ers.ts`, `california14ers.ts`, `newengland67.ts`, `newengland100.ts`, `munros.ts`, `corbetts.ts`, `grahams.ts`, `donalds.ts`, `furths.ts`, `wainwrights.ts`, `uiaa4000.ts`, `eightThousanders.ts`, `sevenSummits.ts`, `sevenSecondSummits.ts`, `volcanicSeven.ts`, `stateHighpoints.ts`, `georgia4000.ts`, `tensleep.ts` | The peak and area lists, each with its own source and licence. |
-| `worldSummits.ts` | Generated identity index (see above). |
+| `tensleep.ts` | The Tensleep Canyon place and its sourced route selection, with its own source and licence. |
 | `mountainProject.ts` | The Mountain Project area link helper. |
-| `tabPhotos.ts` | The editorial photograph for each Places tab, with its credit and licence. |
+| `tabPhotos.ts` | The editorial photograph for the climbing Places tab, with its credit and licence. |
 | `placeTaxonomy.ts` | The place-type taxonomy for climbing and mountaineering. A type becomes a public tab only when sourced records exist. |
 | `sources.json` | Source registry: ids, names, licences, licence links, attribution, terms, endpoints and cadence. |

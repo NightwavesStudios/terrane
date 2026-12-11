@@ -11,7 +11,7 @@ import type { SourcePhoto } from "../types/photos";
  */
 export type { SourcePhoto };
 
-export type PlacesTab = "spots" | "summits" | "climbing";
+export type PlacesTab = "spots" | "climbing";
 
 export const PLACES_TAB_PHOTOS: Partial<Record<PlacesTab, SourcePhoto>> = {
   spots: {
@@ -37,17 +37,5 @@ export const PLACES_TAB_PHOTOS: Partial<Record<PlacesTab, SourcePhoto>> = {
     licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     filePage:
       "https://commons.wikimedia.org/wiki/File:Via_Ferrata_og_utsikt_mot_Lodalen.JPG",
-  },
-  summits: {
-    src: "/photos/matterhorn.jpg",
-    width: 1280,
-    height: 853,
-    alt: "The snow-covered Matterhorn under a blue sky with high cloud.",
-    caption: "The Matterhorn, Valais Alps",
-    credit: "Liridon",
-    licence: "CC BY-SA 4.0",
-    licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-    filePage:
-      "https://commons.wikimedia.org/wiki/File:Matterhorn,_March_2019_(01).jpg",
   },
 };

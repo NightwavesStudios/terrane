@@ -1,8 +1,8 @@
 # Terrane
 
-A quiet way into climbing and high places: a blue-hour globe, sourced climbing
-areas, via ferrata routes, alpine objectives and summit pages, with private saved
-lists for planning what comes next.
+A quiet way into climbing: a blue-hour globe, sourced climbing areas, via
+ferrata routes, alpine objectives and private saved lists for planning what
+comes next.
 
 Terrane is a discovery product, not a route guidebook, a personal logbook or a
 generic outdoor directory. Every **shipped** record has a positive,
@@ -13,43 +13,41 @@ dataset id is never accepted as a citation.
 
 ## Current catalogue
 
-The climbing source snapshot holds **49,592 audited rows**. The doability gate
-ships **28,966 climbing areas**: published rows with hierarchy, discipline totals
-and an exact source page. 9,182 rows own a map point and **9,182 are drawn**. A crag's sections keep their page and add
-their styles to the crag, so the map counts each crag once.
+The climbing source snapshot holds **49,652 published climbing rows**, including
+**40,273 sections**. A further **222 rows are blocked** by the audit. 9,182 rows
+own a map point and **9,182 are drawn**. A crag's sections keep their page and add their
+styles to the crag, so the map counts each crag once.
 
 On top of the crag layer sit **2,018 via ferrata routes** and **463 alpine
 objectives**, each with its own page and point. That is **11,663 climbing places**
-on the globe. The summit layer publishes **6,314 summit pages**: 62 verified peak
-activities, 2,364 source-only peak activities and 3,888 identity-only summit
-records. The whole catalogue is **17,977 places**.
+on the globe.
 
 | Layer | Shipped | What it is |
 |---|---:|---|
-| Climbing areas | 28,966 published rows | OpenBeta locations with hierarchy, discipline totals and an exact source page. Sections keep a page but have no map point. OSM-only rows ship with their badge. |
+| Climbing rows | 49,652 published | OpenBeta locations with hierarchy, discipline totals and an exact source page. Sections keep a page but have no map point. OSM-only rows ship with their badge. |
+| Map points | 9,182 | The climbing rows the globe draws: one point per crag. |
+| Sections | 40,273 | A crag's own sectors and sub-areas. They have a page, not a map point. |
 | Via ferrata routes | 2,018 | Protected climbing lines with fixed cables, ladders or rungs, from OpenStreetMap and the SAT Trentino register. |
 | Alpine objectives | 463 | A mountain or wall with at least one documented ascent. |
-| Peaks | 62 verified activities | A named summit plus an exact summit page that confirms the objective. |
-| Summit pages | 6,314 | Verified, source-only and identity-only summit records. Every one has a page and a source. |
-| Mountain ranges | 5 | Derived browse groupings from the published peaks; not independent boundaries. |
 
 Records rejected by the source gate or the doability gate stay in the audit
 trail for reproducibility. They do not appear in search, detail routes, map
 layers or any count surface. The exact sources, licences, verification rules and
 known gaps are in [docs/data-provenance.md](docs/data-provenance.md).
 
-The activity catalogue (mountains and trails, caving, water, cycling, snow and
-ice, air sports), the cave catalogue and the trail lines are no longer part of
-this repository. That data is old and will be replaced later; it is preserved,
-unchanged, on the branch `backup/activity-data-2026-12-10`. Their old URLs
-(`/caves`, `/activities`, `/trails`) now land on the climbing places.
+The site is climbing-only. The Summits layer and its peak pages were removed:
+the Explore layer group, the Peaks tab, `/peaks`, `/summits`, `/catalogue`,
+`/areas` and their sitemap entries are gone, and old peak URLs now land on
+`/climbing`. The activity catalogue (mountains and trails, caving, water,
+cycling, snow and ice, air sports), the cave catalogue and the trail lines left
+`main` earlier. That data is preserved, unchanged, on the branch
+`backup/activity-data-2026-12-10`.
 
-The globe groups places by one rule at every zoom. Every summit, crag, ferrata
-route and alpine objective is one clustered source, so a numbered group counts
-all the places under its circle and shows a pie of the categories inside it;
-everywhere else a place is its own dot. Summit labels appear as the camera
-closes. Detail pages link to Wikipedia, Mountain Project and Recreation.gov (for
-U.S. records) where applicable.
+The globe groups places by one rule at every zoom. Every crag, ferrata route and
+alpine objective is one clustered source, so a numbered group counts all the
+places under its circle and shows a pie of the categories inside it; everywhere
+else a place is its own dot. Detail pages link to Wikipedia, Mountain Project and
+Recreation.gov (for U.S. records) where applicable.
 
 ## Verification
 
@@ -61,8 +59,6 @@ predicate matches the record type:
 - **Via ferrata routes** need the OSM element plus the SAT register or a second
   corroborating record.
 - **Alpine objectives** need a documented first ascent and a source page.
-- **Peaks** need an exact summit page whose title matches the peak and confirms
-  the objective.
 
 The gate accepts government and land-manager pages, exact Recreation.gov
 listings, exact specialist records and exact operator/destination sites.
@@ -85,14 +81,14 @@ npm run check                # every CI step, in order
 ## What ships
 
 - **Explore** — globe, Discover search, location-aware nearby suggestions, and
-  separate Climbing and Summits layers with select-all and unselect-all controls.
+  one Climbing layer with select-all and unselect-all controls.
 - **Places** — climbing areas with style, evidence, country and hierarchy
-  filters, and the summit catalogue with activity and range filters.
+  filters.
 - **Place pages** — identity, location, source evidence, confidence, access
   caveat and outbound planning links. OpenStreetMap stays an audit source, never
   the destination link.
-- **Saved lists** — passkey account, private collections of places and
-  objectives, and account deletion.
+- **Saved lists** — passkey account, private collections of places, and account
+  deletion.
 - **Moderation** — CC0 community place submissions and a private candidate
   queue. Candidates never become public without a moderator approval and a
   separate publish action.

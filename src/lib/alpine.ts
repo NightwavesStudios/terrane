@@ -5,7 +5,6 @@ import {
   type AlpineObjective,
 } from "./catalogueRows";
 import type { DataSource } from "./ferrata";
-import { distanceKm } from "./geo";
 
 /**
  * The alpine loader. Objective rules live in `catalogueRows.ts` so the POI
@@ -177,54 +176,3 @@ export async function loadAlpineRoutes(
   return rows.filter((route) => route.objective === objectiveSlug);
 }
 
-function normalizeName(value: string): string {
-  return value
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim();
-}
-
-/**
- * The existing summit record for an alpine objective, when the two describe
- * the same mountain.
- *
- * The match needs the normalised names to be equal and the source points to
- * sit within 2 km. A shared name alone is not enough: many ranges repeat a
- * name, and a wrong link is worse than no link. The 2 km allowance covers the
- * two sources rounding a summit position differently.
- */
-export function alpinePeakMatch(
-  objective: AlpineObjective,
-  peaks: readonly {
-    slug: string;
-    name: string;
-    lat?: number | null;
-    lon?: number | null;
-  }[],
-): { slug: string; name: string } | undefined {
-  const name = normalizeName(objective.name);
-  if (!name) return undefined;
-  let best: { slug: string; name: string; distance: number } | undefined;
-  for (const peak of peaks) {
-    if (
-      typeof peak.lat !== "number" ||
-      typeof peak.lon !== "number" ||
-      normalizeName(peak.name) !== name
-    ) {
-      continue;
-    }
-    const distance = distanceKm(
-      objective.lat,
-      objective.lon,
-      peak.lat,
-      peak.lon,
-    );
-    if (distance > 2) continue;
-    if (!best || distance < best.distance) {
-      best = { slug: peak.slug, name: peak.name, distance };
-    }
-  }
-  return best ? { slug: best.slug, name: best.name } : undefined;
-}

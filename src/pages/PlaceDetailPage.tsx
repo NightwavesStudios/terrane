@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, Navigate, useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import ContributionForm from "../components/ContributionForm";
 import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
@@ -8,7 +8,7 @@ import PageHeader from "../components/PageHeader";
 import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import SpotBreadcrumbs from "../components/SpotBreadcrumbs";
-import { getPlace } from "../data/catalogue";
+import { getPlace } from "../data/places";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import { fetchApprovedPlace } from "../lib/api";
 import {
@@ -650,12 +650,7 @@ export default function PlaceDetailPage() {
   }, [slug, staticPlace]);
 
   const place = staticPlace ?? remotePlace;
-  if (place) {
-    if (place.kind === "peak") {
-      return <Navigate to={`/peaks/${place.slug}`} replace />;
-    }
-    return <PlaceRecord place={place} />;
-  }
+  if (place) return <PlaceRecord place={place} />;
 
   if (spot) return <SpotRecord spot={spot} />;
 

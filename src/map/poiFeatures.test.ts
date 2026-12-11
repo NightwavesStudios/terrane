@@ -1,7 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { AlpineObjective, FerrataRoute } from "../lib/catalogueRows";
 import type { ClimbingSpot } from "../lib/climbingSpots";
-import type { Peak } from "../types/geography";
 import { buildPoiFeatures, POI_CATEGORIES } from "./poiFeatures";
 import { poiPieCategories } from "./poiClusterIcon";
 
@@ -37,20 +36,7 @@ function spot(overrides: Partial<ClimbingSpot> = {}): ClimbingSpot {
   };
 }
 
-function peak(overrides: Partial<Peak> = {}): Peak {
-  return {
-    slug: "peak",
-    name: "Peak",
-    lat: 3,
-    lon: 4,
-    elevationM: 100,
-    ascent: "hike",
-    ...overrides,
-  } as Peak;
-}
-
 const NO_INPUT = {
-  peaks: [],
   spots: [],
   ferrata: [],
   alpine: [],
@@ -60,7 +46,6 @@ describe("buildPoiFeatures", () => {
   it("puts every family in one list with its kind and category", () => {
     const features = buildPoiFeatures({
       ...NO_INPUT,
-      peaks: [peak()],
       ferrata: [
         {
           slug: "route",
@@ -82,12 +67,10 @@ describe("buildPoiFeatures", () => {
     });
 
     expect(features.map((feature) => feature.properties.kind)).toEqual([
-      "peak",
       "ferrata",
       "alpine",
     ]);
     expect(features.map((feature) => feature.properties.category)).toEqual([
-      "peak",
       "ferrata",
       "alpine",
     ]);
@@ -121,7 +104,15 @@ describe("buildPoiFeatures", () => {
     const features = buildPoiFeatures({
       ...NO_INPUT,
       spots,
-      peaks: [peak({ slug: "peak", lat: 48.55, lon: -115.2 })],
+      ferrata: [
+        {
+          slug: "route",
+          name: "Route",
+          lat: 48.55,
+          lon: -115.2,
+          verification: "verified",
+        } as FerrataRoute,
+      ],
     });
 
     /* The group mask must name every category the list holds, so a pie and its
@@ -131,14 +122,22 @@ describe("buildPoiFeatures", () => {
         ? "1"
         : "0",
     ).join("");
-    expect(poiPieCategories(mask)).toEqual(["peak", "spot"]);
+    expect(poiPieCategories(mask)).toEqual(["spot", "ferrata"]);
     expect(features).toHaveLength(3);
   });
 
   it("drops missing and null-island coordinates instead of placing them", () => {
     const features = buildPoiFeatures({
       ...NO_INPUT,
-      peaks: [peak({ slug: "missing", name: "Missing", lat: 0, lon: 0 })],
+      ferrata: [
+        {
+          slug: "missing",
+          name: "Missing",
+          lat: 0,
+          lon: 0,
+          verification: "verified",
+        } as FerrataRoute,
+      ],
     });
     expect(features).toEqual([]);
   });

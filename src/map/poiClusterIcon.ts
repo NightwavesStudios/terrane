@@ -29,7 +29,6 @@ export function poiPieIconSize(diameter: number): number {
 }
 
 const CATEGORY_COLORS: Record<string, string> = {
-  peak: "#cfe6d5",
   spot: CLIMBING_MARKER_COLOR,
   ferrata: CLIMBING_LAYER_COLORS.ferrata,
   alpine: CLIMBING_LAYER_COLORS.alpine,

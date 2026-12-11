@@ -35,12 +35,10 @@ export default function PrimaryNav() {
   const onSignIn = pathname === "/signin";
   const onPlacesSurface =
     pathname === "/climbing" ||
-    pathname === "/summits" ||
-    pathname === "/catalogue" ||
-    pathname === "/areas" ||
-    pathname.startsWith("/areas/") ||
-    pathname === "/peaks" ||
-    pathname.startsWith("/peaks/");
+    pathname === "/places" ||
+    pathname.startsWith("/places/") ||
+    pathname.startsWith("/ferrata/") ||
+    pathname.startsWith("/alpine/");
   return (
     <>
       <header className="primary-header">

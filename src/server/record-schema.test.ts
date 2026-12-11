@@ -97,7 +97,7 @@ describe("record schema", () => {
     ).toThrow(/at least one climb/);
   });
 
-  it("accepts a private user list of known objectives", () => {
+  it("accepts a private user list of stored objectives", () => {
     expect(() =>
       parseRecordData({
         ...record([]),
@@ -105,10 +105,31 @@ describe("record schema", () => {
           {
             id: "wishlist",
             title: "Wyoming summer",
-            objectiveSlugs: [
-              "mount-mansfield",
-              "tensleep-canyon--rage-rocks-testify",
-            ],
+            objectiveSlugs: ["tensleep-canyon--rage-rocks-testify"],
+            createdAt: "2026-06-01T12:00:00.000Z",
+            updatedAt: "2026-06-01T12:00:00.000Z",
+          },
+        ],
+      }),
+    ).not.toThrow();
+  });
+
+  it("keeps a retired peak reference readable as an opaque slug", () => {
+    /* The summit catalogue left main. An older record keeps its peak slug: the
+       schema checks the shape and the duplicate rule, not membership. */
+    expect(() =>
+      parseRecordData(
+        record([{ ...trip, peaks: [{ slug: "mount-mansfield", outcome: "summit" }] }]),
+      ),
+    ).not.toThrow();
+    expect(() =>
+      parseRecordData({
+        ...record([]),
+        userLists: [
+          {
+            id: "wishlist",
+            title: "New England",
+            objectiveSlugs: ["mount-mansfield"],
             createdAt: "2026-06-01T12:00:00.000Z",
             updatedAt: "2026-06-01T12:00:00.000Z",
           },
@@ -169,7 +190,7 @@ describe("record schema", () => {
     ).toThrow();
   });
 
-  it("rejects unknown and duplicate user-list objectives", () => {
+  it("rejects a blank and duplicate user-list objective", () => {
     const base = {
       id: "wishlist",
       title: "Wyoming summer",
@@ -179,9 +200,9 @@ describe("record schema", () => {
     expect(() =>
       parseRecordData({
         ...record([]),
-        userLists: [{ ...base, objectiveSlugs: ["not-an-objective"] }],
+        userLists: [{ ...base, objectiveSlugs: ["  "] }],
       }),
-    ).toThrow(/Unknown objective/);
+    ).toThrow(/needs a slug/);
     expect(() =>
       parseRecordData({
         ...record([]),

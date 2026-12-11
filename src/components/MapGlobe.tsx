@@ -10,10 +10,9 @@ import {
 } from "maplibre-gl";
 import type { AlpineObjective } from "../lib/alpine";
 import type { ClimbingSpot, SpotDiscipline } from "../lib/climbingSpots";
-import type { FerrataRoute } from "../lib/ferrata";
-import type { Peak } from "../types/geography";
 import type { UserLocation } from "../types/location";
-import type { Units } from "../lib/format";
+import type { FerrataRoute } from "../lib/ferrata";
+
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import "maplibre-gl/dist/maplibre-gl.css";
 import {
@@ -35,12 +34,10 @@ import {
   poiPieImage,
 } from "../map/poiClusterIcon";
 import {
-  applyPoiPeakLabelUnits,
   ensurePoiLayers,
   POI_CLUSTER_PIE,
   POI_CLUSTERS,
   POI_HIT,
-  POI_PEAK_LABELS,
   POI_SOURCE,
 } from "../map/poiLayers";
 import { SPOT_MARKER_PREFIX, SPOT_MARKER_PIXEL_RATIO, spotMarkerImage } from "../map/spotMarkerIcon";
@@ -313,11 +310,9 @@ interface GlobeFocus {
 }
 
 interface Props {
-  peaks?: Peak[];
   spots?: ClimbingSpot[];
   ferrata?: readonly FerrataRoute[];
   alpine?: readonly AlpineObjective[];
-  showPeaks?: boolean;
   showSpots?: boolean;
   showFerrata?: boolean;
   showAlpine?: boolean;
@@ -325,25 +320,21 @@ interface Props {
   visibleSpotDisciplines?: readonly SpotDiscipline[] | null;
   focus?: GlobeFocus | null;
   location?: UserLocation | null;
-  units?: Units;
-  onSelect?: (kind: "peak" | "spot", slug: string) => void;
+  onSelect?: (kind: "spot", slug: string) => void;
   /** The page of one place. Only a second click on its marker asks for it. */
   onOpenPlace?: (kind: PoiKind, slug: string) => void;
 }
 
 export default function MapGlobe({
-  peaks = [],
   spots = [],
   ferrata = [],
   alpine = [],
-  showPeaks = true,
   showSpots = true,
   showFerrata = false,
   showAlpine = false,
   visibleSpotDisciplines = null,
   focus = null,
   location = null,
-  units = "imperial",
   onSelect,
   onOpenPlace,
 }: Props) {
@@ -351,8 +342,6 @@ export default function MapGlobe({
   const mapRef = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
   const onOpenPlaceRef = useRef(onOpenPlace);
-  const unitsRef = useRef(units);
-  unitsRef.current = units;
   const [failed, setFailed] = useState(false);
   const [mapReady, setMapReady] = useState(false);
   const [retryKey, setRetryKey] = useState(0);
@@ -376,34 +365,23 @@ export default function MapGlobe({
     onOpenPlaceRef.current = onOpenPlace;
   }, [onOpenPlace]);
 
-  useEffect(() => {
-    const liveMap = mapRef.current;
-    if (!liveMap) return;
-    try {
-      applyPoiPeakLabelUnits(liveMap, units);
-    } catch {
-      // The style will apply the latest units once it has loaded.
-    }
-  }, [units]);
-
   /* One feature list for the one source. A hidden category or layer rebuilds
      the list, so a group number counts exactly the rows the map draws. */
   const poiFeatures = useMemo(
     () =>
       buildPoiFeatures({
-        peaks: showPeaks ? peaks : [],
         spots: showSpots ? filteredSpots : [],
         ferrata: showFerrata ? ferrata : [],
         alpine: showAlpine ? alpine : [],
       }),
-    [peaks, filteredSpots, ferrata, alpine, showPeaks, showSpots, showFerrata, showAlpine],
+    [filteredSpots, ferrata, alpine, showSpots, showFerrata, showAlpine],
   );
 
   useEffect(() => {
     const liveMap = mapRef.current;
     if (!liveMap || !mapReady) return;
     try {
-      ensurePoiLayers(liveMap, poiFeatures, unitsRef.current);
+      ensurePoiLayers(liveMap, poiFeatures);
     } catch (error) {
       if (import.meta.env.DEV) console.error("Terrane POI layers", error);
     }
@@ -696,18 +674,6 @@ export default function MapGlobe({
           }
         }
 
-        const peakLabel = liveMap.queryRenderedFeatures(event.point, {
-          layers: [POI_PEAK_LABELS],
-        })[0];
-        const peakSlug = peakLabel?.properties?.slug as string | undefined;
-        const peakCoordinates = (
-          peakLabel?.geometry as { coordinates?: [number, number] } | undefined
-        )?.coordinates;
-        if (peakSlug) {
-          activateMarker("peak", peakSlug, peakCoordinates);
-          return;
-        }
-
         /* A click on empty ground clears the pending marker. */
         armedMarker = null;
       });
@@ -833,11 +799,6 @@ export default function MapGlobe({
         } catch (error) {
           console.error("Terrane map layers", error);
         }
-        try {
-          applyPoiPeakLabelUnits(liveMap, unitsRef.current);
-        } catch {
-          // Summit labels are optional; the map remains usable without them.
-        }
         setMapReady(true);
       });
 
@@ -872,7 +833,7 @@ export default function MapGlobe({
         stage?.removeAttribute("data-map");
       };
     }
-  }, [retryKey, peaks]);
+  }, [retryKey]);
 
   return (
     <div className="globe">

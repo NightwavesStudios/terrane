@@ -50,7 +50,7 @@ Show four facts, in this order, before the description:
 
 | Fact | Rule |
 | --- | --- |
-| Place type | Crag, bouldering area, via ferrata route, alpine objective or summit |
+| Place type | Crag, bouldering area, via ferrata route or alpine objective |
 | Country | The sourced country value; keep cross-border values |
 | Region | The named source region; `Not recorded` is allowed when honest |
 | Coordinates | Coordinates when mapped; a whole-degree point says it is a point, not a surveyed location. Do not invent an address |
@@ -136,13 +136,6 @@ The same anatomy applies to every place page:
 - **Alpine objective:** hero, elevation, prominence, range and location facts,
   About the objective, source/Wikipedia/directions actions, compact source
   footer. Name the documented first ascent only when the source states it.
-- **Peak:** hero with the activity and its source context, elevation,
-  prominence, range and coordinate facts, the activity basis (a publisher
-  roster objective or a source-stated route), About the peak when editorial copy
-  exists, map/source actions, compact source footer. Say “Peak bagging” when the
-  roster states no route; never present the roster as a route grade.
-- **Mountain range:** name, member peaks, map actions; no invented boundary or
-  access claim.
 - **Data page:** the scope of the catalogue, the source of each layer and the
   known gaps. No marketing copy.
 
@@ -172,12 +165,12 @@ The same anatomy applies to every place page:
 
 ## 9. Current implementation note
 
-The climbing place, via ferrata, alpine objective and peak pages use the same
+The climbing place, via ferrata and alpine objective pages use the same
 source/action treatment: a sourced image or mapped-location panel, a facts
 strip, an About section, actions, then a compact source footer. They no longer
 have their old provenance or access cards.
 
-The editorial gap is explicit: climbing, via ferrata, alpine and peak records
+The editorial gap is explicit: climbing, via ferrata and alpine records
 do not carry an editorial description, so they show a labelled source note
 until an editor writes a local guide. A page with a provenance tab is not
 finished, and a page with an unlabelled generated paragraph pretending to be

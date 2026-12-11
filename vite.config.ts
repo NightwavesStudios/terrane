@@ -167,7 +167,6 @@ export default defineConfig({
       output: {
         manualChunks(id) {
           if (id.includes("node_modules/maplibre-gl")) return "maplibre";
-          if (id.includes("/src/data/worldSummits")) return "world-summits";
           return undefined;
         },
       },
