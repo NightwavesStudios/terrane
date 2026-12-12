@@ -4,15 +4,15 @@ Generated: 2026-12-12
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **2,469**
-- Areas with a usable point: **2,463**
+- Directory areas seen: **2,499**
+- Areas with a usable point: **2,493**
 - Directory ids with a row: **223**
 - Rows added by this source: **221**
 - New rows that still carry a map point: **1**
 - Matched to an existing crag: **1**
-- Queue remaining: **67**
+- Queue remaining: **64**
 
-Last batch: 83, 30 pages in 1815s, 30 network and 0 cache.
+Last batch: 84, 30 pages in 1814s, 30 network and 0 cache.
 
 ## New map points per country
 
@@ -20,7 +20,7 @@ Last batch: 83, 30 pages in 1815s, 30 network and 0 cache.
 | --- | ---: | ---: | ---: | ---: |
 | Italy | 980 | 222 | 1 | 221 |
 | Germany | 789 | 0 | 0 | 0 |
-| United Kingdom | 626 | 1 | 0 | 0 |
+| United Kingdom | 656 | 1 | 0 | 0 |
 | Poland | 68 | 0 | 0 | 0 |
 
 ## Countries still thin
@@ -42,7 +42,7 @@ Last batch: 83, 30 pages in 1815s, 30 network and 0 cache.
 | Portugal | 121 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Australia | 94 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Finland | 83 | 0 | 0 | not reached: no International directory page harvested for this country yet |
-| United Kingdom | 83 | 0 | 626 | below the MP id share threshold; the next batch adds more areas |
+| United Kingdom | 83 | 0 | 656 | below the MP id share threshold; the next batch adds more areas |
 | Sweden | 71 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | New Zealand | 58 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Slovakia | 55 | 0 | 0 | not reached: no International directory page harvested for this country yet |
