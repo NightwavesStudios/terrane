@@ -267,7 +267,7 @@ export default function PlacesPage() {
             Climbing places<span className="display-italic">.</span>
           </>
         }
-        description="Climbing places by country and style."
+        description="By country and style."
         className="page-header--photo"
         aside={tabPhoto ? <SourcePhotoFigure photo={tabPhoto} /> : undefined}
       />

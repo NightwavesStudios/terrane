@@ -30,8 +30,9 @@ export default function SavedPage() {
 
       <div className="data-layout">
         <section className="data-card" aria-labelledby="saved-account-title">
-          <p className="eyebrow">Account needed</p>
-          <h2 id="saved-account-title">Saved lists need an account.</h2>
+          <p className="eyebrow" id="saved-account-title">
+            Account needed
+          </p>
           <p>
             {accountsAvailable
               ? "Saving a place adds it to a private list."

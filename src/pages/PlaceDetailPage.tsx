@@ -195,10 +195,7 @@ function climbingAbout(spot: ClimbingSpot): string {
   const where = spot.region
     ? `${spot.region.split(" › ")[0]}, ${spot.country}`
     : spot.country;
-  const styles = spot.disciplines.length
-    ? `Styles: ${spotDisciplineDetail(spot)}.`
-    : "No styles are recorded.";
-  return `A ${kind} in ${where}. ${styles}`;
+  return `A ${kind} in ${where}.`;
 }
 
 /**
