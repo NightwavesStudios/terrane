@@ -5,13 +5,22 @@
   ],
   "crawlDelaySeconds": 60,
   "queue": [
-    "108237682",
-    "107194388",
-    "107200113",
-    "107684537",
-    "108163721",
-    "108261671",
-    "106007121",
+    "106072618",
+    "106075516",
+    "115366169",
+    "107183457",
+    "202447021",
+    "106072607",
+    "106082570",
+    "106639325",
+    "107357107",
+    "106258654",
+    "107345396",
+    "107345454",
+    "107981687",
+    "108050580",
+    "109366139",
+    "123150092",
     "106681063",
     "106111770",
     "106166904",
@@ -479,6 +488,20 @@
       "level": 3,
       "areaType": "area",
       "fetchedAt": "2026-12-12T14:35:56.766Z",
+      "source": "network"
+    },
+    "106007121": {
+      "id": "106007121",
+      "name": "Wales",
+      "slug": "wales",
+      "lat": 52.5296,
+      "lon": -3.6694,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom",
+      "parentId": "106007071",
+      "level": 2,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T17:38:45.346Z",
       "source": "network"
     },
     "106007452": {
@@ -1769,6 +1792,20 @@
       "fetchedAt": "2026-12-12T08:29:45.820Z",
       "source": "network"
     },
+    "106055071": {
+      "id": "106055071",
+      "name": "Eryri National Park",
+      "slug": "eryri-national-park",
+      "lat": 53.07428,
+      "lon": -4.02097,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Wales",
+      "parentId": "106007121",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T17:39:45.657Z",
+      "source": "network"
+    },
     "106059632": {
       "id": "106059632",
       "name": "Kesselwand",
@@ -2327,6 +2364,76 @@
       "level": 5,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T11:09:02.161Z",
+      "source": "network"
+    },
+    "106072604": {
+      "id": "106072604",
+      "name": "Llanberis Pass",
+      "slug": "llanberis-pass",
+      "lat": 53.09341,
+      "lon": -4.06199,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Wales › Eryri National Park",
+      "parentId": "106055071",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T17:40:45.998Z",
+      "source": "network"
+    },
+    "106072610": {
+      "id": "106072610",
+      "name": "North Side",
+      "slug": "north-side",
+      "lat": 53.08893,
+      "lon": -4.04594,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Wales › Eryri National Park › Llanberis Pass",
+      "parentId": "106072604",
+      "level": 5,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T17:41:46.425Z",
+      "source": "network"
+    },
+    "106072614": {
+      "id": "106072614",
+      "name": "South Side",
+      "slug": "south-side",
+      "lat": 53.09795,
+      "lon": -4.07675,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Wales › Eryri National Park › Llanberis Pass",
+      "parentId": "106072604",
+      "level": 5,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T17:45:48.527Z",
+      "source": "network"
+    },
+    "106072683": {
+      "id": "106072683",
+      "name": "Dinas Cromlech",
+      "slug": "dinas-cromlech",
+      "lat": 53.09185,
+      "lon": -4.04788,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Wales › Eryri National Park › Llanberis Pass › North Side",
+      "parentId": "106072610",
+      "level": 6,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:42:47.416Z",
+      "source": "network"
+    },
+    "106075519": {
+      "id": "106075519",
+      "name": "Carreg Wastad",
+      "slug": "carreg-wastad",
+      "lat": 53.08893,
+      "lon": -4.04594,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Wales › Eryri National Park › Llanberis Pass › North Side",
+      "parentId": "106072610",
+      "level": 6,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:43:47.756Z",
       "source": "network"
     },
     "106078442": {
@@ -9077,6 +9184,62 @@
       "fetchedAt": "2026-12-12T13:56:11.867Z",
       "source": "network"
     },
+    "107194388": {
+      "id": "107194388",
+      "name": "Lancashire",
+      "slug": "lancashire",
+      "lat": 53.599,
+      "lon": -2.5159,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England",
+      "parentId": "106007095",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T17:19:34.932Z",
+      "source": "network"
+    },
+    "107194391": {
+      "id": "107194391",
+      "name": "Carnforth Area",
+      "slug": "carnforth-area",
+      "lat": 54.1636,
+      "lon": -2.8077,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Lancashire",
+      "parentId": "107194388",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T17:20:35.376Z",
+      "source": "network"
+    },
+    "107194439": {
+      "id": "107194439",
+      "name": "Trowbarrow",
+      "slug": "trowbarrow",
+      "lat": 54.1751,
+      "lon": -2.797,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Lancashire › Carnforth Area",
+      "parentId": "107194391",
+      "level": 5,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T17:21:36.266Z",
+      "source": "network"
+    },
+    "107194442": {
+      "id": "107194442",
+      "name": "Assegai Wall",
+      "slug": "assegai-wall",
+      "lat": 54.1751,
+      "lon": -2.797,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Lancashire › Carnforth Area › Trowbarrow",
+      "parentId": "107194439",
+      "level": 6,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:22:37.136Z",
+      "source": "network"
+    },
     "107197159": {
       "id": "107197159",
       "name": "Trifels",
@@ -9117,6 +9280,34 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T00:54:41.024Z",
+      "source": "network"
+    },
+    "107200113": {
+      "id": "107200113",
+      "name": "Cheshire Sandstone",
+      "slug": "cheshire-sandstone",
+      "lat": 53.2735,
+      "lon": -2.7635,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England",
+      "parentId": "106007095",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T17:23:37.484Z",
+      "source": "network"
+    },
+    "107200132": {
+      "id": "107200132",
+      "name": "Helsby",
+      "slug": "helsby",
+      "lat": 53.2733,
+      "lon": -2.7639,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Cheshire Sandstone",
+      "parentId": "107200113",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:24:38.379Z",
       "source": "network"
     },
     "107201503": {
@@ -10127,6 +10318,20 @@
       "fetchedAt": "2026-12-12T10:13:15.447Z",
       "source": "network"
     },
+    "107345798": {
+      "id": "107345798",
+      "name": "Clogwyn y Grochan",
+      "slug": "clogwyn-y-grochan",
+      "lat": 53.0929,
+      "lon": -4.0559,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Wales › Eryri National Park › Llanberis Pass › North Side",
+      "parentId": "106072610",
+      "level": 6,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:44:48.177Z",
+      "source": "network"
+    },
     "107346765": {
       "id": "107346765",
       "name": "Pule Hill",
@@ -10209,6 +10414,20 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T14:20:19.774Z",
+      "source": "network"
+    },
+    "107357003": {
+      "id": "107357003",
+      "name": "Frodsham",
+      "slug": "frodsham",
+      "lat": 53.2756,
+      "lon": -2.7386,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Cheshire Sandstone",
+      "parentId": "107200113",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:25:38.719Z",
       "source": "network"
     },
     "107357051": {
@@ -12057,6 +12276,20 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-11T16:23:56.448Z",
+      "source": "network"
+    },
+    "107684537": {
+      "id": "107684537",
+      "name": "Pleasley Vale",
+      "slug": "pleasley-vale",
+      "lat": 53.1811,
+      "lon": -1.21189,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England",
+      "parentId": "106007095",
+      "level": 3,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:26:39.114Z",
       "source": "network"
     },
     "107687192": {
@@ -14075,6 +14308,48 @@
       "fetchedAt": "2026-12-11T17:14:28.882Z",
       "source": "network"
     },
+    "108163721": {
+      "id": "108163721",
+      "name": "Shropshire",
+      "slug": "shropshire",
+      "lat": 52.708,
+      "lon": -2.7631,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England",
+      "parentId": "106007095",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T17:27:39.454Z",
+      "source": "network"
+    },
+    "108163724": {
+      "id": "108163724",
+      "name": "Nesscliffe",
+      "slug": "nesscliffe",
+      "lat": 52.768,
+      "lon": -2.9139,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Shropshire",
+      "parentId": "108163721",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T17:28:39.807Z",
+      "source": "network"
+    },
+    "108163729": {
+      "id": "108163729",
+      "name": "Main Wall Area",
+      "slug": "main-wall-area",
+      "lat": 52.7685,
+      "lon": -2.9142,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Shropshire › Nesscliffe",
+      "parentId": "108163724",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:29:40.647Z",
+      "source": "network"
+    },
     "108178745": {
       "id": "108178745",
       "name": "Schwarze Saeulen",
@@ -14733,6 +15008,20 @@
       "fetchedAt": "2026-12-12T16:04:40.045Z",
       "source": "network"
     },
+    "108237682": {
+      "id": "108237682",
+      "name": "Ban-y-Gor Rocks",
+      "slug": "ban-y-gor-rocks",
+      "lat": 51.6691,
+      "lon": -2.6626,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Wye Valley",
+      "parentId": "107183058",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T17:16:33.728Z",
+      "source": "network"
+    },
     "108237713": {
       "id": "108237713",
       "name": "Brand",
@@ -14829,6 +15118,34 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-11T16:02:46.064Z",
+      "source": "network"
+    },
+    "108261671": {
+      "id": "108261671",
+      "name": "Lake District Hikes",
+      "slug": "lake-district-hikes",
+      "lat": 54.47164,
+      "lon": -3.12976,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England",
+      "parentId": "106007095",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T17:30:41.081Z",
+      "source": "network"
+    },
+    "108261676": {
+      "id": "108261676",
+      "name": "Helvellyn Mountain",
+      "slug": "helvellyn-mountain",
+      "lat": 54.52679,
+      "lon": -3.01766,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Lake District Hikes",
+      "parentId": "108261671",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:31:41.643Z",
       "source": "network"
     },
     "108274002": {
@@ -16189,6 +16506,20 @@
       "fetchedAt": "2026-12-12T02:25:57.595Z",
       "source": "network"
     },
+    "108965185": {
+      "id": "108965185",
+      "name": "Crawl Area",
+      "slug": "crawl-area",
+      "lat": 51.66934,
+      "lon": -2.66172,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Wye Valley › Ban-y-Gor Rocks",
+      "parentId": "108237682",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:17:34.196Z",
+      "source": "network"
+    },
     "108968327": {
       "id": "108968327",
       "name": "Cuillin Hills",
@@ -16201,6 +16532,20 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T06:44:08.330Z",
+      "source": "network"
+    },
+    "108976564": {
+      "id": "108976564",
+      "name": "The Main Wall",
+      "slug": "the-main-wall",
+      "lat": 51.67031,
+      "lon": -2.65904,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Wye Valley › Ban-y-Gor Rocks",
+      "parentId": "108237682",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:18:34.559Z",
       "source": "network"
     },
     "108991578": {
@@ -17113,6 +17458,20 @@
       "fetchedAt": "2026-12-11T22:18:40.017Z",
       "source": "network"
     },
+    "109439159": {
+      "id": "109439159",
+      "name": "Causey Pike from Newlands Valley",
+      "slug": "causey-pike-from-newlands-valley",
+      "lat": 54.47164,
+      "lon": -3.12976,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Lake District Hikes",
+      "parentId": "108261671",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:32:42.026Z",
+      "source": "network"
+    },
     "109453253": {
       "id": "109453253",
       "name": "Moiazza Group",
@@ -17153,6 +17512,20 @@
       "level": 4,
       "areaType": "area",
       "fetchedAt": "2026-12-10T20:57:11.713Z",
+      "source": "network"
+    },
+    "109465034": {
+      "id": "109465034",
+      "name": "Blencathra Mt",
+      "slug": "blencathra-mt",
+      "lat": 54.47164,
+      "lon": -3.12976,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Lake District Hikes",
+      "parentId": "108261671",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:33:42.730Z",
       "source": "network"
     },
     "109469189": {
@@ -17321,6 +17694,20 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-11T02:20:17.291Z",
+      "source": "network"
+    },
+    "109644044": {
+      "id": "109644044",
+      "name": "Haweswater Valley",
+      "slug": "haweswater-valley",
+      "lat": 54.40455,
+      "lon": -2.44311,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Lake District Hikes",
+      "parentId": "108261671",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:34:43.229Z",
       "source": "network"
     },
     "109647501": {
@@ -19479,6 +19866,20 @@
       "fetchedAt": "2026-12-11T23:00:08.807Z",
       "source": "network"
     },
+    "111612814": {
+      "id": "111612814",
+      "name": "Mt Robinson",
+      "slug": "mt-robinson",
+      "lat": 54.54041,
+      "lon": -3.23447,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Lake District Hikes",
+      "parentId": "108261671",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:35:43.647Z",
+      "source": "network"
+    },
     "111648173": {
       "id": "111648173",
       "name": "Buehlertal",
@@ -19589,6 +19990,20 @@
       "level": 2,
       "areaType": "area",
       "fetchedAt": "2026-12-12T00:04:57.048Z",
+      "source": "network"
+    },
+    "111718554": {
+      "id": "111718554",
+      "name": "Catbells Mountain .",
+      "slug": "catbells-mountain",
+      "lat": 54.55445,
+      "lon": -3.17619,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Lake District Hikes",
+      "parentId": "108261671",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:36:44.595Z",
       "source": "network"
     },
     "111737009": {
@@ -19827,6 +20242,20 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-11T23:19:18.061Z",
+      "source": "network"
+    },
+    "111858509": {
+      "id": "111858509",
+      "name": "Martindale Valley",
+      "slug": "martindale-valley",
+      "lat": 54.56551,
+      "lon": -2.85845,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › Lake District Hikes",
+      "parentId": "108261671",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T17:37:44.967Z",
       "source": "network"
     },
     "111879398": {
@@ -37899,6 +38328,24 @@
         "United Kingdom"
       ],
       "queueRemaining": 54
+    },
+    {
+      "number": 88,
+      "roots": [
+        "106660030"
+      ],
+      "startedAt": "2026-12-12T17:16:33.260Z",
+      "finishedAt": "2026-12-12T17:46:48.552Z",
+      "durationSeconds": 1815,
+      "pagesProcessed": 30,
+      "networkFetches": 30,
+      "cacheHits": 0,
+      "failures": 0,
+      "areasWithFacts": 30,
+      "countriesTouched": [
+        "United Kingdom"
+      ],
+      "queueRemaining": 63
     }
   ],
   "robots": {
