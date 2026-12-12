@@ -4,15 +4,15 @@ Generated: 2026-12-12
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **2,919**
-- Areas with a usable point: **2,912**
+- Directory areas seen: **2,949**
+- Areas with a usable point: **2,942**
 - Directory ids with a row: **223**
 - Rows added by this source: **221**
 - New rows that still carry a map point: **1**
 - Matched to an existing crag: **1**
-- Queue remaining: **109**
+- Queue remaining: **82**
 
-Last batch: 98, 30 pages in 1815s, 30 network and 0 cache.
+Last batch: 99, 30 pages in 1821s, 30 network and 0 cache.
 
 ## New map points per country
 
@@ -21,7 +21,7 @@ Last batch: 98, 30 pages in 1815s, 30 network and 0 cache.
 | Italy | 980 | 222 | 1 | 221 |
 | United Kingdom | 914 | 1 | 0 | 0 |
 | Germany | 789 | 0 | 0 | 0 |
-| Spain | 161 | 0 | 0 | 0 |
+| Spain | 191 | 0 | 0 | 0 |
 | Poland | 68 | 0 | 0 | 0 |
 
 ## Countries still thin
@@ -38,7 +38,7 @@ Last batch: 98, 30 pages in 1815s, 30 network and 0 cache.
 | Austria | 497 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | South Africa | 482 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Norway | 298 | 0 | 0 | not reached: no International directory page harvested for this country yet |
-| Spain | 233 | 0 | 161 | below the MP id share threshold; the next batch adds more areas |
+| Spain | 233 | 0 | 191 | below the MP id share threshold; the next batch adds more areas |
 | Greece | 155 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Portugal | 121 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Australia | 94 | 0 | 0 | not reached: no International directory page harvested for this country yet |
