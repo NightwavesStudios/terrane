@@ -2,27 +2,28 @@
   "generatedAt": "2026-12-12",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 2739,
-  "directoryAreas": 2733,
-  "queueRemaining": 48,
-  "batchesSoFar": 92,
+  "areasSeen": 2769,
+  "directoryAreas": 2762,
+  "queueRemaining": 88,
+  "batchesSoFar": 93,
   "lastBatch": {
-    "number": 92,
+    "number": 93,
     "roots": [
       "106660030"
     ],
-    "startedAt": "2026-12-12T19:25:59.048Z",
-    "finishedAt": "2026-12-12T19:56:15.920Z",
-    "durationSeconds": 1817,
+    "startedAt": "2026-12-12T19:58:18.820Z",
+    "finishedAt": "2026-12-12T20:28:39.265Z",
+    "durationSeconds": 1820,
     "pagesProcessed": 30,
     "networkFetches": 30,
     "cacheHits": 0,
     "failures": 0,
-    "areasWithFacts": 30,
+    "areasWithFacts": 29,
     "countriesTouched": [
+      "Spain",
       "United Kingdom"
     ],
-    "queueRemaining": 48
+    "queueRemaining": 88
   },
   "coverage": {
     "directoryIdsWithRow": 223,
@@ -44,7 +45,7 @@
     },
     {
       "country": "United Kingdom",
-      "directoryAreas": 896,
+      "directoryAreas": 914,
       "rows": 1,
       "mapPoints": 0,
       "added": 0
@@ -59,6 +60,13 @@
     {
       "country": "Poland",
       "directoryAreas": 68,
+      "rows": 0,
+      "mapPoints": 0,
+      "added": 0
+    },
+    {
+      "country": "Spain",
+      "directoryAreas": 11,
       "rows": 0,
       "mapPoints": 0,
       "added": 0
@@ -171,9 +179,9 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 233,
       "mpIdShare": 0,
-      "harvestedAreas": 0,
+      "harvestedAreas": 11,
       "rowsNow": 233,
-      "reason": "not reached: no International directory page harvested for this country yet"
+      "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
       "country": "Greece",
@@ -221,7 +229,7 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 83,
       "mpIdShare": 0,
-      "harvestedAreas": 896,
+      "harvestedAreas": 914,
       "rowsNow": 83,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
