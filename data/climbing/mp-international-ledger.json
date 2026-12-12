@@ -5,17 +5,25 @@
   ],
   "crawlDelaySeconds": 60,
   "queue": [
-    "200397592",
-    "200397652",
-    "202433850",
-    "202440887",
-    "108020723",
-    "109062006",
-    "111092173",
-    "202439902",
-    "202453466",
-    "203848335",
-    "106007095",
+    "106689591",
+    "106689596",
+    "106689603",
+    "106689610",
+    "106689615",
+    "106689623",
+    "106690722",
+    "106697173",
+    "106007101",
+    "106007104",
+    "106007108",
+    "106007111",
+    "106007117",
+    "107183058",
+    "107194388",
+    "107200113",
+    "107684537",
+    "108163721",
+    "108261671",
     "106007121",
     "106681063",
     "106111770",
@@ -61,7 +69,9 @@
     "202342293",
     "124689570",
     "113530720",
-    "202860969"
+    "202860969",
+    "203362094",
+    "202453466"
   ],
   "visited": {
     "105967155": {
@@ -384,6 +394,34 @@
       "level": 3,
       "areaType": "area",
       "fetchedAt": "2026-12-12T06:09:11.225Z",
+      "source": "network"
+    },
+    "106007095": {
+      "id": "106007095",
+      "name": "England",
+      "slug": "england",
+      "lat": 52.3756,
+      "lon": -1.1426,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom",
+      "parentId": "106007071",
+      "level": 2,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T07:26:02.520Z",
+      "source": "network"
+    },
+    "106007098": {
+      "id": "106007098",
+      "name": "South East",
+      "slug": "south-east",
+      "lat": 51.119,
+      "lon": 0.1978,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England",
+      "parentId": "106007095",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T07:27:02.870Z",
       "source": "network"
     },
     "106007452": {
@@ -3072,6 +3110,76 @@
       "level": 3,
       "areaType": "crag",
       "fetchedAt": "2026-12-11T12:31:13.412Z",
+      "source": "network"
+    },
+    "106689553": {
+      "id": "106689553",
+      "name": "Stone Farm Rocks",
+      "slug": "stone-farm-rocks",
+      "lat": 51.0956,
+      "lon": -0.0264,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › South East",
+      "parentId": "106007098",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T07:28:03.260Z",
+      "source": "network"
+    },
+    "106689566": {
+      "id": "106689566",
+      "name": "Moss Wall",
+      "slug": "moss-wall",
+      "lat": 51.0956,
+      "lon": -0.0264,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › South East › Stone Farm Rocks",
+      "parentId": "106689553",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:29:03.645Z",
+      "source": "network"
+    },
+    "106689572": {
+      "id": "106689572",
+      "name": "Kneeling Boulder",
+      "slug": "kneeling-boulder",
+      "lat": 51.0956,
+      "lon": -0.0264,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › South East › Stone Farm Rocks",
+      "parentId": "106689553",
+      "level": 5,
+      "areaType": "boulder_area",
+      "fetchedAt": "2026-12-12T07:30:04.141Z",
+      "source": "network"
+    },
+    "106689577": {
+      "id": "106689577",
+      "name": "Cat Wall",
+      "slug": "cat-wall",
+      "lat": 51.0956,
+      "lon": -0.0264,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › South East › Stone Farm Rocks",
+      "parentId": "106689553",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:31:04.922Z",
+      "source": "network"
+    },
+    "106689583": {
+      "id": "106689583",
+      "name": "Pine Buttress",
+      "slug": "pine-buttress",
+      "lat": 51.0956,
+      "lon": -0.0264,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › England › South East › Stone Farm Rocks",
+      "parentId": "106689553",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:32:05.597Z",
       "source": "network"
     },
     "106747462": {
@@ -7400,6 +7508,34 @@
       "fetchedAt": "2026-12-10T19:48:02.814Z",
       "source": "network"
     },
+    "108020723": {
+      "id": "108020723",
+      "name": "Scottish Winter",
+      "slug": "scottish-winter",
+      "lat": 57.11239,
+      "lon": -4.6912,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland",
+      "parentId": "106007074",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T07:08:29.278Z",
+      "source": "network"
+    },
+    "108020744": {
+      "id": "108020744",
+      "name": "Ben Nevis",
+      "slug": "ben-nevis",
+      "lat": 56.8047,
+      "lon": -5.0032,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Scottish Winter",
+      "parentId": "108020723",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:09:29.635Z",
+      "source": "network"
+    },
     "108045198": {
       "id": "108045198",
       "name": "Hohe Reute",
@@ -9878,6 +10014,34 @@
       "fetchedAt": "2026-12-12T04:21:29.394Z",
       "source": "network"
     },
+    "109062006": {
+      "id": "109062006",
+      "name": "Isle of Mull",
+      "slug": "isle-of-mull",
+      "lat": 56.43668,
+      "lon": -5.9244,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland",
+      "parentId": "106007074",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T07:10:29.985Z",
+      "source": "network"
+    },
+    "109066129": {
+      "id": "109066129",
+      "name": "Erraid",
+      "slug": "erraid",
+      "lat": 56.28875,
+      "lon": -6.3735,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Isle of Mull",
+      "parentId": "109062006",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T07:11:30.391Z",
+      "source": "network"
+    },
     "109085310": {
       "id": "109085310",
       "name": "Wachberg und Hainbronner Pfeiler",
@@ -11698,6 +11862,48 @@
       "fetchedAt": "2026-12-11T23:40:43.561Z",
       "source": "network"
     },
+    "110728455": {
+      "id": "110728455",
+      "name": "The Pink Wall",
+      "slug": "the-pink-wall",
+      "lat": 56.29097,
+      "lon": -6.37477,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Isle of Mull › Erraid",
+      "parentId": "109066129",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:12:30.717Z",
+      "source": "network"
+    },
+    "110728621": {
+      "id": "110728621",
+      "name": "Lower Tier",
+      "slug": "lower-tier",
+      "lat": 56.28738,
+      "lon": -6.37304,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Isle of Mull › Erraid",
+      "parentId": "109066129",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:13:34.007Z",
+      "source": "network"
+    },
+    "110731665": {
+      "id": "110731665",
+      "name": "Upper Tier",
+      "slug": "upper-tier",
+      "lat": 56.28791,
+      "lon": -6.37268,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Isle of Mull › Erraid",
+      "parentId": "109066129",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:14:34.360Z",
+      "source": "network"
+    },
     "110732117": {
       "id": "110732117",
       "name": "Lower Sector",
@@ -12438,6 +12644,34 @@
       "level": 5,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T06:23:17.371Z",
+      "source": "network"
+    },
+    "111092173": {
+      "id": "111092173",
+      "name": "Easter Ross",
+      "slug": "easter-ross",
+      "lat": 57.62702,
+      "lon": -4.71522,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland",
+      "parentId": "106007074",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T07:18:35.860Z",
+      "source": "network"
+    },
+    "111092209": {
+      "id": "111092209",
+      "name": "Creag Ghlas",
+      "slug": "creag-ghlas",
+      "lat": 57.54799,
+      "lon": -4.93575,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Easter Ross",
+      "parentId": "111092173",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:19:36.299Z",
       "source": "network"
     },
     "111094982": {
@@ -15798,6 +16032,48 @@
       "level": 5,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T05:48:04.494Z",
+      "source": "network"
+    },
+    "114421192": {
+      "id": "114421192",
+      "name": "Air Raid Wall",
+      "slug": "air-raid-wall",
+      "lat": 56.2901,
+      "lon": -6.3855,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Isle of Mull › Erraid",
+      "parentId": "109066129",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:15:34.706Z",
+      "source": "network"
+    },
+    "114421227": {
+      "id": "114421227",
+      "name": "Mull",
+      "slug": "mull",
+      "lat": 56.46658,
+      "lon": -6.03044,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Isle of Mull",
+      "parentId": "109062006",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T07:16:35.110Z",
+      "source": "network"
+    },
+    "114421239": {
+      "id": "114421239",
+      "name": "Eilean a' Ghearrain",
+      "slug": "eilean-a-ghearrain",
+      "lat": 56.30706,
+      "lon": -6.37161,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Isle of Mull › Mull",
+      "parentId": "114421227",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:17:35.499Z",
       "source": "network"
     },
     "114429473": {
@@ -25096,6 +25372,48 @@
       "fetchedAt": "2026-12-11T12:00:44.426Z",
       "source": "network"
     },
+    "200397592": {
+      "id": "200397592",
+      "name": "Brochel",
+      "slug": "brochel",
+      "lat": 57.44256,
+      "lon": -6.02921,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Isle of Skye › Isle of Raasay",
+      "parentId": "125800267",
+      "level": 5,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T07:02:26.723Z",
+      "source": "network"
+    },
+    "200397597": {
+      "id": "200397597",
+      "name": "Deep Water Solo",
+      "slug": "deep-water-solo",
+      "lat": 57.44492,
+      "lon": -6.01651,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Isle of Skye › Isle of Raasay › Brochel",
+      "parentId": "200397592",
+      "level": 6,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:03:27.028Z",
+      "source": "network"
+    },
+    "200397652": {
+      "id": "200397652",
+      "name": "Oskaig Headland",
+      "slug": "oskaig-headland",
+      "lat": 57.36675,
+      "lon": -6.08478,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Isle of Skye › Isle of Raasay",
+      "parentId": "125800267",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:04:27.517Z",
+      "source": "network"
+    },
     "200397709": {
       "id": "200397709",
       "name": "Little Diabeg",
@@ -26594,6 +26912,34 @@
       "fetchedAt": "2026-12-12T04:04:12.645Z",
       "source": "network"
     },
+    "202433850": {
+      "id": "202433850",
+      "name": "Kyleakin",
+      "slug": "kyleakin",
+      "lat": 57.2725,
+      "lon": -5.74484,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Isle of Skye",
+      "parentId": "106644207",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T07:05:27.912Z",
+      "source": "network"
+    },
+    "202433895": {
+      "id": "202433895",
+      "name": "Totem Pole",
+      "slug": "totem-pole",
+      "lat": 57.26581,
+      "lon": -5.75297,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Isle of Skye › Kyleakin",
+      "parentId": "202433850",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:06:28.458Z",
+      "source": "network"
+    },
     "202439332": {
       "id": "202439332",
       "name": "Ocean-Going Cliff",
@@ -26620,6 +26966,48 @@
       "level": 6,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T06:59:13.978Z",
+      "source": "network"
+    },
+    "202439902": {
+      "id": "202439902",
+      "name": "Aberdeenshire",
+      "slug": "aberdeenshire",
+      "lat": 57.6612,
+      "lon": -2.51902,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland",
+      "parentId": "106007074",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-12T07:20:37.118Z",
+      "source": "network"
+    },
+    "202439928": {
+      "id": "202439928",
+      "name": "Logie Head",
+      "slug": "logie-head",
+      "lat": 57.69998,
+      "lon": -2.7931,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Aberdeenshire",
+      "parentId": "202439902",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:21:37.919Z",
+      "source": "network"
+    },
+    "202440887": {
+      "id": "202440887",
+      "name": "Neist Point",
+      "slug": "neist-point",
+      "lat": 57.4296,
+      "lon": -6.77941,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland › Isle of Skye",
+      "parentId": "106644207",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:07:28.821Z",
       "source": "network"
     },
     "202496519": {
@@ -28148,6 +28536,20 @@
       "fetchedAt": "2026-12-10T21:39:52.686Z",
       "source": "network"
     },
+    "203848335": {
+      "id": "203848335",
+      "name": "Sgurr a' Chaorachain aka Applecross",
+      "slug": "sgurr-a-chaorachain-aka-applecross",
+      "lat": 57.41018,
+      "lon": -5.67121,
+      "country": "United Kingdom",
+      "region": "International › Europe › United Kingdom › Scotland",
+      "parentId": "106007074",
+      "level": 3,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-12T07:25:02.092Z",
+      "source": "network"
+    },
     "203874348": {
       "id": "203874348",
       "name": "La Confesion",
@@ -28368,9 +28770,17 @@
       "at": "2026-12-10T23:12:21.296Z",
       "reason": "The operation was aborted due to timeout"
     },
+    "202453466": {
+      "at": "2026-12-12T07:24:01.181Z",
+      "reason": "HTTP 500"
+    },
     "202860969": {
       "at": "2026-12-11T00:59:17.977Z",
       "reason": "HTTP 503"
+    },
+    "203362094": {
+      "at": "2026-12-12T07:22:38.087Z",
+      "reason": "HTTP 500"
     }
   },
   "batches": [
@@ -29600,6 +30010,24 @@
         "United Kingdom"
       ],
       "queueRemaining": 57
+    },
+    {
+      "number": 69,
+      "roots": [
+        "106660030"
+      ],
+      "startedAt": "2026-12-12T07:02:26.305Z",
+      "finishedAt": "2026-12-12T07:33:05.628Z",
+      "durationSeconds": 1839,
+      "pagesProcessed": 30,
+      "networkFetches": 28,
+      "cacheHits": 0,
+      "failures": 2,
+      "areasWithFacts": 28,
+      "countriesTouched": [
+        "United Kingdom"
+      ],
+      "queueRemaining": 67
     }
   ],
   "robots": {
