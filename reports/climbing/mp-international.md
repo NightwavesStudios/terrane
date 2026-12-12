@@ -4,15 +4,15 @@ Generated: 2026-12-12
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **1,871**
-- Areas with a usable point: **1,865**
+- Directory areas seen: **1,901**
+- Areas with a usable point: **1,895**
 - Directory ids with a row: **222**
 - Rows added by this source: **221**
 - New rows that still carry a map point: **1**
 - Matched to an existing crag: **1**
 - Queue remaining: **64**
 
-Last batch: 63, 30 pages in 1817s, 30 network and 0 cache.
+Last batch: 64, 30 pages in 1813s, 30 network and 0 cache.
 
 ## New map points per country
 
@@ -21,7 +21,7 @@ Last batch: 63, 30 pages in 1817s, 30 network and 0 cache.
 | Italy | 980 | 222 | 1 | 221 |
 | Germany | 789 | 0 | 0 | 0 |
 | Poland | 68 | 0 | 0 | 0 |
-| United Kingdom | 28 | 0 | 0 | 0 |
+| United Kingdom | 58 | 0 | 0 | 0 |
 
 ## Countries still thin
 
@@ -42,7 +42,7 @@ Last batch: 63, 30 pages in 1817s, 30 network and 0 cache.
 | Portugal | 121 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Australia | 94 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Finland | 83 | 0 | 0 | not reached: no International directory page harvested for this country yet |
-| United Kingdom | 83 | 0 | 28 | below the MP id share threshold; the next batch adds more areas |
+| United Kingdom | 83 | 0 | 58 | below the MP id share threshold; the next batch adds more areas |
 | Sweden | 71 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | New Zealand | 58 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Slovakia | 55 | 0 | 0 | not reached: no International directory page harvested for this country yet |
