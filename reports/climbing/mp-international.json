@@ -2,27 +2,28 @@
   "generatedAt": "2026-12-12",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 1841,
-  "directoryAreas": 1836,
-  "queueRemaining": 46,
-  "batchesSoFar": 62,
+  "areasSeen": 1871,
+  "directoryAreas": 1865,
+  "queueRemaining": 64,
+  "batchesSoFar": 63,
   "lastBatch": {
-    "number": 62,
+    "number": 63,
     "roots": [
       "106660030"
     ],
-    "startedAt": "2026-12-12T03:14:29.923Z",
-    "finishedAt": "2026-12-12T03:44:45.511Z",
-    "durationSeconds": 1816,
+    "startedAt": "2026-12-12T03:47:02.935Z",
+    "finishedAt": "2026-12-12T04:17:19.986Z",
+    "durationSeconds": 1817,
     "pagesProcessed": 30,
     "networkFetches": 30,
     "cacheHits": 0,
     "failures": 0,
-    "areasWithFacts": 30,
+    "areasWithFacts": 29,
     "countriesTouched": [
-      "Germany"
+      "Germany",
+      "United Kingdom"
     ],
-    "queueRemaining": 46
+    "queueRemaining": 64
   },
   "coverage": {
     "directoryIdsWithRow": 222,
@@ -44,7 +45,7 @@
     },
     {
       "country": "Germany",
-      "directoryAreas": 788,
+      "directoryAreas": 789,
       "rows": 0,
       "mapPoints": 0,
       "added": 0
@@ -52,6 +53,13 @@
     {
       "country": "Poland",
       "directoryAreas": 68,
+      "rows": 0,
+      "mapPoints": 0,
+      "added": 0
+    },
+    {
+      "country": "United Kingdom",
+      "directoryAreas": 28,
       "rows": 0,
       "mapPoints": 0,
       "added": 0
@@ -74,7 +82,7 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 1494,
       "mpIdShare": 0,
-      "harvestedAreas": 788,
+      "harvestedAreas": 789,
       "rowsNow": 1494,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
@@ -214,9 +222,9 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 83,
       "mpIdShare": 0,
-      "harvestedAreas": 0,
+      "harvestedAreas": 28,
       "rowsNow": 83,
-      "reason": "not reached: no International directory page harvested for this country yet"
+      "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
       "country": "Sweden",
