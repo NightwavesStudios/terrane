@@ -195,7 +195,7 @@ function AlpineRecord({
             </a>
           ) : null}
           <Link to="/explore?category=climbing" className="button">
-            See climbing on the globe
+            Show on the globe
           </Link>
         </div>
         <p className="page-footnote">

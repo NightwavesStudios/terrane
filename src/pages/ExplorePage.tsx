@@ -57,8 +57,7 @@ const LAYER_GROUPS: readonly LayerGroup[] = [
   {
     id: "climbing",
     label: "Climbing",
-    summary:
-      "Crags, bouldering areas, single-pitch and multi-pitch climbing, ice, via ferrata and alpine objectives.",
+    summary: "Crags, bouldering, roped climbing, ice, via ferrata and alpine.",
     color: "#e39b73",
   },
 ];
@@ -81,18 +80,17 @@ const CLIMBING_DISCIPLINES: readonly ClimbingDiscipline[] = [
   {
     id: "single-pitch-climbing",
     label: "Single-Pitched Climbing",
-    summary:
-      "Roped climbs that finish at one anchor, including sport, trad and top-rope records.",
+    summary: "Roped climbs that finish at one anchor.",
   },
   {
     id: "multi-pitch-climbing",
     label: "Multi-Pitch Climbing",
-    summary: "Roped climbs with more than one pitch, including big-wall and aid routes.",
+    summary: "Roped climbs with more than one pitch.",
   },
   {
     id: "ice-climbing",
     label: "Ice",
-    summary: "Waterfall ice, frozen seepage and mixed rock-and-ice climbs.",
+    summary: "Waterfall ice and mixed rock-and-ice climbs.",
   },
   {
     id: "via-ferrata",
@@ -165,8 +163,7 @@ function ClimbingMarkerLegend() {
         </li>
       </ul>
       <p className="climbing-legend__note">
-        A place with more than one discipline is one marker in shades of the
-        climbing colour.
+        A place with more than one discipline is one marker in shades.
       </p>
     </div>
   );
@@ -221,7 +218,7 @@ export default function ExplorePage() {
       .then(setSpots)
       .catch(() => {
         setSpots(NO_SPOTS);
-        setSpotsError("The climbing area layer could not be loaded.");
+        setSpotsError("The climbing places layer did not load.");
       })
       .finally(() => setSpotsLoading(false));
   }, []);
@@ -413,7 +410,7 @@ export default function ExplorePage() {
           aria-label={
             location ? "Update my current location" : "Show my current location"
           }
-          title="Use this browser's location for this session only"
+          title="For this session only"
         >
           <Icon name="compass" size={15} />
           <span className="search-open-label">
@@ -590,7 +587,7 @@ export default function ExplorePage() {
                     })}
                     <ClimbingMarkerLegend />
                     <p className="globe-category__note">
-                      Counts are map points. The Map data only badge marks
+                      Counts are map points. The Map data only badge means
                       OpenStreetMap data with no access check.
                     </p>
                   </div>

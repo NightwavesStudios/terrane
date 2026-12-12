@@ -25,7 +25,7 @@ export default function DataPage() {
             Data &amp; <span className="display-italic">sources.</span>
           </>
         }
-        description="Where every climbing place, height and coordinate came from."
+        description="Where the data comes from."
       />
 
       <div className="data-layout">
@@ -33,10 +33,6 @@ export default function DataPage() {
           <p className="eyebrow">Catalogue</p>
           <h2 id="catalogue-overview">One kind of place.</h2>
           <DoabilityBanner />
-          <p className="page-footnote">
-            The counts describe the published catalogue. Every record is checked
-            against an exact source page before it is published.
-          </p>
           <table className="source-table">
             <thead>
               <tr>
@@ -67,10 +63,9 @@ export default function DataPage() {
           <p className="eyebrow">Evidence</p>
           <h2>Every place has a source page.</h2>
           <p>
-            Each record is checked against one exact page: a government or
-            land-manager page, a Recreation.gov listing, a specialist record or
-            an operator site. Wikipedia, Wikidata and OpenStreetMap confirm
-            identity only.
+            Each record is checked against one exact page: a land manager, a
+            Recreation.gov listing, a specialist record or an operator site.
+            Wikipedia, Wikidata and OpenStreetMap confirm identity only.
           </p>
           <p>Records without a positive check are withheld.</p>
         </section>
@@ -82,17 +77,12 @@ export default function DataPage() {
             on the map.
           </h2>
           <p>
-            The count is the crag points, via ferrata routes and alpine
-            objectives the globe draws.
-          </p>
-          <p>
             Crag records come from{" "}
             <a href={CLIMBING_SPOTS_META.sourceUrl} target="_blank" rel="noreferrer">
               {CLIMBING_SPOTS_META.source}
             </a>{" "}
             under {CLIMBING_SPOTS_META.license}. A record keeps its name, parent
-            area, coordinates and discipline totals. Browsing starts at the
-            top-level areas; a missing style says so.
+            area, coordinates and style totals.
           </p>
           <ul className="discipline-families">
             {DISCIPLINE_FAMILIES.map((family) => (
@@ -104,7 +94,7 @@ export default function DataPage() {
           </ul>
           <div className="form-actions">
             <Link to="/climbing" className="button">
-              Browse the climbing places
+              Browse climbing places
             </Link>
           </div>
         </section>
@@ -129,9 +119,8 @@ export default function DataPage() {
             ))}
           </dl>
           <p className="page-footnote">
-            A checked date records the last time a person looked at the source.
-            Sources older than six months are marked “Re-check due”, and older
-            than a year “Stale”.
+            A source older than six months is marked “Re-check due”; older than
+            a year, “Stale”.
           </p>
           <div className="form-actions">
             <Link to="/places" className="button">

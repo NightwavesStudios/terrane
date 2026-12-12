@@ -11,10 +11,9 @@ export default function DoabilityBanner({ compact = false }: { compact?: boolean
   return (
     <p className={`doability-banner${compact ? " doability-banner--compact" : ""}`}>
       <strong>Source-backed climbing catalogue.</strong>{" "}
-      {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")} climbing places on the
-      globe: crag points, via ferrata routes and alpine objectives. Access and
-      conditions can change; check the source before you go.{" "}
-      <Link to="/about/data">Read the collection notes</Link>.
+      {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")} places: crags, via
+      ferrata and alpine. Check the source before you go.{" "}
+      <Link to="/about/data">Data and sources</Link>.
     </p>
   );
 }

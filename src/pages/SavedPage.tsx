@@ -26,19 +26,16 @@ export default function SavedPage() {
             Saved <span className="display-italic">lists.</span>
           </>
         }
-        description="Private lists of places and peaks, kept in your account."
       />
 
       <div className="data-layout">
         <section className="data-card" aria-labelledby="saved-account-title">
           <p className="eyebrow">Account needed</p>
-          <h2 id="saved-account-title">Saved lists live in your account.</h2>
+          <h2 id="saved-account-title">Saved lists need an account.</h2>
           <p>
-            Saving a place adds it to a private list. Sign in to see yours.
-          </p>
-          <p>
-            Accounts are not available on this site yet. The catalogue, the map
-            and every place page stay open without one.
+            {accountsAvailable
+              ? "Saving a place adds it to a private list."
+              : "Accounts are not available on this site yet. The catalogue, the map and every place page stay open without one."}
           </p>
           <div className="page-header__actions">
             {accountsAvailable ? (

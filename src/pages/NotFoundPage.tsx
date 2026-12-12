@@ -9,7 +9,6 @@ export default function NotFoundPage() {
         icon="compass"
         eyebrow="404 / Off the map"
         title="Page not found."
-        description="The page you asked for is not here."
       >
         <Link to="/" className="text-link">
           Return to Explore <Icon name="arrow" size={16} />

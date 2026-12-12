@@ -7,7 +7,6 @@ import PageHeader from "../components/PageHeader";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import DoabilityBanner from "../components/DoabilityBanner";
 import { PLACES_TAB_PHOTOS } from "../data/tabPhotos";
-import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
 import {
   buildSpotHierarchyStats,
   countSpotsByCountry,
@@ -233,9 +232,8 @@ export default function PlacesPage() {
 
   /* The list also holds a crag's own sections, which have a page but no map
      point. They are entries in the list, not extra places on the globe. */
-  const spotNote = spots
-    ? "The list also holds a crag's own sections, which have no map point."
-    : `${count(CATALOGUE_COUNTS.climbing)} climbing places on the globe: crag points, ferrata routes and alpine objectives.`;
+  const spotNote =
+    "The list also holds a crag's own sections, which have no map point.";
   const tabPhoto = PLACES_TAB_PHOTOS.spots;
   /* The result line is always shown once the data arrives, so a filtered or
      paged list never looks like the whole catalogue. */
@@ -269,7 +267,7 @@ export default function PlacesPage() {
             Climbing places<span className="display-italic">.</span>
           </>
         }
-        description="Climbing places by country and style, with separate via ferrata and alpine pages."
+        description="Climbing places by country and style."
         className="page-header--photo"
         aside={tabPhoto ? <SourcePhotoFigure photo={tabPhoto} /> : undefined}
       />
@@ -279,8 +277,8 @@ export default function PlacesPage() {
       <p className="place-tabs__note">
         {spotNote}{" "}
         <Link to="/explore?category=climbing">
-          View climbing places on the globe
-        </Link>. <Link to="/about/data">Data and sources</Link>.
+          Show on the globe
+        </Link>.
       </p>
 
       <section className="place-controls" aria-label="Filter climbing places">
@@ -385,9 +383,9 @@ export default function PlacesPage() {
         </div>
 
         <p className="place-tabs__note">
-          A place can have more than one style, so style counts can exceed the
-          total; All counts each place once. A Map data only badge means the
-          record comes from OpenStreetMap and access was not checked.
+          A place can have more than one style, so its style counts can exceed
+          the total. A Map data only badge means OpenStreetMap data with no
+          access check.
         </p>
 
         {spots ? (
@@ -402,7 +400,7 @@ export default function PlacesPage() {
 
       {error ? (
         <p className="place-status" role="alert">
-          The climbing area index could not load. {error}
+          The list did not load. {error}
         </p>
       ) : null}
 
@@ -505,11 +503,7 @@ export default function PlacesPage() {
           icon="compass"
           eyebrow="No matches"
           title="No climbing place matches these filters."
-          description={
-            scope === "top" && !deferredQuery.trim()
-              ? "Try a country, a shorter name or a different style, or browse all records to include sub-areas."
-              : "Try a country, a shorter name or a different style."
-          }
+          description="Try a shorter name, a country or another style."
         >
           <button
             type="button"

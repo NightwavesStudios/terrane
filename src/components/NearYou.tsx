@@ -31,7 +31,7 @@ export default function NearYou({ lat, lon }: Props) {
       <Icon name="compass" size={15} />
       <span className="near-you__text" aria-live="polite">
         {!point ? (
-          "No coordinates are recorded here to measure from."
+          "No coordinates are recorded."
         ) : distance !== null ? (
           <>
             <strong>{formatDistance(distance, units)} away</strong> as the crow

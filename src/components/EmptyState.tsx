@@ -5,7 +5,7 @@ interface Props {
   icon?: IconName;
   eyebrow: string;
   title: string;
-  description: string;
+  description?: string;
   children?: ReactNode;
 }
 
@@ -29,7 +29,7 @@ export default function EmptyState({
       <div className="empty-state__copy">
         <p className="eyebrow">{eyebrow}</p>
         <h2>{title}</h2>
-        <p>{description}</p>
+        {description ? <p>{description}</p> : null}
         {children ? <div className="empty-state__actions">{children}</div> : null}
       </div>
     </section>

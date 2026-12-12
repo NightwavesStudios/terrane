@@ -183,9 +183,9 @@ export default function Discover({
     setMessage(
       term.trim()
         ? spots === null
-          ? "The climbing area index is still loading. Try again in a moment."
-          : `No climbing place matches “${term.trim()}”. Try a name, country or region.`
-        : "Search by climbing place, country or region.",
+          ? "The list is still loading. Try again in a moment."
+          : `No climbing place matches “${term.trim()}”. Try a name or a country.`
+        : "Search by name, country or region.",
     );
   }
 
@@ -282,8 +282,8 @@ export default function Discover({
                 disabled={status === "locating"}
                 title={
                   location
-                    ? "Sort climbing places by distance from you"
-                    : "Use this browser's location for this session only"
+                    ? "Sort by distance"
+                    : "For this session only"
                 }
               >
                 <Icon name="compass" size={14} />
@@ -336,8 +336,8 @@ export default function Discover({
                   ) : (
                     <p className="discover-empty">
                       {spots === null
-                        ? "Loading the climbing area index…"
-                        : "No mapped climbing area has usable coordinates nearby."}
+                        ? "Loading climbing places…"
+                        : "No place with a mapped point is nearby."}
                     </p>
                   )}
                 </>
@@ -347,15 +347,11 @@ export default function Discover({
               spots !== null &&
               !spotResults.length &&
               !message ? (
-                <p className="discover-empty">
-                  No indexed climbing place matches that search.
-                </p>
+                <p className="discover-empty">No climbing place matches.</p>
               ) : null}
 
               {term.trim() && !spotResults.length && !message && spots === null ? (
-                <p className="discover-empty">
-                  Loading the climbing area index…
-                </p>
+                <p className="discover-empty">Loading climbing places…</p>
               ) : null}
 
               {spotResults.length ? (

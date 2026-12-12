@@ -50,10 +50,10 @@ const COVERAGE_LABELS: Record<PlaceCoverage, string> = {
 };
 
 const COVERAGE_NOTES: Record<PlaceCoverage, string> = {
-  verified: "The place identity and boundary come from an official source.",
+  verified: "Name and boundary come from an official source.",
   community: "Imported or contributed; not an official boundary.",
-  stub: "The place exists, but no route has been sourced yet.",
-  restricted: "Exact location is withheld for a sensitive site.",
+  stub: "The place exists; no route is sourced yet.",
+  restricted: "The exact location is withheld.",
 };
 
 const SPOT_KIND_LABELS = {
@@ -97,7 +97,7 @@ function PlaceRecord({ place }: { place: Place }) {
 
       <section className="data-card" aria-labelledby="place-facts-title">
         <p className="eyebrow">Place</p>
-        <h2 id="place-facts-title">What is known.</h2>
+        <h2 id="place-facts-title">Facts</h2>
         <dl className="peak-facts">
           <div>
             <dt>Region</dt>
@@ -149,8 +149,8 @@ function PlaceRecord({ place }: { place: Place }) {
         <div>
           <p className="eyebrow">Note</p>
           <p className="poi-source__note">
-            Terrane is not the official record. External sources may change
-            after the checked date.
+            Terrane is not the official record. Sources can change after the
+            checked date.
           </p>
         </div>
       </footer>
@@ -196,15 +196,9 @@ function climbingAbout(spot: ClimbingSpot): string {
     ? `${spot.region.split(" › ")[0]}, ${spot.country}`
     : spot.country;
   const styles = spot.disciplines.length
-    ? `Recorded styles: ${spotDisciplineDetail(spot)}.`
+    ? `Styles: ${spotDisciplineDetail(spot)}.`
     : "No styles are recorded.";
-  const identity =
-    spot.verification === "verified"
-      ? "The linked Wikipedia article confirms its name."
-      : spot.verification === "recorded"
-        ? "Recorded climbs on OpenBeta confirm its name."
-        : "The linked source page confirms its name.";
-  return `A ${kind} in ${where}. ${styles} ${identity}`;
+  return `A ${kind} in ${where}. ${styles}`;
 }
 
 /**
@@ -352,8 +346,8 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           ) : null}
           <span>
             {spot.sourceTier === 2
-              ? "Location from OpenStreetMap (ODbL). Access is not checked."
-              : "Listed from its source page. Access is not checked."}
+              ? "OpenStreetMap location (ODbL). Access not checked."
+              : "Listed from its source page. Access not checked."}
           </span>
         </p>
       ) : null}
@@ -372,8 +366,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
             </a>
           ) : null}
           <span>
-            This parent area is listed from its own source page. Its own access
-            is not checked.
+            Listed from its own source page. Access not checked.
           </span>
         </p>
       ) : null}
@@ -404,7 +397,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         <div className="poi-location-missing" aria-label="No mapped location">
           <span className="poi-location-panel__label">No mapped coordinate</span>
           <strong>{coordinates}</strong>
-          <p>No usable point is published, so there is no map to show.</p>
+          <p>No usable point is published.</p>
         </div>
       )}
 
@@ -520,9 +513,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         </div>
 
         {family && !orderedChildren.length ? (
-          <p className="spot-section__status">
-            OpenBeta records no sub-areas here.
-          </p>
+          <p className="spot-section__status">No sub-areas are recorded.</p>
         ) : null}
 
         {childGroups.map((group) => {
@@ -591,8 +582,8 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
           <p className="eyebrow">Checked</p>
           <p>{CLIMBING_SPOTS_META.generatedAt} · OpenBeta area and activity totals</p>
           <p className="poi-source__note">
-            Grades, access and conditions come from the linked source. This page
-            is not an access guarantee.
+            Grades, access and conditions come from the linked source. Check
+            before you go.
           </p>
         </div>
       </footer>

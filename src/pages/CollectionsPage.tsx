@@ -107,7 +107,6 @@ export default function CollectionsPage() {
             Your <span className="display-italic">lists.</span>
           </>
         }
-        description="A wishlist or plan drawn from climbing places and their routes."
         aside={
           <div className="status-card">
             <span className="status-card__label">Lists</span>
@@ -118,9 +117,8 @@ export default function CollectionsPage() {
       />
 
       <section className="data-card" aria-labelledby="collection-form-title">
-        <p className="eyebrow">{editingId ? "Edit list" : "New list"}</p>
         <h2 id="collection-form-title">
-          {editingId ? "Change the collection." : "Build a collection."}
+          {editingId ? "Edit list." : "New list."}
         </h2>
         <form onSubmit={submit}>
           <label className="form-field">
@@ -190,9 +188,7 @@ export default function CollectionsPage() {
               })}
             </div>
           ) : userLists.length ? (
-            <p className="page-footnote">
-              No objectives selected. A list can be empty and filled later.
-            </p>
+            <p className="page-footnote">A list can be empty.</p>
           ) : null}
           {message ? (
             <p className="form-success" role="status">
@@ -286,10 +282,7 @@ export default function CollectionsPage() {
         <section className="data-card">
           <p className="eyebrow">Nothing yet</p>
           <h2>Build the first list.</h2>
-          <p>
-            Search for a route above, or save a climbing area or place from its
-            page, and give the collection a title.
-          </p>
+          <p>Search for a route above, or save a place from its page.</p>
         </section>
       )}
 

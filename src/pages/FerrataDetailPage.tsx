@@ -136,8 +136,8 @@ function FerrataRecord({ route }: { route: FerrataRoute }) {
           </>
         ) : null}
         <p className="poi-about__pending">
-          A mapped line is not a safety check. Confirm the grade, equipment,
-          closure and current conditions with a current guide before you go.
+          A mapped line is not a safety check. Confirm the grade, equipment and
+          closures with a current guide before you go.
         </p>
 
       </section>
@@ -170,7 +170,7 @@ function FerrataRecord({ route }: { route: FerrataRoute }) {
             ) : null,
           )}
           <Link to="/explore?category=climbing" className="button">
-            See climbing on the globe
+            Show on the globe
           </Link>
         </div>
         <p className="page-footnote">

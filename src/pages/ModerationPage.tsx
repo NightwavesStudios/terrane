@@ -195,7 +195,7 @@ export default function ModerationPage() {
             The review <span className="display-italic">queue.</span>
           </>
         }
-        description="Approve sourced places and corrections. Nothing is public until it is approved here."
+        description="Approve sourced places and corrections."
         aside={
           <div className="status-card">
             <span className="status-card__label">Queue</span>
@@ -277,9 +277,8 @@ export default function ModerationPage() {
         <p className="eyebrow">Candidate staging</p>
         <h2 id="candidate-title">Discovery candidates.</h2>
         <p>
-          Candidates are never public and never searchable. Automated checks
-          can prioritise research but cannot approve a place; approval and
-          publication are two separate human actions.
+          Candidates are never public or searchable. Approval and publication
+          are two separate human actions.
         </p>
         {candidates.length ? (
           <div className="list-index">
@@ -421,9 +420,8 @@ export default function ModerationPage() {
           <p className="eyebrow">Promotion</p>
           <h2 id="promotion-title">Approved community places.</h2>
           <p>
-            A community place can be promoted to verified only when a moderator
-            adds an official source. Promotion does not erase the contributor
-            source or the original review date.
+            A community place becomes verified when a moderator adds an official
+            source. The contributor source stays.
           </p>
           <div className="list-index">
             {approved.map((place) => (

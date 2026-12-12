@@ -128,8 +128,7 @@ export default function SettingsPage() {
 
       <div className="settings-layout">
         <form className="settings-card" onSubmit={save}>
-          <p className="eyebrow">Profile</p>
-          <h2>How your account reads.</h2>
+          <h2>Profile</h2>
           <label className="form-field">
             <span>Name</span>
             <input
@@ -213,8 +212,8 @@ export default function SettingsPage() {
             <p className="eyebrow">Security</p>
             <h2>Passkeys, not passwords.</h2>
             <p>
-              Sign in with Face ID, Touch ID, Windows Hello or a security key. Add another device
-              here, or replace the recovery key if it may have been seen.
+              Sign in with Face ID, Touch ID, Windows Hello or a security key.
+              Add another device here, or replace the recovery key.
             </p>
             {securityMessage ? (
               <p className="form-success" role="status">
@@ -256,10 +255,7 @@ export default function SettingsPage() {
           <section className="settings-block">
             <p className="eyebrow">Collections</p>
             <h2>Saved lists.</h2>
-            <p>
-              Build a wishlist of peaks, places and route objectives. It stays
-              with your account and never changes public data.
-            </p>
+            <p>A private wishlist of places and routes.</p>
             <div className="form-actions">
               <Link to="/saved" className="button">
                 Open collections
@@ -285,7 +281,7 @@ export default function SettingsPage() {
 
           <section className="settings-block settings-block--danger">
             <p className="eyebrow">Leaving / erasing</p>
-            <h2>No hidden retention.</h2>
+            <h2>Sign out or delete.</h2>
             <p>Signing out ends the browser session. Deleting removes the account, saved lists, passkeys and recovery key.</p>
             <div className="form-actions">
               <button type="button" className="button" onClick={signOut}>
