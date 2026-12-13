@@ -4362,6 +4362,76 @@
    "url": "https://nominatim.openstreetmap.org/search?q=Sof%20Omar%20Caves%2C%20Bale%2C%20Ethiopia&format=jsonv2&limit=1",
    "retrieved": "2026-12-13",
    "publisher": "OpenStreetMap Nominatim"
+  },
+  "il-rosh-hanikra-grottoes-site": {
+   "url": "https://rosh-hanikra.com/tq/en/",
+   "retrieved": "2026-12-13",
+   "publisher": "Rosh HaNikra Tourism Club"
+  },
+  "il-rosh-hanikra-grottoes-geocode": {
+   "url": "https://nominatim.openstreetmap.org/search?q=Rosh%20HaNikra%2C%20Israel&format=jsonv2&limit=1",
+   "retrieved": "2026-12-13",
+   "publisher": "OpenStreetMap Nominatim"
+  },
+  "cl-parque-cuevas-volcanicas-site": {
+   "url": "https://www.cuevasvolcanicas.cl/",
+   "retrieved": "2026-12-13",
+   "publisher": "Parque Cuevas Volcánicas"
+  },
+  "cl-parque-cuevas-volcanicas-geocode": {
+   "url": "https://nominatim.openstreetmap.org/search?q=Cuevas%20Volc%C3%A1nicas%2C%20Puc%C3%B3n%2C%20Chile&format=jsonv2&limit=1",
+   "retrieved": "2026-12-13",
+   "publisher": "OpenStreetMap Nominatim"
+  },
+  "ar-gruta-de-inti-huasi-site": {
+   "url": "https://agenciasanluis.com/2026/03/28/1151658-seis-mil-personas-recorrieron-la-gruta-de-inti-huasi-durante-el-verano",
+   "retrieved": "2026-12-13",
+   "publisher": "Provincia de San Luis, Secretaría de Turismo"
+  },
+  "ar-gruta-de-inti-huasi-geocode": {
+   "url": "https://nominatim.openstreetmap.org/search?q=Gruta%20de%20Inti%20Huasi%2C%20Argentina&format=jsonv2&limit=1",
+   "retrieved": "2026-12-13",
+   "publisher": "OpenStreetMap Nominatim"
+  },
+  "pe-caverna-quiocta-site": {
+   "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=5267",
+   "retrieved": "2026-12-13",
+   "publisher": "Municipalidad Provincial de Luya"
+  },
+  "pe-caverna-quiocta-geocode": {
+   "url": "https://nominatim.openstreetmap.org/search?q=Caverna%20Quiocta%2C%20Luya%2C%20Amazonas%2C%20Peru&format=jsonv2&limit=1",
+   "retrieved": "2026-12-13",
+   "publisher": "OpenStreetMap Nominatim"
+  },
+  "bo-gruta-de-san-pedro-site": {
+   "url": "https://360.sorata.bo/gruta-de-san-pedro.html",
+   "retrieved": "2026-12-13",
+   "publisher": "Comunidad San Pedro with GAMS Sorata"
+  },
+  "bo-gruta-de-san-pedro-geocode": {
+   "url": "https://nominatim.openstreetmap.org/search?q=Gruta%20de%20San%20Pedro%2C%20Sorata%2C%20Bolivia&format=jsonv2&limit=1",
+   "retrieved": "2026-12-13",
+   "publisher": "OpenStreetMap Nominatim"
+  },
+  "jm-mountain-river-cave-site": {
+   "url": "https://www.jnht.gov.jm/tours_mountain_river.php",
+   "retrieved": "2026-12-13",
+   "publisher": "Jamaica National Heritage Trust"
+  },
+  "jm-mountain-river-cave-geocode": {
+   "url": "https://nominatim.openstreetmap.org/search?q=Mountain%20River%20Cave%2C%20St.%20Catherine%2C%20Jamaica&format=jsonv2&limit=1",
+   "retrieved": "2026-12-13",
+   "publisher": "OpenStreetMap Nominatim"
+  },
+  "tw-moon-cave-site": {
+   "url": "https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_376550000a_009378",
+   "retrieved": "2026-12-13",
+   "publisher": "Hualien County Government"
+  },
+  "tw-moon-cave-geocode": {
+   "url": "https://nominatim.openstreetmap.org/search?q=%E6%9C%88%E6%B4%9E%2C%20%E8%B1%90%E6%BF%B1%E9%84%89%2C%20%E8%8A%B1%E8%93%AE%E7%B8%A3%2C%20Taiwan&format=jsonv2&limit=1",
+   "retrieved": "2026-12-13",
+   "publisher": "OpenStreetMap Nominatim"
   }
  },
  "caves": [
@@ -30259,6 +30329,500 @@
    },
    "sources": [
     "et-sof-omar-caves-site"
+   ]
+  },
+  {
+   "id": "il-rosh-hanikra-grottoes",
+   "slug": "rosh-hanikra-grottoes",
+   "name": "Rosh HaNikra Grottoes",
+   "country": "Israel",
+   "region": "Western Galilee",
+   "caveType": "Sea caves in a chalk cliff",
+   "activities": [
+    "show-cave"
+   ],
+   "description": "Sea caves cut into the chalk cliff at Rosh HaNikra on the Lebanese border, reached by a steep cable car. Visitors walk the grotto route themselves.",
+   "website": "https://rosh-hanikra.com/tq/en/",
+   "operator": "Rosh HaNikra Tourism Club",
+   "accessStatus": "open",
+   "accessEvidence": "The cable car route, which is the shortest and steepest in the world, takes visitors 70 meters down. A short walk at the heart of the cliff reveals the grottos, which are actually marine caves. מסלול הנקרות - הליכה עצמאית בתוך הנקרות הימיות.",
+   "verification": "VERIFIED",
+   "lastVerified": "2026-12-13",
+   "locationDisclosure": "approved",
+   "published": true,
+   "coordinates": {
+    "lat": 33.08575,
+    "lon": 35.11508,
+    "basis": "geocoded public place point (OpenStreetMap Nominatim)",
+    "precision": "place",
+    "label": "ראש הנקרה, מועצה אזורית מטה אשר, נפת עכו, מחוז הצפון, ישראל",
+    "selectedOsm": "relation/21217786",
+    "source": {
+     "id": "il-rosh-hanikra-grottoes-geocode",
+     "url": "https://nominatim.openstreetmap.org/search?q=Rosh%20HaNikra%2C%20Israel&format=jsonv2&limit=1",
+     "retrieved": "2026-12-13"
+    }
+   },
+   "experiences": [
+    {
+     "id": "il-rosh-hanikra-grottoes-visit-1",
+     "name": "Cable car and grotto walk",
+     "access": "self-guided",
+     "operator": "Rosh HaNikra Tourism Club",
+     "url": "https://rosh-hanikra.com/tq/en/",
+     "durationMin": null,
+     "season": null,
+     "accessibility": "The bridge and the first grotto can be reached by wheelchair.",
+     "restrictions": "The cable car drops about 70 m to the grottoes.",
+     "source": {
+      "id": "il-rosh-hanikra-grottoes-site",
+      "url": "https://rosh-hanikra.com/tq/en/",
+      "retrieved": "2026-12-13"
+     }
+    }
+   ],
+   "fieldSources": {
+    "name": "il-rosh-hanikra-grottoes-site",
+    "country": "il-rosh-hanikra-grottoes-site",
+    "region": "il-rosh-hanikra-grottoes-site",
+    "caveType": "il-rosh-hanikra-grottoes-site",
+    "activities": "il-rosh-hanikra-grottoes-site",
+    "description": "il-rosh-hanikra-grottoes-site",
+    "website": "il-rosh-hanikra-grottoes-site",
+    "operator": "il-rosh-hanikra-grottoes-site",
+    "accessStatus": "il-rosh-hanikra-grottoes-site",
+    "accessEvidence": "il-rosh-hanikra-grottoes-site",
+    "verification": "il-rosh-hanikra-grottoes-site",
+    "lastVerified": "il-rosh-hanikra-grottoes-site",
+    "locationDisclosure": "il-rosh-hanikra-grottoes-site",
+    "coordinates": "il-rosh-hanikra-grottoes-geocode"
+   },
+   "sources": [
+    "il-rosh-hanikra-grottoes-site"
+   ]
+  },
+  {
+   "id": "cl-parque-cuevas-volcanicas",
+   "slug": "parque-cuevas-volcanicas",
+   "name": "Cuevas Volcánicas",
+   "country": "Chile",
+   "region": "Araucanía",
+   "caveType": "Lava tubes",
+   "activities": [
+    "show-cave",
+    "guided-cave"
+   ],
+   "description": "Lava tubes on the north flank of Volcán Villarrica near Pucón, lit and laid out as a family walk. A guide leads the underground route.",
+   "website": "https://www.cuevasvolcanicas.cl/",
+   "operator": "Parque Cuevas Volcánicas",
+   "accessStatus": "open",
+   "accessEvidence": "Cuevas Volcánicas transformó ese fenómeno geológico en un recorrido familiar, guiado e iluminado, a minutos de Pucón.",
+   "verification": "VERIFIED",
+   "lastVerified": "2026-12-13",
+   "locationDisclosure": "approved",
+   "published": true,
+   "coordinates": {
+    "lat": -39.37445,
+    "lon": -71.94245,
+    "basis": "geocoded public place point (OpenStreetMap Nominatim)",
+    "precision": "place",
+    "label": "Cuevas Volcánicas Volcán Villarrica, Camino al Volcán, Pucón, Provincia de Cautín, Región de la Araucanía, Chile",
+    "selectedOsm": "node/327774421",
+    "source": {
+     "id": "cl-parque-cuevas-volcanicas-geocode",
+     "url": "https://nominatim.openstreetmap.org/search?q=Cuevas%20Volc%C3%A1nicas%2C%20Puc%C3%B3n%2C%20Chile&format=jsonv2&limit=1",
+     "retrieved": "2026-12-13"
+    }
+   },
+   "experiences": [
+    {
+     "id": "cl-parque-cuevas-volcanicas-visit-1",
+     "name": "Guided lava tube visit",
+     "access": "guided",
+     "operator": "Parque Cuevas Volcánicas",
+     "url": "https://www.cuevasvolcanicas.cl/",
+     "durationMin": null,
+     "season": "Daily. Summer 10:00 to 20:00 with the last tour at 19:00. Winter 10:00 to 17:30 with the last tour at 16:00.",
+     "accessibility": null,
+     "restrictions": "Ticket needed for the park and the underground route.",
+     "source": {
+      "id": "cl-parque-cuevas-volcanicas-site",
+      "url": "https://www.cuevasvolcanicas.cl/",
+      "retrieved": "2026-12-13"
+     }
+    }
+   ],
+   "fieldSources": {
+    "name": "cl-parque-cuevas-volcanicas-site",
+    "country": "cl-parque-cuevas-volcanicas-site",
+    "region": "cl-parque-cuevas-volcanicas-site",
+    "caveType": "cl-parque-cuevas-volcanicas-site",
+    "activities": "cl-parque-cuevas-volcanicas-site",
+    "description": "cl-parque-cuevas-volcanicas-site",
+    "website": "cl-parque-cuevas-volcanicas-site",
+    "operator": "cl-parque-cuevas-volcanicas-site",
+    "accessStatus": "cl-parque-cuevas-volcanicas-site",
+    "accessEvidence": "cl-parque-cuevas-volcanicas-site",
+    "verification": "cl-parque-cuevas-volcanicas-site",
+    "lastVerified": "cl-parque-cuevas-volcanicas-site",
+    "locationDisclosure": "cl-parque-cuevas-volcanicas-site",
+    "coordinates": "cl-parque-cuevas-volcanicas-geocode"
+   },
+   "sources": [
+    "cl-parque-cuevas-volcanicas-site"
+   ]
+  },
+  {
+   "id": "ar-gruta-de-inti-huasi",
+   "slug": "gruta-de-inti-huasi",
+   "name": "Gruta de Inti Huasi",
+   "country": "Argentina",
+   "region": "San Luis",
+   "caveType": "Archaeological cave",
+   "activities": [
+    "show-cave",
+    "guided-cave"
+   ],
+   "description": "An 8,000-year-old archaeological cave in the San Luis sierras near La Carolina, with walkways and an interpretation centre. Guided visits are free.",
+   "website": "https://agenciasanluis.com/2026/03/28/1151658-seis-mil-personas-recorrieron-la-gruta-de-inti-huasi-durante-el-verano",
+   "operator": "Provincia de San Luis, Secretaría de Turismo",
+   "accessStatus": "open",
+   "accessEvidence": "Con entrada libre y gratuita, este Patrimonio Histórico Cultural de San Luis ofrece recorridos guiados para todas las edades. El espacio ofrece visitas guiadas y charlas interpretativas gratuitas, con una duración aproximada de una hora.",
+   "verification": "VERIFIED",
+   "lastVerified": "2026-12-13",
+   "locationDisclosure": "approved",
+   "published": true,
+   "coordinates": {
+    "lat": -32.83488,
+    "lon": -65.96292,
+    "basis": "geocoded public place point (OpenStreetMap Nominatim)",
+    "precision": "place",
+    "label": "Gruta de Inti Huasi, Acceso a Gruta de Inti Huasi, Coronel Pringles, San Luis, Argentina",
+    "selectedOsm": "node/4897788121",
+    "source": {
+     "id": "ar-gruta-de-inti-huasi-geocode",
+     "url": "https://nominatim.openstreetmap.org/search?q=Gruta%20de%20Inti%20Huasi%2C%20Argentina&format=jsonv2&limit=1",
+     "retrieved": "2026-12-13"
+    }
+   },
+   "experiences": [
+    {
+     "id": "ar-gruta-de-inti-huasi-visit-1",
+     "name": "Free guided visit",
+     "access": "guided",
+     "operator": "Provincia de San Luis, Secretaría de Turismo",
+     "url": "https://agenciasanluis.com/2026/03/28/1151658-seis-mil-personas-recorrieron-la-gruta-de-inti-huasi-durante-el-verano",
+     "durationMin": 60,
+     "season": "Daily. Summer 10:00 to 20:00.",
+     "accessibility": "Walkways through the site.",
+     "restrictions": null,
+     "source": {
+      "id": "ar-gruta-de-inti-huasi-site",
+      "url": "https://agenciasanluis.com/2026/03/28/1151658-seis-mil-personas-recorrieron-la-gruta-de-inti-huasi-durante-el-verano",
+      "retrieved": "2026-12-13"
+     }
+    }
+   ],
+   "fieldSources": {
+    "name": "ar-gruta-de-inti-huasi-site",
+    "country": "ar-gruta-de-inti-huasi-site",
+    "region": "ar-gruta-de-inti-huasi-site",
+    "caveType": "ar-gruta-de-inti-huasi-site",
+    "activities": "ar-gruta-de-inti-huasi-site",
+    "description": "ar-gruta-de-inti-huasi-site",
+    "website": "ar-gruta-de-inti-huasi-site",
+    "operator": "ar-gruta-de-inti-huasi-site",
+    "accessStatus": "ar-gruta-de-inti-huasi-site",
+    "accessEvidence": "ar-gruta-de-inti-huasi-site",
+    "verification": "ar-gruta-de-inti-huasi-site",
+    "lastVerified": "ar-gruta-de-inti-huasi-site",
+    "locationDisclosure": "ar-gruta-de-inti-huasi-site",
+    "coordinates": "ar-gruta-de-inti-huasi-geocode"
+   },
+   "sources": [
+    "ar-gruta-de-inti-huasi-site"
+   ]
+  },
+  {
+   "id": "pe-caverna-quiocta",
+   "slug": "caverna-quiocta",
+   "name": "Caverna Quiocta",
+   "country": "Peru",
+   "region": "Amazonas",
+   "caveType": "Limestone cave with walkways",
+   "activities": [
+    "show-cave"
+   ],
+   "description": "A lit cave at Lámud in the Luya province with steel walkways and large stalagmites. Visitors buy a ticket and walk it themselves.",
+   "website": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=5267",
+   "operator": "Municipalidad Provincial de Luya",
+   "accessStatus": "open",
+   "accessEvidence": "Tipo de ingreso: previa presentación de boleto o ticket. Tarifa de pago: adulto S/. 25.00. Época propicia: todo el año, 08:30 a.m. a 03:30 p.m. Los días martes no hay atención en la Caverna Quiocta.",
+   "verification": "VERIFIED",
+   "lastVerified": "2026-12-13",
+   "locationDisclosure": "approved",
+   "published": true,
+   "coordinates": {
+    "lat": -6.13751,
+    "lon": -77.99083,
+    "basis": "geocoded public place point (OpenStreetMap Nominatim)",
+    "precision": "place",
+    "label": "Caverna de Quiocta - centro de interpretación, Quiocta Cave Trail, Corobamba, Lámud, Luya, Amazonas, Perú",
+    "selectedOsm": "node/12621007303",
+    "source": {
+     "id": "pe-caverna-quiocta-geocode",
+     "url": "https://nominatim.openstreetmap.org/search?q=Caverna%20Quiocta%2C%20Luya%2C%20Amazonas%2C%20Peru&format=jsonv2&limit=1",
+     "retrieved": "2026-12-13"
+    }
+   },
+   "experiences": [
+    {
+     "id": "pe-caverna-quiocta-visit-1",
+     "name": "Cave walkway visit",
+     "access": "self-guided",
+     "operator": "Municipalidad Provincial de Luya",
+     "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=5267",
+     "durationMin": null,
+     "season": "All year, 08:30 to 15:30. Closed Tuesdays.",
+     "accessibility": null,
+     "restrictions": "A helmet is advised. The speleology route needs a guide.",
+     "source": {
+      "id": "pe-caverna-quiocta-site",
+      "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=5267",
+      "retrieved": "2026-12-13"
+     }
+    }
+   ],
+   "fieldSources": {
+    "name": "pe-caverna-quiocta-site",
+    "country": "pe-caverna-quiocta-site",
+    "region": "pe-caverna-quiocta-site",
+    "caveType": "pe-caverna-quiocta-site",
+    "activities": "pe-caverna-quiocta-site",
+    "description": "pe-caverna-quiocta-site",
+    "website": "pe-caverna-quiocta-site",
+    "operator": "pe-caverna-quiocta-site",
+    "accessStatus": "pe-caverna-quiocta-site",
+    "accessEvidence": "pe-caverna-quiocta-site",
+    "verification": "pe-caverna-quiocta-site",
+    "lastVerified": "pe-caverna-quiocta-site",
+    "locationDisclosure": "pe-caverna-quiocta-site",
+    "coordinates": "pe-caverna-quiocta-geocode"
+   },
+   "sources": [
+    "pe-caverna-quiocta-site"
+   ]
+  },
+  {
+   "id": "bo-gruta-de-san-pedro",
+   "slug": "gruta-de-san-pedro",
+   "name": "Gruta de San Pedro",
+   "country": "Bolivia",
+   "region": "La Paz",
+   "caveType": "Cave with an underground lake",
+   "activities": [
+    "show-cave",
+    "guided-cave"
+   ],
+   "description": "A cave near Sorata whose gallery holds a lagoon crossed by small boats. Visitors pay at the site and go in with a local guide.",
+   "website": "https://360.sorata.bo/gruta-de-san-pedro.html",
+   "operator": "Comunidad San Pedro with GAMS Sorata",
+   "accessStatus": "open",
+   "accessEvidence": "Al interior de la caverna se puede apreciar una pequeña y misteriosa laguna, donde puede realizar paseos en bote. En este encantador lugar se puede realizar turismo de naturaleza y espeleología. La antesala para ingresar a este sitio turístico es una subida hasta llegar a la boletería.",
+   "verification": "VERIFIED",
+   "lastVerified": "2026-12-13",
+   "locationDisclosure": "approved",
+   "published": true,
+   "coordinates": {
+    "lat": -15.73737,
+    "lon": -68.69698,
+    "basis": "geocoded public place point (OpenStreetMap Nominatim)",
+    "precision": "place",
+    "label": "Gruta de San Pedro, Camino Sorata-Muñecas, Chinchaya, Municipio Sorata, Provincia Larecaja, La Paz, Bolivia",
+    "selectedOsm": "node/4339005620",
+    "source": {
+     "id": "bo-gruta-de-san-pedro-geocode",
+     "url": "https://nominatim.openstreetmap.org/search?q=Gruta%20de%20San%20Pedro%2C%20Sorata%2C%20Bolivia&format=jsonv2&limit=1",
+     "retrieved": "2026-12-13"
+    }
+   },
+   "experiences": [
+    {
+     "id": "bo-gruta-de-san-pedro-visit-1",
+     "name": "Guided cave visit with lagoon boat crossing",
+     "access": "guided",
+     "operator": "Comunidad San Pedro",
+     "url": "https://360.sorata.bo/gruta-de-san-pedro.html",
+     "durationMin": null,
+     "season": null,
+     "accessibility": null,
+     "restrictions": "Swimming is not permitted in the lagoon. The walk up to the ticket office is steep.",
+     "source": {
+      "id": "bo-gruta-de-san-pedro-site",
+      "url": "https://360.sorata.bo/gruta-de-san-pedro.html",
+      "retrieved": "2026-12-13"
+     }
+    }
+   ],
+   "fieldSources": {
+    "name": "bo-gruta-de-san-pedro-site",
+    "country": "bo-gruta-de-san-pedro-site",
+    "region": "bo-gruta-de-san-pedro-site",
+    "caveType": "bo-gruta-de-san-pedro-site",
+    "activities": "bo-gruta-de-san-pedro-site",
+    "description": "bo-gruta-de-san-pedro-site",
+    "website": "bo-gruta-de-san-pedro-site",
+    "operator": "bo-gruta-de-san-pedro-site",
+    "accessStatus": "bo-gruta-de-san-pedro-site",
+    "accessEvidence": "bo-gruta-de-san-pedro-site",
+    "verification": "bo-gruta-de-san-pedro-site",
+    "lastVerified": "bo-gruta-de-san-pedro-site",
+    "locationDisclosure": "bo-gruta-de-san-pedro-site",
+    "coordinates": "bo-gruta-de-san-pedro-geocode"
+   },
+   "sources": [
+    "bo-gruta-de-san-pedro-site"
+   ]
+  },
+  {
+   "id": "jm-mountain-river-cave",
+   "slug": "mountain-river-cave",
+   "name": "Mountain River Cave",
+   "country": "Jamaica",
+   "region": "St. Catherine",
+   "caveType": "Limestone cave with rock art",
+   "activities": [
+    "guided-cave"
+   ],
+   "description": "A limestone cave at Cudjoe Hill with hundreds of Taino paintings, reached on a one-mile trail. A heritage trust guide opens the gate.",
+   "website": "https://www.jnht.gov.jm/tours_mountain_river.php",
+   "operator": "Jamaica National Heritage Trust",
+   "accessStatus": "open",
+   "accessEvidence": "It is advised that you contact the Jamaica National Heritage Trust, who will provide a guided tour. The mile long trek to the cave from the main road passes over a winding river.",
+   "verification": "VERIFIED",
+   "lastVerified": "2026-12-13",
+   "locationDisclosure": "approved",
+   "published": true,
+   "coordinates": {
+    "lat": 18.05408,
+    "lon": -77.08019,
+    "basis": "geocoded public place point (OpenStreetMap Nominatim)",
+    "precision": "place",
+    "label": "Mountain River Cave, St. Johns Road, Bamboo, Kitson Town, Saint Catherine, Middlesex County, Jamaica",
+    "selectedOsm": "node/7076484745",
+    "source": {
+     "id": "jm-mountain-river-cave-geocode",
+     "url": "https://nominatim.openstreetmap.org/search?q=Mountain%20River%20Cave%2C%20St.%20Catherine%2C%20Jamaica&format=jsonv2&limit=1",
+     "retrieved": "2026-12-13"
+    }
+   },
+   "experiences": [
+    {
+     "id": "jm-mountain-river-cave-visit-1",
+     "name": "Guided cave and rock art tour",
+     "access": "guided",
+     "operator": "Jamaica National Heritage Trust",
+     "url": "https://www.jnht.gov.jm/tours_mountain_river.php",
+     "durationMin": null,
+     "season": null,
+     "accessibility": null,
+     "restrictions": "Book through the trust. Sturdy shoes for the one-mile trail.",
+     "source": {
+      "id": "jm-mountain-river-cave-site",
+      "url": "https://www.jnht.gov.jm/tours_mountain_river.php",
+      "retrieved": "2026-12-13"
+     }
+    }
+   ],
+   "fieldSources": {
+    "name": "jm-mountain-river-cave-site",
+    "country": "jm-mountain-river-cave-site",
+    "region": "jm-mountain-river-cave-site",
+    "caveType": "jm-mountain-river-cave-site",
+    "activities": "jm-mountain-river-cave-site",
+    "description": "jm-mountain-river-cave-site",
+    "website": "jm-mountain-river-cave-site",
+    "operator": "jm-mountain-river-cave-site",
+    "accessStatus": "jm-mountain-river-cave-site",
+    "accessEvidence": "jm-mountain-river-cave-site",
+    "verification": "jm-mountain-river-cave-site",
+    "lastVerified": "jm-mountain-river-cave-site",
+    "locationDisclosure": "jm-mountain-river-cave-site",
+    "coordinates": "jm-mountain-river-cave-geocode"
+   },
+   "sources": [
+    "jm-mountain-river-cave-site"
+   ]
+  },
+  {
+   "id": "tw-moon-cave",
+   "slug": "moon-cave",
+   "name": "Moon Cave",
+   "country": "Taiwan",
+   "region": "Hualien County",
+   "caveType": "Limestone cave with an interior lake",
+   "activities": [
+    "show-cave",
+    "guided-cave"
+   ],
+   "description": "A stalactite cave at Fengbin with a lake inside that rises and falls with the tide. A member of staff rows the boat into the cave.",
+   "website": "https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_376550000a_009378",
+   "operator": "Hualien County Government",
+   "accessStatus": "open",
+   "accessEvidence": "現已開放遊客乘船探秘。若想入洞探秘參觀，必須搭乘由專人駕駛的小舟。票價資訊：全票100元，半票50元（包含搭船參觀及解說費用）。開放時間 09:00~17:00。",
+   "verification": "VERIFIED",
+   "lastVerified": "2026-12-13",
+   "locationDisclosure": "approved",
+   "published": true,
+   "coordinates": {
+    "lat": 23.48007,
+    "lon": 121.50769,
+    "basis": "geocoded public place point (OpenStreetMap Nominatim)",
+    "precision": "place",
+    "label": "月洞, 石梯坪, 港口村, 豐濱鄉, 花蓮縣, 977, 臺灣",
+    "selectedOsm": "way/667695390",
+    "source": {
+     "id": "tw-moon-cave-geocode",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E6%9C%88%E6%B4%9E%2C%20%E8%B1%90%E6%BF%B1%E9%84%89%2C%20%E8%8A%B1%E8%93%AE%E7%B8%A3%2C%20Taiwan&format=jsonv2&limit=1",
+     "retrieved": "2026-12-13"
+    }
+   },
+   "experiences": [
+    {
+     "id": "tw-moon-cave-visit-1",
+     "name": "Boat tour inside the cave",
+     "access": "guided",
+     "operator": "Hualien County Government",
+     "url": "https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_376550000a_009378",
+     "durationMin": 15,
+     "season": "Daily 09:00 to 17:00",
+     "accessibility": null,
+     "restrictions": "Entry is by boat only, rowed by site staff. The ticket includes the boat and the commentary.",
+     "source": {
+      "id": "tw-moon-cave-site",
+      "url": "https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_376550000a_009378",
+      "retrieved": "2026-12-13"
+     }
+    }
+   ],
+   "fieldSources": {
+    "name": "tw-moon-cave-site",
+    "country": "tw-moon-cave-site",
+    "region": "tw-moon-cave-site",
+    "caveType": "tw-moon-cave-site",
+    "activities": "tw-moon-cave-site",
+    "description": "tw-moon-cave-site",
+    "website": "tw-moon-cave-site",
+    "operator": "tw-moon-cave-site",
+    "accessStatus": "tw-moon-cave-site",
+    "accessEvidence": "tw-moon-cave-site",
+    "verification": "tw-moon-cave-site",
+    "lastVerified": "tw-moon-cave-site",
+    "locationDisclosure": "tw-moon-cave-site",
+    "coordinates": "tw-moon-cave-geocode"
+   },
+   "sources": [
+    "tw-moon-cave-site"
    ]
   }
  ]
