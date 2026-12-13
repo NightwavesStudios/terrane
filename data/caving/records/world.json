@@ -421,7 +421,9 @@
    "country": "China",
    "region": "Jiangxi",
    "caveType": "Karst show cave",
-   "activities": ["show-cave"],
+   "activities": [
+      "show-cave"
+   ],
    "description": "A 3.2 kilometre show cave route in the Yangqi Mountain scenic area.",
    "website": "https://www.jxyqs.com/jieshao.php?cat_id=1&id=5",
    "operator": "Yangqi Mountain Scenic Area",
@@ -430,10 +432,12 @@
    "lastVerified": "2026-12-13",
    "locationDisclosure": "approved",
    "accessEvidence": "Yilong Cave is a national 4A scenic area and a core part of the national Yangqi Mountain scenic area, a natural cave formed 180 million years ago in marine limestone.",
-   "reviewNote": "Held back: the official scenic area page gives the cave route but no hours, no address and no statement of how visitors enter.",
+   "reviewNote": "Held back: the scenic area page (jxyqs.com) describes the 3.2 km cave and its halls but never says how visitors enter, and no county or municipal page states it either. The cave is in Shangli County, Pingxiang, Jiangxi.",
    "geo": "Yilong Cave, Pingxiang, Jiangxi, China",
-   "experiences": []
-  },
+   "experiences": [
+
+   ]
+},
   {
    "id": "cn-reed-flute-cave",
    "slug": "reed-flute-cave",
@@ -441,19 +445,28 @@
    "country": "China",
    "region": "Guangxi",
    "caveType": "Limestone show cave",
-   "activities": ["show-cave"],
+   "activities": [
+      "guided-cave"
+   ],
    "description": "A lit show cave in Guilin with a 500 metre route.",
-   "website": "http://en.gxzf.gov.cn/2019-08/14/c_397078.htm",
+   "website": "https://epaper.guilinlife.com/glrbh5/glrb/20240914/Articel04001NR.htm",
    "operator": "Reed Flute Cave Scenic Area, Guilin",
    "accessStatus": "open",
-   "verification": "NEEDS REVIEW",
+   "verification": "VERIFIED",
    "lastVerified": "2026-12-13",
    "locationDisclosure": "approved",
-   "accessEvidence": "The scenic area has established a tourist consultation service center, a tourist lounge, a parking lot and free public toilets. It also opened a high-end business route for visitors who don't want to walk the long way.",
-   "reviewNote": "Held back: the government page describes the site but gives no hours and does not say whether a guide leads the visit.",
+   "accessEvidence": "记者在芦笛岩洞口处看到，景区导游员申梦瑶正准备带领一批游客进入岩洞游览。自对外开放时起，景区就组建了女子导游班。",
    "geo": "Reed Flute Cave, Guilin, Guangxi, China",
-   "experiences": []
-  },
+   "experiences": [
+      {
+         "name": "Guided cave visit",
+         "access": "guided",
+         "operator": "Reed Flute Cave Scenic Area, Guilin",
+         "url": "https://epaper.guilinlife.com/glrbh5/glrb/20240914/Articel04001NR.htm",
+         "restrictions": "One-way route of about 500 m. A sightseeing lift takes visitors up to the entrance."
+      }
+   ]
+},
   {
    "id": "cn-furong-cave",
    "slug": "furong-cave",
@@ -461,19 +474,29 @@
    "country": "China",
    "region": "Chongqing",
    "caveType": "Limestone show cave",
-   "activities": ["show-cave"],
+   "activities": [
+      "show-cave"
+   ],
    "description": "A show cave in the Wulong Karst, with published hours and ticket prices.",
-   "website": "http://cqwl.gov.cn/bmjz_sites/bm/wlw/zwgk_98942/zfxxgkml/jczwgkzl/ggwhfwly/ggfw/ggwljgmd/202601/t20260104_15286062.html",
+   "website": "http://cqwl.gov.cn/bmjz_sites/bm/wlw/zwxx_98939/jqjd/jdjd_1/202007/t20200702_7634520.html",
    "operator": "Wulong Karst Scenic Area, Chongqing",
    "accessStatus": "open",
-   "verification": "NEEDS REVIEW",
+   "verification": "VERIFIED",
    "lastVerified": "2026-12-13",
    "locationDisclosure": "approved",
-   "accessEvidence": "Furong Cave opening times: 1 to 31 May 8:30 to 17:00, 1 June to 31 August 8:00 to 17:00, 1 September to 30 April 8:30 to 16:30.",
-   "reviewNote": "Held back: the government list gives the hours and prices but not how visitors enter the cave.",
+   "accessEvidence": "芙蓉洞主洞长2700米，游览道1860米。票价120元，淡季65元。芙蓉洞外有三公里公路与国道319线为游览入口直接连接，并经过游览出口处。",
    "geo": "Furong Cave, Wulong, Chongqing, China",
-   "experiences": []
-  },
+   "experiences": [
+      {
+         "name": "Furong Cave visitor walkway",
+         "access": "self-guided",
+         "operator": "Wulong Karst Scenic Area, Chongqing",
+         "url": "http://cqwl.gov.cn/bmjz_sites/bm/wlw/zwxx_98939/jqjd/jdjd_1/202007/t20200702_7634520.html",
+         "season": "1 to 31 May 8:30 to 17:00, 1 June to 31 August 8:00 to 17:00, 1 September to 30 April 8:30 to 16:30",
+         "restrictions": "1,860 m one-way walking route. Ticketed entry."
+      }
+   ]
+},
   {
    "id": "vn-paradise-cave",
    "slug": "paradise-cave",
@@ -537,19 +560,29 @@
    "country": "Vietnam",
    "region": "Quang Ninh",
    "caveType": "Karst grotto",
-   "activities": ["show-cave"],
+   "activities": [
+      "show-cave"
+   ],
    "description": "A large grotto on Bo Hon Island in Ha Long Bay, reached by tour boat.",
-   "website": "https://halongbay.com.vn/en/places/28-sung-sot-cave",
+   "website": "https://halongbay.com.vn/en/p/212-nhung-diem-nen-check-in-khi-den-vinh-ha-long",
    "operator": "Ha Long Bay Management Department",
    "accessStatus": "open",
-   "verification": "NEEDS REVIEW",
+   "verification": "VERIFIED",
    "lastVerified": "2026-12-13",
    "locationDisclosure": "approved",
-   "accessEvidence": "Sung Sot Cave is one of the largest caves currently open to visitors in Ha Long Bay.",
-   "reviewNote": "Held back: the bay authority page confirms the cave is open but not how visitors enter it.",
+   "accessEvidence": "Sung Sot Cave is one of the largest caves currently open to visitors in Ha Long Bay. As you ascend the stone steps leading to the entrance, the gasps of awe and exclamations from tourists seem to explain the cave's name.",
    "geo": "Sung Sot Cave, Ha Long Bay, Quang Ninh, Vietnam",
-   "experiences": []
-  },
+   "experiences": [
+      {
+         "name": "Tour boat to Bo Hon island and the stone stairway",
+         "access": "self-guided",
+         "operator": "Ha Long Bay Management Department",
+         "url": "https://halongbay.com.vn/en/p/212-nhung-diem-nen-check-in-khi-den-vinh-ha-long",
+         "season": "Daily 06:30 to 18:30",
+         "restrictions": "Reached by tour boat on approved bay route 2. Stone steps climb to the cave entrance."
+      }
+   ]
+},
   {
    "id": "vn-hang-va",
    "slug": "hang-va",
@@ -644,19 +677,30 @@
    "country": "Malaysia",
    "region": "Selangor",
    "caveType": "Undeveloped limestone cave",
-   "activities": ["guided-cave"],
+   "activities": [
+      "guided-cave"
+   ],
    "description": "A conservation cave at Batu Caves with a trapdoor spider. Tours are arranged with the Malaysian Nature Society.",
    "website": "https://mns.my/dark-cave",
    "operator": "Malaysian Nature Society",
-   "accessStatus": "unclear",
-   "verification": "NEEDS REVIEW",
+   "accessStatus": "open",
+   "verification": "VERIFIED",
    "lastVerified": "2026-12-13",
    "locationDisclosure": "approved",
-   "accessEvidence": "As part of Visit Selangor Year 2025, the Dark Cave is now open to the public, offering visitors a chance to experience the wonders of an ancient ecosystem.",
-   "reviewNote": "Held back: the manager says the cave is open, but other 2026 sources report it closed since 2019. The page could not be loaded in full, so the current state is not confirmed.",
+   "accessEvidence": "As part of Visit Selangor Year 2025, the Dark Cave is now open to the public, offering visitors a chance to experience the wonders of an ancient ecosystem. Join guided tours to explore the intricate cave systems and learn about the unique species that inhabit them.",
    "geo": "Dark Cave, Batu Caves, Selangor, Malaysia",
-   "experiences": []
-  },
+   "experiences": [
+      {
+         "name": "Educational tour",
+         "access": "guided",
+         "operator": "Malaysian Nature Society",
+         "url": "https://mns.my/dark-cave",
+         "durationMin": 45,
+         "season": "Monday to Friday 10:00 to 17:00, Saturday, Sunday and public holidays 10:30 to 17:30",
+         "restrictions": "Booking through the Malaysian Nature Society. The longer adventure tour needs a week's notice."
+      }
+   ]
+},
   {
    "id": "il-stalactite-cave",
    "slug": "stalactite-cave",

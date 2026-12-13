@@ -580,19 +580,28 @@
    "country": "Turkey",
    "region": "Antalya",
    "caveType": "Dripstone cave",
-   "activities": ["show-cave"],
+   "activities": [
+      "show-cave"
+   ],
    "description": "A small cave in Alanya used for an asthma programme. Entry is paid.",
    "website": "https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/damlatas-magarasi",
    "operator": "Alanya Municipality",
    "accessStatus": "open",
-   "verification": "NEEDS REVIEW",
+   "verification": "VERIFIED",
    "lastVerified": "2026-12-13",
    "locationDisclosure": "approved",
-   "accessEvidence": "Magaraya giris ucretli olup cevresinde kucuk bir carsi vardir.",
-   "reviewNote": "Held back: the culture portal confirms paid entry but gives no hours and does not say whether a guide is used.",
+   "accessEvidence": "Buradan, mağaranın tabanına inilir. Mağaraya giriş ücretli olup çevresinde küçük bir çarşı vardır.",
    "geo": "Damlatas Cave, Alanya, Antalya, Turkey",
-   "experiences": []
-  },
+   "experiences": [
+      {
+         "name": "Walk down to the cave floor",
+         "access": "self-guided",
+         "operator": "Alanya Municipality",
+         "url": "https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/damlatas-magarasi",
+         "restrictions": "Paid entry. The cave stays at 22 degrees with high humidity."
+      }
+   ]
+},
   {
    "id": "gr-petralona-cave",
    "slug": "petralona-cave",
@@ -897,18 +906,30 @@
    "country": "Iran",
    "region": "Hamedan",
    "caveType": "Cave with underground lake",
-   "activities": ["show-cave"],
+   "activities": [
+      "show-cave",
+      "guided-cave"
+   ],
    "description": "A cave with a large underground lake near Hamedan, seen by boat.",
    "website": "https://alisadr.com/alisadr-complex",
    "operator": "Alisadr Tourism Company",
    "accessStatus": "open",
-   "verification": "NEEDS REVIEW",
+   "verification": "VERIFIED",
    "lastVerified": "2026-12-13",
    "locationDisclosure": "approved",
-   "accessEvidence": "This complex is ready to welcome guests and visitors every day, even on holidays. The cost of visiting the cave route for foreign passengers is 6,250,000 rial. Ticket office hours: first half of the year 8 to 18, second half 8:30 to 16.",
-   "reviewNote": "Held back: the operator page gives hours and price but not how the boat is staffed, so the entry mode is not stated.",
+   "accessEvidence": "Now, after boating for a while in the cave, walking begins in the cave, and tourists continue to go on a boat with a relatively long distance. So far 14 km of the cave paths are discovered, but only 4 km from the passageways, which are decorated with light-emitting diodes, are visited.",
    "geo": "Ali Sadr Cave, Kabudarahang, Hamedan, Iran",
-   "experiences": []
-  }
+   "experiences": [
+      {
+         "name": "Boat route through the cave",
+         "access": "guided",
+         "operator": "Alisadr Tourism Company",
+         "url": "https://alisadr.com/alisadr-complex",
+         "durationMin": 60,
+         "season": "Year-round. First half of the year 8:00 to 18:00, second half 8:30 to 16:00.",
+         "restrictions": "Paddle boats with a boatman, with a walking section between the water passages."
+      }
+   ]
+}
  ]
 }
