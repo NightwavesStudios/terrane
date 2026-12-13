@@ -10,7 +10,9 @@
    "country": "Peru",
    "region": "Huanuco",
    "caveType": "Limestone karst cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A cave in Tingo Maria National Park with a colony of oilbirds. Visitors walk a boardwalk inside.",
    "website": "https://visitaareasnaturales.sernanp.gob.pe/anps/parque-nacional-de-tingo-maria",
    "operator": "SERNANP, Tingo Maria National Park",
@@ -21,7 +23,13 @@
    "accessEvidence": "Se trata de una gigantesca gruta de piedra caliza, en cuyo interior habitan unas aves llamadas guacharos. La Cueva de las Lechuzas esta abierta de 08:00 a.m. a 05:30 p.m.",
    "geo": "Cueva de las Lechuzas, Tingo Maria, Peru",
    "experiences": [
-    {"name": "Boardwalk walk inside the cave", "access": "self-guided", "url": "https://visitaareasnaturales.sernanp.gob.pe/anps/parque-nacional-de-tingo-maria", "season": "Every day, 8am to 5.30pm", "restrictions": "Park ticket required. No food inside. No children under 5."}
+    {
+     "name": "Boardwalk walk inside the cave",
+     "access": "self-guided",
+     "url": "https://visitaareasnaturales.sernanp.gob.pe/anps/parque-nacional-de-tingo-maria",
+     "season": "Every day, 8am to 5.30pm",
+     "restrictions": "Park ticket required. No food inside. No children under 5."
+    }
    ]
   },
   {
@@ -31,7 +39,9 @@
    "country": "Peru",
    "region": "Junin",
    "caveType": "River cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave with an underground stream near Tarma. A guide takes visitors into the first galleries.",
    "website": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=843",
    "operator": "Municipalidad Distrital de Palcamayo",
@@ -42,7 +52,13 @@
    "accessEvidence": "Ingreso con boleto. Durante la visita guiada por su interior se pueden ver estalactitas y estalagmitas. Epoca propicia de visita: todo el ano.",
    "geo": "Gruta de Huagapo, Palcamayo, Peru",
    "experiences": [
-    {"name": "Guided interior visit", "access": "guided", "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=843", "season": "Every day, 8.30am to 5pm", "restrictions": "Ticket needed. Only the first galleries are easy. Deeper passages need equipment."}
+    {
+     "name": "Guided interior visit",
+     "access": "guided",
+     "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=843",
+     "season": "Every day, 8.30am to 5pm",
+     "restrictions": "Ticket needed. Only the first galleries are easy. Deeper passages need equipment."
+    }
    ]
   },
   {
@@ -52,7 +68,9 @@
    "country": "Peru",
    "region": "Cajamarca",
    "caveType": "Large cave system",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A large cave with waterfalls and underground lakes near Ninabamba. Visitors go in free with a torch.",
    "website": "https://destino.regioncajamarca.gob.pe/atractivo/68",
    "operator": "Region Cajamarca tourism office",
@@ -63,7 +81,13 @@
    "accessEvidence": "Libre. Horario: abierto todo el dia. Recomendaciones: llevar una linterna cargada. Temporada de visita: todo el ano.",
    "geo": "Ninabamba, Cajamarca, Peru",
    "experiences": [
-    {"name": "Free cave visit with a torch", "access": "self-guided", "url": "https://destino.regioncajamarca.gob.pe/atractivo/68", "season": "Every day, no fixed hours", "restrictions": "Bring a charged torch. A local guide is advised, not required."}
+    {
+     "name": "Free cave visit with a torch",
+     "access": "self-guided",
+     "url": "https://destino.regioncajamarca.gob.pe/atractivo/68",
+     "season": "Every day, no fixed hours",
+     "restrictions": "Bring a charged torch. A local guide is advised, not required."
+    }
    ]
   },
   {
@@ -73,7 +97,9 @@
    "country": "Argentina",
    "region": "Mendoza",
    "caveType": "Jurassic limestone cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave reserve at Bardas Blancas, visited with a helmet and lamp. A guide is required.",
    "website": "https://mendoza.gov.ar/areasnaturales/caverna-de-las-brujas/",
    "operator": "Direccion de Areas Naturales Protegidas, Mendoza",
@@ -84,8 +110,20 @@
    "accessEvidence": "Contratar, de forma obligatoria, el servicio de guia turistico habilitado por DRNR en el ingreso al ANP. Es obligatorio el ingreso con guias en todos los casos.",
    "geo": "Caverna de las Brujas, Malargue, Mendoza, Argentina",
    "experiences": [
-    {"name": "Full circuit to the giant stalagmite hall", "access": "guided", "url": "https://atencionciudadana.mendoza.gob.ar/reserva-natual-caverna-de-las-brujas-recorrido-total/", "durationMin": 90, "season": "All year, if the road and weather allow", "restrictions": "Groups of 10. Minimum age 7. Helmet and lamp supplied. No artificial light inside."},
-    {"name": "Short circuit to the Virgin hall", "access": "guided", "url": "https://atencionciudadana.mendoza.gob.ar/reserva-natual-caverna-de-las-brujas-recorrido-parcial", "restrictions": "Children from 4 years. No children under 4."}
+    {
+     "name": "Full circuit to the giant stalagmite hall",
+     "access": "guided",
+     "url": "https://atencionciudadana.mendoza.gob.ar/reserva-natual-caverna-de-las-brujas-recorrido-total/",
+     "durationMin": 90,
+     "season": "All year, if the road and weather allow",
+     "restrictions": "Groups of 10. Minimum age 7. Helmet and lamp supplied. No artificial light inside."
+    },
+    {
+     "name": "Short circuit to the Virgin hall",
+     "access": "guided",
+     "url": "https://atencionciudadana.mendoza.gob.ar/reserva-natual-caverna-de-las-brujas-recorrido-parcial",
+     "restrictions": "Children from 4 years. No children under 4."
+    }
    ]
   },
   {
@@ -95,7 +133,9 @@
    "country": "Argentina",
    "region": "Santa Cruz",
    "caveType": "Painted rock shelter",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A painted rock shelter in the Pinturas canyon. The cave itself is closed; visitors see the art from a trail.",
    "website": "https://www.cuevadelasmanos.gob.ar/cueva-de-las-manos",
    "operator": "Provincia de Santa Cruz",
@@ -106,7 +146,14 @@
    "accessEvidence": "Una medida importante al termino de estas obras, en el ano 2007, fue prohibir el ingreso del publico visitante al interior de la cueva. Las visitas guiadas en el parque son cada una hora y duran aproximadamente una hora.",
    "geo": "Cueva de las Manos, Perito Moreno, Santa Cruz, Argentina",
    "experiences": [
-    {"name": "Guided trail to view the painted rock faces", "access": "guided", "url": "https://inapl.cultura.gob.ar/noticia/cueva-de-las-manos-1", "durationMin": 60, "season": "October to April 9am to 7pm, May to September 10am to 5pm", "restrictions": "The cave interior is closed. Visitors stay behind railings."}
+    {
+     "name": "Guided trail to view the painted rock faces",
+     "access": "guided",
+     "url": "https://inapl.cultura.gob.ar/noticia/cueva-de-las-manos-1",
+     "durationMin": 60,
+     "season": "October to April 9am to 7pm, May to September 10am to 5pm",
+     "restrictions": "The cave interior is closed. Visitors stay behind railings."
+    }
    ]
   },
   {
@@ -116,7 +163,9 @@
    "country": "Chile",
    "region": "Magallanes",
    "caveType": "Conglomerate cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A large cave north of Puerto Natales with a life-size milodon model. Visitors walk a paved trail alone.",
    "website": "https://www.conaf.cl/parque_nacionales/monumento-natural-cueva-del-milodon",
    "operator": "CONAF",
@@ -127,8 +176,23 @@
    "accessEvidence": "Un tramo acotado del sendero al interior de la cueva principal se encuentra cerrado para garantizar la seguridad de cada visitante. La restriccion es hasta el 31 de diciembre de 2026 y no impide realizar el recorrido.",
    "geo": "Cueva del Milodon, Puerto Natales, Chile",
    "experiences": [
-    {"name": "Cueva Grande trail", "access": "self-guided", "url": "https://www.conaf.cl/parque_nacionales/monumento-natural-cueva-del-milodon", "durationMin": 30, "season": "All year", "accessibility": "350 metres of paved trail. Accessible with help up to the viewpoint", "restrictions": "Ticket needed. A short part of the inner trail is closed until 31 December 2026."},
-    {"name": "Caves and shelters trail", "access": "self-guided", "url": "https://www.conaf.cl/parque_nacionales/monumento-natural-cueva-del-milodon", "durationMin": 210, "season": "All year", "restrictions": "4.3 kilometres. Snow risk from May to September."}
+    {
+     "name": "Cueva Grande trail",
+     "access": "self-guided",
+     "url": "https://www.conaf.cl/parque_nacionales/monumento-natural-cueva-del-milodon",
+     "durationMin": 30,
+     "season": "All year",
+     "accessibility": "350 metres of paved trail. Accessible with help up to the viewpoint",
+     "restrictions": "Ticket needed. A short part of the inner trail is closed until 31 December 2026."
+    },
+    {
+     "name": "Caves and shelters trail",
+     "access": "self-guided",
+     "url": "https://www.conaf.cl/parque_nacionales/monumento-natural-cueva-del-milodon",
+     "durationMin": 210,
+     "season": "All year",
+     "restrictions": "4.3 kilometres. Snow risk from May to September."
+    }
    ]
   },
   {
@@ -138,7 +202,9 @@
    "country": "Chile",
    "region": "Arica y Parinacota",
    "caveType": "Coastal sea caves",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "Sea caves on a coastal trail south of Arica. The port authority closed the site over rockfall risk.",
    "website": "https://www.costachinchorro.cl/cuevas-de-anzota",
    "operator": "Corporacion Municipal Costa Chinchorro",
@@ -149,7 +215,12 @@
    "accessEvidence": "Por resolucion de la Caputania de Puerto de Arica las cuevas de Anzota estan cerradas. El capitan de Puerto les informa que se encuentran cerradas.",
    "geo": "Cuevas de Anzota, Arica, Chile",
    "experiences": [
-    {"name": "Coastal trail through the caves", "access": "self-guided", "url": "https://www.costachinchorro.cl/cuevas-de-anzota", "restrictions": "Closed after rockfall studies. A single fenced path and helmets are planned before reopening."}
+    {
+     "name": "Coastal trail through the caves",
+     "access": "self-guided",
+     "url": "https://www.costachinchorro.cl/cuevas-de-anzota",
+     "restrictions": "Closed after rockfall studies. A single fenced path and helmets are planned before reopening."
+    }
    ]
   },
   {
@@ -159,7 +230,9 @@
    "country": "Indonesia",
    "region": "Yogyakarta",
    "caveType": "Collapse doline cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A vertical cave at Gunungkidul with a light shaft and an underground river. One guided trip leaves each day.",
    "website": "https://goa-jomblang.com/informations/about-jomblang-cave",
    "operator": "Goa Jomblang operator, Gunungkidul",
@@ -170,7 +243,13 @@
    "accessEvidence": "Untuk memasuki Goa Jomblang dengan kedalaman 60 meter ini pengelola memberikan peralatan khusus. Trip ini dilakukan 1x dalam sehari, jadi di perlukan booking terlebih dahulu.",
    "geo": "Goa Jomblang, Gunungkidul, Yogyakarta, Indonesia",
    "experiences": [
-    {"name": "Guided descent and river trek", "access": "guided", "url": "https://goa-jomblang.com/tour-package/jomblang-cave_trip/", "durationMin": 180, "restrictions": "One departure a day, timed for the light shaft. Booking required."}
+    {
+     "name": "Guided descent and river trek",
+     "access": "guided",
+     "url": "https://goa-jomblang.com/tour-package/jomblang-cave_trip/",
+     "durationMin": 180,
+     "restrictions": "One departure a day, timed for the light shaft. Booking required."
+    }
    ]
   },
   {
@@ -180,7 +259,9 @@
    "country": "Indonesia",
    "region": "Yogyakarta",
    "caveType": "River cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A river cave at Gunungkidul seen from an inflatable tube. A guide goes with every group.",
    "website": "https://goapindul.com/blog/faq-goa-pindul",
    "operator": "Kelompok Panca Wisata, Bejiharjo",
@@ -191,7 +272,14 @@
    "accessEvidence": "Cave Tubing Goa Pindul, Rp 40.000 per orang, sekitar 60 menit. Sudah termasuk ban pelampung, jaket pelampung, helm, lampu kepala, sepatu karet, pemandu, dan asuransi keselamatan.",
    "geo": "Goa Pindul, Bejiharjo, Gunungkidul, Indonesia",
    "experiences": [
-    {"name": "Cave tubing", "access": "guided", "url": "https://goapindul.com/", "durationMin": 60, "season": "Daily 7am to 5pm, last trip 4pm", "restrictions": "Life jacket and helmet supplied. Non-swimmers are accepted."}
+    {
+     "name": "Cave tubing",
+     "access": "guided",
+     "url": "https://goapindul.com/",
+     "durationMin": 60,
+     "season": "Daily 7am to 5pm, last trip 4pm",
+     "restrictions": "Life jacket and helmet supplied. Non-swimmers are accepted."
+    }
    ]
   },
   {
@@ -201,7 +289,9 @@
    "country": "Indonesia",
    "region": "East Java",
    "caveType": "Limestone show cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A lit show cave at Pacitan with pools and decorated walls. Visitors walk the route alone.",
    "website": "https://sisparnas.kemenpar.go.id/p/60974",
    "operator": "Pacitan Regency",
@@ -212,7 +302,13 @@
    "accessEvidence": "Jam operasional: weekday 07.00 WIB sampai 17.00 WIB, weekend 07.00 sampai 17.00. Harga tiket masuk 20000. Metode pemesanan: langsung di lokasi.",
    "geo": "Goa Gong, Pacitan, East Java, Indonesia",
    "experiences": [
-    {"name": "Walk-through of the lit cave", "access": "self-guided", "url": "https://sisparnas.kemenpar.go.id/p/60974", "season": "Daily 7am to 5pm", "restrictions": "Ticket bought on site."}
+    {
+     "name": "Walk-through of the lit cave",
+     "access": "self-guided",
+     "url": "https://sisparnas.kemenpar.go.id/p/60974",
+     "season": "Daily 7am to 5pm",
+     "restrictions": "Ticket bought on site."
+    }
    ]
   },
   {
@@ -222,7 +318,9 @@
    "country": "Indonesia",
    "region": "East Java",
    "caveType": "Limestone show cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A cave at Pacitan whose stalactites ring like gamelan. Visitors walk the route alone.",
    "website": "https://sidita.disbudpar.jatimprov.go.id/destinasi/detail/b5fe9d8538f66d816e83dddb6bd6da2d9e24b897a3d0a28c119ffab5e7f5f31ebb0d61c64c771f50d1456732cc42b9d2829164d9e3b1389aeb8a9e5206cc8f2a",
    "operator": "East Java tourism office, Pacitan Regency",
@@ -233,7 +331,11 @@
    "accessEvidence": "Goa Tabuhan terletak di Dusun Tabuhan, Desa Wareng, Kecamatan Punung, Kabupaten Pacitan. Goa ini memiliki keindahan stalaktit dan stalakmit. Status buka: buka.",
    "geo": "Pacitan, East Java, Indonesia",
    "experiences": [
-    {"name": "Walk-through visit", "access": "self-guided", "url": "https://sidita.disbudpar.jatimprov.go.id/destinasi/detail/b5fe9d8538f66d816e83dddb6bd6da2d9e24b897a3d0a28c119ffab5e7f5f31ebb0d61c64c771f50d1456732cc42b9d2829164d9e3b1389aeb8a9e5206cc8f2a"}
+    {
+     "name": "Walk-through visit",
+     "access": "self-guided",
+     "url": "https://sidita.disbudpar.jatimprov.go.id/destinasi/detail/b5fe9d8538f66d816e83dddb6bd6da2d9e24b897a3d0a28c119ffab5e7f5f31ebb0d61c64c771f50d1456732cc42b9d2829164d9e3b1389aeb8a9e5206cc8f2a"
+    }
    ]
   },
   {
@@ -243,7 +345,9 @@
    "country": "Philippines",
    "region": "Cagayan",
    "caveType": "Limestone show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A seven chamber cave at Penablanca with a chapel chamber. A trained guide must go with every visitor.",
    "website": "https://r2.denr.gov.ph/news-events/setting-minimum-tour-guide-fee-at-callao-cave",
    "operator": "Protected Area Management Board, Penablanca",
@@ -254,7 +358,13 @@
    "accessEvidence": "The PAMB agreed that all visitors entering the Callao Cave must be accompanied by a trained tour guide to ensure safe caving and to promote environmental awareness and cultural preservation.",
    "geo": "Callao Cave, Penablanca, Cagayan, Philippines",
    "experiences": [
-    {"name": "Guided cave tour", "access": "guided", "url": "https://www.tourism.gov.ph/article/spelunking-paradise-exploring-cagayan-valley-caves", "durationMin": 60, "restrictions": "Guide fee from 50 pesos, up to 5 tourists per guide. Hard hat required."}
+    {
+     "name": "Guided cave tour",
+     "access": "guided",
+     "url": "https://www.tourism.gov.ph/article/spelunking-paradise-exploring-cagayan-valley-caves",
+     "durationMin": 60,
+     "restrictions": "Guide fee from 50 pesos, up to 5 tourists per guide. Hard hat required."
+    }
    ]
   },
   {
@@ -264,7 +374,9 @@
    "country": "Philippines",
    "region": "Mountain Province",
    "caveType": "Limestone cave with pools",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A large cave at Sagada with rock pools. A registered guide is needed for every group.",
    "website": "https://discover.sagada.gov.ph/destinations/sumaguing-cave",
    "operator": "Sagada Tourism Office",
@@ -275,7 +387,14 @@
    "accessEvidence": "Duration: 2-3 hours. Guide fee: 800 pesos. Guide ratio: 1 guide, minimum of 1 guest, maximum of 5 guests. Book directly with a guide organization or through the official registry.",
    "geo": "Sumaguing Cave, Sagada, Mountain Province, Philippines",
    "experiences": [
-    {"name": "Sumaguing Cave spelunking", "access": "guided", "url": "https://discover.sagada.gov.ph/destinations/sumaguing-cave", "durationMin": 120, "accessibility": "Slippery rock and waist deep wading", "restrictions": "Guide for up to 5 guests. Registration fee per person."}
+    {
+     "name": "Sumaguing Cave spelunking",
+     "access": "guided",
+     "url": "https://discover.sagada.gov.ph/destinations/sumaguing-cave",
+     "durationMin": 120,
+     "accessibility": "Slippery rock and waist deep wading",
+     "restrictions": "Guide for up to 5 guests. Registration fee per person."
+    }
    ]
   },
   {
@@ -285,7 +404,9 @@
    "country": "Philippines",
    "region": "Mountain Province",
    "caveType": "Burial cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A burial cave at Sagada with stacked coffins, linked to Sumaguing by a river passage. A guide leads every group.",
    "website": "https://discover.sagada.gov.ph/destinations/cave-connection",
    "operator": "Sagada Tourism Office",
@@ -296,8 +417,19 @@
    "accessEvidence": "The journey begins at Lumiang, where centuries-old coffins are stacked at the entrance. Other options: Lumiang Cave, entrance only, guide 300 pesos, 1 guide to a maximum of 10 guests.",
    "geo": "Lumiang Cave, Sagada, Mountain Province, Philippines",
    "experiences": [
-    {"name": "Cave Connection traverse to Sumaguing", "access": "guided", "url": "https://discover.sagada.gov.ph/destinations/cave-connection", "durationMin": 180, "restrictions": "Guide for up to 3 guests. Tight squeezes, rappels and wading."},
-    {"name": "Lumiang entrance visit", "access": "guided", "url": "https://discover.sagada.gov.ph/destinations/cave-connection", "restrictions": "Guide for up to 10 guests."}
+    {
+     "name": "Cave Connection traverse to Sumaguing",
+     "access": "guided",
+     "url": "https://discover.sagada.gov.ph/destinations/cave-connection",
+     "durationMin": 180,
+     "restrictions": "Guide for up to 3 guests. Tight squeezes, rappels and wading."
+    },
+    {
+     "name": "Lumiang entrance visit",
+     "access": "guided",
+     "url": "https://discover.sagada.gov.ph/destinations/cave-connection",
+     "restrictions": "Guide for up to 10 guests."
+    }
    ]
   },
   {
@@ -307,7 +439,9 @@
    "country": "Philippines",
    "region": "Palawan",
    "caveType": "Underground river cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A river cave in a national park, entered by paddleboat with a guide. World Heritage listed.",
    "website": "https://ppsrnp.ph/faq",
    "operator": "Puerto Princesa Subterranean River National Park",
@@ -318,7 +452,14 @@
    "accessEvidence": "After completing the required registration and dispatch process, visitors take a sea ferry to the Underground River area and then a paddleboat for the cave tour. The published estimate for the paddleboat cave tour is about 40 to 50 minutes.",
    "geo": "Puerto Princesa Underground River, Sabang, Palawan, Philippines",
    "experiences": [
-    {"name": "Paddleboat cave tour", "access": "guided", "url": "https://ppsrnp.ph/faq", "durationMin": 45, "season": "Daily 8am to 3pm except 1 to 3 July", "restrictions": "Visitor entry permit required. Visitor numbers are capped. No swimming."}
+    {
+     "name": "Paddleboat cave tour",
+     "access": "guided",
+     "url": "https://ppsrnp.ph/faq",
+     "durationMin": 45,
+     "season": "Daily 8am to 3pm except 1 to 3 July",
+     "restrictions": "Visitor entry permit required. Visitor numbers are capped. No swimming."
+    }
    ]
   },
   {
@@ -328,7 +469,9 @@
    "country": "Thailand",
    "region": "Mae Hong Son",
    "caveType": "River cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A river cave at Pang Mapha, partly seen from a bamboo raft. A local guide with a lantern leads every visit.",
    "website": "https://tfo.dot.go.th/locations/12789",
    "operator": "Tham Lod Nature Education Centre",
@@ -339,7 +482,14 @@
    "accessEvidence": "The boat ride is led by local guides, who help preserve the natural environment inside the cave. Open daily: 8:00 AM to 5:00 PM.",
    "geo": "Tham Lod, Pang Mapha, Mae Hong Son, Thailand",
    "experiences": [
-    {"name": "Bamboo raft and lantern tour", "access": "guided", "url": "https://tfo.dot.go.th/locations/12789", "season": "Daily 8am to 5pm", "accessibility": "Wet, slippery ground", "restrictions": "Guide with a lantern required. The raft holds about 3 people."}
+    {
+     "name": "Bamboo raft and lantern tour",
+     "access": "guided",
+     "url": "https://tfo.dot.go.th/locations/12789",
+     "season": "Daily 8am to 5pm",
+     "accessibility": "Wet, slippery ground",
+     "restrictions": "Guide with a lantern required. The raft holds about 3 people."
+    }
    ]
   },
   {
@@ -349,7 +499,9 @@
    "country": "Thailand",
    "region": "Prachuap Khiri Khan",
    "caveType": "Collapse chamber cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A large cave at Khao Sam Roi Yot with a royal pavilion inside. Visitors walk in on the park trail.",
    "website": "https://portal.dnp.go.th/Content/nationalpark?contentId=1681",
    "operator": "Khao Sam Roi Yot National Park",
@@ -360,7 +512,14 @@
    "accessEvidence": "เป็นถ้ำขนาดใหญ่ ภายในถ้ำมีหินงอก หินย้อย เปิดเวลา 08.30 - 15.30 น.",
    "geo": "Phraya Nakhon Cave, Khao Sam Roi Yot, Thailand",
    "experiences": [
-    {"name": "Walk-in visit to the cave and pavilion", "access": "self-guided", "url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1681", "season": "Daily 8.30am to 3.30pm", "accessibility": "Steep foot trail up the headland. No vehicle access", "restrictions": "National park entry fee. The cave closes outside the published hours."}
+    {
+     "name": "Walk-in visit to the cave and pavilion",
+     "access": "self-guided",
+     "url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1681",
+     "season": "Daily 8.30am to 3.30pm",
+     "accessibility": "Steep foot trail up the headland. No vehicle access",
+     "restrictions": "National park entry fee. The cave closes outside the published hours."
+    }
    ]
   },
   {
@@ -370,7 +529,9 @@
    "country": "Thailand",
    "region": "Chiang Rai",
    "caveType": "Limestone cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "The cave at Mae Sai where a junior team was trapped in 2018. Entry inside is suspended.",
    "website": "https://portal.dnp.go.th/Content/nationalpark?contentId=25286",
    "operator": "Tham Luang-Khun Nam Nang Non National Park",
@@ -381,7 +542,13 @@
    "accessEvidence": "เปิดให้เข้าชมในช่วงเดือน พฤศจิกายน - เมษายน ปัจจุบันหลังจากเกิดเหตุการณ์เด็กติดในถ้ำ ได้งดการเข้าชมถ้ำภายในไว้ก่อน โดยสามารถเข้าชมได้บริเวณปากโถงถ้ำเท่านั้น",
    "geo": "Tham Luang, Mae Sai, Chiang Rai, Thailand",
    "experiences": [
-    {"name": "Cave mouth viewing only", "access": "self-guided", "url": "https://portal.dnp.go.th/Content/nationalpark?contentId=25286", "season": "Interior entry suspended since 2018", "restrictions": "Only the chamber at the cave mouth may be viewed. No reopening date."}
+    {
+     "name": "Cave mouth viewing only",
+     "access": "self-guided",
+     "url": "https://portal.dnp.go.th/Content/nationalpark?contentId=25286",
+     "season": "Interior entry suspended since 2018",
+     "restrictions": "Only the chamber at the cave mouth may be viewed. No reopening date."
+    }
    ]
   },
   {
@@ -391,7 +558,9 @@
    "country": "Thailand",
    "region": "Surat Thani",
    "caveType": "River cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A wet river cave in Khao Sok National Park, crossed on foot with a park guide. It closes in the wet season.",
    "website": "https://portal.dnp.go.th/Content/nationalpark?contentId=1952",
    "operator": "Khao Sok National Park",
@@ -402,7 +571,14 @@
    "accessEvidence": "โดยนักท่องเที่ยวต้องมีไกด์นำทางเท่านั้น และจะปิดการท่องเที่ยวถ้ำน้ำทะลุ วันที่ 1 มิ.ย. - 30 พ.ย. ของทุกปี",
    "geo": "Khao Sok National Park, Thailand",
    "experiences": [
-    {"name": "Guided cave crossing", "access": "guided", "url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1952", "season": "Closed 1 June to 30 November every year", "accessibility": "Wading and swimming. No wheelchair access", "restrictions": "Park guide required. The park decides entry each day because of flood risk."}
+    {
+     "name": "Guided cave crossing",
+     "access": "guided",
+     "url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1952",
+     "season": "Closed 1 June to 30 November every year",
+     "accessibility": "Wading and swimming. No wheelchair access",
+     "restrictions": "Park guide required. The park decides entry each day because of flood risk."
+    }
    ]
   },
   {
@@ -412,7 +588,9 @@
    "country": "India",
    "region": "Andhra Pradesh",
    "caveType": "Limestone show cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "The longest cave open to visitors in India, with a lit route to an underground stream.",
    "website": "https://aptourism.gov.in/destinations/90/belum-caves",
    "operator": "Andhra Pradesh Tourism",
@@ -423,7 +601,13 @@
    "accessEvidence": "The largest and longest cave system open to the public on the Indian subcontinent.",
    "geo": "Belum Caves, Kolimigundla, Andhra Pradesh, India",
    "experiences": [
-    {"name": "Lit visitor route to Pataalaganga", "access": "self-guided", "url": "https://aptourism.gov.in/destinations/90/belum-caves", "accessibility": "About 150 feet down by steps and ramps. Hot and humid", "restrictions": "Ticket needed. Only part of the 3,229 metre system is open."}
+    {
+     "name": "Lit visitor route to Pataalaganga",
+     "access": "self-guided",
+     "url": "https://aptourism.gov.in/destinations/90/belum-caves",
+     "accessibility": "About 150 feet down by steps and ramps. Hot and humid",
+     "restrictions": "Ticket needed. Only part of the 3,229 metre system is open."
+    }
    ]
   },
   {
@@ -433,7 +617,9 @@
    "country": "India",
    "region": "Andhra Pradesh",
    "caveType": "Limestone show cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A lit limestone cave in the Ananthagiri hills, with a Shiva shrine at the entrance.",
    "website": "https://www.incredibleindia.gov.in/en/andhra-pradesh/visakhapatnam/borra-caves",
    "operator": "Andhra Pradesh Tourism",
@@ -444,7 +630,14 @@
    "accessEvidence": "The caves are illuminated by halogen lamps that barely pierce the darkness. Apart from some lighting and fencing in certain areas and a few long staircases linking uneven plains, the cave remains largely untouched. Timing: opening 10:00 AM, closing 05:00 PM.",
    "geo": "Borra Caves, Araku Valley, Andhra Pradesh, India",
    "experiences": [
-    {"name": "Illuminated cave walk", "access": "self-guided", "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/visakhapatnam/borra-caves", "season": "Daily 10am to 5pm", "accessibility": "Long staircases between uneven levels", "restrictions": "Ticket needed."}
+    {
+     "name": "Illuminated cave walk",
+     "access": "self-guided",
+     "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/visakhapatnam/borra-caves",
+     "season": "Daily 10am to 5pm",
+     "accessibility": "Long staircases between uneven levels",
+     "restrictions": "Ticket needed."
+    }
    ]
   },
   {
@@ -454,7 +647,9 @@
    "country": "India",
    "region": "Meghalaya",
    "caveType": "Illuminated limestone cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A short lit cave at Sohra with fossils in the walls. Visitors walk it without a guide.",
    "website": "https://www.meghalayatourism.in/destinations/mawsmai-cave",
    "operator": "Directorate of Tourism, Meghalaya",
@@ -465,7 +660,13 @@
    "accessEvidence": "The cave is illuminated for easy exploration. It stretches about 150 m inside, safe and manageable even for beginners.",
    "geo": "Mawsmai Cave, Sohra, Meghalaya, India",
    "experiences": [
-    {"name": "Walk-through of the lit cave", "access": "self-guided", "url": "https://www.meghalayatourism.in/destinations/mawsmai-cave", "accessibility": "Some sections need squeezing and crawling", "restrictions": "A local guide is advised, not required."}
+    {
+     "name": "Walk-through of the lit cave",
+     "access": "self-guided",
+     "url": "https://www.meghalayatourism.in/destinations/mawsmai-cave",
+     "accessibility": "Some sections need squeezing and crawling",
+     "restrictions": "A local guide is advised, not required."
+    }
    ]
   },
   {
@@ -475,7 +676,9 @@
    "country": "India",
    "region": "Meghalaya",
    "caveType": "Wild river cave system",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "The longest cave in South Asia, on the Shnongrim ridge. A local guide leads every trip.",
    "website": "https://www.meghalayatourism.in/explore/destinations/by-interest/cave-exploration/liat-prah-cave",
    "operator": "Directorate of Tourism, Meghalaya",
@@ -486,7 +689,14 @@
    "accessEvidence": "For thrill-seekers, go deeper into lesser-known sections of the cave with experienced local guides. It is advisable to arrange for a local guide or a travel companion who is familiar with the place and language.",
    "geo": "Jowai, Meghalaya, India",
    "experiences": [
-    {"name": "Guided expedition to the main passage", "access": "guided", "url": "https://www.meghalayatourism.in/explore/destinations/by-interest/cave-exploration/liat-prah-cave", "season": "October to April", "accessibility": "A 7 to 8 kilometre approach on foot", "restrictions": "Experienced local guide. No lighting or paths inside."}
+    {
+     "name": "Guided expedition to the main passage",
+     "access": "guided",
+     "url": "https://www.meghalayatourism.in/explore/destinations/by-interest/cave-exploration/liat-prah-cave",
+     "season": "October to April",
+     "accessibility": "A 7 to 8 kilometre approach on foot",
+     "restrictions": "Experienced local guide. No lighting or paths inside."
+    }
    ]
   },
   {
@@ -496,7 +706,9 @@
    "country": "Turkey",
    "region": "Antalya",
    "caveType": "Dripstone show cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A lit show cave above the Dim valley near Alanya. Visitors walk the route alone.",
    "website": "https://www.dimcave.com.tr/entrance-ve-fees",
    "operator": "Dim Magarasi",
@@ -507,7 +719,13 @@
    "accessEvidence": "OPEN HOURS: the cave must be entered 25-30 minutes before the closing time. Otherwise, visitors are not accepted.",
    "geo": "Dim Cave, Alanya, Antalya, Turkey",
    "experiences": [
-    {"name": "Walk through the lit galleries", "access": "self-guided", "url": "https://www.dimcave.com.tr/entrance-ve-fees", "season": "All year. 9am to 5pm in January, to 7pm in June to August", "restrictions": "Adults 300 lira. Entry refused 25 minutes before closing."}
+    {
+     "name": "Walk through the lit galleries",
+     "access": "self-guided",
+     "url": "https://www.dimcave.com.tr/entrance-ve-fees",
+     "season": "All year. 9am to 5pm in January, to 7pm in June to August",
+     "restrictions": "Adults 300 lira. Entry refused 25 minutes before closing."
+    }
    ]
   },
   {
@@ -517,7 +735,9 @@
    "country": "Turkey",
    "region": "Antalya",
    "caveType": "Prehistoric archaeological cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A Palaeolithic cave near Antalya with a visitor route and a museum. Visitors walk in on a ticket.",
    "website": "https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=KRM01",
    "operator": "Turkish Museums, Ministry of Culture and Tourism",
@@ -528,7 +748,14 @@
    "accessEvidence": "Opening time: 08:00. Closing time: 17:00. Box office closing time: 16:30. Closed days: open every day. 5 euro, open.",
    "geo": "Karain Cave, Antalya, Turkey",
    "experiences": [
-    {"name": "Visit of the cave and Karain Museum", "access": "self-guided", "url": "https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=KRM01", "season": "Every day, 8am to 5pm", "accessibility": "About 400 steps up to the entrance", "restrictions": "Ticket 5 euro. The box office closes 30 minutes before the site."}
+    {
+     "name": "Visit of the cave and Karain Museum",
+     "access": "self-guided",
+     "url": "https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=KRM01",
+     "season": "Every day, 8am to 5pm",
+     "accessibility": "About 400 steps up to the entrance",
+     "restrictions": "Ticket 5 euro. The box office closes 30 minutes before the site."
+    }
    ]
   },
   {
@@ -538,7 +765,9 @@
    "country": "Turkey",
    "region": "Tokat",
    "caveType": "Dripstone show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A five level cave with eight halls in a nature park near Tokat. Tours run with a guide.",
    "website": "https://bolge11.tarimorman.gov.tr/Menu/68/BallicaMagarasiTP",
    "operator": "Ministry of Agriculture and Forestry, Tokat",
@@ -549,7 +778,13 @@
    "accessEvidence": "The halls of the cave were opened to visitors in 1995 excluding the Vaults, Camurlu Hall and Yarasalar Hall. General uses inside the park were planned as guided cave tours provided that one does not stray away from the route.",
    "geo": "Ballica Cave, Pazar, Tokat, Turkey",
    "experiences": [
-    {"name": "Guided cave tour", "access": "guided", "url": "https://whc.unesco.org/?id=6403", "accessibility": "Steep staircases. No wheelchair access", "restrictions": "Stay on the marked route. Three halls are closed to visitors."}
+    {
+     "name": "Guided cave tour",
+     "access": "guided",
+     "url": "https://whc.unesco.org/?id=6403",
+     "accessibility": "Steep staircases. No wheelchair access",
+     "restrictions": "Stay on the marked route. Three halls are closed to visitors."
+    }
    ]
   },
   {
@@ -559,7 +794,9 @@
    "country": "Turkey",
    "region": "Kirklareli",
    "caveType": "Cave system with underground river",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A cave system in the Istranca mountains with a dry cave and a wet cave. Visitors walk a boardwalk.",
    "website": "https://kirklareli.ktb.gov.tr/TR-64306/magara-turizmi.html",
    "operator": "Kirklareli Provincial Directorate of Culture and Tourism",
@@ -570,7 +807,13 @@
    "accessEvidence": "Sulu magaranin 250, Kuru Magara'nin ise 200 metresi turizme aciktir. Yarasalarin olmadigi Kuru Magara yilin 12 ayi turizme acik, sulu magara ise 15 Kasim - 15 Mayis arasinda turizme kapanir.",
    "geo": "Demirkoy, Kirklareli, Turkey",
    "experiences": [
-    {"name": "Walkway visit of the dry and wet caves", "access": "self-guided", "url": "https://www.kulturportali.gov.tr/turkiye/kirklareli/gezilecekyer/dupnisa-magarasi", "season": "Dry cave all year. Wet cave 16 May to 14 November", "restrictions": "The bat cave is fully closed. Only 450 metres may be entered."}
+    {
+     "name": "Walkway visit of the dry and wet caves",
+     "access": "self-guided",
+     "url": "https://www.kulturportali.gov.tr/turkiye/kirklareli/gezilecekyer/dupnisa-magarasi",
+     "season": "Dry cave all year. Wet cave 16 May to 14 November",
+     "restrictions": "The bat cave is fully closed. Only 450 metres may be entered."
+    }
    ]
   },
   {
@@ -581,7 +824,7 @@
    "region": "Antalya",
    "caveType": "Dripstone cave",
    "activities": [
-      "show-cave"
+    "show-cave"
    ],
    "description": "A small cave in Alanya used for an asthma programme. Entry is paid.",
    "website": "https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/damlatas-magarasi",
@@ -593,15 +836,15 @@
    "accessEvidence": "Buradan, mağaranın tabanına inilir. Mağaraya giriş ücretli olup çevresinde küçük bir çarşı vardır.",
    "geo": "Damlatas Cave, Alanya, Antalya, Turkey",
    "experiences": [
-      {
-         "name": "Walk down to the cave floor",
-         "access": "self-guided",
-         "operator": "Alanya Municipality",
-         "url": "https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/damlatas-magarasi",
-         "restrictions": "Paid entry. The cave stays at 22 degrees with high humidity."
-      }
+    {
+     "name": "Walk down to the cave floor",
+     "access": "self-guided",
+     "operator": "Alanya Municipality",
+     "url": "https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/damlatas-magarasi",
+     "restrictions": "Paid entry. The cave stays at 22 degrees with high humidity."
+    }
    ]
-},
+  },
   {
    "id": "gr-petralona-cave",
    "slug": "petralona-cave",
@@ -609,7 +852,9 @@
    "country": "Greece",
    "region": "Chalkidiki",
    "caveType": "Archaeological show cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A large cave at Petralona with a laid-out tourist route. Visitors walk it on a ticket.",
    "website": "https://petralonacave.gr/visit",
    "operator": "Ephorate of Palaeoanthropology and Speleology",
@@ -620,7 +865,13 @@
    "accessEvidence": "Touristiko monopati spilaiou. Hemeres kai ores leitourgias. Eisiteria: aplo eisiterio spilaiou, olokliro 10 euro, meismeno 5 euro.",
    "geo": "Petralona Cave, Chalkidiki, Greece",
    "experiences": [
-    {"name": "Cave route and museum", "access": "self-guided", "url": "https://petralonacave.gr/visit", "season": "Summer 8am to 8pm. Winter 8am to 3.30pm, closed Tuesdays", "restrictions": "Last entry 20 minutes before closing. No pets."}
+    {
+     "name": "Cave route and museum",
+     "access": "self-guided",
+     "url": "https://petralonacave.gr/visit",
+     "season": "Summer 8am to 8pm. Winter 8am to 3.30pm, closed Tuesdays",
+     "restrictions": "Last entry 20 minutes before closing. No pets."
+    }
    ]
   },
   {
@@ -630,7 +881,9 @@
    "country": "Greece",
    "region": "Laconia",
    "caveType": "Cave with underground lake",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "Caves at Diros in the Mani, seen mostly by boat. Staff take each boat.",
    "website": "https://diros-caves.gr/?lang=en",
    "operator": "Hellenic Public Properties Company",
@@ -641,7 +894,13 @@
    "accessEvidence": "The tours of the Diros Caves will take place in the Land Section, as well as in the Small Lake Route. You can purchase your tickets upon arrival, from the ticket office.",
    "geo": "Diros Caves, Areopoli, Laconia, Greece",
    "experiences": [
-    {"name": "Boat tour of the lake and walking section", "access": "guided", "url": "https://diros-caves.gr/tickets?lang=en", "season": "High season 9am to 5pm. Low season 8.30am to 4.30pm", "restrictions": "The long lake route is not offered. Short tour 12 euro."}
+    {
+     "name": "Boat tour of the lake and walking section",
+     "access": "guided",
+     "url": "https://diros-caves.gr/tickets?lang=en",
+     "season": "High season 9am to 5pm. Low season 8.30am to 4.30pm",
+     "restrictions": "The long lake route is not offered. Short tour 12 euro."
+    }
    ]
   },
   {
@@ -651,7 +910,9 @@
    "country": "Greece",
    "region": "Kefalonia",
    "caveType": "Cave with underground lake",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave on Kefalonia with a collapsed roof and a brackish lake. A boatman takes visitors across.",
    "website": "https://www.sami.gov.gr/discover/melissani-drogkarati",
    "operator": "Municipality of Sami",
@@ -662,7 +923,13 @@
    "accessEvidence": "The Municipality of Sami informs residents and visitors that Drogarati and Melissani Caves will be open daily, from 10:00 to 15:00.",
    "geo": "Melissani Cave, Sami, Kefalonia, Greece",
    "experiences": [
-    {"name": "Boat tour across the lake", "access": "guided", "url": "https://www.sami.gov.gr/discover/melissani-drogkarati", "season": "Daily 10am to 3pm", "restrictions": "Adult 10 euro. Private tour 400 euro outside peak hours."}
+    {
+     "name": "Boat tour across the lake",
+     "access": "guided",
+     "url": "https://www.sami.gov.gr/discover/melissani-drogkarati",
+     "season": "Daily 10am to 3pm",
+     "restrictions": "Adult 10 euro. Private tour 400 euro outside peak hours."
+    }
    ]
   },
   {
@@ -672,7 +939,9 @@
    "country": "Greece",
    "region": "Kefalonia",
    "caveType": "Show cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A single large hall on Kefalonia with a lit walkway and stairs.",
    "website": "https://www.sami.gov.gr/discover/melissani-drogkarati",
    "operator": "Municipality of Sami",
@@ -683,7 +952,13 @@
    "accessEvidence": "Drogarati and Melissani Caves will be open daily, from 10:00 to 15:00. Drogarati individual adult 6 euro, discount 3 euro, 4 euro if a Melissani ticket is shown.",
    "geo": "Drogarati Cave, Sami, Kefalonia, Greece",
    "experiences": [
-    {"name": "Walk through the main hall", "access": "self-guided", "url": "https://www.sami.gov.gr/discover/melissani-drogkarati", "season": "Daily 10am to 3pm", "restrictions": "Adult 6 euro."}
+    {
+     "name": "Walk through the main hall",
+     "access": "self-guided",
+     "url": "https://www.sami.gov.gr/discover/melissani-drogkarati",
+     "season": "Daily 10am to 3pm",
+     "restrictions": "Adult 6 euro."
+    }
    ]
   },
   {
@@ -693,7 +968,9 @@
    "country": "Morocco",
    "region": "Tangier",
    "caveType": "Sea cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "Sea caves at Cap Spartel near Tangier. Entry is ticketed and visitors walk through.",
    "website": "https://e-services.minculture.gov.ma/fr/tickets/grottes-dhercule",
    "operator": "Commune Urbaine de Tanger",
@@ -704,7 +981,13 @@
    "accessEvidence": "Les grottes d'Hercule, sites classes, se situent a 14 kilometres de Tanger, sur le massif du Cap Spartel. Billet adulte marocain 30 dirhams, adulte etranger 80 dirhams.",
    "geo": "Grottes d'Hercule, Tangier, Morocco",
    "experiences": [
-    {"name": "Walk through the caves", "access": "self-guided", "url": "https://e-services.minculture.gov.ma/fr/tickets/grottes-dhercule", "season": "Daily 9am to 5pm", "restrictions": "Dated ticket needed. Foreign adult 80 dirhams."}
+    {
+     "name": "Walk through the caves",
+     "access": "self-guided",
+     "url": "https://e-services.minculture.gov.ma/fr/tickets/grottes-dhercule",
+     "season": "Daily 9am to 5pm",
+     "restrictions": "Dated ticket needed. Foreign adult 80 dirhams."
+    }
    ]
   },
   {
@@ -714,7 +997,9 @@
    "country": "Morocco",
    "region": "Taza",
    "caveType": "Vertical cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A deep cave near Taza, reopened in 2026 after ten years. Guides take visitors down the secured route.",
    "website": "https://snrtnews.com/fr/article/taza-la-grotte-de-friouato-rouvre-ses-portes-aux-visiteurs-apres-plus-de-10-ans-de",
    "operator": "Taza municipal council with ANEF, Tazekka National Park",
@@ -725,7 +1010,12 @@
    "accessEvidence": "La grotte de Friouato devrait rouvrir ses portes au public a partir du lundi 27 juillet 2026. Les visites seront assurees par des guides formes.",
    "geo": "Gouffre de Friouato, Taza, Morocco",
    "experiences": [
-    {"name": "Guided descent on the secured route", "access": "guided", "url": "https://en.yabiladi.com/articles/details/199345/friouato-cave-taza-reopens-after.html", "restrictions": "Paid entry. Stay with the guide on the secured route."}
+    {
+     "name": "Guided descent on the secured route",
+     "access": "guided",
+     "url": "https://en.yabiladi.com/articles/details/199345/friouato-cave-taza-reopens-after.html",
+     "restrictions": "Paid entry. Stay with the guide on the secured route."
+    }
    ]
   },
   {
@@ -735,7 +1025,9 @@
    "country": "Kenya",
    "region": "Kwale",
    "caveType": "Coral limestone caves",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "Coral caves at Shimoni with a history of the slave trade. A community guide leads every visit.",
    "website": "https://kws.go.ke/oldweb/content/kisite-mpunguti-marine-park-reserve",
    "operator": "Shimoni Slave Cave Management Committee with the National Museums of Kenya",
@@ -746,7 +1038,13 @@
    "accessEvidence": "The Shimoni Slave Caves, only five minutes walk from Shimoni Pier and well worthy a visit, are the ancient coral caves of Shimoni.",
    "geo": "Shimoni Caves, Shimoni, Kwale, Kenya",
    "experiences": [
-    {"name": "Guided cave and museum visit", "access": "guided", "url": "https://www.kenyanews.go.ke/centuries-old-slave-caves-become-interesting-attractions-for-tourists", "accessibility": "Concrete stairs. Floors wet at high tide", "restrictions": "Community entry fee."}
+    {
+     "name": "Guided cave and museum visit",
+     "access": "guided",
+     "url": "https://www.kenyanews.go.ke/centuries-old-slave-caves-become-interesting-attractions-for-tourists",
+     "accessibility": "Concrete stairs. Floors wet at high tide",
+     "restrictions": "Community entry fee."
+    }
    ]
   },
   {
@@ -756,7 +1054,9 @@
    "country": "Madagascar",
    "region": "Boeny",
    "caveType": "Karst cave with underground river",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave complex with an underground river near Mahajanga. A village guide leads every visit.",
    "website": "https://tourisme-majunga.com/fagam",
    "operator": "Office du Tourisme de Majunga with local guides",
@@ -767,7 +1067,13 @@
    "accessEvidence": "A 83 kilometres de Majunga, le site d'Anjohibe offre un complexe naturel remarquable, comprenant des grottes, une riviere souterraine, une piscine naturelle, une chute d'eau.",
    "geo": "Anjohibe, Mahajanga, Madagascar",
    "experiences": [
-    {"name": "Guided cave circuit", "access": "guided", "url": "https://tourisme-majunga.com/fagam", "season": "April to November, when the track is passable", "restrictions": "A local guide is needed. The cave is partly unlit. Bring a torch."}
+    {
+     "name": "Guided cave circuit",
+     "access": "guided",
+     "url": "https://tourisme-majunga.com/fagam",
+     "season": "April to November, when the track is passable",
+     "restrictions": "A local guide is needed. The cave is partly unlit. Bring a torch."
+    }
    ]
   },
   {
@@ -777,7 +1083,9 @@
    "country": "Madagascar",
    "region": "Diana",
    "caveType": "Tsingy karst caves",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "Caves under the Ankarana tsingy, with an underground river and bat caves. A park guide leads every circuit.",
    "website": "https://parcs-madagascar.com/parc/ankarana",
    "operator": "Madagascar National Parks",
@@ -788,8 +1096,22 @@
    "accessEvidence": "La zone ecotouristique Est est accessible toute l'annee. La zone ecotouristique Ouest est accessible a partir de juillet a novembre, a partir du village d'Andrafiabe. Activites disponibles a Ankarana: visites guidees, speleologie.",
    "geo": "Ankarana Special Reserve, Ambilobe, Madagascar",
    "experiences": [
-    {"name": "Andrafiabe cave and cathedral circuit", "access": "guided", "url": "https://parcs-madagascar.com/parc/ankarana", "durationMin": 180, "season": "July to November", "accessibility": "Rocky tsingy terrain", "restrictions": "Park guide required. Torch needed."},
-    {"name": "Bat cave circuit", "access": "guided", "url": "https://parcs-madagascar.com/parc/ankarana", "season": "All year", "restrictions": "Bats present. Do not touch the formations."}
+    {
+     "name": "Andrafiabe cave and cathedral circuit",
+     "access": "guided",
+     "url": "https://parcs-madagascar.com/parc/ankarana",
+     "durationMin": 180,
+     "season": "July to November",
+     "accessibility": "Rocky tsingy terrain",
+     "restrictions": "Park guide required. Torch needed."
+    },
+    {
+     "name": "Bat cave circuit",
+     "access": "guided",
+     "url": "https://parcs-madagascar.com/parc/ankarana",
+     "season": "All year",
+     "restrictions": "Bats present. Do not touch the formations."
+    }
    ]
   },
   {
@@ -799,7 +1121,9 @@
    "country": "Georgia",
    "region": "Imereti",
    "caveType": "Show cave with underground river",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A large show cave at Kumistavi with six halls and a boat ride on an underground river. A guide goes with every group.",
    "website": "https://apa.gov.ge/en/eco-tourism/servisebi-da-tarifebi/Prometheuscave",
    "operator": "Agency of Protected Areas of Georgia",
@@ -810,8 +1134,21 @@
    "accessEvidence": "Promete cave 1-hour tourist route passes through Argonauts Hall. The trail finishes by pedestrian or boating tour on an underground flow of river Kumi. It takes 15 minutes. Ticket price includes a guide service.",
    "geo": "Prometheus Cave, Kumistavi, Tskaltubo, Georgia",
    "experiences": [
-    {"name": "Guided route through six halls", "access": "guided", "url": "https://apa.gov.ge/en/eco-tourism/servisebi-da-tarifebi/Prometheuscave", "durationMin": 60, "season": "Daily 10am to 6pm in summer, to 5pm in winter", "restrictions": "Foreign adult 23 lari. Guide included."},
-    {"name": "Boat tour on the Kumi river", "access": "guided", "url": "https://apa.gov.ge/en/eco-tourism/servisebi-da-tarifebi/Prometheuscave", "durationMin": 15, "season": "Stops when the water level rises"}
+    {
+     "name": "Guided route through six halls",
+     "access": "guided",
+     "url": "https://apa.gov.ge/en/eco-tourism/servisebi-da-tarifebi/Prometheuscave",
+     "durationMin": 60,
+     "season": "Daily 10am to 6pm in summer, to 5pm in winter",
+     "restrictions": "Foreign adult 23 lari. Guide included."
+    },
+    {
+     "name": "Boat tour on the Kumi river",
+     "access": "guided",
+     "url": "https://apa.gov.ge/en/eco-tourism/servisebi-da-tarifebi/Prometheuscave",
+     "durationMin": 15,
+     "season": "Stops when the water level rises"
+    }
    ]
   },
   {
@@ -821,7 +1158,9 @@
    "country": "Georgia",
    "region": "Imereti",
    "caveType": "Show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A lit cave in a reserve at Banoja with dinosaur footprints. The ticket includes a guide.",
    "website": "https://apa.gov.ge/en/eco-tourism/servisebi-da-tarifebi/sataflia",
    "operator": "Agency of Protected Areas of Georgia",
@@ -832,7 +1171,14 @@
    "accessEvidence": "Easy pedestrian tourist routes provide an opportunity to visit the conservation building of dinosaur footprints, exhibition hall, unique karst caves, Colchic Forest. Ticket price includes guide service in Georgian, English and Russian.",
    "geo": "Sataplia Cave, Banoja, Tskaltubo, Georgia",
    "experiences": [
-    {"name": "Guided cave and reserve tour", "access": "guided", "url": "https://nationalparks.ge/en/site/sataplia", "season": "Every day except Monday, 10am to 5.30pm", "accessibility": "Easy walking routes", "restrictions": "Foreign adult 30 lari."}
+    {
+     "name": "Guided cave and reserve tour",
+     "access": "guided",
+     "url": "https://nationalparks.ge/en/site/sataplia",
+     "season": "Every day except Monday, 10am to 5.30pm",
+     "accessibility": "Easy walking routes",
+     "restrictions": "Foreign adult 30 lari."
+    }
    ]
   },
   {
@@ -842,7 +1188,9 @@
    "country": "Armenia",
    "region": "Vayots Dzor",
    "caveType": "Developed show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave near Areni with stalactites and cave pearls. A guide leads every visit.",
    "website": "https://magellancave.am/en/about",
    "operator": "Magellan Cave",
@@ -853,8 +1201,20 @@
    "accessEvidence": "Magellan Cave is known for its stunning formations, cool year-round temperature. Guided tours, lasting approximately 30 minutes, take visitors through its winding passages, with professional guides ensuring both safety and an enriching experience.",
    "geo": "Magellan Cave, Areni, Vayots Dzor, Armenia",
    "experiences": [
-    {"name": "Guided family tour", "access": "guided", "url": "https://magellancave.am/en/about", "durationMin": 30, "accessibility": "Low arches. Visitors crawl in places", "restrictions": "Guided only. Bats are present."},
-    {"name": "Wild Cave Tour", "access": "guided", "url": "https://magellancave.am/en/about", "restrictions": "Harder route. Guided only."}
+    {
+     "name": "Guided family tour",
+     "access": "guided",
+     "url": "https://magellancave.am/en/about",
+     "durationMin": 30,
+     "accessibility": "Low arches. Visitors crawl in places",
+     "restrictions": "Guided only. Bats are present."
+    },
+    {
+     "name": "Wild Cave Tour",
+     "access": "guided",
+     "url": "https://magellancave.am/en/about",
+     "restrictions": "Harder route. Guided only."
+    }
    ]
   },
   {
@@ -864,7 +1224,9 @@
    "country": "Iran",
    "region": "Markazi",
    "caveType": "Show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A lit cave near Delijan with a 1.2 kilometre route. A guide walks with each group.",
    "website": "https://chal-nakhjir.ir/",
    "operator": "Chal Nakhjir Cave Tourism Complex",
@@ -875,7 +1237,13 @@
    "accessEvidence": "بازدید از غار به صورت پیاده روی گروهی به همراه راهنما می‌باشد. طول مسیر بازدید ۱۲۰۰ متر (در مجموع رفت و برگشت ۲۴۰۰).",
    "geo": "Chal Nakhjir Cave, Delijan, Markazi, Iran",
    "experiences": [
-    {"name": "Guided group walk", "access": "guided", "url": "https://chal-nakhjir.ir/", "season": "Daily 9am to 5pm", "restrictions": "Ticket 100,000 toman. Tickets on site only."}
+    {
+     "name": "Guided group walk",
+     "access": "guided",
+     "url": "https://chal-nakhjir.ir/",
+     "season": "Daily 9am to 5pm",
+     "restrictions": "Ticket 100,000 toman. Tickets on site only."
+    }
    ]
   },
   {
@@ -885,7 +1253,9 @@
    "country": "Iran",
    "region": "Zanjan",
    "caveType": "Show cave",
-   "activities": ["show-cave"],
+   "activities": [
+    "show-cave"
+   ],
    "description": "A large cave near Garmab with a prepared route on the first level. Visitors walk it alone.",
    "website": "https://www.visitiran.ir/fa/destination/%D8%AE%D8%AF%D8%A7%D8%A8%D9%86%D8%AF%D9%87",
    "operator": "Khodabandeh local administration, Zanjan",
@@ -896,7 +1266,13 @@
    "accessEvidence": "در بخش تفریحی مسیری به طول حدود دو کیلومتر برای بازدید عموم مردم طراحی شده است.",
    "geo": "Zanjan, Iran",
    "experiences": [
-    {"name": "Walk on the prepared first level route", "access": "self-guided", "url": "https://www.visitiran.ir/fa/destination/%D8%AE%D8%AF%D8%A7%D8%A8%D9%86%D8%AF%D9%87", "accessibility": "Steep and uneven in places", "restrictions": "Only the first level route is open. Lower levels are for cavers."}
+    {
+     "name": "Walk on the prepared first level route",
+     "access": "self-guided",
+     "url": "https://www.visitiran.ir/fa/destination/%D8%AE%D8%AF%D8%A7%D8%A8%D9%86%D8%AF%D9%87",
+     "accessibility": "Steep and uneven in places",
+     "restrictions": "Only the first level route is open. Lower levels are for cavers."
+    }
    ]
   },
   {
@@ -907,8 +1283,8 @@
    "region": "Hamedan",
    "caveType": "Cave with underground lake",
    "activities": [
-      "show-cave",
-      "guided-cave"
+    "show-cave",
+    "guided-cave"
    ],
    "description": "A cave with a large underground lake near Hamedan, seen by boat.",
    "website": "https://alisadr.com/alisadr-complex",
@@ -920,16 +1296,16 @@
    "accessEvidence": "Now, after boating for a while in the cave, walking begins in the cave, and tourists continue to go on a boat with a relatively long distance. So far 14 km of the cave paths are discovered, but only 4 km from the passageways, which are decorated with light-emitting diodes, are visited.",
    "geo": "Ali Sadr Cave, Kabudarahang, Hamedan, Iran",
    "experiences": [
-      {
-         "name": "Boat route through the cave",
-         "access": "guided",
-         "operator": "Alisadr Tourism Company",
-         "url": "https://alisadr.com/alisadr-complex",
-         "durationMin": 60,
-         "season": "Year-round. First half of the year 8:00 to 18:00, second half 8:30 to 16:00.",
-         "restrictions": "Paddle boats with a boatman, with a walking section between the water passages."
-      }
+    {
+     "name": "Boat route through the cave",
+     "access": "guided",
+     "operator": "Alisadr Tourism Company",
+     "url": "https://alisadr.com/alisadr-complex",
+     "durationMin": 60,
+     "season": "Year-round. First half of the year 8:00 to 18:00, second half 8:30 to 16:00.",
+     "restrictions": "Paddle boats with a boatman, with a walking section between the water passages."
+    }
    ]
-}
+  }
  ]
 }
