@@ -252,6 +252,7 @@ export function validateCaving(catalog, meta) {
   const pairs = new Map();
   const grid = new Map();
   const duplicates = [];
+  const placed = [];
   for (const cave of caves) {
     const pair = `${nameKey(cave.name)}|${nameKey(cave.country)}`;
     if (pairs.has(pair)) duplicates.push(`${cave.name} (${cave.country})`);
@@ -260,6 +261,27 @@ export function validateCaving(catalog, meta) {
     const cell = `${nameKey(cave.name)}|${nameKey(cave.country)}|${Math.round(cave.coordinates.lat * 200)}|${Math.round(cave.coordinates.lon * 200)}`;
     if (grid.has(cell)) duplicates.push(`${cave.name} twice at one place`);
     grid.set(cell, cave.id);
+    placed.push(cave);
+  }
+  /* A cave entered twice under two names, one of them translated, keeps the
+     same place point and at least one long word of the name. Two different
+     caves in one park share the point but not a name word, so they pass. */
+  const longWords = (cave) =>
+    new Set(nameKey(cave.name).split(" ").filter((word) => word.length >= 5));
+  for (let i = 0; i < placed.length; i += 1) {
+    for (let j = i + 1; j < placed.length; j += 1) {
+      const a = placed[i];
+      const b = placed[j];
+      if (nameKey(a.country) !== nameKey(b.country)) continue;
+      const metres =
+        Math.hypot(a.coordinates.lat - b.coordinates.lat, a.coordinates.lon - b.coordinates.lon) *
+        111320;
+      if (metres > 150) continue;
+      const shared = [...longWords(a)].filter((word) => longWords(b).has(word));
+      if (shared.length > 0) {
+        duplicates.push(`${a.name} and ${b.name} share a place and the word "${shared[0]}"`);
+      }
+    }
   }
   check(
     "no cave is recorded twice",

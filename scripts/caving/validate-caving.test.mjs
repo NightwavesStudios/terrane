@@ -87,6 +87,18 @@ describe("validateCaving", () => {
     expect(failedNames(result)).toContain("no cave is recorded twice");
   });
 
+  it("fails a cave entered twice under a translated name", () => {
+    const { catalog, meta } = load();
+    const broken = structuredClone(catalog);
+    const copy = structuredClone(broken.caves[0]);
+    copy.id = `${copy.id}-translated`;
+    copy.slug = `${copy.slug}-translated`;
+    copy.name = `${copy.name} jaskyna`;
+    broken.caves.push(copy);
+    const result = validateCaving(broken, meta);
+    expect(failedNames(result)).toContain("no cave is recorded twice");
+  });
+
   it("fails a visitor experience with no booking link", () => {
     const { catalog, meta } = load();
     const broken = structuredClone(catalog);

@@ -4,34 +4,15 @@
  "retrieved": "2026-12-13",
  "caves": [
   {
-   "id": "cz-punkevni",
-   "slug": "punkevni-jeskyne",
-   "name": "Punkevni jeskyne",
-   "country": "Czechia",
-   "region": "Moravian Karst",
-   "caveType": "Karst show cave with underground river",
-   "activities": ["guided-cave"],
-   "description": "A show cave in the Moravian Karst with a boat trip on an underground river. A guide leads every tour.",
-   "website": "https://www.caves.cz/",
-   "operator": "Sprava jeskyni Ceske republiky",
-   "accessStatus": "open",
-   "verification": "VERIFIED",
-   "lastVerified": "2026-12-13",
-   "locationDisclosure": "approved",
-   "accessEvidence": "Zve Vas 14 unikatnich zpristupnenych jeskyni rozmistenych po cele Ceske republice.",
-   "geo": "Punkevni jeskyne, Blansko, Czechia",
-   "experiences": [
-    {"name": "Guided tour with underground river boat trip", "access": "guided", "url": "https://punkevni.caves.cz/"}
-   ]
-  },
-  {
    "id": "cz-katerinska",
    "slug": "katerinska-jeskyne",
    "name": "Katerinska jeskyne",
    "country": "Czechia",
    "region": "Moravian Karst",
    "caveType": "Karst show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A show cave near Blansko with a large hall. A guide leads every tour.",
    "website": "https://www.caves.cz/",
    "operator": "Sprava jeskyni Ceske republiky",
@@ -42,28 +23,12 @@
    "accessEvidence": "Obe jeskyne jsou v zime otevreny denne krome pondeli, Balcarka s prohlidkami v 9, 11 a 13:40, Katerinska v 10, 12 a 14 hodin.",
    "geo": "Katerinska jeskyne, Blansko, Czechia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://katerinska.caves.cz/", "season": "Open in winter too, daily except Monday"}
-   ]
-  },
-  {
-   "id": "cz-konepruske",
-   "slug": "konepruske-jeskyne",
-   "name": "Konepruske jeskyne",
-   "country": "Czechia",
-   "region": "Bohemian Karst",
-   "caveType": "Limestone show cave",
-   "activities": ["guided-cave"],
-   "description": "The largest cave system in Bohemia, with a medieval coin-forging workshop inside. A guide leads every tour.",
-   "website": "https://www.caves.cz/",
-   "operator": "Sprava jeskyni Ceske republiky",
-   "accessStatus": "open",
-   "verification": "VERIFIED",
-   "lastVerified": "2026-12-13",
-   "locationDisclosure": "approved",
-   "accessEvidence": "Zve Vas 14 unikatnich zpristupnenych jeskyni rozmistenych po cele Ceske republice.",
-   "geo": "Konepruske jeskyne, Koneprusy, Czechia",
-   "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://konepruske.caves.cz/"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://katerinska.caves.cz/",
+     "season": "Open in winter too, daily except Monday"
+    }
    ]
   },
   {
@@ -73,7 +38,9 @@
    "country": "Czechia",
    "region": "Bohemian Paradise",
    "caveType": "Dolomite show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A dolomite cave with an underground lake. A guide leads every tour.",
    "website": "https://www.caves.cz/",
    "operator": "Sprava jeskyni Ceske republiky",
@@ -84,7 +51,11 @@
    "accessEvidence": "Zve Vas 14 unikatnich zpristupnenych jeskyni rozmistenych po cele Ceske republice.",
    "geo": "Bozkovske jeskyne, Bozkov, Czechia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://bozkovske.caves.cz/"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://bozkovske.caves.cz/"
+    }
    ]
   },
   {
@@ -94,7 +65,9 @@
    "country": "Czechia",
    "region": "Jeseniky",
    "caveType": "Crystalline limestone show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A marble cave in the Jeseniky mountains. A guide leads every tour.",
    "website": "https://www.caves.cz/",
    "operator": "Sprava jeskyni Ceske republiky",
@@ -105,7 +78,11 @@
    "accessEvidence": "Zve Vas 14 unikatnich zpristupnenych jeskyni rozmistenych po cele Ceske republice.",
    "geo": "Jeskyne Na Pomezi, Lipova-lazne, Czechia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://napomezi.caves.cz/"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://napomezi.caves.cz/"
+    }
    ]
   },
   {
@@ -115,7 +92,9 @@
    "country": "Czechia",
    "region": "Javoricsky kras",
    "caveType": "Karst show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave with dense stalactite decoration in Moravia. A guide leads every tour.",
    "website": "https://www.caves.cz/",
    "operator": "Sprava jeskyni Ceske republiky",
@@ -126,7 +105,11 @@
    "accessEvidence": "Zve Vas 14 unikatnich zpristupnenych jeskyni rozmistenych po cele Ceske republice.",
    "geo": "Javoricske jeskyne, Javoricko, Czechia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://javoricske.caves.cz/"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://javoricske.caves.cz/"
+    }
    ]
   },
   {
@@ -136,7 +119,9 @@
    "country": "Czechia",
    "region": "Moravia",
    "caveType": "Karst show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave near Mladec with a long archaeological record. A guide leads every tour.",
    "website": "https://www.caves.cz/",
    "operator": "Sprava jeskyni Ceske republiky",
@@ -147,7 +132,11 @@
    "accessEvidence": "Zve Vas 14 unikatnich zpristupnenych jeskyni rozmistenych po cele Ceske republice.",
    "geo": "Mladecske jeskyne, Mladec, Czechia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://mladecske.caves.cz/"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://mladecske.caves.cz/"
+    }
    ]
   },
   {
@@ -157,7 +146,9 @@
    "country": "Czechia",
    "region": "Moravian Karst",
    "caveType": "Karst show cave system",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A large cave system with deep shafts in the Moravian Karst. A guide leads every tour.",
    "website": "https://www.caves.cz/",
    "operator": "Sprava jeskyni Ceske republiky",
@@ -168,7 +159,11 @@
    "accessEvidence": "Zve Vas 14 unikatnich zpristupnenych jeskyni rozmistenych po cele Ceske republice.",
    "geo": "Sloupsko-sosuvske jeskyne, Sloup, Czechia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://sloupskososuvske.caves.cz/"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://sloupskososuvske.caves.cz/"
+    }
    ]
   },
   {
@@ -178,7 +173,9 @@
    "country": "Czechia",
    "region": "Moravian Karst",
    "caveType": "Karst show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave near Krtiny that held a secret military facility. A guide leads every tour.",
    "website": "https://www.caves.cz/",
    "operator": "Sprava jeskyni Ceske republiky",
@@ -189,7 +186,11 @@
    "accessEvidence": "Zve Vas 14 unikatnich zpristupnenych jeskyni rozmistenych po cele Ceske republice.",
    "geo": "Jeskyne Vypustek, Krtiny, Czechia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://vypustek.caves.cz/"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://vypustek.caves.cz/"
+    }
    ]
   },
   {
@@ -199,7 +200,9 @@
    "country": "Czechia",
    "region": "Hranicky kras",
    "caveType": "Aragonite show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A warm cave with aragonite decoration and mineral water. A guide leads every tour.",
    "website": "https://www.caves.cz/",
    "operator": "Sprava jeskyni Ceske republiky",
@@ -210,7 +213,11 @@
    "accessEvidence": "Zve Vas 14 unikatnich zpristupnenych jeskyni rozmistenych po cele Ceske republice.",
    "geo": "Zbrasovske aragonitove jeskyne, Teplice nad Becvou, Czechia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://zbrasovske.caves.cz/"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://zbrasovske.caves.cz/"
+    }
    ]
   },
   {
@@ -220,7 +227,9 @@
    "country": "Czechia",
    "region": "South Bohemia",
    "caveType": "Show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave near Chynov in southern Bohemia. A guide leads every tour.",
    "website": "https://www.caves.cz/",
    "operator": "Sprava jeskyni Ceske republiky",
@@ -231,7 +240,11 @@
    "accessEvidence": "Zve Vas 14 unikatnich zpristupnenych jeskyni rozmistenych po cele Ceske republice.",
    "geo": "Chynovska jeskyne, Chynov, Czechia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://chynovska.caves.cz/"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://chynovska.caves.cz/"
+    }
    ]
   },
   {
@@ -241,7 +254,9 @@
    "country": "Czechia",
    "region": "Jeseniky",
    "caveType": "Show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave near Supikovice with a long history of visitors. A guide leads every tour.",
    "website": "https://www.caves.cz/",
    "operator": "Sprava jeskyni Ceske republiky",
@@ -252,7 +267,11 @@
    "accessEvidence": "Zve Vas 14 unikatnich zpristupnenych jeskyni rozmistenych po cele Ceske republice.",
    "geo": "Jeskyne Na Spicaku, Supikovice, Czechia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://naspicaku.caves.cz/"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://naspicaku.caves.cz/"
+    }
    ]
   },
   {
@@ -262,7 +281,9 @@
    "country": "Czechia",
    "region": "South Moravia",
    "caveType": "Show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave under Turold hill at Mikulov. A guide leads every tour.",
    "website": "https://www.caves.cz/",
    "operator": "Sprava jeskyni Ceske republiky",
@@ -273,7 +294,11 @@
    "accessEvidence": "Zve Vas 14 unikatnich zpristupnenych jeskyni rozmistenych po cele Ceske republice.",
    "geo": "Jeskyne Na Turoldu, Mikulov, Czechia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://naturoldu.caves.cz/"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://naturoldu.caves.cz/"
+    }
    ]
   },
   {
@@ -283,7 +308,9 @@
    "country": "Czechia",
    "region": "Moravian Karst",
    "caveType": "Karst show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A decorated cave near Ostrov u Macochy. A guide leads every tour.",
    "website": "https://www.caves.cz/",
    "operator": "Sprava jeskyni Ceske republiky",
@@ -294,28 +321,12 @@
    "accessEvidence": "Obe jeskyne jsou v zime otevreny denne krome pondeli, Balcarka s prohlidkami v 9, 11 a 13:40, Katerinska v 10, 12 a 14 hodin.",
    "geo": "Jeskyne Balcarka, Ostrov u Macochy, Czechia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://balcarka.caves.cz/", "season": "Open in winter too, daily except Monday"}
-   ]
-  },
-  {
-   "id": "sk-belianska",
-   "slug": "belianska-jaskyna",
-   "name": "Belianska jaskyna",
-   "country": "Slovakia",
-   "region": "Tatras",
-   "caveType": "Show cave",
-   "activities": ["guided-cave"],
-   "description": "A show cave at Tatranska Kotlina in the Belianske Tatry. A guide leads every tour.",
-   "website": "https://www.ssj.sk/sk/spristupnene-jaskyne-ssj",
-   "operator": "Sprava slovenskych jaskyn",
-   "accessStatus": "open",
-   "verification": "VERIFIED",
-   "lastVerified": "2026-12-13",
-   "locationDisclosure": "approved",
-   "accessEvidence": "Ochranu a prevadzku 13 spristupnenych jaskyn, Belianskej jaskyne, zabezpecuje Sprava slovenskych jaskyn.",
-   "geo": "Belianska jaskyna, Tatranska Kotlina, Slovakia",
-   "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/2-belianska-jaskyna", "season": "1 June to 31 August hourly. 2 January to 31 May, 1 September to 15 November, 27 to 31 December"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://balcarka.caves.cz/",
+     "season": "Open in winter too, daily except Monday"
+    }
    ]
   },
   {
@@ -325,7 +336,9 @@
    "country": "Slovakia",
    "region": "Orava",
    "caveType": "Show cave with underground stream",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave with an underground stream near Zuberec. A guide leads every tour.",
    "website": "https://www.ssj.sk/sk/spristupnene-jaskyne-ssj",
    "operator": "Sprava slovenskych jaskyn",
@@ -336,7 +349,12 @@
    "accessEvidence": "Ochranu a prevadzku 13 spristupnenych jaskyn, Brestovskej jaskyne, zabezpecuje Sprava slovenskych jaskyn.",
    "geo": "Brestovska jaskyna, Zuberec, Slovakia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/397-brestovska-jaskyna", "season": "1 May to 30 September. 1 February to 30 April and October"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://www.ssj.sk/sk/jaskyna/397-brestovska-jaskyna",
+     "season": "1 May to 30 September. 1 February to 30 April and October"
+    }
    ]
   },
   {
@@ -346,7 +364,9 @@
    "country": "Slovakia",
    "region": "Low Tatras",
    "caveType": "Show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A show cave at Bystra in the Low Tatras. A guide leads every tour.",
    "website": "https://www.ssj.sk/sk/spristupnene-jaskyne-ssj",
    "operator": "Sprava slovenskych jaskyn",
@@ -357,28 +377,12 @@
    "accessEvidence": "Ochranu a prevadzku 13 spristupnenych jaskyn, Bystrianskej jaskyne, zabezpecuje Sprava slovenskych jaskyn.",
    "geo": "Bystrianska jaskyna, Bystra, Slovakia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/3-bystrianska-jaskyna", "season": "1 June to 31 August. 1 September to 31 October and 2 January to 31 May"}
-   ]
-  },
-  {
-   "id": "sk-demanovska-slobody",
-   "slug": "demanovska-jaskyna-slobody",
-   "name": "Demanovska jaskyna slobody",
-   "country": "Slovakia",
-   "region": "Low Tatras",
-   "caveType": "Show cave",
-   "activities": ["guided-cave"],
-   "description": "A long show cave in the Demanovska valley. A guide leads every tour.",
-   "website": "https://www.ssj.sk/sk/spristupnene-jaskyne-ssj",
-   "operator": "Sprava slovenskych jaskyn",
-   "accessStatus": "open",
-   "verification": "VERIFIED",
-   "lastVerified": "2026-12-13",
-   "locationDisclosure": "approved",
-   "accessEvidence": "Ochranu a prevadzku 13 spristupnenych jaskyn, Demanovskej jaskyne slobody, zabezpecuje Sprava slovenskych jaskyn.",
-   "geo": "Demanovska jaskyna slobody, Liptovsky Mikulas, Slovakia",
-   "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/4-demanovska-jaskyna-slobody", "season": "1 June to 31 August. 1 September to 15 November, 2 January to 31 May, 27 to 31 December"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://www.ssj.sk/sk/jaskyna/3-bystrianska-jaskyna",
+     "season": "1 June to 31 August. 1 September to 31 October and 2 January to 31 May"
+    }
    ]
   },
   {
@@ -388,7 +392,9 @@
    "country": "Slovakia",
    "region": "Low Tatras",
    "caveType": "Ice cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "An ice cave in the Demanovska valley. A guide leads every tour.",
    "website": "https://www.ssj.sk/sk/spristupnene-jaskyne-ssj",
    "operator": "Sprava slovenskych jaskyn",
@@ -399,28 +405,12 @@
    "accessEvidence": "Ochranu a prevadzku 13 spristupnenych jaskyn, Demanovskej ladovej jaskyne, zabezpecuje Sprava slovenskych jaskyn.",
    "geo": "Demanovska ladova jaskyna, Liptovsky Mikulas, Slovakia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/5-demanovska-ladova-jaskyna", "season": "1 June to 31 August. 15 to 31 May and 1 to 15 September"}
-   ]
-  },
-  {
-   "id": "sk-dobsinska",
-   "slug": "dobsinska-ladova-jaskyna",
-   "name": "Dobsinska ladova jaskyna",
-   "country": "Slovakia",
-   "region": "Slovensky raj",
-   "caveType": "Ice cave",
-   "activities": ["guided-cave"],
-   "description": "A large ice cave in the Slovensky raj, on the World Heritage list. A guide leads every tour.",
-   "website": "https://www.ssj.sk/sk/spristupnene-jaskyne-ssj",
-   "operator": "Sprava slovenskych jaskyn",
-   "accessStatus": "open",
-   "verification": "VERIFIED",
-   "lastVerified": "2026-12-13",
-   "locationDisclosure": "approved",
-   "accessEvidence": "Ochranu a prevadzku 13 spristupnenych jaskyn, Dobsinskej ladovej jaskyne, zabezpecuje Sprava slovenskych jaskyn.",
-   "geo": "Dobsinska ladova jaskyna, Dobsina, Slovakia",
-   "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/6-dobsinska-ladova-jaskyna", "season": "1 June to 31 August. 15 to 31 May and 1 to 15 September"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://www.ssj.sk/sk/jaskyna/5-demanovska-ladova-jaskyna",
+     "season": "1 June to 31 August. 15 to 31 May and 1 to 15 September"
+    }
    ]
   },
   {
@@ -430,7 +420,9 @@
    "country": "Slovakia",
    "region": "Slovak Karst",
    "caveType": "Karst show cave with underground river",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave on the Hungarian border with an underground river, on the World Heritage list. A guide leads every tour.",
    "website": "https://www.ssj.sk/sk/spristupnene-jaskyne-ssj",
    "operator": "Sprava slovenskych jaskyn",
@@ -441,8 +433,18 @@
    "accessEvidence": "Ochranu a prevadzku 13 spristupnenych jaskyn, Domice, zabezpecuje Sprava slovenskych jaskyn.",
    "geo": "Domica, Kecovo, Slovakia",
    "experiences": [
-    {"name": "Short circuit", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/7-domica", "season": "1 June to 31 August. 1 September to 30 November and 1 February to 31 May"},
-    {"name": "Boat circuit", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/7-jaskyna-domica", "season": "Out of service from 1 February 2026 because of water conditions"}
+    {
+     "name": "Short circuit",
+     "access": "guided",
+     "url": "https://www.ssj.sk/sk/jaskyna/7-domica",
+     "season": "1 June to 31 August. 1 September to 30 November and 1 February to 31 May"
+    },
+    {
+     "name": "Boat circuit",
+     "access": "guided",
+     "url": "https://www.ssj.sk/sk/jaskyna/7-jaskyna-domica",
+     "season": "Out of service from 1 February 2026 because of water conditions"
+    }
    ]
   },
   {
@@ -452,7 +454,9 @@
    "country": "Slovakia",
    "region": "Little Carpathians",
    "caveType": "Show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "The only show cave in western Slovakia, near Smolenice. A guide leads every tour.",
    "website": "https://www.ssj.sk/sk/spristupnene-jaskyne-ssj",
    "operator": "Sprava slovenskych jaskyn",
@@ -463,7 +467,12 @@
    "accessEvidence": "Ochranu a prevadzku 13 spristupnenych jaskyn, jaskyne Driny, zabezpecuje Sprava slovenskych jaskyn.",
    "geo": "Driny, Smolenice, Slovakia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/8-driny", "season": "1 June to 31 August. 1 April to 31 May and 1 September to 31 October"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://www.ssj.sk/sk/jaskyna/8-driny",
+     "season": "1 June to 31 August. 1 April to 31 May and 1 September to 31 October"
+    }
    ]
   },
   {
@@ -473,7 +482,9 @@
    "country": "Slovakia",
    "region": "Slovak Karst",
    "caveType": "Show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave in the Slovak Karst with thin straw stalactites, on the World Heritage list. A guide leads every tour.",
    "website": "https://www.ssj.sk/sk/spristupnene-jaskyne-ssj",
    "operator": "Sprava slovenskych jaskyn",
@@ -484,7 +495,12 @@
    "accessEvidence": "Ochranu a prevadzku 13 spristupnenych jaskyn, Gombaseckej jaskyne, zabezpecuje Sprava slovenskych jaskyn.",
    "geo": "Gombasecka jaskyna, Slavec, Slovakia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/9-gombasecka-jaskyna", "season": "1 June to 31 August. 1 September to 31 October and 1 April to 31 May"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://www.ssj.sk/sk/jaskyna/9-gombasecka-jaskyna",
+     "season": "1 June to 31 August. 1 September to 31 October and 1 April to 31 May"
+    }
    ]
   },
   {
@@ -494,7 +510,9 @@
    "country": "Slovakia",
    "region": "Velka Fatra",
    "caveType": "Show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave in the Velka Fatra with a large decorated hall. A guide leads every tour.",
    "website": "https://www.ssj.sk/sk/spristupnene-jaskyne-ssj",
    "operator": "Sprava slovenskych jaskyn",
@@ -505,28 +523,12 @@
    "accessEvidence": "Ochranu a prevadzku 13 spristupnenych jaskyn, Harmaneckej jaskyne, zabezpecuje Sprava slovenskych jaskyn.",
    "geo": "Harmanecka jaskyna, Dolny Harmanec, Slovakia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/10-harmanecka-jaskyna", "season": "1 June to 31 August. 1 to 31 May and 1 September to 31 October"}
-   ]
-  },
-  {
-   "id": "sk-jasovska",
-   "slug": "jasovska-jaskyna",
-   "name": "Jasovska jaskyna",
-   "country": "Slovakia",
-   "region": "Slovak Karst",
-   "caveType": "Show cave",
-   "activities": ["guided-cave"],
-   "description": "A cave at Jasov with a long record of visits, on the World Heritage list. A guide leads every tour.",
-   "website": "https://www.ssj.sk/sk/spristupnene-jaskyne-ssj",
-   "operator": "Sprava slovenskych jaskyn",
-   "accessStatus": "open",
-   "verification": "VERIFIED",
-   "lastVerified": "2026-12-13",
-   "locationDisclosure": "approved",
-   "accessEvidence": "Ochranu a prevadzku 13 spristupnenych jaskyn, Jasovskej jaskyne, zabezpecuje Sprava slovenskych jaskyn.",
-   "geo": "Jasovska jaskyna, Jasov, Slovakia",
-   "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/11-jasovska-jaskyna", "season": "1 June to 31 August. 1 September to 31 October and 1 April to 31 May"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://www.ssj.sk/sk/jaskyna/10-harmanecka-jaskyna",
+     "season": "1 June to 31 August. 1 to 31 May and 1 September to 31 October"
+    }
    ]
   },
   {
@@ -536,7 +538,9 @@
    "country": "Slovakia",
    "region": "Slovenske rudohorie",
    "caveType": "Aragonite show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "An aragonite cave near Ochtina, on the World Heritage list. A guide leads every tour.",
    "website": "https://www.ssj.sk/sk/spristupnene-jaskyne-ssj",
    "operator": "Sprava slovenskych jaskyn",
@@ -547,7 +551,12 @@
    "accessEvidence": "Ochranu a prevadzku 13 spristupnenych jaskyn, Ochtinskej aragonitovej jaskyne, zabezpecuje Sprava slovenskych jaskyn.",
    "geo": "Ochtinska aragonitova jaskyna, Ochtina, Slovakia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/12-ochtinska-aragonitova-jaskyna", "season": "1 June to 31 August. 1 April to 31 May and 1 September to 31 October"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://www.ssj.sk/sk/jaskyna/12-ochtinska-aragonitova-jaskyna",
+     "season": "1 June to 31 August. 1 April to 31 May and 1 September to 31 October"
+    }
    ]
   },
   {
@@ -557,7 +566,9 @@
    "country": "Slovakia",
    "region": "Liptov",
    "caveType": "Show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave at Vazec with a large hall and cave bear bones. A guide leads every tour.",
    "website": "https://www.ssj.sk/sk/spristupnene-jaskyne-ssj",
    "operator": "Sprava slovenskych jaskyn",
@@ -568,7 +579,12 @@
    "accessEvidence": "Ochranu a prevadzku 13 spristupnenych jaskyn, Vazeckej jaskyne, zabezpecuje Sprava slovenskych jaskyn.",
    "geo": "Vazecka jaskyna, Vazec, Slovakia",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://www.ssj.sk/sk/jaskyna/13-vazecka-jaskyna", "season": "1 June to 31 August. 1 September to 30 November and 1 March to 31 May"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://www.ssj.sk/sk/jaskyna/13-vazecka-jaskyna",
+     "season": "1 June to 31 August. 1 September to 30 November and 1 March to 31 May"
+    }
    ]
   },
   {
@@ -578,7 +594,9 @@
    "country": "France",
    "region": "Dordogne",
    "caveType": "Collapse chamber show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A large collapse chamber in the Dordogne, entered by tunnel. A guide leads every visit.",
    "website": "https://www.proumeyssac.com/",
    "operator": "Gouffre de Proumeyssac",
@@ -589,7 +607,12 @@
    "accessEvidence": "Le Gouffre propose 2 styles de visites.",
    "geo": "Gouffre de Proumeyssac, Le Bugue, France",
    "experiences": [
-    {"name": "Guided visit", "access": "guided", "url": "https://www.gouffre-proumeyssac.com/visiter-le-gouffre/", "restrictions": "Two visit styles are offered."}
+    {
+     "name": "Guided visit",
+     "access": "guided",
+     "url": "https://www.gouffre-proumeyssac.com/visiter-le-gouffre/",
+     "restrictions": "Two visit styles are offered."
+    }
    ]
   },
   {
@@ -599,7 +622,9 @@
    "country": "France",
    "region": "Dordogne",
    "caveType": "Show cave with prehistoric paintings",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave in the Dordogne with calcite flows and prehistoric paintings. It opens in spring.",
    "website": "https://www.grotte-villars.com/",
    "operator": "Grotte de Villars",
@@ -610,7 +635,12 @@
    "accessEvidence": "Vous pourrez admirer au cours de la visite guidee d'impressionnantes coulees de calcite. Closed now, reopening Saturday 27 March 2027.",
    "geo": "Grotte de Villars, Villars, Dordogne, France",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://grotte-villars.com/reservation/", "season": "Reopening 27 March 2027"}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://grotte-villars.com/reservation/",
+     "season": "Reopening 27 March 2027"
+    }
    ]
   },
   {
@@ -620,7 +650,10 @@
    "country": "France",
    "region": "Lozere",
    "caveType": "Limestone show cave",
-   "activities": ["show-cave", "guided-cave"],
+   "activities": [
+    "show-cave",
+    "guided-cave"
+   ],
    "description": "A cave above the Jonte gorge. Visitors can join a guided tour or walk the route alone.",
    "website": "https://www.grotte-dargilan-48.com/",
    "operator": "Grotte de Dargilan",
@@ -631,8 +664,17 @@
    "accessEvidence": "Vous pouvez les voir lors de la visite guidee E.A. Martel ou, a votre rythme, avec la visite en autonomie 1888.",
    "geo": "Grotte de Dargilan, Meyrueis, France",
    "experiences": [
-    {"name": "Visite guidee E.A. Martel", "access": "guided", "url": "https://www.grotte-dargilan-48.com/reserver.html"},
-    {"name": "Visite libre 1888", "access": "self-guided", "url": "https://www.grotte-dargilan-48.com/reserver.html", "accessibility": "The cave is not accessible to wheelchair users"}
+    {
+     "name": "Visite guidee E.A. Martel",
+     "access": "guided",
+     "url": "https://www.grotte-dargilan-48.com/reserver.html"
+    },
+    {
+     "name": "Visite libre 1888",
+     "access": "self-guided",
+     "url": "https://www.grotte-dargilan-48.com/reserver.html",
+     "accessibility": "The cave is not accessible to wheelchair users"
+    }
    ]
   },
   {
@@ -642,7 +684,9 @@
    "country": "France",
    "region": "Pays Basque",
    "caveType": "Prehistoric decorated caves",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "Two decorated prehistoric caves in the Basque country, visited on one guided tour.",
    "website": "https://www.grottes-isturitz.com/horaires-et-tarifs",
    "operator": "Grottes d'Isturitz et d'Oxocelhaya",
@@ -653,7 +697,15 @@
    "accessEvidence": "Visite guidee (1h00) et acces a l'espace museal, 90 marches a descendre pour rejoindre Isturitz a Oxocelhaya.",
    "geo": "Grottes d'Isturitz, Saint-Martin-d'Arberoue, France",
    "experiences": [
-    {"name": "Guided tour of both caves and the museum", "access": "guided", "url": "https://www.grottes-isturitz.com/horaires-et-tarifs", "durationMin": 60, "season": "15 March to 15 November, seven days a week", "accessibility": "90 steps down between the caves. A 1.40 metre passage before the exit", "restrictions": "Pushchairs are not allowed inside."}
+    {
+     "name": "Guided tour of both caves and the museum",
+     "access": "guided",
+     "url": "https://www.grottes-isturitz.com/horaires-et-tarifs",
+     "durationMin": 60,
+     "season": "15 March to 15 November, seven days a week",
+     "accessibility": "90 steps down between the caves. A 1.40 metre passage before the exit",
+     "restrictions": "Pushchairs are not allowed inside."
+    }
    ]
   },
   {
@@ -663,7 +715,9 @@
    "country": "France",
    "region": "Dordogne",
    "caveType": "Show cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A cave with dense concretions above Les Eyzies. It opens from April to November.",
    "website": "https://grotte-grand-roc.fr/fr/horaires-et-tarifs",
    "operator": "Grotte du Grand Roc, Semitour",
@@ -674,8 +728,20 @@
    "accessEvidence": "Visite guidee du Grand Roc. Open 4 April to 1 November, closed between November and early April except groups on request.",
    "geo": "Grotte du Grand Roc, Les Eyzies, France",
    "experiences": [
-    {"name": "Guided tour", "access": "guided", "url": "https://grotte-grand-roc.fr/fr/horaires-et-tarifs", "season": "4 April to 1 November", "accessibility": "Not accessible. 76 step staircase"},
-    {"name": "Visite a la lampe tempete", "access": "guided", "url": "https://ticketsdordogne.com/fr/1204-grotte-du-grand-roc/7536-visite-lampe-tempete-grand-roc", "season": "Selected evenings in July and August", "restrictions": "20 places. Booking advised."}
+    {
+     "name": "Guided tour",
+     "access": "guided",
+     "url": "https://grotte-grand-roc.fr/fr/horaires-et-tarifs",
+     "season": "4 April to 1 November",
+     "accessibility": "Not accessible. 76 step staircase"
+    },
+    {
+     "name": "Visite a la lampe tempete",
+     "access": "guided",
+     "url": "https://ticketsdordogne.com/fr/1204-grotte-du-grand-roc/7536-visite-lampe-tempete-grand-roc",
+     "season": "Selected evenings in July and August",
+     "restrictions": "20 places. Booking advised."
+    }
    ]
   },
   {
@@ -685,7 +751,9 @@
    "country": "France",
    "region": "Gard",
    "caveType": "River resurgence cave",
-   "activities": ["guided-cave"],
+   "activities": [
+    "guided-cave"
+   ],
    "description": "A river cave in the Cevennes where a stream leaves the rock. A guide leads every visit.",
    "website": "https://www.abime-de-bramabiau.com/",
    "operator": "Abime de Bramabiau",
@@ -696,7 +764,12 @@
    "accessEvidence": "L'abime de Bramabiau vous ouvre ses portes. Explorez les mysteres de la grotte.",
    "geo": "Abime de Bramabiau, Saint-Sauveur-Camprieu, France",
    "experiences": [
-    {"name": "Guided tour of the underground river galleries", "access": "guided", "url": "https://www.abime-de-bramabiau.com/index.php/123-2/", "accessibility": "Some passages may be difficult for visitors with reduced mobility"}
+    {
+     "name": "Guided tour of the underground river galleries",
+     "access": "guided",
+     "url": "https://www.abime-de-bramabiau.com/index.php/123-2/",
+     "accessibility": "Some passages may be difficult for visitors with reduced mobility"
+    }
    ]
   }
  ]
