@@ -11,9 +11,9 @@
  * `npm run check`; running `npm ci` inside the list would delete the installed
  * modules halfway through the run.
  *
- * The checks cover the one section the site publishes: climbing (crags, via
- * ferrata and alpine objectives). The summit, activity, cave and trail
- * pipelines left main.
+ * The checks cover the two sections the site publishes: climbing (crags, via
+ * ferrata and alpine objectives) and caving (show caves and guided caves). The
+ * summit, activity and trail pipelines left main.
  *
  * The runner stops at the first failing step and exits non-zero.
  *
@@ -44,6 +44,10 @@ export const CI_STEPS = [
   {
     name: "Validate the alpine catalogue",
     run: "npm run validate:alpine",
+  },
+  {
+    name: "Validate the caving catalogue",
+    run: "npm run validate:caving",
   },
   {
     name: "Check the climbing spot counts",
