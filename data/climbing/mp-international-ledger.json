@@ -5,8 +5,44 @@
   ],
   "crawlDelaySeconds": 60,
   "queue": [
-    "201876613",
-    "106472986",
+    "107107889",
+    "107107962",
+    "107107997",
+    "107492917",
+    "108735168",
+    "108754719",
+    "108758208",
+    "108774863",
+    "108775073",
+    "108818410",
+    "113986648",
+    "115404287",
+    "116152728",
+    "116161048",
+    "116372143",
+    "124545008",
+    "125590627",
+    "125789879",
+    "106828497",
+    "107627418",
+    "107640703",
+    "111032796",
+    "111344775",
+    "111680459",
+    "111697536",
+    "111704142",
+    "112408389",
+    "112408460",
+    "114033123",
+    "114035479",
+    "116583250",
+    "116583307",
+    "117674301",
+    "118305211",
+    "118305336",
+    "125451000",
+    "126469182",
+    "126974208",
     "106473527",
     "106548172",
     "106636902",
@@ -4199,6 +4235,34 @@
       "fetchedAt": "2026-12-12T14:02:10.991Z",
       "source": "network"
     },
+    "106472986": {
+      "id": "106472986",
+      "name": "Andalucia",
+      "slug": "andalucia",
+      "lat": 37.4391,
+      "lon": -4.6696,
+      "country": "Spain",
+      "region": "International › Europe › Spain",
+      "parentId": "106111770",
+      "level": 2,
+      "areaType": "area",
+      "fetchedAt": "2026-12-13T04:40:22.932Z",
+      "source": "network"
+    },
+    "106472989": {
+      "id": "106472989",
+      "name": "Loja",
+      "slug": "loja",
+      "lat": 37.4391,
+      "lon": -4.6696,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia",
+      "parentId": "106472986",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-13T04:41:23.564Z",
+      "source": "network"
+    },
     "106485443": {
       "id": "106485443",
       "name": "Pyrenees",
@@ -5345,6 +5409,62 @@
       "level": 4,
       "areaType": "area",
       "fetchedAt": "2026-12-12T02:48:11.281Z",
+      "source": "network"
+    },
+    "106572052": {
+      "id": "106572052",
+      "name": "Las Zorreras",
+      "slug": "las-zorreras",
+      "lat": 37.4391,
+      "lon": -4.6696,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › Loja",
+      "parentId": "106472989",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-13T04:42:24.315Z",
+      "source": "network"
+    },
+    "106572350": {
+      "id": "106572350",
+      "name": "Zorreras Altas",
+      "slug": "zorreras-altas",
+      "lat": 37.4391,
+      "lon": -4.6696,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › Loja › Las Zorreras",
+      "parentId": "106572052",
+      "level": 5,
+      "areaType": "area",
+      "fetchedAt": "2026-12-13T04:43:25.128Z",
+      "source": "network"
+    },
+    "106572353": {
+      "id": "106572353",
+      "name": "El Quenco",
+      "slug": "el-quenco",
+      "lat": 37.4391,
+      "lon": -4.6696,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › Loja › Las Zorreras › Zorreras Altas",
+      "parentId": "106572350",
+      "level": 6,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:44:25.911Z",
+      "source": "network"
+    },
+    "106572514": {
+      "id": "106572514",
+      "name": "Sector Central",
+      "slug": "sector-central",
+      "lat": 37.4391,
+      "lon": -4.6696,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › Loja › Las Zorreras › Zorreras Altas",
+      "parentId": "106572350",
+      "level": 6,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:45:26.253Z",
       "source": "network"
     },
     "106572715": {
@@ -9057,6 +9177,20 @@
       "fetchedAt": "2026-12-12T10:39:29.036Z",
       "source": "network"
     },
+    "106822180": {
+      "id": "106822180",
+      "name": "El Chorro",
+      "slug": "el-chorro",
+      "lat": 36.9085,
+      "lon": -4.7603,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia",
+      "parentId": "106472986",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-13T04:46:26.583Z",
+      "source": "network"
+    },
     "106823507": {
       "id": "106823507",
       "name": "Sokolik Duzy",
@@ -9195,6 +9329,48 @@
       "level": 5,
       "areaType": "crag",
       "fetchedAt": "2026-12-11T12:48:23.437Z",
+      "source": "network"
+    },
+    "106828258": {
+      "id": "106828258",
+      "name": "Frontales",
+      "slug": "frontales",
+      "lat": 36.91235,
+      "lon": -4.75985,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro",
+      "parentId": "106822180",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-13T04:47:26.945Z",
+      "source": "network"
+    },
+    "106828270": {
+      "id": "106828270",
+      "name": "Los Albercones",
+      "slug": "los-albercones",
+      "lat": 36.91283,
+      "lon": -4.76154,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Frontales",
+      "parentId": "106828258",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:48:27.397Z",
+      "source": "network"
+    },
+    "106828314": {
+      "id": "106828314",
+      "name": "Castrojo",
+      "slug": "castrojo",
+      "lat": 36.91276,
+      "lon": -4.7643,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Frontales",
+      "parentId": "106828258",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:49:27.724Z",
       "source": "network"
     },
     "106828561": {
@@ -10189,6 +10365,90 @@
       "level": 5,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T05:00:38.472Z",
+      "source": "network"
+    },
+    "107099098": {
+      "id": "107099098",
+      "name": "Las Encantades",
+      "slug": "las-encantades",
+      "lat": 36.90827,
+      "lon": -4.75418,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro",
+      "parentId": "106822180",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:59:32.807Z",
+      "source": "network"
+    },
+    "107099101": {
+      "id": "107099101",
+      "name": "Desplomilandia",
+      "slug": "desplomilandia",
+      "lat": 36.95104,
+      "lon": -4.77764,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro",
+      "parentId": "106822180",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-13T05:00:33.158Z",
+      "source": "network"
+    },
+    "107107816": {
+      "id": "107107816",
+      "name": "El Triangulo",
+      "slug": "el-triangulo",
+      "lat": 36.95156,
+      "lon": -4.77493,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Desplomilandia",
+      "parentId": "107099101",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T05:01:33.491Z",
+      "source": "network"
+    },
+    "107107839": {
+      "id": "107107839",
+      "name": "Buena Sombra",
+      "slug": "buena-sombra",
+      "lat": 36.90631,
+      "lon": -4.74932,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Desplomilandia",
+      "parentId": "107099101",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T05:02:33.853Z",
+      "source": "network"
+    },
+    "107107850": {
+      "id": "107107850",
+      "name": "La Boda",
+      "slug": "la-boda",
+      "lat": 36.90478,
+      "lon": -4.75615,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Desplomilandia",
+      "parentId": "107099101",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T05:03:34.294Z",
+      "source": "network"
+    },
+    "107107946": {
+      "id": "107107946",
+      "name": "Amptrax",
+      "slug": "amptrax",
+      "lat": 36.91342,
+      "lon": -4.76039,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Frontales",
+      "parentId": "106828258",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:50:28.470Z",
       "source": "network"
     },
     "107154214": {
@@ -12597,6 +12857,20 @@
       "level": 3,
       "areaType": "area",
       "fetchedAt": "2026-12-11T05:50:46.472Z",
+      "source": "network"
+    },
+    "107469500": {
+      "id": "107469500",
+      "name": "Suizo",
+      "slug": "suizo",
+      "lat": 36.91378,
+      "lon": -4.75894,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Frontales",
+      "parentId": "106828258",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:51:28.913Z",
       "source": "network"
     },
     "107469936": {
@@ -15593,6 +15867,20 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-10T23:51:36.023Z",
+      "source": "network"
+    },
+    "108068920": {
+      "id": "108068920",
+      "name": "Poza de la Mona",
+      "slug": "poza-de-la-mona",
+      "lat": 36.96174,
+      "lon": -4.75335,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Desplomilandia",
+      "parentId": "107099101",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T05:04:34.685Z",
       "source": "network"
     },
     "108072259": {
@@ -18869,6 +19157,20 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-11T14:33:44.094Z",
+      "source": "network"
+    },
+    "108934240": {
+      "id": "108934240",
+      "name": "Poema de Roca",
+      "slug": "poema-de-roca",
+      "lat": 36.91406,
+      "lon": -4.75671,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Frontales",
+      "parentId": "106828258",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:52:29.469Z",
       "source": "network"
     },
     "108949807": {
@@ -22329,6 +22631,20 @@
       "fetchedAt": "2026-12-11T23:50:49.601Z",
       "source": "network"
     },
+    "111218830": {
+      "id": "111218830",
+      "name": "La Vida Misma",
+      "slug": "la-vida-misma",
+      "lat": 36.95119,
+      "lon": -4.77723,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Desplomilandia",
+      "parentId": "107099101",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T05:05:35.101Z",
+      "source": "network"
+    },
     "111250656": {
       "id": "111250656",
       "name": "Kuhkirchner Wand",
@@ -22481,6 +22797,20 @@
       "level": 6,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T18:58:46.639Z",
+      "source": "network"
+    },
+    "111537168": {
+      "id": "111537168",
+      "name": "Momia",
+      "slug": "momia",
+      "lat": 36.91347,
+      "lon": -4.75757,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Frontales",
+      "parentId": "106828258",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:53:29.822Z",
       "source": "network"
     },
     "111597384": {
@@ -24245,6 +24575,34 @@
       "level": 6,
       "areaType": "boulder_area",
       "fetchedAt": "2026-12-12T16:07:42.134Z",
+      "source": "network"
+    },
+    "112401797": {
+      "id": "112401797",
+      "name": "Austria",
+      "slug": "austria",
+      "lat": 36.91441,
+      "lon": -4.75462,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Frontales",
+      "parentId": "106828258",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:54:30.191Z",
+      "source": "network"
+    },
+    "112401824": {
+      "id": "112401824",
+      "name": "Solarium",
+      "slug": "solarium",
+      "lat": 36.91541,
+      "lon": -4.75217,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Frontales",
+      "parentId": "106828258",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:55:30.584Z",
       "source": "network"
     },
     "112434448": {
@@ -27327,6 +27685,20 @@
       "fetchedAt": "2026-12-12T22:41:38.385Z",
       "source": "network"
     },
+    "116233108": {
+      "id": "116233108",
+      "name": "El Cable",
+      "slug": "el-cable",
+      "lat": 36.95118,
+      "lon": -4.77596,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Desplomilandia",
+      "parentId": "107099101",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T05:06:35.482Z",
+      "source": "network"
+    },
     "116512785": {
       "id": "116512785",
       "name": "Follet",
@@ -29061,6 +29433,20 @@
       "level": 4,
       "areaType": "area",
       "fetchedAt": "2026-12-10T22:14:10.586Z",
+      "source": "network"
+    },
+    "117657150": {
+      "id": "117657150",
+      "name": "Next Level",
+      "slug": "next-level",
+      "lat": 36.95337,
+      "lon": -4.76501,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Desplomilandia",
+      "parentId": "107099101",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T05:07:35.900Z",
       "source": "network"
     },
     "117657220": {
@@ -32409,6 +32795,20 @@
       "fetchedAt": "2026-12-12T16:11:43.693Z",
       "source": "network"
     },
+    "121269136": {
+      "id": "121269136",
+      "name": "Tocho de Acebuche",
+      "slug": "tocho-de-acebuche",
+      "lat": 36.95343,
+      "lon": -4.76535,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Desplomilandia",
+      "parentId": "107099101",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T05:08:36.746Z",
+      "source": "network"
+    },
     "121460268": {
       "id": "121460268",
       "name": "Le Dimore degli Dei",
@@ -32785,6 +33185,20 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-13T02:42:50.767Z",
+      "source": "network"
+    },
+    "122183156": {
+      "id": "122183156",
+      "name": "Mundo",
+      "slug": "mundo",
+      "lat": 36.91336,
+      "lon": -4.75809,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Frontales",
+      "parentId": "106828258",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:56:31.603Z",
       "source": "network"
     },
     "122188677": {
@@ -36987,6 +37401,20 @@
       "fetchedAt": "2026-12-12T23:47:00.490Z",
       "source": "network"
     },
+    "125350827": {
+      "id": "125350827",
+      "name": "Tango",
+      "slug": "tango",
+      "lat": 36.91496,
+      "lon": -4.75225,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Frontales",
+      "parentId": "106828258",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:57:31.979Z",
+      "source": "network"
+    },
     "125370827": {
       "id": "125370827",
       "name": "Strapatente Settore Gocce Doc",
@@ -37419,6 +37847,20 @@
       "level": 6,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T21:10:55.804Z",
+      "source": "network"
+    },
+    "125632009": {
+      "id": "125632009",
+      "name": "Black Cave",
+      "slug": "black-cave",
+      "lat": 36.91388,
+      "lon": -4.75723,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Andalucia › El Chorro › Frontales",
+      "parentId": "106828258",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:58:32.361Z",
       "source": "network"
     },
     "125638784": {
@@ -41983,6 +42425,20 @@
       "level": 5,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T11:10:02.929Z",
+      "source": "network"
+    },
+    "201876613": {
+      "id": "201876613",
+      "name": "Punta Ventosa",
+      "slug": "punta-ventosa",
+      "lat": 42.10187,
+      "lon": 3.1837,
+      "country": "Spain",
+      "region": "International › Europe › Spain › Catalonia › Girona",
+      "parentId": "202763034",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-13T04:39:22.626Z",
       "source": "network"
     },
     "201935449": {
@@ -47106,6 +47562,24 @@
         "Spain"
       ],
       "queueRemaining": 62
+    },
+    {
+      "number": 109,
+      "roots": [
+        "106660030"
+      ],
+      "startedAt": "2026-12-13T04:39:21.772Z",
+      "finishedAt": "2026-12-13T05:09:36.780Z",
+      "durationSeconds": 1815,
+      "pagesProcessed": 30,
+      "networkFetches": 30,
+      "cacheHits": 0,
+      "failures": 0,
+      "areasWithFacts": 30,
+      "countriesTouched": [
+        "Spain"
+      ],
+      "queueRemaining": 98
     }
   ],
   "robots": {
