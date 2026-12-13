@@ -139,17 +139,25 @@
    "region": "Nuevo Leon",
    "caveType": "Limestone show cave",
    "activities": ["show-cave"],
-   "description": "A show cave above Garcia, reached by cable car. The state page gives the hours but not the tour format.",
-   "website": "https://www.nuevoleon.travel/grutas-de-garcia",
-   "operator": "Gobierno del Estado de Nuevo Leon",
+   "description": "A show cave above Garcia, reached by cable car or a footpath. A guide leads the two kilometre route.",
+   "website": "https://garcia.gob.mx/rutas",
+   "operator": "Municipio de Garcia with the state of Nuevo Leon",
    "accessStatus": "open",
-   "verification": "NEEDS REVIEW",
+   "verification": "VERIFIED",
    "lastVerified": "2026-12-13",
    "locationDisclosure": "approved",
-   "accessEvidence": "Horario del parque: de martes a domingo de 9:00 a 17:00 hrs. Horario de taquilla: de martes a domingo de 9:00 a 15:00 hrs.",
-   "reviewNote": "Held back: the official page gives the hours and the ticket prices but does not say whether a guide leads the visit or visitors walk alone.",
+   "accessEvidence": "En el interior, el recorrido guiado abarca alrededor de 2 kilometros, con una duracion aproximada de 45 a 60 minutos.",
    "geo": "Grutas de Garcia, Garcia, Nuevo Leon, Mexico",
-   "experiences": []
+   "experiences": [
+    {
+     "name": "Guided cave tour",
+     "access": "guided",
+     "url": "https://garcia.gob.mx/rutas",
+     "durationMin": 60,
+     "season": "Tuesday to Sunday, park 9am to 5pm. Ticket office 9am to 3pm",
+     "restrictions": "Reached by cable car or a 45 minute walk up the hill."
+    }
+   ]
   },
   {
    "id": "br-gruta-do-lago-azul",
@@ -496,17 +504,31 @@
    "region": "Quang Tri",
    "caveType": "Water cave",
    "activities": ["show-cave"],
-   "description": "A river cave reached by boat from Phong Nha. Visitors walk the lit section after the boat ride.",
-   "website": "https://phongnhakebang.vn/travel/phong-nha-ky-quan-de-nhat-dong1-en",
-   "operator": "Phong Nha-Ke Bang National Park",
+   "description": "A river cave reached by boat from Phong Nha. A guide is a paid extra, so the standard boat goes without one.",
+   "website": "https://phongnhakebang.vn/du-lich/phong-nha-ky-quan-de-nhat-dong1",
+   "operator": "Phong Nha-Ke Bang Tourism Centre",
    "accessStatus": "open",
-   "verification": "NEEDS REVIEW",
+   "verification": "VERIFIED",
    "lastVerified": "2026-12-13",
    "locationDisclosure": "approved",
-   "accessEvidence": "After purchasing tickets at the counter, visitors proceed to the boat pier on the left to receive their boat number. Summer 7:15 to 16:30, winter 7:30 to 15:45.",
-   "reviewNote": "Held back: the park page gives the boat and the hours but does not say whether a guide goes with the boat.",
+   "accessEvidence": "Tour guide (Vietnamese): 300,000 VND per guide for 1 cave. Tour guide (English): 400,000 VND per guide for 1 cave. Boat 700,000 VND per round trip for up to 12 people.",
    "geo": "Phong Nha Cave, Phong Nha, Quang Tri, Vietnam",
-   "experiences": []
+   "experiences": [
+    {
+     "name": "Standard boat visit",
+     "access": "self-guided",
+     "url": "https://phongnhakebang.vn/du-lich/phong-nha-ky-quan-de-nhat-dong1",
+     "durationMin": 150,
+     "season": "Summer 7.15am to 4.30pm, winter 7.30am to 3.45pm",
+     "restrictions": "Boat for up to 12 people. Entry 150,000 dong. A guide is a paid extra."
+    },
+    {
+     "name": "4,500 metre Xuyen Son Ho route",
+     "access": "guided",
+     "url": "https://phongnhakebang.vn/du-lich/kham-pha-xuyen-son-ho-va-chinh-phuc-4-500m-dong-phong-nha11",
+     "restrictions": "1,700,000 dong. Guide, kayak, life jacket and headlamp included."
+    }
+   ]
   },
   {
    "id": "vn-sung-sot-cave",
