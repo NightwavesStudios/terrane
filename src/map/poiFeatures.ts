@@ -1,5 +1,6 @@
 import type { FerrataRoute, AlpineObjective } from "../lib/catalogueRows";
 import type { ClimbingSpot } from "../lib/climbingSpots";
+import type { Cave } from "../lib/caving";
 import { buildSpotFeatures } from "./spotFeatures";
 
 /**
@@ -12,18 +13,19 @@ import { buildSpotFeatures } from "./spotFeatures";
  * and the source clusters all of it together. A group number is therefore the
  * real number of places under that circle.
  */
-export type PoiKind = "spot" | "ferrata" | "alpine";
+export type PoiKind = "spot" | "ferrata" | "alpine" | "cave";
 
 /** Every colour a group can contain. The order is the bit order of a cluster's
  * category mask, so it must stay stable across the layer and the icon resolver
  * that draws the split marker.
  */
-export type PoiCategory = "spot" | "ferrata" | "alpine";
+export type PoiCategory = "spot" | "ferrata" | "alpine" | "cave";
 
 export const POI_CATEGORIES = [
   "spot",
   "ferrata",
   "alpine",
+  "cave",
 ] as const satisfies readonly PoiCategory[];
 
 export interface PoiProperties {
@@ -49,6 +51,7 @@ export interface PoiInput {
   spots: readonly ClimbingSpot[];
   ferrata: readonly FerrataRoute[];
   alpine: readonly AlpineObjective[];
+  caves?: readonly Cave[];
 }
 
 function placed(lon: number, lat: number): boolean {
@@ -79,6 +82,7 @@ export function buildPoiFeatures({
   spots,
   ferrata,
   alpine,
+  caves = [],
 }: PoiInput): PoiFeature[] {
   const features: PoiFeature[] = [];
 
@@ -134,6 +138,27 @@ export function buildPoiFeatures({
       },
       "alpine",
       "alpine",
+    );
+  }
+
+  /* A cave is one point whether it offers a self-guided walk, a guided tour or
+     both: the visitor experiences live inside one cave record. */
+  for (const cave of caves) {
+    if (!cave.coordinates) continue;
+    push(
+      {
+        properties: {
+          slug: cave.slug,
+          name: cave.name,
+          verified: cave.verification === "VERIFIED",
+        },
+        geometry: {
+          type: "Point",
+          coordinates: [cave.coordinates.lon, cave.coordinates.lat],
+        },
+      },
+      "cave",
+      "cave",
     );
   }
 

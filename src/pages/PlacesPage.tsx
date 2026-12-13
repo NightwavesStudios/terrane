@@ -1,9 +1,10 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, Navigate, useSearchParams } from "react-router-dom";
 import ContributionForm from "../components/ContributionForm";
 import EmptyState from "../components/EmptyState";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
+import PlaceGroupNav from "../components/PlaceGroupNav";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import DoabilityBanner from "../components/DoabilityBanner";
 import { PLACES_TAB_PHOTOS } from "../data/tabPhotos";
@@ -63,6 +64,10 @@ export default function PlacesPage() {
   const [discipline, setDiscipline] = useState<SpotDiscipline | "all">("all");
   const requestedDoability =
     params.get("doability") ?? params.get("evidence");
+  /* The Caving group has its own list at /caving. This page keeps climbing,
+     and a caving link here is sent to that list rather than loading the
+     climbing catalogue for nothing. */
+  const group = params.get("group") === "caving" ? "caving" : "climbing";
   const requestedCountry = params.get("country");
   const [doability, setDoability] = useState<DoabilityFilter>(() =>
     doabilityFromParam(requestedDoability),
@@ -104,7 +109,7 @@ export default function PlacesPage() {
   const accuracy = location ? formatAccuracy(location.accuracyM, units) : "";
 
   useEffect(() => {
-    if (spots || error) return;
+    if (spots || error || group === "caving") return;
     let cancelled = false;
     loadClimbingSpots()
       .then((rows) => {
@@ -122,7 +127,7 @@ export default function PlacesPage() {
     return () => {
       cancelled = true;
     };
-  }, [spots, error]);
+  }, [spots, error, group]);
 
   useEffect(() => {
     setVisible(PAGE_SIZE);
@@ -258,6 +263,10 @@ export default function PlacesPage() {
     </span>
   );
 
+  if (group === "caving") {
+    return <Navigate to="/caving" replace />;
+  }
+
   return (
     <div className="content-page">
       <PageHeader
@@ -271,6 +280,8 @@ export default function PlacesPage() {
         className="page-header--photo"
         aside={tabPhoto ? <SourcePhotoFigure photo={tabPhoto} /> : undefined}
       />
+
+      <PlaceGroupNav active="climbing" />
 
       <DoabilityBanner compact />
 

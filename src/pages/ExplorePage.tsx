@@ -16,9 +16,17 @@ import {
   SPOT_DISCIPLINE_TO_ACTIVITY,
 } from "../lib/climbingActivities";
 import {
+  CAVING_MARKER_COLOR,
   CLIMBING_LAYER_COLORS,
   CLIMBING_MARKER_COLOR,
 } from "../lib/spotMarker";
+import {
+  CAVE_COUNT,
+  cavesForActivity,
+  loadCaves,
+  type Cave,
+  type CaveActivity,
+} from "../lib/caving";
 import { loadAlpineObjectives, type AlpineObjective } from "../lib/alpine";
 import { loadFerrataRoutes, type FerrataRoute } from "../lib/ferrata";
 import {
@@ -36,15 +44,16 @@ import { useRecord } from "../state/RecordContext";
 const Globe = lazy(() => import("../components/MapGlobe"));
 
 type Selection = {
-  kind: "spot";
+  kind: "spot" | "cave";
   slug: string;
 } | null;
 
 const NO_SPOTS: ClimbingSpot[] = [];
 const NO_FERRATA: readonly FerrataRoute[] = [];
 const NO_ALPINE: readonly AlpineObjective[] = [];
+const NO_CAVES: readonly Cave[] = [];
 
-type LayerGroupId = "climbing";
+type LayerGroupId = "climbing" | "caving";
 
 interface LayerGroup {
   id: LayerGroupId;
@@ -59,6 +68,12 @@ const LAYER_GROUPS: readonly LayerGroup[] = [
     label: "Climbing",
     summary: "Crags, bouldering, roped climbing, ice, via ferrata and alpine.",
     color: "#e39b73",
+  },
+  {
+    id: "caving",
+    label: "Caving",
+    summary: "Show caves you can walk alone and caves that open with a guide.",
+    color: CAVING_MARKER_COLOR,
   },
 ];
 
@@ -120,6 +135,26 @@ const SPOT_DISCIPLINES = CLIMBING_DISCIPLINES.filter(
   (discipline) => discipline.id !== "via-ferrata" && discipline.id !== "alpine-climbing",
 );
 
+/* The two caving tabs, each one a layer the globe can hide. Caves keep their
+   own colour and their own point, so they never mix with a climbing pin. */
+const CAVING_DISCIPLINES: readonly { id: string; label: string; summary: string }[] = [
+  {
+    id: "show-caves",
+    label: "Show Caves",
+    summary: "Caves with a self-guided or publicly managed visitor route.",
+  },
+  {
+    id: "guided-caves",
+    label: "Guided Caves",
+    summary: "Caves that open only with an official guide or operator.",
+  },
+];
+
+const CAVING_DISCIPLINE_ACTIVITY: Record<string, CaveActivity> = {
+  "show-caves": "show-cave",
+  "guided-caves": "guided-cave",
+};
+
 const ALL_PLACE_COUNT = CATALOGUE_COUNTS.total;
 
 function count(value: number): string {
@@ -161,6 +196,14 @@ function ClimbingMarkerLegend() {
           />
           Alpine
         </li>
+        <li>
+          <span
+            className="climbing-legend__dot"
+            style={{ background: CAVING_MARKER_COLOR }}
+            aria-hidden="true"
+          />
+          Caving
+        </li>
       </ul>
       <p className="climbing-legend__note">
         A place with more than one discipline is one marker in shades.
@@ -176,7 +219,7 @@ export default function ExplorePage() {
   const [spotsLoading, setSpotsLoading] = useState(false);
   const [spotsError, setSpotsError] = useState("");
   const [visibleGroups, setVisibleGroups] = useState<Set<LayerGroupId>>(
-    () => new Set<LayerGroupId>(["climbing"]),
+    () => new Set<LayerGroupId>(["climbing", "caving"]),
   );
   const [expandedGroup, setExpandedGroup] = useState<LayerGroupId | null>(null);
   const [hiddenDisciplines, setHiddenDisciplines] = useState<Set<string>>(
@@ -184,8 +227,10 @@ export default function ExplorePage() {
   );
   const [ferrata, setFerrata] = useState<FerrataRoute[] | null>(null);
   const [alpine, setAlpine] = useState<AlpineObjective[] | null>(null);
+  const [caves, setCaves] = useState<Cave[] | null>(null);
   const climbingCatalogueRequested = useRef(false);
   const spotsRequested = useRef(false);
+  const cavesRequested = useRef(false);
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
   const requestedCategory = searchParams.get("category");
@@ -247,12 +292,45 @@ export default function ExplorePage() {
     if (visibleGroups.has("climbing")) requestClimbingCatalogue();
   }, [requestClimbingCatalogue, visibleGroups]);
 
+  /* The cave catalogue is its own layer: it loads when the group is on and
+     keeps its own points and counts. */
+  useEffect(() => {
+    if (!visibleGroups.has("caving") || cavesRequested.current) return;
+    cavesRequested.current = true;
+    setCaves(loadCaves());
+  }, [visibleGroups]);
+
   /* The map and every count beside its labels use the same list: only a place
      that owns a map point. A section keeps its page, not a marker or a count. */
   const mapSpots = useMemo(() => mapPointSpots(spots ?? NO_SPOTS), [spots]);
 
   /* One count per discipline, from the map's own rows and one fold rule. */
   const spotActivityCounts = useMemo(() => areaCounts(mapSpots), [mapSpots]);
+
+  /* The two cave tabs count the same records the cave layer draws. */
+  const caveList = caves ?? (NO_CAVES as Cave[]);
+  const showCaveCount = cavesForActivity(caveList, "show-cave").length;
+  const guidedCaveCount = cavesForActivity(caveList, "guided-cave").length;
+
+  /* A tab that is off removes its caves from the layer, so a group number
+     counts exactly the caves drawn there. */
+  const visibleCaveActivities = useMemo(() => {
+    if (!visibleGroups.has("caving")) return [] as CaveActivity[];
+    const all = CAVING_DISCIPLINES.every(
+      (discipline) => !hiddenDisciplines.has(discipline.id),
+    );
+    if (all) return null;
+    return CAVING_DISCIPLINES.filter(
+      (discipline) => !hiddenDisciplines.has(discipline.id),
+    ).map((discipline) => CAVING_DISCIPLINE_ACTIVITY[discipline.id]);
+  }, [hiddenDisciplines, visibleGroups]);
+
+  const visibleCavePoints = useMemo(() => {
+    if (visibleCaveActivities === null) return caveList;
+    return caveList.filter((cave) =>
+      cave.activities.some((activity) => visibleCaveActivities.includes(activity)),
+    );
+  }, [caveList, visibleCaveActivities]);
 
   function disciplineTotal(id: string): number | null {
     if (id === "via-ferrata") {
@@ -261,6 +339,8 @@ export default function ExplorePage() {
     if (id === "alpine-climbing") {
       return alpine === null ? null : alpine.length;
     }
+    if (id === "show-caves") return caves === null ? null : showCaveCount;
+    if (id === "guided-caves") return caves === null ? null : guidedCaveCount;
     if (spots === null) return null;
     return spotActivityCounts.get(id as never) ?? 0;
   }
@@ -287,6 +367,10 @@ export default function ExplorePage() {
     visibleGroups.has("climbing") &&
     !hiddenDisciplines.has("alpine-climbing") &&
     (alpine?.length ?? 0) > 0;
+  const showCaves =
+    visibleGroups.has("caving") &&
+    (visibleCaveActivities === null || visibleCaveActivities.length > 0) &&
+    visibleCavePoints.length > 0;
 
   function clearCategoryParam() {
     if (!searchParams.has("category")) return;
@@ -358,6 +442,10 @@ export default function ExplorePage() {
   );
   const selectedSpot =
     selected?.kind === "spot" ? spotsBySlug.get(selected.slug) : undefined;
+  const selectedCave =
+    selected?.kind === "cave"
+      ? caveList.find((cave) => cave.slug === selected.slug)
+      : undefined;
   const climbingAreaCount = CATALOGUE_COUNTS.climbing;
 
   function awayFrom(lat: number | null, lon: number | null): string {
@@ -378,12 +466,17 @@ export default function ExplorePage() {
           spots={mapSpots}
           ferrata={ferrata ?? NO_FERRATA}
           alpine={alpine ?? NO_ALPINE}
+          caves={visibleCavePoints}
           showFerrata={showFerrata}
           showAlpine={showAlpine}
+          showCaves={showCaves}
           showSpots={showSpots}
           visibleSpotDisciplines={visibleSpotDisciplines}
           location={location}
           onSelect={(kind, slug) => {
+            /* Only a place with a card reaches here. A via ferrata route and
+               an alpine objective have no card, so they never do. */
+            if (kind !== "spot" && kind !== "cave") return;
             setSelected({ kind, slug });
           }}
           /* Only a second click on a marker reaches here, and every kind of
@@ -394,7 +487,9 @@ export default function ExplorePage() {
                 ? "places"
                 : kind === "ferrata"
                   ? "ferrata"
-                  : "alpine";
+                  : kind === "cave"
+                    ? "caving"
+                    : "alpine";
             navigate(`/${section}/${slug}`);
           }}
         />
@@ -506,7 +601,8 @@ export default function ExplorePage() {
           {LAYER_GROUPS.map((group) => {
             const expanded = expandedGroup === group.id;
             const groupVisible = visibleGroups.has(group.id);
-            const groupTotal = CATALOGUE_COUNTS.climbing;
+            const groupTotal =
+              group.id === "climbing" ? CATALOGUE_COUNTS.climbing : CAVE_COUNT;
             return (
               <div
                 className={`globe-category${groupVisible ? " is-on" : ""}`}
@@ -618,15 +714,56 @@ export default function ExplorePage() {
         ) : null}
       </div>
 
-      <div
-        className="explore-meta"
-        aria-label={`${climbingAreaCount.toLocaleString("en-US")} climbing places`}
-      >
+      <div className="explore-meta" aria-label="Published places">
         <Link to="/explore?category=climbing">
           <strong>{climbingAreaCount.toLocaleString("en-US")}</strong> climbing
           places
         </Link>
+        <Link to="/explore?category=caving">
+          <strong>{CAVE_COUNT}</strong> caves
+        </Link>
       </div>
+
+      {selectedCave ? (
+        <aside
+          className="globe-preview"
+          aria-label={`${selectedCave.name} preview`}
+        >
+          <button
+            type="button"
+            className="globe-preview__close"
+            onClick={() => setSelected(null)}
+            aria-label="Close cave preview"
+          >
+            ×
+          </button>
+          <p className="eyebrow">
+            {selectedCave.activities.includes("show-cave") ?
+              selectedCave.activities.includes("guided-cave")
+                ? "Show and guided cave"
+                : "Show cave"
+              : "Guided cave"}{" "}
+            · {selectedCave.country}
+          </p>
+          <h2>{selectedCave.name}</h2>
+          <p className="globe-preview__meta">
+            {[
+              selectedCave.region,
+              selectedCave.operator,
+              selectedCave.coordinates
+                ? awayFrom(selectedCave.coordinates.lat, selectedCave.coordinates.lon)
+                : "",
+            ]
+              .filter(Boolean)
+              .join(" · ")}
+          </p>
+          <div className="globe-preview__actions">
+            <Link to={`/caving/${selectedCave.slug}`} className="button">
+              View cave
+            </Link>
+          </div>
+        </aside>
+      ) : null}
 
       {selectedSpot ? (
         <aside
@@ -677,5 +814,6 @@ function groupDisciplines(
   group: LayerGroupId,
 ): readonly { id: string; label: string; summary: string }[] {
   if (group === "climbing") return CLIMBING_DISCIPLINES;
+  if (group === "caving") return CAVING_DISCIPLINES;
   return [];
 }

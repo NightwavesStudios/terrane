@@ -54,6 +54,13 @@ export const CLIMBING_LAYER_COLORS = {
   alpine: "#f0e442",
 } as const;
 
+/**
+ * Caves are their own layer: one colour for a show cave or a guided cave, so a
+ * cave pin never reads as a climbing pin. The caving group is separate from
+ * climbing and can be switched off on its own.
+ */
+export const CAVING_MARKER_COLOR = "#5ec8b0";
+
 /** Short code per discipline, so a marker icon id stays a small string. */
 const MARKER_CODES: Record<ClimbingMarkerDiscipline, string> = {
   bouldering: "b",

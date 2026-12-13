@@ -1,6 +1,8 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import AppShell from "./components/AppShell";
 import AlpineDetailPage from "./pages/AlpineDetailPage";
+import CaveDetailPage from "./pages/CaveDetailPage";
+import CavingPage from "./pages/CavingPage";
 import DataPage from "./pages/DataPage";
 import ExplorePage from "./pages/ExplorePage";
 import FerrataDetailPage from "./pages/FerrataDetailPage";
@@ -27,6 +29,10 @@ export function AppRoutes() {
             <Route path="places/:slug" element={<PlaceDetailPage />} />
             <Route path="ferrata/:slug" element={<FerrataDetailPage />} />
             <Route path="alpine/:slug" element={<AlpineDetailPage />} />
+            {/* The caving group sits beside climbing. A cave keeps one page,
+                and its visits live on that page. */}
+            <Route path="caving" element={<CavingPage />} />
+            <Route path="caving/:slug" element={<CaveDetailPage />} />
             {/* The summit layer, its ranges and the old catalogue page are
                 retired. Every peak URL lands on the climbing places, which are
                 the catalogue that remains. */}

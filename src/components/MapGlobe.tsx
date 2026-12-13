@@ -9,6 +9,7 @@ import {
   type IControl,
 } from "maplibre-gl";
 import type { AlpineObjective } from "../lib/alpine";
+import type { Cave } from "../lib/caving";
 import type { ClimbingSpot, SpotDiscipline } from "../lib/climbingSpots";
 import type { UserLocation } from "../types/location";
 import type { FerrataRoute } from "../lib/ferrata";
@@ -313,14 +314,16 @@ interface Props {
   spots?: ClimbingSpot[];
   ferrata?: readonly FerrataRoute[];
   alpine?: readonly AlpineObjective[];
+  caves?: readonly Cave[];
   showSpots?: boolean;
   showFerrata?: boolean;
   showAlpine?: boolean;
+  showCaves?: boolean;
   /** When set, only climbing spots with one of these styles are drawn. */
   visibleSpotDisciplines?: readonly SpotDiscipline[] | null;
   focus?: GlobeFocus | null;
   location?: UserLocation | null;
-  onSelect?: (kind: "spot", slug: string) => void;
+  onSelect?: (kind: PoiKind, slug: string) => void;
   /** The page of one place. Only a second click on its marker asks for it. */
   onOpenPlace?: (kind: PoiKind, slug: string) => void;
 }
@@ -329,9 +332,11 @@ export default function MapGlobe({
   spots = [],
   ferrata = [],
   alpine = [],
+  caves = [],
   showSpots = true,
   showFerrata = false,
   showAlpine = false,
+  showCaves = false,
   visibleSpotDisciplines = null,
   focus = null,
   location = null,
@@ -373,8 +378,18 @@ export default function MapGlobe({
         spots: showSpots ? filteredSpots : [],
         ferrata: showFerrata ? ferrata : [],
         alpine: showAlpine ? alpine : [],
+        caves: showCaves ? caves : [],
       }),
-    [filteredSpots, ferrata, alpine, showSpots, showFerrata, showAlpine],
+    [
+      filteredSpots,
+      ferrata,
+      alpine,
+      caves,
+      showSpots,
+      showFerrata,
+      showAlpine,
+      showCaves,
+    ],
   );
 
   useEffect(() => {

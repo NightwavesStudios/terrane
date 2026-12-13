@@ -1,5 +1,6 @@
 import type { GeoJSONSource, Map as MapLibreMap } from "maplibre-gl";
 import {
+  CAVING_MARKER_COLOR,
   CLIMBING_LAYER_COLORS,
   CLIMBING_MARKER_COLOR,
 } from "../lib/spotMarker";
@@ -70,6 +71,8 @@ const POI_POINT_COLOR = [
   CLIMBING_LAYER_COLORS.ferrata,
   "alpine",
   CLIMBING_LAYER_COLORS.alpine,
+  "cave",
+  CAVING_MARKER_COLOR,
   poiCategoryColor("spot"),
 ] as unknown as never;
 

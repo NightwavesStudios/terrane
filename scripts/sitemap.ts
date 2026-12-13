@@ -7,10 +7,11 @@
  * leaves. It runs in the Vite build and in the dev server, so the file cannot
  * go stale between a data refresh and a page.
  *
- * Scope: one URL per page a visitor can open without an account, for the one
- * section the site publishes: climbing (crags, via ferrata, alpine). Climbing
- * sections that live under a crag keep their pages but are not listed: the
- * catalogue counts a crag once, and the sitemap lists the same map points.
+ * Scope: one URL per page a visitor can open without an account, for the two
+ * sections the site publishes: climbing (crags, via ferrata, alpine) and
+ * caving (show caves, guided caves). Climbing sections that live under a crag
+ * keep their pages but are not listed: the catalogue counts a crag once, and
+ * the sitemap lists the same map points.
  */
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
@@ -34,6 +35,7 @@ export const FIXED_PATHS = [
   "/explore",
   "/places",
   "/climbing",
+  "/caving",
   "/about/data",
 ] as const;
 
@@ -101,6 +103,7 @@ export interface SitemapCounts {
   climbing: number;
   ferrata: number;
   alpine: number;
+  caving: number;
   total: number;
 }
 
@@ -111,6 +114,17 @@ function escapeXml(value: string): string {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&apos;");
+}
+
+/** Cave URLs: every published cave record, one page per cave. */
+async function cavingPaths(): Promise<string[]> {
+  const file = path.join(ROOT, "data", "caving", "caves.json");
+  const catalog = JSON.parse(await readFile(file, "utf8")) as {
+    caves?: { slug: string; published?: boolean }[];
+  };
+  return (catalog.caves ?? [])
+    .filter((cave) => cave.published === true)
+    .map((cave) => `/caving/${cave.slug}`);
 }
 
 /** Every public URL, grouped so a caller can report the shape of the file. */
@@ -124,6 +138,7 @@ export async function buildSitemap(): Promise<{
     climbing: await climbingPaths(),
     ferrata: await ferrataPaths(),
     alpine: await alpinePaths(),
+    caving: await cavingPaths(),
   };
 
   const paths = [
@@ -135,6 +150,7 @@ export async function buildSitemap(): Promise<{
     climbing: groups.climbing.length,
     ferrata: groups.ferrata.length,
     alpine: groups.alpine.length,
+    caving: groups.caving.length,
     total: paths.length,
   };
 
@@ -168,5 +184,6 @@ export function sitemapSummary(counts: SitemapCounts): string {
     `${counts.climbing} climbing places`,
     `${counts.ferrata} ferrata routes`,
     `${counts.alpine} alpine objectives`,
+    `${counts.caving} caves`,
   ].join(" · ");
 }
