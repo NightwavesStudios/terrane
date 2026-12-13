@@ -2,28 +2,27 @@
   "generatedAt": "2026-12-13",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 4209,
-  "directoryAreas": 4200,
-  "queueRemaining": 78,
-  "batchesSoFar": 141,
+  "areasSeen": 4239,
+  "directoryAreas": 4230,
+  "queueRemaining": 69,
+  "batchesSoFar": 142,
   "lastBatch": {
-    "number": 141,
+    "number": 142,
     "roots": [
       "106660030"
     ],
-    "startedAt": "2026-12-13T22:06:40.602Z",
-    "finishedAt": "2026-12-13T22:36:55.080Z",
-    "durationSeconds": 1814,
+    "startedAt": "2026-12-13T22:39:16.894Z",
+    "finishedAt": "2026-12-13T23:09:29.208Z",
+    "durationSeconds": 1812,
     "pagesProcessed": 30,
     "networkFetches": 30,
     "cacheHits": 0,
     "failures": 0,
-    "areasWithFacts": 29,
+    "areasWithFacts": 30,
     "countriesTouched": [
-      "France",
-      "Russia"
+      "France"
     ],
-    "queueRemaining": 78
+    "queueRemaining": 69
   },
   "coverage": {
     "directoryIdsWithRow": 223,
@@ -72,15 +71,15 @@
       "added": 0
     },
     {
-      "country": "Russia",
-      "directoryAreas": 25,
+      "country": "France",
+      "directoryAreas": 35,
       "rows": 0,
       "mapPoints": 0,
       "added": 0
     },
     {
-      "country": "France",
-      "directoryAreas": 5,
+      "country": "Russia",
+      "directoryAreas": 25,
       "rows": 0,
       "mapPoints": 0,
       "added": 0
@@ -113,7 +112,7 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 1191,
       "mpIdShare": 0,
-      "harvestedAreas": 5,
+      "harvestedAreas": 35,
       "rowsNow": 1192,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
