@@ -97,6 +97,10 @@ async function robotsPolicy() {
 
 const limit = Math.max(1, Number(argValue("--limit") ?? DEFAULT_LIMIT));
 const allRoots = process.argv.includes("--all-roots");
+/* One-run flag: keep the current queue order instead of diving into the
+   children of the page just read. It closes out the level-1 country list
+   before the deeper branches, and the default walk stays depth-first. */
+const keepQueueOrder = process.argv.includes("--keep-queue-order");
 const requestedRoots = [];
 for (let index = 0; index < process.argv.length; index += 1) {
   if (process.argv[index] === "--root" && process.argv[index + 1]) {
@@ -241,7 +245,8 @@ while (ledger.queue.length && processed < limit) {
     .map((child) => String(child.id))
     .filter((child) => !ledger.visited[child] && !ledger.queue.includes(child))
     .sort((left, right) => left.localeCompare(right, "en", { numeric: true }));
-  ledger.queue.unshift(...pending);
+  if (keepQueueOrder) ledger.queue.push(...pending);
+  else ledger.queue.unshift(...pending);
   processed += 1;
   writeJson(LEDGER_FILE, ledger);
   console.log(
