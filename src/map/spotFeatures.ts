@@ -14,12 +14,12 @@ import {
 /**
  * A catalogue tier describes where a row sits in the climbing hierarchy.
  *
- * OpenBeta supplies 52,627 source records; 51,573 are published and 973 of
- * those are roots. A root carries a region, a sub-area sits under it and a
- * leaf crag or boulder sits under that. The tier stays on the feature as a
- * description of the row; it no longer decides when the map draws it. The map
- * puts every tier into one clustered source from the first zoom, so a group
- * count includes the crags and leaves inside its radius.
+ * A root carries a region, a sub-area sits under it and a leaf crag or boulder
+ * sits under that. The tier stays on the feature as a description of the row;
+ * it no longer decides when the map draws it. The map puts every tier into one
+ * clustered source from the first zoom, so a group count includes the crags and
+ * leaves inside its radius. No total is written here: the counts come from the
+ * generated counts module, so a comment can never quote a stale figure.
  */
 export type SpotMapTier =
   | "major"

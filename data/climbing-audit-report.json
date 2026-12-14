@@ -5,51 +5,192 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 49874,
-    "published": 49652,
-    "blocked": 222,
+    "checked": 54570,
+    "published": 54338,
+    "blocked": 232,
     "blockedByReason": {
       "duplicate_identity": 110,
+      "facility_or_tour_product": 9,
       "known_closure_or_no_access": 44,
       "no_activity_evidence": 4,
       "parent_known_closure_or_no_access": 47,
-      "placeholder_name": 3,
+      "placeholder_name": 4,
       "synthetic_source_record": 14
     },
-    "facilityOrTourBlocked": 0,
+    "facilityOrTourBlocked": 9,
     "knownClosureOrNoAccessBlocked": 91,
     "facilityOrTourPublished": 0,
     "knownClosureOrNoAccessPublished": 0,
     "evidenceBlocked": 4,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
-    "facilityContainersBlocked": 0,
-    "reparentedChildren": 0,
-    "unresolvedFacilityNames": 1,
+    "facilityContainersBlocked": 5,
+    "reparentedChildren": 30,
+    "unresolvedFacilityNames": 14,
     "accessWordingReview": 8,
-    "activityUnresolved": 221,
+    "activityUnresolved": 4907,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 220,
-      "facility_like_name_without_activity": 1
+      "source_only_no_activity": 4893,
+      "facility_like_name_without_activity": 14
     },
     "samples": {
       "blockedByReason": {
         "duplicate_identity": 110,
+        "facility_or_tour_product": 9,
         "known_closure_or_no_access": 44,
         "no_activity_evidence": 4,
         "parent_known_closure_or_no_access": 47,
-        "placeholder_name": 3,
+        "placeholder_name": 4,
         "synthetic_source_record": 14
       },
-      "facilityLeaves": [],
-      "blockedFacilityContainers": [],
+      "facilityLeaves": [
+        {
+          "key": "106546812",
+          "name": "El Parking",
+          "kind": "parking",
+          "country": "Spain"
+        },
+        {
+          "key": "122431550",
+          "name": "El Camping",
+          "kind": "camping",
+          "country": "Spain"
+        },
+        {
+          "key": "201305501",
+          "name": "Snail Hotel",
+          "kind": "lodging",
+          "country": "Italy"
+        },
+        {
+          "key": "201682473",
+          "name": "Hotel California",
+          "kind": "lodging",
+          "country": "France"
+        }
+      ],
+      "blockedFacilityContainers": [
+        {
+          "key": "107247927",
+          "name": "Haselstauden and Untertrubach (Oma Eichler's Campground)",
+          "kind": "campground",
+          "country": "Germany",
+          "childCount": 5
+        },
+        {
+          "key": "113198694",
+          "name": "Stadelhofene Wände Parking",
+          "kind": "parking",
+          "country": "Germany",
+          "childCount": 3
+        },
+        {
+          "key": "121828922",
+          "name": "Parking",
+          "kind": "parking",
+          "country": "Spain",
+          "childCount": 13
+        },
+        {
+          "key": "122410027",
+          "name": "Camping-Cami del Via Crucis",
+          "kind": "camping",
+          "country": "Spain",
+          "childCount": 2
+        },
+        {
+          "key": "203530628",
+          "name": "Philémon / Picnic area",
+          "kind": "picnic",
+          "country": "France",
+          "childCount": 7
+        }
+      ],
       "facilityContainersWithoutActivity": [],
       "unresolvedFacilityNames": [
+        {
+          "key": "110992273",
+          "name": "Tour Rouge",
+          "kind": "tour",
+          "country": "France"
+        },
+        {
+          "key": "110992278",
+          "name": "Tour Vert",
+          "kind": "tour",
+          "country": "France"
+        },
+        {
+          "key": "111218798",
+          "name": "Sex Shop",
+          "kind": "shop",
+          "country": "Spain"
+        },
+        {
+          "key": "113331719",
+          "name": "Aiguille du Tour",
+          "kind": "tour",
+          "country": "France"
+        },
+        {
+          "key": "117762329",
+          "name": "Cafe Solo",
+          "kind": "cafe",
+          "country": "Spain"
+        },
+        {
+          "key": "122015801",
+          "name": "La grande tour",
+          "kind": "tour",
+          "country": "France"
+        },
+        {
+          "key": "123977257",
+          "name": "Bloque 19 / Fight Club",
+          "kind": "club",
+          "country": "Spain"
+        },
         {
           "key": "124548780",
           "name": "Pala delle Guide",
           "kind": "guide",
           "country": "Italy"
+        },
+        {
+          "key": "126519735",
+          "name": "Tour Crochues",
+          "kind": "tour",
+          "country": "France"
+        },
+        {
+          "key": "200515997",
+          "name": "Magical Mystery Tour",
+          "kind": "tour",
+          "country": "Spain"
+        },
+        {
+          "key": "203271559",
+          "name": "Blast Shelter",
+          "kind": "shelter",
+          "country": "United Kingdom"
+        },
+        {
+          "key": "203330573",
+          "name": "Secteur Des Guides",
+          "kind": "guide",
+          "country": "France"
+        },
+        {
+          "key": "203759021",
+          "name": "Blue Cafe",
+          "kind": "cafe",
+          "country": "Italy"
+        },
+        {
+          "key": "203961627",
+          "name": "Tour Ternier",
+          "kind": "tour",
+          "country": "France"
         }
       ],
       "accessWordingReview": [
@@ -119,10 +260,10 @@
         }
       ],
       "activityUnresolved": {
-        "count": 225,
+        "count": 4912,
         "byReason": {
-          "source_only_no_activity": 220,
-          "facility_like_name_without_activity": 1
+          "source_only_no_activity": 4893,
+          "facility_like_name_without_activity": 14
         },
         "samples": [
           {
@@ -168,81 +309,81 @@
             "reason": "source_only_no_activity"
           },
           {
+            "key": "105967659",
+            "name": "Tatra Mountains",
+            "country": "Poland",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105967665",
+            "name": "Mnich",
+            "country": "Poland",
+            "reason": "source_only_no_activity"
+          },
+          {
             "key": "105967815",
             "name": "Punta Delle Cinque Dita",
             "country": "Italy",
             "reason": "source_only_no_activity"
           },
           {
-            "key": "106200473",
-            "name": "Tre Cime di Lavaredo (Drei Zinnen) Group",
-            "country": "Italy",
+            "key": "105994186",
+            "name": "Hainstadt (Breuberg)",
+            "country": "Germany",
             "reason": "source_only_no_activity"
           },
           {
-            "key": "106339431",
-            "name": "Tofana Group",
-            "country": "Italy",
+            "key": "106002779",
+            "name": "Catalonia",
+            "country": "Spain",
             "reason": "source_only_no_activity"
           },
           {
-            "key": "106502648",
-            "name": "Cinque Torri Group",
-            "country": "Italy",
+            "key": "106002782",
+            "name": "Montsec",
+            "country": "Spain",
             "reason": "source_only_no_activity"
           },
           {
-            "key": "106502660",
-            "name": "Torre Barancio",
-            "country": "Italy",
+            "key": "106002785",
+            "name": "La Roca del Arcs",
+            "country": "Spain",
             "reason": "source_only_no_activity"
           },
           {
-            "key": "106502676",
-            "name": "Torre Grande West Summit",
-            "country": "Italy",
+            "key": "106007074",
+            "name": "Scotland",
+            "country": "United Kingdom",
             "reason": "source_only_no_activity"
           },
           {
-            "key": "106513451",
-            "name": "Tofana di Rozes",
-            "country": "Italy",
+            "key": "106007077",
+            "name": "North West Highlands",
+            "country": "United Kingdom",
             "reason": "source_only_no_activity"
           },
           {
-            "key": "106910642",
-            "name": "Torre Grand South Summit",
-            "country": "Italy",
+            "key": "106007080",
+            "name": "Glen Nevis",
+            "country": "United Kingdom",
             "reason": "source_only_no_activity"
           },
           {
-            "key": "106947356",
-            "name": "Torre Quarta Bassa",
-            "country": "Italy",
+            "key": "106007083",
+            "name": "Cairngorms",
+            "country": "United Kingdom",
             "reason": "source_only_no_activity"
           },
           {
-            "key": "106947405",
-            "name": "Torre Inglese",
-            "country": "Italy",
+            "key": "106007086",
+            "name": "Highland Outcrops",
+            "country": "United Kingdom",
             "reason": "source_only_no_activity"
           },
           {
-            "key": "106949345",
-            "name": "Torre Quarta Alta",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "107010152",
-            "name": "Catinaccio (Rosengarten) Group",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "107010339",
-            "name": "Sella Group",
-            "country": "Italy",
+            "key": "106007089",
+            "name": "Lowland Outcrops",
+            "country": "United Kingdom",
             "reason": "source_only_no_activity"
           }
         ],
@@ -257,39 +398,39 @@
     ]
   },
   "counts": {
-    "total": 49874,
-    "published": 49652,
+    "total": 54570,
+    "published": 54338,
     "duplicateSuppressed": 110,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 221,
-    "suppressed": 222,
+    "sourceOnly": 4907,
+    "suppressed": 232,
     "evidenceBlocked": 4,
-    "admissionBlocked": 105,
-    "facilityBlocked": 0,
-    "facilityContainersBlocked": 0,
-    "reparentedChildren": 0,
+    "admissionBlocked": 114,
+    "facilityBlocked": 9,
+    "facilityContainersBlocked": 5,
+    "reparentedChildren": 30,
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 91,
-    "activityUnresolved": 221,
+    "activityUnresolved": 4907,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
-    "unresolvedFacilityNames": 1,
+    "unresolvedFacilityNames": 14,
     "accessWordingReview": 8,
-    "roots": 7580,
-    "mountainProjectLinked": 29886,
+    "roots": 7800,
+    "mountainProjectLinked": 34572,
     "openBetaLinked": 41137,
     "osmELEMENTLinked": 8294,
-    "tier1": 36164,
+    "tier1": 40850,
     "tier2": 8294,
     "tier3": 5194,
     "withDisciplines": 49431,
-    "withRegion": 41928,
-    "mappedCoordinates": 49573,
+    "withRegion": 46614,
+    "mappedCoordinates": 54259,
     "coarseCoordinates": 79,
     "missingCoordinates": 0,
     "countries": 68
@@ -309,13 +450,13 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 221,
+      "activityUnresolvedPublished": 4907,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
-      "facilityContainersBlocked": 0,
-      "reparentedChildren": 0,
+      "facilityContainersBlocked": 5,
+      "reparentedChildren": 30,
       "publishedWithoutSourceUrl": 0,
-      "unresolvedFacilityNames": 1,
+      "unresolvedFacilityNames": 14,
       "accessWordingReview": 8,
       "verifiedBlocked": 0
     },
@@ -334,19 +475,20 @@
     "verified": 451,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 221,
-    "activityUnresolved": 221,
-    "blocked": 222,
+    "sourceOnly": 4907,
+    "activityUnresolved": 4907,
+    "blocked": 232,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
   },
   "suppressed": {
     "reasons": {
       "duplicate_identity": 110,
+      "facility_or_tour_product": 9,
       "known_closure_or_no_access": 44,
       "no_activity_evidence": 4,
       "parent_known_closure_or_no_access": 47,
-      "placeholder_name": 3,
+      "placeholder_name": 4,
       "synthetic_source_record": 14
     },
     "byKey": {
@@ -368,6 +510,7 @@
       "106509857": "parent_known_closure_or_no_access",
       "106524587": "duplicate_identity",
       "106531580": "known_closure_or_no_access",
+      "106546812": "facility_or_tour_product",
       "106663886": "parent_known_closure_or_no_access",
       "106737597": "known_closure_or_no_access",
       "106738786": "known_closure_or_no_access",
@@ -381,6 +524,7 @@
       "106945951": "duplicate_identity",
       "106981078": "duplicate_identity",
       "107134409": "known_closure_or_no_access",
+      "107247927": "facility_or_tour_product",
       "107292686": "known_closure_or_no_access",
       "107305953": "known_closure_or_no_access",
       "107314213": "parent_known_closure_or_no_access",
@@ -402,11 +546,13 @@
       "111409222": "parent_known_closure_or_no_access",
       "111474447": "duplicate_identity",
       "112369202": "duplicate_identity",
+      "112476648": "placeholder_name",
       "112573092": "known_closure_or_no_access",
       "112774987": "duplicate_identity",
       "112774996": "duplicate_identity",
       "112851992": "parent_known_closure_or_no_access",
       "113119577": "duplicate_identity",
+      "113198694": "facility_or_tour_product",
       "113285418": "known_closure_or_no_access",
       "113286150": "known_closure_or_no_access",
       "114071643": "duplicate_identity",
@@ -425,7 +571,13 @@
       "120037303": "duplicate_identity",
       "120459417": "duplicate_identity",
       "121240008": "duplicate_identity",
+      "121828922": "facility_or_tour_product",
       "121877312": "placeholder_name",
+      "122410027": "facility_or_tour_product",
+      "122431550": "facility_or_tour_product",
+      "201305501": "facility_or_tour_product",
+      "201682473": "facility_or_tour_product",
+      "203530628": "facility_or_tour_product",
       "ob001c2f51621e": "synthetic_source_record",
       "ob034f9ea6ed06": "duplicate_identity",
       "ob061709d5ca12": "no_activity_evidence",
@@ -578,11 +730,14 @@
       "Switzerland": 69,
       "Canada": 39,
       "Austria": 7,
+      "Spain": 5,
+      "France": 2,
+      "Germany": 2,
+      "Italy": 2,
       "Norway": 2,
       "Czechia": 1,
-      "Italy": 1,
-      "South Africa": 1,
-      "Spain": 1
+      "Russia": 1,
+      "South Africa": 1
     },
     "samples": [
       {
@@ -858,6 +1013,14 @@
         "detail": "closed"
       },
       {
+        "key": "203530628",
+        "name": "Philémon / Picnic area",
+        "country": "France",
+        "parentKey": "106538157",
+        "reason": "facility_or_tour_product",
+        "detail": "picnic_container"
+      },
+      {
         "key": "ob25caf484ec8e",
         "name": "Z: Closed Areas",
         "country": "United States of America",
@@ -896,14 +1059,6 @@
         "parentKey": "ob0837088217c3",
         "reason": "parent_known_closure_or_no_access",
         "detail": "a parent is explicitly closed, private or no-access"
-      },
-      {
-        "key": "106090469",
-        "name": "North Clear Creek",
-        "country": "United States of America",
-        "parentKey": "ob8bb759d0ac9e",
-        "reason": "duplicate_identity",
-        "detail": null
       }
     ]
   },
@@ -1166,124 +1321,124 @@
   "sourceOnly": {
     "samples": [
       {
-        "key": "108341760",
-        "name": "Sector A",
-        "country": "Italy",
-        "parentKey": "107459942"
+        "key": "106007104",
+        "name": "The Lake District",
+        "country": "United Kingdom",
+        "parentKey": "106007095"
       },
       {
-        "key": "115124064",
-        "name": "Torri Del Pordoi",
-        "country": "Italy",
-        "parentKey": "105967455"
+        "key": "106008000",
+        "name": "Bedtime Buttress",
+        "country": "United Kingdom",
+        "parentKey": "106007996"
       },
       {
-        "key": "126561088",
-        "name": "Section C",
-        "country": "Italy",
-        "parentKey": "126561033"
+        "key": "106013504",
+        "name": "Repton Buttress",
+        "country": "United Kingdom",
+        "parentKey": "106007894"
       },
       {
-        "key": "126763424",
-        "name": "Punte di Fanes and Lagazuoi grande",
-        "country": "Italy",
-        "parentKey": "107055065"
+        "key": "106017184",
+        "name": "Kingussie Crags",
+        "country": "United Kingdom",
+        "parentKey": "106007086"
       },
       {
-        "key": "201754656",
-        "name": "Bec de Roces",
-        "country": "Italy",
-        "parentKey": "107010346"
+        "key": "106022688",
+        "name": "Ivy Buttress",
+        "country": "United Kingdom",
+        "parentKey": null
       },
       {
-        "key": "202036640",
-        "name": "Pala della Ghiaccia",
-        "country": "Italy",
-        "parentKey": "107010152"
+        "key": "106045344",
+        "name": "South Area",
+        "country": "United Kingdom",
+        "parentKey": "106045324"
       },
       {
-        "key": "106949345",
-        "name": "Torre Quarta Alta",
-        "country": "Italy",
-        "parentKey": "106502648"
+        "key": "106046624",
+        "name": "Red Wall Area",
+        "country": "United Kingdom",
+        "parentKey": "106045311"
       },
       {
-        "key": "107055681",
-        "name": "Averau, Nuvolau, Croda da Lago Group",
-        "country": "Italy",
-        "parentKey": "105967163"
+        "key": "106071232",
+        "name": "Twin Cracks Buttress",
+        "country": "United Kingdom",
+        "parentKey": "106071229"
       },
       {
-        "key": "108087073",
-        "name": "Torre Trieste",
-        "country": "Italy",
-        "parentKey": "108084091"
+        "key": "106071296",
+        "name": "Red Rum Area",
+        "country": "United Kingdom",
+        "parentKey": "106071280"
       },
       {
-        "key": "109766337",
-        "name": "Torre Innerkofler",
-        "country": "Italy",
-        "parentKey": "109469189"
+        "key": "106072160",
+        "name": "Sunset Slab",
+        "country": "United Kingdom",
+        "parentKey": "106072130"
       },
       {
-        "key": "109768353",
-        "name": "Torre Luisa",
-        "country": "Italy",
-        "parentKey": "107055681"
+        "key": "106168128",
+        "name": "Teplyi Ugol (Warm Corner)",
+        "country": "Russia",
+        "parentKey": "106168125"
       },
       {
-        "key": "109769729",
-        "name": "Sorapiss and Antelao Group",
+        "key": "106277056",
+        "name": "Monbracco, Sanfront CN",
         "country": "Italy",
-        "parentKey": "105967163"
+        "parentKey": null
       },
       {
-        "key": "109775393",
-        "name": "Via Ferrata",
-        "country": "Italy",
-        "parentKey": "109765733"
+        "key": "106334464",
+        "name": "Grande Face",
+        "country": "France",
+        "parentKey": "106334422"
       },
       {
-        "key": "109795681",
-        "name": "Via Ferrata",
-        "country": "Italy",
-        "parentKey": "109769729"
+        "key": "106357728",
+        "name": "Garden Face",
+        "country": "United Kingdom",
+        "parentKey": "106357717"
       },
       {
-        "key": "122810497",
-        "name": "Sasso delle Ortiche (Sector 3)",
-        "country": "Italy",
-        "parentKey": "109454683"
+        "key": "106400256",
+        "name": "The Cave Area",
+        "country": "United Kingdom",
+        "parentKey": "106400228"
       },
       {
-        "key": "126674561",
-        "name": "West Face",
+        "key": "106491136",
+        "name": "Settore C",
         "country": "Italy",
-        "parentKey": "108281481"
+        "parentKey": "106491123"
       },
       {
-        "key": "203360289",
-        "name": "Sector F",
-        "country": "Italy",
-        "parentKey": "107459942"
+        "key": "106509184",
+        "name": "Twin Chimneys Area",
+        "country": "United Kingdom",
+        "parentKey": "106504817"
       },
       {
-        "key": "105967426",
-        "name": "Third Sella Tower",
-        "country": "Italy",
-        "parentKey": "109768217"
+        "key": "106509344",
+        "name": "Saliva Buttress",
+        "country": "United Kingdom",
+        "parentKey": "106504807"
       },
       {
-        "key": "109769762",
-        "name": "Cima Piccola",
-        "country": "Italy",
-        "parentKey": "106200473"
+        "key": "106523872",
+        "name": "North West Face",
+        "country": "United Kingdom",
+        "parentKey": "106507757"
       },
       {
-        "key": "112513794",
-        "name": "Pyramide des Col dei Bos",
-        "country": "Italy",
-        "parentKey": "126763480"
+        "key": "106533056",
+        "name": "East Raven",
+        "country": "United Kingdom",
+        "parentKey": "106533048"
       }
     ],
     "quarantinedWithoutDirectoryIdentity": [

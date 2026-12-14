@@ -5,16 +5,20 @@
  * ferrata routes and the alpine objectives.
  */
 import alpineCatalog from "../data/alpine/catalog.json";
+import { CLIMBING_CATALOGUE_COUNTS } from "../data/climbingCatalogueCounts";
 import ferrataCatalog from "../data/ferrata/catalog.json";
 
 /**
  * The Climbing category is the layers the globe draws, not a raw row count.
- * `CLIMBING_LAYER_COUNTS` is checked against the loaded shards and the built
- * features in `pages/climbingMapPoints.test.ts`, so a change in the gate or the
- * catalogues fails the suite.
+ *
+ * `mapPoints` comes from the generated counts file, which
+ * `scripts/climbing/check-spot-counts.mjs` writes from the shards the site
+ * publishes. It used to be typed here by hand, so the site showed an old
+ * number until someone noticed; `validate:climbing` and
+ * `pages/climbingMapPoints.test.ts` both fail when the figure drifts.
  */
 export const CLIMBING_LAYER_COUNTS = {
-  mapPoints: 9_182,
+  mapPoints: CLIMBING_CATALOGUE_COUNTS.mapPoints,
   ferrata: ferrataCatalog.count,
   alpine: alpineCatalog.count,
 } as const;

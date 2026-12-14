@@ -1,19 +1,30 @@
 import { Link } from "react-router-dom";
-import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
+import {
+  CATALOGUE_COUNTS,
+  CLIMBING_LAYER_COUNTS,
+} from "../lib/catalogueCounts";
 
 /**
  * A short statement of the catalogue's scope.
  *
- * The total is the climbing layers the globe draws, so the sentence and the
- * counts beside the filters always add up to the same number.
+ * Every figure comes from the generated counts, so the sentence cannot keep a
+ * number the map no longer draws. The crag figure is named apart from the
+ * ferrata and alpine layers, because the country filter counts crags only.
  */
-export default function DoabilityBanner({ compact = false }: { compact?: boolean }) {
+export default function DoabilityBanner({
+  compact = false,
+}: {
+  compact?: boolean;
+}) {
+  const number = (value: number) => value.toLocaleString("en-US");
   return (
     <p className={`doability-banner${compact ? " doability-banner--compact" : ""}`}>
       <strong>Source-backed climbing catalogue.</strong>{" "}
-      {CATALOGUE_COUNTS.climbing.toLocaleString("en-US")} places: crags, via
-      ferrata and alpine. Check the source before you go.{" "}
-      <Link to="/about/data">Data and sources</Link>.
+      {number(CATALOGUE_COUNTS.climbing)} places on the map:{" "}
+      {number(CLIMBING_LAYER_COUNTS.mapPoints)} crags,{" "}
+      {number(CLIMBING_LAYER_COUNTS.ferrata)} via ferrata routes and{" "}
+      {number(CLIMBING_LAYER_COUNTS.alpine)} alpine objectives. Check the source
+      before you go. <Link to="/about/data">Data and sources</Link>.
     </p>
   );
 }

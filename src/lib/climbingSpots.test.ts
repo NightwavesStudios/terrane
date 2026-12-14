@@ -15,6 +15,7 @@ import {
   mountainProjectUrl,
   rankSpotsByEvidence,
   rankSpotsForSearch,
+  hasUnknownClimbingType,
   showsOsmOnlyBadge,
   spotDisciplineSummary,
   spotEvidenceOf,
@@ -287,9 +288,28 @@ describe("climbing spot catalogue", () => {
   });
 
   it("ranks a verified row above an OSM-only row without dropping it", () => {
-    const verifiedRow = { name: "A", doabilityVerified: true };
-    const osmRow = { name: "B", doabilityVerified: false };
-    const otherOsmRow = { name: "C", doabilityVerified: false };
+    const verifiedRow = {
+      name: "A",
+      doabilityVerified: true,
+      disciplines: [{ count: 3 }],
+    };
+    const osmRow = {
+      name: "B",
+      doabilityVerified: false,
+      disciplines: [{ count: 2 }],
+    };
+    const otherOsmRow = {
+      name: "C",
+      doabilityVerified: false,
+      disciplines: [{ count: 1 }],
+    };
+    /* A source row with no climbing type ranks below a row that states one,
+       and it is still listed. */
+    const unknownTypeRow = {
+      name: "D",
+      doabilityVerified: false,
+      disciplines: [],
+    };
 
     /* A row with no live verdict shows the OSM-only badge; a tier-3 parent
        keeps its own "Source only" badge instead. */
@@ -318,6 +338,13 @@ describe("climbing spot catalogue", () => {
     expect(
       rankSpotsByEvidence([osmRow, otherOsmRow, verifiedRow]),
     ).toHaveLength(3);
+    expect(
+      rankSpotsByEvidence([unknownTypeRow, osmRow, verifiedRow]).map(
+        (spot) => spot.name,
+      ),
+    ).toEqual(["A", "B", "D"]);
+    expect(hasUnknownClimbingType(unknownTypeRow)).toBe(true);
+    expect(hasUnknownClimbingType(osmRow)).toBe(false);
   });
 
   it("decodes source text and presents common country names", () => {

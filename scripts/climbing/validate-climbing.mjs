@@ -268,6 +268,48 @@ if (existsSync(join(root, "data/climbing-spots"))) {
           .map((row) => `${row[0]} ${row[4]},${row[5]}`)
           .join("; ")})`,
   );
+
+  /* Every figure in a committed generated file must equal the shards it
+     describes. The UI imports the generated counts module, and the catalogue
+     report is published, so a stale or hand-edited number fails the gate here
+     instead of drifting on the live site. */
+  const listedPoints = spots.filter((row) => row[17] === 1).length;
+  const drawnPoints = spots.filter(
+    (row) =>
+      row[17] === 1 &&
+      Number.isFinite(row[4]) &&
+      Number.isFinite(row[5]) &&
+      !(row[4] === 0 && row[5] === 0) &&
+      !(Number.isInteger(row[4]) && Number.isInteger(row[5])),
+  ).length;
+  const countsPath = join(root, "src/data/climbingCatalogueCounts.ts");
+  const countsText = existsSync(countsPath) ? readFileSync(countsPath, "utf8") : "";
+  const figure = (name) => {
+    const match = new RegExp(`^\\s*${name}: (\\d+),`, "m").exec(countsText);
+    return match ? Number(match[1]) : null;
+  };
+  const catalogueReport = existsSync(
+    join(root, "reports/climbing/app-catalogue.json"),
+  )
+    ? read("reports/climbing/app-catalogue.json")
+    : null;
+  const agree =
+    figure("publishedRows") === spots.length &&
+    figure("listed") === listedPoints &&
+    figure("mapPoints") === drawnPoints &&
+    (!catalogueReport ||
+      (catalogueReport.auditedPublished === spots.length &&
+        catalogueReport.listed === listedPoints &&
+        catalogueReport.mapPoints === drawnPoints));
+  check(
+    "generated catalogue counts match the published rows",
+    agree,
+    agree
+      ? `${drawnPoints} drawn, ${listedPoints} listed, ${spots.length} published`
+      : countsText
+        ? `file says ${figure("mapPoints")} drawn, ${figure("listed")} listed, ${figure("publishedRows")} published; shards say ${drawnPoints}, ${listedPoints}, ${spots.length}`
+        : "src/data/climbingCatalogueCounts.ts is missing; run node scripts/climbing/check-spot-counts.mjs --write",
+  );
 }
 
 if (existsSync(join(root, LINKS))) {

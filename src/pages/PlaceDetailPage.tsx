@@ -19,6 +19,8 @@ import {
   showsOsmOnlyBadge,
   OSM_ONLY_LABEL,
   SOURCE_ONLY_LABEL,
+  CLIMBING_TYPE_UNKNOWN_LABEL,
+  hasUnknownClimbingType,
   SPOT_COORDINATE_LABELS,
   spotDisciplineDetail,
   spotDisciplineSummary,
@@ -242,6 +244,10 @@ function SpotSharePie({ spot }: { spot: ClimbingSpot }) {
 /** A generated, location-only climbing spot with an outbound Mountain link. */
 function SpotRecord({ spot }: { spot: ClimbingSpot }) {
   const direct = spot.mountainProjectId !== null;
+  /* The footer must cite the page the row actually came from: an OpenBeta
+     catalogue row or a Mountain Project area directory row. */
+  const citesMountainProject =
+    spot.sourceUrl?.includes("mountainproject.com") ?? false;
   const located = spot.coordinateQuality === "mapped";
   const articleUrl = verifiedArticleUrl(spot.verifiedArticle);
   const wikipediaSearch = wikipediaSearchUrl(spot.name);
@@ -325,7 +331,29 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
         }
       />
 
-      {showsOsmOnlyBadge(spot) ? (
+      {hasUnknownClimbingType(spot) ? (
+        <p className="osm-only">
+          <span className="osm-only__badge">
+            {CLIMBING_TYPE_UNKNOWN_LABEL}
+          </span>
+          {spot.sourceUrl ? (
+            <a
+              href={spot.sourceUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="spot-verification__source"
+            >
+              Climbing source page <Icon name="arrow" size={12} />
+            </a>
+          ) : null}
+          <span>
+            The source page does not say which climbing type this place has.
+            Access not checked.
+          </span>
+        </p>
+      ) : null}
+
+      {showsOsmOnlyBadge(spot) && !hasUnknownClimbingType(spot) ? (
         <p className="osm-only">
           <span className="osm-only__badge">{OSM_ONLY_LABEL}</span>
           {spot.sourceUrl ? (
@@ -568,16 +596,38 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
       <footer className="poi-source">
         <div>
           <p className="eyebrow">Sources</p>
-          <p>
-            <a href={CLIMBING_SPOTS_META.sourceUrl} target="_blank" rel="noreferrer">
-              {CLIMBING_SPOTS_META.source}
-            </a>{" "}
-            · community catalogue · {CLIMBING_SPOTS_META.license}
-          </p>
+          {citesMountainProject ? (
+            <p>
+              <a
+                href={spot.mountainProjectUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Mountain Project
+              </a>{" "}
+              · public area directory · name, point and hierarchy only
+            </p>
+          ) : (
+            <p>
+              <a
+                href={CLIMBING_SPOTS_META.sourceUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {CLIMBING_SPOTS_META.source}
+              </a>{" "}
+              · community catalogue · {CLIMBING_SPOTS_META.license}
+            </p>
+          )}
         </div>
         <div>
           <p className="eyebrow">Checked</p>
-          <p>{CLIMBING_SPOTS_META.generatedAt} · OpenBeta area and activity totals</p>
+          <p>
+            {CLIMBING_SPOTS_META.generatedAt} ·{" "}
+            {citesMountainProject
+              ? "Mountain Project area directory"
+              : "OpenBeta area and activity totals"}
+          </p>
           <p className="poi-source__note">
             Grades, access and conditions come from the linked source. Check
             before you go.

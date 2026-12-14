@@ -105,6 +105,25 @@ export function showsOsmOnlyBadge(spot: {
 export const SOURCE_ONLY_LABEL = "Not checked yet";
 
 /**
+ * Label for a row whose source page does not say which climbing type the
+ * place offers. The row keeps its page and its map point; it is not counted in
+ * any per-style or per-activity figure, because the source claims none.
+ */
+export const CLIMBING_TYPE_UNKNOWN_LABEL = "Climbing type unknown";
+
+/**
+ * True when no source discipline is recorded for the row.
+ *
+ * A row that carries no discipline field at all is unknown too, so a partially
+ * built object can never look like a known climbing type.
+ */
+export function hasUnknownClimbingType(spot: {
+  disciplines?: readonly { count: number }[];
+}): boolean {
+  return !(spot.disciplines ?? []).some((discipline) => discipline.count > 0);
+}
+
+/**
  * How a shown row is evidenced in discovery.
  *
  * `verified` passed the live doability check. `osm` is listed from its
@@ -119,19 +138,23 @@ export function spotEvidenceOf(spot: {
 }
 
 /**
- * Verified rows first, then the order they came in.
+ * Verified rows first, then rows with a known climbing type, then rows whose
+ * source states no type at all.
  *
  * The sort is stable, so name order still decides between two rows with the
- * same evidence. Nothing is dropped: an OSM-only row stays in the list. Ranking
- * alone is used, so a catalogue row does not reorder a distance-sorted result.
+ * same evidence. Nothing is dropped: an OSM-only or type-unknown row stays in
+ * the list. Ranking alone is used, so a catalogue row does not reorder a
+ * distance-sorted result.
  */
 export function rankSpotsByEvidence<
-  T extends { doabilityVerified: boolean },
+  T extends {
+    doabilityVerified: boolean;
+    disciplines: readonly { count: number }[];
+  },
 >(spots: readonly T[]): T[] {
-  return [...spots].sort(
-    (left, right) =>
-      Number(right.doabilityVerified) - Number(left.doabilityVerified),
-  );
+  const tier = (spot: T) =>
+    (spot.doabilityVerified ? 2 : 0) + (hasUnknownClimbingType(spot) ? 0 : 1);
+  return [...spots].sort((left, right) => tier(right) - tier(left));
 }
 
 /**
@@ -150,6 +173,7 @@ export function rankSpotsForSearch<
     parentKey: string | null;
     sectorLabel: boolean;
     doabilityVerified: boolean;
+    disciplines: readonly { count: number }[];
   },
 >(spots: readonly T[]): T[] {
   const byKey = new Map(spots.map((spot) => [spot.key, spot]));
@@ -175,7 +199,9 @@ export function rankSpotsForSearch<
     /* Left is an ancestor of right: the parent area goes first. */
     if (ancestorsOf(right).has(left.key)) return -1;
     if (ancestorsOf(left).has(right.key)) return 1;
-    return Number(right.doabilityVerified) - Number(left.doabilityVerified);
+    const tier = (spot: T) =>
+      (spot.doabilityVerified ? 2 : 0) + (hasUnknownClimbingType(spot) ? 0 : 1);
+    return tier(right) - tier(left);
   });
 }
 

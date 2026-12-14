@@ -25,71 +25,71 @@
     "queueRemaining": 67
   },
   "coverage": {
-    "directoryIdsWithRow": 223,
-    "rowsAdded": 221,
-    "matchedByMpIdOrLocation": 1,
-    "addedRowsStillPresent": 221,
-    "addedRowsWithMapPoint": 1,
-    "addedRowsMergedOrBlocked": 220,
-    "addedThisPass": 0,
-    "matchedThisPass": 0
+    "directoryIdsWithRow": 5069,
+    "rowsAdded": 4917,
+    "matchedByMpIdOrLocation": 152,
+    "addedRowsStillPresent": 4917,
+    "addedRowsWithMapPoint": 4478,
+    "addedRowsMergedOrBlocked": 439,
+    "addedThisPass": 4696,
+    "matchedThisPass": 150
   },
   "countries": [
     {
-      "country": "Italy",
-      "directoryAreas": 980,
-      "rows": 222,
-      "mapPoints": 1,
-      "added": 221
-    },
-    {
       "country": "Spain",
       "directoryAreas": 1419,
-      "rows": 0,
-      "mapPoints": 0,
-      "added": 0
+      "rows": 1419,
+      "mapPoints": 1378,
+      "added": 1401
+    },
+    {
+      "country": "Italy",
+      "directoryAreas": 980,
+      "rows": 980,
+      "mapPoints": 702,
+      "added": 947
     },
     {
       "country": "United Kingdom",
       "directoryAreas": 914,
-      "rows": 1,
-      "mapPoints": 0,
-      "added": 0
+      "rows": 914,
+      "mapPoints": 876,
+      "added": 909
     },
     {
       "country": "France",
       "directoryAreas": 829,
-      "rows": 0,
-      "mapPoints": 0,
-      "added": 0
+      "rows": 829,
+      "mapPoints": 784,
+      "added": 776
     },
     {
       "country": "Germany",
       "directoryAreas": 789,
-      "rows": 0,
-      "mapPoints": 0,
-      "added": 0
+      "rows": 789,
+      "mapPoints": 753,
+      "added": 757
     },
     {
       "country": "Poland",
       "directoryAreas": 68,
-      "rows": 0,
-      "mapPoints": 0,
-      "added": 0
+      "rows": 68,
+      "mapPoints": 57,
+      "added": 57
     },
     {
       "country": "Slovenia",
       "directoryAreas": 45,
-      "rows": 0,
-      "mapPoints": 0,
-      "added": 0
+      "rows": 45,
+      "mapPoints": 39,
+      "added": 45
     },
     {
       "country": "Russia",
       "directoryAreas": 25,
-      "rows": 0,
-      "mapPoints": 0,
-      "added": 0
+      "rows": 25,
+      "mapPoints": 18,
+      "added": 25
     }
   ],
   "stillThin": [
@@ -110,7 +110,7 @@
       "rowsWithoutMpId": 1494,
       "mpIdShare": 0,
       "harvestedAreas": 789,
-      "rowsNow": 1494,
+      "rowsNow": 2251,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -120,7 +120,7 @@
       "rowsWithoutMpId": 1191,
       "mpIdShare": 0,
       "harvestedAreas": 829,
-      "rowsNow": 1192,
+      "rowsNow": 1968,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -130,7 +130,7 @@
       "rowsWithoutMpId": 1171,
       "mpIdShare": 0,
       "harvestedAreas": 68,
-      "rowsNow": 1171,
+      "rowsNow": 1228,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -140,7 +140,7 @@
       "rowsWithoutMpId": 730,
       "mpIdShare": 0.09,
       "harvestedAreas": 980,
-      "rowsNow": 951,
+      "rowsNow": 1677,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -200,7 +200,7 @@
       "rowsWithoutMpId": 233,
       "mpIdShare": 0,
       "harvestedAreas": 1419,
-      "rowsNow": 233,
+      "rowsNow": 1634,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -250,7 +250,7 @@
       "rowsWithoutMpId": 83,
       "mpIdShare": 0,
       "harvestedAreas": 914,
-      "rowsNow": 83,
+      "rowsNow": 992,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -300,7 +300,7 @@
       "rowsWithoutMpId": 43,
       "mpIdShare": 0,
       "harvestedAreas": 45,
-      "rowsNow": 43,
+      "rowsNow": 88,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     }
   ],
@@ -381,6 +381,23 @@
       "matched": 1,
       "addedCountries": {
         "Italy": 31
+      }
+    },
+    {
+      "at": "2026-12-14T14:49:10.899Z",
+      "batch": 170,
+      "directoryAreas": 5069,
+      "added": 4696,
+      "matched": 150,
+      "addedCountries": {
+        "Poland": 57,
+        "Germany": 757,
+        "Spain": 1401,
+        "United Kingdom": 909,
+        "France": 776,
+        "Italy": 726,
+        "Russia": 25,
+        "Slovenia": 45
       }
     }
   ]

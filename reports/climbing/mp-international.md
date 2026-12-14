@@ -6,10 +6,10 @@ Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached u
 
 - Directory areas seen: **5,079**
 - Areas with a usable point: **5,069**
-- Directory ids with a row: **223**
-- Rows added by this source: **221**
-- New rows that still carry a map point: **1**
-- Matched to an existing crag: **1**
+- Directory ids with a row: **5,069**
+- Rows added by this source: **4,917**
+- New rows that still carry a map point: **4,478**
+- Matched to an existing crag: **152**
 - Queue remaining: **67**
 
 Last batch: 170, 30 pages in 1816s, 30 network and 0 cache.
@@ -18,14 +18,14 @@ Last batch: 170, 30 pages in 1816s, 30 network and 0 cache.
 
 | Country | Directory areas | Rows now | Map points | Rows added |
 | --- | ---: | ---: | ---: | ---: |
-| Italy | 980 | 222 | 1 | 221 |
-| Spain | 1419 | 0 | 0 | 0 |
-| United Kingdom | 914 | 1 | 0 | 0 |
-| France | 829 | 0 | 0 | 0 |
-| Germany | 789 | 0 | 0 | 0 |
-| Poland | 68 | 0 | 0 | 0 |
-| Slovenia | 45 | 0 | 0 | 0 |
-| Russia | 25 | 0 | 0 | 0 |
+| Spain | 1419 | 1419 | 1378 | 1401 |
+| Italy | 980 | 980 | 702 | 947 |
+| United Kingdom | 914 | 914 | 876 | 909 |
+| France | 829 | 829 | 784 | 776 |
+| Germany | 789 | 789 | 753 | 757 |
+| Poland | 68 | 68 | 57 | 57 |
+| Slovenia | 45 | 45 | 39 | 45 |
+| Russia | 25 | 25 | 18 | 25 |
 
 ## Countries still thin
 

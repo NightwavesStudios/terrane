@@ -14,6 +14,8 @@ import {
   countSpotsByDiscipline,
   loadClimbingSpots,
   OSM_ONLY_LABEL,
+  CLIMBING_TYPE_UNKNOWN_LABEL,
+  hasUnknownClimbingType,
   rankSpotsByEvidence,
   rankSpotsForSearch,
   showsOsmOnlyBadge,
@@ -466,7 +468,11 @@ export default function PlacesPage() {
                           : "Activity in sub-areas"}
                       </span>
                     )}
-                    {showsOsmOnlyBadge(spot) ? (
+                    {hasUnknownClimbingType(spot) ? (
+                      <span className="osm-only__badge">
+                        {CLIMBING_TYPE_UNKNOWN_LABEL}
+                      </span>
+                    ) : showsOsmOnlyBadge(spot) ? (
                       <span className="osm-only__badge">{OSM_ONLY_LABEL}</span>
                     ) : null}
                     {style ? (
