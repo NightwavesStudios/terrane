@@ -5,8 +5,7 @@
   ],
   "crawlDelaySeconds": 60,
   "queue": [
-    "200324587",
-    "110824749",
+    "124559923",
     "112168700",
     "112168723",
     "112168768",
@@ -24548,6 +24547,76 @@
       "fetchedAt": "2026-12-13T00:58:21.926Z",
       "source": "network"
     },
+    "110824749": {
+      "id": "110824749",
+      "name": ".Snow, Ice and Mixed",
+      "slug": "snow-ice-and-mixed",
+      "lat": 45.85673,
+      "lon": 6.88774,
+      "country": "France",
+      "region": "International › Europe › France",
+      "parentId": "106192575",
+      "level": 2,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T01:24:59.418Z",
+      "source": "network"
+    },
+    "110824830": {
+      "id": "110824830",
+      "name": "Mont Blanc Range",
+      "slug": "mont-blanc-range",
+      "lat": 45.853,
+      "lon": 6.91284,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed",
+      "parentId": "110824749",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T01:25:59.748Z",
+      "source": "network"
+    },
+    "110824971": {
+      "id": "110824971",
+      "name": "Upper Vallée Blanche Basin",
+      "slug": "upper-vallee-blanche-basin",
+      "lat": 45.8696,
+      "lon": 6.88935,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range",
+      "parentId": "110824830",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:27:00.107Z",
+      "source": "network"
+    },
+    "110826705": {
+      "id": "110826705",
+      "name": "Aiguilles de Chamonix (Plan de l'Aiguille)",
+      "slug": "aiguilles-de-chamonix-plan-de-laiguille",
+      "lat": 45.90057,
+      "lon": 6.90014,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range",
+      "parentId": "110824830",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:28:00.584Z",
+      "source": "network"
+    },
+    "110827090": {
+      "id": "110827090",
+      "name": "Argentière Basin",
+      "slug": "argentiere-basin",
+      "lat": 45.94785,
+      "lon": 6.99318,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range",
+      "parentId": "110824830",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:29:00.938Z",
+      "source": "network"
+    },
     "110836499": {
       "id": "110836499",
       "name": "Duplo",
@@ -27432,6 +27501,34 @@
       "fetchedAt": "2026-12-11T03:56:43.735Z",
       "source": "network"
     },
+    "112049718": {
+      "id": "112049718",
+      "name": "Le Tour Glacier",
+      "slug": "le-tour-glacier",
+      "lat": 45.98411,
+      "lon": 7.00025,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range",
+      "parentId": "110824830",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T01:30:01.353Z",
+      "source": "network"
+    },
+    "112049721": {
+      "id": "112049721",
+      "name": "Aiguille du Chardonnet",
+      "slug": "aiguille-du-chardonnet",
+      "lat": 45.96979,
+      "lon": 6.99578,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range › Le Tour Glacier",
+      "parentId": "112049718",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:31:01.774Z",
+      "source": "network"
+    },
     "112053452": {
       "id": "112053452",
       "name": "Éléphant",
@@ -27948,6 +28045,34 @@
       "level": 3,
       "areaType": "crag",
       "fetchedAt": "2026-12-10T22:25:22.518Z",
+      "source": "network"
+    },
+    "112364153": {
+      "id": "112364153",
+      "name": "Ecrins Range",
+      "slug": "ecrins-range",
+      "lat": 44.92465,
+      "lon": 6.2986,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed",
+      "parentId": "110824749",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T01:43:07.197Z",
+      "source": "network"
+    },
+    "112364206": {
+      "id": "112364206",
+      "name": "Ailefroide Winter",
+      "slug": "ailefroide-winter",
+      "lat": 44.88825,
+      "lon": 6.44554,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Ecrins Range",
+      "parentId": "112364153",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:44:07.600Z",
       "source": "network"
     },
     "112369752": {
@@ -29376,6 +29501,20 @@
       "level": 3,
       "areaType": "crag",
       "fetchedAt": "2026-12-11T04:59:48.280Z",
+      "source": "network"
+    },
+    "113297540": {
+      "id": "113297540",
+      "name": "Mont Blanc North Side",
+      "slug": "mont-blanc-north-side",
+      "lat": 45.8325,
+      "lon": 6.86501,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range",
+      "parentId": "110824830",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:32:02.300Z",
       "source": "network"
     },
     "113310246": {
@@ -34136,6 +34275,48 @@
       "level": 5,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T23:19:58.914Z",
+      "source": "network"
+    },
+    "116536131": {
+      "id": "116536131",
+      "name": "Queyras",
+      "slug": "queyras",
+      "lat": 44.66825,
+      "lon": 6.79068,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed",
+      "parentId": "110824749",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T01:46:08.411Z",
+      "source": "network"
+    },
+    "116536136": {
+      "id": "116536136",
+      "name": "Ceillac",
+      "slug": "ceillac",
+      "lat": 44.65098,
+      "lon": 6.79053,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Queyras",
+      "parentId": "116536131",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:47:08.909Z",
+      "source": "network"
+    },
+    "116536639": {
+      "id": "116536639",
+      "name": "Fournel",
+      "slug": "fournel",
+      "lat": 44.79579,
+      "lon": 6.50058,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Ecrins Range",
+      "parentId": "112364153",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:45:08.001Z",
       "source": "network"
     },
     "116564961": {
@@ -44246,6 +44427,34 @@
       "fetchedAt": "2026-12-10T22:27:23.411Z",
       "source": "network"
     },
+    "122701040": {
+      "id": "122701040",
+      "name": "Mont Blanc South Side",
+      "slug": "mont-blanc-south-side",
+      "lat": 45.82042,
+      "lon": 6.87556,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range",
+      "parentId": "110824830",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:33:02.667Z",
+      "source": "network"
+    },
+    "122711099": {
+      "id": "122711099",
+      "name": "Tacul East and Pointe Lachenal South Faces",
+      "slug": "tacul-east-and-pointe-lachenal-south-faces",
+      "lat": 45.86114,
+      "lon": 6.89815,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range",
+      "parentId": "110824830",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:34:03.268Z",
+      "source": "network"
+    },
     "122735726": {
       "id": "122735726",
       "name": "Terra Promessa",
@@ -46724,6 +46933,20 @@
       "fetchedAt": "2026-12-13T00:12:14.472Z",
       "source": "network"
     },
+    "123671586": {
+      "id": "123671586",
+      "name": "Argentiere Glacier Left Bank (Rive Gauche)",
+      "slug": "argentiere-glacier-left-bank-rive-gauche",
+      "lat": 45.9682,
+      "lon": 6.96263,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range",
+      "parentId": "110824830",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:35:03.672Z",
+      "source": "network"
+    },
     "123673672": {
       "id": "123673672",
       "name": "Lillaz",
@@ -46934,6 +47157,20 @@
       "fetchedAt": "2026-12-13T05:30:56.388Z",
       "source": "network"
     },
+    "123707716": {
+      "id": "123707716",
+      "name": "La Grave",
+      "slug": "la-grave",
+      "lat": 45.04571,
+      "lon": 6.30624,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed",
+      "parentId": "110824749",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T01:48:09.326Z",
+      "source": "network"
+    },
     "123709593": {
       "id": "123709593",
       "name": "Sombra",
@@ -46948,6 +47185,34 @@
       "fetchedAt": "2026-12-13T05:17:49.855Z",
       "source": "network"
     },
+    "123718885": {
+      "id": "123718885",
+      "name": "Italian Frontier",
+      "slug": "italian-frontier",
+      "lat": 45.853,
+      "lon": 6.91284,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range",
+      "parentId": "110824830",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:36:04.096Z",
+      "source": "network"
+    },
+    "123718896": {
+      "id": "123718896",
+      "name": "Aiguille du Midi North Face (Top Station)",
+      "slug": "aiguille-du-midi-north-face-top-station",
+      "lat": 45.853,
+      "lon": 6.91284,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range",
+      "parentId": "110824830",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:37:04.552Z",
+      "source": "network"
+    },
     "123724669": {
       "id": "123724669",
       "name": "Can Paulet",
@@ -46960,6 +47225,20 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-13T03:09:38.989Z",
+      "source": "network"
+    },
+    "123732672": {
+      "id": "123732672",
+      "name": "Argentiere Glacier Right Bank (Rive Droite)",
+      "slug": "argentiere-glacier-right-bank-rive-droite",
+      "lat": 45.95817,
+      "lon": 6.98569,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range",
+      "parentId": "110824830",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:38:04.947Z",
       "source": "network"
     },
     "123752513": {
@@ -48096,6 +48375,34 @@
       "fetchedAt": "2026-12-12T03:35:40.144Z",
       "source": "network"
     },
+    "124528260": {
+      "id": "124528260",
+      "name": "La Grave South Side",
+      "slug": "la-grave-south-side",
+      "lat": 45.02577,
+      "lon": 6.25079,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › La Grave",
+      "parentId": "123707716",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T01:49:09.683Z",
+      "source": "network"
+    },
+    "124528279": {
+      "id": "124528279",
+      "name": "Under Lift Climbs",
+      "slug": "under-lift-climbs",
+      "lat": 45.03774,
+      "lon": 6.29481,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › La Grave › La Grave South Side",
+      "parentId": "124528260",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:50:10.070Z",
+      "source": "network"
+    },
     "124537914": {
       "id": "124537914",
       "name": "Emilia-Romagna",
@@ -48220,6 +48527,20 @@
       "level": 6,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T02:19:53.422Z",
+      "source": "network"
+    },
+    "124559862": {
+      "id": "124559862",
+      "name": "Down Canyon",
+      "slug": "down-canyon",
+      "lat": 45.03181,
+      "lon": 6.20332,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › La Grave › La Grave South Side",
+      "parentId": "124528260",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:51:10.517Z",
       "source": "network"
     },
     "124604314": {
@@ -53752,6 +54073,34 @@
       "fetchedAt": "2026-12-13T06:40:07.980Z",
       "source": "network"
     },
+    "200324587": {
+      "id": "200324587",
+      "name": "Rive Gauche",
+      "slug": "rive-gauche",
+      "lat": 43.74629,
+      "lon": 6.3724,
+      "country": "France",
+      "region": "International › Europe › France › Gorge du Verdon",
+      "parentId": "107437053",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T01:21:58.115Z",
+      "source": "network"
+    },
+    "200324625": {
+      "id": "200324625",
+      "name": "La Ramirole",
+      "slug": "la-ramirole",
+      "lat": 43.7352,
+      "lon": 6.35977,
+      "country": "France",
+      "region": "International › Europe › France › Gorge du Verdon › Rive Gauche",
+      "parentId": "200324587",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:22:58.590Z",
+      "source": "network"
+    },
     "200364064": {
       "id": "200364064",
       "name": "Roca Viella",
@@ -56732,6 +57081,62 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-11T23:44:45.609Z",
+      "source": "network"
+    },
+    "201715411": {
+      "id": "201715411",
+      "name": "Aiguilles Rouges",
+      "slug": "aiguilles-rouges",
+      "lat": 45.96863,
+      "lon": 6.87265,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range",
+      "parentId": "110824830",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T01:39:05.351Z",
+      "source": "network"
+    },
+    "201715416": {
+      "id": "201715416",
+      "name": "Index",
+      "slug": "index",
+      "lat": 45.96864,
+      "lon": 6.87264,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range › Aiguilles Rouges",
+      "parentId": "201715411",
+      "level": 5,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T01:40:05.878Z",
+      "source": "network"
+    },
+    "201715444": {
+      "id": "201715444",
+      "name": "Aiguille de la Glière",
+      "slug": "aiguille-de-la-gliere",
+      "lat": 45.96926,
+      "lon": 6.87015,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range › Aiguilles Rouges › Index",
+      "parentId": "201715416",
+      "level": 6,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:41:06.268Z",
+      "source": "network"
+    },
+    "201715475": {
+      "id": "201715475",
+      "name": "Aiguille de la Floria",
+      "slug": "aiguille-de-la-floria",
+      "lat": 45.97303,
+      "lon": 6.8736,
+      "country": "France",
+      "region": "International › Europe › France › .Snow, Ice and Mixed › Mont Blanc Range › Aiguilles Rouges › Index",
+      "parentId": "201715416",
+      "level": 6,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:42:06.662Z",
       "source": "network"
     },
     "201728759": {
@@ -60752,6 +61157,20 @@
       "fetchedAt": "2026-12-13T09:19:49.960Z",
       "source": "network"
     },
+    "203964921": {
+      "id": "203964921",
+      "name": "L'Artuby",
+      "slug": "",
+      "lat": 43.80885,
+      "lon": 6.43812,
+      "country": "France",
+      "region": "International › Europe › France › Gorge du Verdon › Rive Gauche",
+      "parentId": "200324587",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T01:23:59.009Z",
+      "source": "network"
+    },
     "203979427": {
       "id": "203979427",
       "name": "Uttolo",
@@ -63745,6 +64164,24 @@
         "France"
       ],
       "queueRemaining": 55
+    },
+    {
+      "number": 147,
+      "roots": [
+        "106660030"
+      ],
+      "startedAt": "2026-12-14T01:21:57.716Z",
+      "finishedAt": "2026-12-14T01:52:10.562Z",
+      "durationSeconds": 1813,
+      "pagesProcessed": 30,
+      "networkFetches": 30,
+      "cacheHits": 0,
+      "failures": 0,
+      "areasWithFacts": 30,
+      "countriesTouched": [
+        "France"
+      ],
+      "queueRemaining": 54
     }
   ],
   "robots": {
