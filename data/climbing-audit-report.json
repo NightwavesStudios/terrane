@@ -5,8 +5,8 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 54570,
-    "published": 54338,
+    "checked": 54600,
+    "published": 54368,
     "blocked": 232,
     "blockedByReason": {
       "duplicate_identity": 110,
@@ -25,12 +25,12 @@
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "facilityContainersBlocked": 5,
-    "reparentedChildren": 30,
+    "reparentedChildren": 0,
     "unresolvedFacilityNames": 14,
     "accessWordingReview": 8,
-    "activityUnresolved": 4907,
+    "activityUnresolved": 4937,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 4893,
+      "source_only_no_activity": 4923,
       "facility_like_name_without_activity": 14
     },
     "samples": {
@@ -75,35 +75,35 @@
           "name": "Haselstauden and Untertrubach (Oma Eichler's Campground)",
           "kind": "campground",
           "country": "Germany",
-          "childCount": 5
+          "childCount": 0
         },
         {
           "key": "113198694",
           "name": "Stadelhofene Wände Parking",
           "kind": "parking",
           "country": "Germany",
-          "childCount": 3
+          "childCount": 0
         },
         {
           "key": "121828922",
           "name": "Parking",
           "kind": "parking",
           "country": "Spain",
-          "childCount": 13
+          "childCount": 0
         },
         {
           "key": "122410027",
           "name": "Camping-Cami del Via Crucis",
           "kind": "camping",
           "country": "Spain",
-          "childCount": 2
+          "childCount": 0
         },
         {
           "key": "203530628",
           "name": "Philémon / Picnic area",
           "kind": "picnic",
           "country": "France",
-          "childCount": 7
+          "childCount": 0
         }
       ],
       "facilityContainersWithoutActivity": [],
@@ -260,9 +260,9 @@
         }
       ],
       "activityUnresolved": {
-        "count": 4912,
+        "count": 4942,
         "byReason": {
-          "source_only_no_activity": 4893,
+          "source_only_no_activity": 4923,
           "facility_like_name_without_activity": 14
         },
         "samples": [
@@ -398,39 +398,39 @@
     ]
   },
   "counts": {
-    "total": 54570,
-    "published": 54338,
+    "total": 54600,
+    "published": 54368,
     "duplicateSuppressed": 110,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 4907,
+    "sourceOnly": 4937,
     "suppressed": 232,
     "evidenceBlocked": 4,
     "admissionBlocked": 114,
     "facilityBlocked": 9,
     "facilityContainersBlocked": 5,
-    "reparentedChildren": 30,
+    "reparentedChildren": 0,
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 91,
-    "activityUnresolved": 4907,
+    "activityUnresolved": 4937,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 14,
     "accessWordingReview": 8,
-    "roots": 7800,
-    "mountainProjectLinked": 34572,
+    "roots": 7807,
+    "mountainProjectLinked": 34602,
     "openBetaLinked": 41137,
     "osmELEMENTLinked": 8294,
-    "tier1": 40850,
+    "tier1": 40880,
     "tier2": 8294,
     "tier3": 5194,
     "withDisciplines": 49431,
-    "withRegion": 46614,
-    "mappedCoordinates": 54259,
+    "withRegion": 46644,
+    "mappedCoordinates": 54289,
     "coarseCoordinates": 79,
     "missingCoordinates": 0,
     "countries": 68
@@ -450,11 +450,11 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 4907,
+      "activityUnresolvedPublished": 4937,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
-      "reparentedChildren": 30,
+      "reparentedChildren": 0,
       "publishedWithoutSourceUrl": 0,
       "unresolvedFacilityNames": 14,
       "accessWordingReview": 8,
@@ -475,8 +475,8 @@
     "verified": 451,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 4907,
-    "activityUnresolved": 4907,
+    "sourceOnly": 4937,
+    "activityUnresolved": 4937,
     "blocked": 232,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
