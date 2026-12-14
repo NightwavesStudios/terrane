@@ -14,7 +14,8 @@
  *                         mountain-biking trail
  *   sitemap-sections.xml  a crag's own areas and sections, which keep a page
  *   sitemap-guides.xml    via ferrata routes and alpine objectives
- *   sitemap-pages.xml     cave pages, curated place pages and index pages
+ *   sitemap-pages.xml     cave and surf-break pages, curated place pages and
+ *                         index pages
  *
  * Only public pages are listed. Account, moderation, saved-list and error pages
  * are absent, and robots.txt disallows them.
@@ -127,6 +128,17 @@ async function cavingPaths(): Promise<string[]> {
     .map((cave) => `/caving/${cave.slug}`);
 }
 
+/** Surf break URLs: every published break record, one page per break. */
+async function surfingPaths(): Promise<string[]> {
+  const file = path.join(ROOT, "data", "surfing", "breaks.json");
+  const catalog = JSON.parse(await readFile(file, "utf8")) as {
+    breaks?: { slug: string; published?: boolean }[];
+  };
+  return (catalog.breaks ?? [])
+    .filter((entry) => entry.published === true)
+    .map((entry) => `/water/surfing/${entry.slug}`);
+}
+
 /**
  * Trail URLs: every published mountain-biking trail, one page per whole trail.
  * A withheld trail has no page and stays out of the sitemap.
@@ -190,6 +202,7 @@ export async function buildSitemap(): Promise<{
       /* The hand-maintained place pages are public pages too. */
       ...PLACES.map((place) => `/places/${place.slug}`),
       ...(await cavingPaths()),
+      ...(await surfingPaths()),
     ],
   };
 
@@ -256,6 +269,6 @@ export function sitemapSummary(counts: SitemapCounts): string {
     `${counts.places} climbing places and biking trails`,
     `${counts.sections} areas and sections`,
     `${counts.guides} ferrata routes and alpine objectives`,
-    `${counts.pages} caves, curated places and index pages`,
+    `${counts.pages} caves, surf breaks, curated places and index pages`,
   ].join(" · ");
 }

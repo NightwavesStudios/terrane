@@ -36,6 +36,12 @@ const CHECKS = [
     raw: ["data/climbing-verification.json", "data/climbing-audit-report.json"],
     generated: ["src/data/climbingSpotsMeta.ts"],
   },
+  {
+    name: "Surf breaks",
+    stage: "shipped",
+    raw: ["data/surfing/records/portugal.json"],
+    generated: ["data/surfing/breaks.json"],
+  },
 ];
 
 /** Datasets with no committed raw snapshot to compare against. */

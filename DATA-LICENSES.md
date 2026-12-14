@@ -29,6 +29,8 @@ sources are the climbing, via ferrata and alpine sources listed below.
 | [BLM](https://www.blm.gov/) Moab Field Office | Mountain biking permission and area status, Moab | US Government work | Bureau of Land Management | Public domain; attribution kept. |
 | [Utah State Parks](https://stateparks.utah.gov/) | Dead Horse Point mountain biking trails | US Government work | Utah State Parks | Public domain; attribution kept. |
 | [US Forest Service](https://www.fs.usda.gov/) Manti-La Sal | La Sal Mountains assessment | US Government work | U.S. Forest Service | Public domain; no La Sal trail publishes yet. |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) via [Geofabrik](https://download.geofabrik.de/) | Surf break names and takeoff points | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | © OpenStreetMap contributors | Attribution; share-alike for a derived database. The surfing catalogue is offered under the ODbL. |
+| [geoBoundaries PRT ADM1](https://www.geoboundaries.org/) | Surf-break district join | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | geoBoundaries, boundaries from SNIG/DGT (Portugal) | Attribution; share-alike. This layer supplies a boundary, never a surf fact. |
 
 The basemap is [OpenFreeMap](https://openfreemap.org/) vector tiles from
 OpenStreetMap data, with [Mapterhorn](https://mapterhorn.com/) terrain. The map
@@ -45,6 +47,10 @@ ODbL and the tile provider require.
 | Mountain Project, theCrag, 27 Crags | No authorized bulk access. A Mountain Project id is stored only when OpenBeta publishes one. |
 | [MTB Project](https://www.mtbproject.com/) | The Terms of Use (revised 4 August 2023) grant personal, non-commercial use only, and section 8(g) forbids crawlers, scrapers and any substantial download or reproduction of the service. Discovery reference and link target only. No record, length, rating or description is imported until onXmaps grants a written licence. |
 | [Trailforks](https://www.trailforks.com/) | Supplemental reference only. No bulk import and no republication; nothing from it is stored or published. |
+| [Stormrider](https://stormrider.surf/) | Commercial subscription access. The terms do not permit redistribution of the break reports or local notes; no row or text is stored. |
+| [SurfMap API](https://surf-map.com/api) | Commercial API tiers. The free evaluation tier does not grant redistribution of the named breaks; no row is stored. |
+| [Sofar Ocean Spotter archive](https://www.sofarocean.com/) | Free for research after registration. Research-only access is not a redistribution licence; no series is stored. |
+| [Storm Glass](https://stormglass.io/) | Paid, keyed API. The terms restrict storing and republishing the marine data; no row is stored. |
 
 These are recorded here so a later contributor does not add them by accident. A
 licence that forbids redistribution is a hard stop, not a preference.

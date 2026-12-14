@@ -8,6 +8,7 @@ import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
 import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
 import { fixedPageMeta } from "../lib/siteMeta";
+import { SURF_BREAK_COUNT, SURF_REGION } from "../lib/surfing";
 
 export default function DataPage() {
   const placeSources = PLACES.flatMap((place) => place.sources);
@@ -56,6 +57,18 @@ export default function DataPage() {
                 <td data-label="Source">OpenBeta · OSM · Wikidata</td>
                 <td data-label="What it is">
                   Crag points, via ferrata routes and alpine objectives
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <Link to="/water">Surf breaks</Link>
+                </th>
+                <td data-label="Records">
+                  {SURF_BREAK_COUNT.toLocaleString("en-US")}
+                </td>
+                <td data-label="Source">OpenStreetMap</td>
+                <td data-label="What it is">
+                  Named breaks with a takeoff point, in {SURF_REGION}
                 </td>
               </tr>
             </tbody>

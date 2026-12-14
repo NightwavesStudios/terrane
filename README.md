@@ -35,7 +35,7 @@ trail for reproducibility. They do not appear in search, detail routes, map
 layers or any count surface. The exact sources, licences, verification rules and
 known gaps are in [docs/data-provenance.md](docs/data-provenance.md).
 
-The site is climbing-only. The Summits layer and its peak pages were removed:
+The site publishes climbing, caving and a first Water group. The Summits layer and its peak pages were removed:
 the Explore layer group, the Peaks tab, `/peaks`, `/summits`, `/catalogue`,
 `/areas` and their sitemap entries are gone, and old peak URLs now land on
 `/climbing`. The activity catalogue (mountains and trails, caving, water,

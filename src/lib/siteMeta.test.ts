@@ -37,9 +37,11 @@ import {
   ferrataPageMeta,
   fixedPageMeta,
   SITE_ORIGIN,
+  surfBreakPageMeta,
   trailPageMeta,
   type PageMeta,
 } from "./siteMeta";
+import { SURF_BREAKS } from "./surfing";
 
 const ROOT = process.cwd();
 
@@ -130,6 +132,20 @@ async function trailMetas(): Promise<PageMeta[]> {
       summary: trail.summary,
       lat: trail.start.lat,
       lon: trail.start.lon,
+    }),
+  );
+}
+
+/** The published surf breaks, as the sitemap lists them. */
+function surfBreakMetas(): PageMeta[] {
+  return SURF_BREAKS.map((entry) =>
+    surfBreakPageMeta({
+      slug: entry.slug,
+      name: entry.name,
+      country: entry.country,
+      region: entry.region,
+      lat: entry.coordinates.lat,
+      lon: entry.coordinates.lon,
     }),
   );
 }
@@ -250,6 +266,7 @@ describe("site pages", () => {
     for (const meta of await alpineMetas()) claimOnce(pool, meta);
     for (const meta of await trailMetas()) claimOnce(pool, meta);
     for (const cave of CAVES) claimOnce(pool, caveMeta(cave));
+    for (const meta of surfBreakMetas()) claimOnce(pool, meta);
     for (const pagePath of FIXED_PUBLIC_PATHS) {
       claimOnce(pool, fixedPageMeta(pagePath));
     }
@@ -303,6 +320,7 @@ describe("site pages", () => {
     metas.push(...(await alpineMetas()).slice(0, 50));
     metas.push(...CAVES.slice(0, 50).map(caveMeta));
     metas.push(...(await trailMetas()).slice(0, 50));
+    metas.push(...surfBreakMetas().slice(0, 50));
     for (const meta of metas) {
       expect(meta.title.length, meta.path).toBeLessThan(140);
       expect(meta.description.length, meta.path).toBeLessThanOrEqual(156);

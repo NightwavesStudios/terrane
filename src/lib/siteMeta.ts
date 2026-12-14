@@ -12,6 +12,7 @@
  */
 
 import { CLIMBING_CATALOGUE_COUNTS } from "../data/climbingCatalogueCounts";
+import { SURF_BREAK_COUNT, SURF_REGION } from "./surfing";
 
 /** The public host. The sitemap and every canonical URL use it. */
 export const SITE_ORIGIN = "https://terrane-r2d2.vercel.app";
@@ -271,6 +272,38 @@ export function trailPageMeta(input: {
   };
 }
 
+/** A surf break page: name, country and the point the source publishes. */
+export function surfBreakPageMeta(input: {
+  slug: string;
+  name: string;
+  country: string;
+  region: string;
+  lat: number;
+  lon: number;
+}): PageMeta {
+  const locality = joinParts([input.region, input.country]);
+  const point = coordinateLabel(input.lat, input.lon);
+  const title =
+    joinParts([`${input.name} — Surf break`, locality]) +
+    (point ? ` (${point})` : "");
+  return {
+    title,
+    description: shortText(
+      `A named surf break in ${locality}, with a takeoff point and an OpenStreetMap source.`,
+    ),
+    path: `/water/surfing/${input.slug}`,
+    structuredData: placeStructuredData({
+      name: input.name,
+      url: absoluteUrl(`/water/surfing/${input.slug}`),
+      type: "Surf break",
+      country: input.country,
+      region: input.region,
+      lat: input.lat,
+      lon: input.lon,
+    }),
+  };
+}
+
 /** A cave page: name, cave type and country, from the record's own words. */
 export function cavePageMeta(input: {
   slug: string;
@@ -425,6 +458,15 @@ export function fixedPageMeta(path: string, input: FixedRouteMetaInput = {}): Pa
         path: "/caving",
         structuredData: listData("Caving places", "/caving"),
       };
+    case "/water":
+      return {
+        title: "Water places — Terrane",
+        description: shortText(
+          `${SURF_BREAK_COUNT} named surf breaks in ${SURF_REGION}, each with a takeoff point and its own source."`,
+        ),
+        path: "/water",
+        structuredData: listData("Surf breaks", "/water"),
+      };
     case "/about/data":
       return {
         title: "Data and sources — Terrane",
@@ -480,6 +522,7 @@ export const FIXED_PUBLIC_PATHS = [
   "/climbing",
   "/caving",
   "/cycling",
+  "/water",
   "/about/data",
 ] as const;
 export const FIXED_PRIVATE_PATHS = ["/saved", "/collections", "/signin", "/settings", "/moderation"] as const;

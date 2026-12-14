@@ -1,0 +1,1262 @@
+{
+ "generated": "2026-12-14",
+ "region": "Portugal",
+ "note": "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
+ "method": "OpenStreetMap `sport=surfing` elements from the Geofabrik Portugal extract. Surf schools, shops, clubs and schools are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are the OpenStreetMap administrative boundaries.",
+ "sources": [
+  {
+   "name": "geoBoundaries PRT ADM1",
+   "url": "https://www.geoboundaries.org/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from SNIG/DGT (Portugal)",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "District boundary join for the region field."
+  },
+  {
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point."
+  }
+ ],
+ "breaks": [
+  {
+   "id": "pt-agucadoura",
+   "slug": "agucadoura",
+   "name": "Aguçadoura",
+   "country": "Portugal",
+   "region": "Porto",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.42939,
+    "lon": -8.78486,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891495",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891495",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891495",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891495",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891495",
+    "country": "osm-node-5793891495",
+    "coordinates": "osm-node-5793891495",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-aver-o-mar",
+   "slug": "aver-o-mar",
+   "name": "Aver-o-mar",
+   "country": "Portugal",
+   "region": "Porto",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.39061,
+    "lon": -8.77461,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891496",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891496",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891496",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891496",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891496",
+    "country": "osm-node-5793891496",
+    "coordinates": "osm-node-5793891496",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-azurara",
+   "slug": "azurara",
+   "name": "Azurara",
+   "country": "Portugal",
+   "region": "Porto",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.33699,
+    "lon": -8.74269,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891498",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891498",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891498",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891498",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891498",
+    "country": "osm-node-5793891498",
+    "coordinates": "osm-node-5793891498",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-baia-dos-juncos-surf-zone",
+   "slug": "baia-dos-juncos-surf-zone",
+   "name": "Baia dos Juncos - Surf Zone",
+   "country": "Portugal",
+   "region": "Região Autónoma da Madeira",
+   "breakType": null,
+   "coordinates": {
+    "lat": 32.81152,
+    "lon": -17.03896,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-3530101528",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3530101528",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-3530101528",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/3530101528",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-3530101528",
+    "country": "osm-node-3530101528",
+    "coordinates": "osm-node-3530101528",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-cave",
+   "slug": "cave",
+   "name": "Cave",
+   "country": "Portugal",
+   "region": "Lisboa",
+   "breakType": null,
+   "coordinates": {
+    "lat": 38.99446,
+    "lon": -9.42489,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-3685989444",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3685989444",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-3685989444",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/3685989444",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-3685989444",
+    "country": "osm-node-3685989444",
+    "coordinates": "osm-node-3685989444",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-crazy-left",
+   "slug": "crazy-left",
+   "name": "Crazy Left",
+   "country": "Portugal",
+   "region": "Lisboa",
+   "breakType": null,
+   "coordinates": {
+    "lat": 38.99666,
+    "lon": -9.42606,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-3685989445",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3685989445",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-3685989445",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/3685989445",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-3685989445",
+    "country": "osm-node-3685989445",
+    "coordinates": "osm-node-3685989445",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-kings-rock",
+   "slug": "kings-rock",
+   "name": "Kings Rock",
+   "country": "Portugal",
+   "region": "Viana do Castelo",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.72362,
+    "lon": -8.87072,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891492",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891492",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891492",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891492",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891492",
+    "country": "osm-node-5793891492",
+    "coordinates": "osm-node-5793891492",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-leca",
+   "slug": "leca",
+   "name": "Leça",
+   "country": "Portugal",
+   "region": "Porto",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.18875,
+    "lon": -8.70751,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793535414",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793535414",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793535414",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793535414",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793535414",
+    "country": "osm-node-5793535414",
+    "coordinates": "osm-node-5793535414",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-matosinhos",
+   "slug": "matosinhos",
+   "name": "Matosinhos",
+   "country": "Portugal",
+   "region": "Porto",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.17096,
+    "lon": -8.69096,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-3457414535",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3457414535",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-3457414535",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/3457414535",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-3457414535",
+    "country": "osm-node-3457414535",
+    "coordinates": "osm-node-3457414535",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-mindelo",
+   "slug": "mindelo",
+   "name": "Mindelo",
+   "country": "Portugal",
+   "region": "Porto",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.3072,
+    "lon": -8.74017,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793579397",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793579397",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793579397",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793579397",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793579397",
+    "country": "osm-node-5793579397",
+    "coordinates": "osm-node-5793579397",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-ofir",
+   "slug": "ofir",
+   "name": "Ofir",
+   "country": "Portugal",
+   "region": "Braga",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.52254,
+    "lon": -8.79185,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891494",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891494",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891494",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891494",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891494",
+    "country": "osm-node-5793891494",
+    "coordinates": "osm-node-5793891494",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-pesqueiro-dos-viveiros",
+   "slug": "pesqueiro-dos-viveiros",
+   "name": "Pesqueiro dos Viveiros",
+   "country": "Portugal",
+   "region": "Leiria",
+   "breakType": null,
+   "coordinates": {
+    "lat": 39.38437,
+    "lon": -9.30319,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5377823050",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5377823050",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5377823050",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5377823050",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5377823050",
+    "country": "osm-node-5377823050",
+    "coordinates": "osm-node-5377823050",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-praia-da-arda",
+   "slug": "praia-da-arda",
+   "name": "Praia da Arda",
+   "country": "Portugal",
+   "region": "Viana do Castelo",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.77197,
+    "lon": -8.87515,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891491",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891491",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891491",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891491",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891491",
+    "country": "osm-node-5793891491",
+    "coordinates": "osm-node-5793891491",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-praia-da-baia",
+   "slug": "praia-da-baia",
+   "name": "Praia da Baía",
+   "country": "Portugal",
+   "region": "Leiria",
+   "breakType": null,
+   "coordinates": {
+    "lat": 39.36012,
+    "lon": -9.35723,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-13060912785",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/13060912785",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-13060912785",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/13060912785",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-13060912785",
+    "country": "osm-node-13060912785",
+    "coordinates": "osm-node-13060912785",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-praia-de-moledo",
+   "slug": "praia-de-moledo",
+   "name": "Praia de Moledo",
+   "country": "Portugal",
+   "region": "Viana do Castelo",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.84888,
+    "lon": -8.87013,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891489",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891489",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891489",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891489",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891489",
+    "country": "osm-node-5793891489",
+    "coordinates": "osm-node-5793891489",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-praia-do-molhe-leste",
+   "slug": "praia-do-molhe-leste",
+   "name": "Praia do Molhe Leste",
+   "country": "Portugal",
+   "region": "Leiria",
+   "breakType": null,
+   "coordinates": {
+    "lat": 39.35026,
+    "lon": -9.36713,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5422653036",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5422653036",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5422653036",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5422653036",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5422653036",
+    "country": "osm-node-5422653036",
+    "coordinates": "osm-node-5422653036",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-spot-de-surf-cantinho-da-bahia",
+   "slug": "spot-de-surf-cantinho-da-bahia",
+   "name": "Spot de Surf Cantinho da Bahía",
+   "country": "Portugal",
+   "region": "Leiria",
+   "breakType": null,
+   "coordinates": {
+    "lat": 39.36971,
+    "lon": -9.34057,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5333013606",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5333013606",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5333013606",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5333013606",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5333013606",
+    "country": "osm-node-5333013606",
+    "coordinates": "osm-node-5333013606",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-spot-de-surf-lagido",
+   "slug": "spot-de-surf-lagido",
+   "name": "Spot de Surf Lagido",
+   "country": "Portugal",
+   "region": "Leiria",
+   "breakType": null,
+   "coordinates": {
+    "lat": 39.37484,
+    "lon": -9.33601,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5378161346",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5378161346",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5378161346",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5378161346",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5378161346",
+    "country": "osm-node-5378161346",
+    "coordinates": "osm-node-5378161346",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-spot-de-surf-rei-cortico",
+   "slug": "spot-de-surf-rei-cortico",
+   "name": "Spot de Surf Rei Cortiço",
+   "country": "Portugal",
+   "region": "Leiria",
+   "breakType": null,
+   "coordinates": {
+    "lat": 39.4208,
+    "lon": -9.24686,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5378219556",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5378219556",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5378219556",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5378219556",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5378219556",
+    "country": "osm-node-5378219556",
+    "coordinates": "osm-node-5378219556",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-spot-de-surf-supertubos",
+   "slug": "spot-de-surf-supertubos",
+   "name": "Spot de Surf Supertubos",
+   "country": "Portugal",
+   "region": "Leiria",
+   "breakType": null,
+   "coordinates": {
+    "lat": 39.34565,
+    "lon": -9.36472,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5426686211",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5426686211",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5426686211",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5426686211",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5426686211",
+    "country": "osm-node-5426686211",
+    "coordinates": "osm-node-5426686211",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-viana-do-castelo",
+   "slug": "viana-do-castelo",
+   "name": "Viana do castelo",
+   "country": "Portugal",
+   "region": "Viana do Castelo",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.66535,
+    "lon": -8.82609,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891493",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891493",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891493",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891493",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891493",
+    "country": "osm-node-5793891493",
+    "coordinates": "osm-node-5793891493",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-vila-praia-de-ancora",
+   "slug": "vila-praia-de-ancora",
+   "name": "Vila Praia de Ancora",
+   "country": "Portugal",
+   "region": "Viana do Castelo",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.81102,
+    "lon": -8.86719,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891490",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891490",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891490",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891490",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891490",
+    "country": "osm-node-5793891490",
+    "coordinates": "osm-node-5793891490",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  }
+ ]
+}

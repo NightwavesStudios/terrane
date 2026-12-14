@@ -11,9 +11,10 @@
  * `npm run check`; running `npm ci` inside the list would delete the installed
  * modules halfway through the run.
  *
- * The checks cover the two sections the site publishes: climbing (crags, via
- * ferrata and alpine objectives) and caving (show caves and guided caves). The
- * summit, activity and trail pipelines left main.
+ * The checks cover the sections the site publishes: climbing (crags, via
+ * ferrata and alpine objectives), caving (show caves and guided caves), mountain
+ * biking trails and water (surf breaks). The summit, activity and trail
+ * pipelines left main.
  *
  * The runner stops at the first failing step and exits non-zero.
  *
@@ -54,6 +55,10 @@ export const CI_STEPS = [
     run: "npm run validate:biking",
   },
   {
+    name: "Validate the surfing catalogue",
+    run: "npm run validate:surfing",
+  },
+  {
     name: "Check the climbing spot counts",
     run: "node scripts/climbing/check-spot-counts.mjs",
   },
@@ -79,7 +84,7 @@ export const CI_STEPS = [
   },
   {
     name: "Confirm the sitemap index, its children and the real host",
-    run: `node -e "const fs=require('node:fs');const children=['sitemap-places.xml','sitemap-sections.xml','sitemap-guides.xml','sitemap-pages.xml'];const index=fs.readFileSync('dist/sitemap.xml','utf8');const missingChildren=children.filter((name)=>!index.includes(name));if(missingChildren.length){console.error('The sitemap index is missing '+missingChildren.join(', '));process.exit(1);}const xml=[index,...children.map((name)=>fs.readFileSync('dist/'+name,'utf8'))].join(' ');const retired=['/caves/','/activities/','/trails/','/peaks/','/summits','/areas/','/catalogue'].filter((part)=>xml.includes(part));if(retired.length){console.error('Retired section in the sitemap: '+retired.join(', '));process.exit(1);}const missing=['/climbing','/places','/ferrata/','/alpine/','/cycling/'].filter((part)=>!xml.includes(part));if(missing.length){console.error('The sitemap is missing '+missing.join(', '));process.exit(1);}const wrongHost=['localhost','127.0.0.1','example.com'].filter((part)=>xml.includes(part));if(wrongHost.length){console.error('The sitemap uses a placeholder host: '+wrongHost.join(', '));process.exit(1);}if(!xml.includes('https://terrane-r2d2.vercel.app/')){console.error('The sitemap does not use the public host.');process.exit(1);}console.log('Sitemap scope: an index of four child sitemaps on the public host, with cycling.');"`,
+    run: `node -e "const fs=require('node:fs');const children=['sitemap-places.xml','sitemap-sections.xml','sitemap-guides.xml','sitemap-pages.xml'];const index=fs.readFileSync('dist/sitemap.xml','utf8');const missingChildren=children.filter((name)=>!index.includes(name));if(missingChildren.length){console.error('The sitemap index is missing '+missingChildren.join(', '));process.exit(1);}const xml=[index,...children.map((name)=>fs.readFileSync('dist/'+name,'utf8'))].join(' ');const retired=['/caves/','/activities/','/trails/','/peaks/','/summits','/areas/','/catalogue'].filter((part)=>xml.includes(part));if(retired.length){console.error('Retired section in the sitemap: '+retired.join(', '));process.exit(1);}const missing=['/climbing','/places','/ferrata/','/alpine/','/cycling/','/water','/surfing/'].filter((part)=>!xml.includes(part));if(missing.length){console.error('The sitemap is missing '+missing.join(', '));process.exit(1);}const wrongHost=['localhost','127.0.0.1','example.com'].filter((part)=>xml.includes(part));if(wrongHost.length){console.error('The sitemap uses a placeholder host: '+wrongHost.join(', '));process.exit(1);}if(!xml.includes('https://terrane-r2d2.vercel.app/')){console.error('The sitemap does not use the public host.');process.exit(1);}console.log('Sitemap scope: an index of four child sitemaps on the public host, with cycling and surfing.');"`,
   },
 ];
 

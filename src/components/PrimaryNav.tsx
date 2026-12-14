@@ -28,7 +28,9 @@ export default function PrimaryNav() {
     pathname === "/places" ||
     pathname.startsWith("/places/") ||
     pathname.startsWith("/ferrata/") ||
-    pathname.startsWith("/alpine/");
+    pathname.startsWith("/alpine/") ||
+    pathname.startsWith("/caving") ||
+    pathname.startsWith("/water");
   return (
     <>
       <header className="primary-header">

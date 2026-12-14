@@ -14,7 +14,9 @@ import PlacesPage from "./pages/PlacesPage";
 import SavedPage from "./pages/SavedPage";
 import SettingsPage from "./pages/SettingsPage";
 import SignInPage from "./pages/SignInPage";
+import SurfBreakPage from "./pages/SurfBreakPage";
 import TrailDetailPage from "./pages/TrailDetailPage";
+import WaterPage from "./pages/WaterPage";
 import { LocationProvider } from "./state/LocationContext";
 import { RecordProvider } from "./state/RecordContext";
 
@@ -39,6 +41,10 @@ export function AppRoutes() {
                 trail; the riding areas keep their own records. */}
             <Route path="cycling" element={<BikingPage />} />
             <Route path="cycling/:slug" element={<TrailDetailPage />} />
+            {/* The Water group holds one group for now, Surfing: one point per
+                named surf break. */}
+            <Route path="water" element={<WaterPage />} />
+            <Route path="water/surfing/:slug" element={<SurfBreakPage />} />
             {/* The summit layer, its ranges and the old catalogue page are
                 retired. Every peak URL lands on the climbing places, which are
                 the catalogue that remains. */}
@@ -49,6 +55,7 @@ export function AppRoutes() {
             {/* Caves, activities and trails are retired too. Their old URLs
                 land on the climbing places. */}
             <Route path="caves/*" element={<Navigate to="/climbing" replace />} />
+            <Route path="activities/water" element={<Navigate to="/water" replace />} />
             <Route path="activities/*" element={<Navigate to="/climbing" replace />} />
             <Route path="trails/*" element={<Navigate to="/climbing" replace />} />
             {/* Experiences had no published content and described the activity

@@ -196,6 +196,36 @@ It is not a crag and it is not a route. Fields come from Wikidata (CC0 1.0),
 OpenBeta (CC0 1.0) and Wikipedia (CC BY-SA 4.0). Field rules live in
 `src/lib/catalogueRows.ts` and `npm run validate:alpine`.
 
+## Water: surf breaks (Portugal pilot)
+
+One record is one named surf break at one takeoff point. The pilot covers
+**Portugal**: the OpenStreetMap extract is compact enough to review by hand, the
+coast is densely mapped, and the districts give a stable region field. The
+catalogue is offered under the ODbL.
+
+| Layer | Records | Source | Licence | Check date |
+|---|---:|---|---|---|
+| Surf breaks | see `data/surfing/meta.json` | OpenStreetMap `sport=surfing` nodes (Geofabrik Portugal extract) | ODbL 1.0 | 14 Dec 2026 |
+| Region join | same records | geoBoundaries PRT ADM1 (districts) | ODbL 1.0 | 14 Dec 2026 |
+
+**Admission.** A record needs a name, a node point, the source element URL and
+a district. Surf schools, shops, clubs, camps and rentals are culled by tag and
+by name. Any element that also carries kitesurfing, windsurfing, diving,
+freediving, swimming, snorkelling or paddling is culled. Ways and relations are
+not published: a break is a point, not a beach polygon or a coastline.
+
+**Unknown stays unknown.** The pilot publishes name, country, district and the
+point. It states no break type, swell window, wind, tide, season, difficulty,
+hazard or access note unless a source states it, and no such source is admitted
+yet. `npm run validate:surfing` fails when a fact is claimed from map data.
+
+**Not used in this piece.** OpenWaterAtlas (Zenodo, CC BY 4.0) is a permitted
+cross-check, but its spot rows bundle third-party data, so no row is stored yet.
+Copernicus Marine, Open-Meteo, GSHHG and OBIS/GBIF are accepted for a later
+swell, wind, coastline and species pass. Sofar Ocean (research-only), Storm
+Glass (paid keyed terms), Stormrider and SurfMap (commercial, no redistribution)
+are refused.
+
 ## Tensleep route selection
 
 Twelve routes across twelve normalized walls, selected from the U.S. Forest
@@ -292,6 +322,11 @@ npm run alpine:openbeta
 npm run alpine:osm
 npm run alpine:build
 npm run validate:alpine
+
+# Surfing (needs pyosmium and shapely in a local venv)
+npm run surfing:import -- /path/to/portugal.osm.pbf
+npm run surfing:build
+npm run validate:surfing
 
 # Checks
 npm run check:data-fresh
