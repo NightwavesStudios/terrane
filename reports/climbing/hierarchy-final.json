@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-14",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 54482,
-    "mapPointsBefore": 10594,
-    "mapPointsAfter": 10580,
-    "drawnBefore": 10594,
-    "drawnAfter": 10580,
-    "sectionsBefore": 43453,
-    "sectionsAfter": 43467,
-    "regions": 435,
-    "familiesChanged": 6,
-    "movedToSection": 14,
+    "publishedRows": 54508,
+    "mapPointsBefore": 10605,
+    "mapPointsAfter": 10599,
+    "drawnBefore": 10605,
+    "drawnAfter": 10599,
+    "sectionsBefore": 43467,
+    "sectionsAfter": 43473,
+    "regions": 436,
+    "familiesChanged": 2,
+    "movedToSection": 6,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 14
+    "distinctCoordinateSections": 6
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,145 +43,61 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "113465964",
-      "name": "Dorenaz",
-      "beforeMapPoints": 5,
-      "afterMapPoints": 1,
-      "changedRows": 4
-    },
-    {
-      "key": "124385573",
-      "name": "Saint-Cergue",
+      "key": "124868084",
+      "name": "Van d'en Haut",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
     },
     {
-      "key": "118182196",
-      "name": "Salvan",
+      "key": "117544825",
+      "name": "Zermatt area",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
-    },
-    {
-      "key": "110986716",
-      "name": "Aiguilles Dorées",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "201056893",
-      "name": "Pierre du Moëllé",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "120780770",
-      "name": "St. George",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "Aiguille de la Varappe",
-      "key": "201767710",
-      "cragKey": "110986716",
-      "cragName": "Aiguilles Dorées",
+      "name": "Breithorn",
+      "key": "108205729",
+      "cragKey": "117544825",
+      "cragName": "Zermatt area",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Chouette",
-      "key": "201061764",
-      "cragKey": "201056893",
-      "cragName": "Pierre du Moëllé",
+      "name": "Eschelbalmen",
+      "key": "108205691",
+      "cragKey": "117544825",
+      "cragName": "Zermatt area",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Dalle à Bornet",
-      "key": "124451003",
-      "cragKey": "118182196",
-      "cragName": "Salvan",
+      "name": "Riffelhorn",
+      "key": "108205715",
+      "cragKey": "117544825",
+      "cragName": "Zermatt area",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Dalle du Vaudoise",
-      "key": "201574106",
-      "cragKey": "113465964",
-      "cragName": "Dorenaz",
+      "name": "Van d'en Haut - Camping",
+      "key": "124868159",
+      "cragKey": "124868084",
+      "cragName": "Van d'en Haut",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Dalle Sector",
-      "key": "120780777",
-      "cragKey": "120780770",
-      "cragName": "St. George",
+      "name": "Van d'en Haut - Dalles",
+      "key": "124868622",
+      "cragKey": "124868084",
+      "cragName": "Van d'en Haut",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Gravièr",
-      "key": "201574109",
-      "cragKey": "113465964",
-      "cragName": "Dorenaz",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Le Monstre",
-      "key": "201574502",
-      "cragKey": "113465964",
-      "cragName": "Dorenaz",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Le Tunnel",
-      "key": "124452631",
-      "cragKey": "118182196",
-      "cragName": "Salvan",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Pilier de la Pissevache",
-      "key": "124450989",
-      "cragKey": "118182196",
-      "cragName": "Salvan",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Promontoire Aiguille Sans Nom",
-      "key": "201767707",
-      "cragKey": "110986716",
-      "cragName": "Aiguilles Dorées",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sector 4",
-      "key": "124397764",
-      "cragKey": "124385573",
-      "cragName": "Saint-Cergue",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sector 5",
-      "key": "124385803",
-      "cragKey": "124385573",
-      "cragName": "Saint-Cergue",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sector 6",
-      "key": "124385614",
-      "cragKey": "124385573",
-      "cragName": "Saint-Cergue",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Tichodrome and Vérité",
-      "key": "201574562",
-      "cragKey": "113465964",
-      "cragName": "Dorenaz",
+      "name": "Van d'en Haut - Dévers",
+      "key": "124868716",
+      "cragKey": "124868084",
+      "cragName": "Van d'en Haut",
       "exactCoordinateSibling": false
     }
   ],
