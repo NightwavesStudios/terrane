@@ -8,6 +8,8 @@
  * name, and the derivation is recorded as such.
  */
 
+import { normalizedName } from "./climbing-hierarchy.mjs";
+
 /** The seven Mountain Project continent roots, by directory id. */
 export const CONTINENT_IDS = {
   "106660030": "Europe",
@@ -168,11 +170,29 @@ export function parseAreaPage(html, { id, slug }) {
   };
 }
 
+/**
+ * True when the directory row is a container: a level 1 or level 2 area (a
+ * country or a region, which is an area because it lists children), or a name
+ * that is its own country. A container is a place page, never a climbing
+ * point; its children keep their own points. A level 2 crag such as Montserrat
+ * lists no children, so it is a crag and keeps its pin.
+ */
+export function isContainerArea(area) {
+  const level = Number(area?.level);
+  if (Number.isInteger(level) && level >= 1 && level <= 2 && area?.areaType === "area") {
+    return true;
+  }
+  const name = normalizedName(area?.name);
+  const country = normalizedName(area?.country);
+  return Boolean(name && country && name === country);
+}
+
 /** A new catalogue row in the committed 18-field climbing format. */
 export function rowForArea(area) {
   if (!area.name || !Number.isFinite(area.lat) || !Number.isFinite(area.lon)) {
     return null;
   }
+  const container = isContainerArea(area);
   const kind =
     area.areaType === "boulder_area"
       ? "b"
@@ -196,7 +216,7 @@ export function rowForArea(area) {
     `https://www.mountainproject.com/area/${area.id}`,
     1,
     String(area.id),
-    area.areaType,
-    1,
+    container ? "region" : area.areaType,
+    container ? 0 : 1,
   ];
 }

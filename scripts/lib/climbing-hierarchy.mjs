@@ -55,6 +55,26 @@ export function isLandManagerName(name) {
   return LAND_MANAGER_RE.test(String(name ?? "").trim());
 }
 
+/** The area type the apply writes on a directory container row. */
+const CONTAINER_AREA_TYPE = "region";
+
+/**
+ * True when a row is a container, not a climbing place: a directory row that
+ * the apply marked as a level 1 or level 2 area, or a directory row whose name
+ * is its own country. A container never holds a map point, and each of its
+ * children keeps its own point.
+ */
+export function isContainerRow(row) {
+  if (String(row[16] ?? "").trim().toLowerCase() === CONTAINER_AREA_TYPE) {
+    return true;
+  }
+  /* Only a row attached to the directory can be judged by its name. */
+  if (!row[15]) return false;
+  const name = normalizedName(row[0]);
+  const country = normalizedName(row[2]);
+  return Boolean(name && country && name === country);
+}
+
 export function normalizedName(name) {
   return String(name ?? "")
     .normalize("NFD")
@@ -88,6 +108,12 @@ export function regionKeys(rows) {
   );
   for (const row of ordered) {
     const key = String(row[1]);
+    /* A directory container is a country or region by the source's own
+       level, so it is a region whatever its children make it look like. */
+    if (isContainerRow(row)) {
+      regions.add(key);
+      continue;
+    }
     const parent = row[7] === null ? null : byKey.get(String(row[7]));
     const name = normalizedName(row[0]);
     const region = normalizedName(row[3]);

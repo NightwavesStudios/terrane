@@ -68,6 +68,43 @@ function row(
 }
 
 describe("hierarchy fold", () => {
+  it("leaves every crag under a country container with its own pin", () => {
+    /* A directory country or region row is a container: it never holds a map
+       point, and its crags keep theirs. Scotland is level 2 under the United
+       Kingdom, so the source marks it as a container. */
+    const container = (
+      name: string,
+      key: string,
+      parentKey: string | null,
+      areaType: string,
+      styles: [string, number][] = [],
+    ): Row => {
+      const entry = row(name, key, parentKey, "United Kingdom", styles);
+      entry[2] = "United Kingdom";
+      entry[16] = areaType;
+      return entry;
+    };
+    const rows = [
+      container("United Kingdom", "106000001", null, "region"),
+      container("Scotland", "106000002", "106000001", "region"),
+      container("Glen Crag", "106000003", "106000002", "crag", [
+        ["sport", 12],
+      ]),
+      container("Sea Cliff", "106000004", "106000002", "crag", [
+        ["trad", 8],
+      ]),
+    ];
+    const result = foldHierarchy(rows);
+    const byKey = new Map(rows.map((entry) => [entry[1], entry]));
+    expect(byKey.get("106000001")![17]).toBe(0);
+    expect(byKey.get("106000002")![17]).toBe(0);
+    expect(byKey.get("106000003")![17]).toBe(1);
+    expect(byKey.get("106000004")![17]).toBe(1);
+    expect(byKey.get("106000003")![9]).toEqual([["sport", 12]]);
+    expect(byKey.get("106000004")![9]).toEqual([["trad", 8]]);
+    expect(result.counts.mapPoints).toBe(2);
+  });
+
   it("folds the Palisades sections into one crag point", () => {
     const rows = [
       row("Georgia", "ob000000000001", null, "Georgia"),
