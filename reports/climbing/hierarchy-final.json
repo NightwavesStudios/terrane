@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-14",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 54536,
-    "mapPointsBefore": 10625,
-    "mapPointsAfter": 10607,
-    "drawnBefore": 10625,
-    "drawnAfter": 10607,
-    "sectionsBefore": 43472,
-    "sectionsAfter": 43490,
-    "regions": 439,
+    "publishedRows": 54563,
+    "mapPointsBefore": 10633,
+    "mapPointsAfter": 10621,
+    "drawnBefore": 10633,
+    "drawnAfter": 10621,
+    "sectionsBefore": 43490,
+    "sectionsAfter": 43502,
+    "regions": 440,
     "familiesChanged": 5,
-    "movedToSection": 18,
+    "movedToSection": 12,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 1,
-    "distinctCoordinateSections": 17
+    "exactCoordinateSiblings": 3,
+    "distinctCoordinateSections": 9
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,36 +43,36 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "106292829",
-      "name": "Grimsel",
-      "beforeMapPoints": 8,
+      "key": "111961088",
+      "name": "Steingletscher",
+      "beforeMapPoints": 5,
       "afterMapPoints": 1,
-      "changedRows": 7
+      "changedRows": 4
     },
     {
-      "key": "117544825",
-      "name": "Zermatt area",
-      "beforeMapPoints": 8,
+      "key": "110721720",
+      "name": "Wendenstöcke",
+      "beforeMapPoints": 5,
       "afterMapPoints": 1,
-      "changedRows": 7
+      "changedRows": 4
     },
     {
-      "key": "118935409",
-      "name": "Brig",
+      "key": "111168573",
+      "name": "Gimmelwald",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
     },
     {
-      "key": "118932999",
-      "name": "Bettmeralp",
+      "key": "106292829",
+      "name": "Grimsel",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
     },
     {
-      "key": "118944949",
-      "name": "Fieschertal",
+      "key": "111778316",
+      "name": "Grindelwald",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -80,130 +80,88 @@
   ],
   "moved": [
     {
-      "name": "Bügeleisen",
-      "key": "107220446",
+      "name": "Azalée Beach Dome",
+      "key": "115364151",
       "cragKey": "106292829",
       "cragName": "Grimsel",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Dent Blanche",
-      "key": "122910013",
-      "cragKey": "117544825",
-      "cragName": "Zermatt area",
+      "name": "Eden",
+      "key": "117581995",
+      "cragKey": "111961088",
+      "cragName": "Steingletscher",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Dossen",
-      "key": "201344398",
-      "cragKey": "117544825",
-      "cragName": "Zermatt area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Eldorado",
-      "key": "106292874",
-      "cragKey": "106292829",
-      "cragName": "Grimsel",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Furi",
-      "key": "201344369",
-      "cragKey": "117544825",
-      "cragName": "Zermatt area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Gelmerfluh",
-      "key": "107418198",
-      "cragKey": "106292829",
-      "cragName": "Grimsel",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Gelmerhörner",
-      "key": "114555918",
-      "cragKey": "106292829",
-      "cragName": "Grimsel",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Guide",
-      "key": "118935435",
-      "cragKey": "118935409",
-      "cragName": "Brig",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Handegg",
-      "key": "109084969",
-      "cragKey": "106292829",
-      "cragName": "Grimsel",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Matterhorn",
-      "key": "111324380",
-      "cragKey": "117544825",
-      "cragName": "Zermatt area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Mittagfluh",
-      "key": "106294899",
-      "cragKey": "106292829",
-      "cragName": "Grimsel",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Räterichsboden - Seeplatten",
-      "key": "106522129",
-      "cragKey": "106292829",
-      "cragName": "Grimsel",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Schpilläger",
-      "key": "201344411",
-      "cragKey": "117544825",
-      "cragName": "Zermatt area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "See",
-      "key": "118933008",
-      "cragKey": "118932999",
-      "cragName": "Bettmeralp",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sonnenplatten",
-      "key": "118944991",
-      "cragKey": "118944949",
-      "cragName": "Fieschertal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Trämul",
-      "key": "124142322",
-      "cragKey": "118935409",
-      "cragName": "Brig",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Weisshorn",
-      "key": "119514284",
-      "cragKey": "117544825",
-      "cragName": "Zermatt area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Zermatt boulders",
-      "key": "117544843",
-      "cragKey": "117544825",
-      "cragName": "Zermatt area",
+      "name": "Excalibur",
+      "key": "117670109",
+      "cragKey": "110721720",
+      "cragName": "Wendenstöcke",
       "exactCoordinateSibling": true
+    },
+    {
+      "name": "Gletscherschlucht Crag",
+      "key": "111778349",
+      "cragKey": "111778316",
+      "cragName": "Grindelwald",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Himmel",
+      "key": "117404072",
+      "cragKey": "111961088",
+      "cragName": "Steingletscher",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pfaffenhut",
+      "key": "110845652",
+      "cragKey": "110721720",
+      "cragName": "Wendenstöcke",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Pfriendler",
+      "key": "114491014",
+      "cragKey": "111961088",
+      "cragName": "Steingletscher",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Platten",
+      "key": "111961103",
+      "cragKey": "111961088",
+      "cragName": "Steingletscher",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Reissend Nollen",
+      "key": "110857292",
+      "cragKey": "110721720",
+      "cragName": "Wendenstöcke",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Sector A",
+      "key": "111168581",
+      "cragKey": "111168573",
+      "cragName": "Gimmelwald",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sector B",
+      "key": "111168588",
+      "cragKey": "111168573",
+      "cragName": "Gimmelwald",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Vorbau",
+      "key": "110854100",
+      "cragKey": "110721720",
+      "cragName": "Wendenstöcke",
+      "exactCoordinateSibling": false
     }
   ],
   "gained": []
