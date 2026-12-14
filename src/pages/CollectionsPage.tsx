@@ -118,7 +118,9 @@ export default function CollectionsPage() {
   }
 
   return (
-    <div className="content-page">
+    /* While the undo bar shows, the page keeps room under the last row so the
+       bar never hides it. */
+    <div className={`content-page${undo ? " content-page--undo" : ""}`}>
       <PageHeader
         eyebrow="Saved"
         title={

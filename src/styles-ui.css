@@ -2106,9 +2106,19 @@ body {
   background: rgba(124, 224, 192, 0.2);
 }
 
+/* Room for the undo bar, so it never sits on the last list row. The doubled
+   class beats the phone padding rule for .content-page, whatever its order. */
+.content-page.content-page--undo {
+  padding-bottom: 160px;
+}
+
 @media (min-width: 821px) {
   .undo-bar {
     bottom: 24px;
+  }
+
+  .content-page.content-page--undo {
+    padding-bottom: 140px;
   }
 }
 

@@ -10,17 +10,21 @@ function countIn(list: { objectiveSlugs: string[]; locations?: unknown[] }): num
 }
 
 /**
- * Save a place in one tap, wherever it appears: a place page, a map card or a
- * saved list. A tap on an unsaved place writes it to the first list, and starts
- * "Want to go" when no list exists. A tap on a saved place opens the list
- * picker, where one tap on a ticked list removes it again. No account is needed.
+ * Save a place in one tap, wherever it appears: a place page or a map card. A
+ * tap on an unsaved place writes it to the first list, and starts "Want to go"
+ * when no list exists. No account is needed.
+ *
+ * A tap on a saved place depends on the variant. "solid" (a place page) opens
+ * the list picker, where one tap on a ticked list moves or removes the place.
+ * "quiet" (a map card) is a plain toggle: the next tap removes the place from
+ * every list, so nothing opens over the map.
  */
 export default function SaveButton({
   target,
   variant = "solid",
 }: {
   target: SaveTarget;
-  /** "quiet" fits a card, and opens the picker upward. */
+  /** "quiet" fits a card and toggles on the spot. */
   variant?: "solid" | "quiet";
 }) {
   const { userLists, createUserList, updateUserList } = useRecord();
@@ -64,6 +68,15 @@ export default function SaveButton({
     updateUserList(first.id, listToggledTarget(first, target));
   }
 
+  /** The quiet variant's second tap: take the place out of every list. */
+  function removeNow() {
+    for (const list of userLists) {
+      if (listHasTarget(list, target)) {
+        updateUserList(list.id, listToggledTarget(list, target));
+      }
+    }
+  }
+
   function saveToNewList(title: string) {
     const name = title.trim();
     if (!name) return;
@@ -87,12 +100,19 @@ export default function SaveButton({
         aria-expanded={open}
         aria-label={
           saved
-            ? "Saved. Open the lists to change where this is saved."
+            ? variant === "quiet"
+              ? `Remove ${target.name} from saved places`
+              : "Saved. Open the lists to change where this is saved."
             : `Save ${target.name} to a list`
         }
         onClick={() => {
-          if (saved) setOpen((current) => !current);
-          else saveNow();
+          if (!saved) {
+            saveNow();
+          } else if (variant === "quiet") {
+            removeNow();
+          } else {
+            setOpen((current) => !current);
+          }
         }}
       >
         <Icon name="star" size={15} fill={saved ? "currentColor" : "none"} />
