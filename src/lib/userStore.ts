@@ -78,6 +78,12 @@ export interface UserStore {
   removePlaceFromList(listId: string, target: StoreTarget): void;
   /** Remove a whole list. */
   deleteList(id: string): void;
+  /**
+   * Put a list back exactly as it was, for one-tap undo. A known id is replaced
+   * in place; an unknown one is inserted at `index`. The stored shape is the
+   * same, so this needs no schema change.
+   */
+  restoreList(list: SavedList, index?: number): void;
   /** Storage health, so a page can say one short sentence about it. */
   storageStatus(): StorageStatus;
   /** Call the listener after every change. Returns the unsubscribe function. */
@@ -403,6 +409,19 @@ export function createLocalUserStore(): UserStore {
       const current = load();
       if (!current.some((list) => list.id === id)) return;
       write(current.filter((list) => list.id !== id));
+    },
+
+    restoreList(list, index) {
+      const current = load();
+      const at = current.findIndex((entry) => entry.id === list.id);
+      const next = [...current];
+      if (at >= 0) {
+        next[at] = { ...list, updatedAt: new Date().toISOString() };
+      } else {
+        const position = Math.max(0, Math.min(index ?? next.length, next.length));
+        next.splice(position, 0, list);
+      }
+      write(next);
     },
 
     storageStatus() {

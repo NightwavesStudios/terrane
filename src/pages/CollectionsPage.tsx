@@ -1,16 +1,34 @@
-import { useMemo, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import AddPlaces from "../components/AddPlaces";
+import EmptyState from "../components/EmptyState";
 import PageHeader from "../components/PageHeader";
-import { OBJECTIVES, OBJECTIVE_BY_SLUG } from "../data/places";
+import { OBJECTIVE_BY_SLUG } from "../data/places";
 import { savedLocationHref } from "../lib/savedLocations";
 import { useRecord } from "../state/RecordContext";
-import type { UserList } from "../types/record";
+import type { SavedLocation, UserList } from "../types/record";
 
 function objectiveHref(slug: string): string {
   const objective = OBJECTIVE_BY_SLUG.get(slug);
   return objective ? `/places/${objective.placeSlug}` : "/places";
 }
 
+function placeCount(list: UserList): number {
+  return list.objectiveSlugs.length + (list.locations?.length ?? 0);
+}
+
+interface UndoStep {
+  message: string;
+  run: () => void;
+}
+
+/** How long an undo stays offered. */
+const UNDO_MS = 8000;
+
+/**
+ * The saved page: one card per list, the places in it, and one action each to
+ * add or remove. A remove is undone in one tap rather than confirmed first.
+ */
 export default function CollectionsPage() {
   const {
     hydrated,
@@ -19,77 +37,84 @@ export default function CollectionsPage() {
     createUserList,
     updateUserList,
     deleteUserList,
+    restoreUserList,
   } = useRecord();
-  const [title, setTitle] = useState("");
-  const [description, setDescription] = useState("");
-  const [selected, setSelected] = useState<string[]>([]);
-  const [query, setQuery] = useState("");
-  const [editingId, setEditingId] = useState<string | null>(null);
-  const [message, setMessage] = useState("");
-  const [error, setError] = useState("");
+  const [renaming, setRenaming] = useState<string | null>(null);
+  const [titleDraft, setTitleDraft] = useState("");
+  const [adding, setAdding] = useState<string | null>(null);
+  const [undo, setUndo] = useState<UndoStep | null>(null);
+  const undoTimer = useRef<number | undefined>(undefined);
 
-  const results = useMemo(() => {
-    const needle = query.trim().toLowerCase();
-    if (!needle) return [];
-    return OBJECTIVES
-      .filter(
-        (objective) =>
-          !selected.includes(objective.slug) &&
-          objective.name.toLowerCase().includes(needle),
-      )
-      .slice(0, 12);
-  }, [query, selected]);
+  useEffect(
+    () => () => {
+      window.clearTimeout(undoTimer.current);
+    },
+    [],
+  );
 
   if (!hydrated) return <div className="content-page" aria-busy="true" />;
 
-  /* One short line, so a reader knows where a save lives. */
   const storageNote =
     storage === "ready"
       ? "Kept in this browser"
-      : "This browser is not keeping saves";
+      : storage === "full"
+        ? "This browser is full"
+        : "This browser is not keeping saves";
 
-  function reset() {
-    setTitle("");
-    setDescription("");
-    setSelected([]);
-    setQuery("");
-    setEditingId(null);
-    setMessage("");
-    setError("");
+  function offerUndo(message: string, run: () => void) {
+    window.clearTimeout(undoTimer.current);
+    setUndo({ message, run });
+    undoTimer.current = window.setTimeout(() => setUndo(null), UNDO_MS);
   }
 
-  function edit(list: UserList) {
-    setEditingId(list.id);
-    setTitle(list.title);
-    setDescription(list.description ?? "");
-    setSelected(list.objectiveSlugs);
-    setQuery("");
-    setMessage("");
-    setError("");
-    window.scrollTo({ top: 0, behavior: "smooth" });
+  function startList() {
+    const list = createUserList("Untitled list", []);
+    setTitleDraft(list.title);
+    setRenaming(list.id);
+    setAdding(null);
   }
 
-  function submit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    setMessage("");
-    setError("");
-    if (!title.trim()) {
-      setError("Give the list a title.");
-      return;
-    }
-    if (editingId) {
-      updateUserList(editingId, {
-        title,
-        description,
-        objectiveSlugs: selected,
-      });
-      setMessage("List updated.");
-      reset();
-      return;
-    }
-    createUserList(title, selected, description);
-    setMessage("List created.");
-    reset();
+  function startRename(list: UserList) {
+    setTitleDraft(list.title);
+    setRenaming(list.id);
+    setAdding(null);
+  }
+
+  function finishRename(list: UserList) {
+    const next = titleDraft.trim();
+    if (next && next !== list.title) updateUserList(list.id, { title: next });
+    setRenaming(null);
+  }
+
+  function removeObjective(list: UserList, slug: string, name: string) {
+    const before = list;
+    const index = userLists.findIndex((entry) => entry.id === list.id);
+    updateUserList(list.id, {
+      objectiveSlugs: list.objectiveSlugs.filter((value) => value !== slug),
+    });
+    offerUndo(`Removed ${name}.`, () => restoreUserList(before, index));
+  }
+
+  function removeLocation(list: UserList, place: SavedLocation) {
+    const before = list;
+    const index = userLists.findIndex((entry) => entry.id === list.id);
+    updateUserList(list.id, {
+      locations: (list.locations ?? []).filter(
+        (value) =>
+          !(value.kind === place.kind && value.slug === place.slug),
+      ),
+    });
+    offerUndo(`Removed ${place.name}.`, () => restoreUserList(before, index));
+  }
+
+  function removeList(list: UserList) {
+    const index = userLists.findIndex((entry) => entry.id === list.id);
+    deleteUserList(list.id);
+    if (renaming === list.id) setRenaming(null);
+    if (adding === list.id) setAdding(null);
+    offerUndo(`Deleted “${list.title}”.`, () =>
+      restoreUserList(list, index),
+    );
   }
 
   return (
@@ -101,6 +126,11 @@ export default function CollectionsPage() {
             Your <span className="display-italic">lists.</span>
           </>
         }
+        actions={
+          <button type="button" className="button button--bright" onClick={startList}>
+            New list
+          </button>
+        }
         aside={
           <div className="status-card">
             <span className="status-card__label">Lists</span>
@@ -110,176 +140,186 @@ export default function CollectionsPage() {
         }
       />
 
-      <section className="data-card" aria-labelledby="collection-form-title">
-        <h2 id="collection-form-title">
-          {editingId ? "Edit list." : "New list."}
-        </h2>
-        <form onSubmit={submit}>
-          <label className="form-field">
-            <span>Title</span>
-            <input
-              value={title}
-              onChange={(event) => setTitle(event.target.value)}
-              maxLength={120}
-              required
-            />
-          </label>
-          <label className="form-field">
-            <span>Description</span>
-            <input
-              value={description}
-              onChange={(event) => setDescription(event.target.value)}
-              maxLength={500}
-              placeholder="Optional"
-            />
-          </label>
-          <label className="form-field">
-            <span>Find objectives</span>
-            <input
-              type="search"
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              placeholder="Search routes"
-            />
-          </label>
-          {results.length ? (
-            <div className="form-actions">
-              {results.map((objective) => (
-                <button
-                  type="button"
-                  className="button"
-                  key={objective.slug}
-                  onClick={() => {
-                    setSelected((current) => [...current, objective.slug]);
-                    setQuery("");
-                  }}
-                >
-                  {objective.name}
-                </button>
-              ))}
-            </div>
-          ) : null}
-          {selected.length ? (
-            <div className="selected-peaks">
-              {selected.map((slug) => {
-                const objective = OBJECTIVE_BY_SLUG.get(slug);
-                return (
-                  <span className="selected-peak" key={slug}>
-                    {objective?.name ?? slug}
-                    <button
-                      type="button"
-                      aria-label={`Remove ${objective?.name ?? slug}`}
-                      onClick={() =>
-                        setSelected((current) =>
-                          current.filter((value) => value !== slug),
-                        )
-                      }
-                    >
-                      ×
-                    </button>
-                  </span>
-                );
-              })}
-            </div>
-          ) : userLists.length ? (
-            <p className="page-footnote">A list can be empty.</p>
-          ) : null}
-          {message ? (
-            <p className="form-success" role="status">
-              {message}
-            </p>
-          ) : null}
-          {error ? (
-            <p className="form-error" role="alert">
-              {error}
-            </p>
-          ) : null}
-          <div className="form-actions">
-            <button type="submit" className="button button--bright">
-              {editingId ? "Save list" : "Create list"}
-            </button>
-            {editingId ? (
-              <button type="button" className="button" onClick={reset}>
-                Cancel
-              </button>
-            ) : null}
-          </div>
-        </form>
-      </section>
+      <p className="page-footnote saved-storage">
+        {storage === "ready"
+          ? "Clearing browser data erases saved lists."
+          : "Allow site data to keep saves past this tab."}
+      </p>
 
       {userLists.length ? (
-        <div className="list-index">
+        <div className="saved-lists">
           {userLists.map((list) => {
+            const total = placeCount(list);
             return (
-              <article className="data-card" key={list.id}>
-                <p className="eyebrow">
-                  {list.objectiveSlugs.length} saved{" "}
-                  {list.objectiveSlugs.length === 1 ? "objective" : "objectives"}
-                  {list.locations?.length
-                    ? ` · ${list.locations.length} saved ${
-                        list.locations.length === 1 ? "place" : "places"
-                      }`
-                    : ""}
-                </p>
-                <h2>{list.title}</h2>
-                {list.description ? <p>{list.description}</p> : null}
-                {list.objectiveSlugs.length || list.locations?.length ? (
-                  <div className="selected-peaks">
-                    {list.objectiveSlugs.map((slug) => (
-                      <Link
-                        to={objectiveHref(slug)}
-                        className="selected-peak"
-                        key={slug}
+              <article className="data-card saved-list" key={list.id}>
+                <div className="saved-list__head">
+                  {renaming === list.id ? (
+                    <form
+                      className="saved-list__rename"
+                      onSubmit={(event) => {
+                        event.preventDefault();
+                        finishRename(list);
+                      }}
+                    >
+                      <input
+                        value={titleDraft}
+                        onChange={(event) => setTitleDraft(event.target.value)}
+                        aria-label="List name"
+                        maxLength={120}
+                        autoFocus
+                      />
+                      <button
+                        type="submit"
+                        className="button button--small button--bright"
                       >
-                        {OBJECTIVE_BY_SLUG.get(slug)?.name ?? slug}
-                      </Link>
-                    ))}
-                    {(list.locations ?? []).map((location) => (
-                      <Link
-                        to={savedLocationHref(location)}
-                        className="selected-peak"
-                        key={`${location.kind}:${location.slug}`}
+                        Done
+                      </button>
+                    </form>
+                  ) : (
+                    <>
+                      <button
+                        type="button"
+                        className="saved-list__title"
+                        onClick={() => startRename(list)}
+                        title="Rename this list"
                       >
-                        {location.name}
-                      </Link>
+                        {list.title}
+                      </button>
+                      <span className="saved-list__count">
+                        {total} {total === 1 ? "place" : "places"}
+                      </span>
+                    </>
+                  )}
+                </div>
+
+                {list.description ? (
+                  <p className="saved-list__note">{list.description}</p>
+                ) : null}
+
+                {total ? (
+                  <ul className="saved-items">
+                    {list.objectiveSlugs.map((slug) => {
+                      const name = OBJECTIVE_BY_SLUG.get(slug)?.name ?? slug;
+                      return (
+                        <li className="saved-item" key={`objective:${slug}`}>
+                          <Link
+                            className="saved-item__name"
+                            to={objectiveHref(slug)}
+                          >
+                            {name}
+                          </Link>
+                          <span className="saved-item__kind">Objective</span>
+                          <button
+                            type="button"
+                            className="saved-item__remove"
+                            aria-label={`Remove ${name}`}
+                            title={`Remove ${name}`}
+                            onClick={() => removeObjective(list, slug, name)}
+                          >
+                            ×
+                          </button>
+                        </li>
+                      );
+                    })}
+                    {(list.locations ?? []).map((place) => (
+                      <li
+                        className="saved-item"
+                        key={`${place.kind}:${place.slug}`}
+                      >
+                        <Link
+                          className="saved-item__name"
+                          to={savedLocationHref(place)}
+                        >
+                          {place.name}
+                        </Link>
+                        <span className="saved-item__kind">Place</span>
+                        <button
+                          type="button"
+                          className="saved-item__remove"
+                          aria-label={`Remove ${place.name}`}
+                          title={`Remove ${place.name}`}
+                          onClick={() => removeLocation(list, place)}
+                        >
+                          ×
+                        </button>
+                      </li>
                     ))}
-                  </div>
+                  </ul>
                 ) : (
-                  <p className="detail-copy">No objectives yet.</p>
+                  <p className="saved-list__note">
+                    Nothing here yet. Add a place below.
+                  </p>
                 )}
-                <div className="form-actions">
+
+                <div className="saved-list__actions">
                   <button
                     type="button"
-                    className="button"
-                    onClick={() => edit(list)}
+                    className="button button--small"
+                    onClick={() =>
+                      setAdding(adding === list.id ? null : list.id)
+                    }
                   >
-                    Edit
+                    {adding === list.id ? "Done" : "Add places"}
                   </button>
                   <button
                     type="button"
-                    className="button button--danger"
-                    onClick={() => {
-                      if (window.confirm(`Delete “${list.title}”?`)) {
-                        deleteUserList(list.id);
-                        if (editingId === list.id) reset();
-                      }
-                    }}
+                    className="button button--small button--quiet"
+                    onClick={() => startRename(list)}
+                  >
+                    Rename
+                  </button>
+                  <button
+                    type="button"
+                    className="button button--small button--quiet saved-list__delete"
+                    onClick={() => removeList(list)}
                   >
                     Delete
                   </button>
                 </div>
+
+                {adding === list.id ? (
+                  <AddPlaces
+                    existing={list.objectiveSlugs}
+                    onAdd={(slug) =>
+                      updateUserList(list.id, {
+                        objectiveSlugs: [...list.objectiveSlugs, slug],
+                      })
+                    }
+                  />
+                ) : null}
               </article>
             );
           })}
         </div>
       ) : (
-        <section className="data-card">
-          <p className="eyebrow">Nothing yet</p>
-          <h2>Build the first list.</h2>
-          <p>Search for a route above, or save a place from its page.</p>
-        </section>
+        <EmptyState
+          icon="star"
+          eyebrow="Nothing saved"
+          title="Save a place from its page."
+          description="It lands in a list here."
+        >
+          <Link className="button button--bright" to="/places">
+            Browse places
+          </Link>
+        </EmptyState>
       )}
 
+      {undo ? (
+        <div className="undo-bar" role="status" aria-live="polite">
+          <span className="undo-bar__text">{undo.message}</span>
+          <button
+            type="button"
+            className="undo-bar__action"
+            onClick={() => {
+              undo.run();
+              window.clearTimeout(undoTimer.current);
+              setUndo(null);
+            }}
+          >
+            Undo
+          </button>
+        </div>
+      ) : null}
     </div>
   );
 }

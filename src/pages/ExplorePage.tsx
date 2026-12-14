@@ -17,6 +17,7 @@ import {
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
 import PageMetaTags from "../components/PageMetaTags";
+import SaveButton from "../components/SaveButton";
 import { fixedPageMeta } from "../lib/siteMeta";
 import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
 import {
@@ -875,6 +876,14 @@ export default function ExplorePage() {
             <Link to={`/caving/${selectedCave.slug}`} className="button">
               View cave
             </Link>
+            <SaveButton
+              variant="quiet"
+              target={{
+                kind: "cave",
+                slug: selectedCave.slug,
+                name: selectedCave.name,
+              }}
+            />
           </div>
         </aside>
       ) : null}
@@ -916,6 +925,14 @@ export default function ExplorePage() {
             <Link to={`/places/${selectedSpot.slug}`} className="button">
               View place
             </Link>
+            <SaveButton
+              variant="quiet"
+              target={{
+                kind: "spot",
+                slug: selectedSpot.slug,
+                name: selectedSpot.name,
+              }}
+            />
           </div>
         </aside>
       ) : null}

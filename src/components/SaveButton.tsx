@@ -5,13 +5,25 @@ import { useRecord } from "../state/RecordContext";
 import type { SaveTarget } from "../types/record";
 import Icon from "./Icon";
 
+function countIn(list: { objectiveSlugs: string[]; locations?: unknown[] }): number {
+  return list.objectiveSlugs.length + (list.locations?.length ?? 0);
+}
+
 /**
- * Add a peak or a climbing place to a saved list. A reader chooses a list; a
- * first-time save creates "Want to go". Peaks are stored as objective slugs so
- * the saved membership stays stable. No account is needed.
+ * Save a place in one tap, wherever it appears: a place page, a map card or a
+ * saved list. A tap on an unsaved place writes it to the first list, and starts
+ * "Want to go" when no list exists. A tap on a saved place opens the list
+ * picker, where one tap on a ticked list removes it again. No account is needed.
  */
-export default function SaveButton({ target }: { target: SaveTarget }) {
-  const { hydrated, userLists, createUserList, updateUserList } = useRecord();
+export default function SaveButton({
+  target,
+  variant = "solid",
+}: {
+  target: SaveTarget;
+  /** "quiet" fits a card, and opens the picker upward. */
+  variant?: "solid" | "quiet";
+}) {
+  const { userLists, createUserList, updateUserList } = useRecord();
   const [open, setOpen] = useState(false);
   const [draft, setDraft] = useState("");
   const wrap = useRef<HTMLDivElement>(null);
@@ -35,13 +47,21 @@ export default function SaveButton({ target }: { target: SaveTarget }) {
     };
   }, [open]);
 
-  if (!hydrated) {
-    return (
-      <button type="button" className="button save-button" disabled>
-        <Icon name="star" size={15} />
-        Save
-      </button>
-    );
+  /** The one tap: write the target to the first list. */
+  function saveNow() {
+    const first = userLists[0];
+    if (!first) {
+      createUserList(
+        "Want to go",
+        target.kind === "peak" ? [target.slug] : [],
+        undefined,
+        target.kind === "peak"
+          ? []
+          : [{ kind: target.kind, slug: target.slug, name: target.name }],
+      );
+      return;
+    }
+    updateUserList(first.id, listToggledTarget(first, target));
   }
 
   function saveToNewList(title: string) {
@@ -56,64 +76,57 @@ export default function SaveButton({ target }: { target: SaveTarget }) {
         : [{ kind: target.kind, slug: target.slug, name: target.name }],
     );
     setDraft("");
-    setOpen(false);
-  }
-
-  function onToggle() {
-    if (!userLists.length) {
-      saveToNewList("Want to go");
-      return;
-    }
-    setOpen((current) => !current);
   }
 
   return (
-    <div className="save" ref={wrap}>
+    <div className={`save${variant === "quiet" ? " save--quiet" : ""}`} ref={wrap}>
       <button
         type="button"
         className={`button save-button${saved ? " is-saved" : ""}`}
         aria-haspopup="dialog"
         aria-expanded={open}
-        onClick={onToggle}
+        aria-label={
+          saved
+            ? "Saved. Open the lists to change where this is saved."
+            : `Save ${target.name} to a list`
+        }
+        onClick={() => {
+          if (saved) setOpen((current) => !current);
+          else saveNow();
+        }}
       >
-        <Icon
-          name="star"
-          size={15}
-          fill={saved ? "currentColor" : "none"}
-        />
+        <Icon name="star" size={15} fill={saved ? "currentColor" : "none"} />
         {saved ? "Saved" : "Save"}
       </button>
 
       {open ? (
-        <div className="save-pop" role="dialog" aria-label="Save to a list">
-          <p className="save-pop__title">Save to</p>
-          <ul>
+        <div className="save-panel" role="dialog" aria-label="Save to a list">
+          <p className="save-panel__title">Saved in</p>
+          <ul className="save-panel__lists">
             {userLists.map((list) => {
               const inside = listHasTarget(list, target);
               return (
                 <li key={list.id}>
                   <button
                     type="button"
-                    className={inside ? "is-inside" : ""}
+                    className={`save-panel__list${inside ? " is-inside" : ""}`}
+                    aria-pressed={inside}
                     onClick={() =>
                       updateUserList(list.id, listToggledTarget(list, target))
                     }
                   >
-                    <span className="save-pop__box" aria-hidden="true">
+                    <span className="save-panel__mark" aria-hidden="true">
                       {inside ? "✓" : ""}
                     </span>
-                    <span className="save-pop__name">{list.title}</span>
-                    <span className="save-pop__count">
-                      {list.objectiveSlugs.length +
-                        (list.locations?.length ?? 0)}
-                    </span>
+                    <span className="save-panel__name">{list.title}</span>
+                    <span className="save-panel__count">{countIn(list)}</span>
                   </button>
                 </li>
               );
             })}
           </ul>
           <form
-            className="save-pop__new"
+            className="save-panel__new"
             onSubmit={(event) => {
               event.preventDefault();
               saveToNewList(draft);
@@ -122,7 +135,7 @@ export default function SaveButton({ target }: { target: SaveTarget }) {
             <input
               value={draft}
               onChange={(event) => setDraft(event.target.value)}
-              placeholder="New list…"
+              placeholder="New list"
               aria-label="New list name"
               maxLength={120}
             />
@@ -131,11 +144,11 @@ export default function SaveButton({ target }: { target: SaveTarget }) {
             </button>
           </form>
           <Link
-            className="save-pop__manage"
+            className="save-panel__manage"
             to="/saved"
             onClick={() => setOpen(false)}
           >
-            Manage lists
+            Open lists
           </Link>
         </div>
       ) : null}

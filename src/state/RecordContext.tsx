@@ -57,6 +57,8 @@ interface RecordContextValue {
     },
   ) => void;
   deleteUserList: (id: string) => void;
+  /** Put a list back as it was, for one-tap undo. */
+  restoreUserList: (list: UserList, index?: number) => void;
   deleteRecord: () => Promise<void>;
   retrySync: () => void;
 }
@@ -90,6 +92,23 @@ function toUserList(list: SavedList): UserList {
     description: list.note,
     objectiveSlugs: list.objectives,
     locations: list.places.length ? list.places : undefined,
+    createdAt: list.createdAt,
+    updatedAt: list.updatedAt,
+  };
+}
+
+/** The store fields, rebuilt from one page list, for an undo. */
+function fromUserList(list: UserList): SavedList {
+  return {
+    id: list.id,
+    title: list.title,
+    ...(list.description ? { note: list.description } : {}),
+    objectives: [...list.objectiveSlugs],
+    places: (list.locations ?? []).map((place) => ({
+      kind: place.kind,
+      slug: place.slug,
+      name: place.name,
+    })),
     createdAt: list.createdAt,
     updatedAt: list.updatedAt,
   };
@@ -204,6 +223,10 @@ export function RecordProvider({ children }: { children: ReactNode }) {
     userStore.deleteList(id);
   }, []);
 
+  const restoreUserList = useCallback((list: UserList, index?: number) => {
+    userStore.restoreList(fromUserList(list), index);
+  }, []);
+
   const deleteRecord = useCallback(async () => {
     for (const list of userStore.listLists()) userStore.deleteList(list.id);
   }, []);
@@ -232,6 +255,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       createUserList,
       updateUserList,
       deleteUserList,
+      restoreUserList,
       deleteRecord,
       retrySync,
     }),
@@ -245,6 +269,7 @@ export function RecordProvider({ children }: { children: ReactNode }) {
       createUserList,
       updateUserList,
       deleteUserList,
+      restoreUserList,
       deleteRecord,
       retrySync,
     ],
