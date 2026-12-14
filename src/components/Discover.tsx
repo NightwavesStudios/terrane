@@ -48,10 +48,13 @@ export default function Discover({
   spots = null,
   initialOpen = false,
   onClose,
+  onOpen,
 }: {
   spots?: ClimbingSpot[] | null;
   initialOpen?: boolean;
   onClose?: () => void;
+  /** Asks for the catalogue the search reads, the first time the box opens. */
+  onOpen?: () => void;
 }) {
   const [open, setOpen] = useState(initialOpen);
   const [nearMe, setNearMe] = useState(true);
@@ -107,6 +110,7 @@ export default function Discover({
 
   useEffect(() => {
     if (!open) return;
+    onOpen?.();
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     field.current?.focus();
@@ -123,7 +127,7 @@ export default function Discover({
       document.body.style.overflow = previousOverflow;
       document.removeEventListener("keydown", onKey);
     };
-  }, [open]);
+  }, [onOpen, open]);
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {

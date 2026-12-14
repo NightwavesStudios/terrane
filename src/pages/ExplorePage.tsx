@@ -32,15 +32,13 @@ import {
 import {
   CAVE_COUNT,
   cavesForActivity,
-  loadCaves,
   type Cave,
   type CaveActivity,
 } from "../lib/caving";
-import { loadAlpineObjectives, type AlpineObjective } from "../lib/alpine";
-import { loadFerrataRoutes, type FerrataRoute } from "../lib/ferrata";
+import type { AlpineObjective } from "../lib/alpine";
+import type { FerrataRoute } from "../lib/ferrata";
 import {
   loadClimbingSpots,
-  mapPointSpots,
   spotDisciplineSummary,
   type ClimbingSpot,
   type SpotDiscipline,
@@ -58,6 +56,7 @@ import {
 } from "../lib/mapLayersPanel";
 import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
+import { useMapCellSource } from "../state/useMapCellSource";
 
 const Globe = lazy(() => import("../components/MapGlobe"));
 
@@ -66,7 +65,6 @@ type Selection = {
   slug: string;
 } | null;
 
-const NO_SPOTS: ClimbingSpot[] = [];
 const NO_FERRATA: readonly FerrataRoute[] = [];
 const NO_ALPINE: readonly AlpineObjective[] = [];
 const NO_CAVES: readonly Cave[] = [];
@@ -240,9 +238,9 @@ export default function ExplorePage() {
     startX: number;
     startWidth: number;
   } | null>(null);
-  const [spots, setSpots] = useState<ClimbingSpot[] | null>(null);
-  const [spotsLoading, setSpotsLoading] = useState(false);
-  const [spotsError, setSpotsError] = useState("");
+  /* The whole published catalogue, for the search box only. The map reads its
+     points from the cell index instead. */
+  const [catalogue, setCatalogue] = useState<ClimbingSpot[] | null>(null);
   const [visibleGroups, setVisibleGroups] = useState<Set<LayerGroupId>>(
     () => new Set<LayerGroupId>(["climbing", "caving"]),
   );
@@ -250,12 +248,7 @@ export default function ExplorePage() {
   const [hiddenDisciplines, setHiddenDisciplines] = useState<Set<string>>(
     () => new Set(),
   );
-  const [ferrata, setFerrata] = useState<FerrataRoute[] | null>(null);
-  const [alpine, setAlpine] = useState<AlpineObjective[] | null>(null);
-  const [caves, setCaves] = useState<Cave[] | null>(null);
-  const climbingCatalogueRequested = useRef(false);
-  const spotsRequested = useRef(false);
-  const cavesRequested = useRef(false);
+  const catalogueRequested = useRef(false);
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
   const requestedCategory = searchParams.get("category");
@@ -285,65 +278,34 @@ export default function ExplorePage() {
   const allSelected =
     visibleGroups.size === LAYER_GROUPS.length && hiddenDisciplines.size === 0;
 
-  const requestSpots = useCallback(() => {
-    if (spotsRequested.current) return;
-    spotsRequested.current = true;
-    setSpotsLoading(true);
-    setSpotsError("");
+  /* The globe draws the map's points from its own spatial index: one small
+     grid file that counts every cell, then the cells the view touches and one
+     ring around them. A cell is kept once it arrives, so a zoom in never takes
+     a marker off the screen. */
+  const mapCells = useMapCellSource();
+  const mapSpots = mapCells.points.spots;
+  /* A layer is still counting until the index has loaded; after that it shows
+     the cells already in, so a count is always true for the cells loaded. */
+  const ferrata = mapCells.index === null ? null : mapCells.points.ferrata;
+  const alpine = mapCells.index === null ? null : mapCells.points.alpine;
+  const caves = mapCells.index === null ? null : mapCells.points.caves;
+
+  /* The search box reads every published place, so it is the one reader of the
+     whole catalogue. It starts when the box opens, and never before: the map
+     draws from its cells, so nothing downloads 3 MB of shards to show a pin. */
+  const requestCatalogue = useCallback(() => {
+    if (catalogueRequested.current) return;
+    catalogueRequested.current = true;
     loadClimbingSpots()
-      .then(setSpots)
+      .then(setCatalogue)
       .catch(() => {
-        setSpots(NO_SPOTS);
-        setSpotsError("The climbing places layer did not load.");
-      })
-      .finally(() => setSpotsLoading(false));
-  }, []);
-
-  useEffect(() => {
-    if (visibleGroups.has("climbing")) requestSpots();
-  }, [requestSpots, visibleGroups]);
-
-  /* The extra layers wait for the climbing points to arrive. A phone has one
-     connection, and the crags the globe opens on should not queue behind the
-     via ferrata, alpine and cave files. */
-  const climbingLayerPending =
-    visibleGroups.has("climbing") && spots === null && !spotsError;
-
-  /* Both catalogue layers are one download behind the Climbing group. They
-     keep their own points and counts, and never merge into a crag row. */
-  const requestClimbingCatalogue = useCallback(() => {
-    if (climbingCatalogueRequested.current) return;
-    climbingCatalogueRequested.current = true;
-    Promise.all([loadFerrataRoutes(), loadAlpineObjectives()])
-      .then(([routes, objectives]) => {
-        setFerrata(routes);
-        setAlpine(objectives);
-      })
-      .catch(() => {
-        setFerrata([]);
-        setAlpine([]);
+        catalogueRequested.current = false;
       });
   }, []);
 
   useEffect(() => {
-    if (!visibleGroups.has("climbing") || climbingLayerPending) return;
-    requestClimbingCatalogue();
-  }, [requestClimbingCatalogue, visibleGroups, climbingLayerPending]);
-
-  /* The cave catalogue is its own layer: it loads when the group is on and
-     keeps its own points and counts. */
-  useEffect(() => {
-    if (!visibleGroups.has("caving") || cavesRequested.current) return;
-    if (climbingLayerPending) return;
-    cavesRequested.current = true;
-    loadCaves()
-      .then(setCaves)
-      .catch(() => setCaves(NO_CAVES as Cave[]));
-  }, [visibleGroups, climbingLayerPending]);
-
-  /* The map and every count beside its labels use the same list: only a place
-     that owns a map point. A section keeps its page, not a marker or a count. */
-  const mapSpots = useMemo(() => mapPointSpots(spots ?? NO_SPOTS), [spots]);
+    if (searchRequested) requestCatalogue();
+  }, [requestCatalogue, searchRequested]);
 
   /* One count per discipline, from the map's own rows and one fold rule. */
   const spotActivityCounts = useMemo(() => areaCounts(mapSpots), [mapSpots]);
@@ -373,7 +335,12 @@ export default function ExplorePage() {
     );
   }, [caveList, visibleCaveActivities]);
 
+  /* A count is shown once at least one cell has arrived: before that a zero
+     would read as "no places here" rather than "not loaded yet". */
+  const cellsReady = mapCells.index !== null && mapCells.loaded.size > 0;
+
   function disciplineTotal(id: string): number | null {
+    if (!cellsReady) return null;
     if (id === "via-ferrata") {
       return ferrata === null ? null : ferrata.length;
     }
@@ -382,7 +349,6 @@ export default function ExplorePage() {
     }
     if (id === "show-caves") return caves === null ? null : showCaveCount;
     if (id === "guided-caves") return caves === null ? null : guidedCaveCount;
-    if (spots === null) return null;
     return spotActivityCounts.get(id as never) ?? 0;
   }
 
@@ -412,6 +378,42 @@ export default function ExplorePage() {
     visibleGroups.has("caving") &&
     (visibleCaveActivities === null || visibleCaveActivities.length > 0) &&
     visibleCavePoints.length > 0;
+
+  /* A cell whose places have not arrived shows its own count, for the layers
+     that are on, so the map is never blank while detail loads. A filter that
+     would drop some of those places drops the count instead of overstating
+     it. */
+  const cellCountMarkers = useMemo(() => {
+    const climbing = visibleGroups.has("climbing");
+    const spotsOn =
+      climbing &&
+      (visibleSpotDisciplines === null || visibleSpotDisciplines.length > 0);
+    const cavingOn =
+      visibleGroups.has("caving") &&
+      (visibleCaveActivities === null || visibleCaveActivities.length > 0);
+    return mapCells.waiting
+      .map((cell) => ({
+        key: cell.key,
+        lon: cell.lon,
+        lat: cell.lat,
+        count:
+          (spotsOn ? cell.counts.spot : 0) +
+          (climbing && !hiddenDisciplines.has("via-ferrata")
+            ? cell.counts.ferrata
+            : 0) +
+          (climbing && !hiddenDisciplines.has("alpine-climbing")
+            ? cell.counts.alpine
+            : 0) +
+          (cavingOn ? cell.counts.cave : 0),
+      }))
+      .filter((cell) => cell.count > 0);
+  }, [
+    hiddenDisciplines,
+    mapCells.waiting,
+    visibleCaveActivities,
+    visibleGroups,
+    visibleSpotDisciplines,
+  ]);
 
   function clearCategoryParam() {
     if (!searchParams.has("category")) return;
@@ -565,6 +567,8 @@ export default function ExplorePage() {
           showCaves={showCaves}
           showSpots={showSpots}
           visibleSpotDisciplines={visibleSpotDisciplines}
+          onView={mapCells.onView}
+          cellCounts={cellCountMarkers}
           location={location}
           onSelect={(kind, slug) => {
             /* Only a place with a card reaches here. A via ferrata route and
@@ -640,7 +644,8 @@ export default function ExplorePage() {
           </p>
         ) : null}
         <Discover
-          spots={spots}
+          spots={catalogue}
+          onOpen={requestCatalogue}
           initialOpen={searchRequested}
           onClose={() => {
             if (!searchRequested) return;
@@ -807,21 +812,13 @@ export default function ExplorePage() {
             })}
           </div>
         </div>
-        {spotsLoading ? (
-          <p className="map-data-status" role="status">
-            Loading climbing places…
-          </p>
-        ) : null}
-        {spotsError ? (
+        {mapCells.error ? (
           <p className="map-data-status map-data-status--error" role="alert">
-            {spotsError}{" "}
+            {mapCells.error}{" "}
             <button
               type="button"
               className="location-note__retry"
-              onClick={() => {
-                spotsRequested.current = false;
-                requestSpots();
-              }}
+              onClick={mapCells.retry}
             >
               Try again
             </button>

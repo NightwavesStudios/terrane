@@ -42,8 +42,48 @@ vi.mock("../lib/climbingSpots", async (importOriginal) => {
 });
 
 /* The globe needs WebGL, which jsdom does not have. Its panels are the surface
-   under test, so the map is replaced by an empty element. */
-vi.mock("../components/MapGlobe", () => ({ default: () => null }));
+   under test, so the map is replaced by a stub that reports one settled view:
+   that is the signal the page uses to ask for the map's cells. */
+vi.mock("../components/MapGlobe", async () => {
+  const { useEffect } = await import("react");
+  return {
+    default: (props: { onView?: (bounds: unknown, zoom: number) => void }) => {
+      const { onView } = props;
+      useEffect(() => {
+        onView?.({ west: -180, south: -85, east: 180, north: 85 }, 5);
+      }, [onView]);
+      return null;
+    },
+  };
+});
+
+/* The map's cells are files made at build time, which jsdom cannot fetch. The
+   loader is replaced by the same projection the build makes: one cell holding
+   every published map point, read through the real shard loader, so the counts
+   under test still come from the committed data and not from a fixture. */
+vi.mock("../lib/mapCells", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("../lib/mapCells")>();
+  const { loadClimbingSpots } = await import("../lib/climbingSpots");
+  return {
+    ...actual,
+    loadMapCellIndex: async () => ({
+      cell: 6,
+      columns: 60,
+      rows: 30,
+      counts: new Map([
+        ["0-15", { spot: 10_555, ferrata: 0, alpine: 0, cave: 0, biking: 0 }],
+      ]),
+    }),
+    loadMapCell: async () => ({
+      spots: (await loadClimbingSpots()).filter(
+        (spot) => spot.mapPoint && spot.coordinateQuality === "mapped",
+      ),
+      ferrata: [],
+      alpine: [],
+      caves: [],
+    }),
+  };
+});
 
 let root: Root | null = null;
 let container: HTMLDivElement | null = null;

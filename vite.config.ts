@@ -7,6 +7,7 @@ import react from "@vitejs/plugin-react";
 import { defineConfig, type Plugin } from "vite";
 import { createApp } from "./src/server/app";
 import { MemoryRepository } from "./src/server/memory-repository";
+import { buildMapCells, type MapCellArtifacts } from "./scripts/map-cells";
 import {
   buildRobots,
   buildSitemap,
@@ -48,6 +49,81 @@ const VERIFIED_KEYS: Record<string, Set<string>> = {
 function gatedCatalogueRows(route: string, rows: unknown[][]): unknown[][] {
   if (!VERIFIED_KEYS[route]) return [];
   return rows.filter((row) => row[10] !== 0);
+}
+
+let mapCellBuild: Promise<MapCellArtifacts> | null = null;
+
+/** The index and its cells, built once per process and reused by both servers. */
+function mapCellArtifacts(): Promise<MapCellArtifacts> {
+  if (!mapCellBuild) {
+    mapCellBuild = buildMapCells().then((artifacts) => {
+      console.log(
+        `map cells: ${artifacts.totals.cells} files, ` +
+          `${artifacts.totals.points} points, ` +
+          `index ${artifacts.totals.indexBytes} B`,
+      );
+      return artifacts;
+    });
+    mapCellBuild.catch(() => {
+      mapCellBuild = null;
+    });
+  }
+  return mapCellBuild;
+}
+
+/**
+ * The globe's spatial index and its per-cell files, built from the same gated
+ * rows the app draws. They are served in development and emitted as files in
+ * the build, so the map never reads the whole catalogue to draw a point.
+ */
+function mapCellFiles(): Plugin {
+  return {
+    name: "terrane-map-cells",
+    configureServer(server) {
+      server.middlewares.use((request, response, next) => {
+        const url = (request.url ?? "").split("?")[0];
+        const match = /^\/data\/map-cells\/(index|\d+-\d+)\.json$/.exec(url);
+        if (!match) {
+          next();
+          return;
+        }
+        mapCellArtifacts()
+          .then((artifacts) => {
+            const body =
+              match[1] === "index"
+                ? artifacts.index
+                : artifacts.cells.find(
+                    (cell) => cell.name === `${match[1]}.json`,
+                  )?.json;
+            if (body === undefined) {
+              response.statusCode = 404;
+              response.end("Not found");
+              return;
+            }
+            response.statusCode = 200;
+            response.setHeader("content-type", "application/json; charset=utf-8");
+            response.setHeader("cache-control", "no-cache");
+            response.end(body);
+          })
+          .catch(next);
+      });
+    },
+    async generateBundle() {
+      const artifacts = await mapCellArtifacts();
+      this.emitFile({
+        type: "asset",
+        fileName: "data/map-cells/index.json",
+        source: artifacts.index,
+      });
+      for (const cell of artifacts.cells) {
+        this.emitFile({
+          type: "asset",
+          fileName: `data/map-cells/${cell.name}`,
+          source: cell.json,
+        });
+      }
+    },
+  };
 }
 
 /**
@@ -213,6 +289,7 @@ export default defineConfig({
   plugins: [
     react(),
     gzippedCatalogues(),
+    mapCellFiles(),
     siteFilesPlugin(),
     {
       name: "terrane-api",

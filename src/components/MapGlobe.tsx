@@ -326,7 +326,24 @@ interface Props {
   onSelect?: (kind: PoiKind, slug: string) => void;
   /** The page of one place. Only a second click on its marker asks for it. */
   onOpenPlace?: (kind: PoiKind, slug: string) => void;
+  /** The map's view whenever it settles, so the page can load its cells. */
+  onView?: (bounds: GeoBounds, zoom: number) => void;
+  /** Group counts for cells whose places have not arrived yet. */
+  cellCounts?: readonly GlobeCellCount[];
 }
+
+/** One cell's count, drawn over the cell until its places arrive. */
+export interface GlobeCellCount {
+  key: string;
+  lon: number;
+  lat: number;
+  count: number;
+}
+
+/** The cell counts' source and its two layers. */
+const CELL_COUNT_SOURCE = "map-cell-counts";
+const CELL_COUNT_RING = "map-cell-count-ring";
+const CELL_COUNT_LABEL = "map-cell-count-label";
 
 export default function MapGlobe({
   spots = [],
@@ -342,11 +359,14 @@ export default function MapGlobe({
   location = null,
   onSelect,
   onOpenPlace,
+  onView,
+  cellCounts = [],
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
   const onOpenPlaceRef = useRef(onOpenPlace);
+  const onViewRef = useRef(onView);
   const [failed, setFailed] = useState(false);
   const [mapReady, setMapReady] = useState(false);
   const [retryKey, setRetryKey] = useState(0);
@@ -369,6 +389,97 @@ export default function MapGlobe({
   useEffect(() => {
     onOpenPlaceRef.current = onOpenPlace;
   }, [onOpenPlace]);
+
+  useEffect(() => {
+    onViewRef.current = onView;
+  }, [onView]);
+
+  const cellCountFeatures = useMemo(
+    () => ({
+      type: "FeatureCollection" as const,
+      features: cellCounts.map((cell) => ({
+        type: "Feature" as const,
+        properties: { count: cell.count, key: cell.key },
+        geometry: {
+          type: "Point" as const,
+          coordinates: [cell.lon, cell.lat],
+        },
+      })),
+    }),
+    [cellCounts],
+  );
+
+  /* A cell's count is a placeholder for places that have not arrived, so it
+     draws under the place layers: the moment one place of the cell lands, the
+     markers cover the count, and the number never sits on top of a marker.
+     The ring is clickable and holds or dives the same way a group does. */
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
+    try {
+      const source = liveMap.getSource(CELL_COUNT_SOURCE) as
+        | GeoJSONSource
+        | undefined;
+      if (source) {
+        source.setData(cellCountFeatures as unknown as never);
+        return;
+      }
+      liveMap.addSource(CELL_COUNT_SOURCE, {
+        type: "geojson",
+        data: cellCountFeatures as unknown as never,
+      });
+      liveMap.addLayer({
+        id: CELL_COUNT_RING,
+        type: "circle",
+        source: CELL_COUNT_SOURCE,
+        paint: {
+          "circle-color": "rgba(247, 244, 236, 0.12)",
+          "circle-radius": [
+            "step",
+            ["get", "count"],
+            10,
+            10,
+            50,
+            15,
+            200,
+            20,
+            1000,
+            24,
+          ],
+          "circle-stroke-width": 1.1,
+          "circle-stroke-color": "rgba(247, 244, 236, 0.5)",
+          "circle-opacity": 0.85,
+        },
+      });
+      liveMap.addLayer({
+        id: CELL_COUNT_LABEL,
+        type: "symbol",
+        source: CELL_COUNT_SOURCE,
+        layout: {
+          "text-field": ["get", "count"],
+          "text-font": ["Noto Sans Bold"],
+          "text-size": ["step", ["get", "count"], 8, 50, 9, 200, 10.5, 1000, 12],
+          "text-allow-overlap": true,
+          "text-ignore-placement": true,
+        },
+        paint: {
+          "text-color": "#f7f4ec",
+          "text-halo-color": "rgba(5, 7, 12, 0.75)",
+          "text-halo-width": 1.3,
+        },
+      });
+      for (const layer of [CELL_COUNT_RING, CELL_COUNT_LABEL]) {
+        liveMap.on("mouseenter", layer, () => {
+          liveMap.getCanvas().style.cursor = "pointer";
+        });
+        liveMap.on("mouseleave", layer, () => {
+          liveMap.getCanvas().style.cursor = "";
+        });
+      }
+    } catch (error) {
+      if (import.meta.env.DEV) console.error("Terrane cell counts", error);
+    }
+  }, [mapReady, cellCountFeatures]);
 
   /* One feature list for the one source. A hidden category or layer rebuilds
      the list, so a group number counts exactly the rows the map draws. */
@@ -674,6 +785,21 @@ export default function MapGlobe({
           return;
         }
 
+        /* A cell count stands in for places that have not arrived: a click on
+           it clears any pending marker and moves the camera to it. It holds
+           or moves closer, never pulls the view out. */
+        const waiting = liveMap.queryRenderedFeatures(event.point, {
+          layers: [CELL_COUNT_RING],
+        })[0];
+        if (waiting) {
+          armedMarker = null;
+          const coordinates = (
+            waiting.geometry as { coordinates: [number, number] }
+          ).coordinates;
+          focusPlace(coordinates);
+          return;
+        }
+
         const hit = liveMap.queryRenderedFeatures(event.point, {
           layers: [POI_HIT],
         })[0];
@@ -767,6 +893,23 @@ export default function MapGlobe({
       liveMap.on("error", (event) => {
         if (import.meta.env.DEV) console.error("Terrane map error", event.error);
       });
+
+      /* Every settled view goes back to the page, so it can ask for the cells
+         the view touches and keep the ones it already holds. */
+      const reportView = () => {
+        const bounds = liveMap.getBounds();
+        onViewRef.current?.(
+          {
+            west: bounds.getWest(),
+            south: bounds.getSouth(),
+            east: bounds.getEast(),
+            north: bounds.getNorth(),
+          },
+          liveMap.getZoom(),
+        );
+      };
+      liveMap.on("load", reportView);
+      liveMap.on("moveend", reportView);
 
       liveMap.on("load", () => {
         if (disposed) return;
