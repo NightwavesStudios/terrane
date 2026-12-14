@@ -4,15 +4,15 @@ Generated: 2026-12-14
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **5,349**
-- Areas with a usable point: **5,337**
-- Directory ids with a row: **5,337**
-- Rows added by this source: **5,172**
-- New rows that still carry a map point: **1,468**
+- Directory areas seen: **5,379**
+- Areas with a usable point: **5,367**
+- Directory ids with a row: **5,367**
+- Rows added by this source: **5,202**
+- New rows that still carry a map point: **1,480**
 - Matched to an existing crag: **165**
-- Queue remaining: **55**
+- Queue remaining: **47**
 
-Last batch: 179, 30 pages in 1821s, 30 network and 0 cache.
+Last batch: 180, 30 pages in 1813s, 30 network and 0 cache.
 
 ## New map points per country
 
@@ -23,7 +23,7 @@ Last batch: 179, 30 pages in 1821s, 30 network and 0 cache.
 | United Kingdom | 914 | 914 | 152 | 909 |
 | France | 829 | 829 | 262 | 776 |
 | Germany | 789 | 789 | 338 | 757 |
-| Switzerland | 216 | 216 | 120 | 203 |
+| Switzerland | 246 | 246 | 132 | 233 |
 | Slovenia | 97 | 97 | 63 | 97 |
 | Poland | 68 | 68 | 32 | 57 |
 | Russia | 25 | 25 | 14 | 25 |
@@ -38,7 +38,7 @@ Last batch: 179, 30 pages in 1821s, 30 network and 0 cache.
 | Poland | 1171 | 0 | 68 | below the MP id share threshold; the next batch adds more areas |
 | Italy | 802 | 72 | 980 | below the MP id share threshold; the next batch adds more areas |
 | Czechia | 723 | 0 | 0 | not reached: no International directory page harvested for this country yet |
-| Switzerland | 624 | 0 | 216 | below the MP id share threshold; the next batch adds more areas |
+| Switzerland | 624 | 0 | 246 | below the MP id share threshold; the next batch adds more areas |
 | Austria | 497 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | South Africa | 482 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Norway | 298 | 0 | 0 | not reached: no International directory page harvested for this country yet |
