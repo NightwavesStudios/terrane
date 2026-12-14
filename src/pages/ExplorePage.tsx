@@ -6,6 +6,7 @@ import {
   useMemo,
   useRef,
   useState,
+  type CSSProperties,
 } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import Discover from "../components/Discover";
@@ -38,6 +39,15 @@ import {
 } from "../lib/climbingSpots";
 import { formatAccuracy, formatDistance } from "../lib/format";
 import { distanceKm } from "../lib/geo";
+import {
+  clampLayersWidth,
+  LAYERS_PANEL_MAX_WIDTH,
+  LAYERS_PANEL_MIN_WIDTH,
+  readLayersOpen,
+  readLayersWidth,
+  storeLayersOpen,
+  storeLayersWidth,
+} from "../lib/mapLayersPanel";
 import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
 
@@ -214,7 +224,14 @@ function ClimbingMarkerLegend() {
 
 export default function ExplorePage() {
   const [selected, setSelected] = useState<Selection>(null);
-  const [layersOpen, setLayersOpen] = useState(false);
+  const [layersOpen, setLayersOpen] = useState(readLayersOpen);
+  const [layersWidth, setLayersWidth] = useState(readLayersWidth);
+  const [resizingLayers, setResizingLayers] = useState(false);
+  const layersDrag = useRef<{
+    pointerId: number;
+    startX: number;
+    startWidth: number;
+  } | null>(null);
   const [spots, setSpots] = useState<ClimbingSpot[] | null>(null);
   const [spotsLoading, setSpotsLoading] = useState(false);
   const [spotsError, setSpotsError] = useState("");
@@ -240,6 +257,11 @@ export default function ExplorePage() {
   );
   const { units } = useRecord();
   const { location, status, error, locate } = useUserLocation();
+
+  /* The chosen width and the open state survive a reload on every screen. */
+  useEffect(() => {
+    storeLayersOpen(layersOpen);
+  }, [layersOpen]);
 
   /* A category link from another page is a starting filter, not permanent
      state. Once it is applied, the panel toggles are the source of truth. */
@@ -448,6 +470,55 @@ export default function ExplorePage() {
       : undefined;
   const climbingAreaCount = CATALOGUE_COUNTS.climbing;
 
+  /* The panel sits at the top right, so a drag to the left makes it wider. */
+  function startLayersResize(event: React.PointerEvent<HTMLDivElement>) {
+    if (event.pointerType === "mouse" && event.button !== 0) return;
+    layersDrag.current = {
+      pointerId: event.pointerId,
+      startX: event.clientX,
+      startWidth: layersWidth,
+    };
+    event.currentTarget.setPointerCapture(event.pointerId);
+    setResizingLayers(true);
+    event.preventDefault();
+  }
+
+  function moveLayersResize(event: React.PointerEvent<HTMLDivElement>) {
+    const drag = layersDrag.current;
+    if (!drag || drag.pointerId !== event.pointerId) return;
+    setLayersWidth(
+      clampLayersWidth(
+        drag.startWidth + drag.startX - event.clientX,
+        window.innerWidth,
+      ),
+    );
+  }
+
+  function endLayersResize(event: React.PointerEvent<HTMLDivElement>) {
+    const drag = layersDrag.current;
+    if (!drag || drag.pointerId !== event.pointerId) return;
+    layersDrag.current = null;
+    setResizingLayers(false);
+    storeLayersWidth(
+      clampLayersWidth(
+        drag.startWidth + drag.startX - event.clientX,
+        window.innerWidth,
+      ),
+    );
+  }
+
+  function resizeLayersByKey(event: React.KeyboardEvent<HTMLDivElement>) {
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    event.preventDefault();
+    const step = event.shiftKey ? 48 : 16;
+    const next = clampLayersWidth(
+      layersWidth + (event.key === "ArrowLeft" ? step : -step),
+      window.innerWidth,
+    );
+    setLayersWidth(next);
+    storeLayersWidth(next);
+  }
+
   function awayFrom(lat: number | null, lon: number | null): string {
     if (!location || lat === null || lon === null) return "";
     return `${formatDistance(
@@ -557,140 +628,162 @@ export default function ExplorePage() {
           }}
         />
         <div
-          id="globe-layers"
-          className={`activity-legend globe-categories${layersOpen ? " is-open" : ""}`}
-          role="group"
-          aria-label="Map layers"
+          className={`globe-categories-frame${layersOpen ? " is-open" : ""}${
+            resizingLayers ? " is-resizing" : ""
+          }`}
+          style={{ "--layers-width": `${layersWidth}px` } as CSSProperties}
         >
-          <div className="globe-categories__head">
-            <div className="globe-categories__heading">
-              <span className="eyebrow">Map layers</span>
-              <span className="globe-categories__summary">
-                {visibleGroups.size}/{LAYER_GROUPS.length} categories
-              </span>
-            </div>
-            <div
-              className="globe-categories__actions"
-              role="group"
-              aria-label="Bulk layer controls"
-            >
-              <button
-                type="button"
-                className="globe-categories__action"
-                onClick={selectAll}
-                disabled={allSelected}
-              >
-                Select all
-              </button>
-              <button
-                type="button"
-                className="globe-categories__action"
-                onClick={unselectAll}
-                disabled={visibleGroups.size === 0}
-              >
-                Unselect all
-              </button>
-            </div>
-            <div className="globe-categories__all">
-              <span className="activity-legend__all" aria-hidden="true" />
-              Mapped outdoor places
-              <small>{count(ALL_PLACE_COUNT)}</small>
-            </div>
-          </div>
-
-          {LAYER_GROUPS.map((group) => {
-            const expanded = expandedGroup === group.id;
-            const groupVisible = visibleGroups.has(group.id);
-            const groupTotal =
-              group.id === "climbing" ? CATALOGUE_COUNTS.climbing : CAVE_COUNT;
-            return (
-              <div
-                className={`globe-category${groupVisible ? " is-on" : ""}`}
-                key={group.id}
-              >
-                <div className="globe-category__head">
-                  <button
-                    type="button"
-                    className="globe-category__toggle"
-                    aria-pressed={groupVisible}
-                    onClick={() => toggleGroup(group.id)}
-                    title={group.summary}
-                  >
-                    <span
-                      className="globe-category__dot"
-                      style={{ background: group.color }}
-                      aria-hidden="true"
-                    />
-                    <span className="globe-category__label">{group.label}</span>
-                    <small>{count(groupTotal)} places</small>
-                  </button>
-                  <button
-                    type="button"
-                    className="globe-category__expand"
-                    aria-expanded={expanded}
-                    aria-controls={`globe-group-${group.id}`}
-                    aria-label={`${expanded ? "Hide" : "Show"} ${
-                      group.label
-                    } disciplines`}
-                    onClick={() =>
-                      setExpandedGroup(expanded ? null : group.id)
-                    }
-                  >
-                    <span aria-hidden="true">⌄</span>
-                  </button>
-                </div>
-
-                {expanded ? (
-                  <div
-                    className="globe-category__disciplines"
-                    id={`globe-group-${group.id}`}
-                  >
-                    {groupDisciplines(group.id).map((discipline) => {
-                      const disciplineVisible =
-                        groupVisible && !hiddenDisciplines.has(discipline.id);
-                      const disciplineCount = disciplineTotal(discipline.id);
-                      return (
-                        <button
-                          type="button"
-                          key={discipline.id}
-                          className={`globe-category__discipline${
-                            disciplineVisible ? " is-on" : ""
-                          }`}
-                          aria-pressed={disciplineVisible}
-                          onClick={() =>
-                            toggleDiscipline(group.id, discipline.id)
-                          }
-                          title={discipline.summary}
-                        >
-                          <span
-                            className="globe-category__subdot"
-                            style={{
-                              borderColor: group.color,
-                              background: disciplineVisible
-                                ? group.color
-                                : "transparent",
-                            }}
-                            aria-hidden="true"
-                          />
-                          <span>{discipline.label}</span>
-                          <small>
-                            {disciplineCount === null
-                              ? "…"
-                              : count(disciplineCount)}
-                          </small>
-                        </button>
-                      );
-                    })}
-                    <ClimbingMarkerLegend />
-                    <p className="globe-category__note">
-                      Counts are map points. The Map data only badge means
-                      OpenStreetMap data with no access check.
-                    </p>
-                  </div>
-                ) : null}
+          <div
+            className="globe-categories__resize"
+            role="separator"
+            aria-orientation="vertical"
+            aria-label="Resize map layers panel"
+            aria-valuenow={layersWidth}
+            aria-valuemin={LAYERS_PANEL_MIN_WIDTH}
+            aria-valuemax={LAYERS_PANEL_MAX_WIDTH}
+            tabIndex={0}
+            onPointerDown={startLayersResize}
+            onPointerMove={moveLayersResize}
+            onPointerUp={endLayersResize}
+            onPointerCancel={endLayersResize}
+            onKeyDown={resizeLayersByKey}
+          />
+          <div
+            id="globe-layers"
+            className="activity-legend globe-categories"
+            role="group"
+            aria-label="Map layers"
+          >
+            <div className="globe-categories__head">
+              <div className="globe-categories__heading">
+                <span className="eyebrow">Map layers</span>
+                <span className="globe-categories__summary">
+                  {visibleGroups.size}/{LAYER_GROUPS.length} categories
+                </span>
               </div>
-            );
-          })}
+              <div
+                className="globe-categories__actions"
+                role="group"
+                aria-label="Bulk layer controls"
+              >
+                <button
+                  type="button"
+                  className="globe-categories__action"
+                  onClick={selectAll}
+                  disabled={allSelected}
+                >
+                  Select all
+                </button>
+                <button
+                  type="button"
+                  className="globe-categories__action"
+                  onClick={unselectAll}
+                  disabled={visibleGroups.size === 0}
+                >
+                  Unselect all
+                </button>
+              </div>
+              <div className="globe-categories__all">
+                <span className="activity-legend__all" aria-hidden="true" />
+                Mapped outdoor places
+                <small>{count(ALL_PLACE_COUNT)}</small>
+              </div>
+            </div>
+
+            {LAYER_GROUPS.map((group) => {
+              const expanded = expandedGroup === group.id;
+              const groupVisible = visibleGroups.has(group.id);
+              const groupTotal =
+                group.id === "climbing" ? CATALOGUE_COUNTS.climbing : CAVE_COUNT;
+              return (
+                <div
+                  className={`globe-category${groupVisible ? " is-on" : ""}`}
+                  key={group.id}
+                >
+                  <div className="globe-category__head">
+                    <button
+                      type="button"
+                      className="globe-category__toggle"
+                      aria-pressed={groupVisible}
+                      onClick={() => toggleGroup(group.id)}
+                      title={group.summary}
+                    >
+                      <span
+                        className="globe-category__dot"
+                        style={{ background: group.color }}
+                        aria-hidden="true"
+                      />
+                      <span className="globe-category__label">{group.label}</span>
+                      <small>{count(groupTotal)} places</small>
+                    </button>
+                    <button
+                      type="button"
+                      className="globe-category__expand"
+                      aria-expanded={expanded}
+                      aria-controls={`globe-group-${group.id}`}
+                      aria-label={`${expanded ? "Hide" : "Show"} ${
+                        group.label
+                      } disciplines`}
+                      onClick={() =>
+                        setExpandedGroup(expanded ? null : group.id)
+                      }
+                    >
+                      <span aria-hidden="true">⌄</span>
+                    </button>
+                  </div>
+
+                  {expanded ? (
+                    <div
+                      className="globe-category__disciplines"
+                      id={`globe-group-${group.id}`}
+                    >
+                      {groupDisciplines(group.id).map((discipline) => {
+                        const disciplineVisible =
+                          groupVisible && !hiddenDisciplines.has(discipline.id);
+                        const disciplineCount = disciplineTotal(discipline.id);
+                        return (
+                          <button
+                            type="button"
+                            key={discipline.id}
+                            className={`globe-category__discipline${
+                              disciplineVisible ? " is-on" : ""
+                            }`}
+                            aria-pressed={disciplineVisible}
+                            onClick={() =>
+                              toggleDiscipline(group.id, discipline.id)
+                            }
+                            title={discipline.summary}
+                          >
+                            <span
+                              className="globe-category__subdot"
+                              style={{
+                                borderColor: group.color,
+                                background: disciplineVisible
+                                  ? group.color
+                                  : "transparent",
+                              }}
+                              aria-hidden="true"
+                            />
+                            <span>{discipline.label}</span>
+                            <small>
+                              {disciplineCount === null
+                                ? "…"
+                                : count(disciplineCount)}
+                            </small>
+                          </button>
+                        );
+                      })}
+                      <ClimbingMarkerLegend />
+                      <p className="globe-category__note">
+                        Counts are map points. The Map data only badge means
+                        OpenStreetMap data with no access check.
+                      </p>
+                    </div>
+                  ) : null}
+                </div>
+              );
+            })}
+          </div>
         </div>
         {spotsLoading ? (
           <p className="map-data-status" role="status">

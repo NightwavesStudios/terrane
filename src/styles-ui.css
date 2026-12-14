@@ -4272,6 +4272,60 @@ body {
 }
 
 /* ── globe category tree and load states ──────────────────── */
+
+/* The panel floats under the Layers button. Its frame holds the drag handle,
+   so the handle stays put while the panel contents scroll. */
+.globe-categories-frame {
+  position: relative;
+  display: none;
+  width: min(var(--layers-width, 300px), calc(100vw - 44px));
+}
+
+.globe-categories-frame.is-open {
+  display: block;
+}
+
+.globe-categories-frame > .activity-legend {
+  width: 100%;
+}
+
+.globe-categories__resize {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  bottom: 0;
+  left: -7px;
+  width: 16px;
+  border: 0;
+  background: none;
+  cursor: col-resize;
+  touch-action: none;
+}
+
+.globe-categories__resize::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 7px;
+  width: 2px;
+  height: 34px;
+  border-radius: 999px;
+  background: rgba(237, 239, 245, 0.2);
+  transform: translateY(-50%);
+  transition: background 0.15s ease;
+}
+
+.globe-categories__resize:hover::after,
+.globe-categories__resize:focus-visible::after,
+.globe-categories-frame.is-resizing .globe-categories__resize::after {
+  background: rgba(124, 224, 192, 0.75);
+}
+
+.globe-categories__resize:focus-visible {
+  outline: 2px solid rgba(124, 224, 192, 0.55);
+  outline-offset: 1px;
+}
+
 .activity-legend {
   width: min(300px, calc(100vw - 44px));
   max-height: min(66vh, 680px);
@@ -4728,7 +4782,7 @@ body {
   .map-tools > .discover-open,
   .map-tools > .location-note,
   .map-tools > .map-data-status,
-  .map-tools > .activity-legend {
+  .map-tools > .globe-categories-frame {
     grid-column: 1 / -1;
   }
 
@@ -4738,16 +4792,19 @@ body {
     border-radius: 10px;
   }
 
-  .map-tools > .activity-legend {
-    display: none;
+  /* A phone shows a compact panel, so most of the screen stays map. */
+  .map-tools > .globe-categories-frame {
     width: 100%;
-    max-height: min(52vh, 470px);
+  }
+
+  .map-tools > .globe-categories-frame > .activity-legend {
+    max-height: min(38vh, 310px);
     padding: 9px;
     border-radius: 12px;
   }
 
-  .map-tools > .activity-legend.is-open {
-    display: flex;
+  .globe-categories__resize {
+    display: none;
   }
 
   .globe-categories__head {
@@ -4788,12 +4845,6 @@ body {
     left: 14px;
     max-width: calc(100% - 28px);
     font-size: 8px;
-  }
-}
-
-@media (min-width: 821px) {
-  .globe-layers-toggle {
-    display: none;
   }
 }
 
