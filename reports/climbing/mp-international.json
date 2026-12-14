@@ -2,27 +2,28 @@
   "generatedAt": "2026-12-14",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 5019,
-  "directoryAreas": 5010,
-  "queueRemaining": 56,
-  "batchesSoFar": 168,
+  "areasSeen": 5049,
+  "directoryAreas": 5039,
+  "queueRemaining": 67,
+  "batchesSoFar": 169,
   "lastBatch": {
-    "number": 168,
+    "number": 169,
     "roots": [
       "106660030"
     ],
-    "startedAt": "2026-12-14T13:09:42.411Z",
-    "finishedAt": "2026-12-14T13:39:56.444Z",
+    "startedAt": "2026-12-14T13:42:47.853Z",
+    "finishedAt": "2026-12-14T14:13:02.146Z",
     "durationSeconds": 1814,
     "pagesProcessed": 30,
     "networkFetches": 30,
     "cacheHits": 0,
     "failures": 0,
-    "areasWithFacts": 30,
+    "areasWithFacts": 29,
     "countriesTouched": [
-      "France"
+      "France",
+      "Slovenia"
     ],
-    "queueRemaining": 56
+    "queueRemaining": 67
   },
   "coverage": {
     "directoryIdsWithRow": 223,
@@ -58,7 +59,7 @@
     },
     {
       "country": "France",
-      "directoryAreas": 815,
+      "directoryAreas": 829,
       "rows": 0,
       "mapPoints": 0,
       "added": 0
@@ -80,6 +81,13 @@
     {
       "country": "Russia",
       "directoryAreas": 25,
+      "rows": 0,
+      "mapPoints": 0,
+      "added": 0
+    },
+    {
+      "country": "Slovenia",
+      "directoryAreas": 15,
       "rows": 0,
       "mapPoints": 0,
       "added": 0
@@ -112,7 +120,7 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 1191,
       "mpIdShare": 0,
-      "harvestedAreas": 815,
+      "harvestedAreas": 829,
       "rowsNow": 1192,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
@@ -292,9 +300,9 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 43,
       "mpIdShare": 0,
-      "harvestedAreas": 0,
+      "harvestedAreas": 15,
       "rowsNow": 43,
-      "reason": "not reached: no International directory page harvested for this country yet"
+      "reason": "below the MP id share threshold; the next batch adds more areas"
     }
   ],
   "appliedBatches": [
