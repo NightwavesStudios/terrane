@@ -13,6 +13,7 @@ import {
   buildSitemap,
   sitemapSummary,
 } from "./scripts/sitemap";
+import { prerenderSite } from "./scripts/prerender";
 
 const appOrigin = process.env.APP_ORIGIN ?? "http://localhost:3001";
 const api = createApp({
@@ -291,6 +292,18 @@ export default defineConfig({
     gzippedCatalogues(),
     mapCellFiles(),
     siteFilesPlugin(),
+    {
+      /* The fixed public pages become real HTML files, so a crawler that does
+         not run JavaScript reads that page's own title instead of the shell
+         fallback. Each file is written from the shell Vite emitted, so a
+         change to index.html reaches every page. */
+      name: "terrane-prerendered-pages",
+      apply: "build",
+      async closeBundle() {
+        const written = await prerenderSite(path.resolve("dist"));
+        console.log(`prerendered pages: ${written.join(", ")}`);
+      },
+    },
     {
       name: "terrane-api",
       configureServer(server) {
