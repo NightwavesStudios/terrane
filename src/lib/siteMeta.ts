@@ -442,12 +442,12 @@ export function fixedPageMeta(path: string, input: FixedRouteMetaInput = {}): Pa
       };
     case "/cycling":
       return {
-        title: "Cycling and riding — Terrane",
+        title: "Mountain biking places — Terrane",
         description: shortText(
           "Mountain biking trails with a stored line, a source and a published status.",
         ),
         path: "/cycling",
-        structuredData: listData("Cycling and riding", "/cycling"),
+        structuredData: listData("Mountain biking places", "/cycling"),
       };
     case "/caving":
       return {
@@ -460,7 +460,7 @@ export function fixedPageMeta(path: string, input: FixedRouteMetaInput = {}): Pa
       };
     case "/water":
       return {
-        title: "Water places — Terrane",
+        title: "Surfing places — Terrane",
         description: shortText(
           `${SURF_BREAK_COUNT} named surf breaks in ${SURF_REGION}, each with a takeoff point and its own source."`,
         ),

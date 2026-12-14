@@ -24,7 +24,7 @@ export default function WaterPage() {
         eyebrow="Places"
         title={
           <>
-            Water places<span className="display-italic">.</span>
+            Surfing places<span className="display-italic">.</span>
           </>
         }
         description={`${SURF_BREAK_COUNT} surf breaks in ${SURF_REGION}.`}

@@ -16,6 +16,7 @@ import {
 } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
+import PlaceGroupNav from "../components/PlaceGroupNav";
 import PageMetaTags from "../components/PageMetaTags";
 import SaveButton from "../components/SaveButton";
 import { fixedPageMeta } from "../lib/siteMeta";
@@ -682,6 +683,12 @@ export default function ExplorePage() {
             aria-label="Map layers"
           >
             <div className="globe-categories__head">
+              {/* The same activity switch the places pages carry, as one
+                  small row at the top of the panel. */}
+              <PlaceGroupNav
+                active={activeCategory?.id === "caving" ? "caving" : "climbing"}
+                compact
+              />
               <div className="globe-categories__heading">
                 <span className="eyebrow">Map layers</span>
                 <span className="globe-categories__summary">

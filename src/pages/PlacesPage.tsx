@@ -73,10 +73,19 @@ export default function PlacesPage() {
   const [discipline, setDiscipline] = useState<SpotDiscipline | "all">("all");
   const requestedDoability =
     params.get("doability") ?? params.get("evidence");
-  /* The Caving group has its own list at /caving. This page keeps climbing,
-     and a caving link here is sent to that list rather than loading the
-     climbing catalogue for nothing. */
-  const group = params.get("group") === "caving" ? "caving" : "climbing";
+  /* Every other group has its own list and its own address. This page keeps
+     climbing, and a link to another group is sent to that list rather than
+     loading the climbing catalogue for nothing. The old group words stay
+     valid, so a link written before the names changed still lands right. */
+  const requestedGroup = params.get("group");
+  const group =
+    requestedGroup === "caving"
+      ? "caving"
+      : requestedGroup === "cycling" || requestedGroup === "biking"
+        ? "biking"
+        : requestedGroup === "water" || requestedGroup === "surfing"
+          ? "water"
+          : "climbing";
   const requestedCountry = params.get("country");
   const [doability, setDoability] = useState<DoabilityFilter>(() =>
     doabilityFromParam(requestedDoability),
@@ -119,7 +128,7 @@ export default function PlacesPage() {
   const accuracy = location ? formatAccuracy(location.accuracyM, units) : "";
 
   useEffect(() => {
-    if (spots || error || group === "caving") return;
+    if (spots || error || group !== "climbing") return;
     let cancelled = false;
     loadClimbingSpots()
       .then((rows) => {
@@ -275,6 +284,12 @@ export default function PlacesPage() {
 
   if (group === "caving") {
     return <Navigate to="/caving" replace />;
+  }
+  if (group === "biking") {
+    return <Navigate to="/cycling" replace />;
+  }
+  if (group === "water") {
+    return <Navigate to="/water" replace />;
   }
 
   return (

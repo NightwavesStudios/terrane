@@ -974,6 +974,27 @@ body {
   white-space: nowrap;
 }
 
+/* The same switch inside the map layers panel: one small row, no label. */
+.place-styles--compact {
+  gap: 5px;
+  margin: 0;
+}
+
+.place-styles--compact .eyebrow {
+  display: none;
+}
+
+.place-styles--compact .type-tab {
+  gap: 5px;
+  padding: 3px 8px;
+  font-size: 8.5px;
+  letter-spacing: 0.05em;
+}
+
+.place-styles--compact .type-tab small {
+  font-size: 8.5px;
+}
+
 .place-status {
   margin: 26px 0 0;
   color: var(--muted);

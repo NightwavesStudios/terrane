@@ -25,7 +25,7 @@ export default function BikingPage() {
         eyebrow="Places"
         title={
           <>
-            Cycling &amp; Riding<span className="display-italic">.</span>
+            Mountain biking places<span className="display-italic">.</span>
           </>
         }
         description={`${TRAIL_COUNT} mountain biking trails.`}
