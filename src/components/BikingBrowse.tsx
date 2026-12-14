@@ -1,0 +1,123 @@
+import { Link, useSearchParams } from "react-router-dom";
+import Icon from "./Icon";
+import {
+  RIDING_CATEGORIES,
+  TRAILS,
+  TRAIL_STATUS_LABELS,
+  difficultyLabel,
+  trailLengthLabel,
+  trailsByArea,
+  type BikingActivity,
+  type BikeTrail,
+} from "../lib/biking";
+
+/**
+ * The Cycling & Riding group: Mountain Biking, Gravel Cycling and Road
+ * Cycling. This piece collects mountain biking only; the other two categories
+ * keep their place on the group and say plainly that they hold no records yet.
+ *
+ * One row is one whole trail. The list groups the trails by the riding area the
+ * source names, and a trail with no stated area sits in its own final group
+ * rather than in a guessed one.
+ */
+
+function categoryFromParam(value: string | null): BikingActivity {
+  const found = RIDING_CATEGORIES.find(
+    (category) => category.id === value || category.id.startsWith(`${value}-`),
+  );
+  return found?.id ?? "mountain-biking";
+}
+
+function rowMeta(trail: BikeTrail): string {
+  return [trail.parentArea ?? "Riding area not published", trail.region].join(" · ");
+}
+
+function TrailRow({ trail }: { trail: BikeTrail }) {
+  return (
+    <Link to={`/cycling/${trail.slug}`} className="list-index__row">
+      <div className="list-index__main">
+        <h2>{trail.name}</h2>
+        <p>{rowMeta(trail)}</p>
+      </div>
+      <div className="list-index__progress">
+        <span className="list-index__meta">{difficultyLabel(trail)}</span>
+        <span className="list-index__meta">{trailLengthLabel(trail)}</span>
+        <span className="list-index__meta">{TRAIL_STATUS_LABELS[trail.status]}</span>
+      </div>
+      <Icon name="arrow" size={18} />
+    </Link>
+  );
+}
+
+export default function BikingBrowse() {
+  const [params, setParams] = useSearchParams();
+  const category = categoryFromParam(params.get("riding"));
+
+  function select(next: BikingActivity) {
+    const updated = new URLSearchParams(params);
+    updated.set("riding", next.replace("mountain-biking", "mountain"));
+    setParams(updated, { replace: true });
+  }
+
+  const listed = TRAILS.filter((trail) => trail.activities.includes(category));
+  const groups = trailsByArea(listed);
+
+  return (
+    <>
+      <div className="place-styles" role="tablist" aria-label="Riding category">
+        {RIDING_CATEGORIES.map((entry) => {
+          const total = TRAILS.filter((trail) =>
+            trail.activities.includes(entry.id),
+          ).length;
+          return (
+            <button
+              key={entry.id}
+              type="button"
+              role="tab"
+              aria-selected={category === entry.id}
+              className={`type-tab${category === entry.id ? " type-tab--active" : ""}`}
+              onClick={() => select(entry.id)}
+            >
+              {entry.label} <small>{total}</small>
+            </button>
+          );
+        })}
+      </div>
+
+      <p className="place-tabs__note">
+        One record is one whole trail. A riding area and a bike park are separate
+        places.
+      </p>
+
+      <div className="results-meta">
+        <span>
+          {listed.length} {listed.length === 1 ? "trail" : "trails"}
+        </span>
+      </div>
+
+      {listed.length ? (
+        groups.map((group, index) => (
+          <section key={group.area} aria-labelledby={`riding-area-${index}`}>
+            <div className="poi-section-head">
+              <h2 id={`riding-area-${index}`}>{group.area}</h2>
+              <span className="poi-badge poi-badge--quiet">
+                {group.trails.length}{" "}
+                {group.trails.length === 1 ? "trail" : "trails"}
+              </span>
+            </div>
+            <div className="list-index place-list">
+              {group.trails.map((trail) => (
+                <TrailRow key={trail.id} trail={trail} />
+              ))}
+            </div>
+          </section>
+        ))
+      ) : (
+        <p className="place-status">
+          No {RIDING_CATEGORIES.find((entry) => entry.id === category)?.label}{" "}
+          record is collected yet. The data model keeps the category open.
+        </p>
+      )}
+    </>
+  );
+}

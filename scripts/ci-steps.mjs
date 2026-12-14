@@ -50,6 +50,10 @@ export const CI_STEPS = [
     run: "npm run validate:caving",
   },
   {
+    name: "Validate the mountain biking catalogue",
+    run: "npm run validate:biking",
+  },
+  {
     name: "Check the climbing spot counts",
     run: "node scripts/climbing/check-spot-counts.mjs",
   },
@@ -74,8 +78,8 @@ export const CI_STEPS = [
     run: `node -e "const fs=require('node:fs');const files=['dist/index.html','dist/sitemap.xml','dist/robots.txt','dist-worker/index.js'];const missing=files.filter((file)=>!fs.existsSync(file)||fs.statSync(file).size===0);if(missing.length){console.error('Missing build output: '+missing.join(', '));process.exit(1);}console.log('Build output present: '+files.join(', '));"`,
   },
   {
-    name: "Confirm the sitemap lists climbing only",
-    run: `node -e "const fs=require('node:fs');const xml=fs.readFileSync('dist/sitemap.xml','utf8');const retired=['/caves/','/activities/','/trails/','/peaks/','/summits','/areas/','/catalogue'].filter((part)=>xml.includes(part));if(retired.length){console.error('Retired section in the sitemap: '+retired.join(', '));process.exit(1);}const missing=['/climbing','/places','/ferrata/','/alpine/'].filter((part)=>!xml.includes(part));if(missing.length){console.error('The sitemap is missing '+missing.join(', '));process.exit(1);}console.log('Sitemap scope: climbing places, via ferrata and alpine objectives.');"`,
+    name: "Confirm the sitemap lists the published sections",
+    run: `node -e "const fs=require('node:fs');const xml=fs.readFileSync('dist/sitemap.xml','utf8');const retired=['/caves/','/activities/','/trails/','/peaks/','/summits','/areas/','/catalogue'].filter((part)=>xml.includes(part));if(retired.length){console.error('Retired section in the sitemap: '+retired.join(', '));process.exit(1);}const missing=['/climbing','/places','/ferrata/','/alpine/','/cycling/'].filter((part)=>!xml.includes(part));if(missing.length){console.error('The sitemap is missing '+missing.join(', '));process.exit(1);}console.log('Sitemap scope: climbing places, via ferrata, alpine objectives and mountain biking trails.');"`,
   },
 ];
 

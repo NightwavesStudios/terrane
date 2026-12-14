@@ -1,6 +1,7 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import AppShell from "./components/AppShell";
 import AlpineDetailPage from "./pages/AlpineDetailPage";
+import BikingPage from "./pages/BikingPage";
 import CaveDetailPage from "./pages/CaveDetailPage";
 import CavingPage from "./pages/CavingPage";
 import DataPage from "./pages/DataPage";
@@ -13,6 +14,7 @@ import PlacesPage from "./pages/PlacesPage";
 import SavedPage from "./pages/SavedPage";
 import SettingsPage from "./pages/SettingsPage";
 import SignInPage from "./pages/SignInPage";
+import TrailDetailPage from "./pages/TrailDetailPage";
 import { LocationProvider } from "./state/LocationContext";
 import { RecordProvider } from "./state/RecordContext";
 
@@ -33,6 +35,10 @@ export function AppRoutes() {
                 and its visits live on that page. */}
             <Route path="caving" element={<CavingPage />} />
             <Route path="caving/:slug" element={<CaveDetailPage />} />
+            {/* Cycling & Riding sits beside caving. One record is one whole
+                trail; the riding areas keep their own records. */}
+            <Route path="cycling" element={<BikingPage />} />
+            <Route path="cycling/:slug" element={<TrailDetailPage />} />
             {/* The summit layer, its ranges and the old catalogue page are
                 retired. Every peak URL lands on the climbing places, which are
                 the catalogue that remains. */}

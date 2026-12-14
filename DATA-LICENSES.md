@@ -25,6 +25,10 @@ sources are the climbing, via ferrata and alpine sources listed below.
 | [SAT Trentino](https://www.sat.tn.it/sentieri/catasto/) | Trentino vie ferrate | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | © Società degli Alpinisti Tridentini (SAT) | Attribution; share-alike for a derived database. |
 | [Wikidata](https://www.wikidata.org/) | Alpine objectives, first-ascent statements and climbing identity | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Wikidata contributors (courtesy) | No legal requirement; attribution is good practice. |
 | [Wikimedia Commons](https://commons.wikimedia.org/) | Climbing photographs | Per file (CC BY, CC BY-SA, CC0 or public domain) | The photographer named on the file page | Credit and licence link on every image; the file page is linked. No image is copied into the repository. |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) via [Geofabrik](https://download.geofabrik.de/) | Mountain biking trails (name, line, difficulty, surface) | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | © OpenStreetMap contributors | Attribution; share-alike for the derived biking database. Every trail keeps its OSM line. |
+| [BLM](https://www.blm.gov/) Moab Field Office | Mountain biking permission and area status, Moab | US Government work | Bureau of Land Management | Public domain; attribution kept. |
+| [Utah State Parks](https://stateparks.utah.gov/) | Dead Horse Point mountain biking trails | US Government work | Utah State Parks | Public domain; attribution kept. |
+| [US Forest Service](https://www.fs.usda.gov/) Manti-La Sal | La Sal Mountains assessment | US Government work | U.S. Forest Service | Public domain; no La Sal trail publishes yet. |
 
 The basemap is [OpenFreeMap](https://openfreemap.org/) vector tiles from
 OpenStreetMap data, with [Mapterhorn](https://mapterhorn.com/) terrain. The map
@@ -39,6 +43,8 @@ ODbL and the tile provider require.
 | [Camptocamp.org](https://www.camptocamp.org/) | Extracting a substantial part of its topoguide or topographic database for reuse needs prior permission from the association. Link target only. |
 | [American Alpine Club / American Alpine Journal](https://publications.americanalpineclub.org/) | Copyrighted articles and route descriptions. Link target only; no bulk text is copied. |
 | Mountain Project, theCrag, 27 Crags | No authorized bulk access. A Mountain Project id is stored only when OpenBeta publishes one. |
+| [MTB Project](https://www.mtbproject.com/) | The Terms of Use (revised 4 August 2023) grant personal, non-commercial use only, and section 8(g) forbids crawlers, scrapers and any substantial download or reproduction of the service. Discovery reference and link target only. No record, length, rating or description is imported until onXmaps grants a written licence. |
+| [Trailforks](https://www.trailforks.com/) | Supplemental reference only. No bulk import and no republication; nothing from it is stored or published. |
 
 These are recorded here so a later contributor does not add them by accident. A
 licence that forbids redistribution is a hard stop, not a preference.

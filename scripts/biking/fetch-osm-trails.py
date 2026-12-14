@@ -1,0 +1,486 @@
+#!/usr/bin/env python3
+"""Collect mountain-biking trail candidates from an OpenStreetMap extract.
+
+This is the collector, not the publisher. It reads a Geofabrik `.osm.pbf`
+extract offline, keeps the OSM ways that a mountain-bike map needs, joins the
+segments of one named trail into one line, and writes two committed files for
+review:
+
+  - `data/biking/records/<region>.json` — one entry per whole trail, plus the
+    riding areas that own them;
+  - `data/biking/geometry/<region>.json` — the compact line of each trail.
+
+The catalogue itself is built from those files by
+`scripts/biking/build-biking.mjs`.
+
+One trail is one record. A trail split across several OSM ways is joined here,
+so the record is the whole trail, never one segment. A riding area and a bike
+park are separate records; this collector does not make them from a trail way.
+
+The curation file (`data/biking/curation/<region>.json`) is the part a person
+reviews. It names the riding areas that have an official page, the evidence for
+each area's status, and the small overrides where a manager names a trail that
+OSM does not put in a system. A trail whose area is not in the curation file is
+not published, and the reason is written into `withheld`.
+
+Rules applied here:
+
+  - a way must carry a mountain-bike signal: `mtb:scale`, `mtb:scale:imba`,
+    `mtb:type`, or membership of a `route=mtb` relation;
+  - a way closed to bicycles (`access=no/private`, `bicycle=no/private`) is
+    dropped;
+  - only ways with a name become a trail record, because an unnamed line has no
+    identity a reader can search for;
+  - the riding area is the OSM `network` value, or a curated override that an
+    official page supports. A `route=mtb` relation is a ride, not an area, so it
+    never becomes the parent;
+  - a joined trail must have at least two points and at least 0.35 km of line;
+  - a trail longer than 60 km is not published as a trail: it is more likely a
+    whole route or a data error. It is listed in `rejected` for review.
+
+Nothing is guessed. A field the extract does not state is left null, and the
+difficulty keeps the exact `mtb:scale` value OSM gives.
+
+Usage:
+  python3 scripts/biking/fetch-osm-trails.py \
+      --pbf .cache/biking/utah.osm.pbf \
+      --region-id moab-utah \
+      --region "Moab, Utah" \
+      --bbox 38.30,-110.05,38.85,-109.20
+"""
+import argparse
+import json
+import math
+import re
+import unicodedata
+from collections import defaultdict
+from datetime import date
+from pathlib import Path
+
+import osmium
+
+MTB_HIGHWAYS = {"path", "track", "cycleway", "bridleway"}
+CLOSED = {"no", "private", "customers", "permit"}
+MIN_LENGTH_KM = 0.35
+MAX_LENGTH_KM = 60.0
+EARTH_RADIUS_KM = 6371.0088
+
+
+def norm(value):
+    text = unicodedata.normalize("NFKD", str(value or ""))
+    text = re.sub(r"[\u0300-\u036f]", "", text).lower()
+    return re.sub(r"[^a-z0-9]+", " ", text).strip()
+
+
+def name_key(value):
+    """The name without the words that only say 'this is a trail'."""
+    key = norm(value)
+    changed = True
+    while changed:
+        changed = False
+        for suffix in (" trail", " singletrack", " single track", " bike trail"):
+            if key.endswith(suffix):
+                key = key[: -len(suffix)]
+                changed = True
+    return key
+
+
+def slugify(value):
+    return norm(value).replace(" ", "-")
+
+
+def haversine(a, b):
+    lon1, lat1 = a
+    lon2, lat2 = b
+    dlat = math.radians(lat2 - lat1)
+    dlon = math.radians(lon2 - lon1)
+    h = (
+        math.sin(dlat / 2) ** 2
+        + math.cos(math.radians(lat1)) * math.cos(math.radians(lat2)) * math.sin(dlon / 2) ** 2
+    )
+    return 2 * EARTH_RADIUS_KM * math.asin(min(1.0, math.sqrt(h)))
+
+
+def line_length(points):
+    return sum(haversine(points[i], points[i + 1]) for i in range(len(points) - 1))
+
+
+def mtb_signal(tags):
+    return bool(tags.get("mtb:scale") or tags.get("mtb:scale:imba") or tags.get("mtb:type"))
+
+
+def closed_to_bikes(tags):
+    return (
+        tags.get("access") in CLOSED
+        or tags.get("bicycle") in CLOSED
+        or tags.get("mtb") in CLOSED
+    )
+
+
+class RelationIndex(osmium.SimpleHandler):
+    """Pass 0: every `route=mtb` relation, so a way can list the rides it is on."""
+
+    def __init__(self):
+        super().__init__()
+        self.relations = {}
+
+    def relation(self, r):
+        tags = {tag.k: tag.v for tag in r.tags}
+        if tags.get("route") != "mtb" or not tags.get("name"):
+            return
+        members = [m.ref for m in r.members if m.type == "w"]
+        self.relations[r.id] = {"name": tags["name"], "members": members}
+
+
+class Collector(osmium.SimpleHandler):
+    """Pass 1: the candidate ways."""
+
+    def __init__(self):
+        super().__init__()
+        self.ways = {}
+        self.wanted_nodes = set()
+        self.relation_members = set()
+
+    def way(self, w):
+        tags = {tag.k: tag.v for tag in w.tags}
+        if tags.get("highway") not in MTB_HIGHWAYS:
+            return
+        if not tags.get("name"):
+            return
+        if closed_to_bikes(tags):
+            return
+        if not mtb_signal(tags) and w.id not in self.relation_members:
+            return
+        refs = [node.ref for node in w.nodes]
+        if len(refs) < 2:
+            return
+        self.ways[w.id] = {"refs": refs, "tags": tags}
+        self.wanted_nodes.update(refs)
+
+
+class NodeIndex(osmium.SimpleHandler):
+    """Pass 2: the coordinates of the nodes the candidate ways use."""
+
+    def __init__(self, wanted):
+        super().__init__()
+        self.wanted = wanted
+        self.locations = {}
+
+    def node(self, n):
+        if n.id in self.wanted:
+            self.locations[n.id] = (round(n.location.lon, 5), round(n.location.lat, 5))
+
+
+def stitch(segments):
+    """Join way segments that share an end point into one ordered line."""
+    remaining = [list(seg) for seg in segments]
+    chains = []
+    while remaining:
+        chain = remaining.pop(0)
+        changed = True
+        while changed:
+            changed = False
+            for index, seg in enumerate(remaining):
+                if chain[-1] == seg[0]:
+                    chain.extend(seg[1:])
+                elif chain[-1] == seg[-1]:
+                    chain.extend(reversed(seg[:-1]))
+                elif chain[0] == seg[-1]:
+                    chain = seg[:-1] + chain
+                elif chain[0] == seg[0]:
+                    chain = list(reversed(seg[1:])) + chain
+                else:
+                    continue
+                remaining.pop(index)
+                changed = True
+                break
+        chains.append(chain)
+    return chains
+
+
+def trail_type_word(highway):
+    return {
+        "path": "Singletrack",
+        "track": "Track",
+        "cycleway": "Cycleway",
+        "bridleway": "Bridleway",
+    }.get(highway, highway or "Trail")
+
+
+def summary_for(kind, area, difficulty, length):
+    rating = "difficulty not published"
+    if difficulty:
+        system = "IMBA" if difficulty["system"].endswith("imba") else "MTB scale"
+        rating = f"{system} {difficulty['value']}"
+    return f"{kind} in {area}, {rating}, {length:.1f} km."
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--pbf", required=True)
+    parser.add_argument("--region-id", required=True)
+    parser.add_argument("--region", required=True)
+    parser.add_argument("--country", default="United States")
+    parser.add_argument("--bbox", required=True, help="south,west,north,east")
+    parser.add_argument("--curation", default=None, help="curated riding areas and overrides")
+    parser.add_argument("--sources", default="data/biking/sources.json")
+    parser.add_argument("--records", default=None)
+    parser.add_argument("--geometry", default=None)
+    args = parser.parse_args()
+
+    south, west, north, east = (float(value) for value in args.bbox.split(","))
+    records_file = Path(args.records or f"data/biking/records/{args.region_id}.json")
+    geometry_file = Path(args.geometry or f"data/biking/geometry/{args.region_id}.json")
+    curation_file = Path(args.curation or f"data/biking/curation/{args.region_id}.json")
+
+    sources = json.loads(Path(args.sources).read_text(encoding="utf-8"))
+    curation = json.loads(curation_file.read_text(encoding="utf-8")) if curation_file.exists() else {}
+    area_by_name = curation.get("areas", {})
+    overrides = curation.get("parentOverrides", {})
+    exclude_areas = curation.get("excludeAreas", {})
+    exclude_pattern = re.compile(curation.get("excludeNamePattern", r"$^"), re.IGNORECASE)
+
+    relation_index = RelationIndex()
+    relation_index.apply_file(args.pbf)
+    relations = relation_index.relations
+    collector = Collector()
+    collector.relation_members = {way for rel in relations.values() for way in rel["members"]}
+    collector.apply_file(args.pbf)
+
+    index = NodeIndex(collector.wanted_nodes)
+    index.apply_file(args.pbf)
+
+    by_key = defaultdict(list)
+    meta = defaultdict(
+        lambda: {
+            "names": set(),
+            "scales": [],
+            "imba": [],
+            "highways": set(),
+            "surfaces": set(),
+            "oneways": set(),
+            "routes": set(),
+        }
+    )
+    for way_id, way in collector.ways.items():
+        try:
+            points = [index.locations[ref] for ref in way["refs"]]
+        except KeyError:
+            continue
+        if not points:
+            continue
+        lon, lat = points[0]
+        if not (south <= lat <= north and west <= lon <= east):
+            continue
+        tags = way["tags"]
+        name = tags["name"].strip()
+        routes = sorted(
+            {
+                relations[rel_id]["name"]
+                for rel_id, rel in relations.items()
+                if way_id in rel["members"]
+            }
+        )
+        # The trail system is the OSM `network` value when the way states one.
+        # A route relation is a ride, not an area, so it never becomes the
+        # parent: the routes stay listed beside the record instead.
+        network = (tags.get("network") or "").strip()
+        parent = overrides.get(name, network) or None
+        by_key[(name_key(name), norm(parent))].append(
+            {"name": name, "parent": parent, "points": points, "routes": routes, "tags": tags}
+        )
+        entry = meta[(name_key(name), norm(parent))]
+        entry["names"].add(name)
+        if tags.get("mtb:scale"):
+            entry["scales"].append(tags["mtb:scale"])
+        if tags.get("mtb:scale:imba"):
+            entry["imba"].append(tags["mtb:scale:imba"])
+        entry["highways"].add(tags.get("highway"))
+        if tags.get("surface"):
+            entry["surfaces"].add(tags["surface"])
+        if tags.get("oneway"):
+            entry["oneways"].add(tags["oneway"])
+        entry["routes"].update(routes)
+
+    candidates = []
+    rejected = []
+    for key, ways in sorted(by_key.items()):
+        info = meta[key]
+        name = sorted(info["names"], key=len)[0]
+        parent = ways[0]["parent"]
+        chains = stitch([way["points"] for way in ways])
+        chains.sort(key=line_length, reverse=True)
+        line = chains[0]
+        measured = line_length(line)
+        length = round(measured, 2)
+        base = {"name": name, "parent": parent, "lengthKm": length}
+        if parent in exclude_areas:
+            rejected.append({**base, "reason": exclude_areas[parent]})
+            continue
+        if exclude_pattern.search(name):
+            rejected.append({**base, "reason": "name says road or motor route"})
+            continue
+        if len(line) < 2 or measured < MIN_LENGTH_KM or measured > MAX_LENGTH_KM:
+            rejected.append({**base, "reason": "length"})
+            continue
+        if parent not in area_by_name:
+            rejected.append({**base, "reason": "no verified riding area"})
+            continue
+
+        scales = sorted(info["scales"])
+        difficulty = None
+        if scales:
+            difficulty = {
+                "system": "mtb:scale",
+                "value": max(set(scales), key=scales.count),
+                "values": sorted(set(scales)),
+            }
+        elif info["imba"]:
+            imba = sorted(info["imba"])
+            difficulty = {
+                "system": "mtb:scale:imba",
+                "value": max(set(imba), key=imba.count),
+                "values": sorted(set(imba)),
+            }
+        oneways = sorted(info["oneways"])
+        direction = None
+        if oneways:
+            direction = "one-way" if "yes" in oneways or "-1" in oneways else "two-way"
+
+        highway = sorted(info["highways"])[0]
+        area = area_by_name[parent]
+        if area["source"] not in sources:
+            raise SystemExit(f"curation: area source {area['source']} is not in {args.sources}")
+        kind_word = trail_type_word(highway)
+
+        candidates.append(
+            {
+                "id": f"{args.region_id}-{slugify(name)}",
+                "slug": slugify(name),
+                "name": name,
+                "kind": "trail",
+                "activities": ["mountain-biking"],
+                "parentArea": parent,
+                "parentAreaId": area["id"],
+                "routes": ways[0]["routes"],
+                "trailType": highway,
+                "difficulty": difficulty,
+                "lengthKm": length,
+                "ascentM": None,
+                "descentM": None,
+                "surface": sorted(info["surfaces"])[0] if info["surfaces"] else None,
+                "direction": direction,
+                "status": area["status"],
+                "statusBasis": area["statusBasis"],
+                "accessNote": area["accessNote"],
+                "summary": summary_for(kind_word, parent, difficulty, length),
+                "accessSourceId": area["source"],
+                "line": line,
+            }
+        )
+
+    # One name, one trail. A name mapped twice (once inside a system and once
+    # outside it) keeps the longer line and the other way is recorded.
+    best = {}
+    for trail in candidates:
+        key = name_key(trail["name"])
+        current = best.get(key)
+        if current is None or trail["lengthKm"] > current["lengthKm"]:
+            if current is not None:
+                rejected.append(
+                    {
+                        "name": current["name"],
+                        "parent": current["parentArea"],
+                        "lengthKm": current["lengthKm"],
+                        "reason": f"same name as {trail['parentArea']}",
+                    }
+                )
+            best[key] = trail
+        else:
+            rejected.append(
+                {
+                    "name": trail["name"],
+                    "parent": trail["parentArea"],
+                    "lengthKm": trail["lengthKm"],
+                    "reason": f"same name as {current['parentArea']}",
+                }
+            )
+
+    trails = sorted(best.values(), key=lambda trail: trail["name"])
+    geometry = {}
+    for trail in trails:
+        geometry[trail["id"]] = trail.pop("line")
+
+    areas = []
+    for name, area in sorted(area_by_name.items()):
+        count = sum(1 for trail in trails if trail["parentArea"] == name)
+        if not count:
+            continue
+        source = sources[area["source"]]
+        areas.append(
+            {
+                "id": area["id"],
+                "slug": area["id"],
+                "name": name,
+                "kind": area.get("kind", "riding-area"),
+                "activities": ["mountain-biking"],
+                "status": area["status"],
+                "statusBasis": area["statusBasis"],
+                "trails": count,
+                "source": {
+                    "name": source["name"],
+                    "url": source["url"],
+                    "tier": source["tier"],
+                    "licence": source["licence"],
+                    "retrieved": source["retrieved"],
+                },
+            }
+        )
+
+    generated = date.today().isoformat()
+    osm = sources["osm"]
+    worksheet = {
+        "regionId": args.region_id,
+        "region": args.region,
+        "country": args.country,
+        "generated": generated,
+        "bbox": [south, west, north, east],
+        "method": curation.get("method", "OpenStreetMap ways grouped by name."),
+        "source": {
+            "id": "osm",
+            "name": osm["name"],
+            "url": osm["url"],
+            "licence": osm["licence"],
+            "tier": osm["tier"],
+            "retrieved": generated,
+        },
+        "areas": areas,
+        "trails": trails,
+        "rejected": sorted(rejected, key=lambda row: row["name"]),
+    }
+    records_file.parent.mkdir(parents=True, exist_ok=True)
+    geometry_file.parent.mkdir(parents=True, exist_ok=True)
+    records_file.write_text(json.dumps(worksheet, indent=1) + "\n", encoding="utf-8")
+    geometry_file.write_text(
+        json.dumps(
+            {
+                "regionId": args.region_id,
+                "generated": generated,
+                "precision": 5,
+                "note": (
+                    "One line per trail id. Coordinates are [lon, lat] at 5 decimals, joined "
+                    "from the OSM ways of that named trail."
+                ),
+                "lines": {trail["id"]: geometry[trail["id"]] for trail in trails},
+            },
+            separators=(",", ":"),
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    print(f"{len(trails)} trails, {len(rejected)} rejected, {len(collector.ways)} candidate ways")
+    print("areas:", ", ".join(f"{area['name']} ({area['trails']})" for area in areas))
+
+
+if __name__ == "__main__":
+    main()

@@ -36,6 +36,7 @@ export const FIXED_PATHS = [
   "/places",
   "/climbing",
   "/caving",
+  "/cycling",
   "/about/data",
 ] as const;
 
@@ -104,6 +105,7 @@ export interface SitemapCounts {
   ferrata: number;
   alpine: number;
   caving: number;
+  biking: number;
   total: number;
 }
 
@@ -127,6 +129,18 @@ async function cavingPaths(): Promise<string[]> {
     .map((cave) => `/caving/${cave.slug}`);
 }
 
+/**
+ * Trail URLs: every published mountain-biking trail, one page per whole trail.
+ * A withheld trail has no page and stays out of the sitemap.
+ */
+async function bikingPaths(): Promise<string[]> {
+  const file = path.join(ROOT, "data", "biking", "trails.json");
+  const catalog = JSON.parse(await readFile(file, "utf8")) as {
+    trails?: { slug: string }[];
+  };
+  return (catalog.trails ?? []).map((trail) => `/cycling/${trail.slug}`);
+}
+
 /** Every public URL, grouped so a caller can report the shape of the file. */
 export async function buildSitemap(): Promise<{
   xml: string;
@@ -139,6 +153,7 @@ export async function buildSitemap(): Promise<{
     ferrata: await ferrataPaths(),
     alpine: await alpinePaths(),
     caving: await cavingPaths(),
+    biking: await bikingPaths(),
   };
 
   const paths = [
@@ -151,6 +166,7 @@ export async function buildSitemap(): Promise<{
     ferrata: groups.ferrata.length,
     alpine: groups.alpine.length,
     caving: groups.caving.length,
+    biking: groups.biking.length,
     total: paths.length,
   };
 
@@ -185,5 +201,6 @@ export function sitemapSummary(counts: SitemapCounts): string {
     `${counts.ferrata} ferrata routes`,
     `${counts.alpine} alpine objectives`,
     `${counts.caving} caves`,
+    `${counts.biking} mountain biking trails`,
   ].join(" · ");
 }

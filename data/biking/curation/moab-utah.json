@@ -1,0 +1,77 @@
+{
+ "regionId": "moab-utah",
+ "note": "The reviewed part of the Moab worksheet. An area is listed only when an official land-manager page states that mountain biking is an activity there. A trail whose area is not listed here is withheld.",
+ "method": "OpenStreetMap Utah extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. The riding area is the OSM network tag, or a reviewed override where the manager names the trail. Access status comes from the listed official page for each area.",
+ "areas": {
+  "Moab Brand Trails": {
+   "id": "moab-brand-trails",
+   "status": "open",
+   "statusBasis": "BLM lists biking at the Bar M (Moab Brands) trail system and describes 31 miles of marked trail.",
+   "accessNote": "Free to ride. Several marked loops start from one trailhead north of Moab.",
+   "source": "blm-moab-brands"
+  },
+  "Klondike Bluffs": {
+   "id": "klondike-bluffs",
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking at Klondike Bluffs and describes a signed system in two sections.",
+   "accessNote": "Two signed sections, north and south. Check the BLM page for conditions before you drive out.",
+   "source": "blm-klondike"
+  },
+  "Klonzo": {
+   "id": "klonzo",
+   "status": "open",
+   "statusBasis": "BLM lists Klonzo as a signed intermediate trail system of 24 miles.",
+   "accessNote": "Signed to ride counter-clockwise. Shared with hikers.",
+   "source": "blm-klonzo"
+  },
+  "Amasa Back": {
+   "id": "amasa-back",
+   "status": "open",
+   "statusBasis": "BLM states the Amasa Back area holds six mountain bike trails, five of them non-motorized singletrack.",
+   "accessNote": "Captain Ahab is one-way downhill; riders climb the Amasa Back 4x4 route.",
+   "source": "blm-amasa-back"
+  },
+  "Mag 7": {
+   "id": "mag-7",
+   "status": "open",
+   "statusBasis": "BLM describes the Mag 7 system as about 45 miles of marked trail, most of it singletrack.",
+   "accessNote": "No fee. Several one-way descents finish in Moab.",
+   "source": "blm-mag7"
+  },
+  "Navajo Rocks": {
+   "id": "navajo-rocks",
+   "status": "open",
+   "statusBasis": "BLM describes Navajo Rocks as an 18 mile mountain bike singletrack trail.",
+   "accessNote": "Signed loops off Highway 313. Shared with hikers.",
+   "source": "blm-navajo-rocks"
+  },
+  "Sand Flats Recreation Area": {
+   "id": "sand-flats-recreation-area",
+   "status": "open",
+   "statusBasis": "BLM names Slickrock and Porcupine Rim as bike trails in Sand Flats Recreation Area.",
+   "accessNote": "Sand Flats charges a day-use fee. Slickrock is shared with motorcycles.",
+   "source": "blm-sand-flats"
+  },
+  "Horsethief": {
+   "id": "horsethief",
+   "status": "open",
+   "statusBasis": "BLM states the Horsethief area has many mountain bike trails.",
+   "accessNote": "Trails are shared with 4WD traffic and hikers. Check the BLM page for closures.",
+   "source": "blm-horsethief"
+  },
+  "Dead Horse Point": {
+   "id": "dead-horse-point",
+   "status": "open",
+   "statusBasis": "Utah State Parks states the mixed use trails are open to mountain bikers and hikers alike.",
+   "accessNote": "State park entry fee. Trails are shared with hikers and are not built for bikes.",
+   "source": "utah-dead-horse"
+  }
+ },
+ "parentOverrides": {
+  "Porcupine Rim Single Track": "Sand Flats Recreation Area"
+ },
+ "excludeAreas": {
+  "La Sal Mountains": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+ },
+ "excludeNamePattern": "\\b(road|route|4x4|4wd|jeep|atv|ohv)\\b"
+}
