@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-14",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 54426,
-    "mapPointsBefore": 10573,
-    "mapPointsAfter": 10555,
-    "drawnBefore": 10573,
-    "drawnAfter": 10555,
-    "sectionsBefore": 43420,
-    "sectionsAfter": 43438,
-    "regions": 433,
+    "publishedRows": 54455,
+    "mapPointsBefore": 10583,
+    "mapPointsAfter": 10568,
+    "drawnBefore": 10583,
+    "drawnAfter": 10568,
+    "sectionsBefore": 43438,
+    "sectionsAfter": 43453,
+    "regions": 434,
     "familiesChanged": 3,
-    "movedToSection": 18,
+    "movedToSection": 15,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 5,
-    "distinctCoordinateSections": 13
+    "exactCoordinateSiblings": 1,
+    "distinctCoordinateSections": 14
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,152 +43,131 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "107317631",
-      "name": "Gastlosen",
-      "beforeMapPoints": 9,
+      "key": "124117936",
+      "name": "Le Chaney",
+      "beforeMapPoints": 12,
       "afterMapPoints": 1,
-      "changedRows": 8
+      "changedRows": 11
     },
     {
-      "key": "121884420",
-      "name": "Kandersteg",
-      "beforeMapPoints": 9,
+      "key": "124144414",
+      "name": "Falaise Principale",
+      "beforeMapPoints": 4,
       "afterMapPoints": 1,
-      "changedRows": 8
+      "changedRows": 3
     },
     {
-      "key": "107408978",
-      "name": "Balsthal",
-      "beforeMapPoints": 3,
+      "key": "107660417",
+      "name": "Leysin",
+      "beforeMapPoints": 2,
       "afterMapPoints": 1,
-      "changedRows": 2
+      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "Bire",
-      "key": "200438052",
-      "cragKey": "121884420",
-      "cragName": "Kandersteg",
+      "name": "Bonheur",
+      "key": "200915967",
+      "cragKey": "124117936",
+      "cragName": "Le Chaney",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Blausee",
-      "key": "202448867",
-      "cragKey": "121884420",
-      "cragName": "Kandersteg",
+      "name": "Bout du monde",
+      "key": "125302105",
+      "cragKey": "124117936",
+      "cragName": "Le Chaney",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Breitwangflue",
-      "key": "202411494",
-      "cragKey": "121884420",
-      "cragName": "Kandersteg",
+      "name": "Cadeau",
+      "key": "125106000",
+      "cragKey": "124117936",
+      "cragName": "Le Chaney",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Brückenwand",
-      "key": "107360538",
-      "cragKey": "107408978",
-      "cragName": "Balsthal",
+      "name": "K. Échelle à poules",
+      "key": "124118265",
+      "cragKey": "124117936",
+      "cragName": "Le Chaney",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Dünneflue",
-      "key": "203174340",
-      "cragKey": "107317631",
-      "cragName": "Gastlosen",
+      "name": "La retraite du vieux",
+      "key": "124661222",
+      "cragKey": "124117936",
+      "cragName": "Le Chaney",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Le Dièdre",
+      "key": "124170634",
+      "cragKey": "124144414",
+      "cragName": "Falaise Principale",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Gastlosen North Face",
-      "key": "126700295",
-      "cragKey": "107317631",
-      "cragName": "Gastlosen",
+      "name": "Le Pilier",
+      "key": "124170626",
+      "cragKey": "124144414",
+      "cragName": "Falaise Principale",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Gastlosen South Face",
-      "key": "126700302",
-      "cragKey": "107317631",
-      "cragName": "Gastlosen",
+      "name": "Les bruyère",
+      "key": "200961625",
+      "cragKey": "124117936",
+      "cragName": "Le Chaney",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Grossturm",
-      "key": "203173893",
-      "cragKey": "107317631",
-      "cragName": "Gastlosen",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Klus",
-      "key": "107408965",
-      "cragKey": "107408978",
-      "cragName": "Balsthal",
+      "name": "Les guêpes - Cima ovest",
+      "key": "200924237",
+      "cragKey": "124144414",
+      "cragName": "Falaise Principale",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Jumelle",
-      "key": "204028253",
-      "cragKey": "107317631",
-      "cragName": "Gastlosen",
+      "name": "Papy",
+      "key": "124118019",
+      "cragKey": "124117936",
+      "cragName": "Le Chaney",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Le mur jaune",
-      "key": "203174158",
-      "cragKey": "107317631",
-      "cragName": "Gastlosen",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Lochgrat",
-      "key": "203174209",
-      "cragKey": "107317631",
-      "cragName": "Gastlosen",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Oeschiwald",
-      "key": "121884478",
-      "cragKey": "121884420",
-      "cragName": "Kandersteg",
+      "name": "Pros de la montagne",
+      "key": "126402415",
+      "cragKey": "124117936",
+      "cragName": "Le Chaney",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Rüdigenspitze",
-      "key": "203174325",
-      "cragKey": "107317631",
-      "cragName": "Gastlosen",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Secteur Ice Festival",
-      "key": "202443318",
-      "cragKey": "121884420",
-      "cragName": "Kandersteg",
+      "name": "Roc au Dahu",
+      "key": "125077511",
+      "cragKey": "124117936",
+      "cragName": "Le Chaney",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Staubach",
-      "key": "202391323",
-      "cragKey": "121884420",
-      "cragName": "Kandersteg",
+      "name": "Roc au Yéti",
+      "key": "125077841",
+      "cragKey": "124117936",
+      "cragName": "Le Chaney",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Ueschenen",
-      "key": "107465644",
-      "cragKey": "121884420",
-      "cragName": "Kandersteg",
+      "name": "Roc aux chamois",
+      "key": "125411102",
+      "cragKey": "124117936",
+      "cragName": "Le Chaney",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Winteregg",
-      "key": "200432666",
-      "cragKey": "121884420",
-      "cragName": "Kandersteg",
+      "name": "Tour de Mayen",
+      "key": "107660423",
+      "cragKey": "107660417",
+      "cragName": "Leysin",
       "exactCoordinateSibling": false
     }
   ],
