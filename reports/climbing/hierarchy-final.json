@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-14",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 54368,
-    "mapPointsBefore": 10520,
-    "mapPointsAfter": 10525,
-    "drawnBefore": 10520,
-    "drawnAfter": 10525,
-    "sectionsBefore": 43424,
-    "sectionsAfter": 43419,
-    "regions": 424,
-    "familiesChanged": 10,
-    "movedToSection": 3,
-    "gainedPoint": 8,
+    "publishedRows": 54396,
+    "mapPointsBefore": 10546,
+    "mapPointsAfter": 10545,
+    "drawnBefore": 10546,
+    "drawnAfter": 10545,
+    "sectionsBefore": 43419,
+    "sectionsAfter": 43420,
+    "regions": 431,
+    "familiesChanged": 1,
+    "movedToSection": 1,
+    "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 3
+    "distinctCoordinateSections": 1
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,139 +43,21 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "203000538",
-      "name": "Planina pod Golico",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "204243881",
-      "name": "Blažčeva Skala",
+      "key": "203924627",
+      "name": "Kamniška Bistrica",
       "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "107763585",
-      "name": "Haselstaudener Wände",
-      "beforeMapPoints": 0,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "107184459",
-      "name": "Hintere Stadelhofener Wände",
-      "beforeMapPoints": 0,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "107247933",
-      "name": "Kleiner Mönch",
-      "beforeMapPoints": 0,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "113198726",
-      "name": "Lustige Wand",
-      "beforeMapPoints": 0,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "107247930",
-      "name": "Nonne",
-      "beforeMapPoints": 0,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "107587556",
-      "name": "Saufels",
-      "beforeMapPoints": 0,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "113353887",
-      "name": "Vordere Stadelhofener Wände",
-      "beforeMapPoints": 0,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "107661357",
-      "name": "Wolfsberger Grotte",
-      "beforeMapPoints": 0,
       "afterMapPoints": 1,
       "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "Glavna stena",
-      "key": "203000542",
-      "cragKey": "203000538",
-      "cragName": "Planina pod Golico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Granšica Center",
-      "key": "204244281",
-      "cragKey": "204243881",
-      "cragName": "Blažčeva Skala",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Previs",
-      "key": "203000548",
-      "cragKey": "203000538",
-      "cragName": "Planina pod Golico",
+      "name": "Sivnica",
+      "key": "203924780",
+      "cragKey": "203924627",
+      "cragName": "Kamniška Bistrica",
       "exactCoordinateSibling": false
     }
   ],
-  "gained": [
-    {
-      "name": "Haselstaudener Wände",
-      "key": "107763585",
-      "sections": 2
-    },
-    {
-      "name": "Hintere Stadelhofener Wände",
-      "key": "107184459",
-      "sections": 3
-    },
-    {
-      "name": "Kleiner Mönch",
-      "key": "107247933",
-      "sections": 0
-    },
-    {
-      "name": "Lustige Wand",
-      "key": "113198726",
-      "sections": 0
-    },
-    {
-      "name": "Nonne",
-      "key": "107247930",
-      "sections": 0
-    },
-    {
-      "name": "Saufels",
-      "key": "107587556",
-      "sections": 0
-    },
-    {
-      "name": "Vordere Stadelhofener Wände",
-      "key": "113353887",
-      "sections": 0
-    },
-    {
-      "name": "Wolfsberger Grotte",
-      "key": "107661357",
-      "sections": 0
-    }
-  ]
+  "gained": []
 }
