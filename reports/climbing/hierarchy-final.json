@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-14",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 54396,
-    "mapPointsBefore": 10546,
-    "mapPointsAfter": 10545,
-    "drawnBefore": 10546,
-    "drawnAfter": 10545,
-    "sectionsBefore": 43419,
-    "sectionsAfter": 43420,
-    "regions": 431,
-    "familiesChanged": 1,
-    "movedToSection": 1,
+    "publishedRows": 54426,
+    "mapPointsBefore": 10573,
+    "mapPointsAfter": 10555,
+    "drawnBefore": 10573,
+    "drawnAfter": 10555,
+    "sectionsBefore": 43420,
+    "sectionsAfter": 43438,
+    "regions": 433,
+    "familiesChanged": 3,
+    "movedToSection": 18,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 1
+    "exactCoordinateSiblings": 5,
+    "distinctCoordinateSections": 13
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,19 +43,152 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "203924627",
-      "name": "Kamniška Bistrica",
-      "beforeMapPoints": 2,
+      "key": "107317631",
+      "name": "Gastlosen",
+      "beforeMapPoints": 9,
       "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 8
+    },
+    {
+      "key": "121884420",
+      "name": "Kandersteg",
+      "beforeMapPoints": 9,
+      "afterMapPoints": 1,
+      "changedRows": 8
+    },
+    {
+      "key": "107408978",
+      "name": "Balsthal",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
     }
   ],
   "moved": [
     {
-      "name": "Sivnica",
-      "key": "203924780",
-      "cragKey": "203924627",
-      "cragName": "Kamniška Bistrica",
+      "name": "Bire",
+      "key": "200438052",
+      "cragKey": "121884420",
+      "cragName": "Kandersteg",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Blausee",
+      "key": "202448867",
+      "cragKey": "121884420",
+      "cragName": "Kandersteg",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Breitwangflue",
+      "key": "202411494",
+      "cragKey": "121884420",
+      "cragName": "Kandersteg",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Brückenwand",
+      "key": "107360538",
+      "cragKey": "107408978",
+      "cragName": "Balsthal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Dünneflue",
+      "key": "203174340",
+      "cragKey": "107317631",
+      "cragName": "Gastlosen",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Gastlosen North Face",
+      "key": "126700295",
+      "cragKey": "107317631",
+      "cragName": "Gastlosen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Gastlosen South Face",
+      "key": "126700302",
+      "cragKey": "107317631",
+      "cragName": "Gastlosen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Grossturm",
+      "key": "203173893",
+      "cragKey": "107317631",
+      "cragName": "Gastlosen",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Klus",
+      "key": "107408965",
+      "cragKey": "107408978",
+      "cragName": "Balsthal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Jumelle",
+      "key": "204028253",
+      "cragKey": "107317631",
+      "cragName": "Gastlosen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Le mur jaune",
+      "key": "203174158",
+      "cragKey": "107317631",
+      "cragName": "Gastlosen",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Lochgrat",
+      "key": "203174209",
+      "cragKey": "107317631",
+      "cragName": "Gastlosen",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Oeschiwald",
+      "key": "121884478",
+      "cragKey": "121884420",
+      "cragName": "Kandersteg",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Rüdigenspitze",
+      "key": "203174325",
+      "cragKey": "107317631",
+      "cragName": "Gastlosen",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Secteur Ice Festival",
+      "key": "202443318",
+      "cragKey": "121884420",
+      "cragName": "Kandersteg",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Staubach",
+      "key": "202391323",
+      "cragKey": "121884420",
+      "cragName": "Kandersteg",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Ueschenen",
+      "key": "107465644",
+      "cragKey": "121884420",
+      "cragName": "Kandersteg",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Winteregg",
+      "key": "200432666",
+      "cragKey": "121884420",
+      "cragName": "Kandersteg",
       "exactCoordinateSibling": false
     }
   ],

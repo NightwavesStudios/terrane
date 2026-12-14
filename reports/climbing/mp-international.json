@@ -2,37 +2,36 @@
   "generatedAt": "2026-12-14",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 5139,
-  "directoryAreas": 5127,
-  "queueRemaining": 51,
-  "batchesSoFar": 172,
+  "areasSeen": 5169,
+  "directoryAreas": 5157,
+  "queueRemaining": 68,
+  "batchesSoFar": 173,
   "lastBatch": {
-    "number": 172,
+    "number": 173,
     "roots": [
       "106660030"
     ],
-    "startedAt": "2026-12-14T15:53:08.078Z",
-    "finishedAt": "2026-12-14T16:23:24.209Z",
-    "durationSeconds": 1816,
+    "startedAt": "2026-12-14T16:26:06.806Z",
+    "finishedAt": "2026-12-14T16:56:24.222Z",
+    "durationSeconds": 1817,
     "pagesProcessed": 30,
     "networkFetches": 30,
     "cacheHits": 0,
     "failures": 0,
-    "areasWithFacts": 28,
+    "areasWithFacts": 30,
     "countriesTouched": [
-      "Slovenia",
       "Switzerland"
     ],
-    "queueRemaining": 51
+    "queueRemaining": 68
   },
   "coverage": {
-    "directoryIdsWithRow": 5127,
-    "rowsAdded": 4975,
+    "directoryIdsWithRow": 5157,
+    "rowsAdded": 5005,
     "matchedByMpIdOrLocation": 152,
-    "addedRowsStillPresent": 4975,
-    "addedRowsWithMapPoint": 1365,
-    "addedRowsMergedOrBlocked": 3610,
-    "addedThisPass": 28,
+    "addedRowsStillPresent": 5005,
+    "addedRowsWithMapPoint": 1392,
+    "addedRowsMergedOrBlocked": 3613,
+    "addedThisPass": 30,
     "matchedThisPass": 1
   },
   "countries": [
@@ -75,7 +74,7 @@
       "country": "Slovenia",
       "directoryAreas": 97,
       "rows": 97,
-      "mapPoints": 64,
+      "mapPoints": 63,
       "added": 97
     },
     {
@@ -86,18 +85,18 @@
       "added": 57
     },
     {
+      "country": "Switzerland",
+      "directoryAreas": 36,
+      "rows": 36,
+      "mapPoints": 33,
+      "added": 36
+    },
+    {
       "country": "Russia",
       "directoryAreas": 25,
       "rows": 25,
       "mapPoints": 14,
       "added": 25
-    },
-    {
-      "country": "Switzerland",
-      "directoryAreas": 6,
-      "rows": 6,
-      "mapPoints": 5,
-      "added": 6
     }
   ],
   "stillThin": [
@@ -167,8 +166,8 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 624,
       "mpIdShare": 0,
-      "harvestedAreas": 6,
-      "rowsNow": 630,
+      "harvestedAreas": 36,
+      "rowsNow": 660,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -427,6 +426,16 @@
       "addedCountries": {
         "Switzerland": 6,
         "Slovenia": 22
+      }
+    },
+    {
+      "at": "2026-12-14T16:56:36.070Z",
+      "batch": 173,
+      "directoryAreas": 5157,
+      "added": 30,
+      "matched": 1,
+      "addedCountries": {
+        "Switzerland": 30
       }
     }
   ]
