@@ -2,9 +2,10 @@
 /**
  * Build the published surfing catalogue from the region worksheets.
  *
- * Input: `data/surfing/records/*.json`. One worksheet is one region; it holds
- * one record per named surf break and the OpenStreetMap element the break came
- * from. The workshop also names the source of every fact it adds beyond the
+ * Input: `data/surfing/records/*.json`. One worksheet is one tested region; it
+ * holds one record per named surf break and the OpenStreetMap element the break
+ * came from. A tested region with no clean break keeps an empty worksheet, so
+ * the audit says what the extract held. The workshop also names the source of every fact it adds beyond the
  * map point, so a break type, swell window or access note can never enter the
  * catalogue without a source behind it.
  *
@@ -30,6 +31,7 @@ const RECORD_DIR = path.join(ROOT, "data", "surfing", "records");
 const OUT_FILE = path.join(ROOT, "data", "surfing", "breaks.json");
 const INDEX_FILE = path.join(ROOT, "data", "surfing", "index.json");
 const META_FILE = path.join(ROOT, "data", "surfing", "meta.json");
+const SOURCES_FILE = path.join(ROOT, "data", "surfing", "sources.json");
 
 export const TODAY = "2026-12-14";
 export const BREAK_TYPES = [
@@ -71,9 +73,11 @@ export function worksheetFiles() {
 
 export function loadWorksheets() {
   const breaks = [];
+  const sheets = [];
   const seen = new Map();
   for (const file of worksheetFiles()) {
     const sheet = readJson(path.join(RECORD_DIR, file));
+    sheets.push({ file, sheet });
     for (const entry of sheet.breaks ?? []) {
       const keys = [
         `id:${entry.id}`,
@@ -95,7 +99,7 @@ export function loadWorksheets() {
       });
     }
   }
-  return breaks;
+  return { breaks, sheets };
 }
 
 function osmSource(entry, retrieved) {
@@ -200,8 +204,15 @@ export function buildBreak(entry, retrieved) {
   };
 }
 
+function regionList(countries) {
+  const names = countries.map(([country]) => country);
+  if (names.length <= 1) return names[0] ?? "";
+  return `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
+}
+
 function main() {
-  const entries = loadWorksheets();
+  const { breaks: entries, sheets } = loadWorksheets();
+  const sourceRegistry = readJson(SOURCES_FILE);
   const built = [];
   for (const entry of entries) {
     const retrieved = entry.retrieved ?? TODAY;
@@ -231,20 +242,47 @@ function main() {
     .map(([id, total]) => ({ id, total }))
     .sort((left, right) => right.total - left.total || left.id.localeCompare(right.id));
 
+  const testedRegions = sheets
+    .map(({ sheet }) => ({
+      region: sheet.region,
+      regionId: sheet.regionId ?? sheet.region,
+      country: sheet.country ?? (sheet.breaks ?? [])[0]?.country ?? null,
+      osmUrl: sheet.osmUrl ?? null,
+      osmSnapshot: sheet.osmSnapshot ?? null,
+      osmNodes: sheet.audit?.osmNodes ?? (sheet.breaks ?? []).length,
+      inRegion: sheet.audit?.inRegion ?? null,
+      outsideRegion: sheet.audit?.outsideRegion ?? null,
+      ways: sheet.audit?.ways ?? 0,
+      relations: sheet.audit?.relations ?? 0,
+      duplicates: sheet.audit?.duplicates ?? 0,
+      published: (sheet.breaks ?? []).length,
+      decision: (sheet.breaks ?? []).length ? "published" : "no clean breaks",
+    }))
+    .sort(
+      (left, right) =>
+        right.published - left.published || left.region.localeCompare(right.region),
+    );
+  const scope = regionList(
+    [...countries.entries()].sort(
+      (left, right) => right[1] - left[1] || left[0].localeCompare(right[0]),
+    ),
+  );
+
   const out = {
     generated: TODAY,
-    region: "Portugal",
+    region: scope,
+    regions: [...regions.keys()].sort(),
     note:
       "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
     method:
-      "OpenStreetMap `sport=surfing` elements from the Geofabrik Portugal extract. Surf schools, shops, clubs and schools are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are the OpenStreetMap administrative boundaries.",
+      "OpenStreetMap `sport=surfing` elements from Geofabrik regional extracts. Surf schools, shops, clubs and camps are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are joined from official geoBoundaries boundary files.",
     sources: [...licences.values()].sort((left, right) => left.name.localeCompare(right.name)),
     breaks: built,
   };
 
   const index = {
     generated: TODAY,
-    region: "Portugal",
+    region: scope,
     count: published.length,
     breaks: published.map((entry) => ({
       slug: entry.slug,
@@ -259,7 +297,7 @@ function main() {
 
   const meta = {
     generated: TODAY,
-    region: "Portugal",
+    region: scope,
     published: published.length,
     records: built.length,
     breakTypes,
@@ -269,30 +307,12 @@ function main() {
     countryCoverage: [...countries.entries()]
       .map(([country, total]) => ({ country, published: total }))
       .sort((left, right) => right.published - left.published || left.country.localeCompare(right.country)),
-    osmSnapshot: entries[0]?.osmSnapshot ?? null,
+    osmSnapshots: sheets
+      .map(({ sheet }) => ({ region: sheet.region, snapshot: sheet.osmSnapshot ?? null }))
+      .sort((left, right) => left.region.localeCompare(right.region)),
+    testedRegions,
     sources: out.sources,
-    refusedSources: [
-      {
-        name: "Stormrider",
-        licence: "Commercial subscription",
-        why: "The terms do not permit redistribution of the break reports or notes.",
-      },
-      {
-        name: "SurfMap API",
-        licence: "Commercial API, evaluation tier",
-        why: "The evaluation tier does not grant redistribution of the named breaks.",
-      },
-      {
-        name: "Sofar Ocean Spotter archive",
-        licence: "Free for research after registration",
-        why: "Research-only access is not a redistribution licence.",
-      },
-      {
-        name: "Storm Glass",
-        licence: "Paid, keyed API",
-        why: "The terms restrict storing and republishing the marine data.",
-      },
-    ],
+    refusedSources: sourceRegistry.refusedSources,
   };
 
   writeFileSync(OUT_FILE, `${JSON.stringify(out, null, 1)}\n`);
@@ -300,7 +320,7 @@ function main() {
   writeFileSync(META_FILE, `${JSON.stringify(meta, null, 1)}\n`);
 
   console.log(
-    `surfing: ${built.length} records, ${published.length} published, ${regions.size} regions`,
+    `surfing: ${built.length} records, ${published.length} published, ${regions.size} regions, ${testedRegions.length} tested`,
   );
 }
 

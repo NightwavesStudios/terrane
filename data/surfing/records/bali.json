@@ -1,0 +1,164 @@
+{
+ "region": "Bali",
+ "regionId": "bali",
+ "country": "Indonesia",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/asia/indonesia-latest.osm.pbf. Region from the geoBoundaries IDN ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-14",
+ "checkedAt": "2026-12-14",
+ "osmSnapshot": "2026-12-13",
+ "osmUrl": "https://download.geofabrik.de/asia/indonesia-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 44,
+  "inRegion": 20,
+  "outsideRegion": 24,
+  "ways": 4,
+  "relations": 3,
+  "culled": {
+   "business tag amenity=surf_school": 3,
+   "business name Gili T Surfspot": 1,
+   "business tag club=sport": 2,
+   "no name": 2,
+   "business name Surf break": 1,
+   "business tag shop=yes": 1,
+   "business name Drifter kayu Aya": 1,
+   "business name Rip Curl Kayu Aya": 1,
+   "business tag shop=surf": 1,
+   "business name Vissla Surf Brand": 1,
+   "business name Surf Shack": 1,
+   "business tag shop=rental": 2
+  },
+  "duplicates": 0,
+  "published": 3
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-idn-adm1",
+   "name": "geoBoundaries IDN ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap and Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Province boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "id-ba-batu-balong",
+   "slug": "batu-balong",
+   "name": "Batu Balong",
+   "country": "Indonesia",
+   "region": "Bali",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 4179507789
+   },
+   "coordinates": {
+    "lat": -8.6607,
+    "lon": 115.13028,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-ba-mangsit-beach",
+   "slug": "mangsit-beach",
+   "name": "Mangsit Beach",
+   "country": "Indonesia",
+   "region": "Bali",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2678338969
+   },
+   "coordinates": {
+    "lat": -8.47858,
+    "lon": 116.03757,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-ba-montong",
+   "slug": "montong",
+   "name": "Montong",
+   "country": "Indonesia",
+   "region": "Bali",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2678339185
+   },
+   "coordinates": {
+    "lat": -8.55178,
+    "lon": 116.06775,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  }
+ ]
+}

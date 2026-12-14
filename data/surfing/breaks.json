@@ -1,20 +1,98 @@
 {
  "generated": "2026-12-14",
- "region": "Portugal",
+ "region": "Portugal, United States, Spain, Indonesia, France and Australia",
+ "regions": [
+  "Bali",
+  "Braga",
+  "California",
+  "Galicia",
+  "Hawaii",
+  "Java",
+  "Landes",
+  "Leiria",
+  "Lisboa",
+  "New South Wales",
+  "Porto",
+  "Região Autónoma da Madeira",
+  "Viana do Castelo"
+ ],
  "note": "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
- "method": "OpenStreetMap `sport=surfing` elements from the Geofabrik Portugal extract. Surf schools, shops, clubs and schools are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are the OpenStreetMap administrative boundaries.",
+ "method": "OpenStreetMap `sport=surfing` elements from Geofabrik regional extracts. Surf schools, shops, clubs and camps are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are joined from official geoBoundaries boundary files.",
  "sources": [
   {
+   "id": "geoboundaries-aus-adm1",
+   "name": "geoBoundaries AUS ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from the Australian Bureau of Statistics",
+   "obligation": "Attribution. No share-alike.",
+   "role": "State boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-esp-adm1",
+   "name": "geoBoundaries ESP ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from the Instituto Geográfico Nacional (Spain)",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Autonomous-community boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-fra-adm2",
+   "name": "geoBoundaries FRA ADM2",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+   "tier": "map-data",
+   "licence": "Etalab Open Licence 2.0",
+   "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+   "attribution": "geoBoundaries, boundaries from IGN-F (France)",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Department boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-idn-adm1",
+   "name": "geoBoundaries IDN ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap and Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Province boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-prt-adm1",
    "name": "geoBoundaries PRT ADM1",
-   "url": "https://www.geoboundaries.org/",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
    "tier": "map-data",
    "licence": "ODbL 1.0",
    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
    "attribution": "geoBoundaries, boundaries from SNIG/DGT (Portugal)",
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
-   "role": "District boundary join for the region field."
+   "role": "District boundary join for the region field.",
+   "retrieved": "2026-12-14"
   },
   {
+   "id": "geoboundaries-usa-adm1",
+   "name": "geoBoundaries USA ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+   "tier": "map-data",
+   "licence": "Public domain (US Government work)",
+   "licenceUrl": "https://www.usa.gov/government-copyright",
+   "attribution": "geoBoundaries, boundaries from the United States Census Bureau",
+   "obligation": "No permission needed. Attribution is given as a courtesy.",
+   "role": "State boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "osm",
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/copyright",
    "tier": "map-data",
@@ -22,10 +100,123 @@
    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
    "attribution": "© OpenStreetMap contributors",
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point."
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-14"
   }
  ],
  "breaks": [
+  {
+   "id": "us-ca-38th",
+   "slug": "38th",
+   "name": "38th",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.95749,
+    "lon": -121.96777,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2330850564",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2330850564",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2330850564",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2330850564",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2330850564",
+    "country": "osm-node-2330850564",
+    "coordinates": "osm-node-2330850564",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-ga-a-buraca",
+   "slug": "a-buraca",
+   "name": "A Buraca",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 42.19032,
+    "lon": -8.81356,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891482",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891482",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891482",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891482",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891482",
+    "country": "osm-node-5793891482",
+    "coordinates": "osm-node-5793891482",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
   {
    "id": "pt-agucadoura",
    "slug": "agucadoura",
@@ -79,6 +270,62 @@
     "country": "osm-node-5793891495",
     "coordinates": "osm-node-5793891495",
     "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-ga-atlantic-shore",
+   "slug": "atlantic-shore",
+   "name": "Atlantic Shore",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.01103,
+    "lon": -9.26306,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-6636523382",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6636523382",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-6636523382",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/6636523382",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-6636523382",
+    "country": "osm-node-6636523382",
+    "coordinates": "osm-node-6636523382",
+    "region": "geoboundaries-esp-adm1"
    },
    "published": true
   },
@@ -251,6 +498,286 @@
    "published": true
   },
   {
+   "id": "es-ga-bastiagueiro",
+   "slug": "bastiagueiro",
+   "name": "Bastiagueiro",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.34314,
+    "lon": -8.36347,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891462",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891462",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891462",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891462",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891462",
+    "country": "osm-node-5793891462",
+    "coordinates": "osm-node-5793891462",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "id-ba-batu-balong",
+   "slug": "batu-balong",
+   "name": "Batu Balong",
+   "country": "Indonesia",
+   "region": "Bali",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.6607,
+    "lon": 115.13028,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-4179507789",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/4179507789",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-4179507789",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/4179507789",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-4179507789",
+    "country": "osm-node-4179507789",
+    "coordinates": "osm-node-4179507789",
+    "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ca-bombora",
+   "slug": "bombora",
+   "name": "Bombora",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.97135,
+    "lon": -121.94398,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2330850543",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2330850543",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2330850543",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2330850543",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2330850543",
+    "country": "osm-node-2330850543",
+    "coordinates": "osm-node-2330850543",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "au-nsw-bower",
+   "slug": "bower",
+   "name": "Bower",
+   "country": "Australia",
+   "region": "New South Wales",
+   "breakType": null,
+   "coordinates": {
+    "lat": -33.79889,
+    "lon": 151.29655,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-6388539078",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6388539078",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-6388539078",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/6388539078",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-aus-adm1",
+     "name": "geoBoundaries AUS ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-6388539078",
+    "country": "osm-node-6388539078",
+    "coordinates": "osm-node-6388539078",
+    "region": "geoboundaries-aus-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-ga-cantos-mougas",
+   "slug": "cantos-mougas",
+   "name": "Cantos Mougas",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 42.04019,
+    "lon": -8.88502,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891485",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891485",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891485",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891485",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891485",
+    "country": "osm-node-5793891485",
+    "coordinates": "osm-node-5793891485",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "pt-cave",
    "slug": "cave",
    "name": "Cave",
@@ -303,6 +830,62 @@
     "country": "osm-node-3685989444",
     "coordinates": "osm-node-3685989444",
     "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ca-cowell-s-beach-children-s-surfing-area",
+   "slug": "cowell-s-beach-children-s-surfing-area",
+   "name": "Cowell's Beach Children's Surfing Area",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.96052,
+    "lon": -122.02403,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-1128854959",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/1128854959",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-1128854959",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/1128854959",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-1128854959",
+    "country": "osm-node-1128854959",
+    "coordinates": "osm-node-1128854959",
+    "region": "geoboundaries-usa-adm1"
    },
    "published": true
   },
@@ -363,6 +946,230 @@
    "published": true
   },
   {
+   "id": "us-hi-elevators",
+   "slug": "elevators",
+   "name": "Elevators",
+   "country": "United States",
+   "region": "Hawaii",
+   "breakType": null,
+   "coordinates": {
+    "lat": 19.4569,
+    "lon": -154.84219,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-3659150483",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3659150483",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-3659150483",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/3659150483",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-3659150483",
+    "country": "osm-node-3659150483",
+    "coordinates": "osm-node-3659150483",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-hi-first-bay",
+   "slug": "first-bay",
+   "name": "First Bay",
+   "country": "United States",
+   "region": "Hawaii",
+   "breakType": null,
+   "coordinates": {
+    "lat": 19.4573,
+    "lon": -154.84309,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-3659150484",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3659150484",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-3659150484",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/3659150484",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-3659150484",
+    "country": "osm-node-3659150484",
+    "coordinates": "osm-node-3659150484",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ca-first-peak",
+   "slug": "first-peak",
+   "name": "First Peak",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.95459,
+    "lon": -121.97097,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2330850545",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2330850545",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2330850545",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2330850545",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2330850545",
+    "country": "osm-node-2330850545",
+    "coordinates": "osm-node-2330850545",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-hi-honolii",
+   "slug": "honolii",
+   "name": "Honoli‘i",
+   "country": "United States",
+   "region": "Hawaii",
+   "breakType": null,
+   "coordinates": {
+    "lat": 19.75549,
+    "lon": -155.09066,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-3659137147",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3659137147",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-3659137147",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/3659137147",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-3659137147",
+    "country": "osm-node-3659137147",
+    "coordinates": "osm-node-3659137147",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "pt-kings-rock",
    "slug": "kings-rock",
    "name": "Kings Rock",
@@ -419,6 +1226,118 @@
    "published": true
   },
   {
+   "id": "fr-40-la-nord",
+   "slug": "la-nord",
+   "name": "La nord",
+   "country": "France",
+   "region": "Landes",
+   "breakType": null,
+   "coordinates": {
+    "lat": 44.449,
+    "lon": -1.2569,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2785641712",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2785641712",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2785641712",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2785641712",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-fra-adm2",
+     "name": "geoBoundaries FRA ADM2",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+     "tier": "map-data",
+     "licence": "Etalab Open Licence 2.0",
+     "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2785641712",
+    "country": "osm-node-2785641712",
+    "coordinates": "osm-node-2785641712",
+    "region": "geoboundaries-fra-adm2"
+   },
+   "published": true
+  },
+  {
+   "id": "fr-40-la-vague-basque",
+   "slug": "la-vague-basque",
+   "name": "La Vague Basque",
+   "country": "France",
+   "region": "Landes",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.47742,
+    "lon": -1.56685,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-10973923405",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/10973923405",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-10973923405",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/10973923405",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-fra-adm2",
+     "name": "geoBoundaries FRA ADM2",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+     "tier": "map-data",
+     "licence": "Etalab Open Licence 2.0",
+     "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-10973923405",
+    "country": "osm-node-10973923405",
+    "coordinates": "osm-node-10973923405",
+    "region": "geoboundaries-fra-adm2"
+   },
+   "published": true
+  },
+  {
    "id": "pt-leca",
    "slug": "leca",
    "name": "Leça",
@@ -471,6 +1390,174 @@
     "country": "osm-node-5793535414",
     "coordinates": "osm-node-5793535414",
     "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ca-little-wind-an-sea",
+   "slug": "little-wind-an-sea",
+   "name": "Little Wind-an-Sea",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.9541,
+    "lon": -121.97675,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2330850546",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2330850546",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2330850546",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2330850546",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2330850546",
+    "country": "osm-node-2330850546",
+    "coordinates": "osm-node-2330850546",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-ga-louro-ancoradoiro",
+   "slug": "louro-ancoradoiro",
+   "name": "Louro Ancoradoiro",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 42.75083,
+    "lon": -9.09786,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891475",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891475",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891475",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891475",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891475",
+    "country": "osm-node-5793891475",
+    "coordinates": "osm-node-5793891475",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "id-ba-mangsit-beach",
+   "slug": "mangsit-beach",
+   "name": "Mangsit Beach",
+   "country": "Indonesia",
+   "region": "Bali",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.47858,
+    "lon": 116.03757,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2678338969",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2678338969",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2678338969",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2678338969",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2678338969",
+    "country": "osm-node-2678338969",
+    "coordinates": "osm-node-2678338969",
+    "region": "geoboundaries-idn-adm1"
    },
    "published": true
   },
@@ -587,6 +1674,174 @@
    "published": true
   },
   {
+   "id": "id-ba-montong",
+   "slug": "montong",
+   "name": "Montong",
+   "country": "Indonesia",
+   "region": "Bali",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.55178,
+    "lon": 116.06775,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2678339185",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2678339185",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2678339185",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2678339185",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2678339185",
+    "country": "osm-node-2678339185",
+    "coordinates": "osm-node-2678339185",
+    "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ca-new-brighton-reef",
+   "slug": "new-brighton-reef",
+   "name": "New Brighton Reef",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.97553,
+    "lon": -121.94073,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2330850547",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2330850547",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2330850547",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2330850547",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2330850547",
+    "country": "osm-node-2330850547",
+    "coordinates": "osm-node-2330850547",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-ga-o-fortinon",
+   "slug": "o-fortinon",
+   "name": "O Fortiñón",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 42.17497,
+    "lon": -8.81517,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891483",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891483",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891483",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891483",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891483",
+    "country": "osm-node-5793891483",
+    "coordinates": "osm-node-5793891483",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "pt-ofir",
    "slug": "ofir",
    "name": "Ofir",
@@ -639,6 +1894,118 @@
     "country": "osm-node-5793891494",
     "coordinates": "osm-node-5793891494",
     "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-ga-oia",
+   "slug": "oia",
+   "name": "Oia",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.998,
+    "lon": -8.88438,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891487",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891487",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891487",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891487",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891487",
+    "country": "osm-node-5793891487",
+    "coordinates": "osm-node-5793891487",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-ga-patos",
+   "slug": "patos",
+   "name": "Patos",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 42.15777,
+    "lon": -8.82432,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891484",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891484",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891484",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891484",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891484",
+    "country": "osm-node-5793891484",
+    "coordinates": "osm-node-5793891484",
+    "region": "geoboundaries-esp-adm1"
    },
    "published": true
   },
@@ -811,6 +2178,62 @@
    "published": true
   },
   {
+   "id": "es-ga-praia-de-areas-os-mortos",
+   "slug": "praia-de-areas-os-mortos",
+   "name": "Praia de Areas - Os Mortos",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 42.39245,
+    "lon": -8.77917,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891479",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891479",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891479",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891479",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891479",
+    "country": "osm-node-5793891479",
+    "coordinates": "osm-node-5793891479",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "pt-praia-de-moledo",
    "slug": "praia-de-moledo",
    "name": "Praia de Moledo",
@@ -919,6 +2342,510 @@
     "country": "osm-node-5422653036",
     "coordinates": "osm-node-5422653036",
     "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-ga-praia-do-orzan",
+   "slug": "praia-do-orzan",
+   "name": "Praia do Orzán",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.37169,
+    "lon": -8.40752,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891463",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891463",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891463",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891463",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891463",
+    "country": "osm-node-5793891463",
+    "coordinates": "osm-node-5793891463",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ca-private-s",
+   "slug": "private-s",
+   "name": "Private's",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.96321,
+    "lon": -121.96026,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-13900527108",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/13900527108",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-13900527108",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/13900527108",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-13900527108",
+    "country": "osm-node-13900527108",
+    "coordinates": "osm-node-13900527108",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-ga-razo",
+   "slug": "razo",
+   "name": "Razo",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.29345,
+    "lon": -8.70163,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891469",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891469",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891469",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891469",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891469",
+    "country": "osm-node-5793891469",
+    "coordinates": "osm-node-5793891469",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-ga-sabon",
+   "slug": "sabon",
+   "name": "Sabón",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.33089,
+    "lon": -8.50833,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891464",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891464",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891464",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891464",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891464",
+    "country": "osm-node-5793891464",
+    "coordinates": "osm-node-5793891464",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-ga-san-francisco",
+   "slug": "san-francisco",
+   "name": "San Francisco",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 42.02402,
+    "lon": -8.88895,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891486",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891486",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891486",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891486",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891486",
+    "country": "osm-node-5793891486",
+    "coordinates": "osm-node-5793891486",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-hi-second-bay",
+   "slug": "second-bay",
+   "name": "Second Bay",
+   "country": "United States",
+   "region": "Hawaii",
+   "breakType": null,
+   "coordinates": {
+    "lat": 19.45615,
+    "lon": -154.84369,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-3659150485",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3659150485",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-3659150485",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/3659150485",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-3659150485",
+    "country": "osm-node-3659150485",
+    "coordinates": "osm-node-3659150485",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ca-second-peak",
+   "slug": "second-peak",
+   "name": "Second Peak",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.95552,
+    "lon": -121.97022,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2330850550",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2330850550",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2330850550",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2330850550",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2330850550",
+    "country": "osm-node-2330850550",
+    "coordinates": "osm-node-2330850550",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ca-sewer-peak",
+   "slug": "sewer-peak",
+   "name": "Sewer Peak",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.95353,
+    "lon": -121.9729,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2330850551",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2330850551",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2330850551",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2330850551",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2330850551",
+    "country": "osm-node-2330850551",
+    "coordinates": "osm-node-2330850551",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ca-shark-s-cove",
+   "slug": "shark-s-cove",
+   "name": "Shark's Cove",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.96091,
+    "lon": -121.96248,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2330850552",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2330850552",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2330850552",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2330850552",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2330850552",
+    "country": "osm-node-2330850552",
+    "coordinates": "osm-node-2330850552",
+    "region": "geoboundaries-usa-adm1"
    },
    "published": true
   },
@@ -1143,6 +3070,342 @@
     "country": "osm-node-5426686211",
     "coordinates": "osm-node-5426686211",
     "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ca-suicide-s",
+   "slug": "suicide-s",
+   "name": "Suicide's",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.95391,
+    "lon": -121.97485,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2330850553",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2330850553",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2330850553",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2330850553",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2330850553",
+    "country": "osm-node-2330850553",
+    "coordinates": "osm-node-2330850553",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ca-the-hook",
+   "slug": "the-hook",
+   "name": "The Hook",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.95931,
+    "lon": -121.96439,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-1599035227",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/1599035227",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-1599035227",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/1599035227",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-1599035227",
+    "country": "osm-node-1599035227",
+    "coordinates": "osm-node-1599035227",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "id-jv-the-reef",
+   "slug": "the-reef",
+   "name": "The Reef",
+   "country": "Indonesia",
+   "region": "Java",
+   "breakType": null,
+   "coordinates": {
+    "lat": -7.74221,
+    "lon": 108.49851,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7087064002",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7087064002",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7087064002",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7087064002",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7087064002",
+    "country": "osm-node-7087064002",
+    "coordinates": "osm-node-7087064002",
+    "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ca-toes-over",
+   "slug": "toes-over",
+   "name": "Toes Over",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.97108,
+    "lon": -121.94868,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2330850554",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2330850554",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2330850554",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2330850554",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2330850554",
+    "country": "osm-node-2330850554",
+    "coordinates": "osm-node-2330850554",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ca-trees",
+   "slug": "trees",
+   "name": "Trees",
+   "country": "United States",
+   "region": "California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.96695,
+    "lon": -121.95658,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-2330850555",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2330850555",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-2330850555",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2330850555",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-2330850555",
+    "country": "osm-node-2330850555",
+    "coordinates": "osm-node-2330850555",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-ga-valcovo",
+   "slug": "valcovo",
+   "name": "Valcovo",
+   "country": "Spain",
+   "region": "Galicia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.31594,
+    "lon": -8.53382,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5793891465",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5793891465",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5793891465",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5793891465",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5793891465",
+    "country": "osm-node-5793891465",
+    "coordinates": "osm-node-5793891465",
+    "region": "geoboundaries-esp-adm1"
    },
    "published": true
   },

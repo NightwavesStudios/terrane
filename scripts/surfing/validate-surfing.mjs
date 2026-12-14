@@ -129,9 +129,50 @@ export function validateSurfing(catalog, index, meta) {
     catalog?.generated ?? "missing",
   );
   check(
-    "the catalogue names its pilot region",
-    filled(catalog?.region),
+    "the catalogue names the regions it covers",
+    filled(catalog?.region) && Array.isArray(catalog?.regions) && catalog.regions.length > 0,
     catalog?.region ?? "missing",
+  );
+  check(
+    "every tested region is in the audit, and only a tested region is published",
+    Array.isArray(meta?.testedRegions) &&
+      meta.testedRegions.length > 0 &&
+      meta.testedRegions.every(
+        (row) =>
+          filled(row.region) &&
+          Number.isInteger(row.osmNodes) &&
+          Number.isInteger(row.published) &&
+          ["published", "no clean breaks"].includes(row.decision),
+      ) &&
+      new Set(breaks.map((entry) => entry.country)).size > 0,
+    `${meta?.testedRegions?.length ?? 0} tested regions`,
+  );
+  const testedCountries = new Set(
+    (meta?.testedRegions ?? [])
+      .filter((row) => row.published > 0)
+      .map((row) => row.country),
+  );
+  const untested = [
+    ...new Set(
+      breaks
+        .map((entry) => entry.country)
+        .filter((country) => !testedCountries.has(country)),
+    ),
+  ];
+  check(
+    "every published country comes from a tested region that published",
+    untested.length === 0,
+    untested.join(", ") || `${testedCountries.size} countries`,
+  );
+  check(
+    "the refused sources stay named and explained",
+    ["Stormrider", "SurfMap API", "Sofar Ocean Spotter archive", "Storm Glass"].every(
+      (name) =>
+        (meta?.refusedSources ?? []).some(
+          (row) => row.name === name && filled(row.licence) && filled(row.why),
+        ),
+    ),
+    `${(meta?.refusedSources ?? []).length} refused sources`,
   );
 
   /* ── identity and required fields ─────────────────────────────────────── */
@@ -310,6 +351,15 @@ export function validateSurfing(catalog, index, meta) {
     "every published region is in the coverage table",
     missingRegion.length === 0,
     [...new Set(missingRegion.map((entry) => entry.region))].join(", ") || "ok",
+  );
+  const testedTotal = (meta?.testedRegions ?? []).reduce(
+    (total, row) => total + row.published,
+    0,
+  );
+  check(
+    "the tested-region tally matches the published count",
+    testedTotal === breaks.length,
+    `${testedTotal}/${breaks.length}`,
   );
   const typeTotal = (meta?.breakTypes ?? []).reduce((total, row) => total + row.total, 0);
   check(

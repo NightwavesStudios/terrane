@@ -39,7 +39,7 @@ const CHECKS = [
   {
     name: "Surf breaks",
     stage: "shipped",
-    raw: ["data/surfing/records/portugal.json"],
+    raw: ["data/surfing/records"],
     generated: ["data/surfing/breaks.json"],
   },
 ];

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build the Portugal surf-break worksheet from an OpenStreetMap extract.
+"""Build one region worksheet of surf breaks from an OpenStreetMap extract.
 
-Input: a Geofabrik `portugal-latest.osm.pbf` extract and the geoBoundaries
-Portugal ADM1 boundary file in `data/surfing/boundaries/`.
+Input: a Geofabrik extract (`<region>.osm.pbf`) and one boundary file in
+`data/surfing/boundaries/`. The region entry in `scripts/surfing/regions.json`
+names both, the country, the region label and the boundary source.
 
 The rules, in the order they are applied:
 
@@ -17,14 +18,14 @@ The rules, in the order they are applied:
      or no-access element, and a missing or 0,0 point;
   5. drop a second record of the same name within 250 m, keeping the element
      with the most tags;
-  6. assign the district from the geoBoundaries ADM1 polygon that contains the
-     point, or the nearest one when the point sits just offshore.
+  6. assign the region from the boundary polygon that contains the point, or
+     the nearest one when the point sits just offshore.
 
 Nothing is inferred. A record carries the name and the point OpenStreetMap
-states, its district from the boundary join, and every other field as null.
+states, its region from the boundary join, and every other field as null.
 
 Usage:
-  python3 scripts/surfing/import_osm.py /path/to/portugal.osm.pbf
+  python3 scripts/surfing/import_osm.py <region-id> /path/to/region.osm.pbf
 """
 from __future__ import annotations
 
@@ -39,11 +40,9 @@ import osmium
 from shapely.geometry import Point, shape
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-BOUNDARY_FILE = ROOT / "data" / "surfing" / "boundaries" / "prt-adm1.geojson"
-OUT_FILE = ROOT / "data" / "surfing" / "records" / "portugal.json"
-REGION_LABEL = "Portugal"
-COUNTRY = "Portugal"
-COUNTRY_PREFIX = "pt"
+SURF_DIR = ROOT / "data" / "surfing"
+REGIONS_FILE = ROOT / "scripts" / "surfing" / "regions.json"
+SOURCES_FILE = SURF_DIR / "sources.json"
 RETRIEVED = "2026-12-14"
 
 OTHER_WATER_SPORTS = {
@@ -78,23 +77,35 @@ BUSINESS_KEYS = (
 BUSINESS_WORDS = (
     "school",
     "escola",
+    "escuela",
+    "eskola",
+    "banzai",
     "club",
     "clube",
     "camp",
     "campismo",
+    "camping",
     "academy",
     "academia",
     "rental",
+    "rentals",
     "aluguer",
-    "aluga",
+    "alquiler",
+    "hire",
+    "lessons",
+    "clases",
+    "surfari",
     "shop",
     "loja",
+    "tienda",
     "store",
     "surfhouse",
     "surf house",
     "hostel",
     "hotel",
     "guesthouse",
+    "guest house",
+    "backpackers",
     "pousada",
     "apartamento",
     "restaurant",
@@ -115,6 +126,24 @@ BUSINESS_WORDS = (
     "boutique",
     "auberge",
     "hôtel",
+    # Surf brands name shops and schools far more often than a break.
+    "ripcurl",
+    "rip curl",
+    "quiksilver",
+    "quicksilver",
+    "billabong",
+    "oneill",
+    "o'neill",
+    "vissla",
+    "drifter",
+    "surf brand",
+    "surf shack",
+    "surf break",
+    "surfspot",
+    "surf spot",
+    "surf guide",
+    "surf tours",
+    "surf trip",
 )
 PLACEHOLDER_NAMES = {
     "surf",
@@ -148,55 +177,23 @@ LIFECYCLE_PREFIXES = (
     "removed:",
 )
 NO_ACCESS = {"no", "private", "customers", "permit"}
-
-REGION_SOURCE = {
-    "id": "geoboundaries-prt-adm1",
-    "name": "geoBoundaries PRT ADM1",
-    "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
-    "tier": "map-data",
-    "licence": "ODbL 1.0",
-    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-    "retrieved": RETRIEVED,
-}
-
-LICENCES = [
-    {
-        "name": "OpenStreetMap",
-        "url": "https://www.openstreetmap.org/copyright",
-        "tier": "map-data",
-        "licence": "ODbL 1.0",
-        "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-        "attribution": "© OpenStreetMap contributors",
-        "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-        "role": "Break name and takeoff point.",
-    },
-    {
-        "name": "geoBoundaries PRT ADM1",
-        "url": "https://www.geoboundaries.org/",
-        "tier": "map-data",
-        "licence": "ODbL 1.0",
-        "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-        "attribution": "geoBoundaries, boundaries from SNIG/DGT (Portugal)",
-        "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
-        "role": "District boundary join for the region field.",
-    },
-]
-
-
-SMALL_WORDS = {"da", "das", "de", "do", "dos", "e"}
+BAD_LEISURE = {"swimming_pool", "water_park", "school"}
 
 
 def fix_text(value: str) -> str:
-    """The geoBoundaries file stores UTF-8 bytes as Latin-1; recover them."""
+    """Some geoBoundaries files store UTF-8 bytes as Latin-1; recover them."""
     try:
         return value.encode("latin-1").decode("utf-8")
     except (UnicodeEncodeError, UnicodeDecodeError):
         return value
 
 
+SMALL_WORDS = {"da", "das", "de", "do", "dos", "e", "la", "las", "el", "los"}
+
+
 def pretty_region(value: str) -> str:
-    """Title case that keeps Portuguese and French small words lower case."""
-    words = fix_text(value).title().split()
+    """Title case that keeps the small words of a region name lower case."""
+    words = value.title().split()
     return " ".join(
         word.lower() if index and word.lower() in SMALL_WORDS else word
         for index, word in enumerate(words)
@@ -214,20 +211,46 @@ def name_key(value: str) -> str:
     return " ".join("".join(c if c.isalnum() else " " for c in text.lower()).split())
 
 
-def region_polygons() -> list[tuple[str, object]]:
-    data = json.loads(BOUNDARY_FILE.read_text(encoding="utf-8"))
-    regions = []
+def load_region(region_id: str) -> dict:
+    config = json.loads(REGIONS_FILE.read_text(encoding="utf-8"))
+    for entry in config["regions"]:
+        if entry["id"] == region_id:
+            return entry
+    known = ", ".join(entry["id"] for entry in config["regions"])
+    raise SystemExit(f"unknown region {region_id}; known: {known}")
+
+
+def load_source(name: str) -> dict:
+    registry = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
+    for entry in registry["sources"]:
+        if entry["name"] == name:
+            return entry
+    raise SystemExit(f"source {name} is not in data/surfing/sources.json")
+
+
+def region_polygons(region: dict) -> list[tuple[str, object]]:
+    file = SURF_DIR / "boundaries" / region["boundary"]
+    if not file.exists():
+        raise SystemExit(f"missing boundary file {file}")
+    data = json.loads(file.read_text(encoding="utf-8"))
+    polygons = []
     for feature in data["features"]:
-        name = pretty_region(feature["properties"]["shapeName"])
-        regions.append((name, shape(feature["geometry"])))
-    return regions
+        label = (
+            pretty_region(" ".join(fix_text(feature["properties"]["shapeName"]).split()))
+            if region["regionFrom"] == "shape"
+            else region["label"]
+        )
+        polygons.append((label, shape(feature["geometry"])))
+    if not polygons:
+        raise SystemExit(f"{file} holds no features")
+    return polygons
 
 
-def assign_region(point: Point, regions: list[tuple[str, object]]) -> tuple[str, float]:
-    for name, polygon in regions:
+def assign_region(point: Point, polygons: list[tuple[str, object]]) -> tuple[str, float]:
+    for name, polygon in polygons:
         if polygon.contains(point):
             return name, 0.0
-    best = min(regions, key=lambda row: row[1].distance(point))
+    best = min(polygons, key=lambda row: row[1].distance(point))
     return best[0], best[1].distance(point)
 
 
@@ -238,7 +261,7 @@ def cull_reason(tags: dict) -> str | None:
     for key in BUSINESS_KEYS:
         if key in tags:
             return f"business tag {key}={tags[key]}"
-    if tags.get("leisure") in {"swimming_pool", "water_park", "school"}:
+    if tags.get("leisure") in BAD_LEISURE:
         return f"leisure={tags['leisure']}"
     if tags.get("access") in NO_ACCESS:
         return f"access={tags['access']}"
@@ -272,13 +295,13 @@ def osm_snapshot(path: str) -> str | None:
 
 
 def main() -> int:
-    if len(sys.argv) != 2:
-        print("usage: import_osm.py /path/to/portugal.osm.pbf", file=sys.stderr)
+    if len(sys.argv) != 3:
+        print("usage: import_osm.py <region-id> /path/to/region.osm.pbf", file=sys.stderr)
         return 2
-    path = sys.argv[1]
-    if not BOUNDARY_FILE.exists():
-        print(f"missing boundary file {BOUNDARY_FILE}", file=sys.stderr)
-        return 2
+    region = load_region(sys.argv[1])
+    path = sys.argv[2]
+    boundary_source = load_source(region["boundarySource"])
+    osm_source = load_source("OpenStreetMap")
 
     rows: list[dict] = []
     ways = relations = 0
@@ -302,12 +325,22 @@ def main() -> int:
                 "tags": dict(obj.tags),
             }
         )
-    print(f"surf nodes {len(rows)}, ways {ways}, relations {relations}")
+    print(f"{region['id']}: surf nodes {len(rows)}, ways {ways}, relations {relations}")
 
-    regions = region_polygons()
+    polygons = region_polygons(region)
     reasons: collections.Counter = collections.Counter()
-    kept: list[dict] = []
+    inside: list[dict] = []
+    outside = 0
     for row in rows:
+        label, distance = assign_region(Point(row["lon"], row["lat"]), polygons)
+        if distance > 0.5:
+            outside += 1
+            continue
+        row["regionLabel"] = label
+        inside.append(row)
+
+    kept: list[dict] = []
+    for row in inside:
         reason = cull_reason(row["tags"])
         if reason:
             reasons[reason] += 1
@@ -336,8 +369,7 @@ def main() -> int:
         deduped.append(row)
 
     # A second name for one break at the same place is a duplicate. Keep the
-    # element with the most tags when two names share a long word within
-    # 150 m, the same rule the caving gate uses.
+    # element with the most tags when two names share a long word within 150 m.
     nearby: list[dict] = []
     for row in deduped:
         words = {word for word in name_key(row["tags"]["name"]).split() if len(word) >= 5}
@@ -367,18 +399,23 @@ def main() -> int:
         while slug in slugs:
             slug = f"{slug}-{row['id']}"
         slugs.add(slug)
-        region, distance = assign_region(Point(row["lon"], row["lat"]), regions)
-        if distance > 0.5:
-            reasons["region too far"] += 1
-            continue
+        label = row["regionLabel"]
         breaks.append(
             {
-                "id": f"{COUNTRY_PREFIX}-{slug}",
+                "id": f"{region['prefix']}-{slug}",
                 "slug": slug,
                 "name": name,
-                "country": COUNTRY,
-                "region": region,
-                "regionSource": REGION_SOURCE,
+                "country": region["country"],
+                "region": label,
+                "regionSource": {
+                    "id": boundary_source["id"],
+                    "name": boundary_source["name"],
+                    "url": boundary_source["url"],
+                    "tier": boundary_source["tier"],
+                    "licence": boundary_source["licence"],
+                    "licenceUrl": boundary_source["licenceUrl"],
+                    "retrieved": RETRIEVED,
+                },
                 "osm": {"type": "node", "id": row["id"]},
                 "coordinates": {
                     "lat": row["lat"],
@@ -398,30 +435,48 @@ def main() -> int:
         )
 
     sheet = {
-        "region": REGION_LABEL,
+        "region": region["label"],
+        "regionId": region["id"],
+        "country": region["country"],
         "note": (
             "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and "
             "rentals are culled, and so is any element that also carries kitesurfing, diving, "
             "freediving or swimming. Ways and relations are not published: a break is a point."
         ),
         "method": (
-            "Geofabrik extract. District from the geoBoundaries ADM1 polygon that contains the "
-            "point, or the nearest polygon for a point just offshore. No break type, swell, tide, "
-            "season, difficulty or access fact is inferred."
+            f"{region['osmUrl']}. Region from the {boundary_source['name']} polygon that "
+            "contains the point, or the nearest polygon for a point just offshore. No break "
+            "type, swell, tide, season, difficulty or access fact is inferred."
         ),
         "retrieved": RETRIEVED,
         "checkedAt": RETRIEVED,
         "osmSnapshot": osm_snapshot(path),
-        "licences": LICENCES,
+        "osmUrl": region["osmUrl"],
+        "audit": {
+            "osmNodes": len(rows),
+            "inRegion": len(inside),
+            "outsideRegion": outside,
+            "ways": ways,
+            "relations": relations,
+            "culled": dict(reasons),
+            "duplicates": dropped,
+            "published": len(breaks),
+        },
+        "licences": [
+            {key: osm_source[key] for key in ("id", "name", "url", "tier", "licence", "licenceUrl", "attribution", "obligation", "role")}
+            | {"retrieved": RETRIEVED},
+            {key: boundary_source[key] for key in ("id", "name", "url", "tier", "licence", "licenceUrl", "attribution", "obligation", "role")}
+            | {"retrieved": RETRIEVED},
+        ],
         "breaks": breaks,
     }
-    OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
-    OUT_FILE.write_text(json.dumps(sheet, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    out_file = SURF_DIR / "records" / f"{region['id']}.json"
+    out_file.parent.mkdir(parents=True, exist_ok=True)
+    out_file.write_text(json.dumps(sheet, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
     print(f"culled {sum(reasons.values())}: {dict(reasons.most_common(12))}")
     print(f"deduped {dropped}")
-    print(f"published {len(breaks)} breaks, {len({b['region'] for b in breaks})} regions -> {OUT_FILE}")
-    print("regions:", dict(collections.Counter(b["region"] for b in breaks).most_common()))
+    print(f"published {len(breaks)} breaks, {len({b['region'] for b in breaks})} regions -> {out_file}")
     return 0
 
 

@@ -1,0 +1,529 @@
+{
+ "region": "California",
+ "regionId": "california",
+ "country": "United States",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/north-america/us/california-latest.osm.pbf. Region from the geoBoundaries USA ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-14",
+ "checkedAt": "2026-12-14",
+ "osmSnapshot": "2026-12-13",
+ "osmUrl": "https://download.geofabrik.de/north-america/us/california-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 27,
+  "inRegion": 27,
+  "outsideRegion": 0,
+  "ways": 5,
+  "relations": 0,
+  "culled": {
+   "business tag shop=sports": 10,
+   "business tag shop=water_sports": 2,
+   "business tag shop=clothes": 1
+  },
+  "duplicates": 0,
+  "published": 14
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-usa-adm1",
+   "name": "geoBoundaries USA ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+   "tier": "map-data",
+   "licence": "Public domain (US Government work)",
+   "licenceUrl": "https://www.usa.gov/government-copyright",
+   "attribution": "geoBoundaries, boundaries from the United States Census Bureau",
+   "obligation": "No permission needed. Attribution is given as a courtesy.",
+   "role": "State boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "us-ca-38th",
+   "slug": "38th",
+   "name": "38th",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2330850564
+   },
+   "coordinates": {
+    "lat": 36.95749,
+    "lon": -121.96777,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "us-ca-bombora",
+   "slug": "bombora",
+   "name": "Bombora",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2330850543
+   },
+   "coordinates": {
+    "lat": 36.97135,
+    "lon": -121.94398,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "us-ca-cowell-s-beach-children-s-surfing-area",
+   "slug": "cowell-s-beach-children-s-surfing-area",
+   "name": "Cowell's Beach Children's Surfing Area",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 1128854959
+   },
+   "coordinates": {
+    "lat": 36.96052,
+    "lon": -122.02403,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "us-ca-first-peak",
+   "slug": "first-peak",
+   "name": "First Peak",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2330850545
+   },
+   "coordinates": {
+    "lat": 36.95459,
+    "lon": -121.97097,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "us-ca-little-wind-an-sea",
+   "slug": "little-wind-an-sea",
+   "name": "Little Wind-an-Sea",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2330850546
+   },
+   "coordinates": {
+    "lat": 36.9541,
+    "lon": -121.97675,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "us-ca-new-brighton-reef",
+   "slug": "new-brighton-reef",
+   "name": "New Brighton Reef",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2330850547
+   },
+   "coordinates": {
+    "lat": 36.97553,
+    "lon": -121.94073,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "us-ca-private-s",
+   "slug": "private-s",
+   "name": "Private's",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 13900527108
+   },
+   "coordinates": {
+    "lat": 36.96321,
+    "lon": -121.96026,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "us-ca-second-peak",
+   "slug": "second-peak",
+   "name": "Second Peak",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2330850550
+   },
+   "coordinates": {
+    "lat": 36.95552,
+    "lon": -121.97022,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "us-ca-sewer-peak",
+   "slug": "sewer-peak",
+   "name": "Sewer Peak",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2330850551
+   },
+   "coordinates": {
+    "lat": 36.95353,
+    "lon": -121.9729,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "us-ca-shark-s-cove",
+   "slug": "shark-s-cove",
+   "name": "Shark's Cove",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2330850552
+   },
+   "coordinates": {
+    "lat": 36.96091,
+    "lon": -121.96248,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "us-ca-suicide-s",
+   "slug": "suicide-s",
+   "name": "Suicide's",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2330850553
+   },
+   "coordinates": {
+    "lat": 36.95391,
+    "lon": -121.97485,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "us-ca-the-hook",
+   "slug": "the-hook",
+   "name": "The Hook",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 1599035227
+   },
+   "coordinates": {
+    "lat": 36.95931,
+    "lon": -121.96439,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "us-ca-toes-over",
+   "slug": "toes-over",
+   "name": "Toes Over",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2330850554
+   },
+   "coordinates": {
+    "lat": 36.97108,
+    "lon": -121.94868,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "us-ca-trees",
+   "slug": "trees",
+   "name": "Trees",
+   "country": "United States",
+   "region": "California",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2330850555
+   },
+   "coordinates": {
+    "lat": 36.96695,
+    "lon": -121.95658,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  }
+ ]
+}

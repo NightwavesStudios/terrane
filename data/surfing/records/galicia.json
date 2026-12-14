@@ -1,0 +1,532 @@
+{
+ "region": "Galicia",
+ "regionId": "galicia",
+ "country": "Spain",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf. Region from the geoBoundaries ESP ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-14",
+ "checkedAt": "2026-12-14",
+ "osmSnapshot": "2026-12-13",
+ "osmUrl": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 51,
+  "inRegion": 23,
+  "outsideRegion": 28,
+  "ways": 14,
+  "relations": 0,
+  "culled": {
+   "business tag shop=sports": 4,
+   "business name Barrañán": 1,
+   "business tag amenity=school": 1,
+   "business name Surf House Nemiña": 1,
+   "business tag amenity=pub": 1,
+   "business name Viveiro Surf Escola": 1
+  },
+  "duplicates": 0,
+  "published": 14
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-esp-adm1",
+   "name": "geoBoundaries ESP ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from the Instituto Geográfico Nacional (Spain)",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Autonomous-community boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "es-ga-a-buraca",
+   "slug": "a-buraca",
+   "name": "A Buraca",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5793891482
+   },
+   "coordinates": {
+    "lat": 42.19032,
+    "lon": -8.81356,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "es-ga-atlantic-shore",
+   "slug": "atlantic-shore",
+   "name": "Atlantic Shore",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 6636523382
+   },
+   "coordinates": {
+    "lat": 43.01103,
+    "lon": -9.26306,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "es-ga-bastiagueiro",
+   "slug": "bastiagueiro",
+   "name": "Bastiagueiro",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5793891462
+   },
+   "coordinates": {
+    "lat": 43.34314,
+    "lon": -8.36347,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "es-ga-cantos-mougas",
+   "slug": "cantos-mougas",
+   "name": "Cantos Mougas",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5793891485
+   },
+   "coordinates": {
+    "lat": 42.04019,
+    "lon": -8.88502,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "es-ga-louro-ancoradoiro",
+   "slug": "louro-ancoradoiro",
+   "name": "Louro Ancoradoiro",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5793891475
+   },
+   "coordinates": {
+    "lat": 42.75083,
+    "lon": -9.09786,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "es-ga-o-fortinon",
+   "slug": "o-fortinon",
+   "name": "O Fortiñón",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5793891483
+   },
+   "coordinates": {
+    "lat": 42.17497,
+    "lon": -8.81517,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "es-ga-oia",
+   "slug": "oia",
+   "name": "Oia",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5793891487
+   },
+   "coordinates": {
+    "lat": 41.998,
+    "lon": -8.88438,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "es-ga-patos",
+   "slug": "patos",
+   "name": "Patos",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5793891484
+   },
+   "coordinates": {
+    "lat": 42.15777,
+    "lon": -8.82432,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "es-ga-praia-de-areas-os-mortos",
+   "slug": "praia-de-areas-os-mortos",
+   "name": "Praia de Areas - Os Mortos",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5793891479
+   },
+   "coordinates": {
+    "lat": 42.39245,
+    "lon": -8.77917,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "es-ga-praia-do-orzan",
+   "slug": "praia-do-orzan",
+   "name": "Praia do Orzán",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5793891463
+   },
+   "coordinates": {
+    "lat": 43.37169,
+    "lon": -8.40752,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "es-ga-razo",
+   "slug": "razo",
+   "name": "Razo",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5793891469
+   },
+   "coordinates": {
+    "lat": 43.29345,
+    "lon": -8.70163,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "es-ga-sabon",
+   "slug": "sabon",
+   "name": "Sabón",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5793891464
+   },
+   "coordinates": {
+    "lat": 43.33089,
+    "lon": -8.50833,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "es-ga-san-francisco",
+   "slug": "san-francisco",
+   "name": "San Francisco",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5793891486
+   },
+   "coordinates": {
+    "lat": 42.02402,
+    "lon": -8.88895,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "es-ga-valcovo",
+   "slug": "valcovo",
+   "name": "Valcovo",
+   "country": "Spain",
+   "region": "Galicia",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5793891465
+   },
+   "coordinates": {
+    "lat": 43.31594,
+    "lon": -8.53382,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  }
+ ]
+}

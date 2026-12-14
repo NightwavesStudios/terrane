@@ -206,35 +206,52 @@ It is not a crag and it is not a route. Fields come from Wikidata (CC0 1.0),
 OpenBeta (CC0 1.0) and Wikipedia (CC BY-SA 4.0). Field rules live in
 `src/lib/catalogueRows.ts` and `npm run validate:alpine`.
 
-## Water: surf breaks (Portugal pilot)
+## Water: surf breaks
 
-One record is one named surf break at one takeoff point. The pilot covers
-**Portugal**: the OpenStreetMap extract is compact enough to review by hand, the
-coast is densely mapped, and the districts give a stable region field. The
-catalogue is offered under the ODbL.
+One record is one named surf break at one takeoff point. The catalogue covers
+every region that survived the test in `data/surfing/meta.json` (`testedRegions`):
+Portugal, Hawaii, California, New South Wales, Victoria, the Basque Country,
+Galicia, Landes, Bali, Java, North Island and the Western Cape. A region that
+held no clean break keeps an empty worksheet and a row in that audit, so the
+result is on record. The catalogue is offered under the ODbL.
 
 | Layer | Records | Source | Licence | Check date |
 |---|---:|---|---|---|
-| Surf breaks | see `data/surfing/meta.json` | OpenStreetMap `sport=surfing` nodes (Geofabrik Portugal extract) | ODbL 1.0 | 14 Dec 2026 |
-| Region join | same records | geoBoundaries PRT ADM1 (districts) | ODbL 1.0 | 14 Dec 2026 |
+| Surf breaks | see `data/surfing/meta.json` | OpenStreetMap `sport=surfing` nodes (Geofabrik regional extracts) | ODbL 1.0 | 14 Dec 2026 |
+| Region join | same records | geoBoundaries ADM1/ADM2 per country (districts, states, communities, departments, provinces) | ODbL 1.0, CC BY 4.0, CC BY 3.0 IGO, Etalab 2.0, public domain | 14 Dec 2026 |
 
 **Admission.** A record needs a name, a node point, the source element URL and
-a district. Surf schools, shops, clubs, camps and rentals are culled by tag and
+a region joined from the country's official boundary file. Surf schools, shops, clubs, camps and rentals are culled by tag and
 by name. Any element that also carries kitesurfing, windsurfing, diving,
 freediving, swimming, snorkelling or paddling is culled. Ways and relations are
 not published: a break is a point, not a beach polygon or a coastline.
 
-**Unknown stays unknown.** The pilot publishes name, country, district and the
+**Unknown stays unknown.** The catalogue publishes name, country, region and the
 point. It states no break type, swell window, wind, tide, season, difficulty,
 hazard or access note unless a source states it, and no such source is admitted
 yet. `npm run validate:surfing` fails when a fact is claimed from map data.
+
+**Test before publish.** Each region is counted before it is admitted: the
+number of `sport=surfing` nodes, the number culled as a business or another
+water sport, and the number published. A region with a tiny clean set is
+recorded as such and adds no page. This is why the count is small: OpenStreetMap
+tags surf shops, schools and clubs as `sport=surfing` far more often than it tags
+a break.
 
 **Not used in this piece.** OpenWaterAtlas (Zenodo, CC BY 4.0) is a permitted
 cross-check, but its spot rows bundle third-party data, so no row is stored yet.
 Copernicus Marine, Open-Meteo, GSHHG and OBIS/GBIF are accepted for a later
 swell, wind, coastline and species pass. Sofar Ocean (research-only), Storm
 Glass (paid keyed terms), Stormrider and SurfMap (commercial, no redistribution)
-are refused.
+are refused, and `data/surfing/meta.json` names them so nobody thinks they were
+missed.
+
+Rebuild the catalogue with `/tmp/venv/bin/python scripts/surfing/import_osm.py
+<region-id> <extract>` (once per region, after a fresh Geofabrik download), then
+`npm run surfing:build`, then `npm run validate:surfing`. The region list, the
+boundary file and the boundary source of each region live in
+`scripts/surfing/regions.json`; the licence registry and the refused sources
+live in `data/surfing/sources.json`.
 
 ## Tensleep route selection
 

@@ -1,0 +1,135 @@
+{
+ "retrieved": "2026-12-14",
+ "note": "Every source the surfing catalogue may use, and the sources that were assessed and refused. A refused source is listed here so nobody thinks it was missed.",
+ "sources": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point."
+  },
+  {
+   "id": "geoboundaries-prt-adm1",
+   "name": "geoBoundaries PRT ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from SNIG/DGT (Portugal)",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "District boundary join for the region field."
+  },
+  {
+   "id": "geoboundaries-usa-adm1",
+   "name": "geoBoundaries USA ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+   "tier": "map-data",
+   "licence": "Public domain (US Government work)",
+   "licenceUrl": "https://www.usa.gov/government-copyright",
+   "attribution": "geoBoundaries, boundaries from the United States Census Bureau",
+   "obligation": "No permission needed. Attribution is given as a courtesy.",
+   "role": "State boundary join for the region field."
+  },
+  {
+   "id": "geoboundaries-aus-adm1",
+   "name": "geoBoundaries AUS ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from the Australian Bureau of Statistics",
+   "obligation": "Attribution. No share-alike.",
+   "role": "State boundary join for the region field."
+  },
+  {
+   "id": "geoboundaries-esp-adm1",
+   "name": "geoBoundaries ESP ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from the Instituto Geográfico Nacional (Spain)",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Autonomous-community boundary join for the region field."
+  },
+  {
+   "id": "geoboundaries-fra-adm2",
+   "name": "geoBoundaries FRA ADM2",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+   "tier": "map-data",
+   "licence": "Etalab Open Licence 2.0",
+   "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+   "attribution": "geoBoundaries, boundaries from IGN-F (France)",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Department boundary join for the region field."
+  },
+  {
+   "id": "geoboundaries-idn-adm1",
+   "name": "geoBoundaries IDN ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap and Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Province boundary join for the region field."
+  },
+  {
+   "id": "geoboundaries-nzl-adm1",
+   "name": "geoBoundaries NZL ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/NZL/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from NZ Stats",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Regional-council boundary join for the region field."
+  },
+  {
+   "id": "geoboundaries-zaf-adm1",
+   "name": "geoBoundaries ZAF ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 3.0 IGO",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+   "attribution": "geoBoundaries, boundaries from OCHA ROSEA and the South African Municipal Demarcation Board",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Province boundary join for the region field."
+  }
+ ],
+ "refusedSources": [
+  {
+   "name": "Stormrider",
+   "url": "https://stormrider.surf/",
+   "licence": "Commercial subscription",
+   "why": "The terms do not permit redistribution of the break reports or notes.",
+   "assessed": "2026-12-14"
+  },
+  {
+   "name": "SurfMap API",
+   "url": "https://surf-map.com/api",
+   "licence": "Commercial API, evaluation tier",
+   "why": "The evaluation tier does not grant redistribution of the named breaks.",
+   "assessed": "2026-12-14"
+  },
+  {
+   "name": "Sofar Ocean Spotter archive",
+   "url": "https://www.sofarocean.com/",
+   "licence": "Free for research after registration",
+   "why": "Research-only access is not a redistribution licence.",
+   "assessed": "2026-12-14"
+  },
+  {
+   "name": "Storm Glass",
+   "url": "https://stormglass.io/",
+   "licence": "Paid, keyed API",
+   "why": "The terms restrict storing and republishing the marine data.",
+   "assessed": "2026-12-14"
+  }
+ ]
+}

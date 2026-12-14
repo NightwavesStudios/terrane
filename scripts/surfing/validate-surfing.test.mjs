@@ -60,6 +60,30 @@ describe("validateSurfing", () => {
     );
   });
 
+  it("fails an access note claimed from map data", () => {
+    const { catalog, index, meta } = load();
+    const broken = structuredClone(catalog);
+    const entry = broken.breaks[0];
+    entry.accessNote = "Park at the beach car park.";
+    entry.fieldSources.accessNote = entry.source.id;
+    expect(failedNames(validateSurfing(broken, index, meta))).toContain(
+      "every fact is stated by a named source",
+    );
+  });
+
+  it("fails a swell window claimed from map data", () => {
+    const { catalog, index, meta } = load();
+    const broken = structuredClone(catalog);
+    const entry = broken.breaks[0];
+    entry.bestSwell = "2-3 m from the north-west";
+    entry.bestTide = "mid tide";
+    entry.fieldSources.bestSwell = entry.source.id;
+    entry.fieldSources.bestTide = entry.source.id;
+    expect(failedNames(validateSurfing(broken, index, meta))).toContain(
+      "every fact is stated by a named source",
+    );
+  });
+
   it("fails a duplicate slug", () => {
     const { catalog, index, meta } = load();
     const broken = structuredClone(catalog);
@@ -98,6 +122,26 @@ describe("validateSurfing", () => {
     broken.published += 1;
     expect(failedNames(validateSurfing(catalog, index, broken))).toContain(
       "the published count is the number of records",
+    );
+  });
+
+  it("fails a meta file that drops a refused source", () => {
+    const { catalog, index, meta } = load();
+    const broken = structuredClone(meta);
+    broken.refusedSources = broken.refusedSources.filter(
+      (row) => row.name !== "Stormrider",
+    );
+    expect(failedNames(validateSurfing(catalog, index, broken))).toContain(
+      "the refused sources stay named and explained",
+    );
+  });
+
+  it("fails a tested-region tally that does not match the records", () => {
+    const { catalog, index, meta } = load();
+    const broken = structuredClone(meta);
+    broken.testedRegions[0].published += 1;
+    expect(failedNames(validateSurfing(catalog, index, broken))).toContain(
+      "the tested-region tally matches the published count",
     );
   });
 

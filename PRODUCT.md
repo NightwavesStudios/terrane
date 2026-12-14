@@ -14,7 +14,7 @@ rules live in [docs/data-provenance.md](docs/data-provenance.md); this file
 explains what the product is for and what we deliberately do not build.
 
 The site publishes climbing, caving and a first Water group: named surf breaks
-in Portugal, one point per break. The Summits layer and its peak pages were removed,
+in the regions where OpenStreetMap maps them as breaks, one point per break. The Summits layer and its peak pages were removed,
 and `/peaks`, `/summits`, `/catalogue` and `/areas` now redirect to `/climbing`.
 The activity catalogue (mountains and trails, caving, water, cycling, snow and
 ice, air sports), the cave catalogue and the trail lines were removed from

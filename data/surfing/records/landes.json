@@ -1,0 +1,137 @@
+{
+ "region": "Landes",
+ "regionId": "landes",
+ "country": "France",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/europe/france/aquitaine-latest.osm.pbf. Region from the geoBoundaries FRA ADM2 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-14",
+ "checkedAt": "2026-12-14",
+ "osmSnapshot": "2026-12-13",
+ "osmUrl": "https://download.geofabrik.de/europe/france/aquitaine-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 92,
+  "inRegion": 83,
+  "outsideRegion": 9,
+  "ways": 34,
+  "relations": 0,
+  "culled": {
+   "business tag club=yes": 1,
+   "business tag shop=sports": 14,
+   "business name Big Mama Surf School": 1,
+   "business tag shop=clothes": 5,
+   "business tag shop=surf": 3,
+   "business tag shop=outdoor": 2,
+   "business name Wave Surf Café": 1,
+   "business tag shop=bicycle": 2,
+   "business tag amenity=surf_school": 15,
+   "business tag club=sport": 27,
+   "business name Jo Moraiz Surf School": 1,
+   "business tag office=company": 1,
+   "business name UCPA - École de Surf": 1,
+   "business name Nature Surf Camp": 1,
+   "business tag shop=rental": 2,
+   "business tag tourism=guest_house": 1,
+   "business name Coco Barn Wood Lodge": 1,
+   "business name By the wave surf center": 1,
+   "business tag amenity=school": 1
+  },
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-fra-adm2",
+   "name": "geoBoundaries FRA ADM2",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+   "tier": "map-data",
+   "licence": "Etalab Open Licence 2.0",
+   "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+   "attribution": "geoBoundaries, boundaries from IGN-F (France)",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Department boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "fr-40-la-nord",
+   "slug": "la-nord",
+   "name": "La nord",
+   "country": "France",
+   "region": "Landes",
+   "regionSource": {
+    "id": "geoboundaries-fra-adm2",
+    "name": "geoBoundaries FRA ADM2",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+    "tier": "map-data",
+    "licence": "Etalab Open Licence 2.0",
+    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2785641712
+   },
+   "coordinates": {
+    "lat": 44.449,
+    "lon": -1.2569,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "fr-40-la-vague-basque",
+   "slug": "la-vague-basque",
+   "name": "La Vague Basque",
+   "country": "France",
+   "region": "Landes",
+   "regionSource": {
+    "id": "geoboundaries-fra-adm2",
+    "name": "geoBoundaries FRA ADM2",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+    "tier": "map-data",
+    "licence": "Etalab Open Licence 2.0",
+    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 10973923405
+   },
+   "coordinates": {
+    "lat": 43.47742,
+    "lon": -1.56685,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  }
+ ]
+}
