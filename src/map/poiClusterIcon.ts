@@ -49,6 +49,83 @@ export function poiPieCategories(mask: string): PoiCategory[] {
   ) as PoiCategory[];
 }
 
+/**
+ * How a count looks: one definition for every circle on the map.
+ *
+ * A real group gets its number from MapLibre's cluster, and a cell whose
+ * places have not arrived yet carries its own copy of the same properties.
+ * Both are drawn with the objects below, so a placeholder and a real group are
+ * the same circle — same size, same body, same border, same number.
+ */
+export const POI_COUNT_KEY = "point_count";
+export const POI_COUNT_TEXT_KEY = "point_count_abbreviated";
+
+/** The count that decides the circle's size and its number's size. */
+const COUNT: unknown = ["get", POI_COUNT_KEY];
+
+/** The disc a count sits on. */
+export const POI_COUNT_DISC_PAINT: Record<string, unknown> = {
+  "circle-color": "#101820",
+  "circle-radius": ["step", COUNT, 10, 10, 14, 50, 18, 200, 23],
+  "circle-opacity": 0.95,
+};
+
+/** The category pie that is the body of the circle. */
+export const POI_COUNT_PIE_LAYOUT: Record<string, unknown> = {
+  "icon-image": [
+    "concat",
+    POI_PIE_PREFIX,
+    ...POI_CATEGORIES.map((_, index) => [
+      "case",
+      [">", ["coalesce", ["get", `c${index}`], 0], 0],
+      "1",
+      "0",
+    ]),
+  ],
+  "icon-size": [
+    "step",
+    COUNT,
+    poiPieIconSize(19),
+    10,
+    poiPieIconSize(27),
+    50,
+    poiPieIconSize(36),
+    200,
+    poiPieIconSize(45),
+  ],
+  "icon-allow-overlap": true,
+  "icon-ignore-placement": true,
+};
+
+/** The number, in the same font and size ramp for every circle. */
+export const POI_COUNT_TEXT_LAYOUT: Record<string, unknown> = {
+  "text-field": ["get", POI_COUNT_TEXT_KEY],
+  "text-font": ["Noto Sans Bold"],
+  "text-size": ["step", COUNT, 7.5, 10, 8.5, 50, 9.5, 200, 11],
+  "text-allow-overlap": true,
+  /* Where two circles touch, the larger one draws its number last, so the big
+     count stays readable and the small one gives way. */
+  "symbol-sort-key": COUNT,
+};
+
+/** The number's colour and the halo that keeps it legible on any ground. */
+export const POI_COUNT_TEXT_PAINT: Record<string, unknown> = {
+  "text-color": "#05070c",
+  "text-halo-color": "rgba(247, 244, 236, 0.65)",
+  "text-halo-width": 1.4,
+};
+
+/**
+ * The number as text, short in the same way a real group's count is short, so
+ * a placeholder and a group never show two spellings of the same count.
+ */
+export function poiCountText(count: number): string {
+  if (count < 1000) return String(count);
+  const thousands = count / 1000;
+  const short = thousands >= 100 ? Math.round(thousands) : Math.round(thousands * 10) / 10;
+  return `${short}k`;
+}
+
 function drawPie(
   context: CanvasRenderingContext2D,
   size: number,

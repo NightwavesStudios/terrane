@@ -443,21 +443,33 @@ export default function ExplorePage() {
       (visibleCaveActivities === null || visibleCaveActivities.length > 0);
     const waterOn = visibleGroups.has("water");
     return mapCells.waiting
-      .map((cell) => ({
-        key: cell.key,
-        lon: cell.lon,
-        lat: cell.lat,
-        count:
-          (spotsOn ? cell.counts.spot : 0) +
-          (climbing && !hiddenDisciplines.has("via-ferrata")
+      .map((cell) => {
+        const spot = spotsOn ? cell.counts.spot : 0;
+        const ferrataCount =
+          climbing && !hiddenDisciplines.has("via-ferrata")
             ? cell.counts.ferrata
-            : 0) +
-          (climbing && !hiddenDisciplines.has("alpine-climbing")
+            : 0;
+        const alpineCount =
+          climbing && !hiddenDisciplines.has("alpine-climbing")
             ? cell.counts.alpine
-            : 0) +
-          (cavingOn ? cell.counts.cave : 0) +
-          (waterOn ? cell.counts.surf : 0),
-      }))
+            : 0;
+        const cave = cavingOn ? cell.counts.cave : 0;
+        const surf = waterOn ? cell.counts.surf : 0;
+        return {
+          key: cell.key,
+          lon: cell.lon,
+          lat: cell.lat,
+          count: spot + ferrataCount + alpineCount + cave + surf,
+          /* The split, so the count's circle is the same pie a group draws. */
+          categories: {
+            spot,
+            ferrata: ferrataCount,
+            alpine: alpineCount,
+            cave,
+            surf,
+          },
+        };
+      })
       .filter((cell) => cell.count > 0);
   }, [
     hiddenDisciplines,

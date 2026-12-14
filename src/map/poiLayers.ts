@@ -7,9 +7,11 @@ import {
 } from "../lib/spotMarker";
 import { POI_CATEGORIES, type PoiFeature } from "./poiFeatures";
 import {
-  POI_PIE_PREFIX,
+  POI_COUNT_DISC_PAINT,
+  POI_COUNT_PIE_LAYOUT,
+  POI_COUNT_TEXT_LAYOUT,
+  POI_COUNT_TEXT_PAINT,
   poiCategoryColor,
-  poiPieIconSize,
 } from "./poiClusterIcon";
 import { spotMarkerIconSize } from "./spotMarkerIcon";
 
@@ -91,23 +93,6 @@ const POI_CLUSTER_PROPERTIES = {
   verified: ["+", ["case", ["get", "verified"], 1, 0]],
 } as Record<string, [unknown, unknown]>;
 
-/* One bit per category, in POI_CATEGORIES order, so the missing-image
-   resolver can draw the exact pie a group needs. */
-const POI_PIE_ICON = [
-  "concat",
-  POI_PIE_PREFIX,
-  ...POI_CATEGORIES.map((_, index) => [
-    "case",
-    [">", ["coalesce", ["get", `c${index}`], 0], 0],
-    "1",
-    "0",
-  ]),
-] as unknown as never;
-
-function clusterCountField(): never {
-  return ["get", "point_count_abbreviated"] as unknown as never;
-}
-
 function pointer(map: MapLibreMap, layer: string) {
   map.on("mouseenter", layer, () => {
     map.getCanvas().style.cursor = "pointer";
@@ -154,21 +139,7 @@ export function ensurePoiLayers(
     source: POI_SOURCE,
     maxzoom: POI_CLUSTER_MAX_ZOOM,
     filter: ["has", "point_count"],
-    paint: {
-      "circle-color": "#101820",
-      "circle-radius": [
-        "step",
-        ["get", "point_count"],
-        10,
-        10,
-        14,
-        50,
-        18,
-        200,
-        23,
-      ],
-      "circle-opacity": 0.95,
-    },
+    paint: POI_COUNT_DISC_PAINT as never,
   });
 
   map.addLayer({
@@ -177,56 +148,20 @@ export function ensurePoiLayers(
     source: POI_SOURCE,
     maxzoom: POI_CLUSTER_MAX_ZOOM,
     filter: ["has", "point_count"],
-    layout: {
-      "icon-image": POI_PIE_ICON,
-      "icon-size": [
-        "step",
-        ["get", "point_count"],
-        poiPieIconSize(19),
-        10,
-        poiPieIconSize(27),
-        50,
-        poiPieIconSize(36),
-        200,
-        poiPieIconSize(45),
-      ],
-      "icon-allow-overlap": true,
-      "icon-ignore-placement": true,
-    },
+    layout: POI_COUNT_PIE_LAYOUT as never,
   });
 
+  /* The disc, the pie and the number come from `poiClusterIcon`, the one place
+     that decides how a count looks: a group and a cell's placeholder circle
+     are drawn by the same three definitions. */
   map.addLayer({
     id: POI_CLUSTER_COUNT,
     type: "symbol",
     source: POI_SOURCE,
     maxzoom: POI_CLUSTER_MAX_ZOOM,
     filter: ["has", "point_count"],
-    layout: {
-      "text-field": clusterCountField(),
-      "text-font": ["Noto Sans Bold"],
-      "text-size": [
-        "step",
-        ["get", "point_count"],
-        7.5,
-        10,
-        8.5,
-        50,
-        9.5,
-        200,
-        11,
-      ],
-      "text-allow-overlap": true,
-      /* Where two groups touch, the larger one draws its number last, so the
-         big count stays readable and the small one gives way. */
-      "symbol-sort-key": ["get", "point_count"],
-    },
-    /* A halo keeps a number legible where two groups touch, as they can on a
-       crowded range at world zoom. */
-    paint: {
-      "text-color": "#05070c",
-      "text-halo-color": "rgba(247, 244, 236, 0.65)",
-      "text-halo-width": 1.4,
-    },
+    layout: POI_COUNT_TEXT_LAYOUT as never,
+    paint: POI_COUNT_TEXT_PAINT as never,
   });
 
   /* One climbing place is one solid circle in the one climbing colour; every

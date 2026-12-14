@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   ensurePoiLayers,
+  POI_CLUSTER_COUNT,
   POI_CLUSTER_MAX_ZOOM,
   POI_CLUSTER_PIE,
   POI_CLUSTERS,
@@ -10,6 +11,12 @@ import {
   POI_SOURCE,
   POI_SPLIT_POINTS,
 } from "./poiLayers";
+import {
+  POI_COUNT_DISC_PAINT,
+  POI_COUNT_PIE_LAYOUT,
+  POI_COUNT_TEXT_LAYOUT,
+  POI_COUNT_TEXT_PAINT,
+} from "./poiClusterIcon";
 
 /**
  * The layer rules that decide whether a single place is drawn at all.
@@ -70,6 +77,17 @@ describe("single-place layers", () => {
     for (const id of [POI_POINTS, POI_SPLIT_POINTS, POI_HIT]) {
       expect(JSON.stringify(layer(id).filter)).toContain("point_count");
     }
+  });
+
+  /* A count is one look. The group and the map's placeholder for a cell that
+     has not arrived must read from the same definitions, or the same number
+     would be drawn two ways. */
+  it("draw a group's count from the one shared count style", () => {
+    const { layer } = build();
+    expect(layer(POI_CLUSTERS).paint).toBe(POI_COUNT_DISC_PAINT);
+    expect(layer(POI_CLUSTER_PIE).layout).toBe(POI_COUNT_PIE_LAYOUT);
+    expect(layer(POI_CLUSTER_COUNT).layout).toBe(POI_COUNT_TEXT_LAYOUT);
+    expect(layer(POI_CLUSTER_COUNT).paint).toBe(POI_COUNT_TEXT_PAINT);
   });
 
   it("keep groups below the same clustering ceiling", () => {

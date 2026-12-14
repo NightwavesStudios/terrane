@@ -31,8 +31,15 @@ import {
 import { markerClick } from "../lib/markerClick";
 import { buildPoiFeatures, type PoiKind } from "../map/poiFeatures";
 import {
+  POI_COUNT_DISC_PAINT,
+  POI_COUNT_KEY,
+  POI_COUNT_PIE_LAYOUT,
+  POI_COUNT_TEXT_KEY,
+  POI_COUNT_TEXT_LAYOUT,
+  POI_COUNT_TEXT_PAINT,
   POI_PIE_PIXEL_RATIO,
   POI_PIE_PREFIX,
+  poiCountText,
   poiPieImage,
 } from "../map/poiClusterIcon";
 import {
@@ -352,12 +359,22 @@ export interface GlobeCellCount {
   lon: number;
   lat: number;
   count: number;
+  /** Places per category, so the placeholder's pie is the pie a group draws. */
+  categories?: {
+    spot: number;
+    ferrata: number;
+    alpine: number;
+    cave: number;
+    surf?: number;
+  };
 }
 
-/** The cell counts' source and its two layers. */
+/** The cell counts' source and its three layers, the same three a group has. */
 const CELL_COUNT_SOURCE = "map-cell-counts";
-const CELL_COUNT_RING = "map-cell-count-ring";
+const CELL_COUNT_DISC = "map-cell-count-disc";
+const CELL_COUNT_PIE = "map-cell-count-pie";
 const CELL_COUNT_LABEL = "map-cell-count-label";
+const CELL_COUNT_LAYERS = [CELL_COUNT_DISC, CELL_COUNT_PIE, CELL_COUNT_LABEL];
 
 export default function MapGlobe({
   spots = [],
@@ -413,25 +430,47 @@ export default function MapGlobe({
     onViewRef.current = onView;
   }, [onView]);
 
+  /* A placeholder carries the very properties a group carries, so the three
+     definitions in `poiClusterIcon` draw it as the same circle: same disc,
+     same category pie, same number, same size ramp. */
   const cellCountFeatures = useMemo(
     () => ({
       type: "FeatureCollection" as const,
-      features: cellCounts.map((cell) => ({
-        type: "Feature" as const,
-        properties: { count: cell.count, key: cell.key },
-        geometry: {
-          type: "Point" as const,
-          coordinates: [cell.lon, cell.lat],
-        },
-      })),
+      features: cellCounts.map((cell) => {
+        const parts = [
+          cell.categories?.spot ?? 0,
+          cell.categories?.ferrata ?? 0,
+          cell.categories?.alpine ?? 0,
+          cell.categories?.cave ?? 0,
+        ];
+        /* A wave is drawn by its own layer, not by a group's pie, so a cell of
+           surf breaks alone keeps a plain body rather than an empty circle. */
+        if (!parts.some((part) => part > 0)) parts[0] = cell.count;
+        return {
+          type: "Feature" as const,
+          properties: {
+            key: cell.key,
+            [POI_COUNT_KEY]: cell.count,
+            [POI_COUNT_TEXT_KEY]: poiCountText(cell.count),
+            c0: parts[0],
+            c1: parts[1],
+            c2: parts[2],
+            c3: parts[3],
+          },
+          geometry: {
+            type: "Point" as const,
+            coordinates: [cell.lon, cell.lat],
+          },
+        };
+      }),
     }),
     [cellCounts],
   );
 
-  /* A cell's count is a placeholder for places that have not arrived, so it
-     draws under the place layers: the moment one place of the cell lands, the
-     markers cover the count, and the number never sits on top of a marker.
-     The ring is clickable and holds or dives the same way a group does. */
+  /* A cell's count stands in for places that have not arrived, so it draws
+     under the place layers and leaves the moment its cell lands: the page
+     stops sending a cell's count in the same update that adds its places, so
+     a count and the real circle it becomes can never both draw. */
   useEffect(() => {
     const liveMap = mapRef.current;
     if (!liveMap || !mapReady) return;
@@ -448,46 +487,29 @@ export default function MapGlobe({
         data: cellCountFeatures as unknown as never,
       });
       liveMap.addLayer({
-        id: CELL_COUNT_RING,
+        id: CELL_COUNT_DISC,
         type: "circle",
         source: CELL_COUNT_SOURCE,
-        paint: {
-          "circle-color": "rgba(247, 244, 236, 0.12)",
-          "circle-radius": [
-            "step",
-            ["get", "count"],
-            10,
-            10,
-            50,
-            15,
-            200,
-            20,
-            1000,
-            24,
-          ],
-          "circle-stroke-width": 1.1,
-          "circle-stroke-color": "rgba(247, 244, 236, 0.5)",
-          "circle-opacity": 0.85,
-        },
+        paint: POI_COUNT_DISC_PAINT as never,
+      });
+      liveMap.addLayer({
+        id: CELL_COUNT_PIE,
+        type: "symbol",
+        source: CELL_COUNT_SOURCE,
+        layout: POI_COUNT_PIE_LAYOUT as never,
       });
       liveMap.addLayer({
         id: CELL_COUNT_LABEL,
         type: "symbol",
         source: CELL_COUNT_SOURCE,
-        layout: {
-          "text-field": ["get", "count"],
-          "text-font": ["Noto Sans Bold"],
-          "text-size": ["step", ["get", "count"], 8, 50, 9, 200, 10.5, 1000, 12],
-          "text-allow-overlap": true,
-          "text-ignore-placement": true,
-        },
-        paint: {
-          "text-color": "#f7f4ec",
-          "text-halo-color": "rgba(5, 7, 12, 0.75)",
-          "text-halo-width": 1.3,
-        },
+        layout: POI_COUNT_TEXT_LAYOUT as never,
+        paint: POI_COUNT_TEXT_PAINT as never,
       });
-      for (const layer of [CELL_COUNT_RING, CELL_COUNT_LABEL]) {
+      /* Under every place and every real group, in the order disc, pie, number. */
+      if (liveMap.getLayer(POI_CLUSTERS)) {
+        for (const layer of CELL_COUNT_LAYERS) liveMap.moveLayer(layer, POI_CLUSTERS);
+      }
+      for (const layer of CELL_COUNT_LAYERS) {
         liveMap.on("mouseenter", layer, () => {
           liveMap.getCanvas().style.cursor = "pointer";
         });
@@ -824,7 +846,7 @@ export default function MapGlobe({
            it clears any pending marker and moves the camera to it. It holds
            or moves closer, never pulls the view out. */
         const waiting = liveMap.queryRenderedFeatures(event.point, {
-          layers: [CELL_COUNT_RING],
+          layers: CELL_COUNT_LAYERS,
         })[0];
         if (waiting) {
           armedMarker = null;
