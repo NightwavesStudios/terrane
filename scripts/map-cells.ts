@@ -35,12 +35,23 @@ import {
 
 const ROOT = process.cwd();
 
-/** Six degrees a side: "a tile of a few degrees", 163 cells in all. */
+/** Six degrees a side: "a tile of a few degrees", 237 cells in all. */
 export const MAP_CELL_DEGREES = 6;
 
 /** Columns and rows of the whole world at this cell size. */
 export const MAP_CELL_COLUMNS = 360 / MAP_CELL_DEGREES;
 export const MAP_CELL_ROWS = 180 / MAP_CELL_DEGREES;
+
+/**
+ * Shapes use a finer grid than pins: one degree a side.
+ *
+ * A line carries every coordinate it has, so one coarse cell would hold all
+ * the trails of a whole riding region. A reader who zooms to one trail should
+ * not download the trails of three other states.
+ */
+export const SHAPE_CELL_DEGREES = 1;
+export const SHAPE_CELL_COLUMNS = 360 / SHAPE_CELL_DEGREES;
+export const SHAPE_CELL_ROWS = 180 / SHAPE_CELL_DEGREES;
 
 /**
  * One climbing point: slug, name, point, kind, where it is, its verification
@@ -76,6 +87,30 @@ export type AlpineCellRow = [
   verified: 0 | 1,
 ];
 
+/**
+ * One trail: slug, name, kind, region, length in km, and its whole line.
+ *
+ * A trail is a line, so it is one row with every coordinate. It goes in one
+ * cell only, the cell that holds its middle vertex, so a line that runs across
+ * several cells is drawn once and never twice.
+ */
+export type TrailCellRow = [
+  slug: string,
+  name: string,
+  kind: string,
+  region: string,
+  lengthKm: number,
+  line: [number, number][],
+];
+
+/** One area: slug, name, kind, and the closed ring of its real boundary. */
+export type AreaCellRow = [
+  slug: string,
+  name: string,
+  kind: string,
+  ring: [number, number][],
+];
+
 /** One cave: slug, name, point, verification, tabs, country, region, operator. */
 export type CaveCellRow = [
   slug: string,
@@ -95,6 +130,8 @@ export interface MapCellFile {
   f?: FerrataCellRow[];
   a?: AlpineCellRow[];
   c?: CaveCellRow[];
+  t?: TrailCellRow[];
+  g?: AreaCellRow[];
 }
 
 /** `[spots, ferrata, alpine, caves, biking]` for one cell. */
@@ -106,6 +143,11 @@ export interface MapCellIndexFile {
   columns: number;
   rows: number;
   counts: Record<string, CellCountRow>;
+  shapeCell: number;
+  shapeColumns: number;
+  shapeRows: number;
+  /** `[trails, areas]` per shape cell. */
+  shapes: Record<string, [number, number]>;
 }
 
 export interface MapCellArtifacts {
@@ -125,6 +167,11 @@ export function cellKeyFor(lat: number, lon: number, size = MAP_CELL_DEGREES): s
   const cx = Math.floor((lon + 180) / size);
   const cy = Math.floor((lat + 90) / size);
   return `${cx}-${cy}`;
+}
+
+/** A shape cell is its own file, so its name says so. */
+export function shapeKeyFor(lat: number, lon: number): string {
+  return `s-${cellKeyFor(lat, lon, SHAPE_CELL_DEGREES)}`;
 }
 
 function placed(lat: number | null, lon: number | null): boolean {
@@ -248,20 +295,96 @@ async function cavePoints(): Promise<
   return points;
 }
 
-/** Biking start points, counted in the index only: no biking layer is drawn. */
-async function bikingPoints(): Promise<[number, number][]> {
-  if (!existsSync(path.join(ROOT, "data", "biking", "trails.json"))) return [];
-  const catalog = await readJson<{
-    trails?: { start?: { lat: number; lon: number } }[];
-  }>("data/biking/trails.json");
-  const points: [number, number][] = [];
-  for (const trail of catalog?.trails ?? []) {
-    const lat = trail.start?.lat;
-    const lon = trail.start?.lon;
-    if (!placed(lat ?? null, lon ?? null)) continue;
-    points.push([lat as number, lon as number]);
+interface TrailRecord {
+  id?: string;
+  slug?: string;
+  name?: string;
+  kind?: string;
+  region?: string;
+  lengthKm?: number;
+}
+
+/** One geometry file per region: one line per trail id, and any area outline. */
+interface TrailGeometry {
+  lines?: Record<string, [number, number][]>;
+  areas?: Record<
+    string,
+    { name?: string; kind?: string; ring?: [number, number][] }
+  >;
+}
+
+/**
+ * Every published trail that carries a real line.
+ *
+ * A trail with no line is not placed at a start point: a pin would claim the
+ * trail is a place. It is left out, and the trail page is the way to it.
+ */
+async function trailLines(): Promise<{ row: TrailCellRow }[]> {
+  const directory = path.join(ROOT, "data", "biking", "geometry");
+  if (!existsSync(directory)) return [];
+  const catalog = await readJson<{ trails?: TrailRecord[] }>(
+    "data/biking/trails.json",
+  );
+  const lineById = new Map<string, [number, number][]>();
+  for (const file of await readdir(directory)) {
+    if (!file.endsWith(".json")) continue;
+    const geometry = await readJson<TrailGeometry>(`data/biking/geometry/${file}`);
+    for (const [id, line] of Object.entries(geometry?.lines ?? {})) {
+      if (!Array.isArray(line) || line.length < 2) continue;
+      lineById.set(id, line);
+    }
   }
-  return points;
+  const rows: { row: TrailCellRow }[] = [];
+  let unlined = 0;
+  for (const trail of catalog?.trails ?? []) {
+    if (!trail.slug) continue;
+    /* The geometry is keyed by the record id, which carries its region. */
+    const line = lineById.get(trail.id ?? trail.slug);
+    if (!line) {
+      /* A trail with no line gets no pin: a pin would claim it is a place. */
+      unlined += 1;
+      continue;
+    }
+    const clean = line.filter(([lon, lat]) => placed(lat, lon));
+    if (clean.length < 2) {
+      unlined += 1;
+      continue;
+    }
+    rows.push({
+      row: [
+        trail.slug,
+        trail.name ?? trail.slug,
+        trail.kind ?? "trail",
+        trail.region ?? "",
+        trail.lengthKm ?? 0,
+        clean,
+      ],
+    });
+  }
+  if (unlined > 0) {
+    console.log(`map cells: ${unlined} trails have no line and are not drawn`);
+  }
+  return rows;
+}
+
+/**
+ * Area outlines, where the data holds a real boundary. A riding area with no
+ * boundary is left out: a radius around a point is not an area.
+ */
+async function areaOutlines(): Promise<AreaCellRow[]> {
+  const directory = path.join(ROOT, "data", "biking", "geometry");
+  if (!existsSync(directory)) return [];
+  const rows: AreaCellRow[] = [];
+  for (const file of await readdir(directory)) {
+    if (!file.endsWith(".json")) continue;
+    const geometry = await readJson<TrailGeometry>(`data/biking/geometry/${file}`);
+    for (const [slug, area] of Object.entries(geometry?.areas ?? {})) {
+      const ring = (area.ring ?? []).filter(([lon, lat]) => placed(lat, lon));
+      if (ring.length < 3) continue;
+      rows.push([slug, area.name ?? slug, area.kind ?? "riding-area", ring]);
+    }
+  }
+  return rows;
 }
 
 /**
@@ -271,12 +394,12 @@ async function bikingPoints(): Promise<[number, number][]> {
  * not a request. The index is the only file the map reads before it draws.
  */
 export async function buildMapCells(): Promise<MapCellArtifacts> {
-  const [spots, ferrata, alpine, caves, biking] = await Promise.all([
+  const [spots, ferrata, alpine, caves, trailRows] = await Promise.all([
     climbingPoints(),
     ferrataPoints(),
     alpinePoints(),
     cavePoints(),
-    bikingPoints(),
+    trailLines(),
   ]);
 
   const counts = new Map<string, CellCountRow>();
@@ -328,8 +451,40 @@ export async function buildMapCells(): Promise<MapCellArtifacts> {
     bump(key, 3);
   }
 
-  for (const [lat, lon] of biking) {
+  /* Shapes live in their own finer files, one file per shape cell. */
+  const shapeFiles = new Map<string, MapCellFile>();
+  const shapeRow = (key: string): MapCellFile => {
+    const existing = shapeFiles.get(key);
+    if (existing) return existing;
+    const created: MapCellFile = { v: 1 };
+    shapeFiles.set(key, created);
+    return created;
+  };
+  const shapeCounts = new Map<string, [number, number]>();
+  const bumpShape = (key: string, index: 0 | 1) => {
+    const row = shapeCounts.get(key) ?? [0, 0];
+    row[index] += 1;
+    shapeCounts.set(key, row);
+  };
+
+  for (const { row } of trailRows) {
+    const line = row[5];
+    /* One file per line: the file of its middle vertex, so a line that crosses
+       several shape cells is drawn once and never cut. */
+    const [lon, lat] = line[Math.floor(line.length / 2)];
+    const key = shapeKeyFor(lat, lon);
+    (shapeRow(key).t ??= []).push(row);
+    bumpShape(key, 0);
     bump(cellKeyFor(lat, lon), 4);
+  }
+
+  const areas = await areaOutlines();
+  for (const row of areas) {
+    const ring = row[3];
+    const [lon, lat] = ring[0];
+    const key = shapeKeyFor(lat, lon);
+    (shapeRow(key).g ??= []).push(row);
+    bumpShape(key, 1);
   }
 
   const index: MapCellIndexFile = {
@@ -340,16 +495,34 @@ export async function buildMapCells(): Promise<MapCellArtifacts> {
     counts: Object.fromEntries(
       [...counts.entries()].sort(([left], [right]) => left.localeCompare(right)),
     ),
+    shapeCell: SHAPE_CELL_DEGREES,
+    shapeColumns: SHAPE_CELL_COLUMNS,
+    shapeRows: SHAPE_CELL_ROWS,
+    shapes: Object.fromEntries(
+      [...shapeCounts.entries()].sort(([left], [right]) => left.localeCompare(right)),
+    ),
   };
   const indexJson = JSON.stringify(index);
 
   return {
     index: indexJson,
-    cells: [...files.entries()]
-      .sort(([left], [right]) => left.localeCompare(right))
-      .map(([key, file]) => ({ name: `${key}.json`, json: JSON.stringify(file) })),
+    cells: [
+      ...[...files.entries()].map(([key, file]) => ({
+        name: `${key}.json`,
+        json: JSON.stringify(file),
+      })),
+      ...[...shapeFiles.entries()].map(([key, file]) => ({
+        name: `${key}.json`,
+        json: JSON.stringify(file),
+      })),
+    ].sort((left, right) => left.name.localeCompare(right.name)),
     totals: {
-      points: spots.length + ferrata.length + alpine.length + caves.length + biking.length,
+      points:
+        spots.length +
+        ferrata.length +
+        alpine.length +
+        caves.length +
+        trailRows.length,
       cells: files.size,
       indexBytes: indexJson.length,
     },

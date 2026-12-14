@@ -11,6 +11,7 @@ import {
 import type { AlpineObjective } from "../lib/alpine";
 import type { Cave } from "../lib/caving";
 import type { ClimbingSpot, SpotDiscipline } from "../lib/climbingSpots";
+import type { MapArea, MapTrail } from "../lib/mapCells";
 import type { UserLocation } from "../types/location";
 import type { FerrataRoute } from "../lib/ferrata";
 
@@ -43,6 +44,11 @@ import {
 } from "../map/poiLayers";
 import { SPOT_MARKER_PREFIX, SPOT_MARKER_PIXEL_RATIO, spotMarkerImage } from "../map/spotMarkerIcon";
 import { createStyle } from "../map/style";
+import {
+  SHAPE_CLICK_LAYERS,
+  ensureShapeLayers,
+  type MapShapeKind,
+} from "../map/trailLayers";
 import { buildUserLocationFeatures } from "../map/userLocation";
 
 setWorkerUrl(maplibreWorkerUrl);
@@ -312,6 +318,11 @@ interface GlobeFocus {
 
 interface Props {
   spots?: ClimbingSpot[];
+  /** Trails are lines, drawn as one shape each, never as a pin. */
+  trails?: readonly MapTrail[];
+  /** Areas are outlines the data holds a real boundary for. */
+  areas?: readonly MapArea[];
+  showShapes?: boolean;
   ferrata?: readonly FerrataRoute[];
   alpine?: readonly AlpineObjective[];
   caves?: readonly Cave[];
@@ -323,9 +334,9 @@ interface Props {
   visibleSpotDisciplines?: readonly SpotDiscipline[] | null;
   focus?: GlobeFocus | null;
   location?: UserLocation | null;
-  onSelect?: (kind: PoiKind, slug: string) => void;
+  onSelect?: (kind: PoiKind | MapShapeKind, slug: string) => void;
   /** The page of one place. Only a second click on its marker asks for it. */
-  onOpenPlace?: (kind: PoiKind, slug: string) => void;
+  onOpenPlace?: (kind: PoiKind | MapShapeKind, slug: string) => void;
   /** The map's view whenever it settles, so the page can load its cells. */
   onView?: (bounds: GeoBounds, zoom: number) => void;
   /** Group counts for cells whose places have not arrived yet. */
@@ -347,6 +358,9 @@ const CELL_COUNT_LABEL = "map-cell-count-label";
 
 export default function MapGlobe({
   spots = [],
+  trails = [],
+  areas = [],
+  showShapes = true,
   ferrata = [],
   alpine = [],
   caves = [],
@@ -480,6 +494,19 @@ export default function MapGlobe({
       if (import.meta.env.DEV) console.error("Terrane cell counts", error);
     }
   }, [mapReady, cellCountFeatures]);
+
+  /* A trail is a line and an area is a filled outline: one look for every
+     activity, one line width and one opacity, drawn under the pins so a place
+     is never hidden by a route. */
+  useEffect(() => {
+    const liveMap = mapRef.current;
+    if (!liveMap || !mapReady) return;
+    try {
+      ensureShapeLayers(liveMap, trails, areas, showShapes);
+    } catch (error) {
+      if (import.meta.env.DEV) console.error("Terrane shape layers", error);
+    }
+  }, [areas, mapReady, showShapes, trails]);
 
   /* One feature list for the one source. A hidden category or layer rebuilds
      the list, so a group number counts exactly the rows the map draws. */
@@ -639,7 +666,7 @@ export default function MapGlobe({
        * single click never opens a page.
        */
       function activateMarker(
-        kind: PoiKind,
+        kind: PoiKind | MapShapeKind,
         slug: string,
         coordinates: [number, number] | undefined,
       ) {
@@ -798,6 +825,24 @@ export default function MapGlobe({
           ).coordinates;
           focusPlace(coordinates);
           return;
+        }
+
+        /* A trail or an area is a place too, and it follows the same click
+           rule as a pin: the first click selects it, the second opens its
+           page. A pin wins over a shape it stands on. */
+        const shape = liveMap.queryRenderedFeatures(event.point, {
+          layers: [...SHAPE_CLICK_LAYERS],
+        })[0];
+        if (shape) {
+          const shapeSlug = shape.properties?.slug as string | undefined;
+          const shapeKind = shape.properties?.kind as MapShapeKind | undefined;
+          if (shapeSlug && shapeKind) {
+            activateMarker(shapeKind, shapeSlug, [
+              event.lngLat.lng,
+              event.lngLat.lat,
+            ]);
+            return;
+          }
         }
 
         const hit = liveMap.queryRenderedFeatures(event.point, {

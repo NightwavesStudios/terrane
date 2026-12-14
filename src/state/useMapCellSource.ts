@@ -5,11 +5,14 @@ import {
   cellsInBounds,
   loadMapCell,
   loadMapCellIndex,
+  loadShapeCell,
   mergeCells,
+  shapeCellsInBounds,
   type CellCounts,
   type GeoBounds,
   type MapCellIndex,
   type MapCellPoints,
+  type MapShapePoints,
 } from "../lib/mapCells";
 
 /**
@@ -39,6 +42,8 @@ const CELL_MIN_PIXELS = 48;
 const NEAREST_CELLS = 8;
 /** No view asks for more than this many cells at once. */
 const CELL_LIMIT = 48;
+/** A shape cell smaller than this on screen is not worth a whole line file. */
+const SHAPE_MIN_PIXELS = 12;
 
 export interface MapCellCount {
   key: string;
@@ -87,13 +92,28 @@ export function useMapCellSource(): MapCellSource {
   /* A cell that failed twice is not asked for again on its own: the page
      says so in one line, and only its Try again button asks once more. */
   const failed = useRef(new Set<string>());
+  /* Trails and areas live on their own finer grid, loaded the same way. */
+  const shapes = useRef(new Map<string, MapShapePoints>());
+  const pendingShapes = useRef(new Set<string>());
+  const failedShapes = useRef(new Set<string>());
   const grid = useRef<MapCellIndex | null>(null);
   const view = useRef<{ bounds: GeoBounds; zoom: number } | null>(null);
   const flushTimer = useRef<number | undefined>(undefined);
   const viewTimer = useRef<number | undefined>(undefined);
 
   const flush = useCallback(() => {
-    setPoints(mergeCells(cells.current.values()));
+    const trails: MapCellPoints["trails"] = [];
+    const areas: MapCellPoints["areas"] = [];
+    for (const shape of shapes.current.values()) {
+      trails.push(...shape.trails);
+      areas.push(...shape.areas);
+    }
+    setPoints(
+      mergeCells([
+        ...cells.current.values(),
+        { spots: [], ferrata: [], alpine: [], caves: [], trails, areas },
+      ]),
+    );
     setLoaded(new Set(cells.current.keys()));
   }, []);
 
@@ -164,6 +184,53 @@ export function useMapCellSource(): MapCellSource {
           pump();
         });
     }
+
+    /* The same rule for the shape grid: the cells the view touches, nearest
+       first, and no cell is ever asked for twice. */
+    const lon = (focus.bounds.west + focus.bounds.east) / 2;
+    const lat = (focus.bounds.south + focus.bounds.north) / 2;
+    const shapePixels = (current.shapeCell / 360) * 512 * 2 ** focus.zoom;
+    const shapeKeys = shapeCellsInBounds(current, focus.bounds, 1).sort(
+      (left, right) =>
+        distanceTo(left.slice(2), current.shapeCell, lon, lat) -
+        distanceTo(right.slice(2), current.shapeCell, lon, lat),
+    );
+    /* A shape file holds whole lines, so it is worth its bytes only when a
+       cell is wide enough on screen for a line to be more than a speck. */
+    const chosenShapes = new Set<string>();
+    if (shapePixels >= SHAPE_MIN_PIXELS) {
+      for (const key of shapeKeys.slice(0, NEAREST_CELLS)) chosenShapes.add(key);
+    }
+    if (shapePixels >= CELL_MIN_PIXELS) {
+      for (const key of shapeKeys) {
+        if (chosenShapes.size >= CELL_LIMIT) break;
+        chosenShapes.add(key);
+      }
+    }
+    for (const key of shapeKeys) {
+      if (!chosenShapes.has(key)) continue;
+      if (pendingShapes.current.size >= CONCURRENCY) return;
+      if (
+        shapes.current.has(key) ||
+        pendingShapes.current.has(key) ||
+        failedShapes.current.has(key)
+      ) {
+        continue;
+      }
+      pendingShapes.current.add(key);
+      loadShapeCell(key)
+        .then((shape) => {
+          shapes.current.set(key, shape);
+          scheduleFlush();
+        })
+        .catch(() => {
+          failedShapes.current.add(key);
+          setError("Some map points did not load.");
+        })
+        .finally(() => {
+          pendingShapes.current.delete(key);
+        });
+    }
   }, [scheduleFlush, wantedCells]);
 
   useEffect(() => {
@@ -213,6 +280,7 @@ export function useMapCellSource(): MapCellSource {
 
   const retry = useCallback(() => {
     failed.current.clear();
+    failedShapes.current.clear();
     setError("");
     pump();
   }, [pump]);

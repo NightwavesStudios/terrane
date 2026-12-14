@@ -82,7 +82,7 @@ function mapCellFiles(): Plugin {
     configureServer(server) {
       server.middlewares.use((request, response, next) => {
         const url = (request.url ?? "").split("?")[0];
-        const match = /^\/data\/map-cells\/(index|\d+-\d+)\.json$/.exec(url);
+        const match = /^\/data\/map-cells\/(index|s?-?\d+-\d+)\.json$/.exec(url);
         if (!match) {
           next();
           return;

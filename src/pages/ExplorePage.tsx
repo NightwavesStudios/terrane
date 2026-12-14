@@ -62,7 +62,7 @@ import { useMapCellSource } from "../state/useMapCellSource";
 const Globe = lazy(() => import("../components/MapGlobe"));
 
 type Selection = {
-  kind: "spot" | "cave";
+  kind: "spot" | "cave" | "trail" | "area";
   slug: string;
 } | null;
 
@@ -490,6 +490,12 @@ export default function ExplorePage() {
     selected?.kind === "cave"
       ? caveList.find((cave) => cave.slug === selected.slug)
       : undefined;
+  /* A trail is a line and an area is an outline: both carry their own name and
+     open their own page, and both use the card a pin uses. */
+  const selectedShape =
+    selected?.kind === "trail" || selected?.kind === "area"
+      ? mapCells.points.trails.find((trail) => trail.slug === selected.slug)
+      : undefined;
   const climbingAreaCount = CATALOGUE_COUNTS.climbing;
 
   /* The panel sits at the top right, so a drag to the left makes it wider. */
@@ -560,6 +566,8 @@ export default function ExplorePage() {
       <Suspense fallback={<div className="globe" aria-hidden="true" />}>
         <Globe
           spots={mapSpots}
+          trails={mapCells.points.trails}
+          areas={mapCells.points.areas}
           ferrata={ferrata ?? NO_FERRATA}
           alpine={alpine ?? NO_ALPINE}
           caves={visibleCavePoints}
@@ -574,7 +582,7 @@ export default function ExplorePage() {
           onSelect={(kind, slug) => {
             /* Only a place with a card reaches here. A via ferrata route and
                an alpine objective have no card, so they never do. */
-            if (kind !== "spot" && kind !== "cave") return;
+            if (kind !== "spot" && kind !== "cave" && kind !== "trail" && kind !== "area") return;
             setSelected({ kind, slug });
           }}
           /* Only a second click on a marker reaches here, and every kind of
@@ -587,7 +595,9 @@ export default function ExplorePage() {
                   ? "ferrata"
                   : kind === "cave"
                     ? "caving"
-                    : "alpine";
+                    : kind === "trail" || kind === "area"
+                      ? "cycling"
+                      : "alpine";
             navigate(`/${section}/${slug}`);
           }}
         />
@@ -842,6 +852,45 @@ export default function ExplorePage() {
           <strong>{CAVE_COUNT}</strong> caves
         </Link>
       </div>
+
+      {selectedShape ? (
+        <aside
+          className="globe-preview"
+          aria-label={`${selectedShape.name} preview`}
+        >
+          <button
+            type="button"
+            className="globe-preview__close"
+            onClick={() => setSelected(null)}
+            aria-label="Close trail preview"
+          >
+            ×
+          </button>
+          <p className="eyebrow">
+            {selectedShape.kind === "trail" ? "Biking trail" : "Riding area"}
+            {selectedShape.region ? ` · ${selectedShape.region}` : ""}
+          </p>
+          <h2>{selectedShape.name}</h2>
+          <p className="globe-preview__meta">
+            {[
+              selectedShape.kind === "trail" ? "Trail" : "Riding area",
+              selectedShape.kind === "trail" && selectedShape.lengthKm > 0
+                ? `${selectedShape.lengthKm.toFixed(1)} km`
+                : "",
+              selectedShape.kind === "trail"
+                ? "Drawn from its whole line"
+                : "Outline from its boundary",
+            ]
+              .filter(Boolean)
+              .join(" · ")}
+          </p>
+          <div className="globe-preview__actions">
+            <Link to={`/cycling/${selectedShape.slug}`} className="button">
+              View trail
+            </Link>
+          </div>
+        </aside>
+      ) : null}
 
       {selectedCave ? (
         <aside

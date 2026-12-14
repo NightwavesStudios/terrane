@@ -27,6 +27,47 @@ export type RouteCellRow = [
   verified: 0 | 1,
 ];
 
+/** One trail in a cell: slug, name, kind, region, length km, the line. */
+export type TrailCellRow = [
+  slug: string,
+  name: string,
+  kind: string,
+  region: string,
+  lengthKm: number,
+  line: [number, number][],
+];
+
+/** One area in a cell: slug, name, kind, the ring of its real boundary. */
+export type AreaCellRow = [
+  slug: string,
+  name: string,
+  kind: string,
+  ring: [number, number][],
+];
+
+/**
+ * A trail as the map draws it: one whole line.
+ *
+ * The line is a shape, not a point. Nothing here carries a pin position: a
+ * trail with no line is not on the map at all.
+ */
+export interface MapTrail {
+  slug: string;
+  name: string;
+  kind: string;
+  region: string;
+  lengthKm: number;
+  line: [number, number][];
+}
+
+/** An area the data holds a real boundary for. Never made from a radius. */
+export interface MapArea {
+  slug: string;
+  name: string;
+  kind: string;
+  ring: [number, number][];
+}
+
 /** One cave: the route row, then its tabs, country, region and operator. */
 export type CaveCellRow = [
   slug: string,
@@ -75,6 +116,11 @@ export interface MapCellIndex {
   columns: number;
   rows: number;
   counts: Map<string, CellCounts>;
+  /** Shapes use their own, finer grid, so one file never holds a whole state. */
+  shapeCell: number;
+  shapeColumns: number;
+  shapeRows: number;
+  shapes: Map<string, { trail: number; area: number }>;
 }
 
 export interface MapCellPoints {
@@ -82,6 +128,8 @@ export interface MapCellPoints {
   ferrata: FerrataRoute[];
   alpine: AlpineObjective[];
   caves: Cave[];
+  trails: MapTrail[];
+  areas: MapArea[];
 }
 
 export const EMPTY_MAP_CELL_POINTS: MapCellPoints = {
@@ -89,6 +137,8 @@ export const EMPTY_MAP_CELL_POINTS: MapCellPoints = {
   ferrata: [],
   alpine: [],
   caves: [],
+  trails: [],
+  areas: [],
 };
 
 interface CellFile {
@@ -97,6 +147,8 @@ interface CellFile {
   f?: RouteCellRow[];
   a?: RouteCellRow[];
   c?: CaveCellRow[];
+  t?: TrailCellRow[];
+  g?: AreaCellRow[];
 }
 
 const INDEX_URL = "/data/map-cells/index.json";
@@ -119,6 +171,10 @@ export function loadMapCellIndex(): Promise<MapCellIndex> {
         columns: number;
         rows: number;
         counts: Record<string, [number, number, number, number, number]>;
+        shapeCell?: number;
+        shapeColumns?: number;
+        shapeRows?: number;
+        shapes?: Record<string, [number, number]>;
       };
       const counts = new Map<string, CellCounts>();
       for (const [key, row] of Object.entries(raw.counts ?? {})) {
@@ -130,11 +186,19 @@ export function loadMapCellIndex(): Promise<MapCellIndex> {
           biking: row[4] ?? 0,
         });
       }
+      const shapes = new Map<string, { trail: number; area: number }>();
+      for (const [key, row] of Object.entries(raw.shapes ?? {})) {
+        shapes.set(key, { trail: row[0] ?? 0, area: row[1] ?? 0 });
+      }
       return {
         cell: raw.cell,
         columns: raw.columns,
         rows: raw.rows,
         counts,
+        shapeCell: raw.shapeCell ?? raw.cell,
+        shapeColumns: raw.shapeColumns ?? raw.columns,
+        shapeRows: raw.shapeRows ?? raw.rows,
+        shapes,
       };
     })().catch((error: unknown) => {
       indexPromise = null;
@@ -162,12 +226,13 @@ export function cellBounds(
  * A view that crosses the antimeridian (west greater than east) is split in
  * two ranges, so the cells on both sides of the date line are asked for.
  */
-export function cellsInBounds(
-  index: MapCellIndex,
+function keysInBounds(
   bounds: GeoBounds,
-  ring = 1,
+  size: number,
+  columns: number,
+  rows: number,
+  ring: number,
 ): string[] {
-  const size = index.cell;
   const ranges: [number, number][] =
     bounds.west <= bounds.east
       ? [[bounds.west, bounds.east]]
@@ -176,28 +241,45 @@ export function cellsInBounds(
           [-180, bounds.east],
         ];
   const keys = new Set<string>();
-  const minCy = Math.max(
-    0,
-    Math.floor((bounds.south + 90) / size) - ring,
-  );
-  const maxCy = Math.min(
-    index.rows - 1,
-    Math.floor((bounds.north + 90) / size) + ring,
-  );
+  const minCy = Math.max(0, Math.floor((bounds.south + 90) / size) - ring);
+  const maxCy = Math.min(rows - 1, Math.floor((bounds.north + 90) / size) + ring);
   for (const [west, east] of ranges) {
     const minCx = Math.max(0, Math.floor((west + 180) / size) - ring);
-    const maxCx = Math.min(
-      index.columns - 1,
-      Math.floor((east + 180) / size) + ring,
-    );
+    const maxCx = Math.min(columns - 1, Math.floor((east + 180) / size) + ring);
     for (let cy = minCy; cy <= maxCy; cy += 1) {
       for (let cx = minCx; cx <= maxCx; cx += 1) {
-        const key = `${cx}-${cy}`;
-        if (index.counts.has(key)) keys.add(key);
+        keys.add(`${cx}-${cy}`);
       }
     }
   }
   return [...keys];
+}
+
+export function cellsInBounds(
+  index: MapCellIndex,
+  bounds: GeoBounds,
+  ring = 1,
+): string[] {
+  return keysInBounds(bounds, index.cell, index.columns, index.rows, ring).filter(
+    (key) => index.counts.has(key),
+  );
+}
+
+/** The shape cells a view touches: trails and areas live on their own grid. */
+export function shapeCellsInBounds(
+  index: MapCellIndex,
+  bounds: GeoBounds,
+  ring = 1,
+): string[] {
+  return keysInBounds(
+    bounds,
+    index.shapeCell,
+    index.shapeColumns,
+    index.shapeRows,
+    ring,
+  )
+    .map((key) => `s-${key}`)
+    .filter((key) => index.shapes.has(key.slice(2)));
 }
 
 /** The cell a point belongs to, mirroring the build. */
@@ -339,12 +421,24 @@ function caveFromCell(row: CaveCellRow): Cave {
   };
 }
 
+function trailFromCell(row: TrailCellRow): MapTrail {
+  const [slug, name, kind, region, lengthKm, line] = row;
+  return { slug, name, kind, region, lengthKm, line };
+}
+
+function areaFromCell(row: AreaCellRow): MapArea {
+  const [slug, name, kind, ring] = row;
+  return { slug, name, kind, ring };
+}
+
 function pointsFromFile(file: CellFile): MapCellPoints {
   return {
     spots: (file.s ?? []).map(spotFromCell),
     ferrata: (file.f ?? []).map(ferrataFromCell),
     alpine: (file.a ?? []).map(alpineFromCell),
     caves: (file.c ?? []).map(caveFromCell),
+    trails: (file.t ?? []).map(trailFromCell),
+    areas: (file.g ?? []).map(areaFromCell),
   };
 }
 
@@ -387,14 +481,69 @@ export function loadMapCell(key: string): Promise<MapCellPoints> {
   return request;
 }
 
+/** The trails and areas of one shape cell. */
+export interface MapShapePoints {
+  trails: MapTrail[];
+  areas: MapArea[];
+}
+
+const shapeCache = new Map<string, MapShapePoints>();
+const shapeRequests = new Map<string, Promise<MapShapePoints>>();
+
+async function fetchShapeCell(key: string): Promise<MapShapePoints> {
+  const response = await fetch(`${CELL_ROOT}/${key}.json`);
+  if (!response.ok) {
+    throw new Error(`The map shape cell returned HTTP ${response.status}.`);
+  }
+  const file = (await response.json()) as CellFile;
+  return {
+    trails: (file.t ?? []).map(trailFromCell),
+    areas: (file.g ?? []).map(areaFromCell),
+  };
+}
+
+/**
+ * The shapes of one cell, from memory when loaded, otherwise over the network,
+ * with the same one retry a point cell gets.
+ */
+export function loadShapeCell(key: string): Promise<MapShapePoints> {
+  const cached = shapeCache.get(key);
+  if (cached) return Promise.resolve(cached);
+  const inFlight = shapeRequests.get(key);
+  if (inFlight) return inFlight;
+
+  const request = (async () => {
+    let shapes: MapShapePoints;
+    try {
+      shapes = await fetchShapeCell(key);
+    } catch {
+      await new Promise((resolve) => setTimeout(resolve, 400));
+      shapes = await fetchShapeCell(key);
+    }
+    shapeCache.set(key, shapes);
+    return shapes;
+  })();
+
+  shapeRequests.set(key, request);
+  request.catch(() => undefined).finally(() => shapeRequests.delete(key));
+  return request;
+}
+
 /** Drop every cached cell. Used by a test that needs a cold start. */
 export function clearMapCellCache(): void {
+  shapeCache.clear();
+  shapeRequests.clear();
   cellCache.clear();
   cellRequests.clear();
   indexPromise = null;
 }
 
-/** Join the loaded cells into the four lists the globe draws. */
+/**
+ * Join the loaded cells into the lists the globe draws.
+ *
+ * A trail and an area are keyed by slug: a line that runs across several cells
+ * is one shape in one cell, and a repeat is dropped, so it is drawn once.
+ */
 export function mergeCells(
   cells: Iterable<MapCellPoints>,
 ): MapCellPoints {
@@ -403,12 +552,20 @@ export function mergeCells(
     ferrata: [],
     alpine: [],
     caves: [],
+    trails: [],
+    areas: [],
   };
+  const trails = new Map<string, MapTrail>();
+  const areas = new Map<string, MapArea>();
   for (const cell of cells) {
     merged.spots.push(...cell.spots);
     merged.ferrata.push(...cell.ferrata);
     merged.alpine.push(...cell.alpine);
     merged.caves.push(...cell.caves);
+    for (const trail of cell.trails ?? []) trails.set(trail.slug, trail);
+    for (const area of cell.areas ?? []) areas.set(area.slug, area);
   }
+  merged.trails = [...trails.values()];
+  merged.areas = [...areas.values()];
   return merged;
 }

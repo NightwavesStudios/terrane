@@ -73,6 +73,10 @@ vi.mock("../lib/mapCells", async (importOriginal) => {
       counts: new Map([
         ["0-15", { spot: 10_555, ferrata: 0, alpine: 0, cave: 0, biking: 0 }],
       ]),
+      shapeCell: 1,
+      shapeColumns: 360,
+      shapeRows: 180,
+      shapes: new Map(),
     }),
     loadMapCell: async () => ({
       spots: (await loadClimbingSpots()).filter(
@@ -81,6 +85,8 @@ vi.mock("../lib/mapCells", async (importOriginal) => {
       ferrata: [],
       alpine: [],
       caves: [],
+      trails: [],
+      areas: [],
     }),
   };
 });

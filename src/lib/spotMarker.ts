@@ -61,6 +61,13 @@ export const CLIMBING_LAYER_COLORS = {
  */
 export const CAVING_MARKER_COLOR = "#5ec8b0";
 
+/**
+ * Biking is its own family, and the map draws it as a line rather than a pin.
+ * One green for every trail and every riding area, so the shape a reader sees
+ * is the only thing that differs from the other activities.
+ */
+export const BIKING_MARKER_COLOR = "#a3d65c";
+
 /** Short code per discipline, so a marker icon id stays a small string. */
 const MARKER_CODES: Record<ClimbingMarkerDiscipline, string> = {
   bouldering: "b",
