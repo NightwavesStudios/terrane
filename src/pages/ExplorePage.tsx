@@ -16,7 +16,6 @@ import {
 } from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
-import PlaceGroupNav from "../components/PlaceGroupNav";
 import PageMetaTags from "../components/PageMetaTags";
 import SaveButton from "../components/SaveButton";
 import { fixedPageMeta } from "../lib/siteMeta";
@@ -26,9 +25,11 @@ import {
   SPOT_DISCIPLINE_TO_ACTIVITY,
 } from "../lib/climbingActivities";
 import {
+  BIKING_MARKER_COLOR,
   CAVING_MARKER_COLOR,
   CLIMBING_LAYER_COLORS,
   CLIMBING_MARKER_COLOR,
+  SURF_MARKER_COLOR,
 } from "../lib/spotMarker";
 import {
   CAVE_COUNT,
@@ -36,6 +37,8 @@ import {
   type Cave,
   type CaveActivity,
 } from "../lib/caving";
+import { TRAIL_COUNT } from "../lib/biking";
+import { SURF_BREAK_COUNT } from "../lib/surfing";
 import type { AlpineObjective } from "../lib/alpine";
 import type { FerrataRoute } from "../lib/ferrata";
 import {
@@ -62,7 +65,7 @@ import { useMapCellSource } from "../state/useMapCellSource";
 const Globe = lazy(() => import("../components/MapGlobe"));
 
 type Selection = {
-  kind: "spot" | "cave" | "trail" | "area";
+  kind: "spot" | "cave" | "trail" | "area" | "surf";
   slug: string;
 } | null;
 
@@ -70,27 +73,47 @@ const NO_FERRATA: readonly FerrataRoute[] = [];
 const NO_ALPINE: readonly AlpineObjective[] = [];
 const NO_CAVES: readonly Cave[] = [];
 
-type LayerGroupId = "climbing" | "caving";
+type LayerGroupId = "climbing" | "caving" | "biking" | "water";
 
 interface LayerGroup {
   id: LayerGroupId;
   label: string;
   summary: string;
   color: string;
+  /** The published number of places this category holds. */
+  count: number;
 }
 
+/* The four categories the panel lists. Each count is the published number its
+   own loader reads, so no figure here is typed by hand. */
 const LAYER_GROUPS: readonly LayerGroup[] = [
   {
     id: "climbing",
     label: "Climbing",
     summary: "Crags, bouldering, roped climbing, ice, via ferrata and alpine.",
-    color: "#e39b73",
+    color: CLIMBING_MARKER_COLOR,
+    count: CATALOGUE_COUNTS.climbing,
   },
   {
     id: "caving",
     label: "Caving",
     summary: "Show caves you can walk alone and caves that open with a guide.",
     color: CAVING_MARKER_COLOR,
+    count: CAVE_COUNT,
+  },
+  {
+    id: "biking",
+    label: "Biking",
+    summary: "Mountain bike trails, drawn as their whole line.",
+    color: BIKING_MARKER_COLOR,
+    count: TRAIL_COUNT,
+  },
+  {
+    id: "water",
+    label: "Water",
+    summary: "Surf breaks, drawn as a point at the takeoff.",
+    color: SURF_MARKER_COLOR,
+    count: SURF_BREAK_COUNT,
   },
 ];
 
@@ -172,7 +195,12 @@ const CAVING_DISCIPLINE_ACTIVITY: Record<string, CaveActivity> = {
   "guided-caves": "guided-cave",
 };
 
-const ALL_PLACE_COUNT = CATALOGUE_COUNTS.total;
+/* Every place the four categories hold, added up from their published
+   counts. `Select all` turns on exactly this set. */
+const ALL_PLACE_COUNT = LAYER_GROUPS.reduce(
+  (total, group) => total + group.count,
+  0,
+);
 
 function count(value: number): string {
   return value.toLocaleString("en-US");
@@ -221,6 +249,22 @@ function ClimbingMarkerLegend() {
           />
           Caving
         </li>
+        <li>
+          <span
+            className="climbing-legend__dot"
+            style={{ background: BIKING_MARKER_COLOR }}
+            aria-hidden="true"
+          />
+          Biking
+        </li>
+        <li>
+          <span
+            className="climbing-legend__dot"
+            style={{ background: SURF_MARKER_COLOR }}
+            aria-hidden="true"
+          />
+          Water
+        </li>
       </ul>
       <p className="climbing-legend__note">
         A place with more than one discipline is one marker in shades.
@@ -243,7 +287,7 @@ export default function ExplorePage() {
      points from the cell index instead. */
   const [catalogue, setCatalogue] = useState<ClimbingSpot[] | null>(null);
   const [visibleGroups, setVisibleGroups] = useState<Set<LayerGroupId>>(
-    () => new Set<LayerGroupId>(["climbing", "caving"]),
+    () => new Set<LayerGroupId>(LAYER_GROUPS.map((group) => group.id)),
   );
   const [expandedGroup, setExpandedGroup] = useState<LayerGroupId | null>(null);
   const [hiddenDisciplines, setHiddenDisciplines] = useState<Set<string>>(
@@ -283,7 +327,9 @@ export default function ExplorePage() {
      grid file that counts every cell, then the cells the view touches and one
      ring around them. A cell is kept once it arrives, so a zoom in never takes
      a marker off the screen. */
-  const mapCells = useMapCellSource();
+  /* Biking and Water ride the same source: the trails live in the shape cells,
+     so a Biking that is switched off asks for none of them. */
+  const mapCells = useMapCellSource({ shapes: visibleGroups.has("biking") });
   const mapSpots = mapCells.points.spots;
   /* A layer is still counting until the index has loaded; after that it shows
      the cells already in, so a count is always true for the cells loaded. */
@@ -379,6 +425,9 @@ export default function ExplorePage() {
     visibleGroups.has("caving") &&
     (visibleCaveActivities === null || visibleCaveActivities.length > 0) &&
     visibleCavePoints.length > 0;
+  /* Biking draws the trails as lines; Water draws the surf breaks as points. */
+  const showShapes = visibleGroups.has("biking");
+  const showSurfBreaks = visibleGroups.has("water");
 
   /* A cell whose places have not arrived shows its own count, for the layers
      that are on, so the map is never blank while detail loads. A filter that
@@ -392,6 +441,7 @@ export default function ExplorePage() {
     const cavingOn =
       visibleGroups.has("caving") &&
       (visibleCaveActivities === null || visibleCaveActivities.length > 0);
+    const waterOn = visibleGroups.has("water");
     return mapCells.waiting
       .map((cell) => ({
         key: cell.key,
@@ -405,7 +455,8 @@ export default function ExplorePage() {
           (climbing && !hiddenDisciplines.has("alpine-climbing")
             ? cell.counts.alpine
             : 0) +
-          (cavingOn ? cell.counts.cave : 0),
+          (cavingOn ? cell.counts.cave : 0) +
+          (waterOn ? cell.counts.surf : 0),
       }))
       .filter((cell) => cell.count > 0);
   }, [
@@ -496,6 +547,10 @@ export default function ExplorePage() {
     selected?.kind === "trail" || selected?.kind === "area"
       ? mapCells.points.trails.find((trail) => trail.slug === selected.slug)
       : undefined;
+  const selectedSurf =
+    selected?.kind === "surf"
+      ? mapCells.points.surfBreaks.find((surf) => surf.slug === selected.slug)
+      : undefined;
   const climbingAreaCount = CATALOGUE_COUNTS.climbing;
 
   /* The panel sits at the top right, so a drag to the left makes it wider. */
@@ -568,6 +623,9 @@ export default function ExplorePage() {
           spots={mapSpots}
           trails={mapCells.points.trails}
           areas={mapCells.points.areas}
+          surfBreaks={mapCells.points.surfBreaks}
+          showShapes={showShapes}
+          showSurfBreaks={showSurfBreaks}
           ferrata={ferrata ?? NO_FERRATA}
           alpine={alpine ?? NO_ALPINE}
           caves={visibleCavePoints}
@@ -582,7 +640,15 @@ export default function ExplorePage() {
           onSelect={(kind, slug) => {
             /* Only a place with a card reaches here. A via ferrata route and
                an alpine objective have no card, so they never do. */
-            if (kind !== "spot" && kind !== "cave" && kind !== "trail" && kind !== "area") return;
+            if (
+              kind !== "spot" &&
+              kind !== "cave" &&
+              kind !== "trail" &&
+              kind !== "area" &&
+              kind !== "surf"
+            ) {
+              return;
+            }
             setSelected({ kind, slug });
           }}
           /* Only a second click on a marker reaches here, and every kind of
@@ -597,7 +663,9 @@ export default function ExplorePage() {
                     ? "caving"
                     : kind === "trail" || kind === "area"
                       ? "cycling"
-                      : "alpine";
+                      : kind === "surf"
+                        ? "water/surfing"
+                        : "alpine";
             navigate(`/${section}/${slug}`);
           }}
         />
@@ -693,12 +761,6 @@ export default function ExplorePage() {
             aria-label="Map layers"
           >
             <div className="globe-categories__head">
-              {/* The same activity switch the places pages carry, as one
-                  small row at the top of the panel. */}
-              <PlaceGroupNav
-                active={activeCategory?.id === "caving" ? "caving" : "climbing"}
-                compact
-              />
               <div className="globe-categories__heading">
                 <span className="eyebrow">Map layers</span>
                 <span className="globe-categories__summary">
@@ -737,8 +799,6 @@ export default function ExplorePage() {
             {LAYER_GROUPS.map((group) => {
               const expanded = expandedGroup === group.id;
               const groupVisible = visibleGroups.has(group.id);
-              const groupTotal =
-                group.id === "climbing" ? CATALOGUE_COUNTS.climbing : CAVE_COUNT;
               return (
                 <div
                   className={`globe-category${groupVisible ? " is-on" : ""}`}
@@ -758,7 +818,7 @@ export default function ExplorePage() {
                         aria-hidden="true"
                       />
                       <span className="globe-category__label">{group.label}</span>
-                      <small>{count(groupTotal)} places</small>
+                      <small>{count(group.count)} places</small>
                     </button>
                     <button
                       type="button"
@@ -817,7 +877,14 @@ export default function ExplorePage() {
                           </button>
                         );
                       })}
-                      <ClimbingMarkerLegend />
+                      {group.id === "climbing" || group.id === "caving" ? (
+                        <ClimbingMarkerLegend />
+                      ) : (
+                        <p className="globe-category__note">
+                          {group.summary} The same click rule holds: one click
+                          selects, a second opens the page.
+                        </p>
+                      )}
                       <p className="globe-category__note">
                         Counts are map points. The Map data only badge means
                         OpenStreetMap data with no access check.
@@ -887,6 +954,37 @@ export default function ExplorePage() {
           <div className="globe-preview__actions">
             <Link to={`/cycling/${selectedShape.slug}`} className="button">
               View trail
+            </Link>
+          </div>
+        </aside>
+      ) : null}
+
+      {selectedSurf ? (
+        <aside
+          className="globe-preview"
+          aria-label={`${selectedSurf.name} preview`}
+        >
+          <button
+            type="button"
+            className="globe-preview__close"
+            onClick={() => setSelected(null)}
+            aria-label="Close surf break preview"
+          >
+            ×
+          </button>
+          <p className="eyebrow">
+            Surf break
+            {selectedSurf.country ? ` · ${selectedSurf.country}` : ""}
+          </p>
+          <h2>{selectedSurf.name}</h2>
+          <p className="globe-preview__meta">
+            {[selectedSurf.region, selectedSurf.breakType]
+              .filter(Boolean)
+              .join(" · ")}
+          </p>
+          <div className="globe-preview__actions">
+            <Link to={`/water/surfing/${selectedSurf.slug}`} className="button">
+              View break
             </Link>
           </div>
         </aside>

@@ -2,6 +2,7 @@ import {
   CAVING_MARKER_COLOR,
   CLIMBING_LAYER_COLORS,
   CLIMBING_MARKER_COLOR,
+  SURF_MARKER_COLOR,
 } from "../lib/spotMarker";
 import { POI_CATEGORIES, type PoiCategory } from "./poiFeatures";
 
@@ -34,6 +35,7 @@ const CATEGORY_COLORS: Record<string, string> = {
   ferrata: CLIMBING_LAYER_COLORS.ferrata,
   alpine: CLIMBING_LAYER_COLORS.alpine,
   cave: CAVING_MARKER_COLOR,
+  surf: SURF_MARKER_COLOR,
 };
 
 export function poiCategoryColor(category: PoiCategory): string {

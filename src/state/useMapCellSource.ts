@@ -77,7 +77,17 @@ function distanceTo(
   return dx * dx + dy * dy;
 }
 
-export function useMapCellSource(): MapCellSource {
+export interface MapCellSourceOptions {
+  /**
+   * Whether a category draws trails and areas. A category that is switched off
+   * asks for no shape cell, so its lines never download.
+   */
+  shapes?: boolean;
+}
+
+export function useMapCellSource(
+  options: MapCellSourceOptions = {},
+): MapCellSource {
   const [index, setIndex] = useState<MapCellIndex | null>(null);
   const [points, setPoints] = useState<MapCellPoints>(EMPTY_MAP_CELL_POINTS);
   const [loaded, setLoaded] = useState<ReadonlySet<string>>(
@@ -97,6 +107,8 @@ export function useMapCellSource(): MapCellSource {
   const pendingShapes = useRef(new Set<string>());
   const failedShapes = useRef(new Set<string>());
   const grid = useRef<MapCellIndex | null>(null);
+  /* Read by `pump`, so a switched-off shape category stops its own downloads. */
+  const shapesWanted = useRef(options.shapes ?? true);
   const view = useRef<{ bounds: GeoBounds; zoom: number } | null>(null);
   const flushTimer = useRef<number | undefined>(undefined);
   const viewTimer = useRef<number | undefined>(undefined);
@@ -111,7 +123,15 @@ export function useMapCellSource(): MapCellSource {
     setPoints(
       mergeCells([
         ...cells.current.values(),
-        { spots: [], ferrata: [], alpine: [], caves: [], trails, areas },
+        {
+          spots: [],
+          ferrata: [],
+          alpine: [],
+          caves: [],
+          trails,
+          areas,
+          surfBreaks: [],
+        },
       ]),
     );
     setLoaded(new Set(cells.current.keys()));
@@ -186,7 +206,9 @@ export function useMapCellSource(): MapCellSource {
     }
 
     /* The same rule for the shape grid: the cells the view touches, nearest
-       first, and no cell is ever asked for twice. */
+       first, and no cell is ever asked for twice. A shapes category that is
+       off asks for nothing. */
+    if (!shapesWanted.current) return;
     const lon = (focus.bounds.west + focus.bounds.east) / 2;
     const lat = (focus.bounds.south + focus.bounds.north) / 2;
     const shapePixels = (current.shapeCell / 360) * 512 * 2 ** focus.zoom;
@@ -278,6 +300,13 @@ export function useMapCellSource(): MapCellSource {
     [pump, wantedCells],
   );
 
+  /* A category switched on or off changes what the next view asks for, so the
+     current view is pumped again at once. */
+  useEffect(() => {
+    shapesWanted.current = options.shapes ?? true;
+    pump();
+  }, [options.shapes, pump]);
+
   const retry = useCallback(() => {
     failed.current.clear();
     failedShapes.current.clear();
@@ -323,6 +352,7 @@ export function useMapCellSource(): MapCellSource {
       block.counts.alpine += counts.alpine;
       block.counts.cave += counts.cave;
       block.counts.biking += counts.biking;
+      block.counts.surf += counts.surf;
       block.lon = (block.lon * block.n + lon) / (block.n + 1);
       block.lat = (block.lat * block.n + lat) / (block.n + 1);
       block.n += 1;

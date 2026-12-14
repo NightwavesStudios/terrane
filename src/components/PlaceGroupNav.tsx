@@ -14,22 +14,10 @@ function count(value: number): string {
  * The activity group switch on the places pages: Climbing, Caving, Mountain
  * Biking or Surfing. It is a link, not state, so each group has its own URL
  * and its own tab counts. Every count comes from the built data.
- *
- * `compact` is the same switch as one small row at the top of the map layers
- * panel, where the panel width is the limit.
  */
-export default function PlaceGroupNav({
-  active,
-  compact = false,
-}: {
-  active: PlaceGroup;
-  compact?: boolean;
-}) {
+export default function PlaceGroupNav({ active }: { active: PlaceGroup }) {
   return (
-    <nav
-      className={`place-styles${compact ? " place-styles--compact" : ""}`}
-      aria-label="Activity group"
-    >
+    <nav className="place-styles" aria-label="Activity group">
       <span className="eyebrow">Activity</span>
       <Link
         to="/places"

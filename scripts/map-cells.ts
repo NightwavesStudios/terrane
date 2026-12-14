@@ -111,6 +111,17 @@ export type AreaCellRow = [
   ring: [number, number][],
 ];
 
+/** One surf break: slug, name, point, country, region, break type. */
+export type SurfCellRow = [
+  slug: string,
+  name: string,
+  lat: number,
+  lon: number,
+  country: string,
+  region: string,
+  breakType: string,
+];
+
 /** One cave: slug, name, point, verification, tabs, country, region, operator. */
 export type CaveCellRow = [
   slug: string,
@@ -132,10 +143,11 @@ export interface MapCellFile {
   c?: CaveCellRow[];
   t?: TrailCellRow[];
   g?: AreaCellRow[];
+  w?: SurfCellRow[];
 }
 
-/** `[spots, ferrata, alpine, caves, biking]` for one cell. */
-export type CellCountRow = [number, number, number, number, number];
+/** `[spots, ferrata, alpine, caves, biking, surf]` for one cell. */
+export type CellCountRow = [number, number, number, number, number, number];
 
 export interface MapCellIndexFile {
   v: 1;
@@ -295,6 +307,39 @@ async function cavePoints(): Promise<
   return points;
 }
 
+/**
+ * Every published surf break that owns a real takeoff point.
+ *
+ * A break is a point, not a stretch of coast, so it goes in the point cells
+ * with the other placed records. A record with no usable coordinate is left
+ * out of the map and keeps its own page.
+ */
+async function surfBreakPoints(): Promise<SurfCellRow[]> {
+  const catalog = await readJson<{
+    breaks?: (Record<string, unknown> & {
+      published?: boolean;
+      coordinates?: { lat: number; lon: number } | null;
+    })[];
+  }>("data/surfing/breaks.json");
+  const rows: SurfCellRow[] = [];
+  for (const entry of catalog?.breaks ?? []) {
+    if (entry.published !== true || !entry.coordinates) continue;
+    const lat = entry.coordinates.lat;
+    const lon = entry.coordinates.lon;
+    if (!placed(lat, lon)) continue;
+    rows.push([
+      String(entry.slug),
+      String(entry.name),
+      lat,
+      lon,
+      String(entry.country ?? ""),
+      String(entry.region ?? ""),
+      String(entry.breakType ?? ""),
+    ]);
+  }
+  return rows;
+}
+
 interface TrailRecord {
   id?: string;
   slug?: string;
@@ -394,11 +439,12 @@ async function areaOutlines(): Promise<AreaCellRow[]> {
  * not a request. The index is the only file the map reads before it draws.
  */
 export async function buildMapCells(): Promise<MapCellArtifacts> {
-  const [spots, ferrata, alpine, caves, trailRows] = await Promise.all([
+  const [spots, ferrata, alpine, caves, surfBreaks, trailRows] = await Promise.all([
     climbingPoints(),
     ferrataPoints(),
     alpinePoints(),
     cavePoints(),
+    surfBreakPoints(),
     trailLines(),
   ]);
 
@@ -411,8 +457,8 @@ export async function buildMapCells(): Promise<MapCellArtifacts> {
     files.set(key, created);
     return created;
   };
-  const bump = (key: string, index: 0 | 1 | 2 | 3 | 4) => {
-    const row = counts.get(key) ?? [0, 0, 0, 0, 0];
+  const bump = (key: string, index: 0 | 1 | 2 | 3 | 4 | 5) => {
+    const row = counts.get(key) ?? [0, 0, 0, 0, 0, 0];
     row[index] += 1;
     counts.set(key, row);
   };
@@ -449,6 +495,14 @@ export async function buildMapCells(): Promise<MapCellArtifacts> {
     const key = cellKeyFor(cave[2], cave[3]);
     (rowFor(key).c ??= []).push(cave);
     bump(key, 3);
+  }
+
+  /* A surf break is one point at its takeoff, in the same cells as the other
+     placed records, so the map loads it the same way. */
+  for (const surf of surfBreaks) {
+    const key = cellKeyFor(surf[2], surf[3]);
+    (rowFor(key).w ??= []).push(surf);
+    bump(key, 5);
   }
 
   /* Shapes live in their own finer files, one file per shape cell. */
@@ -522,6 +576,7 @@ export async function buildMapCells(): Promise<MapCellArtifacts> {
         ferrata.length +
         alpine.length +
         caves.length +
+        surfBreaks.length +
         trailRows.length,
       cells: files.size,
       indexBytes: indexJson.length,

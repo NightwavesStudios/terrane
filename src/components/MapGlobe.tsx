@@ -11,7 +11,7 @@ import {
 import type { AlpineObjective } from "../lib/alpine";
 import type { Cave } from "../lib/caving";
 import type { ClimbingSpot, SpotDiscipline } from "../lib/climbingSpots";
-import type { MapArea, MapTrail } from "../lib/mapCells";
+import type { MapArea, MapSurfBreak, MapTrail } from "../lib/mapCells";
 import type { UserLocation } from "../types/location";
 import type { FerrataRoute } from "../lib/ferrata";
 
@@ -323,6 +323,9 @@ interface Props {
   /** Areas are outlines the data holds a real boundary for. */
   areas?: readonly MapArea[];
   showShapes?: boolean;
+  /** Surf breaks are points, drawn in the water colour. */
+  surfBreaks?: readonly MapSurfBreak[];
+  showSurfBreaks?: boolean;
   ferrata?: readonly FerrataRoute[];
   alpine?: readonly AlpineObjective[];
   caves?: readonly Cave[];
@@ -361,6 +364,8 @@ export default function MapGlobe({
   trails = [],
   areas = [],
   showShapes = true,
+  surfBreaks = [],
+  showSurfBreaks = false,
   ferrata = [],
   alpine = [],
   caves = [],
@@ -517,16 +522,19 @@ export default function MapGlobe({
         ferrata: showFerrata ? ferrata : [],
         alpine: showAlpine ? alpine : [],
         caves: showCaves ? caves : [],
+        surfBreaks: showSurfBreaks ? surfBreaks : [],
       }),
     [
       filteredSpots,
       ferrata,
       alpine,
       caves,
+      surfBreaks,
       showSpots,
       showFerrata,
       showAlpine,
       showCaves,
+      showSurfBreaks,
     ],
   );
 

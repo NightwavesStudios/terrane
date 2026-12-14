@@ -68,6 +68,12 @@ export const CAVING_MARKER_COLOR = "#5ec8b0";
  */
 export const BIKING_MARKER_COLOR = "#a3d65c";
 
+/**
+ * Water is its own family: one blue for every surf break. A break is a point,
+ * so it keeps a pin; the colour alone tells it from the other activities.
+ */
+export const SURF_MARKER_COLOR = "#6fc3e8";
+
 /** Short code per discipline, so a marker icon id stays a small string. */
 const MARKER_CODES: Record<ClimbingMarkerDiscipline, string> = {
   bouldering: "b",

@@ -71,7 +71,10 @@ vi.mock("../lib/mapCells", async (importOriginal) => {
       columns: 60,
       rows: 30,
       counts: new Map([
-        ["0-15", { spot: 10_555, ferrata: 0, alpine: 0, cave: 0, biking: 0 }],
+        [
+          "0-15",
+          { spot: 10_555, ferrata: 0, alpine: 0, cave: 0, biking: 0, surf: 0 },
+        ],
       ]),
       shapeCell: 1,
       shapeColumns: 360,
@@ -87,6 +90,7 @@ vi.mock("../lib/mapCells", async (importOriginal) => {
       caves: [],
       trails: [],
       areas: [],
+      surfBreaks: [],
     }),
   };
 });

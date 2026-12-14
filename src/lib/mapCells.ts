@@ -45,6 +45,17 @@ export type AreaCellRow = [
   ring: [number, number][],
 ];
 
+/** One surf break in a cell: slug, name, point, country, region, break type. */
+export type SurfCellRow = [
+  slug: string,
+  name: string,
+  lat: number,
+  lon: number,
+  country: string,
+  region: string,
+  breakType: string,
+];
+
 /**
  * A trail as the map draws it: one whole line.
  *
@@ -66,6 +77,17 @@ export interface MapArea {
   name: string;
   kind: string;
   ring: [number, number][];
+}
+
+/** A surf break as the map draws it: one point at its takeoff. */
+export interface MapSurfBreak {
+  slug: string;
+  name: string;
+  lat: number;
+  lon: number;
+  country: string;
+  region: string;
+  breakType: string;
 }
 
 /** One cave: the route row, then its tabs, country, region and operator. */
@@ -108,6 +130,7 @@ export interface CellCounts {
   alpine: number;
   cave: number;
   biking: number;
+  surf: number;
 }
 
 export interface MapCellIndex {
@@ -130,6 +153,7 @@ export interface MapCellPoints {
   caves: Cave[];
   trails: MapTrail[];
   areas: MapArea[];
+  surfBreaks: MapSurfBreak[];
 }
 
 export const EMPTY_MAP_CELL_POINTS: MapCellPoints = {
@@ -139,6 +163,7 @@ export const EMPTY_MAP_CELL_POINTS: MapCellPoints = {
   caves: [],
   trails: [],
   areas: [],
+  surfBreaks: [],
 };
 
 interface CellFile {
@@ -149,6 +174,7 @@ interface CellFile {
   c?: CaveCellRow[];
   t?: TrailCellRow[];
   g?: AreaCellRow[];
+  w?: SurfCellRow[];
 }
 
 const INDEX_URL = "/data/map-cells/index.json";
@@ -170,7 +196,10 @@ export function loadMapCellIndex(): Promise<MapCellIndex> {
         cell: number;
         columns: number;
         rows: number;
-        counts: Record<string, [number, number, number, number, number]>;
+        counts: Record<
+          string,
+          [number, number, number, number, number, number]
+        >;
         shapeCell?: number;
         shapeColumns?: number;
         shapeRows?: number;
@@ -184,6 +213,7 @@ export function loadMapCellIndex(): Promise<MapCellIndex> {
           alpine: row[2] ?? 0,
           cave: row[3] ?? 0,
           biking: row[4] ?? 0,
+          surf: row[5] ?? 0,
         });
       }
       const shapes = new Map<string, { trail: number; area: number }>();
@@ -279,7 +309,9 @@ export function shapeCellsInBounds(
     ring,
   )
     .map((key) => `s-${key}`)
-    .filter((key) => index.shapes.has(key.slice(2)));
+    /* The index names a shape cell with its own prefix, so the lookup asks for
+       the same name the build wrote. */
+    .filter((key) => index.shapes.has(key));
 }
 
 /** The cell a point belongs to, mirroring the build. */
@@ -431,6 +463,11 @@ function areaFromCell(row: AreaCellRow): MapArea {
   return { slug, name, kind, ring };
 }
 
+function surfFromCell(row: SurfCellRow): MapSurfBreak {
+  const [slug, name, lat, lon, country, region, breakType] = row;
+  return { slug, name, lat, lon, country, region, breakType };
+}
+
 function pointsFromFile(file: CellFile): MapCellPoints {
   return {
     spots: (file.s ?? []).map(spotFromCell),
@@ -439,6 +476,7 @@ function pointsFromFile(file: CellFile): MapCellPoints {
     caves: (file.c ?? []).map(caveFromCell),
     trails: (file.t ?? []).map(trailFromCell),
     areas: (file.g ?? []).map(areaFromCell),
+    surfBreaks: (file.w ?? []).map(surfFromCell),
   };
 }
 
@@ -554,9 +592,11 @@ export function mergeCells(
     caves: [],
     trails: [],
     areas: [],
+    surfBreaks: [],
   };
   const trails = new Map<string, MapTrail>();
   const areas = new Map<string, MapArea>();
+  const surfBreaks = new Map<string, MapSurfBreak>();
   for (const cell of cells) {
     merged.spots.push(...cell.spots);
     merged.ferrata.push(...cell.ferrata);
@@ -564,8 +604,10 @@ export function mergeCells(
     merged.caves.push(...cell.caves);
     for (const trail of cell.trails ?? []) trails.set(trail.slug, trail);
     for (const area of cell.areas ?? []) areas.set(area.slug, area);
+    for (const surf of cell.surfBreaks ?? []) surfBreaks.set(surf.slug, surf);
   }
   merged.trails = [...trails.values()];
   merged.areas = [...areas.values()];
+  merged.surfBreaks = [...surfBreaks.values()];
   return merged;
 }

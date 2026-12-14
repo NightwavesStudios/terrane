@@ -1,6 +1,7 @@
 import type { FerrataRoute, AlpineObjective } from "../lib/catalogueRows";
 import type { ClimbingSpot } from "../lib/climbingSpots";
 import type { Cave } from "../lib/caving";
+import type { MapSurfBreak } from "../lib/mapCells";
 import { buildSpotFeatures } from "./spotFeatures";
 
 /**
@@ -13,19 +14,20 @@ import { buildSpotFeatures } from "./spotFeatures";
  * and the source clusters all of it together. A group number is therefore the
  * real number of places under that circle.
  */
-export type PoiKind = "spot" | "ferrata" | "alpine" | "cave";
+export type PoiKind = "spot" | "ferrata" | "alpine" | "cave" | "surf";
 
 /** Every colour a group can contain. The order is the bit order of a cluster's
  * category mask, so it must stay stable across the layer and the icon resolver
  * that draws the split marker.
  */
-export type PoiCategory = "spot" | "ferrata" | "alpine" | "cave";
+export type PoiCategory = "spot" | "ferrata" | "alpine" | "cave" | "surf";
 
 export const POI_CATEGORIES = [
   "spot",
   "ferrata",
   "alpine",
   "cave",
+  "surf",
 ] as const satisfies readonly PoiCategory[];
 
 export interface PoiProperties {
@@ -52,6 +54,7 @@ export interface PoiInput {
   ferrata: readonly FerrataRoute[];
   alpine: readonly AlpineObjective[];
   caves?: readonly Cave[];
+  surfBreaks?: readonly MapSurfBreak[];
 }
 
 function placed(lon: number, lat: number): boolean {
@@ -83,6 +86,7 @@ export function buildPoiFeatures({
   ferrata,
   alpine,
   caves = [],
+  surfBreaks = [],
 }: PoiInput): PoiFeature[] {
   const features: PoiFeature[] = [];
 
@@ -159,6 +163,19 @@ export function buildPoiFeatures({
       },
       "cave",
       "cave",
+    );
+  }
+
+  /* A surf break is one point at its takeoff: the map places it exactly where
+     the record does, and its own colour keeps it apart from a climbing pin. */
+  for (const surf of surfBreaks) {
+    push(
+      {
+        properties: { slug: surf.slug, name: surf.name, verified: false },
+        geometry: { type: "Point", coordinates: [surf.lon, surf.lat] },
+      },
+      "surf",
+      "surf",
     );
   }
 
