@@ -1,0 +1,189 @@
+{
+ "region": "Colombia",
+ "regionId": "colombia",
+ "country": "Colombia",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/south-america/colombia-latest.osm.pbf. Region from the geoBoundaries COL ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-14",
+ "checkedAt": "2026-12-14",
+ "osmSnapshot": "2026-12-13",
+ "osmUrl": "https://download.geofabrik.de/south-america/colombia-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 7,
+  "inRegion": 7,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 1,
+  "culled": {
+   "business name Kitesurf Center": 1,
+   "business tag shop=surf": 1,
+   "no name": 1
+  },
+  "duplicates": 0,
+  "published": 4
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-col-adm1",
+   "name": "geoBoundaries COL ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/COL/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from Instituto Geográfico Agustín Codazzi - IGAC",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "co-eoletto-kite-windsurf-lodging",
+   "slug": "eoletto-kite-windsurf-lodging",
+   "name": "Eoletto Kite & Windsurf, Lodging",
+   "country": "Colombia",
+   "region": "Colombia",
+   "regionSource": {
+    "id": "geoboundaries-col-adm1",
+    "name": "geoBoundaries COL ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/COL/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 4307631082
+   },
+   "coordinates": {
+    "lat": 12.20653,
+    "lon": -72.15688,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "co-la-roca",
+   "slug": "la-roca",
+   "name": "La Roca",
+   "country": "Colombia",
+   "region": "Colombia",
+   "regionSource": {
+    "id": "geoboundaries-col-adm1",
+    "name": "geoBoundaries COL ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/COL/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 6205812098
+   },
+   "coordinates": {
+    "lat": 12.48178,
+    "lon": -81.7251,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "co-punta-roca",
+   "slug": "punta-roca",
+   "name": "Punta Roca",
+   "country": "Colombia",
+   "region": "Colombia",
+   "regionSource": {
+    "id": "geoboundaries-col-adm1",
+    "name": "geoBoundaries COL ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/COL/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2379212363
+   },
+   "coordinates": {
+    "lat": 11.04258,
+    "lon": -74.91924,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "co-punta-sur",
+   "slug": "punta-sur",
+   "name": "Punta Sur",
+   "country": "Colombia",
+   "region": "Colombia",
+   "regionSource": {
+    "id": "geoboundaries-col-adm1",
+    "name": "geoBoundaries COL ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/COL/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 6205812097
+   },
+   "coordinates": {
+    "lat": 12.48003,
+    "lon": -81.72872,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  }
+ ]
+}

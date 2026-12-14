@@ -1,12 +1,12 @@
 {
  "generated": "2026-12-14",
- "region": "Portugal, United States, Spain, South Africa, Morocco, France, Indonesia, Madagascar, Australia, Ireland, Kenya, Maldives, Mauritius, Panama and Senegal",
- "published": 99,
- "records": 99,
+ "region": "Portugal, United States, Spain, South Africa, Morocco, France, Colombia, Indonesia, Mexico, Madagascar, Argentina, Australia, Chile, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
+ "published": 110,
+ "records": 110,
  "breakTypes": [
   {
    "id": "not-recorded",
-   "total": 99
+   "total": 110
   }
  ],
  "regionCoverage": [
@@ -43,11 +43,19 @@
    "published": 5
   },
   {
+   "region": "Colombia",
+   "published": 4
+  },
+  {
    "region": "Hawaii",
    "published": 4
   },
   {
    "region": "Bali",
+   "published": 3
+  },
+  {
+   "region": "Mexico",
    "published": 3
   },
   {
@@ -67,7 +75,15 @@
    "published": 1
   },
   {
+   "region": "Argentina",
+   "published": 1
+  },
+  {
    "region": "Braga",
+   "published": 1
+  },
+  {
+   "region": "Chile",
    "published": 1
   },
   {
@@ -100,6 +116,14 @@
   },
   {
    "region": "Panama",
+   "published": 1
+  },
+  {
+   "region": "Peru",
+   "published": 1
+  },
+  {
+   "region": "Philippines",
    "published": 1
   },
   {
@@ -141,15 +165,31 @@
    "published": 8
   },
   {
+   "country": "Colombia",
+   "published": 4
+  },
+  {
    "country": "Indonesia",
    "published": 4
+  },
+  {
+   "country": "Mexico",
+   "published": 3
   },
   {
    "country": "Madagascar",
    "published": 2
   },
   {
+   "country": "Argentina",
+   "published": 1
+  },
+  {
    "country": "Australia",
+   "published": 1
+  },
+  {
+   "country": "Chile",
    "published": 1
   },
   {
@@ -173,6 +213,14 @@
    "published": 1
   },
   {
+   "country": "Peru",
+   "published": 1
+  },
+  {
+   "country": "Philippines",
+   "published": 1
+  },
+  {
    "country": "Senegal",
    "published": 1
   }
@@ -180,6 +228,10 @@
  "osmSnapshots": [
   {
    "region": "Andalucía",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Argentina",
    "snapshot": "2026-12-13"
   },
   {
@@ -216,6 +268,14 @@
   },
   {
    "region": "Cataluña",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Chile",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Colombia",
    "snapshot": "2026-12-13"
   },
   {
@@ -295,6 +355,10 @@
    "snapshot": "2026-12-13"
   },
   {
+   "region": "Mexico",
+   "snapshot": "2026-12-13"
+  },
+  {
    "region": "Morocco",
    "snapshot": "2026-12-13"
   },
@@ -328,6 +392,14 @@
   },
   {
    "region": "Pays de la Loire",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Peru",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Philippines",
    "snapshot": "2026-12-13"
   },
   {
@@ -471,6 +543,21 @@
    "decision": "published"
   },
   {
+   "region": "Colombia",
+   "regionId": "colombia",
+   "country": "Colombia",
+   "osmUrl": "https://download.geofabrik.de/south-america/colombia-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 7,
+   "inRegion": 7,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 1,
+   "duplicates": 0,
+   "published": 4,
+   "decision": "published"
+  },
+  {
    "region": "Hawaii",
    "regionId": "hawaii",
    "country": "United States",
@@ -496,6 +583,21 @@
    "outsideRegion": 24,
    "ways": 4,
    "relations": 3,
+   "duplicates": 0,
+   "published": 3,
+   "decision": "published"
+  },
+  {
+   "region": "Mexico",
+   "regionId": "mexico",
+   "country": "Mexico",
+   "osmUrl": "https://download.geofabrik.de/north-america/mexico-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 8,
+   "inRegion": 8,
+   "outsideRegion": 0,
+   "ways": 1,
+   "relations": 0,
    "duplicates": 0,
    "published": 3,
    "decision": "published"
@@ -541,6 +643,36 @@
    "outsideRegion": 44,
    "ways": 14,
    "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Argentina",
+   "regionId": "argentina",
+   "country": "Argentina",
+   "osmUrl": "https://download.geofabrik.de/south-america/argentina-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 5,
+   "inRegion": 5,
+   "outsideRegion": 0,
+   "ways": 7,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Chile",
+   "regionId": "chile",
+   "country": "Chile",
+   "osmUrl": "https://download.geofabrik.de/south-america/chile-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 1,
+   "inRegion": 1,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 1,
    "duplicates": 0,
    "published": 1,
    "decision": "published"
@@ -660,6 +792,36 @@
    "inRegion": 3,
    "outsideRegion": 0,
    "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Peru",
+   "regionId": "peru",
+   "country": "Peru",
+   "osmUrl": "https://download.geofabrik.de/south-america/peru-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 3,
+   "inRegion": 3,
+   "outsideRegion": 0,
+   "ways": 15,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Philippines",
+   "regionId": "philippines",
+   "country": "Philippines",
+   "osmUrl": "https://download.geofabrik.de/asia/philippines-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 10,
+   "inRegion": 10,
+   "outsideRegion": 0,
+   "ways": 1,
    "relations": 0,
    "duplicates": 0,
    "published": 1,
@@ -1133,11 +1295,11 @@
  ],
  "queue": {
   "total": 64,
-  "pending": 9,
-  "done": 50,
+  "pending": 3,
+  "done": 56,
   "skipped": 5,
   "error": 0,
-  "thin": 42
+  "thin": 46
  },
  "thinRegions": [
   {
@@ -1145,6 +1307,12 @@
    "country": "Spain",
    "published": 1,
    "reason": "Tested: 1 clean break from 7 nodes in region. Culled: no name (1), business tag club=sport (2), business tag amenity=surf_school (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Argentina",
+   "country": "Argentina",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 5 nodes in region. Culled: business tag amenity=training (1), business tag shop=sports (1), business name Escuela de Surf (1). Too thin to publish; do not retry."
   },
   {
    "region": "Asturias",
@@ -1181,6 +1349,12 @@
    "country": "Spain",
    "published": 0,
    "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business tag shop=sports (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Chile",
+   "country": "Chile",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 1 node in region. Too thin to publish; do not retry."
   },
   {
    "region": "Comunitat Valenciana",
@@ -1327,6 +1501,18 @@
    "reason": "Tested: 0 clean breaks from 10 nodes in region. Culled: no name (1), business name Mahalo - Ecole de surf (1), business tag shop=outdoor (1). Too thin to publish; do not retry."
   },
   {
+   "region": "Peru",
+   "country": "Peru",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 3 nodes in region. Culled: business tag shop=surf (1), business tag club=sport (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Philippines",
+   "country": "Philippines",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 10 nodes in region. Culled: no name (8), business tag shop=sports (1). Too thin to publish; do not retry."
+  },
+  {
    "region": "Provence-Alpes-Côte d'Azur",
    "country": "France",
    "published": 1,
@@ -1395,6 +1581,18 @@
  ],
  "sources": [
   {
+   "id": "geoboundaries-arg-adm1",
+   "name": "geoBoundaries ARG ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/ARG/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+   "attribution": "geoBoundaries, boundaries from Wikimedia",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
    "id": "geoboundaries-aus-adm1",
    "name": "geoBoundaries AUS ADM1",
    "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
@@ -1404,6 +1602,30 @@
    "attribution": "geoBoundaries, boundaries from the Australian Bureau of Statistics",
    "obligation": "Attribution. No share-alike.",
    "role": "State boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-chl-adm1",
+   "name": "geoBoundaries CHL ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/CHL/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 3.0 IGO",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+   "attribution": "geoBoundaries, boundaries from La Biblioteca del Congreso Nacional de Chile (BCN), OCHA ROLAC",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-col-adm1",
+   "name": "geoBoundaries COL ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/COL/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from Instituto Geográfico Agustín Codazzi - IGAC",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
   },
   {
@@ -1503,6 +1725,18 @@
    "retrieved": "2026-12-14"
   },
   {
+   "id": "geoboundaries-mex-adm1",
+   "name": "geoBoundaries MEX ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/MEX/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 3.0 IGO",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+   "attribution": "geoBoundaries, boundaries from Instituto Nacional de Estadística y Geografía (INEGI)",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
    "id": "geoboundaries-mus-adm1",
    "name": "geoBoundaries MUS ADM1",
    "url": "https://www.geoboundaries.org/api/current/gbOpen/MUS/ADM1/",
@@ -1523,6 +1757,30 @@
    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
    "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-per-adm1",
+   "name": "geoBoundaries PER ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/PER/ADM1/",
+   "tier": "map-data",
+   "licence": "Public domain",
+   "licenceUrl": "https://www.geoboundaries.org/",
+   "attribution": "geoBoundaries, boundaries from Wikimedia Commons",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-phl-adm1",
+   "name": "geoBoundaries PHL ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/PHL/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 3.0 IGO",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+   "attribution": "geoBoundaries, boundaries from National Mapping and Resource Information Authority (NAMRIA), Philippines Statistics Authority (PSA), OCHA Philippines",
+   "obligation": "Attribution. No share-alike.",
    "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
   },
