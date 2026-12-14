@@ -18,6 +18,11 @@
  * Usage:
  *   node scripts/climbing/apply-mp-international.mjs
  *   node scripts/climbing/apply-mp-international.mjs --report
+ *   node scripts/climbing/apply-mp-international.mjs --limit 50
+ *
+ * `--report` writes the report only and creates no row. `--limit N` caps the
+ * rows created in one pass, in directory order, so a new source can be sampled
+ * before a full apply.
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import {
@@ -38,6 +43,12 @@ const REPORT_MD = "reports/climbing/mp-international.md";
 const MP_COVERAGE = "reports/climbing/mp-coverage.json";
 const MATCH_RADIUS_M = 200;
 const reportOnly = process.argv.includes("--report");
+const limitIndex = process.argv.indexOf("--limit");
+const limitRaw = limitIndex >= 0 ? process.argv[limitIndex + 1] : null;
+const limit = limitRaw === null ? Infinity : Number(limitRaw);
+if (limitRaw !== null && !(Number.isInteger(limit) && limit > 0)) {
+  throw new Error("--limit needs a positive whole number, for example --limit 50.");
+}
 
 if (!existsSync(DIRECTORY_FILE)) {
   throw new Error(
@@ -84,6 +95,7 @@ let parentedThisPass = 0;
 const addedCountries = {};
 if (!reportOnly) {
   for (const area of areas) {
+    if (addedThisPass >= limit) break;
     const id = String(area.id);
     if (!area.name || !Number.isFinite(area.lat) || !Number.isFinite(area.lon)) {
       continue;
@@ -306,6 +318,7 @@ writeFileSync(REPORT_MD, `${lines.join("\n")}\n`, "utf8");
 console.log(
   `International directory: ${report.directoryAreas.toLocaleString("en-US")} areas with facts; ` +
     `${directoryRowIds.size.toLocaleString("en-US")} ids have a row; ` +
-    `${addedThisPass} added, ${matchedThisPass} matched and ${parentedThisPass} parent links set this pass; ` +
+    `${addedThisPass} added, ${matchedThisPass} matched and ${parentedThisPass} parent links set this pass` +
+    `${Number.isFinite(limit) ? ` (limit ${limit})` : ""}; ` +
     `${addedPoints.length.toLocaleString("en-US")} new rows carry a map point after the final fold.`,
 );
