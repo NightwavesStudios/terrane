@@ -1,6 +1,5 @@
 import { describe, expect, it } from "vitest";
 import {
-  CAVES,
   CAVE_COUNT,
   CAVE_TAB_LABELS,
   caveAccessSummary,
@@ -17,6 +16,9 @@ import catalog from "../../data/caving/caves.json";
  * The caving catalogue the app serves. The data gate proves the records are
  * honest; these tests prove the app reads the same records, publishes only
  * what the gate allows, and keeps one cave to one page.
+ *
+ * The records ship as their own chunk, so a loader call is asynchronous and
+ * the count beside a link comes from the generated meta file.
  */
 describe("caving catalogue", () => {
   it("publishes only the verified records", () => {
@@ -27,24 +29,26 @@ describe("caving catalogue", () => {
     expect(CAVE_COUNT).toBe(meta.published);
   });
 
-  it("gives each cave one record with one stable page", () => {
-    const slugs = new Set(CAVES.map((cave) => cave.slug));
-    expect(slugs.size).toBe(CAVES.length);
-    for (const cave of CAVES) {
-      expect(loadCave(cave.slug)?.id).toBe(cave.id);
+  it("gives each cave one record with one stable page", async () => {
+    const caves = await loadCaves();
+    const slugs = new Set(caves.map((cave) => cave.slug));
+    expect(slugs.size).toBe(caves.length);
+    for (const cave of caves) {
+      expect((await loadCave(cave.slug))?.id).toBe(cave.id);
     }
   });
 
-  it("lists a cave under both tabs when it offers both activities", () => {
-    const both = CAVES.filter((cave) => cave.activities.length === 2);
+  it("lists a cave under both tabs when it offers both activities", async () => {
+    const caves = await loadCaves();
+    const both = caves.filter((cave) => cave.activities.length === 2);
     for (const cave of both) {
-      expect(cavesForActivity(CAVES, "show-cave")).toContain(cave);
-      expect(cavesForActivity(CAVES, "guided-cave")).toContain(cave);
+      expect(cavesForActivity(caves, "show-cave")).toContain(cave);
+      expect(cavesForActivity(caves, "guided-cave")).toContain(cave);
     }
-    expect(cavesForActivity(CAVES, "show-cave").length).toBe(
+    expect(cavesForActivity(caves, "show-cave").length).toBe(
       meta.activities["show-cave"],
     );
-    expect(cavesForActivity(CAVES, "guided-cave").length).toBe(
+    expect(cavesForActivity(caves, "guided-cave").length).toBe(
       meta.activities["guided-cave"],
     );
   });
@@ -54,22 +58,24 @@ describe("caving catalogue", () => {
     expect(CAVE_TAB_LABELS["guided-cave"]).toBe("Guided Caves");
   });
 
-  it("gives every published cave a map point and a visit", () => {
-    for (const cave of loadCaves()) {
+  it("gives every published cave a map point and a visit", async () => {
+    for (const cave of await loadCaves()) {
       expect(cave.coordinates).not.toBeNull();
       expect(cave.experiences.length).toBeGreaterThan(0);
       expect(cave.operator.length).toBeGreaterThan(0);
     }
   });
 
-  it("counts countries from the records", () => {
-    const counts = caveCountryCounts(CAVES);
+  it("counts countries from the records", async () => {
+    const caves = await loadCaves();
+    const counts = caveCountryCounts(caves);
     expect(counts.reduce((total, [, value]) => total + value, 0)).toBe(CAVE_COUNT);
     expect(counts[0][1]).toBeGreaterThanOrEqual(counts[counts.length - 1][1]);
   });
 
-  it("summarises access and season from the record only", () => {
-    const guided = CAVES.find(
+  it("summarises access and season from the record only", async () => {
+    const caves = await loadCaves();
+    const guided = caves.find(
       (cave) => cave.activities.length === 1 && cave.activities[0] === "guided-cave",
     );
     expect(guided).toBeTruthy();

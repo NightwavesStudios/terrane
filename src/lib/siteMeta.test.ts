@@ -26,7 +26,7 @@ import {
   type RawSpot,
 } from "./climbingSpots";
 import type { Cave } from "./caving";
-import { CAVES } from "./caving";
+import { loadCaves } from "./caving";
 import {
   FIXED_META_PATHS,
   FIXED_PRIVATE_PATHS,
@@ -265,7 +265,7 @@ describe("site pages", () => {
     for (const meta of await ferrataMetas()) claimOnce(pool, meta);
     for (const meta of await alpineMetas()) claimOnce(pool, meta);
     for (const meta of await trailMetas()) claimOnce(pool, meta);
-    for (const cave of CAVES) claimOnce(pool, caveMeta(cave));
+    for (const cave of await loadCaves()) claimOnce(pool, caveMeta(cave));
     for (const meta of surfBreakMetas()) claimOnce(pool, meta);
     for (const pagePath of FIXED_PUBLIC_PATHS) {
       claimOnce(pool, fixedPageMeta(pagePath));
@@ -318,7 +318,7 @@ describe("site pages", () => {
     );
     metas.push(...(await ferrataMetas()).slice(0, 50));
     metas.push(...(await alpineMetas()).slice(0, 50));
-    metas.push(...CAVES.slice(0, 50).map(caveMeta));
+    metas.push(...(await loadCaves()).slice(0, 50).map(caveMeta));
     metas.push(...(await trailMetas()).slice(0, 50));
     metas.push(...surfBreakMetas().slice(0, 50));
     for (const meta of metas) {

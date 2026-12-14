@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
@@ -214,7 +215,27 @@ function CaveRecord({ cave }: { cave: Cave }) {
 
 export default function CaveDetailPage() {
   const { slug = "" } = useParams();
-  const cave = loadCave(slug);
+  /* The cave catalogue is its own chunk; one cave needs that one file. */
+  const [cave, setCave] = useState<Cave | null | undefined>(undefined);
+
+  useEffect(() => {
+    let cancelled = false;
+    setCave(undefined);
+    loadCave(slug)
+      .then((found) => {
+        if (!cancelled) setCave(found ?? null);
+      })
+      .catch(() => {
+        if (!cancelled) setCave(null);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [slug]);
+
+  if (cave === undefined) {
+    return <div className="content-page" aria-busy="true" />;
+  }
 
   if (cave) return <CaveRecord cave={cave} />;
 

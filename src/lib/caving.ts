@@ -1,4 +1,4 @@
-import catalog from "../../data/caving/caves.json";
+import cavingMeta from "../../data/caving/meta.json";
 
 /**
  * The caving catalogue.
@@ -73,21 +73,48 @@ export const CAVE_ACTIVITY_LABELS: Record<CaveActivity, string> = {
 /** The colour the cave marker and its map key use. */
 export { CAVING_MARKER_COLOR } from "./spotMarker";
 
-const RECORDS = (catalog.caves as unknown as (Cave & { published: boolean })[])
-  .filter((cave) => cave.published === true)
-  .map((cave) => cave as Cave);
+interface CaveCatalog {
+  caves?: (Cave & { published?: boolean })[];
+}
 
-export const CAVES: readonly Cave[] = RECORDS;
-export const CAVE_COUNT = CAVES.length;
+let catalogue: Promise<Cave[]> | null = null;
 
-/** Every published cave. */
-export function loadCaves(): Cave[] {
-  return CAVES as Cave[];
+/**
+ * The cave records are 1.6 MB of JSON, and every page needs the catalogue's
+ * size but only the cave pages need the records. The file is therefore a
+ * chunk of its own, fetched on the first cave page rather than with the first
+ * JavaScript bundle. The count beside a link comes from the generated meta
+ * file, which the caving gate keeps equal to the published records.
+ */
+function loadCatalogue(): Promise<Cave[]> {
+  if (!catalogue) {
+    catalogue = import("../../data/caving/caves.json")
+      .then((module) => {
+        const catalog = (module.default ?? module) as unknown as CaveCatalog;
+        return (catalog.caves ?? [])
+          .filter((cave) => cave.published === true)
+          .map((cave) => cave as Cave);
+      })
+      .catch((error: unknown) => {
+        catalogue = null;
+        throw error;
+      });
+  }
+  return catalogue;
+}
+
+/** How many caves the site publishes, from the generated catalogue meta. */
+export const CAVE_COUNT: number = cavingMeta.published;
+
+/** Every published cave, from the catalogue chunk. */
+export function loadCaves(): Promise<Cave[]> {
+  return loadCatalogue();
 }
 
 /** One cave by its stable slug. */
-export function loadCave(slug: string): Cave | undefined {
-  return CAVES.find((cave) => cave.slug === slug);
+export async function loadCave(slug: string): Promise<Cave | undefined> {
+  const caves = await loadCatalogue();
+  return caves.find((cave) => cave.slug === slug);
 }
 
 /** Every cave that offers one activity; a cave can offer both. */

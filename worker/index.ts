@@ -34,12 +34,27 @@ function setup(env: Env): Runtime {
     moderatorEmails: env.MODERATOR_EMAILS ?? "",
   });
 
+  /**
+   * Build output under `/assets/` carries a content hash in its name, so it can
+   * never go stale: the host may keep it for a year. Everything else keeps the
+   * host's own revalidating default, because `index.html` names those hashes
+   * and must be read fresh.
+   */
+  const withAssetCache = async (request: Request, response: Response) => {
+    if (!response.ok || !new URL(request.url).pathname.startsWith("/assets/")) {
+      return response;
+    }
+    const headers = new Headers(response.headers);
+    headers.set("cache-control", "public, max-age=31536000, immutable");
+    return new Response(response.body, { status: response.status, headers });
+  };
+
   const handler = async (request: Request, innerEnv: Env) => {
     const url = new URL(request.url);
     if (url.pathname.startsWith("/api/")) {
       return app.fetch(request);
     }
-    return innerEnv.ASSETS.fetch(request);
+    return withAssetCache(request, await innerEnv.ASSETS.fetch(request));
   };
 
   runtime = { key, handler };

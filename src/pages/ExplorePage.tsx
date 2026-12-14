@@ -302,6 +302,12 @@ export default function ExplorePage() {
     if (visibleGroups.has("climbing")) requestSpots();
   }, [requestSpots, visibleGroups]);
 
+  /* The extra layers wait for the climbing points to arrive. A phone has one
+     connection, and the crags the globe opens on should not queue behind the
+     via ferrata, alpine and cave files. */
+  const climbingLayerPending =
+    visibleGroups.has("climbing") && spots === null && !spotsError;
+
   /* Both catalogue layers are one download behind the Climbing group. They
      keep their own points and counts, and never merge into a crag row. */
   const requestClimbingCatalogue = useCallback(() => {
@@ -319,16 +325,20 @@ export default function ExplorePage() {
   }, []);
 
   useEffect(() => {
-    if (visibleGroups.has("climbing")) requestClimbingCatalogue();
-  }, [requestClimbingCatalogue, visibleGroups]);
+    if (!visibleGroups.has("climbing") || climbingLayerPending) return;
+    requestClimbingCatalogue();
+  }, [requestClimbingCatalogue, visibleGroups, climbingLayerPending]);
 
   /* The cave catalogue is its own layer: it loads when the group is on and
      keeps its own points and counts. */
   useEffect(() => {
     if (!visibleGroups.has("caving") || cavesRequested.current) return;
+    if (climbingLayerPending) return;
     cavesRequested.current = true;
-    setCaves(loadCaves());
-  }, [visibleGroups]);
+    loadCaves()
+      .then(setCaves)
+      .catch(() => setCaves(NO_CAVES as Cave[]));
+  }, [visibleGroups, climbingLayerPending]);
 
   /* The map and every count beside its labels use the same list: only a place
      that owns a map point. A section keeps its page, not a marker or a count. */

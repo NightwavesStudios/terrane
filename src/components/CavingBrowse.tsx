@@ -1,11 +1,11 @@
-import { useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import Icon from "./Icon";
 import {
-  CAVES,
   CAVE_TAB_LABELS,
   caveAccessSummary,
   cavesForActivity,
+  loadCaves,
   type Cave,
   type CaveActivity,
 } from "../lib/caving";
@@ -46,13 +46,30 @@ function CaveRow({ cave }: { cave: Cave }) {
 export default function CavingBrowse() {
   const [params, setParams] = useSearchParams();
   const activity = activityFromParam(params.get("cave"));
+  /* The cave records load as their own chunk, so the list starts empty and
+     fills once the catalogue has arrived. */
+  const [caves, setCaves] = useState<Cave[] | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    loadCaves()
+      .then((rows) => {
+        if (!cancelled) setCaves(rows);
+      })
+      .catch(() => {
+        if (!cancelled) setCaves([]);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const lists = useMemo(
     () => ({
-      "show-cave": cavesForActivity(CAVES, "show-cave"),
-      "guided-cave": cavesForActivity(CAVES, "guided-cave"),
+      "show-cave": cavesForActivity(caves ?? [], "show-cave"),
+      "guided-cave": cavesForActivity(caves ?? [], "guided-cave"),
     }),
-    [],
+    [caves],
   );
   const listed = lists[activity];
 
@@ -74,7 +91,8 @@ export default function CavingBrowse() {
             className={`type-tab${activity === id ? " type-tab--active" : ""}`}
             onClick={() => select(id)}
           >
-            {CAVE_TAB_LABELS[id]} <small>{lists[id].length}</small>
+            {CAVE_TAB_LABELS[id]}{" "}
+            <small>{caves ? lists[id].length : "…"}</small>
           </button>
         ))}
       </div>
@@ -88,11 +106,13 @@ export default function CavingBrowse() {
 
       <div className="results-meta">
         <span>
-          {listed.length} {listed.length === 1 ? "cave" : "caves"}
+          {caves === null
+            ? "Loading caves…"
+            : `${listed.length} ${listed.length === 1 ? "cave" : "caves"}`}
         </span>
       </div>
 
-      {listed.length ? (
+      {caves === null ? null : listed.length ? (
         <div className="list-index place-list">
           {listed.map((cave) => (
             <CaveRow key={cave.id} cave={cave} />
