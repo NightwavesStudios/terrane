@@ -5,12 +5,6 @@
   ],
   "crawlDelaySeconds": 60,
   "queue": [
-    "113331507",
-    "113332338",
-    "113332503",
-    "113483441",
-    "121207811",
-    "106687996",
     "107660623",
     "107664254",
     "107747217",
@@ -9335,6 +9329,48 @@
       "fetchedAt": "2026-12-12T20:12:29.759Z",
       "source": "network"
     },
+    "106687996": {
+      "id": "106687996",
+      "name": "Grenoble",
+      "slug": "grenoble",
+      "lat": 45.1898,
+      "lon": 5.7208,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps",
+      "parentId": "112168723",
+      "level": 3,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T05:52:05.717Z",
+      "source": "network"
+    },
+    "106688006": {
+      "id": "106688006",
+      "name": "Vercors",
+      "slug": "vercors",
+      "lat": 45.0695,
+      "lon": 5.5488,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble",
+      "parentId": "106687996",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T05:53:06.134Z",
+      "source": "network"
+    },
+    "106688025": {
+      "id": "106688025",
+      "name": "Mont Aiguille",
+      "slug": "mont-aiguille",
+      "lat": 44.8401,
+      "lon": 5.5458,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Vercors",
+      "parentId": "106688006",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T05:54:06.513Z",
+      "source": "network"
+    },
     "106689553": {
       "id": "106689553",
       "name": "Stone Farm Rocks",
@@ -9979,6 +10015,34 @@
       "fetchedAt": "2026-12-12T18:35:20.231Z",
       "source": "network"
     },
+    "106696708": {
+      "id": "106696708",
+      "name": "Presles",
+      "slug": "presles",
+      "lat": 45.0804,
+      "lon": 5.3777,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Vercors",
+      "parentId": "106688006",
+      "level": 5,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T05:55:06.889Z",
+      "source": "network"
+    },
+    "106696805": {
+      "id": "106696805",
+      "name": "Les Buis",
+      "slug": "les-buis",
+      "lat": 45.0741,
+      "lon": 5.3767,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Vercors › Presles",
+      "parentId": "106696708",
+      "level": 6,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T05:56:07.263Z",
+      "source": "network"
+    },
     "106697173": {
       "id": "106697173",
       "name": "Bowles Rocks",
@@ -10091,6 +10155,48 @@
       "fetchedAt": "2026-12-12T08:21:42.080Z",
       "source": "network"
     },
+    "106701713": {
+      "id": "106701713",
+      "name": "Rochers de Nugues",
+      "slug": "rochers-de-nugues",
+      "lat": 45.0798,
+      "lon": 5.3707,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Vercors › Presles",
+      "parentId": "106696708",
+      "level": 6,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T05:57:07.614Z",
+      "source": "network"
+    },
+    "106701748": {
+      "id": "106701748",
+      "name": "Ecole des Nugues",
+      "slug": "ecole-des-nugues",
+      "lat": 45.0799,
+      "lon": 5.3698,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Vercors › Presles › Rochers de Nugues",
+      "parentId": "106701713",
+      "level": 7,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T05:58:08.068Z",
+      "source": "network"
+    },
+    "106703798": {
+      "id": "106703798",
+      "name": "Tina Dalle",
+      "slug": "tina-dalle",
+      "lat": 45.08,
+      "lon": 5.3719,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Vercors › Presles › Rochers de Nugues",
+      "parentId": "106701713",
+      "level": 7,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T05:59:08.419Z",
+      "source": "network"
+    },
     "106722353": {
       "id": "106722353",
       "name": "Brimham Rocks",
@@ -10119,6 +10225,20 @@
       "fetchedAt": "2026-12-12T20:15:31.661Z",
       "source": "network"
     },
+    "106738982": {
+      "id": "106738982",
+      "name": "Lans-en-Vercors",
+      "slug": "lans-en-vercors",
+      "lat": 45.1255,
+      "lon": 5.6022,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Vercors",
+      "parentId": "106688006",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T06:01:09.210Z",
+      "source": "network"
+    },
     "106747462": {
       "id": "106747462",
       "name": "Ettringen",
@@ -10131,6 +10251,48 @@
       "level": 4,
       "areaType": "area",
       "fetchedAt": "2026-12-12T02:11:49.780Z",
+      "source": "network"
+    },
+    "106749432": {
+      "id": "106749432",
+      "name": "Trois Pucelles",
+      "slug": "trois-pucelles",
+      "lat": 45.1629,
+      "lon": 5.6398,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Vercors",
+      "parentId": "106688006",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T06:02:10.050Z",
+      "source": "network"
+    },
+    "106758123": {
+      "id": "106758123",
+      "name": "Combeauvieux",
+      "slug": "combeauvieux",
+      "lat": 45.0208,
+      "lon": 5.5363,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Vercors",
+      "parentId": "106688006",
+      "level": 5,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T06:03:10.401Z",
+      "source": "network"
+    },
+    "106758140": {
+      "id": "106758140",
+      "name": "Secteur du Triangle",
+      "slug": "secteur-du-triangle",
+      "lat": 45.0206,
+      "lon": 5.5363,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Vercors › Combeauvieux",
+      "parentId": "106758123",
+      "level": 6,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T06:04:10.892Z",
       "source": "network"
     },
     "106762941": {
@@ -15353,6 +15515,20 @@
       "level": 3,
       "areaType": "crag",
       "fetchedAt": "2026-12-13T08:16:42.243Z",
+      "source": "network"
+    },
+    "107582022": {
+      "id": "107582022",
+      "name": "Gerbier",
+      "slug": "gerbier",
+      "lat": 45.0266,
+      "lon": 5.5905,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Vercors",
+      "parentId": "106688006",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T06:05:11.316Z",
       "source": "network"
     },
     "107587306": {
@@ -22411,6 +22587,20 @@
       "fetchedAt": "2026-12-13T07:58:31.007Z",
       "source": "network"
     },
+    "109073327": {
+      "id": "109073327",
+      "name": "Saint-Paul-de-Varces",
+      "slug": "saint-paul-de-varces",
+      "lat": 45.05044,
+      "lon": 5.63068,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble",
+      "parentId": "106687996",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T06:06:11.708Z",
+      "source": "network"
+    },
     "109085310": {
       "id": "109085310",
       "name": "Wachberg und Hainbronner Pfeiler",
@@ -26835,6 +27025,34 @@
       "fetchedAt": "2026-12-11T02:27:21.322Z",
       "source": "network"
     },
+    "111425773": {
+      "id": "111425773",
+      "name": "Jimmy's Cliff",
+      "slug": "jimmys-cliff",
+      "lat": 45.19889,
+      "lon": 5.72151,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble",
+      "parentId": "106687996",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T06:07:12.116Z",
+      "source": "network"
+    },
+    "111440863": {
+      "id": "111440863",
+      "name": "Rochepleine at Saint Égrève",
+      "slug": "rochepleine-at-saint-egreve",
+      "lat": 45.24505,
+      "lon": 5.67713,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble",
+      "parentId": "106687996",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T06:08:12.524Z",
+      "source": "network"
+    },
     "111507095": {
       "id": "111507095",
       "name": "Plum Buttress",
@@ -30979,6 +31197,20 @@
       "fetchedAt": "2026-12-13T23:07:28.757Z",
       "source": "network"
     },
+    "113331507": {
+      "id": "113331507",
+      "name": "Tour glacier Basin",
+      "slug": "tour-glacier-basin",
+      "lat": 45.9846,
+      "lon": 6.994,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Chamonix Mont Blanc",
+      "parentId": "106470309",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T05:44:02.145Z",
+      "source": "network"
+    },
     "113331701": {
       "id": "113331701",
       "name": "Roche aux Oiseaux",
@@ -30991,6 +31223,48 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-13T22:44:19.338Z",
+      "source": "network"
+    },
+    "113331719": {
+      "id": "113331719",
+      "name": "Aiguille du Tour",
+      "slug": "aiguille-du-tour",
+      "lat": 45.9947,
+      "lon": 7.0106,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Chamonix Mont Blanc › Tour glacier Basin",
+      "parentId": "113331507",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T05:45:02.511Z",
+      "source": "network"
+    },
+    "113332338": {
+      "id": "113332338",
+      "name": "Talèfre Basin",
+      "slug": "talefre-basin",
+      "lat": 45.9148,
+      "lon": 6.9842,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Chamonix Mont Blanc",
+      "parentId": "106470309",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T05:46:02.890Z",
+      "source": "network"
+    },
+    "113332503": {
+      "id": "113332503",
+      "name": "Tré la Tête",
+      "slug": "tre-la-tete",
+      "lat": 45.7838,
+      "lon": 6.7842,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Chamonix Mont Blanc",
+      "parentId": "106470309",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T05:48:03.636Z",
       "source": "network"
     },
     "113334660": {
@@ -31215,6 +31489,20 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-11T03:12:59.623Z",
+      "source": "network"
+    },
+    "113442317": {
+      "id": "113442317",
+      "name": "Aiguille Verte",
+      "slug": "aiguille-verte",
+      "lat": 45.93493,
+      "lon": 6.97012,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Chamonix Mont Blanc › Talèfre Basin",
+      "parentId": "113332338",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T05:47:03.261Z",
       "source": "network"
     },
     "113446978": {
@@ -31453,6 +31741,20 @@
       "level": 7,
       "areaType": "crag",
       "fetchedAt": "2026-12-12T15:44:28.692Z",
+      "source": "network"
+    },
+    "113483441": {
+      "id": "113483441",
+      "name": "Charpoua Basin",
+      "slug": "charpoua-basin",
+      "lat": 45.92706,
+      "lon": 6.95674,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Chamonix Mont Blanc",
+      "parentId": "106470309",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T05:49:03.998Z",
       "source": "network"
     },
     "113485557": {
@@ -35137,6 +35439,34 @@
       "fetchedAt": "2026-12-13T05:46:13.446Z",
       "source": "network"
     },
+    "116157341": {
+      "id": "116157341",
+      "name": "Les Brieux",
+      "slug": "les-brieux",
+      "lat": 45.23062,
+      "lon": 5.6931,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble",
+      "parentId": "106687996",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T06:09:12.939Z",
+      "source": "network"
+    },
+    "116159488": {
+      "id": "116159488",
+      "name": "La Muraillette",
+      "slug": "la-muraillette",
+      "lat": 45.23099,
+      "lon": 5.69427,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Les Brieux",
+      "parentId": "116157341",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T06:10:13.369Z",
+      "source": "network"
+    },
     "116161048": {
       "id": "116161048",
       "name": "Rocabella",
@@ -35191,6 +35521,34 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-11T04:21:54.132Z",
+      "source": "network"
+    },
+    "116166625": {
+      "id": "116166625",
+      "name": "Comboire",
+      "slug": "comboire",
+      "lat": 45.134,
+      "lon": 5.67453,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble",
+      "parentId": "106687996",
+      "level": 4,
+      "areaType": "area",
+      "fetchedAt": "2026-12-14T06:11:14.204Z",
+      "source": "network"
+    },
+    "116169068": {
+      "id": "116169068",
+      "name": "South Face - Comboire I",
+      "slug": "south-face-comboire-i",
+      "lat": 45.13357,
+      "lon": 5.67599,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Comboire",
+      "parentId": "116166625",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T06:12:14.594Z",
       "source": "network"
     },
     "116179007": {
@@ -43859,6 +44217,20 @@
       "fetchedAt": "2026-12-11T14:34:44.546Z",
       "source": "network"
     },
+    "121207811": {
+      "id": "121207811",
+      "name": "Les Drus",
+      "slug": "les-drus",
+      "lat": 45.93291,
+      "lon": 6.95474,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Chamonix Mont Blanc",
+      "parentId": "106470309",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T05:51:04.933Z",
+      "source": "network"
+    },
     "121240471": {
       "id": "121240471",
       "name": "Punta Frida",
@@ -51489,6 +51861,20 @@
       "fetchedAt": "2026-12-11T13:19:45.419Z",
       "source": "network"
     },
+    "124818224": {
+      "id": "124818224",
+      "name": "Flammes De Pierre",
+      "slug": "flammes-de-pierre",
+      "lat": 45.92347,
+      "lon": 6.94403,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Chamonix Mont Blanc › Charpoua Basin",
+      "parentId": "113483441",
+      "level": 5,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T05:50:04.486Z",
+      "source": "network"
+    },
     "124821183": {
       "id": "124821183",
       "name": "Birkenreuth",
@@ -52565,6 +52951,20 @@
       "level": 4,
       "areaType": "crag",
       "fetchedAt": "2026-12-10T20:15:31.088Z",
+      "source": "network"
+    },
+    "125238887": {
+      "id": "125238887",
+      "name": "Chrysanthèmes",
+      "slug": "chrysanthemes",
+      "lat": 45.07412,
+      "lon": 5.3828,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble › Vercors › Presles",
+      "parentId": "106696708",
+      "level": 6,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T06:00:08.808Z",
       "source": "network"
     },
     "125253553": {
@@ -58585,6 +58985,20 @@
       "level": 3,
       "areaType": "crag",
       "fetchedAt": "2026-12-11T01:28:13.852Z",
+      "source": "network"
+    },
+    "201087864": {
+      "id": "201087864",
+      "name": "Espace Comboire",
+      "slug": "espace-comboire",
+      "lat": 45.14752,
+      "lon": 5.68725,
+      "country": "France",
+      "region": "International › Europe › France › 04 Northern Alps › Grenoble",
+      "parentId": "106687996",
+      "level": 4,
+      "areaType": "crag",
+      "fetchedAt": "2026-12-14T06:13:14.995Z",
       "source": "network"
     },
     "201093752": {
@@ -67268,6 +67682,24 @@
         "France"
       ],
       "queueRemaining": 74
+    },
+    {
+      "number": 155,
+      "roots": [
+        "106660030"
+      ],
+      "startedAt": "2026-12-14T05:44:01.738Z",
+      "finishedAt": "2026-12-14T06:14:15.048Z",
+      "durationSeconds": 1813,
+      "pagesProcessed": 30,
+      "networkFetches": 30,
+      "cacheHits": 0,
+      "failures": 0,
+      "areasWithFacts": 30,
+      "countriesTouched": [
+        "France"
+      ],
+      "queueRemaining": 68
     }
   ],
   "robots": {
