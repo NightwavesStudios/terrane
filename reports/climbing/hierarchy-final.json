@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-14",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 54563,
-    "mapPointsBefore": 10633,
-    "mapPointsAfter": 10621,
-    "drawnBefore": 10633,
-    "drawnAfter": 10621,
-    "sectionsBefore": 43490,
-    "sectionsAfter": 43502,
-    "regions": 440,
+    "publishedRows": 54592,
+    "mapPointsBefore": 10649,
+    "mapPointsAfter": 10631,
+    "drawnBefore": 10649,
+    "drawnAfter": 10631,
+    "sectionsBefore": 43502,
+    "sectionsAfter": 43520,
+    "regions": 441,
     "familiesChanged": 5,
-    "movedToSection": 12,
+    "movedToSection": 18,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 3,
-    "distinctCoordinateSections": 9
+    "exactCoordinateSiblings": 1,
+    "distinctCoordinateSections": 17
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,36 +43,36 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "111961088",
-      "name": "Steingletscher",
+      "key": "107408994",
+      "name": "Furka Pass",
+      "beforeMapPoints": 9,
+      "afterMapPoints": 1,
+      "changedRows": 8
+    },
+    {
+      "key": "107420099",
+      "name": "Albert Heim",
       "beforeMapPoints": 5,
       "afterMapPoints": 1,
       "changedRows": 4
     },
     {
-      "key": "110721720",
-      "name": "Wendenstöcke",
-      "beforeMapPoints": 5,
+      "key": "107411476",
+      "name": "Melchtal",
+      "beforeMapPoints": 4,
       "afterMapPoints": 1,
-      "changedRows": 4
+      "changedRows": 3
     },
     {
-      "key": "111168573",
-      "name": "Gimmelwald",
+      "key": "201081485",
+      "name": "Haslital",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
     },
     {
-      "key": "106292829",
-      "name": "Grimsel",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "111778316",
-      "name": "Grindelwald",
+      "key": "107418062",
+      "name": "Klausenpass",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -80,87 +80,129 @@
   ],
   "moved": [
     {
-      "name": "Azalée Beach Dome",
-      "key": "115364151",
-      "cragKey": "106292829",
-      "cragName": "Grimsel",
+      "name": "Beretli",
+      "key": "201087832",
+      "cragKey": "201081485",
+      "cragName": "Haslital",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Eden",
-      "key": "117581995",
-      "cragKey": "111961088",
-      "cragName": "Steingletscher",
+      "name": "Bonistock / Melchsee-Frutt",
+      "key": "106280457",
+      "cragKey": "107411476",
+      "cragName": "Melchtal",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Excalibur",
-      "key": "117670109",
-      "cragKey": "110721720",
-      "cragName": "Wendenstöcke",
+      "name": "Cheselenflue",
+      "key": "106280596",
+      "cragKey": "107411476",
+      "cragName": "Melchtal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Chli Bielenhorn",
+      "key": "106294907",
+      "cragKey": "107408994",
+      "cragName": "Furka Pass",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Chli Glatten",
+      "key": "107418128",
+      "cragKey": "107418062",
+      "cragName": "Klausenpass",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Dammazwillinge",
+      "key": "107418000",
+      "cragKey": "107420099",
+      "cragName": "Albert Heim",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Galengrat",
+      "key": "106284317",
+      "cragKey": "107408994",
+      "cragName": "Furka Pass",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Gletscherschlucht Crag",
-      "key": "111778349",
-      "cragKey": "111778316",
-      "cragName": "Grindelwald",
+      "name": "Galenstock",
+      "key": "203840153",
+      "cragKey": "107408994",
+      "cragName": "Furka Pass",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Himmel",
-      "key": "117404072",
-      "cragKey": "111961088",
-      "cragName": "Steingletscher",
+      "name": "Graue Wand",
+      "key": "107416306",
+      "cragKey": "107420099",
+      "cragName": "Albert Heim",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Pfaffenhut",
-      "key": "110845652",
-      "cragKey": "110721720",
-      "cragName": "Wendenstöcke",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Pfriendler",
-      "key": "114491014",
-      "cragKey": "111961088",
-      "cragName": "Steingletscher",
+      "name": "Gross Bielenhorn - Southwest face",
+      "key": "107415650",
+      "cragKey": "107408994",
+      "cragName": "Furka Pass",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Platten",
-      "key": "111961103",
-      "cragKey": "111961088",
-      "cragName": "Steingletscher",
+      "name": "Gross Bielenhorn- Southeast Face",
+      "key": "203835792",
+      "cragKey": "107408994",
+      "cragName": "Furka Pass",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Reissend Nollen",
-      "key": "110857292",
-      "cragKey": "110721720",
-      "cragName": "Wendenstöcke",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Sector A",
-      "key": "111168581",
-      "cragKey": "111168573",
-      "cragName": "Gimmelwald",
+      "name": "Gross Furkahorn - Wandfussplatten",
+      "key": "107416968",
+      "cragKey": "107408994",
+      "cragName": "Furka Pass",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sector B",
-      "key": "111168588",
-      "cragKey": "111168573",
-      "cragName": "Gimmelwald",
+      "name": "Hanibal",
+      "key": "107158510",
+      "cragKey": "107408994",
+      "cragName": "Furka Pass",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Vorbau",
-      "key": "110854100",
-      "cragKey": "110721720",
-      "cragName": "Wendenstöcke",
+      "name": "Klein Furkahorn",
+      "key": "119514020",
+      "cragKey": "107408994",
+      "cragName": "Furka Pass",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Lochberg",
+      "key": "107158449",
+      "cragKey": "107420099",
+      "cragName": "Albert Heim",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Ofen",
+      "key": "106280517",
+      "cragKey": "107411476",
+      "cragName": "Melchtal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Schillingsflüe",
+      "key": "107318107",
+      "cragKey": "201081485",
+      "cragName": "Haslital",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Winterstock South face",
+      "key": "107415765",
+      "cragKey": "107420099",
+      "cragName": "Albert Heim",
       "exactCoordinateSibling": false
     }
   ],
