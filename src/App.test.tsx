@@ -61,7 +61,7 @@ describe("App", () => {
     }
   });
 
-  it("renders Saved as an account state, never the 404 page", () => {
+  it("renders Saved for a reader with no account, never the 404 page", () => {
     const saved = renderAt("/saved");
     expect(saved).not.toContain("Off the map");
     expect(saved).not.toContain("404");
@@ -114,11 +114,13 @@ describe("App", () => {
     expect(placeHtml).toContain("USFS Bighorn climbing inventory");
   });
 
-  it("renders the account surface and the data sources", () => {
+  it("renders the saved surface and the data sources", () => {
+    /* The old account URL opens the saved lists: saving needs no account. */
     const signIn = renderAt("/signin");
-    expect(signIn).toContain("Passkey account");
-    expect(signIn).toContain("Create account");
-    expect(signIn).toContain("Sign in");
+    expect(signIn).toContain("Saved on this");
+    expect(signIn).toContain("Open saved lists");
+    expect(signIn).not.toContain("Passkey");
+    expect(signIn).not.toContain("Create account");
 
     const data = renderAt("/about/data");
     expect(data).toContain("Data &amp;");

@@ -1,5 +1,5 @@
 import { useMemo, useState, type FormEvent } from "react";
-import { Link, Navigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import { OBJECTIVES, OBJECTIVE_BY_SLUG } from "../data/places";
 import { savedLocationHref } from "../lib/savedLocations";
@@ -13,8 +13,8 @@ function objectiveHref(slug: string): string {
 
 export default function CollectionsPage() {
   const {
-    profile,
     hydrated,
+    storage,
     userLists,
     createUserList,
     updateUserList,
@@ -41,14 +41,12 @@ export default function CollectionsPage() {
   }, [query, selected]);
 
   if (!hydrated) return <div className="content-page" aria-busy="true" />;
-  if (!profile) {
-    return (
-      <Navigate
-        to={`/signin?returnTo=${encodeURIComponent("/collections")}`}
-        replace
-      />
-    );
-  }
+
+  /* One short line, so a reader knows where a save lives. */
+  const storageNote =
+    storage === "ready"
+      ? "Kept in this browser"
+      : "This browser is not keeping saves";
 
   function reset() {
     setTitle("");
@@ -89,11 +87,7 @@ export default function CollectionsPage() {
       reset();
       return;
     }
-    const created = createUserList(title, selected, description);
-    if (!created) {
-      setError("Sign in again to create a list.");
-      return;
-    }
+    createUserList(title, selected, description);
     setMessage("List created.");
     reset();
   }
@@ -111,7 +105,7 @@ export default function CollectionsPage() {
           <div className="status-card">
             <span className="status-card__label">Lists</span>
             <strong>{userLists.length}</strong>
-            <span>Only you can open them</span>
+            <span>{storageNote}</span>
           </div>
         }
       />

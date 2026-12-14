@@ -2,7 +2,6 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import Icon, { type IconName } from "./Icon";
 import Logo from "./Logo";
 import UnitsToggle from "./UnitsToggle";
-import { useRecord } from "../state/RecordContext";
 
 interface NavItem {
   to: string;
@@ -22,17 +21,8 @@ function linkClass({ isActive }: { isActive: boolean }) {
   return `nav-link${isActive ? " nav-link--active" : ""}`;
 }
 
-function initials(name: string): string {
-  const parts = name.trim().split(/\s+/).filter(Boolean);
-  if (!parts.length) return "?";
-  return `${parts[0][0] ?? ""}${parts.length > 1 ? parts[parts.length - 1][0] : ""}`.toUpperCase();
-}
-
 export default function PrimaryNav() {
-  const { profile, accountsAvailable } = useRecord();
   const { pathname } = useLocation();
-  const accountHref = profile ? "/settings" : "/signin?mode=signin";
-  const onSignIn = pathname === "/signin";
   const onPlacesSurface =
     pathname === "/climbing" ||
     pathname === "/places" ||
@@ -69,19 +59,7 @@ export default function PrimaryNav() {
         </nav>
 
         <div className="header-actions">
-          {!onSignIn ? <UnitsToggle /> : null}
-          {!onSignIn && accountsAvailable ? (
-            <NavLink
-              to={accountHref}
-              className="account-chip"
-              aria-label={profile ? `Open ${profile.displayName}'s account settings` : "Sign in"}
-            >
-              <span className={`account-chip__avatar${profile ? "" : " account-chip__avatar--guest"}`}>
-                {profile ? initials(profile.displayName) : <Icon name="user" size={16} />}
-              </span>
-              <span className="account-chip__name">{profile?.displayName ?? "Sign in"}</span>
-            </NavLink>
-          ) : null}
+          <UnitsToggle />
         </div>
       </header>
 

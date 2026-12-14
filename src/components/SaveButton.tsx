@@ -6,19 +6,12 @@ import type { SaveTarget } from "../types/record";
 import Icon from "./Icon";
 
 /**
- * Add a peak or a climbing place to a private list. Signed-in
- * climbers choose a list; a first-time save creates "Want to go". Peaks are
- * stored as objective slugs so the saved membership stays stable.
+ * Add a peak or a climbing place to a saved list. A reader chooses a list; a
+ * first-time save creates "Want to go". Peaks are stored as objective slugs so
+ * the saved membership stays stable. No account is needed.
  */
 export default function SaveButton({ target }: { target: SaveTarget }) {
-  const {
-    profile,
-    hydrated,
-    accountsAvailable,
-    userLists,
-    createUserList,
-    updateUserList,
-  } = useRecord();
+  const { hydrated, userLists, createUserList, updateUserList } = useRecord();
   const [open, setOpen] = useState(false);
   const [draft, setDraft] = useState("");
   const wrap = useRef<HTMLDivElement>(null);
@@ -48,22 +41,6 @@ export default function SaveButton({ target }: { target: SaveTarget }) {
         <Icon name="star" size={15} />
         Save
       </button>
-    );
-  }
-
-  /* No account service means no save action to offer. */
-  if (!accountsAvailable) return null;
-
-  if (!profile) {
-    const returnTo = `${window.location.pathname}${window.location.search}`;
-    return (
-      <Link
-        className="button save-button"
-        to={`/signin?returnTo=${encodeURIComponent(returnTo)}`}
-      >
-        <Icon name="star" size={15} />
-        Sign in to save
-      </Link>
     );
   }
 

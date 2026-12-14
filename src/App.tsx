@@ -49,8 +49,8 @@ export function AppRoutes() {
                 places; the route now returns to the catalogue. */}
             <Route path="experiences" element={<Navigate to="/places" replace />} />
             <Route path="moderation" element={<ModerationPage />} />
-            {/* Saved is an account state, not a 404. Both URLs show the saved
-                places when signed in and the sign-in prompt when signed out. */}
+            {/* Saved is a page, not a 404, and both URLs show the saved lists.
+                A save needs no account and no session. */}
             <Route path="saved" element={<SavedPage />} />
             <Route path="collections" element={<SavedPage />} />
             {/* Publisher lists are retired; old list links go to the climbing
