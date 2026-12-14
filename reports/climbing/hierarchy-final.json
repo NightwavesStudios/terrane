@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-14",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 54508,
-    "mapPointsBefore": 10605,
-    "mapPointsAfter": 10599,
-    "drawnBefore": 10605,
-    "drawnAfter": 10599,
-    "sectionsBefore": 43467,
-    "sectionsAfter": 43473,
-    "regions": 436,
-    "familiesChanged": 2,
-    "movedToSection": 6,
+    "publishedRows": 54536,
+    "mapPointsBefore": 10625,
+    "mapPointsAfter": 10607,
+    "drawnBefore": 10625,
+    "drawnAfter": 10607,
+    "sectionsBefore": 43472,
+    "sectionsAfter": 43490,
+    "regions": 439,
+    "familiesChanged": 5,
+    "movedToSection": 18,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 6
+    "exactCoordinateSiblings": 1,
+    "distinctCoordinateSections": 17
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,62 +43,167 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "124868084",
-      "name": "Van d'en Haut",
-      "beforeMapPoints": 4,
+      "key": "106292829",
+      "name": "Grimsel",
+      "beforeMapPoints": 8,
       "afterMapPoints": 1,
-      "changedRows": 3
+      "changedRows": 7
     },
     {
       "key": "117544825",
       "name": "Zermatt area",
-      "beforeMapPoints": 4,
+      "beforeMapPoints": 8,
       "afterMapPoints": 1,
-      "changedRows": 3
+      "changedRows": 7
+    },
+    {
+      "key": "118935409",
+      "name": "Brig",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "118932999",
+      "name": "Bettmeralp",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "118944949",
+      "name": "Fieschertal",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "Breithorn",
-      "key": "108205729",
+      "name": "Bügeleisen",
+      "key": "107220446",
+      "cragKey": "106292829",
+      "cragName": "Grimsel",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Dent Blanche",
+      "key": "122910013",
       "cragKey": "117544825",
       "cragName": "Zermatt area",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Eschelbalmen",
-      "key": "108205691",
+      "name": "Dossen",
+      "key": "201344398",
       "cragKey": "117544825",
       "cragName": "Zermatt area",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Riffelhorn",
-      "key": "108205715",
+      "name": "Eldorado",
+      "key": "106292874",
+      "cragKey": "106292829",
+      "cragName": "Grimsel",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Furi",
+      "key": "201344369",
       "cragKey": "117544825",
       "cragName": "Zermatt area",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Van d'en Haut - Camping",
-      "key": "124868159",
-      "cragKey": "124868084",
-      "cragName": "Van d'en Haut",
+      "name": "Gelmerfluh",
+      "key": "107418198",
+      "cragKey": "106292829",
+      "cragName": "Grimsel",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Van d'en Haut - Dalles",
-      "key": "124868622",
-      "cragKey": "124868084",
-      "cragName": "Van d'en Haut",
+      "name": "Gelmerhörner",
+      "key": "114555918",
+      "cragKey": "106292829",
+      "cragName": "Grimsel",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Van d'en Haut - Dévers",
-      "key": "124868716",
-      "cragKey": "124868084",
-      "cragName": "Van d'en Haut",
+      "name": "Guide",
+      "key": "118935435",
+      "cragKey": "118935409",
+      "cragName": "Brig",
       "exactCoordinateSibling": false
+    },
+    {
+      "name": "Handegg",
+      "key": "109084969",
+      "cragKey": "106292829",
+      "cragName": "Grimsel",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Matterhorn",
+      "key": "111324380",
+      "cragKey": "117544825",
+      "cragName": "Zermatt area",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Mittagfluh",
+      "key": "106294899",
+      "cragKey": "106292829",
+      "cragName": "Grimsel",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Räterichsboden - Seeplatten",
+      "key": "106522129",
+      "cragKey": "106292829",
+      "cragName": "Grimsel",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Schpilläger",
+      "key": "201344411",
+      "cragKey": "117544825",
+      "cragName": "Zermatt area",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "See",
+      "key": "118933008",
+      "cragKey": "118932999",
+      "cragName": "Bettmeralp",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sonnenplatten",
+      "key": "118944991",
+      "cragKey": "118944949",
+      "cragName": "Fieschertal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Trämul",
+      "key": "124142322",
+      "cragKey": "118935409",
+      "cragName": "Brig",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Weisshorn",
+      "key": "119514284",
+      "cragKey": "117544825",
+      "cragName": "Zermatt area",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Zermatt boulders",
+      "key": "117544843",
+      "cragKey": "117544825",
+      "cragName": "Zermatt area",
+      "exactCoordinateSibling": true
     }
   ],
   "gained": []
