@@ -68,7 +68,7 @@ renders.
 |---|---:|---:|---|---|---|
 | Climbing rows | **49,652** published rows | **49,652** rows, **40,273** sections | OpenBeta GraphQL API; exact Mountain Project/OpenBeta pages | CC0 1.0 | 10 Dec 2026 |
 | Crag map points | **9,182** map points | **9,182** drawn | Same climbing shards | CC0 1.0 | 10 Dec 2026 |
-| Via ferrata routes | **3,985** discovered | **2,018** | OpenStreetMap via Geofabrik; SAT Trentino | ODbL 1.0 | 11 Dec 2026 |
+| Via ferrata routes | **3,988** discovered | **2,021** | OpenStreetMap via Geofabrik; SAT Trentino; three US operator pages | ODbL 1.0; operator facts quoted | 14 Dec 2026 |
 | Alpine objectives | **442,506** candidates | **463** objectives, **1,331** routes | Wikidata + OpenBeta + Wikipedia | CC0 1.0 / CC BY-SA 4.0 | 9 Dec 2026 |
 | Tensleep routes | **12** routes | **12** | USFS Bighorn climbing inventory | Public-domain US government data | Manual edition |
 | Climbing photographs | **480** credited images | **480** shown on place pages | Wikimedia Commons | Free licences | 4–5 Dec 2026 |
@@ -78,7 +78,7 @@ renders.
 The **shipped map total** is **11,663 climbing places**:
 
 ```
-9,182 crag markers + 2,018 ferrata + 463 alpine = 11,663
+9,182 crag markers + 2,021 ferrata + 463 alpine = 11,666
 ```
 
 A climbing row whose only coordinate is a whole degree or has a zero decimal
@@ -179,13 +179,17 @@ inside the Climbing category; they are not part of the OpenBeta count.
 
 ### Via ferrata
 
-**3,985** protected routes were discovered from OpenStreetMap (Geofabrik
-extracts) and the SAT Trentino register; **2,018** are published. A route is a
+**3,988** protected routes were discovered from OpenStreetMap (Geofabrik
+extracts), the SAT Trentino register and three US operator pages; **2,021** are
+published. A route is a
 protected climbing line with fixed cables, ladders or rungs, not a crag and not a
 route inventory under a climbing area. Each route keeps its own point, grade
 where the source states one, length where the source states one, and an evidence
-list. The source is OpenStreetMap (ODbL 1.0) and the SAT Trentino register. Field
-rules live in `src/lib/catalogueRows.ts` and `npm run validate:ferrata`.
+list. The source is OpenStreetMap (ODbL 1.0), the SAT Trentino register and, for
+three US routes, the operator page. The operator page is admissible only when it
+states the point; no coordinate is taken from a resort default, a town or a
+meet-up point. Field rules live in `src/lib/catalogueRows.ts` and
+`npm run validate:ferrata`.
 
 ### Alpine objectives
 

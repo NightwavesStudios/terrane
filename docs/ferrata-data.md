@@ -78,6 +78,29 @@ One row is one route. The rules, in order:
 
 An unnamed section cannot publish. The canonical name must come from a source.
 
+## Official operator and land-manager rows
+
+A route may also enter the catalogue from the page of the operator or the land
+manager that runs it. Such a row keeps the page it came from in `links` and in
+`sources`, and its evidence basis starts with `official:`. The page supplies
+the facts: length, elevation gain, duration, grade, season, opening status,
+fee, minimum age, whether a guide is required, and the point.
+
+Two rules apply to these rows:
+
+1. **No guessed point.** A row publishes only when the page itself gives the
+   coordinate of the site, in text or in its own map link. A resort-wide map
+   default, a town coordinate or a meet-up point somewhere else is not the
+   route, so the row is held. Every new point must pass the same
+   regional-default guard as a climbing row; `validate:ferrata` fails on a
+   whole-degree or zero-decimal point.
+2. **No copied prose.** Only the stated facts are stored. A page's description,
+   beta or photographs are not copied.
+
+A row with an OpenStreetMap element and an official page has two independent
+lineages and may be `verified`; a row with the official page alone is
+`corroborated`.
+
 ## What qualifies
 
 Accepted evidence, by strength:
@@ -116,6 +139,7 @@ in the catalogue.
 | Features | `bridge`, `tunnel`, `ladder`, `zipline`, `rungs`, `steps` |
 | Website | `website`, `contact:website`, `url` |
 | Description | `description`, only when the source is licensed (OSM is ODbL) |
+| Stated length, duration, season, status, fee, minimum age, guided | The operator or land-manager page, as written |
 
 Every stored fact keeps its `basis` string in `route_attributes`. A value with no
 basis is not written. Missing stays missing: no distance, grade, time or

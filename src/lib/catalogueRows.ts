@@ -27,11 +27,22 @@ export interface FerrataRoute {
   evidence: string[];
   sources: string[];
   lengthM: number | null;
+  /** A length the source states in words, kept as written. */
+  lengthText: string | null;
+  elevationGainM: number | null;
+  /** A duration range the source states in words, kept as written. */
+  durationText: string | null;
   grade: { raw: string; system: string } | null;
   description: string | null;
   access: string | null;
+  season: string | null;
+  status: string | null;
+  fee: string | null;
+  minimumAge: number | null;
+  guided: boolean | null;
   features: string[];
   operator: string | null;
+  links: { provider: string; url: string }[];
   osm: { type: string; id: number } | null;
   geometry: { type: string; coordinates: unknown } | null;
 }
@@ -89,6 +100,18 @@ function gradeOf(value: unknown): { raw: string; system: string } | null {
   };
 }
 
+function linksOf(value: unknown): { provider: string; url: string }[] {
+  if (!Array.isArray(value)) return [];
+  return value.flatMap((entry) => {
+    if (!entry || typeof entry !== "object") return [];
+    const link = entry as { provider?: unknown; url?: unknown };
+    if (typeof link.provider !== "string" || typeof link.url !== "string") {
+      return [];
+    }
+    return [{ provider: link.provider, url: link.url }];
+  });
+}
+
 function osmOf(value: unknown): { type: string; id: number } | null {
   if (!value || typeof value !== "object") return null;
   const osm = value as { type?: unknown; id?: unknown };
@@ -134,11 +157,22 @@ export function ferrataRouteFromItem(
     evidence: strings(raw.evidence),
     sources: strings(raw.sources),
     lengthM: finiteCoordinate(raw.lengthM) ? raw.lengthM : null,
+    lengthText: text(raw.lengthText),
+    elevationGainM: finiteCoordinate(raw.elevationGainM)
+      ? raw.elevationGainM
+      : null,
+    durationText: text(raw.durationText),
     grade: gradeOf(raw.grade),
     description: typeof raw.description === "string" ? raw.description : null,
     access: typeof raw.access === "string" ? raw.access : null,
+    season: text(raw.season),
+    status: text(raw.status),
+    fee: text(raw.fee),
+    minimumAge: finiteCoordinate(raw.minimumAge) ? raw.minimumAge : null,
+    guided: typeof raw.guided === "boolean" ? raw.guided : null,
     features: strings(raw.features),
     operator: typeof raw.operator === "string" ? raw.operator : null,
+    links: linksOf(raw.links),
     osm: osmOf(raw.osm),
     geometry: geometryOf(raw.geometry),
   };

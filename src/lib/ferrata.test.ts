@@ -10,7 +10,7 @@ import {
 describe("via ferrata catalogue", () => {
   it("loads every published route from the committed shards", async () => {
     const routes = await loadFerrataRoutes();
-    expect(FERRATA_COUNT).toBe(2018);
+    expect(FERRATA_COUNT).toBe(2021);
     expect(routes).toHaveLength(FERRATA_COUNT);
     expect(new Set(routes.map((route) => route.slug)).size).toBe(routes.length);
     expect(FERRATA_SOURCES.map((source) => source.id)).toContain("osm_ferrata");
@@ -20,8 +20,16 @@ describe("via ferrata catalogue", () => {
       expect(route.name, route.slug).toBeTruthy();
       expect(Number.isFinite(route.lat), route.slug).toBe(true);
       expect(Number.isFinite(route.lon), route.slug).toBe(true);
-      expect(route.osm, route.slug).not.toBeNull();
-      expect(route.geometry, route.slug).not.toBeNull();
+      if (route.sources.includes("osm_ferrata")) {
+        expect(route.osm, route.slug).not.toBeNull();
+        expect(route.geometry, route.slug).not.toBeNull();
+      } else {
+        /* An official operator row carries the page it came from instead. */
+        expect(route.links.length, route.slug).toBeGreaterThan(0);
+        expect(/^https:\/\//.test(route.links[0]?.url ?? ""), route.slug).toBe(
+          true,
+        );
+      }
       expect(["verified", "corroborated"]).toContain(route.verification);
     }
   }, 60_000);

@@ -62,6 +62,20 @@ function FerrataRecord({ route }: { route: FerrataRoute }) {
       route.grade ? `${route.grade.raw} · ${route.grade.system}` : "Not recorded",
     ],
   ];
+  if (route.lengthText) facts.push(["Length (source)", route.lengthText]);
+  if (route.elevationGainM !== null) {
+    facts.push(["Elevation gain", metres(route.elevationGainM)]);
+  }
+  if (route.durationText) facts.push(["Duration", route.durationText]);
+  if (route.guided !== null) {
+    facts.push(["Guided", route.guided ? "Guided only" : "Self-guided"]);
+  }
+  if (route.fee) facts.push(["Fee", route.fee]);
+  if (route.minimumAge !== null) {
+    facts.push(["Minimum age", `${route.minimumAge}`]);
+  }
+  if (route.season) facts.push(["Season", route.season]);
+  if (route.status) facts.push(["Status", route.status]);
   if (route.operator) facts.push(["Operator", route.operator]);
   if (route.features?.length) {
     facts.push(["Features", route.features.join(" · ")]);
@@ -170,6 +184,17 @@ function FerrataRecord({ route }: { route: FerrataRoute }) {
               OpenStreetMap element <span aria-hidden="true">↗</span>
             </a>
           ) : null}
+          {route.links.map((link) => (
+            <a
+              key={link.url}
+              href={link.url}
+              target="_blank"
+              rel="noreferrer"
+              className="button button--bright"
+            >
+              {link.provider} <span aria-hidden="true">↗</span>
+            </a>
+          ))}
           {sourceLinks.map((source) =>
             source.href ? (
               <a

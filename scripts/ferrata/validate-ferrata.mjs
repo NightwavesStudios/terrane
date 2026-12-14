@@ -8,6 +8,7 @@
  */
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
+import { isRegionalDefaultPoint } from "../lib/climbing-coordinate-guard.mjs";
 
 const root = process.cwd();
 const read = (path) => JSON.parse(readFileSync(join(root, path), "utf8"));
@@ -45,6 +46,8 @@ const allowedBasis = new Set([
   "osm:via_ferrata_scale",
   "osm:climbing=route",
   "sat:elenco-vie-ferrate",
+  "official:via-ferrata-page",
+  "official:land-manager-page",
 ]);
 const nameKey = (value) =>
   String(value ?? "")
@@ -112,6 +115,35 @@ check(
   routes.every((row) => row.sources.every((source) => registry.has(source))),
   [...new Set(routes.flatMap((row) => row.sources).filter((source) => !registry.has(source)))].join(",") ||
     "ok",
+);
+
+/* An official operator or land-manager row is only evidence when the record
+   carries the page it came from. */
+const officialRows = routes.filter((row) =>
+  (row.evidence ?? []).some((basis) => String(basis).startsWith("official:")),
+);
+check(
+  "every official row states its page",
+  officialRows.every((row) =>
+    (row.links ?? []).some((link) => link.provider && /^https?:\/\//.test(link.url ?? "")),
+  ),
+  `${officialRows.filter((row) => !(row.links ?? []).some((link) => link.provider && /^https?:\/\//.test(link.url ?? ""))).length} without a page`,
+);
+check(
+  "every official row names an operator source",
+  officialRows.every((row) => (row.sources ?? []).length > 0),
+  "official row without a source",
+);
+
+/* The same regional-default guard the climbing rows use. A whole-degree point
+   is a region, not a route, so it never becomes a ferrata map point. */
+const regionalDefaults = routes.filter((row) => isRegionalDefaultPoint(row.lat, row.lon));
+check(
+  "no map point is a regional default",
+  regionalDefaults.length === 0,
+  regionalDefaults.length === 0
+    ? "ok"
+    : regionalDefaults.map((row) => row.slug).join(", "),
 );
 
 check(

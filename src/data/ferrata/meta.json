@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-14",
  "scope": "individual via ferrata routes: named protected climbing routes with fixed safety equipment",
- "discovered": 3985,
- "published": 2018,
+ "discovered": 3988,
+ "published": 2021,
  "verification": {
   "verified": 675,
-  "corroborated": 1343,
+  "corroborated": 1346,
   "unconfirmed": 1924
  },
  "countries": 14,
@@ -139,17 +139,32 @@
    "sources": [
     "osm_ferrata"
    ]
+  },
+  {
+   "country": "United States",
+   "discovered": 3,
+   "published": 3,
+   "verified": 0,
+   "corroborated": 3,
+   "sources": [
+    "nrocks",
+    "southeast_mountain_guides",
+    "ausable_chasm"
+   ]
   }
  ],
  "sourceRows": {
-  "osm_ferrata": 3985
+  "osm_ferrata": 3985,
+  "nrocks": 1,
+  "southeast_mountain_guides": 1,
+  "ausable_chasm": 1
  },
  "quality": {
   "unnamed": 977,
   "noCoordinate": 0,
   "withGeometry": 2018,
-  "externalLinks": 249,
-  "catalogBytes": 2106002
+  "externalLinks": 254,
+  "catalogBytes": 2114826
  },
  "reasons": {
   "unconfirmed": {
@@ -181,6 +196,42 @@
    "cadence": "annual",
    "version": "seed;manual export of the official list",
    "fetched_at": "2026-12-09T21:10:19+00:00"
+  },
+  {
+   "id": "ausable_chasm",
+   "name": "Ausable Chasm Adventure Trail",
+   "licence": "Operator page: facts quoted, no bulk reuse",
+   "licence_url": "https://www.ausablechasm.com/adventure-trail",
+   "attribution": "Ausable Chasm",
+   "terms": "Facts quoted with attribution; page content is not copied",
+   "endpoint": "https://www.ausablechasm.com/adventure-trail",
+   "cadence": "manual",
+   "version": "manual read; page live on 2026-12-14",
+   "fetched_at": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "id": "nrocks",
+   "name": "Via Ferrata at NROCKS",
+   "licence": "Operator page: facts quoted, no bulk reuse",
+   "licence_url": "https://nrocks.com/via-ferrata",
+   "attribution": "NROCKS Outdoor Adventures",
+   "terms": "Facts quoted with attribution; page content is not copied",
+   "endpoint": "https://nrocks.com/via-ferrata",
+   "cadence": "manual",
+   "version": "manual read; page live on 2026-12-14",
+   "fetched_at": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "id": "southeast_mountain_guides",
+   "name": "Red River Gorge Via Ferrata",
+   "licence": "Operator page: facts quoted, no bulk reuse",
+   "licence_url": "https://www.southeastmountainguides.com/our-services/via-ferrata",
+   "attribution": "Southeast Mountain Guides",
+   "terms": "Facts quoted with attribution; page content is not copied",
+   "endpoint": "https://www.southeastmountainguides.com/our-services/via-ferrata",
+   "cadence": "manual",
+   "version": "manual read; page live on 2026-12-14",
+   "fetched_at": "2026-12-14T00:00:00+00:00"
   }
  ],
  "gaps": [
@@ -190,7 +241,9 @@
   "The SAT Trentino list is a committed manual extract of the official ODbL register; without it Trentino contributes only its OSM rows.",
   "Existence is not access: no row makes a claim about permission, closure or conditions.",
   "Grades keep the source system. Numeric and letter values are not converted because no source states an equivalence.",
-  "Duplicate rows under 200 m: 43 rows that were one route on two rows are folded into their parent; the close pairs that stay two rows are listed with a reason in `reports/ferrata/duplicate-pairs.md`."
+  "Duplicate rows under 200 m: 43 rows that were one route on two rows are folded into their parent; the close pairs that stay two rows are listed with a reason in `reports/ferrata/duplicate-pairs.md`.",
+  "The United States rows come from operator pages, not from OSM extracts: a route publishes only when its operator or land-manager page gives the point. A page that states a resort-wide map default, a town or a meet-up point elsewhere is held until it states the route.",
+  "A US course that sells several routes under one name keeps one row, because the page publishes the course and not a point for each line."
  ],
  "duplicateFolds": {
   "rowsFolded": 43,
