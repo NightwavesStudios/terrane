@@ -1,11 +1,12 @@
 {
  "generated": "2026-12-14",
- "region": "Portugal, United States, Spain, South Africa, Morocco, France, Colombia, Indonesia, Mexico, Madagascar, Argentina, Australia, Chile, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
+ "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Australia, Brazil, Colombia, Mexico, Madagascar, Chile, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
  "regions": [
   "Andalucía",
-  "Argentina",
+  "Australia (rest)",
   "Bali",
   "Braga",
+  "Brazil",
   "Bretagne",
   "California",
   "Chile",
@@ -13,7 +14,7 @@
   "Eastern Cape",
   "Galicia",
   "Hawaii",
-  "Illes Balears",
+  "Indonesia (rest)",
   "Ireland",
   "Java",
   "Kenya",
@@ -39,18 +40,6 @@
  "method": "OpenStreetMap `sport=surfing` elements from Geofabrik regional extracts. Surf schools, shops, clubs and camps are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are joined from official geoBoundaries boundary files.",
  "sources": [
   {
-   "id": "geoboundaries-arg-adm1",
-   "name": "geoBoundaries ARG ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/ARG/ADM1/",
-   "tier": "map-data",
-   "licence": "CC BY 2.5",
-   "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
-   "attribution": "geoBoundaries, boundaries from Wikimedia",
-   "obligation": "Attribution. No share-alike.",
-   "role": "Boundary join for the region field.",
-   "retrieved": "2026-12-14"
-  },
-  {
    "id": "geoboundaries-aus-adm1",
    "name": "geoBoundaries AUS ADM1",
    "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
@@ -60,6 +49,18 @@
    "attribution": "geoBoundaries, boundaries from the Australian Bureau of Statistics",
    "obligation": "Attribution. No share-alike.",
    "role": "State boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-bra-adm1",
+   "name": "geoBoundaries BRA ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/BRA/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+   "attribution": "geoBoundaries, boundaries from geoBoundaries, Wikimedia Commons",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
   },
   {
@@ -1481,6 +1482,62 @@
    "published": true
   },
   {
+   "id": "au-rest-cowaramup-bombora",
+   "slug": "cowaramup-bombora",
+   "name": "Cowaramup Bombora",
+   "country": "Australia",
+   "region": "Australia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -33.85571,
+    "lon": 114.96792,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-8661115471",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/8661115471",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-8661115471",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/8661115471",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-aus-adm1",
+     "name": "geoBoundaries AUS ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-8661115471",
+    "country": "osm-node-8661115471",
+    "coordinates": "osm-node-8661115471",
+    "region": "geoboundaries-aus-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "us-ca-cowell-s-beach-children-s-surfing-area",
    "slug": "cowell-s-beach-children-s-surfing-area",
    "name": "Cowell's Beach Children's Surfing Area",
@@ -1761,62 +1818,6 @@
    "published": true
   },
   {
-   "id": "co-eoletto-kite-windsurf-lodging",
-   "slug": "eoletto-kite-windsurf-lodging",
-   "name": "Eoletto Kite & Windsurf, Lodging",
-   "country": "Colombia",
-   "region": "Colombia",
-   "breakType": null,
-   "coordinates": {
-    "lat": 12.20653,
-    "lon": -72.15688,
-    "basis": "mapped surf spot point (OpenStreetMap)"
-   },
-   "bestSwell": null,
-   "bestWind": null,
-   "bestTide": null,
-   "bestSeason": null,
-   "difficulty": null,
-   "hazards": [],
-   "accessNote": null,
-   "source": {
-    "id": "osm-node-4307631082",
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/node/4307631082",
-    "tier": "map-data",
-    "licence": "ODbL 1.0",
-    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-    "retrieved": "2026-12-14"
-   },
-   "sources": [
-    {
-     "id": "osm-node-4307631082",
-     "name": "OpenStreetMap",
-     "url": "https://www.openstreetmap.org/node/4307631082",
-     "tier": "map-data",
-     "licence": "ODbL 1.0",
-     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-     "retrieved": "2026-12-14"
-    },
-    {
-     "id": "geoboundaries-col-adm1",
-     "name": "geoBoundaries COL ADM1",
-     "url": "https://www.geoboundaries.org/api/current/gbOpen/COL/ADM1/",
-     "tier": "map-data",
-     "licence": "CC BY 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-     "retrieved": "2026-12-14"
-    }
-   ],
-   "fieldSources": {
-    "name": "osm-node-4307631082",
-    "country": "osm-node-4307631082",
-    "coordinates": "osm-node-4307631082",
-    "region": "geoboundaries-col-adm1"
-   },
-   "published": true
-  },
-  {
    "id": "us-hi-first-bay",
    "slug": "first-bay",
    "name": "First Bay",
@@ -1929,6 +1930,118 @@
    "published": true
   },
   {
+   "id": "au-rest-forth-rock-groin",
+   "slug": "forth-rock-groin",
+   "name": "Forth Rock Groin",
+   "country": "Australia",
+   "region": "Australia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -32.50485,
+    "lon": 115.73569,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-9761560753",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/9761560753",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-9761560753",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/9761560753",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-aus-adm1",
+     "name": "geoBoundaries AUS ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-9761560753",
+    "country": "osm-node-9761560753",
+    "coordinates": "osm-node-9761560753",
+    "region": "geoboundaries-aus-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "br-galeria-viva",
+   "slug": "galeria-viva",
+   "name": "Galeria Viva",
+   "country": "Brazil",
+   "region": "Brazil",
+   "breakType": null,
+   "coordinates": {
+    "lat": -13.00454,
+    "lon": -38.53304,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-4611994456",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/4611994456",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-4611994456",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/4611994456",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-bra-adm1",
+     "name": "geoBoundaries BRA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/BRA/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-4611994456",
+    "country": "osm-node-4611994456",
+    "coordinates": "osm-node-4611994456",
+    "region": "geoboundaries-bra-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "ke-h2oextreme",
    "slug": "h2oextreme",
    "name": "H2Oextreme",
@@ -2037,6 +2150,62 @@
     "country": "osm-node-3659137147",
     "coordinates": "osm-node-3659137147",
     "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "id-rest-hook",
+   "slug": "hook",
+   "name": "Hook",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.97611,
+    "lon": 116.72297,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7157543331",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7157543331",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7157543331",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7157543331",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7157543331",
+    "country": "osm-node-7157543331",
+    "coordinates": "osm-node-7157543331",
+    "region": "geoboundaries-idn-adm1"
    },
    "published": true
   },
@@ -2489,6 +2658,118 @@
    "published": true
   },
   {
+   "id": "id-rest-lakey-peak",
+   "slug": "lakey-peak",
+   "name": "Lakey Peak",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.80493,
+    "lon": 118.37886,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7165342284",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7165342284",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7165342284",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7165342284",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7165342284",
+    "country": "osm-node-7165342284",
+    "coordinates": "osm-node-7165342284",
+    "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "id-rest-lakey-pipe",
+   "slug": "lakey-pipe",
+   "name": "Lakey Pipe",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.80871,
+    "lon": 118.37744,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7165351746",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7165351746",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7165351746",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7165351746",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7165351746",
+    "country": "osm-node-7165351746",
+    "coordinates": "osm-node-7165351746",
+    "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "pt-leca",
    "slug": "leca",
    "name": "Leça",
@@ -2881,6 +3162,62 @@
    "published": true
   },
   {
+   "id": "id-rest-mawi",
+   "slug": "mawi",
+   "name": "Mawi",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.87684,
+    "lon": 116.1569,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-1412916674",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/1412916674",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-1412916674",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/1412916674",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-1412916674",
+    "country": "osm-node-1412916674",
+    "coordinates": "osm-node-1412916674",
+    "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "pt-mindelo",
    "slug": "mindelo",
    "name": "Mindelo",
@@ -3213,6 +3550,62 @@
     "country": "osm-node-13595825665",
     "coordinates": "osm-node-13595825665",
     "region": "geoboundaries-fra-adm2"
+   },
+   "published": true
+  },
+  {
+   "id": "id-rest-nungas",
+   "slug": "nungas",
+   "name": "Nungas",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.79453,
+    "lon": 118.37534,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7165363873",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7165363873",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7165363873",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7165363873",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7165363873",
+    "country": "osm-node-7165363873",
+    "coordinates": "osm-node-7165363873",
+    "region": "geoboundaries-idn-adm1"
    },
    "published": true
   },
@@ -3553,6 +3946,62 @@
    "published": true
   },
   {
+   "id": "id-rest-outside-left",
+   "slug": "outside-left",
+   "name": "Outside Left",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.95045,
+    "lon": 116.36323,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7143631439",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7143631439",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7143631439",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7143631439",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7143631439",
+    "country": "osm-node-7143631439",
+    "coordinates": "osm-node-7143631439",
+    "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "es-ga-patos",
    "slug": "patos",
    "name": "Patos",
@@ -3665,6 +4114,62 @@
    "published": true
   },
   {
+   "id": "id-rest-periscopes",
+   "slug": "periscopes",
+   "name": "Periscopes",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.78422,
+    "lon": 118.37507,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7165325850",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7165325850",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7165325850",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7165325850",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7165325850",
+    "country": "osm-node-7165325850",
+    "coordinates": "osm-node-7165325850",
+    "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "pt-pesqueiro-dos-viveiros",
    "slug": "pesqueiro-dos-viveiros",
    "name": "Pesqueiro dos Viveiros",
@@ -3717,6 +4222,118 @@
     "country": "osm-node-5377823050",
     "coordinates": "osm-node-5377823050",
     "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "br-pico-de-surf-do-lodinho",
+   "slug": "pico-de-surf-do-lodinho",
+   "name": "Pico de Surf do Lodinho",
+   "country": "Brazil",
+   "region": "Brazil",
+   "breakType": null,
+   "coordinates": {
+    "lat": -19.93288,
+    "lon": -40.11568,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-3013041557",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3013041557",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-3013041557",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/3013041557",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-bra-adm1",
+     "name": "geoBoundaries BRA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/BRA/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-3013041557",
+    "country": "osm-node-3013041557",
+    "coordinates": "osm-node-3013041557",
+    "region": "geoboundaries-bra-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "br-pico-de-surf-do-urubu",
+   "slug": "pico-de-surf-do-urubu",
+   "name": "Pico de Surf do Urubu",
+   "country": "Brazil",
+   "region": "Brazil",
+   "breakType": null,
+   "coordinates": {
+    "lat": -19.9333,
+    "lon": -40.11826,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-3013041558",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3013041558",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-3013041558",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/3013041558",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-bra-adm1",
+     "name": "geoBoundaries BRA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/BRA/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-3013041558",
+    "country": "osm-node-3013041558",
+    "coordinates": "osm-node-3013041558",
+    "region": "geoboundaries-bra-adm1"
    },
    "published": true
   },
@@ -3829,6 +4446,62 @@
     "country": "osm-node-6294552157",
     "coordinates": "osm-node-6294552157",
     "region": "geoboundaries-per-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "id-rest-playground",
+   "slug": "playground",
+   "name": "Playground",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.92619,
+    "lon": 116.745,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7157559113",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7157559113",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7157559113",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7157559113",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7157559113",
+    "country": "osm-node-7157559113",
+    "coordinates": "osm-node-7157559113",
+    "region": "geoboundaries-idn-adm1"
    },
    "published": true
   },
@@ -4953,62 +5626,6 @@
    "published": true
   },
   {
-   "id": "es-ib-soller-sup",
-   "slug": "soller-sup",
-   "name": "Sóller SUP",
-   "country": "Spain",
-   "region": "Illes Balears",
-   "breakType": null,
-   "coordinates": {
-    "lat": 39.79306,
-    "lon": 2.69648,
-    "basis": "mapped surf spot point (OpenStreetMap)"
-   },
-   "bestSwell": null,
-   "bestWind": null,
-   "bestTide": null,
-   "bestSeason": null,
-   "difficulty": null,
-   "hazards": [],
-   "accessNote": null,
-   "source": {
-    "id": "osm-node-9565139434",
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/node/9565139434",
-    "tier": "map-data",
-    "licence": "ODbL 1.0",
-    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-    "retrieved": "2026-12-14"
-   },
-   "sources": [
-    {
-     "id": "osm-node-9565139434",
-     "name": "OpenStreetMap",
-     "url": "https://www.openstreetmap.org/node/9565139434",
-     "tier": "map-data",
-     "licence": "ODbL 1.0",
-     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-     "retrieved": "2026-12-14"
-    },
-    {
-     "id": "geoboundaries-esp-adm1",
-     "name": "geoBoundaries ESP ADM1",
-     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
-     "tier": "map-data",
-     "licence": "CC BY 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-     "retrieved": "2026-12-14"
-    }
-   ],
-   "fieldSources": {
-    "name": "osm-node-9565139434",
-    "country": "osm-node-9565139434",
-    "coordinates": "osm-node-9565139434",
-    "region": "geoboundaries-esp-adm1"
-   },
-   "published": true
-  },
-  {
    "id": "fr-bre-spor-de-surf-la-greve-blanche",
    "slug": "spor-de-surf-la-greve-blanche",
    "name": "Spor de surf la grève blanche",
@@ -5397,6 +6014,118 @@
     "country": "osm-node-2330850553",
     "coordinates": "osm-node-2330850553",
     "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "id-rest-supershit",
+   "slug": "supershit",
+   "name": "Supershit",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.9836,
+    "lon": 116.73508,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7157560010",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7157560010",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7157560010",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7157560010",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7157560010",
+    "country": "osm-node-7157560010",
+    "coordinates": "osm-node-7157560010",
+    "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "id-rest-supersuck",
+   "slug": "supersuck",
+   "name": "Supersuck",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.9308,
+    "lon": 116.73691,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7157558904",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7157558904",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7157558904",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7157558904",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7157558904",
+    "country": "osm-node-7157558904",
+    "coordinates": "osm-node-7157558904",
+    "region": "geoboundaries-idn-adm1"
    },
    "published": true
   },
@@ -6073,6 +6802,118 @@
    "published": true
   },
   {
+   "id": "id-rest-tropical-left",
+   "slug": "tropical-left",
+   "name": "Tropical Left",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -9.00228,
+    "lon": 116.73952,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7157561946",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7157561946",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7157561946",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7157561946",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7157561946",
+    "country": "osm-node-7157561946",
+    "coordinates": "osm-node-7157561946",
+    "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "id-rest-tropical-right",
+   "slug": "tropical-right",
+   "name": "Tropical Right",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "breakType": null,
+   "coordinates": {
+    "lat": -9.00077,
+    "lon": 116.73707,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7157545030",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7157545030",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7157545030",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7157545030",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7157545030",
+    "country": "osm-node-7157545030",
+    "coordinates": "osm-node-7157545030",
+    "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "za-ec-tubes",
    "slug": "tubes",
    "name": "Tubes",
@@ -6297,15 +7138,15 @@
    "published": true
   },
   {
-   "id": "ar-windsurf-and-kite-spot",
-   "slug": "windsurf-and-kite-spot",
-   "name": "windsurf and kite spot",
-   "country": "Argentina",
-   "region": "Argentina",
+   "id": "id-rest-yo-yo-s",
+   "slug": "yo-yo-s",
+   "name": "Yo Yo's",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
    "breakType": null,
    "coordinates": {
-    "lat": -30.177,
-    "lon": -69.09959,
+    "lat": -8.97455,
+    "lon": 116.73166,
     "basis": "mapped surf spot point (OpenStreetMap)"
    },
    "bestSwell": null,
@@ -6316,9 +7157,9 @@
    "hazards": [],
    "accessNote": null,
    "source": {
-    "id": "osm-node-2559834996",
+    "id": "osm-node-7157533373",
     "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/node/2559834996",
+    "url": "https://www.openstreetmap.org/node/7157533373",
     "tier": "map-data",
     "licence": "ODbL 1.0",
     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
@@ -6326,29 +7167,29 @@
    },
    "sources": [
     {
-     "id": "osm-node-2559834996",
+     "id": "osm-node-7157533373",
      "name": "OpenStreetMap",
-     "url": "https://www.openstreetmap.org/node/2559834996",
+     "url": "https://www.openstreetmap.org/node/7157533373",
      "tier": "map-data",
      "licence": "ODbL 1.0",
      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
      "retrieved": "2026-12-14"
     },
     {
-     "id": "geoboundaries-arg-adm1",
-     "name": "geoBoundaries ARG ADM1",
-     "url": "https://www.geoboundaries.org/api/current/gbOpen/ARG/ADM1/",
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
      "tier": "map-data",
-     "licence": "CC BY 2.5",
-     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
      "retrieved": "2026-12-14"
     }
    ],
    "fieldSources": {
-    "name": "osm-node-2559834996",
-    "country": "osm-node-2559834996",
-    "coordinates": "osm-node-2559834996",
-    "region": "geoboundaries-arg-adm1"
+    "name": "osm-node-7157533373",
+    "country": "osm-node-7157533373",
+    "coordinates": "osm-node-7157533373",
+    "region": "geoboundaries-idn-adm1"
    },
    "published": true
   },

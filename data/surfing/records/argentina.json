@@ -18,10 +18,11 @@
    "business tag amenity=training": 1,
    "business tag shop=sports": 1,
    "business name Escuela de Surf": 1,
-   "business tag amenity=prep_school": 1
+   "business tag amenity=prep_school": 1,
+   "name cull after review": 1
   },
   "duplicates": 0,
-  "published": 1
+  "published": 0
  },
  "licences": [
   {
@@ -49,40 +50,5 @@
    "retrieved": "2026-12-14"
   }
  ],
- "breaks": [
-  {
-   "id": "ar-windsurf-and-kite-spot",
-   "slug": "windsurf-and-kite-spot",
-   "name": "windsurf and kite spot",
-   "country": "Argentina",
-   "region": "Argentina",
-   "regionSource": {
-    "id": "geoboundaries-arg-adm1",
-    "name": "geoBoundaries ARG ADM1",
-    "url": "https://www.geoboundaries.org/api/current/gbOpen/ARG/ADM1/",
-    "tier": "map-data",
-    "licence": "CC BY 2.5",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
-    "retrieved": "2026-12-14"
-   },
-   "osm": {
-    "type": "node",
-    "id": 2559834996
-   },
-   "coordinates": {
-    "lat": -30.177,
-    "lon": -69.09959,
-    "basis": "mapped surf spot point (OpenStreetMap)"
-   },
-   "breakType": null,
-   "bestSwell": null,
-   "bestWind": null,
-   "bestTide": null,
-   "bestSeason": null,
-   "difficulty": null,
-   "hazards": [],
-   "accessNote": null,
-   "retrieved": "2026-12-14"
-  }
- ]
+ "breaks": []
 }

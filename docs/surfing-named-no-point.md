@@ -37,6 +37,19 @@ Check date: 2026-12-14.
 | Somo, Loredo, El Sardinero | cantabriaspain.co.uk | Beaches of Cantabria, near Santander | No surf-tagged node: the Cantabria scan found 5 nodes in region, all shops or a brand |
 | Bells Beach, Johanna, Manly Beach, The Pass | australia.com, Parks Victoria | Ocean beaches and a point break in Victoria and New South Wales | Untested: the Australia extract was not downloaded |
 
+## The strongest five were not published
+
+The five most famous names on these pages are **Teahupo'o**, which Tahiti
+Tourisme calls "the Hava'e pass at Teahupo'o, south of Tahiti Iti";
+**Cloudbreak**, which fiji.travel places "in the southern Mamanuca islands"
+beside Tavarua Island; **Pipeline**, which sanctuaries.noaa.gov calls the North
+Shore break on O'ahu where waves "detonate over a shallow reef"; **Nazaré**,
+which visitportugal.com lists with the "giants" of the Centre region; and
+**Bells Beach**, which australia.com and Parks Victoria name as a Victorian surf
+beach. Four of the five have an OpenStreetMap node with that name but no surf
+tag, and Teahupo'o has no extract to test. None of them has a point we can
+publish under the rules.
+
 ## What the gap is
 
 - 20 names across 7 official pages.

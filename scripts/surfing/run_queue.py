@@ -241,6 +241,22 @@ def ledger_write(ledger: dict) -> None:
     QUEUE.write_text(json.dumps(ledger, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
+def published_elsewhere(current_id: str) -> set[tuple[str, int]]:
+    """Every OSM element another worksheet already publishes.
+
+    One node is one break. When a broad region shares an extract with a small
+    one, the small region takes the node; the broad region must not repeat it.
+    """
+    seen: set[tuple[str, int]] = set()
+    for path in sorted((QUEUE.parent / "records").glob("*.json")):
+        sheet = json.loads(path.read_text(encoding="utf-8"))
+        if sheet.get("regionId") == current_id:
+            continue
+        for entry in sheet.get("breaks", []):
+            seen.add((entry["osm"]["type"], int(entry["osm"]["id"])))
+    return seen
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int, default=10)
@@ -281,6 +297,19 @@ def main() -> int:
                 node_cache[slug] = (rows, ways, relations, osm_snapshot(str(path)))
             rows, ways, relations, snapshot = node_cache[slug]
             sheet = build_sheet(region, rows, ways, relations, region_polygons(region), snapshot)
+            elsewhere = published_elsewhere(region["id"])
+            if elsewhere:
+                kept = [
+                    entry
+                    for entry in sheet["breaks"]
+                    if (entry["osm"]["type"], int(entry["osm"]["id"])) not in elsewhere
+                ]
+                dropped = len(sheet["breaks"]) - len(kept)
+                if dropped:
+                    reason = "already published in a smaller region"
+                    sheet["breaks"] = kept
+                    sheet["audit"]["published"] = len(kept)
+                    sheet["audit"]["culled"][reason] = sheet["audit"]["culled"].get(reason, 0) + dropped
             write_sheet(region, sheet)
             audit = sheet["audit"]
             region["status"] = "done"

@@ -1,0 +1,509 @@
+{
+ "region": "Indonesia (rest)",
+ "regionId": "indonesia-rest",
+ "country": "Indonesia",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/asia/indonesia-latest.osm.pbf. Region from the geoBoundaries IDN ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-14",
+ "checkedAt": "2026-12-14",
+ "osmSnapshot": "2026-12-13",
+ "osmUrl": "https://download.geofabrik.de/asia/indonesia-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 44,
+  "inRegion": 44,
+  "outsideRegion": 0,
+  "ways": 4,
+  "relations": 3,
+  "culled": {
+   "business tag tourism=attraction": 7,
+   "business tag amenity=surf_school": 3,
+   "business name Gili T Surfspot": 1,
+   "business tag club=sport": 2,
+   "no name": 2,
+   "placeholder name Surf break": 1,
+   "business tag shop=yes": 1,
+   "business name Hary Surf School": 1,
+   "business name Papa Surf School": 1,
+   "business name Drifter kayu Aya": 1,
+   "business name Rip Curl Kayu Aya": 1,
+   "business tag shop=surf": 1,
+   "business name Vissla Surf Brand": 1,
+   "business name Surf Shack": 1,
+   "business name Quicksilver": 1,
+   "business tag shop=rental": 2,
+   "already published in a smaller region": 4
+  },
+  "duplicates": 0,
+  "published": 13
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-idn-adm1",
+   "name": "geoBoundaries IDN ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "id-rest-hook",
+   "slug": "hook",
+   "name": "Hook",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7157543331
+   },
+   "coordinates": {
+    "lat": -8.97611,
+    "lon": 116.72297,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-rest-lakey-peak",
+   "slug": "lakey-peak",
+   "name": "Lakey Peak",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7165342284
+   },
+   "coordinates": {
+    "lat": -8.80493,
+    "lon": 118.37886,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-rest-lakey-pipe",
+   "slug": "lakey-pipe",
+   "name": "Lakey Pipe",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7165351746
+   },
+   "coordinates": {
+    "lat": -8.80871,
+    "lon": 118.37744,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-rest-mawi",
+   "slug": "mawi",
+   "name": "Mawi",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 1412916674
+   },
+   "coordinates": {
+    "lat": -8.87684,
+    "lon": 116.1569,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-rest-nungas",
+   "slug": "nungas",
+   "name": "Nungas",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7165363873
+   },
+   "coordinates": {
+    "lat": -8.79453,
+    "lon": 118.37534,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-rest-outside-left",
+   "slug": "outside-left",
+   "name": "Outside Left",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7143631439
+   },
+   "coordinates": {
+    "lat": -8.95045,
+    "lon": 116.36323,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-rest-periscopes",
+   "slug": "periscopes",
+   "name": "Periscopes",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7165325850
+   },
+   "coordinates": {
+    "lat": -8.78422,
+    "lon": 118.37507,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-rest-playground",
+   "slug": "playground",
+   "name": "Playground",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7157559113
+   },
+   "coordinates": {
+    "lat": -8.92619,
+    "lon": 116.745,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-rest-supershit",
+   "slug": "supershit",
+   "name": "Supershit",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7157560010
+   },
+   "coordinates": {
+    "lat": -8.9836,
+    "lon": 116.73508,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-rest-supersuck",
+   "slug": "supersuck",
+   "name": "Supersuck",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7157558904
+   },
+   "coordinates": {
+    "lat": -8.9308,
+    "lon": 116.73691,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-rest-tropical-left",
+   "slug": "tropical-left",
+   "name": "Tropical Left",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7157561946
+   },
+   "coordinates": {
+    "lat": -9.00228,
+    "lon": 116.73952,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-rest-tropical-right",
+   "slug": "tropical-right",
+   "name": "Tropical Right",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7157545030
+   },
+   "coordinates": {
+    "lat": -9.00077,
+    "lon": 116.73707,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "id-rest-yo-yo-s",
+   "slug": "yo-yo-s",
+   "name": "Yo Yo's",
+   "country": "Indonesia",
+   "region": "Indonesia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7157533373
+   },
+   "coordinates": {
+    "lat": -8.97455,
+    "lon": 116.73166,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  }
+ ]
+}

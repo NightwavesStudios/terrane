@@ -1,0 +1,128 @@
+{
+ "region": "Australia (rest)",
+ "regionId": "australia-rest",
+ "country": "Australia",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf. Region from the geoBoundaries AUS ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-14",
+ "checkedAt": "2026-12-14",
+ "osmSnapshot": "2026-12-13",
+ "osmUrl": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 35,
+  "inRegion": 35,
+  "outsideRegion": 0,
+  "ways": 32,
+  "relations": 0,
+  "culled": {
+   "business tag tourism=attraction": 2,
+   "business tag shop=sports": 20,
+   "business name Ellis Beach Surf Life Saving Club": 1,
+   "business tag club=sport": 3,
+   "business name Agnes Water Surf Life Saving Club": 1,
+   "no name": 1,
+   "business name Ripcurl": 1,
+   "business tag shop=yes": 2,
+   "business name Port Stephens Surf School": 1,
+   "already published in a smaller region": 1
+  },
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-aus-adm1",
+   "name": "geoBoundaries AUS ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from Australian Bureau of Statistics",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "au-rest-cowaramup-bombora",
+   "slug": "cowaramup-bombora",
+   "name": "Cowaramup Bombora",
+   "country": "Australia",
+   "region": "Australia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-aus-adm1",
+    "name": "geoBoundaries AUS ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 8661115471
+   },
+   "coordinates": {
+    "lat": -33.85571,
+    "lon": 114.96792,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "au-rest-forth-rock-groin",
+   "slug": "forth-rock-groin",
+   "name": "Forth Rock Groin",
+   "country": "Australia",
+   "region": "Australia (rest)",
+   "regionSource": {
+    "id": "geoboundaries-aus-adm1",
+    "name": "geoBoundaries AUS ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 9761560753
+   },
+   "coordinates": {
+    "lat": -32.50485,
+    "lon": 115.73569,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  }
+ ]
+}

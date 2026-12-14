@@ -35,6 +35,7 @@ import collections
 import json
 import math
 import pathlib
+import re
 import sys
 import unicodedata
 
@@ -78,6 +79,7 @@ BUSINESS_KEYS = (
     "school",
 )
 BUSINESS_WORDS = (
+    "lodging",
     "school",
     "escola",
     "escuela",
@@ -260,6 +262,27 @@ def assign_region(point: Point, polygons: list[tuple[str, object]]) -> tuple[str
     return best[0], best[1].distance(point)
 
 
+OTHER_WATER_NAME = re.compile(
+    r"\b(kite|kitesurf|kitesurfing|windsurf|windsurfing|sup|paddle|paddling|kayak|kayaking)\b"
+)
+
+
+def name_cull_reason(name: str) -> str | None:
+    """Cull by the name alone. `run_queue` and `recull.py` share this rule."""
+    cleaned = " ".join((name or "").split())
+    if not cleaned:
+        return "no name"
+    if name_key(cleaned) in PLACEHOLDER_NAMES:
+        return f"placeholder name {cleaned}"
+    lowered = cleaned.lower()
+    if OTHER_WATER_NAME.search(lowered):
+        return f"another water sport {cleaned}"
+    for word in BUSINESS_WORDS:
+        if word in lowered:
+            return f"business name {cleaned}"
+    return None
+
+
 def cull_reason(tags: dict) -> str | None:
     sports = set((tags.get("sport") or "").split(";"))
     if sports & OTHER_WATER_SPORTS:
@@ -278,16 +301,7 @@ def cull_reason(tags: dict) -> str | None:
     for key in tags:
         if key.startswith(LIFECYCLE_PREFIXES):
             return f"lifecycle tag {key}"
-    name = " ".join((tags.get("name") or "").split())
-    if not name:
-        return "no name"
-    if name_key(name) in PLACEHOLDER_NAMES:
-        return f"placeholder name {name}"
-    lowered = name.lower()
-    for word in BUSINESS_WORDS:
-        if word in lowered:
-            return f"business name {name}"
-    return None
+    return name_cull_reason(tags.get("name") or "")
 
 
 def osm_snapshot(path: str) -> str | None:

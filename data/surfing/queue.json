@@ -815,12 +815,12 @@
    "prefix": "es-ib",
    "extract": "europe/spain/spain",
    "status": "done",
-   "reason": "Tested: 1 clean break from 3 nodes in region. Culled: business name Fabian Sport Surf Center (1), business tag club=sport (1). Too thin to publish; do not retry.",
+   "reason": "Tested: 0 clean breaks from 3 nodes in region. Culled: business name Fabian Sport Surf Center (1), business tag club=sport (1), name cull after review (1). Too thin to publish; do not retry.",
    "counts": {
     "osmNodes": 51,
     "inRegion": 3,
     "outsideRegion": 48,
-    "published": 1
+    "published": 0
    },
    "boundarySource": "geoBoundaries ESP ADM1",
    "testedAt": "2026-12-14",
@@ -1209,7 +1209,7 @@
     "osmNodes": 7,
     "inRegion": 7,
     "outsideRegion": 0,
-    "published": 4
+    "published": 3
    },
    "boundarySource": "geoBoundaries COL ADM1",
    "testedAt": "2026-12-14",
@@ -1267,12 +1267,12 @@
    "prefix": "ar",
    "extract": "south-america/argentina",
    "status": "done",
-   "reason": "Tested: 1 clean break from 5 nodes in region. Culled: business tag amenity=training (1), business tag shop=sports (1), business name Escuela de Surf (1). Too thin to publish; do not retry.",
+   "reason": "Tested: 0 clean breaks from 5 nodes in region. Culled: business tag amenity=training (1), business tag shop=sports (1), business name Escuela de Surf (1). Too thin to publish; do not retry.",
    "counts": {
     "osmNodes": 5,
     "inRegion": 5,
     "outsideRegion": 0,
-    "published": 1
+    "published": 0
    },
    "boundarySource": "geoBoundaries ARG ADM1",
    "testedAt": "2026-12-14",
@@ -1287,9 +1287,17 @@
    "shapes": null,
    "prefix": "br",
    "extract": "south-america/brazil",
-   "status": "pending",
+   "status": "done",
    "reason": null,
-   "counts": null
+   "counts": {
+    "osmNodes": 25,
+    "inRegion": 25,
+    "outsideRegion": 0,
+    "published": 3
+   },
+   "boundarySource": "geoBoundaries BRA ADM1",
+   "testedAt": "2026-12-14",
+   "thin": false
   },
   {
    "id": "indonesia-rest",
@@ -1300,9 +1308,17 @@
    "shapes": null,
    "prefix": "id-rest",
    "extract": "asia/indonesia",
-   "status": "pending",
+   "status": "done",
    "reason": null,
-   "counts": null
+   "counts": {
+    "osmNodes": 44,
+    "inRegion": 44,
+    "outsideRegion": 0,
+    "published": 13
+   },
+   "boundarySource": "geoBoundaries IDN ADM1",
+   "testedAt": "2026-12-14",
+   "thin": false
   },
   {
    "id": "australia-rest",
@@ -1313,9 +1329,17 @@
    "shapes": null,
    "prefix": "au-rest",
    "extract": "australia-oceania/australia",
-   "status": "pending",
-   "reason": null,
-   "counts": null
+   "status": "done",
+   "reason": "Tested: 2 clean breaks from 35 nodes in region. Culled: business tag tourism=attraction (2), business tag shop=sports (20), business name Ellis Beach Surf Life Saving Club (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 35,
+    "inRegion": 35,
+    "outsideRegion": 0,
+    "published": 2
+   },
+   "boundarySource": "geoBoundaries AUS ADM1",
+   "testedAt": "2026-12-14",
+   "thin": true
   }
  ]
 }

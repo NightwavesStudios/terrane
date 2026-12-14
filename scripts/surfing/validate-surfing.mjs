@@ -62,6 +62,8 @@ export const REQUIRED_FIELDS = [
   "fieldSources",
 ];
 const CULLED_NAME_PARTS = [
+  "lodging",
+  "windsurf",
   "kitesurf",
   "kite surfing",
   "kite-surf",
@@ -75,6 +77,9 @@ const CULLED_NAME_PARTS = [
   "escola de surf",
   "surf shop",
 ];
+
+/* A word, not a fragment: "sup" must not match "Supertubos". */
+const WATER_SPORT_NAME = /\b(kite|kitesurf|kitesurfing|windsurf|windsurfing|sup|paddle|paddling|kayak|kayaking)\b/;
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 const SOURCE_URL = /^https:\/\/[^\s]+$/;
@@ -322,7 +327,10 @@ export function validateSurfing(catalog, index, meta) {
   /* ── no other water sport ─────────────────────────────────────────────── */
   const culled = breaks.filter((entry) => {
     const text = `${entry.name} ${entry.slug}`.toLowerCase();
-    return CULLED_NAME_PARTS.some((part) => text.includes(part));
+    return (
+      CULLED_NAME_PARTS.some((part) => text.includes(part)) ||
+      WATER_SPORT_NAME.test(text)
+    );
   });
   check(
     "no break is a surf school, shop or another water sport",
