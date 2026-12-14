@@ -62,6 +62,7 @@ function FerrataRecord({ route }: { route: FerrataRoute }) {
       route.grade ? `${route.grade.raw} · ${route.grade.system}` : "Not recorded",
     ],
   ];
+  if (route.pointNote) facts.push(["Point", route.pointNote]);
   if (route.lengthText) facts.push(["Length (source)", route.lengthText]);
   if (route.elevationGainM !== null) {
     facts.push(["Elevation gain", metres(route.elevationGainM)]);
@@ -113,6 +114,9 @@ function FerrataRecord({ route }: { route: FerrataRoute }) {
             <span className="poi-badge poi-badge--quiet">
               {verificationLabel(route.verification)}
             </span>
+            {route.pointBasis === "entrance" ? (
+              <span className="poi-badge poi-badge--quiet">Entrance point</span>
+            ) : null}
           </div>
         }
       />

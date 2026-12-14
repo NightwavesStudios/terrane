@@ -129,6 +129,25 @@ check(
   ),
   `${officialRows.filter((row) => !(row.links ?? []).some((link) => link.provider && /^https?:\/\//.test(link.url ?? ""))).length} without a page`,
 );
+/* An entrance point says so in words, and only an entrance point carries the
+   note. The page states the start; the record never implies it is the line. */
+const entranceRows = routes.filter((row) => row.pointBasis === "entrance");
+check(
+  "every entrance point says what it is",
+  entranceRows.every((row) => typeof row.pointNote === "string" && row.pointNote.length > 10),
+  entranceRows.filter((row) => !row.pointNote).map((row) => row.slug).join(", ") || "ok",
+);
+check(
+  "only an entrance point carries the entrance note",
+  routes.filter((row) => row.pointNote && row.pointBasis !== "entrance").length === 0,
+  "note without an entrance basis",
+);
+check(
+  "every point basis is known",
+  routes.every((row) => !row.pointBasis || ["route", "entrance"].includes(row.pointBasis)),
+  "unknown point basis",
+);
+
 check(
   "every official row names an operator source",
   officialRows.every((row) => (row.sources ?? []).length > 0),

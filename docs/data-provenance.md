@@ -68,17 +68,17 @@ renders.
 |---|---:|---:|---|---|---|
 | Climbing rows | **49,652** published rows | **49,652** rows, **40,273** sections | OpenBeta GraphQL API; exact Mountain Project/OpenBeta pages | CC0 1.0 | 10 Dec 2026 |
 | Crag map points | **9,182** map points | **9,182** drawn | Same climbing shards | CC0 1.0 | 10 Dec 2026 |
-| Via ferrata routes | **3,988** discovered | **2,021** | OpenStreetMap via Geofabrik; SAT Trentino; three US operator pages | ODbL 1.0; operator facts quoted | 14 Dec 2026 |
+| Via ferrata routes | **3,995** discovered | **2,028** | OpenStreetMap via Geofabrik; SAT Trentino; ten US operator pages | ODbL 1.0; operator facts quoted | 14 Dec 2026 |
 | Alpine objectives | **442,506** candidates | **463** objectives, **1,331** routes | Wikidata + OpenBeta + Wikipedia | CC0 1.0 / CC BY-SA 4.0 | 9 Dec 2026 |
 | Tensleep routes | **12** routes | **12** | USFS Bighorn climbing inventory | Public-domain US government data | Manual edition |
 | Climbing photographs | **480** credited images | **480** shown on place pages | Wikimedia Commons | Free licences | 4–5 Dec 2026 |
 | Places-tab editorial photographs | **2** files / 2 slots | **2** | Wikimedia Commons | Free licences | 5 Dec 2026 |
 | Community places | Pending moderation | **0** | Contributor public URL | CC0 1.0 | On submission |
 
-The **shipped map total** is **11,663 climbing places**:
+The **shipped map total** is **13,059 climbing places**:
 
 ```
-9,182 crag markers + 2,021 ferrata + 463 alpine = 11,666
+10,568 crag markers + 2,028 ferrata + 463 alpine = 13,059
 ```
 
 A climbing row whose only coordinate is a whole degree or has a zero decimal
@@ -179,9 +179,15 @@ inside the Climbing category; they are not part of the OpenBeta count.
 
 ### Via ferrata
 
-**3,988** protected routes were discovered from OpenStreetMap (Geofabrik
-extracts), the SAT Trentino register and three US operator pages; **2,021** are
-published. A route is a
+**3,995** protected routes were discovered from OpenStreetMap (Geofabrik
+extracts), the SAT Trentino register and ten US operator pages; **2,028** are
+published, ten of them in the United States. A US row publishes only with a
+point its operator page states: the route, or, under the entrance exception, the
+stated start it gives (a trailhead, a parking area, the station the route starts
+at or a street address). Such a row is marked as an entrance point, said in
+plain words on its page and ranked below a row with a stated route point; a town
+centre, a meet-up point elsewhere or a resort base the route does not start from
+is held. A route is a
 protected climbing line with fixed cables, ladders or rungs, not a crag and not a
 route inventory under a climbing area. Each route keeps its own point, grade
 where the source states one, length where the source states one, and an evidence

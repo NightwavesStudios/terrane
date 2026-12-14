@@ -40,6 +40,15 @@ const MODULES = import.meta.glob<RouteShard>("../data/ferrata/routes/*.json");
 const shardCache = new Map<string, Promise<FerrataRoute[]>>();
 let allPromise: Promise<FerrataRoute[]> | null = null;
 
+/**
+ * A route whose point is the stated entrance ranks below one whose point is
+ * the route itself, the same way an OSM-only climbing row ranks below a
+ * verified one. The sort is stable, so each group keeps the shard order.
+ */
+function pointRank(route: FerrataRoute): number {
+  return route.pointBasis === "entrance" ? 1 : 0;
+}
+
 function moduleFor(shardPath: string): (() => Promise<RouteShard>) | undefined {
   const suffix = `/${shardPath}`;
   const key = Object.keys(MODULES).find((path) => path.endsWith(suffix));
@@ -71,7 +80,9 @@ export function loadFerrataRoutes(): Promise<FerrataRoute[]> {
   allPromise = Promise.all(
     Object.values(SHARDS).map((shardPath) => loadShard(shardPath)),
   )
-    .then((shards) => shards.flat())
+    .then((shards) =>
+      shards.flat().sort((left, right) => pointRank(left) - pointRank(right)),
+    )
     .catch(() => {
       allPromise = null;
       return [];

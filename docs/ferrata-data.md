@@ -88,12 +88,17 @@ fee, minimum age, whether a guide is required, and the point.
 
 Two rules apply to these rows:
 
-1. **No guessed point.** A row publishes only when the page itself gives the
-   coordinate of the site, in text or in its own map link. A resort-wide map
-   default, a town coordinate or a meet-up point somewhere else is not the
-   route, so the row is held. Every new point must pass the same
-   regional-default guard as a climbing row; `validate:ferrata` fails on a
-   whole-degree or zero-decimal point.
+1. **No guessed point.** A row publishes only with a point the page states. The
+   point may be the route itself, or, under the entrance exception, the place
+   the route starts from: a stated trailhead, a stated parking area, the stated
+   station the route starts at, or a stated street address. Such a row carries
+   `pointBasis: "entrance"` and a short `pointNote` in plain words ("Point is
+   the stated trailhead, not the route"), shows an **Entrance point** badge, and
+   ranks below a row whose point is the route. A town centre, a county
+   centroid, a meet-up point somewhere else, or a resort base the route does
+   not start from is held. Every new point must pass the same regional-default
+   guard as a climbing row; `validate:ferrata` fails on a whole-degree or
+   zero-decimal point.
 2. **No copied prose.** Only the stated facts are stored. A page's description,
    beta or photographs are not copied.
 

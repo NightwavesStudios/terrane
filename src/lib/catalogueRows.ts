@@ -35,6 +35,9 @@ export interface FerrataRoute {
   grade: { raw: string; system: string } | null;
   description: string | null;
   access: string | null;
+  /** `entrance` means the point is the stated start, not the route itself. */
+  pointBasis: "route" | "entrance" | null;
+  pointNote: string | null;
   season: string | null;
   status: string | null;
   fee: string | null;
@@ -165,6 +168,11 @@ export function ferrataRouteFromItem(
     grade: gradeOf(raw.grade),
     description: typeof raw.description === "string" ? raw.description : null,
     access: typeof raw.access === "string" ? raw.access : null,
+    pointBasis:
+      raw.pointBasis === "entrance" || raw.pointBasis === "route"
+        ? raw.pointBasis
+        : null,
+    pointNote: text(raw.pointNote),
     season: text(raw.season),
     status: text(raw.status),
     fee: text(raw.fee),
