@@ -53,7 +53,7 @@ GEO_CACHE = pathlib.Path("/tmp/geo")
 OSM_CACHE = pathlib.Path("/tmp/osm")
 API = "https://www.geoboundaries.org/api/current/gbOpen/{iso}/ADM{adm}/"
 CHUNK = 16 * 1024 * 1024
-STREAMS = 8
+STREAMS = 16
 
 
 class SkipRegion(Exception):
@@ -246,6 +246,7 @@ def main() -> int:
     parser.add_argument("--limit", type=int, default=10)
     parser.add_argument("--ids", default="")
     parser.add_argument("--no-build", action="store_true")
+    parser.add_argument("--prune", action="store_true", help="delete an extract after its last pending region")
     args = parser.parse_args()
 
     ledger = json.loads(QUEUE.read_text(encoding="utf-8"))
@@ -260,6 +261,7 @@ def main() -> int:
         return 0
 
     node_cache: dict[str, tuple[list[dict], int, int, str | None]] = {}
+    used: dict[str, pathlib.Path] = {}
     OSM_CACHE.mkdir(parents=True, exist_ok=True)
     done = 0
     for region in pending:
@@ -274,6 +276,7 @@ def main() -> int:
             if slug not in node_cache:
                 print(f"  download {extract}", flush=True)
                 download(url, path)
+                used[slug] = path
                 rows, ways, relations = read_surf_nodes(str(path))
                 node_cache[slug] = (rows, ways, relations, osm_snapshot(str(path)))
             rows, ways, relations, snapshot = node_cache[slug]
@@ -287,8 +290,22 @@ def main() -> int:
                 "outsideRegion": audit["outsideRegion"],
                 "published": audit["published"],
             }
-            region["reason"] = None
             region["testedAt"] = RETRIEVED
+            if audit["published"] < 3:
+                culled = ", ".join(
+                    f"{name} ({count})" for name, count in list(audit["culled"].items())[:3]
+                )
+                region["thin"] = True
+                region["reason"] = (
+                    f"Tested: {audit['published']} clean break"
+                    f"{'s' if audit['published'] != 1 else ''} from {audit['inRegion']} node"
+                    f"{'s' if audit['inRegion'] != 1 else ''} in region."
+                    + (f" Culled: {culled}." if culled else "")
+                    + " Too thin to publish; do not retry."
+                )
+            else:
+                region["thin"] = False
+                region["reason"] = None
             done += 1
             print(
                 f"{label}: {audit['inRegion']}/{audit['osmNodes']} nodes in region, "
@@ -304,6 +321,15 @@ def main() -> int:
             region["reason"] = str(error)
             print(f"{label}: error ({error})", flush=True)
         ledger_write(ledger)
+
+    if args.prune:
+        for slug, path in used.items():
+            still_needed = any(
+                other["status"] == "pending" and other["extract"].split("/")[-1] == slug
+                for other in ledger["regions"]
+            )
+            if not still_needed and path.exists():
+                path.unlink()
 
     print(f"\n{batch_summary(ledger)}")
 

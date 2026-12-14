@@ -176,6 +176,18 @@ export function validateSurfing(catalog, index, meta) {
           (queue.error ?? 0),
     `${queue.done ?? 0} done, ${queue.pending ?? 0} pending, ${queue.skipped ?? 0} skipped, ${queue.total ?? 0} total`,
   );
+  const thin = Array.isArray(meta?.thinRegions) ? meta.thinRegions : [];
+  check(
+    "every thin region says why it is thin",
+    thin.every(
+      (row) =>
+        filled(row.region) &&
+        Number.isInteger(row.published) &&
+        row.published < 3 &&
+        filled(row.reason),
+    ) && (meta?.queue?.thin ?? -1) === thin.length,
+    `${thin.length} thin regions`,
+  );
   check(
     "the refused sources stay named and explained",
     ["Stormrider", "SurfMap API", "Sofar Ocean Spotter archive", "Storm Glass"].every(

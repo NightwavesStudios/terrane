@@ -1,12 +1,12 @@
 {
  "generated": "2026-12-14",
- "region": "Portugal, United States, Spain, South Africa, Morocco, France, Indonesia, Madagascar, Australia, Ireland, Kenya, Maldives, Mauritius and Panama",
- "published": 95,
- "records": 95,
+ "region": "Portugal, United States, Spain, South Africa, Morocco, France, Indonesia, Madagascar, Australia, Ireland, Kenya, Maldives, Mauritius, Panama and Senegal",
+ "published": 99,
+ "records": 99,
  "breakTypes": [
   {
    "id": "not-recorded",
-   "total": 95
+   "total": 99
   }
  ],
  "regionCoverage": [
@@ -63,7 +63,15 @@
    "published": 2
   },
   {
+   "region": "Andalucía",
+   "published": 1
+  },
+  {
    "region": "Braga",
+   "published": 1
+  },
+  {
+   "region": "Illes Balears",
    "published": 1
   },
   {
@@ -95,7 +103,15 @@
    "published": 1
   },
   {
+   "region": "Provence-Alpes-Côte d'Azur",
+   "published": 1
+  },
+  {
    "region": "Região Autónoma da Madeira",
+   "published": 1
+  },
+  {
+   "region": "Senegal",
    "published": 1
   }
  ],
@@ -110,7 +126,7 @@
   },
   {
    "country": "Spain",
-   "published": 14
+   "published": 16
   },
   {
    "country": "South Africa",
@@ -122,7 +138,7 @@
   },
   {
    "country": "France",
-   "published": 7
+   "published": 8
   },
   {
    "country": "Indonesia",
@@ -155,9 +171,21 @@
   {
    "country": "Panama",
    "published": 1
+  },
+  {
+   "country": "Senegal",
+   "published": 1
   }
  ],
  "osmSnapshots": [
+  {
+   "region": "Andalucía",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Asturias",
+   "snapshot": "2026-12-13"
+  },
   {
    "region": "Bali",
    "snapshot": "2026-12-13"
@@ -176,6 +204,26 @@
   },
   {
    "region": "California",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Canary Islands",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Cantabria",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Cataluña",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Comunitat Valenciana",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Cornwall",
    "snapshot": "2026-12-13"
   },
   {
@@ -208,6 +256,10 @@
   },
   {
    "region": "Hawaii",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Illes Balears",
    "snapshot": "2026-12-13"
   },
   {
@@ -267,7 +319,15 @@
    "snapshot": "2026-12-13"
   },
   {
+   "region": "Occitanie",
+   "snapshot": "2026-12-13"
+  },
+  {
    "region": "Panama",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Pays de la Loire",
    "snapshot": "2026-12-13"
   },
   {
@@ -275,7 +335,23 @@
    "snapshot": "2026-12-13"
   },
   {
+   "region": "Provence-Alpes-Côte d'Azur",
+   "snapshot": "2026-12-13"
+  },
+  {
    "region": "Região Autónoma dos Açores",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Región de Murcia",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Scotland",
+   "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Senegal",
    "snapshot": "2026-12-13"
   },
   {
@@ -455,6 +531,36 @@
    "decision": "published"
   },
   {
+   "region": "Andalucía",
+   "regionId": "andalucia",
+   "country": "Spain",
+   "osmUrl": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 51,
+   "inRegion": 7,
+   "outsideRegion": 44,
+   "ways": 14,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Illes Balears",
+   "regionId": "balears",
+   "country": "Spain",
+   "osmUrl": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 51,
+   "inRegion": 3,
+   "outsideRegion": 48,
+   "ways": 14,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
    "region": "Ireland",
    "regionId": "ireland",
    "country": "Ireland",
@@ -560,6 +666,51 @@
    "decision": "published"
   },
   {
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionId": "provence",
+   "country": "France",
+   "osmUrl": "https://download.geofabrik.de/europe/france/provence-alpes-cote-d-azur-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 5,
+   "inRegion": 5,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Senegal",
+   "regionId": "senegal",
+   "country": "Senegal",
+   "osmUrl": "https://download.geofabrik.de/africa/senegal-and-gambia-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 5,
+   "inRegion": 5,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Asturias",
+   "regionId": "asturias",
+   "country": "Spain",
+   "osmUrl": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 51,
+   "inRegion": 2,
+   "outsideRegion": 49,
+   "ways": 14,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
    "region": "Basque Country",
    "regionId": "basque-country",
    "country": "Spain",
@@ -585,6 +736,81 @@
    "outsideRegion": 65,
    "ways": 27,
    "relations": 1,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Canary Islands",
+   "regionId": "canary-islands",
+   "country": "Spain",
+   "osmUrl": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 51,
+   "inRegion": 0,
+   "outsideRegion": 51,
+   "ways": 14,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Cantabria",
+   "regionId": "cantabria",
+   "country": "Spain",
+   "osmUrl": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 51,
+   "inRegion": 5,
+   "outsideRegion": 46,
+   "ways": 14,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Cataluña",
+   "regionId": "cataluna",
+   "country": "Spain",
+   "osmUrl": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 51,
+   "inRegion": 1,
+   "outsideRegion": 50,
+   "ways": 14,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Comunitat Valenciana",
+   "regionId": "valenciana",
+   "country": "Spain",
+   "osmUrl": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 51,
+   "inRegion": 1,
+   "outsideRegion": 50,
+   "ways": 14,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Cornwall",
+   "regionId": "cornwall",
+   "country": "United Kingdom",
+   "osmUrl": "https://download.geofabrik.de/europe/united-kingdom/england-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 5,
+   "inRegion": 5,
+   "outsideRegion": 0,
+   "ways": 7,
+   "relations": 0,
    "duplicates": 0,
    "published": 0,
    "decision": "no clean breaks"
@@ -740,6 +966,36 @@
    "decision": "no clean breaks"
   },
   {
+   "region": "Occitanie",
+   "regionId": "occitanie",
+   "country": "France",
+   "osmUrl": "https://download.geofabrik.de/europe/france/languedoc-roussillon-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 2,
+   "inRegion": 2,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Pays de la Loire",
+   "regionId": "pays-de-la-loire",
+   "country": "France",
+   "osmUrl": "https://download.geofabrik.de/europe/france/pays-de-la-loire-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 10,
+   "inRegion": 10,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
    "region": "Região Autónoma dos Açores",
    "regionId": "azores",
    "country": "Portugal",
@@ -750,6 +1006,36 @@
    "outsideRegion": 62,
    "ways": 27,
    "relations": 1,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Región de Murcia",
+   "regionId": "murcia",
+   "country": "Spain",
+   "osmUrl": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 51,
+   "inRegion": 1,
+   "outsideRegion": 50,
+   "ways": 14,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Scotland",
+   "regionId": "scotland",
+   "country": "United Kingdom",
+   "osmUrl": "https://download.geofabrik.de/europe/united-kingdom/scotland-latest.osm.pbf",
+   "osmSnapshot": "2026-12-13",
+   "osmNodes": 1,
+   "inRegion": 1,
+   "outsideRegion": 0,
+   "ways": 2,
+   "relations": 0,
    "duplicates": 0,
    "published": 0,
    "decision": "no clean breaks"
@@ -847,11 +1133,266 @@
  ],
  "queue": {
   "total": 64,
-  "pending": 23,
-  "done": 36,
+  "pending": 9,
+  "done": 50,
   "skipped": 5,
-  "error": 0
+  "error": 0,
+  "thin": 42
  },
+ "thinRegions": [
+  {
+   "region": "Andalucía",
+   "country": "Spain",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 7 nodes in region. Culled: no name (1), business tag club=sport (2), business tag amenity=surf_school (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Asturias",
+   "country": "Spain",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 2 nodes in region. Culled: business name Escuela Asturiana de Surf (1), business tag amenity=surf_school (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Basque Country",
+   "country": "Spain",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 12 nodes in region. Culled: business tag shop=sports (7), business name Banzai Surf (1), business name North Shore Surf Eskola Zarautz (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Beja",
+   "country": "Portugal",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Canary Islands",
+   "country": "Spain",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Cantabria",
+   "country": "Spain",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 5 nodes in region. Culled: business tag shop=sports (4), business name Banzai Surf (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Cataluña",
+   "country": "Spain",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business tag shop=sports (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Comunitat Valenciana",
+   "country": "Spain",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business tag shop=sports (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Cornwall",
+   "country": "United Kingdom",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 5 nodes in region. Culled: business name Holywell Bay School of Surf (1), business tag shop=sports (3), business tag shop=vacant (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Corse",
+   "country": "France",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Costa Rica",
+   "country": "Costa Rica",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 3 nodes in region. Culled: business name Dominical Surf School (1), business name Escuela de Surf Salty Sol (1), business tag shop=sports (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Ecuador",
+   "country": "Ecuador",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Faro",
+   "country": "Portugal",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 8 nodes in region. Culled: business tag shop=sports (2), business tag tourism=guest_house (1), business tag shop=water_sports (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Fiji",
+   "country": "Fiji",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Illes Balears",
+   "country": "Spain",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 3 nodes in region. Culled: business name Fabian Sport Surf Center (1), business tag club=sport (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Ireland",
+   "country": "Ireland",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 11 nodes in region. Culled: business name Tramore Surf Shop And School (1), business name Oceanics Surf School (1), business name Bunmahon Surf School (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Java",
+   "country": "Indonesia",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 3 nodes in region. Culled: business tag tourism=attraction (1), business name Quicksilver (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Kenya",
+   "country": "Kenya",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 1 node in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "KwaZulu-Natal",
+   "country": "South Africa",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business name Surf Action (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Landes",
+   "country": "France",
+   "published": 2,
+   "reason": "Tested: 2 clean breaks from 83 nodes in region. Culled: business tag club=yes (1), business tag shop=sports (14), business name Big Mama Surf School (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Madagascar",
+   "country": "Madagascar",
+   "published": 2,
+   "reason": "Tested: 2 clean breaks from 2 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Maldives",
+   "country": "Maldives",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 4 nodes in region. Culled: business tag tourism=attraction (2), business tag shop=sports (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Mauritius",
+   "country": "Mauritius",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 2 nodes in region. Culled: business name ION Club (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Mozambique",
+   "country": "Mozambique",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business tag shop=tailor;sports (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "New South Wales",
+   "country": "Australia",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 24 nodes in region. Culled: business tag tourism=attraction (2), business tag club=sport (3), business tag shop=sports (14). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Nicaragua",
+   "country": "Nicaragua",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 2 nodes in region. Culled: business tag tourism=hotel (1), business tag shop=sports (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "North Island",
+   "country": "New Zealand",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 5 nodes in region. Culled: business tag shop=sports (4), no name (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Northern Cape",
+   "country": "South Africa",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Occitanie",
+   "country": "France",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 2 nodes in region. Culled: business tag shop=sports (1), no name (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Panama",
+   "country": "Panama",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 3 nodes in region. Culled: no name (1), business name Pucha Surf Club (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Pays de la Loire",
+   "country": "France",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 10 nodes in region. Culled: no name (1), business name Mahalo - Ecole de surf (1), business tag shop=outdoor (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Provence-Alpes-Côte d'Azur",
+   "country": "France",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 5 nodes in region. Culled: business tag shop=clothes (1), business name Surf spot - Les Sablettes (1), placeholder name Surf spot (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Região Autónoma dos Açores",
+   "country": "Portugal",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 3 nodes in region. Culled: placeholder name Spot de Surf (1), business tag shop=surf (1), business name Santa Bárbara Surft School (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Región de Murcia",
+   "country": "Spain",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business tag shop=sports (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Scotland",
+   "country": "United Kingdom",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business tag shop=sports (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Senegal",
+   "country": "Senegal",
+   "published": 1,
+   "reason": "Tested: 1 clean break from 5 nodes in region. Culled: business name Surf camp (1), business tag tourism=attraction (1), business name Gandah Surfschool (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Setúbal",
+   "country": "Portugal",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 3 nodes in region. Culled: business name Caparica Evolution Surf School (1), business tag shop=sports (1), business tag amenity=surf_school (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Sri Lanka",
+   "country": "Sri Lanka",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 7 nodes in region. Culled: no name (1), business tag shop=surf (1), business tag shop=sports (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Uruguay",
+   "country": "Uruguay",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Victoria",
+   "country": "Australia",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 2 nodes in region. Culled: business tag shop=sports (2). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Wales",
+   "country": "United Kingdom",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 3 nodes in region. Culled: business tag shop=sports (3). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Western Cape",
+   "country": "South Africa",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  }
+ ],
  "sources": [
   {
    "id": "geoboundaries-aus-adm1",
@@ -884,9 +1425,9 @@
    "tier": "map-data",
    "licence": "Etalab Open Licence 2.0",
    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
-   "attribution": "geoBoundaries, boundaries from IGN-F (France)",
+   "attribution": "geoBoundaries, boundaries from Institut national de l'information géographique et forestière (IGN-F)",
    "obligation": "Attribution. No share-alike.",
-   "role": "Department boundary join for the region field.",
+   "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
   },
   {
@@ -995,6 +1536,18 @@
    "attribution": "geoBoundaries, boundaries from SNIG/DGT (Portugal)",
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
    "role": "District boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-sen-adm1",
+   "name": "geoBoundaries SEN ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/SEN/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 3.0 IGO",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+   "attribution": "geoBoundaries, boundaries from Government of Senegal, OCHA ROWCA",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
   },
   {

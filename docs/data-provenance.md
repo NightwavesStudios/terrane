@@ -219,8 +219,10 @@ The catalogue covers every region that survived the test in
 `data/surfing/meta.json` (`testedRegions`); the ledger in
 `data/surfing/queue.json` lists every region tested so far, with its counts and
 its status. A region that held no clean break keeps an empty worksheet and a row
-in that audit, so the result is on record. The catalogue is offered under the
-ODbL.
+in that audit, so the result is on record. When a tested region keeps under three
+clean breaks, its ledger row carries `thin` and a `reason` that names the counts
+and the culls behind them, so a later batch does not spend another download on
+it. The catalogue is offered under the ODbL.
 
 | Layer | Records | Source | Licence | Check date |
 |---|---:|---|---|---|

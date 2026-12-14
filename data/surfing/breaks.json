@@ -1,7 +1,8 @@
 {
  "generated": "2026-12-14",
- "region": "Portugal, United States, Spain, South Africa, Morocco, France, Indonesia, Madagascar, Australia, Ireland, Kenya, Maldives, Mauritius and Panama",
+ "region": "Portugal, United States, Spain, South Africa, Morocco, France, Indonesia, Madagascar, Australia, Ireland, Kenya, Maldives, Mauritius, Panama and Senegal",
  "regions": [
+  "Andalucía",
   "Bali",
   "Braga",
   "Bretagne",
@@ -9,6 +10,7 @@
   "Eastern Cape",
   "Galicia",
   "Hawaii",
+  "Illes Balears",
   "Ireland",
   "Java",
   "Kenya",
@@ -22,7 +24,9 @@
   "New South Wales",
   "Panama",
   "Porto",
+  "Provence-Alpes-Côte d'Azur",
   "Região Autónoma da Madeira",
+  "Senegal",
   "Viana do Castelo"
  ],
  "note": "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
@@ -59,9 +63,9 @@
    "tier": "map-data",
    "licence": "Etalab Open Licence 2.0",
    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
-   "attribution": "geoBoundaries, boundaries from IGN-F (France)",
+   "attribution": "geoBoundaries, boundaries from Institut national de l'information géographique et forestière (IGN-F)",
    "obligation": "Attribution. No share-alike.",
-   "role": "Department boundary join for the region field.",
+   "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
   },
   {
@@ -170,6 +174,18 @@
    "attribution": "geoBoundaries, boundaries from SNIG/DGT (Portugal)",
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
    "role": "District boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-sen-adm1",
+   "name": "geoBoundaries SEN ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/SEN/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 3.0 IGO",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+   "attribution": "geoBoundaries, boundaries from Government of Senegal, OCHA ROWCA",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
   },
   {
@@ -2899,6 +2915,62 @@
    "published": true
   },
   {
+   "id": "fr-pac-nicki-surf",
+   "slug": "nicki-surf",
+   "name": "Nicki Surf",
+   "country": "France",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.42998,
+    "lon": 5.40177,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-13595825665",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/13595825665",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-13595825665",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/13595825665",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-fra-adm2",
+     "name": "geoBoundaries FRA ADM2",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+     "tier": "map-data",
+     "licence": "Etalab Open Licence 2.0",
+     "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-13595825665",
+    "country": "osm-node-13595825665",
+    "coordinates": "osm-node-13595825665",
+    "region": "geoboundaries-fra-adm2"
+   },
+   "published": true
+  },
+  {
    "id": "es-ga-o-fortinon",
    "slug": "o-fortinon",
    "name": "O Fortiñón",
@@ -3119,6 +3191,62 @@
     "country": "osm-node-2306397118",
     "coordinates": "osm-node-2306397118",
     "region": "geoboundaries-mus-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "sn-ouakam",
+   "slug": "ouakam",
+   "name": "Ouakam",
+   "country": "Senegal",
+   "region": "Senegal",
+   "breakType": null,
+   "coordinates": {
+    "lat": 14.71398,
+    "lon": -17.49184,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-1760533342",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/1760533342",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-1760533342",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/1760533342",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-sen-adm1",
+     "name": "geoBoundaries SEN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/SEN/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 3.0 IGO",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-1760533342",
+    "country": "osm-node-1760533342",
+    "coordinates": "osm-node-1760533342",
+    "region": "geoboundaries-sen-adm1"
    },
    "published": true
   },
@@ -4355,6 +4483,62 @@
    "published": true
   },
   {
+   "id": "es-ib-soller-sup",
+   "slug": "soller-sup",
+   "name": "Sóller SUP",
+   "country": "Spain",
+   "region": "Illes Balears",
+   "breakType": null,
+   "coordinates": {
+    "lat": 39.79306,
+    "lon": 2.69648,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-9565139434",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/9565139434",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-9565139434",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/9565139434",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-9565139434",
+    "country": "osm-node-9565139434",
+    "coordinates": "osm-node-9565139434",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "fr-bre-spor-de-surf-la-greve-blanche",
    "slug": "spor-de-surf-la-greve-blanche",
    "name": "Spor de surf la grève blanche",
@@ -5527,6 +5711,62 @@
     "country": "osm-node-5793891490",
     "coordinates": "osm-node-5793891490",
     "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-an-zona-de-surf-cortadura",
+   "slug": "zona-de-surf-cortadura",
+   "name": "Zona de Surf Cortadura",
+   "country": "Spain",
+   "region": "Andalucía",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.49227,
+    "lon": -6.27131,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5379467682",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5379467682",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5379467682",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5379467682",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-14"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5379467682",
+    "country": "osm-node-5379467682",
+    "coordinates": "osm-node-5379467682",
+    "region": "geoboundaries-esp-adm1"
    },
    "published": true
   }

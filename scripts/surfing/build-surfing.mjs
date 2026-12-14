@@ -230,6 +230,15 @@ function main() {
       );
     }
   }
+  const thinRegions = (ledger.regions ?? [])
+    .filter((region) => region.thin === true)
+    .map((region) => ({
+      region: region.label,
+      country: region.country,
+      published: region.counts?.published ?? 0,
+      reason: region.reason ?? "",
+    }))
+    .sort((left, right) => left.region.localeCompare(right.region));
   const queueStatus = (ledger.regions ?? []).reduce((counts, region) => {
     counts[region.status] = (counts[region.status] ?? 0) + 1;
     return counts;
@@ -363,7 +372,9 @@ function main() {
       done: queueStatus.done ?? 0,
       skipped: queueStatus.skipped ?? 0,
       error: queueStatus.error ?? 0,
+      thin: thinRegions.length,
     },
+    thinRegions,
     sources: out.sources,
     refusedSources: sourceRegistry.refusedSources,
   };

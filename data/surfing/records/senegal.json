@@ -1,0 +1,88 @@
+{
+ "region": "Senegal",
+ "regionId": "senegal",
+ "country": "Senegal",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/africa/senegal-and-gambia-latest.osm.pbf. Region from the geoBoundaries SEN ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-14",
+ "checkedAt": "2026-12-14",
+ "osmSnapshot": "2026-12-13",
+ "osmUrl": "https://download.geofabrik.de/africa/senegal-and-gambia-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 5,
+  "inRegion": 5,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {
+   "business name Surf camp": 1,
+   "business tag tourism=attraction": 1,
+   "business name Gandah Surfschool": 1,
+   "business name La murette de oukam (surf school)": 1
+  },
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-sen-adm1",
+   "name": "geoBoundaries SEN ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/SEN/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 3.0 IGO",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+   "attribution": "geoBoundaries, boundaries from Government of Senegal, OCHA ROWCA",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "sn-ouakam",
+   "slug": "ouakam",
+   "name": "Ouakam",
+   "country": "Senegal",
+   "region": "Senegal",
+   "regionSource": {
+    "id": "geoboundaries-sen-adm1",
+    "name": "geoBoundaries SEN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/SEN/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 1760533342
+   },
+   "coordinates": {
+    "lat": 14.71398,
+    "lon": -17.49184,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  }
+ ]
+}
