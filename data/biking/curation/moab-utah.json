@@ -65,13 +65,59 @@
    "statusBasis": "Utah State Parks states the mixed use trails are open to mountain bikers and hikers alike.",
    "accessNote": "State park entry fee. Trails are shared with hikers and are not built for bikes.",
    "source": "utah-dead-horse"
+  },
+  "La Sal Mountains": {
+   "id": "la-sal-mountains",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service lists mountain biking on the Moab Ranger District and states that bicycles are not allowed in wilderness areas. Each trail here is checked on its own forest trail page.",
+   "accessNote": "Snow and mud close these high trails into summer. Bicycles are not allowed in the wilderness areas that border them.",
+   "source": "usfs-manti-lasal"
   }
  },
  "parentOverrides": {
   "Porcupine Rim Single Track": "Sand Flats Recreation Area"
  },
- "excludeAreas": {
-  "La Sal Mountains": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+ "excludeNamePattern": "\\b(road|route|4x4|4wd|jeep|atv|ohv)\\b",
+ "trailOverrides": {
+  "Burro Pass": {
+   "source": "usfs-burro-pass",
+   "status": "seasonal",
+   "statusBasis": "The Burro Pass Trail page states the trail is open to mountain biking and that it is inaccessible due to snow, mud and downed trees (11/10/2026).",
+   "accessNote": "Often closed by snow and wet mud until July. The upper trail is above the wilderness boundary; bicycles are not allowed inside the wilderness."
+  },
+  "Hazard County": {
+   "source": "usfs-hazard-county",
+   "status": "seasonal",
+   "statusBasis": "The Hazard County Trail page states the trail is open to mountain biking and posts that it is snowy up top and muddy below (11/10/2026).",
+   "accessNote": "Do not ride when wet: the clay soils cake a bike and the trail is damaged. Part of the Whole Enchilada route."
+  },
+  "Upper Porcupine Singletrack": {
+   "source": "usfs-ups",
+   "status": "open",
+   "statusBasis": "The Upper Porcupine/Slickrock page names UPS as the Upper Porcupine Singletrack, states it is open to mountain biking, and lists it as open (5/29/2026).",
+   "accessNote": "Technical singletrack on the rim with steep drop-offs. Connects to the BLM Porcupine Rim and LPS trails."
+  }
  },
- "excludeNamePattern": "\\b(road|route|4x4|4wd|jeep|atv|ohv)\\b"
+ "excludeTrails": {
+  "Boren Mesa Trail": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Burro Bypass": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Clark Lake Loop Trail": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Clark Lake Trail": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Dry Fork Mill Creek Trail": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Eagle Eye": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Geyser To Burro": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Hell Canyon Trail": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Jimmy Keen MTB Trail": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Jimmy Keen Return": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Jimmy Keen Trail": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "LPS Cutoff": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Lower Porcupine Singletrack": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Moonlight Meadows Trail": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Notch": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Schuman/Shafer Creek Trail": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "South Mountain Trail": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Squaw Springs": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Warner Campground Trail": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed",
+  "Warner To Oowah (SZ)": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
+ }
 }

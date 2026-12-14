@@ -1,0 +1,25 @@
+{
+ "regionId": "park-city-utah",
+ "note": "The reviewed part of the Park City worksheet. An area is listed only when an official operator page states that mountain biking is an activity there and gives the access terms. A trail whose area is not listed here is withheld, with the reason written beside it.",
+ "method": "OpenStreetMap Utah extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. The riding area is the OSM network tag. Access status comes from the listed official page for each area.",
+ "areas": {
+  "Deer Valley Resort": {
+   "id": "deer-valley-resort",
+   "kind": "bike-park",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "source": "deervalley-bike-park"
+  }
+ },
+ "excludeAreas": {
+  "Park City Mountain Resort": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read",
+  "Lost Prospector": "held back: no official page for this system was found, and the city trail page does not name it",
+  "Jordanelle Ridge": "held back: it sits on state park land outside the city trail page and no manager page names these trails"
+ },
+ "excludeNamePattern": "\\b(road|route|4x4|4wd|jeep|atv|ohv|access)\\b",
+ "excludeTrails": {
+  "Thieves Forrest": "held back: misspelled duplicate of Thieves Forest",
+  "Twist and Shout": "held back: spelling variant of Twist & Shout"
+ }
+}

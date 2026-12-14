@@ -33,15 +33,34 @@ the gate fails if a gravel or road record publishes.
 
 The app reads `trails.json`, `meta.json` and the geometry shards. Nothing else.
 
-## The pilot: Moab, Utah
+## The regions
 
-Chosen because it is a single, well-documented US riding region: nine riding
-areas with an official land-manager page, dense OpenStreetMap mapping with
-difficulty tags, and trails that are whole, named routes rather than loose
+Every region is chosen on the same three tests: dense OpenStreetMap mapping
+with difficulty tags, an official land-manager page that states mountain biking
+is a use of the area, and trails that are whole named routes rather than loose
 segments. The map remains a point and line catalogue, not a route guide.
+
+| Region | Riding areas published | Trails | Why it was chosen |
+| --- | --- | --- | --- |
+| Moab, Utah | 10 | 117 | Nine BLM and state park systems with their own pages, plus three La Sal trails with a per-trail forest page. |
+| Hurricane, Utah | 3 | 27 | BLM pages for Hurricane Cliffs, Gooseberry Mesa and Guacamole, all built for mountain biking. |
+| Park City, Utah | 1 | 25 | The Deer Valley bike park page states the summer season, lift access and trail count. |
+| Fruita, Colorado | 1 | 36 | The BLM 18 Road page states 33 miles of singletrack mountain bike trail at the Book Cliffs. |
 
 Moab is also where MTB Project is strongest, which forced the licensing
 decision below.
+
+### What was refused, and why
+
+| Candidate | Refused because |
+| --- | --- |
+| Park City Mountain Resort | Its own biking and trail-map pages would not load, so no official trail list or status could be read. Its 68 mapped trails stay in the worksheet. |
+| Lost Prospector, Park City | No official page for the system was found, and the city trail page does not name it. |
+| Jordanelle Ridge | State park land outside the city trail page, with no manager page naming the trails. |
+| Grafton Mesa, Hurricane | No official page covers the system, and a published guide describes its trails as unsanctioned. |
+| Boy Scout Trails, Hurricane | No official page names the trails or states mountain biking as a use. |
+| Kokopelli Loops, Fruita | The extract has no mountain-bike-tagged ways for the loops, so there was nothing to publish even though BLM has a page. |
+| MTB Project, Trailforks | Licence: no crawlers, no substantial download, no bulk import. See below. |
 
 ## Sources and licences
 
@@ -50,7 +69,9 @@ decision below.
 | OpenStreetMap (Geofabrik Utah extract) | 2 | Trail name, line, difficulty, surface, direction | ODbL 1.0 | Yes, with attribution and share-alike |
 | BLM Moab Field Office pages | 3 | Mountain biking permission and area status | US Government work | Yes |
 | Utah State Parks, Dead Horse Point | 3 | Mountain biking permission and trail rules | US Government work | Yes |
-| US Forest Service, Manti-La Sal | 3 | Assessed for the La Sal Mountains | US Government work | Yes |
+| US Forest Service, Manti-La Sal | 3 | La Sal trail pages, one per trail | US Government work | Yes |
+| BLM Utah and Colorado field offices | 3 | Hurricane Cliffs, Gooseberry Mesa, Guacamole, 18 Road, Fruita | US Government work | Yes |
+| Deer Valley Resort | 3 | Bike park season, lift access and trail count | Operator page, facts only | Yes, with attribution |
 | MTB Project | 1 | Discovery reference only | Proprietary | **No** |
 | Trailforks | 5 | Supplemental reference only | Proprietary | **No** |
 
@@ -69,9 +90,23 @@ status with the official page that supports it, a source whose licence allows
 reuse, and a parent riding area that is in the curation file. Everything else is
 withheld and counted. A withheld trail keeps its worksheet entry and has no page.
 
-The La Sal Mountains group is held back on purpose: the forest page confirms
-mountain biking as a use but does not confirm each trail, and a per-trail
-wilderness and closure check is still needed.
+The La Sal Mountains are published one trail at a time. A trail goes in only
+when its own forest trail page states that mountain biking is allowed and gives
+the current condition: Burro Pass, Hazard County and the Upper Porcupine
+Singletrack. The other twenty La Sal trails stay in the worksheet with the
+reason, because no page confirms them and the wilderness boundary is not
+checked for them.
+
+## Curation keys
+
+| Key | What it does |
+| --- | --- |
+| `areas` | The riding areas that publish, each with its status, the evidence for that status, an access note and a source id. |
+| `parentOverrides` | Puts a trail in an area where OSM has no `network` tag but the manager names the trail. |
+| `trailOverrides` | Per-trail source, status, status basis and access note, for a trail whose own page differs from its area. |
+| `excludeTrails` | Holds back one named trail and records the reason in the worksheet. |
+| `excludeAreas` | Holds back a whole OSM `network` value and records the reason. |
+| `excludeNamePattern` | Drops names that say road or motor route. |
 
 ## Refresh
 
@@ -79,6 +114,9 @@ wilderness and closure check is still needed.
 npm run biking:fetch -- --pbf .cache/biking/utah.osm.pbf \
   --region-id moab-utah --region "Moab, Utah" \
   --bbox 38.30,-110.05,38.85,-109.20
+# Utah extract: park-city-utah 40.58,-111.60,40.72,-111.42
+#                hurricane-utah  37.05,-113.40,37.35,-113.05
+# Colorado extract: fruita-colorado 39.15,-108.90,39.45,-108.55
 npm run biking:build
 npm run validate:biking
 ```

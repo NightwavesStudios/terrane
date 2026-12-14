@@ -1,0 +1,33 @@
+{
+ "regionId": "hurricane-utah",
+ "note": "The reviewed part of the Hurricane worksheet. An area is listed only when an official BLM page states that mountain biking is an activity there. A trail whose area is not listed here is withheld, with the reason written beside it.",
+ "method": "OpenStreetMap Utah extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. The riding area is the OSM network tag. Access status comes from the listed BLM page for each area.",
+ "areas": {
+  "Hurricane Cliffs": {
+   "id": "hurricane-cliffs",
+   "status": "open",
+   "statusBasis": "BLM states the Hurricane Cliffs trail system was planned with mountain biking in mind and holds nearly 40 miles of beginner and intermediate trail.",
+   "accessNote": "No fee. Signed loops above Hurricane, shared with hikers and runners. Check the BLM page for closures before you drive out.",
+   "source": "blm-hurricane-cliffs"
+  },
+  "Gooseberry Mesa": {
+   "id": "gooseberry-mesa",
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "accessNote": "Slickrock and singletrack on the mesa top, marked by cairns and paint. Carry water; there is none on the mesa.",
+   "source": "blm-gooseberry-mesa"
+  },
+  "Guacamole": {
+   "id": "guacamole",
+   "status": "open",
+   "statusBasis": "BLM names hikers and mountain bikers as the recommended users of the Guacamole Trail and calls it moderate to most difficult singletrack.",
+   "accessNote": "Slickrock and singletrack off Highway 9 near La Verkin. Follow the cairns; the route crosses open rock.",
+   "source": "blm-guacamole"
+  }
+ },
+ "excludeAreas": {
+  "Grafton Mesa": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned",
+  "Boy Scout Trails": "held back: no official page names these trails or states mountain biking as a use"
+ },
+ "excludeNamePattern": "\\b(road|route|4x4|4wd|jeep|atv|ohv)\\b"
+}

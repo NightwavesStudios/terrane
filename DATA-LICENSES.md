@@ -27,10 +27,13 @@ sources are the climbing, via ferrata and alpine sources listed below.
 | [Wikimedia Commons](https://commons.wikimedia.org/) | Climbing photographs | Per file (CC BY, CC BY-SA, CC0 or public domain) | The photographer named on the file page | Credit and licence link on every image; the file page is linked. No image is copied into the repository. |
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) via [Geofabrik](https://download.geofabrik.de/) | Mountain biking trails (name, line, difficulty, surface) | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | © OpenStreetMap contributors | Attribution; share-alike for the derived biking database. Every trail keeps its OSM line. |
 | [BLM](https://www.blm.gov/) Moab Field Office | Mountain biking permission and area status, Moab | US Government work | Bureau of Land Management | Public domain; attribution kept. |
+| [BLM](https://www.blm.gov/) St. George Field Office | Hurricane Cliffs, Gooseberry Mesa and Guacamole trail systems | US Government work | Bureau of Land Management | Public domain; attribution kept. |
+| [BLM](https://www.blm.gov/) Grand Junction Field Office | 18 Road in the North Fruita Desert, and the Fruita trails page | US Government work | Bureau of Land Management | Public domain; attribution kept. |
 | [Utah State Parks](https://stateparks.utah.gov/) | Dead Horse Point mountain biking trails | US Government work | Utah State Parks | Public domain; attribution kept. |
-| [US Forest Service](https://www.fs.usda.gov/) Manti-La Sal | La Sal Mountains assessment | US Government work | U.S. Forest Service | Public domain; no La Sal trail publishes yet. |
+| [US Forest Service](https://www.fs.usda.gov/) Manti-La Sal | La Sal Mountains, one trail page per published trail | US Government work | U.S. Forest Service | Public domain; only trails with their own page publish. |
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) via [Geofabrik](https://download.geofabrik.de/) | Surf break names and takeoff points | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | © OpenStreetMap contributors | Attribution; share-alike for a derived database. The surfing catalogue is offered under the ODbL. |
 | [geoBoundaries PRT ADM1](https://www.geoboundaries.org/) | Surf-break district join | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | geoBoundaries, boundaries from SNIG/DGT (Portugal) | Attribution; share-alike. This layer supplies a boundary, never a surf fact. |
+| [Deer Valley Resort](https://deervalley.com/things-to-do/activities/mountain-biking) | Bike park season, lift access and trail count, Park City | Operator page, facts only | Deer Valley Resort | Facts are quoted and attributed; no text or image is copied. |
 
 The basemap is [OpenFreeMap](https://openfreemap.org/) vector tiles from
 OpenStreetMap data, with [Mapterhorn](https://mapterhorn.com/) terrain. The map

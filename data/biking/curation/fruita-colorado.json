@@ -1,0 +1,18 @@
+{
+ "regionId": "fruita-colorado",
+ "note": "The reviewed part of the Fruita worksheet. An area is listed only when an official BLM page states that mountain biking is an activity there. A trail whose area is not listed here is withheld, with the reason written beside it.",
+ "method": "OpenStreetMap Colorado extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. The riding area is the OSM network tag. Access status comes from the listed BLM page for each area.",
+ "areas": {
+  "18 Road": {
+   "id": "18-road",
+   "status": "open",
+   "statusBasis": "BLM describes 18 Road in the North Fruita Desert as world-class singletrack mountain bike trails, with 33 miles of trail at the base of the Book Cliffs.",
+   "accessNote": "No fee for riding. Ride only on designated routes and keep off wet trails. Camping at the trailhead has its own fee.",
+   "source": "blm-18-road"
+  }
+ },
+ "excludeTrails": {
+  "Sarlactcor Trail": "held back: misspelled duplicate of Sarlacc Trail"
+ },
+ "excludeNamePattern": "\\b(road|route|4x4|4wd|jeep|atv|ohv)\\b"
+}

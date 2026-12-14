@@ -238,6 +238,8 @@ def main():
     area_by_name = curation.get("areas", {})
     overrides = curation.get("parentOverrides", {})
     exclude_areas = curation.get("excludeAreas", {})
+    exclude_trails = curation.get("excludeTrails", {})
+    trail_overrides = curation.get("trailOverrides", {})
     exclude_pattern = re.compile(curation.get("excludeNamePattern", r"$^"), re.IGNORECASE)
 
     relation_index = RelationIndex()
@@ -285,7 +287,8 @@ def main():
         # A route relation is a ride, not an area, so it never becomes the
         # parent: the routes stay listed beside the record instead.
         network = (tags.get("network") or "").strip()
-        parent = overrides.get(name, network) or None
+        trail_override = trail_overrides.get(name) or {}
+        parent = trail_override.get("area") or overrides.get(name, network) or None
         by_key[(name_key(name), norm(parent))].append(
             {"name": name, "parent": parent, "points": points, "routes": routes, "tags": tags}
         )
@@ -314,6 +317,9 @@ def main():
         measured = line_length(line)
         length = round(measured, 2)
         base = {"name": name, "parent": parent, "lengthKm": length}
+        if name in exclude_trails:
+            rejected.append({**base, "reason": exclude_trails[name]})
+            continue
         if parent in exclude_areas:
             rejected.append({**base, "reason": exclude_areas[parent]})
             continue
@@ -349,8 +355,13 @@ def main():
 
         highway = sorted(info["highways"])[0]
         area = area_by_name[parent]
-        if area["source"] not in sources:
-            raise SystemExit(f"curation: area source {area['source']} is not in {args.sources}")
+        trail_override = trail_overrides.get(name) or {}
+        access_source = trail_override.get("source", area["source"])
+        status = trail_override.get("status", area["status"])
+        status_basis = trail_override.get("statusBasis", area["statusBasis"])
+        access_note = trail_override.get("accessNote", area["accessNote"])
+        if access_source not in sources:
+            raise SystemExit(f"curation: source {access_source} is not in {args.sources}")
         kind_word = trail_type_word(highway)
 
         candidates.append(
@@ -370,11 +381,11 @@ def main():
                 "descentM": None,
                 "surface": sorted(info["surfaces"])[0] if info["surfaces"] else None,
                 "direction": direction,
-                "status": area["status"],
-                "statusBasis": area["statusBasis"],
-                "accessNote": area["accessNote"],
+                "status": status,
+                "statusBasis": status_basis,
+                "accessNote": access_note,
                 "summary": summary_for(kind_word, parent, difficulty, length),
-                "accessSourceId": area["source"],
+                "accessSourceId": access_source,
                 "line": line,
             }
         )

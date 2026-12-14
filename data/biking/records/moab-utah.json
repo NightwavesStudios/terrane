@@ -115,6 +115,25 @@
    }
   },
   {
+   "id": "la-sal-mountains",
+   "slug": "la-sal-mountains",
+   "name": "La Sal Mountains",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service lists mountain biking on the Moab Ranger District and states that bicycles are not allowed in wilderness areas. Each trail here is checked on its own forest trail page.",
+   "trails": 3,
+   "source": {
+    "name": "U.S. Forest Service \u2014 Manti-La Sal National Forest biking",
+    "url": "https://www.fs.usda.gov/r04/manti-lasal/recreation/opportunities/biking",
+    "tier": 3,
+    "licence": "public-domain-us-government",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
    "id": "mag-7",
    "slug": "mag-7",
    "name": "Mag 7",
@@ -239,7 +258,7 @@
    "trailType": "path",
    "difficulty": {
     "system": "mtb:scale:imba",
-    "value": "3",
+    "value": "2",
     "values": [
      "2",
      "3"
@@ -253,7 +272,7 @@
    "status": "open",
    "statusBasis": "BLM names Slickrock and Porcupine Rim as bike trails in Sand Flats Recreation Area.",
    "accessNote": "Sand Flats charges a day-use fee. Slickrock is shared with motorcycles.",
-   "summary": "Singletrack in Sand Flats Recreation Area, IMBA 3, 3.5 km.",
+   "summary": "Singletrack in Sand Flats Recreation Area, IMBA 2, 3.5 km.",
    "accessSourceId": "blm-sand-flats"
   },
   {
@@ -480,7 +499,7 @@
    "trailType": "path",
    "difficulty": {
     "system": "mtb:scale",
-    "value": "3",
+    "value": "2",
     "values": [
      "2",
      "3"
@@ -494,7 +513,7 @@
    "status": "open",
    "statusBasis": "BLM lists mountain biking at Klondike Bluffs and describes a signed system in two sections.",
    "accessNote": "Two signed sections, north and south. Check the BLM page for conditions before you drive out.",
-   "summary": "Singletrack in Klondike Bluffs, MTB scale 3, 2.0 km.",
+   "summary": "Singletrack in Klondike Bluffs, MTB scale 2, 2.0 km.",
    "accessSourceId": "blm-klondike"
   },
   {
@@ -776,6 +795,38 @@
    "accessNote": "No fee. Several one-way descents finish in Moab.",
    "summary": "Singletrack in Mag 7, MTB scale 3, 5.0 km.",
    "accessSourceId": "blm-mag7"
+  },
+  {
+   "id": "moab-utah-burro-pass",
+   "slug": "burro-pass",
+   "name": "Burro Pass",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "La Sal Mountains",
+   "parentAreaId": "la-sal-mountains",
+   "routes": [
+    "The Whole Enchilada"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 8.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "seasonal",
+   "statusBasis": "The Burro Pass Trail page states the trail is open to mountain biking and that it is inaccessible due to snow, mud and downed trees (11/10/2026).",
+   "accessNote": "Often closed by snow and wet mud until July. The upper trail is above the wilderness boundary; bicycles are not allowed inside the wilderness.",
+   "summary": "Singletrack in La Sal Mountains, MTB scale 3, 8.2 km.",
+   "accessSourceId": "usfs-burro-pass"
   },
   {
    "id": "moab-utah-carousel",
@@ -1427,6 +1478,38 @@
    "accessSourceId": "blm-sand-flats"
   },
   {
+   "id": "moab-utah-hazard-county",
+   "slug": "hazard-county",
+   "name": "Hazard County",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "La Sal Mountains",
+   "parentAreaId": "la-sal-mountains",
+   "routes": [
+    "The Whole Enchilada"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 4.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "seasonal",
+   "statusBasis": "The Hazard County Trail page states the trail is open to mountain biking and posts that it is snowy up top and muddy below (11/10/2026).",
+   "accessNote": "Do not ride when wet: the clay soils cake a bike and the trail is damaged. Part of the Whole Enchilada route.",
+   "summary": "Singletrack in La Sal Mountains, MTB scale 3, 4.7 km.",
+   "accessSourceId": "usfs-hazard-county"
+  },
+  {
    "id": "moab-utah-hildago-trail",
    "slug": "hildago-trail",
    "name": "Hildago Trail",
@@ -1594,7 +1677,7 @@
    "trailType": "path",
    "difficulty": {
     "system": "mtb:scale",
-    "value": "3",
+    "value": "2",
     "values": [
      "2",
      "3"
@@ -1608,7 +1691,7 @@
    "status": "open",
    "statusBasis": "BLM states the Amasa Back area holds six mountain bike trails, five of them non-motorized singletrack.",
    "accessNote": "Captain Ahab is one-way downhill; riders climb the Amasa Back 4x4 route.",
-   "summary": "Singletrack in Amasa Back, MTB scale 3, 2.9 km.",
+   "summary": "Singletrack in Amasa Back, MTB scale 2, 2.9 km.",
    "accessSourceId": "blm-amasa-back"
   },
   {
@@ -3207,7 +3290,7 @@
    "trailType": "path",
    "difficulty": {
     "system": "mtb:scale",
-    "value": "3",
+    "value": "2",
     "values": [
      "2",
      "3"
@@ -3221,7 +3304,7 @@
    "status": "open",
    "statusBasis": "BLM lists Klonzo as a signed intermediate trail system of 24 miles.",
    "accessNote": "Signed to ride counter-clockwise. Shared with hikers.",
-   "summary": "Singletrack in Klonzo, MTB scale 3, 6.9 km.",
+   "summary": "Singletrack in Klonzo, MTB scale 2, 6.9 km.",
    "accessSourceId": "blm-klonzo"
   },
   {
@@ -3375,6 +3458,38 @@
    "accessNote": "Captain Ahab is one-way downhill; riders climb the Amasa Back 4x4 route.",
    "summary": "Singletrack in Amasa Back, MTB scale 3, 3.5 km.",
    "accessSourceId": "blm-amasa-back"
+  },
+  {
+   "id": "moab-utah-upper-porcupine-singletrack",
+   "slug": "upper-porcupine-singletrack",
+   "name": "Upper Porcupine Singletrack",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "La Sal Mountains",
+   "parentAreaId": "la-sal-mountains",
+   "routes": [
+    "The Whole Enchilada"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 3.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "The Upper Porcupine/Slickrock page names UPS as the Upper Porcupine Singletrack, states it is open to mountain biking, and lists it as open (5/29/2026).",
+   "accessNote": "Technical singletrack on the rim with steep drop-offs. Connects to the BLM Porcupine Rim and LPS trails.",
+   "summary": "Singletrack in La Sal Mountains, MTB scale 3, 4.0 km.",
+   "accessSourceId": "usfs-ups"
   },
   {
    "id": "moab-utah-upper-prospector",
@@ -3754,7 +3869,7 @@
    "name": "Boren Mesa Trail",
    "parent": "La Sal Mountains",
    "lengthKm": 4.19,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Bull Run Trail",
@@ -3766,13 +3881,7 @@
    "name": "Burro Bypass",
    "parent": "La Sal Mountains",
    "lengthKm": 1.92,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
-  },
-  {
-   "name": "Burro Pass",
-   "parent": "La Sal Mountains",
-   "lengthKm": 8.19,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Buttes and Towers / Monitor-Merrimac Trail",
@@ -3820,13 +3929,13 @@
    "name": "Clark Lake Loop Trail",
    "parent": "La Sal Mountains",
    "lengthKm": 1.67,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Clark Lake Trail",
    "parent": "La Sal Mountains",
    "lengthKm": 3.61,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Cliff Hanger Trail",
@@ -3862,7 +3971,7 @@
    "name": "Dry Fork Mill Creek Trail",
    "parent": "La Sal Mountains",
    "lengthKm": 0.49,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "EZ Spur",
@@ -3874,7 +3983,7 @@
    "name": "Eagle Eye",
    "parent": "La Sal Mountains",
    "lengthKm": 3.49,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Escape",
@@ -3910,7 +4019,7 @@
    "name": "Geyser To Burro",
    "parent": "La Sal Mountains",
    "lengthKm": 2.29,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Gold Bar Rim",
@@ -3937,16 +4046,10 @@
    "reason": "length"
   },
   {
-   "name": "Hazard County",
-   "parent": "La Sal Mountains",
-   "lengthKm": 4.65,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
-  },
-  {
    "name": "Hell Canyon Trail",
    "parent": "La Sal Mountains",
    "lengthKm": 3.61,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Hidden Valley Trail",
@@ -3976,25 +4079,25 @@
    "name": "Jimmy Keen MTB Trail",
    "parent": "La Sal Mountains",
    "lengthKm": 0.62,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Jimmy Keen Return",
    "parent": "La Sal Mountains",
    "lengthKm": 1.82,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Jimmy Keen Trail",
    "parent": null,
    "lengthKm": 0.38,
-   "reason": "no verified riding area"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Jimmy Keen Trail",
    "parent": "La Sal Mountains",
    "lengthKm": 8.96,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Juniper Road",
@@ -4036,13 +4139,13 @@
    "name": "LPS Cutoff",
    "parent": "La Sal Mountains",
    "lengthKm": 0.33,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Lower Porcupine Singletrack",
    "parent": "La Sal Mountains",
    "lengthKm": 2.75,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Moab Rim Trail",
@@ -4060,7 +4163,7 @@
    "name": "Moonlight Meadows Trail",
    "parent": "La Sal Mountains",
    "lengthKm": 2.37,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Motherload Trail",
@@ -4072,7 +4175,7 @@
    "name": "Notch",
    "parent": "La Sal Mountains",
    "lengthKm": 0.81,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Pipe Dream",
@@ -4150,7 +4253,7 @@
    "name": "Schuman/Shafer Creek Trail",
    "parent": "La Sal Mountains",
    "lengthKm": 2.6,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Sevenmile Rim Road",
@@ -4198,7 +4301,7 @@
    "name": "South Mountain Trail",
    "parent": "La Sal Mountains",
    "lengthKm": 4.87,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Sovereign (lower)",
@@ -4216,7 +4319,7 @@
    "name": "Squaw Springs",
    "parent": "La Sal Mountains",
    "lengthKm": 6.5,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Terry's Tunnel Trail",
@@ -4243,22 +4346,16 @@
    "reason": "no verified riding area"
   },
   {
-   "name": "Upper Porcupine Singletrack",
-   "parent": "La Sal Mountains",
-   "lengthKm": 3.97,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
-  },
-  {
    "name": "Warner Campground Trail",
    "parent": "La Sal Mountains",
    "lengthKm": 0.36,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "Warner To Oowah (SZ)",
    "parent": "La Sal Mountains",
    "lengthKm": 1.6,
-   "reason": "held back: the forest page does not confirm each trail, and a per-trail wilderness and closure check is still needed"
+   "reason": "held back: no official page states mountain biking for this trail, and a per-trail wilderness and closure check is still needed"
   },
   {
    "name": "YellowCakeWalk",

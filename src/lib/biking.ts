@@ -152,6 +152,18 @@ export function fieldLabel(value: string | null | undefined): string {
   return value.charAt(0).toUpperCase() + value.slice(1).replace(/-/g, " ");
 }
 
+/** The OSM highway value as a rider reads it: `path` is singletrack. */
+export function trailTypeLabel(value: string | null | undefined): string {
+  if (!value) return "Not published";
+  const words: Record<string, string> = {
+    path: "Singletrack",
+    track: "Track",
+    cycleway: "Cycleway",
+    bridleway: "Bridleway",
+  };
+  return words[value] ?? fieldLabel(value);
+}
+
 /** Trails grouped by the riding area that owns them, largest group first. */
 export function trailsByArea(trails: readonly BikeTrail[]): {
   area: string;

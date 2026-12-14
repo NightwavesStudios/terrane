@@ -1,0 +1,1164 @@
+{
+ "regionId": "hurricane-utah",
+ "region": "Hurricane, Utah",
+ "country": "United States",
+ "generated": "2026-12-14",
+ "bbox": [
+  37.05,
+  -113.4,
+  37.35,
+  -113.05
+ ],
+ "method": "OpenStreetMap Utah extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. The riding area is the OSM network tag. Access status comes from the listed BLM page for each area.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-14"
+ },
+ "areas": [
+  {
+   "id": "gooseberry-mesa",
+   "slug": "gooseberry-mesa",
+   "name": "Gooseberry Mesa",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "trails": 12,
+   "source": {
+    "name": "Bureau of Land Management \u2014 Gooseberry Mesa National Recreation Trail",
+    "url": "https://www.blm.gov/visit/gooseberry-mesa-national-recreation-trail",
+    "tier": 3,
+    "licence": "public-domain-us-government",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "guacamole",
+   "slug": "guacamole",
+   "name": "Guacamole",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "status": "open",
+   "statusBasis": "BLM names hikers and mountain bikers as the recommended users of the Guacamole Trail and calls it moderate to most difficult singletrack.",
+   "trails": 5,
+   "source": {
+    "name": "Bureau of Land Management \u2014 Guacamole Trail",
+    "url": "https://www.blm.gov/visit/guacamole-trail",
+    "tier": 3,
+    "licence": "public-domain-us-government",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "hurricane-cliffs",
+   "slug": "hurricane-cliffs",
+   "name": "Hurricane Cliffs",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "status": "open",
+   "statusBasis": "BLM states the Hurricane Cliffs trail system was planned with mountain biking in mind and holds nearly 40 miles of beginner and intermediate trail.",
+   "trails": 10,
+   "source": {
+    "name": "Bureau of Land Management \u2014 Hurricane Cliffs Trail System",
+    "url": "https://www.blm.gov/visit/hurricane-cliffs-trail-system",
+    "tier": 3,
+    "licence": "public-domain-us-government",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "hurricane-utah-bowls-and-ledges-trail",
+   "slug": "bowls-and-ledges-trail",
+   "name": "Bowls and Ledges Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gooseberry Mesa",
+   "parentAreaId": "gooseberry-mesa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.81,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "accessNote": "Slickrock and singletrack on the mesa top, marked by cairns and paint. Carry water; there is none on the mesa.",
+   "summary": "Singletrack in Gooseberry Mesa, IMBA 2, 1.8 km.",
+   "accessSourceId": "blm-gooseberry-mesa"
+  },
+  {
+   "id": "hurricane-utah-carne-asada-trail",
+   "slug": "carne-asada-trail",
+   "name": "Carne Asada Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hurricane Cliffs",
+   "parentAreaId": "hurricane-cliffs",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "status": "open",
+   "statusBasis": "BLM states the Hurricane Cliffs trail system was planned with mountain biking in mind and holds nearly 40 miles of beginner and intermediate trail.",
+   "accessNote": "No fee. Signed loops above Hurricane, shared with hikers and runners. Check the BLM page for closures before you drive out.",
+   "summary": "Singletrack in Hurricane Cliffs, IMBA 2, 3.3 km.",
+   "accessSourceId": "blm-hurricane-cliffs"
+  },
+  {
+   "id": "hurricane-utah-china-wash-trail",
+   "slug": "china-wash-trail",
+   "name": "China Wash Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hurricane Cliffs",
+   "parentAreaId": "hurricane-cliffs",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM states the Hurricane Cliffs trail system was planned with mountain biking in mind and holds nearly 40 miles of beginner and intermediate trail.",
+   "accessNote": "No fee. Signed loops above Hurricane, shared with hikers and runners. Check the BLM page for closures before you drive out.",
+   "summary": "Singletrack in Hurricane Cliffs, IMBA 2, 1.8 km.",
+   "accessSourceId": "blm-hurricane-cliffs"
+  },
+  {
+   "id": "hurricane-utah-cryptobionic-trail",
+   "slug": "cryptobionic-trail",
+   "name": "Cryptobionic Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hurricane Cliffs",
+   "parentAreaId": "hurricane-cliffs",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 2.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "status": "open",
+   "statusBasis": "BLM states the Hurricane Cliffs trail system was planned with mountain biking in mind and holds nearly 40 miles of beginner and intermediate trail.",
+   "accessNote": "No fee. Signed loops above Hurricane, shared with hikers and runners. Check the BLM page for closures before you drive out.",
+   "summary": "Singletrack in Hurricane Cliffs, IMBA 3, 2.9 km.",
+   "accessSourceId": "blm-hurricane-cliffs"
+  },
+  {
+   "id": "hurricane-utah-dead-ringer",
+   "slug": "dead-ringer",
+   "name": "Dead Ringer",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hurricane Cliffs",
+   "parentAreaId": "hurricane-cliffs",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 7.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM states the Hurricane Cliffs trail system was planned with mountain biking in mind and holds nearly 40 miles of beginner and intermediate trail.",
+   "accessNote": "No fee. Signed loops above Hurricane, shared with hikers and runners. Check the BLM page for closures before you drive out.",
+   "summary": "Singletrack in Hurricane Cliffs, IMBA 2, 7.2 km.",
+   "accessSourceId": "blm-hurricane-cliffs"
+  },
+  {
+   "id": "hurricane-utah-gander-trail",
+   "slug": "gander-trail",
+   "name": "Gander Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gooseberry Mesa",
+   "parentAreaId": "gooseberry-mesa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 12.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "accessNote": "Slickrock and singletrack on the mesa top, marked by cairns and paint. Carry water; there is none on the mesa.",
+   "summary": "Singletrack in Gooseberry Mesa, IMBA 2, 12.1 km.",
+   "accessSourceId": "blm-gooseberry-mesa"
+  },
+  {
+   "id": "hurricane-utah-goosebumps",
+   "slug": "goosebumps",
+   "name": "Goosebumps",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hurricane Cliffs",
+   "parentAreaId": "hurricane-cliffs",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 6.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "status": "open",
+   "statusBasis": "BLM states the Hurricane Cliffs trail system was planned with mountain biking in mind and holds nearly 40 miles of beginner and intermediate trail.",
+   "accessNote": "No fee. Signed loops above Hurricane, shared with hikers and runners. Check the BLM page for closures before you drive out.",
+   "summary": "Singletrack in Hurricane Cliffs, IMBA 3, 6.6 km.",
+   "accessSourceId": "blm-hurricane-cliffs"
+  },
+  {
+   "id": "hurricane-utah-gould-trail",
+   "slug": "gould-trail",
+   "name": "Gould Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hurricane Cliffs",
+   "parentAreaId": "hurricane-cliffs",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.99,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "two-way",
+   "status": "open",
+   "statusBasis": "BLM states the Hurricane Cliffs trail system was planned with mountain biking in mind and holds nearly 40 miles of beginner and intermediate trail.",
+   "accessNote": "No fee. Signed loops above Hurricane, shared with hikers and runners. Check the BLM page for closures before you drive out.",
+   "summary": "Singletrack in Hurricane Cliffs, IMBA 1, 3.0 km.",
+   "accessSourceId": "blm-hurricane-cliffs"
+  },
+  {
+   "id": "hurricane-utah-guacamole-trail",
+   "slug": "guacamole-trail",
+   "name": "Guacamole Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Guacamole",
+   "parentAreaId": "guacamole",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 3.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "two-way",
+   "status": "open",
+   "statusBasis": "BLM names hikers and mountain bikers as the recommended users of the Guacamole Trail and calls it moderate to most difficult singletrack.",
+   "accessNote": "Slickrock and singletrack off Highway 9 near La Verkin. Follow the cairns; the route crosses open rock.",
+   "summary": "Singletrack in Guacamole, MTB scale 4, 3.5 km.",
+   "accessSourceId": "blm-guacamole"
+  },
+  {
+   "id": "hurricane-utah-guacamole-west-link-trail",
+   "slug": "guacamole-west-link-trail",
+   "name": "Guacamole West Link Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Guacamole",
+   "parentAreaId": "guacamole",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 1.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "two-way",
+   "status": "open",
+   "statusBasis": "BLM names hikers and mountain bikers as the recommended users of the Guacamole Trail and calls it moderate to most difficult singletrack.",
+   "accessNote": "Slickrock and singletrack off Highway 9 near La Verkin. Follow the cairns; the route crosses open rock.",
+   "summary": "Singletrack in Guacamole, MTB scale 4, 1.6 km.",
+   "accessSourceId": "blm-guacamole"
+  },
+  {
+   "id": "hurricane-utah-hidden-canyon-trail",
+   "slug": "hidden-canyon-trail",
+   "name": "Hidden Canyon Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gooseberry Mesa",
+   "parentAreaId": "gooseberry-mesa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "5",
+    "values": [
+     "5"
+    ]
+   },
+   "lengthKm": 2.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "accessNote": "Slickrock and singletrack on the mesa top, marked by cairns and paint. Carry water; there is none on the mesa.",
+   "summary": "Singletrack in Gooseberry Mesa, MTB scale 5, 2.9 km.",
+   "accessSourceId": "blm-gooseberry-mesa"
+  },
+  {
+   "id": "hurricane-utah-holy-guacamole",
+   "slug": "holy-guacamole",
+   "name": "Holy Guacamole",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Guacamole",
+   "parentAreaId": "guacamole",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 5.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "two-way",
+   "status": "open",
+   "statusBasis": "BLM names hikers and mountain bikers as the recommended users of the Guacamole Trail and calls it moderate to most difficult singletrack.",
+   "accessNote": "Slickrock and singletrack off Highway 9 near La Verkin. Follow the cairns; the route crosses open rock.",
+   "summary": "Singletrack in Guacamole, MTB scale 4, 5.3 km.",
+   "accessSourceId": "blm-guacamole"
+  },
+  {
+   "id": "hurricane-utah-hurricane-rim-trail",
+   "slug": "hurricane-rim-trail",
+   "name": "Hurricane Rim Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hurricane Cliffs",
+   "parentAreaId": "hurricane-cliffs",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 8.81,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM states the Hurricane Cliffs trail system was planned with mountain biking in mind and holds nearly 40 miles of beginner and intermediate trail.",
+   "accessNote": "No fee. Signed loops above Hurricane, shared with hikers and runners. Check the BLM page for closures before you drive out.",
+   "summary": "Singletrack in Hurricane Cliffs, IMBA 2, 8.8 km.",
+   "accessSourceId": "blm-hurricane-cliffs"
+  },
+  {
+   "id": "hurricane-utah-jem-trail",
+   "slug": "jem-trail",
+   "name": "JEM Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hurricane Cliffs",
+   "parentAreaId": "hurricane-cliffs",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 8.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "status": "open",
+   "statusBasis": "BLM states the Hurricane Cliffs trail system was planned with mountain biking in mind and holds nearly 40 miles of beginner and intermediate trail.",
+   "accessNote": "No fee. Signed loops above Hurricane, shared with hikers and runners. Check the BLM page for closures before you drive out.",
+   "summary": "Singletrack in Hurricane Cliffs, IMBA 1, 8.4 km.",
+   "accessSourceId": "blm-hurricane-cliffs"
+  },
+  {
+   "id": "hurricane-utah-lime-with-a-twist-trail",
+   "slug": "lime-with-a-twist-trail",
+   "name": "Lime With A Twist Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Guacamole",
+   "parentAreaId": "guacamole",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 1.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "two-way",
+   "status": "open",
+   "statusBasis": "BLM names hikers and mountain bikers as the recommended users of the Guacamole Trail and calls it moderate to most difficult singletrack.",
+   "accessNote": "Slickrock and singletrack off Highway 9 near La Verkin. Follow the cairns; the route crosses open rock.",
+   "summary": "Singletrack in Guacamole, MTB scale 4, 1.7 km.",
+   "accessSourceId": "blm-guacamole"
+  },
+  {
+   "id": "hurricane-utah-margarita-trail",
+   "slug": "margarita-trail",
+   "name": "Margarita Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Guacamole",
+   "parentAreaId": "guacamole",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 3.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "two-way",
+   "status": "open",
+   "statusBasis": "BLM names hikers and mountain bikers as the recommended users of the Guacamole Trail and calls it moderate to most difficult singletrack.",
+   "accessNote": "Slickrock and singletrack off Highway 9 near La Verkin. Follow the cairns; the route crosses open rock.",
+   "summary": "Singletrack in Guacamole, MTB scale 4, 3.3 km.",
+   "accessSourceId": "blm-guacamole"
+  },
+  {
+   "id": "hurricane-utah-more-cowbell-trail",
+   "slug": "more-cowbell-trail",
+   "name": "More Cowbell Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hurricane Cliffs",
+   "parentAreaId": "hurricane-cliffs",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 4.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM states the Hurricane Cliffs trail system was planned with mountain biking in mind and holds nearly 40 miles of beginner and intermediate trail.",
+   "accessNote": "No fee. Signed loops above Hurricane, shared with hikers and runners. Check the BLM page for closures before you drive out.",
+   "summary": "Singletrack in Hurricane Cliffs, IMBA 1, 4.5 km.",
+   "accessSourceId": "blm-hurricane-cliffs"
+  },
+  {
+   "id": "hurricane-utah-north-rim-trail",
+   "slug": "north-rim-trail",
+   "name": "North Rim Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gooseberry Mesa",
+   "parentAreaId": "gooseberry-mesa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "accessNote": "Slickrock and singletrack on the mesa top, marked by cairns and paint. Carry water; there is none on the mesa.",
+   "summary": "Singletrack in Gooseberry Mesa, MTB scale 2, 3.3 km.",
+   "accessSourceId": "blm-gooseberry-mesa"
+  },
+  {
+   "id": "hurricane-utah-point-trail",
+   "slug": "point-trail",
+   "name": "Point Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gooseberry Mesa",
+   "parentAreaId": "gooseberry-mesa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "accessNote": "Slickrock and singletrack on the mesa top, marked by cairns and paint. Carry water; there is none on the mesa.",
+   "summary": "Singletrack in Gooseberry Mesa, MTB scale 4, 0.7 km.",
+   "accessSourceId": "blm-gooseberry-mesa"
+  },
+  {
+   "id": "hurricane-utah-practice-trail",
+   "slug": "practice-trail",
+   "name": "Practice Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gooseberry Mesa",
+   "parentAreaId": "gooseberry-mesa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "1",
+     "4"
+    ]
+   },
+   "lengthKm": 1.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "accessNote": "Slickrock and singletrack on the mesa top, marked by cairns and paint. Carry water; there is none on the mesa.",
+   "summary": "Singletrack in Gooseberry Mesa, MTB scale 4, 2.0 km.",
+   "accessSourceId": "blm-gooseberry-mesa"
+  },
+  {
+   "id": "hurricane-utah-secret-trail",
+   "slug": "secret-trail",
+   "name": "Secret Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gooseberry Mesa",
+   "parentAreaId": "gooseberry-mesa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 10.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "accessNote": "Slickrock and singletrack on the mesa top, marked by cairns and paint. Carry water; there is none on the mesa.",
+   "summary": "Singletrack in Gooseberry Mesa, IMBA 3, 10.1 km.",
+   "accessSourceId": "blm-gooseberry-mesa"
+  },
+  {
+   "id": "hurricane-utah-south-rim-trail",
+   "slug": "south-rim-trail",
+   "name": "South Rim Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gooseberry Mesa",
+   "parentAreaId": "gooseberry-mesa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 4.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "accessNote": "Slickrock and singletrack on the mesa top, marked by cairns and paint. Carry water; there is none on the mesa.",
+   "summary": "Singletrack in Gooseberry Mesa, MTB scale 4, 4.1 km.",
+   "accessSourceId": "blm-gooseberry-mesa"
+  },
+  {
+   "id": "hurricane-utah-three-falls-connector-trail",
+   "slug": "three-falls-connector-trail",
+   "name": "Three Falls Connector Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hurricane Cliffs",
+   "parentAreaId": "hurricane-cliffs",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM states the Hurricane Cliffs trail system was planned with mountain biking in mind and holds nearly 40 miles of beginner and intermediate trail.",
+   "accessNote": "No fee. Signed loops above Hurricane, shared with hikers and runners. Check the BLM page for closures before you drive out.",
+   "summary": "Singletrack in Hurricane Cliffs, IMBA 3, 2.2 km.",
+   "accessSourceId": "blm-hurricane-cliffs"
+  },
+  {
+   "id": "hurricane-utah-white-trail",
+   "slug": "white-trail",
+   "name": "White Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gooseberry Mesa",
+   "parentAreaId": "gooseberry-mesa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "accessNote": "Slickrock and singletrack on the mesa top, marked by cairns and paint. Carry water; there is none on the mesa.",
+   "summary": "Singletrack in Gooseberry Mesa, IMBA 2, 4.9 km.",
+   "accessSourceId": "blm-gooseberry-mesa"
+  },
+  {
+   "id": "hurricane-utah-windmill-trail",
+   "slug": "windmill-trail",
+   "name": "Windmill Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gooseberry Mesa",
+   "parentAreaId": "gooseberry-mesa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "accessNote": "Slickrock and singletrack on the mesa top, marked by cairns and paint. Carry water; there is none on the mesa.",
+   "summary": "Singletrack in Gooseberry Mesa, IMBA 2, 2.1 km.",
+   "accessSourceId": "blm-gooseberry-mesa"
+  },
+  {
+   "id": "hurricane-utah-yellow-extended-trail",
+   "slug": "yellow-extended-trail",
+   "name": "Yellow Extended Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gooseberry Mesa",
+   "parentAreaId": "gooseberry-mesa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "accessNote": "Slickrock and singletrack on the mesa top, marked by cairns and paint. Carry water; there is none on the mesa.",
+   "summary": "Singletrack in Gooseberry Mesa, IMBA 2, 0.8 km.",
+   "accessSourceId": "blm-gooseberry-mesa"
+  },
+  {
+   "id": "hurricane-utah-yellow-trail",
+   "slug": "yellow-trail",
+   "name": "Yellow Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gooseberry Mesa",
+   "parentAreaId": "gooseberry-mesa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "open",
+   "statusBasis": "BLM lists mountain biking first among the activities of the Gooseberry Mesa National Recreation Trail, a system of trails across the mesa.",
+   "accessNote": "Slickrock and singletrack on the mesa top, marked by cairns and paint. Carry water; there is none on the mesa.",
+   "summary": "Singletrack in Gooseberry Mesa, IMBA 3, 0.8 km.",
+   "accessSourceId": "blm-gooseberry-mesa"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Adams",
+   "parent": null,
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Adit Trail",
+   "parent": null,
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Adventure Scout",
+   "parent": "Boy Scout Trails",
+   "lengthKm": 1.41,
+   "reason": "held back: no official page names these trails or states mountain biking as a use"
+  },
+  {
+   "name": "Anasazi Trail",
+   "parent": null,
+   "lengthKm": 0.78,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Boy Scout",
+   "parent": "Boy Scout Trails",
+   "lengthKm": 1.1,
+   "reason": "held back: no official page names these trails or states mountain biking as a use"
+  },
+  {
+   "name": "Boy Scout Lower",
+   "parent": "Boy Scout Trails",
+   "lengthKm": 0.77,
+   "reason": "held back: no official page names these trails or states mountain biking as a use"
+  },
+  {
+   "name": "Connector Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 0.21,
+   "reason": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned"
+  },
+  {
+   "name": "Connector Trail",
+   "parent": "Guacamole",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Cordura",
+   "parent": null,
+   "lengthKm": 0.49,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Cub Scout Lower",
+   "parent": "Boy Scout Trails",
+   "lengthKm": 1.95,
+   "reason": "held back: no official page names these trails or states mountain biking as a use"
+  },
+  {
+   "name": "Cub Scout Upper",
+   "parent": "Boy Scout Trails",
+   "lengthKm": 2.56,
+   "reason": "held back: no official page names these trails or states mountain biking as a use"
+  },
+  {
+   "name": "Dig It Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 3.37,
+   "reason": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned"
+  },
+  {
+   "name": "Flying Monkey",
+   "parent": null,
+   "lengthKm": 2.3,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Gould Trail",
+   "parent": null,
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Grafton Mesa Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 1.19,
+   "reason": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned"
+  },
+  {
+   "name": "Grafton Wash Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 2.77,
+   "reason": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned"
+  },
+  {
+   "name": "Grubstake Trail",
+   "parent": null,
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "High Grade Trail",
+   "parent": null,
+   "lengthKm": 0.7,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "JEM/Carne Asada Connector Trail",
+   "parent": "Hurricane Cliffs",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Lakeside",
+   "parent": "Boy Scout Trails",
+   "lengthKm": 1.57,
+   "reason": "held back: no official page names these trails or states mountain biking as a use"
+  },
+  {
+   "name": "Lakeside East",
+   "parent": "Boy Scout Trails",
+   "lengthKm": 1.46,
+   "reason": "held back: no official page names these trails or states mountain biking as a use"
+  },
+  {
+   "name": "Lazy Money Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 1.14,
+   "reason": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned"
+  },
+  {
+   "name": "Leeds Reef Trail",
+   "parent": null,
+   "lengthKm": 2.31,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Lemon Drop Trail",
+   "parent": "Gooseberry Mesa",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Magic Carpet",
+   "parent": null,
+   "lengthKm": 1.82,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "McMullin",
+   "parent": null,
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Meanderthon Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 1.14,
+   "reason": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned"
+  },
+  {
+   "name": "More Money Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 2.43,
+   "reason": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned"
+  },
+  {
+   "name": "North Loop",
+   "parent": null,
+   "lengthKm": 8.07,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "North Rim Cnnector Trail",
+   "parent": "Gooseberry Mesa",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Parking Lot Connector Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 0.18,
+   "reason": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned"
+  },
+  {
+   "name": "Pigs in Space Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 3.17,
+   "reason": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned"
+  },
+  {
+   "name": "Quail Creek",
+   "parent": "Boy Scout Trails",
+   "lengthKm": 1.88,
+   "reason": "held back: no official page names these trails or states mountain biking as a use"
+  },
+  {
+   "name": "Quail Look Overlook",
+   "parent": "Boy Scout Trails",
+   "lengthKm": 0.89,
+   "reason": "held back: no official page names these trails or states mountain biking as a use"
+  },
+  {
+   "name": "Reach Around Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 1.42,
+   "reason": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned"
+  },
+  {
+   "name": "Red Reef East Trail",
+   "parent": null,
+   "lengthKm": 1.45,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Show Me the Money Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 2.16,
+   "reason": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned"
+  },
+  {
+   "name": "South Rim Trail",
+   "parent": null,
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Undisclosed Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 2.95,
+   "reason": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned"
+  },
+  {
+   "name": "Varsity Scout",
+   "parent": "Boy Scout Trails",
+   "lengthKm": 0.85,
+   "reason": "held back: no official page names these trails or states mountain biking as a use"
+  },
+  {
+   "name": "Wash",
+   "parent": "Boy Scout Trails",
+   "lengthKm": 0.15,
+   "reason": "held back: no official page names these trails or states mountain biking as a use"
+  },
+  {
+   "name": "West Loop",
+   "parent": null,
+   "lengthKm": 10.83,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "White Reef Trail",
+   "parent": null,
+   "lengthKm": 2.84,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Wire Mesa Loop Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 11.57,
+   "reason": "held back: no official page covers this system, and a published guide describes its trails as unsanctioned"
+  }
+ ]
+}

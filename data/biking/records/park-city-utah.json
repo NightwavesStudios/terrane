@@ -1,0 +1,2759 @@
+{
+ "regionId": "park-city-utah",
+ "region": "Park City, Utah",
+ "country": "United States",
+ "generated": "2026-12-14",
+ "bbox": [
+  40.58,
+  -111.6,
+  40.72,
+  -111.42
+ ],
+ "method": "OpenStreetMap Utah extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. The riding area is the OSM network tag. Access status comes from the listed official page for each area.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-14"
+ },
+ "areas": [
+  {
+   "id": "deer-valley-resort",
+   "slug": "deer-valley-resort",
+   "name": "Deer Valley Resort",
+   "kind": "bike-park",
+   "activities": [
+    "mountain-biking"
+   ],
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "trails": 25,
+   "source": {
+    "name": "Deer Valley Resort \u2014 Bike Park and Mountain Biking",
+    "url": "https://deervalley.com/things-to-do/activities/mountain-biking",
+    "tier": 3,
+    "licence": "public-domain-us-government",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "park-city-utah-aspen-slalom",
+   "slug": "aspen-slalom",
+   "name": "Aspen Slalom",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 3, 1.9 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-boulder",
+   "slug": "boulder",
+   "name": "Boulder",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 3, 2.3 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-bow-hunter",
+   "slug": "bow-hunter",
+   "name": "Bow Hunter",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 1.2 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-bow-hunter-extension",
+   "slug": "bow-hunter-extension",
+   "name": "Bow Hunter Extension",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 0.4 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-corvair",
+   "slug": "corvair",
+   "name": "Corvair",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 1.1 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-deer-camp",
+   "slug": "deer-camp",
+   "name": "Deer Camp",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 1.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 1.1 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-fireswamp",
+   "slug": "fireswamp",
+   "name": "Fireswamp",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 1.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 4, 1.2 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-flagstaff-loop",
+   "slug": "flagstaff-loop",
+   "name": "Flagstaff Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 2.6 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-holy-roller",
+   "slug": "holy-roller",
+   "name": "Holy Roller",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 6.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 1, 6.7 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-mid-mountain-trail",
+   "slug": "mid-mountain-trail",
+   "name": "Mid-Mountain Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.32,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 2.3 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-moosebones",
+   "slug": "moosebones",
+   "name": "Moosebones",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.3,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 1.3 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-naildriver",
+   "slug": "naildriver",
+   "name": "Naildriver",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 3.4 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-payroll",
+   "slug": "payroll",
+   "name": "Payroll",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 3, 0.6 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-sunset",
+   "slug": "sunset",
+   "name": "Sunset",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 2.0 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-super-g",
+   "slug": "super-g",
+   "name": "Super G",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 0.6 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-t-g",
+   "slug": "t-g",
+   "name": "T&G",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 1.4 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-team-big-bear",
+   "slug": "team-big-bear",
+   "name": "Team Big Bear",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 2.1 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-thieves-forest",
+   "slug": "thieves-forest",
+   "name": "Thieves Forest",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 4, 0.7 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-thieves-forrest",
+   "slug": "thieves-forrest",
+   "name": "Thieves Forrest",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 4, 0.6 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-tidal-wave",
+   "slug": "tidal-wave",
+   "name": "Tidal Wave",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 4.4 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-tour-de-suds-upper",
+   "slug": "tour-de-suds-upper",
+   "name": "Tour De Suds (Upper)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 1.2 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-tsunami",
+   "slug": "tsunami",
+   "name": "Tsunami",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 3, 1.9 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-tug-of-war-trail",
+   "slug": "tug-of-war-trail",
+   "name": "Tug of War Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "two-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 2, 2.3 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-twist-shout",
+   "slug": "twist-shout",
+   "name": "Twist & Shout",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 4, 0.4 km.",
+   "accessSourceId": "deervalley-bike-park"
+  },
+  {
+   "id": "park-city-utah-twist-and-shout",
+   "slug": "twist-and-shout",
+   "name": "Twist and Shout",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Deer Valley Resort",
+   "parentAreaId": "deer-valley-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "status": "seasonal",
+   "statusBasis": "Deer Valley states it runs a summer bike park with nearly 60 miles of trail across six mountains, and that the 2026 summer season has ended.",
+   "accessNote": "Lift access needs a ticket or pass. Many trails are downhill-only; the rest are pedal-up and shared with hikers.",
+   "summary": "Singletrack in Deer Valley Resort, IMBA 3, 1.7 km.",
+   "accessSourceId": "deervalley-bike-park"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "4:20",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.67,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "9K Trail",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 9.3,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Abilene Way",
+   "parent": null,
+   "lengthKm": 0.78,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Ability Way Connector Trail",
+   "parent": null,
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ability Way Trail",
+   "parent": null,
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Agitator Trail",
+   "parent": null,
+   "lengthKm": 1.97,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Ambush",
+   "parent": null,
+   "lengthKm": 2.66,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Amenti Trail",
+   "parent": null,
+   "lengthKm": 0.59,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Apex",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 3.55,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "April Mountain Summit Trail",
+   "parent": "Lost Prospector",
+   "lengthKm": 0.51,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "April Mountain Trail",
+   "parent": "Lost Prospector",
+   "lengthKm": 0.98,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "Armstrong",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 6.16,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Ashley Avenue",
+   "parent": null,
+   "lengthKm": 0.4,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "BLT",
+   "parent": null,
+   "lengthKm": 1.82,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "BYOB",
+   "parent": null,
+   "lengthKm": 1.05,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "BYOB Rocky Slab",
+   "parent": null,
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Backslide Trail",
+   "parent": null,
+   "lengthKm": 1.64,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Bamm Bamm Trail",
+   "parent": null,
+   "lengthKm": 0.66,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Barrel Roll (West) Trail",
+   "parent": null,
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Barrel Roll Trail",
+   "parent": null,
+   "lengthKm": 0.56,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Beartrap Fork Trail",
+   "parent": null,
+   "lengthKm": 3.45,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Big Dipper",
+   "parent": null,
+   "lengthKm": 3.47,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Big Easy",
+   "parent": null,
+   "lengthKm": 7.8,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Black Forest",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.26,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Blazing Saddle",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.11,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Bonanza Loop Trail",
+   "parent": null,
+   "lengthKm": 7.78,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Boot Hill",
+   "parent": null,
+   "lengthKm": 0.47,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Boot Hill Connect",
+   "parent": null,
+   "lengthKm": 0.37,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Bourbon Street Trail",
+   "parent": null,
+   "lengthKm": 0.42,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Brighton Drop Zone Trail",
+   "parent": null,
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Brighton Lakes Trail",
+   "parent": null,
+   "lengthKm": 1.24,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Bronto Jam Trail",
+   "parent": null,
+   "lengthKm": 0.75,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "CMG",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 4.73,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "CMG Access",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.02,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Call Sign Casa Trail",
+   "parent": null,
+   "lengthKm": 0.64,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Cammy Connector Trail",
+   "parent": null,
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Cammy's",
+   "parent": null,
+   "lengthKm": 0.39,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Catherine's Pass Trail",
+   "parent": null,
+   "lengthKm": 2.46,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Clayton Peak Trail",
+   "parent": null,
+   "lengthKm": 2.31,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Cobalt Cruise Trail",
+   "parent": null,
+   "lengthKm": 1.5,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Colin's Trail",
+   "parent": null,
+   "lengthKm": 2.9,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Comstock Mine Trail",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.02,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Corvair",
+   "parent": null,
+   "lengthKm": 0.99,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Corvair (Upper)",
+   "parent": null,
+   "lengthKm": 1.16,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Corvair Access",
+   "parent": null,
+   "lengthKm": 0.04,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Corvair Access",
+   "parent": "Deer Valley Resort",
+   "lengthKm": 0.06,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Cousin Eddy Trail",
+   "parent": null,
+   "lengthKm": 0.81,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Crescent Road",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.04,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Cutter Lane",
+   "parent": null,
+   "lengthKm": 0.35,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Cyn City",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 4.22,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Daily Overlook",
+   "parent": null,
+   "lengthKm": 0.45,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Daly Bypass",
+   "parent": null,
+   "lengthKm": 0.55,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Dawns Trail",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.4,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Dead Tree",
+   "parent": null,
+   "lengthKm": 1.24,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Deer Camp Cutoff",
+   "parent": "Deer Valley Resort",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Deer Crest",
+   "parent": null,
+   "lengthKm": 3.21,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Deer Crest Access",
+   "parent": null,
+   "lengthKm": 0.21,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Deer Crest Connect",
+   "parent": null,
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Devo",
+   "parent": null,
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Down & Out",
+   "parent": null,
+   "lengthKm": 0.77,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Downward Dog Trail",
+   "parent": null,
+   "lengthKm": 2.54,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Drop Zone Connector Trail",
+   "parent": null,
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Dubois",
+   "parent": null,
+   "lengthKm": 2.24,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Eagle Cove Trail",
+   "parent": null,
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Eagle Trail",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.83,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "East 224 Trail",
+   "parent": null,
+   "lengthKm": 1.97,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Easy Out Trail",
+   "parent": null,
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Easy Rider",
+   "parent": null,
+   "lengthKm": 3.26,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Elks to Barrel Roll Trail",
+   "parent": null,
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Empire Access",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.27,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Empire Alternate",
+   "parent": null,
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Empire Link",
+   "parent": null,
+   "lengthKm": 3.55,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Empire Link Access",
+   "parent": null,
+   "lengthKm": 0.07,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Empire Pass Connector",
+   "parent": null,
+   "lengthKm": 0.72,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Euston",
+   "parent": null,
+   "lengthKm": 0.86,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Evil Empire",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.41,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Fairway Hills Trail",
+   "parent": null,
+   "lengthKm": 0.83,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Family Truckster Trail",
+   "parent": null,
+   "lengthKm": 1.15,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Fast Pitch Trail",
+   "parent": null,
+   "lengthKm": 2.12,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Fat Lip",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.53,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Field Stone",
+   "parent": null,
+   "lengthKm": 0.6,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Finns",
+   "parent": null,
+   "lengthKm": 0.52,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Fireswamp",
+   "parent": null,
+   "lengthKm": 0.47,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "First Time Return",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.11,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Flagstaff",
+   "parent": "Deer Valley Resort",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Flagstaff Access",
+   "parent": "Deer Valley Resort",
+   "lengthKm": 0.03,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Flat Cable",
+   "parent": null,
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Flat Cable",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.38,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Forest Glen Trail",
+   "parent": null,
+   "lengthKm": 0.4,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Fox Tail Trail",
+   "parent": null,
+   "lengthKm": 1.27,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Freemason",
+   "parent": null,
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Freemason",
+   "parent": "Lost Prospector",
+   "lengthKm": 2.31,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "Full Steam Billy",
+   "parent": "Lost Prospector",
+   "lengthKm": 0.41,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "Gambel Oak Cut",
+   "parent": "Lost Prospector",
+   "lengthKm": 0.46,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "Gambel Oak North",
+   "parent": null,
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Gambel Oak North",
+   "parent": "Lost Prospector",
+   "lengthKm": 0.38,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "Gambel Oak Trail",
+   "parent": "Lost Prospector",
+   "lengthKm": 1.66,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "Gap Bypass Trail",
+   "parent": null,
+   "lengthKm": 0.59,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Gap Loop",
+   "parent": null,
+   "lengthKm": 3.02,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Gap to Deer Crest",
+   "parent": null,
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Gold Finger",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.84,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Gold Pedal Mile DH",
+   "parent": null,
+   "lengthKm": 2.12,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Grave Digger",
+   "parent": null,
+   "lengthKm": 0.73,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Grave Digger",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.38,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "H.A.M.",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.28,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Hang Time South",
+   "parent": "Lost Prospector",
+   "lengthKm": 0.42,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "Happy Gilmor Access Trail",
+   "parent": null,
+   "lengthKm": 0.21,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Happy Gilmor Trail",
+   "parent": null,
+   "lengthKm": 3.3,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Hat Trick Trail",
+   "parent": null,
+   "lengthKm": 2.11,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Haystack Court",
+   "parent": null,
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Heard It Both Ways Trail",
+   "parent": null,
+   "lengthKm": 5.8,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "High Side Trail",
+   "parent": null,
+   "lengthKm": 0.89,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Holly's",
+   "parent": null,
+   "lengthKm": 3.48,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Holy Roller Access",
+   "parent": "Deer Valley Resort",
+   "lengthKm": 0.39,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Holy Schist Trail",
+   "parent": null,
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Humdinger",
+   "parent": null,
+   "lengthKm": 5.21,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Hunter's Trail of the Mid Mountain",
+   "parent": null,
+   "lengthKm": 5.8,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Insurgent",
+   "parent": null,
+   "lengthKm": 0.93,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Iron Bill",
+   "parent": null,
+   "lengthKm": 3.19,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Iron Man",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 4.73,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Izzy's Inferno (Dog Pound)",
+   "parent": null,
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Jenni Payday",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.12,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Jenni's Trail",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 2.27,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Jenni's Trail upper",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 5.02,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Johns 99",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.85,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Johns Access",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.3,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Johns Trail",
+   "parent": null,
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Johns Trail",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 2.71,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Jordanelle (West Bank) Trail",
+   "parent": null,
+   "lengthKm": 3.73,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Jordanelle Perimeter Trail",
+   "parent": null,
+   "lengthKm": 6.28,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Jupiter Ridge",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.29,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Kaboom Trail",
+   "parent": null,
+   "lengthKm": 1.19,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Kari's Trail",
+   "parent": null,
+   "lengthKm": 1.33,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Keystone Trail",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 4.19,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Kruzr Connect Trail",
+   "parent": null,
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Kruzr Trail",
+   "parent": null,
+   "lengthKm": 3.57,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "La Dee Duh Trail",
+   "parent": null,
+   "lengthKm": 1.53,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Legacy Loop",
+   "parent": null,
+   "lengthKm": 1.07,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Legacy Ridge",
+   "parent": null,
+   "lengthKm": 0.8,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Lila's Lair (Dog Pound)",
+   "parent": null,
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Link",
+   "parent": null,
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Link",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.05,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Little Chief",
+   "parent": null,
+   "lengthKm": 1.21,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Lookout Access",
+   "parent": null,
+   "lengthKm": 0.23,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Loose Moose",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.35,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Loose Moose Connect",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.07,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Lost Prospector",
+   "parent": "Lost Prospector",
+   "lengthKm": 5.1,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "Lost Prospector Access",
+   "parent": "Lost Prospector",
+   "lengthKm": 0.89,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "Lower Devo Trail",
+   "parent": null,
+   "lengthKm": 1.81,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Lower Masonic",
+   "parent": "Lost Prospector",
+   "lengthKm": 1.02,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "Lower Sparky Trail",
+   "parent": null,
+   "lengthKm": 1.34,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Lower Village",
+   "parent": null,
+   "lengthKm": 0.5,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Lynx #2",
+   "parent": null,
+   "lengthKm": 2.54,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Masonic",
+   "parent": "Lost Prospector",
+   "lengthKm": 2.04,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "Matt Knoop Pump Track",
+   "parent": null,
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Matt's Flat Trail",
+   "parent": null,
+   "lengthKm": 1.29,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Matts Access Trail",
+   "parent": null,
+   "lengthKm": 0.28,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "McLeod Creek Trail",
+   "parent": null,
+   "lengthKm": 3.23,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Mid-Mountain Connect",
+   "parent": null,
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Mid-Mountain Trail",
+   "parent": null,
+   "lengthKm": 4.52,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Mid-Mountain Trail",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 24.34,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Milky Way",
+   "parent": null,
+   "lengthKm": 3.91,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Mill F East Fork Trail",
+   "parent": null,
+   "lengthKm": 1.19,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Mine Shaft Trail",
+   "parent": null,
+   "lengthKm": 1.32,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Miss Billy's",
+   "parent": null,
+   "lengthKm": 1.47,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Mojave",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.53,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Moose Poop",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.38,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Moose Puddle",
+   "parent": null,
+   "lengthKm": 5.4,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Moose Tracks Trail",
+   "parent": null,
+   "lengthKm": 1.54,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Moosehouse",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.49,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Mother Lode Trail",
+   "parent": null,
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Mother Urban",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 3.81,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Mountain Ranch",
+   "parent": null,
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Mountain Ranch Estates",
+   "parent": null,
+   "lengthKm": 1.17,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Mountain Willow Trail",
+   "parent": null,
+   "lengthKm": 0.57,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Mr Muchrocks Trail",
+   "parent": null,
+   "lengthKm": 0.8,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Mr Munchrocks Trail",
+   "parent": null,
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "NCS",
+   "parent": null,
+   "lengthKm": 1.1,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Naildriver (Lower)",
+   "parent": null,
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Nick NAC Trail",
+   "parent": null,
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "North Ross Creek Trail",
+   "parent": null,
+   "lengthKm": 0.79,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Nowhere Elks Trail",
+   "parent": null,
+   "lengthKm": 2.06,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "OMG",
+   "parent": null,
+   "lengthKm": 0.44,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "OMH",
+   "parent": null,
+   "lengthKm": 1.44,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Oh Deer Flow",
+   "parent": null,
+   "lengthKm": 0.98,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Old Ranch Access Trail",
+   "parent": null,
+   "lengthKm": 0.05,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Old Skool",
+   "parent": null,
+   "lengthKm": 0.65,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Olympic",
+   "parent": null,
+   "lengthKm": 1.93,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Ontario Loop Cutoff",
+   "parent": "Deer Valley Resort",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ontario Mine Trailhead Access",
+   "parent": null,
+   "lengthKm": 0.36,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Ontario Ridge",
+   "parent": null,
+   "lengthKm": 0.36,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Ore Cart",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.45,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Outlook",
+   "parent": null,
+   "lengthKm": 0.81,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Park City Parkway",
+   "parent": null,
+   "lengthKm": 0.73,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Pedalers Inn",
+   "parent": null,
+   "lengthKm": 0.43,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Perrier Pass",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.19,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Pinecone Ridge",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 6.33,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Pipeline",
+   "parent": null,
+   "lengthKm": 2.72,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Piper's Playground (Dog Pound)",
+   "parent": null,
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Pointy Rocks",
+   "parent": null,
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "PorcUclimb",
+   "parent": null,
+   "lengthKm": 1.28,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Powerline Trail",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.03,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Practice Loops Trail",
+   "parent": null,
+   "lengthKm": 0.66,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Prospect",
+   "parent": null,
+   "lengthKm": 0.95,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Pulp Friction Trail",
+   "parent": null,
+   "lengthKm": 2.23,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Pyrite Plunge",
+   "parent": null,
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Quarry Road Trail",
+   "parent": null,
+   "lengthKm": 0.14,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Quinn's Connect",
+   "parent": null,
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Quinn's Connector Trail",
+   "parent": null,
+   "lengthKm": 0.48,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "RTS",
+   "parent": null,
+   "lengthKm": 2.1,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Rademan Ridge Trail",
+   "parent": null,
+   "lengthKm": 2.15,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Ramble On Trail",
+   "parent": null,
+   "lengthKm": 4.53,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Rambler",
+   "parent": null,
+   "lengthKm": 8.48,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Rambler DT Trail",
+   "parent": null,
+   "lengthKm": 0.37,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Raptor Connect Trail",
+   "parent": null,
+   "lengthKm": 0.44,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Raptor Loop Trail",
+   "parent": null,
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Raptor Road",
+   "parent": null,
+   "lengthKm": 1.46,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Red Coat",
+   "parent": null,
+   "lengthKm": 1.12,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Red Fox Court",
+   "parent": null,
+   "lengthKm": 0.36,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Red Pine Access",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.09,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Regulator Trail",
+   "parent": null,
+   "lengthKm": 2.26,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Richochet",
+   "parent": null,
+   "lengthKm": 4.01,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Ridge Connector",
+   "parent": null,
+   "lengthKm": 1.95,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Rinse Cycle Trail",
+   "parent": null,
+   "lengthKm": 4.12,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Ripple Trail",
+   "parent": null,
+   "lengthKm": 4.23,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Riser",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.07,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Road to Ruby",
+   "parent": "Deer Valley Resort",
+   "lengthKm": 0.84,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Rob's Trail",
+   "parent": null,
+   "lengthKm": 3.44,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "RocMon",
+   "parent": null,
+   "lengthKm": 0.9,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Rock Chuck Access Trail",
+   "parent": null,
+   "lengthKm": 0.13,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Rock Chuck Trail",
+   "parent": null,
+   "lengthKm": 1.32,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Rocky Slab",
+   "parent": null,
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rogue Rider Trail",
+   "parent": null,
+   "lengthKm": 1.33,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Root Cellar",
+   "parent": null,
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rosebud's Heaven",
+   "parent": null,
+   "lengthKm": 3.4,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Rossi Hill Trail",
+   "parent": null,
+   "lengthKm": 1.96,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Round Valley Connector",
+   "parent": null,
+   "lengthKm": 2.21,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Round Valley Express",
+   "parent": null,
+   "lengthKm": 2.68,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Rusty Shovel Trail",
+   "parent": null,
+   "lengthKm": 2.68,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Rusty Spur",
+   "parent": null,
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "SOS",
+   "parent": "Lost Prospector",
+   "lengthKm": 0.42,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "SQ Connector Trail",
+   "parent": null,
+   "lengthKm": 0.45,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Sam's Trail",
+   "parent": null,
+   "lengthKm": 1.49,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Scott's Bypass",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 2.22,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Secret of My Success Trail",
+   "parent": null,
+   "lengthKm": 0.72,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Seventy 101",
+   "parent": null,
+   "lengthKm": 0.67,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Shadow Lake",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.34,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Shadow Lake Cutoff",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.13,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Shenanigans",
+   "parent": "Deer Valley Resort",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Silver Queen",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.54,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Silver Spur",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.07,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Silver Star Access",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.21,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Skid Row",
+   "parent": null,
+   "lengthKm": 1.98,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Snake Pit Connector Trail",
+   "parent": null,
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Snake Pit Trail",
+   "parent": null,
+   "lengthKm": 1.77,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Snowtop",
+   "parent": null,
+   "lengthKm": 2.68,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Solamere",
+   "parent": null,
+   "lengthKm": 1.38,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Solamere Connector",
+   "parent": "Lost Prospector",
+   "lengthKm": 1.69,
+   "reason": "held back: no official page for this system was found, and the city trail page does not name it"
+  },
+  {
+   "name": "Somewhere Elks Trail",
+   "parent": null,
+   "lengthKm": 1.54,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "South Canyon",
+   "parent": null,
+   "lengthKm": 6.37,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "South Sweeney",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.98,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Speedbag",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.28,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Spin Cycle Trail",
+   "parent": null,
+   "lengthKm": 2.84,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Spiro Trail",
+   "parent": null,
+   "lengthKm": 0.43,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Spiro Trail",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 4.54,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "St. Regis Connector",
+   "parent": null,
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "St. Regis Trail",
+   "parent": null,
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Steps",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.66,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Steps Access",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.56,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Stiff Upper Lip",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.89,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Stiff Upper Lip Access",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.07,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Sunny Slopes Trail",
+   "parent": null,
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Super G Connect",
+   "parent": "Deer Valley Resort",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Sweeney Switchbacks",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.64,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Sweeney Switchbacks Access",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.28,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Sweeneys",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.49,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Sweeneys Connector",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.1,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "T&G 2",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.42,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "TDS Ontario Bypass",
+   "parent": null,
+   "lengthKm": 0.84,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "TDS Ontario Bypass",
+   "parent": "Deer Valley Resort",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "TSP Skils Area",
+   "parent": null,
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Tar Pits Jump Line",
+   "parent": null,
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Team Big Bear",
+   "parent": null,
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "The Great Gazoo Trail",
+   "parent": null,
+   "lengthKm": 0.77,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "The Lookout",
+   "parent": null,
+   "lengthKm": 2.77,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Three Candles",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.19,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Tim Man Trail",
+   "parent": null,
+   "lengthKm": 2.32,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "To Deer Camp",
+   "parent": "Deer Valley Resort",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Tommys Two Step",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 2.49,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Tour De Homes",
+   "parent": null,
+   "lengthKm": 2.19,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Trailside Connector",
+   "parent": null,
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Trailside Loop",
+   "parent": null,
+   "lengthKm": 1.18,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Trailside Trail",
+   "parent": null,
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Trappers Gate",
+   "parent": null,
+   "lengthKm": 0.79,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Trestle",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 1.21,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Tricky Pickle Trail",
+   "parent": null,
+   "lengthKm": 4.14,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Two Rocks",
+   "parent": null,
+   "lengthKm": 0.63,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Two Step",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.1,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "UOP Access",
+   "parent": null,
+   "lengthKm": 0.08,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Undertow Trail",
+   "parent": null,
+   "lengthKm": 3.13,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Unga Bunga Skills and Pump Track",
+   "parent": null,
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Unga Bunga Skills and Pump Tradk",
+   "parent": null,
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Union Pacific Rail Trail",
+   "parent": null,
+   "lengthKm": 0.61,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Unleaded",
+   "parent": null,
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Up & Away",
+   "parent": null,
+   "lengthKm": 0.67,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Up Track Trail",
+   "parent": null,
+   "lengthKm": 0.47,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Upper Devo Trail",
+   "parent": null,
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Loose",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.53,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Upper Loose Moose",
+   "parent": "Park City Mountain Resort",
+   "lengthKm": 0.29,
+   "reason": "held back: the resort's own biking and trail-map pages would not load, so no official trail list or status could be read"
+  },
+  {
+   "name": "Upper Sparky Trail",
+   "parent": null,
+   "lengthKm": 3.1,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Valderoad Trail",
+   "parent": null,
+   "lengthKm": 1.92,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Village Pipeline Connector",
+   "parent": null,
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Village Trail",
+   "parent": null,
+   "lengthKm": 1.05,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "WOW Access Trail",
+   "parent": null,
+   "lengthKm": 0.22,
+   "reason": "name says road or motor route"
+  },
+  {
+   "name": "Walk the Line",
+   "parent": null,
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Wasatch Crest Connect",
+   "parent": null,
+   "lengthKm": 1.14,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Wasatch Crest Trail",
+   "parent": null,
+   "lengthKm": 10.91,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Wasatch Wiggle Trail",
+   "parent": null,
+   "lengthKm": 2.96,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "We'll Go From There",
+   "parent": null,
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Willow Creek Loop",
+   "parent": null,
+   "lengthKm": 2.47,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Winchester Trail",
+   "parent": null,
+   "lengthKm": 0.39,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Wittke Way Trail",
+   "parent": null,
+   "lengthKm": 0.51,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Wowza Downhill Trail",
+   "parent": null,
+   "lengthKm": 1.53,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Wowza Trail",
+   "parent": null,
+   "lengthKm": 1.89,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Yabba Dabba Doo Trail",
+   "parent": null,
+   "lengthKm": 0.42,
+   "reason": "no verified riding area"
+  },
+  {
+   "name": "Yeti's",
+   "parent": null,
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "You Get It",
+   "parent": null,
+   "lengthKm": 0.72,
+   "reason": "no verified riding area"
+  }
+ ]
+}
