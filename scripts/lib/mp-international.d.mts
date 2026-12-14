@@ -41,4 +41,20 @@ export function parseAreaPage(
   html: string,
   input: { id: string; slug: string },
 ): InterpretedArea;
-export function rowForArea(area: InterpretedArea): unknown[] | null;
+export interface AreaPoint {
+  lat: number | null;
+  lon: number | null;
+}
+
+export function isContainerArea(
+  area: Pick<
+    InterpretedArea,
+    "level" | "areaType" | "name" | "country" | "lat" | "lon"
+  >,
+  children?: AreaPoint[],
+): boolean;
+
+export function rowForArea(
+  area: InterpretedArea,
+  children?: AreaPoint[],
+): unknown[] | null;

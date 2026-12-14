@@ -105,6 +105,44 @@ describe("hierarchy fold", () => {
     expect(result.counts.mapPoints).toBe(2);
   });
 
+  it("keeps a level 3 grouping off the map and a crag with sectors on it", () => {
+    /* Yorkshire is a grouping: its point is a centre, not a crag. The crag
+       below it keeps its pin, and its two sectors stay sections. */
+    const container = (
+      name: string,
+      key: string,
+      parentKey: string | null,
+      areaType: string,
+      styles: [string, number][] = [],
+    ): Row => {
+      const entry = row(name, key, parentKey, "International › Europe › United Kingdom", styles);
+      entry[2] = "United Kingdom";
+      entry[16] = areaType;
+      return entry;
+    };
+    const rows = [
+      container("United Kingdom", "106000001", null, "region"),
+      container("Yorkshire", "106000002", "106000001", "region"),
+      container("Almscliff", "106000003", "106000002", "crag", [
+        ["bouldering", 40],
+      ]),
+      container("North Wall", "106000004", "106000003", "crag", [
+        ["bouldering", 9],
+      ]),
+      container("South Wall", "106000005", "106000003", "crag", [
+        ["bouldering", 7],
+      ]),
+    ];
+    foldHierarchy(rows);
+    const byKey = new Map(rows.map((entry) => [entry[1], entry]));
+    expect(byKey.get("106000002")![17]).toBe(0);
+    expect(byKey.get("106000003")![17]).toBe(1);
+    expect(byKey.get("106000004")![17]).toBe(0);
+    expect(byKey.get("106000005")![17]).toBe(0);
+    /* The crag keeps its own style and gains its sectors' styles. */
+    expect(byKey.get("106000003")![9]).toEqual([["bouldering", 56]]);
+  });
+
   it("folds the Palisades sections into one crag point", () => {
     const rows = [
       row("Georgia", "ob000000000001", null, "Georgia"),

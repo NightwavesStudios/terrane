@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   areaLevel,
+  isContainerArea,
   parseAreaPage,
   rowForArea,
 } from "../../scripts/lib/mp-international.mjs";
@@ -121,6 +122,42 @@ describe("Mountain Project international directory", () => {
     expect(row[14]).toBe(1);
     expect(row[15]).toBe("106798807");
     expect(row[17]).toBe(1);
+  });
+
+  it("tells a level 3 grouping from a crag by where its children sit", () => {
+    /* Yorkshire is a level 3 area whose children are separate crags 5 km to
+       hundreds of km away; no child sits at the row's own point. */
+    const grouping = {
+      id: "106007108",
+      name: "Yorkshire",
+      level: 3,
+      areaType: "area" as const,
+      country: "United Kingdom",
+      lat: 53.948,
+      lon: -1.8512,
+    };
+    const farCrags = [
+      { lat: 53.9, lon: -1.6 },
+      { lat: 54.07, lon: -1.66 },
+      { lat: 53.75, lon: -2.0 },
+    ];
+    expect(isContainerArea(grouping, farCrags)).toBe(true);
+    /* A crag's sectors sit on the crag, metres from its own point. */
+    const crag = { ...grouping, id: "106000009", name: "Almscliff", lat: 53.9, lon: -1.6 };
+    const sectors = [
+      { lat: 53.9001, lon: -1.6 },
+      { lat: 53.8992, lon: -1.6012 },
+    ];
+    expect(isContainerArea(crag, sectors)).toBe(false);
+    /* A level 2 crag with no children is still a crag. */
+    expect(
+      isContainerArea({
+        ...grouping,
+        level: 2,
+        name: "Montserrat",
+        areaType: "crag",
+      }),
+    ).toBe(false);
   });
 
   it("still labels a boulder area by its name when no type field is published", () => {

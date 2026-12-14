@@ -61,6 +61,16 @@ const areas = (directory.areas ?? []).map((values) =>
   Object.fromEntries(fields.map((field, index) => [field, values[index]])),
 );
 const directoryIds = new Set(areas.map((area) => String(area.id)));
+/* The directory's own parent edges give each area its children, and their
+   points decide whether the area is a crag or a grouping. */
+const childrenByParent = new Map();
+for (const area of areas) {
+  const parent = area.parentId ? String(area.parentId) : null;
+  if (!parent) continue;
+  const list = childrenByParent.get(parent) ?? [];
+  list.push(area);
+  childrenByParent.set(parent, list);
+}
 const ledger = existsSync(LEDGER_FILE)
   ? JSON.parse(readFileSync(LEDGER_FILE, "utf8"))
   : { queue: [], visited: {}, batches: [] };
@@ -120,7 +130,7 @@ if (!reportOnly) {
       matchedThisPass += 1;
       continue;
     }
-    const row = rowForArea(area);
+    const row = rowForArea(area, childrenByParent.get(id) ?? []);
     if (!row) continue;
     rows.push(row);
     byKey.set(id, row);

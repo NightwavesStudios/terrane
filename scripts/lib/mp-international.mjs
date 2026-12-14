@@ -9,6 +9,17 @@
  */
 
 import { normalizedName } from "./climbing-hierarchy.mjs";
+import { distanceMeters } from "./climbing-spot-shards.mjs";
+
+/* A crag's own point sits on the crag, so one of its sectors is close: 504 of
+   the 1,175 cached area rows have a child within 50 m, and every crag checked
+   has one within 500 m. A grouping's point is a centre, and no sector sits
+   near it. */
+const CONTAINER_NEAREST_CHILD_M = 1_000;
+/* The cached groupings spread 4.8 km to 153 km from their point. A crag with
+   sectors that reaches this spread still has a sector at its point, so the
+   nearest-child test above keeps it. */
+const CONTAINER_SPREAD_M = 4_000;
 
 /** The seven Mountain Project continent roots, by directory id. */
 export const CONTINENT_IDS = {
@@ -171,28 +182,49 @@ export function parseAreaPage(html, { id, slug }) {
 }
 
 /**
- * True when the directory row is a container: a level 1 or level 2 area (a
- * country or a region, which is an area because it lists children), or a name
- * that is its own country. A container is a place page, never a climbing
- * point; its children keep their own points. A level 2 crag such as Montserrat
- * lists no children, so it is a crag and keeps its pin.
+ * True when the directory row is a container, not a climbing place.
+ *
+ * Three cases, each from the directory's own facts:
+ *   1. a level 1 or level 2 area (a country or a region);
+ *   2. a name that is its own country;
+ *   3. a row whose point is a centre, not a crag: no child within 1 km, and
+ *      the children spread 4 km or more from it.
+ *
+ * A container is a place page, never a climbing point; its children keep
+ * their own points. A level 2 crag such as Montserrat lists no children, so it
+ * is a crag and keeps its pin. A crag with sectors has a sector near its own
+ * point, so case 3 does not touch it.
  */
-export function isContainerArea(area) {
+export function isContainerArea(area, children = []) {
   const level = Number(area?.level);
   if (Number.isInteger(level) && level >= 1 && level <= 2 && area?.areaType === "area") {
     return true;
   }
   const name = normalizedName(area?.name);
   const country = normalizedName(area?.country);
-  return Boolean(name && country && name === country);
+  if (name && country && name === country) return true;
+  if (!Number.isFinite(area?.lat) || !Number.isFinite(area?.lon)) return false;
+  const points = (children ?? []).filter(
+    (child) => Number.isFinite(child?.lat) && Number.isFinite(child?.lon),
+  );
+  if (!points.length) return false;
+  const mine = [null, null, null, null, area.lat, area.lon];
+  const distances = points
+    .map((child) =>
+      Math.abs(distanceMeters(mine, [null, null, null, null, child.lat, child.lon])),
+    )
+    .sort((left, right) => left - right);
+  const nearest = distances[0];
+  const median = distances[Math.floor(distances.length / 2)];
+  return nearest > CONTAINER_NEAREST_CHILD_M && median >= CONTAINER_SPREAD_M;
 }
 
 /** A new catalogue row in the committed 18-field climbing format. */
-export function rowForArea(area) {
+export function rowForArea(area, children = []) {
   if (!area.name || !Number.isFinite(area.lat) || !Number.isFinite(area.lon)) {
     return null;
   }
-  const container = isContainerArea(area);
+  const container = isContainerArea(area, children);
   const kind =
     area.areaType === "boulder_area"
       ? "b"
