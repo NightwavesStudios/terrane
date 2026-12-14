@@ -2,36 +2,36 @@
   "generatedAt": "2026-12-14",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 5442,
-  "directoryAreas": 5394,
-  "queueRemaining": 313,
-  "batchesSoFar": 182,
+  "areasSeen": 5472,
+  "directoryAreas": 5424,
+  "queueRemaining": 339,
+  "batchesSoFar": 183,
   "lastBatch": {
-    "number": 182,
+    "number": 183,
     "roots": [
       "106660030"
     ],
-    "startedAt": "2026-12-14T21:40:34.409Z",
-    "finishedAt": "2026-12-14T22:10:49.470Z",
+    "startedAt": "2026-12-14T22:13:46.197Z",
+    "finishedAt": "2026-12-14T22:44:00.703Z",
     "durationSeconds": 1815,
     "pagesProcessed": 30,
     "networkFetches": 30,
     "cacheHits": 0,
     "failures": 0,
-    "areasWithFacts": 24,
+    "areasWithFacts": 30,
     "countriesTouched": [
       "Norway"
     ],
-    "queueRemaining": 313
+    "queueRemaining": 339
   },
   "coverage": {
-    "directoryIdsWithRow": 5394,
-    "rowsAdded": 5229,
+    "directoryIdsWithRow": 5424,
+    "rowsAdded": 5259,
     "matchedByMpIdOrLocation": 165,
-    "addedRowsStillPresent": 5229,
-    "addedRowsWithMapPoint": 1480,
-    "addedRowsMergedOrBlocked": 3749,
-    "addedThisPass": 24,
+    "addedRowsStillPresent": 5259,
+    "addedRowsWithMapPoint": 1487,
+    "addedRowsMergedOrBlocked": 3772,
+    "addedThisPass": 30,
     "matchedThisPass": 1
   },
   "countries": [
@@ -93,10 +93,10 @@
     },
     {
       "country": "Norway",
-      "directoryAreas": 27,
-      "rows": 27,
-      "mapPoints": 23,
-      "added": 27
+      "directoryAreas": 57,
+      "rows": 57,
+      "mapPoints": 30,
+      "added": 57
     },
     {
       "country": "Russia",
@@ -203,8 +203,8 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 298,
       "mpIdShare": 0,
-      "harvestedAreas": 27,
-      "rowsNow": 325,
+      "harvestedAreas": 57,
+      "rowsNow": 355,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -533,6 +533,16 @@
       "matched": 1,
       "addedCountries": {
         "Norway": 24
+      }
+    },
+    {
+      "at": "2026-12-14T22:44:12.143Z",
+      "batch": 183,
+      "directoryAreas": 5424,
+      "added": 30,
+      "matched": 1,
+      "addedCountries": {
+        "Norway": 30
       }
     }
   ]
