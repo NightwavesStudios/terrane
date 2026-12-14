@@ -1,0 +1,94 @@
+{
+ "region": "Ireland",
+ "regionId": "ireland",
+ "country": "Ireland",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/europe/ireland-and-northern-ireland-latest.osm.pbf. Region from the geoBoundaries IRL ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-14",
+ "checkedAt": "2026-12-14",
+ "osmSnapshot": "2026-12-13",
+ "osmUrl": "https://download.geofabrik.de/europe/ireland-and-northern-ireland-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 11,
+  "inRegion": 11,
+  "outsideRegion": 0,
+  "ways": 5,
+  "relations": 0,
+  "culled": {
+   "business name Tramore Surf Shop And School": 1,
+   "business name Oceanics Surf School": 1,
+   "business name Bunmahon Surf School": 1,
+   "business name Freedom Surf School": 1,
+   "business name Surf School": 1,
+   "business tag amenity=school": 1,
+   "business tag shop=surf": 1,
+   "business name GTown Surf School": 1,
+   "business tag amenity=surf_school": 1,
+   "business tag club=sport": 1
+  },
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-irl-adm1",
+   "name": "geoBoundaries IRL ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from Ordnance Survey Ireland",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "ie-national-surf-cantre",
+   "slug": "national-surf-cantre",
+   "name": "National Surf Cantre",
+   "country": "Ireland",
+   "region": "Ireland",
+   "regionSource": {
+    "id": "geoboundaries-irl-adm1",
+    "name": "geoBoundaries IRL ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 12400908386
+   },
+   "coordinates": {
+    "lat": 54.27019,
+    "lon": -8.60914,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  }
+ ]
+}

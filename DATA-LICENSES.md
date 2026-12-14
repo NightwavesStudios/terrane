@@ -41,6 +41,7 @@ sources are the climbing, via ferrata and alpine sources listed below.
 | [geoBoundaries IDN ADM1](https://www.geoboundaries.org/) | Surf-break province join (Bali, Java) | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | geoBoundaries, boundaries from OpenStreetMap and Wambacher | Attribution; share-alike. Boundary only. |
 | [geoBoundaries NZL ADM1](https://www.geoboundaries.org/) | Surf-break region join (North Island) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | geoBoundaries, boundaries from NZ Stats | Attribution. Boundary only. |
 | [geoBoundaries ZAF ADM1](https://www.geoboundaries.org/) | Surf-break province join (Western Cape) | [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/) | geoBoundaries, boundaries from OCHA ROSEA and the South African Municipal Demarcation Board | Attribution. Boundary only. |
+| [geoBoundaries](https://www.geoboundaries.org/) ADM1/ADM2, one file per country in the surfing queue | Surf-break region join for the world crawl | ODbL 1.0, CC BY 4.0, CC BY 2.5, CC0 1.0, Etalab 2.0 or public domain, exactly as the country file states | geoBoundaries, with the publisher it names per country | Attribution, and share-alike where the file is ODbL. A share-alike file that cannot be reconciled with the ODbL catalogue is refused, and the queue says why. Boundary only, never a surf fact. |
 
 The basemap is [OpenFreeMap](https://openfreemap.org/) vector tiles from
 OpenStreetMap data, with [Mapterhorn](https://mapterhorn.com/) terrain. The map

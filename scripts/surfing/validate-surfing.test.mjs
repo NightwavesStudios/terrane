@@ -125,6 +125,15 @@ describe("validateSurfing", () => {
     );
   });
 
+  it("fails a queue ledger that does not add up", () => {
+    const { catalog, index, meta } = load();
+    const broken = structuredClone(meta);
+    broken.queue.total += 2;
+    expect(failedNames(validateSurfing(catalog, index, broken))).toContain(
+      "the queue ledger adds up",
+    );
+  });
+
   it("fails a meta file that drops a refused source", () => {
     const { catalog, index, meta } = load();
     const broken = structuredClone(meta);

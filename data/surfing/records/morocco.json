@@ -1,0 +1,363 @@
+{
+ "region": "Morocco",
+ "regionId": "morocco",
+ "country": "Morocco",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/africa/morocco-latest.osm.pbf. Region from the geoBoundaries MAR ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-14",
+ "checkedAt": "2026-12-14",
+ "osmSnapshot": "2026-12-13",
+ "osmUrl": "https://download.geofabrik.de/africa/morocco-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 36,
+  "inRegion": 36,
+  "outsideRegion": 0,
+  "ways": 10,
+  "relations": 0,
+  "culled": {
+   "business tag shop=sports": 9,
+   "business name Pearl Surf Camp Morocco": 1,
+   "business tag club=sport": 3,
+   "no name": 4,
+   "business tag amenity=surf_school": 8,
+   "business name Oualidia Surfcamp": 1,
+   "business tag shop=rental": 1
+  },
+  "duplicates": 0,
+  "published": 9
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-mar-adm1",
+   "name": "geoBoundaries MAR ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "ma-3eme-piscine",
+   "slug": "3eme-piscine",
+   "name": "3ème piscine",
+   "country": "Morocco",
+   "region": "Morocco",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 9723653560
+   },
+   "coordinates": {
+    "lat": 34.89169,
+    "lon": -6.29333,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "ma-anchor-point",
+   "slug": "anchor-point",
+   "name": "Anchor Point",
+   "country": "Morocco",
+   "region": "Morocco",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 6447811159
+   },
+   "coordinates": {
+    "lat": 30.54516,
+    "lon": -9.72665,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "ma-cathedral-point",
+   "slug": "cathedral-point",
+   "name": "Cathedral Point",
+   "country": "Morocco",
+   "region": "Morocco",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 9723699628
+   },
+   "coordinates": {
+    "lat": 30.84394,
+    "lon": -9.82467,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "ma-dahomey",
+   "slug": "dahomey",
+   "name": "Dahomey",
+   "country": "Morocco",
+   "region": "Morocco",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 9723709136
+   },
+   "coordinates": {
+    "lat": 33.81029,
+    "lon": -7.1828,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "ma-imsouane-the-bay",
+   "slug": "imsouane-the-bay",
+   "name": "Imsouane (The Bay)",
+   "country": "Morocco",
+   "region": "Morocco",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 6447811169
+   },
+   "coordinates": {
+    "lat": 30.83724,
+    "lon": -9.81976,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "ma-oued-cherrat",
+   "slug": "oued-cherrat",
+   "name": "Oued Cherrat",
+   "country": "Morocco",
+   "region": "Morocco",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 9723599403
+   },
+   "coordinates": {
+    "lat": 33.83071,
+    "lon": -7.12883,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "ma-plage-des-nations",
+   "slug": "plage-des-nations",
+   "name": "Plage des nations",
+   "country": "Morocco",
+   "region": "Morocco",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 9723697343
+   },
+   "coordinates": {
+    "lat": 34.15492,
+    "lon": -6.73548,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "ma-skhirat",
+   "slug": "skhirat",
+   "name": "Skhirat",
+   "country": "Morocco",
+   "region": "Morocco",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 9723634622
+   },
+   "coordinates": {
+    "lat": 33.87114,
+    "lon": -7.05786,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "ma-tafedna",
+   "slug": "tafedna",
+   "name": "Tafedna",
+   "country": "Morocco",
+   "region": "Morocco",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 9723624872
+   },
+   "coordinates": {
+    "lat": 31.09629,
+    "lon": -9.82332,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  }
+ ]
+}

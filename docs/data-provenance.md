@@ -208,12 +208,19 @@ OpenBeta (CC0 1.0) and Wikipedia (CC BY-SA 4.0). Field rules live in
 
 ## Water: surf breaks
 
-One record is one named surf break at one takeoff point. The catalogue covers
-every region that survived the test in `data/surfing/meta.json` (`testedRegions`):
-Portugal, Hawaii, California, New South Wales, Victoria, the Basque Country,
-Galicia, Landes, Bali, Java, North Island and the Western Cape. A region that
-held no clean break keeps an empty worksheet and a row in that audit, so the
-result is on record. The catalogue is offered under the ODbL.
+One record is one named surf break at one takeoff point. The crawl runs down a
+coastal queue in `data/surfing/queue.json`: each region is tested before it may
+publish, and the ledger records the counts and the status (`pending`, `done`,
+`skipped`, `error`), so the next run starts at the first pending entry. The
+command for the next batch is
+`/tmp/venv/bin/python scripts/surfing/run_queue.py --limit 40`.
+
+The catalogue covers every region that survived the test in
+`data/surfing/meta.json` (`testedRegions`); the ledger in
+`data/surfing/queue.json` lists every region tested so far, with its counts and
+its status. A region that held no clean break keeps an empty worksheet and a row
+in that audit, so the result is on record. The catalogue is offered under the
+ODbL.
 
 | Layer | Records | Source | Licence | Check date |
 |---|---:|---|---|---|
@@ -232,9 +239,11 @@ hazard or access note unless a source states it, and no such source is admitted
 yet. `npm run validate:surfing` fails when a fact is claimed from map data.
 
 **Test before publish.** Each region is counted before it is admitted: the
-number of `sport=surfing` nodes, the number culled as a business or another
-water sport, and the number published. A region with a tiny clean set is
-recorded as such and adds no page. This is why the count is small: OpenStreetMap
+number of `sport=surfing` nodes in the extract, the number inside the region's
+boundary, and the number published after the cull. An empty or thin region is
+recorded in the ledger and in `meta.json` with its counts, so coverage stays
+honest and the region is not retried. A region is skipped when its boundary
+licence is share-alike or missing, and the ledger says why. This is why the count is small: OpenStreetMap
 tags surf shops, schools and clubs as `sport=surfing` far more often than it tags
 a break.
 
@@ -246,12 +255,12 @@ Glass (paid keyed terms), Stormrider and SurfMap (commercial, no redistribution)
 are refused, and `data/surfing/meta.json` names them so nobody thinks they were
 missed.
 
-Rebuild the catalogue with `/tmp/venv/bin/python scripts/surfing/import_osm.py
-<region-id> <extract>` (once per region, after a fresh Geofabrik download), then
-`npm run surfing:build`, then `npm run validate:surfing`. The region list, the
-boundary file and the boundary source of each region live in
-`scripts/surfing/regions.json`; the licence registry and the refused sources
-live in `data/surfing/sources.json`.
+One region is rebuilt by hand with
+`/tmp/venv/bin/python scripts/surfing/import_osm.py <region-id> <extract>`. The
+queue, the extract, the country and the boundary shapes of every region live in
+`data/surfing/queue.json`; the boundary source of each country is added to
+`data/surfing/sources.json` the first time the runner meets it, with the licence
+geoBoundaries states. The refused sources stay in that same file.
 
 ## Tensleep route selection
 

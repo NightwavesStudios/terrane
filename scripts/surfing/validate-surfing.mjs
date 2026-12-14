@@ -164,6 +164,18 @@ export function validateSurfing(catalog, index, meta) {
     untested.length === 0,
     untested.join(", ") || `${testedCountries.size} countries`,
   );
+  const queue = meta?.queue ?? {};
+  check(
+    "the queue ledger adds up",
+    Number.isInteger(queue.total) &&
+      queue.total > 0 &&
+      queue.total ===
+        (queue.pending ?? -1) +
+          (queue.done ?? 0) +
+          (queue.skipped ?? 0) +
+          (queue.error ?? 0),
+    `${queue.done ?? 0} done, ${queue.pending ?? 0} pending, ${queue.skipped ?? 0} skipped, ${queue.total ?? 0} total`,
+  );
   check(
     "the refused sources stay named and explained",
     ["Stormrider", "SurfMap API", "Sofar Ocean Spotter archive", "Storm Glass"].every(

@@ -1,0 +1,491 @@
+{
+ "region": "Eastern Cape",
+ "regionId": "eastern-cape",
+ "country": "South Africa",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/africa/south-africa-latest.osm.pbf. Region from the geoBoundaries ZAF ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-14",
+ "checkedAt": "2026-12-14",
+ "osmSnapshot": "2026-12-13",
+ "osmUrl": "https://download.geofabrik.de/africa/south-africa-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 14,
+  "inRegion": 13,
+  "outsideRegion": 1,
+  "ways": 2,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 13
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-zaf-adm1",
+   "name": "geoBoundaries ZAF ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 3.0 IGO",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+   "attribution": "geoBoundaries, boundaries from OCHA ROSEA, South African Municipal Demarcation Board",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "za-ec-albatross",
+   "slug": "albatross",
+   "name": "Albatross",
+   "country": "South Africa",
+   "region": "Eastern Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5503496300
+   },
+   "coordinates": {
+    "lat": -34.0158,
+    "lon": 24.93003,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "za-ec-boneyards",
+   "slug": "boneyards",
+   "name": "Boneyards",
+   "country": "South Africa",
+   "region": "Eastern Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5503496326
+   },
+   "coordinates": {
+    "lat": -34.03507,
+    "lon": 24.9343,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "za-ec-coins",
+   "slug": "coins",
+   "name": "Coins",
+   "country": "South Africa",
+   "region": "Eastern Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5503496324
+   },
+   "coordinates": {
+    "lat": -34.02979,
+    "lon": 24.93337,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "za-ec-impossibles",
+   "slug": "impossibles",
+   "name": "Impossibles",
+   "country": "South Africa",
+   "region": "Eastern Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5503496125
+   },
+   "coordinates": {
+    "lat": -34.03177,
+    "lon": 24.93466,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "za-ec-inside-point",
+   "slug": "inside-point",
+   "name": "Inside Point",
+   "country": "South Africa",
+   "region": "Eastern Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5503496323
+   },
+   "coordinates": {
+    "lat": -34.02334,
+    "lon": 24.93004,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "za-ec-kitchen-windows",
+   "slug": "kitchen-windows",
+   "name": "Kitchen Windows",
+   "country": "South Africa",
+   "region": "Eastern Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5503496327
+   },
+   "coordinates": {
+    "lat": -34.05915,
+    "lon": 24.92748,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "za-ec-magna-tubes",
+   "slug": "magna-tubes",
+   "name": "Magna Tubes",
+   "country": "South Africa",
+   "region": "Eastern Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5503496128
+   },
+   "coordinates": {
+    "lat": -34.03777,
+    "lon": 24.93319,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "za-ec-main-beach",
+   "slug": "main-beach",
+   "name": "Main Beach",
+   "country": "South Africa",
+   "region": "Eastern Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5503496299
+   },
+   "coordinates": {
+    "lat": -34.0491,
+    "lon": 24.92817,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "za-ec-salad-bowls",
+   "slug": "salad-bowls",
+   "name": "Salad Bowls",
+   "country": "South Africa",
+   "region": "Eastern Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5503496124
+   },
+   "coordinates": {
+    "lat": -34.0309,
+    "lon": 24.93372,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "za-ec-sandkasteel",
+   "slug": "sandkasteel",
+   "name": "Sandkasteel",
+   "country": "South Africa",
+   "region": "Eastern Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5503496321
+   },
+   "coordinates": {
+    "lat": -34.04614,
+    "lon": 24.92906,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "za-ec-supertubes",
+   "slug": "supertubes",
+   "name": "Supertubes",
+   "country": "South Africa",
+   "region": "Eastern Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 2601036443
+   },
+   "coordinates": {
+    "lat": -34.03324,
+    "lon": 24.93519,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "za-ec-the-point",
+   "slug": "the-point",
+   "name": "The Point",
+   "country": "South Africa",
+   "region": "Eastern Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5503496303
+   },
+   "coordinates": {
+    "lat": -34.0254,
+    "lon": 24.93156,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "za-ec-tubes",
+   "slug": "tubes",
+   "name": "Tubes",
+   "country": "South Africa",
+   "region": "Eastern Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5503496302
+   },
+   "coordinates": {
+    "lat": -34.02879,
+    "lon": 24.93295,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  }
+ ]
+}

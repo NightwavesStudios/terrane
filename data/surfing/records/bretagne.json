@@ -1,0 +1,227 @@
+{
+ "region": "Bretagne",
+ "regionId": "bretagne",
+ "country": "France",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/europe/france/bretagne-latest.osm.pbf. Region from the geoBoundaries FRA ADM2 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-14",
+ "checkedAt": "2026-12-14",
+ "osmSnapshot": "2026-12-13",
+ "osmUrl": "https://download.geofabrik.de/europe/france/bretagne-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 21,
+  "inRegion": 21,
+  "outsideRegion": 0,
+  "ways": 16,
+  "relations": 0,
+  "culled": {
+   "business name École de Surf de Bretagne (La Torche)": 1,
+   "business name Sweetspot - École de surf": 1,
+   "business tag shop=sports": 6,
+   "no name": 1,
+   "business tag amenity=surf_school": 2,
+   "business tag club=sport": 4,
+   "business name École de Surf": 1
+  },
+  "duplicates": 0,
+  "published": 5
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-fra-adm2",
+   "name": "geoBoundaries FRA ADM2",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+   "tier": "map-data",
+   "licence": "Etalab Open Licence 2.0",
+   "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+   "attribution": "geoBoundaries, boundaries from Institut national de l'information géographique et forestière (IGN-F)",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "fr-bre-cabestan-break-point",
+   "slug": "cabestan-break-point",
+   "name": "Cabestan break point",
+   "country": "France",
+   "region": "Bretagne",
+   "regionSource": {
+    "id": "geoboundaries-fra-adm2",
+    "name": "geoBoundaries FRA ADM2",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+    "tier": "map-data",
+    "licence": "Etalab Open Licence 2.0",
+    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7204468674
+   },
+   "coordinates": {
+    "lat": 48.01201,
+    "lon": -4.59772,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "fr-bre-mogueric",
+   "slug": "mogueric",
+   "name": "Mogueric",
+   "country": "France",
+   "region": "Bretagne",
+   "regionSource": {
+    "id": "geoboundaries-fra-adm2",
+    "name": "geoBoundaries FRA ADM2",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+    "tier": "map-data",
+    "licence": "Etalab Open Licence 2.0",
+    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 1390570470
+   },
+   "coordinates": {
+    "lat": 48.69348,
+    "lon": -4.08735,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "fr-bre-pen-hat-break",
+   "slug": "pen-hat-break",
+   "name": "Pen Hat break",
+   "country": "France",
+   "region": "Bretagne",
+   "regionSource": {
+    "id": "geoboundaries-fra-adm2",
+    "name": "geoBoundaries FRA ADM2",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+    "tier": "map-data",
+    "licence": "Etalab Open Licence 2.0",
+    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7204452693
+   },
+   "coordinates": {
+    "lat": 48.27548,
+    "lon": -4.61807,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "fr-bre-spor-de-surf-la-greve-blanche",
+   "slug": "spor-de-surf-la-greve-blanche",
+   "name": "Spor de surf la grève blanche",
+   "country": "France",
+   "region": "Bretagne",
+   "regionSource": {
+    "id": "geoboundaries-fra-adm2",
+    "name": "geoBoundaries FRA ADM2",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+    "tier": "map-data",
+    "licence": "Etalab Open Licence 2.0",
+    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7148158745
+   },
+   "coordinates": {
+    "lat": 48.62958,
+    "lon": -4.52962,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "fr-bre-trepasses",
+   "slug": "trepasses",
+   "name": "Trépassés",
+   "country": "France",
+   "region": "Bretagne",
+   "regionSource": {
+    "id": "geoboundaries-fra-adm2",
+    "name": "geoBoundaries FRA ADM2",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+    "tier": "map-data",
+    "licence": "Etalab Open Licence 2.0",
+    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+    "retrieved": "2026-12-14"
+   },
+   "osm": {
+    "type": "node",
+    "id": 7204448240
+   },
+   "coordinates": {
+    "lat": 48.0464,
+    "lon": -4.70696,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-14"
+  }
+ ]
+}

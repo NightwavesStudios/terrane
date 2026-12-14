@@ -14,28 +14,6 @@
    "role": "Break name and takeoff point."
   },
   {
-   "id": "geoboundaries-prt-adm1",
-   "name": "geoBoundaries PRT ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "geoBoundaries, boundaries from SNIG/DGT (Portugal)",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
-   "role": "District boundary join for the region field."
-  },
-  {
-   "id": "geoboundaries-usa-adm1",
-   "name": "geoBoundaries USA ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
-   "tier": "map-data",
-   "licence": "Public domain (US Government work)",
-   "licenceUrl": "https://www.usa.gov/government-copyright",
-   "attribution": "geoBoundaries, boundaries from the United States Census Bureau",
-   "obligation": "No permission needed. Attribution is given as a courtesy.",
-   "role": "State boundary join for the region field."
-  },
-  {
    "id": "geoboundaries-aus-adm1",
    "name": "geoBoundaries AUS ADM1",
    "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
@@ -45,6 +23,30 @@
    "attribution": "geoBoundaries, boundaries from the Australian Bureau of Statistics",
    "obligation": "Attribution. No share-alike.",
    "role": "State boundary join for the region field."
+  },
+  {
+   "id": "geoboundaries-cri-adm1",
+   "name": "geoBoundaries CRI ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/CRI/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-ecu-adm1",
+   "name": "geoBoundaries ECU ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/ECU/ADM1/",
+   "tier": "map-data",
+   "licence": "CC0 1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "geoBoundaries, boundaries from geoBoundaries, Wikimedia Commons",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
   },
   {
    "id": "geoboundaries-esp-adm1",
@@ -58,15 +60,40 @@
    "role": "Autonomous-community boundary join for the region field."
   },
   {
+   "id": "geoboundaries-fji-adm1",
+   "name": "geoBoundaries FJI ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/FJI/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+   "attribution": "geoBoundaries, boundaries from geoBoundaries, Wikimedia Commons",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
    "id": "geoboundaries-fra-adm2",
    "name": "geoBoundaries FRA ADM2",
    "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
    "tier": "map-data",
    "licence": "Etalab Open Licence 2.0",
    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
-   "attribution": "geoBoundaries, boundaries from IGN-F (France)",
+   "attribution": "geoBoundaries, boundaries from Institut national de l'information géographique et forestière (IGN-F)",
    "obligation": "Attribution. No share-alike.",
-   "role": "Department boundary join for the region field."
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-gbr-adm1",
+   "name": "geoBoundaries GBR ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from Eurostat- European Commission",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
   },
   {
    "id": "geoboundaries-idn-adm1",
@@ -80,6 +107,114 @@
    "role": "Province boundary join for the region field."
   },
   {
+   "id": "geoboundaries-irl-adm1",
+   "name": "geoBoundaries IRL ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from Ordnance Survey Ireland",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-ken-adm1",
+   "name": "geoBoundaries KEN ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/KEN/ADM1/",
+   "tier": "map-data",
+   "licence": "Public domain",
+   "licenceUrl": "https://www.geoboundaries.org/",
+   "attribution": "geoBoundaries, boundaries from RCMRD GeoPortal, Africa GeoPortal",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-lka-adm1",
+   "name": "geoBoundaries LKA ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/LKA/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-mar-adm1",
+   "name": "geoBoundaries MAR ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-mdg-adm1",
+   "name": "geoBoundaries MDG ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/MDG/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-mdv-adm1",
+   "name": "geoBoundaries MDV ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/MDV/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-moz-adm1",
+   "name": "geoBoundaries MOZ ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/MOZ/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-mus-adm1",
+   "name": "geoBoundaries MUS ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/MUS/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from geoBoundaries, OpenStreetMap",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-nic-adm1",
+   "name": "geoBoundaries NIC ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/NIC/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
    "id": "geoboundaries-nzl-adm1",
    "name": "geoBoundaries NZL ADM1",
    "url": "https://www.geoboundaries.org/api/current/gbOpen/NZL/ADM1/",
@@ -91,15 +226,63 @@
    "role": "Regional-council boundary join for the region field."
   },
   {
+   "id": "geoboundaries-pan-adm1",
+   "name": "geoBoundaries PAN ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/PAN/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-prt-adm1",
+   "name": "geoBoundaries PRT ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from DG Territory",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-ury-adm1",
+   "name": "geoBoundaries URY ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/URY/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-usa-adm1",
+   "name": "geoBoundaries USA ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+   "tier": "map-data",
+   "licence": "Public domain (US Government work)",
+   "licenceUrl": "https://www.usa.gov/government-copyright",
+   "attribution": "geoBoundaries, boundaries from the United States Census Bureau",
+   "obligation": "No permission needed. Attribution is given as a courtesy.",
+   "role": "State boundary join for the region field."
+  },
+  {
    "id": "geoboundaries-zaf-adm1",
    "name": "geoBoundaries ZAF ADM1",
    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
    "tier": "map-data",
    "licence": "CC BY 3.0 IGO",
    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
-   "attribution": "geoBoundaries, boundaries from OCHA ROSEA and the South African Municipal Demarcation Board",
+   "attribution": "geoBoundaries, boundaries from OCHA ROSEA, South African Municipal Demarcation Board",
    "obligation": "Attribution. No share-alike.",
-   "role": "Province boundary join for the region field."
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
   }
  ],
  "refusedSources": [

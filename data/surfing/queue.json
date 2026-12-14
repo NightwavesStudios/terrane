@@ -1,0 +1,1124 @@
+{
+ "note": "The coastal queue for the surfing catalogue. The runner takes pending entries in this order, tests each region, and marks it done or skipped. A run continues from the first pending entry, so any batch resumes where the last one stopped.",
+ "updated": "2026-12-14",
+ "batch": 1,
+ "regions": [
+  {
+   "id": "mauritius",
+   "label": "Mauritius",
+   "country": "Mauritius",
+   "iso": "MUS",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "mu",
+   "extract": "africa/mauritius/mauritius",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 2,
+    "inRegion": 2,
+    "outsideRegion": 0,
+    "published": 1
+   },
+   "boundarySource": "geoBoundaries MUS ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "maldives",
+   "label": "Maldives",
+   "country": "Maldives",
+   "iso": "MDV",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "mv",
+   "extract": "asia/maldives",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 4,
+    "inRegion": 4,
+    "outsideRegion": 0,
+    "published": 1
+   },
+   "boundarySource": "geoBoundaries MDV ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "fiji",
+   "label": "Fiji",
+   "country": "Fiji",
+   "iso": "FJI",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "fj",
+   "extract": "australia-oceania/fiji",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries FJI ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "sri-lanka",
+   "label": "Sri Lanka",
+   "country": "Sri Lanka",
+   "iso": "LKA",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "lk",
+   "extract": "asia/sri-lanka",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 7,
+    "inRegion": 7,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries LKA ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "costa-rica",
+   "label": "Costa Rica",
+   "country": "Costa Rica",
+   "iso": "CRI",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "cr",
+   "extract": "central-america/costa-rica",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 3,
+    "inRegion": 3,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries CRI ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "panama",
+   "label": "Panama",
+   "country": "Panama",
+   "iso": "PAN",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "pa",
+   "extract": "central-america/panama",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 3,
+    "inRegion": 3,
+    "outsideRegion": 0,
+    "published": 1
+   },
+   "boundarySource": "geoBoundaries PAN ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "nicaragua",
+   "label": "Nicaragua",
+   "country": "Nicaragua",
+   "iso": "NIC",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "ni",
+   "extract": "central-america/nicaragua",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 2,
+    "inRegion": 2,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries NIC ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "uruguay",
+   "label": "Uruguay",
+   "country": "Uruguay",
+   "iso": "URY",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "uy",
+   "extract": "south-america/uruguay",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries URY ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "ecuador",
+   "label": "Ecuador",
+   "country": "Ecuador",
+   "iso": "ECU",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "ec",
+   "extract": "south-america/ecuador",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries ECU ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "morocco",
+   "label": "Morocco",
+   "country": "Morocco",
+   "iso": "MAR",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "ma",
+   "extract": "africa/morocco",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 36,
+    "inRegion": 36,
+    "outsideRegion": 0,
+    "published": 9
+   },
+   "boundarySource": "geoBoundaries MAR ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "mozambique",
+   "label": "Mozambique",
+   "country": "Mozambique",
+   "iso": "MOZ",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "mz",
+   "extract": "africa/mozambique",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries MOZ ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "kenya",
+   "label": "Kenya",
+   "country": "Kenya",
+   "iso": "KEN",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "ke",
+   "extract": "africa/kenya",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "published": 1
+   },
+   "boundarySource": "geoBoundaries KEN ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "madagascar",
+   "label": "Madagascar",
+   "country": "Madagascar",
+   "iso": "MDG",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "mg",
+   "extract": "africa/madagascar",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 2,
+    "inRegion": 2,
+    "outsideRegion": 0,
+    "published": 2
+   },
+   "boundarySource": "geoBoundaries MDG ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "ireland",
+   "label": "Ireland",
+   "country": "Ireland",
+   "iso": "IRL",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "ie",
+   "extract": "europe/ireland-and-northern-ireland",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 11,
+    "inRegion": 11,
+    "outsideRegion": 0,
+    "published": 1
+   },
+   "boundarySource": "geoBoundaries IRL ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "wales",
+   "label": "Wales",
+   "country": "United Kingdom",
+   "iso": "GBR",
+   "adm": 1,
+   "shapes": [
+    "Wales"
+   ],
+   "prefix": "gb-wls",
+   "extract": "europe/united-kingdom/wales",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 3,
+    "inRegion": 3,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries GBR ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "corse",
+   "label": "Corse",
+   "country": "France",
+   "iso": "FRA",
+   "adm": 2,
+   "shapes": [
+    "Corse-du-Sud",
+    "Haute-Corse"
+   ],
+   "prefix": "fr-cor",
+   "extract": "europe/france/corse",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries FRA ADM2",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "bretagne",
+   "label": "Bretagne",
+   "country": "France",
+   "iso": "FRA",
+   "adm": 2,
+   "shapes": [
+    "Côtes d'Armor",
+    "Finistère",
+    "Ille-et-Vilaine",
+    "Morbihan"
+   ],
+   "prefix": "fr-bre",
+   "extract": "europe/france/bretagne",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 21,
+    "inRegion": 21,
+    "outsideRegion": 0,
+    "published": 5
+   },
+   "boundarySource": "geoBoundaries FRA ADM2",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "azores",
+   "label": "Região Autónoma dos Açores",
+   "country": "Portugal",
+   "iso": "PRT",
+   "adm": 1,
+   "shapes": [
+    "Região Autónoma dos Açores"
+   ],
+   "prefix": "pt-az",
+   "extract": "europe/portugal",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 65,
+    "inRegion": 3,
+    "outsideRegion": 62,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries PRT ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "faro",
+   "label": "Faro",
+   "country": "Portugal",
+   "iso": "PRT",
+   "adm": 1,
+   "shapes": [
+    "Faro"
+   ],
+   "prefix": "pt-far",
+   "extract": "europe/portugal",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 65,
+    "inRegion": 8,
+    "outsideRegion": 57,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries PRT ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "beja",
+   "label": "Beja",
+   "country": "Portugal",
+   "iso": "PRT",
+   "adm": 1,
+   "shapes": [
+    "Beja"
+   ],
+   "prefix": "pt-bej",
+   "extract": "europe/portugal",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 65,
+    "inRegion": 0,
+    "outsideRegion": 65,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries PRT ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "setubal",
+   "label": "Setúbal",
+   "country": "Portugal",
+   "iso": "PRT",
+   "adm": 1,
+   "shapes": [
+    "Setúbal"
+   ],
+   "prefix": "pt-set",
+   "extract": "europe/portugal",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 65,
+    "inRegion": 3,
+    "outsideRegion": 62,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries PRT ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "kwazulu-natal",
+   "label": "KwaZulu-Natal",
+   "country": "South Africa",
+   "iso": "ZAF",
+   "adm": 1,
+   "shapes": [
+    "KwaZulu-Natal"
+   ],
+   "prefix": "za-kzn",
+   "extract": "africa/south-africa",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 14,
+    "inRegion": 1,
+    "outsideRegion": 13,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries ZAF ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "eastern-cape",
+   "label": "Eastern Cape",
+   "country": "South Africa",
+   "iso": "ZAF",
+   "adm": 1,
+   "shapes": [
+    "Eastern Cape"
+   ],
+   "prefix": "za-ec",
+   "extract": "africa/south-africa",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 14,
+    "inRegion": 13,
+    "outsideRegion": 1,
+    "published": 13
+   },
+   "boundarySource": "geoBoundaries ZAF ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "northern-cape",
+   "label": "Northern Cape",
+   "country": "South Africa",
+   "iso": "ZAF",
+   "adm": 1,
+   "shapes": [
+    "Nothern Cape"
+   ],
+   "prefix": "za-nc",
+   "extract": "africa/south-africa",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 14,
+    "inRegion": 0,
+    "outsideRegion": 14,
+    "published": 0
+   },
+   "boundarySource": "geoBoundaries ZAF ADM1",
+   "testedAt": "2026-12-14"
+  },
+  {
+   "id": "samoa",
+   "label": "Samoa",
+   "country": "Samoa",
+   "iso": "WSM",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "ws",
+   "extract": null,
+   "status": "skipped",
+   "reason": "The geoBoundaries ADM1 file is CC BY-SA 3.0. Share-alike cannot be reconciled with the ODbL catalogue, so no boundary is stored.",
+   "counts": null
+  },
+  {
+   "id": "el-salvador",
+   "label": "El Salvador",
+   "country": "El Salvador",
+   "iso": "SLV",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "sv",
+   "extract": null,
+   "status": "skipped",
+   "reason": "The geoBoundaries ADM1 file is CC BY-SA 2.0. Share-alike cannot be reconciled with the ODbL catalogue, so no boundary is stored.",
+   "counts": null
+  },
+  {
+   "id": "tahiti",
+   "label": "Tahiti",
+   "country": "French Polynesia",
+   "iso": "PYF",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "pf",
+   "extract": null,
+   "status": "skipped",
+   "reason": "geoBoundaries has no ADM1 file for French Polynesia, so there is no boundary with a licence to name.",
+   "counts": null
+  },
+  {
+   "id": "reunion",
+   "label": "Réunion",
+   "country": "Réunion",
+   "iso": "REU",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "re",
+   "extract": null,
+   "status": "skipped",
+   "reason": "geoBoundaries has no ADM1 file for Réunion, so there is no boundary with a licence to name.",
+   "counts": null
+  },
+  {
+   "id": "channel-islands",
+   "label": "Channel Islands",
+   "country": "Channel Islands",
+   "iso": "GGY",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "gg",
+   "extract": null,
+   "status": "skipped",
+   "reason": "No Geofabrik extract and no geoBoundaries ADM1 file for the Channel Islands.",
+   "counts": null
+  },
+  {
+   "id": "scotland",
+   "label": "Scotland",
+   "country": "United Kingdom",
+   "iso": "GBR",
+   "adm": 1,
+   "shapes": [
+    "Scotland"
+   ],
+   "prefix": "gb-sct",
+   "extract": "europe/united-kingdom/scotland",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "cornwall",
+   "label": "Cornwall",
+   "country": "United Kingdom",
+   "iso": "GBR",
+   "adm": 1,
+   "shapes": [
+    "England"
+   ],
+   "prefix": "gb-con",
+   "extract": "europe/united-kingdom/england",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "canary-islands",
+   "label": "Canary Islands",
+   "country": "Spain",
+   "iso": "ESP",
+   "adm": 1,
+   "shapes": [
+    "Canarias"
+   ],
+   "prefix": "es-cn",
+   "extract": "europe/spain/spain",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "andalucia",
+   "label": "Andalucía",
+   "country": "Spain",
+   "iso": "ESP",
+   "adm": 1,
+   "shapes": [
+    "Andalucía"
+   ],
+   "prefix": "es-an",
+   "extract": "europe/spain/spain",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "asturias",
+   "label": "Asturias",
+   "country": "Spain",
+   "iso": "ESP",
+   "adm": 1,
+   "shapes": [
+    "Principado de Asturias"
+   ],
+   "prefix": "es-as",
+   "extract": "europe/spain/spain",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "cantabria",
+   "label": "Cantabria",
+   "country": "Spain",
+   "iso": "ESP",
+   "adm": 1,
+   "shapes": [
+    "Cantabria"
+   ],
+   "prefix": "es-cb",
+   "extract": "europe/spain/spain",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "cataluna",
+   "label": "Cataluña",
+   "country": "Spain",
+   "iso": "ESP",
+   "adm": 1,
+   "shapes": [
+    "Cataluña/Catalunya"
+   ],
+   "prefix": "es-ct",
+   "extract": "europe/spain/spain",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "valenciana",
+   "label": "Comunitat Valenciana",
+   "country": "Spain",
+   "iso": "ESP",
+   "adm": 1,
+   "shapes": [
+    "Comunitat Valenciana"
+   ],
+   "prefix": "es-vc",
+   "extract": "europe/spain/spain",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "murcia",
+   "label": "Región de Murcia",
+   "country": "Spain",
+   "iso": "ESP",
+   "adm": 1,
+   "shapes": [
+    "Región de Murcia"
+   ],
+   "prefix": "es-mc",
+   "extract": "europe/spain/spain",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "balears",
+   "label": "Illes Balears",
+   "country": "Spain",
+   "iso": "ESP",
+   "adm": 1,
+   "shapes": [
+    "Illes Balears"
+   ],
+   "prefix": "es-ib",
+   "extract": "europe/spain/spain",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "pays-de-la-loire",
+   "label": "Pays de la Loire",
+   "country": "France",
+   "iso": "FRA",
+   "adm": 2,
+   "shapes": [
+    "Loire-Atlantique",
+    "Vendée"
+   ],
+   "prefix": "fr-pdl",
+   "extract": "europe/france/pays-de-la-loire",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "occitanie",
+   "label": "Occitanie",
+   "country": "France",
+   "iso": "FRA",
+   "adm": 2,
+   "shapes": [
+    "Hérault",
+    "Aude",
+    "Pyrénées-Orientales",
+    "Gard"
+   ],
+   "prefix": "fr-occ",
+   "extract": "europe/france/occitanie",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "provence",
+   "label": "Provence-Alpes-Côte d'Azur",
+   "country": "France",
+   "iso": "FRA",
+   "adm": 2,
+   "shapes": [
+    "Var",
+    "Bouches-du-Rhône",
+    "Alpes-Maritimes"
+   ],
+   "prefix": "fr-pac",
+   "extract": "europe/france/provence-alpes-cote-d-azur",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "senegal",
+   "label": "Senegal",
+   "country": "Senegal",
+   "iso": "SEN",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "sn",
+   "extract": "africa/senegal-and-gambia",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "mexico",
+   "label": "Mexico",
+   "country": "Mexico",
+   "iso": "MEX",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "mx",
+   "extract": "north-america/mexico",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "brazil",
+   "label": "Brazil",
+   "country": "Brazil",
+   "iso": "BRA",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "br",
+   "extract": "south-america/brazil",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "argentina",
+   "label": "Argentina",
+   "country": "Argentina",
+   "iso": "ARG",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "ar",
+   "extract": "south-america/argentina",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "chile",
+   "label": "Chile",
+   "country": "Chile",
+   "iso": "CHL",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "cl",
+   "extract": "south-america/chile",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "peru",
+   "label": "Peru",
+   "country": "Peru",
+   "iso": "PER",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "pe",
+   "extract": "south-america/peru",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "colombia",
+   "label": "Colombia",
+   "country": "Colombia",
+   "iso": "COL",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "co",
+   "extract": "south-america/colombia",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "philippines",
+   "label": "Philippines",
+   "country": "Philippines",
+   "iso": "PHL",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "ph",
+   "extract": "asia/philippines",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "indonesia-rest",
+   "label": "Indonesia (rest)",
+   "country": "Indonesia",
+   "iso": "IDN",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "id-rest",
+   "extract": "asia/indonesia",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "australia-rest",
+   "label": "Australia (rest)",
+   "country": "Australia",
+   "iso": "AUS",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "au-rest",
+   "extract": "australia-oceania/australia",
+   "status": "pending",
+   "reason": null,
+   "counts": null
+  },
+  {
+   "id": "portugal",
+   "label": "Portugal",
+   "country": "Portugal",
+   "iso": "PRT",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "pt",
+   "extract": "europe/portugal",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 65,
+    "inRegion": 65,
+    "outsideRegion": 0,
+    "published": 22
+   },
+   "labelFromShape": true
+  },
+  {
+   "id": "hawaii",
+   "label": "Hawaii",
+   "country": "United States",
+   "iso": "USA",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "us-hi",
+   "extract": "north-america/us/hawaii",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 19,
+    "inRegion": 19,
+    "outsideRegion": 0,
+    "published": 4
+   }
+  },
+  {
+   "id": "california",
+   "label": "California",
+   "country": "United States",
+   "iso": "USA",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "us-ca",
+   "extract": "north-america/us/california",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 27,
+    "inRegion": 27,
+    "outsideRegion": 0,
+    "published": 14
+   }
+  },
+  {
+   "id": "new-south-wales",
+   "label": "New South Wales",
+   "country": "Australia",
+   "iso": "AUS",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "au-nsw",
+   "extract": "australia-oceania/australia",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 35,
+    "inRegion": 24,
+    "outsideRegion": 11,
+    "published": 1
+   }
+  },
+  {
+   "id": "victoria",
+   "label": "Victoria",
+   "country": "Australia",
+   "iso": "AUS",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "au-vic",
+   "extract": "australia-oceania/australia",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 35,
+    "inRegion": 2,
+    "outsideRegion": 33,
+    "published": 0
+   }
+  },
+  {
+   "id": "basque-country",
+   "label": "Basque Country",
+   "country": "Spain",
+   "iso": "ESP",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "es-pv",
+   "extract": "europe/spain/spain",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 51,
+    "inRegion": 12,
+    "outsideRegion": 39,
+    "published": 0
+   }
+  },
+  {
+   "id": "galicia",
+   "label": "Galicia",
+   "country": "Spain",
+   "iso": "ESP",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "es-ga",
+   "extract": "europe/spain/spain",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 51,
+    "inRegion": 23,
+    "outsideRegion": 28,
+    "published": 14
+   }
+  },
+  {
+   "id": "landes",
+   "label": "Landes",
+   "country": "France",
+   "iso": "FRA",
+   "adm": 2,
+   "shapes": null,
+   "prefix": "fr-40",
+   "extract": "europe/france/aquitaine",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 92,
+    "inRegion": 83,
+    "outsideRegion": 9,
+    "published": 2
+   }
+  },
+  {
+   "id": "bali",
+   "label": "Bali",
+   "country": "Indonesia",
+   "iso": "IDN",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "id-ba",
+   "extract": "asia/indonesia",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 44,
+    "inRegion": 20,
+    "outsideRegion": 24,
+    "published": 3
+   }
+  },
+  {
+   "id": "java",
+   "label": "Java",
+   "country": "Indonesia",
+   "iso": "IDN",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "id-jv",
+   "extract": "asia/indonesia",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 44,
+    "inRegion": 3,
+    "outsideRegion": 41,
+    "published": 1
+   }
+  },
+  {
+   "id": "north-island",
+   "label": "North Island",
+   "country": "New Zealand",
+   "iso": "NZL",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "nz-ni",
+   "extract": "australia-oceania/new-zealand",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 7,
+    "inRegion": 5,
+    "outsideRegion": 2,
+    "published": 0
+   }
+  },
+  {
+   "id": "western-cape",
+   "label": "Western Cape",
+   "country": "South Africa",
+   "iso": "ZAF",
+   "adm": 1,
+   "shapes": null,
+   "prefix": "za-wc",
+   "extract": "africa/south-africa",
+   "status": "done",
+   "reason": null,
+   "counts": {
+    "osmNodes": 14,
+    "inRegion": 0,
+    "outsideRegion": 14,
+    "published": 0
+   }
+  }
+ ]
+}

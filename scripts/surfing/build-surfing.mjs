@@ -32,6 +32,7 @@ const OUT_FILE = path.join(ROOT, "data", "surfing", "breaks.json");
 const INDEX_FILE = path.join(ROOT, "data", "surfing", "index.json");
 const META_FILE = path.join(ROOT, "data", "surfing", "meta.json");
 const SOURCES_FILE = path.join(ROOT, "data", "surfing", "sources.json");
+const QUEUE_FILE = path.join(ROOT, "data", "surfing", "queue.json");
 
 export const TODAY = "2026-12-14";
 export const BREAK_TYPES = [
@@ -81,7 +82,6 @@ export function loadWorksheets() {
     for (const entry of sheet.breaks ?? []) {
       const keys = [
         `id:${entry.id}`,
-        `slug:${entry.slug}`,
         `osm:${entry.osm?.type}/${entry.osm?.id}`,
         `pair:${String(entry.name).toLowerCase()}|${String(entry.country).toLowerCase()}`,
       ];
@@ -213,12 +213,58 @@ function regionList(countries) {
 function main() {
   const { breaks: entries, sheets } = loadWorksheets();
   const sourceRegistry = readJson(SOURCES_FILE);
+  const ledger = readJson(QUEUE_FILE);
+
+  /* The ledger and the worksheets must agree: a done region has a worksheet,
+     and its published count is the count the worksheet holds. */
+  const sheetPublished = new Map(
+    sheets.map(({ sheet }) => [sheet.regionId ?? sheet.region, (sheet.breaks ?? []).length]),
+  );
+  for (const region of ledger.regions ?? []) {
+    if (region.status === "done" && !sheetPublished.has(region.id)) {
+      throw new Error(`queue: ${region.id} is done but has no worksheet`);
+    }
+    if (region.counts && sheetPublished.has(region.id) && region.counts.published !== sheetPublished.get(region.id)) {
+      throw new Error(
+        `queue: ${region.id} ledger says ${region.counts.published} published, worksheet has ${sheetPublished.get(region.id)}`,
+      );
+    }
+  }
+  const queueStatus = (ledger.regions ?? []).reduce((counts, region) => {
+    counts[region.status] = (counts[region.status] ?? 0) + 1;
+    return counts;
+  }, {});
   const built = [];
   for (const entry of entries) {
     const retrieved = entry.retrieved ?? TODAY;
     built.push(buildBreak(entry, retrieved));
   }
   built.sort((left, right) => left.name.localeCompare(right.name));
+
+  /* A break name can repeat in two regions. The slug stays unique and stable:
+     the first record keeps the plain slug, each later one gains its region. */
+  const seenSlugs = new Map();
+  const slugPart = (value) =>
+    String(value)
+      .normalize("NFKD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+  for (const entry of built) {
+    const base = entry.slug;
+    let slug = base;
+    if (seenSlugs.has(slug)) {
+      slug = `${base}-${slugPart(entry.region)}`;
+      let attempt = 2;
+      while (seenSlugs.has(slug)) {
+        slug = `${base}-${slugPart(entry.region)}-${attempt}`;
+        attempt += 1;
+      }
+      entry.slug = slug;
+    }
+    seenSlugs.set(slug, entry.id);
+  }
 
   const published = built.filter((entry) => entry.published === true);
   const licences = new Map();
@@ -311,6 +357,13 @@ function main() {
       .map(({ sheet }) => ({ region: sheet.region, snapshot: sheet.osmSnapshot ?? null }))
       .sort((left, right) => left.region.localeCompare(right.region)),
     testedRegions,
+    queue: {
+      total: (ledger.regions ?? []).length,
+      pending: queueStatus.pending ?? 0,
+      done: queueStatus.done ?? 0,
+      skipped: queueStatus.skipped ?? 0,
+      error: queueStatus.error ?? 0,
+    },
     sources: out.sources,
     refusedSources: sourceRegistry.refusedSources,
   };
