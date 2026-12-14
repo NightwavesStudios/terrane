@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import { enforceSingleHeadTags } from "../lib/headTags";
 import {
   DEFAULT_SOCIAL_IMAGE,
   SITE_NAME,
@@ -12,8 +14,16 @@ import {
  * React 19 moves `<title>`, `<meta>` and `<link>` into the document head from
  * anywhere in the tree, and removes them again on navigation. A page that
  * forgets this component has no title, which the page-meta test catches.
+ *
+ * The static fallback in `index.html` sits in the head before these tags, so
+ * the effect removes it: a head with two titles or two descriptions is a
+ * mistake a crawler reads as one page with two names.
  */
 export default function PageMetaTags({ meta }: { meta: PageMeta }) {
+  useEffect(() => {
+    enforceSingleHeadTags();
+  }, [meta.path, meta.title]);
+
   const canonical = absoluteUrl(meta.path);
   const image = absoluteUrl(meta.image ?? DEFAULT_SOCIAL_IMAGE);
   return (

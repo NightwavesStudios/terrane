@@ -14,13 +14,16 @@
 
     <!-- The fallback for a crawler that does not run JavaScript. Each page
          replaces these with its own title and description, and adds its
-         canonical link, social tags and structured data. -->
-    <title>Terrane — climbing places on one globe</title>
+         canonical link, social tags and structured data. `data-fallback` marks
+         them for removal, so the head never holds two titles or two
+         descriptions once the page has rendered. -->
+    <title data-fallback>Terrane — climbing places on one globe</title>
     <meta
+      data-fallback
       name="description"
       content="A sourced catalogue of climbing places: crags, via ferrata routes and alpine objectives, each with its own source page."
     />
-    <meta name="robots" content="index, follow" />
+    <meta data-fallback name="robots" content="index, follow" />
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.ico" sizes="180x180" />
