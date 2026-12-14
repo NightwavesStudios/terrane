@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
+import PageMetaTags from "../components/PageMetaTags";
 import {
   TRAIL_STATUS_LABELS,
   difficultyLabel,
@@ -11,6 +12,7 @@ import {
   trailLine,
   type BikeTrail,
 } from "../lib/biking";
+import { trailPageMeta } from "../lib/siteMeta";
 
 /**
  * One trail page.
@@ -83,6 +85,17 @@ function TrailRecord({ trail }: { trail: BikeTrail }) {
 
   return (
     <div className="content-page content-page--detail">
+      <PageMetaTags
+        meta={trailPageMeta({
+          slug: trail.slug,
+          name: trail.name,
+          region: trail.region,
+          country: trail.country,
+          summary: trail.summary,
+          lat: trail.start.lat,
+          lon: trail.start.lon,
+        })}
+      />
       <nav className="spot-breadcrumbs" aria-label="Breadcrumb">
         <Link to="/cycling">Cycling &amp; Riding</Link>
         <span className="spot-breadcrumbs__part">
@@ -172,6 +185,14 @@ export default function TrailDetailPage() {
 
   return (
     <div className="content-page">
+      <PageMetaTags
+        meta={{
+          title: `No trail “${slug}” — Terrane`,
+          description: `“${slug}” is not one of the published trails.`,
+          path: `/cycling/${slug}`,
+          private: true,
+        }}
+      />
       <PageHeader
         eyebrow="Cycling & Riding / Not found"
         title={

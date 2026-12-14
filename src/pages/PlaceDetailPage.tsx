@@ -5,6 +5,7 @@ import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
 import NearYou from "../components/NearYou";
 import PageHeader from "../components/PageHeader";
+import PageMetaTags from "../components/PageMetaTags";
 import SaveButton from "../components/SaveButton";
 import SourcePhotoFigure from "../components/SourcePhotoFigure";
 import SpotBreadcrumbs from "../components/SpotBreadcrumbs";
@@ -22,6 +23,7 @@ import {
   CLIMBING_TYPE_UNKNOWN_LABEL,
   hasUnknownClimbingType,
   SPOT_COORDINATE_LABELS,
+  SPOT_DISCIPLINE_LABELS,
   spotDisciplineDetail,
   spotDisciplineSummary,
   spotRoleLabel,
@@ -41,6 +43,7 @@ import {
 } from "../lib/externalLinks";
 import { freshnessFor, freshnessLabel } from "../lib/freshness";
 import { loadClimbingSpotPhoto } from "../lib/placePhoto";
+import { climbingPlaceMeta } from "../lib/siteMeta";
 import type { SourcePhoto } from "../types/photos";
 import type { Place, PlaceCoverage } from "../types/catalogue";
 
@@ -71,8 +74,20 @@ function PlaceRecord({ place }: { place: Place }) {
       ? `${place.lat.toFixed(4)}, ${place.lon.toFixed(4)}`
       : "Unknown";
 
+  const placeMeta = climbingPlaceMeta({
+    slug: place.slug,
+    name: place.name,
+    kind: place.kind,
+    country: place.country ?? "",
+    region: place.region ?? "",
+    lat: place.lat ?? null,
+    lon: place.lon ?? null,
+    styles: place.disciplines.map(disciplineLabel),
+  });
+
   return (
     <div className="content-page content-page--detail">
+      <PageMetaTags meta={placeMeta} />
       <Link to="/places" className="back-link">
         <Icon name="arrow" size={15} /> Back to places
       </Link>
@@ -307,6 +322,24 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
     });
   }, [spot]);
 
+  /* The title names the place, its type and where it sits in the published
+     hierarchy, then its point. Two source rows can share a name and a region,
+     so the point is what keeps two titles apart. */
+  const spotMeta = climbingPlaceMeta({
+    slug: spot.slug,
+    name: spot.name,
+    kind: spot.kind,
+    country: spot.country,
+    region: spot.region,
+    lat: spot.lat,
+    lon: spot.lon,
+    trail: (family?.trail ?? []).map((parent) => parent.name),
+    styles: spot.disciplines.map(
+      (discipline) => SPOT_DISCIPLINE_LABELS[discipline.id],
+    ),
+    image: photo?.src ?? null,
+  });
+
   const orderedChildren = family
     ? [...family.children].sort((left, right) =>
         left.name.localeCompare(right.name),
@@ -319,6 +352,7 @@ function SpotRecord({ spot }: { spot: ClimbingSpot }) {
   })).filter((group) => group.children.length > 0);
   return (
     <div className="content-page content-page--detail">
+      <PageMetaTags meta={spotMeta} />
       <SpotBreadcrumbs spot={spot} trail={family?.trail ?? []} />
 
       <PageHeader
@@ -695,6 +729,14 @@ export default function PlaceDetailPage() {
   if (lookup === "loading") {
     return (
       <div className="content-page" aria-busy="true">
+        <PageMetaTags
+          meta={{
+            title: `Reading “${slug}” — Terrane`,
+            description: `Looking up the climbing place “${slug}”.`,
+            path: `/places/${slug}`,
+            private: true,
+          }}
+        />
         <PageHeader
           eyebrow="Climbing places / Loading"
           title={
@@ -710,6 +752,14 @@ export default function PlaceDetailPage() {
 
   return (
     <div className="content-page">
+      <PageMetaTags
+        meta={{
+          title: `No place “${slug}” — Terrane`,
+          description: `No climbing place has the address “${slug}”.`,
+          path: `/places/${slug}`,
+          private: true,
+        }}
+      />
       <PageHeader
         eyebrow="Climbing places / Not found"
         title={

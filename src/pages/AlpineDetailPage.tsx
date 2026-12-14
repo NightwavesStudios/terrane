@@ -2,6 +2,8 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import LocationMap from "../components/LocationMap";
 import PageHeader from "../components/PageHeader";
+import PageMetaTags from "../components/PageMetaTags";
+import { alpinePageMeta } from "../lib/siteMeta";
 import {
   loadAlpineObjective,
   loadAlpineRoutes,
@@ -71,6 +73,17 @@ function AlpineRecord({
 
   return (
     <div className="content-page content-page--detail">
+      <PageMetaTags
+        meta={alpinePageMeta({
+          slug: objective.slug,
+          name: objective.name,
+          country: objective.country,
+          region: objective.region,
+          lat: objective.lat,
+          lon: objective.lon,
+          elevation: objective.elevation,
+        })}
+      />
       <nav className="spot-breadcrumbs" aria-label="Breadcrumb">
         <Link to="/climbing">Climbing</Link>
         <span className="spot-breadcrumbs__part">
@@ -252,6 +265,14 @@ export default function AlpineDetailPage() {
   if (lookup === "loading") {
     return (
       <div className="content-page" aria-busy="true">
+        <PageMetaTags
+          meta={{
+            title: `Reading “${slug}” — Terrane`,
+            description: `Looking up the alpine objective “${slug}”.`,
+            path: `/alpine/${slug}`,
+            private: true,
+          }}
+        />
         <PageHeader
           eyebrow="Climbing / Alpine objective / Loading"
           title={
@@ -267,6 +288,14 @@ export default function AlpineDetailPage() {
 
   return (
     <div className="content-page">
+      <PageMetaTags
+        meta={{
+          title: `No alpine objective “${slug}” — Terrane`,
+          description: `“${slug}” is not one of the published alpine objectives.`,
+          path: `/alpine/${slug}`,
+          private: true,
+        }}
+      />
       <PageHeader
         eyebrow="Climbing / Alpine objective / Not found"
         title={

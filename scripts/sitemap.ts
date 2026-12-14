@@ -7,11 +7,17 @@
  * leaves. It runs in the Vite build and in the dev server, so the file cannot
  * go stale between a data refresh and a page.
  *
- * Scope: one URL per page a visitor can open without an account, for the two
- * sections the site publishes: climbing (crags, via ferrata, alpine) and
- * caving (show caves, guided caves). Climbing sections that live under a crag
- * keep their pages but are not listed: the catalogue counts a crag once, and
- * the sitemap lists the same map points.
+ * Shape: one index and four child files, because the site publishes more than
+ * 50,000 pages and a single sitemap may hold at most 50,000 URLs.
+ *
+ *   sitemap-places.xml    a climbing place with its own map point, and a
+ *                         mountain-biking trail
+ *   sitemap-sections.xml  a crag's own areas and sections, which keep a page
+ *   sitemap-guides.xml    via ferrata routes and alpine objectives
+ *   sitemap-pages.xml     cave pages, curated place pages and index pages
+ *
+ * Only public pages are listed. Account, moderation, saved-list and error pages
+ * are absent, and robots.txt disallows them.
  */
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
@@ -19,28 +25,30 @@ import {
   alpineObjectiveFromItem,
   ferrataRouteFromItem,
 } from "../src/lib/catalogueRows";
+import { PLACES } from "../src/data/places";
 import { climbingSpotSlug } from "../src/lib/climbingSpots";
+import { FIXED_PUBLIC_PATHS, SITE_ORIGIN } from "../src/lib/siteMeta";
 
 const ROOT = process.cwd();
-const DEFAULT_ORIGIN = "https://terrane-r2d2.vercel.app";
 
 /** The public origin used in absolute URLs. Override per deployment. */
 export function siteOrigin(): string {
-  return (process.env.SITE_ORIGIN || DEFAULT_ORIGIN).replace(/\/+$/, "");
+  return (process.env.SITE_ORIGIN || SITE_ORIGIN).replace(/\/+$/, "");
 }
 
-/** Fixed public routes. Private and account routes are intentionally absent. */
-export const FIXED_PATHS = [
-  "/",
-  "/explore",
-  "/places",
-  "/climbing",
-  "/caving",
-  "/cycling",
-  "/about/data",
-] as const;
+/** The build date. A sitemap `lastmod` is the day the file was written. */
+export function buildDate(now = new Date()): string {
+  return now.toISOString().slice(0, 10);
+}
 
-type RawSpot = [name: string, key: string, ...rest: unknown[]];
+/** One child sitemap. */
+export interface SitemapFile {
+  fileName: string;
+  xml: string;
+  count: number;
+}
+
+export type RawSpot = [name: string, key: string, ...rest: unknown[]];
 
 function numericFiles(names: string[]): string[] {
   return names
@@ -48,21 +56,30 @@ function numericFiles(names: string[]): string[] {
     .sort((left, right) => Number.parseInt(left, 10) - Number.parseInt(right, 10));
 }
 
-/** Climbing place URLs: every published row that owns a map point. */
-async function climbingPaths(): Promise<string[]> {
+type ClimbingPaths = { places: string[]; sections: string[] };
+
+/**
+ * Climbing URLs: one per published row, in two groups. A row with a map point
+ * is a place; a row without one is a section under a crag and keeps its page.
+ * A blocked row (audit code 0) is not published and is not listed.
+ */
+async function climbingPaths(): Promise<ClimbingPaths> {
   const directory = path.join(ROOT, "data", "climbing-spots");
-  const paths: string[] = [];
+  const places: string[] = [];
+  const sections: string[] = [];
   for (const name of numericFiles(await readdir(directory))) {
     const raw = await readFile(path.join(directory, name), "utf8");
     const rows = JSON.parse(raw) as RawSpot[];
     for (const row of rows) {
       const auditCode = row[10] as number;
+      if (auditCode === 0) continue;
       const mapPoint = (row[17] ?? 1) as number | null;
-      if (auditCode === 0 || mapPoint === 0) continue;
-      paths.push(`/places/${climbingSpotSlug(row[0], row[1])}`);
+      const urlPath = `/places/${climbingSpotSlug(row[0], row[1])}`;
+      if (mapPoint === 0) sections.push(urlPath);
+      else places.push(urlPath);
     }
   }
-  return paths;
+  return { places, sections };
 }
 
 async function ferrataPaths(): Promise<string[]> {
@@ -99,25 +116,6 @@ async function alpinePaths(): Promise<string[]> {
   return paths;
 }
 
-export interface SitemapCounts {
-  fixed: number;
-  climbing: number;
-  ferrata: number;
-  alpine: number;
-  caving: number;
-  biking: number;
-  total: number;
-}
-
-function escapeXml(value: string): string {
-  return value
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&apos;");
-}
-
 /** Cave URLs: every published cave record, one page per cave. */
 async function cavingPaths(): Promise<string[]> {
   const file = path.join(ROOT, "data", "caving", "caves.json");
@@ -141,44 +139,101 @@ async function bikingPaths(): Promise<string[]> {
   return (catalog.trails ?? []).map((trail) => `/cycling/${trail.slug}`);
 }
 
-/** Every public URL, grouped so a caller can report the shape of the file. */
+export interface SitemapCounts {
+  places: number;
+  sections: number;
+  guides: number;
+  pages: number;
+  total: number;
+}
+
+function escapeXml(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
+
+/** One sitemap may hold at most 50,000 URLs. */
+const URL_LIMIT = 50_000;
+
+function urlsetXml(origin: string, lastmod: string, paths: readonly string[]): string {
+  const urls = paths
+    .map(
+      (urlPath) =>
+        `  <url><loc>${escapeXml(`${origin}${urlPath}`)}</loc><lastmod>${lastmod}</lastmod></url>`,
+    )
+    .join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+}
+
+/**
+ * Every public URL, split into child sitemaps behind one index. The counts are
+ * the number of URLs in each file, so a caller can report the shape.
+ */
 export async function buildSitemap(): Promise<{
-  xml: string;
+  index: SitemapFile;
+  children: SitemapFile[];
   counts: SitemapCounts;
 }> {
   const origin = siteOrigin();
-  const groups = {
-    fixed: [...FIXED_PATHS] as string[],
-    climbing: await climbingPaths(),
-    ferrata: await ferrataPaths(),
-    alpine: await alpinePaths(),
-    caving: await cavingPaths(),
-    biking: await bikingPaths(),
+  const lastmod = buildDate();
+  const climbing = await climbingPaths();
+  const groups: Record<"places" | "sections" | "guides" | "pages", string[]> = {
+    places: [...climbing.places, ...(await bikingPaths())],
+    sections: climbing.sections,
+    guides: [...(await ferrataPaths()), ...(await alpinePaths())],
+    pages: [
+      ...FIXED_PUBLIC_PATHS,
+      /* The hand-maintained place pages are public pages too. */
+      ...PLACES.map((place) => `/places/${place.slug}`),
+      ...(await cavingPaths()),
+    ],
   };
 
-  const paths = [
-    ...new Set(Object.values(groups).flat()),
-  ];
+  const children: SitemapFile[] = (
+    [
+      ["sitemap-places.xml", groups.places],
+      ["sitemap-sections.xml", groups.sections],
+      ["sitemap-guides.xml", groups.guides],
+      ["sitemap-pages.xml", groups.pages],
+    ] as const
+  ).map(([fileName, paths]) => {
+    const unique = [...new Set(paths)];
+    if (unique.length > URL_LIMIT) {
+      throw new Error(
+        `${fileName} holds ${unique.length} URLs; one sitemap may hold ${URL_LIMIT}. Split it further.`,
+      );
+    }
+    return { fileName, xml: urlsetXml(origin, lastmod, unique), count: unique.length };
+  });
 
   const counts: SitemapCounts = {
-    fixed: groups.fixed.length,
-    climbing: groups.climbing.length,
-    ferrata: groups.ferrata.length,
-    alpine: groups.alpine.length,
-    caving: groups.caving.length,
-    biking: groups.biking.length,
-    total: paths.length,
+    places: children[0].count,
+    sections: children[1].count,
+    guides: children[2].count,
+    pages: children[3].count,
+    total: children.reduce((total, child) => total + child.count, 0),
   };
 
-  const urls = paths
-    .map((urlPath) => `  <url><loc>${escapeXml(`${origin}${urlPath}`)}</loc></url>`)
+  const entries = children
+    .map(
+      (child) =>
+        `  <sitemap><loc>${escapeXml(`${origin}/${child.fileName}`)}</loc><lastmod>${lastmod}</lastmod></sitemap>`,
+    )
     .join("\n");
+  const index: SitemapFile = {
+    fileName: "sitemap.xml",
+    xml: `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries}\n</sitemapindex>\n`,
+    count: children.length,
+  };
 
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
-  return { xml, counts };
+  return { index, children, counts };
 }
 
-/** robots.txt points every crawler at the generated sitemap. */
+/** robots.txt points every crawler at the sitemap index. */
 export function buildRobots(): string {
   return [
     "User-agent: *",
@@ -187,6 +242,8 @@ export function buildRobots(): string {
     "Disallow: /moderation",
     "Disallow: /settings",
     "Disallow: /saved",
+    "Disallow: /collections",
+    "Disallow: /signin",
     "",
     `Sitemap: ${siteOrigin()}/sitemap.xml`,
     "",
@@ -196,11 +253,9 @@ export function buildRobots(): string {
 export function sitemapSummary(counts: SitemapCounts): string {
   return [
     `${counts.total} URLs`,
-    `${counts.fixed} fixed routes`,
-    `${counts.climbing} climbing places`,
-    `${counts.ferrata} ferrata routes`,
-    `${counts.alpine} alpine objectives`,
-    `${counts.caving} caves`,
-    `${counts.biking} mountain biking trails`,
+    `${counts.places} climbing places and biking trails`,
+    `${counts.sections} areas and sections`,
+    `${counts.guides} ferrata routes and alpine objectives`,
+    `${counts.pages} caves, curated places and index pages`,
   ].join(" · ");
 }

@@ -7,7 +7,11 @@ import react from "@vitejs/plugin-react";
 import { defineConfig, type Plugin } from "vite";
 import { createApp } from "./src/server/app";
 import { MemoryRepository } from "./src/server/memory-repository";
-import { buildRobots, buildSitemap } from "./scripts/sitemap";
+import {
+  buildRobots,
+  buildSitemap,
+  sitemapSummary,
+} from "./scripts/sitemap";
 
 const appOrigin = process.env.APP_ORIGIN ?? "http://localhost:3001";
 const api = createApp({
@@ -104,13 +108,21 @@ function gzippedCatalogues(): Plugin {
   };
 }
 
-let siteFiles: Promise<{ sitemap: string; robots: string }> | null = null;
+interface SiteFiles {
+  sitemaps: { fileName: string; xml: string }[];
+  robots: string;
+}
 
-function sitemapFiles(): Promise<{ sitemap: string; robots: string }> {
+let siteFiles: Promise<SiteFiles> | null = null;
+
+function sitemapFiles(): Promise<SiteFiles> {
   if (!siteFiles) {
-    siteFiles = buildSitemap().then(({ xml, counts }) => {
-      console.log(`sitemap.xml: ${counts.total} URLs`);
-      return { sitemap: xml, robots: buildRobots() };
+    siteFiles = buildSitemap().then(({ index, children, counts }) => {
+      console.log(`sitemap.xml: ${sitemapSummary(counts)}`);
+      return {
+        sitemaps: [index, ...children].map(({ fileName, xml }) => ({ fileName, xml })),
+        robots: buildRobots(),
+      };
     });
     siteFiles.catch(() => {
       siteFiles = null;
@@ -119,10 +131,20 @@ function sitemapFiles(): Promise<{ sitemap: string; robots: string }> {
   return siteFiles;
 }
 
+/** The sitemap index, its child sitemaps and robots.txt, by URL path. */
+const SITE_FILE_PATHS = new Set([
+  "/robots.txt",
+  "/sitemap.xml",
+  "/sitemap-places.xml",
+  "/sitemap-sections.xml",
+  "/sitemap-guides.xml",
+  "/sitemap-pages.xml",
+]);
+
 /**
- * robots.txt and sitemap.xml are generated from the shipped data, in the build
- * and in the dev server. A rewrite cannot answer them with the app HTML, and a
- * refreshed catalogue cannot leave them behind.
+ * robots.txt and the sitemap files are generated from the shipped data, in the
+ * build and in the dev server. A rewrite cannot answer them with the app HTML,
+ * and a refreshed catalogue cannot leave them behind.
  */
 function siteFilesPlugin(): Plugin {
   return {
@@ -130,12 +152,20 @@ function siteFilesPlugin(): Plugin {
     configureServer(server) {
       server.middlewares.use((request, response, next) => {
         const url = (request.url ?? "").split("?")[0];
-        if (url !== "/sitemap.xml" && url !== "/robots.txt") {
+        if (!SITE_FILE_PATHS.has(url)) {
           next();
           return;
         }
         sitemapFiles()
           .then((files) => {
+            const sitemap = files.sitemaps.find(
+              (file) => `/${file.fileName}` === url,
+            );
+            if (url !== "/robots.txt" && !sitemap) {
+              response.statusCode = 404;
+              response.end("Not found");
+              return;
+            }
             response.statusCode = 200;
             response.setHeader(
               "content-type",
@@ -144,14 +174,22 @@ function siteFilesPlugin(): Plugin {
                 : "application/xml; charset=utf-8",
             );
             response.setHeader("cache-control", "no-cache");
-            response.end(url === "/robots.txt" ? files.robots : files.sitemap);
+            response.end(
+              url === "/robots.txt" ? files.robots : sitemap?.xml ?? "",
+            );
           })
           .catch(next);
       });
     },
     async generateBundle() {
       const files = await sitemapFiles();
-      this.emitFile({ type: "asset", fileName: "sitemap.xml", source: files.sitemap });
+      for (const sitemap of files.sitemaps) {
+        this.emitFile({
+          type: "asset",
+          fileName: sitemap.fileName,
+          source: sitemap.xml,
+        });
+      }
       this.emitFile({ type: "asset", fileName: "robots.txt", source: files.robots });
     },
   };

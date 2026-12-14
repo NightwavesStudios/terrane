@@ -1,7 +1,9 @@
 import PageHeader from "../components/PageHeader";
+import PageMetaTags from "../components/PageMetaTags";
 import PlaceGroupNav from "../components/PlaceGroupNav";
 import CavingBrowse from "../components/CavingBrowse";
-import { CAVE_COUNT } from "../lib/caving";
+import { CAVE_COUNT, loadCaves } from "../lib/caving";
+import { fixedPageMeta } from "../lib/siteMeta";
 
 /**
  * The Caving group of the places browsing: Show Caves and Guided Caves, over
@@ -11,6 +13,14 @@ import { CAVE_COUNT } from "../lib/caving";
 export default function CavingPage() {
   return (
     <div className="content-page">
+      <PageMetaTags
+        meta={fixedPageMeta("/caving", {
+          items: loadCaves().map((cave) => ({
+            name: cave.name,
+            path: `/caving/${cave.slug}`,
+          })),
+        })}
+      />
       <PageHeader
         eyebrow="Places"
         title={

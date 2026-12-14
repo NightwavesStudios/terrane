@@ -2,6 +2,8 @@ import { Link, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import LocationMap from "../components/LocationMap";
 import PageHeader from "../components/PageHeader";
+import PageMetaTags from "../components/PageMetaTags";
+import { cavePageMeta } from "../lib/siteMeta";
 import {
   CAVE_ACTIVITY_LABELS,
   CAVING_ACTIVITIES,
@@ -94,6 +96,18 @@ function CaveRecord({ cave }: { cave: Cave }) {
 
   return (
     <div className="content-page content-page--detail">
+      <PageMetaTags
+        meta={cavePageMeta({
+          slug: cave.slug,
+          name: cave.name,
+          country: cave.country,
+          region: cave.region,
+          caveType: cave.caveType,
+          description: cave.description,
+          lat: cave.coordinates?.lat ?? null,
+          lon: cave.coordinates?.lon ?? null,
+        })}
+      />
       <nav className="spot-breadcrumbs" aria-label="Breadcrumb">
         <Link to="/places?group=caving">Caving</Link>
         <span className="spot-breadcrumbs__part">
@@ -206,6 +220,14 @@ export default function CaveDetailPage() {
 
   return (
     <div className="content-page">
+      <PageMetaTags
+        meta={{
+          title: `No cave “${slug}” — Terrane`,
+          description: `“${slug}” is not one of the published caves.`,
+          path: `/caving/${slug}`,
+          private: true,
+        }}
+      />
       <PageHeader
         eyebrow="Caving / Not found"
         title={

@@ -2,6 +2,8 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import LocationMap from "../components/LocationMap";
 import PageHeader from "../components/PageHeader";
+import PageMetaTags from "../components/PageMetaTags";
+import { ferrataPageMeta } from "../lib/siteMeta";
 import {
   FERRATA_SOURCES,
   loadFerrataRoute,
@@ -67,6 +69,18 @@ function FerrataRecord({ route }: { route: FerrataRoute }) {
 
   return (
     <div className="content-page content-page--detail">
+      <PageMetaTags
+        meta={ferrataPageMeta({
+          slug: route.slug,
+          name: route.name,
+          country: route.country,
+          region: route.region,
+          lat: route.lat,
+          lon: route.lon,
+          grade: route.grade,
+          lengthM: route.lengthM,
+        })}
+      />
       <nav className="spot-breadcrumbs" aria-label="Breadcrumb">
         <Link to="/climbing">Climbing</Link>
         <span className="spot-breadcrumbs__part">
@@ -219,6 +233,14 @@ export default function FerrataDetailPage() {
   if (lookup === "loading") {
     return (
       <div className="content-page" aria-busy="true">
+        <PageMetaTags
+          meta={{
+            title: `Reading “${slug}” — Terrane`,
+            description: `Looking up the via ferrata route “${slug}”.`,
+            path: `/ferrata/${slug}`,
+            private: true,
+          }}
+        />
         <PageHeader
           eyebrow="Climbing / Via ferrata / Loading"
           title={
@@ -234,6 +256,14 @@ export default function FerrataDetailPage() {
 
   return (
     <div className="content-page">
+      <PageMetaTags
+        meta={{
+          title: `No via ferrata “${slug}” — Terrane`,
+          description: `“${slug}” is not one of the published via ferrata routes.`,
+          path: `/ferrata/${slug}`,
+          private: true,
+        }}
+      />
       <PageHeader
         eyebrow="Climbing / Via ferrata / Not found"
         title={

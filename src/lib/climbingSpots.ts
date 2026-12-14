@@ -302,7 +302,7 @@ export interface ClimbingSpot {
 }
 
 type SpotKindCode = "a" | "c" | "b";
-type RawSpot = [
+export type RawSpot = [
   name: string,
   key: string,
   country: string,
@@ -416,7 +416,7 @@ export function hasSectorLabel(name: string): boolean {
   return /^[A-Z]\.\s/.test(name);
 }
 
-function toSpot(row: RawSpot): ClimbingSpot {
+export function climbingSpotFromRow(row: RawSpot): ClimbingSpot {
   const [
     name,
     key,
@@ -563,7 +563,7 @@ export function loadClimbingSpots(): Promise<ClimbingSpot[]> {
     .then((buckets) =>
       buckets
         .flat()
-        .map(toSpot)
+        .map(climbingSpotFromRow)
         .sort((a, b) => collator.compare(a.name, b.name)),
     )
     .catch((error: unknown) => {
@@ -584,7 +584,7 @@ export async function loadClimbingSpot(
   const rows = await loadBucket(bucketForKey(key));
   const row = rows.find((candidate) => candidate[1] === key);
   if (!row) return undefined;
-  return toSpot(row);
+  return climbingSpotFromRow(row);
 }
 
 /** Load a spot by its stable key, for a parent link or a hierarchy walk. */
@@ -594,7 +594,7 @@ export async function loadClimbingSpotByKey(
   const rows = await loadBucket(bucketForKey(key));
   const row = rows.find((candidate) => candidate[1] === key);
   if (!row) return undefined;
-  return toSpot(row);
+  return climbingSpotFromRow(row);
 }
 
 /**
@@ -806,6 +806,6 @@ export async function loadClimbingSpotChildren(
   return buckets
     .flat()
     .filter((row) => row[7] === spot.key)
-    .map(toSpot)
+    .map(climbingSpotFromRow)
     .sort((a, b) => collator.compare(a.name, b.name));
 }

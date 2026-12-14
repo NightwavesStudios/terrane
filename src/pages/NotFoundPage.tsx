@@ -1,10 +1,13 @@
 import { Link } from "react-router-dom";
 import EmptyState from "../components/EmptyState";
 import Icon from "../components/Icon";
+import PageMetaTags from "../components/PageMetaTags";
+import { fixedPageMeta } from "../lib/siteMeta";
 
 export default function NotFoundPage() {
   return (
     <div className="content-page">
+      <PageMetaTags meta={fixedPageMeta("/not-found")} />
       <EmptyState
         icon="compass"
         eyebrow="404 / Off the map"

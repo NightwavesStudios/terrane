@@ -1,11 +1,13 @@
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
+import PageMetaTags from "../components/PageMetaTags";
 import { PLACES } from "../data/places";
 import { CLIMBING_SPOTS_META } from "../data/climbingSpotsMeta";
 import DoabilityBanner from "../components/DoabilityBanner";
 import { DISCIPLINE_FAMILIES, disciplineLabel } from "../lib/disciplines";
 import { freshnessFor, freshnessLabel, type Freshness } from "../lib/freshness";
 import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
+import { fixedPageMeta } from "../lib/siteMeta";
 
 export default function DataPage() {
   const placeSources = PLACES.flatMap((place) => place.sources);
@@ -18,6 +20,7 @@ export default function DataPage() {
   );
   return (
     <div className="content-page">
+      <PageMetaTags meta={fixedPageMeta("/about/data")} />
       <PageHeader
         eyebrow="About / Data"
         title={

@@ -1,6 +1,12 @@
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
-import { Link, Navigate, useSearchParams } from "react-router-dom";
+import {
+  Link,
+  Navigate,
+  useLocation,
+  useSearchParams,
+} from "react-router-dom";
 import ContributionForm from "../components/ContributionForm";
+import PageMetaTags from "../components/PageMetaTags";
 import EmptyState from "../components/EmptyState";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
@@ -33,6 +39,7 @@ import {
 } from "../lib/spotMarker";
 import { formatAccuracy, formatDistance } from "../lib/format";
 import { distanceKm } from "../lib/geo";
+import { fixedPageMeta } from "../lib/siteMeta";
 import { useUserLocation } from "../state/LocationContext";
 import { useRecord } from "../state/RecordContext";
 
@@ -77,6 +84,7 @@ export default function PlacesPage() {
   const [visible, setVisible] = useState(PAGE_SIZE);
   const deferredQuery = useDeferredValue(query);
   const { units } = useRecord();
+  const { pathname } = useLocation();
   const {
     location,
     status,
@@ -271,6 +279,16 @@ export default function PlacesPage() {
 
   return (
     <div className="content-page">
+      {/* `/places` and `/climbing` open the same list, so each address keeps
+          its own title: a crawler never sees the same title twice. */}
+      <PageMetaTags
+        meta={fixedPageMeta(pathname === "/climbing" ? "/climbing" : "/places", {
+          items: filtered.slice(0, 20).map((spot) => ({
+            name: spot.name,
+            path: `/places/${spot.slug}`,
+          })),
+        })}
+      />
       <PageHeader
         eyebrow="Places"
         title={

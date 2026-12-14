@@ -8,9 +8,16 @@ import {
   useState,
   type CSSProperties,
 } from "react";
-import { Link, useNavigate, useSearchParams } from "react-router-dom";
+import {
+  Link,
+  useLocation,
+  useNavigate,
+  useSearchParams,
+} from "react-router-dom";
 import Discover from "../components/Discover";
 import Icon from "../components/Icon";
+import PageMetaTags from "../components/PageMetaTags";
+import { fixedPageMeta } from "../lib/siteMeta";
 import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
 import {
   areaCounts,
@@ -257,6 +264,7 @@ export default function ExplorePage() {
   );
   const { units } = useRecord();
   const { location, status, error, locate } = useUserLocation();
+  const { pathname } = useLocation();
 
   /* The chosen width and the open state survive a reload on every screen. */
   useEffect(() => {
@@ -532,6 +540,9 @@ export default function ExplorePage() {
       className="home"
       aria-label="Terrane globe and climbing places"
     >
+      <PageMetaTags
+        meta={fixedPageMeta(pathname === "/explore" ? "/explore" : "/")}
+      />
       <Suspense fallback={<div className="globe" aria-hidden="true" />}>
         <Globe
           spots={mapSpots}

@@ -1,7 +1,9 @@
 import PageHeader from "../components/PageHeader";
+import PageMetaTags from "../components/PageMetaTags";
 import PlaceGroupNav from "../components/PlaceGroupNav";
 import BikingBrowse from "../components/BikingBrowse";
-import { TRAIL_COUNT } from "../lib/biking";
+import { TRAILS, TRAIL_COUNT } from "../lib/biking";
+import { fixedPageMeta } from "../lib/siteMeta";
 
 /**
  * The Cycling & Riding group of the places browsing. Mountain Biking is the
@@ -11,6 +13,14 @@ import { TRAIL_COUNT } from "../lib/biking";
 export default function BikingPage() {
   return (
     <div className="content-page">
+      <PageMetaTags
+        meta={fixedPageMeta("/cycling", {
+          items: TRAILS.map((trail) => ({
+            name: trail.name,
+            path: `/cycling/${trail.slug}`,
+          })),
+        })}
+      />
       <PageHeader
         eyebrow="Places"
         title={
