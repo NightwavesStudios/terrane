@@ -144,6 +144,72 @@ describe("validateBiking", () => {
     );
   });
 
+  it("fails a map-data-only trail that claims a status", () => {
+    const { catalog, meta, geometry } = load();
+    const broken = structuredClone(catalog);
+    const mapOnly = broken.trails.find((trail) => trail.accessKind === "map-only");
+    expect(mapOnly).toBeTruthy();
+    mapOnly.status = "open";
+    expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
+      "a map-data-only trail claims no status and cites OpenStreetMap",
+    );
+  });
+
+  it("fails official access without a land-manager page", () => {
+    const { catalog, meta, geometry } = load();
+    const broken = structuredClone(catalog);
+    const official = broken.trails.find((trail) => trail.accessKind === "official");
+    expect(official).toBeTruthy();
+    official.accessSource = {
+      name: "OpenStreetMap",
+      url: broken.sources.osm.url,
+      tier: 2,
+      licence: "ODbL-1.0",
+      retrieved: "2026-12-14",
+    };
+    expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
+      "a trail with official access cites a land-manager page",
+    );
+  });
+
+  it("fails map-data-only trails ranked above a verified trail", () => {
+    const { catalog, meta, geometry } = load();
+    const broken = structuredClone(catalog);
+    const last = broken.trails.pop();
+    broken.trails.unshift(last);
+    expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
+      "a trail with official access ranks above map-data-only trails",
+    );
+  });
+
+  it("fails the same name published twice at the same point", () => {
+    const { catalog, meta, geometry } = load();
+    const broken = structuredClone(catalog);
+    const copy = structuredClone(broken.trails[0]);
+    copy.id = `${copy.id}-copy`;
+    copy.slug = `${copy.slug}-copy`;
+    broken.trails.push(copy);
+    expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
+      "no trail publishes twice at the same point",
+    );
+  });
+
+  it("fails a crawl ledger whose counts do not match its entries", () => {
+    const { catalog, meta, geometry } = load();
+    const ledger = {
+      counts: { done: 3, failed: 0, queued: 0, trails: 9, official: 0, mapOnly: 0, withheld: 0 },
+      queued: [],
+      failed: [],
+      done: [
+        { id: "a", trails: 1, official: 0, mapOnly: 1, withheld: 0 },
+        { id: "b", trails: 1, official: 0, mapOnly: 1, withheld: 0 },
+      ],
+    };
+    expect(failedNames(validateBiking(catalog, meta, geometry, ledger))).toContain(
+      "the crawl ledger counts match its entries",
+    );
+  });
+
   it("fails counts that do not describe the records", () => {
     const { catalog, meta, geometry } = load();
     const broken = structuredClone(meta);

@@ -2,7 +2,7 @@ import PageHeader from "../components/PageHeader";
 import PageMetaTags from "../components/PageMetaTags";
 import PlaceGroupNav from "../components/PlaceGroupNav";
 import BikingBrowse from "../components/BikingBrowse";
-import { TRAILS, TRAIL_COUNT } from "../lib/biking";
+import { OFFICIAL_TRAIL_COUNT, TRAILS, TRAIL_COUNT } from "../lib/biking";
 import { fixedPageMeta } from "../lib/siteMeta";
 
 /**
@@ -28,7 +28,7 @@ export default function BikingPage() {
             Mountain biking places<span className="display-italic">.</span>
           </>
         }
-        description={`${TRAIL_COUNT} mountain biking trails.`}
+        description={`${TRAIL_COUNT} mountain biking trails. ${OFFICIAL_TRAIL_COUNT} are checked against an official land-manager page; the rest are map data only and rank below them.`}
       />
 
       <PlaceGroupNav active="biking" />

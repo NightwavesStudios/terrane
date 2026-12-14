@@ -61,6 +61,16 @@ import osmium
 
 MTB_HIGHWAYS = {"path", "track", "cycleway", "bridleway"}
 CLOSED = {"no", "private", "customers", "permit"}
+MTB_YES = {"yes", "designated", "permissive", "official"}
+BICYCLE_YES = {"yes", "designated", "permissive"}
+MAP_ONLY_BASIS = (
+    "No official land-manager or operator page states that mountain biking is allowed "
+    "on this trail, so the record is map data only."
+)
+MAP_ONLY_NOTE = (
+    "Map data only: the name, line and tags come from OpenStreetMap. Check the local "
+    "land rules and any closure before you ride."
+)
 MIN_LENGTH_KM = 0.35
 MAX_LENGTH_KM = 60.0
 EARTH_RADIUS_KM = 6371.0088
@@ -106,7 +116,17 @@ def line_length(points):
 
 
 def mtb_signal(tags):
-    return bool(tags.get("mtb:scale") or tags.get("mtb:scale:imba") or tags.get("mtb:type"))
+    """A way a mountain-bike map would show: a difficulty tag, an mtb tag, or a
+    bicycle tag that designates the way for bikes."""
+    if tags.get("mtb:scale") or tags.get("mtb:scale:imba") or tags.get("mtb:type"):
+        return True
+    if (tags.get("mtb") or "").lower() in MTB_YES:
+        return True
+    if tags.get("highway") in {"path", "track"} and (
+        tags.get("bicycle") or ""
+    ).lower() in BICYCLE_YES:
+        return True
+    return False
 
 
 def closed_to_bikes(tags):
@@ -240,6 +260,7 @@ def main():
     exclude_areas = curation.get("excludeAreas", {})
     exclude_trails = curation.get("excludeTrails", {})
     trail_overrides = curation.get("trailOverrides", {})
+    region_access = curation.get("regionAccess")
     exclude_pattern = re.compile(curation.get("excludeNamePattern", r"$^"), re.IGNORECASE)
 
     relation_index = RelationIndex()
@@ -289,6 +310,10 @@ def main():
         network = (tags.get("network") or "").strip()
         trail_override = trail_overrides.get(name) or {}
         parent = trail_override.get("area") or overrides.get(name, network) or None
+        if not parent:
+            # A trail with no network and no curated area is still a trail. It
+            # publishes as map data only, grouped under its region.
+            parent = args.region
         by_key[(name_key(name), norm(parent))].append(
             {"name": name, "parent": parent, "points": points, "routes": routes, "tags": tags}
         )
@@ -307,6 +332,11 @@ def main():
 
     candidates = []
     rejected = []
+    implicit_areas = {}
+    # A regional default pin puts every trail at the same hand-placed point. A
+    # real line cannot pass through the exact centre of its bbox, so a match is
+    # refused rather than published.
+    centre = (round((west + east) / 2, 5), round((south + north) / 2, 5))
     for key, ways in sorted(by_key.items()):
         info = meta[key]
         name = sorted(info["names"], key=len)[0]
@@ -329,8 +359,10 @@ def main():
         if len(line) < 2 or measured < MIN_LENGTH_KM or measured > MAX_LENGTH_KM:
             rejected.append({**base, "reason": "length"})
             continue
-        if parent not in area_by_name:
-            rejected.append({**base, "reason": "no verified riding area"})
+        if any(point == centre for point in line):
+            rejected.append(
+                {**base, "reason": "regional default pin: the line sits on the bbox centre"}
+            )
             continue
 
         scales = sorted(info["scales"])
@@ -354,12 +386,27 @@ def main():
             direction = "one-way" if "yes" in oneways or "-1" in oneways else "two-way"
 
         highway = sorted(info["highways"])[0]
-        area = area_by_name[parent]
+        area = area_by_name.get(parent)
+        if area is None:
+            # The area has no page in the curation file. A verified region page,
+            # when there is one, covers every trail in the region; otherwise the
+            # trail publishes as map data only.
+            area = {
+                "id": f"{args.region_id}-{slugify(parent)}",
+                "kind": "riding-area",
+                "accessKind": "official" if region_access else "map-only",
+                "status": region_access["status"] if region_access else "unverified",
+                "statusBasis": region_access["statusBasis"] if region_access else MAP_ONLY_BASIS,
+                "accessNote": region_access["accessNote"] if region_access else MAP_ONLY_NOTE,
+                "source": region_access["source"] if region_access else "osm",
+            }
+            implicit_areas[parent] = area
         trail_override = trail_overrides.get(name) or {}
         access_source = trail_override.get("source", area["source"])
         status = trail_override.get("status", area["status"])
         status_basis = trail_override.get("statusBasis", area["statusBasis"])
         access_note = trail_override.get("accessNote", area["accessNote"])
+        access_kind = trail_override.get("accessKind", area.get("accessKind", "official"))
         if access_source not in sources:
             raise SystemExit(f"curation: source {access_source} is not in {args.sources}")
         kind_word = trail_type_word(highway)
@@ -381,6 +428,7 @@ def main():
                 "descentM": None,
                 "surface": sorted(info["surfaces"])[0] if info["surfaces"] else None,
                 "direction": direction,
+                "accessKind": access_kind,
                 "status": status,
                 "statusBasis": status_basis,
                 "accessNote": access_note,
@@ -417,13 +465,32 @@ def main():
                 }
             )
 
-    trails = sorted(best.values(), key=lambda trail: trail["name"])
+    # One slug, one page. Two names can slug the same way (one with a space
+    # where the other has none); the longer line keeps the slug and the other
+    # way is recorded.
+    by_slug = {}
+    for trail in sorted(best.values(), key=lambda trail: trail["lengthKm"], reverse=True):
+        current = by_slug.get(trail["slug"])
+        if current is None:
+            by_slug[trail["slug"]] = trail
+            continue
+        best.pop(name_key(trail["name"]), None)
+        rejected.append(
+            {
+                "name": trail["name"],
+                "parent": trail["parentArea"],
+                "lengthKm": trail["lengthKm"],
+                "reason": f"same slug as {current['name']}",
+            }
+        )
+
+    trails = sorted(by_slug.values(), key=lambda trail: trail["name"])
     geometry = {}
     for trail in trails:
         geometry[trail["id"]] = trail.pop("line")
 
     areas = []
-    for name, area in sorted(area_by_name.items()):
+    for name, area in sorted({**implicit_areas, **area_by_name}.items()):
         count = sum(1 for trail in trails if trail["parentArea"] == name)
         if not count:
             continue
@@ -435,8 +502,10 @@ def main():
                 "name": name,
                 "kind": area.get("kind", "riding-area"),
                 "activities": ["mountain-biking"],
+                "accessKind": area.get("accessKind", "official"),
                 "status": area["status"],
                 "statusBasis": area["statusBasis"],
+                "accessNote": area.get("accessNote"),
                 "trails": count,
                 "source": {
                     "name": source["name"],

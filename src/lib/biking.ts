@@ -20,7 +20,15 @@ export type BikingActivity =
   | "gravel-cycling"
   | "road-cycling";
 
-export type TrailStatus = "open" | "closed" | "seasonal";
+export type TrailStatus = "open" | "closed" | "seasonal" | "unverified";
+
+/**
+ * How access was checked. `official` means a land-manager or operator page
+ * states mountain biking for the area. `map-only` means the name and line come
+ * from OpenStreetMap and no page confirms them; such a trail ranks below a
+ * verified one and says so on its page.
+ */
+export type TrailAccess = "official" | "map-only";
 
 export type TrailKind = "trail" | "riding-area" | "bike-park";
 
@@ -58,6 +66,7 @@ export interface BikeTrail {
   descentM: number | null;
   surface: string | null;
   direction: string | null;
+  accessKind: TrailAccess;
   status: TrailStatus;
   statusBasis: string;
   accessNote: string;
@@ -113,7 +122,23 @@ export const TRAIL_STATUS_LABELS: Record<TrailStatus, string> = {
   open: "Open",
   closed: "Closed",
   seasonal: "Seasonal",
+  unverified: "Not confirmed",
 };
+
+export const TRAIL_ACCESS_LABELS: Record<TrailAccess, string> = {
+  official: "Official page",
+  "map-only": "Map data only",
+};
+
+/** The access badge a trail shows: a verified page, or map data only. */
+export function trailAccessLabel(trail: BikeTrail): string {
+  return TRAIL_ACCESS_LABELS[trail.accessKind] ?? TRAIL_ACCESS_LABELS["map-only"];
+}
+
+export const OFFICIAL_TRAIL_COUNT = TRAILS.filter(
+  (trail) => trail.accessKind === "official",
+).length;
+export const MAP_ONLY_TRAIL_COUNT = TRAIL_COUNT - OFFICIAL_TRAIL_COUNT;
 
 /** One trail by its stable slug. */
 export function loadTrail(slug: string): BikeTrail | undefined {
@@ -167,6 +192,7 @@ export function trailTypeLabel(value: string | null | undefined): string {
 /** Trails grouped by the riding area that owns them, largest group first. */
 export function trailsByArea(trails: readonly BikeTrail[]): {
   area: string;
+  official: boolean;
   trails: BikeTrail[];
 }[] {
   const groups = new Map<string, BikeTrail[]>();
@@ -178,10 +204,16 @@ export function trailsByArea(trails: readonly BikeTrail[]): {
   return [...groups.entries()]
     .map(([area, list]) => ({
       area,
-      trails: [...list].sort((left, right) => left.name.localeCompare(right.name)),
+      official: list.some((trail) => trail.accessKind === "official"),
+      trails: [...list].sort(
+        (left, right) =>
+          Number(right.accessKind === "official") -
+            Number(left.accessKind === "official") || left.name.localeCompare(right.name),
+      ),
     }))
     .sort(
       (left, right) =>
+        Number(right.official) - Number(left.official) ||
         right.trails.length - left.trails.length ||
         left.area.localeCompare(right.area),
     );

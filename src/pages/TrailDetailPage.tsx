@@ -6,6 +6,7 @@ import {
   TRAIL_STATUS_LABELS,
   difficultyLabel,
   fieldLabel,
+  trailAccessLabel,
   trailTypeLabel,
   lineSketch,
   loadTrail,
@@ -120,6 +121,9 @@ function TrailRecord({ trail }: { trail: BikeTrail }) {
             </span>
             <span className="poi-badge poi-badge--quiet">
               {trailLengthLabel(trail)}
+            </span>
+            <span className="poi-badge poi-badge--quiet">
+              {trailAccessLabel(trail)}
             </span>
           </div>
         }

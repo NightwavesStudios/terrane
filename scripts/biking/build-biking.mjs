@@ -42,7 +42,19 @@ const META_FILE = path.join(ROOT, "data", "biking", "meta.json");
 
 export const ACTIVITIES = ["mountain-biking", "gravel-cycling", "road-cycling"];
 export const KINDS = ["trail", "riding-area", "bike-park"];
-export const STATUSES = ["open", "closed", "seasonal"];
+export const STATUSES = ["open", "closed", "seasonal", "unverified"];
+export const ACCESS_KINDS = ["official", "map-only"];
+const OSM_SOURCE_ID = "osm";
+
+/** The one name key the build and the gate share. */
+export function nameKey(value) {
+  return String(value ?? "")
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
 
 function readJson(file) {
   return JSON.parse(readFileSync(file, "utf8"));
@@ -108,6 +120,9 @@ export function buildCatalogue(sheets, sources) {
   const withheld = [];
   const seenIds = new Set();
   const seenSlugs = new Set();
+  /* One trail, one point: a name may not appear twice at the same place, even
+     when two region bboxes overlap. */
+  const seenPoints = new Map();
 
   for (const { file, sheet, lines } of sheets) {
     const source = sheet.source;
@@ -118,18 +133,33 @@ export function buildCatalogue(sheets, sources) {
     for (const trail of sheet.trails ?? []) {
       const key = `${trail.id}`;
       if (seenIds.has(key)) throw new Error(`${file}: duplicate trail id ${trail.id}`);
-      if (seenSlugs.has(trail.slug)) throw new Error(`${file}: duplicate slug ${trail.slug}`);
+      /* A page lives at /cycling/<slug>, so the slug is unique across the whole
+         catalogue. The same trail name in two regions keeps its own page by
+         adding the region id to the later slug. */
+      let slug = trail.slug;
+      if (seenSlugs.has(slug)) slug = `${slug}-${sheet.regionId}`;
+      if (seenSlugs.has(slug)) throw new Error(`${file}: duplicate slug ${trail.slug}`);
       seenIds.add(key);
-      seenSlugs.add(trail.slug);
+      seenSlugs.add(slug);
 
       const line = lines[trail.id];
       const area = trail.parentAreaId ? areaById.get(trail.parentAreaId) : null;
 
-      /* The status is stated by the trail's own evidence, or by the verified
-         riding area that owns it. It is never assumed from a missing tag. */
-      const status = trail.status ?? area?.status ?? null;
+      /* Access is either verified on a land-manager page, or map data only.
+         A map-data-only record claims no status: its status is `unverified`,
+         which is what the badge says. */
+      /* A worksheet written before the crawl has no access kind. Its source
+         decides: a land-manager page means official, OpenStreetMap alone means
+         map data only. */
+      const declaredSourceId = trail.accessSourceId ?? null;
+      const declaredAccess = trail.accessKind ?? area?.accessKind ?? null;
+      const accessKind =
+        declaredAccess ??
+        (declaredSourceId && declaredSourceId !== OSM_SOURCE_ID ? "official" : "map-only");
+      const status =
+        accessKind === "map-only" ? "unverified" : (trail.status ?? area?.status ?? null);
       const statusBasis = trail.statusBasis ?? area?.statusBasis ?? null;
-      const accessSourceId = trail.accessSourceId ?? null;
+      const accessSourceId = declaredSourceId ?? (accessKind === "map-only" ? OSM_SOURCE_ID : null);
       const accessEntry = accessSourceId ? sources[accessSourceId] : null;
       const accessSource = accessEntry
         ? {
@@ -143,19 +173,31 @@ export function buildCatalogue(sheets, sources) {
 
       const problems = [];
       if (!Array.isArray(line) || line.length < 2) problems.push("no line");
+      if (!ACCESS_KINDS.includes(accessKind)) problems.push("unknown access kind");
       if (!status) problems.push("no stated status");
       if (!statusBasis) problems.push("no status evidence");
       if (!accessSource?.url) problems.push("no access source");
+      if (accessKind === "official" && accessSourceId === OSM_SOURCE_ID) {
+        problems.push("official access without a land-manager page");
+      }
 
       const start = Array.isArray(line) && line.length ? line[0] : null;
       const lengthKm = Array.isArray(line) && line.length >= 2 ? lineLengthKm(line) : null;
+      if (start) {
+        const pointKey = `${nameKey(trail.name)}|${start[1].toFixed(3)}|${start[0].toFixed(3)}`;
+        const other = seenPoints.get(pointKey);
+        if (other) problems.push(`duplicate name at the same point (also in ${other})`);
+        else seenPoints.set(pointKey, sheet.regionId);
+      }
 
       const record = {
         ...trail,
+        slug,
         kind: trail.kind ?? "trail",
         regionId: sheet.regionId,
         region: sheet.region,
         country: sheet.country,
+        accessKind,
         status,
         statusBasis: statusBasis ?? null,
         accessSource: accessSource ?? null,
@@ -195,6 +237,7 @@ export function buildCatalogue(sheets, sources) {
       }
       areas.push({
         ...area,
+        accessKind: area.accessKind ?? "official",
         regionId: sheet.regionId,
         region: sheet.region,
         country: sheet.country,
@@ -209,7 +252,11 @@ export function buildCatalogue(sheets, sources) {
     }
   }
 
-  trails.sort((left, right) => left.name.localeCompare(right.name));
+  /* Ranking: a trail with an official page first, then map-data-only trails,
+     then the withheld records. Inside a rank the name decides. */
+  const rank = (trail) =>
+    !trail.published ? 2 : trail.accessKind === "official" ? 0 : 1;
+  trails.sort((left, right) => rank(left) - rank(right) || left.name.localeCompare(right.name));
   areas.sort((left, right) => left.name.localeCompare(right.name));
   return { trails, areas, withheld };
 }
@@ -230,6 +277,7 @@ function main() {
     activities: ACTIVITIES,
     kinds: KINDS,
     statuses: STATUSES,
+    accessKinds: ACCESS_KINDS,
     sources,
     areas,
     trails: published,
@@ -238,6 +286,7 @@ function main() {
 
   const regionRows = new Map();
   const statusCounts = Object.fromEntries(STATUSES.map((status) => [status, 0]));
+  const accessCounts = Object.fromEntries(ACCESS_KINDS.map((kind) => [kind, 0]));
   const difficultyCounts = {};
   let totalKm = 0;
   for (const trail of published) {
@@ -250,6 +299,7 @@ function main() {
     row.trails += 1;
     regionRows.set(trail.regionId, row);
     statusCounts[trail.status] += 1;
+    accessCounts[trail.accessKind] += 1;
     const label = trail.difficulty ? `${trail.difficulty.system} ${trail.difficulty.value}` : "Not published";
     difficultyCounts[label] = (difficultyCounts[label] ?? 0) + 1;
     totalKm += trail.lengthKm;
@@ -263,6 +313,7 @@ function main() {
     areas: areas.length,
     totalKm: Number(totalKm.toFixed(1)),
     status: statusCounts,
+    access: accessCounts,
     difficulty: difficultyCounts,
     regions: [...regionRows.values()].sort(
       (left, right) => right.trails - left.trails || left.region.localeCompare(right.region),

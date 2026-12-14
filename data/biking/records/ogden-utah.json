@@ -1,0 +1,1485 @@
+{
+ "regionId": "ogden-utah",
+ "region": "Ogden, Utah",
+ "country": "United States",
+ "generated": "2026-12-14",
+ "bbox": [
+  41.12,
+  -111.98,
+  41.28,
+  -111.78
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-14"
+ },
+ "areas": [
+  {
+   "id": "ogden-utah-ogden-utah",
+   "slug": "ogden-utah-ogden-utah",
+   "name": "Ogden, Utah",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 30,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "ogden-utah-snowbasin-resort",
+   "slug": "ogden-utah-snowbasin-resort",
+   "name": "Snowbasin Resort",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 19,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ogden-utah-becker-trail",
+   "slug": "becker-trail",
+   "name": "Becker Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, MTB scale 2, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-beus-canyon-trail",
+   "slug": "beus-canyon-trail",
+   "name": "Beus Canyon Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 8.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 8.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-bird-song-trail",
+   "slug": "bird-song-trail",
+   "name": "Bird Song Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-blackners-bend",
+   "slug": "blackners-bend",
+   "name": "Blackners Bend",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1",
+     "3"
+    ]
+   },
+   "lengthKm": 5.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, IMBA 1, 5.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-blue-ribbon-trail",
+   "slug": "blue-ribbon-trail",
+   "name": "Blue Ribbon Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-bonneville-shoreline-connector-trail",
+   "slug": "bonneville-shoreline-connector-trail",
+   "name": "Bonneville Shoreline Connector Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-bonneville-shoreline-trail",
+   "slug": "bonneville-shoreline-trail",
+   "name": "Bonneville Shoreline Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 10.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 10.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-burch-creek-trail",
+   "slug": "burch-creek-trail",
+   "name": "Burch Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-cache-trail",
+   "slug": "cache-trail",
+   "name": "Cache Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-centenial-trail",
+   "slug": "centenial-trail",
+   "name": "Centenial Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, IMBA 1, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-chicken-spur",
+   "slug": "chicken-spur",
+   "name": "Chicken Spur",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, IMBA 1, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-church-loop-trail",
+   "slug": "church-loop-trail",
+   "name": "Church Loop Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-city-view-trail",
+   "slug": "city-view-trail",
+   "name": "City View Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-cold-water-trail",
+   "slug": "cold-water-trail",
+   "name": "Cold Water Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.21,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-diamond",
+   "slug": "diamond",
+   "name": "Diamond",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, MTB scale 3, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-dry-canyon-overlook-trail",
+   "slug": "dry-canyon-overlook-trail",
+   "name": "Dry Canyon Overlook trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-gib-s-loop-trail",
+   "slug": "gib-s-loop-trail",
+   "name": "Gib's Loop Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 5.03,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 5.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-green-pond",
+   "slug": "green-pond",
+   "name": "Green Pond",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [
+    "Green Pond Trail"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 4.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, MTB scale 1, 4.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-hidden-valley-trail",
+   "slug": "hidden-valley-trail",
+   "name": "Hidden Valley Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 3.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-icebox-trail",
+   "slug": "icebox-trail",
+   "name": "Icebox Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-indian-trail",
+   "slug": "indian-trail",
+   "name": "Indian Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 5.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 5.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-inner-moose-loop",
+   "slug": "inner-moose-loop",
+   "name": "Inner Moose Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, IMBA 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-jumpoff-canyon-trail",
+   "slug": "jumpoff-canyon-trail",
+   "name": "Jumpoff Canyon Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-last-chance",
+   "slug": "last-chance",
+   "name": "Last Chance",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.98,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, MTB scale 2, 4.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-malans-basin-trail",
+   "slug": "malans-basin-trail",
+   "name": "Malans Basin Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 5.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 5.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-maples",
+   "slug": "maples",
+   "name": "Maples",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, MTB scale 1, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-middle-bowl",
+   "slug": "middle-bowl",
+   "name": "Middle Bowl",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.99,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, MTB scale 2, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-moonshine-trees",
+   "slug": "moonshine-trees",
+   "name": "Moonshine Trees",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, MTB scale 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-needles",
+   "slug": "needles",
+   "name": "Needles",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 10.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, MTB scale 2, 10.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-ogden-canyon-overlook-trail",
+   "slug": "ogden-canyon-overlook-trail",
+   "name": "Ogden Canyon Overlook Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 3.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-outer-moose-loop",
+   "slug": "outer-moose-loop",
+   "name": "Outer Moose Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, IMBA 1, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-pineview-west-trail",
+   "slug": "pineview-west-trail",
+   "name": "Pineview West Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-porcupine",
+   "slug": "porcupine",
+   "name": "Porcupine",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 6.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Snowbasin Resort, MTB scale 3, 6.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-ridge-line",
+   "slug": "ridge-line",
+   "name": "Ridge Line",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Snowbasin Resort, MTB scale 3, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-roll-out",
+   "slug": "roll-out",
+   "name": "Roll Out",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Snowbasin Resort, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-sardine-peak-trail",
+   "slug": "sardine-peak-trail",
+   "name": "Sardine Peak Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 7.1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 7.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-scratch-that",
+   "slug": "scratch-that",
+   "name": "Scratch That",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Snowbasin Resort, MTB scale 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-snowbasin-trail",
+   "slug": "snowbasin-trail",
+   "name": "Snowbasin Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [
+    "Snowbasin Trail"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, MTB scale 1, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-squirrel",
+   "slug": "squirrel",
+   "name": "Squirrel",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Snowbasin Resort, MTB scale 2, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-strong-canyon-trail",
+   "slug": "strong-canyon-trail",
+   "name": "Strong Canyon Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-summer-road",
+   "slug": "summer-road",
+   "name": "Summer Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 6.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ogden, Utah, MTB scale 2, 6.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-sunshine",
+   "slug": "sunshine",
+   "name": "Sunshine",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snowbasin Resort",
+   "parentAreaId": "ogden-utah-snowbasin-resort",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snowbasin Resort, MTB scale 3, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-taylor-canyon-trail",
+   "slug": "taylor-canyon-trail",
+   "name": "Taylor Canyon Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.16,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-wsu-discovery-loop",
+   "slug": "wsu-discovery-loop",
+   "name": "WSU Discovery Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.98,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-wsu-parcourse-trail",
+   "slug": "wsu-parcourse-trail",
+   "name": "WSU Parcourse Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.0,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-wheeler-canyon-trail",
+   "slug": "wheeler-canyon-trail",
+   "name": "Wheeler Canyon Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.96,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 3.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-wheeler-creek-east-fork-trail",
+   "slug": "wheeler-creek-east-fork-trail",
+   "name": "Wheeler Creek East Fork Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 5.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 5.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-wheeler-creek-middle-fork-trail",
+   "slug": "wheeler-creek-middle-fork-trail",
+   "name": "Wheeler Creek Middle Fork Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 2.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ogden-utah-wheeler-creek-trail",
+   "slug": "wheeler-creek-trail",
+   "name": "Wheeler Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ogden, Utah",
+   "parentAreaId": "ogden-utah-ogden-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 7.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ogden, Utah, difficulty not published, 7.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Canal Trail",
+   "parent": "Ogden, Utah",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Douglas Trail",
+   "parent": "Ogden, Utah",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Green Pond Trail",
+   "parent": "Ogden, Utah",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Meadow Loop",
+   "parent": "Snowbasin Resort",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Ogden River Parkway",
+   "parent": "Ogden, Utah",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rainbow Trail",
+   "parent": "Ogden, Utah",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Snowbasin Trail",
+   "parent": "Ogden, Utah",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "South Skyline Trail",
+   "parent": "Ogden, Utah",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Squirrel",
+   "parent": "Ogden, Utah",
+   "lengthKm": 0.06,
+   "reason": "length"
+  }
+ ]
+}

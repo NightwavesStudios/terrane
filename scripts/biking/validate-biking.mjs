@@ -33,11 +33,13 @@ export const CATALOG_FILE = "data/biking/trails.json";
 export const META_FILE = "data/biking/meta.json";
 export const SOURCE_FILE = "data/biking/sources.json";
 export const GEOMETRY_DIR = "data/biking/geometry";
+export const LEDGER_FILE = "data/biking/crawl/ledger.json";
 
 export const ACTIVITIES = ["mountain-biking", "gravel-cycling", "road-cycling"];
 export const COLLECTED_ACTIVITIES = ["mountain-biking"];
 export const KINDS = ["trail", "riding-area", "bike-park"];
-export const STATUSES = ["open", "closed", "seasonal"];
+export const STATUSES = ["open", "closed", "seasonal", "unverified"];
+export const ACCESS_KINDS = ["official", "map-only"];
 export const MIN_TRAIL_KM = 0.35;
 export const MAX_TRAIL_KM = 60;
 
@@ -109,7 +111,7 @@ export function lengthToleranceKm(lengthKm) {
  * Every rule, as a list of named checks. `detail` names the record to fix.
  * `geometry` maps a region id to the lines object of that region.
  */
-export function validateBiking(catalog, meta, geometry = {}) {
+export function validateBiking(catalog, meta, geometry = {}, ledger = null) {
   const checks = [];
   const check = (name, ok, detail = "") => checks.push({ name, ok: Boolean(ok), detail });
 
@@ -281,6 +283,49 @@ export function validateBiking(catalog, meta, geometry = {}) {
     noEvidence.map((trail) => trail.id).join(", ") || "ok",
   );
 
+  /* ── access: an official page, or map data only ────────────────────────── */
+  const osmUrl = sources.osm?.url ?? "";
+  const badAccess = trails.filter((trail) => !ACCESS_KINDS.includes(trail.accessKind));
+  check(
+    "every trail names its access kind",
+    badAccess.length === 0,
+    badAccess.map((trail) => `${trail.id} (${trail.accessKind})`).join(", ") ||
+      ACCESS_KINDS.join(", "),
+  );
+  const officialNoPage = trails.filter(
+    (trail) =>
+      trail.accessKind === "official" &&
+      (!Number.isInteger(trail.accessSource?.tier) ||
+        trail.accessSource.tier < 3 ||
+        trail.accessSource?.url === osmUrl),
+  );
+  check(
+    "a trail with official access cites a land-manager page",
+    officialNoPage.length === 0,
+    officialNoPage.map((trail) => trail.id).join(", ") || "ok",
+  );
+  const mapOnlyClaims = trails.filter(
+    (trail) =>
+      trail.accessKind === "map-only" &&
+      (trail.status !== "unverified" || trail.accessSource?.url !== osmUrl),
+  );
+  check(
+    "a map-data-only trail claims no status and cites OpenStreetMap",
+    mapOnlyClaims.length === 0,
+    mapOnlyClaims.map((trail) => `${trail.id} (${trail.status})`).join(", ") || "ok",
+  );
+  let seenMapOnly = false;
+  const misranked = [];
+  for (const trail of trails) {
+    if (trail.accessKind === "map-only") seenMapOnly = true;
+    else if (seenMapOnly) misranked.push(trail.id);
+  }
+  check(
+    "a trail with official access ranks above map-data-only trails",
+    misranked.length === 0,
+    misranked.slice(0, 8).join(", ") || "official first",
+  );
+
   /* ── line geometry and length ──────────────────────────────────────────── */
   const missingLine = [];
   const badPoints = [];
@@ -313,6 +358,22 @@ export function validateBiking(catalog, meta, geometry = {}) {
     "every trail has a line of at least two points",
     missingLine.length === 0,
     missingLine.slice(0, 8).join(", ") || `${trails.length} lines`,
+  );
+
+  /* One trail, one point: the same name may not publish twice in the same
+     place. This is the guard the worldwide crawl needs when bboxes overlap. */
+  const starts = new Map();
+  const duplicatePoints = [];
+  for (const trail of trails) {
+    if (!trail.start) continue;
+    const key = `${nameKey(trail.name)}|${trail.start.lat.toFixed(3)}|${trail.start.lon.toFixed(3)}`;
+    if (starts.has(key)) duplicatePoints.push(`${trail.name} (${trail.region})`);
+    starts.set(key, trail.id);
+  }
+  check(
+    "no trail publishes twice at the same point",
+    duplicatePoints.length === 0,
+    duplicatePoints.slice(0, 8).join(", ") || `${starts.size} distinct starts`,
   );
   check(
     "every line point is a real coordinate",
@@ -404,12 +465,50 @@ export function validateBiking(catalog, meta, geometry = {}) {
     Math.abs((meta?.totalKm ?? -1) - totalKm) <= 0.1,
     `${meta?.totalKm}/${totalKm.toFixed(1)}`,
   );
+  const accessCounts = Object.fromEntries(ACCESS_KINDS.map((kind) => [kind, 0]));
+  for (const trail of trails) accessCounts[trail.accessKind] += 1;
+  check(
+    "the access counts match the records",
+    ACCESS_KINDS.every((kind) => meta?.access?.[kind] === accessCounts[kind]),
+    JSON.stringify(accessCounts),
+  );
   check(
     "the region totals sum to the published count",
     (meta?.regions ?? []).reduce((total, row) => total + row.trails, 0) === trails.length &&
       (meta?.regions ?? []).every((row) => regionCounts.get(row.regionId) === row.trails),
     `${(meta?.regions ?? []).reduce((total, row) => total + row.trails, 0)}/${trails.length}`,
   );
+
+  /* ── the crawl ledger ──────────────────────────────────────────────────── */
+  if (ledger) {
+    const done = Array.isArray(ledger.done) ? ledger.done : [];
+    const failed = Array.isArray(ledger.failed) ? ledger.failed : [];
+    const queued = Array.isArray(ledger.queued) ? ledger.queued : [];
+    const seenRegions = new Set();
+    const twice = [];
+    for (const entry of [...done, ...failed, ...queued]) {
+      if (seenRegions.has(entry.id)) twice.push(entry.id);
+      seenRegions.add(entry.id);
+    }
+    check(
+      "the crawl ledger records each region once",
+      twice.length === 0,
+      twice.slice(0, 8).join(", ") || `${seenRegions.size} regions`,
+    );
+    const sum = (key) => done.reduce((total, entry) => total + (entry[key] ?? 0), 0);
+    const counts = ledger.counts ?? {};
+    check(
+      "the crawl ledger counts match its entries",
+      counts.done === done.length &&
+        counts.failed === failed.length &&
+        counts.queued === queued.length &&
+        counts.trails === sum("trails") &&
+        counts.official === sum("official") &&
+        counts.mapOnly === sum("mapOnly") &&
+        counts.withheld === sum("withheld"),
+      `${counts.done}/${done.length} done, ${counts.queued}/${queued.length} queued, ${counts.trails}/${sum("trails")} trails`,
+    );
+  }
 
   return {
     checks,
@@ -443,11 +542,27 @@ function main() {
   const catalog = JSON.parse(readFileSync(path.join(root, CATALOG_FILE), "utf8"));
   const meta = JSON.parse(readFileSync(path.join(root, META_FILE), "utf8"));
   const declared = JSON.parse(readFileSync(path.join(root, SOURCE_FILE), "utf8"));
+  const ledgerFile = path.join(root, LEDGER_FILE);
+  const ledger = existsSync(ledgerFile) ? JSON.parse(readFileSync(ledgerFile, "utf8")) : null;
   const { checks, published, withheld, areas, statusCounts } = validateBiking(
     catalog,
     meta,
     loadGeometry(root),
+    ledger,
   );
+  if (ledger) {
+    const missingSheet = (ledger.done ?? [])
+      .filter((entry) => (entry.trails ?? 0) > 0)
+      .filter(
+        (entry) => !existsSync(path.join(root, "data", "biking", "records", `${entry.id}.json`)),
+      )
+      .map((entry) => entry.id);
+    checks.push({
+      name: "every finished crawl region has its worksheet",
+      ok: missingSheet.length === 0,
+      detail: missingSheet.slice(0, 8).join(", ") || `${(ledger.done ?? []).length} regions`,
+    });
+  }
 
   const registry = catalog.sources ?? {};
   const drifted = Object.keys(registry).filter(

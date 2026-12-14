@@ -5,6 +5,7 @@ import {
   TRAILS,
   TRAIL_STATUS_LABELS,
   difficultyLabel,
+  trailAccessLabel,
   trailLengthLabel,
   trailsByArea,
   type BikingActivity,
@@ -38,6 +39,11 @@ function TrailRow({ trail }: { trail: BikeTrail }) {
       <div className="list-index__main">
         <h2>{trail.name}</h2>
         <p>{rowMeta(trail)}</p>
+        {trail.accessKind === "map-only" ? (
+          <p className="page-footnote">
+            <span className="poi-badge poi-badge--quiet">{trailAccessLabel(trail)}</span>
+          </p>
+        ) : null}
       </div>
       <div className="list-index__progress">
         <span className="list-index__meta">{difficultyLabel(trail)}</span>
@@ -60,6 +66,7 @@ export default function BikingBrowse() {
   }
 
   const listed = TRAILS.filter((trail) => trail.activities.includes(category));
+  const officialListed = listed.filter((trail) => trail.accessKind === "official").length;
   const groups = trailsByArea(listed);
 
   return (
@@ -92,6 +99,9 @@ export default function BikingBrowse() {
       <div className="results-meta">
         <span>
           {listed.length} {listed.length === 1 ? "trail" : "trails"}
+        </span>
+        <span>
+          {officialListed} with an official page · {listed.length - officialListed} map data only
         </span>
       </div>
 

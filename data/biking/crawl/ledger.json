@@ -1,0 +1,1086 @@
+{
+ "updated": "2026-12-14",
+ "note": "The crawl ledger. `done` is what each finished region produced, `failed` is what could not be read and why, `queued` is what is still to do. A run skips a region that is in `done`, so the crawl continues from here.",
+ "queue": {
+  "file": "data/biking/crawl/queue.json",
+  "updated": "2026-12-14",
+  "regions": 104
+ },
+ "counts": {
+  "regions": 104,
+  "done": 30,
+  "failed": 0,
+  "queued": 74,
+  "trails": 1875,
+  "official": 727,
+  "mapOnly": 1148,
+  "withheld": 676,
+  "areas": 61,
+  "empty": 0
+ },
+ "queued": [
+  {
+   "id": "whistler-british-columbia",
+   "region": "Whistler, British Columbia",
+   "country": "Canada"
+  },
+  {
+   "id": "squamish-british-columbia",
+   "region": "Squamish, British Columbia",
+   "country": "Canada"
+  },
+  {
+   "id": "tahoe-california",
+   "region": "Lake Tahoe, California",
+   "country": "United States"
+  },
+  {
+   "id": "santa-cruz-california",
+   "region": "Santa Cruz, California",
+   "country": "United States"
+  },
+  {
+   "id": "downieville-california",
+   "region": "Downieville, California",
+   "country": "United States"
+  },
+  {
+   "id": "ashland-oregon",
+   "region": "Ashland, Oregon",
+   "country": "United States"
+  },
+  {
+   "id": "leavenworth-washington",
+   "region": "Leavenworth, Washington",
+   "country": "United States"
+  },
+  {
+   "id": "bellingham-washington",
+   "region": "Bellingham, Washington",
+   "country": "United States"
+  },
+  {
+   "id": "whitefish-montana",
+   "region": "Whitefish, Montana",
+   "country": "United States"
+  },
+  {
+   "id": "sun-valley-idaho",
+   "region": "Sun Valley, Idaho",
+   "country": "United States"
+  },
+  {
+   "id": "jackson-wyoming",
+   "region": "Jackson, Wyoming",
+   "country": "United States"
+  },
+  {
+   "id": "taos-new-mexico",
+   "region": "Taos, New Mexico",
+   "country": "United States"
+  },
+  {
+   "id": "austin-texas",
+   "region": "Austin, Texas",
+   "country": "United States"
+  },
+  {
+   "id": "roanoke-virginia",
+   "region": "Roanoke, Virginia",
+   "country": "United States"
+  },
+  {
+   "id": "davis-west-virginia",
+   "region": "Davis, West Virginia",
+   "country": "United States"
+  },
+  {
+   "id": "state-college-pennsylvania",
+   "region": "State College, Pennsylvania",
+   "country": "United States"
+  },
+  {
+   "id": "sunday-river-maine",
+   "region": "Sunday River, Maine",
+   "country": "United States"
+  },
+  {
+   "id": "mont-sainte-anne-quebec",
+   "region": "Mont-Sainte-Anne, Quebec",
+   "country": "Canada"
+  },
+  {
+   "id": "bromont-quebec",
+   "region": "Bromont, Quebec",
+   "country": "Canada"
+  },
+  {
+   "id": "canmore-alberta",
+   "region": "Canmore, Alberta",
+   "country": "Canada"
+  },
+  {
+   "id": "fernie-british-columbia",
+   "region": "Fernie, British Columbia",
+   "country": "Canada"
+  },
+  {
+   "id": "revelstoke-british-columbia",
+   "region": "Revelstoke, British Columbia",
+   "country": "Canada"
+  },
+  {
+   "id": "kamloops-british-columbia",
+   "region": "Kamloops, British Columbia",
+   "country": "Canada"
+  },
+  {
+   "id": "oaxaca-mexico",
+   "region": "Oaxaca, Mexico",
+   "country": "Mexico"
+  },
+  {
+   "id": "bariloche-argentina",
+   "region": "Bariloche, Argentina",
+   "country": "Argentina"
+  },
+  {
+   "id": "santiago-chile",
+   "region": "Santiago, Chile",
+   "country": "Chile"
+  },
+  {
+   "id": "bogota-colombia",
+   "region": "Bogota, Colombia",
+   "country": "Colombia"
+  },
+  {
+   "id": "sao-paulo-brazil",
+   "region": "Sao Paulo, Brazil",
+   "country": "Brazil"
+  },
+  {
+   "id": "peak-district-england",
+   "region": "Peak District, England",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "yorkshire-dales-england",
+   "region": "Yorkshire Dales, England",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "forest-of-dean-england",
+   "region": "Forest of Dean, England",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "portes-du-soleil-france",
+   "region": "Portes du Soleil, France",
+   "country": "France"
+  },
+  {
+   "id": "alpe-dhuez-france",
+   "region": "Alpe d'Huez, France",
+   "country": "France"
+  },
+  {
+   "id": "finale-ligure-italy",
+   "region": "Finale Ligure, Italy",
+   "country": "Italy"
+  },
+  {
+   "id": "livigno-italy",
+   "region": "Livigno, Italy",
+   "country": "Italy"
+  },
+  {
+   "id": "val-di-sole-italy",
+   "region": "Val di Sole, Italy",
+   "country": "Italy"
+  },
+  {
+   "id": "leogang-austria",
+   "region": "Leogang, Austria",
+   "country": "Austria"
+  },
+  {
+   "id": "solden-austria",
+   "region": "Solden, Austria",
+   "country": "Austria"
+  },
+  {
+   "id": "winterberg-germany",
+   "region": "Winterberg, Germany",
+   "country": "Germany"
+  },
+  {
+   "id": "garmisch-germany",
+   "region": "Garmisch-Partenkirchen, Germany",
+   "country": "Germany"
+  },
+  {
+   "id": "freiburg-germany",
+   "region": "Freiburg, Germany",
+   "country": "Germany"
+  },
+  {
+   "id": "are-sweden",
+   "region": "Are, Sweden",
+   "country": "Sweden"
+  },
+  {
+   "id": "falun-sweden",
+   "region": "Falun, Sweden",
+   "country": "Sweden"
+  },
+  {
+   "id": "trysil-norway",
+   "region": "Trysil, Norway",
+   "country": "Norway"
+  },
+  {
+   "id": "oslo-norway",
+   "region": "Oslo, Norway",
+   "country": "Norway"
+  },
+  {
+   "id": "lahti-finland",
+   "region": "Lahti, Finland",
+   "country": "Finland"
+  },
+  {
+   "id": "houffalize-belgium",
+   "region": "Houffalize, Belgium",
+   "country": "Belgium"
+  },
+  {
+   "id": "utrechtse-heuvelrug-netherlands",
+   "region": "Utrechtse Heuvelrug, Netherlands",
+   "country": "Netherlands"
+  },
+  {
+   "id": "nove-mesto-na-morave-czechia",
+   "region": "Nove Mesto na Morave, Czechia",
+   "country": "Czechia"
+  },
+  {
+   "id": "singltrek-pod-smrkem-czechia",
+   "region": "Singltrek pod Smrkem, Czechia",
+   "country": "Czechia"
+  },
+  {
+   "id": "donovaly-slovakia",
+   "region": "Donovaly, Slovakia",
+   "country": "Slovakia"
+  },
+  {
+   "id": "kranjska-gora-slovenia",
+   "region": "Kranjska Gora, Slovenia",
+   "country": "Slovenia"
+  },
+  {
+   "id": "girona-spain",
+   "region": "Girona, Spain",
+   "country": "Spain"
+  },
+  {
+   "id": "madrid-spain",
+   "region": "Sierra de Madrid, Spain",
+   "country": "Spain"
+  },
+  {
+   "id": "sintra-portugal",
+   "region": "Sintra, Portugal",
+   "country": "Portugal"
+  },
+  {
+   "id": "ballyhoura-ireland",
+   "region": "Ballyhoura, Ireland",
+   "country": "Ireland"
+  },
+  {
+   "id": "szczyrk-poland",
+   "region": "Szczyrk, Poland",
+   "country": "Poland"
+  },
+  {
+   "id": "parnitha-greece",
+   "region": "Parnitha, Greece",
+   "country": "Greece"
+  },
+  {
+   "id": "grobnik-croatia",
+   "region": "Grobnik, Croatia",
+   "country": "Croatia"
+  },
+  {
+   "id": "thredbo-new-south-wales",
+   "region": "Thredbo, New South Wales",
+   "country": "Australia"
+  },
+  {
+   "id": "sydney-new-south-wales",
+   "region": "Sydney, New South Wales",
+   "country": "Australia"
+  },
+  {
+   "id": "bright-victoria",
+   "region": "Bright, Victoria",
+   "country": "Australia"
+  },
+  {
+   "id": "cairns-queensland",
+   "region": "Cairns, Queensland",
+   "country": "Australia"
+  },
+  {
+   "id": "perth-western-australia",
+   "region": "Perth, Western Australia",
+   "country": "Australia"
+  },
+  {
+   "id": "hakuba-japan",
+   "region": "Hakuba, Japan",
+   "country": "Japan"
+  },
+  {
+   "id": "nikko-japan",
+   "region": "Nikko, Japan",
+   "country": "Japan"
+  },
+  {
+   "id": "seoul-south-korea",
+   "region": "Seoul, South Korea",
+   "country": "South Korea"
+  },
+  {
+   "id": "kathmandu-nepal",
+   "region": "Kathmandu, Nepal",
+   "country": "Nepal"
+  },
+  {
+   "id": "manali-india",
+   "region": "Manali, India",
+   "country": "India"
+  },
+  {
+   "id": "antalya-turkey",
+   "region": "Antalya, Turkey",
+   "country": "Turkey"
+  },
+  {
+   "id": "nairobi-kenya",
+   "region": "Nairobi, Kenya",
+   "country": "Kenya"
+  },
+  {
+   "id": "marrakech-morocco",
+   "region": "Marrakech, Morocco",
+   "country": "Morocco"
+  },
+  {
+   "id": "tunis-tunisia",
+   "region": "Tunis, Tunisia",
+   "country": "Tunisia"
+  },
+  {
+   "id": "johannesburg-south-africa",
+   "region": "Johannesburg, South Africa",
+   "country": "South Africa"
+  }
+ ],
+ "done": [
+  {
+   "id": "afan-forest-wales",
+   "region": "Afan Forest, Wales",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/wales",
+   "bbox": [
+    51.58,
+    -3.88,
+    51.72,
+    -3.62
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "official",
+   "accessScope": "national resource body visitor centre page",
+   "source": "nrw-afan-forest-park",
+   "trails": 55,
+   "official": 55,
+   "mapOnly": 0,
+   "withheld": 12,
+   "areas": 1,
+   "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "aviemore-scotland",
+   "region": "Aviemore, Scotland",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/scotland",
+   "bbox": [
+    57.12,
+    -3.72,
+    57.28,
+    -3.48
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "no official page was checked for this region",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "bend-oregon",
+   "region": "Bend, Oregon",
+   "country": "United States",
+   "extract": "north-america/us/oregon",
+   "bbox": [
+    43.92,
+    -121.48,
+    44.12,
+    -121.18
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "official",
+   "accessScope": "forest trailhead page that states mountain biking",
+   "source": "usfs-deschutes-phils",
+   "trails": 37,
+   "official": 37,
+   "mapOnly": 0,
+   "withheld": 17,
+   "areas": 3,
+   "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "bentonville-arkansas",
+   "region": "Bentonville, Arkansas",
+   "country": "United States",
+   "extract": "north-america/us/arkansas",
+   "bbox": [
+    36.28,
+    -94.32,
+    36.46,
+    -94.08
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "official",
+   "accessScope": "city mountain biking page",
+   "source": "bentonville-mountain-biking",
+   "trails": 160,
+   "official": 160,
+   "mapOnly": 0,
+   "withheld": 175,
+   "areas": 5,
+   "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "bike-park-wales-wales",
+   "region": "BikePark Wales, Merthyr Tydfil",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/wales",
+   "bbox": [
+    51.68,
+    -3.48,
+    51.82,
+    -3.28
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "the operator page blocks this machine (HTTP 403), so the page was not read here",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 5,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "brevard-north-carolina",
+   "region": "Brevard, North Carolina",
+   "country": "United States",
+   "extract": "north-america/us/north-carolina",
+   "bbox": [
+    35.18,
+    -82.88,
+    35.36,
+    -82.62
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "the forest page read covers North Slope Trail only; the other Pisgah trails are unverified",
+   "source": null,
+   "trails": 66,
+   "official": 0,
+   "mapOnly": 66,
+   "withheld": 5,
+   "areas": 2,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "brian-head-utah",
+   "region": "Brian Head, Utah",
+   "country": "United States",
+   "extract": "north-america/us/utah",
+   "bbox": [
+    37.62,
+    -112.9,
+    37.75,
+    -112.7
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "no official page was checked for this region",
+   "source": null,
+   "trails": 26,
+   "official": 0,
+   "mapOnly": 26,
+   "withheld": 9,
+   "areas": 2,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "crested-butte-colorado",
+   "region": "Crested Butte, Colorado",
+   "country": "United States",
+   "extract": "north-america/us/colorado",
+   "bbox": [
+    38.8,
+    -107.05,
+    38.95,
+    -106.85
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "the forest page read covers East River Trail #634 only, so a region-wide claim is not honest; the per-trail pass is still to come",
+   "source": null,
+   "trails": 92,
+   "official": 0,
+   "mapOnly": 92,
+   "withheld": 15,
+   "areas": 3,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "derby-tasmania",
+   "region": "Derby, Tasmania",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/tasmania",
+   "bbox": [
+    -41.22,
+    147.68,
+    -41.08,
+    147.88
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "official",
+   "accessScope": "state parks mountain biking page that names Blue Derby",
+   "source": "tas-parks-mountain-biking",
+   "trails": 39,
+   "official": 39,
+   "mapOnly": 0,
+   "withheld": 7,
+   "areas": 1,
+   "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "durango-colorado",
+   "region": "Durango, Colorado",
+   "country": "United States",
+   "extract": "north-america/us/colorado",
+   "bbox": [
+    37.2,
+    -107.95,
+    37.35,
+    -107.75
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "official",
+   "accessScope": "city trails page",
+   "source": "durango-city-trails",
+   "trails": 140,
+   "official": 140,
+   "mapOnly": 0,
+   "withheld": 56,
+   "areas": 10,
+   "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "east-burke-vermont",
+   "region": "East Burke, Vermont",
+   "country": "United States",
+   "extract": "north-america/us/vermont",
+   "bbox": [
+    44.52,
+    -72.02,
+    44.66,
+    -71.84
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "no official page was checked for this region",
+   "source": null,
+   "trails": 131,
+   "official": 0,
+   "mapOnly": 131,
+   "withheld": 29,
+   "areas": 4,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "fort-william-scotland",
+   "region": "Fort William, Scotland",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/scotland",
+   "bbox": [
+    56.72,
+    -5.18,
+    56.86,
+    -4.92
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "official",
+   "accessScope": "resort bike page",
+   "source": "nevis-range-bike",
+   "trails": 15,
+   "official": 15,
+   "mapOnly": 0,
+   "withheld": 10,
+   "areas": 1,
+   "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "hobart-tasmania",
+   "region": "Hobart, Tasmania",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/tasmania",
+   "bbox": [
+    -43.02,
+    147.08,
+    -42.84,
+    147.32
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "no official page was checked for this region",
+   "source": null,
+   "trails": 104,
+   "official": 0,
+   "mapOnly": 104,
+   "withheld": 19,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "hood-river-oregon",
+   "region": "Hood River, Oregon",
+   "country": "United States",
+   "extract": "north-america/us/oregon",
+   "bbox": [
+    45.62,
+    -121.62,
+    45.76,
+    -121.42
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "no official page was checked for this region",
+   "source": null,
+   "trails": 29,
+   "official": 0,
+   "mapOnly": 29,
+   "withheld": 6,
+   "areas": 2,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "lenzerheide-switzerland",
+   "region": "Lenzerheide, Switzerland",
+   "country": "Switzerland",
+   "extract": "europe/switzerland",
+   "bbox": [
+    46.68,
+    9.48,
+    46.8,
+    9.68
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "official",
+   "accessScope": "bike park page",
+   "source": "bike-kingdom-lenzerheide",
+   "trails": 43,
+   "official": 43,
+   "mapOnly": 0,
+   "withheld": 31,
+   "areas": 2,
+   "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "maydena-tasmania",
+   "region": "Maydena, Tasmania",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/tasmania",
+   "bbox": [
+    -42.78,
+    146.52,
+    -42.66,
+    146.68
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "no page was checked for this region",
+   "source": null,
+   "trails": 16,
+   "official": 0,
+   "mapOnly": 16,
+   "withheld": 4,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "oakridge-oregon",
+   "region": "Oakridge, Oregon",
+   "country": "United States",
+   "extract": "north-america/us/oregon",
+   "bbox": [
+    43.68,
+    -122.58,
+    43.84,
+    -122.32
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "the city mountain biking page blocks this machine (HTTP 403), so the page was not read here",
+   "source": null,
+   "trails": 13,
+   "official": 0,
+   "mapOnly": 13,
+   "withheld": 5,
+   "areas": 3,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "ogden-utah",
+   "region": "Ogden, Utah",
+   "country": "United States",
+   "extract": "north-america/us/utah",
+   "bbox": [
+    41.12,
+    -111.98,
+    41.28,
+    -111.78
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "no official page was checked for this region",
+   "source": null,
+   "trails": 49,
+   "official": 0,
+   "mapOnly": 49,
+   "withheld": 9,
+   "areas": 2,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "queenstown-new-zealand",
+   "region": "Queenstown, New Zealand",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand",
+   "bbox": [
+    -45.12,
+    168.52,
+    -44.92,
+    168.78
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "the Skyline uplift page blocks this machine (HTTP 403), so the page was not read here",
+   "source": null,
+   "trails": 31,
+   "official": 0,
+   "mapOnly": 31,
+   "withheld": 15,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "rotorua-new-zealand",
+   "region": "Rotorua, New Zealand",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand",
+   "bbox": [
+    -38.22,
+    176.18,
+    -38.04,
+    176.38
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "the conservation page read covers the Tuhoto Ariki Trail only; the other Whakarewarewa trails are unverified",
+   "source": null,
+   "trails": 108,
+   "official": 0,
+   "mapOnly": 108,
+   "withheld": 18,
+   "areas": 2,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "salida-colorado",
+   "region": "Salida, Colorado",
+   "country": "United States",
+   "extract": "north-america/us/colorado",
+   "bbox": [
+    38.45,
+    -106.1,
+    38.62,
+    -105.92
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "the city trails page blocks this machine (HTTP 403), so the page was not read here",
+   "source": null,
+   "trails": 49,
+   "official": 0,
+   "mapOnly": 49,
+   "withheld": 8,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "sedona-arizona",
+   "region": "Sedona, Arizona",
+   "country": "United States",
+   "extract": "north-america/us/arizona",
+   "bbox": [
+    34.78,
+    -111.92,
+    34.96,
+    -111.68
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "the forest page read covers Llama Trail #650 only; the other Red Rock trails are unverified",
+   "source": null,
+   "trails": 143,
+   "official": 0,
+   "mapOnly": 143,
+   "withheld": 34,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "steamboat-springs-colorado",
+   "region": "Steamboat Springs, Colorado",
+   "country": "United States",
+   "extract": "north-america/us/colorado",
+   "bbox": [
+    40.42,
+    -106.9,
+    40.56,
+    -106.7
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "no official page was checked for this region",
+   "source": null,
+   "trails": 75,
+   "official": 0,
+   "mapOnly": 75,
+   "withheld": 23,
+   "areas": 2,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "stellenbosch-south-africa",
+   "region": "Stellenbosch, South Africa",
+   "country": "South Africa",
+   "extract": "africa/south-africa",
+   "bbox": [
+    -34.06,
+    18.74,
+    -33.88,
+    18.96
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "official",
+   "accessScope": "municipality tourism page",
+   "source": "stellenbosch-municipality-tourism",
+   "trails": 132,
+   "official": 132,
+   "mapOnly": 0,
+   "withheld": 54,
+   "areas": 1,
+   "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "stowe-vermont",
+   "region": "Stowe, Vermont",
+   "country": "United States",
+   "extract": "north-america/us/vermont",
+   "bbox": [
+    44.42,
+    -72.82,
+    44.56,
+    -72.62
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "no official page was checked for this region",
+   "source": null,
+   "trails": 66,
+   "official": 0,
+   "mapOnly": 66,
+   "withheld": 25,
+   "areas": 2,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "tokai-south-africa",
+   "region": "Tokai, Cape Town",
+   "country": "South Africa",
+   "extract": "africa/south-africa",
+   "bbox": [
+    -34.06,
+    18.38,
+    -33.94,
+    18.52
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "no official page was checked for this region",
+   "source": null,
+   "trails": 7,
+   "official": 0,
+   "mapOnly": 7,
+   "withheld": 6,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "tweed-valley-scotland",
+   "region": "Tweed Valley, Scotland",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/scotland",
+   "bbox": [
+    55.53,
+    -3.22,
+    55.72,
+    -2.92
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "official",
+   "accessScope": "forest park mountain biking page",
+   "source": "fls-tweed-valley-biking",
+   "trails": 75,
+   "official": 75,
+   "mapOnly": 0,
+   "withheld": 40,
+   "areas": 1,
+   "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "verbier-switzerland",
+   "region": "Verbier, Switzerland",
+   "country": "Switzerland",
+   "extract": "europe/switzerland",
+   "bbox": [
+    46.04,
+    7.08,
+    46.16,
+    7.32
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "official",
+   "accessScope": "destination mountain biking page",
+   "source": "verbier-4vallees-biking",
+   "trails": 31,
+   "official": 31,
+   "mapOnly": 0,
+   "withheld": 8,
+   "areas": 1,
+   "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "wellington-new-zealand",
+   "region": "Wellington, New Zealand",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand",
+   "bbox": [
+    -41.36,
+    174.68,
+    -41.18,
+    174.88
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "no official page was checked for this region",
+   "source": null,
+   "trails": 48,
+   "official": 0,
+   "mapOnly": 48,
+   "withheld": 21,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "winter-park-colorado",
+   "region": "Winter Park, Colorado",
+   "country": "United States",
+   "extract": "north-america/us/colorado",
+   "bbox": [
+    39.84,
+    -105.82,
+    39.96,
+    -105.64
+   ],
+   "batch": "2026-12-14",
+   "finished": "2026-12-14",
+   "access": "map-only",
+   "accessScope": "no page was checked for this region",
+   "source": null,
+   "trails": 87,
+   "official": 0,
+   "mapOnly": 87,
+   "withheld": 10,
+   "areas": 2,
+   "note": "trails publish as map data only"
+  }
+ ],
+ "failed": []
+}
