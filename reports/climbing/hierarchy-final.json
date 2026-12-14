@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-14",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 54622,
-    "mapPointsBefore": 10661,
-    "mapPointsAfter": 10638,
-    "drawnBefore": 10661,
-    "drawnAfter": 10638,
-    "sectionsBefore": 43520,
-    "sectionsAfter": 43543,
-    "regions": 441,
-    "familiesChanged": 6,
-    "movedToSection": 23,
+    "publishedRows": 54709,
+    "mapPointsBefore": 10687,
+    "mapPointsAfter": 10685,
+    "drawnBefore": 10687,
+    "drawnAfter": 10685,
+    "sectionsBefore": 43543,
+    "sectionsAfter": 43545,
+    "regions": 479,
+    "familiesChanged": 2,
+    "movedToSection": 2,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 23
+    "exactCoordinateSiblings": 1,
+    "distinctCoordinateSections": 1
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,43 +43,15 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "107861281",
-      "name": "Göschenertal",
-      "beforeMapPoints": 9,
+      "key": "105967163",
+      "name": "Dolomites",
+      "beforeMapPoints": 2,
       "afterMapPoints": 1,
-      "changedRows": 8
+      "changedRows": 1
     },
     {
-      "key": "113711622",
-      "name": "Pilatus - Luzern",
-      "beforeMapPoints": 6,
-      "afterMapPoints": 1,
-      "changedRows": 5
-    },
-    {
-      "key": "107718868",
-      "name": "Oberalp Pass",
-      "beforeMapPoints": 5,
-      "afterMapPoints": 1,
-      "changedRows": 4
-    },
-    {
-      "key": "109295131",
-      "name": "Ibergeregg",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "107697416",
-      "name": "Schöllenen",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "107420099",
-      "name": "Albert Heim",
+      "key": "202830931",
+      "name": "Padaro",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -87,165 +59,18 @@
   ],
   "moved": [
     {
-      "name": "Bergseeschijen",
-      "key": "107861284",
-      "cragKey": "107861281",
-      "cragName": "Göschenertal",
+      "name": "Cascata",
+      "key": "124689570",
+      "cragKey": "105967163",
+      "cragName": "Dolomites",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Chli Schijen",
-      "key": "203809298",
-      "cragKey": "107718868",
-      "cragName": "Oberalp Pass",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Chli Schijen Westgipfel (Sektor B1 + B2)",
-      "key": "109295145",
-      "cragKey": "109295131",
-      "cragName": "Ibergeregg",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Feldschijen",
-      "key": "109291225",
-      "cragKey": "107861281",
-      "cragName": "Göschenertal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Föhnsturm",
-      "key": "113716907",
-      "cragKey": "113711622",
-      "cragName": "Pilatus - Luzern",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Galtigenturme",
-      "key": "113712043",
-      "cragKey": "113711622",
-      "cragName": "Pilatus - Luzern",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Gandschijen",
-      "key": "107417455",
-      "cragKey": "107861281",
-      "cragName": "Göschenertal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Gletschorn",
-      "key": "110936972",
-      "cragKey": "107420099",
-      "cragName": "Albert Heim",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Goldkueste",
-      "key": "107719068",
-      "cragKey": "107718868",
-      "cragName": "Oberalp Pass",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Gross Schijen",
-      "key": "107718967",
-      "cragKey": "107718868",
-      "cragName": "Oberalp Pass",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Horefelliflue",
-      "key": "123152103",
-      "cragKey": "107861281",
-      "cragName": "Göschenertal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Luterseeplatten",
-      "key": "107718899",
-      "cragKey": "107718868",
-      "cragName": "Oberalp Pass",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Mattalpplatte",
-      "key": "113711638",
-      "cragKey": "113711622",
-      "cragName": "Pilatus - Luzern",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Matthorn",
-      "key": "122627857",
-      "cragKey": "113711622",
-      "cragName": "Pilatus - Luzern",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Salbitschijen",
-      "key": "108296166",
-      "cragKey": "107861281",
-      "cragName": "Göschenertal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Salbitschijen Southridge",
-      "key": "123650088",
-      "cragKey": "107861281",
-      "cragName": "Göschenertal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Salbitschijen Westridge",
-      "key": "108296173",
-      "cragKey": "107861281",
-      "cragName": "Göschenertal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Schneesturm",
-      "key": "113716883",
-      "cragKey": "113711622",
-      "cragName": "Pilatus - Luzern",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Schöllenen Main Cliff",
-      "key": "107697435",
-      "cragKey": "107697416",
-      "cragName": "Schöllenen",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "SE Pillar (Sektor D - with the cross)",
-      "key": "117275871",
-      "cragKey": "109295131",
-      "cragName": "Ibergeregg",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Tuefelstalwand",
-      "key": "107417011",
-      "cragKey": "107697416",
-      "cragName": "Schöllenen",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Vorgipfel (Sektor A)",
-      "key": "117275948",
-      "cragKey": "109295131",
-      "cragName": "Ibergeregg",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Zwillingsturm",
-      "key": "117653059",
-      "cragKey": "107861281",
-      "cragName": "Göschenertal",
-      "exactCoordinateSibling": false
+      "name": "Las Reinas",
+      "key": "202860969",
+      "cragKey": "202830931",
+      "cragName": "Padaro",
+      "exactCoordinateSibling": true
     }
   ],
   "gained": []
