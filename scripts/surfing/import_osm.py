@@ -124,6 +124,9 @@ BUSINESS_WORDS = (
     "surf experience",
     "surf center",
     "surf centre",
+    "surfsenter",
+    "surf senter",
+    "surfskole",
     "ecole",
     "école",
     "location de surf",
@@ -184,7 +187,7 @@ LIFECYCLE_PREFIXES = (
     "removed:",
 )
 NO_ACCESS = {"no", "private", "customers", "permit"}
-BAD_LEISURE = {"swimming_pool", "water_park", "school"}
+BAD_LEISURE = {"swimming_pool", "water_park", "school", "sports_centre", "pitch"}
 
 
 def fix_text(value: str) -> str:

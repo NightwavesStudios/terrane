@@ -231,7 +231,7 @@ it. The catalogue is offered under the ODbL.
 |---|---:|---|---|---|
 | Surf breaks | see `data/surfing/meta.json` | OpenStreetMap `sport=surfing` nodes (Geofabrik regional extracts) | ODbL 1.0 | 14–15 Dec 2026 |
 | Named breaks | 5 records | Official tourism, park and contest pages: World Surf League event guides, Tahiti Tourisme, Visit Portugal and Surf Coast Shire | Official pages; facts only, no text or images reproduced | 15 Dec 2026 |
-| Region join | same records | geoBoundaries ADM1/ADM2 per country (districts, states, communities, departments, provinces) | ODbL 1.0, CC BY 4.0, CC BY 3.0 IGO, Open Government Licence – Canada 2.0, Etalab 2.0, public domain | 14–15 Dec 2026 |
+| Region join | same records | geoBoundaries ADM1/ADM2 per country (districts, states, communities, departments, provinces) | ODbL 1.0, CC BY 4.0, CC BY 3.0, CC BY 3.0 IGO, Open Government Licence – Canada 2.0, Etalab 2.0, public domain | 14–15 Dec 2026 |
 
 **Admission.** A record needs a name, a node point, the source element URL and
 a region joined from the country's official boundary file. Surf schools, shops, clubs, camps and rentals are culled by tag and

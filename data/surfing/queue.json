@@ -2103,13 +2103,22 @@
    "country": "China",
    "iso": "CHN",
    "adm": 1,
-   "shapes": null,
+   "shapes": [
+    "Hainan Province"
+   ],
    "prefix": "cn-hi",
    "extract": "asia/china/hainan/hainan",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries CHN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "china-fujian",
@@ -2299,13 +2308,28 @@
    "country": "Japan",
    "iso": "JPN",
    "adm": 1,
-   "shapes": null,
+   "shapes": [
+    "Ibaraki",
+    "Tochigi",
+    "Gunma",
+    "Saitama",
+    "Chiba",
+    "Tokyo",
+    "Kanagawa"
+   ],
    "prefix": "jp-kanto",
    "extract": "asia/japan/kanto/kanto",
-   "status": "pending",
+   "status": "done",
    "reason": null,
-   "counts": null,
-   "thin": false
+   "counts": {
+    "osmNodes": 13,
+    "inRegion": 13,
+    "outsideRegion": 0,
+    "published": 6
+   },
+   "thin": false,
+   "boundarySource": "geoBoundaries JPN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "japan-chubu",
@@ -2355,13 +2379,25 @@
    "country": "Japan",
    "iso": "JPN",
    "adm": 1,
-   "shapes": null,
+   "shapes": [
+    "Tokushima Prefecture",
+    "Kochi Prefecture",
+    "Ehime Prefecture",
+    "Kagawa Prefecture"
+   ],
    "prefix": "jp-shikoku",
    "extract": "asia/japan/shikoku/shikoku",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries JPN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "japan-kyushu",
@@ -2457,10 +2493,17 @@
    "shapes": null,
    "prefix": "it-isole",
    "extract": "europe/italy/isole/isole",
-   "status": "pending",
+   "status": "done",
    "reason": null,
-   "counts": null,
-   "thin": false
+   "counts": {
+    "osmNodes": 7,
+    "inRegion": 7,
+    "outsideRegion": 0,
+    "published": 4
+   },
+   "thin": false,
+   "boundarySource": "geoBoundaries ITA ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "norway-nord-norge",
@@ -2468,13 +2511,23 @@
    "country": "Norway",
    "iso": "NOR",
    "adm": 1,
-   "shapes": null,
+   "shapes": [
+    "Nordland",
+    "Troms og Finnmark"
+   ],
    "prefix": "no-nord",
    "extract": "europe/norway/nord-norge/nord-norge",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: leisure=sports_centre (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries NOR ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "norway-vestlandet",
@@ -2605,13 +2658,26 @@
    "country": "France",
    "iso": "FRA",
    "adm": 2,
-   "shapes": null,
+   "shapes": [
+    "Charente",
+    "Charente-Maritime",
+    "Deux-Sèvres",
+    "Vienne",
+    "Vendée"
+   ],
    "prefix": "fr-poi",
    "extract": "europe/france/poitou-charentes/poitou-charentes",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 4 nodes in region. Culled: leisure=pitch (1), business tag club=sport (2), business tag shop=sports (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 4,
+    "inRegion": 4,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries FRA ADM2",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "france-basse-normandie",
@@ -2619,13 +2685,24 @@
    "country": "France",
    "iso": "FRA",
    "adm": 2,
-   "shapes": null,
+   "shapes": [
+    "Calvados",
+    "Manche",
+    "Orne"
+   ],
    "prefix": "fr-bn",
    "extract": "europe/france/basse-normandie/basse-normandie",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business tag club=sport (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries FRA ADM2",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "france-haute-normandie",
@@ -2680,10 +2757,17 @@
    ],
    "prefix": "gb-nir",
    "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 11,
+    "inRegion": 0,
+    "outsideRegion": 11,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries GBR ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "gambia",

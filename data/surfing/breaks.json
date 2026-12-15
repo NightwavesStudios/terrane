@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-15",
- "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Canada, Australia, Brazil, Colombia, Mexico, Madagascar, Chile, Fiji, French Polynesia, Ireland, Japan, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
+ "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Canada, Japan, Australia, Italy, Brazil, Colombia, Mexico, Madagascar, Chile, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
  "regions": [
   "Andalucía",
   "Australia (rest)",
@@ -20,7 +20,9 @@
   "Hawaii",
   "Indonesia (rest)",
   "Ireland",
+  "Isole",
   "Java",
+  "Kantō",
   "Kenya",
   "Kyūshū",
   "Landes",
@@ -165,6 +167,18 @@
    "obligation": "Attribution. No share-alike.",
    "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-ita-adm1",
+   "name": "geoBoundaries ITA ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution": "geoBoundaries, boundaries from ISTAT, National Institute of Statistics",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-15"
   },
   {
    "id": "geoboundaries-jpn-adm1",
@@ -1472,6 +1486,62 @@
     "country": "osm-node-5793891485",
     "coordinates": "osm-node-5793891485",
     "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "it-isole-capo-mannu",
+   "slug": "capo-mannu",
+   "name": "Capo Mannu",
+   "country": "Italy",
+   "region": "Isole",
+   "breakType": null,
+   "coordinates": {
+    "lat": 40.02941,
+    "lon": 8.38417,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7717752662",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7717752662",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7717752662",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7717752662",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-ita-adm1",
+     "name": "geoBoundaries ITA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7717752662",
+    "country": "osm-node-7717752662",
+    "coordinates": "osm-node-7717752662",
+    "region": "geoboundaries-ita-adm1"
    },
    "published": true
   },
@@ -3776,6 +3846,62 @@
    "published": true
   },
   {
+   "id": "it-isole-mini-capo",
+   "slug": "mini-capo",
+   "name": "Mini Capo",
+   "country": "Italy",
+   "region": "Isole",
+   "breakType": null,
+   "coordinates": {
+    "lat": 40.03182,
+    "lon": 8.39612,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7717752663",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7717752663",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7717752663",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7717752663",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-ita-adm1",
+     "name": "geoBoundaries ITA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7717752663",
+    "country": "osm-node-7717752663",
+    "coordinates": "osm-node-7717752663",
+    "region": "geoboundaries-ita-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "fr-bre-mogueric",
    "slug": "mogueric",
    "name": "Mogueric",
@@ -5739,6 +5865,118 @@
     "country": "osm-node-5793891469",
     "coordinates": "osm-node-5793891469",
     "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "it-isole-s-arena-scoada",
+   "slug": "s-arena-scoada",
+   "name": "S' Arena Scoada",
+   "country": "Italy",
+   "region": "Isole",
+   "breakType": null,
+   "coordinates": {
+    "lat": 40.015,
+    "lon": 8.41329,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7717752661",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7717752661",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7717752661",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7717752661",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-ita-adm1",
+     "name": "geoBoundaries ITA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7717752661",
+    "country": "osm-node-7717752661",
+    "coordinates": "osm-node-7717752661",
+    "region": "geoboundaries-ita-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "it-isole-sa-mesa-longa",
+   "slug": "sa-mesa-longa",
+   "name": "Sa Mesa Longa",
+   "country": "Italy",
+   "region": "Isole",
+   "breakType": null,
+   "coordinates": {
+    "lat": 40.04768,
+    "lon": 8.39739,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-7717752660",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/7717752660",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-7717752660",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7717752660",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-ita-adm1",
+     "name": "geoBoundaries ITA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-7717752660",
+    "country": "osm-node-7717752660",
+    "coordinates": "osm-node-7717752660",
+    "region": "geoboundaries-ita-adm1"
    },
    "published": true
   },
@@ -8199,6 +8437,118 @@
    "published": true
   },
   {
+   "id": "jp-kanto-break-6308019821",
+   "slug": "break-6308019821",
+   "name": "カブネ",
+   "country": "Japan",
+   "region": "Kantō",
+   "breakType": null,
+   "coordinates": {
+    "lat": 35.29418,
+    "lon": 139.55276,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-6308019821",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6308019821",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-6308019821",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/6308019821",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-jpn-adm1",
+     "name": "geoBoundaries JPN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-6308019821",
+    "country": "osm-node-6308019821",
+    "coordinates": "osm-node-6308019821",
+    "region": "geoboundaries-jpn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "jp-kanto-break-6308019820",
+   "slug": "break-6308019820",
+   "name": "大崎",
+   "country": "Japan",
+   "region": "Kantō",
+   "breakType": null,
+   "coordinates": {
+    "lat": 35.29194,
+    "lon": 139.55775,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-6308019820",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6308019820",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-6308019820",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/6308019820",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-jpn-adm1",
+     "name": "geoBoundaries JPN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-6308019820",
+    "country": "osm-node-6308019820",
+    "coordinates": "osm-node-6308019820",
+    "region": "geoboundaries-jpn-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "jp-kyushu-break-13371547944",
    "slug": "break-13371547944",
    "name": "木崎浜サーフポイント",
@@ -8250,6 +8600,230 @@
     "name": "osm-node-13371547944",
     "country": "osm-node-13371547944",
     "coordinates": "osm-node-13371547944",
+    "region": "geoboundaries-jpn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "jp-kanto-break-6305348605",
+   "slug": "break-6305348605",
+   "name": "淡井浦海岸",
+   "country": "Japan",
+   "region": "Kantō",
+   "breakType": null,
+   "coordinates": {
+    "lat": 34.41255,
+    "lon": 139.28639,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-6305348605",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6305348605",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-6305348605",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/6305348605",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-jpn-adm1",
+     "name": "geoBoundaries JPN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-6305348605",
+    "country": "osm-node-6305348605",
+    "coordinates": "osm-node-6305348605",
+    "region": "geoboundaries-jpn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "jp-kanto-break-6308019822",
+   "slug": "break-6308019822",
+   "name": "玉石",
+   "country": "Japan",
+   "region": "Kantō",
+   "breakType": null,
+   "coordinates": {
+    "lat": 35.29993,
+    "lon": 139.55122,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-6308019822",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6308019822",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-6308019822",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/6308019822",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-jpn-adm1",
+     "name": "geoBoundaries JPN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-6308019822",
+    "country": "osm-node-6308019822",
+    "coordinates": "osm-node-6308019822",
+    "region": "geoboundaries-jpn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "jp-kanto-break-6308019819",
+   "slug": "break-6308019819",
+   "name": "稲村ガ崎",
+   "country": "Japan",
+   "region": "Kantō",
+   "breakType": null,
+   "coordinates": {
+    "lat": 35.3017,
+    "lon": 139.52546,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-6308019819",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6308019819",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-6308019819",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/6308019819",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-jpn-adm1",
+     "name": "geoBoundaries JPN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-6308019819",
+    "country": "osm-node-6308019819",
+    "coordinates": "osm-node-6308019819",
+    "region": "geoboundaries-jpn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "jp-kanto-break-6294570010",
+   "slug": "break-6294570010",
+   "name": "釣ヶ崎海岸サーフィンビーチ",
+   "country": "Japan",
+   "region": "Kantō",
+   "breakType": null,
+   "coordinates": {
+    "lat": 35.38249,
+    "lon": 140.39235,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-6294570010",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6294570010",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-6294570010",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/6294570010",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-jpn-adm1",
+     "name": "geoBoundaries JPN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-6294570010",
+    "country": "osm-node-6294570010",
+    "coordinates": "osm-node-6294570010",
     "region": "geoboundaries-jpn-adm1"
    },
    "published": true

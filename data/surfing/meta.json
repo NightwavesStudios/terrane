@@ -1,12 +1,12 @@
 {
  "generated": "2026-12-15",
- "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Canada, Australia, Brazil, Colombia, Mexico, Madagascar, Chile, Fiji, French Polynesia, Ireland, Japan, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
- "published": 140,
- "records": 140,
+ "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Canada, Japan, Australia, Italy, Brazil, Colombia, Mexico, Madagascar, Chile, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
+ "published": 150,
+ "records": 150,
  "breakTypes": [
   {
    "id": "not-recorded",
-   "total": 137
+   "total": 147
   },
   {
    "id": "reef",
@@ -43,6 +43,10 @@
    "published": 7
   },
   {
+   "region": "Kantō",
+   "published": 6
+  },
+  {
    "region": "Porto",
    "published": 6
   },
@@ -57,6 +61,10 @@
   {
    "region": "Viana do Castelo",
    "published": 5
+  },
+  {
+   "region": "Isole",
+   "published": 4
   },
   {
    "region": "Bali",
@@ -209,7 +217,15 @@
    "published": 7
   },
   {
+   "country": "Japan",
+   "published": 7
+  },
+  {
    "country": "Australia",
+   "published": 4
+  },
+  {
+   "country": "Italy",
    "published": 4
   },
   {
@@ -242,10 +258,6 @@
   },
   {
    "country": "Ireland",
-   "published": 1
-  },
-  {
-   "country": "Japan",
    "published": 1
   },
   {
@@ -313,6 +325,10 @@
   {
    "region": "Basque Country",
    "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Basse-Normandie",
+   "snapshot": "2026-12-14"
   },
   {
    "region": "Beja",
@@ -419,6 +435,10 @@
    "snapshot": "2026-12-14"
   },
   {
+   "region": "Hainan",
+   "snapshot": "2026-12-14"
+  },
+  {
    "region": "Hawaii",
    "snapshot": "2026-12-13"
   },
@@ -439,8 +459,16 @@
    "snapshot": "2026-12-13"
   },
   {
+   "region": "Isole",
+   "snapshot": "2026-12-14"
+  },
+  {
    "region": "Java",
    "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Kantō",
+   "snapshot": "2026-12-14"
   },
   {
    "region": "Kenya",
@@ -543,6 +571,10 @@
    "snapshot": "2026-12-13"
   },
   {
+   "region": "Nord-Norge",
+   "snapshot": "2026-12-14"
+  },
+  {
    "region": "North Carolina",
    "snapshot": "2026-12-14"
   },
@@ -553,6 +585,10 @@
   {
    "region": "Northern Cape",
    "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Northern Ireland",
+   "snapshot": "2026-12-14"
   },
   {
    "region": "Nova Scotia",
@@ -581,6 +617,10 @@
   {
    "region": "Philippines",
    "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Poitou-Charentes",
+   "snapshot": "2026-12-14"
   },
   {
    "region": "Portugal",
@@ -616,6 +656,10 @@
   },
   {
    "region": "Seychelles",
+   "snapshot": "2026-12-14"
+  },
+  {
+   "region": "Shikoku",
    "snapshot": "2026-12-14"
   },
   {
@@ -770,6 +814,21 @@
    "decision": "published"
   },
   {
+   "region": "Kantō",
+   "regionId": "japan-kanto",
+   "country": "Japan",
+   "osmUrl": "https://download.geofabrik.de/asia/japan/kanto/kanto-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 13,
+   "inRegion": 13,
+   "outsideRegion": 0,
+   "ways": 14,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 6,
+   "decision": "published"
+  },
+  {
    "region": "Bretagne",
    "regionId": "bretagne",
    "country": "France",
@@ -794,6 +853,21 @@
    "inRegion": 19,
    "outsideRegion": 0,
    "ways": 3,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 4,
+   "decision": "published"
+  },
+  {
+   "region": "Isole",
+   "regionId": "italy-isole",
+   "country": "Italy",
+   "osmUrl": "https://download.geofabrik.de/europe/italy/isole/isole-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 7,
+   "inRegion": 7,
+   "outsideRegion": 0,
+   "ways": 2,
    "relations": 0,
    "duplicates": 0,
    "published": 4,
@@ -1310,6 +1384,21 @@
    "decision": "no clean breaks"
   },
   {
+   "region": "Basse-Normandie",
+   "regionId": "france-basse-normandie",
+   "country": "France",
+   "osmUrl": "https://download.geofabrik.de/europe/france/basse-normandie/basse-normandie-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 1,
+   "inRegion": 1,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
    "region": "Beja",
    "regionId": "beja",
    "country": "Portugal",
@@ -1524,6 +1613,21 @@
    "regionId": "us-georgia",
    "country": "United States",
    "osmUrl": "https://download.geofabrik.de/north-america/us/georgia/georgia-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Hainan",
+   "regionId": "china-hainan",
+   "country": "China",
+   "osmUrl": "https://download.geofabrik.de/asia/china/hainan/hainan-latest.osm.pbf",
    "osmSnapshot": "2026-12-14",
    "osmNodes": 0,
    "inRegion": 0,
@@ -1775,6 +1879,21 @@
    "decision": "no clean breaks"
   },
   {
+   "region": "Nord-Norge",
+   "regionId": "norway-nord-norge",
+   "country": "Norway",
+   "osmUrl": "https://download.geofabrik.de/europe/norway/nord-norge/nord-norge-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 1,
+   "inRegion": 1,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
    "region": "North Carolina",
    "regionId": "us-north-carolina",
    "country": "United States",
@@ -1814,6 +1933,21 @@
    "inRegion": 0,
    "outsideRegion": 14,
    "ways": 2,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Northern Ireland",
+   "regionId": "northern-ireland",
+   "country": "United Kingdom",
+   "osmUrl": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 11,
+   "inRegion": 0,
+   "outsideRegion": 11,
+   "ways": 5,
    "relations": 0,
    "duplicates": 0,
    "published": 0,
@@ -1874,6 +2008,21 @@
    "inRegion": 10,
    "outsideRegion": 0,
    "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Poitou-Charentes",
+   "regionId": "france-poitou-charentes",
+   "country": "France",
+   "osmUrl": "https://download.geofabrik.de/europe/france/poitou-charentes/poitou-charentes-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 4,
+   "inRegion": 4,
+   "outsideRegion": 0,
+   "ways": 2,
    "relations": 0,
    "duplicates": 0,
    "published": 0,
@@ -1959,6 +2108,21 @@
    "regionId": "seychelles",
    "country": "Seychelles",
    "osmUrl": "https://download.geofabrik.de/africa/seychelles/seychelles-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Shikoku",
+   "regionId": "japan-shikoku",
+   "country": "Japan",
+   "osmUrl": "https://download.geofabrik.de/asia/japan/shikoku/shikoku-latest.osm.pbf",
    "osmSnapshot": "2026-12-14",
    "osmNodes": 0,
    "inRegion": 0,
@@ -2107,11 +2271,11 @@
  ],
  "queue": {
   "total": 266,
-  "pending": 159,
-  "done": 91,
+  "pending": 151,
+  "done": 99,
   "skipped": 16,
   "error": 0,
-  "thin": 78
+  "thin": 84
  },
  "thinRegions": [
   {
@@ -2161,6 +2325,12 @@
    "country": "Spain",
    "published": 0,
    "reason": "Tested: 0 clean breaks from 12 nodes in region. Culled: business tag shop=sports (7), business name Banzai Surf (1), business name North Shore Surf Eskola Zarautz (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Basse-Normandie",
+   "country": "France",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business tag club=sport (1). Too thin to publish; do not retry."
   },
   {
    "region": "Beja",
@@ -2267,6 +2437,12 @@
   {
    "region": "Georgia",
    "country": "United States",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Hainan",
+   "country": "China",
    "published": 0,
    "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
   },
@@ -2421,6 +2597,12 @@
    "reason": "Tested: 0 clean breaks from 2 nodes in region. Culled: business tag tourism=hotel (1), business tag shop=sports (1). Too thin to publish; do not retry."
   },
   {
+   "region": "Nord-Norge",
+   "country": "Norway",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: leisure=sports_centre (1). Too thin to publish; do not retry."
+  },
+  {
    "region": "North Carolina",
    "country": "United States",
    "published": 0,
@@ -2435,6 +2617,12 @@
   {
    "region": "Northern Cape",
    "country": "South Africa",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Northern Ireland",
+   "country": "United Kingdom",
    "published": 0,
    "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
   },
@@ -2481,6 +2669,12 @@
    "reason": "Tested: 1 clean break from 10 nodes in region. Culled: no name (8), business tag shop=sports (1). Too thin to publish; do not retry."
   },
   {
+   "region": "Poitou-Charentes",
+   "country": "France",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 4 nodes in region. Culled: leisure=pitch (1), business tag club=sport (2), business tag shop=sports (1). Too thin to publish; do not retry."
+  },
+  {
    "region": "Provence-Alpes-Côte d'Azur",
    "country": "France",
    "published": 1,
@@ -2525,6 +2719,12 @@
   {
    "region": "Seychelles",
    "country": "Seychelles",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Shikoku",
+   "country": "Japan",
    "published": 0,
    "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
   },
@@ -2703,6 +2903,18 @@
    "obligation": "Attribution. No share-alike.",
    "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-ita-adm1",
+   "name": "geoBoundaries ITA ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution": "geoBoundaries, boundaries from ISTAT, National Institute of Statistics",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-15"
   },
   {
    "id": "geoboundaries-jpn-adm1",
