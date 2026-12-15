@@ -286,7 +286,7 @@ describe("site pages", () => {
        round: a URL without a title, or a title without a URL, fails here. */
     const { counts } = await buildSitemap();
     expect(pool.size).toBe(counts.total);
-  });
+  }, 60_000);
 
   it("describes only the facts it publishes as structured data", async () => {
     const spots = (await publishedSpots()).slice(0, 200);

@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55637,
-    "mapPointsBefore": 11206,
-    "mapPointsAfter": 11182,
-    "drawnBefore": 11206,
-    "drawnAfter": 11182,
-    "sectionsBefore": 43831,
-    "sectionsAfter": 43855,
+    "publishedRows": 55667,
+    "mapPointsBefore": 11212,
+    "mapPointsAfter": 11187,
+    "drawnBefore": 11212,
+    "drawnAfter": 11187,
+    "sectionsBefore": 43855,
+    "sectionsAfter": 43880,
     "regions": 600,
-    "familiesChanged": 10,
-    "movedToSection": 24,
+    "familiesChanged": 12,
+    "movedToSection": 25,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 1,
-    "distinctCoordinateSections": 23
+    "exactCoordinateSiblings": 3,
+    "distinctCoordinateSections": 22
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,25 +43,11 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "117782380",
-      "name": "Ennstaler Alpen",
-      "beforeMapPoints": 5,
-      "afterMapPoints": 1,
-      "changedRows": 4
-    },
-    {
-      "key": "122943563",
-      "name": "Sea Breeze",
-      "beforeMapPoints": 5,
-      "afterMapPoints": 1,
-      "changedRows": 4
-    },
-    {
       "key": "117782648",
       "name": "Hochschwab Area",
-      "beforeMapPoints": 4,
+      "beforeMapPoints": 7,
       "afterMapPoints": 1,
-      "changedRows": 3
+      "changedRows": 6
     },
     {
       "key": "114354761",
@@ -71,43 +57,71 @@
       "changedRows": 3
     },
     {
-      "key": "117893727",
-      "name": "Noufaro",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "118062836",
-      "name": "Belgian Chocolates",
+      "key": "126262424",
+      "name": "Cave",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
     },
     {
-      "key": "106785681",
-      "name": "Klanci West",
+      "key": "121531293",
+      "name": "Dachstein area",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
     },
     {
-      "key": "106781504",
-      "name": "Grazer Bergland",
-      "beforeMapPoints": 2,
+      "key": "126250826",
+      "name": "Galatiani",
+      "beforeMapPoints": 3,
       "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "122427404",
-      "name": "North Cape",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 2
     },
     {
       "key": "123551985",
       "name": "Pezonda",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "107907050",
+      "name": "Rjukan",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "201029356",
+      "name": "Snake Valley",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "202779943",
+      "name": "Aghios Mamas",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "202782745",
+      "name": "Gamos",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "202300799",
+      "name": "Helvete Gorge",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "124797623",
+      "name": "Småbakkan",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -115,171 +129,178 @@
   ],
   "moved": [
     {
-      "name": "A/10 Zighi, Urli, Lipotica",
-      "key": "114400598",
+      "name": "A/12 Hidrogliser",
+      "key": "114400674",
       "cragKey": "114354761",
       "cragName": "Klanci East",
       "exactCoordinateSibling": false
     },
     {
-      "name": "A/14 Karenin",
-      "key": "114400622",
+      "name": "A/15 Zumbul",
+      "key": "114412553",
       "cragKey": "114354761",
       "cragName": "Klanci East",
       "exactCoordinateSibling": false
     },
     {
-      "name": "A/19 Chandra",
-      "key": "114400532",
-      "cragKey": "106785681",
-      "cragName": "Klanci West",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "A/2 Krokodil",
-      "key": "114400574",
+      "name": "A/7 - Hram",
+      "key": "115182990",
       "cragKey": "114354761",
       "cragName": "Klanci East",
       "exactCoordinateSibling": false
     },
     {
-      "name": "A/22 Teta Albina",
-      "key": "114400547",
-      "cragKey": "106785681",
-      "cragName": "Klanci West",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Admonter Kalbling",
-      "key": "121362136",
-      "cragKey": "117782380",
-      "cragName": "Ennstaler Alpen",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Almodovar (Upper Noufaro)",
-      "key": "117897143",
-      "cragKey": "117893727",
-      "cragName": "Noufaro",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Dalle à Patouche",
-      "key": "118062873",
-      "cragKey": "118062836",
-      "cragName": "Belgian Chocolates",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Eagle Wall",
-      "key": "117929842",
-      "cragKey": "117893727",
-      "cragName": "Noufaro",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Festkogel",
-      "key": "122777957",
-      "cragKey": "117782380",
-      "cragName": "Ennstaler Alpen",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Fotisi Wall",
-      "key": "201945037",
-      "cragKey": "118062836",
-      "cragName": "Belgian Chocolates",
+      "name": "Arne",
+      "key": "107992606",
+      "cragKey": "107907050",
+      "cragName": "Rjukan",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Great Canyon",
-      "key": "116641848",
-      "cragKey": "122943563",
-      "cragName": "Sea Breeze",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Hochtor",
-      "key": "123724514",
-      "cragKey": "117782380",
-      "cragName": "Ennstaler Alpen",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Hochturm",
-      "key": "117877525",
+      "name": "Brandstein",
+      "key": "122912899",
       "cragKey": "117782648",
       "cragName": "Hochschwab Area",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Jassingau",
-      "key": "117782497",
-      "cragKey": "117782380",
-      "cragName": "Ennstaler Alpen",
+      "name": "Burgstallwand",
+      "key": "126630135",
+      "cragKey": "121531293",
+      "cragName": "Dachstein area",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Leobner Mauer",
-      "key": "117877341",
-      "cragKey": "117782648",
-      "cragName": "Hochschwab Area",
+      "name": "Calcite Cave",
+      "key": "107338680",
+      "cragKey": "126250826",
+      "cragName": "Galatiani",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Main",
-      "key": "122439391",
-      "cragKey": "122427404",
-      "cragName": "North Cape",
+      "name": "Cave Main",
+      "key": "107112567",
+      "cragKey": "126262424",
+      "cragName": "Cave",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Noufaro Main",
-      "key": "117893803",
-      "cragKey": "117893727",
-      "cragName": "Noufaro",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Pfaffenstein",
-      "key": "117782711",
-      "cragKey": "117782648",
-      "cragName": "Hochschwab Area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Pocket Wall",
-      "key": "110628528",
-      "cragKey": "122943563",
-      "cragName": "Sea Breeze",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Rampenwulst",
-      "key": "122751973",
-      "cragKey": "106781504",
-      "cragName": "Grazer Bergland",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sea Breeze - Main",
-      "key": "114509395",
-      "cragKey": "122943563",
-      "cragName": "Sea Breeze",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Valhalla",
-      "key": "122618157",
+      "name": "Eora Cave",
+      "key": "123536453",
       "cragKey": "123551985",
       "cragName": "Pezonda",
       "exactCoordinateSibling": false
     },
     {
-      "name": "White Wine Wall",
-      "key": "121675822",
-      "cragKey": "122943563",
-      "cragName": "Sea Breeze",
+      "name": "Festlbeilstein",
+      "key": "121362167",
+      "cragKey": "117782648",
+      "cragName": "Hochschwab Area",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Grimming",
+      "key": "121531467",
+      "cragKey": "121531293",
+      "cragName": "Dachstein area",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Hochblaser",
+      "key": "119469579",
+      "cragKey": "117782648",
+      "cragName": "Hochschwab Area",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Kalte Mauer",
+      "key": "120937875",
+      "cragKey": "117782648",
+      "cragName": "Hochschwab Area",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Kjøkkentrappa",
+      "key": "107992610",
+      "cragKey": "107907050",
+      "cragName": "Rjukan",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "La Vague",
+      "key": "202779967",
+      "cragKey": "202779943",
+      "cragName": "Aghios Mamas",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Lemon Crumble Wall",
+      "key": "123559763",
+      "cragKey": "123551985",
+      "cragName": "Pezonda",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Middle Gorge",
+      "key": "202300828",
+      "cragKey": "202300799",
+      "cragName": "Helvete Gorge",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Reservoir Dogs",
+      "key": "123477339",
+      "cragKey": "126250826",
+      "cragName": "Galatiani",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sevasti",
+      "key": "126261550",
+      "cragKey": "126262424",
+      "cragName": "Cave",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Gym",
+      "key": "201029371",
+      "cragKey": "201029356",
+      "cragName": "Snake Valley",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Wall",
+      "key": "203883742",
+      "cragKey": "201029356",
+      "cragName": "Snake Valley",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Upper Terassen",
+      "key": "124797646",
+      "cragKey": "124797623",
+      "cragName": "Småbakkan",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Vordernberger Griesmauer",
+      "key": "119568524",
+      "cragKey": "117782648",
+      "cragName": "Hochschwab Area",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Wetzsteinkogel",
+      "key": "123421508",
+      "cragKey": "117782648",
+      "cragName": "Hochschwab Area",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "White Spirit",
+      "key": "202782758",
+      "cragKey": "202782745",
+      "cragName": "Gamos",
       "exactCoordinateSibling": false
     }
   ],

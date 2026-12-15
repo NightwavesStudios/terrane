@@ -2,17 +2,17 @@
   "generatedAt": "2026-12-15",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 6461,
-  "directoryAreas": 6413,
-  "queueRemaining": 543,
-  "batchesSoFar": 216,
+  "areasSeen": 6491,
+  "directoryAreas": 6443,
+  "queueRemaining": 526,
+  "batchesSoFar": 217,
   "lastBatch": {
-    "number": 216,
+    "number": 217,
     "roots": [
       "106660030"
     ],
-    "startedAt": "2026-12-15T16:50:55.502Z",
-    "finishedAt": "2026-12-15T17:21:16.312Z",
+    "startedAt": "2026-12-15T18:19:00.679Z",
+    "finishedAt": "2026-12-15T18:49:22.031Z",
     "durationSeconds": 1821,
     "pagesProcessed": 30,
     "networkFetches": 30,
@@ -23,19 +23,20 @@
       "Austria",
       "Croatia",
       "Greece",
+      "Norway",
       "Sweden"
     ],
-    "queueRemaining": 543
+    "queueRemaining": 526
   },
   "coverage": {
-    "directoryIdsWithRow": 6413,
-    "rowsAdded": 6217,
+    "directoryIdsWithRow": 6443,
+    "rowsAdded": 6247,
     "matchedByMpIdOrLocation": 196,
-    "addedRowsStillPresent": 6217,
-    "addedRowsWithMapPoint": 2025,
-    "addedRowsMergedOrBlocked": 4192,
-    "addedThisPass": 28,
-    "matchedThisPass": 3
+    "addedRowsStillPresent": 6247,
+    "addedRowsWithMapPoint": 2031,
+    "addedRowsMergedOrBlocked": 4216,
+    "addedThisPass": 30,
+    "matchedThisPass": 1
   },
   "countries": [
     {
@@ -74,6 +75,13 @@
       "added": 757
     },
     {
+      "country": "Greece",
+      "directoryAreas": 294,
+      "rows": 294,
+      "mapPoints": 151,
+      "added": 289
+    },
+    {
       "country": "Switzerland",
       "directoryAreas": 306,
       "rows": 306,
@@ -81,32 +89,25 @@
       "added": 287
     },
     {
-      "country": "Greece",
-      "directoryAreas": 284,
-      "rows": 284,
-      "mapPoints": 152,
-      "added": 279
-    },
-    {
       "country": "Norway",
-      "directoryAreas": 220,
-      "rows": 220,
-      "mapPoints": 108,
-      "added": 218
+      "directoryAreas": 224,
+      "rows": 224,
+      "mapPoints": 112,
+      "added": 222
     },
     {
       "country": "Austria",
-      "directoryAreas": 136,
-      "rows": 136,
+      "directoryAreas": 144,
+      "rows": 144,
       "mapPoints": 71,
-      "added": 128
+      "added": 136
     },
     {
       "country": "Croatia",
-      "directoryAreas": 114,
-      "rows": 114,
-      "mapPoints": 81,
-      "added": 108
+      "directoryAreas": 117,
+      "rows": 117,
+      "mapPoints": 79,
+      "added": 111
     },
     {
       "country": "Slovenia",
@@ -124,10 +125,10 @@
     },
     {
       "country": "Sweden",
-      "directoryAreas": 44,
-      "rows": 44,
-      "mapPoints": 38,
-      "added": 40
+      "directoryAreas": 49,
+      "rows": 49,
+      "mapPoints": 43,
+      "added": 45
     },
     {
       "country": "Iceland",
@@ -403,8 +404,8 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 497,
       "mpIdShare": 0,
-      "harvestedAreas": 136,
-      "rowsNow": 625,
+      "harvestedAreas": 144,
+      "rowsNow": 633,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -423,8 +424,8 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 298,
       "mpIdShare": 0,
-      "harvestedAreas": 220,
-      "rowsNow": 516,
+      "harvestedAreas": 224,
+      "rowsNow": 520,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -443,8 +444,8 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 155,
       "mpIdShare": 0,
-      "harvestedAreas": 284,
-      "rowsNow": 434,
+      "harvestedAreas": 294,
+      "rowsNow": 444,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -493,8 +494,8 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 71,
       "mpIdShare": 0,
-      "harvestedAreas": 44,
-      "rowsNow": 111,
+      "harvestedAreas": 49,
+      "rowsNow": 116,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -523,8 +524,8 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 49,
       "mpIdShare": 0,
-      "harvestedAreas": 114,
-      "rowsNow": 157,
+      "harvestedAreas": 117,
+      "rowsNow": 160,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -1193,6 +1194,20 @@
         "Greece": 11,
         "Sweden": 4,
         "Croatia": 5,
+        "Austria": 8
+      }
+    },
+    {
+      "at": "2026-12-15T18:49:25.139Z",
+      "batch": 217,
+      "directoryAreas": 6443,
+      "added": 30,
+      "matched": 1,
+      "addedCountries": {
+        "Greece": 10,
+        "Norway": 4,
+        "Sweden": 5,
+        "Croatia": 3,
         "Austria": 8
       }
     }
