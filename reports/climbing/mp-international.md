@@ -1,18 +1,18 @@
 # Mountain Project International coverage
 
-Generated: 2026-12-14
+Generated: 2026-12-15
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **5,532**
-- Areas with a usable point: **5,484**
-- Directory ids with a row: **5,484**
-- Rows added by this source: **5,319**
-- New rows that still carry a map point: **1,521**
+- Directory areas seen: **5,562**
+- Areas with a usable point: **5,514**
+- Directory ids with a row: **5,514**
+- Rows added by this source: **5,349**
+- New rows that still carry a map point: **1,530**
 - Matched to an existing crag: **165**
-- Queue remaining: **465**
+- Queue remaining: **506**
 
-Last batch: 185, 30 pages in 1814s, 30 network and 0 cache.
+Last batch: 186, 30 pages in 1815s, 30 network and 0 cache.
 
 ## New map points per country
 
@@ -29,8 +29,12 @@ Last batch: 185, 30 pages in 1814s, 30 network and 0 cache.
 | Poland | 68 | 68 | 32 | 57 |
 | Russia | 25 | 25 | 14 | 25 |
 | Iceland | 20 | 20 | 18 | 20 |
-| Greece | 14 | 14 | 2 | 14 |
+| Greece | 17 | 17 | 2 | 17 |
 | Czech Republic | 12 | 12 | 7 | 12 |
+| Ireland | 9 | 9 | 4 | 9 |
+| Malta | 8 | 8 | 4 | 8 |
+| Hungary | 7 | 7 | 0 | 7 |
+| Belgium | 3 | 3 | 1 | 3 |
 | Luxembourg | 1 | 1 | 1 | 1 |
 
 ## Countries still thin
@@ -48,7 +52,7 @@ Last batch: 185, 30 pages in 1814s, 30 network and 0 cache.
 | South Africa | 482 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Norway | 298 | 0 | 59 | below the MP id share threshold; the next batch adds more areas |
 | Spain | 233 | 0 | 1419 | below the MP id share threshold; the next batch adds more areas |
-| Greece | 155 | 0 | 14 | below the MP id share threshold; the next batch adds more areas |
+| Greece | 155 | 0 | 17 | below the MP id share threshold; the next batch adds more areas |
 | Portugal | 121 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Australia | 94 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Finland | 83 | 0 | 0 | not reached: no International directory page harvested for this country yet |
