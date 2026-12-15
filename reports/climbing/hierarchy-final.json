@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55292,
-    "mapPointsBefore": 11078,
-    "mapPointsAfter": 11072,
-    "drawnBefore": 11078,
-    "drawnAfter": 11072,
-    "sectionsBefore": 43613,
-    "sectionsAfter": 43619,
+    "publishedRows": 55318,
+    "mapPointsBefore": 11098,
+    "mapPointsAfter": 11085,
+    "drawnBefore": 11098,
+    "drawnAfter": 11085,
+    "sectionsBefore": 43619,
+    "sectionsAfter": 43632,
     "regions": 601,
-    "familiesChanged": 3,
-    "movedToSection": 6,
+    "familiesChanged": 5,
+    "movedToSection": 13,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 6
+    "exactCoordinateSiblings": 3,
+    "distinctCoordinateSections": 10
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,22 +43,36 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "108447440",
-      "name": "Romsdal",
-      "beforeMapPoints": 5,
+      "key": "112079025",
+      "name": "Leonidio",
+      "beforeMapPoints": 6,
       "afterMapPoints": 1,
-      "changedRows": 4
+      "changedRows": 5
     },
     {
-      "key": "108447437",
-      "name": "Nordmøre",
-      "beforeMapPoints": 2,
+      "key": "107770696",
+      "name": "Bergell",
+      "beforeMapPoints": 4,
       "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 3
     },
     {
-      "key": "108447434",
-      "name": "Sunnmøre",
+      "key": "110748026",
+      "name": "Flatanger",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "202252331",
+      "name": "Nybegynnerjelet/Signalisen",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "109414223",
+      "name": "Harbak",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -66,46 +80,95 @@
   ],
   "moved": [
     {
-      "name": "Hornaksla",
-      "key": "113167269",
-      "cragKey": "108447440",
-      "cragName": "Romsdal",
+      "name": "Crash of the Titans",
+      "key": "113838856",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Mongejura",
-      "key": "124837773",
-      "cragKey": "108447440",
-      "cragName": "Romsdal",
+      "name": "Hada",
+      "key": "113823311",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Romsdalhorn(et)",
-      "key": "112811082",
-      "cragKey": "108447440",
-      "cragName": "Romsdal",
+      "name": "Hanshelleren",
+      "key": "110878019",
+      "cragKey": "110748026",
+      "cragName": "Flatanger",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sunndal Municipality",
-      "key": "109791757",
-      "cragKey": "108447437",
-      "cragName": "Nordmøre",
+      "name": "Namaste",
+      "key": "113813585",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Trolltindene",
-      "key": "108447443",
-      "cragKey": "108447440",
-      "cragName": "Romsdal",
+      "name": "Nybegynnerjelet",
+      "key": "202252337",
+      "cragKey": "202252331",
+      "cragName": "Nybegynnerjelet/Signalisen",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Piz Badile, North-East Wall",
+      "key": "111709420",
+      "cragKey": "107770696",
+      "cragName": "Bergell",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Valderøy",
-      "key": "201015897",
-      "cragKey": "108447434",
-      "cragName": "Sunnmøre",
+      "name": "Pizzi Gemelli",
+      "key": "112556528",
+      "cragKey": "107770696",
+      "cragName": "Bergell",
       "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sabaton",
+      "key": "113836320",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sandmaelen",
+      "key": "111973150",
+      "cragKey": "110748026",
+      "cragName": "Flatanger",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sciora Dafora (or Sciora di Fuori)",
+      "key": "111709466",
+      "cragKey": "107770696",
+      "cragName": "Bergell",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Signalisen",
+      "key": "202252374",
+      "cragKey": "202252331",
+      "cragName": "Nybegynnerjelet/Signalisen",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Skiadianiko",
+      "key": "113827195",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Cave",
+      "key": "109414415",
+      "cragKey": "109414223",
+      "cragName": "Harbak",
+      "exactCoordinateSibling": true
     }
   ],
   "gained": []
