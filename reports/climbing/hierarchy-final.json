@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55551,
+    "publishedRows": 55581,
     "mapPointsBefore": 11208,
     "mapPointsAfter": 11178,
     "drawnBefore": 11208,
     "drawnAfter": 11178,
-    "sectionsBefore": 43743,
-    "sectionsAfter": 43773,
+    "sectionsBefore": 43773,
+    "sectionsAfter": 43803,
     "regions": 600,
-    "familiesChanged": 12,
+    "familiesChanged": 14,
     "movedToSection": 30,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 4,
-    "distinctCoordinateSections": 26
+    "exactCoordinateSiblings": 2,
+    "distinctCoordinateSections": 28
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,85 +43,99 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "107263021",
-      "name": "Arginonta",
-      "beforeMapPoints": 6,
+      "key": "108898820",
+      "name": "Olympic Wall",
+      "beforeMapPoints": 5,
       "afterMapPoints": 1,
-      "changedRows": 5
+      "changedRows": 4
     },
     {
-      "key": "107263795",
-      "name": "Symplegades",
-      "beforeMapPoints": 6,
-      "afterMapPoints": 1,
-      "changedRows": 5
-    },
-    {
-      "key": "109831034",
-      "name": "Hurrungane",
+      "key": "110890577",
+      "name": "Je T'Aime",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
     },
     {
-      "key": "107336345",
-      "name": "Iliada",
+      "key": "106785681",
+      "name": "Klanci West",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
-    },
-    {
-      "key": "201255913",
-      "name": "Isdammen",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "115157876",
-      "name": "Starkenbach",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "114792478",
-      "name": "Zillertal",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "201491363",
-      "name": "Bergen Area Climbing",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "115172602",
-      "name": "Chinesiche Mauer (Great Wall of China)",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
     },
     {
       "key": "117710678",
       "name": "Lienzer Dolomiten",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "124730443",
+      "name": "Telfs/Mötz",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "106701952",
+      "name": "Anica kuk",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "201573622",
+      "name": "Fjell",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "108165333",
+      "name": "Ivory Tower",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "111839909",
+      "name": "Nordskot Klatrefelt",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "107345458",
+      "name": "Spartan Wall",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "107336345",
+      "name": "Iliada",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
     },
     {
-      "key": "114576774",
-      "name": "Nassereith",
+      "key": "123148567",
+      "name": "Imst Area",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
     },
     {
-      "key": "114559746",
-      "name": "Nösslach",
+      "key": "111801953",
+      "name": "Tverlandet/Mjønes/Valnesfjord Ice Climbing",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "127218329",
+      "name": "Valser Tal",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -129,213 +143,213 @@
   ],
   "moved": [
     {
-      "name": "5-er-veggen",
-      "key": "201255948",
-      "cragKey": "201255913",
-      "cragName": "Isdammen",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "7-er-veggen",
-      "key": "201256000",
-      "cragKey": "201255913",
-      "cragName": "Isdammen",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Amphitheatre",
-      "key": "114297366",
-      "cragKey": "107263021",
-      "cragName": "Arginonta",
+      "name": "A/1 Parkiraliste",
+      "key": "114400207",
+      "cragKey": "106785681",
+      "cragName": "Klanci West",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Annekset",
-      "key": "201255917",
-      "cragKey": "201255913",
-      "cragName": "Isdammen",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Austabotntind Massif",
-      "key": "112152504",
-      "cragKey": "109831034",
-      "cragName": "Hurrungane",
+      "name": "A/4 Auhe",
+      "key": "114400218",
+      "cragKey": "106785681",
+      "cragName": "Klanci West",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Avalon",
-      "key": "115686668",
-      "cragKey": "114559746",
-      "cragName": "Nösslach",
+      "name": "A/5 Devnjaca",
+      "key": "114400257",
+      "cragKey": "106785681",
+      "cragName": "Klanci West",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Back Wall",
-      "key": "124098710",
-      "cragKey": "107263795",
-      "cragName": "Symplegades",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Dodlwand",
-      "key": "115351058",
-      "cragKey": "115172602",
-      "cragName": "Chinesiche Mauer (Great Wall of China)",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Dornroschen Sector",
-      "key": "124950082",
-      "cragKey": "115157876",
-      "cragName": "Starkenbach",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Dyrhaugstind",
-      "key": "117091640",
-      "cragKey": "109831034",
-      "cragName": "Hurrungane",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Gamswandl",
-      "key": "118697760",
-      "cragKey": "115157876",
-      "cragName": "Starkenbach",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Ginzling Area",
-      "key": "108012173",
-      "cragKey": "114792478",
-      "cragName": "Zillertal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Gjokeredet (The Cuckoo's Nest)",
-      "key": "201491429",
-      "cragKey": "201491363",
-      "cragName": "Bergen Area Climbing",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Gotterwandl",
-      "key": "114576788",
-      "cragKey": "114576774",
-      "cragName": "Nassereith",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Herbstwind",
-      "key": "115157880",
-      "cragKey": "115157876",
-      "cragName": "Starkenbach",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Holiday",
-      "key": "202071528",
-      "cragKey": "107263021",
-      "cragName": "Arginonta",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Iliada Middle",
-      "key": "113414532",
+      "name": "Afghan Corridor",
+      "key": "117800506",
       "cragKey": "107336345",
       "cragName": "Iliada",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Iliada Right",
-      "key": "107346682",
-      "cragKey": "107336345",
-      "cragName": "Iliada",
+      "name": "Animal Farm",
+      "key": "126054838",
+      "cragKey": "110890577",
+      "cragName": "Je T'Aime",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Katharina Wall",
-      "key": "110890496",
-      "cragKey": "107263021",
-      "cragName": "Arginonta",
+      "name": "Arena",
+      "key": "110890592",
+      "cragKey": "110890577",
+      "cragName": "Je T'Aime",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Left Slab",
-      "key": "107263838",
-      "cragKey": "107263795",
-      "cragName": "Symplegades",
+      "name": "Arzbergklamm (Weiher)",
+      "key": "124730567",
+      "cragKey": "124730443",
+      "cragName": "Telfs/Mötz",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Main Wall",
-      "key": "107263800",
-      "cragKey": "107263795",
-      "cragName": "Symplegades",
+      "name": "Ivory Tower Main",
+      "key": "203817673",
+      "cragKey": "108165333",
+      "cragName": "Ivory Tower",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Karrer Klettergarten (Rote Wand)",
+      "key": "123148574",
+      "cragKey": "123148567",
+      "cragName": "Imst Area",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Mayrhofen- Burgstall Area",
-      "key": "117023588",
-      "cragKey": "114792478",
-      "cragName": "Zillertal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Muses",
-      "key": "107336363",
-      "cragKey": "107336345",
-      "cragName": "Iliada",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Mystery",
-      "key": "117524153",
-      "cragKey": "107263795",
-      "cragName": "Symplegades",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Ourania",
-      "key": "112834330",
-      "cragKey": "107263795",
-      "cragName": "Symplegades",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Red Wine Wall",
-      "key": "124846527",
-      "cragKey": "107263021",
-      "cragName": "Arginonta",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Store Skagastølstind",
-      "key": "109831052",
-      "cragKey": "109831034",
-      "cragName": "Hurrungane",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sundergrund",
-      "key": "127256198",
-      "cragKey": "114792478",
-      "cragName": "Zillertal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Vertical Sailing",
-      "key": "125484422",
-      "cragKey": "107263021",
-      "cragName": "Arginonta",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "via ferrata",
-      "key": "117710708",
+      "name": "Kleinere Laserzwand",
+      "key": "126756322",
       "cragKey": "117710678",
       "cragName": "Lienzer Dolomiten",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Kreithof",
+      "key": "123102281",
+      "cragKey": "117710678",
+      "cragName": "Lienzer Dolomiten",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Left Wall",
+      "key": "110890602",
+      "cragKey": "110890577",
+      "cragName": "Je T'Aime",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Locherboden",
+      "key": "125026932",
+      "cragKey": "124730443",
+      "cragName": "Telfs/Mötz",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Mötz - Springfield",
+      "key": "124773240",
+      "cragKey": "124730443",
+      "cragName": "Telfs/Mötz",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Nordskotsvaet",
+      "key": "111840026",
+      "cragKey": "111839909",
+      "cragName": "Nordskot Klatrefelt",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "North Face G1-16",
+      "key": "114508404",
+      "cragKey": "106701952",
+      "cragName": "Anica kuk",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Olympic Wall Center",
+      "key": "108898830",
+      "cragKey": "108898820",
+      "cragName": "Olympic Wall",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Olympic Wall Left",
+      "key": "108898826",
+      "cragKey": "108898820",
+      "cragName": "Olympic Wall",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Olympic Wall Right",
+      "key": "108898837",
+      "cragKey": "108898820",
+      "cragName": "Olympic Wall",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Paranoia Veggen",
+      "key": "201573682",
+      "cragKey": "201573622",
+      "cragName": "Fjell",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pinus Veggen",
+      "key": "201573630",
+      "cragKey": "201573622",
+      "cragName": "Fjell",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Rabantkof(e)l",
+      "key": "123105808",
+      "cragKey": "117710678",
+      "cragName": "Lienzer Dolomiten",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Reka",
+      "key": "111840038",
+      "cragKey": "111839909",
+      "cragName": "Nordskot Klatrefelt",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Seven Dwarfs",
+      "key": "203817676",
+      "cragKey": "108165333",
+      "cragName": "Ivory Tower",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Space Terrace",
+      "key": "121478927",
+      "cragKey": "108898820",
+      "cragName": "Olympic Wall",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Spartan Wall Left",
+      "key": "107345462",
+      "cragKey": "107345458",
+      "cragName": "Spartan Wall",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Spartan Wall Right",
+      "key": "107345466",
+      "cragKey": "107345458",
+      "cragName": "Spartan Wall",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Stafflacher Wand",
+      "key": "127218727",
+      "cragKey": "127218329",
+      "cragName": "Valser Tal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Vatnlia",
+      "key": "111803278",
+      "cragKey": "111801953",
+      "cragName": "Tverlandet/Mjønes/Valnesfjord Ice Climbing",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "West Face G21-22",
+      "key": "114508407",
+      "cragKey": "106701952",
+      "cragName": "Anica kuk",
       "exactCoordinateSibling": false
     }
   ],
