@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55433,
-    "mapPointsBefore": 11161,
-    "mapPointsAfter": 11155,
-    "drawnBefore": 11161,
-    "drawnAfter": 11155,
-    "sectionsBefore": 43672,
-    "sectionsAfter": 43678,
+    "publishedRows": 55462,
+    "mapPointsBefore": 11184,
+    "mapPointsAfter": 11165,
+    "drawnBefore": 11184,
+    "drawnAfter": 11165,
+    "sectionsBefore": 43678,
+    "sectionsAfter": 43697,
     "regions": 600,
-    "familiesChanged": 1,
-    "movedToSection": 6,
+    "familiesChanged": 9,
+    "movedToSection": 19,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 1,
-    "distinctCoordinateSections": 5
+    "exactCoordinateSiblings": 0,
+    "distinctCoordinateSections": 19
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,54 +43,201 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "119272902",
-      "name": "Oberösterreich",
-      "beforeMapPoints": 7,
+      "key": "106798807",
+      "name": "Ghost Kitchen",
+      "beforeMapPoints": 5,
       "afterMapPoints": 1,
-      "changedRows": 6
+      "changedRows": 4
+    },
+    {
+      "key": "106674297",
+      "name": "Arhi",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "106093760",
+      "name": "Kasteli",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "109283627",
+      "name": "Mount Kanziani",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "119295909",
+      "name": "Nockberge",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "107278723",
+      "name": "Ötztal",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "127093859",
+      "name": "High Tauern",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "121017495",
+      "name": "Karnische Alpen",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "107191828",
+      "name": "Tannheimer Mountains",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "Brenntenkogel",
-      "key": "126569362",
-      "cragKey": "119272902",
-      "cragName": "Oberösterreich",
+      "name": "Arhi Left",
+      "key": "126250646",
+      "cragKey": "106674297",
+      "cragName": "Arhi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Ennstal",
-      "key": "120859492",
-      "cragKey": "119272902",
-      "cragName": "Oberösterreich",
+      "name": "Arhi Right",
+      "key": "126250659",
+      "cragKey": "106674297",
+      "cragName": "Arhi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Kampermauer",
-      "key": "201819369",
-      "cragKey": "119272902",
-      "cragName": "Oberösterreich",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Lärchkogel",
-      "key": "122759609",
-      "cragKey": "119272902",
-      "cragName": "Oberösterreich",
+      "name": "Balcony Helvetia",
+      "key": "126228682",
+      "cragKey": "106674297",
+      "cragName": "Arhi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Rettenbachtal",
-      "key": "122759707",
-      "cragKey": "119272902",
-      "cragName": "Oberösterreich",
+      "name": "Breitwand",
+      "key": "119295954",
+      "cragKey": "119295909",
+      "cragName": "Nockberge",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Traunstein",
-      "key": "119272986",
-      "cragKey": "119272902",
-      "cragName": "Oberösterreich",
+      "name": "Easy Slab",
+      "key": "107263136",
+      "cragKey": "106093760",
+      "cragName": "Kasteli",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Far Right Wall",
+      "key": "108871448",
+      "cragKey": "106798807",
+      "cragName": "Ghost Kitchen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Gimpel",
+      "key": "203960145",
+      "cragKey": "107191828",
+      "cragName": "Tannheimer Mountains",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Glockner Group",
+      "key": "127093897",
+      "cragKey": "127093859",
+      "cragName": "High Tauern",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Jungfernsprung",
+      "key": "119296100",
+      "cragKey": "119295909",
+      "cragName": "Nockberge",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Left Wall",
+      "key": "108871421",
+      "cragKey": "106798807",
+      "cragName": "Ghost Kitchen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Lower Right Slab",
+      "key": "108871437",
+      "cragKey": "106798807",
+      "cragName": "Ghost Kitchen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Main Wall",
+      "key": "108871430",
+      "cragKey": "106798807",
+      "cragName": "Ghost Kitchen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Main Wall",
+      "key": "107263133",
+      "cragKey": "106093760",
+      "cragName": "Kasteli",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "North Wall",
+      "key": "107263130",
+      "cragKey": "106093760",
+      "cragName": "Kasteli",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Oberried",
+      "key": "107372740",
+      "cragKey": "107278723",
+      "cragName": "Ötztal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sonnwendkopf",
+      "key": "109295400",
+      "cragKey": "109283627",
+      "cragName": "Mount Kanziani",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Strassenfelsen",
+      "key": "109283637",
+      "cragKey": "109283627",
+      "cragName": "Mount Kanziani",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Trogkofel",
+      "key": "121017584",
+      "cragKey": "121017495",
+      "cragName": "Karnische Alpen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Tumpen, Engelswand",
+      "key": "107372724",
+      "cragKey": "107278723",
+      "cragName": "Ötztal",
       "exactCoordinateSibling": false
     }
   ],
