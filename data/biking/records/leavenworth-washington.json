@@ -2,21 +2,21 @@
  "regionId": "leavenworth-washington",
  "region": "Leavenworth, Washington",
  "country": "United States",
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "bbox": [
   47.52,
   -120.78,
   47.68,
   -120.58
  ],
- "method": "OpenStreetMap ways grouped by name.",
+ "method": "OpenStreetMap extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. Access comes from the page recorded below.",
  "source": {
   "id": "osm",
   "name": "OpenStreetMap",
   "url": "https://www.openstreetmap.org/copyright",
   "licence": "ODbL-1.0",
   "tier": 2,
-  "retrieved": "2026-12-14"
+  "retrieved": "2026-12-15"
  },
  "areas": [
   {
@@ -245,12 +245,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": "two-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The Leavenworth Winter Sports Club hiking and mountain biking page names For the Boys as a current trail and lists 4 The Boys Memorial Trail (Beginner, 1.8 miles) in its Ski Hill trail list; the page states Evergreen Mountain Bike Alliance builds and maintains all of the trails at Ski Hill and they are multi-use.",
+   "accessNote": "Ski Hill trail (listed as 4 The Boys Memorial Trail by the club). Multi-use trail built and maintained by Evergreen Mountain Bike Alliance with the Forest Service; be courteous to other trail users.",
    "summary": "Cycleway in Leavenworth Fatbike, MTB scale 1, 2.8 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "lwsc-hiking-mountain-biking"
   },
   {
    "id": "leavenworth-washington-freund-canyon-loop",
@@ -270,12 +270,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service Freund Canyon Trail page states the Freund Canyon Trail is maintained primarily for mountain bikes and lists mountain biking among the recreation opportunities; the Leavenworth Winter Sports Club page lists Freund Canyon in the Ski Hill trail list and states Evergreen Mountain Bike Alliance builds and maintains all of the trails at Ski Hill and they are multi-use.",
+   "accessNote": "Ski Hill / Freund Canyon trail system. Multi-use trail built and maintained by Evergreen Mountain Bike Alliance with the Forest Service; be courteous to other trail users.",
    "summary": "Singletrack in Leavenworth, Washington, difficulty not published, 10.3 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-freund-canyon-trail"
   },
   {
    "id": "leavenworth-washington-icicle-ridge-trail",
@@ -351,12 +351,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The Leavenworth Winter Sports Club hiking and mountain biking page states the Ski Hill Project is a partnership between Evergreen Mountain Bike Alliance and the USFS Wenatchee Ranger District, that Evergreen builds and maintains all of the trails at Ski Hill and they are multi-use, and its trail list names Lower Ribbed.",
+   "accessNote": "Ski Hill trail. Multi-use trail built and maintained by Evergreen Mountain Bike Alliance with the Forest Service; be courteous to other trail users.",
    "summary": "Cycleway in Leavenworth, Washington, IMBA 4, 1.8 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "lwsc-hiking-mountain-biking"
   },
   {
    "id": "leavenworth-washington-lower-rosy-boa",
@@ -438,12 +438,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The Leavenworth Winter Sports Club hiking and mountain biking page states Evergreen Mountain Bike Alliance builds and maintains all of the trails at Ski Hill and its trail list names New Uphill Trail (Intermediate, 3.0 miles).",
+   "accessNote": "Ski Hill uphill trail. Multi-use trail built and maintained by Evergreen Mountain Bike Alliance with the Forest Service; be courteous to other trail users.",
    "summary": "Singletrack in Leavenworth, Washington, IMBA 2, 4.4 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "lwsc-hiking-mountain-biking"
   },
   {
    "id": "leavenworth-washington-peshastin-mill-trail",
@@ -581,12 +581,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The Leavenworth Winter Sports Club hiking and mountain biking page states the Ski Hill Project is a partnership between Evergreen Mountain Bike Alliance and the USFS Wenatchee Ranger District, that Evergreen builds and maintains all of the trails at Ski Hill and they are multi-use, and its trail list names Ribbed.",
+   "accessNote": "Ski Hill trail. Multi-use trail built and maintained by Evergreen Mountain Bike Alliance with the Forest Service; be courteous to other trail users.",
    "summary": "Cycleway in Leavenworth, Washington, IMBA 3, 2.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "lwsc-hiking-mountain-biking"
   },
   {
    "id": "leavenworth-washington-rosy-boa",
@@ -612,12 +612,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The Leavenworth Winter Sports Club hiking and mountain biking page states the Ski Hill Project is a partnership between Evergreen Mountain Bike Alliance and the USFS Wenatchee Ranger District, that Evergreen builds and maintains all of the trails at Ski Hill and they are multi-use, and its trail list names Rosy Boa.",
+   "accessNote": "Ski Hill trail. Multi-use trail built and maintained by Evergreen Mountain Bike Alliance with the Forest Service; be courteous to other trail users.",
    "summary": "Singletrack in Leavenworth, Washington, MTB scale 3, 3.8 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "lwsc-hiking-mountain-biking"
   },
   {
    "id": "leavenworth-washington-tumwater-mountain-road",

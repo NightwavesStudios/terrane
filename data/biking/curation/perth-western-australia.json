@@ -1,0 +1,13 @@
+{
+ "regionId": "perth-western-australia",
+ "note": "Access only. Trail names, lines and difficulty stay from OpenStreetMap; the City of Kalamunda cycling page covers the Kalamunda Railway Heritage Trail. The other 19 mapped trails stay map-only.",
+ "method": "OpenStreetMap extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. Access comes from the page recorded below.",
+ "trailOverrides": {
+  "Kalamunda Railway Heritage Trail": {
+   "source": "city-of-kalamunda-cycling",
+   "status": "open",
+   "statusBasis": "The City of Kalamunda cycling page states the Kalamunda Railway Heritage Trail combines trails suited for both walking and cycling and is a dual use trail where cyclists are welcome but should ride slowly and share the space.",
+   "accessNote": "Dual-use walking and cycling trail. Cyclists are welcome but must ride slowly and share the space with walkers."
+  }
+ }
+}
