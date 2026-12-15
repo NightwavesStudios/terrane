@@ -101,6 +101,9 @@ const allRoots = process.argv.includes("--all-roots");
    children of the page just read. It closes out the level-1 country list
    before the deeper branches, and the default walk stays depth-first. */
 const keepQueueOrder = process.argv.includes("--keep-queue-order");
+/* Deepest area level the walk follows. A level-5 page is read for its own
+   facts, but its children are not queued, so no chain runs past level 5. */
+const MAX_LEVEL = 5;
 const requestedRoots = [];
 for (let index = 0; index < process.argv.length; index += 1) {
   if (process.argv[index] === "--root" && process.argv[index + 1]) {
@@ -240,8 +243,10 @@ while (ledger.queue.length && processed < limit) {
     newAreas += 1;
     if (area.country) addedCountries.add(area.country);
   }
-  /* Depth-first: the lowest child id is processed next. */
-  const pending = children
+  /* Depth-first: the lowest child id is processed next. A page at the level
+     cap adds no children to the queue. */
+  const atDepthCap = Number.isInteger(area.level) && area.level >= MAX_LEVEL;
+  const pending = (atDepthCap ? [] : children)
     .map((child) => String(child.id))
     .filter((child) => !ledger.visited[child] && !ledger.queue.includes(child))
     .sort((left, right) => left.localeCompare(right, "en", { numeric: true }));

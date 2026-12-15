@@ -5,8 +5,8 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 55296,
-    "published": 55063,
+    "checked": 55325,
+    "published": 55092,
     "blocked": 233,
     "blockedByReason": {
       "duplicate_identity": 110,
@@ -28,9 +28,9 @@
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 18,
     "accessWordingReview": 8,
-    "activityUnresolved": 5632,
+    "activityUnresolved": 5661,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 5614,
+      "source_only_no_activity": 5643,
       "facility_like_name_without_activity": 18
     },
     "samples": {
@@ -290,9 +290,9 @@
         }
       ],
       "activityUnresolved": {
-        "count": 5637,
+        "count": 5666,
         "byReason": {
-          "source_only_no_activity": 5614,
+          "source_only_no_activity": 5643,
           "facility_like_name_without_activity": 18
         },
         "samples": [
@@ -428,15 +428,15 @@
     ]
   },
   "counts": {
-    "total": 55296,
-    "published": 55063,
+    "total": 55325,
+    "published": 55092,
     "duplicateSuppressed": 110,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 5632,
+    "sourceOnly": 5661,
     "suppressed": 233,
     "evidenceBlocked": 4,
     "admissionBlocked": 115,
@@ -446,21 +446,21 @@
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 91,
-    "activityUnresolved": 5632,
+    "activityUnresolved": 5661,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 18,
     "accessWordingReview": 8,
     "roots": 8107,
-    "mountainProjectLinked": 35297,
+    "mountainProjectLinked": 35326,
     "openBetaLinked": 41137,
     "osmELEMENTLinked": 8294,
-    "tier1": 41575,
+    "tier1": 41604,
     "tier2": 8294,
     "tier3": 5194,
     "withDisciplines": 49431,
-    "withRegion": 47339,
-    "mappedCoordinates": 54984,
+    "withRegion": 47368,
+    "mappedCoordinates": 55013,
     "coarseCoordinates": 79,
     "missingCoordinates": 0,
     "countries": 79
@@ -480,7 +480,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 5632,
+      "activityUnresolvedPublished": 5661,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
@@ -505,8 +505,8 @@
     "verified": 451,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 5632,
-    "activityUnresolved": 5632,
+    "sourceOnly": 5661,
+    "activityUnresolved": 5661,
     "blocked": 233,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
@@ -1412,6 +1412,12 @@
         "parentKey": "106072130"
       },
       {
+        "key": "106093760",
+        "name": "Kasteli",
+        "country": "Greece",
+        "parentKey": "106093650"
+      },
+      {
         "key": "106168128",
         "name": "Teplyi Ugol (Warm Corner)",
         "country": "Russia",
@@ -1464,12 +1470,6 @@
         "name": "North West Face",
         "country": "United Kingdom",
         "parentKey": "106507757"
-      },
-      {
-        "key": "106533056",
-        "name": "East Raven",
-        "country": "United Kingdom",
-        "parentKey": "106533048"
       }
     ],
     "quarantinedWithoutDirectoryIdentity": [
