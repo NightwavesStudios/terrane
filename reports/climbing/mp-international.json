@@ -2,39 +2,44 @@
   "generatedAt": "2026-12-15",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 5682,
-  "directoryAreas": 5634,
-  "queueRemaining": 656,
-  "batchesSoFar": 190,
+  "areasSeen": 5712,
+  "directoryAreas": 5664,
+  "queueRemaining": 664,
+  "batchesSoFar": 191,
   "lastBatch": {
-    "number": 190,
+    "number": 191,
     "roots": [
       "106660030"
     ],
-    "startedAt": "2026-12-15T02:05:58.173Z",
-    "finishedAt": "2026-12-15T02:36:13.265Z",
-    "durationSeconds": 1815,
+    "startedAt": "2026-12-15T02:41:17.209Z",
+    "finishedAt": "2026-12-15T03:11:31.634Z",
+    "durationSeconds": 1814,
     "pagesProcessed": 30,
     "networkFetches": 30,
     "cacheHits": 0,
     "failures": 0,
     "areasWithFacts": 30,
     "countriesTouched": [
-      "Albania",
-      "Montenegro",
-      "North Macedonia",
+      "Bosnia and Herzegovina",
+      "Cyprus",
+      "Denmark",
+      "Faroe Islands",
+      "Finland",
+      "Gibraltar",
+      "Kosovo",
+      "Netherlands",
       "Northern Ireland",
-      "Slovakia"
+      "Serbia"
     ],
-    "queueRemaining": 656
+    "queueRemaining": 664
   },
   "coverage": {
-    "directoryIdsWithRow": 5634,
-    "rowsAdded": 5467,
+    "directoryIdsWithRow": 5664,
+    "rowsAdded": 5497,
     "matchedByMpIdOrLocation": 167,
-    "addedRowsStillPresent": 5467,
-    "addedRowsWithMapPoint": 1576,
-    "addedRowsMergedOrBlocked": 3891,
+    "addedRowsStillPresent": 5497,
+    "addedRowsWithMapPoint": 1590,
+    "addedRowsMergedOrBlocked": 3907,
     "addedThisPass": 30,
     "matchedThisPass": 1
   },
@@ -194,6 +199,13 @@
       "added": 7
     },
     {
+      "country": "Bosnia and Herzegovina",
+      "directoryAreas": 6,
+      "rows": 6,
+      "mapPoints": 1,
+      "added": 6
+    },
+    {
       "country": "Bulgaria",
       "directoryAreas": 6,
       "rows": 6,
@@ -215,6 +227,27 @@
       "added": 6
     },
     {
+      "country": "Cyprus",
+      "directoryAreas": 5,
+      "rows": 5,
+      "mapPoints": 2,
+      "added": 5
+    },
+    {
+      "country": "Serbia",
+      "directoryAreas": 5,
+      "rows": 5,
+      "mapPoints": 2,
+      "added": 5
+    },
+    {
+      "country": "Northern Ireland",
+      "directoryAreas": 4,
+      "rows": 4,
+      "mapPoints": 1,
+      "added": 4
+    },
+    {
       "country": "Portugal",
       "directoryAreas": 4,
       "rows": 4,
@@ -229,11 +262,25 @@
       "added": 3
     },
     {
-      "country": "Northern Ireland",
-      "directoryAreas": 2,
-      "rows": 2,
-      "mapPoints": 0,
-      "added": 2
+      "country": "Denmark",
+      "directoryAreas": 3,
+      "rows": 3,
+      "mapPoints": 2,
+      "added": 3
+    },
+    {
+      "country": "Finland",
+      "directoryAreas": 3,
+      "rows": 3,
+      "mapPoints": 2,
+      "added": 3
+    },
+    {
+      "country": "Kosovo",
+      "directoryAreas": 3,
+      "rows": 3,
+      "mapPoints": 1,
+      "added": 3
     },
     {
       "country": "Ukraine",
@@ -243,7 +290,28 @@
       "added": 2
     },
     {
+      "country": "Faroe Islands",
+      "directoryAreas": 1,
+      "rows": 1,
+      "mapPoints": 1,
+      "added": 1
+    },
+    {
+      "country": "Gibraltar",
+      "directoryAreas": 1,
+      "rows": 1,
+      "mapPoints": 1,
+      "added": 1
+    },
+    {
       "country": "Luxembourg",
+      "directoryAreas": 1,
+      "rows": 1,
+      "mapPoints": 1,
+      "added": 1
+    },
+    {
+      "country": "Netherlands",
       "directoryAreas": 1,
       "rows": 1,
       "mapPoints": 1,
@@ -397,9 +465,9 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 83,
       "mpIdShare": 0,
-      "harvestedAreas": 0,
-      "rowsNow": 83,
-      "reason": "not reached: no International directory page harvested for this country yet"
+      "harvestedAreas": 3,
+      "rowsNow": 86,
+      "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
       "country": "United Kingdom",
@@ -780,6 +848,25 @@
         "Albania": 9,
         "North Macedonia": 6,
         "Montenegro": 1
+      }
+    },
+    {
+      "at": "2026-12-15T03:11:37.184Z",
+      "batch": 191,
+      "directoryAreas": 5664,
+      "added": 30,
+      "matched": 1,
+      "addedCountries": {
+        "Northern Ireland": 2,
+        "Faroe Islands": 1,
+        "Denmark": 3,
+        "Cyprus": 5,
+        "Gibraltar": 1,
+        "Serbia": 5,
+        "Bosnia and Herzegovina": 6,
+        "Kosovo": 3,
+        "Netherlands": 1,
+        "Finland": 3
       }
     }
   ]
