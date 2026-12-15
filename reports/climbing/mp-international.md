@@ -4,15 +4,15 @@ Generated: 2026-12-15
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **5,772**
-- Areas with a usable point: **5,724**
-- Directory ids with a row: **5,724**
-- Rows added by this source: **5,556**
-- New rows that still carry a map point: **1,623**
+- Directory areas seen: **5,802**
+- Areas with a usable point: **5,754**
+- Directory ids with a row: **5,754**
+- Rows added by this source: **5,586**
+- New rows that still carry a map point: **1,652**
 - Matched to an existing crag: **168**
-- Queue remaining: **654**
+- Queue remaining: **638**
 
-Last batch: 193, 30 pages in 1813s, 30 network and 0 cache.
+Last batch: 194, 30 pages in 1815s, 30 network and 0 cache.
 
 ## New map points per country
 
@@ -24,7 +24,7 @@ Last batch: 193, 30 pages in 1813s, 30 network and 0 cache.
 | France | 829 | 829 | 262 | 776 |
 | Germany | 789 | 789 | 338 | 757 |
 | Switzerland | 252 | 252 | 112 | 239 |
-| Norway | 115 | 115 | 60 | 114 |
+| Norway | 145 | 145 | 89 | 144 |
 | Slovenia | 97 | 97 | 63 | 97 |
 | Poland | 68 | 68 | 32 | 57 |
 | Croatia | 29 | 29 | 7 | 28 |
@@ -73,7 +73,7 @@ Last batch: 193, 30 pages in 1813s, 30 network and 0 cache.
 | Switzerland | 624 | 0 | 252 | below the MP id share threshold; the next batch adds more areas |
 | Austria | 497 | 0 | 8 | below the MP id share threshold; the next batch adds more areas |
 | South Africa | 482 | 0 | 0 | not reached: no International directory page harvested for this country yet |
-| Norway | 298 | 0 | 115 | below the MP id share threshold; the next batch adds more areas |
+| Norway | 298 | 0 | 145 | below the MP id share threshold; the next batch adds more areas |
 | Spain | 233 | 0 | 1419 | below the MP id share threshold; the next batch adds more areas |
 | Greece | 155 | 0 | 17 | below the MP id share threshold; the next batch adds more areas |
 | Portugal | 121 | 0 | 4 | below the MP id share threshold; the next batch adds more areas |
