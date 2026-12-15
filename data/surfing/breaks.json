@@ -11,8 +11,10 @@
   "California",
   "Chile",
   "Colombia",
+  "Delaware",
   "Eastern Cape",
   "Fiji",
+  "Florida",
   "Galicia",
   "Hawaii",
   "Indonesia (rest)",
@@ -289,9 +291,10 @@
    "tier": "map-data",
    "licence": "Public domain (US Government work)",
    "licenceUrl": "https://www.usa.gov/government-copyright",
-   "attribution": "geoBoundaries, boundaries from the United States Census Bureau",
-   "obligation": "No permission needed. Attribution is given as a courtesy.",
-   "role": "State boundary join for the region field."
+   "attribution": "geoBoundaries, boundaries from United States Census Bureau",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-15"
   },
   {
    "id": "geoboundaries-zaf-adm1",
@@ -315,7 +318,7 @@
    "attribution": "© OpenStreetMap contributors",
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
    "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-15"
   },
   {
    "id": "surfcoast-bells-beach-reserve",
@@ -3019,6 +3022,62 @@
    "published": true
   },
   {
+   "id": "us-de-lewes-street-surf-beach",
+   "slug": "lewes-street-surf-beach",
+   "name": "Lewes Street Surf Beach",
+   "country": "United States",
+   "region": "Delaware",
+   "breakType": null,
+   "coordinates": {
+    "lat": 38.46768,
+    "lon": -75.04927,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-3373999536",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3373999536",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-3373999536",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/3373999536",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-3373999536",
+    "country": "osm-node-3373999536",
+    "coordinates": "osm-node-3373999536",
+    "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "us-ca-little-wind-an-sea",
    "slug": "little-wind-an-sea",
    "name": "Little Wind-an-Sea",
@@ -3802,6 +3861,62 @@
     "country": "osm-node-13595825665",
     "coordinates": "osm-node-13595825665",
     "region": "geoboundaries-fra-adm2"
+   },
+   "published": true
+  },
+  {
+   "id": "us-fl-north-jetty",
+   "slug": "north-jetty",
+   "name": "North Jetty",
+   "country": "United States",
+   "region": "Florida",
+   "breakType": null,
+   "coordinates": {
+    "lat": 27.86231,
+    "lon": -80.4465,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-4689366869",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/4689366869",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-4689366869",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/4689366869",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-4689366869",
+    "country": "osm-node-4689366869",
+    "coordinates": "osm-node-4689366869",
+    "region": "geoboundaries-usa-adm1"
    },
    "published": true
   },

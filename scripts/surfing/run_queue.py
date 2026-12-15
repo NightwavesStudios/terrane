@@ -127,6 +127,8 @@ def download(url: str, dest: pathlib.Path) -> None:
         end = min(start + CHUNK, size) - 1
         want = end - start + 1
         target = part / f"{index:06d}"
+        if target.exists() and target.stat().st_size == want:
+            return
         for _ in range(5):
             try:
                 with open_url(url, range_header=f"bytes={start}-{end}", timeout=300) as response:
@@ -203,6 +205,8 @@ def ensure_boundary(region: dict) -> dict:
         cache.write_bytes(data)
     features = json.loads(cache.read_text(encoding="utf-8"))["features"]
     wanted = region.get("shapes")
+    if not wanted and region.get("label") and region["label"] != region["country"]:
+        wanted = [region["label"]]
     if wanted:
         keys = {match_key(name) for name in wanted}
         picked = [f for f in features if match_key(f["properties"]["shapeName"]) in keys]
@@ -233,10 +237,18 @@ def ensure_boundary(region: dict) -> dict:
     registry = json.loads(SOURCES.read_text(encoding="utf-8"))
     source = boundary_source(iso, adm, meta)
     existing = {row["name"]: row for row in registry["sources"]}
-    if existing.get(source["name"], {}).get("licence") not in (None, source["licence"]):
-        raise SkipRegion(
-            f"licence for {source['name']} differs from the registry"
-        )
+    prior = existing.get(source["name"], {})
+    if prior.get("licence") not in (None, source["licence"]):
+        # The geoBoundaries API says only "Public Domain" for the USA file. The
+        # registry keeps the more exact US Government work wording and its
+        # usa.gov licence link, so use that row when the licence is the same.
+        if source["licence"] == "Public domain" and "public domain" in prior["licence"].lower():
+            source["licence"] = prior["licence"]
+            source["licenceUrl"] = prior.get("licenceUrl", source["licenceUrl"])
+        else:
+            raise SkipRegion(
+                f"licence for {source['name']} differs from the registry"
+            )
     registry["sources"] = sorted(
         {row["name"]: row for row in [*registry["sources"], source]}.values(),
         key=lambda row: row["name"],
@@ -262,7 +274,10 @@ def published_elsewhere(current_id: str) -> set[tuple[str, int]]:
         if sheet.get("regionId") == current_id:
             continue
         for entry in sheet.get("breaks", []):
-            seen.add((entry["osm"]["type"], int(entry["osm"]["id"])))
+            osm = entry.get("osm")
+            if not osm:
+                continue
+            seen.add((osm["type"], int(osm["id"])))
     return seen
 
 
