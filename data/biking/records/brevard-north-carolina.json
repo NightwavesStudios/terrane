@@ -2,21 +2,21 @@
  "regionId": "brevard-north-carolina",
  "region": "Brevard, North Carolina",
  "country": "United States",
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "bbox": [
   35.18,
   -82.88,
   35.36,
   -82.62
  ],
- "method": "OpenStreetMap ways grouped by name.",
+ "method": "OpenStreetMap extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. Access comes from the page recorded below.",
  "source": {
   "id": "osm",
   "name": "OpenStreetMap",
   "url": "https://www.openstreetmap.org/copyright",
   "licence": "ODbL-1.0",
   "tier": 2,
-  "retrieved": "2026-12-14"
+  "retrieved": "2026-12-15"
  },
  "areas": [
   {
@@ -27,17 +27,17 @@
    "activities": [
     "mountain-biking"
    ],
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The City of Brevard page states Bracken Preserve is a 430-acre property owned by the City of Brevard and that trails in Bracken are for hiking and non-motorized biking (no ebikes).",
+   "accessNote": "City-owned preserve. Non-motorized biking is allowed; e-bikes are not. Dogs must be leashed. No fee is stated on the city page.",
    "trails": 3,
    "source": {
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/copyright",
-    "tier": 2,
-    "licence": "ODbL-1.0",
-    "retrieved": "2026-12-14"
+    "name": "City of Brevard \u2014 Bracken Preserve",
+    "url": "https://cityofbrevard.com/161/Bracken-Preserve",
+    "tier": 3,
+    "licence": "government-work-attribution",
+    "retrieved": "2026-12-15"
    }
   },
   {
@@ -48,17 +48,17 @@
    "activities": [
     "mountain-biking"
    ],
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "trails": 63,
    "source": {
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/copyright",
-    "tier": 2,
-    "licence": "ODbL-1.0",
-    "retrieved": "2026-12-14"
+    "name": "U.S. Forest Service \u2014 National Forests in North Carolina, Biking",
+    "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/opportunities/biking",
+    "tier": 3,
+    "licence": "public-domain-us-government",
+    "retrieved": "2026-12-15"
    }
   }
  ],
@@ -89,12 +89,12 @@
    "descentM": null,
    "surface": "gravel",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, MTB scale 1, 3.2 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-avery-creek",
@@ -114,12 +114,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 3.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-avery-creek-road",
@@ -141,12 +141,12 @@
    "descentM": null,
    "surface": "gravel",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 11.6 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-bennet-gap",
@@ -166,12 +166,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 4.6 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-bennett-knob-road",
@@ -191,12 +191,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 1.2 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-black-mountain-trail",
@@ -216,12 +216,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 13.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-bracken-mountain-trail",
@@ -247,12 +247,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": "two-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The City of Brevard page states Bracken Preserve is a 430-acre property owned by the City of Brevard and that trails in Bracken are for hiking and non-motorized biking (no ebikes).",
+   "accessNote": "City-owned preserve. Non-motorized biking is allowed; e-bikes are not. Dogs must be leashed. No fee is stated on the city page.",
    "summary": "Singletrack in Bracken Mountain Preserve, IMBA 2, 2.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "city-of-brevard-bracken-preserve"
   },
   {
    "id": "brevard-north-carolina-bradley-creek-trail",
@@ -272,12 +272,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 8.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-brushy-creek",
@@ -303,12 +303,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": "two-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The City of Brevard page states Bracken Preserve is a 430-acre property owned by the City of Brevard and that trails in Bracken are for hiking and non-motorized biking (no ebikes).",
+   "accessNote": "City-owned preserve. Non-motorized biking is allowed; e-bikes are not. Dogs must be leashed. No fee is stated on the city page.",
    "summary": "Singletrack in Bracken Mountain Preserve, IMBA 2, 4.4 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "city-of-brevard-bracken-preserve"
   },
   {
    "id": "brevard-north-carolina-buck-forest-road",
@@ -328,12 +328,12 @@
    "descentM": null,
    "surface": "fine_gravel",
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 0.9 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-buckhorn-gap",
@@ -353,12 +353,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 4.6 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-buckwheat-knob",
@@ -378,12 +378,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 2.4 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-butter-gap-trail",
@@ -403,12 +403,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Long Branch Trail page states that Butter Gap Trail from Long Branch Trail to Cat Gap Loop is only open to bikes from October 15 through April 15.",
+   "accessNote": "Open to bikes October 15 through April 15 only.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 3.8 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-long-branch-trail"
   },
   {
    "id": "brevard-north-carolina-cascade-loop",
@@ -428,12 +428,12 @@
    "descentM": null,
    "surface": "unpaved",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 2.0 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-cat-gap-bypass-trail",
@@ -453,12 +453,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 1.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-cat-gap-loop",
@@ -478,12 +478,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 7.2 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-clawhammer-road",
@@ -505,12 +505,12 @@
    "descentM": null,
    "surface": null,
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 1.6 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-club-gap",
@@ -530,12 +530,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 1.2 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-coontree-loop",
@@ -555,12 +555,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Coontree Loop Trail page states there is seasonal mountain bike use on the east side of the trail from October 15 through April 15 only.",
+   "accessNote": "East side of the trail is open to bikes October 15 through April 15 only.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 1.9 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-coontree-loop-trail"
   },
   {
    "id": "brevard-north-carolina-cove-creek-daniel-connector",
@@ -582,12 +582,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 0.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-cove-creek-connector",
@@ -607,12 +607,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 0.4 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-cove-creek-road",
@@ -632,12 +632,12 @@
    "descentM": null,
    "surface": "gravel",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 6.9 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-cove-creek-trail",
@@ -659,12 +659,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 4.2 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-daniel-ridge-loop",
@@ -686,12 +686,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 6.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-davidson-river-trail",
@@ -713,12 +713,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 2.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-farlow-gap-trail",
@@ -738,12 +738,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 5.0 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-gallimore-road-greenway",
@@ -763,12 +763,12 @@
    "descentM": null,
    "surface": "asphalt",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 1.4 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-grassy-road-trail",
@@ -790,12 +790,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 1.8 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-graveyard-ridge-trail",
@@ -815,12 +815,12 @@
    "descentM": null,
    "surface": "unpaved",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 3.2 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-headwater-road",
@@ -846,12 +846,12 @@
    "descentM": null,
    "surface": "gravel",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, MTB scale 1, 7.3 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-horse-cove-gap",
@@ -871,12 +871,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 2.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-ivestor-gap-trail",
@@ -896,12 +896,12 @@
    "descentM": null,
    "surface": "unpaved",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 0.7 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-john-rock-trail",
@@ -921,12 +921,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 2.7 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-lanning-ridge-road",
@@ -946,12 +946,12 @@
    "descentM": null,
    "surface": "gravel",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 4.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-log-hollow-road",
@@ -971,12 +971,12 @@
    "descentM": null,
    "surface": "unpaved",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 0.9 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-long-branch-trail",
@@ -996,12 +996,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 4.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-longside-trail",
@@ -1021,12 +1021,12 @@
    "descentM": null,
    "surface": null,
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 1.3 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-low-gap-road",
@@ -1046,12 +1046,12 @@
    "descentM": null,
    "surface": null,
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 2.7 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-maxwell-cove",
@@ -1073,12 +1073,12 @@
    "descentM": null,
    "surface": null,
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 4.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-mccall-cemetery-road",
@@ -1098,12 +1098,12 @@
    "descentM": null,
    "surface": null,
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 1.6 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-moore-cove-trail",
@@ -1123,12 +1123,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 0.9 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-mullinax-trail",
@@ -1148,12 +1148,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 2.0 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-north-slope",
@@ -1173,12 +1173,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 6.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-north-slope-connector-trail",
@@ -1198,12 +1198,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 1.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-old-butt-knob-trail",
@@ -1223,12 +1223,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 5.6 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-pinnacle",
@@ -1254,12 +1254,12 @@
    "descentM": null,
    "surface": null,
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The City of Brevard page states Bracken Preserve is a 430-acre property owned by the City of Brevard and that trails in Bracken are for hiking and non-motorized biking (no ebikes).",
+   "accessNote": "City-owned preserve. Non-motorized biking is allowed; e-bikes are not. Dogs must be leashed. No fee is stated on the city page.",
    "summary": "Singletrack in Bracken Mountain Preserve, IMBA 3, 1.9 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "city-of-brevard-bracken-preserve"
   },
   {
    "id": "brevard-north-carolina-pounding-mill",
@@ -1279,12 +1279,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 2.3 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-riverside",
@@ -1304,12 +1304,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 4.8 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-rock-quarry-road",
@@ -1329,12 +1329,12 @@
    "descentM": null,
    "surface": "gravel",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 3.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-seniard-ridge-road",
@@ -1354,12 +1354,12 @@
    "descentM": null,
    "surface": "grass",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 3.7 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-seniard-ridge-trail",
@@ -1379,12 +1379,12 @@
    "descentM": null,
    "surface": "unpaved",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 2.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-sheep-mountain-trail",
@@ -1404,12 +1404,12 @@
    "descentM": null,
    "surface": null,
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 2.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-south-mills-river-road",
@@ -1429,12 +1429,12 @@
    "descentM": null,
    "surface": "unpaved",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 21.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-squirrel-gap",
@@ -1454,12 +1454,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 12.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-starnes-branch-road",
@@ -1479,12 +1479,12 @@
    "descentM": null,
    "surface": null,
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 0.4 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-stony-knob-trail",
@@ -1504,12 +1504,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 1.7 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-sycamore-cove",
@@ -1531,12 +1531,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 4.7 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-thrift-cove-trail",
@@ -1558,12 +1558,12 @@
    "descentM": null,
    "surface": null,
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 3.9 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-turkey-pen-gap-trail",
@@ -1583,12 +1583,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 8.6 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-turkey-pen-trailhead-connector",
@@ -1608,12 +1608,12 @@
    "descentM": null,
    "surface": null,
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 1.4 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-twin-falls-trail",
@@ -1633,12 +1633,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 0.9 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-upper-cove-creek-a",
@@ -1658,12 +1658,12 @@
    "descentM": null,
    "surface": null,
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 0.8 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-upper-cove-creek-b",
@@ -1683,12 +1683,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 1.0 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-upper-cove-creek-c",
@@ -1708,12 +1708,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Track in Brevard, North Carolina, difficulty not published, 1.7 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-vinyard-gap",
@@ -1733,12 +1733,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 3.6 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   },
   {
    "id": "brevard-north-carolina-wagon-road-gap",
@@ -1758,12 +1758,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
    "summary": "Singletrack in Brevard, North Carolina, difficulty not published, 1.0 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-north-carolina-biking"
   }
  ],
  "rejected": [

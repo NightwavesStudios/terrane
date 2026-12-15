@@ -1,0 +1,35 @@
+{
+ "regionId": "brevard-north-carolina",
+ "note": "Access only. Trail names, lines and difficulty stay from OpenStreetMap; the City of Brevard page covers Bracken Preserve and the U.S. Forest Service pages cover Pisgah forest trails, with the seasonal bike dates for Butter Gap Trail and Coontree Loop.",
+ "method": "OpenStreetMap extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. Access comes from the page recorded below.",
+ "areas": {
+  "Bracken Mountain Preserve": {
+   "id": "brevard-north-carolina-bracken-mountain-preserve",
+   "status": "open",
+   "statusBasis": "The City of Brevard page states Bracken Preserve is a 430-acre property owned by the City of Brevard and that trails in Bracken are for hiking and non-motorized biking (no ebikes).",
+   "accessNote": "City-owned preserve. Non-motorized biking is allowed; e-bikes are not. Dogs must be leashed. No fee is stated on the city page.",
+   "source": "city-of-brevard-bracken-preserve"
+  },
+  "Brevard, North Carolina": {
+   "id": "brevard-north-carolina-brevard-north-carolina",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service National Forests in North Carolina biking page states bikes are allowed on most forest roads and on designated bike trails, that forest roads are open for mountain biking unless otherwise signed, and that North Carolina's national forests offer more than 300 miles of bike trails.",
+   "accessNote": "National forest trails and roads. Stay on designated routes and follow local signs; e-bikes are only allowed on roads and trails open to motor vehicles. Some trails are shared with hikers and horses. No trail fee is stated on the forest page.",
+   "source": "usfs-north-carolina-biking"
+  }
+ },
+ "trailOverrides": {
+  "Butter Gap Trail": {
+   "source": "usfs-long-branch-trail",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Long Branch Trail page states that Butter Gap Trail from Long Branch Trail to Cat Gap Loop is only open to bikes from October 15 through April 15.",
+   "accessNote": "Open to bikes October 15 through April 15 only."
+  },
+  "Coontree Loop": {
+   "source": "usfs-coontree-loop-trail",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Coontree Loop Trail page states there is seasonal mountain bike use on the east side of the trail from October 15 through April 15 only.",
+   "accessNote": "East side of the trail is open to bikes October 15 through April 15 only."
+  }
+ }
+}
