@@ -5,11 +5,11 @@
  * OpenBeta publishes its climbing data under CC0 1.0. Each record keeps the
  * place name, hierarchy, coordinates, source key and discipline totals.
  *
- * 55,697 of 55,930 source records are published.
+ * 55,727 of 55,960 source records are published.
  * 451 are independently verified (451 verification identities;
  * 0 suppressed as duplicate copies) by an exact English Wikipedia article,
  * a Wikidata point within 2 km and a climbing-area or climbable-landform
- * category. 49,431 carry recorded-climb evidence; 6,266 are
+ * category. 49,431 carry recorded-climb evidence; 6,296 are
  * source-only and say so. 41,137 rows cite their exact OpenBeta area page. 233 are blocked by the admission audit
  * (known closure/private/no-access, facility/tour product, unusable, a
  * synthetic source row with no directory identity, or no exact source page)
@@ -19,33 +19,33 @@
  */
 export const CLIMBING_SPOTS_META = {
   generatedAt: "2026-12-15",
-  count: 55697,
-  sourceCount: 55930,
+  count: 55727,
+  sourceCount: 55960,
   verified: 451,
   verificationIdentities: 451,
   verifiedDuplicateSuppressed: 0,
   recorded: 49431,
   activityContainers: 0,
-  sourceOnly: 6266,
+  sourceOnly: 6296,
   suppressed: 233,
   duplicateSuppressed: 110,
   evidenceBlocked: 4,
   admissionBlocked: 115,
   facilityBlocked: 10,
   closureBlocked: 91,
-  activityUnresolved: 6266,
-  roots: 8118,
-  mountainProjectLinked: 35931,
+  activityUnresolved: 6296,
+  roots: 8119,
+  mountainProjectLinked: 35961,
   openBetaLinked: 41137,
   osmElementLinked: 8294,
-  tier1: 42209,
+  tier1: 42239,
   tier2: 8294,
   withDisciplines: 49431,
-  withRegion: 47973,
+  withRegion: 48003,
   /* A whole-degree source point is a regional default, not a surveyed crag;
      0,0 is treated as missing. The records stay in the catalogue, but neither
      class is used for distance or globe placement. */
-  mappedCoordinates: 55618,
+  mappedCoordinates: 55648,
   coarseCoordinates: 79,
   missingCoordinates: 0,
   countries: 79,

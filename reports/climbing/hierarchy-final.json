@@ -2,19 +2,19 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55697,
-    "mapPointsBefore": 11217,
-    "mapPointsAfter": 11192,
-    "drawnBefore": 11217,
-    "drawnAfter": 11192,
-    "sectionsBefore": 43880,
-    "sectionsAfter": 43905,
+    "publishedRows": 55727,
+    "mapPointsBefore": 11222,
+    "mapPointsAfter": 11195,
+    "drawnBefore": 11222,
+    "drawnAfter": 11195,
+    "sectionsBefore": 43905,
+    "sectionsAfter": 43932,
     "regions": 600,
-    "familiesChanged": 10,
-    "movedToSection": 25,
+    "familiesChanged": 12,
+    "movedToSection": 27,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 2,
+    "exactCoordinateSiblings": 4,
     "distinctCoordinateSections": 23
   },
   "suppressedRegionalDefaults": [
@@ -43,71 +43,85 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "112524231",
-      "name": "Area 1 - Kamari",
+      "key": "113223760",
+      "name": "Stångehuvud",
       "beforeMapPoints": 5,
       "afterMapPoints": 1,
       "changedRows": 4
     },
     {
-      "key": "121531293",
-      "name": "Dachstein area",
-      "beforeMapPoints": 5,
-      "afterMapPoints": 1,
-      "changedRows": 4
-    },
-    {
-      "key": "106850677",
-      "name": "Galgeberget",
+      "key": "107920326",
+      "name": "Mt. Parnitha",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
     },
     {
-      "key": "107179710",
-      "name": "Ladiko",
+      "key": "117705719",
+      "name": "Rax-Schneeberg-Group",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
-    },
-    {
-      "key": "202782745",
-      "name": "Gamos",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "114354761",
-      "name": "Klanci East",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
     },
     {
       "key": "107907050",
       "name": "Rjukan",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "108488742",
+      "name": "Agios Farago",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
+    },
+    {
+      "key": "111568571",
+      "name": "Peilstein",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "106883416",
+      "name": "Šuplja Stina (aka Cliffbase)",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "202923049",
+      "name": "Theriso Gorge",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "123296694",
+      "name": "Vaganac Sectors",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "118231281",
+      "name": "Voulismeno Aloni",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "119431886",
+      "name": "Hohe Wand",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
     },
     {
       "key": "123280363",
       "name": "Totes Gebirge",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "114435893",
-      "name": "Veliki Čuk",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "122556872",
-      "name": "Lavanttaler Alpen",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -115,178 +129,192 @@
   ],
   "moved": [
     {
-      "name": "A/11 Colibri",
-      "key": "124932899",
-      "cragKey": "114354761",
-      "cragName": "Klanci East",
+      "name": "A Muerte",
+      "key": "122138927",
+      "cragKey": "108488742",
+      "cragName": "Agios Farago",
       "exactCoordinateSibling": false
     },
     {
-      "name": "A/8 - Olimp",
-      "key": "117271202",
-      "cragKey": "114354761",
-      "cragName": "Klanci East",
+      "name": "Albatros Nest",
+      "key": "112357164",
+      "cragKey": "202923049",
+      "cragName": "Theriso Gorge",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Fission Bowl",
-      "key": "107992618",
+      "name": "Apenati Alogopetra",
+      "key": "201995821",
+      "cragKey": "107920326",
+      "cragName": "Mt. Parnitha",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Area Völlerin",
+      "key": "119432049",
+      "cragKey": "119431886",
+      "cragName": "Hohe Wand",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Bullen",
+      "key": "107992639",
       "cragKey": "107907050",
       "cragName": "Rjukan",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Gamos Main",
-      "key": "204022275",
-      "cragKey": "202782745",
-      "cragName": "Gamos",
+      "name": "Chouni",
+      "key": "200634690",
+      "cragKey": "107920326",
+      "cragName": "Mt. Parnitha",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Große Bischofsmütze",
-      "key": "201669306",
-      "cragKey": "121531293",
-      "cragName": "Dachstein area",
+      "name": "Fadenwände",
+      "key": "120547892",
+      "cragKey": "117705719",
+      "cragName": "Rax-Schneeberg-Group",
       "exactCoordinateSibling": false
     },
     {
-      "name": "H/2 - North West Face",
-      "key": "117240185",
-      "cragKey": "114435893",
-      "cragName": "Veliki Čuk",
+      "name": "Ferata South Buttress, North Face",
+      "key": "123296763",
+      "cragKey": "123296694",
+      "cragName": "Vaganac Sectors",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Handalm",
-      "key": "122556950",
-      "cragKey": "122556872",
-      "cragName": "Lavanttaler Alpen",
+      "name": "Fyli",
+      "key": "201997621",
+      "cragKey": "107920326",
+      "cragName": "Mt. Parnitha",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Hochkesselkopf",
-      "key": "126630403",
-      "cragKey": "121531293",
-      "cragName": "Dachstein area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Jungfrausturz",
-      "key": "201370411",
-      "cragKey": "121531293",
-      "cragName": "Dachstein area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Ladiko Cave",
-      "key": "107179763",
-      "cragKey": "107179710",
-      "cragName": "Ladiko",
+      "name": "Garden",
+      "key": "106883423",
+      "cragKey": "106883416",
+      "cragName": "Šuplja Stina (aka Cliffbase)",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Left Wall",
-      "key": "107179736",
-      "cragKey": "107179710",
-      "cragName": "Ladiko",
+      "name": "Kvartsväggen",
+      "key": "113224017",
+      "cragKey": "113223760",
+      "cragName": "Stångehuvud",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Lilla Galgeberget",
-      "key": "106850680",
-      "cragKey": "106850677",
-      "cragName": "Galgeberget",
+      "name": "Las Boulas",
+      "key": "122138930",
+      "cragKey": "108488742",
+      "cragName": "Agios Farago",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Loser",
-      "key": "123280416",
-      "cragKey": "123280363",
-      "cragName": "Totes Gebirge",
+      "name": "Lilla Munkevik",
+      "key": "113224075",
+      "cragKey": "113223760",
+      "cragName": "Stångehuvud",
       "exactCoordinateSibling": false
     },
     {
-      "name": "North Face",
-      "key": "114435902",
-      "cragKey": "114435893",
-      "cragName": "Veliki Čuk",
+      "name": "Loswand",
+      "key": "120547062",
+      "cragKey": "117705719",
+      "cragName": "Rax-Schneeberg-Group",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Right Wall",
-      "key": "107180477",
-      "cragKey": "107179710",
-      "cragName": "Ladiko",
+      "name": "Lower Area",
+      "key": "118231311",
+      "cragKey": "118231281",
+      "cragName": "Voulismeno Aloni",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Ruby",
-      "key": "203611388",
-      "cragKey": "202782745",
-      "cragName": "Gamos",
+      "name": "Lucky Lisa",
+      "key": "107992658",
+      "cragKey": "107907050",
+      "cragName": "Rjukan",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Munkevik",
+      "key": "113224149",
+      "cragKey": "113223760",
+      "cragName": "Stångehuvud",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sector 1",
-      "key": "112813161",
-      "cragKey": "112524231",
-      "cragName": "Area 1 - Kamari",
+      "name": "Munkeviksdalen",
+      "key": "113224212",
+      "cragKey": "113223760",
+      "cragName": "Stångehuvud",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sector 2",
-      "key": "112813466",
-      "cragKey": "112524231",
-      "cragName": "Area 1 - Kamari",
+      "name": "Mystiko Monopati (Hidden Path)",
+      "key": "112241587",
+      "cragKey": "202923049",
+      "cragName": "Theriso Gorge",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sector 3",
-      "key": "112815824",
-      "cragKey": "112524231",
-      "cragName": "Area 1 - Kamari",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sector 4",
-      "key": "117927651",
-      "cragKey": "112524231",
-      "cragName": "Area 1 - Kamari",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Stora Galgeberget - South Wall",
-      "key": "119691152",
-      "cragKey": "106850677",
-      "cragName": "Galgeberget",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Stora Galgeberget - West Wall",
-      "key": "106850693",
-      "cragKey": "106850677",
-      "cragName": "Galgeberget",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Tauplitz",
-      "key": "123285097",
-      "cragKey": "123280363",
-      "cragName": "Totes Gebirge",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Tipp and Topp",
-      "key": "107992622",
+      "name": "Nye Vemorkfoss",
+      "key": "108426569",
       "cragKey": "107907050",
       "cragName": "Rjukan",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Türlspitz-Group",
-      "key": "201691596",
-      "cragKey": "121531293",
-      "cragName": "Dachstein area",
+      "name": "Peilstein Hauptwände (main wall)",
+      "key": "111568716",
+      "cragKey": "111568571",
+      "cragName": "Peilstein",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pine",
+      "key": "106883426",
+      "cragKey": "106883416",
+      "cragName": "Šuplja Stina (aka Cliffbase)",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Radijator",
+      "key": "123378441",
+      "cragKey": "123296694",
+      "cragName": "Vaganac Sectors",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Stadelwand",
+      "key": "124928455",
+      "cragKey": "117705719",
+      "cragName": "Rax-Schneeberg-Group",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Thalhofergrat",
+      "key": "127264884",
+      "cragKey": "111568571",
+      "cragName": "Peilstein",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Trisselwand",
+      "key": "201370028",
+      "cragKey": "123280363",
+      "cragName": "Totes Gebirge",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Upper Area",
+      "key": "118231314",
+      "cragKey": "118231281",
+      "cragName": "Voulismeno Aloni",
       "exactCoordinateSibling": false
     }
   ],
