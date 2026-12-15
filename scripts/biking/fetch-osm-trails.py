@@ -26,7 +26,11 @@ not published, and the reason is written into `withheld`.
 Rules applied here:
 
   - a way must carry a mountain-bike signal: `mtb:scale`, `mtb:scale:imba`,
-    `mtb:type`, or membership of a `route=mtb` relation;
+    `mtb:type`, `mtb=yes/designated/permissive/official`, `bicycle=yes/designated/
+    permissive` on a `highway=path|track`, or membership of a `route=mtb` relation
+    or of a route relation tagged `mtb:scale`, `mtb:scale:imba`, `mtb:type`,
+    `mtb=yes/designated/permissive/official` or `bicycle=yes/designated/permissive`
+    (named or unnamed);
   - a way closed to bicycles (`access=no/private`, `bicycle=no/private`) is
     dropped;
   - only ways with a name become a trail record, because an unnamed line has no
@@ -172,8 +176,23 @@ def closed_to_bikes(tags):
     )
 
 
+def relation_ride_signal(tags):
+    """A route relation that says it is for mountain bikes: `route=mtb`, or an
+    mtb/bicycle tag that allows riding. The relation name is not required."""
+    if tags.get("route") == "mtb":
+        return True
+    if tags.get("mtb:scale") or tags.get("mtb:scale:imba") or tags.get("mtb:type"):
+        return True
+    if (tags.get("mtb") or "").lower() in MTB_YES:
+        return True
+    if (tags.get("bicycle") or "").lower() in BICYCLE_YES:
+        return True
+    return False
+
+
 class RelationIndex(osmium.SimpleHandler):
-    """Pass 0: every `route=mtb` relation, so a way can list the rides it is on."""
+    """Pass 0: every mountain-bike route relation, so a way can list the rides it
+    is on and join them even when the relation has no name."""
 
     def __init__(self):
         super().__init__()
@@ -181,10 +200,14 @@ class RelationIndex(osmium.SimpleHandler):
 
     def relation(self, r):
         tags = {tag.k: tag.v for tag in r.tags}
-        if tags.get("route") != "mtb" or not tags.get("name"):
+        if tags.get("type") != "route" and not tags.get("route"):
             return
+        if not relation_ride_signal(tags) or closed_to_bikes(tags):
+            return
+        name = (tags.get("name") or tags.get("ref") or "").strip() or f"MTB route {r.id}"
         members = [m.ref for m in r.members if m.type == "w"]
-        self.relations[r.id] = {"name": tags["name"], "members": members}
+        if members:
+            self.relations[r.id] = {"name": name, "members": members}
 
 
 class Collector(osmium.SimpleHandler):

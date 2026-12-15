@@ -293,6 +293,26 @@ export async function collectRegion(region, pbf) {
   return readJson(path.join(RECORD_DIR, `${region.id}.json`), null);
 }
 
+/** Why a region with no trail stays empty: written into the ledger so it is not retried. */
+export function emptyReason(sheet) {
+  const reasons = new Map();
+  for (const row of sheet?.rejected ?? []) {
+    const key = String(row.reason ?? "withheld");
+    reasons.set(key, (reasons.get(key) ?? 0) + 1);
+  }
+  const withheld = [...reasons.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .map(([reason, count]) => `${count} withheld (${reason})`)
+    .join(", ");
+  return (
+    "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways " +
+    "with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, " +
+    "and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox" +
+    (withheld ? `; ${withheld}` : "; no candidate way") +
+    "; do not retry"
+  );
+}
+
 /** The counts one finished region contributes to the ledger. */
 export function regionCounts(sheet) {
   const trails = sheet?.trails ?? [];
@@ -413,9 +433,11 @@ async function main() {
         ...counts,
         note:
           counts.trails === 0
-            ? "no named mountain-bike way in the bbox"
+            ? emptyReason(sheet)
             : decision.access === "official"
-              ? "trails carry the verified page for the region"
+              ? decision.scope
+                ? `trails carry the verified page: ${decision.scope}`
+                : "trails carry the verified page for the region"
               : "trails publish as map data only",
       });
       ledger.failed = ledger.failed.filter((row) => row.id !== region.id);
