@@ -95,8 +95,42 @@ def name_key(value):
     return key
 
 
+GREEK_TO_LATIN = str.maketrans(
+    {
+        "α": "a",
+        "β": "v",
+        "γ": "g",
+        "δ": "d",
+        "ε": "e",
+        "ζ": "z",
+        "η": "i",
+        "θ": "th",
+        "ι": "i",
+        "κ": "k",
+        "λ": "l",
+        "μ": "m",
+        "ν": "n",
+        "ξ": "x",
+        "ο": "o",
+        "π": "p",
+        "ρ": "r",
+        "σ": "s",
+        "ς": "s",
+        "τ": "t",
+        "υ": "y",
+        "φ": "f",
+        "χ": "ch",
+        "ψ": "ps",
+        "ω": "o",
+    }
+)
+
+
 def slugify(value):
-    return norm(value).replace(" ", "-")
+    """A URL slug. Greek letters are written in Latin, so a Greek name keeps a slug."""
+    text = unicodedata.normalize("NFKD", str(value or ""))
+    text = re.sub(r"[\u0300-\u036f]", "", text).lower().translate(GREEK_TO_LATIN)
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-")
 
 
 def haversine(a, b):

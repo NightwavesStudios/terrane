@@ -1,111 +1,1254 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "The world queue for the biking crawl. One entry is one riding region: a bbox inside a Geofabrik OpenStreetMap extract. bbox is south,west,north,east. The crawl works the queue in batches and writes what it did to ledger.json, so a later run continues where the last one stopped. A region whose extract does not exist is recorded as a failure, not dropped.",
  "regions": [
-  {"id":"crested-butte-colorado","region":"Crested Butte, Colorado","country":"United States","extract":"north-america/us/colorado","bbox":[38.80,-107.05,38.95,-106.85]},
-  {"id":"salida-colorado","region":"Salida, Colorado","country":"United States","extract":"north-america/us/colorado","bbox":[38.45,-106.10,38.62,-105.92]},
-  {"id":"durango-colorado","region":"Durango, Colorado","country":"United States","extract":"north-america/us/colorado","bbox":[37.20,-107.95,37.35,-107.75]},
-  {"id":"steamboat-springs-colorado","region":"Steamboat Springs, Colorado","country":"United States","extract":"north-america/us/colorado","bbox":[40.42,-106.90,40.56,-106.70]},
-  {"id":"brian-head-utah","region":"Brian Head, Utah","country":"United States","extract":"north-america/us/utah","bbox":[37.62,-112.90,37.75,-112.70]},
-  {"id":"ogden-utah","region":"Ogden, Utah","country":"United States","extract":"north-america/us/utah","bbox":[41.12,-111.98,41.28,-111.78]},
-  {"id":"east-burke-vermont","region":"East Burke, Vermont","country":"United States","extract":"north-america/us/vermont","bbox":[44.52,-72.02,44.66,-71.84]},
-  {"id":"stowe-vermont","region":"Stowe, Vermont","country":"United States","extract":"north-america/us/vermont","bbox":[44.42,-72.82,44.56,-72.62]},
-  {"id":"bentonville-arkansas","region":"Bentonville, Arkansas","country":"United States","extract":"north-america/us/arkansas","bbox":[36.28,-94.32,36.46,-94.08]},
-  {"id":"derby-tasmania","region":"Derby, Tasmania","country":"Australia","extract":"australia-oceania/australia/tasmania","bbox":[-41.22,147.68,-41.08,147.88]},
-  {"id":"hobart-tasmania","region":"Hobart, Tasmania","country":"Australia","extract":"australia-oceania/australia/tasmania","bbox":[-43.02,147.08,-42.84,147.32]},
-  {"id":"afan-forest-wales","region":"Afan Forest, Wales","country":"United Kingdom","extract":"europe/united-kingdom/wales","bbox":[51.58,-3.88,51.72,-3.62]},
-  {"id":"bike-park-wales-wales","region":"BikePark Wales, Merthyr Tydfil","country":"United Kingdom","extract":"europe/united-kingdom/wales","bbox":[51.68,-3.48,51.82,-3.28]},
-  {"id":"sedona-arizona","region":"Sedona, Arizona","country":"United States","extract":"north-america/us/arizona","bbox":[34.78,-111.92,34.96,-111.68]},
-  {"id":"brevard-north-carolina","region":"Brevard, North Carolina","country":"United States","extract":"north-america/us/north-carolina","bbox":[35.18,-82.88,35.36,-82.62]},
-  {"id":"tweed-valley-scotland","region":"Tweed Valley, Scotland","country":"United Kingdom","extract":"europe/united-kingdom/scotland","bbox":[55.53,-3.22,55.72,-2.92]},
-  {"id":"fort-william-scotland","region":"Fort William, Scotland","country":"United Kingdom","extract":"europe/united-kingdom/scotland","bbox":[56.72,-5.18,56.86,-4.92]},
-  {"id":"aviemore-scotland","region":"Aviemore, Scotland","country":"United Kingdom","extract":"europe/united-kingdom/scotland","bbox":[57.12,-3.72,57.28,-3.48]},
-  {"id":"bend-oregon","region":"Bend, Oregon","country":"United States","extract":"north-america/us/oregon","bbox":[43.92,-121.48,44.12,-121.18]},
-  {"id":"oakridge-oregon","region":"Oakridge, Oregon","country":"United States","extract":"north-america/us/oregon","bbox":[43.68,-122.58,43.84,-122.32]},
-  {"id":"hood-river-oregon","region":"Hood River, Oregon","country":"United States","extract":"north-america/us/oregon","bbox":[45.62,-121.62,45.76,-121.42]},
-  {"id":"lenzerheide-switzerland","region":"Lenzerheide, Switzerland","country":"Switzerland","extract":"europe/switzerland","bbox":[46.68,9.48,46.80,9.68]},
-  {"id":"verbier-switzerland","region":"Verbier, Switzerland","country":"Switzerland","extract":"europe/switzerland","bbox":[46.04,7.08,46.16,7.32]},
-  {"id":"rotorua-new-zealand","region":"Rotorua, New Zealand","country":"New Zealand","extract":"australia-oceania/new-zealand","bbox":[-38.22,176.18,-38.04,176.38]},
-  {"id":"queenstown-new-zealand","region":"Queenstown, New Zealand","country":"New Zealand","extract":"australia-oceania/new-zealand","bbox":[-45.12,168.52,-44.92,168.78]},
-  {"id":"wellington-new-zealand","region":"Wellington, New Zealand","country":"New Zealand","extract":"australia-oceania/new-zealand","bbox":[-41.36,174.68,-41.18,174.88]},
-  {"id":"stellenbosch-south-africa","region":"Stellenbosch, South Africa","country":"South Africa","extract":"africa/south-africa","bbox":[-34.06,18.74,-33.88,18.96]},
-  {"id":"tokai-south-africa","region":"Tokai, Cape Town","country":"South Africa","extract":"africa/south-africa","bbox":[-34.06,18.38,-33.94,18.52]},
-  {"id":"whistler-british-columbia","region":"Whistler, British Columbia","country":"Canada","extract":"north-america/canada/british-columbia","bbox":[50.04,-123.06,50.20,-122.84]},
-  {"id":"squamish-british-columbia","region":"Squamish, British Columbia","country":"Canada","extract":"north-america/canada/british-columbia","bbox":[49.62,-123.22,49.82,-123.02]},
-
-  {"id":"winter-park-colorado","region":"Winter Park, Colorado","country":"United States","extract":"north-america/us/colorado","bbox":[39.84,-105.82,39.96,-105.64]},
-  {"id":"tahoe-california","region":"Lake Tahoe, California","country":"United States","extract":"north-america/us/california","bbox":[39.02,-120.14,39.26,-119.92]},
-  {"id":"santa-cruz-california","region":"Santa Cruz, California","country":"United States","extract":"north-america/us/california","bbox":[36.98,-122.12,37.14,-121.96]},
-  {"id":"downieville-california","region":"Downieville, California","country":"United States","extract":"north-america/us/california","bbox":[39.52,-120.92,39.68,-120.72]},
-  {"id":"ashland-oregon","region":"Ashland, Oregon","country":"United States","extract":"north-america/us/oregon","bbox":[42.12,-122.78,42.28,-122.58]},
-  {"id":"leavenworth-washington","region":"Leavenworth, Washington","country":"United States","extract":"north-america/us/washington","bbox":[47.52,-120.78,47.68,-120.58]},
-  {"id":"bellingham-washington","region":"Bellingham, Washington","country":"United States","extract":"north-america/us/washington","bbox":[48.68,-122.58,48.84,-122.40]},
-  {"id":"whitefish-montana","region":"Whitefish, Montana","country":"United States","extract":"north-america/us/montana","bbox":[48.32,-114.42,48.48,-114.22]},
-  {"id":"sun-valley-idaho","region":"Sun Valley, Idaho","country":"United States","extract":"north-america/us/idaho","bbox":[43.62,-114.42,43.78,-114.22]},
-  {"id":"jackson-wyoming","region":"Jackson, Wyoming","country":"United States","extract":"north-america/us/wyoming","bbox":[43.42,-110.88,43.58,-110.68]},
-  {"id":"taos-new-mexico","region":"Taos, New Mexico","country":"United States","extract":"north-america/us/new-mexico","bbox":[36.32,-105.68,36.48,-105.48]},
-  {"id":"austin-texas","region":"Austin, Texas","country":"United States","extract":"north-america/us/texas","bbox":[30.18,-97.98,30.36,-97.78]},
-  {"id":"roanoke-virginia","region":"Roanoke, Virginia","country":"United States","extract":"north-america/us/virginia","bbox":[37.22,-80.08,37.38,-79.88]},
-  {"id":"davis-west-virginia","region":"Davis, West Virginia","country":"United States","extract":"north-america/us/west-virginia","bbox":[39.02,-79.58,39.18,-79.38]},
-  {"id":"state-college-pennsylvania","region":"State College, Pennsylvania","country":"United States","extract":"north-america/us/pennsylvania","bbox":[40.68,-77.98,40.86,-77.78]},
-  {"id":"sunday-river-maine","region":"Sunday River, Maine","country":"United States","extract":"north-america/us/maine","bbox":[44.32,-70.88,44.48,-70.68]},
-  {"id":"mont-sainte-anne-quebec","region":"Mont-Sainte-Anne, Quebec","country":"Canada","extract":"north-america/canada/quebec","bbox":[47.02,-70.92,47.18,-70.72]},
-  {"id":"bromont-quebec","region":"Bromont, Quebec","country":"Canada","extract":"north-america/canada/quebec","bbox":[45.22,-72.78,45.38,-72.58]},
-  {"id":"canmore-alberta","region":"Canmore, Alberta","country":"Canada","extract":"north-america/canada/alberta","bbox":[50.98,-115.48,51.16,-115.22]},
-  {"id":"fernie-british-columbia","region":"Fernie, British Columbia","country":"Canada","extract":"north-america/canada/british-columbia","bbox":[49.42,-115.18,49.58,-114.92]},
-  {"id":"revelstoke-british-columbia","region":"Revelstoke, British Columbia","country":"Canada","extract":"north-america/canada/british-columbia","bbox":[50.88,-118.28,51.06,-118.02]},
-  {"id":"kamloops-british-columbia","region":"Kamloops, British Columbia","country":"Canada","extract":"north-america/canada/british-columbia","bbox":[50.60,-120.48,50.78,-120.22]},
-  {"id":"oaxaca-mexico","region":"Oaxaca, Mexico","country":"Mexico","extract":"north-america/mexico","bbox":[17.00,-96.80,17.16,-96.62]},
-  {"id":"bariloche-argentina","region":"Bariloche, Argentina","country":"Argentina","extract":"south-america/argentina","bbox":[-41.28,-71.58,-41.04,-71.32]},
-  {"id":"santiago-chile","region":"Santiago, Chile","country":"Chile","extract":"south-america/chile","bbox":[-33.48,-70.62,-33.28,-70.38]},
-  {"id":"bogota-colombia","region":"Bogota, Colombia","country":"Colombia","extract":"south-america/colombia","bbox":[4.52,-74.22,4.78,-73.98]},
-  {"id":"sao-paulo-brazil","region":"Sao Paulo, Brazil","country":"Brazil","extract":"south-america/brazil/sudeste","bbox":[-23.72,-46.88,-23.48,-46.58]},
-  {"id":"peak-district-england","region":"Peak District, England","country":"United Kingdom","extract":"europe/united-kingdom/england","bbox":[53.28,-1.92,53.46,-1.68]},
-  {"id":"yorkshire-dales-england","region":"Yorkshire Dales, England","country":"United Kingdom","extract":"europe/united-kingdom/england","bbox":[54.02,-2.32,54.22,-2.02]},
-  {"id":"forest-of-dean-england","region":"Forest of Dean, England","country":"United Kingdom","extract":"europe/united-kingdom/england","bbox":[51.72,-2.68,51.88,-2.42]},
-  {"id":"portes-du-soleil-france","region":"Portes du Soleil, France","country":"France","extract":"europe/france/auvergne-rhone-alpes","bbox":[46.12,6.58,46.30,6.92]},
-  {"id":"alpe-dhuez-france","region":"Alpe d'Huez, France","country":"France","extract":"europe/france/auvergne-rhone-alpes","bbox":[45.02,5.98,45.16,6.12]},
-  {"id":"finale-ligure-italy","region":"Finale Ligure, Italy","country":"Italy","extract":"europe/italy/nord-ovest","bbox":[44.14,8.28,44.26,8.44]},
-  {"id":"livigno-italy","region":"Livigno, Italy","country":"Italy","extract":"europe/italy/nord-ovest","bbox":[46.48,10.08,46.60,10.24]},
-  {"id":"val-di-sole-italy","region":"Val di Sole, Italy","country":"Italy","extract":"europe/italy/nord-est","bbox":[46.32,10.72,46.46,10.92]},
-  {"id":"leogang-austria","region":"Leogang, Austria","country":"Austria","extract":"europe/austria","bbox":[47.38,12.68,47.50,12.86]},
-  {"id":"solden-austria","region":"Solden, Austria","country":"Austria","extract":"europe/austria","bbox":[46.92,10.92,47.08,11.12]},
-  {"id":"winterberg-germany","region":"Winterberg, Germany","country":"Germany","extract":"europe/germany/nordrhein-westfalen","bbox":[51.14,8.42,51.26,8.62]},
-  {"id":"garmisch-germany","region":"Garmisch-Partenkirchen, Germany","country":"Germany","extract":"europe/germany/bayern","bbox":[47.44,11.02,47.56,11.20]},
-  {"id":"freiburg-germany","region":"Freiburg, Germany","country":"Germany","extract":"europe/germany/baden-wuerttemberg","bbox":[47.94,7.78,48.06,7.96]},
-  {"id":"are-sweden","region":"Are, Sweden","country":"Sweden","extract":"europe/sweden","bbox":[63.32,12.92,63.46,13.16]},
-  {"id":"falun-sweden","region":"Falun, Sweden","country":"Sweden","extract":"europe/sweden","bbox":[60.54,15.54,60.66,15.72]},
-  {"id":"trysil-norway","region":"Trysil, Norway","country":"Norway","extract":"europe/norway","bbox":[61.24,12.18,61.36,12.38]},
-  {"id":"oslo-norway","region":"Oslo, Norway","country":"Norway","extract":"europe/norway","bbox":[59.88,10.62,60.02,10.86]},
-  {"id":"lahti-finland","region":"Lahti, Finland","country":"Finland","extract":"europe/finland","bbox":[60.94,25.58,61.06,25.78]},
-  {"id":"houffalize-belgium","region":"Houffalize, Belgium","country":"Belgium","extract":"europe/belgium","bbox":[50.08,5.72,50.22,5.90]},
-  {"id":"utrechtse-heuvelrug-netherlands","region":"Utrechtse Heuvelrug, Netherlands","country":"Netherlands","extract":"europe/netherlands","bbox":[51.98,5.18,52.12,5.38]},
-  {"id":"nove-mesto-na-morave-czechia","region":"Nove Mesto na Morave, Czechia","country":"Czechia","extract":"europe/czechia","bbox":[49.52,16.02,49.64,16.18]},
-  {"id":"singltrek-pod-smrkem-czechia","region":"Singltrek pod Smrkem, Czechia","country":"Czechia","extract":"europe/czechia","bbox":[50.72,15.22,50.86,15.42]},
-  {"id":"donovaly-slovakia","region":"Donovaly, Slovakia","country":"Slovakia","extract":"europe/slovakia","bbox":[48.82,19.08,48.96,19.26]},
-  {"id":"kranjska-gora-slovenia","region":"Kranjska Gora, Slovenia","country":"Slovenia","extract":"europe/slovenia","bbox":[46.44,13.68,46.56,13.86]},
-  {"id":"girona-spain","region":"Girona, Spain","country":"Spain","extract":"europe/spain/cataluna","bbox":[41.94,2.74,42.06,2.92]},
-  {"id":"madrid-spain","region":"Sierra de Madrid, Spain","country":"Spain","extract":"europe/spain/comunidad-de-madrid","bbox":[40.56,-3.86,40.70,-3.64]},
-  {"id":"sintra-portugal","region":"Sintra, Portugal","country":"Portugal","extract":"europe/portugal","bbox":[38.74,-9.46,38.86,-9.28]},
-  {"id":"ballyhoura-ireland","region":"Ballyhoura, Ireland","country":"Ireland","extract":"europe/ireland-and-northern-ireland","bbox":[52.28,-8.58,52.42,-8.38]},
-  {"id":"szczyrk-poland","region":"Szczyrk, Poland","country":"Poland","extract":"europe/poland","bbox":[49.68,18.98,49.80,19.14]},
-  {"id":"parnitha-greece","region":"Parnitha, Greece","country":"Greece","extract":"europe/greece","bbox":[38.14,23.68,38.26,23.86]},
-  {"id":"grobnik-croatia","region":"Grobnik, Croatia","country":"Croatia","extract":"europe/croatia","bbox":[45.34,14.28,45.46,14.46]},
-  {"id":"thredbo-new-south-wales","region":"Thredbo, New South Wales","country":"Australia","extract":"australia-oceania/australia/new-south-wales","bbox":[-36.56,148.24,-36.44,148.42]},
-  {"id":"sydney-new-south-wales","region":"Sydney, New South Wales","country":"Australia","extract":"australia-oceania/australia/new-south-wales","bbox":[-33.76,151.14,-33.62,151.32]},
-  {"id":"bright-victoria","region":"Bright, Victoria","country":"Australia","extract":"australia-oceania/australia/victoria","bbox":[-36.76,146.88,-36.64,147.06]},
-  {"id":"cairns-queensland","region":"Cairns, Queensland","country":"Australia","extract":"australia-oceania/australia/queensland","bbox":[-16.96,145.68,-16.84,145.82]},
-  {"id":"perth-western-australia","region":"Perth, Western Australia","country":"Australia","extract":"australia-oceania/australia/western-australia","bbox":[-32.02,116.04,-31.88,116.22]},
-  {"id":"maydena-tasmania","region":"Maydena, Tasmania","country":"Australia","extract":"australia-oceania/australia/tasmania","bbox":[-42.78,146.52,-42.66,146.68]},
-  {"id":"hakuba-japan","region":"Hakuba, Japan","country":"Japan","extract":"asia/japan","bbox":[36.62,137.78,36.76,137.96]},
-  {"id":"nikko-japan","region":"Nikko, Japan","country":"Japan","extract":"asia/japan","bbox":[36.68,139.44,36.80,139.62]},
-  {"id":"seoul-south-korea","region":"Seoul, South Korea","country":"South Korea","extract":"asia/south-korea","bbox":[37.48,126.92,37.62,127.12]},
-  {"id":"kathmandu-nepal","region":"Kathmandu, Nepal","country":"Nepal","extract":"asia/nepal","bbox":[27.64,85.24,27.80,85.42]},
-  {"id":"manali-india","region":"Manali, India","country":"India","extract":"asia/india","bbox":[32.18,77.12,32.32,77.28]},
-  {"id":"antalya-turkey","region":"Antalya, Turkey","country":"Turkey","extract":"europe/turkey","bbox":[36.84,30.58,36.96,30.76]},
-  {"id":"nairobi-kenya","region":"Nairobi, Kenya","country":"Kenya","extract":"africa/kenya","bbox":[-1.32,36.68,-1.18,36.86]},
-  {"id":"marrakech-morocco","region":"Marrakech, Morocco","country":"Morocco","extract":"africa/morocco","bbox":[31.54,-8.06,31.66,-7.88]},
-  {"id":"tunis-tunisia","region":"Tunis, Tunisia","country":"Tunisia","extract":"africa/tunisia","bbox":[36.74,10.08,36.86,10.26]},
-  {"id":"johannesburg-south-africa","region":"Johannesburg, South Africa","country":"South Africa","extract":"africa/south-africa","bbox":[-26.08,27.88,-25.92,28.08]}
+  {
+   "id": "crested-butte-colorado",
+   "region": "Crested Butte, Colorado",
+   "country": "United States",
+   "extract": "north-america/us/colorado",
+   "bbox": [
+    38.8,
+    -107.05,
+    38.95,
+    -106.85
+   ]
+  },
+  {
+   "id": "salida-colorado",
+   "region": "Salida, Colorado",
+   "country": "United States",
+   "extract": "north-america/us/colorado",
+   "bbox": [
+    38.45,
+    -106.1,
+    38.62,
+    -105.92
+   ]
+  },
+  {
+   "id": "durango-colorado",
+   "region": "Durango, Colorado",
+   "country": "United States",
+   "extract": "north-america/us/colorado",
+   "bbox": [
+    37.2,
+    -107.95,
+    37.35,
+    -107.75
+   ]
+  },
+  {
+   "id": "steamboat-springs-colorado",
+   "region": "Steamboat Springs, Colorado",
+   "country": "United States",
+   "extract": "north-america/us/colorado",
+   "bbox": [
+    40.42,
+    -106.9,
+    40.56,
+    -106.7
+   ]
+  },
+  {
+   "id": "brian-head-utah",
+   "region": "Brian Head, Utah",
+   "country": "United States",
+   "extract": "north-america/us/utah",
+   "bbox": [
+    37.62,
+    -112.9,
+    37.75,
+    -112.7
+   ]
+  },
+  {
+   "id": "ogden-utah",
+   "region": "Ogden, Utah",
+   "country": "United States",
+   "extract": "north-america/us/utah",
+   "bbox": [
+    41.12,
+    -111.98,
+    41.28,
+    -111.78
+   ]
+  },
+  {
+   "id": "east-burke-vermont",
+   "region": "East Burke, Vermont",
+   "country": "United States",
+   "extract": "north-america/us/vermont",
+   "bbox": [
+    44.52,
+    -72.02,
+    44.66,
+    -71.84
+   ]
+  },
+  {
+   "id": "stowe-vermont",
+   "region": "Stowe, Vermont",
+   "country": "United States",
+   "extract": "north-america/us/vermont",
+   "bbox": [
+    44.42,
+    -72.82,
+    44.56,
+    -72.62
+   ]
+  },
+  {
+   "id": "bentonville-arkansas",
+   "region": "Bentonville, Arkansas",
+   "country": "United States",
+   "extract": "north-america/us/arkansas",
+   "bbox": [
+    36.28,
+    -94.32,
+    36.46,
+    -94.08
+   ]
+  },
+  {
+   "id": "derby-tasmania",
+   "region": "Derby, Tasmania",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/tasmania",
+   "bbox": [
+    -41.22,
+    147.68,
+    -41.08,
+    147.88
+   ]
+  },
+  {
+   "id": "hobart-tasmania",
+   "region": "Hobart, Tasmania",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/tasmania",
+   "bbox": [
+    -43.02,
+    147.08,
+    -42.84,
+    147.32
+   ]
+  },
+  {
+   "id": "afan-forest-wales",
+   "region": "Afan Forest, Wales",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/wales",
+   "bbox": [
+    51.58,
+    -3.88,
+    51.72,
+    -3.62
+   ]
+  },
+  {
+   "id": "bike-park-wales-wales",
+   "region": "BikePark Wales, Merthyr Tydfil",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/wales",
+   "bbox": [
+    51.68,
+    -3.48,
+    51.82,
+    -3.28
+   ]
+  },
+  {
+   "id": "sedona-arizona",
+   "region": "Sedona, Arizona",
+   "country": "United States",
+   "extract": "north-america/us/arizona",
+   "bbox": [
+    34.78,
+    -111.92,
+    34.96,
+    -111.68
+   ]
+  },
+  {
+   "id": "brevard-north-carolina",
+   "region": "Brevard, North Carolina",
+   "country": "United States",
+   "extract": "north-america/us/north-carolina",
+   "bbox": [
+    35.18,
+    -82.88,
+    35.36,
+    -82.62
+   ]
+  },
+  {
+   "id": "tweed-valley-scotland",
+   "region": "Tweed Valley, Scotland",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/scotland",
+   "bbox": [
+    55.53,
+    -3.22,
+    55.72,
+    -2.92
+   ]
+  },
+  {
+   "id": "fort-william-scotland",
+   "region": "Fort William, Scotland",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/scotland",
+   "bbox": [
+    56.72,
+    -5.18,
+    56.86,
+    -4.92
+   ]
+  },
+  {
+   "id": "aviemore-scotland",
+   "region": "Aviemore, Scotland",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/scotland",
+   "bbox": [
+    57.12,
+    -3.72,
+    57.28,
+    -3.48
+   ]
+  },
+  {
+   "id": "bend-oregon",
+   "region": "Bend, Oregon",
+   "country": "United States",
+   "extract": "north-america/us/oregon",
+   "bbox": [
+    43.92,
+    -121.48,
+    44.12,
+    -121.18
+   ]
+  },
+  {
+   "id": "oakridge-oregon",
+   "region": "Oakridge, Oregon",
+   "country": "United States",
+   "extract": "north-america/us/oregon",
+   "bbox": [
+    43.68,
+    -122.58,
+    43.84,
+    -122.32
+   ]
+  },
+  {
+   "id": "hood-river-oregon",
+   "region": "Hood River, Oregon",
+   "country": "United States",
+   "extract": "north-america/us/oregon",
+   "bbox": [
+    45.62,
+    -121.62,
+    45.76,
+    -121.42
+   ]
+  },
+  {
+   "id": "lenzerheide-switzerland",
+   "region": "Lenzerheide, Switzerland",
+   "country": "Switzerland",
+   "extract": "europe/switzerland",
+   "bbox": [
+    46.68,
+    9.48,
+    46.8,
+    9.68
+   ]
+  },
+  {
+   "id": "verbier-switzerland",
+   "region": "Verbier, Switzerland",
+   "country": "Switzerland",
+   "extract": "europe/switzerland",
+   "bbox": [
+    46.04,
+    7.08,
+    46.16,
+    7.32
+   ]
+  },
+  {
+   "id": "rotorua-new-zealand",
+   "region": "Rotorua, New Zealand",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand",
+   "bbox": [
+    -38.22,
+    176.18,
+    -38.04,
+    176.38
+   ]
+  },
+  {
+   "id": "queenstown-new-zealand",
+   "region": "Queenstown, New Zealand",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand",
+   "bbox": [
+    -45.12,
+    168.52,
+    -44.92,
+    168.78
+   ]
+  },
+  {
+   "id": "wellington-new-zealand",
+   "region": "Wellington, New Zealand",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand",
+   "bbox": [
+    -41.36,
+    174.68,
+    -41.18,
+    174.88
+   ]
+  },
+  {
+   "id": "stellenbosch-south-africa",
+   "region": "Stellenbosch, South Africa",
+   "country": "South Africa",
+   "extract": "africa/south-africa",
+   "bbox": [
+    -34.06,
+    18.74,
+    -33.88,
+    18.96
+   ]
+  },
+  {
+   "id": "tokai-south-africa",
+   "region": "Tokai, Cape Town",
+   "country": "South Africa",
+   "extract": "africa/south-africa",
+   "bbox": [
+    -34.06,
+    18.38,
+    -33.94,
+    18.52
+   ]
+  },
+  {
+   "id": "whistler-british-columbia",
+   "region": "Whistler, British Columbia",
+   "country": "Canada",
+   "extract": "north-america/canada/british-columbia",
+   "bbox": [
+    50.04,
+    -123.06,
+    50.2,
+    -122.84
+   ]
+  },
+  {
+   "id": "squamish-british-columbia",
+   "region": "Squamish, British Columbia",
+   "country": "Canada",
+   "extract": "north-america/canada/british-columbia",
+   "bbox": [
+    49.62,
+    -123.22,
+    49.82,
+    -123.02
+   ]
+  },
+  {
+   "id": "winter-park-colorado",
+   "region": "Winter Park, Colorado",
+   "country": "United States",
+   "extract": "north-america/us/colorado",
+   "bbox": [
+    39.84,
+    -105.82,
+    39.96,
+    -105.64
+   ]
+  },
+  {
+   "id": "tahoe-california",
+   "region": "Lake Tahoe, California",
+   "country": "United States",
+   "extract": "north-america/us/california",
+   "bbox": [
+    39.02,
+    -120.14,
+    39.26,
+    -119.92
+   ]
+  },
+  {
+   "id": "santa-cruz-california",
+   "region": "Santa Cruz, California",
+   "country": "United States",
+   "extract": "north-america/us/california",
+   "bbox": [
+    36.98,
+    -122.12,
+    37.14,
+    -121.96
+   ]
+  },
+  {
+   "id": "downieville-california",
+   "region": "Downieville, California",
+   "country": "United States",
+   "extract": "north-america/us/california",
+   "bbox": [
+    39.52,
+    -120.92,
+    39.68,
+    -120.72
+   ]
+  },
+  {
+   "id": "ashland-oregon",
+   "region": "Ashland, Oregon",
+   "country": "United States",
+   "extract": "north-america/us/oregon",
+   "bbox": [
+    42.12,
+    -122.78,
+    42.28,
+    -122.58
+   ]
+  },
+  {
+   "id": "leavenworth-washington",
+   "region": "Leavenworth, Washington",
+   "country": "United States",
+   "extract": "north-america/us/washington",
+   "bbox": [
+    47.52,
+    -120.78,
+    47.68,
+    -120.58
+   ]
+  },
+  {
+   "id": "bellingham-washington",
+   "region": "Bellingham, Washington",
+   "country": "United States",
+   "extract": "north-america/us/washington",
+   "bbox": [
+    48.68,
+    -122.58,
+    48.84,
+    -122.4
+   ]
+  },
+  {
+   "id": "whitefish-montana",
+   "region": "Whitefish, Montana",
+   "country": "United States",
+   "extract": "north-america/us/montana",
+   "bbox": [
+    48.32,
+    -114.42,
+    48.48,
+    -114.22
+   ]
+  },
+  {
+   "id": "sun-valley-idaho",
+   "region": "Sun Valley, Idaho",
+   "country": "United States",
+   "extract": "north-america/us/idaho",
+   "bbox": [
+    43.62,
+    -114.42,
+    43.78,
+    -114.22
+   ]
+  },
+  {
+   "id": "jackson-wyoming",
+   "region": "Jackson, Wyoming",
+   "country": "United States",
+   "extract": "north-america/us/wyoming",
+   "bbox": [
+    43.42,
+    -110.88,
+    43.58,
+    -110.68
+   ]
+  },
+  {
+   "id": "taos-new-mexico",
+   "region": "Taos, New Mexico",
+   "country": "United States",
+   "extract": "north-america/us/new-mexico",
+   "bbox": [
+    36.32,
+    -105.68,
+    36.48,
+    -105.48
+   ]
+  },
+  {
+   "id": "austin-texas",
+   "region": "Austin, Texas",
+   "country": "United States",
+   "extract": "north-america/us/texas",
+   "bbox": [
+    30.18,
+    -97.98,
+    30.36,
+    -97.78
+   ]
+  },
+  {
+   "id": "roanoke-virginia",
+   "region": "Roanoke, Virginia",
+   "country": "United States",
+   "extract": "north-america/us/virginia",
+   "bbox": [
+    37.22,
+    -80.08,
+    37.38,
+    -79.88
+   ]
+  },
+  {
+   "id": "davis-west-virginia",
+   "region": "Davis, West Virginia",
+   "country": "United States",
+   "extract": "north-america/us/west-virginia",
+   "bbox": [
+    39.02,
+    -79.58,
+    39.18,
+    -79.38
+   ]
+  },
+  {
+   "id": "state-college-pennsylvania",
+   "region": "State College, Pennsylvania",
+   "country": "United States",
+   "extract": "north-america/us/pennsylvania",
+   "bbox": [
+    40.68,
+    -77.98,
+    40.86,
+    -77.78
+   ]
+  },
+  {
+   "id": "sunday-river-maine",
+   "region": "Sunday River, Maine",
+   "country": "United States",
+   "extract": "north-america/us/maine",
+   "bbox": [
+    44.32,
+    -70.88,
+    44.48,
+    -70.68
+   ]
+  },
+  {
+   "id": "mont-sainte-anne-quebec",
+   "region": "Mont-Sainte-Anne, Quebec",
+   "country": "Canada",
+   "extract": "north-america/canada/quebec",
+   "bbox": [
+    47.02,
+    -70.92,
+    47.18,
+    -70.72
+   ]
+  },
+  {
+   "id": "bromont-quebec",
+   "region": "Bromont, Quebec",
+   "country": "Canada",
+   "extract": "north-america/canada/quebec",
+   "bbox": [
+    45.22,
+    -72.78,
+    45.38,
+    -72.58
+   ]
+  },
+  {
+   "id": "canmore-alberta",
+   "region": "Canmore, Alberta",
+   "country": "Canada",
+   "extract": "north-america/canada/alberta",
+   "bbox": [
+    50.98,
+    -115.48,
+    51.16,
+    -115.22
+   ]
+  },
+  {
+   "id": "fernie-british-columbia",
+   "region": "Fernie, British Columbia",
+   "country": "Canada",
+   "extract": "north-america/canada/british-columbia",
+   "bbox": [
+    49.42,
+    -115.18,
+    49.58,
+    -114.92
+   ]
+  },
+  {
+   "id": "revelstoke-british-columbia",
+   "region": "Revelstoke, British Columbia",
+   "country": "Canada",
+   "extract": "north-america/canada/british-columbia",
+   "bbox": [
+    50.88,
+    -118.28,
+    51.06,
+    -118.02
+   ]
+  },
+  {
+   "id": "kamloops-british-columbia",
+   "region": "Kamloops, British Columbia",
+   "country": "Canada",
+   "extract": "north-america/canada/british-columbia",
+   "bbox": [
+    50.6,
+    -120.48,
+    50.78,
+    -120.22
+   ]
+  },
+  {
+   "id": "oaxaca-mexico",
+   "region": "Oaxaca, Mexico",
+   "country": "Mexico",
+   "extract": "north-america/mexico",
+   "bbox": [
+    17.0,
+    -96.8,
+    17.16,
+    -96.62
+   ]
+  },
+  {
+   "id": "bariloche-argentina",
+   "region": "Bariloche, Argentina",
+   "country": "Argentina",
+   "extract": "south-america/argentina",
+   "bbox": [
+    -41.28,
+    -71.58,
+    -41.04,
+    -71.32
+   ]
+  },
+  {
+   "id": "santiago-chile",
+   "region": "Santiago, Chile",
+   "country": "Chile",
+   "extract": "south-america/chile",
+   "bbox": [
+    -33.48,
+    -70.62,
+    -33.28,
+    -70.38
+   ]
+  },
+  {
+   "id": "bogota-colombia",
+   "region": "Bogota, Colombia",
+   "country": "Colombia",
+   "extract": "south-america/colombia",
+   "bbox": [
+    4.52,
+    -74.22,
+    4.78,
+    -73.98
+   ]
+  },
+  {
+   "id": "sao-paulo-brazil",
+   "region": "Sao Paulo, Brazil",
+   "country": "Brazil",
+   "extract": "south-america/brazil/sudeste",
+   "bbox": [
+    -23.72,
+    -46.88,
+    -23.48,
+    -46.58
+   ]
+  },
+  {
+   "id": "peak-district-england",
+   "region": "Peak District, England",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/england",
+   "bbox": [
+    53.28,
+    -1.92,
+    53.46,
+    -1.68
+   ]
+  },
+  {
+   "id": "yorkshire-dales-england",
+   "region": "Yorkshire Dales, England",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/england",
+   "bbox": [
+    54.02,
+    -2.32,
+    54.22,
+    -2.02
+   ]
+  },
+  {
+   "id": "forest-of-dean-england",
+   "region": "Forest of Dean, England",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/england",
+   "bbox": [
+    51.72,
+    -2.68,
+    51.88,
+    -2.42
+   ]
+  },
+  {
+   "id": "portes-du-soleil-france",
+   "region": "Portes du Soleil, France",
+   "country": "France",
+   "extract": "europe/france/rhone-alpes",
+   "bbox": [
+    46.12,
+    6.58,
+    46.3,
+    6.92
+   ]
+  },
+  {
+   "id": "alpe-dhuez-france",
+   "region": "Alpe d'Huez, France",
+   "country": "France",
+   "extract": "europe/france/rhone-alpes",
+   "bbox": [
+    45.02,
+    5.98,
+    45.16,
+    6.12
+   ]
+  },
+  {
+   "id": "finale-ligure-italy",
+   "region": "Finale Ligure, Italy",
+   "country": "Italy",
+   "extract": "europe/italy/nord-ovest",
+   "bbox": [
+    44.14,
+    8.28,
+    44.26,
+    8.44
+   ]
+  },
+  {
+   "id": "livigno-italy",
+   "region": "Livigno, Italy",
+   "country": "Italy",
+   "extract": "europe/italy/nord-ovest",
+   "bbox": [
+    46.48,
+    10.08,
+    46.6,
+    10.24
+   ]
+  },
+  {
+   "id": "val-di-sole-italy",
+   "region": "Val di Sole, Italy",
+   "country": "Italy",
+   "extract": "europe/italy/nord-est",
+   "bbox": [
+    46.32,
+    10.72,
+    46.46,
+    10.92
+   ]
+  },
+  {
+   "id": "leogang-austria",
+   "region": "Leogang, Austria",
+   "country": "Austria",
+   "extract": "europe/austria",
+   "bbox": [
+    47.38,
+    12.68,
+    47.5,
+    12.86
+   ]
+  },
+  {
+   "id": "solden-austria",
+   "region": "Solden, Austria",
+   "country": "Austria",
+   "extract": "europe/austria",
+   "bbox": [
+    46.92,
+    10.92,
+    47.08,
+    11.12
+   ]
+  },
+  {
+   "id": "winterberg-germany",
+   "region": "Winterberg, Germany",
+   "country": "Germany",
+   "extract": "europe/germany/nordrhein-westfalen",
+   "bbox": [
+    51.14,
+    8.42,
+    51.26,
+    8.62
+   ]
+  },
+  {
+   "id": "garmisch-germany",
+   "region": "Garmisch-Partenkirchen, Germany",
+   "country": "Germany",
+   "extract": "europe/germany/bayern",
+   "bbox": [
+    47.44,
+    11.02,
+    47.56,
+    11.2
+   ]
+  },
+  {
+   "id": "freiburg-germany",
+   "region": "Freiburg, Germany",
+   "country": "Germany",
+   "extract": "europe/germany/baden-wuerttemberg",
+   "bbox": [
+    47.94,
+    7.78,
+    48.06,
+    7.96
+   ]
+  },
+  {
+   "id": "are-sweden",
+   "region": "Are, Sweden",
+   "country": "Sweden",
+   "extract": "europe/sweden",
+   "bbox": [
+    63.32,
+    12.92,
+    63.46,
+    13.16
+   ]
+  },
+  {
+   "id": "falun-sweden",
+   "region": "Falun, Sweden",
+   "country": "Sweden",
+   "extract": "europe/sweden",
+   "bbox": [
+    60.54,
+    15.54,
+    60.66,
+    15.72
+   ]
+  },
+  {
+   "id": "trysil-norway",
+   "region": "Trysil, Norway",
+   "country": "Norway",
+   "extract": "europe/norway",
+   "bbox": [
+    61.24,
+    12.18,
+    61.36,
+    12.38
+   ]
+  },
+  {
+   "id": "oslo-norway",
+   "region": "Oslo, Norway",
+   "country": "Norway",
+   "extract": "europe/norway",
+   "bbox": [
+    59.88,
+    10.62,
+    60.02,
+    10.86
+   ]
+  },
+  {
+   "id": "lahti-finland",
+   "region": "Lahti, Finland",
+   "country": "Finland",
+   "extract": "europe/finland",
+   "bbox": [
+    60.94,
+    25.58,
+    61.06,
+    25.78
+   ]
+  },
+  {
+   "id": "houffalize-belgium",
+   "region": "Houffalize, Belgium",
+   "country": "Belgium",
+   "extract": "europe/belgium",
+   "bbox": [
+    50.08,
+    5.72,
+    50.22,
+    5.9
+   ]
+  },
+  {
+   "id": "utrechtse-heuvelrug-netherlands",
+   "region": "Utrechtse Heuvelrug, Netherlands",
+   "country": "Netherlands",
+   "extract": "europe/netherlands",
+   "bbox": [
+    51.98,
+    5.18,
+    52.12,
+    5.38
+   ]
+  },
+  {
+   "id": "nove-mesto-na-morave-czechia",
+   "region": "Nove Mesto na Morave, Czechia",
+   "country": "Czechia",
+   "extract": "europe/czech-republic",
+   "bbox": [
+    49.52,
+    16.02,
+    49.64,
+    16.18
+   ]
+  },
+  {
+   "id": "singltrek-pod-smrkem-czechia",
+   "region": "Singltrek pod Smrkem, Czechia",
+   "country": "Czechia",
+   "extract": "europe/czech-republic",
+   "bbox": [
+    50.72,
+    15.22,
+    50.86,
+    15.42
+   ]
+  },
+  {
+   "id": "donovaly-slovakia",
+   "region": "Donovaly, Slovakia",
+   "country": "Slovakia",
+   "extract": "europe/slovakia",
+   "bbox": [
+    48.82,
+    19.08,
+    48.96,
+    19.26
+   ]
+  },
+  {
+   "id": "kranjska-gora-slovenia",
+   "region": "Kranjska Gora, Slovenia",
+   "country": "Slovenia",
+   "extract": "europe/slovenia",
+   "bbox": [
+    46.44,
+    13.68,
+    46.56,
+    13.86
+   ]
+  },
+  {
+   "id": "girona-spain",
+   "region": "Girona, Spain",
+   "country": "Spain",
+   "extract": "europe/spain/cataluna",
+   "bbox": [
+    41.94,
+    2.74,
+    42.06,
+    2.92
+   ]
+  },
+  {
+   "id": "madrid-spain",
+   "region": "Sierra de Madrid, Spain",
+   "country": "Spain",
+   "extract": "europe/spain/madrid",
+   "bbox": [
+    40.56,
+    -3.86,
+    40.7,
+    -3.64
+   ]
+  },
+  {
+   "id": "sintra-portugal",
+   "region": "Sintra, Portugal",
+   "country": "Portugal",
+   "extract": "europe/portugal",
+   "bbox": [
+    38.74,
+    -9.46,
+    38.86,
+    -9.28
+   ]
+  },
+  {
+   "id": "ballyhoura-ireland",
+   "region": "Ballyhoura, Ireland",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland",
+   "bbox": [
+    52.28,
+    -8.58,
+    52.42,
+    -8.38
+   ]
+  },
+  {
+   "id": "szczyrk-poland",
+   "region": "Szczyrk, Poland",
+   "country": "Poland",
+   "extract": "europe/poland",
+   "bbox": [
+    49.68,
+    18.98,
+    49.8,
+    19.14
+   ]
+  },
+  {
+   "id": "parnitha-greece",
+   "region": "Parnitha, Greece",
+   "country": "Greece",
+   "extract": "europe/greece",
+   "bbox": [
+    38.14,
+    23.68,
+    38.26,
+    23.86
+   ]
+  },
+  {
+   "id": "grobnik-croatia",
+   "region": "Grobnik, Croatia",
+   "country": "Croatia",
+   "extract": "europe/croatia",
+   "bbox": [
+    45.34,
+    14.28,
+    45.46,
+    14.46
+   ]
+  },
+  {
+   "id": "thredbo-new-south-wales",
+   "region": "Thredbo, New South Wales",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/new-south-wales",
+   "bbox": [
+    -36.56,
+    148.24,
+    -36.44,
+    148.42
+   ]
+  },
+  {
+   "id": "sydney-new-south-wales",
+   "region": "Sydney, New South Wales",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/new-south-wales",
+   "bbox": [
+    -33.76,
+    151.14,
+    -33.62,
+    151.32
+   ]
+  },
+  {
+   "id": "bright-victoria",
+   "region": "Bright, Victoria",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/victoria",
+   "bbox": [
+    -36.76,
+    146.88,
+    -36.64,
+    147.06
+   ]
+  },
+  {
+   "id": "cairns-queensland",
+   "region": "Cairns, Queensland",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/queensland",
+   "bbox": [
+    -16.96,
+    145.68,
+    -16.84,
+    145.82
+   ]
+  },
+  {
+   "id": "perth-western-australia",
+   "region": "Perth, Western Australia",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/western-australia",
+   "bbox": [
+    -32.02,
+    116.04,
+    -31.88,
+    116.22
+   ]
+  },
+  {
+   "id": "maydena-tasmania",
+   "region": "Maydena, Tasmania",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/tasmania",
+   "bbox": [
+    -42.78,
+    146.52,
+    -42.66,
+    146.68
+   ]
+  },
+  {
+   "id": "hakuba-japan",
+   "region": "Hakuba, Japan",
+   "country": "Japan",
+   "extract": "asia/japan",
+   "bbox": [
+    36.62,
+    137.78,
+    36.76,
+    137.96
+   ]
+  },
+  {
+   "id": "nikko-japan",
+   "region": "Nikko, Japan",
+   "country": "Japan",
+   "extract": "asia/japan",
+   "bbox": [
+    36.68,
+    139.44,
+    36.8,
+    139.62
+   ]
+  },
+  {
+   "id": "seoul-south-korea",
+   "region": "Seoul, South Korea",
+   "country": "South Korea",
+   "extract": "asia/south-korea",
+   "bbox": [
+    37.48,
+    126.92,
+    37.62,
+    127.12
+   ]
+  },
+  {
+   "id": "kathmandu-nepal",
+   "region": "Kathmandu, Nepal",
+   "country": "Nepal",
+   "extract": "asia/nepal",
+   "bbox": [
+    27.64,
+    85.24,
+    27.8,
+    85.42
+   ]
+  },
+  {
+   "id": "manali-india",
+   "region": "Manali, India",
+   "country": "India",
+   "extract": "asia/india",
+   "bbox": [
+    32.18,
+    77.12,
+    32.32,
+    77.28
+   ]
+  },
+  {
+   "id": "antalya-turkey",
+   "region": "Antalya, Turkey",
+   "country": "Turkey",
+   "extract": "europe/turkey",
+   "bbox": [
+    36.84,
+    30.58,
+    36.96,
+    30.76
+   ]
+  },
+  {
+   "id": "nairobi-kenya",
+   "region": "Nairobi, Kenya",
+   "country": "Kenya",
+   "extract": "africa/kenya",
+   "bbox": [
+    -1.32,
+    36.68,
+    -1.18,
+    36.86
+   ]
+  },
+  {
+   "id": "marrakech-morocco",
+   "region": "Marrakech, Morocco",
+   "country": "Morocco",
+   "extract": "africa/morocco",
+   "bbox": [
+    31.54,
+    -8.06,
+    31.66,
+    -7.88
+   ]
+  },
+  {
+   "id": "tunis-tunisia",
+   "region": "Tunis, Tunisia",
+   "country": "Tunisia",
+   "extract": "africa/tunisia",
+   "bbox": [
+    36.74,
+    10.08,
+    36.86,
+    10.26
+   ]
+  },
+  {
+   "id": "johannesburg-south-africa",
+   "region": "Johannesburg, South Africa",
+   "country": "South Africa",
+   "extract": "africa/south-africa",
+   "bbox": [
+    -26.08,
+    27.88,
+    -25.92,
+    28.08
+   ]
+  }
  ]
 }

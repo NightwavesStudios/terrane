@@ -61,9 +61,9 @@ const CACHE_DIR = path.join(ROOT, ".cache", "biking", "crawl");
 const RECORD_DIR = path.join(ROOT, "data", "biking", "records");
 const EXTRACT_ROOT = "https://download.geofabrik.de";
 const MIN_EXTRACT_BYTES = 1_000_000;
-/* One connection to Geofabrik is slow. Six byte ranges in parallel fill the
+/* One connection to Geofabrik is slow. Four byte ranges in parallel fill the
    file in a fraction of the time, which is what a 1.25 GB province needs. */
-const DOWNLOAD_PARTS = 6;
+const DOWNLOAD_PARTS = 4;
 
 function readJson(file, fallback) {
   if (!existsSync(file)) return fallback;
@@ -101,11 +101,75 @@ function run(command, args, options = {}) {
   });
 }
 
-/** The full size the server states for an extract, or null when it does not say. */
+/**
+ * The full size the server states for an extract, or null when it does not say.
+ * Geofabrik answers with two redirects first, and each of those carries the
+ * small length of its own body. The file is the last content-length.
+ */
 async function remoteExtractSize(url) {
   const result = await run("curl", ["-sIL", "--retry", "3", url]);
-  const match = /content-length:\s*(\d+)/i.exec(result.stdout);
-  return match ? Number(match[1]) : null;
+  const found = [...result.stdout.matchAll(/content-length:\s*(\d+)/gi)];
+  return found.length ? Number(found[found.length - 1][1]) : null;
+}
+
+/** The md5 the server publishes beside an extract, or null when it does not. */
+async function remoteMd5(url) {
+  const result = await run("curl", ["-sfL", "--retry", "3", `${url}.md5`]);
+  const match = result.status === 0 ? /^([0-9a-f]{32})\b/i.exec(result.stdout.trim()) : null;
+  return match ? match[1].toLowerCase() : null;
+}
+
+/** The md5 of a local file, or null when md5sum is not there. */
+async function localMd5(file) {
+  const result = await run("md5sum", [file]);
+  if (result.status !== 0) return null;
+  return result.stdout.trim().split(/\s+/)[0].toLowerCase();
+}
+
+/**
+ * One byte range, kept and resumed across retries until it holds exactly the
+ * bytes it was asked for. A transfer that crawls below 2 KB/s for a minute is
+ * stopped, and the next attempt starts from the byte it had reached.
+ */
+async function fetchPart(url, part, start, end) {
+  const want = end - start + 1;
+  for (let attempt = 1; attempt <= 6; attempt += 1) {
+    const have = existsSync(part) ? statSync(part).size : 0;
+    if (have === want) return;
+    if (have > want) rmSync(part, { force: true });
+    const done = existsSync(part) ? statSync(part).size : 0;
+    const tail = `${part}.tail`;
+    rmSync(tail, { force: true });
+    await run(
+      "curl",
+      [
+        "-fsL",
+        "--retry",
+        "2",
+        "--speed-limit",
+        "2000",
+        "--speed-time",
+        "60",
+        "-r",
+        `${start + done}-${end}`,
+        "-o",
+        tail,
+        url,
+      ],
+      { stdio: "ignore" },
+    );
+    if (existsSync(tail) && statSync(tail).size > 0) {
+      const out = createWriteStream(part, { flags: "a" });
+      await pipeline(createReadStream(tail), out);
+      rmSync(tail, { force: true });
+    }
+    const size = existsSync(part) ? statSync(part).size : 0;
+    if (size === want) return;
+    if (attempt === 6) {
+      throw new Error(`${path.basename(part)} of ${url} is ${size} bytes, not ${want}`);
+    }
+    await new Promise((resolve) => setTimeout(resolve, 2000 * attempt));
+  }
 }
 
 /**
@@ -123,17 +187,13 @@ async function fetchInParts(url, file, expected) {
     const end = Math.min(start + span - 1, expected - 1);
     const part = `${file}.part-${index}`;
     parts.push(part);
-    jobs.push(
-      run("curl", ["-sL", "--retry", "3", "-r", `${start}-${end}`, "-o", part, url], {
-        stdio: "ignore",
-      }),
-    );
+    jobs.push(fetchPart(url, part, start, end));
   }
-  const results = await Promise.all(jobs);
-  const bad = results.filter((result) => result.status !== 0).length;
-  if (bad) {
+  try {
+    await Promise.all(jobs);
+  } catch (error) {
     for (const part of parts) rmSync(part, { force: true });
-    throw new Error(`the extract ${url} could not be fetched (${bad} of ${parts.length} parts)`);
+    throw new Error(`the extract ${url} could not be fetched: ${error.message}`);
   }
   rmSync(file, { force: true });
   const out = createWriteStream(file);
@@ -165,18 +225,29 @@ export async function ensureExtract(extract) {
     rmSync(file, { force: true });
   }
   console.log(`crawl: fetch ${url}${expected ? ` (${(expected / 1e6).toFixed(0)} MB)` : ""}`);
-  if (expected && expected > MIN_EXTRACT_BYTES) {
-    await fetchInParts(url, file, expected);
-  } else {
-    await run("curl", ["-sL", "--retry", "3", "-o", file, url], { stdio: "ignore" });
-  }
-  if (!existsSync(file) || statSync(file).size <= MIN_EXTRACT_BYTES) {
-    throw new Error(`the extract ${url} could not be fetched`);
-  }
-  if (expected !== null && statSync(file).size !== expected) {
-    throw new Error(
-      `the extract ${url} is ${statSync(file).size} bytes, not the ${expected} the server states`,
-    );
+  const wanted = await remoteMd5(url);
+  for (let attempt = 1; attempt <= 2; attempt += 1) {
+    if (expected && expected > MIN_EXTRACT_BYTES) {
+      await fetchInParts(url, file, expected);
+    } else {
+      await run("curl", ["-fsL", "--retry", "3", "-o", file, url], { stdio: "ignore" });
+    }
+    if (!existsSync(file) || statSync(file).size <= MIN_EXTRACT_BYTES) {
+      throw new Error(`the extract ${url} could not be fetched`);
+    }
+    if (expected !== null && statSync(file).size !== expected) {
+      throw new Error(
+        `the extract ${url} is ${statSync(file).size} bytes, not the ${expected} the server states`,
+      );
+    }
+    if (!wanted) return file;
+    const got = await localMd5(file);
+    if (got === wanted) return file;
+    rmSync(file, { force: true });
+    console.log(`crawl: the copy of ${url} is corrupt (md5 ${got}, server states ${wanted})`);
+    if (attempt === 2) {
+      throw new Error(`the extract ${url} is corrupt (md5 ${got}, server states ${wanted})`);
+    }
   }
   return file;
 }

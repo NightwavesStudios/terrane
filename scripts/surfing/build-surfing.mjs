@@ -35,6 +35,10 @@ const SOURCES_FILE = path.join(ROOT, "data", "surfing", "sources.json");
 const QUEUE_FILE = path.join(ROOT, "data", "surfing", "queue.json");
 
 export const TODAY = "2026-12-14";
+/* The day this fold ran. The freshness gate compares the catalogue's date with
+   the raw worksheets, so the date must be the run day: a fixed date can never
+   be newer than a worksheet written after it. */
+export const GENERATED = new Date().toISOString().slice(0, 10);
 export const BREAK_TYPES = [
   "reef",
   "point",
@@ -324,7 +328,7 @@ function main() {
   );
 
   const out = {
-    generated: TODAY,
+    generated: GENERATED,
     region: scope,
     regions: [...regions.keys()].sort(),
     note:
@@ -336,7 +340,7 @@ function main() {
   };
 
   const index = {
-    generated: TODAY,
+    generated: GENERATED,
     region: scope,
     count: published.length,
     breaks: published.map((entry) => ({
@@ -351,7 +355,7 @@ function main() {
   };
 
   const meta = {
-    generated: TODAY,
+    generated: GENERATED,
     region: scope,
     published: published.length,
     records: built.length,
