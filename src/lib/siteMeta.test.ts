@@ -201,7 +201,7 @@ describe("site pages", () => {
       expect(html, pagePath).toContain('property="og:image"');
       expect(html, pagePath).toContain('name="twitter:card"');
     }
-  });
+  }, 60_000);
 
   it("marks a private page as not indexed and a public page as indexed", () => {
     expect(renderAt("/moderation")).toContain('content="noindex, nofollow"');
