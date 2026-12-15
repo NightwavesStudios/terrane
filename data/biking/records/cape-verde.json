@@ -1,0 +1,148 @@
+{
+ "regionId": "cape-verde",
+ "region": "Cabo Verde",
+ "country": "Cabo Verde",
+ "generated": "2026-12-15",
+ "bbox": [
+  14.00485,
+  -26.32379,
+  18.005,
+  -21.39096
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-15"
+ },
+ "areas": [
+  {
+   "id": "cape-verde-cabo-verde",
+   "slug": "cape-verde-cabo-verde",
+   "name": "Cabo Verde",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "cape-verde-caminho-campo-de-cao",
+   "slug": "caminho-campo-de-cao",
+   "name": "Caminho Campo de C\u00e3o",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cabo Verde",
+   "parentAreaId": "cape-verde-cabo-verde",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Cabo Verde, MTB scale 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "cape-verde-garca-cha-d-igreja",
+   "slug": "garca-cha-d-igreja",
+   "name": "Gar\u00e7a-Ch\u00e3 d Igreja",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cabo Verde",
+   "parentAreaId": "cape-verde-cabo-verde",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 6.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Cabo Verde, MTB scale 1, 6.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "cape-verde-gomgom-hiking-path-orange",
+   "slug": "gomgom-hiking-path-orange",
+   "name": "Gomgom Hiking Path (Orange)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cabo Verde",
+   "parentAreaId": "cape-verde-cabo-verde",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "2",
+     "4"
+    ]
+   },
+   "lengthKm": 4.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Cabo Verde, MTB scale 4, 4.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Estrada Casa Jair",
+   "parent": "Cabo Verde",
+   "lengthKm": 0.08,
+   "reason": "length"
+  }
+ ]
+}

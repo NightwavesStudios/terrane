@@ -1,0 +1,79 @@
+{
+ "regionId": "east-timor",
+ "region": "East Timor",
+ "country": "East Timor",
+ "generated": "2026-12-15",
+ "bbox": [
+  -9.6901,
+  123.7912,
+  -8.05787,
+  127.5911
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-15"
+ },
+ "areas": [
+  {
+   "id": "east-timor-east-timor",
+   "slug": "east-timor-east-timor",
+   "name": "East Timor",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "east-timor-rua-de-cotamuto",
+   "slug": "rua-de-cotamuto",
+   "name": "Rua de Cotamuto",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "East Timor",
+   "parentAreaId": "east-timor-east-timor",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 5.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in East Timor, difficulty not published, 5.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Dalan ki'ik",
+   "parent": "East Timor",
+   "lengthKm": 0.1,
+   "reason": "length"
+  }
+ ]
+}

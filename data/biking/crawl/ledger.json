@@ -3,23 +3,2267 @@
  "note": "The crawl ledger. `done` is what each finished region produced, `failed` is what could not be read and why, `queued` is what is still to do. A run skips a region that is in `done`, so the crawl continues from here.",
  "queue": {
   "file": "data/biking/crawl/queue.json",
-  "updated": "2026-12-14",
-  "regions": 104
+  "updated": "2026-12-15",
+  "regions": 578
  },
  "counts": {
-  "regions": 104,
-  "done": 104,
+  "regions": 578,
+  "done": 134,
   "failed": 0,
-  "queued": 0,
-  "trails": 4374,
-  "official": 3385,
-  "mapOnly": 989,
-  "withheld": 1847,
-  "areas": 154,
-  "empty": 8
+  "queued": 444,
+  "trails": 5548,
+  "official": 3408,
+  "mapOnly": 2140,
+  "withheld": 2291,
+  "areas": 178,
+  "empty": 16
  },
- "queued": [],
+ "queued": [
+  {
+   "id": "sao-tome-and-principe",
+   "region": "S\u00e3o Tom\u00e9 and Principe",
+   "country": "S\u00e3o Tom\u00e9 and Principe"
+  },
+  {
+   "id": "micronesia",
+   "region": "Federated States of Micronesia",
+   "country": "Federated States of Micronesia"
+  },
+  {
+   "id": "bermuda-bm",
+   "region": "Bermuda",
+   "country": "Bermuda"
+  },
+  {
+   "id": "kiribati",
+   "region": "Kiribati",
+   "country": "Kiribati"
+  },
+  {
+   "id": "seychelles",
+   "region": "Seychelles",
+   "country": "Seychelles"
+  },
+  {
+   "id": "macau",
+   "region": "Macau",
+   "country": "China"
+  },
+  {
+   "id": "us-us-virgin-islands",
+   "region": "United States Virgin Islands",
+   "country": "United States Virgin Islands"
+  },
+  {
+   "id": "svalbard-janmayen",
+   "region": "Svalbard and Jan Mayen",
+   "country": "Norway"
+  },
+  {
+   "id": "samoa",
+   "region": "Samoa",
+   "country": "Samoa"
+  },
+  {
+   "id": "maldives",
+   "region": "Maldives",
+   "country": "Maldives"
+  },
+  {
+   "id": "tonga",
+   "region": "Tonga",
+   "country": "Tonga"
+  },
+  {
+   "id": "marshall-islands",
+   "region": "Marshall Islands",
+   "country": "Marshall Islands"
+  },
+  {
+   "id": "falkland-islands-fk",
+   "region": "Falkland Islands",
+   "country": "Falkland Islands"
+  },
+  {
+   "id": "equatorial-guinea",
+   "region": "Equatorial Guinea",
+   "country": "Equatorial Guinea"
+  },
+  {
+   "id": "djibouti",
+   "region": "Djibouti",
+   "country": "Djibouti"
+  },
+  {
+   "id": "guinea-bissau",
+   "region": "Guinea-Bissau",
+   "country": "Guinea-Bissau"
+  },
+  {
+   "id": "solomon-islands",
+   "region": "Solomon Islands",
+   "country": "Solomon Islands"
+  },
+  {
+   "id": "guyane",
+   "region": "Guyane",
+   "country": "Guyane"
+  },
+  {
+   "id": "tianjin",
+   "region": "Tianjin",
+   "country": "China"
+  },
+  {
+   "id": "us-district-of-columbia",
+   "region": "District of Columbia",
+   "country": "United States of America"
+  },
+  {
+   "id": "bremen",
+   "region": "Bremen",
+   "country": "Germany"
+  },
+  {
+   "id": "suriname",
+   "region": "Suriname",
+   "country": "Suriname"
+  },
+  {
+   "id": "us-delaware",
+   "region": "Delaware",
+   "country": "United States of America"
+  },
+  {
+   "id": "bhutan",
+   "region": "Bhutan",
+   "country": "Bhutan"
+  },
+  {
+   "id": "turkmenistan",
+   "region": "Turkmenistan",
+   "country": "Turkmenistan"
+  },
+  {
+   "id": "gabon",
+   "region": "Gabon",
+   "country": "Gabon"
+  },
+  {
+   "id": "shanghai",
+   "region": "Shanghai",
+   "country": "China"
+  },
+  {
+   "id": "greenland",
+   "region": "Greenland",
+   "country": "Greenland"
+  },
+  {
+   "id": "maluku",
+   "region": "Maluku",
+   "country": "Indonesia"
+  },
+  {
+   "id": "jilin",
+   "region": "Jilin",
+   "country": "China"
+  },
+  {
+   "id": "liaoning",
+   "region": "Liaoning",
+   "country": "China"
+  },
+  {
+   "id": "guizhou",
+   "region": "Guizhou",
+   "country": "China"
+  },
+  {
+   "id": "swaziland",
+   "region": "eSwatini",
+   "country": "eSwatini"
+  },
+  {
+   "id": "karlovarsky",
+   "region": "Karlovarsk\u00fd kraj",
+   "country": "Czechia"
+  },
+  {
+   "id": "mauritania",
+   "region": "Mauritania",
+   "country": "Mauritania"
+  },
+  {
+   "id": "western-sahara-eh",
+   "region": "Western Sahara",
+   "country": "Western Sahara"
+  },
+  {
+   "id": "chongqing",
+   "region": "Chongqing",
+   "country": "China"
+  },
+  {
+   "id": "jordan",
+   "region": "Jordan",
+   "country": "Jordan"
+  },
+  {
+   "id": "eritrea",
+   "region": "Eritrea",
+   "country": "Eritrea"
+  },
+  {
+   "id": "shanxi",
+   "region": "Shanxi",
+   "country": "China"
+  },
+  {
+   "id": "congo-brazzaville",
+   "region": "Republic of the Congo",
+   "country": "Republic of the Congo"
+  },
+  {
+   "id": "antarctica",
+   "region": "Antarctica",
+   "country": "Antarctica"
+  },
+  {
+   "id": "qinghai",
+   "region": "Qinghai",
+   "country": "China"
+  },
+  {
+   "id": "el-salvador",
+   "region": "El Salvador",
+   "country": "El Salvador"
+  },
+  {
+   "id": "murcia",
+   "region": "Murcia",
+   "country": "Spain"
+  },
+  {
+   "id": "cantabria",
+   "region": "Cantabria",
+   "country": "Spain"
+  },
+  {
+   "id": "papua",
+   "region": "Papua",
+   "country": "Indonesia"
+  },
+  {
+   "id": "flevoland",
+   "region": "Flevoland",
+   "country": "Netherlands"
+  },
+  {
+   "id": "panama",
+   "region": "Panama",
+   "country": "Panama"
+  },
+  {
+   "id": "asturias",
+   "region": "Asturias",
+   "country": "Spain"
+  },
+  {
+   "id": "liberia",
+   "region": "Liberia",
+   "country": "Liberia"
+  },
+  {
+   "id": "heilongjiang",
+   "region": "Heilongjiang",
+   "country": "China"
+  },
+  {
+   "id": "beijing",
+   "region": "Beijing",
+   "country": "China"
+  },
+  {
+   "id": "navarra",
+   "region": "Navarra",
+   "country": "Spain"
+  },
+  {
+   "id": "hong-kong",
+   "region": "Hong Kong",
+   "country": "China"
+  },
+  {
+   "id": "hong-kong-s-a-r-hk",
+   "region": "Hong Kong S.A.R.",
+   "country": "Hong Kong S.A.R."
+  },
+  {
+   "id": "extremadura",
+   "region": "Extremadura",
+   "country": "Spain"
+  },
+  {
+   "id": "crimean-fed-district",
+   "region": "Crimean Federal District",
+   "country": "Russia"
+  },
+  {
+   "id": "cambodia",
+   "region": "Cambodia",
+   "country": "Cambodia"
+  },
+  {
+   "id": "inner-mongolia",
+   "region": "Inner Mongolia",
+   "country": "China"
+  },
+  {
+   "id": "fujian",
+   "region": "Fujian",
+   "country": "China"
+  },
+  {
+   "id": "yemen",
+   "region": "Yemen",
+   "country": "Yemen"
+  },
+  {
+   "id": "anhui",
+   "region": "Anhui",
+   "country": "China"
+  },
+  {
+   "id": "zeeland",
+   "region": "Zeeland",
+   "country": "Netherlands"
+  },
+  {
+   "id": "praha",
+   "region": "Praha",
+   "country": "Czechia"
+  },
+  {
+   "id": "burundi",
+   "region": "Burundi",
+   "country": "Burundi"
+  },
+  {
+   "id": "sierra-leone",
+   "region": "Sierra Leone",
+   "country": "Sierra Leone"
+  },
+  {
+   "id": "us-vermont",
+   "region": "Vermont",
+   "country": "United States of America"
+  },
+  {
+   "id": "islas-baleares",
+   "region": "Islas Baleares",
+   "country": "Spain"
+  },
+  {
+   "id": "azerbaijan",
+   "region": "Azerbaijan",
+   "country": "Azerbaijan"
+  },
+  {
+   "id": "liberecky",
+   "region": "Libereck\u00fd kraj",
+   "country": "Czechia"
+  },
+  {
+   "id": "benin",
+   "region": "Benin",
+   "country": "Benin"
+  },
+  {
+   "id": "tajikistan",
+   "region": "Tajikistan",
+   "country": "Tajikistan"
+  },
+  {
+   "id": "xinjiang",
+   "region": "Xinjiang",
+   "country": "China"
+  },
+  {
+   "id": "jiangxi",
+   "region": "Jiangxi",
+   "country": "China"
+  },
+  {
+   "id": "tibet",
+   "region": "Tibet",
+   "country": "China"
+  },
+  {
+   "id": "us-south-dakota",
+   "region": "South Dakota",
+   "country": "United States of America"
+  },
+  {
+   "id": "henan",
+   "region": "Henan",
+   "country": "China"
+  },
+  {
+   "id": "hunan",
+   "region": "Hunan",
+   "country": "China"
+  },
+  {
+   "id": "us-rhode-island",
+   "region": "Rhode Island",
+   "country": "United States of America"
+  },
+  {
+   "id": "lebanon",
+   "region": "Lebanon",
+   "country": "Lebanon"
+  },
+  {
+   "id": "zlinsky",
+   "region": "Zl\u00ednsk\u00fd kraj",
+   "country": "Czechia"
+  },
+  {
+   "id": "armenia",
+   "region": "Armenia",
+   "country": "Armenia"
+  },
+  {
+   "id": "laos",
+   "region": "Laos",
+   "country": "Laos"
+  },
+  {
+   "id": "hamburg",
+   "region": "Hamburg",
+   "country": "Germany"
+  },
+  {
+   "id": "tasmania",
+   "region": "Tasmania",
+   "country": "Australia"
+  },
+  {
+   "id": "papua-new-guinea",
+   "region": "Papua New Guinea",
+   "country": "Papua New Guinea"
+  },
+  {
+   "id": "namibia",
+   "region": "Namibia",
+   "country": "Namibia"
+  },
+  {
+   "id": "saarland",
+   "region": "Saarland",
+   "country": "Germany"
+  },
+  {
+   "id": "opolskie",
+   "region": "Wojew\u00f3dztwo opolskie<br />(Opole Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "pardubicky",
+   "region": "Pardubick\u00fd kraj",
+   "country": "Czechia"
+  },
+  {
+   "id": "groningen",
+   "region": "Groningen",
+   "country": "Netherlands"
+  },
+  {
+   "id": "uruguay",
+   "region": "Uruguay",
+   "country": "Uruguay"
+  },
+  {
+   "id": "hubei",
+   "region": "Hubei",
+   "country": "China"
+  },
+  {
+   "id": "guangxi",
+   "region": "Guangxi",
+   "country": "China"
+  },
+  {
+   "id": "yukon",
+   "region": "Yukon",
+   "country": "Canada"
+  },
+  {
+   "id": "olomoucky",
+   "region": "Olomouck\u00fd kraj",
+   "country": "Czechia"
+  },
+  {
+   "id": "kralovehradecky",
+   "region": "Kr\u00e1lov\u00e9hradeck\u00fd kraj",
+   "country": "Czechia"
+  },
+  {
+   "id": "mongolia",
+   "region": "Mongolia",
+   "country": "Mongolia"
+  },
+  {
+   "id": "togo",
+   "region": "Togo",
+   "country": "Togo"
+  },
+  {
+   "id": "nicaragua",
+   "region": "Nicaragua",
+   "country": "Nicaragua"
+  },
+  {
+   "id": "lubuskie",
+   "region": "Wojew\u00f3dztwo lubuskie<br />(Lubusz Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "cuba",
+   "region": "Cuba",
+   "country": "Cuba"
+  },
+  {
+   "id": "drenthe",
+   "region": "Drenthe",
+   "country": "Netherlands"
+  },
+  {
+   "id": "gansu",
+   "region": "Gansu",
+   "country": "China"
+  },
+  {
+   "id": "new-brunswick",
+   "region": "New Brunswick",
+   "country": "Canada"
+  },
+  {
+   "id": "south-australia",
+   "region": "South Australia",
+   "country": "Australia"
+  },
+  {
+   "id": "pais-vasco",
+   "region": "Pa\u00eds Vasco",
+   "country": "Spain"
+  },
+  {
+   "id": "rwanda",
+   "region": "Rwanda",
+   "country": "Rwanda"
+  },
+  {
+   "id": "plzensky",
+   "region": "Plze\u0148sk\u00fd kraj",
+   "country": "Czechia"
+  },
+  {
+   "id": "shandong",
+   "region": "Shandong",
+   "country": "China"
+  },
+  {
+   "id": "us-new-hampshire",
+   "region": "New Hampshire",
+   "country": "United States of America"
+  },
+  {
+   "id": "vysocina",
+   "region": "Kraj Vyso\u010dina",
+   "country": "Czechia"
+  },
+  {
+   "id": "honduras",
+   "region": "Honduras",
+   "country": "Honduras"
+  },
+  {
+   "id": "us-puerto-rico",
+   "region": "Puerto Rico",
+   "country": "Puerto Rico"
+  },
+  {
+   "id": "libya",
+   "region": "Libya",
+   "country": "Libya"
+  },
+  {
+   "id": "sorlandet",
+   "region": "S\u00f8rlandet<br />(Southern Norway)",
+   "country": "Norway"
+  },
+  {
+   "id": "kyrgyzstan",
+   "region": "Kyrgyzstan",
+   "country": "Kyrgyzstan"
+  },
+  {
+   "id": "podlaskie",
+   "region": "Wojew\u00f3dztwo podlaskie<br />(Podlaskie Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "moravskoslezky",
+   "region": "Moravskoslezsk\u00fd kraj",
+   "country": "Czechia"
+  },
+  {
+   "id": "jiangsu",
+   "region": "Jiangsu",
+   "country": "China"
+  },
+  {
+   "id": "niger",
+   "region": "Niger",
+   "country": "Niger"
+  },
+  {
+   "id": "syria",
+   "region": "Syria",
+   "country": "Syria"
+  },
+  {
+   "id": "tunisia",
+   "region": "Tunisia",
+   "country": "Tunisia"
+  },
+  {
+   "id": "burkina-faso",
+   "region": "Burkina Faso",
+   "country": "Burkina Faso"
+  },
+  {
+   "id": "angola",
+   "region": "Angola",
+   "country": "Angola"
+  },
+  {
+   "id": "ivory-coast",
+   "region": "Ivory Coast",
+   "country": "Ivory Coast"
+  },
+  {
+   "id": "warminsko-mazurskie",
+   "region": "Wojew\u00f3dztwo warmi\u0144sko-mazurskie<br />(Warmian-Masurian Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "madrid",
+   "region": "Madrid",
+   "country": "Spain"
+  },
+  {
+   "id": "botswana",
+   "region": "Botswana",
+   "country": "Botswana"
+  },
+  {
+   "id": "dominican-republic-do",
+   "region": "Dominican Republic",
+   "country": "Dominican Republic"
+  },
+  {
+   "id": "haiti-ht",
+   "region": "Haiti",
+   "country": "Haiti"
+  },
+  {
+   "id": "swietokrzyskie",
+   "region": "Wojew\u00f3dztwo \u015bwi\u0119tokrzyskie<br />(\u015awi\u0119tokrzyskie Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "friesland",
+   "region": "Friesland",
+   "country": "Netherlands"
+  },
+  {
+   "id": "us-maine",
+   "region": "Maine",
+   "country": "United States of America"
+  },
+  {
+   "id": "zhejiang",
+   "region": "Zhejiang",
+   "country": "China"
+  },
+  {
+   "id": "jihomoravsky",
+   "region": "Jihomoravsk\u00fd kraj",
+   "country": "Czechia"
+  },
+  {
+   "id": "shikoku",
+   "region": "Shikoku",
+   "country": "Japan"
+  },
+  {
+   "id": "iraq",
+   "region": "Iraq",
+   "country": "Iraq"
+  },
+  {
+   "id": "north-korea",
+   "region": "North Korea",
+   "country": "North Korea"
+  },
+  {
+   "id": "us-mississippi",
+   "region": "Mississippi",
+   "country": "United States of America"
+  },
+  {
+   "id": "yunnan",
+   "region": "Yunnan",
+   "country": "China"
+  },
+  {
+   "id": "us-wyoming",
+   "region": "Wyoming",
+   "country": "United States of America"
+  },
+  {
+   "id": "aragon",
+   "region": "Arag\u00f3n",
+   "country": "Spain"
+  },
+  {
+   "id": "jihocesky",
+   "region": "Jiho\u010desk\u00fd kraj",
+   "country": "Czechia"
+  },
+  {
+   "id": "zachodniopomorskie",
+   "region": "Wojew\u00f3dztwo zachodniopomorskie<br />(West Pomeranian Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "central-african-republic",
+   "region": "Central African Republic",
+   "country": "Central African Republic"
+  },
+  {
+   "id": "us-west-virginia",
+   "region": "West Virginia",
+   "country": "United States of America"
+  },
+  {
+   "id": "nova-scotia",
+   "region": "Nova Scotia",
+   "country": "Canada"
+  },
+  {
+   "id": "utrecht",
+   "region": "Utrecht",
+   "country": "Netherlands"
+  },
+  {
+   "id": "berlin",
+   "region": "Berlin",
+   "country": "Germany"
+  },
+  {
+   "id": "limburg",
+   "region": "Limburg",
+   "country": "Netherlands"
+  },
+  {
+   "id": "us-arkansas",
+   "region": "Arkansas",
+   "country": "United States of America"
+  },
+  {
+   "id": "us-nebraska",
+   "region": "Nebraska",
+   "country": "United States of America"
+  },
+  {
+   "id": "us-montana",
+   "region": "Montana",
+   "country": "United States of America"
+  },
+  {
+   "id": "georgia",
+   "region": "Georgia",
+   "country": "Georgia"
+  },
+  {
+   "id": "gambia-gm",
+   "region": "Gambia",
+   "country": "Gambia"
+  },
+  {
+   "id": "senegal-sn",
+   "region": "Senegal",
+   "country": "Senegal"
+  },
+  {
+   "id": "kujawsko-pomorskie",
+   "region": "Wojew\u00f3dztwo kujawsko-pomorskie<br />(Kuyavian-Pomeranian Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "castilla-la-mancha",
+   "region": "Castilla-La Mancha",
+   "country": "Spain"
+  },
+  {
+   "id": "hebei",
+   "region": "Hebei (with Beijing and Tianjin)",
+   "country": "China"
+  },
+  {
+   "id": "sichuan",
+   "region": "Sichuan",
+   "country": "China"
+  },
+  {
+   "id": "north-eastern-zone",
+   "region": "North-Eastern Zone",
+   "country": "India"
+  },
+  {
+   "id": "afghanistan",
+   "region": "Afghanistan",
+   "country": "Afghanistan"
+  },
+  {
+   "id": "ustecky",
+   "region": "\u00dasteck\u00fd kraj",
+   "country": "Czechia"
+  },
+  {
+   "id": "galicia",
+   "region": "Galicia",
+   "country": "Spain"
+  },
+  {
+   "id": "overijssel",
+   "region": "Overijssel",
+   "country": "Netherlands"
+  },
+  {
+   "id": "western-australia",
+   "region": "Western Australia",
+   "country": "Australia"
+  },
+  {
+   "id": "ghana",
+   "region": "Ghana",
+   "country": "Ghana"
+  },
+  {
+   "id": "saskatchewan",
+   "region": "Saskatchewan",
+   "country": "Canada"
+  },
+  {
+   "id": "guinea",
+   "region": "Guinea",
+   "country": "Guinea"
+  },
+  {
+   "id": "us-kansas",
+   "region": "Kansas",
+   "country": "United States of America"
+  },
+  {
+   "id": "pomorskie",
+   "region": "Wojew\u00f3dztwo pomorskie<br />(Pomeranian Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "shaanxi",
+   "region": "Shaanxi",
+   "country": "China"
+  },
+  {
+   "id": "israel-il",
+   "region": "Israel",
+   "country": "Israel"
+  },
+  {
+   "id": "palestine-ps",
+   "region": "Palestine",
+   "country": "Palestine"
+  },
+  {
+   "id": "us-nevada",
+   "region": "Nevada",
+   "country": "United States of America"
+  },
+  {
+   "id": "estonia",
+   "region": "Estonia",
+   "country": "Estonia"
+  },
+  {
+   "id": "ecuador",
+   "region": "Ecuador",
+   "country": "Ecuador"
+  },
+  {
+   "id": "uzbekistan",
+   "region": "Uzbekistan",
+   "country": "Uzbekistan"
+  },
+  {
+   "id": "lesotho",
+   "region": "Lesotho",
+   "country": "Lesotho"
+  },
+  {
+   "id": "us-north-dakota",
+   "region": "North Dakota",
+   "country": "United States of America"
+  },
+  {
+   "id": "venezuela",
+   "region": "Venezuela",
+   "country": "Venezuela"
+  },
+  {
+   "id": "mecklenburg-vorpommern",
+   "region": "Mecklenburg-Vorpommern",
+   "country": "Germany"
+  },
+  {
+   "id": "us-idaho",
+   "region": "Idaho",
+   "country": "United States of America"
+  },
+  {
+   "id": "guatemala",
+   "region": "Guatemala",
+   "country": "Guatemala"
+  },
+  {
+   "id": "lodzkie",
+   "region": "Wojew\u00f3dztwo \u0142\u00f3dzkie<br />(\u0141\u00f3d\u017a Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "us-iowa",
+   "region": "Iowa",
+   "country": "United States of America"
+  },
+  {
+   "id": "chad",
+   "region": "Chad",
+   "country": "Chad"
+  },
+  {
+   "id": "us-new-mexico",
+   "region": "New Mexico",
+   "country": "United States of America"
+  },
+  {
+   "id": "south-sudan",
+   "region": "South Sudan",
+   "country": "South Sudan"
+  },
+  {
+   "id": "lubelskie",
+   "region": "Wojew\u00f3dztwo lubelskie<br />(Lublin Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "ethiopia",
+   "region": "Ethiopia",
+   "country": "Ethiopia"
+  },
+  {
+   "id": "latvia",
+   "region": "Latvia",
+   "country": "Latvia"
+  },
+  {
+   "id": "valencia",
+   "region": "Valencia",
+   "country": "Spain"
+  },
+  {
+   "id": "us-alaska",
+   "region": "Alaska",
+   "country": "United States of America"
+  },
+  {
+   "id": "sri-lanka",
+   "region": "Sri Lanka",
+   "country": "Sri Lanka"
+  },
+  {
+   "id": "kalimantan",
+   "region": "Kalimantan",
+   "country": "Indonesia"
+  },
+  {
+   "id": "us-louisiana",
+   "region": "Louisiana",
+   "country": "United States of America"
+  },
+  {
+   "id": "wales",
+   "region": "Wales",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "us-alabama",
+   "region": "Alabama",
+   "country": "United States of America"
+  },
+  {
+   "id": "paraguay",
+   "region": "Paraguay",
+   "country": "Paraguay"
+  },
+  {
+   "id": "us-kentucky",
+   "region": "Kentucky",
+   "country": "United States of America"
+  },
+  {
+   "id": "podkarpackie",
+   "region": "Wojew\u00f3dztwo podkarpackie<br />(Subcarpathian Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "malawi",
+   "region": "Malawi",
+   "country": "Malawi"
+  },
+  {
+   "id": "sulawesi",
+   "region": "Sulawesi",
+   "country": "Indonesia"
+  },
+  {
+   "id": "pakistan",
+   "region": "Pakistan",
+   "country": "Pakistan"
+  },
+  {
+   "id": "schleswig-holstein",
+   "region": "Schleswig-Holstein",
+   "country": "Germany"
+  },
+  {
+   "id": "wielkopolskie",
+   "region": "Wojew\u00f3dztwo wielkopolskie<br />(Greater Poland Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "thueringen",
+   "region": "Th\u00fcringen",
+   "country": "Germany"
+  },
+  {
+   "id": "norte",
+   "region": "Norte",
+   "country": "Brazil"
+  },
+  {
+   "id": "bosnia-herzegovina",
+   "region": "Bosnia and Herzegovina",
+   "country": "Bosnia and Herzegovina"
+  },
+  {
+   "id": "somalia",
+   "region": "Somalia",
+   "country": "Somalia"
+  },
+  {
+   "id": "us-new-jersey",
+   "region": "New Jersey",
+   "country": "United States of America"
+  },
+  {
+   "id": "us-south-carolina",
+   "region": "South Carolina",
+   "country": "United States of America"
+  },
+  {
+   "id": "us-oklahoma",
+   "region": "Oklahoma",
+   "country": "United States of America"
+  },
+  {
+   "id": "us-utah",
+   "region": "Utah",
+   "country": "United States of America"
+  },
+  {
+   "id": "mali",
+   "region": "Mali",
+   "country": "Mali"
+  },
+  {
+   "id": "bolivia",
+   "region": "Bolivia",
+   "country": "Bolivia"
+  },
+  {
+   "id": "guangdong",
+   "region": "Guangdong (with Hong Kong and Macau)",
+   "country": "China"
+  },
+  {
+   "id": "macao-s-a-r-mo",
+   "region": "Macao S.A.R",
+   "country": "Macao S.A.R"
+  },
+  {
+   "id": "nusa-tenggara",
+   "region": "Nusa-Tenggara",
+   "country": "Indonesia"
+  },
+  {
+   "id": "sachsen-anhalt",
+   "region": "Sachsen-Anhalt",
+   "country": "Germany"
+  },
+  {
+   "id": "egypt",
+   "region": "Egypt",
+   "country": "Egypt"
+  },
+  {
+   "id": "castilla-y-leon",
+   "region": "Castilla y Le\u00f3n",
+   "country": "Spain"
+  },
+  {
+   "id": "bulgaria",
+   "region": "Bulgaria",
+   "country": "Bulgaria"
+  },
+  {
+   "id": "stredocesky",
+   "region": "St\u0159edo\u010desk\u00fd kraj (with Praha)",
+   "country": "Czechia"
+  },
+  {
+   "id": "zimbabwe",
+   "region": "Zimbabwe",
+   "country": "Zimbabwe"
+  },
+  {
+   "id": "dolnoslaskie",
+   "region": "Wojew\u00f3dztwo dolno\u015bl\u0105skie<br />(Lower Silesian Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "trondelag",
+   "region": "Tr\u00f8ndelag<br />(Central Norway)",
+   "country": "Norway"
+  },
+  {
+   "id": "slaskie",
+   "region": "Wojew\u00f3dztwo \u015bl\u0105skie<br />(Silesian Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "hokkaido",
+   "region": "Hokkaid\u014d",
+   "country": "Japan"
+  },
+  {
+   "id": "noord-holland",
+   "region": "Noord-Holland",
+   "country": "Netherlands"
+  },
+  {
+   "id": "us-tennessee",
+   "region": "Tennessee",
+   "country": "United States of America"
+  },
+  {
+   "id": "gelderland",
+   "region": "Gelderland",
+   "country": "Netherlands"
+  },
+  {
+   "id": "andalucia",
+   "region": "Andaluc\u00eda",
+   "country": "Spain"
+  },
+  {
+   "id": "queensland",
+   "region": "Queensland",
+   "country": "Australia"
+  },
+  {
+   "id": "us-missouri",
+   "region": "Missouri",
+   "country": "United States of America"
+  },
+  {
+   "id": "croatia",
+   "region": "Croatia",
+   "country": "Croatia"
+  },
+  {
+   "id": "us-indiana",
+   "region": "Indiana",
+   "country": "United States of America"
+  },
+  {
+   "id": "malopolskie",
+   "region": "Wojew\u00f3dztwo ma\u0142opolskie<br />(Lesser Poland Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "noord-brabant",
+   "region": "Noord-Brabant",
+   "country": "Netherlands"
+  },
+  {
+   "id": "sudan",
+   "region": "Sudan",
+   "country": "Sudan"
+  },
+  {
+   "id": "manitoba",
+   "region": "Manitoba",
+   "country": "Canada"
+  },
+  {
+   "id": "centro-oeste",
+   "region": "Centro-Oeste",
+   "country": "Brazil"
+  },
+  {
+   "id": "zuid-holland",
+   "region": "Zuid-Holland",
+   "country": "Netherlands"
+  },
+  {
+   "id": "isole",
+   "region": "Isole",
+   "country": "Italy"
+  },
+  {
+   "id": "us-connecticut",
+   "region": "Connecticut",
+   "country": "United States of America"
+  },
+  {
+   "id": "us-maryland",
+   "region": "Maryland",
+   "country": "United States of America"
+  },
+  {
+   "id": "cameroon",
+   "region": "Cameroon",
+   "country": "Cameroon"
+  },
+  {
+   "id": "western-zone",
+   "region": "Western Zone",
+   "country": "India"
+  },
+  {
+   "id": "lithuania",
+   "region": "Lithuania",
+   "country": "Lithuania"
+  },
+  {
+   "id": "northern-zone",
+   "region": "Northern Zone",
+   "country": "India"
+  },
+  {
+   "id": "kazakhstan",
+   "region": "Kazakhstan",
+   "country": "Kazakhstan"
+  },
+  {
+   "id": "iran",
+   "region": "Iran",
+   "country": "Iran"
+  },
+  {
+   "id": "chugoku",
+   "region": "Ch\u016bgoku region",
+   "country": "Japan"
+  },
+  {
+   "id": "serbia",
+   "region": "Republic of Serbia",
+   "country": "Republic of Serbia"
+  },
+  {
+   "id": "morocco",
+   "region": "Morocco",
+   "country": "Morocco"
+  },
+  {
+   "id": "victoria",
+   "region": "Victoria",
+   "country": "Australia"
+  },
+  {
+   "id": "eastern-zone",
+   "region": "Eastern Zone",
+   "country": "India"
+  },
+  {
+   "id": "zambia",
+   "region": "Zambia",
+   "country": "Zambia"
+  },
+  {
+   "id": "brunei-bn",
+   "region": "Brunei",
+   "country": "Brunei"
+  },
+  {
+   "id": "malaysia-my",
+   "region": "Malaysia",
+   "country": "Malaysia"
+  },
+  {
+   "id": "singapore-sg",
+   "region": "Singapore",
+   "country": "Singapore"
+  },
+  {
+   "id": "us-oregon",
+   "region": "Oregon",
+   "country": "United States of America"
+  },
+  {
+   "id": "mozambique",
+   "region": "Mozambique",
+   "country": "Mozambique"
+  },
+  {
+   "id": "vestlandet",
+   "region": "Vestlandet<br />(Western Norway)",
+   "country": "Norway"
+  },
+  {
+   "id": "bahrain-bh",
+   "region": "Bahrain",
+   "country": "Bahrain"
+  },
+  {
+   "id": "kuwait-kw",
+   "region": "Kuwait",
+   "country": "Kuwait"
+  },
+  {
+   "id": "oman-om",
+   "region": "Oman",
+   "country": "Oman"
+  },
+  {
+   "id": "qatar-qa",
+   "region": "Qatar",
+   "country": "Qatar"
+  },
+  {
+   "id": "saudi-arabia-sa",
+   "region": "Saudi Arabia",
+   "country": "Saudi Arabia"
+  },
+  {
+   "id": "united-arab-emirates-ae",
+   "region": "United Arab Emirates",
+   "country": "United Arab Emirates"
+  },
+  {
+   "id": "peru",
+   "region": "Peru",
+   "country": "Peru"
+  },
+  {
+   "id": "newfoundland-and-labrador",
+   "region": "Newfoundland and Labrador",
+   "country": "Canada"
+  },
+  {
+   "id": "sachsen",
+   "region": "Sachsen",
+   "country": "Germany"
+  },
+  {
+   "id": "new-south-wales",
+   "region": "New South Wales (with ACT and JBT)",
+   "country": "Australia"
+  },
+  {
+   "id": "cataluna",
+   "region": "Catalu\u00f1a",
+   "country": "Spain"
+  },
+  {
+   "id": "rheinland-pfalz",
+   "region": "Rheinland-Pfalz",
+   "country": "Germany"
+  },
+  {
+   "id": "sumatra",
+   "region": "Sumatra",
+   "country": "Indonesia"
+  },
+  {
+   "id": "myanmar",
+   "region": "Myanmar",
+   "country": "Myanmar"
+  },
+  {
+   "id": "us-minnesota",
+   "region": "Minnesota",
+   "country": "United States of America"
+  },
+  {
+   "id": "south-korea",
+   "region": "South Korea",
+   "country": "South Korea"
+  },
+  {
+   "id": "us-wisconsin",
+   "region": "Wisconsin",
+   "country": "United States of America"
+  },
+  {
+   "id": "brandenburg",
+   "region": "Brandenburg (mit Berlin)",
+   "country": "Germany"
+  },
+  {
+   "id": "algeria",
+   "region": "Algeria",
+   "country": "Algeria"
+  },
+  {
+   "id": "mazowieckie",
+   "region": "Wojew\u00f3dztwo mazowieckie<br />(Mazovian Voivodeship)",
+   "country": "Poland"
+  },
+  {
+   "id": "us-arizona",
+   "region": "Arizona",
+   "country": "United States of America"
+  },
+  {
+   "id": "us-massachusetts",
+   "region": "Massachusetts",
+   "country": "United States of America"
+  },
+  {
+   "id": "tohoku",
+   "region": "T\u014dhoku region",
+   "country": "Japan"
+  },
+  {
+   "id": "slovenia",
+   "region": "Slovenia",
+   "country": "Slovenia"
+  },
+  {
+   "id": "kyushu",
+   "region": "Ky\u016bsh\u016b",
+   "country": "Japan"
+  },
+  {
+   "id": "us-michigan",
+   "region": "Michigan",
+   "country": "United States of America"
+  },
+  {
+   "id": "us-ohio",
+   "region": "Ohio",
+   "country": "United States of America"
+  },
+  {
+   "id": "scotland",
+   "region": "Scotland",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "thailand",
+   "region": "Thailand",
+   "country": "Thailand"
+  },
+  {
+   "id": "hungary",
+   "region": "Hungary",
+   "country": "Hungary"
+  },
+  {
+   "id": "taiwan",
+   "region": "Taiwan",
+   "country": "Taiwan"
+  },
+  {
+   "id": "romania",
+   "region": "Romania",
+   "country": "Romania"
+  },
+  {
+   "id": "vietnam",
+   "region": "Vietnam",
+   "country": "Vietnam"
+  },
+  {
+   "id": "colombia",
+   "region": "Colombia",
+   "country": "Colombia"
+  },
+  {
+   "id": "greece",
+   "region": "Greece",
+   "country": "Greece"
+  },
+  {
+   "id": "hessen",
+   "region": "Hessen",
+   "country": "Germany"
+  },
+  {
+   "id": "slovakia",
+   "region": "Slovakia",
+   "country": "Slovakia"
+  },
+  {
+   "id": "us-pennsylvania",
+   "region": "Pennsylvania",
+   "country": "United States of America"
+  },
+  {
+   "id": "kenya",
+   "region": "Kenya",
+   "country": "Kenya"
+  },
+  {
+   "id": "alberta",
+   "region": "Alberta",
+   "country": "Canada"
+  },
+  {
+   "id": "central-zone",
+   "region": "Central Zone",
+   "country": "India"
+  },
+  {
+   "id": "belarus",
+   "region": "Belarus",
+   "country": "Belarus"
+  },
+  {
+   "id": "chile",
+   "region": "Chile",
+   "country": "Chile"
+  },
+  {
+   "id": "bangladesh",
+   "region": "Bangladesh",
+   "country": "Bangladesh"
+  },
+  {
+   "id": "kansai",
+   "region": "Kansai region (a.k.a. Kinki region)",
+   "country": "Japan"
+  },
+  {
+   "id": "us-georgia",
+   "region": "Georgia",
+   "country": "United States of America"
+  },
+  {
+   "id": "us-illinois",
+   "region": "Illinois",
+   "country": "United States of America"
+  },
+  {
+   "id": "us-washington",
+   "region": "Washington",
+   "country": "United States of America"
+  },
+  {
+   "id": "uganda",
+   "region": "Uganda",
+   "country": "Uganda"
+  },
+  {
+   "id": "centro",
+   "region": "Centro",
+   "country": "Italy"
+  },
+  {
+   "id": "vatican-va",
+   "region": "Vatican",
+   "country": "Vatican"
+  },
+  {
+   "id": "northwest-territories",
+   "region": "Northwest Territories",
+   "country": "Canada"
+  },
+  {
+   "id": "us-colorado",
+   "region": "Colorado",
+   "country": "United States of America"
+  },
+  {
+   "id": "madagascar",
+   "region": "Madagascar",
+   "country": "Madagascar"
+  },
+  {
+   "id": "new-zealand",
+   "region": "New Zealand",
+   "country": "New Zealand"
+  },
+  {
+   "id": "nord-norge",
+   "region": "Nord-Norge<br />(Northern Norway)",
+   "country": "Norway"
+  },
+  {
+   "id": "nepal",
+   "region": "Nepal",
+   "country": "Nepal"
+  },
+  {
+   "id": "congo-democratic-republic",
+   "region": "Democratic Republic of the Congo",
+   "country": "Democratic Republic of the Congo"
+  },
+  {
+   "id": "ireland-and-northern-ireland",
+   "region": "Ireland",
+   "country": "Ireland"
+  },
+  {
+   "id": "south-africa",
+   "region": "South Africa",
+   "country": "South Africa"
+  },
+  {
+   "id": "sud",
+   "region": "Sud",
+   "country": "Italy"
+  },
+  {
+   "id": "us-virginia",
+   "region": "Virginia",
+   "country": "United States of America"
+  },
+  {
+   "id": "portugal",
+   "region": "Portugal",
+   "country": "Portugal"
+  },
+  {
+   "id": "us-north-carolina",
+   "region": "North Carolina",
+   "country": "United States of America"
+  },
+  {
+   "id": "sul",
+   "region": "Sul",
+   "country": "Brazil"
+  },
+  {
+   "id": "argentina",
+   "region": "Argentina",
+   "country": "Argentina"
+  },
+  {
+   "id": "nordeste",
+   "region": "Nordeste",
+   "country": "Brazil"
+  },
+  {
+   "id": "ostlandet",
+   "region": "\u00d8stlandet<br />(Eastern Norway)",
+   "country": "Norway"
+  },
+  {
+   "id": "denmark",
+   "region": "Denmark",
+   "country": "Denmark"
+  },
+  {
+   "id": "us-new-york",
+   "region": "New York",
+   "country": "United States of America"
+  },
+  {
+   "id": "niedersachsen",
+   "region": "Niedersachsen (mit Bremen)",
+   "country": "Germany"
+  },
+  {
+   "id": "chubu",
+   "region": "Ch\u016bbu region",
+   "country": "Japan"
+  },
+  {
+   "id": "kanto",
+   "region": "Kant\u014d region",
+   "country": "Japan"
+  },
+  {
+   "id": "switzerland",
+   "region": "Switzerland",
+   "country": "Switzerland"
+  },
+  {
+   "id": "southern-zone",
+   "region": "Southern Zone",
+   "country": "India"
+  },
+  {
+   "id": "nord-ovest",
+   "region": "Nord-Ovest",
+   "country": "Italy"
+  },
+  {
+   "id": "philippines",
+   "region": "Philippines",
+   "country": "Philippines"
+  },
+  {
+   "id": "nord-est",
+   "region": "Nord-Est",
+   "country": "Italy"
+  },
+  {
+   "id": "san-marino-sm",
+   "region": "San Marino",
+   "country": "San Marino"
+  },
+  {
+   "id": "mexico",
+   "region": "Mexico",
+   "country": "Mexico"
+  },
+  {
+   "id": "baden-wuerttemberg",
+   "region": "Baden-W\u00fcrttemberg",
+   "country": "Germany"
+  },
+  {
+   "id": "turkey",
+   "region": "Turkey",
+   "country": "Turkey"
+  },
+  {
+   "id": "us-florida",
+   "region": "Florida",
+   "country": "United States of America"
+  },
+  {
+   "id": "belgium",
+   "region": "Belgium",
+   "country": "Belgium"
+  },
+  {
+   "id": "tanzania",
+   "region": "United Republic of Tanzania",
+   "country": "United Republic of Tanzania"
+  },
+  {
+   "id": "nigeria",
+   "region": "Nigeria",
+   "country": "Nigeria"
+  },
+  {
+   "id": "us-texas",
+   "region": "Texas",
+   "country": "United States of America"
+  },
+  {
+   "id": "aland-ax",
+   "region": "Aland",
+   "country": "Aland"
+  },
+  {
+   "id": "finland",
+   "region": "Finland",
+   "country": "Finland"
+  },
+  {
+   "id": "austria",
+   "region": "Austria",
+   "country": "Austria"
+  },
+  {
+   "id": "bayern",
+   "region": "Bayern",
+   "country": "Germany"
+  },
+  {
+   "id": "sudeste",
+   "region": "Sudeste",
+   "country": "Brazil"
+  },
+  {
+   "id": "ukraine",
+   "region": "Ukraine",
+   "country": "Ukraine"
+  },
+  {
+   "id": "java",
+   "region": "Java",
+   "country": "Indonesia"
+  },
+  {
+   "id": "nordrhein-westfalen",
+   "region": "Nordrhein-Westfalen",
+   "country": "Germany"
+  },
+  {
+   "id": "ontario",
+   "region": "Ontario",
+   "country": "Canada"
+  },
+  {
+   "id": "sweden",
+   "region": "Sweden",
+   "country": "Sweden"
+  },
+  {
+   "id": "quebec",
+   "region": "Quebec",
+   "country": "Canada"
+  },
+  {
+   "id": "british-columbia",
+   "region": "British Columbia",
+   "country": "Canada"
+  },
+  {
+   "id": "us-california",
+   "region": "California",
+   "country": "United States of America"
+  },
+  {
+   "id": "nunavut",
+   "region": "Nunavut",
+   "country": "Canada"
+  },
+  {
+   "id": "england",
+   "region": "England",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "ashmore-cartier",
+   "region": "Ashmore and Cartier Islands",
+   "country": "Australia"
+  },
+  {
+   "id": "ile-de-clipperton",
+   "region": "French Polynesia",
+   "country": "French Polynesia"
+  },
+  {
+   "id": "heard-island-and-mcdonald-islands-hm",
+   "region": "Heard Island and McDonald Islands",
+   "country": "Heard Island and McDonald Islands"
+  },
+  {
+   "id": "pitcairn-islands",
+   "region": "Pitcairn Islands",
+   "country": "Pitcairn Islands"
+  },
+  {
+   "id": "tokelau",
+   "region": "Tokelau",
+   "country": "Tokelau"
+  },
+  {
+   "id": "coral-sea-islands",
+   "region": "Coral Sea Islands",
+   "country": "Australia"
+  },
+  {
+   "id": "christmas-island",
+   "region": "Christmas Island",
+   "country": "Australia"
+  },
+  {
+   "id": "cocos-islands",
+   "region": "Cocos (Keeling) Islands",
+   "country": "Australia"
+  },
+  {
+   "id": "nauru",
+   "region": "Nauru",
+   "country": "Nauru"
+  },
+  {
+   "id": "norfolk-island-nf",
+   "region": "Norfolk Island",
+   "country": "Norfolk Island"
+  },
+  {
+   "id": "tuvalu",
+   "region": "Tuvalu",
+   "country": "Tuvalu"
+  },
+  {
+   "id": "niue",
+   "region": "Niue",
+   "country": "Niue"
+  },
+  {
+   "id": "wallis-et-futuna",
+   "region": "Wallis and Futuna",
+   "country": "Wallis and Futuna"
+  },
+  {
+   "id": "ceuta",
+   "region": "Ceuta",
+   "country": "Spain"
+  },
+  {
+   "id": "monaco",
+   "region": "Monaco",
+   "country": "Monaco"
+  },
+  {
+   "id": "melilla",
+   "region": "Melilla",
+   "country": "Spain"
+  },
+  {
+   "id": "palau",
+   "region": "Palau",
+   "country": "Palau"
+  },
+  {
+   "id": "saint-helena-ascension-and-tristan-da-cunha",
+   "region": "Saint Helena",
+   "country": "Saint Helena"
+  },
+  {
+   "id": "cook-islands",
+   "region": "Cook Islands",
+   "country": "Cook Islands"
+  },
+  {
+   "id": "american-samoa-as",
+   "region": "American Samoa",
+   "country": "American Samoa"
+  },
+  {
+   "id": "anguilla-ai",
+   "region": "Anguilla",
+   "country": "Anguilla"
+  },
+  {
+   "id": "antigua-and-barbuda-ag",
+   "region": "Antigua and Barbuda",
+   "country": "Antigua and Barbuda"
+  },
+  {
+   "id": "aruba-aw",
+   "region": "Aruba",
+   "country": "Aruba"
+  },
+  {
+   "id": "barbados-bb",
+   "region": "Barbados",
+   "country": "Barbados"
+  },
+  {
+   "id": "british-indian-ocean-territory-io",
+   "region": "British Indian Ocean Territory",
+   "country": "British Indian Ocean Territory"
+  },
+  {
+   "id": "british-virgin-islands-vg",
+   "region": "British Virgin Islands",
+   "country": "British Virgin Islands"
+  },
+  {
+   "id": "cayman-islands-ky",
+   "region": "Cayman Islands",
+   "country": "Cayman Islands"
+  },
+  {
+   "id": "comoros-km",
+   "region": "Comoros",
+   "country": "Comoros"
+  },
+  {
+   "id": "curacao-cw",
+   "region": "Cura\u00e7ao",
+   "country": "Cura\u00e7ao"
+  },
+  {
+   "id": "dominica-dm",
+   "region": "Dominica",
+   "country": "Dominica"
+  },
+  {
+   "id": "alsace",
+   "region": "Alsace",
+   "country": "France"
+  },
+  {
+   "id": "aquitaine",
+   "region": "Aquitaine",
+   "country": "France"
+  },
+  {
+   "id": "auvergne",
+   "region": "Auvergne",
+   "country": "France"
+  },
+  {
+   "id": "basse-normandie",
+   "region": "Basse-Normandie",
+   "country": "France"
+  },
+  {
+   "id": "bourgogne",
+   "region": "Bourgogne",
+   "country": "France"
+  },
+  {
+   "id": "bretagne",
+   "region": "Bretagne",
+   "country": "France"
+  },
+  {
+   "id": "centre",
+   "region": "Centre",
+   "country": "France"
+  },
+  {
+   "id": "champagne-ardenne",
+   "region": "Champagne Ardenne",
+   "country": "France"
+  },
+  {
+   "id": "corse",
+   "region": "Corse",
+   "country": "France"
+  },
+  {
+   "id": "franche-comte",
+   "region": "Franche Comte",
+   "country": "France"
+  },
+  {
+   "id": "guadeloupe",
+   "region": "Guadeloupe",
+   "country": "France"
+  },
+  {
+   "id": "haute-normandie",
+   "region": "Haute-Normandie",
+   "country": "France"
+  },
+  {
+   "id": "ile-de-france",
+   "region": "Ile-de-France",
+   "country": "France"
+  },
+  {
+   "id": "languedoc-roussillon",
+   "region": "Languedoc-Roussillon",
+   "country": "France"
+  },
+  {
+   "id": "limousin",
+   "region": "Limousin",
+   "country": "France"
+  },
+  {
+   "id": "lorraine",
+   "region": "Lorraine",
+   "country": "France"
+  },
+  {
+   "id": "martinique",
+   "region": "Martinique",
+   "country": "France"
+  },
+  {
+   "id": "mayotte",
+   "region": "Mayotte",
+   "country": "France"
+  },
+  {
+   "id": "midi-pyrenees",
+   "region": "Midi-Pyrenees",
+   "country": "France"
+  },
+  {
+   "id": "nord-pas-de-calais",
+   "region": "Nord-Pas-de-Calais",
+   "country": "France"
+  },
+  {
+   "id": "pays-de-la-loire",
+   "region": "Pays de la Loire",
+   "country": "France"
+  },
+  {
+   "id": "picardie",
+   "region": "Picardie",
+   "country": "France"
+  },
+  {
+   "id": "poitou-charentes",
+   "region": "Poitou-Charentes",
+   "country": "France"
+  },
+  {
+   "id": "provence-alpes-cote-d-azur",
+   "region": "Provence Alpes-Cote-d'Azur",
+   "country": "France"
+  },
+  {
+   "id": "reunion",
+   "region": "Reunion",
+   "country": "France"
+  },
+  {
+   "id": "rhone-alpes",
+   "region": "Rhone-Alpes",
+   "country": "France"
+  },
+  {
+   "id": "french-southern-and-antarctic-lands-tf",
+   "region": "French Southern and Antarctic Lands",
+   "country": "French Southern and Antarctic Lands"
+  },
+  {
+   "id": "grenada-gd",
+   "region": "Grenada",
+   "country": "Grenada"
+  },
+  {
+   "id": "guam-gu",
+   "region": "Guam",
+   "country": "Guam"
+  },
+  {
+   "id": "guernsey-gg",
+   "region": "Guernsey",
+   "country": "Guernsey"
+  },
+  {
+   "id": "isle-of-man-im",
+   "region": "Isle of Man",
+   "country": "Isle of Man"
+  },
+  {
+   "id": "jersey-je",
+   "region": "Jersey",
+   "country": "Jersey"
+  },
+  {
+   "id": "kosovo-xk",
+   "region": "Kosovo",
+   "country": "Kosovo"
+  },
+  {
+   "id": "montserrat-ms",
+   "region": "Montserrat",
+   "country": "Montserrat"
+  },
+  {
+   "id": "northern-mariana-islands-mp",
+   "region": "Northern Mariana Islands",
+   "country": "Northern Mariana Islands"
+  },
+  {
+   "id": "saint-barthelemy-bl",
+   "region": "Saint Barthelemy",
+   "country": "Saint Barthelemy"
+  },
+  {
+   "id": "saint-kitts-and-nevis-kn",
+   "region": "Saint Kitts and Nevis",
+   "country": "Saint Kitts and Nevis"
+  },
+  {
+   "id": "saint-lucia-lc",
+   "region": "Saint Lucia",
+   "country": "Saint Lucia"
+  },
+  {
+   "id": "saint-martin-mf",
+   "region": "Saint Martin",
+   "country": "Saint Martin"
+  },
+  {
+   "id": "saint-pierre-and-miquelon-pm",
+   "region": "Saint Pierre and Miquelon",
+   "country": "Saint Pierre and Miquelon"
+  },
+  {
+   "id": "saint-vincent-and-the-grenadines-vc",
+   "region": "Saint Vincent and the Grenadines",
+   "country": "Saint Vincent and the Grenadines"
+  },
+  {
+   "id": "sint-maarten-sx",
+   "region": "Sint Maarten",
+   "country": "Sint Maarten"
+  },
+  {
+   "id": "south-georgia-and-the-islands-gs",
+   "region": "South Georgia and the Islands",
+   "country": "South Georgia and the Islands"
+  },
+  {
+   "id": "trinidad-and-tobago-tt",
+   "region": "Trinidad and Tobago",
+   "country": "Trinidad and Tobago"
+  },
+  {
+   "id": "turks-and-caicos-islands-tc",
+   "region": "Turks and Caicos Islands",
+   "country": "Turks and Caicos Islands"
+  }
+ ],
  "done": [
+  {
+   "id": "act",
+   "region": "Australian Capital Territory",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/act/act",
+   "bbox": [
+    -35.92548,
+    148.7583,
+    -35.12093,
+    149.4018
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Stromlo Forest Park downhill and jumps trails page and Parks ACT Canberra Centenary Trail page for nine named trails; the other 367 mapped trails stay map-only",
+   "source": "stromlo-forest-park-downhill-trails",
+   "trails": 376,
+   "official": 9,
+   "mapOnly": 367,
+   "withheld": 141,
+   "areas": 1,
+   "note": "trails carry the verified page: Stromlo Forest Park downhill and jumps trails page and Parks ACT Canberra Centenary Trail page for nine named trails; the other 367 mapped trails stay map-only"
+  },
   {
    "id": "afan-forest-wales",
    "region": "Afan Forest, Wales",
@@ -44,6 +2288,29 @@
    "note": "trails carry the verified page for the region"
   },
   {
+   "id": "albania",
+   "region": "Albania",
+   "country": "Albania",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    39.62738,
+    18.89648,
+    42.66313,
+    21.06285
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the National Tourism Agency names touring areas (Theth, Bog\u00eb, Vermosh, Albanian Riviera) and Berat municipality lists ten named bike trails (Ish Stani, Profeti Ilia, Qendra Mesjetare-Kala and others) with trail rules; none of the 52 mapped names matches a named route, so all stay map-only",
+   "source": null,
+   "trails": 52,
+   "official": 0,
+   "mapOnly": 52,
+   "withheld": 24,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "alpe-dhuez-france",
    "region": "Alpe d'Huez, France",
    "country": "France",
@@ -65,6 +2332,29 @@
    "withheld": 10,
    "areas": 1,
    "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "andorra",
+   "region": "Andorra",
+   "country": "Andorra",
+   "extract": "europe/andorra/andorra",
+   "bbox": [
+    42.4276,
+    1.41237,
+    42.65717,
+    1.78748
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Visit Andorra (national tourism) publishes a 2026 BTT map and route list naming signposted routes (for example Canillo - Volta al Cubil, 72 Curves, Cam\u00ed de les Pardines, Coll d'Ordino) and the Pal Arinsal and Grandvalira bike parks, but none of the 50 mapped lines matches a named route exactly (the mapped Cam\u00ed de les Pardines is marked pedestrian), so all stay map-only",
+   "source": null,
+   "trails": 50,
+   "official": 0,
+   "mapOnly": 50,
+   "withheld": 12,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "antalya-turkey",
@@ -182,6 +2472,29 @@
    "note": "trails carry the verified page: Forestry and Land Scotland Glenmore cycling page for the Old Logging Way; the other 2 mapped trails stay map-only"
   },
   {
+   "id": "bahamas",
+   "region": "The Bahamas",
+   "country": "The Bahamas",
+   "extract": "central-america/bahamas/bahamas",
+   "bbox": [
+    20.27251,
+    -81.51857,
+    27.97497,
+    -71.86673
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Bahamas.com lists guided biking tours (Freeport 10-mile trail, 20-mile Smiths Point tour) without trail names, and Bahamas National Trust pages describe walking trails only; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 2 withheld (length); do not retry"
+  },
+  {
    "id": "ballyhoura-ireland",
    "region": "Ballyhoura, Ireland",
    "country": "Ireland",
@@ -223,6 +2536,29 @@
    "trails": 5,
    "official": 0,
    "mapOnly": 5,
+   "withheld": 2,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "belize",
+   "region": "Belize",
+   "country": "Belize",
+   "extract": "central-america/belize/belize",
+   "bbox": [
+    15.88308,
+    -89.22892,
+    18.4984,
+    -86.85983
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Belize Forest Department and Travel Belize say mountain biking is possible in the Mountain Pine Ridge Forest Reserve but name no trails; the one mapped line Playa Asunci\u00f3n is not named by an official page, so it stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
    "withheld": 2,
    "areas": 1,
    "note": "trails publish as map data only"
@@ -481,6 +2817,52 @@
    "note": "trails carry the verified page for the region"
   },
   {
+   "id": "cape-verde",
+   "region": "Cabo Verde",
+   "country": "Cabo Verde",
+   "extract": "africa/cape-verde/cape-verde",
+   "bbox": [
+    14.00485,
+    -26.32379,
+    18.005,
+    -21.39096
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Cabo Verde UGPE and OMCV documents describe trekking/BTT trail networks (Santo Ant\u00e3o Trails, Santiago Trails) and SOSTURMAC names an e-bike route Ch\u00e3 das Caldeiras; none of the 3 mapped lines (Caminho Campo de C\u00e3o, Gar\u00e7a-Ch\u00e3 d Igreja, Gomgom Hiking Path) matches a named route, and no official page names them, so all stay map-only",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 1,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "costa-rica",
+   "region": "Costa Rica",
+   "country": "Costa Rica",
+   "extract": "central-america/costa-rica/costa-rica",
+   "bbox": [
+    4.93775,
+    -87.82473,
+    11.2237,
+    -82.34952
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "ACG/SINAC's Horizontes Forest Experimental Station page names three bike routes (El Guapinol, San Pancho, El Guayac\u00e1n) with reservation and fee rules; none of the 32 mapped lines matches those names, and ICT pages are regional only, so all stay map-only",
+   "source": null,
+   "trails": 32,
+   "official": 0,
+   "mapOnly": 32,
+   "withheld": 10,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "crested-butte-colorado",
    "region": "Crested Butte, Colorado",
    "country": "United States",
@@ -502,6 +2884,29 @@
    "withheld": 15,
    "areas": 3,
    "note": "trails carry the verified page: Crested Butte Mountain Bike Park page"
+  },
+  {
+   "id": "cyprus",
+   "region": "Cyprus",
+   "country": "Cyprus",
+   "extract": "europe/cyprus/cyprus",
+   "bbox": [
+    34.23374,
+    31.95244,
+    36.00323,
+    34.96147
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Visit Cyprus cycling pages name official MTB route suggestions (Alaminos, Amathus, Tochni, Skarinou, Governor's Beach, Athalassa) and note the Sunshine Cup piste at Mantra tou Kampiou; the mapped Mantra tou Kampiou Circuit is 1.08 km, not the 5.5 km piste, and no mapped line matches a named route; the Forestry Department lists walking nature trails only; all stay map-only",
+   "source": null,
+   "trails": 26,
+   "official": 0,
+   "mapOnly": 26,
+   "withheld": 4,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "davis-west-virginia",
@@ -642,6 +3047,29 @@
    "note": "trails carry the verified page: Kingdom Trails Association page for the Kingdom Trails network, East Burke"
   },
   {
+   "id": "east-timor",
+   "region": "East Timor",
+   "country": "East Timor",
+   "extract": "asia/east-timor/east-timor",
+   "bbox": [
+    -9.6901,
+    123.7912,
+    -8.05787,
+    127.5911
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Timor-Leste tourism pages describe mountain biking areas (Maubisse, Aileu, Hatobuilico, Dili, Atauro) and Ata\u00faro tourism lists Beloi-Vila and Bikeli routes; none names the mapped Rua de Cotamuto line, so it stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 1,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "falun-sweden",
    "region": "Falun, Sweden",
    "country": "Sweden",
@@ -665,6 +3093,29 @@
    "note": "trails carry the verified page: Lugnet cross country and downhill pages for eight named Lugnet trails; the other 8 mapped trails stay map-only"
   },
   {
+   "id": "faroe-islands",
+   "region": "Faroe Islands",
+   "country": "Faroe Islands",
+   "extract": "europe/faroe-islands/faroe-islands",
+   "bbox": [
+    60.86632,
+    -8.6902,
+    62.90523,
+    -5.51515
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Visit Faroe Islands lists road and gravel cycling routes (Oyggjarvegur-Sk\u00e6lingur, Vi\u00f0arei\u00f0i-M\u00fali and others) and Visit T\u00f3rshavn says off-road cycling needs a local farmer's permit; the one mapped line Nor\u00f0ag\u00f8ta - Leirvik (passage) is not named by any official page, so it stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 1,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "fernie-british-columbia",
    "region": "Fernie, British Columbia",
    "country": "Canada",
@@ -686,6 +3137,29 @@
    "withheld": 4,
    "areas": 1,
    "note": "trails carry the verified page: Fernie Trails Alliance Trails Pass page and The Trails page for the Fernie multi-use trail network"
+  },
+  {
+   "id": "fiji",
+   "region": "Fiji",
+   "country": "Fiji",
+   "extract": "australia-oceania/fiji/fiji",
+   "bbox": [
+    -25.08127,
+    -180,
+    -9.78332,
+    180
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; the Fiji Government says Nadarivatu Forest Park allows cycling but names no trail, and Tourism Fiji lists guided tours only; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
   },
   {
    "id": "finale-ligure-italy",
@@ -849,6 +3323,52 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "guyana",
+   "region": "Guyana",
+   "country": "Guyana",
+   "extract": "south-america/guyana/guyana",
+   "bbox": [
+    1.14937,
+    -61.42101,
+    9.18254,
+    -56.42321
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Guyana Tourism Authority and the Ministry of Tourism list only the guided Georgetown Biking Tour by Ride Along GY; the Protected Areas Commission describes an unnamed National Park path and does not state cycling; none of the 7 mapped dam/road lines is named by an official page, so all stay map-only",
+   "source": null,
+   "trails": 7,
+   "official": 0,
+   "mapOnly": 7,
+   "withheld": 4,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "hainan",
+   "region": "Hainan",
+   "country": "China",
+   "extract": "asia/china/hainan/hainan",
+   "bbox": [
+    14.29739,
+    108.3153,
+    20.40385,
+    118.4373
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; the Hainan provincial government names three road touring routes and a 517 Bicycle Theme Park with unnamed tracks plus a closed race course; no official page names mapped MTB trails; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "hakuba-japan",
    "region": "Hakuba, Japan",
    "country": "Japan",
@@ -941,6 +3461,29 @@
    "note": "trails carry the verified page: Service public de Wallonie RAVeL page for RAVeL L613 (RAVeL des Lignes 613 et 163); the other 4 mapped trails stay map-only"
   },
   {
+   "id": "iceland",
+   "region": "Iceland",
+   "country": "Iceland",
+   "extract": "europe/iceland/iceland",
+   "bbox": [
+    62.84553,
+    -25.7,
+    67.50085,
+    -12.41708
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Icelandic Tourist Board, Visit Akureyri, Visit Austurland and other official pages name cycling and walking routes (The Water Circle/Vatnahringurinn, The Sun Circle/S\u00f3larhringur, Kjarnask\u00f3gur, Hl\u00ed\u00f0arfjall, Hallormur), but none matches a mapped line exactly (mapped S\u00f3larlei\u00f0 is a different 0.42 km path and Naustaborgir is only part of a longer named tour); no official page names the 52 mapped trails, so all stay map-only",
+   "source": null,
+   "trails": 52,
+   "official": 0,
+   "mapOnly": 52,
+   "withheld": 21,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "jackson-wyoming",
    "region": "Jackson, Wyoming",
    "country": "United States",
@@ -962,6 +3505,29 @@
    "withheld": 23,
    "areas": 4,
    "note": "trails carry the verified page: U.S. Forest Service Bridger-Teton National Forest biking page for the forest trails around Jackson"
+  },
+  {
+   "id": "jamaica",
+   "region": "Jamaica",
+   "country": "Jamaica",
+   "extract": "central-america/jamaica/jamaica",
+   "bbox": [
+    16.35,
+    -78.85,
+    19.16,
+    -75.51
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; the Jamaica Tourist Board lists road cycling events and routes, the Blue and John Crow Mountains national park pages list walking/4WD access only, and the fat-bike trail is only proposed; no official MTB trail names; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
   },
   {
    "id": "johannesburg-south-africa",
@@ -1056,6 +3622,29 @@
    "note": "trails carry the verified page: Kranjska Gora bike park page for the Morning Wood and North Shore sections; the other 7 mapped trails stay map-only"
   },
   {
+   "id": "la-rioja",
+   "region": "La Rioja",
+   "country": "Spain",
+   "extract": "europe/spain/la-rioja/la-rioja",
+   "bbox": [
+    41.91403,
+    -3.1402,
+    42.64621,
+    -1.67301
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Centro BTT Moncalvillo route list and Centro BTT page for the free-access routes Camino de Santiago and Senda de la Dehesa; the other 138 mapped trails stay map-only",
+   "source": "centrobtt-moncalvillo-rutas",
+   "trails": 140,
+   "official": 2,
+   "mapOnly": 138,
+   "withheld": 27,
+   "areas": 1,
+   "note": "trails carry the verified page: Centro BTT Moncalvillo route list and Centro BTT page for the free-access routes Camino de Santiago and Senda de la Dehesa; the other 138 mapped trails stay map-only"
+  },
+  {
    "id": "lahti-finland",
    "region": "Lahti, Finland",
    "country": "Finland",
@@ -1148,6 +3737,29 @@
    "note": "trails carry the verified page for the region"
   },
   {
+   "id": "liechtenstein",
+   "region": "Liechtenstein",
+   "country": "Liechtenstein",
+   "extract": "europe/liechtenstein/liechtenstein",
+   "bbox": [
+    47.04774,
+    9.47108,
+    47.27128,
+    9.63622
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Liechtenstein Marketing lists cycling routes and the Liechtenstein Trail stages, Gemeinde Planken names the Gafadura-Tour (Schaan - Planken - Gafadura), the tourism MTB list names MTB Steg-Pf\u00e4lzerh\u00fctte-Malbun-Steg and Rheintal Bike, and Bergbahnen Malbun says to stay on official signposted MTB routes; none of the 46 mapped lines matches a named route, so all stay map-only",
+   "source": null,
+   "trails": 46,
+   "official": 0,
+   "mapOnly": 46,
+   "withheld": 23,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "livigno-italy",
    "region": "Livigno, Italy",
    "country": "Italy",
@@ -1171,6 +3783,52 @@
    "note": "trails carry the verified page: APT Livigno / Comunit\u00e0 Montana Alta Valtellina CMAV bike guide for N129 and the first Flow Country route; the other 3 mapped trails stay map-only"
   },
   {
+   "id": "luxembourg",
+   "region": "Luxembourg",
+   "country": "Luxembourg",
+   "extract": "europe/luxembourg/luxembourg",
+   "bbox": [
+    49.44553,
+    5.73303,
+    50.18496,
+    6.53225
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Visit Luxembourg lists named MTB routes (including Mountainbike Trail Greiveldange 22.04 km, MTB Route Gr\u00e9ngewald, Echternach, Wormeldange, Erpeldange-sur-S\u00fbre and Pr\u00e9izerdaul) and the six RedRock trails, but the only mapped name near a route (MTB-Route Greiveldange) is a 0.51 km line, not the 22.04 km official route, and no mapped line matches a named route, so all stay map-only",
+   "source": null,
+   "trails": 130,
+   "official": 0,
+   "mapOnly": 130,
+   "withheld": 82,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "macedonia",
+   "region": "North Macedonia",
+   "country": "North Macedonia",
+   "extract": "europe/macedonia/macedonia",
+   "bbox": [
+    40.84759,
+    20.44671,
+    42.37969,
+    23.04012
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Mavrovo National Park lists named MTB trails (Vrben's trail, Gorna reka trail, Trail through the landscapes, Batkovica, Mavrovo-Ki\u010dinica, Mavrovo-Lazaropole, Info point-Gali\u010dnik, Lazaropole loop) and North Macedonia Timeless names the Leunovo circular trail; none of the 11 mapped lines matches a named trail, so all stay map-only",
+   "source": null,
+   "trails": 11,
+   "official": 0,
+   "mapOnly": 11,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "madrid-spain",
    "region": "Sierra de Madrid, Spain",
    "country": "Spain",
@@ -1192,6 +3850,29 @@
    "withheld": 4,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "malta",
+   "region": "Malta",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.51985,
+    14,
+    36.33296,
+    14.8561
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; VisitMalta and Visit Gozo give general cycling pages and route suggestions, and Majjistral park allows cycling on its pathways but names no MTB trail; no official page names a mapped trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 8,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 8 withheld (length); do not retry"
   },
   {
    "id": "manali-india",
@@ -1240,6 +3921,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "mauritius",
+   "region": "Mauritius",
+   "country": "Mauritius",
+   "extract": "africa/mauritius/mauritius",
+   "bbox": [
+    -22.2411,
+    53.54727,
+    -9.18362,
+    64.66991
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; the National Parks and Conservation Service lists hiking trails only, and no government or tourism page names mountain-bike trails; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
+  },
+  {
    "id": "maydena-tasmania",
    "region": "Maydena, Tasmania",
    "country": "Australia",
@@ -1259,6 +3963,29 @@
    "official": 0,
    "mapOnly": 16,
    "withheld": 4,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "moldova",
+   "region": "Moldova",
+   "country": "Moldova",
+   "extract": "europe/moldova/moldova",
+   "bbox": [
+    45.46164,
+    26.61232,
+    48.49397,
+    30.19249
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Moldova Travel and the National Tourism Office list long-distance cycling routes C1-C5 and named eco-routes on roads and forest tracks; none of the 6 mapped lines matches a named route, and no forestry or park page names mapped MTB trails, so all stay map-only",
+   "source": null,
+   "trails": 6,
+   "official": 0,
+   "mapOnly": 6,
+   "withheld": 5,
    "areas": 1,
    "note": "trails publish as map data only"
   },
@@ -1286,6 +4013,29 @@
    "note": "trails carry the verified page for the region"
   },
   {
+   "id": "montenegro",
+   "region": "Montenegro",
+   "country": "Montenegro",
+   "extract": "europe/montenegro/montenegro",
+   "bbox": [
+    41.61621,
+    18.17282,
+    43.56217,
+    20.35883
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "National Parks of Montenegro pages list marked bike routes in Durmitor and Lov\u0107en (Durmitorski prsten, \u017dabljak-Njegovu\u0111a-Vra\u017eje jezero, Velika kru\u017ena tura oko Lov\u0107ena) and the national tourism board lists five long-distance bike trails; none of the 4 mapped lines (Rruga Seferce, Vranj\u0161tica-Ba\u010dko drdo, Vusanje - Ropojanska dolina, Zastan koliba) matches a named route, so all stay map-only",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 3,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "nairobi-kenya",
    "region": "Nairobi, Kenya",
    "country": "Kenya",
@@ -1305,6 +4055,29 @@
    "official": 0,
    "mapOnly": 1,
    "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "new-caledonia",
+   "region": "New Caledonia",
+   "country": "New Caledonia",
+   "extract": "australia-oceania/new-caledonia/new-caledonia",
+   "bbox": [
+    -25,
+    157.9,
+    -16.9,
+    174.1
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "New Caledonia Tourism and Province Sud pages name MTB trails and areas (Boucles de Tina including XCO International Caillou Olympique and Passion Sauvage, Boucles de Netcha, Rivi\u00e8re Bleue, Domaine de Deva) with free-access rules; none of the 28 mapped names matches a named trail exactly, so all stay map-only",
+   "source": null,
+   "trails": 28,
+   "official": 0,
+   "mapOnly": 28,
+   "withheld": 10,
    "areas": 1,
    "note": "trails publish as map data only"
   },
@@ -1330,6 +4103,52 @@
    "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "ningxia",
+   "region": "Ningxia",
+   "country": "China",
+   "extract": "asia/china/ningxia/ningxia",
+   "bbox": [
+    35.23272,
+    104.275,
+    39.38606,
+    107.6571
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Yinchuan and Xixia government pages list cycling theme routes and cycle paths plus a race course, with no mapped MTB trail names; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
+  },
+  {
+   "id": "northern-territory",
+   "region": "Northern Territory",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/northern-territory/northern-territory",
+   "bbox": [
+    -26.00085,
+    128.6705,
+    -9.97193,
+    140.4241
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Northern Territory Government mountain biking pages for Alice Springs, Charles Darwin National Park and Casuarina Coastal Reserve for Hell Line, Eastside Trail, Wirraway, Spitfire, Lee, Enfield and Bren; the other 97 mapped trails stay map-only",
+   "source": "ntg-alice-springs-mtb",
+   "trails": 104,
+   "official": 7,
+   "mapOnly": 97,
+   "withheld": 30,
+   "areas": 1,
+   "note": "trails carry the verified page: Northern Territory Government mountain biking pages for Alice Springs, Charles Darwin National Park and Casuarina Coastal Reserve for Hell Line, Eastside Trail, Wirraway, Spitfire, Lee, Enfield and Bren; the other 97 mapped trails stay map-only"
   },
   {
    "id": "nove-mesto-na-morave-czechia",
@@ -1516,6 +4335,29 @@
    "note": "trails carry the verified page: City of Kalamunda cycling page for the Kalamunda Railway Heritage Trail; the other 19 mapped trails stay map-only"
   },
   {
+   "id": "polynesie-francaise",
+   "region": "French Polynesia",
+   "country": "French Polynesia",
+   "extract": "australia-oceania/polynesie-francaise/polynesie-francaise",
+   "bbox": [
+    -31.54105,
+    -158.5547,
+    -4.91579,
+    -132.5391
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Tahiti Tourisme names the Vall\u00e9e de Papenoo for cycling and hiking, and the Pays transport and tourism pages cover cycle lanes and a hiking-trail charter in progress; none of the 3 mapped lines (Ancienne route de Mahinarama, Dam access track, Piste 4X4 Punaei) is named by an official page, so all stay map-only",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "portes-du-soleil-france",
    "region": "Portes du Soleil, France",
    "country": "France",
@@ -1537,6 +4379,29 @@
    "withheld": 14,
    "areas": 1,
    "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "prince-edward-island",
+   "region": "Prince Edward Island",
+   "country": "Canada",
+   "extract": "north-america/canada/prince-edward-island/prince-edward-island",
+   "bbox": [
+    45.82497,
+    -64.60236,
+    47.68573,
+    -61.24878
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Tourism PEI Brookvale Mountain Bike Park and Top Mountain Bike Trails pages and the Government of Prince Edward Island Confederation Trail page for Coastline, Bleu Nuit, Robinsons Island Trail System and Confederation Trail; the other 44 mapped trails stay map-only",
+   "source": "tourismpei-brookvale-mtb",
+   "trails": 48,
+   "official": 4,
+   "mapOnly": 44,
+   "withheld": 13,
+   "areas": 1,
+   "note": "trails carry the verified page: Tourism PEI Brookvale Mountain Bike Park and Top Mountain Bike Trails pages and the Government of Prince Edward Island Confederation Trail page for Coastline, Bleu Nuit, Robinsons Island Trail System and Confederation Trail; the other 44 mapped trails stay map-only"
   },
   {
    "id": "queenstown-new-zealand",
@@ -2206,6 +5071,29 @@
    "note": "trails carry the verified page for the region"
   },
   {
+   "id": "us-hawaii",
+   "region": "Hawaii",
+   "country": "United States of America",
+   "extract": "north-america/us/hawaii/hawaii",
+   "bbox": [
+    15.92097,
+    -179.5994,
+    29.02109,
+    -142.6511
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Hawai\u02bbi DLNR N\u0101 Ala Hele Maui Nui trail list and Makawao Forest Reserve management plan for the Kahakapao Loop Trail; the other 52 mapped trails stay map-only",
+   "source": "dlnr-nah-maui",
+   "trails": 53,
+   "official": 1,
+   "mapOnly": 52,
+   "withheld": 16,
+   "areas": 3,
+   "note": "trails carry the verified page: Hawai\u02bbi DLNR N\u0101 Ala Hele Maui Nui trail list and Makawao Forest Reserve management plan for the Kahakapao Loop Trail; the other 52 mapped trails stay map-only"
+  },
+  {
    "id": "utrechtse-heuvelrug-netherlands",
    "region": "Utrechtse Heuvelrug, Netherlands",
    "country": "Netherlands",
@@ -2250,6 +5138,29 @@
    "withheld": 3,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "vanuatu",
+   "region": "Vanuatu",
+   "country": "Vanuatu",
+   "extract": "australia-oceania/vanuatu/vanuatu",
+   "bbox": [
+    -21.64288,
+    163.3086,
+    -12.29626,
+    173.6089
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; the Vanuatu Tourism Office lists the Dog's Neck Cycle Trail as a guided tour package and general group MTB tours, with no public mapped trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
    "id": "verbier-switzerland",

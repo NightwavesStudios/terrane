@@ -1,0 +1,85 @@
+{
+ "regionId": "belize",
+ "region": "Belize",
+ "country": "Belize",
+ "generated": "2026-12-15",
+ "bbox": [
+  15.88308,
+  -89.22892,
+  18.4984,
+  -86.85983
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-15"
+ },
+ "areas": [
+  {
+   "id": "belize-belize",
+   "slug": "belize-belize",
+   "name": "Belize",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "belize-playa-asuncion",
+   "slug": "playa-asuncion",
+   "name": "Playa Asunci\u00f3n",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Belize",
+   "parentAreaId": "belize-belize",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Belize, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Calla Creek Hanging Bridge",
+   "parent": "Belize",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Gravel Pits Service Road",
+   "parent": "Belize",
+   "lengthKm": 0.33,
+   "reason": "length"
+  }
+ ]
+}

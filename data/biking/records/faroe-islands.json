@@ -1,0 +1,85 @@
+{
+ "regionId": "faroe-islands",
+ "region": "Faroe Islands",
+ "country": "Faroe Islands",
+ "generated": "2026-12-15",
+ "bbox": [
+  60.86632,
+  -8.6902,
+  62.90523,
+  -5.51515
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-15"
+ },
+ "areas": [
+  {
+   "id": "faroe-islands-faroe-islands",
+   "slug": "faroe-islands-faroe-islands",
+   "name": "Faroe Islands",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "faroe-islands-nor-ag-ta-leirvik-passage",
+   "slug": "nor-ag-ta-leirvik-passage",
+   "name": "Nor\u00f0ag\u00f8ta - Leirvik (passage)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Faroe Islands",
+   "parentAreaId": "faroe-islands-faroe-islands",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "6",
+    "values": [
+     "6"
+    ]
+   },
+   "lengthKm": 1.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Faroe Islands, MTB scale 6, 1.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Uppi \u00e1 Brekkum",
+   "parent": "Faroe Islands",
+   "lengthKm": 0.08,
+   "reason": "length"
+  }
+ ]
+}

@@ -1,6 +1,16 @@
 {
  "updated": "2026-12-15",
- "note": "The world queue for the biking crawl. One entry is one riding region: a bbox inside a Geofabrik OpenStreetMap extract. bbox is south,west,north,east. The crawl works the queue in batches and writes what it did to ledger.json, so a later run continues where the last one stopped. A region whose extract does not exist is recorded as a failure, not dropped.",
+ "note": "The world queue for the biking crawl. One entry is one riding region: a bbox inside a Geofabrik OpenStreetMap extract. The first entries are the reviewed local riding areas (level area). The rest cover every country: a country is one level-country entry, and a big country is split into its first-level states or areas (level state). Bbox is south,west,north,east. The crawl works the queue in batches and writes what it did to ledger.json, so a later run continues where the last one stopped. A region whose extract does not exist is recorded as a failure, not dropped.",
+ "world": {
+  "source": "https://download.geofabrik.de/index-v1.json",
+  "retrieved": "2026-12-15",
+  "countries": 239,
+  "levels": [
+   "country",
+   "state",
+   "area"
+  ]
+ },
  "regions": [
   {
    "id": "crested-butte-colorado",
@@ -12,7 +22,9 @@
     -107.05,
     38.95,
     -106.85
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "salida-colorado",
@@ -24,7 +36,9 @@
     -106.1,
     38.62,
     -105.92
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "durango-colorado",
@@ -36,7 +50,9 @@
     -107.95,
     37.35,
     -107.75
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "steamboat-springs-colorado",
@@ -48,7 +64,9 @@
     -106.9,
     40.56,
     -106.7
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "brian-head-utah",
@@ -60,7 +78,9 @@
     -112.9,
     37.75,
     -112.7
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "ogden-utah",
@@ -72,7 +92,9 @@
     -111.98,
     41.28,
     -111.78
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "east-burke-vermont",
@@ -84,7 +106,9 @@
     -72.02,
     44.66,
     -71.84
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "stowe-vermont",
@@ -96,7 +120,9 @@
     -72.82,
     44.56,
     -72.62
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "bentonville-arkansas",
@@ -108,7 +134,9 @@
     -94.32,
     36.46,
     -94.08
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "derby-tasmania",
@@ -120,7 +148,9 @@
     147.68,
     -41.08,
     147.88
-   ]
+   ],
+   "level": "area",
+   "countryCode": "AU"
   },
   {
    "id": "hobart-tasmania",
@@ -132,7 +162,9 @@
     147.08,
     -42.84,
     147.32
-   ]
+   ],
+   "level": "area",
+   "countryCode": "AU"
   },
   {
    "id": "afan-forest-wales",
@@ -144,7 +176,9 @@
     -3.88,
     51.72,
     -3.62
-   ]
+   ],
+   "level": "area",
+   "countryCode": "GB"
   },
   {
    "id": "bike-park-wales-wales",
@@ -156,7 +190,9 @@
     -3.48,
     51.82,
     -3.28
-   ]
+   ],
+   "level": "area",
+   "countryCode": "GB"
   },
   {
    "id": "sedona-arizona",
@@ -168,7 +204,9 @@
     -111.92,
     34.96,
     -111.68
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "brevard-north-carolina",
@@ -180,7 +218,9 @@
     -82.88,
     35.36,
     -82.62
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "tweed-valley-scotland",
@@ -192,7 +232,9 @@
     -3.22,
     55.72,
     -2.92
-   ]
+   ],
+   "level": "area",
+   "countryCode": "GB"
   },
   {
    "id": "fort-william-scotland",
@@ -204,7 +246,9 @@
     -5.18,
     56.86,
     -4.92
-   ]
+   ],
+   "level": "area",
+   "countryCode": "GB"
   },
   {
    "id": "aviemore-scotland",
@@ -216,7 +260,9 @@
     -3.72,
     57.28,
     -3.48
-   ]
+   ],
+   "level": "area",
+   "countryCode": "GB"
   },
   {
    "id": "bend-oregon",
@@ -228,7 +274,9 @@
     -121.48,
     44.12,
     -121.18
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "oakridge-oregon",
@@ -240,7 +288,9 @@
     -122.58,
     43.84,
     -122.32
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "hood-river-oregon",
@@ -252,7 +302,9 @@
     -121.62,
     45.76,
     -121.42
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "lenzerheide-switzerland",
@@ -264,7 +316,9 @@
     9.48,
     46.8,
     9.68
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CH"
   },
   {
    "id": "verbier-switzerland",
@@ -276,7 +330,9 @@
     7.08,
     46.16,
     7.32
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CH"
   },
   {
    "id": "rotorua-new-zealand",
@@ -288,7 +344,9 @@
     176.18,
     -38.04,
     176.38
-   ]
+   ],
+   "level": "area",
+   "countryCode": "NZ"
   },
   {
    "id": "queenstown-new-zealand",
@@ -300,7 +358,9 @@
     168.52,
     -44.92,
     168.78
-   ]
+   ],
+   "level": "area",
+   "countryCode": "NZ"
   },
   {
    "id": "wellington-new-zealand",
@@ -312,7 +372,9 @@
     174.68,
     -41.18,
     174.88
-   ]
+   ],
+   "level": "area",
+   "countryCode": "NZ"
   },
   {
    "id": "stellenbosch-south-africa",
@@ -324,7 +386,9 @@
     18.74,
     -33.88,
     18.96
-   ]
+   ],
+   "level": "area",
+   "countryCode": "ZA"
   },
   {
    "id": "tokai-south-africa",
@@ -336,7 +400,9 @@
     18.38,
     -33.94,
     18.52
-   ]
+   ],
+   "level": "area",
+   "countryCode": "ZA"
   },
   {
    "id": "whistler-british-columbia",
@@ -348,7 +414,9 @@
     -123.06,
     50.2,
     -122.84
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CA"
   },
   {
    "id": "squamish-british-columbia",
@@ -360,7 +428,9 @@
     -123.22,
     49.82,
     -123.02
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CA"
   },
   {
    "id": "winter-park-colorado",
@@ -372,7 +442,9 @@
     -105.82,
     39.96,
     -105.64
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "tahoe-california",
@@ -384,7 +456,9 @@
     -120.14,
     39.26,
     -119.92
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "santa-cruz-california",
@@ -396,7 +470,9 @@
     -122.12,
     37.14,
     -121.96
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "downieville-california",
@@ -408,7 +484,9 @@
     -120.92,
     39.68,
     -120.72
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "ashland-oregon",
@@ -420,7 +498,9 @@
     -122.78,
     42.28,
     -122.58
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "leavenworth-washington",
@@ -432,7 +512,9 @@
     -120.78,
     47.68,
     -120.58
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "bellingham-washington",
@@ -444,7 +526,9 @@
     -122.58,
     48.84,
     -122.4
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "whitefish-montana",
@@ -456,7 +540,9 @@
     -114.42,
     48.48,
     -114.22
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "sun-valley-idaho",
@@ -468,7 +554,9 @@
     -114.42,
     43.78,
     -114.22
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "jackson-wyoming",
@@ -480,7 +568,9 @@
     -110.88,
     43.58,
     -110.68
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "taos-new-mexico",
@@ -492,7 +582,9 @@
     -105.68,
     36.48,
     -105.48
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "austin-texas",
@@ -504,7 +596,9 @@
     -97.98,
     30.36,
     -97.78
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "roanoke-virginia",
@@ -516,7 +610,9 @@
     -80.08,
     37.38,
     -79.88
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "davis-west-virginia",
@@ -528,7 +624,9 @@
     -79.58,
     39.18,
     -79.38
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "state-college-pennsylvania",
@@ -540,7 +638,9 @@
     -77.98,
     40.86,
     -77.78
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "sunday-river-maine",
@@ -552,7 +652,9 @@
     -70.88,
     44.48,
     -70.68
-   ]
+   ],
+   "level": "area",
+   "countryCode": "US"
   },
   {
    "id": "mont-sainte-anne-quebec",
@@ -564,7 +666,9 @@
     -70.92,
     47.18,
     -70.72
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CA"
   },
   {
    "id": "bromont-quebec",
@@ -576,7 +680,9 @@
     -72.78,
     45.38,
     -72.58
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CA"
   },
   {
    "id": "canmore-alberta",
@@ -588,7 +694,9 @@
     -115.48,
     51.16,
     -115.22
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CA"
   },
   {
    "id": "fernie-british-columbia",
@@ -600,7 +708,9 @@
     -115.18,
     49.58,
     -114.92
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CA"
   },
   {
    "id": "revelstoke-british-columbia",
@@ -612,7 +722,9 @@
     -118.28,
     51.06,
     -118.02
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CA"
   },
   {
    "id": "kamloops-british-columbia",
@@ -624,7 +736,9 @@
     -120.48,
     50.78,
     -120.22
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CA"
   },
   {
    "id": "oaxaca-mexico",
@@ -636,7 +750,9 @@
     -96.8,
     17.16,
     -96.62
-   ]
+   ],
+   "level": "area",
+   "countryCode": "MX"
   },
   {
    "id": "bariloche-argentina",
@@ -648,7 +764,9 @@
     -71.58,
     -41.04,
     -71.32
-   ]
+   ],
+   "level": "area",
+   "countryCode": "AR"
   },
   {
    "id": "santiago-chile",
@@ -660,7 +778,9 @@
     -70.62,
     -33.28,
     -70.38
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CL"
   },
   {
    "id": "bogota-colombia",
@@ -672,7 +792,9 @@
     -74.22,
     4.78,
     -73.98
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CO"
   },
   {
    "id": "sao-paulo-brazil",
@@ -684,7 +806,9 @@
     -46.88,
     -23.48,
     -46.58
-   ]
+   ],
+   "level": "area",
+   "countryCode": "BR"
   },
   {
    "id": "peak-district-england",
@@ -696,7 +820,9 @@
     -1.92,
     53.46,
     -1.68
-   ]
+   ],
+   "level": "area",
+   "countryCode": "GB"
   },
   {
    "id": "yorkshire-dales-england",
@@ -708,7 +834,9 @@
     -2.32,
     54.22,
     -2.02
-   ]
+   ],
+   "level": "area",
+   "countryCode": "GB"
   },
   {
    "id": "forest-of-dean-england",
@@ -720,7 +848,9 @@
     -2.68,
     51.88,
     -2.42
-   ]
+   ],
+   "level": "area",
+   "countryCode": "GB"
   },
   {
    "id": "portes-du-soleil-france",
@@ -732,7 +862,9 @@
     6.58,
     46.3,
     6.92
-   ]
+   ],
+   "level": "area",
+   "countryCode": "FR"
   },
   {
    "id": "alpe-dhuez-france",
@@ -744,7 +876,9 @@
     5.98,
     45.16,
     6.12
-   ]
+   ],
+   "level": "area",
+   "countryCode": "FR"
   },
   {
    "id": "finale-ligure-italy",
@@ -756,7 +890,9 @@
     8.28,
     44.26,
     8.44
-   ]
+   ],
+   "level": "area",
+   "countryCode": "IT"
   },
   {
    "id": "livigno-italy",
@@ -768,7 +904,9 @@
     10.08,
     46.6,
     10.24
-   ]
+   ],
+   "level": "area",
+   "countryCode": "IT"
   },
   {
    "id": "val-di-sole-italy",
@@ -780,7 +918,9 @@
     10.72,
     46.46,
     10.92
-   ]
+   ],
+   "level": "area",
+   "countryCode": "IT"
   },
   {
    "id": "leogang-austria",
@@ -792,7 +932,9 @@
     12.68,
     47.5,
     12.86
-   ]
+   ],
+   "level": "area",
+   "countryCode": "AT"
   },
   {
    "id": "solden-austria",
@@ -804,7 +946,9 @@
     10.92,
     47.08,
     11.12
-   ]
+   ],
+   "level": "area",
+   "countryCode": "AT"
   },
   {
    "id": "winterberg-germany",
@@ -816,7 +960,9 @@
     8.42,
     51.26,
     8.62
-   ]
+   ],
+   "level": "area",
+   "countryCode": "DE"
   },
   {
    "id": "garmisch-germany",
@@ -828,7 +974,9 @@
     11.02,
     47.56,
     11.2
-   ]
+   ],
+   "level": "area",
+   "countryCode": "DE"
   },
   {
    "id": "freiburg-germany",
@@ -840,7 +988,9 @@
     7.78,
     48.06,
     7.96
-   ]
+   ],
+   "level": "area",
+   "countryCode": "DE"
   },
   {
    "id": "are-sweden",
@@ -852,7 +1002,9 @@
     12.92,
     63.46,
     13.16
-   ]
+   ],
+   "level": "area",
+   "countryCode": "SE"
   },
   {
    "id": "falun-sweden",
@@ -864,7 +1016,9 @@
     15.54,
     60.66,
     15.72
-   ]
+   ],
+   "level": "area",
+   "countryCode": "SE"
   },
   {
    "id": "trysil-norway",
@@ -876,7 +1030,9 @@
     12.18,
     61.36,
     12.38
-   ]
+   ],
+   "level": "area",
+   "countryCode": "NO"
   },
   {
    "id": "oslo-norway",
@@ -888,7 +1044,9 @@
     10.62,
     60.02,
     10.86
-   ]
+   ],
+   "level": "area",
+   "countryCode": "NO"
   },
   {
    "id": "lahti-finland",
@@ -900,7 +1058,9 @@
     25.58,
     61.06,
     25.78
-   ]
+   ],
+   "level": "area",
+   "countryCode": "FI"
   },
   {
    "id": "houffalize-belgium",
@@ -912,7 +1072,9 @@
     5.72,
     50.22,
     5.9
-   ]
+   ],
+   "level": "area",
+   "countryCode": "BE"
   },
   {
    "id": "utrechtse-heuvelrug-netherlands",
@@ -924,7 +1086,9 @@
     5.18,
     52.12,
     5.38
-   ]
+   ],
+   "level": "area",
+   "countryCode": "NL"
   },
   {
    "id": "nove-mesto-na-morave-czechia",
@@ -936,7 +1100,9 @@
     16.02,
     49.64,
     16.18
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CZ"
   },
   {
    "id": "singltrek-pod-smrkem-czechia",
@@ -948,7 +1114,9 @@
     15.22,
     50.86,
     15.42
-   ]
+   ],
+   "level": "area",
+   "countryCode": "CZ"
   },
   {
    "id": "donovaly-slovakia",
@@ -960,7 +1128,9 @@
     19.08,
     48.96,
     19.26
-   ]
+   ],
+   "level": "area",
+   "countryCode": "SK"
   },
   {
    "id": "kranjska-gora-slovenia",
@@ -972,7 +1142,9 @@
     13.68,
     46.56,
     13.86
-   ]
+   ],
+   "level": "area",
+   "countryCode": "SI"
   },
   {
    "id": "girona-spain",
@@ -984,7 +1156,9 @@
     2.74,
     42.06,
     2.92
-   ]
+   ],
+   "level": "area",
+   "countryCode": "ES"
   },
   {
    "id": "madrid-spain",
@@ -996,7 +1170,9 @@
     -3.86,
     40.7,
     -3.64
-   ]
+   ],
+   "level": "area",
+   "countryCode": "ES"
   },
   {
    "id": "sintra-portugal",
@@ -1008,7 +1184,9 @@
     -9.46,
     38.86,
     -9.28
-   ]
+   ],
+   "level": "area",
+   "countryCode": "PT"
   },
   {
    "id": "ballyhoura-ireland",
@@ -1020,7 +1198,9 @@
     -8.58,
     52.42,
     -8.38
-   ]
+   ],
+   "level": "area",
+   "countryCode": "IE"
   },
   {
    "id": "szczyrk-poland",
@@ -1032,7 +1212,9 @@
     18.98,
     49.8,
     19.14
-   ]
+   ],
+   "level": "area",
+   "countryCode": "PL"
   },
   {
    "id": "parnitha-greece",
@@ -1044,7 +1226,9 @@
     23.68,
     38.26,
     23.86
-   ]
+   ],
+   "level": "area",
+   "countryCode": "GR"
   },
   {
    "id": "grobnik-croatia",
@@ -1056,7 +1240,9 @@
     14.28,
     45.46,
     14.46
-   ]
+   ],
+   "level": "area",
+   "countryCode": "HR"
   },
   {
    "id": "thredbo-new-south-wales",
@@ -1068,7 +1254,9 @@
     148.24,
     -36.44,
     148.42
-   ]
+   ],
+   "level": "area",
+   "countryCode": "AU"
   },
   {
    "id": "sydney-new-south-wales",
@@ -1080,7 +1268,9 @@
     151.14,
     -33.62,
     151.32
-   ]
+   ],
+   "level": "area",
+   "countryCode": "AU"
   },
   {
    "id": "bright-victoria",
@@ -1092,7 +1282,9 @@
     146.88,
     -36.64,
     147.06
-   ]
+   ],
+   "level": "area",
+   "countryCode": "AU"
   },
   {
    "id": "cairns-queensland",
@@ -1104,7 +1296,9 @@
     145.68,
     -16.84,
     145.82
-   ]
+   ],
+   "level": "area",
+   "countryCode": "AU"
   },
   {
    "id": "perth-western-australia",
@@ -1116,7 +1310,9 @@
     116.04,
     -31.88,
     116.22
-   ]
+   ],
+   "level": "area",
+   "countryCode": "AU"
   },
   {
    "id": "maydena-tasmania",
@@ -1128,7 +1324,9 @@
     146.52,
     -42.66,
     146.68
-   ]
+   ],
+   "level": "area",
+   "countryCode": "AU"
   },
   {
    "id": "hakuba-japan",
@@ -1140,7 +1338,9 @@
     137.78,
     36.76,
     137.96
-   ]
+   ],
+   "level": "area",
+   "countryCode": "JP"
   },
   {
    "id": "nikko-japan",
@@ -1152,7 +1352,9 @@
     139.44,
     36.8,
     139.62
-   ]
+   ],
+   "level": "area",
+   "countryCode": "JP"
   },
   {
    "id": "seoul-south-korea",
@@ -1164,7 +1366,9 @@
     126.92,
     37.62,
     127.12
-   ]
+   ],
+   "level": "area",
+   "countryCode": "KR"
   },
   {
    "id": "kathmandu-nepal",
@@ -1176,7 +1380,9 @@
     85.24,
     27.8,
     85.42
-   ]
+   ],
+   "level": "area",
+   "countryCode": "NP"
   },
   {
    "id": "manali-india",
@@ -1188,7 +1394,9 @@
     77.12,
     32.32,
     77.28
-   ]
+   ],
+   "level": "area",
+   "countryCode": "IN"
   },
   {
    "id": "antalya-turkey",
@@ -1200,7 +1408,9 @@
     30.58,
     36.96,
     30.76
-   ]
+   ],
+   "level": "area",
+   "countryCode": "TR"
   },
   {
    "id": "nairobi-kenya",
@@ -1212,7 +1422,9 @@
     36.68,
     -1.18,
     36.86
-   ]
+   ],
+   "level": "area",
+   "countryCode": "KE"
   },
   {
    "id": "marrakech-morocco",
@@ -1224,7 +1436,9 @@
     -8.06,
     31.66,
     -7.88
-   ]
+   ],
+   "level": "area",
+   "countryCode": "MA"
   },
   {
    "id": "tunis-tunisia",
@@ -1236,7 +1450,9 @@
     10.08,
     36.86,
     10.26
-   ]
+   ],
+   "level": "area",
+   "countryCode": "TN"
   },
   {
    "id": "johannesburg-south-africa",
@@ -1248,6 +1464,6644 @@
     27.88,
     -25.92,
     28.08
+   ],
+   "level": "area",
+   "countryCode": "ZA"
+  },
+  {
+   "id": "andorra",
+   "region": "Andorra",
+   "country": "Andorra",
+   "countryCode": "AD",
+   "level": "country",
+   "extract": "europe/andorra/andorra",
+   "bbox": [
+    42.4276,
+    1.41237,
+    42.65717,
+    1.78748
+   ]
+  },
+  {
+   "id": "liechtenstein",
+   "region": "Liechtenstein",
+   "country": "Liechtenstein",
+   "countryCode": "LI",
+   "level": "country",
+   "extract": "europe/liechtenstein/liechtenstein",
+   "bbox": [
+    47.04774,
+    9.47108,
+    47.27128,
+    9.63622
+   ]
+  },
+  {
+   "id": "luxembourg",
+   "region": "Luxembourg",
+   "country": "Luxembourg",
+   "countryCode": "LU",
+   "level": "country",
+   "extract": "europe/luxembourg/luxembourg",
+   "bbox": [
+    49.44553,
+    5.73303,
+    50.18496,
+    6.53225
+   ]
+  },
+  {
+   "id": "cyprus",
+   "region": "Cyprus",
+   "country": "Cyprus",
+   "countryCode": "CY",
+   "level": "country",
+   "extract": "europe/cyprus/cyprus",
+   "bbox": [
+    34.23374,
+    31.95244,
+    36.00323,
+    34.96147
+   ]
+  },
+  {
+   "id": "iceland",
+   "region": "Iceland",
+   "country": "Iceland",
+   "countryCode": "IS",
+   "level": "country",
+   "extract": "europe/iceland/iceland",
+   "bbox": [
+    62.84553,
+    -25.7,
+    67.50085,
+    -12.41708
+   ]
+  },
+  {
+   "id": "malta",
+   "region": "Malta",
+   "country": "Malta",
+   "countryCode": "MT",
+   "level": "country",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.51985,
+    14.0,
+    36.33296,
+    14.8561
+   ]
+  },
+  {
+   "id": "montenegro",
+   "region": "Montenegro",
+   "country": "Montenegro",
+   "countryCode": "ME",
+   "level": "country",
+   "extract": "europe/montenegro/montenegro",
+   "bbox": [
+    41.61621,
+    18.17282,
+    43.56217,
+    20.35883
+   ]
+  },
+  {
+   "id": "macedonia",
+   "region": "North Macedonia",
+   "country": "North Macedonia",
+   "countryCode": "MK",
+   "level": "country",
+   "extract": "europe/macedonia/macedonia",
+   "bbox": [
+    40.84759,
+    20.44671,
+    42.37969,
+    23.04012
+   ]
+  },
+  {
+   "id": "albania",
+   "region": "Albania",
+   "country": "Albania",
+   "countryCode": "AL",
+   "level": "country",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    39.62738,
+    18.89648,
+    42.66313,
+    21.06285
+   ]
+  },
+  {
+   "id": "moldova",
+   "region": "Moldova",
+   "country": "Moldova",
+   "countryCode": "MD",
+   "level": "country",
+   "extract": "europe/moldova/moldova",
+   "bbox": [
+    45.46164,
+    26.61232,
+    48.49397,
+    30.19249
+   ]
+  },
+  {
+   "id": "mauritius",
+   "region": "Mauritius",
+   "country": "Mauritius",
+   "countryCode": "MU",
+   "level": "country",
+   "extract": "africa/mauritius/mauritius",
+   "bbox": [
+    -22.2411,
+    53.54727,
+    -9.18362,
+    64.66991
+   ]
+  },
+  {
+   "id": "cape-verde",
+   "region": "Cabo Verde",
+   "country": "Cabo Verde",
+   "countryCode": "CV",
+   "level": "country",
+   "extract": "africa/cape-verde/cape-verde",
+   "bbox": [
+    14.00485,
+    -26.32379,
+    18.005,
+    -21.39096
+   ]
+  },
+  {
+   "id": "new-caledonia",
+   "region": "New Caledonia",
+   "country": "New Caledonia",
+   "countryCode": "NC",
+   "level": "country",
+   "extract": "australia-oceania/new-caledonia/new-caledonia",
+   "bbox": [
+    -25.0,
+    157.9,
+    -16.9,
+    174.1
+   ]
+  },
+  {
+   "id": "faroe-islands",
+   "region": "Faroe Islands",
+   "country": "Faroe Islands",
+   "countryCode": "FO",
+   "level": "country",
+   "extract": "europe/faroe-islands/faroe-islands",
+   "bbox": [
+    60.86632,
+    -8.6902,
+    62.90523,
+    -5.51515
+   ]
+  },
+  {
+   "id": "belize",
+   "region": "Belize",
+   "country": "Belize",
+   "countryCode": "BZ",
+   "level": "country",
+   "extract": "central-america/belize/belize",
+   "bbox": [
+    15.88308,
+    -89.22892,
+    18.4984,
+    -86.85983
+   ]
+  },
+  {
+   "id": "fiji",
+   "region": "Fiji",
+   "country": "Fiji",
+   "countryCode": "FJ",
+   "level": "country",
+   "extract": "australia-oceania/fiji/fiji",
+   "bbox": [
+    -25.08127,
+    -180.0,
+    -9.78332,
+    180.0
+   ]
+  },
+  {
+   "id": "guyana",
+   "region": "Guyana",
+   "country": "Guyana",
+   "countryCode": "GY",
+   "level": "country",
+   "extract": "south-america/guyana/guyana",
+   "bbox": [
+    1.14937,
+    -61.42101,
+    9.18254,
+    -56.42321
+   ]
+  },
+  {
+   "id": "vanuatu",
+   "region": "Vanuatu",
+   "country": "Vanuatu",
+   "countryCode": "VU",
+   "level": "country",
+   "extract": "australia-oceania/vanuatu/vanuatu",
+   "bbox": [
+    -21.64288,
+    163.3086,
+    -12.29626,
+    173.6089
+   ]
+  },
+  {
+   "id": "bahamas",
+   "region": "The Bahamas",
+   "country": "The Bahamas",
+   "countryCode": "BS",
+   "level": "country",
+   "extract": "central-america/bahamas/bahamas",
+   "bbox": [
+    20.27251,
+    -81.51857,
+    27.97497,
+    -71.86673
+   ]
+  },
+  {
+   "id": "hainan",
+   "region": "Hainan",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/hainan/hainan",
+   "bbox": [
+    14.29739,
+    108.3153,
+    20.40385,
+    118.4373
+   ]
+  },
+  {
+   "id": "ningxia",
+   "region": "Ningxia",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/ningxia/ningxia",
+   "bbox": [
+    35.23272,
+    104.275,
+    39.38606,
+    107.6571
+   ]
+  },
+  {
+   "id": "la-rioja",
+   "region": "La Rioja",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/la-rioja/la-rioja",
+   "bbox": [
+    41.91403,
+    -3.1402,
+    42.64621,
+    -1.67301
+   ]
+  },
+  {
+   "id": "prince-edward-island",
+   "region": "Prince Edward Island",
+   "country": "Canada",
+   "countryCode": "CA",
+   "level": "state",
+   "extract": "north-america/canada/prince-edward-island/prince-edward-island",
+   "bbox": [
+    45.82497,
+    -64.60236,
+    47.68573,
+    -61.24878
+   ]
+  },
+  {
+   "id": "northern-territory",
+   "region": "Northern Territory",
+   "country": "Australia",
+   "countryCode": "AU",
+   "level": "state",
+   "extract": "australia-oceania/australia/northern-territory/northern-territory",
+   "bbox": [
+    -26.00085,
+    128.6705,
+    -9.97193,
+    140.4241
+   ]
+  },
+  {
+   "id": "east-timor",
+   "region": "East Timor",
+   "country": "East Timor",
+   "countryCode": "TL",
+   "level": "country",
+   "extract": "asia/east-timor/east-timor",
+   "bbox": [
+    -9.6901,
+    123.7912,
+    -8.05787,
+    127.5911
+   ]
+  },
+  {
+   "id": "polynesie-francaise",
+   "region": "French Polynesia",
+   "country": "French Polynesia",
+   "countryCode": "PF",
+   "level": "country",
+   "extract": "australia-oceania/polynesie-francaise/polynesie-francaise",
+   "bbox": [
+    -31.54105,
+    -158.5547,
+    -4.91579,
+    -132.5391
+   ]
+  },
+  {
+   "id": "jamaica",
+   "region": "Jamaica",
+   "country": "Jamaica",
+   "countryCode": "JM",
+   "level": "country",
+   "extract": "central-america/jamaica/jamaica",
+   "bbox": [
+    16.35,
+    -78.85,
+    19.16,
+    -75.51
+   ]
+  },
+  {
+   "id": "costa-rica",
+   "region": "Costa Rica",
+   "country": "Costa Rica",
+   "countryCode": "CR",
+   "level": "country",
+   "extract": "central-america/costa-rica/costa-rica",
+   "bbox": [
+    4.93775,
+    -87.82473,
+    11.2237,
+    -82.34952
+   ]
+  },
+  {
+   "id": "us-hawaii",
+   "region": "Hawaii",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/hawaii/hawaii",
+   "bbox": [
+    15.92097,
+    -179.5994,
+    29.02109,
+    -142.6511
+   ]
+  },
+  {
+   "id": "act",
+   "region": "Australian Capital Territory",
+   "country": "Australia",
+   "countryCode": "AU",
+   "level": "state",
+   "extract": "australia-oceania/australia/act/act",
+   "bbox": [
+    -35.92548,
+    148.7583,
+    -35.12093,
+    149.4018
+   ]
+  },
+  {
+   "id": "sao-tome-and-principe",
+   "region": "S\u00e3o Tom\u00e9 and Principe",
+   "country": "S\u00e3o Tom\u00e9 and Principe",
+   "countryCode": "ST",
+   "level": "country",
+   "extract": "africa/sao-tome-and-principe/sao-tome-and-principe",
+   "bbox": [
+    -0.52556,
+    5.27392,
+    2.44029,
+    8.36699
+   ]
+  },
+  {
+   "id": "micronesia",
+   "region": "Federated States of Micronesia",
+   "country": "Federated States of Micronesia",
+   "countryCode": "FM",
+   "level": "country",
+   "extract": "australia-oceania/micronesia/micronesia",
+   "bbox": [
+    -1.14744,
+    135.3124,
+    13.21917,
+    165.6345
+   ]
+  },
+  {
+   "id": "bermuda-bm",
+   "region": "Bermuda",
+   "country": "Bermuda",
+   "countryCode": "BM",
+   "level": "country",
+   "extract": "europe/united-kingdom/bermuda/bermuda",
+   "bbox": [
+    32.25962,
+    -64.86284,
+    32.38691,
+    -64.66831
+   ]
+  },
+  {
+   "id": "kiribati",
+   "region": "Kiribati",
+   "country": "Kiribati",
+   "countryCode": "KI",
+   "level": "country",
+   "extract": "australia-oceania/kiribati/kiribati",
+   "bbox": [
+    -13.83833,
+    -180.0,
+    6.47228,
+    180.0
+   ]
+  },
+  {
+   "id": "seychelles",
+   "region": "Seychelles",
+   "country": "Seychelles",
+   "countryCode": "SC",
+   "level": "country",
+   "extract": "africa/seychelles/seychelles",
+   "bbox": [
+    -12.55844,
+    45.68495,
+    -3.17239,
+    57.57433
+   ]
+  },
+  {
+   "id": "macau",
+   "region": "Macau",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/macau/macau",
+   "bbox": [
+    22.07546,
+    113.5272,
+    22.21708,
+    113.6325
+   ]
+  },
+  {
+   "id": "us-us-virgin-islands",
+   "region": "United States Virgin Islands",
+   "country": "United States Virgin Islands",
+   "countryCode": "VI",
+   "level": "country",
+   "extract": "north-america/us/us-virgin-islands/us-virgin-islands",
+   "bbox": [
+    17.28246,
+    -65.17502,
+    18.48596,
+    -63.95554
+   ]
+  },
+  {
+   "id": "svalbard-janmayen",
+   "region": "Svalbard and Jan Mayen",
+   "country": "Norway",
+   "countryCode": "NO",
+   "level": "state",
+   "extract": "europe/norway/svalbard-janmayen/svalbard-janmayen",
+   "bbox": [
+    70.26127,
+    -10.49539,
+    81.05183,
+    35.34074
+   ]
+  },
+  {
+   "id": "samoa",
+   "region": "Samoa",
+   "country": "Samoa",
+   "countryCode": "WS",
+   "level": "country",
+   "extract": "australia-oceania/samoa/samoa",
+   "bbox": [
+    -15.87838,
+    -174.5114,
+    -10.96083,
+    -170.5427
+   ]
+  },
+  {
+   "id": "maldives",
+   "region": "Maldives",
+   "country": "Maldives",
+   "countryCode": "MV",
+   "level": "country",
+   "extract": "asia/maldives/maldives",
+   "bbox": [
+    -1.36,
+    71.7,
+    7.69,
+    74.5
+   ]
+  },
+  {
+   "id": "tonga",
+   "region": "Tonga",
+   "country": "Tonga",
+   "countryCode": "TO",
+   "level": "country",
+   "extract": "australia-oceania/tonga/tonga",
+   "bbox": [
+    -25.68413,
+    -178.6487,
+    -14.15464,
+    -171.3053
+   ]
+  },
+  {
+   "id": "marshall-islands",
+   "region": "Marshall Islands",
+   "country": "Marshall Islands",
+   "countryCode": "MH",
+   "level": "country",
+   "extract": "australia-oceania/marshall-islands/marshall-islands",
+   "bbox": [
+    1.77731,
+    156.8453,
+    17.94606,
+    175.5118
+   ]
+  },
+  {
+   "id": "falkland-islands-fk",
+   "region": "Falkland Islands",
+   "country": "Falkland Islands",
+   "countryCode": "FK",
+   "level": "country",
+   "extract": "europe/united-kingdom/falklands/falklands",
+   "bbox": [
+    -52.30801,
+    -61.14502,
+    -51.26992,
+    -57.7918
+   ]
+  },
+  {
+   "id": "equatorial-guinea",
+   "region": "Equatorial Guinea",
+   "country": "Equatorial Guinea",
+   "countryCode": "GQ",
+   "level": "country",
+   "extract": "africa/equatorial-guinea/equatorial-guinea",
+   "bbox": [
+    -1.79267,
+    5.16563,
+    4.14713,
+    11.42338
+   ]
+  },
+  {
+   "id": "djibouti",
+   "region": "Djibouti",
+   "country": "Djibouti",
+   "countryCode": "DJ",
+   "level": "country",
+   "extract": "africa/djibouti/djibouti",
+   "bbox": [
+    10.88824,
+    41.76177,
+    12.82615,
+    43.84569
+   ]
+  },
+  {
+   "id": "guinea-bissau",
+   "region": "Guinea-Bissau",
+   "country": "Guinea-Bissau",
+   "countryCode": "GW",
+   "level": "country",
+   "extract": "africa/guinea-bissau/guinea-bissau",
+   "bbox": [
+    10.14494,
+    -16.96427,
+    12.6936,
+    -13.62923
+   ]
+  },
+  {
+   "id": "solomon-islands",
+   "region": "Solomon Islands",
+   "country": "Solomon Islands",
+   "countryCode": "SB",
+   "level": "country",
+   "extract": "australia-oceania/solomon-islands/solomon-islands",
+   "bbox": [
+    -16.12694,
+    154.5856,
+    -4.13994,
+    173.5934
+   ]
+  },
+  {
+   "id": "guyane",
+   "region": "Guyane",
+   "country": "Guyane",
+   "countryCode": "GF",
+   "level": "country",
+   "extract": "europe/france/guyane/guyane",
+   "bbox": [
+    2.09312,
+    -54.62299,
+    6.37029,
+    -50.8667
+   ]
+  },
+  {
+   "id": "tianjin",
+   "region": "Tianjin",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/tianjin/tianjin",
+   "bbox": [
+    38.55327,
+    116.6944,
+    40.25307,
+    118.063
+   ]
+  },
+  {
+   "id": "us-district-of-columbia",
+   "region": "District of Columbia",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/district-of-columbia/district-of-columbia",
+   "bbox": [
+    38.79099,
+    -77.1201,
+    38.99603,
+    -76.90906
+   ]
+  },
+  {
+   "id": "bremen",
+   "region": "Bremen",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/bremen/bremen",
+   "bbox": [
+    53.01034,
+    8.48096,
+    53.61063,
+    8.99127
+   ]
+  },
+  {
+   "id": "suriname",
+   "region": "Suriname",
+   "country": "Suriname",
+   "countryCode": "SR",
+   "level": "country",
+   "extract": "south-america/suriname/suriname",
+   "bbox": [
+    1.81677,
+    -58.08461,
+    7.7617,
+    -53.32819
+   ]
+  },
+  {
+   "id": "us-delaware",
+   "region": "Delaware",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/delaware/delaware",
+   "bbox": [
+    38.45043,
+    -75.78974,
+    39.84262,
+    -74.98401
+   ]
+  },
+  {
+   "id": "bhutan",
+   "region": "Bhutan",
+   "country": "Bhutan",
+   "countryCode": "BT",
+   "level": "country",
+   "extract": "asia/bhutan/bhutan",
+   "bbox": [
+    26.6948,
+    88.73917,
+    28.25372,
+    92.13159
+   ]
+  },
+  {
+   "id": "turkmenistan",
+   "region": "Turkmenistan",
+   "country": "Turkmenistan",
+   "countryCode": "TM",
+   "level": "country",
+   "extract": "asia/turkmenistan/turkmenistan",
+   "bbox": [
+    35.12355,
+    51.83271,
+    42.81253,
+    66.72272
+   ]
+  },
+  {
+   "id": "gabon",
+   "region": "Gabon",
+   "country": "Gabon",
+   "countryCode": "GA",
+   "level": "country",
+   "extract": "africa/gabon/gabon",
+   "bbox": [
+    -5.9958,
+    7.38973,
+    2.32572,
+    14.55139
+   ]
+  },
+  {
+   "id": "shanghai",
+   "region": "Shanghai",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/shanghai/shanghai",
+   "bbox": [
+    30.6391,
+    120.847,
+    31.88455,
+    123.679
+   ]
+  },
+  {
+   "id": "greenland",
+   "region": "Greenland",
+   "country": "Greenland",
+   "countryCode": "GL",
+   "level": "country",
+   "extract": "north-america/greenland/greenland",
+   "bbox": [
+    58.67169,
+    -75.3894,
+    84.44358,
+    -9.45438
+   ]
+  },
+  {
+   "id": "maluku",
+   "region": "Maluku",
+   "country": "Indonesia",
+   "countryCode": "ID",
+   "level": "state",
+   "extract": "asia/indonesia/maluku/maluku",
+   "bbox": [
+    -9.5249,
+    123.8928,
+    3.72723,
+    135.412
+   ]
+  },
+  {
+   "id": "jilin",
+   "region": "Jilin",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/jilin/jilin",
+   "bbox": [
+    40.78952,
+    121.6276,
+    46.31469,
+    131.3514
+   ]
+  },
+  {
+   "id": "liaoning",
+   "region": "Liaoning",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/liaoning/liaoning",
+   "bbox": [
+    38.26191,
+    118.8305,
+    43.49303,
+    125.7959
+   ]
+  },
+  {
+   "id": "guizhou",
+   "region": "Guizhou",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/guizhou/guizhou",
+   "bbox": [
+    24.61706,
+    103.5982,
+    29.23204,
+    109.5594
+   ]
+  },
+  {
+   "id": "swaziland",
+   "region": "eSwatini",
+   "country": "eSwatini",
+   "countryCode": "SZ",
+   "level": "country",
+   "extract": "africa/swaziland/swaziland",
+   "bbox": [
+    -27.31826,
+    30.78575,
+    -25.71781,
+    32.13698
+   ]
+  },
+  {
+   "id": "karlovarsky",
+   "region": "Karlovarsk\u00fd kraj",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/karlovarsky/karlovarsky",
+   "bbox": [
+    49.88988,
+    12.08477,
+    50.47322,
+    13.30247
+   ]
+  },
+  {
+   "id": "mauritania",
+   "region": "Mauritania",
+   "country": "Mauritania",
+   "countryCode": "MR",
+   "level": "country",
+   "extract": "africa/mauritania/mauritania",
+   "bbox": [
+    14.71578,
+    -17.35016,
+    27.33613,
+    -4.81606
+   ]
+  },
+  {
+   "id": "western-sahara-eh",
+   "region": "Western Sahara",
+   "country": "Western Sahara",
+   "countryCode": "EH",
+   "level": "country",
+   "extract": "africa/mauritania/mauritania",
+   "bbox": [
+    20.80615,
+    -17.09878,
+    27.65645,
+    -8.68213
+   ]
+  },
+  {
+   "id": "chongqing",
+   "region": "Chongqing",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/chongqing/chongqing",
+   "bbox": [
+    28.15132,
+    105.283,
+    32.20641,
+    110.2004
+   ]
+  },
+  {
+   "id": "jordan",
+   "region": "Jordan",
+   "country": "Jordan",
+   "countryCode": "JO",
+   "level": "country",
+   "extract": "asia/jordan/jordan",
+   "bbox": [
+    29.18213,
+    34.86886,
+    33.37922,
+    39.31022
+   ]
+  },
+  {
+   "id": "eritrea",
+   "region": "Eritrea",
+   "country": "Eritrea",
+   "countryCode": "ER",
+   "level": "country",
+   "extract": "africa/eritrea/eritrea",
+   "bbox": [
+    12.34385,
+    36.4207,
+    18.32962,
+    43.33233
+   ]
+  },
+  {
+   "id": "shanxi",
+   "region": "Shanxi",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/shanxi/shanxi",
+   "bbox": [
+    34.57895,
+    110.2,
+    40.75116,
+    114.57
+   ]
+  },
+  {
+   "id": "congo-brazzaville",
+   "region": "Republic of the Congo",
+   "country": "Republic of the Congo",
+   "countryCode": "CG",
+   "level": "country",
+   "extract": "africa/congo-brazzaville/congo-brazzaville",
+   "bbox": [
+    -5.19588,
+    10.94417,
+    3.74093,
+    18.66783
+   ]
+  },
+  {
+   "id": "antarctica",
+   "region": "Antarctica",
+   "country": "Antarctica",
+   "countryCode": "AQ",
+   "level": "country",
+   "extract": "antarctica/antarctica",
+   "bbox": [
+    -90.0,
+    -180.0,
+    -60.0,
+    180.0
+   ]
+  },
+  {
+   "id": "qinghai",
+   "region": "Qinghai",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/qinghai/qinghai",
+   "bbox": [
+    31.58673,
+    89.39,
+    39.22162,
+    103.0727
+   ]
+  },
+  {
+   "id": "el-salvador",
+   "region": "El Salvador",
+   "country": "El Salvador",
+   "countryCode": "SV",
+   "level": "country",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    12.03598,
+    -90.50091,
+    14.45762,
+    -87.58438
+   ]
+  },
+  {
+   "id": "murcia",
+   "region": "Murcia",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/murcia/murcia",
+   "bbox": [
+    37.11215,
+    -2.35125,
+    38.76024,
+    -0.24719
+   ]
+  },
+  {
+   "id": "cantabria",
+   "region": "Cantabria",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/cantabria/cantabria",
+   "bbox": [
+    42.75458,
+    -4.86162,
+    43.86548,
+    -3.14498
+   ]
+  },
+  {
+   "id": "papua",
+   "region": "Papua",
+   "country": "Indonesia",
+   "countryCode": "ID",
+   "level": "state",
+   "extract": "asia/indonesia/papua/papua",
+   "bbox": [
+    -9.49512,
+    128.2819,
+    2.07597,
+    141.0217
+   ]
+  },
+  {
+   "id": "flevoland",
+   "region": "Flevoland",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "level": "state",
+   "extract": "europe/netherlands/flevoland/flevoland",
+   "bbox": [
+    52.24826,
+    5.05959,
+    52.84516,
+    6.01828
+   ]
+  },
+  {
+   "id": "panama",
+   "region": "Panama",
+   "country": "Panama",
+   "countryCode": "PA",
+   "level": "country",
+   "extract": "central-america/panama/panama",
+   "bbox": [
+    6.64403,
+    -83.46462,
+    11.20708,
+    -77.08126
+   ]
+  },
+  {
+   "id": "asturias",
+   "region": "Asturias",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/asturias/asturias",
+   "bbox": [
+    42.87886,
+    -7.18858,
+    44.01101,
+    -4.39956
+   ]
+  },
+  {
+   "id": "liberia",
+   "region": "Liberia",
+   "country": "Liberia",
+   "countryCode": "LR",
+   "level": "country",
+   "extract": "africa/liberia/liberia",
+   "bbox": [
+    -0.681,
+    -14.95454,
+    8.57016,
+    -7.24572
+   ]
+  },
+  {
+   "id": "heilongjiang",
+   "region": "Heilongjiang",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/heilongjiang/heilongjiang",
+   "bbox": [
+    43.41078,
+    121.15,
+    53.65559,
+    134.8036
+   ]
+  },
+  {
+   "id": "beijing",
+   "region": "Beijing",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/beijing/beijing",
+   "bbox": [
+    39.44083,
+    115.4155,
+    41.06382,
+    117.5095
+   ]
+  },
+  {
+   "id": "navarra",
+   "region": "Navarra",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/navarra/navarra",
+   "bbox": [
+    41.90611,
+    -2.50231,
+    43.31655,
+    -0.71652
+   ]
+  },
+  {
+   "id": "hong-kong",
+   "region": "Hong Kong",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/hong-kong/hong-kong",
+   "bbox": [
+    22.13041,
+    113.813,
+    22.56904,
+    114.506
+   ]
+  },
+  {
+   "id": "hong-kong-s-a-r-hk",
+   "region": "Hong Kong S.A.R.",
+   "country": "Hong Kong S.A.R.",
+   "countryCode": "HK",
+   "level": "country",
+   "extract": "asia/china/hong-kong/hong-kong",
+   "bbox": [
+    22.19517,
+    113.83887,
+    22.56499,
+    114.33525
+   ]
+  },
+  {
+   "id": "extremadura",
+   "region": "Extremadura",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/extremadura/extremadura",
+   "bbox": [
+    37.93851,
+    -7.54369,
+    40.48913,
+    -4.64241
+   ]
+  },
+  {
+   "id": "crimean-fed-district",
+   "region": "Crimean Federal District",
+   "country": "Russia",
+   "countryCode": "RU",
+   "level": "state",
+   "extract": "russia/crimean-fed-district/crimean-fed-district",
+   "bbox": [
+    44.13411,
+    32.15053,
+    46.28118,
+    36.68355
+   ]
+  },
+  {
+   "id": "cambodia",
+   "region": "Cambodia",
+   "country": "Cambodia",
+   "countryCode": "KH",
+   "level": "country",
+   "extract": "asia/cambodia/cambodia",
+   "bbox": [
+    8.85809,
+    101.8522,
+    14.71875,
+    107.6397
+   ]
+  },
+  {
+   "id": "inner-mongolia",
+   "region": "Inner Mongolia",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/inner-mongolia/inner-mongolia",
+   "bbox": [
+    37.39962,
+    97.14328,
+    53.44515,
+    126.0767
+   ]
+  },
+  {
+   "id": "fujian",
+   "region": "Fujian",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/fujian/fujian",
+   "bbox": [
+    23.18252,
+    115.8409,
+    28.32237,
+    121.6277
+   ]
+  },
+  {
+   "id": "yemen",
+   "region": "Yemen",
+   "country": "Yemen",
+   "countryCode": "YE",
+   "level": "country",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    11.36768,
+    41.06894,
+    19.03189,
+    55.51167
+   ]
+  },
+  {
+   "id": "anhui",
+   "region": "Anhui",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/anhui/anhui",
+   "bbox": [
+    29.38816,
+    114.8693,
+    34.65496,
+    119.6566
+   ]
+  },
+  {
+   "id": "zeeland",
+   "region": "Zeeland",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "level": "state",
+   "extract": "europe/netherlands/zeeland/zeeland",
+   "bbox": [
+    51.19717,
+    3.23394,
+    51.87013,
+    4.27841
+   ]
+  },
+  {
+   "id": "praha",
+   "region": "Praha",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/praha/praha",
+   "bbox": [
+    49.94151,
+    14.22365,
+    50.17756,
+    14.70695
+   ]
+  },
+  {
+   "id": "burundi",
+   "region": "Burundi",
+   "country": "Burundi",
+   "countryCode": "BI",
+   "level": "country",
+   "extract": "africa/burundi/burundi",
+   "bbox": [
+    -4.48133,
+    29.00018,
+    -2.30789,
+    30.85115
+   ]
+  },
+  {
+   "id": "sierra-leone",
+   "region": "Sierra Leone",
+   "country": "Sierra Leone",
+   "countryCode": "SL",
+   "level": "country",
+   "extract": "africa/sierra-leone/sierra-leone",
+   "bbox": [
+    5.39162,
+    -14.76451,
+    10.00571,
+    -10.2558
+   ]
+  },
+  {
+   "id": "us-vermont",
+   "region": "Vermont",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/vermont/vermont",
+   "bbox": [
+    42.72498,
+    -73.43943,
+    45.02309,
+    -71.46476
+   ]
+  },
+  {
+   "id": "islas-baleares",
+   "region": "Islas Baleares",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/islas-baleares/islas-baleares",
+   "bbox": [
+    38.05675,
+    0.61523,
+    40.7098,
+    4.93835
+   ]
+  },
+  {
+   "id": "azerbaijan",
+   "region": "Azerbaijan",
+   "country": "Azerbaijan",
+   "countryCode": "AZ",
+   "level": "country",
+   "extract": "asia/azerbaijan/azerbaijan",
+   "bbox": [
+    38.3854,
+    44.75006,
+    42.18784,
+    51.35558
+   ]
+  },
+  {
+   "id": "liberecky",
+   "region": "Libereck\u00fd kraj",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/liberecky/liberecky",
+   "bbox": [
+    50.47113,
+    14.34201,
+    51.03171,
+    15.63443
+   ]
+  },
+  {
+   "id": "benin",
+   "region": "Benin",
+   "country": "Benin",
+   "countryCode": "BJ",
+   "level": "country",
+   "extract": "africa/benin/benin",
+   "bbox": [
+    5.98482,
+    0.76149,
+    12.43658,
+    3.86169
+   ]
+  },
+  {
+   "id": "tajikistan",
+   "region": "Tajikistan",
+   "country": "Tajikistan",
+   "countryCode": "TJ",
+   "level": "country",
+   "extract": "asia/tajikistan/tajikistan",
+   "bbox": [
+    36.66374,
+    67.3201,
+    41.05502,
+    75.16571
+   ]
+  },
+  {
+   "id": "xinjiang",
+   "region": "Xinjiang",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/xinjiang/xinjiang",
+   "bbox": [
+    34.26775,
+    73.41788,
+    49.26201,
+    96.43
+   ]
+  },
+  {
+   "id": "jiangxi",
+   "region": "Jiangxi",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/jiangxi/jiangxi",
+   "bbox": [
+    24.47809,
+    113.5688,
+    30.08841,
+    118.4865
+   ]
+  },
+  {
+   "id": "tibet",
+   "region": "Tibet",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/tibet/tibet",
+   "bbox": [
+    27.19968,
+    78.29403,
+    36.53,
+    99.12552
+   ]
+  },
+  {
+   "id": "us-south-dakota",
+   "region": "South Dakota",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/south-dakota/south-dakota",
+   "bbox": [
+    42.47744,
+    -104.0588,
+    45.94831,
+    -96.43595
+   ]
+  },
+  {
+   "id": "henan",
+   "region": "Henan",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/henan/henan",
+   "bbox": [
+    31.37805,
+    110.3458,
+    36.36801,
+    116.647
+   ]
+  },
+  {
+   "id": "hunan",
+   "region": "Hunan",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/hunan/hunan",
+   "bbox": [
+    24.63266,
+    108.7792,
+    30.138,
+    114.2585
+   ]
+  },
+  {
+   "id": "us-rhode-island",
+   "region": "Rhode Island",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/rhode-island/rhode-island",
+   "bbox": [
+    40.9992,
+    -71.91456,
+    42.01938,
+    -71.06369
+   ]
+  },
+  {
+   "id": "lebanon",
+   "region": "Lebanon",
+   "country": "Lebanon",
+   "countryCode": "LB",
+   "level": "country",
+   "extract": "asia/lebanon/lebanon",
+   "bbox": [
+    33.05299,
+    34.76799,
+    34.80253,
+    36.63666
+   ]
+  },
+  {
+   "id": "zlinsky",
+   "region": "Zl\u00ednsk\u00fd kraj",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/zlinsky/zlinsky",
+   "bbox": [
+    48.8374,
+    17.10807,
+    49.54122,
+    18.45055
+   ]
+  },
+  {
+   "id": "armenia",
+   "region": "Armenia",
+   "country": "Armenia",
+   "countryCode": "AM",
+   "level": "country",
+   "extract": "asia/armenia/armenia",
+   "bbox": [
+    38.83743,
+    43.43821,
+    41.31029,
+    46.64262
+   ]
+  },
+  {
+   "id": "laos",
+   "region": "Laos",
+   "country": "Laos",
+   "countryCode": "LA",
+   "level": "country",
+   "extract": "asia/laos/laos",
+   "bbox": [
+    13.90159,
+    100.0828,
+    22.52825,
+    107.6503
+   ]
+  },
+  {
+   "id": "hamburg",
+   "region": "Hamburg",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/hamburg/hamburg",
+   "bbox": [
+    53.39183,
+    7.96783,
+    54.06261,
+    10.33196
+   ]
+  },
+  {
+   "id": "tasmania",
+   "region": "Tasmania",
+   "country": "Australia",
+   "countryCode": "AU",
+   "level": "state",
+   "extract": "australia-oceania/australia/tasmania/tasmania",
+   "bbox": [
+    -56.86236,
+    143.4704,
+    -39.19687,
+    161.6707
+   ]
+  },
+  {
+   "id": "papua-new-guinea",
+   "region": "Papua New Guinea",
+   "country": "Papua New Guinea",
+   "countryCode": "PG",
+   "level": "country",
+   "extract": "australia-oceania/papua-new-guinea/papua-new-guinea",
+   "bbox": [
+    -14.74845,
+    139.2014,
+    2.58781,
+    162.8034
+   ]
+  },
+  {
+   "id": "namibia",
+   "region": "Namibia",
+   "country": "Namibia",
+   "countryCode": "NA",
+   "level": "country",
+   "extract": "africa/namibia/namibia",
+   "bbox": [
+    -30.20686,
+    9.78462,
+    -16.91682,
+    25.26589
+   ]
+  },
+  {
+   "id": "saarland",
+   "region": "Saarland",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/saarland/saarland",
+   "bbox": [
+    49.10807,
+    6.35447,
+    49.64146,
+    7.40629
+   ]
+  },
+  {
+   "id": "opolskie",
+   "region": "Wojew\u00f3dztwo opolskie<br />(Opole Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/opolskie/opolskie",
+   "bbox": [
+    49.95766,
+    16.9015,
+    51.2014,
+    18.70219
+   ]
+  },
+  {
+   "id": "pardubicky",
+   "region": "Pardubick\u00fd kraj",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/pardubicky/pardubicky",
+   "bbox": [
+    49.57176,
+    15.3626,
+    50.21306,
+    16.86804
+   ]
+  },
+  {
+   "id": "groningen",
+   "region": "Groningen",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "level": "state",
+   "extract": "europe/netherlands/groningen/groningen",
+   "bbox": [
+    52.83734,
+    6.16646,
+    53.65732,
+    7.23046
+   ]
+  },
+  {
+   "id": "uruguay",
+   "region": "Uruguay",
+   "country": "Uruguay",
+   "countryCode": "UY",
+   "level": "country",
+   "extract": "south-america/uruguay/uruguay",
+   "bbox": [
+    -36.2487,
+    -58.52589,
+    -30.07355,
+    -52.7723
+   ]
+  },
+  {
+   "id": "hubei",
+   "region": "Hubei",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/hubei/hubei",
+   "bbox": [
+    29.03006,
+    108.3597,
+    33.27343,
+    116.1361
+   ]
+  },
+  {
+   "id": "guangxi",
+   "region": "Guangxi",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/guangxi/guangxi",
+   "bbox": [
+    20.74224,
+    104.4419,
+    26.39648,
+    112.0654
+   ]
+  },
+  {
+   "id": "yukon",
+   "region": "Yukon",
+   "country": "Canada",
+   "countryCode": "CA",
+   "level": "state",
+   "extract": "north-america/canada/yukon/yukon",
+   "bbox": [
+    59.99739,
+    -141.2389,
+    70.16293,
+    -123.8021
+   ]
+  },
+  {
+   "id": "olomoucky",
+   "region": "Olomouck\u00fd kraj",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/olomoucky/olomoucky",
+   "bbox": [
+    49.26735,
+    16.70909,
+    50.45234,
+    17.92035
+   ]
+  },
+  {
+   "id": "kralovehradecky",
+   "region": "Kr\u00e1lov\u00e9hradeck\u00fd kraj",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/kralovehradecky/kralovehradecky",
+   "bbox": [
+    50.03735,
+    15.10268,
+    50.78739,
+    16.59925
+   ]
+  },
+  {
+   "id": "mongolia",
+   "region": "Mongolia",
+   "country": "Mongolia",
+   "countryCode": "MN",
+   "level": "country",
+   "extract": "asia/mongolia/mongolia",
+   "bbox": [
+    41.50035,
+    87.70255,
+    52.19582,
+    120.0201
+   ]
+  },
+  {
+   "id": "togo",
+   "region": "Togo",
+   "country": "Togo",
+   "countryCode": "TG",
+   "level": "country",
+   "extract": "africa/togo/togo",
+   "bbox": [
+    5.89254,
+    -0.14834,
+    11.14395,
+    1.81094
+   ]
+  },
+  {
+   "id": "nicaragua",
+   "region": "Nicaragua",
+   "country": "Nicaragua",
+   "countryCode": "NI",
+   "level": "country",
+   "extract": "central-america/nicaragua/nicaragua",
+   "bbox": [
+    10.70177,
+    -87.9774,
+    15.1119,
+    -82.37865
+   ]
+  },
+  {
+   "id": "lubuskie",
+   "region": "Wojew\u00f3dztwo lubuskie<br />(Lubusz Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/lubuskie/lubuskie",
+   "bbox": [
+    51.34865,
+    14.49548,
+    53.12806,
+    16.42999
+   ]
+  },
+  {
+   "id": "cuba",
+   "region": "Cuba",
+   "country": "Cuba",
+   "countryCode": "CU",
+   "level": "country",
+   "extract": "central-america/cuba/cuba",
+   "bbox": [
+    19.2533,
+    -85.4242,
+    23.60427,
+    -73.70831
+   ]
+  },
+  {
+   "id": "drenthe",
+   "region": "Drenthe",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "level": "state",
+   "extract": "europe/netherlands/drenthe/drenthe",
+   "bbox": [
+    52.61093,
+    6.11859,
+    53.20513,
+    7.09541
+   ]
+  },
+  {
+   "id": "gansu",
+   "region": "Gansu",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/gansu/gansu",
+   "bbox": [
+    32.58438,
+    92.29907,
+    42.81354,
+    108.7193
+   ]
+  },
+  {
+   "id": "new-brunswick",
+   "region": "New Brunswick",
+   "country": "Canada",
+   "countryCode": "CA",
+   "level": "state",
+   "extract": "north-america/canada/new-brunswick/new-brunswick",
+   "bbox": [
+    44.19205,
+    -69.05975,
+    48.38075,
+    -62.88575
+   ]
+  },
+  {
+   "id": "south-australia",
+   "region": "South Australia",
+   "country": "Australia",
+   "countryCode": "AU",
+   "level": "state",
+   "extract": "australia-oceania/australia/south-australia/south-australia",
+   "bbox": [
+    -39.83156,
+    128.9993,
+    -25.99303,
+    141.0073
+   ]
+  },
+  {
+   "id": "pais-vasco",
+   "region": "Pa\u00eds Vasco",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/pais-vasco/pais-vasco",
+   "bbox": [
+    42.46919,
+    -3.45434,
+    43.74729,
+    -1.66628
+   ]
+  },
+  {
+   "id": "rwanda",
+   "region": "Rwanda",
+   "country": "Rwanda",
+   "countryCode": "RW",
+   "level": "country",
+   "extract": "africa/rwanda/rwanda",
+   "bbox": [
+    -2.84875,
+    28.8593,
+    -1.03831,
+    30.90864
+   ]
+  },
+  {
+   "id": "plzensky",
+   "region": "Plze\u0148sk\u00fd kraj",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/plzensky/plzensky",
+   "bbox": [
+    48.93387,
+    12.38887,
+    50.10566,
+    13.84247
+   ]
+  },
+  {
+   "id": "shandong",
+   "region": "Shandong",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/shandong/shandong",
+   "bbox": [
+    34.37575,
+    114.8133,
+    38.44,
+    123.5632
+   ]
+  },
+  {
+   "id": "us-new-hampshire",
+   "region": "New Hampshire",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/new-hampshire/new-hampshire",
+   "bbox": [
+    42.69669,
+    -72.5588,
+    45.31002,
+    -70.48692
+   ]
+  },
+  {
+   "id": "vysocina",
+   "region": "Kraj Vyso\u010dina",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/vysocina/vysocina",
+   "bbox": [
+    48.9362,
+    14.88686,
+    49.8613,
+    16.41962
+   ]
+  },
+  {
+   "id": "honduras",
+   "region": "Honduras",
+   "country": "Honduras",
+   "countryCode": "HN",
+   "level": "country",
+   "extract": "central-america/honduras/honduras",
+   "bbox": [
+    12.96943,
+    -89.36005,
+    17.93171,
+    -81.66138
+   ]
+  },
+  {
+   "id": "us-puerto-rico",
+   "region": "Puerto Rico",
+   "country": "Puerto Rico",
+   "countryCode": "PR",
+   "level": "country",
+   "extract": "north-america/us/puerto-rico/puerto-rico",
+   "bbox": [
+    17.51573,
+    -68.31024,
+    18.81272,
+    -65.09262
+   ]
+  },
+  {
+   "id": "libya",
+   "region": "Libya",
+   "country": "Libya",
+   "countryCode": "LY",
+   "level": "country",
+   "extract": "africa/libya/libya",
+   "bbox": [
+    19.45087,
+    9.3744,
+    33.57972,
+    25.40726
+   ]
+  },
+  {
+   "id": "sorlandet",
+   "region": "S\u00f8rlandet<br />(Southern Norway)",
+   "country": "Norway",
+   "countryCode": "NO",
+   "level": "state",
+   "extract": "europe/norway/sorlandet/sorlandet",
+   "bbox": [
+    57.58445,
+    5.69866,
+    59.67468,
+    10.10434
+   ]
+  },
+  {
+   "id": "kyrgyzstan",
+   "region": "Kyrgyzstan",
+   "country": "Kyrgyzstan",
+   "countryCode": "KG",
+   "level": "country",
+   "extract": "asia/kyrgyzstan/kyrgyzstan",
+   "bbox": [
+    39.15136,
+    69.25507,
+    43.2812,
+    80.2771
+   ]
+  },
+  {
+   "id": "podlaskie",
+   "region": "Wojew\u00f3dztwo podlaskie<br />(Podlaskie Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/podlaskie/podlaskie",
+   "bbox": [
+    52.27112,
+    21.58465,
+    54.4254,
+    23.96141
+   ]
+  },
+  {
+   "id": "moravskoslezky",
+   "region": "Moravskoslezsk\u00fd kraj",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/moravskoslezky/moravskoslezky",
+   "bbox": [
+    49.37126,
+    17.14468,
+    50.3303,
+    18.86321
+   ]
+  },
+  {
+   "id": "jiangsu",
+   "region": "Jiangsu",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/jiangsu/jiangsu",
+   "bbox": [
+    30.75899,
+    116.3538,
+    35.55507,
+    122.9453
+   ]
+  },
+  {
+   "id": "niger",
+   "region": "Niger",
+   "country": "Niger",
+   "countryCode": "NE",
+   "level": "country",
+   "extract": "africa/niger/niger",
+   "bbox": [
+    11.68684,
+    0.11972,
+    23.56864,
+    16.05605
+   ]
+  },
+  {
+   "id": "syria",
+   "region": "Syria",
+   "country": "Syria",
+   "countryCode": "SY",
+   "level": "country",
+   "extract": "asia/syria/syria",
+   "bbox": [
+    32.3066,
+    35.28548,
+    37.32239,
+    42.38383
+   ]
+  },
+  {
+   "id": "tunisia",
+   "region": "Tunisia",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "country",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    30.20864,
+    7.51396,
+    37.77474,
+    12.068
+   ]
+  },
+  {
+   "id": "burkina-faso",
+   "region": "Burkina Faso",
+   "country": "Burkina Faso",
+   "countryCode": "BF",
+   "level": "country",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    9.38411,
+    -5.52741,
+    15.09271,
+    2.41253
+   ]
+  },
+  {
+   "id": "angola",
+   "region": "Angola",
+   "country": "Angola",
+   "countryCode": "AO",
+   "level": "country",
+   "extract": "africa/angola/angola",
+   "bbox": [
+    -18.06508,
+    10.53848,
+    -4.32792,
+    24.10297
+   ]
+  },
+  {
+   "id": "ivory-coast",
+   "region": "Ivory Coast",
+   "country": "Ivory Coast",
+   "countryCode": "CI",
+   "level": "country",
+   "extract": "africa/ivory-coast/ivory-coast",
+   "bbox": [
+    4.14192,
+    -8.63388,
+    10.75034,
+    -2.47621
+   ]
+  },
+  {
+   "id": "warminsko-mazurskie",
+   "region": "Wojew\u00f3dztwo warmi\u0144sko-mazurskie<br />(Warmian-Masurian Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/warminsko-mazurskie/warminsko-mazurskie",
+   "bbox": [
+    53.12575,
+    19.11666,
+    54.51456,
+    22.82058
+   ]
+  },
+  {
+   "id": "madrid",
+   "region": "Madrid",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/madrid/madrid",
+   "bbox": [
+    39.88116,
+    -4.58954,
+    41.16864,
+    -3.05042
+   ]
+  },
+  {
+   "id": "botswana",
+   "region": "Botswana",
+   "country": "Botswana",
+   "countryCode": "BW",
+   "level": "country",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -26.91539,
+    19.98745,
+    -17.77403,
+    29.38549
+   ]
+  },
+  {
+   "id": "dominican-republic-do",
+   "region": "Dominican Republic",
+   "country": "Dominican Republic",
+   "countryCode": "DO",
+   "level": "country",
+   "extract": "central-america/haiti-and-domrep/haiti-and-domrep",
+   "bbox": [
+    17.6356,
+    -72.00039,
+    19.91397,
+    -68.33916
+   ]
+  },
+  {
+   "id": "haiti-ht",
+   "region": "Haiti",
+   "country": "Haiti",
+   "countryCode": "HT",
+   "level": "country",
+   "extract": "central-america/haiti-and-domrep/haiti-and-domrep",
+   "bbox": [
+    18.03916,
+    -74.47813,
+    20.09365,
+    -71.64531
+   ]
+  },
+  {
+   "id": "swietokrzyskie",
+   "region": "Wojew\u00f3dztwo \u015bwi\u0119tokrzyskie<br />(\u015awi\u0119tokrzyskie Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/swietokrzyskie/swietokrzyskie",
+   "bbox": [
+    50.17974,
+    19.69901,
+    51.34824,
+    21.8758
+   ]
+  },
+  {
+   "id": "friesland",
+   "region": "Friesland",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "level": "state",
+   "extract": "europe/netherlands/friesland/friesland",
+   "bbox": [
+    52.76362,
+    4.59729,
+    53.68089,
+    6.42836
+   ]
+  },
+  {
+   "id": "us-maine",
+   "region": "Maine",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/maine/maine",
+   "bbox": [
+    42.85443,
+    -71.08891,
+    47.46222,
+    -66.87164
+   ]
+  },
+  {
+   "id": "zhejiang",
+   "region": "Zhejiang",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/zhejiang/zhejiang",
+   "bbox": [
+    26.69164,
+    118.0206,
+    31.19078,
+    123.8379
+   ]
+  },
+  {
+   "id": "jihomoravsky",
+   "region": "Jihomoravsk\u00fd kraj",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/jihomoravsky/jihomoravsky",
+   "bbox": [
+    48.61008,
+    15.54023,
+    49.63471,
+    17.64952
+   ]
+  },
+  {
+   "id": "shikoku",
+   "region": "Shikoku",
+   "country": "Japan",
+   "countryCode": "JP",
+   "level": "state",
+   "extract": "asia/japan/shikoku/shikoku",
+   "bbox": [
+    32.22959,
+    131.7698,
+    34.65151,
+    135.1794
+   ]
+  },
+  {
+   "id": "iraq",
+   "region": "Iraq",
+   "country": "Iraq",
+   "countryCode": "IQ",
+   "level": "country",
+   "extract": "asia/iraq/iraq",
+   "bbox": [
+    29.01775,
+    38.784,
+    37.39063,
+    49.55108
+   ]
+  },
+  {
+   "id": "north-korea",
+   "region": "North Korea",
+   "country": "North Korea",
+   "countryCode": "KP",
+   "level": "country",
+   "extract": "asia/north-korea/north-korea",
+   "bbox": [
+    37.61103,
+    123.697,
+    43.02043,
+    131.6447
+   ]
+  },
+  {
+   "id": "us-mississippi",
+   "region": "Mississippi",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/mississippi/mississippi",
+   "bbox": [
+    30.04168,
+    -91.65857,
+    35.00055,
+    -88.09292
+   ]
+  },
+  {
+   "id": "yunnan",
+   "region": "Yunnan",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/yunnan/yunnan",
+   "bbox": [
+    21.04476,
+    97.42851,
+    29.23518,
+    106.215
+   ]
+  },
+  {
+   "id": "us-wyoming",
+   "region": "Wyoming",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/wyoming/wyoming",
+   "bbox": [
+    40.98339,
+    -111.0576,
+    45.01216,
+    -103.9413
+   ]
+  },
+  {
+   "id": "aragon",
+   "region": "Arag\u00f3n",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/aragon/aragon",
+   "bbox": [
+    39.83833,
+    -2.17907,
+    42.92677,
+    0.77256
+   ]
+  },
+  {
+   "id": "jihocesky",
+   "region": "Jiho\u010desk\u00fd kraj",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/jihocesky/jihocesky",
+   "bbox": [
+    48.54292,
+    13.53386,
+    49.62122,
+    15.60644
+   ]
+  },
+  {
+   "id": "zachodniopomorskie",
+   "region": "Wojew\u00f3dztwo zachodniopomorskie<br />(West Pomeranian Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/zachodniopomorskie/zachodniopomorskie",
+   "bbox": [
+    52.61742,
+    13.99022,
+    55.00664,
+    16.98847
+   ]
+  },
+  {
+   "id": "central-african-republic",
+   "region": "Central African Republic",
+   "country": "Central African Republic",
+   "countryCode": "CF",
+   "level": "country",
+   "extract": "africa/central-african-republic/central-african-republic",
+   "bbox": [
+    2.20873,
+    14.40908,
+    11.03264,
+    27.47578
+   ]
+  },
+  {
+   "id": "us-west-virginia",
+   "region": "West Virginia",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/west-virginia/west-virginia",
+   "bbox": [
+    37.19858,
+    -82.64965,
+    40.64636,
+    -77.7141
+   ]
+  },
+  {
+   "id": "nova-scotia",
+   "region": "Nova Scotia",
+   "country": "Canada",
+   "countryCode": "CA",
+   "level": "state",
+   "extract": "north-america/canada/nova-scotia/nova-scotia",
+   "bbox": [
+    42.10691,
+    -67.24728,
+    47.89793,
+    -58.22593
+   ]
+  },
+  {
+   "id": "utrecht",
+   "region": "Utrecht",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "level": "state",
+   "extract": "europe/netherlands/utrecht/utrecht",
+   "bbox": [
+    51.85615,
+    4.79085,
+    52.30494,
+    5.62829
+   ]
+  },
+  {
+   "id": "berlin",
+   "region": "Berlin",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/berlin/berlin",
+   "bbox": [
+    52.33446,
+    13.08283,
+    52.6783,
+    13.76225
+   ]
+  },
+  {
+   "id": "limburg",
+   "region": "Limburg",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "level": "state",
+   "extract": "europe/netherlands/limburg/limburg",
+   "bbox": [
+    50.74753,
+    5.5633,
+    51.77992,
+    6.22939
+   ]
+  },
+  {
+   "id": "us-arkansas",
+   "region": "Arkansas",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/arkansas/arkansas",
+   "bbox": [
+    33.0038,
+    -94.62217,
+    36.51585,
+    -89.63987
+   ]
+  },
+  {
+   "id": "us-nebraska",
+   "region": "Nebraska",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/nebraska/nebraska",
+   "bbox": [
+    40.00015,
+    -104.0575,
+    43.00172,
+    -95.30703
+   ]
+  },
+  {
+   "id": "us-montana",
+   "region": "Montana",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/montana/montana",
+   "bbox": [
+    44.35556,
+    -116.0518,
+    49.00769,
+    -104.0355
+   ]
+  },
+  {
+   "id": "georgia",
+   "region": "Georgia",
+   "country": "Georgia",
+   "countryCode": "GE",
+   "level": "country",
+   "extract": "europe/georgia/georgia",
+   "bbox": [
+    41.05117,
+    39.88093,
+    43.5899,
+    46.73959
+   ]
+  },
+  {
+   "id": "gambia-gm",
+   "region": "Gambia",
+   "country": "Gambia",
+   "countryCode": "GM",
+   "level": "country",
+   "extract": "africa/senegal-and-gambia/senegal-and-gambia",
+   "bbox": [
+    13.06416,
+    -16.82481,
+    13.81211,
+    -13.82671
+   ]
+  },
+  {
+   "id": "senegal-sn",
+   "region": "Senegal",
+   "country": "Senegal",
+   "countryCode": "SN",
+   "level": "country",
+   "extract": "africa/senegal-and-gambia/senegal-and-gambia",
+   "bbox": [
+    12.32803,
+    -17.53564,
+    16.67891,
+    -11.38242
+   ]
+  },
+  {
+   "id": "kujawsko-pomorskie",
+   "region": "Wojew\u00f3dztwo kujawsko-pomorskie<br />(Kuyavian-Pomeranian Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/kujawsko-pomorskie/kujawsko-pomorskie",
+   "bbox": [
+    52.32112,
+    17.23935,
+    53.7917,
+    19.77239
+   ]
+  },
+  {
+   "id": "castilla-la-mancha",
+   "region": "Castilla-La Mancha",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/castilla-la-mancha/castilla-la-mancha",
+   "bbox": [
+    38.0201,
+    -5.41111,
+    41.33223,
+    -0.91255
+   ]
+  },
+  {
+   "id": "hebei",
+   "region": "Hebei (with Beijing and Tianjin)",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/hebei/hebei",
+   "bbox": [
+    36.04299,
+    113.451,
+    42.62487,
+    119.9982
+   ]
+  },
+  {
+   "id": "sichuan",
+   "region": "Sichuan",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/sichuan/sichuan",
+   "bbox": [
+    26.04599,
+    97.31277,
+    34.33153,
+    108.5508
+   ]
+  },
+  {
+   "id": "north-eastern-zone",
+   "region": "North-Eastern Zone",
+   "country": "India",
+   "countryCode": "IN",
+   "level": "state",
+   "extract": "asia/india/north-eastern-zone/north-eastern-zone",
+   "bbox": [
+    21.92712,
+    88.00852,
+    29.42883,
+    97.41989
+   ]
+  },
+  {
+   "id": "afghanistan",
+   "region": "Afghanistan",
+   "country": "Afghanistan",
+   "countryCode": "AF",
+   "level": "country",
+   "extract": "asia/afghanistan/afghanistan",
+   "bbox": [
+    29.36856,
+    60.48761,
+    38.50674,
+    74.90017
+   ]
+  },
+  {
+   "id": "ustecky",
+   "region": "\u00dasteck\u00fd kraj",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/ustecky/ustecky",
+   "bbox": [
+    50.07552,
+    12.93716,
+    51.06426,
+    14.66589
+   ]
+  },
+  {
+   "id": "galicia",
+   "region": "Galicia",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/galicia/galicia",
+   "bbox": [
+    41.80443,
+    -9.77901,
+    44.14855,
+    -6.72707
+   ]
+  },
+  {
+   "id": "overijssel",
+   "region": "Overijssel",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "level": "state",
+   "extract": "europe/netherlands/overijssel/overijssel",
+   "bbox": [
+    52.11349,
+    5.77679,
+    52.85539,
+    7.07507
+   ]
+  },
+  {
+   "id": "western-australia",
+   "region": "Western Australia",
+   "country": "Australia",
+   "countryCode": "AU",
+   "level": "state",
+   "extract": "australia-oceania/australia/western-australia/western-australia",
+   "bbox": [
+    -41.16427,
+    109.9281,
+    -12.83116,
+    130.32
+   ]
+  },
+  {
+   "id": "ghana",
+   "region": "Ghana",
+   "country": "Ghana",
+   "countryCode": "GH",
+   "level": "country",
+   "extract": "africa/ghana/ghana",
+   "bbox": [
+    3.70406,
+    -3.8074,
+    11.17772,
+    1.39404
+   ]
+  },
+  {
+   "id": "saskatchewan",
+   "region": "Saskatchewan",
+   "country": "Canada",
+   "countryCode": "CA",
+   "level": "state",
+   "extract": "north-america/canada/saskatchewan/saskatchewan",
+   "bbox": [
+    48.9876,
+    -110.0069,
+    60.00052,
+    -101.3614
+   ]
+  },
+  {
+   "id": "guinea",
+   "region": "Guinea",
+   "country": "Guinea",
+   "countryCode": "GN",
+   "level": "country",
+   "extract": "africa/guinea/guinea",
+   "bbox": [
+    7.18333,
+    -16.85708,
+    12.68322,
+    -7.62726
+   ]
+  },
+  {
+   "id": "us-kansas",
+   "region": "Kansas",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/kansas/kansas",
+   "bbox": [
+    36.99136,
+    -102.0535,
+    40.00375,
+    -94.58926
+   ]
+  },
+  {
+   "id": "pomorskie",
+   "region": "Wojew\u00f3dztwo pomorskie<br />(Pomeranian Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/pomorskie/pomorskie",
+   "bbox": [
+    53.4806,
+    16.68699,
+    55.07949,
+    19.66069
+   ]
+  },
+  {
+   "id": "shaanxi",
+   "region": "Shaanxi",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/shaanxi/shaanxi",
+   "bbox": [
+    31.695,
+    105.4801,
+    39.58902,
+    111.2479
+   ]
+  },
+  {
+   "id": "israel-il",
+   "region": "Israel",
+   "country": "Israel",
+   "countryCode": "IL",
+   "level": "country",
+   "extract": "asia/israel-and-palestine/israel-and-palestine",
+   "bbox": [
+    29.47734,
+    34.24531,
+    33.41567,
+    35.88798
+   ]
+  },
+  {
+   "id": "palestine-ps",
+   "region": "Palestine",
+   "country": "Palestine",
+   "countryCode": "PS",
+   "level": "country",
+   "extract": "asia/israel-and-palestine/israel-and-palestine",
+   "bbox": [
+    31.2083,
+    34.19814,
+    32.53442,
+    35.57207
+   ]
+  },
+  {
+   "id": "us-nevada",
+   "region": "Nevada",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/nevada/nevada",
+   "bbox": [
+    35.00053,
+    -120.0074,
+    42.00391,
+    -114.0379
+   ]
+  },
+  {
+   "id": "estonia",
+   "region": "Estonia",
+   "country": "Estonia",
+   "countryCode": "EE",
+   "level": "country",
+   "extract": "europe/estonia/estonia",
+   "bbox": [
+    57.49764,
+    20.85166,
+    59.99705,
+    28.21426
+   ]
+  },
+  {
+   "id": "ecuador",
+   "region": "Ecuador",
+   "country": "Ecuador",
+   "countryCode": "EC",
+   "level": "country",
+   "extract": "south-america/ecuador/ecuador",
+   "bbox": [
+    -5.02417,
+    -93.56487,
+    2.84349,
+    -75.16149
+   ]
+  },
+  {
+   "id": "uzbekistan",
+   "region": "Uzbekistan",
+   "country": "Uzbekistan",
+   "countryCode": "UZ",
+   "level": "country",
+   "extract": "asia/uzbekistan/uzbekistan",
+   "bbox": [
+    37.16636,
+    55.97708,
+    45.61884,
+    73.17463
+   ]
+  },
+  {
+   "id": "lesotho",
+   "region": "Lesotho",
+   "country": "Lesotho",
+   "countryCode": "LS",
+   "level": "country",
+   "extract": "africa/lesotho/lesotho",
+   "bbox": [
+    -30.68472,
+    27.0092,
+    -28.56734,
+    29.46393
+   ]
+  },
+  {
+   "id": "us-north-dakota",
+   "region": "North Dakota",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/north-dakota/north-dakota",
+   "bbox": [
+    45.93448,
+    -104.053,
+    49.01671,
+    -96.55292
+   ]
+  },
+  {
+   "id": "venezuela",
+   "region": "Venezuela",
+   "country": "Venezuela",
+   "countryCode": "VE",
+   "level": "country",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    0.62173,
+    -73.38098,
+    15.96134,
+    -59.51474
+   ]
+  },
+  {
+   "id": "mecklenburg-vorpommern",
+   "region": "Mecklenburg-Vorpommern",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/mecklenburg-vorpommern/mecklenburg-vorpommern",
+   "bbox": [
+    53.10619,
+    10.58807,
+    54.9837,
+    14.42292
+   ]
+  },
+  {
+   "id": "us-idaho",
+   "region": "Idaho",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/idaho/idaho",
+   "bbox": [
+    41.98306,
+    -117.246,
+    49.00819,
+    -111.0431
+   ]
+  },
+  {
+   "id": "guatemala",
+   "region": "Guatemala",
+   "country": "Guatemala",
+   "countryCode": "GT",
+   "level": "country",
+   "extract": "central-america/guatemala/guatemala",
+   "bbox": [
+    12.74168,
+    -92.73303,
+    17.83533,
+    -87.95177
+   ]
+  },
+  {
+   "id": "lodzkie",
+   "region": "Wojew\u00f3dztwo \u0142\u00f3dzkie<br />(\u0141\u00f3d\u017a Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/lodzkie/lodzkie",
+   "bbox": [
+    50.83091,
+    18.06227,
+    52.40624,
+    20.6691
+   ]
+  },
+  {
+   "id": "us-iowa",
+   "region": "Iowa",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/iowa/iowa",
+   "bbox": [
+    40.37266,
+    -96.6426,
+    43.50182,
+    -90.13581
+   ]
+  },
+  {
+   "id": "chad",
+   "region": "Chad",
+   "country": "Chad",
+   "countryCode": "TD",
+   "level": "country",
+   "extract": "africa/chad/chad",
+   "bbox": [
+    7.42852,
+    13.40129,
+    23.53793,
+    24.02527
+   ]
+  },
+  {
+   "id": "us-new-mexico",
+   "region": "New Mexico",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/new-mexico/new-mexico",
+   "bbox": [
+    31.33043,
+    -109.0504,
+    37.00184,
+    -102.9979
+   ]
+  },
+  {
+   "id": "south-sudan",
+   "region": "South Sudan",
+   "country": "South Sudan",
+   "countryCode": "SS",
+   "level": "country",
+   "extract": "africa/south-sudan/south-sudan",
+   "bbox": [
+    3.46155,
+    23.42491,
+    12.23937,
+    35.96298
+   ]
+  },
+  {
+   "id": "lubelskie",
+   "region": "Wojew\u00f3dztwo lubelskie<br />(Lublin Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/lubelskie/lubelskie",
+   "bbox": [
+    50.23654,
+    21.60285,
+    52.30035,
+    24.16102
+   ]
+  },
+  {
+   "id": "ethiopia",
+   "region": "Ethiopia",
+   "country": "Ethiopia",
+   "countryCode": "ET",
+   "level": "country",
+   "extract": "africa/ethiopia/ethiopia",
+   "bbox": [
+    3.38919,
+    32.96722,
+    14.91626,
+    48.00545
+   ]
+  },
+  {
+   "id": "latvia",
+   "region": "Latvia",
+   "country": "Latvia",
+   "countryCode": "LV",
+   "level": "country",
+   "extract": "europe/latvia/latvia",
+   "bbox": [
+    55.66109,
+    19.73348,
+    58.0947,
+    28.25501
+   ]
+  },
+  {
+   "id": "valencia",
+   "region": "Valencia",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/valencia/valencia",
+   "bbox": [
+    37.84341,
+    -1.53165,
+    40.79328,
+    1.6864
+   ]
+  },
+  {
+   "id": "us-alaska",
+   "region": "Alaska",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/alaska/alaska",
+   "bbox": [
+    49.8089,
+    -180.0,
+    72.98845,
+    180.0
+   ]
+  },
+  {
+   "id": "sri-lanka",
+   "region": "Sri Lanka",
+   "country": "Sri Lanka",
+   "countryCode": "LK",
+   "level": "country",
+   "extract": "asia/sri-lanka/sri-lanka",
+   "bbox": [
+    5.62127,
+    79.16416,
+    10.07153,
+    82.64612
+   ]
+  },
+  {
+   "id": "kalimantan",
+   "region": "Kalimantan",
+   "country": "Indonesia",
+   "countryCode": "ID",
+   "level": "state",
+   "extract": "asia/indonesia/kalimantan/kalimantan",
+   "bbox": [
+    -5.59958,
+    104.9606,
+    4.40417,
+    119.9267
+   ]
+  },
+  {
+   "id": "us-louisiana",
+   "region": "Louisiana",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/louisiana/louisiana",
+   "bbox": [
+    28.14452,
+    -94.04376,
+    33.02025,
+    -88.66684
+   ]
+  },
+  {
+   "id": "wales",
+   "region": "Wales",
+   "country": "United Kingdom",
+   "countryCode": "GB",
+   "level": "state",
+   "extract": "europe/united-kingdom/wales/wales",
+   "bbox": [
+    51.03997,
+    -6.18324,
+    53.76632,
+    -2.64804
+   ]
+  },
+  {
+   "id": "us-alabama",
+   "region": "Alabama",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/alabama/alabama",
+   "bbox": [
+    29.95494,
+    -88.48389,
+    35.00872,
+    -84.88336
+   ]
+  },
+  {
+   "id": "paraguay",
+   "region": "Paraguay",
+   "country": "Paraguay",
+   "countryCode": "PY",
+   "level": "country",
+   "extract": "south-america/paraguay/paraguay",
+   "bbox": [
+    -27.65675,
+    -62.69475,
+    -19.24012,
+    -54.20176
+   ]
+  },
+  {
+   "id": "us-kentucky",
+   "region": "Kentucky",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/kentucky/kentucky",
+   "bbox": [
+    36.49325,
+    -89.58125,
+    39.14831,
+    -81.95512
+   ]
+  },
+  {
+   "id": "podkarpackie",
+   "region": "Wojew\u00f3dztwo podkarpackie<br />(Subcarpathian Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/podkarpackie/podkarpackie",
+   "bbox": [
+    48.98642,
+    21.13433,
+    50.82591,
+    23.5536
+   ]
+  },
+  {
+   "id": "malawi",
+   "region": "Malawi",
+   "country": "Malawi",
+   "countryCode": "MW",
+   "level": "country",
+   "extract": "africa/malawi/malawi",
+   "bbox": [
+    -17.13324,
+    32.66441,
+    -9.36269,
+    35.92941
+   ]
+  },
+  {
+   "id": "sulawesi",
+   "region": "Sulawesi",
+   "country": "Indonesia",
+   "countryCode": "ID",
+   "level": "state",
+   "extract": "asia/indonesia/sulawesi/sulawesi",
+   "bbox": [
+    -8.02115,
+    116.2518,
+    5.94826,
+    127.9523
+   ]
+  },
+  {
+   "id": "pakistan",
+   "region": "Pakistan",
+   "country": "Pakistan",
+   "countryCode": "PK",
+   "level": "country",
+   "extract": "asia/pakistan/pakistan",
+   "bbox": [
+    23.3763,
+    60.82168,
+    37.10667,
+    77.22427
+   ]
+  },
+  {
+   "id": "schleswig-holstein",
+   "region": "Schleswig-Holstein",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/schleswig-holstein/schleswig-holstein",
+   "bbox": [
+    53.3569,
+    7.46458,
+    55.14634,
+    11.79931
+   ]
+  },
+  {
+   "id": "wielkopolskie",
+   "region": "Wojew\u00f3dztwo wielkopolskie<br />(Greater Poland Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/wielkopolskie/wielkopolskie",
+   "bbox": [
+    51.08403,
+    15.76036,
+    53.68105,
+    19.12931
+   ]
+  },
+  {
+   "id": "thueringen",
+   "region": "Th\u00fcringen",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/thueringen/thueringen",
+   "bbox": [
+    50.19971,
+    9.86318,
+    51.65237,
+    12.66106
+   ]
+  },
+  {
+   "id": "norte",
+   "region": "Norte",
+   "country": "Brazil",
+   "countryCode": "BR",
+   "level": "state",
+   "extract": "south-america/brazil/norte/norte",
+   "bbox": [
+    -13.73407,
+    -74.02313,
+    5.5229,
+    -42.87915
+   ]
+  },
+  {
+   "id": "bosnia-herzegovina",
+   "region": "Bosnia and Herzegovina",
+   "country": "Bosnia and Herzegovina",
+   "countryCode": "BA",
+   "level": "country",
+   "extract": "europe/bosnia-herzegovina/bosnia-herzegovina",
+   "bbox": [
+    42.55239,
+    15.7156,
+    45.27803,
+    19.62639
+   ]
+  },
+  {
+   "id": "somalia",
+   "region": "Somalia",
+   "country": "Somalia",
+   "countryCode": "SO",
+   "level": "country",
+   "extract": "africa/somalia/somalia",
+   "bbox": [
+    -1.81675,
+    40.97489,
+    12.51177,
+    52.44871
+   ]
+  },
+  {
+   "id": "us-new-jersey",
+   "region": "New Jersey",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/new-jersey/new-jersey",
+   "bbox": [
+    38.75433,
+    -75.57879,
+    41.35807,
+    -73.67898
+   ]
+  },
+  {
+   "id": "us-south-carolina",
+   "region": "South Carolina",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/south-carolina/south-carolina",
+   "bbox": [
+    32.02967,
+    -83.35622,
+    35.2184,
+    -78.51867
+   ]
+  },
+  {
+   "id": "us-oklahoma",
+   "region": "Oklahoma",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/oklahoma/oklahoma",
+   "bbox": [
+    33.61348,
+    -103.0078,
+    37.00529,
+    -94.42989
+   ]
+  },
+  {
+   "id": "us-utah",
+   "region": "Utah",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/utah/utah",
+   "bbox": [
+    36.9963,
+    -114.0556,
+    42.00323,
+    -109.0394
+   ]
+  },
+  {
+   "id": "mali",
+   "region": "Mali",
+   "country": "Mali",
+   "countryCode": "ML",
+   "level": "country",
+   "extract": "africa/mali/mali",
+   "bbox": [
+    10.1176,
+    -12.24701,
+    25.09499,
+    4.33026
+   ]
+  },
+  {
+   "id": "bolivia",
+   "region": "Bolivia",
+   "country": "Bolivia",
+   "countryCode": "BO",
+   "level": "country",
+   "extract": "south-america/bolivia/bolivia",
+   "bbox": [
+    -22.92551,
+    -69.65675,
+    -9.63866,
+    -57.43481
+   ]
+  },
+  {
+   "id": "guangdong",
+   "region": "Guangdong (with Hong Kong and Macau)",
+   "country": "China",
+   "countryCode": "CN",
+   "level": "state",
+   "extract": "asia/china/guangdong/guangdong",
+   "bbox": [
+    20.05851,
+    109.3565,
+    25.52432,
+    117.665
+   ]
+  },
+  {
+   "id": "macao-s-a-r-mo",
+   "region": "Macao S.A.R",
+   "country": "Macao S.A.R",
+   "countryCode": "MO",
+   "level": "country",
+   "extract": "asia/china/guangdong/guangdong",
+   "bbox": [
+    22.19556,
+    113.47891,
+    22.24595,
+    113.54815
+   ]
+  },
+  {
+   "id": "nusa-tenggara",
+   "region": "Nusa-Tenggara",
+   "country": "Indonesia",
+   "countryCode": "ID",
+   "level": "state",
+   "extract": "asia/indonesia/nusa-tenggara/nusa-tenggara",
+   "bbox": [
+    -11.60655,
+    114.4089,
+    -6.67551,
+    128.408
+   ]
+  },
+  {
+   "id": "sachsen-anhalt",
+   "region": "Sachsen-Anhalt",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/sachsen-anhalt/sachsen-anhalt",
+   "bbox": [
+    50.92887,
+    10.54725,
+    53.0566,
+    13.21268
+   ]
+  },
+  {
+   "id": "egypt",
+   "region": "Egypt",
+   "country": "Egypt",
+   "countryCode": "EG",
+   "level": "country",
+   "extract": "africa/egypt/egypt",
+   "bbox": [
+    21.9838,
+    24.62628,
+    32.52518,
+    37.16263
+   ]
+  },
+  {
+   "id": "castilla-y-leon",
+   "region": "Castilla y Le\u00f3n",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/castilla-y-leon/castilla-y-leon",
+   "bbox": [
+    40.08044,
+    -7.08052,
+    43.24095,
+    -1.76605
+   ]
+  },
+  {
+   "id": "bulgaria",
+   "region": "Bulgaria",
+   "country": "Bulgaria",
+   "countryCode": "BG",
+   "level": "country",
+   "extract": "europe/bulgaria/bulgaria",
+   "bbox": [
+    41.22681,
+    22.34875,
+    44.21777,
+    29.18819
+   ]
+  },
+  {
+   "id": "stredocesky",
+   "region": "St\u0159edo\u010desk\u00fd kraj (with Praha)",
+   "country": "Czechia",
+   "countryCode": "CZ",
+   "level": "state",
+   "extract": "europe/czech-republic/stredocesky/stredocesky",
+   "bbox": [
+    49.50088,
+    13.39579,
+    50.61926,
+    15.53613
+   ]
+  },
+  {
+   "id": "zimbabwe",
+   "region": "Zimbabwe",
+   "country": "Zimbabwe",
+   "countryCode": "ZW",
+   "level": "country",
+   "extract": "africa/zimbabwe/zimbabwe",
+   "bbox": [
+    -22.44725,
+    25.2229,
+    -15.58707,
+    33.08541
+   ]
+  },
+  {
+   "id": "dolnoslaskie",
+   "region": "Wojew\u00f3dztwo dolno\u015bl\u0105skie<br />(Lower Silesian Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/dolnoslaskie/dolnoslaskie",
+   "bbox": [
+    50.08251,
+    14.80839,
+    51.81417,
+    17.80584
+   ]
+  },
+  {
+   "id": "trondelag",
+   "region": "Tr\u00f8ndelag<br />(Central Norway)",
+   "country": "Norway",
+   "countryCode": "NO",
+   "level": "state",
+   "extract": "europe/norway/trondelag/trondelag",
+   "bbox": [
+    62.25533,
+    5.79087,
+    65.94955,
+    14.33543
+   ]
+  },
+  {
+   "id": "slaskie",
+   "region": "Wojew\u00f3dztwo \u015bl\u0105skie<br />(Silesian Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/slaskie/slaskie",
+   "bbox": [
+    49.38,
+    18.02213,
+    51.1129,
+    19.98542
+   ]
+  },
+  {
+   "id": "hokkaido",
+   "region": "Hokkaid\u014d",
+   "country": "Japan",
+   "countryCode": "JP",
+   "level": "state",
+   "extract": "asia/japan/hokkaido/hokkaido",
+   "bbox": [
+    41.15098,
+    137.9346,
+    45.8154,
+    146.2476
+   ]
+  },
+  {
+   "id": "noord-holland",
+   "region": "Noord-Holland",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "level": "state",
+   "extract": "europe/netherlands/noord-holland/noord-holland",
+   "bbox": [
+    52.16497,
+    3.89691,
+    53.28945,
+    5.37848
+   ]
+  },
+  {
+   "id": "us-tennessee",
+   "region": "Tennessee",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/tennessee/tennessee",
+   "bbox": [
+    34.98269,
+    -90.31329,
+    36.68075,
+    -81.64416
+   ]
+  },
+  {
+   "id": "gelderland",
+   "region": "Gelderland",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "level": "state",
+   "extract": "europe/netherlands/gelderland/gelderland",
+   "bbox": [
+    51.73231,
+    4.99265,
+    52.52322,
+    6.83575
+   ]
+  },
+  {
+   "id": "andalucia",
+   "region": "Andaluc\u00eda",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/andalucia/andalucia",
+   "bbox": [
+    35.70638,
+    -7.52466,
+    38.73347,
+    -1.3321
+   ]
+  },
+  {
+   "id": "queensland",
+   "region": "Queensland",
+   "country": "Australia",
+   "countryCode": "AU",
+   "level": "state",
+   "extract": "australia-oceania/australia/queensland/queensland",
+   "bbox": [
+    -29.1831,
+    137.9902,
+    -8.84163,
+    154.2005
+   ]
+  },
+  {
+   "id": "us-missouri",
+   "region": "Missouri",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/missouri/missouri",
+   "bbox": [
+    35.99466,
+    -95.77751,
+    40.61664,
+    -89.0891
+   ]
+  },
+  {
+   "id": "croatia",
+   "region": "Croatia",
+   "country": "Croatia",
+   "countryCode": "HR",
+   "level": "country",
+   "extract": "europe/croatia/croatia",
+   "bbox": [
+    42.16483,
+    13.08916,
+    46.55756,
+    19.45997
+   ]
+  },
+  {
+   "id": "us-indiana",
+   "region": "Indiana",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/indiana/indiana",
+   "bbox": [
+    37.76911,
+    -88.10327,
+    41.76301,
+    -84.78042
+   ]
+  },
+  {
+   "id": "malopolskie",
+   "region": "Wojew\u00f3dztwo ma\u0142opolskie<br />(Lesser Poland Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/malopolskie/malopolskie",
+   "bbox": [
+    49.16487,
+    19.07492,
+    50.53221,
+    21.43328
+   ]
+  },
+  {
+   "id": "noord-brabant",
+   "region": "Noord-Brabant",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "level": "state",
+   "extract": "europe/netherlands/noord-brabant/noord-brabant",
+   "bbox": [
+    51.21808,
+    4.18915,
+    51.83181,
+    6.04935
+   ]
+  },
+  {
+   "id": "sudan",
+   "region": "Sudan",
+   "country": "Sudan",
+   "countryCode": "SD",
+   "level": "country",
+   "extract": "africa/sudan/sudan",
+   "bbox": [
+    8.65375,
+    21.781,
+    22.34706,
+    39.62781
+   ]
+  },
+  {
+   "id": "manitoba",
+   "region": "Manitoba",
+   "country": "Canada",
+   "countryCode": "CA",
+   "level": "state",
+   "extract": "north-america/canada/manitoba/manitoba",
+   "bbox": [
+    48.99056,
+    -102.014,
+    60.00845,
+    -88.12183
+   ]
+  },
+  {
+   "id": "centro-oeste",
+   "region": "Centro-Oeste",
+   "country": "Brazil",
+   "countryCode": "BR",
+   "level": "state",
+   "extract": "south-america/brazil/centro-oeste/centro-oeste",
+   "bbox": [
+    -24.18381,
+    -61.66496,
+    -7.31733,
+    -45.87758
+   ]
+  },
+  {
+   "id": "zuid-holland",
+   "region": "Zuid-Holland",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "level": "state",
+   "extract": "europe/netherlands/zuid-holland/zuid-holland",
+   "bbox": [
+    51.64252,
+    3.34533,
+    52.47611,
+    5.03239
+   ]
+  },
+  {
+   "id": "isole",
+   "region": "Isole",
+   "country": "Italy",
+   "countryCode": "IT",
+   "level": "state",
+   "extract": "europe/italy/isole/isole",
+   "bbox": [
+    35.07638,
+    7.71845,
+    41.51893,
+    15.70887
+   ]
+  },
+  {
+   "id": "us-connecticut",
+   "region": "Connecticut",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/connecticut/connecticut",
+   "bbox": [
+    40.96401,
+    -73.72889,
+    42.05229,
+    -71.7853
+   ]
+  },
+  {
+   "id": "us-maryland",
+   "region": "Maryland",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/maryland/maryland",
+   "bbox": [
+    37.88396,
+    -79.48857,
+    39.72684,
+    -74.95408
+   ]
+  },
+  {
+   "id": "cameroon",
+   "region": "Cameroon",
+   "country": "Cameroon",
+   "countryCode": "CM",
+   "level": "country",
+   "extract": "africa/cameroon/cameroon",
+   "bbox": [
+    1.64566,
+    8.33,
+    13.09278,
+    16.20312
+   ]
+  },
+  {
+   "id": "western-zone",
+   "region": "Western Zone",
+   "country": "India",
+   "countryCode": "IN",
+   "level": "state",
+   "extract": "asia/india/western-zone/western-zone",
+   "bbox": [
+    14.38929,
+    67.67457,
+    24.71756,
+    80.91362
+   ]
+  },
+  {
+   "id": "lithuania",
+   "region": "Lithuania",
+   "country": "Lithuania",
+   "countryCode": "LT",
+   "level": "country",
+   "extract": "europe/lithuania/lithuania",
+   "bbox": [
+    53.89221,
+    20.61859,
+    56.45329,
+    26.83873
+   ]
+  },
+  {
+   "id": "northern-zone",
+   "region": "Northern Zone",
+   "country": "India",
+   "countryCode": "IN",
+   "level": "state",
+   "extract": "asia/india/northern-zone/northern-zone",
+   "bbox": [
+    23.04688,
+    69.43908,
+    35.73091,
+    79.48883
+   ]
+  },
+  {
+   "id": "kazakhstan",
+   "region": "Kazakhstan",
+   "country": "Kazakhstan",
+   "countryCode": "KZ",
+   "level": "country",
+   "extract": "asia/kazakhstan/kazakhstan",
+   "bbox": [
+    40.55346,
+    46.42304,
+    55.50799,
+    87.35359
+   ]
+  },
+  {
+   "id": "iran",
+   "region": "Iran",
+   "country": "Iran",
+   "countryCode": "IR",
+   "level": "country",
+   "extract": "asia/iran/iran",
+   "bbox": [
+    24.03947,
+    44.02303,
+    39.79045,
+    63.35413
+   ]
+  },
+  {
+   "id": "chugoku",
+   "region": "Ch\u016bgoku region",
+   "country": "Japan",
+   "countryCode": "JP",
+   "level": "state",
+   "extract": "asia/japan/chugoku/chugoku",
+   "bbox": [
+    33.54225,
+    129.8975,
+    36.9681,
+    134.5244
+   ]
+  },
+  {
+   "id": "serbia",
+   "region": "Republic of Serbia",
+   "country": "Republic of Serbia",
+   "countryCode": "RS",
+   "level": "country",
+   "extract": "europe/serbia/serbia",
+   "bbox": [
+    42.22979,
+    18.80894,
+    46.19207,
+    23.01035
+   ]
+  },
+  {
+   "id": "morocco",
+   "region": "Morocco",
+   "country": "Morocco",
+   "countryCode": "MA",
+   "level": "country",
+   "extract": "africa/morocco/morocco",
+   "bbox": [
+    20.40373,
+    -18.1835,
+    36.06077,
+    -0.99358
+   ]
+  },
+  {
+   "id": "victoria",
+   "region": "Victoria",
+   "country": "Australia",
+   "countryCode": "AU",
+   "level": "state",
+   "extract": "australia-oceania/australia/victoria/victoria",
+   "bbox": [
+    -39.23224,
+    140.9574,
+    -33.97931,
+    150.4683
+   ]
+  },
+  {
+   "id": "eastern-zone",
+   "region": "Eastern Zone",
+   "country": "India",
+   "countryCode": "IN",
+   "level": "state",
+   "extract": "asia/india/eastern-zone/eastern-zone",
+   "bbox": [
+    17.78056,
+    81.36749,
+    27.52837,
+    89.91829
+   ]
+  },
+  {
+   "id": "zambia",
+   "region": "Zambia",
+   "country": "Zambia",
+   "countryCode": "ZM",
+   "level": "country",
+   "extract": "africa/zambia/zambia",
+   "bbox": [
+    -18.08777,
+    21.98982,
+    -8.23948,
+    33.71773
+   ]
+  },
+  {
+   "id": "brunei-bn",
+   "region": "Brunei",
+   "country": "Brunei",
+   "countryCode": "BN",
+   "level": "country",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    4.02398,
+    114.06387,
+    5.02236,
+    115.32676
+   ]
+  },
+  {
+   "id": "malaysia-my",
+   "region": "Malaysia",
+   "country": "Malaysia",
+   "countryCode": "MY",
+   "level": "country",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    0.86196,
+    99.64629,
+    7.35166,
+    119.26631
+   ]
+  },
+  {
+   "id": "singapore-sg",
+   "region": "Singapore",
+   "country": "Singapore",
+   "countryCode": "SG",
+   "level": "country",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    1.26538,
+    103.65019,
+    1.44707,
+    103.99639
+   ]
+  },
+  {
+   "id": "us-oregon",
+   "region": "Oregon",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/oregon/oregon",
+   "bbox": [
+    41.9634,
+    -126.3879,
+    46.30349,
+    -116.4545
+   ]
+  },
+  {
+   "id": "mozambique",
+   "region": "Mozambique",
+   "country": "Mozambique",
+   "countryCode": "MZ",
+   "level": "country",
+   "extract": "africa/mozambique/mozambique",
+   "bbox": [
+    -26.93837,
+    30.20742,
+    -9.98621,
+    42.53489
+   ]
+  },
+  {
+   "id": "vestlandet",
+   "region": "Vestlandet<br />(Western Norway)",
+   "country": "Norway",
+   "countryCode": "NO",
+   "level": "state",
+   "extract": "europe/norway/vestlandet/vestlandet",
+   "bbox": [
+    57.63122,
+    2.32908,
+    65.12362,
+    9.37466
+   ]
+  },
+  {
+   "id": "bahrain-bh",
+   "region": "Bahrain",
+   "country": "Bahrain",
+   "countryCode": "BH",
+   "level": "country",
+   "extract": "asia/gcc-states/gcc-states",
+   "bbox": [
+    25.80679,
+    50.45244,
+    26.24644,
+    50.61748
+   ]
+  },
+  {
+   "id": "kuwait-kw",
+   "region": "Kuwait",
+   "country": "Kuwait",
+   "countryCode": "KW",
+   "level": "country",
+   "extract": "asia/gcc-states/gcc-states",
+   "bbox": [
+    28.53315,
+    46.53144,
+    30.09731,
+    48.44248
+   ]
+  },
+  {
+   "id": "oman-om",
+   "region": "Oman",
+   "country": "Oman",
+   "countryCode": "OM",
+   "level": "country",
+   "extract": "asia/gcc-states/gcc-states",
+   "bbox": [
+    16.64839,
+    51.97764,
+    26.35635,
+    59.8375
+   ]
+  },
+  {
+   "id": "qatar-qa",
+   "region": "Qatar",
+   "country": "Qatar",
+   "countryCode": "QA",
+   "level": "country",
+   "extract": "asia/gcc-states/gcc-states",
+   "bbox": [
+    24.56465,
+    50.75459,
+    26.15327,
+    51.60889
+   ]
+  },
+  {
+   "id": "saudi-arabia-sa",
+   "region": "Saudi Arabia",
+   "country": "Saudi Arabia",
+   "countryCode": "SA",
+   "level": "country",
+   "extract": "asia/gcc-states/gcc-states",
+   "bbox": [
+    16.37178,
+    34.61621,
+    32.12451,
+    55.64102
+   ]
+  },
+  {
+   "id": "united-arab-emirates-ae",
+   "region": "United Arab Emirates",
+   "country": "United Arab Emirates",
+   "countryCode": "AE",
+   "level": "country",
+   "extract": "asia/gcc-states/gcc-states",
+   "bbox": [
+    22.62148,
+    51.56836,
+    26.06816,
+    56.38799
+   ]
+  },
+  {
+   "id": "peru",
+   "region": "Peru",
+   "country": "Peru",
+   "countryCode": "PE",
+   "level": "country",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -20.30552,
+    -86.02509,
+    0.06005,
+    -68.55439
+   ]
+  },
+  {
+   "id": "newfoundland-and-labrador",
+   "region": "Newfoundland and Labrador",
+   "country": "Canada",
+   "countryCode": "CA",
+   "level": "state",
+   "extract": "north-america/canada/newfoundland-and-labrador/newfoundland-and-labrador",
+   "bbox": [
+    44.45787,
+    -67.87079,
+    60.50864,
+    -44.17684
+   ]
+  },
+  {
+   "id": "sachsen",
+   "region": "Sachsen",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/sachsen/sachsen",
+   "bbox": [
+    50.16658,
+    11.86685,
+    51.68735,
+    15.05078
+   ]
+  },
+  {
+   "id": "new-south-wales",
+   "region": "New South Wales (with ACT and JBT)",
+   "country": "Australia",
+   "countryCode": "AU",
+   "level": "state",
+   "extract": "australia-oceania/australia/new-south-wales/new-south-wales",
+   "bbox": [
+    -37.75984,
+    140.9948,
+    -28.13898,
+    160.0747
+   ]
+  },
+  {
+   "id": "cataluna",
+   "region": "Catalu\u00f1a",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/cataluna/cataluna",
+   "bbox": [
+    40.21245,
+    0.15638,
+    42.8632,
+    4.17479
+   ]
+  },
+  {
+   "id": "rheinland-pfalz",
+   "region": "Rheinland-Pfalz",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/rheinland-pfalz/rheinland-pfalz",
+   "bbox": [
+    48.96377,
+    6.10913,
+    50.94404,
+    8.51123
+   ]
+  },
+  {
+   "id": "sumatra",
+   "region": "Sumatra",
+   "country": "Indonesia",
+   "countryCode": "ID",
+   "level": "state",
+   "extract": "asia/indonesia/sumatra/sumatra",
+   "bbox": [
+    -7.16993,
+    92.76481,
+    6.99933,
+    109.7524
+   ]
+  },
+  {
+   "id": "myanmar",
+   "region": "Myanmar",
+   "country": "Myanmar",
+   "countryCode": "MM",
+   "level": "country",
+   "extract": "asia/myanmar/myanmar",
+   "bbox": [
+    9.51021,
+    90.65133,
+    28.57476,
+    101.1971
+   ]
+  },
+  {
+   "id": "us-minnesota",
+   "region": "Minnesota",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/minnesota/minnesota",
+   "bbox": [
+    43.49909,
+    -97.24987,
+    49.40714,
+    -89.48612
+   ]
+  },
+  {
+   "id": "south-korea",
+   "region": "South Korea",
+   "country": "South Korea",
+   "countryCode": "KR",
+   "level": "country",
+   "extract": "asia/south-korea/south-korea",
+   "bbox": [
+    32.36076,
+    124.3188,
+    38.64966,
+    132.3386
+   ]
+  },
+  {
+   "id": "us-wisconsin",
+   "region": "Wisconsin",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    42.48899,
+    -92.89089,
+    47.41451,
+    -86.20021
+   ]
+  },
+  {
+   "id": "brandenburg",
+   "region": "Brandenburg (mit Berlin)",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/brandenburg/brandenburg",
+   "bbox": [
+    51.35613,
+    11.26064,
+    53.56295,
+    14.77495
+   ]
+  },
+  {
+   "id": "algeria",
+   "region": "Algeria",
+   "country": "Algeria",
+   "countryCode": "DZ",
+   "level": "country",
+   "extract": "africa/algeria/algeria",
+   "bbox": [
+    18.92874,
+    -8.7049,
+    37.77284,
+    12.03598
+   ]
+  },
+  {
+   "id": "mazowieckie",
+   "region": "Wojew\u00f3dztwo mazowieckie<br />(Mazovian Voivodeship)",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "state",
+   "extract": "europe/poland/mazowieckie/mazowieckie",
+   "bbox": [
+    50.98451,
+    19.23355,
+    53.5116,
+    23.15637
+   ]
+  },
+  {
+   "id": "us-arizona",
+   "region": "Arizona",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/arizona/arizona",
+   "bbox": [
+    31.32659,
+    -114.8224,
+    37.00596,
+    -109.0437
+   ]
+  },
+  {
+   "id": "us-massachusetts",
+   "region": "Massachusetts",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/massachusetts/massachusetts",
+   "bbox": [
+    40.88291,
+    -73.51096,
+    42.88768,
+    -68.73438
+   ]
+  },
+  {
+   "id": "tohoku",
+   "region": "T\u014dhoku region",
+   "country": "Japan",
+   "countryCode": "JP",
+   "level": "state",
+   "extract": "asia/japan/tohoku/tohoku",
+   "bbox": [
+    36.52861,
+    138.9325,
+    41.64179,
+    142.8782
+   ]
+  },
+  {
+   "id": "slovenia",
+   "region": "Slovenia",
+   "country": "Slovenia",
+   "countryCode": "SI",
+   "level": "country",
+   "extract": "europe/slovenia/slovenia",
+   "bbox": [
+    45.42081,
+    13.30509,
+    46.87956,
+    16.60034
+   ]
+  },
+  {
+   "id": "kyushu",
+   "region": "Ky\u016bsh\u016b",
+   "country": "Japan",
+   "countryCode": "JP",
+   "level": "state",
+   "extract": "asia/japan/kyushu/kyushu",
+   "bbox": [
+    21.38691,
+    122.5814,
+    35.09724,
+    132.8044
+   ]
+  },
+  {
+   "id": "us-michigan",
+   "region": "Michigan",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/michigan/michigan",
+   "bbox": [
+    41.69439,
+    -90.41981,
+    48.35021,
+    -82.06913
+   ]
+  },
+  {
+   "id": "us-ohio",
+   "region": "Ohio",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/ohio/ohio",
+   "bbox": [
+    38.40076,
+    -84.8219,
+    42.33584,
+    -80.50521
+   ]
+  },
+  {
+   "id": "scotland",
+   "region": "Scotland",
+   "country": "United Kingdom",
+   "countryCode": "GB",
+   "level": "state",
+   "extract": "europe/united-kingdom/scotland/scotland",
+   "bbox": [
+    54.54001,
+    -14.86155,
+    61.13564,
+    0.21605
+   ]
+  },
+  {
+   "id": "thailand",
+   "region": "Thailand",
+   "country": "Thailand",
+   "countryCode": "TH",
+   "level": "country",
+   "extract": "asia/thailand/thailand",
+   "bbox": [
+    5.59788,
+    97.13562,
+    20.46875,
+    105.6392
+   ]
+  },
+  {
+   "id": "hungary",
+   "region": "Hungary",
+   "country": "Hungary",
+   "countryCode": "HU",
+   "level": "country",
+   "extract": "europe/hungary/hungary",
+   "bbox": [
+    45.73207,
+    16.10845,
+    48.58921,
+    22.90649
+   ]
+  },
+  {
+   "id": "taiwan",
+   "region": "Taiwan",
+   "country": "Taiwan",
+   "countryCode": "TW",
+   "level": "country",
+   "extract": "asia/taiwan/taiwan",
+   "bbox": [
+    20.72799,
+    118.1036,
+    26.60305,
+    122.9312
+   ]
+  },
+  {
+   "id": "romania",
+   "region": "Romania",
+   "country": "Romania",
+   "countryCode": "RO",
+   "level": "country",
+   "extract": "europe/romania/romania",
+   "bbox": [
+    43.61247,
+    20.24181,
+    48.26948,
+    30.27896
+   ]
+  },
+  {
+   "id": "vietnam",
+   "region": "Vietnam",
+   "country": "Vietnam",
+   "countryCode": "VN",
+   "level": "country",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    7.38224,
+    102.0959,
+    23.40214,
+    114.6423
+   ]
+  },
+  {
+   "id": "colombia",
+   "region": "Colombia",
+   "country": "Colombia",
+   "countryCode": "CO",
+   "level": "country",
+   "extract": "south-america/colombia/colombia",
+   "bbox": [
+    -4.25732,
+    -83.23104,
+    16.41924,
+    -66.81472
+   ]
+  },
+  {
+   "id": "greece",
+   "region": "Greece",
+   "country": "Greece",
+   "countryCode": "GR",
+   "level": "country",
+   "extract": "europe/greece/greece",
+   "bbox": [
+    34.59111,
+    18.97064,
+    41.74954,
+    29.65683
+   ]
+  },
+  {
+   "id": "hessen",
+   "region": "Hessen",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/hessen/hessen",
+   "bbox": [
+    49.39321,
+    7.76802,
+    51.65916,
+    10.24595
+   ]
+  },
+  {
+   "id": "slovakia",
+   "region": "Slovakia",
+   "country": "Slovakia",
+   "countryCode": "SK",
+   "level": "country",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    47.72646,
+    16.83071,
+    49.6186,
+    22.57051
+   ]
+  },
+  {
+   "id": "us-pennsylvania",
+   "region": "Pennsylvania",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/pennsylvania/pennsylvania",
+   "bbox": [
+    39.6644,
+    -80.52275,
+    42.51649,
+    -74.68761
+   ]
+  },
+  {
+   "id": "kenya",
+   "region": "Kenya",
+   "country": "Kenya",
+   "countryCode": "KE",
+   "level": "country",
+   "extract": "africa/kenya/kenya",
+   "bbox": [
+    -4.81628,
+    33.8679,
+    4.62993,
+    41.97685
+   ]
+  },
+  {
+   "id": "alberta",
+   "region": "Alberta",
+   "country": "Canada",
+   "countryCode": "CA",
+   "level": "state",
+   "extract": "north-america/canada/alberta/alberta",
+   "bbox": [
+    48.99251,
+    -120.0043,
+    60.00254,
+    -110.0018
+   ]
+  },
+  {
+   "id": "central-zone",
+   "region": "Central Zone",
+   "country": "India",
+   "countryCode": "IN",
+   "level": "state",
+   "extract": "asia/india/central-zone/central-zone",
+   "bbox": [
+    17.77092,
+    74.01489,
+    31.49075,
+    84.64657
+   ]
+  },
+  {
+   "id": "belarus",
+   "region": "Belarus",
+   "country": "Belarus",
+   "countryCode": "BY",
+   "level": "country",
+   "extract": "europe/belarus/belarus",
+   "bbox": [
+    51.23441,
+    23.1748,
+    56.17385,
+    32.76947
+   ]
+  },
+  {
+   "id": "chile",
+   "region": "Chile",
+   "country": "Chile",
+   "countryCode": "CL",
+   "level": "country",
+   "extract": "south-america/chile/chile",
+   "bbox": [
+    -58.45195,
+    -113.2233,
+    -17.45743,
+    -65.5141
+   ]
+  },
+  {
+   "id": "bangladesh",
+   "region": "Bangladesh",
+   "country": "Bangladesh",
+   "countryCode": "BD",
+   "level": "country",
+   "extract": "asia/bangladesh/bangladesh",
+   "bbox": [
+    18.58403,
+    87.99765,
+    26.64677,
+    92.69714
+   ]
+  },
+  {
+   "id": "kansai",
+   "region": "Kansai region (a.k.a. Kinki region)",
+   "country": "Japan",
+   "countryCode": "JP",
+   "level": "state",
+   "extract": "asia/japan/kansai/kansai",
+   "bbox": [
+    33.07898,
+    133.9644,
+    36.4582,
+    137.6573
+   ]
+  },
+  {
+   "id": "us-georgia",
+   "region": "Georgia",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/georgia/georgia",
+   "bbox": [
+    30.35365,
+    -85.6068,
+    35.00356,
+    -80.74313
+   ]
+  },
+  {
+   "id": "us-illinois",
+   "region": "Illinois",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/illinois/illinois",
+   "bbox": [
+    36.96731,
+    -91.51608,
+    42.50941,
+    -87.49264
+   ]
+  },
+  {
+   "id": "us-washington",
+   "region": "Washington",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/washington/washington",
+   "bbox": [
+    45.53882,
+    -126.7423,
+    49.00708,
+    -116.9115
+   ]
+  },
+  {
+   "id": "uganda",
+   "region": "Uganda",
+   "country": "Uganda",
+   "countryCode": "UG",
+   "level": "country",
+   "extract": "africa/uganda/uganda",
+   "bbox": [
+    -1.48731,
+    29.57056,
+    4.25055,
+    35.01031
+   ]
+  },
+  {
+   "id": "centro",
+   "region": "Centro",
+   "country": "Italy",
+   "countryCode": "IT",
+   "level": "state",
+   "extract": "europe/italy/centro/centro",
+   "bbox": [
+    40.21443,
+    9.30646,
+    44.4797,
+    14.66855
+   ]
+  },
+  {
+   "id": "vatican-va",
+   "region": "Vatican",
+   "country": "Vatican",
+   "countryCode": "VA",
+   "level": "country",
+   "extract": "europe/italy/centro/centro",
+   "bbox": [
+    41.89756,
+    12.42754,
+    41.9062,
+    12.43916
+   ]
+  },
+  {
+   "id": "northwest-territories",
+   "region": "Northwest Territories",
+   "country": "Canada",
+   "countryCode": "CA",
+   "level": "state",
+   "extract": "north-america/canada/northwest-territories/northwest-territories",
+   "bbox": [
+    59.9896,
+    -136.6974,
+    81.65483,
+    -101.976
+   ]
+  },
+  {
+   "id": "us-colorado",
+   "region": "Colorado",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/colorado/colorado",
+   "bbox": [
+    36.98943,
+    -109.0631,
+    41.00388,
+    -102.0355
+   ]
+  },
+  {
+   "id": "madagascar",
+   "region": "Madagascar",
+   "country": "Madagascar",
+   "countryCode": "MG",
+   "level": "country",
+   "extract": "africa/madagascar/madagascar",
+   "bbox": [
+    -26.5823,
+    42.30124,
+    -11.02746,
+    51.14843
+   ]
+  },
+  {
+   "id": "new-zealand",
+   "region": "New Zealand",
+   "country": "New Zealand",
+   "countryCode": "NZ",
+   "level": "country",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -56.75268,
+    -179.989,
+    -28.488,
+    179.9999
+   ]
+  },
+  {
+   "id": "nord-norge",
+   "region": "Nord-Norge<br />(Northern Norway)",
+   "country": "Norway",
+   "countryCode": "NO",
+   "level": "state",
+   "extract": "europe/norway/nord-norge/nord-norge",
+   "bbox": [
+    64.93917,
+    7.8402,
+    72.4056,
+    33.63965
+   ]
+  },
+  {
+   "id": "nepal",
+   "region": "Nepal",
+   "country": "Nepal",
+   "countryCode": "NP",
+   "level": "country",
+   "extract": "asia/nepal/nepal",
+   "bbox": [
+    26.3445,
+    80.04913,
+    30.47822,
+    88.22213
+   ]
+  },
+  {
+   "id": "congo-democratic-republic",
+   "region": "Democratic Republic of the Congo",
+   "country": "Democratic Republic of the Congo",
+   "countryCode": "CD",
+   "level": "country",
+   "extract": "africa/congo-democratic-republic/congo-democratic-republic",
+   "bbox": [
+    -13.5006,
+    11.88343,
+    5.4014,
+    31.33569
+   ]
+  },
+  {
+   "id": "ireland-and-northern-ireland",
+   "region": "Ireland",
+   "country": "Ireland",
+   "countryCode": "IE",
+   "level": "country",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    49.60002,
+    -14.40224,
+    56.86553,
+    -5.05926
+   ]
+  },
+  {
+   "id": "south-africa",
+   "region": "South Africa",
+   "country": "South Africa",
+   "countryCode": "ZA",
+   "level": "country",
+   "extract": "africa/south-africa/south-africa",
+   "bbox": [
+    -47.58493,
+    15.99606,
+    -22.11736,
+    39.24259
+   ]
+  },
+  {
+   "id": "sud",
+   "region": "Sud",
+   "country": "Italy",
+   "countryCode": "IT",
+   "level": "state",
+   "extract": "europe/italy/sud/sud",
+   "bbox": [
+    37.80152,
+    13.00131,
+    42.91363,
+    19.12499
+   ]
+  },
+  {
+   "id": "us-virginia",
+   "region": "Virginia",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/virginia/virginia",
+   "bbox": [
+    36.53798,
+    -83.67841,
+    39.46901,
+    -74.29751
+   ]
+  },
+  {
+   "id": "portugal",
+   "region": "Portugal",
+   "country": "Portugal",
+   "countryCode": "PT",
+   "level": "country",
+   "extract": "europe/portugal/portugal",
+   "bbox": [
+    29.7,
+    -31.6,
+    42.1639,
+    -6.17951
+   ]
+  },
+  {
+   "id": "us-north-carolina",
+   "region": "North Carolina",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/north-carolina/north-carolina",
+   "bbox": [
+    33.12992,
+    -84.32219,
+    36.58979,
+    -73.7396
+   ]
+  },
+  {
+   "id": "sul",
+   "region": "Sul",
+   "country": "Brazil",
+   "countryCode": "BR",
+   "level": "state",
+   "extract": "south-america/brazil/sul/sul",
+   "bbox": [
+    -34.86424,
+    -57.67273,
+    -22.51383,
+    -44.2463
+   ]
+  },
+  {
+   "id": "argentina",
+   "region": "Argentina",
+   "country": "Argentina",
+   "countryCode": "AR",
+   "level": "country",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -55.68296,
+    -73.61453,
+    -21.72575,
+    -53.63534
+   ]
+  },
+  {
+   "id": "nordeste",
+   "region": "Nordeste",
+   "country": "Brazil",
+   "countryCode": "BR",
+   "level": "state",
+   "extract": "south-america/brazil/nordeste/nordeste",
+   "bbox": [
+    -18.59514,
+    -48.77554,
+    2.67301,
+    -28.42028
+   ]
+  },
+  {
+   "id": "ostlandet",
+   "region": "\u00d8stlandet<br />(Eastern Norway)",
+   "country": "Norway",
+   "countryCode": "NO",
+   "level": "state",
+   "extract": "europe/norway/ostlandet/ostlandet",
+   "bbox": [
+    58.5968,
+    7.09539,
+    62.69734,
+    12.88071
+   ]
+  },
+  {
+   "id": "denmark",
+   "region": "Denmark",
+   "country": "Denmark",
+   "countryCode": "DK",
+   "level": "country",
+   "extract": "europe/denmark/denmark",
+   "bbox": [
+    54.44065,
+    7.7011,
+    58.06239,
+    15.65449
+   ]
+  },
+  {
+   "id": "us-new-york",
+   "region": "New York",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/new-york/new-york",
+   "bbox": [
+    40.43922,
+    -79.76483,
+    45.01766,
+    -71.6608
+   ]
+  },
+  {
+   "id": "niedersachsen",
+   "region": "Niedersachsen (mit Bremen)",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/niedersachsen/niedersachsen",
+   "bbox": [
+    51.29348,
+    6.29534,
+    54.23955,
+    11.60731
+   ]
+  },
+  {
+   "id": "chubu",
+   "region": "Ch\u016bbu region",
+   "country": "Japan",
+   "countryCode": "JP",
+   "level": "state",
+   "extract": "asia/japan/chubu/chubu",
+   "bbox": [
+    34.26649,
+    135.4393,
+    38.90717,
+    139.909
+   ]
+  },
+  {
+   "id": "kanto",
+   "region": "Kant\u014d region",
+   "country": "Japan",
+   "countryCode": "JP",
+   "level": "state",
+   "extract": "asia/japan/kanto/kanto",
+   "bbox": [
+    20.08228,
+    134.5757,
+    37.15988,
+    154.4709
+   ]
+  },
+  {
+   "id": "switzerland",
+   "region": "Switzerland",
+   "country": "Switzerland",
+   "countryCode": "CH",
+   "level": "country",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    45.81642,
+    5.95442,
+    47.81126,
+    10.49584
+   ]
+  },
+  {
+   "id": "southern-zone",
+   "region": "Southern Zone",
+   "country": "India",
+   "countryCode": "IN",
+   "level": "state",
+   "extract": "asia/india/southern-zone/southern-zone",
+   "bbox": [
+    5.94392,
+    70.20789,
+    19.92268,
+    95.51383
+   ]
+  },
+  {
+   "id": "nord-ovest",
+   "region": "Nord-Ovest",
+   "country": "Italy",
+   "countryCode": "IT",
+   "level": "state",
+   "extract": "europe/italy/nord-ovest/nord-ovest",
+   "bbox": [
+    43.48099,
+    6.6027,
+    46.64119,
+    11.43336
+   ]
+  },
+  {
+   "id": "philippines",
+   "region": "Philippines",
+   "country": "Philippines",
+   "countryCode": "PH",
+   "level": "country",
+   "extract": "asia/philippines/philippines",
+   "bbox": [
+    4.3827,
+    112.1661,
+    21.53021,
+    127.0742
+   ]
+  },
+  {
+   "id": "nord-est",
+   "region": "Nord-Est",
+   "country": "Italy",
+   "countryCode": "IT",
+   "level": "state",
+   "extract": "europe/italy/nord-est/nord-est",
+   "bbox": [
+    43.72977,
+    9.19546,
+    47.10005,
+    13.92878
+   ]
+  },
+  {
+   "id": "san-marino-sm",
+   "region": "San Marino",
+   "country": "San Marino",
+   "countryCode": "SM",
+   "level": "country",
+   "extract": "europe/italy/nord-est/nord-est",
+   "bbox": [
+    43.89409,
+    12.39687,
+    43.98975,
+    12.51465
+   ]
+  },
+  {
+   "id": "mexico",
+   "region": "Mexico",
+   "country": "Mexico",
+   "countryCode": "MX",
+   "level": "country",
+   "extract": "north-america/mexico/mexico",
+   "bbox": [
+    9.45671,
+    -132.4952,
+    32.72067,
+    -85.49087
+   ]
+  },
+  {
+   "id": "baden-wuerttemberg",
+   "region": "Baden-W\u00fcrttemberg",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/baden-wuerttemberg/baden-wuerttemberg",
+   "bbox": [
+    47.53076,
+    7.50649,
+    49.79456,
+    10.51495
+   ]
+  },
+  {
+   "id": "turkey",
+   "region": "Turkey",
+   "country": "Turkey",
+   "countryCode": "TR",
+   "level": "country",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    35.717,
+    25.52398,
+    43.07481,
+    44.85992
+   ]
+  },
+  {
+   "id": "us-florida",
+   "region": "Florida",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/florida/florida",
+   "bbox": [
+    24.20031,
+    -88.46896,
+    31.00307,
+    -79.43702
+   ]
+  },
+  {
+   "id": "belgium",
+   "region": "Belgium",
+   "country": "Belgium",
+   "countryCode": "BE",
+   "level": "country",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    49.49489,
+    2.34072,
+    51.59839,
+    6.41026
+   ]
+  },
+  {
+   "id": "tanzania",
+   "region": "United Republic of Tanzania",
+   "country": "United Republic of Tanzania",
+   "countryCode": "TZ",
+   "level": "country",
+   "extract": "africa/tanzania/tanzania",
+   "bbox": [
+    -11.77595,
+    29.24395,
+    -0.97499,
+    40.69487
+   ]
+  },
+  {
+   "id": "nigeria",
+   "region": "Nigeria",
+   "country": "Nigeria",
+   "countryCode": "NG",
+   "level": "country",
+   "extract": "africa/nigeria/nigeria",
+   "bbox": [
+    2.67402,
+    2.66453,
+    13.89874,
+    14.68057
+   ]
+  },
+  {
+   "id": "us-texas",
+   "region": "Texas",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/texas/texas",
+   "bbox": [
+    25.69551,
+    -106.6494,
+    36.52145,
+    -93.01897
+   ]
+  },
+  {
+   "id": "aland-ax",
+   "region": "Aland",
+   "country": "Aland",
+   "countryCode": "AX",
+   "level": "country",
+   "extract": "europe/finland/finland",
+   "bbox": [
+    60.01167,
+    19.51904,
+    60.40581,
+    20.61133
+   ]
+  },
+  {
+   "id": "finland",
+   "region": "Finland",
+   "country": "Finland",
+   "countryCode": "FI",
+   "level": "country",
+   "extract": "europe/finland/finland",
+   "bbox": [
+    59.28783,
+    19.02427,
+    70.09959,
+    31.6159
+   ]
+  },
+  {
+   "id": "austria",
+   "region": "Austria",
+   "country": "Austria",
+   "countryCode": "AT",
+   "level": "country",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    46.36979,
+    9.52678,
+    49.02403,
+    17.16408
+   ]
+  },
+  {
+   "id": "bayern",
+   "region": "Bayern",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/bayern/bayern",
+   "bbox": [
+    47.26543,
+    8.97519,
+    50.56623,
+    13.84947
+   ]
+  },
+  {
+   "id": "sudeste",
+   "region": "Sudeste",
+   "country": "Brazil",
+   "countryCode": "BR",
+   "level": "state",
+   "extract": "south-america/brazil/sudeste/sudeste",
+   "bbox": [
+    -25.4993,
+    -53.1189,
+    -14.22445,
+    -28.19195
+   ]
+  },
+  {
+   "id": "ukraine",
+   "region": "Ukraine",
+   "country": "Ukraine",
+   "countryCode": "UA",
+   "level": "country",
+   "extract": "europe/ukraine/ukraine",
+   "bbox": [
+    44.00862,
+    22.13264,
+    52.3865,
+    40.23811
+   ]
+  },
+  {
+   "id": "java",
+   "region": "Java",
+   "country": "Indonesia",
+   "countryCode": "ID",
+   "level": "state",
+   "extract": "asia/indonesia/java/java",
+   "bbox": [
+    -9.54115,
+    104.1394,
+    -3.95194,
+    116.5814
+   ]
+  },
+  {
+   "id": "nordrhein-westfalen",
+   "region": "Nordrhein-Westfalen",
+   "country": "Germany",
+   "countryCode": "DE",
+   "level": "state",
+   "extract": "europe/germany/nordrhein-westfalen/nordrhein-westfalen",
+   "bbox": [
+    50.32088,
+    5.86442,
+    52.53345,
+    9.46831
+   ]
+  },
+  {
+   "id": "ontario",
+   "region": "Ontario",
+   "country": "Canada",
+   "countryCode": "CA",
+   "level": "state",
+   "extract": "north-america/canada/ontario/ontario",
+   "bbox": [
+    41.66009,
+    -95.15965,
+    57.50826,
+    -74.30998
+   ]
+  },
+  {
+   "id": "sweden",
+   "region": "Sweden",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "level": "country",
+   "extract": "europe/sweden/sweden",
+   "bbox": [
+    55.02652,
+    10.54138,
+    69.06643,
+    24.22472
+   ]
+  },
+  {
+   "id": "quebec",
+   "region": "Quebec",
+   "country": "Canada",
+   "countryCode": "CA",
+   "level": "state",
+   "extract": "north-america/canada/quebec/quebec",
+   "bbox": [
+    44.98552,
+    -79.8404,
+    62.6262,
+    -57.08908
+   ]
+  },
+  {
+   "id": "british-columbia",
+   "region": "British Columbia",
+   "country": "Canada",
+   "countryCode": "CA",
+   "level": "state",
+   "extract": "north-america/canada/british-columbia/british-columbia",
+   "bbox": [
+    46.41459,
+    -141.7761,
+    60.00678,
+    -114.049
+   ]
+  },
+  {
+   "id": "us-california",
+   "region": "California",
+   "country": "United States of America",
+   "countryCode": "US",
+   "level": "state",
+   "extract": "north-america/us/california/california",
+   "bbox": [
+    32.48171,
+    -125.8935,
+    42.01618,
+    -114.1291
+   ]
+  },
+  {
+   "id": "nunavut",
+   "region": "Nunavut",
+   "country": "Canada",
+   "countryCode": "CA",
+   "level": "state",
+   "extract": "north-america/canada/nunavut/nunavut",
+   "bbox": [
+    51.1268,
+    -120.737,
+    84.95198,
+    -53.26943
+   ]
+  },
+  {
+   "id": "england",
+   "region": "England",
+   "country": "United Kingdom",
+   "countryCode": "GB",
+   "level": "state",
+   "extract": "europe/united-kingdom/england/england",
+   "bbox": [
+    49.57808,
+    -7.10119,
+    56.06997,
+    2.24994
+   ]
+  },
+  {
+   "id": "ashmore-cartier",
+   "region": "Ashmore and Cartier Islands",
+   "country": "Australia",
+   "countryCode": "AU",
+   "level": "state",
+   "extract": "australia-oceania/australia/ashmore-cartier/ashmore-cartier",
+   "bbox": [
+    -12.8482,
+    122.5681,
+    -11.89266,
+    124.0416
+   ]
+  },
+  {
+   "id": "ile-de-clipperton",
+   "region": "French Polynesia",
+   "country": "French Polynesia",
+   "countryCode": "PF",
+   "level": "country",
+   "extract": "australia-oceania/ile-de-clipperton/ile-de-clipperton",
+   "bbox": [
+    9.59534,
+    -110.1215,
+    11.15685,
+    -108.3746
+   ]
+  },
+  {
+   "id": "heard-island-and-mcdonald-islands-hm",
+   "region": "Heard Island and McDonald Islands",
+   "country": "Heard Island and McDonald Islands",
+   "countryCode": "HM",
+   "level": "country",
+   "extract": "australia-oceania/australia/heard-mcdonald/heard-mcdonald",
+   "bbox": [
+    -53.18457,
+    73.25117,
+    -52.96631,
+    73.83779
+   ]
+  },
+  {
+   "id": "pitcairn-islands",
+   "region": "Pitcairn Islands",
+   "country": "Pitcairn Islands",
+   "countryCode": "PN",
+   "level": "country",
+   "extract": "australia-oceania/pitcairn-islands/pitcairn-islands",
+   "bbox": [
+    -27.66403,
+    -133.0664,
+    -21.59613,
+    -118.3448
+   ]
+  },
+  {
+   "id": "tokelau",
+   "region": "Tokelau",
+   "country": "Tokelau",
+   "countryCode": "TK",
+   "level": "country",
+   "extract": "australia-oceania/tokelau/tokelau",
+   "bbox": [
+    -11.08137,
+    -176.8579,
+    -6.66459,
+    -167.4097
+   ]
+  },
+  {
+   "id": "coral-sea-islands",
+   "region": "Coral Sea Islands",
+   "country": "Australia",
+   "countryCode": "AU",
+   "level": "state",
+   "extract": "australia-oceania/australia/coral-sea-islands/coral-sea-islands",
+   "bbox": [
+    -30.57831,
+    146.8651,
+    -14.98146,
+    160.4218
+   ]
+  },
+  {
+   "id": "christmas-island",
+   "region": "Christmas Island",
+   "country": "Australia",
+   "countryCode": "AU",
+   "level": "state",
+   "extract": "australia-oceania/australia/christmas-island/christmas-island",
+   "bbox": [
+    -10.82656,
+    105.2993,
+    -10.171,
+    105.9946
+   ]
+  },
+  {
+   "id": "cocos-islands",
+   "region": "Cocos (Keeling) Islands",
+   "country": "Australia",
+   "countryCode": "AU",
+   "level": "state",
+   "extract": "australia-oceania/australia/cocos-islands/cocos-islands",
+   "bbox": [
+    -12.5527,
+    96.45345,
+    -11.54681,
+    97.24842
+   ]
+  },
+  {
+   "id": "nauru",
+   "region": "Nauru",
+   "country": "Nauru",
+   "countryCode": "NR",
+   "level": "country",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -3.7712,
+    163.7052,
+    2.69385,
+    168.5599
+   ]
+  },
+  {
+   "id": "norfolk-island-nf",
+   "region": "Norfolk Island",
+   "country": "Norfolk Island",
+   "countryCode": "NF",
+   "level": "country",
+   "extract": "australia-oceania/australia/norfolk-island/norfolk-island",
+   "bbox": [
+    -29.09629,
+    167.90615,
+    -29.01396,
+    167.99043
+   ]
+  },
+  {
+   "id": "tuvalu",
+   "region": "Tuvalu",
+   "country": "Tuvalu",
+   "countryCode": "TV",
+   "level": "country",
+   "extract": "australia-oceania/tuvalu/tuvalu",
+   "bbox": [
+    -13.24039,
+    -180.0,
+    -4.06165,
+    180.0
+   ]
+  },
+  {
+   "id": "niue",
+   "region": "Niue",
+   "country": "Niue",
+   "countryCode": "NU",
+   "level": "country",
+   "extract": "australia-oceania/niue/niue",
+   "bbox": [
+    -22.47347,
+    -172.027,
+    -16.63667,
+    -166.2989
+   ]
+  },
+  {
+   "id": "wallis-et-futuna",
+   "region": "Wallis and Futuna",
+   "country": "Wallis and Futuna",
+   "countryCode": "WF",
+   "level": "country",
+   "extract": "australia-oceania/wallis-et-futuna/wallis-et-futuna",
+   "bbox": [
+    -16.25685,
+    -179.978,
+    -9.05868,
+    -174.1553
+   ]
+  },
+  {
+   "id": "ceuta",
+   "region": "Ceuta",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/ceuta/ceuta",
+   "bbox": [
+    35.86702,
+    -5.39102,
+    35.95869,
+    -5.25662
+   ]
+  },
+  {
+   "id": "monaco",
+   "region": "Monaco",
+   "country": "Monaco",
+   "countryCode": "MC",
+   "level": "country",
+   "extract": "europe/monaco/monaco",
+   "bbox": [
+    43.48382,
+    7.40858,
+    43.75293,
+    7.59567
+   ]
+  },
+  {
+   "id": "melilla",
+   "region": "Melilla",
+   "country": "Spain",
+   "countryCode": "ES",
+   "level": "state",
+   "extract": "europe/spain/melilla/melilla",
+   "bbox": [
+    35.26393,
+    -2.97242,
+    35.32393,
+    -2.9082
+   ]
+  },
+  {
+   "id": "palau",
+   "region": "Palau",
+   "country": "Palau",
+   "countryCode": "PW",
+   "level": "country",
+   "extract": "australia-oceania/palau/palau",
+   "bbox": [
+    1.62141,
+    130.1034,
+    11.48818,
+    136.9541
+   ]
+  },
+  {
+   "id": "saint-helena-ascension-and-tristan-da-cunha",
+   "region": "Saint Helena",
+   "country": "Saint Helena",
+   "countryCode": "SH",
+   "level": "country",
+   "extract": "africa/saint-helena-ascension-and-tristan-da-cunha/saint-helena-ascension-and-tristan-da-cunha",
+   "bbox": [
+    -43.83245,
+    -15.57026,
+    -4.59122,
+    -2.78128
+   ]
+  },
+  {
+   "id": "cook-islands",
+   "region": "Cook Islands",
+   "country": "Cook Islands",
+   "countryCode": "CK",
+   "level": "country",
+   "extract": "australia-oceania/cook-islands/cook-islands",
+   "bbox": [
+    -25.28867,
+    -168.4661,
+    -5.80051,
+    -154.8056
+   ]
+  },
+  {
+   "id": "american-samoa-as",
+   "region": "American Samoa",
+   "country": "American Samoa",
+   "countryCode": "AS",
+   "level": "country",
+   "extract": "australia-oceania/american-oceania/american-oceania",
+   "bbox": [
+    -14.35977,
+    -170.82051,
+    -14.25742,
+    -170.56812
+   ]
+  },
+  {
+   "id": "anguilla-ai",
+   "region": "Anguilla",
+   "country": "Anguilla",
+   "countryCode": "AI",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    18.17139,
+    -63.16001,
+    18.26973,
+    -62.97959
+   ]
+  },
+  {
+   "id": "antigua-and-barbuda-ag",
+   "region": "Antigua and Barbuda",
+   "country": "Antigua and Barbuda",
+   "countryCode": "AG",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    16.99717,
+    -61.88711,
+    17.71406,
+    -61.68603
+   ]
+  },
+  {
+   "id": "aruba-aw",
+   "region": "Aruba",
+   "country": "Aruba",
+   "countryCode": "AW",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    12.423,
+    -70.06611,
+    12.61411,
+    -69.8957
+   ]
+  },
+  {
+   "id": "barbados-bb",
+   "region": "Barbados",
+   "country": "Barbados",
+   "countryCode": "BB",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.06221,
+    -59.64668,
+    13.31768,
+    -59.42764
+   ]
+  },
+  {
+   "id": "british-indian-ocean-territory-io",
+   "region": "British Indian Ocean Territory",
+   "country": "British Indian Ocean Territory",
+   "countryCode": "IO",
+   "level": "country",
+   "extract": "australia-oceania/australia-oceania",
+   "bbox": [
+    -7.43535,
+    72.34971,
+    -7.22041,
+    72.49854
+   ]
+  },
+  {
+   "id": "british-virgin-islands-vg",
+   "region": "British Virgin Islands",
+   "country": "British Virgin Islands",
+   "countryCode": "VG",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    18.39912,
+    -64.69512,
+    18.75269,
+    -64.27358
+   ]
+  },
+  {
+   "id": "cayman-islands-ky",
+   "region": "Cayman Islands",
+   "country": "Cayman Islands",
+   "countryCode": "KY",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    19.27188,
+    -81.41909,
+    19.76572,
+    -79.74228
+   ]
+  },
+  {
+   "id": "comoros-km",
+   "region": "Comoros",
+   "country": "Comoros",
+   "countryCode": "KM",
+   "level": "country",
+   "extract": "africa/comores/comores",
+   "bbox": [
+    -12.36826,
+    43.22666,
+    -11.36846,
+    44.52676
+   ]
+  },
+  {
+   "id": "curacao-cw",
+   "region": "Cura\u00e7ao",
+   "country": "Cura\u00e7ao",
+   "countryCode": "CW",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    12.04546,
+    -69.15889,
+    12.38027,
+    -68.75107
+   ]
+  },
+  {
+   "id": "dominica-dm",
+   "region": "Dominica",
+   "country": "Dominica",
+   "countryCode": "DM",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    15.22729,
+    -61.48115,
+    15.63311,
+    -61.25107
+   ]
+  },
+  {
+   "id": "alsace",
+   "region": "Alsace",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/alsace/alsace",
+   "bbox": [
+    47.41798,
+    6.83892,
+    49.07898,
+    8.23546
+   ]
+  },
+  {
+   "id": "aquitaine",
+   "region": "Aquitaine",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/aquitaine/aquitaine",
+   "bbox": [
+    42.77334,
+    -1.84277,
+    45.71724,
+    1.45058
+   ]
+  },
+  {
+   "id": "auvergne",
+   "region": "Auvergne",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/auvergne/auvergne",
+   "bbox": [
+    44.6146,
+    2.06052,
+    46.80668,
+    4.49291
+   ]
+  },
+  {
+   "id": "basse-normandie",
+   "region": "Basse-Normandie",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/basse-normandie/basse-normandie",
+   "bbox": [
+    48.17802,
+    -2.08753,
+    49.88523,
+    0.97907
+   ]
+  },
+  {
+   "id": "bourgogne",
+   "region": "Bourgogne",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/bourgogne/bourgogne",
+   "bbox": [
+    46.15484,
+    2.84328,
+    48.40136,
+    5.51997
+   ]
+  },
+  {
+   "id": "bretagne",
+   "region": "Bretagne",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/bretagne/bretagne",
+   "bbox": [
+    47.07722,
+    -5.84885,
+    49.40025,
+    -1.01454
+   ]
+  },
+  {
+   "id": "centre",
+   "region": "Centre",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/centre/centre",
+   "bbox": [
+    46.34591,
+    0.05154,
+    48.9423,
+    3.12993
+   ]
+  },
+  {
+   "id": "champagne-ardenne",
+   "region": "Champagne Ardenne",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/champagne-ardenne/champagne-ardenne",
+   "bbox": [
+    47.57553,
+    3.38242,
+    50.17007,
+    5.89218
+   ]
+  },
+  {
+   "id": "corse",
+   "region": "Corse",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/corse/corse",
+   "bbox": [
+    41.31103,
+    8.31788,
+    43.16589,
+    9.75124
+   ]
+  },
+  {
+   "id": "franche-comte",
+   "region": "Franche Comte",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/franche-comte/franche-comte",
+   "bbox": [
+    46.25975,
+    5.25076,
+    48.02537,
+    7.14439
+   ]
+  },
+  {
+   "id": "guadeloupe",
+   "region": "Guadeloupe",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/guadeloupe/guadeloupe",
+   "bbox": [
+    15.49074,
+    -62.15241,
+    16.82426,
+    -60.60471
+   ]
+  },
+  {
+   "id": "haute-normandie",
+   "region": "Haute-Normandie",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/haute-normandie/haute-normandie",
+   "bbox": [
+    48.66574,
+    0.00948,
+    50.08769,
+    1.80396
+   ]
+  },
+  {
+   "id": "ile-de-france",
+   "region": "Ile-de-France",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/ile-de-france/ile-de-france",
+   "bbox": [
+    48.11918,
+    1.4451,
+    49.24271,
+    3.56041
+   ]
+  },
+  {
+   "id": "languedoc-roussillon",
+   "region": "Languedoc-Roussillon",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/languedoc-roussillon/languedoc-roussillon",
+   "bbox": [
+    42.32755,
+    1.68626,
+    44.97821,
+    4.84798
+   ]
+  },
+  {
+   "id": "limousin",
+   "region": "Limousin",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/limousin/limousin",
+   "bbox": [
+    44.91842,
+    0.6271,
+    46.45781,
+    2.61384
+   ]
+  },
+  {
+   "id": "lorraine",
+   "region": "Lorraine",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/lorraine/lorraine",
+   "bbox": [
+    47.81188,
+    4.88602,
+    49.61946,
+    7.64011
+   ]
+  },
+  {
+   "id": "martinique",
+   "region": "Martinique",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/martinique/martinique",
+   "bbox": [
+    14.13392,
+    -61.63056,
+    15.15167,
+    -60.42755
+   ]
+  },
+  {
+   "id": "mayotte",
+   "region": "Mayotte",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/mayotte/mayotte",
+   "bbox": [
+    -13.47243,
+    44.62646,
+    -12.14406,
+    45.6784
+   ]
+  },
+  {
+   "id": "midi-pyrenees",
+   "region": "Midi-Pyrenees",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/midi-pyrenees/midi-pyrenees",
+   "bbox": [
+    42.56793,
+    -0.32754,
+    45.04779,
+    3.45326
+   ]
+  },
+  {
+   "id": "nord-pas-de-calais",
+   "region": "Nord-Pas-de-Calais",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/nord-pas-de-calais/nord-pas-de-calais",
+   "bbox": [
+    49.96764,
+    1.27831,
+    51.28121,
+    4.23662
+   ]
+  },
+  {
+   "id": "pays-de-la-loire",
+   "region": "Pays de la Loire",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/pays-de-la-loire/pays-de-la-loire",
+   "bbox": [
+    46.21875,
+    -2.67467,
+    48.57002,
+    0.919
+   ]
+  },
+  {
+   "id": "picardie",
+   "region": "Picardie",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/picardie/picardie",
+   "bbox": [
+    48.83599,
+    1.36008,
+    50.37125,
+    4.25674
+   ]
+  },
+  {
+   "id": "poitou-charentes",
+   "region": "Poitou-Charentes",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/poitou-charentes/poitou-charentes",
+   "bbox": [
+    45.0868,
+    -1.89857,
+    47.17837,
+    1.21499
+   ]
+  },
+  {
+   "id": "provence-alpes-cote-d-azur",
+   "region": "Provence Alpes-Cote-d'Azur",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/provence-alpes-cote-d-azur/provence-alpes-cote-d-azur",
+   "bbox": [
+    42.31539,
+    4.14475,
+    45.12887,
+    7.74853
+   ]
+  },
+  {
+   "id": "reunion",
+   "region": "Reunion",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/reunion/reunion",
+   "bbox": [
+    -21.72922,
+    54.94688,
+    -20.58589,
+    56.11999
+   ]
+  },
+  {
+   "id": "rhone-alpes",
+   "region": "Rhone-Alpes",
+   "country": "France",
+   "countryCode": "FR",
+   "level": "state",
+   "extract": "europe/france/rhone-alpes/rhone-alpes",
+   "bbox": [
+    44.11274,
+    3.68608,
+    46.52248,
+    7.19206
+   ]
+  },
+  {
+   "id": "french-southern-and-antarctic-lands-tf",
+   "region": "French Southern and Antarctic Lands",
+   "country": "French Southern and Antarctic Lands",
+   "countryCode": "TF",
+   "level": "country",
+   "extract": "australia-oceania/australia-oceania",
+   "bbox": [
+    -49.70986,
+    51.65928,
+    -46.32686,
+    70.55547
+   ]
+  },
+  {
+   "id": "grenada-gd",
+   "region": "Grenada",
+   "country": "Grenada",
+   "countryCode": "GD",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    12.00845,
+    -61.78218,
+    12.23701,
+    -61.60703
+   ]
+  },
+  {
+   "id": "guam-gu",
+   "region": "Guam",
+   "country": "Guam",
+   "countryCode": "GU",
+   "level": "country",
+   "extract": "australia-oceania/american-oceania/american-oceania",
+   "bbox": [
+    13.25752,
+    144.64932,
+    13.62236,
+    144.94082
+   ]
+  },
+  {
+   "id": "guernsey-gg",
+   "region": "Guernsey",
+   "country": "Guernsey",
+   "countryCode": "GG",
+   "level": "country",
+   "extract": "europe/guernsey-jersey/guernsey-jersey",
+   "bbox": [
+    49.42871,
+    -2.64614,
+    49.50659,
+    -2.51231
+   ]
+  },
+  {
+   "id": "isle-of-man-im",
+   "region": "Isle of Man",
+   "country": "Isle of Man",
+   "countryCode": "IM",
+   "level": "country",
+   "extract": "europe/isle-of-man/isle-of-man",
+   "bbox": [
+    54.05869,
+    -4.78535,
+    54.40718,
+    -4.33799
+   ]
+  },
+  {
+   "id": "jersey-je",
+   "region": "Jersey",
+   "country": "Jersey",
+   "countryCode": "JE",
+   "level": "country",
+   "extract": "europe/guernsey-jersey/guernsey-jersey",
+   "bbox": [
+    49.16982,
+    -2.23584,
+    49.26636,
+    -2.00991
+   ]
+  },
+  {
+   "id": "kosovo-xk",
+   "region": "Kosovo",
+   "country": "Kosovo",
+   "countryCode": "XK",
+   "level": "country",
+   "extract": "europe/kosovo/kosovo",
+   "bbox": [
+    41.85381,
+    20.02949,
+    43.26108,
+    21.75293
+   ]
+  },
+  {
+   "id": "montserrat-ms",
+   "region": "Montserrat",
+   "country": "Montserrat",
+   "countryCode": "MS",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    16.6812,
+    -62.22305,
+    16.80957,
+    -62.14844
+   ]
+  },
+  {
+   "id": "northern-mariana-islands-mp",
+   "region": "Northern Mariana Islands",
+   "country": "Northern Mariana Islands",
+   "countryCode": "MP",
+   "level": "country",
+   "extract": "australia-oceania/american-oceania/american-oceania",
+   "bbox": [
+    14.11133,
+    145.15215,
+    18.80679,
+    145.83545
+   ]
+  },
+  {
+   "id": "saint-barthelemy-bl",
+   "region": "Saint Barthelemy",
+   "country": "Saint Barthelemy",
+   "countryCode": "BL",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    17.8752,
+    -62.87544,
+    17.92227,
+    -62.79971
+   ]
+  },
+  {
+   "id": "saint-kitts-and-nevis-kn",
+   "region": "Saint Kitts and Nevis",
+   "country": "Saint Kitts and Nevis",
+   "countryCode": "KN",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    17.10059,
+    -62.84048,
+    17.40259,
+    -62.53223
+   ]
+  },
+  {
+   "id": "saint-lucia-lc",
+   "region": "Saint Lucia",
+   "country": "Saint Lucia",
+   "countryCode": "LC",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.71758,
+    -61.07314,
+    14.09336,
+    -60.88677
+   ]
+  },
+  {
+   "id": "saint-martin-mf",
+   "region": "Saint Martin",
+   "country": "Saint Martin",
+   "countryCode": "MF",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    18.06894,
+    -63.12305,
+    18.11533,
+    -63.00942
+   ]
+  },
+  {
+   "id": "saint-pierre-and-miquelon-pm",
+   "region": "Saint Pierre and Miquelon",
+   "country": "Saint Pierre and Miquelon",
+   "countryCode": "PM",
+   "level": "country",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    46.75283,
+    -56.38691,
+    47.09898,
+    -56.13735
+   ]
+  },
+  {
+   "id": "saint-vincent-and-the-grenadines-vc",
+   "region": "Saint Vincent and the Grenadines",
+   "country": "Saint Vincent and the Grenadines",
+   "countryCode": "VC",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    12.69473,
+    -61.35352,
+    13.35874,
+    -61.12402
+   ]
+  },
+  {
+   "id": "sint-maarten-sx",
+   "region": "Sint Maarten",
+   "country": "Sint Maarten",
+   "countryCode": "SX",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    18.01919,
+    -63.12471,
+    18.06894,
+    -63.01118
+   ]
+  },
+  {
+   "id": "south-georgia-and-the-islands-gs",
+   "region": "South Georgia and the Islands",
+   "country": "South Georgia and the Islands",
+   "countryCode": "GS",
+   "level": "country",
+   "extract": "australia-oceania/australia-oceania",
+   "bbox": [
+    -58.49229,
+    -38.01743,
+    -53.98408,
+    -26.25986
+   ]
+  },
+  {
+   "id": "trinidad-and-tobago-tt",
+   "region": "Trinidad and Tobago",
+   "country": "Trinidad and Tobago",
+   "countryCode": "TT",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    10.06465,
+    -61.9061,
+    11.32539,
+    -60.52549
+   ]
+  },
+  {
+   "id": "turks-and-caicos-islands-tc",
+   "region": "Turks and Caicos Islands",
+   "country": "Turks and Caicos Islands",
+   "countryCode": "TC",
+   "level": "country",
+   "extract": "central-america/central-america",
+   "bbox": [
+    21.75171,
+    -72.34238,
+    21.9519,
+    -71.63691
    ]
   }
  ]
