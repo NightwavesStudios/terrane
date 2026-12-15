@@ -2,21 +2,21 @@
  "regionId": "brian-head-utah",
  "region": "Brian Head, Utah",
  "country": "United States",
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "bbox": [
   37.62,
   -112.9,
   37.75,
   -112.7
  ],
- "method": "OpenStreetMap ways grouped by name.",
+ "method": "OpenStreetMap extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. Access comes from the page recorded below.",
  "source": {
   "id": "osm",
   "name": "OpenStreetMap",
   "url": "https://www.openstreetmap.org/copyright",
   "licence": "ODbL-1.0",
   "tier": 2,
-  "retrieved": "2026-12-14"
+  "retrieved": "2026-12-15"
  },
  "areas": [
   {
@@ -27,17 +27,17 @@
    "activities": [
     "mountain-biking"
    ],
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The Brian Head Resort mountain biking page gives the 2026 bike park season as June 12 to September 20, 2026, chairlift hours 9:30 AM to 5 PM, with the chairlift running Friday to Sunday in June and September and daily June 29 to August 30, and lists bike park trails Color Flow, Little (Upper) Glitter, Tank's Track, Lower Glitter, Timberline DH, Upper Timberline, Timberglitter, Grissender, Wild Flower, Old Color Country and Z-Line Connector and mentions Lower Timberline and Lil' Gritty; the resort policy page states helmets are required in the summer mountain bike park and that e-bikes of any style or type are not allowed on the resort bike park trails or chairlifts.",
+   "accessNote": "Lift-served bike park. Lift tickets are needed for the chairlift; helmets are required; e-bikes of any style are not allowed on bike park trails or chairlifts. Stay on marked trails, keep off closed trails and ride only in the direction shown. The 2026 season ran June 12 to September 20.",
    "trails": 16,
    "source": {
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/copyright",
-    "tier": 2,
-    "licence": "ODbL-1.0",
-    "retrieved": "2026-12-14"
+    "name": "Brian Head Resort \u2014 Mountain Biking",
+    "url": "https://www.brianhead.com/mountain-biking/",
+    "tier": 3,
+    "licence": "operator-page-facts-only",
+    "retrieved": "2026-12-15"
    }
   },
   {
@@ -48,17 +48,17 @@
    "activities": [
     "mountain-biking"
    ],
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Cedar City Ranger District page lists Blowhard, Dark Hollow, Left Fork Bunker, Little Creek Peak, Lodge, Mace's Run, Marathon, Navajo Lake Loop, Right Fork Bunker Creek, Sidney Peak, Spruce, Spruces and Virgin River Rim trails among the areas for mountain biking at Cedar City Ranger District; the U.S. Forest Service Dark Hollow Trail page gives Trail Number 32032, states the open season is generally roughly from Memorial Day to Labor Day each year (weather permitting), and notes the trail is closed to motorized vehicles.",
+   "accessNote": "Dixie National Forest trails. Open season is roughly Memorial Day to Labor Day each year, weather permitting. Closed to motorized vehicles. Brian Head Resort states the Forest Service policy prohibits e-bikes on all non-motorized trails. No trail fee is stated on the Forest Service pages.",
    "trails": 10,
    "source": {
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/copyright",
-    "tier": 2,
-    "licence": "ODbL-1.0",
-    "retrieved": "2026-12-14"
+    "name": "U.S. Forest Service \u2014 Dixie National Forest, Cedar City Ranger District (Mountain Biking)",
+    "url": "https://www.fs.usda.gov/r04/dixie/recreation/cedar-city-ranger-district",
+    "tier": 3,
+    "licence": "public-domain-us-government",
+    "retrieved": "2026-12-15"
    }
   }
  ],
@@ -139,12 +139,12 @@
    "descentM": null,
    "surface": null,
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The Brian Head Resort mountain biking page gives the 2026 bike park season as June 12 to September 20, 2026, chairlift hours 9:30 AM to 5 PM, with the chairlift running Friday to Sunday in June and September and daily June 29 to August 30, and lists bike park trails Color Flow, Little (Upper) Glitter, Tank's Track, Lower Glitter, Timberline DH, Upper Timberline, Timberglitter, Grissender, Wild Flower, Old Color Country and Z-Line Connector and mentions Lower Timberline and Lil' Gritty; the resort policy page states helmets are required in the summer mountain bike park and that e-bikes of any style or type are not allowed on the resort bike park trails or chairlifts.",
+   "accessNote": "Lift-served bike park. Lift tickets are needed for the chairlift; helmets are required; e-bikes of any style are not allowed on bike park trails or chairlifts. Stay on marked trails, keep off closed trails and ride only in the direction shown. The 2026 season ran June 12 to September 20.",
    "summary": "Cycleway in Brian Head Resort, IMBA 1, 5.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "brian-head-resort-bike-park"
   },
   {
    "id": "brian-head-utah-dark-hollow",
@@ -170,12 +170,12 @@
    "descentM": null,
    "surface": null,
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Cedar City Ranger District page lists Blowhard, Dark Hollow, Left Fork Bunker, Little Creek Peak, Lodge, Mace's Run, Marathon, Navajo Lake Loop, Right Fork Bunker Creek, Sidney Peak, Spruce, Spruces and Virgin River Rim trails among the areas for mountain biking at Cedar City Ranger District; the U.S. Forest Service Dark Hollow Trail page gives Trail Number 32032, states the open season is generally roughly from Memorial Day to Labor Day each year (weather permitting), and notes the trail is closed to motorized vehicles.",
+   "accessNote": "Dixie National Forest trails. Open season is roughly Memorial Day to Labor Day each year, weather permitting. Closed to motorized vehicles. Brian Head Resort states the Forest Service policy prohibits e-bikes on all non-motorized trails. No trail fee is stated on the Forest Service pages.",
    "summary": "Singletrack in Brian Head, Utah, IMBA 2, 6.8 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-dixie-cedar-city-biking"
   },
   {
    "id": "brian-head-utah-descender",
@@ -232,12 +232,12 @@
    "descentM": null,
    "surface": null,
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The Brian Head Resort mountain biking page gives the 2026 bike park season as June 12 to September 20, 2026, chairlift hours 9:30 AM to 5 PM, with the chairlift running Friday to Sunday in June and September and daily June 29 to August 30, and lists bike park trails Color Flow, Little (Upper) Glitter, Tank's Track, Lower Glitter, Timberline DH, Upper Timberline, Timberglitter, Grissender, Wild Flower, Old Color Country and Z-Line Connector and mentions Lower Timberline and Lil' Gritty; the resort policy page states helmets are required in the summer mountain bike park and that e-bikes of any style or type are not allowed on the resort bike park trails or chairlifts.",
+   "accessNote": "Lift-served bike park. Lift tickets are needed for the chairlift; helmets are required; e-bikes of any style are not allowed on bike park trails or chairlifts. Stay on marked trails, keep off closed trails and ride only in the direction shown. The 2026 season ran June 12 to September 20.",
    "summary": "Cycleway in Brian Head Resort, IMBA 2, 0.8 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "brian-head-resort-bike-park"
   },
   {
    "id": "brian-head-utah-left-fork-bunker-creek-trail",
@@ -265,12 +265,12 @@
    "descentM": null,
    "surface": null,
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Cedar City Ranger District page lists Blowhard, Dark Hollow, Left Fork Bunker, Little Creek Peak, Lodge, Mace's Run, Marathon, Navajo Lake Loop, Right Fork Bunker Creek, Sidney Peak, Spruce, Spruces and Virgin River Rim trails among the areas for mountain biking at Cedar City Ranger District; the U.S. Forest Service Dark Hollow Trail page gives Trail Number 32032, states the open season is generally roughly from Memorial Day to Labor Day each year (weather permitting), and notes the trail is closed to motorized vehicles.",
+   "accessNote": "Dixie National Forest trails. Open season is roughly Memorial Day to Labor Day each year, weather permitting. Closed to motorized vehicles. Brian Head Resort states the Forest Service policy prohibits e-bikes on all non-motorized trails. No trail fee is stated on the Forest Service pages.",
    "summary": "Singletrack in Brian Head, Utah, IMBA 2, 10.3 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-dixie-cedar-city-biking"
   },
   {
    "id": "brian-head-utah-little-glitter",
@@ -296,12 +296,12 @@
    "descentM": null,
    "surface": null,
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The Brian Head Resort mountain biking page gives the 2026 bike park season as June 12 to September 20, 2026, chairlift hours 9:30 AM to 5 PM, with the chairlift running Friday to Sunday in June and September and daily June 29 to August 30, and lists bike park trails Color Flow, Little (Upper) Glitter, Tank's Track, Lower Glitter, Timberline DH, Upper Timberline, Timberglitter, Grissender, Wild Flower, Old Color Country and Z-Line Connector and mentions Lower Timberline and Lil' Gritty; the resort policy page states helmets are required in the summer mountain bike park and that e-bikes of any style or type are not allowed on the resort bike park trails or chairlifts.",
+   "accessNote": "Lift-served bike park. Lift tickets are needed for the chairlift; helmets are required; e-bikes of any style are not allowed on bike park trails or chairlifts. Stay on marked trails, keep off closed trails and ride only in the direction shown. The 2026 season ran June 12 to September 20.",
    "summary": "Cycleway in Brian Head Resort, IMBA 2, 2.0 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "brian-head-resort-bike-park"
   },
   {
    "id": "brian-head-utah-lowder-creek",
@@ -358,12 +358,12 @@
    "descentM": null,
    "surface": null,
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The Brian Head Resort mountain biking page gives the 2026 bike park season as June 12 to September 20, 2026, chairlift hours 9:30 AM to 5 PM, with the chairlift running Friday to Sunday in June and September and daily June 29 to August 30, and lists bike park trails Color Flow, Little (Upper) Glitter, Tank's Track, Lower Glitter, Timberline DH, Upper Timberline, Timberglitter, Grissender, Wild Flower, Old Color Country and Z-Line Connector and mentions Lower Timberline and Lil' Gritty; the resort policy page states helmets are required in the summer mountain bike park and that e-bikes of any style or type are not allowed on the resort bike park trails or chairlifts.",
+   "accessNote": "Lift-served bike park. Lift tickets are needed for the chairlift; helmets are required; e-bikes of any style are not allowed on bike park trails or chairlifts. Stay on marked trails, keep off closed trails and ride only in the direction shown. The 2026 season ran June 12 to September 20.",
    "summary": "Cycleway in Brian Head Resort, IMBA 2, 0.7 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "brian-head-resort-bike-park"
   },
   {
    "id": "brian-head-utah-lower-timberline",
@@ -389,12 +389,12 @@
    "descentM": null,
    "surface": null,
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The Brian Head Resort mountain biking page gives the 2026 bike park season as June 12 to September 20, 2026, chairlift hours 9:30 AM to 5 PM, with the chairlift running Friday to Sunday in June and September and daily June 29 to August 30, and lists bike park trails Color Flow, Little (Upper) Glitter, Tank's Track, Lower Glitter, Timberline DH, Upper Timberline, Timberglitter, Grissender, Wild Flower, Old Color Country and Z-Line Connector and mentions Lower Timberline and Lil' Gritty; the resort policy page states helmets are required in the summer mountain bike park and that e-bikes of any style or type are not allowed on the resort bike park trails or chairlifts.",
+   "accessNote": "Lift-served bike park. Lift tickets are needed for the chairlift; helmets are required; e-bikes of any style are not allowed on bike park trails or chairlifts. Stay on marked trails, keep off closed trails and ride only in the direction shown. The 2026 season ran June 12 to September 20.",
    "summary": "Cycleway in Brian Head Resort, IMBA 2, 0.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "brian-head-resort-bike-park"
   },
   {
    "id": "brian-head-utah-mace-s-run-trail",
@@ -414,12 +414,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Cedar City Ranger District page lists Blowhard, Dark Hollow, Left Fork Bunker, Little Creek Peak, Lodge, Mace's Run, Marathon, Navajo Lake Loop, Right Fork Bunker Creek, Sidney Peak, Spruce, Spruces and Virgin River Rim trails among the areas for mountain biking at Cedar City Ranger District; the U.S. Forest Service Dark Hollow Trail page gives Trail Number 32032, states the open season is generally roughly from Memorial Day to Labor Day each year (weather permitting), and notes the trail is closed to motorized vehicles.",
+   "accessNote": "Dixie National Forest trails. Open season is roughly Memorial Day to Labor Day each year, weather permitting. Closed to motorized vehicles. Brian Head Resort states the Forest Service policy prohibits e-bikes on all non-motorized trails. No trail fee is stated on the Forest Service pages.",
    "summary": "Singletrack in Brian Head, Utah, difficulty not published, 2.7 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-dixie-cedar-city-biking"
   },
   {
    "id": "brian-head-utah-marathon-trail",
@@ -447,12 +447,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Cedar City Ranger District page lists Marathon Trail #32024 among the areas for mountain biking at Cedar City Ranger District; Forest Service trail pages give the open season as roughly Memorial Day to Labor Day each year, weather permitting, and close the trails to motorized vehicles.",
+   "accessNote": "Dixie National Forest trail. Open season is roughly Memorial Day to Labor Day each year, weather permitting. Closed to motorized vehicles.",
    "summary": "Singletrack in Brian Head Resort, IMBA 3, 2.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-dixie-cedar-city-biking"
   },
   {
    "id": "brian-head-utah-navajo-loop-trail",
@@ -478,12 +478,12 @@
    "descentM": null,
    "surface": null,
    "direction": "two-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Cedar City Ranger District page lists Navajo Lake Loop Trail #32022 among the areas for mountain biking at Cedar City Ranger District; Forest Service trail pages give the open season as roughly Memorial Day to Labor Day each year, weather permitting, and close the trails to motorized vehicles.",
+   "accessNote": "Dixie National Forest trail. Open season is roughly Memorial Day to Labor Day each year, weather permitting. Closed to motorized vehicles.",
    "summary": "Singletrack in Brian Head Resort, IMBA 2, 0.8 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-dixie-cedar-city-biking"
   },
   {
    "id": "brian-head-utah-old-color-country",
@@ -509,12 +509,12 @@
    "descentM": null,
    "surface": null,
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The Brian Head Resort mountain biking page gives the 2026 bike park season as June 12 to September 20, 2026, chairlift hours 9:30 AM to 5 PM, with the chairlift running Friday to Sunday in June and September and daily June 29 to August 30, and lists bike park trails Color Flow, Little (Upper) Glitter, Tank's Track, Lower Glitter, Timberline DH, Upper Timberline, Timberglitter, Grissender, Wild Flower, Old Color Country and Z-Line Connector and mentions Lower Timberline and Lil' Gritty; the resort policy page states helmets are required in the summer mountain bike park and that e-bikes of any style or type are not allowed on the resort bike park trails or chairlifts.",
+   "accessNote": "Lift-served bike park. Lift tickets are needed for the chairlift; helmets are required; e-bikes of any style are not allowed on bike park trails or chairlifts. Stay on marked trails, keep off closed trails and ride only in the direction shown. The 2026 season ran June 12 to September 20.",
    "summary": "Cycleway in Brian Head Resort, IMBA 2, 0.9 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "brian-head-resort-bike-park"
   },
   {
    "id": "brian-head-utah-paradise-dh",
@@ -567,12 +567,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Cedar City Ranger District page lists Blowhard, Dark Hollow, Left Fork Bunker, Little Creek Peak, Lodge, Mace's Run, Marathon, Navajo Lake Loop, Right Fork Bunker Creek, Sidney Peak, Spruce, Spruces and Virgin River Rim trails among the areas for mountain biking at Cedar City Ranger District; the U.S. Forest Service Dark Hollow Trail page gives Trail Number 32032, states the open season is generally roughly from Memorial Day to Labor Day each year (weather permitting), and notes the trail is closed to motorized vehicles.",
+   "accessNote": "Dixie National Forest trails. Open season is roughly Memorial Day to Labor Day each year, weather permitting. Closed to motorized vehicles. Brian Head Resort states the Forest Service policy prohibits e-bikes on all non-motorized trails. No trail fee is stated on the Forest Service pages.",
    "summary": "Singletrack in Brian Head, Utah, difficulty not published, 5.2 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-dixie-cedar-city-biking"
   },
   {
    "id": "brian-head-utah-sidney-peak-trail",
@@ -594,12 +594,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Cedar City Ranger District page lists Blowhard, Dark Hollow, Left Fork Bunker, Little Creek Peak, Lodge, Mace's Run, Marathon, Navajo Lake Loop, Right Fork Bunker Creek, Sidney Peak, Spruce, Spruces and Virgin River Rim trails among the areas for mountain biking at Cedar City Ranger District; the U.S. Forest Service Dark Hollow Trail page gives Trail Number 32032, states the open season is generally roughly from Memorial Day to Labor Day each year (weather permitting), and notes the trail is closed to motorized vehicles.",
+   "accessNote": "Dixie National Forest trails. Open season is roughly Memorial Day to Labor Day each year, weather permitting. Closed to motorized vehicles. Brian Head Resort states the Forest Service policy prohibits e-bikes on all non-motorized trails. No trail fee is stated on the Forest Service pages.",
    "summary": "Singletrack in Brian Head, Utah, difficulty not published, 6.7 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-dixie-cedar-city-biking"
   },
   {
    "id": "brian-head-utah-spruce-trail",
@@ -621,12 +621,12 @@
    "descentM": null,
    "surface": "ground",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Cedar City Ranger District page lists Blowhard, Dark Hollow, Left Fork Bunker, Little Creek Peak, Lodge, Mace's Run, Marathon, Navajo Lake Loop, Right Fork Bunker Creek, Sidney Peak, Spruce, Spruces and Virgin River Rim trails among the areas for mountain biking at Cedar City Ranger District; the U.S. Forest Service Dark Hollow Trail page gives Trail Number 32032, states the open season is generally roughly from Memorial Day to Labor Day each year (weather permitting), and notes the trail is closed to motorized vehicles.",
+   "accessNote": "Dixie National Forest trails. Open season is roughly Memorial Day to Labor Day each year, weather permitting. Closed to motorized vehicles. Brian Head Resort states the Forest Service policy prohibits e-bikes on all non-motorized trails. No trail fee is stated on the Forest Service pages.",
    "summary": "Singletrack in Brian Head, Utah, difficulty not published, 5.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-dixie-cedar-city-biking"
   },
   {
    "id": "brian-head-utah-tank-s-track",
@@ -652,12 +652,12 @@
    "descentM": null,
    "surface": null,
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The Brian Head Resort mountain biking page gives the 2026 bike park season as June 12 to September 20, 2026, chairlift hours 9:30 AM to 5 PM, with the chairlift running Friday to Sunday in June and September and daily June 29 to August 30, and lists bike park trails Color Flow, Little (Upper) Glitter, Tank's Track, Lower Glitter, Timberline DH, Upper Timberline, Timberglitter, Grissender, Wild Flower, Old Color Country and Z-Line Connector and mentions Lower Timberline and Lil' Gritty; the resort policy page states helmets are required in the summer mountain bike park and that e-bikes of any style or type are not allowed on the resort bike park trails or chairlifts.",
+   "accessNote": "Lift-served bike park. Lift tickets are needed for the chairlift; helmets are required; e-bikes of any style are not allowed on bike park trails or chairlifts. Stay on marked trails, keep off closed trails and ride only in the direction shown. The 2026 season ran June 12 to September 20.",
    "summary": "Cycleway in Brian Head Resort, IMBA 3, 0.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "brian-head-resort-bike-park"
   },
   {
    "id": "brian-head-utah-timber-glitter",
@@ -683,12 +683,12 @@
    "descentM": null,
    "surface": null,
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The Brian Head Resort mountain biking page gives the 2026 bike park season as June 12 to September 20, 2026, chairlift hours 9:30 AM to 5 PM, with the chairlift running Friday to Sunday in June and September and daily June 29 to August 30, and lists bike park trails Color Flow, Little (Upper) Glitter, Tank's Track, Lower Glitter, Timberline DH, Upper Timberline, Timberglitter, Grissender, Wild Flower, Old Color Country and Z-Line Connector and mentions Lower Timberline and Lil' Gritty; the resort policy page states helmets are required in the summer mountain bike park and that e-bikes of any style or type are not allowed on the resort bike park trails or chairlifts.",
+   "accessNote": "Lift-served bike park. Lift tickets are needed for the chairlift; helmets are required; e-bikes of any style are not allowed on bike park trails or chairlifts. Stay on marked trails, keep off closed trails and ride only in the direction shown. The 2026 season ran June 12 to September 20.",
    "summary": "Cycleway in Brian Head Resort, IMBA 2, 0.4 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "brian-head-resort-bike-park"
   },
   {
    "id": "brian-head-utah-timberline",
@@ -714,12 +714,12 @@
    "descentM": null,
    "surface": null,
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The Brian Head Resort mountain biking page gives the 2026 bike park season as June 12 to September 20, 2026, chairlift hours 9:30 AM to 5 PM, with the chairlift running Friday to Sunday in June and September and daily June 29 to August 30, and lists bike park trails Color Flow, Little (Upper) Glitter, Tank's Track, Lower Glitter, Timberline DH, Upper Timberline, Timberglitter, Grissender, Wild Flower, Old Color Country and Z-Line Connector and mentions Lower Timberline and Lil' Gritty; the resort policy page states helmets are required in the summer mountain bike park and that e-bikes of any style or type are not allowed on the resort bike park trails or chairlifts.",
+   "accessNote": "Lift-served bike park. Lift tickets are needed for the chairlift; helmets are required; e-bikes of any style are not allowed on bike park trails or chairlifts. Stay on marked trails, keep off closed trails and ride only in the direction shown. The 2026 season ran June 12 to September 20.",
    "summary": "Cycleway in Brian Head Resort, IMBA 3, 1.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "brian-head-resort-bike-park"
   },
   {
    "id": "brian-head-utah-timberline-upper",
@@ -745,12 +745,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The Brian Head Resort mountain biking page gives the 2026 bike park season as June 12 to September 20, 2026, chairlift hours 9:30 AM to 5 PM, with the chairlift running Friday to Sunday in June and September and daily June 29 to August 30, and lists bike park trails Color Flow, Little (Upper) Glitter, Tank's Track, Lower Glitter, Timberline DH, Upper Timberline, Timberglitter, Grissender, Wild Flower, Old Color Country and Z-Line Connector and mentions Lower Timberline and Lil' Gritty; the resort policy page states helmets are required in the summer mountain bike park and that e-bikes of any style or type are not allowed on the resort bike park trails or chairlifts.",
+   "accessNote": "Lift-served bike park. Lift tickets are needed for the chairlift; helmets are required; e-bikes of any style are not allowed on bike park trails or chairlifts. Stay on marked trails, keep off closed trails and ride only in the direction shown. The 2026 season ran June 12 to September 20.",
    "summary": "Cycleway in Brian Head Resort, IMBA 2, 1.0 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "brian-head-resort-bike-park"
   },
   {
    "id": "brian-head-utah-upper-lil-gritty",
@@ -776,12 +776,12 @@
    "descentM": null,
    "surface": null,
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The Brian Head Resort mountain biking page gives the 2026 bike park season as June 12 to September 20, 2026, chairlift hours 9:30 AM to 5 PM, with the chairlift running Friday to Sunday in June and September and daily June 29 to August 30, and lists bike park trails Color Flow, Little (Upper) Glitter, Tank's Track, Lower Glitter, Timberline DH, Upper Timberline, Timberglitter, Grissender, Wild Flower, Old Color Country and Z-Line Connector and mentions Lower Timberline and Lil' Gritty; the resort policy page states helmets are required in the summer mountain bike park and that e-bikes of any style or type are not allowed on the resort bike park trails or chairlifts.",
+   "accessNote": "Lift-served bike park. Lift tickets are needed for the chairlift; helmets are required; e-bikes of any style are not allowed on bike park trails or chairlifts. Stay on marked trails, keep off closed trails and ride only in the direction shown. The 2026 season ran June 12 to September 20.",
    "summary": "Cycleway in Brian Head Resort, IMBA 4, 0.8 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "brian-head-resort-bike-park"
   },
   {
    "id": "brian-head-utah-vista-and-marathon-trail",
@@ -803,12 +803,12 @@
    "descentM": null,
    "surface": "dirt",
    "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The U.S. Forest Service Cedar City Ranger District page lists Blowhard, Dark Hollow, Left Fork Bunker, Little Creek Peak, Lodge, Mace's Run, Marathon, Navajo Lake Loop, Right Fork Bunker Creek, Sidney Peak, Spruce, Spruces and Virgin River Rim trails among the areas for mountain biking at Cedar City Ranger District; the U.S. Forest Service Dark Hollow Trail page gives Trail Number 32032, states the open season is generally roughly from Memorial Day to Labor Day each year (weather permitting), and notes the trail is closed to motorized vehicles.",
+   "accessNote": "Dixie National Forest trails. Open season is roughly Memorial Day to Labor Day each year, weather permitting. Closed to motorized vehicles. Brian Head Resort states the Forest Service policy prohibits e-bikes on all non-motorized trails. No trail fee is stated on the Forest Service pages.",
    "summary": "Singletrack in Brian Head, Utah, difficulty not published, 1.1 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "usfs-dixie-cedar-city-biking"
   },
   {
    "id": "brian-head-utah-wildflower",
@@ -834,12 +834,12 @@
    "descentM": null,
    "surface": null,
    "direction": "one-way",
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The Brian Head Resort mountain biking page gives the 2026 bike park season as June 12 to September 20, 2026, chairlift hours 9:30 AM to 5 PM, with the chairlift running Friday to Sunday in June and September and daily June 29 to August 30, and lists bike park trails Color Flow, Little (Upper) Glitter, Tank's Track, Lower Glitter, Timberline DH, Upper Timberline, Timberglitter, Grissender, Wild Flower, Old Color Country and Z-Line Connector and mentions Lower Timberline and Lil' Gritty; the resort policy page states helmets are required in the summer mountain bike park and that e-bikes of any style or type are not allowed on the resort bike park trails or chairlifts.",
+   "accessNote": "Lift-served bike park. Lift tickets are needed for the chairlift; helmets are required; e-bikes of any style are not allowed on bike park trails or chairlifts. Stay on marked trails, keep off closed trails and ride only in the direction shown. The 2026 season ran June 12 to September 20.",
    "summary": "Cycleway in Brian Head Resort, IMBA 4, 1.5 km.",
-   "accessSourceId": "osm"
+   "accessSourceId": "brian-head-resort-bike-park"
   }
  ],
  "rejected": [

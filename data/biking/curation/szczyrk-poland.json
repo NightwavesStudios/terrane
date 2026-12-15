@@ -1,0 +1,25 @@
+{
+ "regionId": "szczyrk-poland",
+ "note": "Access only. Trail names, lines and difficulty stay from OpenStreetMap; the Szczyrk Bike Park by TREK trails page covers HipHopa (flow) MTB Trail, Otik MTB Trail and Bestyja. The other mapped trails stay map-only.",
+ "method": "OpenStreetMap extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. Access comes from the page recorded below.",
+ "trailOverrides": {
+  "HipHopa (flow) MTB Trail": {
+   "source": "szczyrk-bike-park-trails",
+   "status": "seasonal",
+   "statusBasis": "The Szczyrk Bike Park by TREK trails page states the complex has 6 one-way singletrack trails with 3 difficulty levels totalling 16 km and lists Trasa 1 - Hip HopA Flow; when read, all the trails were marked Nieczynna (closed).",
+   "accessNote": "Szczyrk Bike Park by TREK trail. One-way singletrack; respect closures and lift operating hours. The trail was marked closed when read."
+  },
+  "Otik MTB Trail": {
+   "source": "szczyrk-bike-park-trails",
+   "status": "seasonal",
+   "statusBasis": "The Szczyrk Bike Park by TREK trails page states the complex has 6 one-way singletrack trails with 3 difficulty levels totalling 16 km and lists Trasa 2 - Otik; when read, all the trails were marked Nieczynna (closed).",
+   "accessNote": "Szczyrk Bike Park by TREK trail. One-way singletrack; respect closures and lift operating hours. The trail was marked closed when read."
+  },
+  "Bestyja": {
+   "source": "szczyrk-bike-park-trails",
+   "status": "seasonal",
+   "statusBasis": "The Szczyrk Bike Park by TREK trails page states the complex has 6 one-way singletrack trails with 3 difficulty levels totalling 16 km and lists Trasa 5 - Bestyja; when read, all the trails were marked Nieczynna (closed).",
+   "accessNote": "Szczyrk Bike Park by TREK trail. One-way singletrack; respect closures and lift operating hours. The trail was marked closed when read."
+  }
+ }
+}
