@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55063,
-    "mapPointsBefore": 10889,
-    "mapPointsAfter": 10888,
-    "drawnBefore": 10889,
-    "drawnAfter": 10888,
-    "sectionsBefore": 43573,
-    "sectionsAfter": 43574,
+    "publishedRows": 55151,
+    "mapPointsBefore": 10976,
+    "mapPointsAfter": 10968,
+    "drawnBefore": 10976,
+    "drawnAfter": 10968,
+    "sectionsBefore": 43574,
+    "sectionsAfter": 43582,
     "regions": 601,
-    "familiesChanged": 1,
-    "movedToSection": 1,
+    "familiesChanged": 3,
+    "movedToSection": 8,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 1
+    "distinctCoordinateSections": 8
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,8 +43,22 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "202453466",
-      "name": "The Outer Hebrides",
+      "key": "107907050",
+      "name": "Rjukan",
+      "beforeMapPoints": 5,
+      "afterMapPoints": 1,
+      "changedRows": 4
+    },
+    {
+      "key": "107403668",
+      "name": "Weesen",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "203779004",
+      "name": "Schollberg – Atcha",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -52,10 +66,59 @@
   ],
   "moved": [
     {
-      "name": "Mingulay",
-      "key": "202453637",
-      "cragKey": "202453466",
-      "cragName": "The Outer Hebrides",
+      "name": "Bølgen",
+      "key": "108429368",
+      "cragKey": "107907050",
+      "cragName": "Rjukan",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Hauptsektor",
+      "key": "203789953",
+      "cragKey": "203779004",
+      "cragName": "Schollberg – Atcha",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Krokan",
+      "key": "107992597",
+      "cragKey": "107907050",
+      "cragName": "Rjukan",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Ozzimosis",
+      "key": "108430318",
+      "cragKey": "107907050",
+      "cragName": "Rjukan",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sektor Betlispfeiler",
+      "key": "107790894",
+      "cragKey": "107403668",
+      "cragName": "Weesen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sektor Galerie",
+      "key": "107403697",
+      "cragKey": "107403668",
+      "cragName": "Weesen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sektor Wald",
+      "key": "107403671",
+      "cragKey": "107403668",
+      "cragName": "Weesen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Upper Gorge",
+      "key": "108426566",
+      "cragKey": "107907050",
+      "cragName": "Rjukan",
       "exactCoordinateSibling": false
     }
   ],
