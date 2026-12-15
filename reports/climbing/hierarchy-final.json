@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55462,
-    "mapPointsBefore": 11184,
-    "mapPointsAfter": 11165,
-    "drawnBefore": 11184,
-    "drawnAfter": 11165,
-    "sectionsBefore": 43678,
-    "sectionsAfter": 43697,
+    "publishedRows": 55492,
+    "mapPointsBefore": 11195,
+    "mapPointsAfter": 11172,
+    "drawnBefore": 11195,
+    "drawnAfter": 11172,
+    "sectionsBefore": 43697,
+    "sectionsAfter": 43720,
     "regions": 600,
-    "familiesChanged": 9,
-    "movedToSection": 19,
+    "familiesChanged": 6,
+    "movedToSection": 23,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 19
+    "exactCoordinateSiblings": 2,
+    "distinctCoordinateSections": 21
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,64 +43,43 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "106798807",
-      "name": "Ghost Kitchen",
-      "beforeMapPoints": 5,
-      "afterMapPoints": 1,
-      "changedRows": 4
-    },
-    {
-      "key": "106674297",
-      "name": "Arhi",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "106093760",
-      "name": "Kasteli",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "109283627",
-      "name": "Mount Kanziani",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "119295909",
-      "name": "Nockberge",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
       "key": "107278723",
       "name": "Ötztal",
-      "beforeMapPoints": 3,
+      "beforeMapPoints": 7,
       "afterMapPoints": 1,
-      "changedRows": 2
+      "changedRows": 6
     },
     {
-      "key": "127093859",
-      "name": "High Tauern",
-      "beforeMapPoints": 2,
+      "key": "107182258",
+      "name": "Poets",
+      "beforeMapPoints": 6,
       "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 5
     },
     {
-      "key": "121017495",
-      "name": "Karnische Alpen",
-      "beforeMapPoints": 2,
+      "key": "107182509",
+      "name": "Summertime",
+      "beforeMapPoints": 6,
       "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 5
     },
     {
-      "key": "107191828",
-      "name": "Tannheimer Mountains",
+      "key": "106798807",
+      "name": "Ghost Kitchen",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "108422400",
+      "name": "Wilder Kaiser",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "108243975",
+      "name": "Zams",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -108,136 +87,164 @@
   ],
   "moved": [
     {
-      "name": "Arhi Left",
-      "key": "126250646",
-      "cragKey": "106674297",
-      "cragName": "Arhi",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Arhi Right",
-      "key": "126250659",
-      "cragKey": "106674297",
-      "cragName": "Arhi",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Balcony Helvetia",
-      "key": "126228682",
-      "cragKey": "106674297",
-      "cragName": "Arhi",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Breitwand",
-      "key": "119295954",
-      "cragKey": "119295909",
-      "cragName": "Nockberge",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Easy Slab",
-      "key": "107263136",
-      "cragKey": "106093760",
-      "cragName": "Kasteli",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Far Right Wall",
-      "key": "108871448",
+      "name": "Aegean Islands",
+      "key": "125055224",
       "cragKey": "106798807",
       "cragName": "Ghost Kitchen",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Gimpel",
-      "key": "203960145",
-      "cragKey": "107191828",
-      "cragName": "Tannheimer Mountains",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Glockner Group",
-      "key": "127093897",
-      "cragKey": "127093859",
-      "cragName": "High Tauern",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Jungfernsprung",
-      "key": "119296100",
-      "cragKey": "119295909",
-      "cragName": "Nockberge",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Left Wall",
-      "key": "108871421",
+      "name": "Atlantis",
+      "key": "123508769",
       "cragKey": "106798807",
       "cragName": "Ghost Kitchen",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Lower Right Slab",
-      "key": "108871437",
-      "cragKey": "106798807",
-      "cragName": "Ghost Kitchen",
+      "name": "Burschlwand",
+      "key": "108243978",
+      "cragKey": "108243975",
+      "cragName": "Zams",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Main Wall",
-      "key": "108871430",
-      "cragKey": "106798807",
-      "cragName": "Ghost Kitchen",
+      "name": "Fleischbank",
+      "key": "112385870",
+      "cragKey": "108422400",
+      "cragName": "Wilder Kaiser",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Main Wall",
-      "key": "107263133",
-      "cragKey": "106093760",
-      "cragName": "Kasteli",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "North Wall",
-      "key": "107263130",
-      "cragKey": "106093760",
-      "cragName": "Kasteli",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Oberried",
-      "key": "107372740",
+      "name": "Frischmann Hütte",
+      "key": "112363811",
       "cragKey": "107278723",
       "cragName": "Ötztal",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sonnwendkopf",
-      "key": "109295400",
-      "cragKey": "109283627",
-      "cragName": "Mount Kanziani",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Strassenfelsen",
-      "key": "109283637",
-      "cragKey": "109283627",
-      "cragName": "Mount Kanziani",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Trogkofel",
-      "key": "121017584",
-      "cragKey": "121017495",
-      "cragName": "Karnische Alpen",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Tumpen, Engelswand",
-      "key": "107372724",
+      "name": "Haiming Klettergarten",
+      "key": "124662756",
       "cragKey": "107278723",
       "cragName": "Ötztal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Haiming-Simmering Oktopus wall",
+      "key": "124662676",
+      "cragKey": "107278723",
+      "cragName": "Ötztal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Iannis",
+      "key": "107334916",
+      "cragKey": "107182258",
+      "cragName": "Poets",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Kaunergrat",
+      "key": "124662389",
+      "cragKey": "107278723",
+      "cragName": "Ötztal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Local Freezer",
+      "key": "107801192",
+      "cragKey": "107182509",
+      "cragName": "Summertime",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Magoulias Wall",
+      "key": "108435662",
+      "cragKey": "107182509",
+      "cragName": "Summertime",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Main",
+      "key": "107182514",
+      "cragKey": "107182509",
+      "cragName": "Summertime",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Oetz",
+      "key": "203443153",
+      "cragKey": "107278723",
+      "cragName": "Ötztal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Oetzerau (Ötzerau)",
+      "key": "114586436",
+      "cragKey": "107278723",
+      "cragName": "Ötztal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Poets Left",
+      "key": "107182281",
+      "cragKey": "107182258",
+      "cragName": "Poets",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Poets Main",
+      "key": "107182273",
+      "cragKey": "107182258",
+      "cragName": "Poets",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Poets Right",
+      "key": "107182294",
+      "cragKey": "107182258",
+      "cragName": "Poets",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Summer Wine",
+      "key": "117345780",
+      "cragKey": "107182509",
+      "cragName": "Summertime",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Tonga Cave",
+      "key": "112834243",
+      "cragKey": "107182509",
+      "cragName": "Summertime",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Törlwand",
+      "key": "114046526",
+      "cragKey": "108422400",
+      "cragName": "Wilder Kaiser",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Totenkirchl",
+      "key": "113323165",
+      "cragKey": "108422400",
+      "cragName": "Wilder Kaiser",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Utopia Cave",
+      "key": "115677725",
+      "cragKey": "106798807",
+      "cragName": "Ghost Kitchen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Zeus",
+      "key": "107263766",
+      "cragKey": "107182258",
+      "cragName": "Poets",
       "exactCoordinateSibling": false
     }
   ],
