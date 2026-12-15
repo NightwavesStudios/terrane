@@ -47,7 +47,7 @@ SURF_DIR = ROOT / "data" / "surfing"
 QUEUE_FILE = SURF_DIR / "queue.json"
 SOURCES_FILE = SURF_DIR / "sources.json"
 BOUNDARY_DIR = SURF_DIR / "boundaries"
-RETRIEVED = "2026-12-14"
+RETRIEVED = "2026-12-15"
 
 OTHER_WATER_SPORTS = {
     "diving",

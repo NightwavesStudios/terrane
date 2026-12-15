@@ -1,0 +1,91 @@
+{
+ "region": "Victoria",
+ "regionId": "official-victoria",
+ "country": "Australia",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Surf Coast Shire page for Bells Beach Surfing Recreational Reserve: page address 90 Bells Beach Road, Bells Beach, and coordinates -38.367384, 144.283471. Region from the geoBoundaries AUS ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-15",
+ "checkedAt": "2026-12-15",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "surfcoast-bells-beach-reserve",
+   "name": "Surf Coast Shire — Bells Beach Surfing Recreational Reserve",
+   "url": "https://www.surfcoast.vic.gov.au/Experience/Parks-and-reserves-listing/Bells-Beach-Surfing-Recreational-Reserve",
+   "tier": "authority",
+   "licence": "Official park page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.surfcoast.vic.gov.au/Home/Disclaimer",
+   "attribution": "Surf Coast Shire Council",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and coordinates.",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "geoboundaries-aus-adm1",
+   "name": "geoBoundaries AUS ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from Australian Bureau of Statistics",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "au-vic-bells-beach",
+   "slug": "bells-beach",
+   "name": "Bells Beach",
+   "country": "Australia",
+   "region": "Victoria",
+   "regionSource": {
+    "id": "geoboundaries-aus-adm1",
+    "name": "geoBoundaries AUS ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "geoBoundaries, boundaries from Australian Bureau of Statistics",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "surfcoast-bells-beach-reserve",
+    "name": "Surf Coast Shire — Bells Beach Surfing Recreational Reserve",
+    "url": "https://www.surfcoast.vic.gov.au/Experience/Parks-and-reserves-listing/Bells-Beach-Surfing-Recreational-Reserve",
+    "tier": "authority",
+    "licence": "Official park page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.surfcoast.vic.gov.au/Home/Disclaimer",
+    "retrieved": "2026-12-15"
+   },
+   "coordinates": {
+    "lat": -38.367384,
+    "lon": 144.283471,
+    "basis": "coordinates stated on the Surf Coast Shire page for Bells Beach Surfing Recreational Reserve"
+   },
+   "retrieved": "2026-12-15",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  }
+ ]
+}

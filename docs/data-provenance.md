@@ -211,9 +211,12 @@ OpenBeta (CC0 1.0) and Wikipedia (CC BY-SA 4.0). Field rules live in
 One record is one named surf break at one takeoff point. The crawl runs down a
 coastal queue in `data/surfing/queue.json`: each region is tested before it may
 publish, and the ledger records the counts and the status (`pending`, `done`,
-`skipped`, `error`), so the next run starts at the first pending entry. The
-command for the next batch is
-`/tmp/venv/bin/python scripts/surfing/run_queue.py --limit 40`.
+`skipped`, `error`), so the next run starts at the first pending entry. The command for the next batch is
+`/tmp/venv/bin/python scripts/surfing/run_queue.py --limit 8`.
+`scripts/surfing/world_queue.py` builds the world queue from the Geofabrik
+index: every coastal country, with large countries split by state, province,
+region or federal district, and coastal countries without an extract recorded
+as skipped with a reason.
 
 The catalogue covers every region that survived the test in
 `data/surfing/meta.json` (`testedRegions`); the ledger in
@@ -226,8 +229,9 @@ it. The catalogue is offered under the ODbL.
 
 | Layer | Records | Source | Licence | Check date |
 |---|---:|---|---|---|
-| Surf breaks | see `data/surfing/meta.json` | OpenStreetMap `sport=surfing` nodes (Geofabrik regional extracts) | ODbL 1.0 | 14 Dec 2026 |
-| Region join | same records | geoBoundaries ADM1/ADM2 per country (districts, states, communities, departments, provinces) | ODbL 1.0, CC BY 4.0, CC BY 3.0 IGO, Etalab 2.0, public domain | 14 Dec 2026 |
+| Surf breaks | see `data/surfing/meta.json` | OpenStreetMap `sport=surfing` nodes (Geofabrik regional extracts) | ODbL 1.0 | 14–15 Dec 2026 |
+| Named breaks | 5 records | Official tourism, park and contest pages: World Surf League event guides, Tahiti Tourisme, Visit Portugal and Surf Coast Shire | Official pages; facts only, no text or images reproduced | 15 Dec 2026 |
+| Region join | same records | geoBoundaries ADM1/ADM2 per country (districts, states, communities, departments, provinces) | ODbL 1.0, CC BY 4.0, CC BY 3.0 IGO, Etalab 2.0, public domain | 14–15 Dec 2026 |
 
 **Admission.** A record needs a name, a node point, the source element URL and
 a region joined from the country's official boundary file. Surf schools, shops, clubs, camps and rentals are culled by tag and
@@ -237,8 +241,13 @@ not published: a break is a point, not a beach polygon or a coastline.
 
 **Unknown stays unknown.** The catalogue publishes name, country, region and the
 point. It states no break type, swell window, wind, tide, season, difficulty,
-hazard or access note unless a source states it, and no such source is admitted
-yet. `npm run validate:surfing` fails when a fact is claimed from map data.
+hazard or access note unless a source states it. OpenStreetMap records carry no
+such fact. Five named breaks are published from official tourism, park or
+contest pages, and take only the facts those pages state (four pages name a reef
+break). Their worksheets are `data/surfing/records/official-*.json`, one per
+region, and the cited pages and licence notes are in
+`data/surfing/sources.json`. `npm run validate:surfing` fails when a fact is
+claimed from map data.
 
 **Test before publish.** Each region is counted before it is admitted: the
 number of `sport=surfing` nodes in the extract, the number inside the region's

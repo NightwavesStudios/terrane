@@ -1,0 +1,94 @@
+{
+ "region": "Fiji",
+ "regionId": "official-fiji",
+ "country": "Fiji",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "World Surf League Fiji Pro event guide: location Cloudbreak/Restaurants, Tavarua, Fiji and coordinates 17.8577° S, 177.2018° E. Region from the geoBoundaries FJI ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-15",
+ "checkedAt": "2026-12-15",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "wsl-fiji-pro-guide",
+   "name": "World Surf League — Fiji Pro event guide",
+   "url": "https://www.worldsurfleague.com/posts/119262/fiji-event-guide",
+   "tier": "authority",
+   "licence": "Official contest page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+   "attribution": "World Surf League (WSL)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "geoboundaries-fji-adm1",
+   "name": "geoBoundaries FJI ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/FJI/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+   "attribution": "geoBoundaries, boundaries from geoBoundaries, Wikimedia Commons",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "fj-cloudbreak",
+   "slug": "cloudbreak",
+   "name": "Cloudbreak",
+   "country": "Fiji",
+   "region": "Fiji",
+   "regionSource": {
+    "id": "geoboundaries-fji-adm1",
+    "name": "geoBoundaries FJI ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/FJI/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "attribution": "geoBoundaries, boundaries from geoBoundaries, Wikimedia Commons",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "wsl-fiji-pro-guide",
+    "name": "World Surf League — Fiji Pro event guide",
+    "url": "https://www.worldsurfleague.com/posts/119262/fiji-event-guide",
+    "tier": "authority",
+    "licence": "Official contest page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+    "retrieved": "2026-12-15"
+   },
+   "coordinates": {
+    "lat": -17.8577,
+    "lon": 177.2018,
+    "basis": "coordinates stated by the World Surf League event guide (17.8577° S, 177.2018° E)"
+   },
+   "breakType": "reef",
+   "fieldSources": {
+    "breakType": "wsl-fiji-pro-guide"
+   },
+   "retrieved": "2026-12-15",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

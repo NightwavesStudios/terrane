@@ -1,0 +1,92 @@
+{
+ "region": "Hawaii",
+ "regionId": "official-hawaii",
+ "country": "United States",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "World Surf League event guide for the Billabong Pipe Masters: location Banzai Pipeline, North Shore, Hawaii and coordinates 21°40' N, 158°03' W. Region from the geoBoundaries USA ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-15",
+ "checkedAt": "2026-12-15",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "wsl-pipe-masters-guide",
+   "name": "World Surf League — Billabong Pipe Masters event guide",
+   "url": "https://www.worldsurfleague.com/posts/76302/billabong-pipe-masters-asp-event-guide",
+   "tier": "authority",
+   "licence": "Official contest page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+   "attribution": "World Surf League (WSL)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "geoboundaries-usa-adm1",
+   "name": "geoBoundaries USA ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+   "tier": "map-data",
+   "licence": "Public domain (US Government work)",
+   "licenceUrl": "https://www.usa.gov/government-copyright",
+   "attribution": "geoBoundaries, boundaries from the United States Census Bureau",
+   "obligation": "No permission needed. Attribution is given as a courtesy.",
+   "role": "State boundary join for the region field."
+  }
+ ],
+ "breaks": [
+  {
+   "id": "us-hi-pipeline",
+   "slug": "pipeline",
+   "name": "Pipeline",
+   "country": "United States",
+   "region": "Hawaii",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "attribution": "geoBoundaries, boundaries from the United States Census Bureau",
+    "obligation": "No permission needed. Attribution is given as a courtesy.",
+    "role": "State boundary join for the region field."
+   },
+   "official": {
+    "id": "wsl-pipe-masters-guide",
+    "name": "World Surf League — Billabong Pipe Masters event guide",
+    "url": "https://www.worldsurfleague.com/posts/76302/billabong-pipe-masters-asp-event-guide",
+    "tier": "authority",
+    "licence": "Official contest page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+    "retrieved": "2026-12-15"
+   },
+   "coordinates": {
+    "lat": 21.66667,
+    "lon": -158.05,
+    "basis": "point stated by the World Surf League event guide (21°40' N, 158°03' W)"
+   },
+   "breakType": "reef",
+   "fieldSources": {
+    "breakType": "wsl-pipe-masters-guide"
+   },
+   "retrieved": "2026-12-15",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

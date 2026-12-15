@@ -34,7 +34,7 @@ const META_FILE = path.join(ROOT, "data", "surfing", "meta.json");
 const SOURCES_FILE = path.join(ROOT, "data", "surfing", "sources.json");
 const QUEUE_FILE = path.join(ROOT, "data", "surfing", "queue.json");
 
-export const TODAY = "2026-12-14";
+export const TODAY = "2026-12-15";
 /* The day this fold ran. The freshness gate compares the catalogue's date with
    the raw worksheets, so the date must be the run day: a fixed date can never
    be newer than a worksheet written after it. */
@@ -86,9 +86,11 @@ export function loadWorksheets() {
     for (const entry of sheet.breaks ?? []) {
       const keys = [
         `id:${entry.id}`,
-        `osm:${entry.osm?.type}/${entry.osm?.id}`,
         `pair:${String(entry.name).toLowerCase()}|${String(entry.country).toLowerCase()}`,
       ];
+      if (entry.osm?.type && entry.osm?.id !== undefined) {
+        keys.push(`osm:${entry.osm.type}/${entry.osm.id}`);
+      }
       for (const key of keys) {
         if (seen.has(key)) {
           throw new Error(`Duplicate ${key} in ${file} and ${seen.get(key)}`);
@@ -140,16 +142,36 @@ function statedSource(entry, statedBy) {
 
 /** One record, with every field mapped to the source that states it. */
 export function buildBreak(entry, retrieved) {
-  const osm = osmSource(entry, retrieved);
-  const sources = [osm];
+  if (!entry.official && !(entry.osm?.type && entry.osm?.id !== undefined)) {
+    throw new Error(`${entry.name}: no OpenStreetMap node or official source`);
+  }
+  const primary = entry.official
+    ? { ...entry.official, retrieved: entry.official.retrieved ?? retrieved }
+    : osmSource(entry, retrieved);
+  const sources = [primary];
   const fieldSources = {
-    name: osm.id,
-    country: osm.id,
-    coordinates: osm.id,
+    name: primary.id,
+    country: primary.id,
+    coordinates: primary.id,
   };
 
-  const region = regionSource(entry);
-  sources.push(region);
+  let region;
+  if (entry.regionSource?.id) {
+    const fromBoundary = regionSource(entry);
+    if (fromBoundary.id === primary.id) {
+      region = primary;
+    } else {
+      if (sources.some((candidate) => candidate.id === fromBoundary.id)) {
+        throw new Error(`${entry.name}: duplicate source id ${fromBoundary.id}`);
+      }
+      region = fromBoundary;
+      sources.push(region);
+    }
+  } else if (entry.official) {
+    region = primary;
+  } else {
+    throw new Error(`${entry.name}: region has no source`);
+  }
   fieldSources.region = region.id;
 
   const stated = {};
@@ -160,25 +182,39 @@ export function buildBreak(entry, retrieved) {
     stated[field] = value;
   }
   if (Object.keys(stated).length) {
-    if (!entry.statedBy) {
-      throw new Error(
-        `${entry.name}: states ${Object.keys(stated).join(", ")} with no stated source`,
-      );
-    }
-    const source = statedSource(entry, entry.statedBy);
-    if (sources.some((candidate) => candidate.id === source.id)) {
-      throw new Error(`${entry.name}: duplicate source id ${source.id}`);
-    }
-    sources.push(source);
-    const named = new Set(entry.statedBy.fields ?? []);
-    for (const field of Object.keys(stated)) {
-      if (!named.has(field)) {
-        throw new Error(`${entry.name}: ${field} is not in the stated source field list`);
+    if (entry.official) {
+      for (const field of Object.keys(stated)) {
+        const sourceId = entry.fieldSources?.[field] ?? primary.id;
+        const source = sources.find((candidate) => candidate.id === sourceId);
+        if (!source) {
+          throw new Error(`${entry.name}: ${field} names unknown source ${sourceId}`);
+        }
+        if (!SOURCE_TIERS.includes(source.tier) || source.tier === "map-data") {
+          throw new Error(`${entry.name}: ${field} needs a source that states it`);
+        }
+        fieldSources[field] = source.id;
       }
-      if (!SOURCE_TIERS.includes(source.tier) || source.tier === "map-data") {
-        throw new Error(`${entry.name}: ${field} needs a source that states it`);
+    } else {
+      if (!entry.statedBy) {
+        throw new Error(
+          `${entry.name}: states ${Object.keys(stated).join(", ")} with no stated source`,
+        );
       }
-      fieldSources[field] = source.id;
+      const source = statedSource(entry, entry.statedBy);
+      if (sources.some((candidate) => candidate.id === source.id)) {
+        throw new Error(`${entry.name}: duplicate source id ${source.id}`);
+      }
+      sources.push(source);
+      const named = new Set(entry.statedBy.fields ?? []);
+      for (const field of Object.keys(stated)) {
+        if (!named.has(field)) {
+          throw new Error(`${entry.name}: ${field} is not in the stated source field list`);
+        }
+        if (!SOURCE_TIERS.includes(source.tier) || source.tier === "map-data") {
+          throw new Error(`${entry.name}: ${field} needs a source that states it`);
+        }
+        fieldSources[field] = source.id;
+      }
     }
   }
 
@@ -201,7 +237,7 @@ export function buildBreak(entry, retrieved) {
     difficulty: stated.difficulty ?? null,
     hazards: stated.hazards ?? [],
     accessNote: stated.accessNote ?? null,
-    source: osm,
+    source: primary,
     sources,
     fieldSources,
     published: true,

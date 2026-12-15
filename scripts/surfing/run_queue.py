@@ -30,6 +30,7 @@ import pathlib
 import subprocess
 import sys
 import threading
+import urllib.error
 import urllib.request
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -186,7 +187,15 @@ def ensure_boundary(region: dict) -> dict:
     iso, adm = region["iso"], region["adm"]
     GEO_CACHE.mkdir(parents=True, exist_ok=True)
     cache = GEO_CACHE / f"{iso}-ADM{adm}.geojson"
-    meta = fetch_json(API.format(iso=iso, adm=adm))
+    try:
+        meta = fetch_json(API.format(iso=iso, adm=adm))
+    except urllib.error.HTTPError as error:
+        if error.code == 404:
+            raise SkipRegion(
+                f"geoBoundaries has no ADM{adm} file for {region['country']}, "
+                "so there is no boundary with a licence to name."
+            )
+        raise
     licence_of(meta.get("boundaryLicense", ""))  # raises before anything is written
     if not cache.exists():
         with open_url(meta["simplifiedGeometryGeoJSON"], timeout=120) as response:

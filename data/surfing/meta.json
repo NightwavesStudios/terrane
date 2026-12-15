@@ -1,12 +1,16 @@
 {
  "generated": "2026-12-15",
- "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Australia, Brazil, Colombia, Mexico, Madagascar, Chile, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
- "published": 125,
- "records": 125,
+ "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Australia, Brazil, Colombia, Mexico, Madagascar, Chile, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
+ "published": 130,
+ "records": 130,
  "breakTypes": [
   {
    "id": "not-recorded",
-   "total": 125
+   "total": 127
+  },
+  {
+   "id": "reef",
+   "total": 3
   }
  ],
  "regionCoverage": [
@@ -32,7 +36,7 @@
   },
   {
    "region": "Leiria",
-   "published": 7
+   "published": 8
   },
   {
    "region": "Porto",
@@ -43,12 +47,12 @@
    "published": 5
   },
   {
-   "region": "Viana do Castelo",
+   "region": "Hawaii",
    "published": 5
   },
   {
-   "region": "Hawaii",
-   "published": 4
+   "region": "Viana do Castelo",
+   "published": 5
   },
   {
    "region": "Bali",
@@ -92,6 +96,10 @@
   },
   {
    "region": "Chile",
+   "published": 1
+  },
+  {
+   "region": "Fiji",
    "published": 1
   },
   {
@@ -141,16 +149,24 @@
   {
    "region": "Senegal",
    "published": 1
+  },
+  {
+   "region": "Tahiti",
+   "published": 1
+  },
+  {
+   "region": "Victoria",
+   "published": 1
   }
  ],
  "countryCoverage": [
   {
    "country": "Portugal",
-   "published": 22
+   "published": 23
   },
   {
    "country": "United States",
-   "published": 18
+   "published": 19
   },
   {
    "country": "Indonesia",
@@ -174,7 +190,7 @@
   },
   {
    "country": "Australia",
-   "published": 3
+   "published": 4
   },
   {
    "country": "Brazil",
@@ -194,6 +210,14 @@
   },
   {
    "country": "Chile",
+   "published": 1
+  },
+  {
+   "country": "Fiji",
+   "published": 1
+  },
+  {
+   "country": "French Polynesia",
    "published": 1
   },
   {
@@ -231,6 +255,10 @@
  ],
  "osmSnapshots": [
   {
+   "region": "Albania",
+   "snapshot": "2026-12-14"
+  },
+  {
    "region": "Andalucía",
    "snapshot": "2026-12-13"
   },
@@ -265,6 +293,10 @@
   {
    "region": "Bretagne",
    "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Cabo Verde",
+   "snapshot": "2026-12-14"
   },
   {
    "region": "California",
@@ -307,6 +339,10 @@
    "snapshot": "2026-12-13"
   },
   {
+   "region": "Cyprus",
+   "snapshot": "2026-12-14"
+  },
+  {
    "region": "Eastern Cape",
    "snapshot": "2026-12-13"
   },
@@ -323,12 +359,20 @@
    "snapshot": "2026-12-13"
   },
   {
+   "region": "Fiji",
+   "snapshot": null
+  },
+  {
    "region": "Galicia",
    "snapshot": "2026-12-13"
   },
   {
    "region": "Hawaii",
    "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Hawaii",
+   "snapshot": null
   },
   {
    "region": "Illes Balears",
@@ -359,6 +403,14 @@
    "snapshot": "2026-12-13"
   },
   {
+   "region": "Lebanon",
+   "snapshot": "2026-12-14"
+  },
+  {
+   "region": "Leiria",
+   "snapshot": null
+  },
+  {
    "region": "Madagascar",
    "snapshot": "2026-12-13"
   },
@@ -367,12 +419,20 @@
    "snapshot": "2026-12-13"
   },
   {
+   "region": "Malta",
+   "snapshot": "2026-12-14"
+  },
+  {
    "region": "Mauritius",
    "snapshot": "2026-12-13"
   },
   {
    "region": "Mexico",
    "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Montenegro",
+   "snapshot": "2026-12-14"
   },
   {
    "region": "Morocco",
@@ -447,12 +507,28 @@
    "snapshot": "2026-12-13"
   },
   {
+   "region": "Seychelles",
+   "snapshot": "2026-12-14"
+  },
+  {
+   "region": "Slovenia",
+   "snapshot": "2026-12-14"
+  },
+  {
    "region": "Sri Lanka",
    "snapshot": "2026-12-13"
   },
   {
+   "region": "Tahiti",
+   "snapshot": null
+  },
+  {
    "region": "Uruguay",
    "snapshot": "2026-12-13"
+  },
+  {
+   "region": "Victoria",
+   "snapshot": null
   },
   {
    "region": "Victoria",
@@ -724,6 +800,36 @@
    "decision": "published"
   },
   {
+   "region": "Fiji",
+   "regionId": "official-fiji",
+   "country": "Fiji",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Hawaii",
+   "regionId": "official-hawaii",
+   "country": "United States",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
    "region": "Ireland",
    "regionId": "ireland",
    "country": "Ireland",
@@ -761,6 +867,21 @@
    "osmSnapshot": "2026-12-13",
    "osmNodes": 1,
    "inRegion": 1,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Leiria",
+   "regionId": "official-leiria",
+   "country": "Portugal",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
    "outsideRegion": 0,
    "ways": 0,
    "relations": 0,
@@ -889,6 +1010,51 @@
    "decision": "published"
   },
   {
+   "region": "Tahiti",
+   "regionId": "official-tahiti",
+   "country": "French Polynesia",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Victoria",
+   "regionId": "official-victoria",
+   "country": "Australia",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Albania",
+   "regionId": "albania",
+   "country": "Albania",
+   "osmUrl": "https://download.geofabrik.de/europe/albania/albania-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
    "region": "Argentina",
    "regionId": "argentina",
    "country": "Argentina",
@@ -944,6 +1110,21 @@
    "outsideRegion": 65,
    "ways": 27,
    "relations": 1,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Cabo Verde",
+   "regionId": "cape-verde",
+   "country": "Cabo Verde",
+   "osmUrl": "https://download.geofabrik.de/africa/cape-verde/cape-verde-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 1,
+   "relations": 0,
    "duplicates": 0,
    "published": 0,
    "decision": "no clean breaks"
@@ -1054,6 +1235,21 @@
    "decision": "no clean breaks"
   },
   {
+   "region": "Cyprus",
+   "regionId": "cyprus",
+   "country": "Cyprus",
+   "osmUrl": "https://download.geofabrik.de/europe/cyprus/cyprus-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 2,
+   "inRegion": 2,
+   "outsideRegion": 0,
+   "ways": 1,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
    "region": "Ecuador",
    "regionId": "ecuador",
    "country": "Ecuador",
@@ -1123,6 +1319,51 @@
    "inRegion": 1,
    "outsideRegion": 13,
    "ways": 2,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Lebanon",
+   "regionId": "lebanon",
+   "country": "Lebanon",
+   "osmUrl": "https://download.geofabrik.de/asia/lebanon/lebanon-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Malta",
+   "regionId": "malta",
+   "country": "Malta",
+   "osmUrl": "https://download.geofabrik.de/europe/malta/malta-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Montenegro",
+   "regionId": "montenegro",
+   "country": "Montenegro",
+   "osmUrl": "https://download.geofabrik.de/europe/montenegro/montenegro-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
    "relations": 0,
    "duplicates": 0,
    "published": 0,
@@ -1279,6 +1520,36 @@
    "decision": "no clean breaks"
   },
   {
+   "region": "Seychelles",
+   "regionId": "seychelles",
+   "country": "Seychelles",
+   "osmUrl": "https://download.geofabrik.de/africa/seychelles/seychelles-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Slovenia",
+   "regionId": "slovenia",
+   "country": "Slovenia",
+   "osmUrl": "https://download.geofabrik.de/europe/slovenia/slovenia-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
    "region": "Sri Lanka",
    "regionId": "sri-lanka",
    "country": "Sri Lanka",
@@ -1355,14 +1626,20 @@
   }
  ],
  "queue": {
-  "total": 64,
-  "pending": 0,
-  "done": 59,
-  "skipped": 5,
+  "total": 266,
+  "pending": 183,
+  "done": 67,
+  "skipped": 16,
   "error": 0,
-  "thin": 47
+  "thin": 55
  },
  "thinRegions": [
+  {
+   "region": "Albania",
+   "country": "Albania",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
   {
    "region": "Andalucía",
    "country": "Spain",
@@ -1396,6 +1673,12 @@
   {
    "region": "Beja",
    "country": "Portugal",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Cabo Verde",
+   "country": "Cabo Verde",
    "published": 0,
    "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
   },
@@ -1446,6 +1729,12 @@
    "country": "Costa Rica",
    "published": 0,
    "reason": "Tested: 0 clean breaks from 3 nodes in region. Culled: business name Dominical Surf School (1), business name Escuela de Surf Salty Sol (1), business tag shop=sports (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Cyprus",
+   "country": "Cyprus",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 2 nodes in region. Culled: business tag club=sport (2). Too thin to publish; do not retry."
   },
   {
    "region": "Ecuador",
@@ -1502,6 +1791,12 @@
    "reason": "Tested: 2 clean breaks from 83 nodes in region. Culled: business tag club=yes (1), business tag shop=sports (14), business name Big Mama Surf School (1). Too thin to publish; do not retry."
   },
   {
+   "region": "Lebanon",
+   "country": "Lebanon",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
    "region": "Madagascar",
    "country": "Madagascar",
    "published": 2,
@@ -1514,10 +1809,22 @@
    "reason": "Tested: 1 clean break from 4 nodes in region. Culled: business tag tourism=attraction (2), business tag shop=sports (1). Too thin to publish; do not retry."
   },
   {
+   "region": "Malta",
+   "country": "Malta",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
    "region": "Mauritius",
    "country": "Mauritius",
    "published": 1,
    "reason": "Tested: 1 clean break from 2 nodes in region. Culled: business name ION Club (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Montenegro",
+   "country": "Montenegro",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
   },
   {
    "region": "Mozambique",
@@ -1616,6 +1923,18 @@
    "reason": "Tested: 0 clean breaks from 3 nodes in region. Culled: business name Caparica Evolution Surf School (1), business tag shop=sports (1), business tag amenity=surf_school (1). Too thin to publish; do not retry."
   },
   {
+   "region": "Seychelles",
+   "country": "Seychelles",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Slovenia",
+   "country": "Slovenia",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
    "region": "Sri Lanka",
    "country": "Sri Lanka",
    "published": 0,
@@ -1654,9 +1973,9 @@
    "tier": "map-data",
    "licence": "CC BY 4.0",
    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "geoBoundaries, boundaries from the Australian Bureau of Statistics",
+   "attribution": "geoBoundaries, boundaries from Australian Bureau of Statistics",
    "obligation": "Attribution. No share-alike.",
-   "role": "State boundary join for the region field.",
+   "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
   },
   {
@@ -1705,6 +2024,18 @@
    "attribution": "geoBoundaries, boundaries from the Instituto Geográfico Nacional (Spain)",
    "obligation": "Attribution. No share-alike.",
    "role": "Autonomous-community boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-fji-adm1",
+   "name": "geoBoundaries FJI ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/FJI/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+   "attribution": "geoBoundaries, boundaries from geoBoundaries, Wikimedia Commons",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
   },
   {
@@ -1884,8 +2215,7 @@
    "licenceUrl": "https://www.usa.gov/government-copyright",
    "attribution": "geoBoundaries, boundaries from the United States Census Bureau",
    "obligation": "No permission needed. Attribution is given as a courtesy.",
-   "role": "State boundary join for the region field.",
-   "retrieved": "2026-12-14"
+   "role": "State boundary join for the region field."
   },
   {
    "id": "geoboundaries-zaf-adm1",
@@ -1910,6 +2240,66 @@
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
    "role": "Break name and takeoff point.",
    "retrieved": "2026-12-14"
+  },
+  {
+   "id": "surfcoast-bells-beach-reserve",
+   "name": "Surf Coast Shire — Bells Beach Surfing Recreational Reserve",
+   "url": "https://www.surfcoast.vic.gov.au/Experience/Parks-and-reserves-listing/Bells-Beach-Surfing-Recreational-Reserve",
+   "tier": "authority",
+   "licence": "Official park page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.surfcoast.vic.gov.au/Home/Disclaimer",
+   "attribution": "Surf Coast Shire Council",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and coordinates.",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "tahiti-tourisme-teahupoo",
+   "name": "Tahiti Tourisme — Taiarapu-Ouest – Teahupo'o",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/taiarapu-ouest-teahupoo-teahupoo-en-en-pf-4651710",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "visitportugal-praia-do-norte-nazare",
+   "name": "Visit Portugal — Praia do Norte - Nazaré",
+   "url": "https://www.visitportugal.com/en/content/praia-do-norte-nazare",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitportugal.com/en/content/terms-and-conditions",
+   "attribution": "Turismo de Portugal / Visit Portugal",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "wsl-pipe-masters-guide",
+   "name": "World Surf League — Billabong Pipe Masters event guide",
+   "url": "https://www.worldsurfleague.com/posts/76302/billabong-pipe-masters-asp-event-guide",
+   "tier": "authority",
+   "licence": "Official contest page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+   "attribution": "World Surf League (WSL)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "wsl-fiji-pro-guide",
+   "name": "World Surf League — Fiji Pro event guide",
+   "url": "https://www.worldsurfleague.com/posts/119262/fiji-event-guide",
+   "tier": "authority",
+   "licence": "Official contest page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+   "attribution": "World Surf League (WSL)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-15"
   }
  ],
  "refusedSources": [

@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-15",
- "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Australia, Brazil, Colombia, Mexico, Madagascar, Chile, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
+ "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Australia, Brazil, Colombia, Mexico, Madagascar, Chile, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
  "regions": [
   "Andalucía",
   "Australia (rest)",
@@ -12,6 +12,7 @@
   "Chile",
   "Colombia",
   "Eastern Cape",
+  "Fiji",
   "Galicia",
   "Hawaii",
   "Indonesia (rest)",
@@ -34,7 +35,9 @@
   "Provence-Alpes-Côte d'Azur",
   "Região Autónoma da Madeira",
   "Senegal",
-  "Viana do Castelo"
+  "Tahiti",
+  "Viana do Castelo",
+  "Victoria"
  ],
  "note": "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
  "method": "OpenStreetMap `sport=surfing` elements from Geofabrik regional extracts. Surf schools, shops, clubs and camps are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are joined from official geoBoundaries boundary files.",
@@ -46,9 +49,9 @@
    "tier": "map-data",
    "licence": "CC BY 4.0",
    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "geoBoundaries, boundaries from the Australian Bureau of Statistics",
+   "attribution": "geoBoundaries, boundaries from Australian Bureau of Statistics",
    "obligation": "Attribution. No share-alike.",
-   "role": "State boundary join for the region field.",
+   "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
   },
   {
@@ -97,6 +100,18 @@
    "attribution": "geoBoundaries, boundaries from the Instituto Geográfico Nacional (Spain)",
    "obligation": "Attribution. No share-alike.",
    "role": "Autonomous-community boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-fji-adm1",
+   "name": "geoBoundaries FJI ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/FJI/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+   "attribution": "geoBoundaries, boundaries from geoBoundaries, Wikimedia Commons",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
   },
   {
@@ -276,8 +291,7 @@
    "licenceUrl": "https://www.usa.gov/government-copyright",
    "attribution": "geoBoundaries, boundaries from the United States Census Bureau",
    "obligation": "No permission needed. Attribution is given as a courtesy.",
-   "role": "State boundary join for the region field.",
-   "retrieved": "2026-12-14"
+   "role": "State boundary join for the region field."
   },
   {
    "id": "geoboundaries-zaf-adm1",
@@ -302,6 +316,66 @@
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
    "role": "Break name and takeoff point.",
    "retrieved": "2026-12-14"
+  },
+  {
+   "id": "surfcoast-bells-beach-reserve",
+   "name": "Surf Coast Shire — Bells Beach Surfing Recreational Reserve",
+   "url": "https://www.surfcoast.vic.gov.au/Experience/Parks-and-reserves-listing/Bells-Beach-Surfing-Recreational-Reserve",
+   "tier": "authority",
+   "licence": "Official park page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.surfcoast.vic.gov.au/Home/Disclaimer",
+   "attribution": "Surf Coast Shire Council",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and coordinates.",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "tahiti-tourisme-teahupoo",
+   "name": "Tahiti Tourisme — Taiarapu-Ouest – Teahupo'o",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/taiarapu-ouest-teahupoo-teahupoo-en-en-pf-4651710",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "visitportugal-praia-do-norte-nazare",
+   "name": "Visit Portugal — Praia do Norte - Nazaré",
+   "url": "https://www.visitportugal.com/en/content/praia-do-norte-nazare",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitportugal.com/en/content/terms-and-conditions",
+   "attribution": "Turismo de Portugal / Visit Portugal",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "wsl-pipe-masters-guide",
+   "name": "World Surf League — Billabong Pipe Masters event guide",
+   "url": "https://www.worldsurfleague.com/posts/76302/billabong-pipe-masters-asp-event-guide",
+   "tier": "authority",
+   "licence": "Official contest page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+   "attribution": "World Surf League (WSL)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "wsl-fiji-pro-guide",
+   "name": "World Surf League — Fiji Pro event guide",
+   "url": "https://www.worldsurfleague.com/posts/119262/fiji-event-guide",
+   "tier": "authority",
+   "licence": "Official contest page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+   "attribution": "World Surf League (WSL)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-15"
   }
  ],
  "breaks": [
@@ -978,6 +1052,65 @@
    "published": true
   },
   {
+   "id": "au-vic-bells-beach",
+   "slug": "bells-beach",
+   "name": "Bells Beach",
+   "country": "Australia",
+   "region": "Victoria",
+   "breakType": null,
+   "coordinates": {
+    "lat": -38.367384,
+    "lon": 144.283471,
+    "basis": "coordinates stated on the Surf Coast Shire page for Bells Beach Surfing Recreational Reserve"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "surfcoast-bells-beach-reserve",
+    "name": "Surf Coast Shire — Bells Beach Surfing Recreational Reserve",
+    "url": "https://www.surfcoast.vic.gov.au/Experience/Parks-and-reserves-listing/Bells-Beach-Surfing-Recreational-Reserve",
+    "tier": "authority",
+    "licence": "Official park page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.surfcoast.vic.gov.au/Home/Disclaimer",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "surfcoast-bells-beach-reserve",
+     "name": "Surf Coast Shire — Bells Beach Surfing Recreational Reserve",
+     "url": "https://www.surfcoast.vic.gov.au/Experience/Parks-and-reserves-listing/Bells-Beach-Surfing-Recreational-Reserve",
+     "tier": "authority",
+     "licence": "Official park page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.surfcoast.vic.gov.au/Home/Disclaimer",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-aus-adm1",
+     "name": "geoBoundaries AUS ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "attribution": "geoBoundaries, boundaries from Australian Bureau of Statistics",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "surfcoast-bells-beach-reserve",
+    "country": "surfcoast-bells-beach-reserve",
+    "coordinates": "surfcoast-bells-beach-reserve",
+    "region": "geoboundaries-aus-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "us-ca-bombora",
    "slug": "bombora",
    "name": "Bombora",
@@ -1422,6 +1555,66 @@
     "country": "osm-node-3685989444",
     "coordinates": "osm-node-3685989444",
     "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "fj-cloudbreak",
+   "slug": "cloudbreak",
+   "name": "Cloudbreak",
+   "country": "Fiji",
+   "region": "Fiji",
+   "breakType": "reef",
+   "coordinates": {
+    "lat": -17.8577,
+    "lon": 177.2018,
+    "basis": "coordinates stated by the World Surf League event guide (17.8577° S, 177.2018° E)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "wsl-fiji-pro-guide",
+    "name": "World Surf League — Fiji Pro event guide",
+    "url": "https://www.worldsurfleague.com/posts/119262/fiji-event-guide",
+    "tier": "authority",
+    "licence": "Official contest page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "wsl-fiji-pro-guide",
+     "name": "World Surf League — Fiji Pro event guide",
+     "url": "https://www.worldsurfleague.com/posts/119262/fiji-event-guide",
+     "tier": "authority",
+     "licence": "Official contest page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-fji-adm1",
+     "name": "geoBoundaries FJI ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/FJI/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "attribution": "geoBoundaries, boundaries from geoBoundaries, Wikimedia Commons",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "wsl-fiji-pro-guide",
+    "country": "wsl-fiji-pro-guide",
+    "coordinates": "wsl-fiji-pro-guide",
+    "region": "geoboundaries-fji-adm1",
+    "breakType": "wsl-fiji-pro-guide"
    },
    "published": true
   },
@@ -3442,6 +3635,65 @@
    "published": true
   },
   {
+   "id": "pt-nazare",
+   "slug": "nazare",
+   "name": "Nazaré",
+   "country": "Portugal",
+   "region": "Leiria",
+   "breakType": null,
+   "coordinates": {
+    "lat": 39.610439,
+    "lon": -9.083399,
+    "basis": "map point on the Visit Portugal page for Praia do Norte - Nazaré"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitportugal-praia-do-norte-nazare",
+    "name": "Visit Portugal — Praia do Norte - Nazaré",
+    "url": "https://www.visitportugal.com/en/content/praia-do-norte-nazare",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitportugal.com/en/content/terms-and-conditions",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "visitportugal-praia-do-norte-nazare",
+     "name": "Visit Portugal — Praia do Norte - Nazaré",
+     "url": "https://www.visitportugal.com/en/content/praia-do-norte-nazare",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitportugal.com/en/content/terms-and-conditions",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "attribution": "geoBoundaries, boundaries from DG Territory",
+     "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitportugal-praia-do-norte-nazare",
+    "country": "visitportugal-praia-do-norte-nazare",
+    "coordinates": "visitportugal-praia-do-norte-nazare",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "us-ca-new-brighton-reef",
    "slug": "new-brighton-reef",
    "name": "New Brighton Reef",
@@ -4334,6 +4586,66 @@
     "country": "osm-node-3013041558",
     "coordinates": "osm-node-3013041558",
     "region": "geoboundaries-bra-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-hi-pipeline",
+   "slug": "pipeline",
+   "name": "Pipeline",
+   "country": "United States",
+   "region": "Hawaii",
+   "breakType": "reef",
+   "coordinates": {
+    "lat": 21.66667,
+    "lon": -158.05,
+    "basis": "point stated by the World Surf League event guide (21°40' N, 158°03' W)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "wsl-pipe-masters-guide",
+    "name": "World Surf League — Billabong Pipe Masters event guide",
+    "url": "https://www.worldsurfleague.com/posts/76302/billabong-pipe-masters-asp-event-guide",
+    "tier": "authority",
+    "licence": "Official contest page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "wsl-pipe-masters-guide",
+     "name": "World Surf League — Billabong Pipe Masters event guide",
+     "url": "https://www.worldsurfleague.com/posts/76302/billabong-pipe-masters-asp-event-guide",
+     "tier": "authority",
+     "licence": "Official contest page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "attribution": "geoBoundaries, boundaries from the United States Census Bureau",
+     "obligation": "No permission needed. Attribution is given as a courtesy.",
+     "role": "State boundary join for the region field.",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "wsl-pipe-masters-guide",
+    "country": "wsl-pipe-masters-guide",
+    "coordinates": "wsl-pipe-masters-guide",
+    "region": "geoboundaries-usa-adm1",
+    "breakType": "wsl-pipe-masters-guide"
    },
    "published": true
   },
@@ -6406,6 +6718,54 @@
     "country": "osm-node-9723624872",
     "coordinates": "osm-node-9723624872",
     "region": "geoboundaries-mar-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pf-teahupoo",
+   "slug": "teahupoo",
+   "name": "Teahupo'o",
+   "country": "French Polynesia",
+   "region": "Tahiti",
+   "breakType": "reef",
+   "coordinates": {
+    "lat": -17.866565,
+    "lon": -149.254094,
+    "basis": "map point on the Tahiti Tourisme page for Teahupo'o"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "tahiti-tourisme-teahupoo",
+    "name": "Tahiti Tourisme — Taiarapu-Ouest – Teahupo'o",
+    "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/taiarapu-ouest-teahupoo-teahupoo-en-en-pf-4651710",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "tahiti-tourisme-teahupoo",
+     "name": "Tahiti Tourisme — Taiarapu-Ouest – Teahupo'o",
+     "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/taiarapu-ouest-teahupoo-teahupoo-en-en-pf-4651710",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "tahiti-tourisme-teahupoo",
+    "country": "tahiti-tourisme-teahupoo",
+    "coordinates": "tahiti-tourisme-teahupoo",
+    "region": "tahiti-tourisme-teahupoo",
+    "breakType": "tahiti-tourisme-teahupoo"
    },
    "published": true
   },
