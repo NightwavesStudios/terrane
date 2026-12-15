@@ -1,0 +1,44 @@
+{
+ "regionId": "salida-colorado",
+ "note": "Access only. Trail names, lines and difficulty stay from OpenStreetMap; the Bureau of Land Management Salida Mountain page covers the Salida Mountain Trail System, and the Salida Mountain Trails seasonal closure page gives the annual closures for five named trails.",
+ "method": "OpenStreetMap extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. Access comes from the page recorded below.",
+ "regionAccess": {
+  "source": "blm-salida-mountain",
+  "kind": "official",
+  "status": "open",
+  "statusBasis": "The Bureau of Land Management Salida Mountain page states the Salida Mountain Trail System provides year-round riding, gives Season Dates January 1 - December 31, Fee: None, Size 22+ miles and names the Arkansas Hills trailhead.",
+  "accessNote": "Salida Mountain Trail System (Arkansas Hills). Year-round riding, no fee. Some trails have annual seasonal closures: Sol Train West, Sun Up, Pot-O-Gold Trail and Gutz Trail are closed December 1 - April 15, and Beasway Trail is closed December 15 - March 15. Respect signs and trail closures."
+ },
+ "trailOverrides": {
+  "Sol Train West": {
+   "source": "smt-seasonal-closures",
+   "status": "seasonal",
+   "statusBasis": "The Salida Mountain Trails seasonal closure page states the Methodist Mountain Trail System has seasonal closures December 1 - April 15 and lists Sol Train East & West above the Powerline Road.",
+   "accessNote": "Closed December 1 - April 15 each year (above the Powerline Road)."
+  },
+  "Sun Up": {
+   "source": "smt-seasonal-closures",
+   "status": "seasonal",
+   "statusBasis": "The Salida Mountain Trails seasonal closure page states the Methodist Mountain Trail System has seasonal closures December 1 - April 15 and lists Sun Up Trail above the Powerline Road.",
+   "accessNote": "Closed December 1 - April 15 each year (above the Powerline Road)."
+  },
+  "Pot-O-Gold Trail": {
+   "source": "smt-seasonal-closures",
+   "status": "seasonal",
+   "statusBasis": "The Salida Mountain Trails seasonal closure page states the Methodist Mountain Trail System has seasonal closures December 1 - April 15 and lists Pot-O-Gold Trail near the western end of Double Rainbow Trail.",
+   "accessNote": "Closed December 1 - April 15 each year."
+  },
+  "Gutz Trail": {
+   "source": "smt-seasonal-closures",
+   "status": "seasonal",
+   "statusBasis": "The Salida Mountain Trails seasonal closure page states the Methodist Mountain Trail System has seasonal closures December 1 - April 15 and lists Gutz Trail.",
+   "accessNote": "Closed December 1 - April 15 each year."
+  },
+  "Beasway Trail": {
+   "source": "smt-seasonal-closures",
+   "status": "seasonal",
+   "statusBasis": "The Salida Mountain Trails seasonal closure page states the Arkansas Hills Trail System has closures December 15 - March 15 and lists Beasway Trail.",
+   "accessNote": "Closed December 15 - March 15 each year."
+  }
+ }
+}
