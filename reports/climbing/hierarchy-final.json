@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55403,
-    "mapPointsBefore": 11130,
-    "mapPointsAfter": 11131,
-    "drawnBefore": 11130,
-    "drawnAfter": 11131,
-    "sectionsBefore": 43673,
-    "sectionsAfter": 43672,
+    "publishedRows": 55433,
+    "mapPointsBefore": 11161,
+    "mapPointsAfter": 11155,
+    "drawnBefore": 11161,
+    "drawnAfter": 11155,
+    "sectionsBefore": 43672,
+    "sectionsAfter": 43678,
     "regions": 600,
     "familiesChanged": 1,
-    "movedToSection": 0,
-    "gainedPoint": 1,
+    "movedToSection": 6,
+    "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 0
+    "exactCoordinateSiblings": 1,
+    "distinctCoordinateSections": 5
   },
   "suppressedRegionalDefaults": [
     {
@@ -45,17 +45,54 @@
     {
       "key": "119272902",
       "name": "Oberösterreich",
-      "beforeMapPoints": 0,
+      "beforeMapPoints": 7,
       "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 6
     }
   ],
-  "moved": [],
-  "gained": [
+  "moved": [
     {
-      "name": "Oberösterreich",
-      "key": "119272902",
-      "sections": 0
+      "name": "Brenntenkogel",
+      "key": "126569362",
+      "cragKey": "119272902",
+      "cragName": "Oberösterreich",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Ennstal",
+      "key": "120859492",
+      "cragKey": "119272902",
+      "cragName": "Oberösterreich",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Kampermauer",
+      "key": "201819369",
+      "cragKey": "119272902",
+      "cragName": "Oberösterreich",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Lärchkogel",
+      "key": "122759609",
+      "cragKey": "119272902",
+      "cragName": "Oberösterreich",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Rettenbachtal",
+      "key": "122759707",
+      "cragKey": "119272902",
+      "cragName": "Oberösterreich",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Traunstein",
+      "key": "119272986",
+      "cragKey": "119272902",
+      "cragName": "Oberösterreich",
+      "exactCoordinateSibling": false
     }
-  ]
+  ],
+  "gained": []
 }
