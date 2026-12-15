@@ -8,88 +8,17 @@
  },
  "counts": {
   "regions": 104,
-  "done": 90,
+  "done": 104,
   "failed": 0,
-  "queued": 14,
-  "trails": 4224,
+  "queued": 0,
+  "trails": 4374,
   "official": 1542,
-  "mapOnly": 2682,
-  "withheld": 1770,
-  "areas": 147,
-  "empty": 1
+  "mapOnly": 2832,
+  "withheld": 1847,
+  "areas": 154,
+  "empty": 8
  },
- "queued": [
-  {
-   "id": "sydney-new-south-wales",
-   "region": "Sydney, New South Wales",
-   "country": "Australia"
-  },
-  {
-   "id": "bright-victoria",
-   "region": "Bright, Victoria",
-   "country": "Australia"
-  },
-  {
-   "id": "cairns-queensland",
-   "region": "Cairns, Queensland",
-   "country": "Australia"
-  },
-  {
-   "id": "perth-western-australia",
-   "region": "Perth, Western Australia",
-   "country": "Australia"
-  },
-  {
-   "id": "hakuba-japan",
-   "region": "Hakuba, Japan",
-   "country": "Japan"
-  },
-  {
-   "id": "nikko-japan",
-   "region": "Nikko, Japan",
-   "country": "Japan"
-  },
-  {
-   "id": "seoul-south-korea",
-   "region": "Seoul, South Korea",
-   "country": "South Korea"
-  },
-  {
-   "id": "kathmandu-nepal",
-   "region": "Kathmandu, Nepal",
-   "country": "Nepal"
-  },
-  {
-   "id": "manali-india",
-   "region": "Manali, India",
-   "country": "India"
-  },
-  {
-   "id": "antalya-turkey",
-   "region": "Antalya, Turkey",
-   "country": "Turkey"
-  },
-  {
-   "id": "nairobi-kenya",
-   "region": "Nairobi, Kenya",
-   "country": "Kenya"
-  },
-  {
-   "id": "marrakech-morocco",
-   "region": "Marrakech, Morocco",
-   "country": "Morocco"
-  },
-  {
-   "id": "tunis-tunisia",
-   "region": "Tunis, Tunisia",
-   "country": "Tunisia"
-  },
-  {
-   "id": "johannesburg-south-africa",
-   "region": "Johannesburg, South Africa",
-   "country": "South Africa"
-  }
- ],
+ "queued": [],
  "done": [
   {
    "id": "afan-forest-wales",
@@ -136,6 +65,29 @@
    "withheld": 10,
    "areas": 1,
    "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "antalya-turkey",
+   "region": "Antalya, Turkey",
+   "country": "Turkey",
+   "extract": "europe/turkey",
+   "bbox": [
+    36.84,
+    30.58,
+    36.96,
+    30.76
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "are-sweden",
@@ -437,6 +389,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "bright-victoria",
+   "region": "Bright, Victoria",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/victoria",
+   "bbox": [
+    -36.76,
+    146.88,
+    -36.64,
+    147.06
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 62,
+   "official": 0,
+   "mapOnly": 62,
+   "withheld": 38,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "bromont-quebec",
    "region": "Bromont, Quebec",
    "country": "Canada",
@@ -458,6 +433,29 @@
    "withheld": 70,
    "areas": 3,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "cairns-queensland",
+   "region": "Cairns, Queensland",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/queensland",
+   "bbox": [
+    -16.96,
+    145.68,
+    -16.84,
+    145.82
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no named mountain-bike way in the bbox"
   },
   {
    "id": "canmore-alberta",
@@ -851,6 +849,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "hakuba-japan",
+   "region": "Hakuba, Japan",
+   "country": "Japan",
+   "extract": "asia/japan",
+   "bbox": [
+    36.62,
+    137.78,
+    36.76,
+    137.96
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no named mountain-bike way in the bbox"
+  },
+  {
    "id": "hobart-tasmania",
    "region": "Hobart, Tasmania",
    "country": "Australia",
@@ -943,6 +964,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "johannesburg-south-africa",
+   "region": "Johannesburg, South Africa",
+   "country": "South Africa",
+   "extract": "africa/south-africa",
+   "bbox": [
+    -26.08,
+    27.88,
+    -25.92,
+    28.08
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no named mountain-bike way in the bbox"
+  },
+  {
    "id": "kamloops-british-columbia",
    "region": "Kamloops, British Columbia",
    "country": "Canada",
@@ -964,6 +1008,29 @@
    "withheld": 77,
    "areas": 5,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "kathmandu-nepal",
+   "region": "Kathmandu, Nepal",
+   "country": "Nepal",
+   "extract": "asia/nepal",
+   "bbox": [
+    27.64,
+    85.24,
+    27.8,
+    85.42
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 11,
+   "areas": 0,
+   "note": "no named mountain-bike way in the bbox"
   },
   {
    "id": "kranjska-gora-slovenia",
@@ -1127,6 +1194,52 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "manali-india",
+   "region": "Manali, India",
+   "country": "India",
+   "extract": "asia/india",
+   "bbox": [
+    32.18,
+    77.12,
+    32.32,
+    77.28
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "marrakech-morocco",
+   "region": "Marrakech, Morocco",
+   "country": "Morocco",
+   "extract": "africa/morocco",
+   "bbox": [
+    31.54,
+    -8.06,
+    31.66,
+    -7.88
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no named mountain-bike way in the bbox"
+  },
+  {
    "id": "maydena-tasmania",
    "region": "Maydena, Tasmania",
    "country": "Australia",
@@ -1171,6 +1284,52 @@
    "withheld": 28,
    "areas": 2,
    "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "nairobi-kenya",
+   "region": "Nairobi, Kenya",
+   "country": "Kenya",
+   "extract": "africa/kenya",
+   "bbox": [
+    -1.32,
+    36.68,
+    -1.18,
+    36.86
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "nikko-japan",
+   "region": "Nikko, Japan",
+   "country": "Japan",
+   "extract": "asia/japan",
+   "bbox": [
+    36.68,
+    139.44,
+    36.8,
+    139.62
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "nove-mesto-na-morave-czechia",
@@ -1330,6 +1489,29 @@
    "official": 0,
    "mapOnly": 25,
    "withheld": 1,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "perth-western-australia",
+   "region": "Perth, Western Australia",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/western-australia",
+   "bbox": [
+    -32.02,
+    116.04,
+    -31.88,
+    116.22
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 20,
+   "official": 0,
+   "mapOnly": 20,
+   "withheld": 9,
    "areas": 1,
    "note": "trails publish as map data only"
   },
@@ -1564,6 +1746,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "seoul-south-korea",
+   "region": "Seoul, South Korea",
+   "country": "South Korea",
+   "extract": "asia/south-korea",
+   "bbox": [
+    37.48,
+    126.92,
+    37.62,
+    127.12
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "no named mountain-bike way in the bbox"
+  },
+  {
    "id": "singltrek-pod-smrkem-czechia",
    "region": "Singltrek pod Smrkem, Czechia",
    "country": "Czechia",
@@ -1794,6 +1999,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "sydney-new-south-wales",
+   "region": "Sydney, New South Wales",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/new-south-wales",
+   "bbox": [
+    -33.76,
+    151.14,
+    -33.62,
+    151.32
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 64,
+   "official": 0,
+   "mapOnly": 64,
+   "withheld": 15,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "szczyrk-poland",
    "region": "Szczyrk, Poland",
    "country": "Poland",
@@ -1930,6 +2158,29 @@
    "withheld": 11,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "tunis-tunisia",
+   "region": "Tunis, Tunisia",
+   "country": "Tunisia",
+   "extract": "africa/tunisia",
+   "bbox": [
+    36.74,
+    10.08,
+    36.86,
+    10.26
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no named mountain-bike way in the bbox"
   },
   {
    "id": "tweed-valley-scotland",

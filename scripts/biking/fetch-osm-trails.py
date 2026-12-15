@@ -49,6 +49,7 @@ Usage:
       --bbox 38.30,-110.05,38.85,-109.20
 """
 import argparse
+import hashlib
 import json
 import math
 import re
@@ -444,11 +445,22 @@ def main():
         if access_source not in sources:
             raise SystemExit(f"curation: source {access_source} is not in {args.sources}")
         kind_word = trail_type_word(highway)
+        # A name written in a script with no Latin letters (for example Japanese)
+        # has no Latin slug. The OSM name:en or int_name stands in; when neither
+        # exists a short hash of the name keeps the page address stable.
+        slug = slugify(name)
+        if not slug:
+            for tag in ("name:en", "int_name", "name:latin"):
+                slug = slugify(ways[0]["tags"].get(tag, ""))
+                if slug:
+                    break
+        if not slug:
+            slug = f"trail-{hashlib.sha1(name.encode('utf-8')).hexdigest()[:8]}"
 
         candidates.append(
             {
-                "id": f"{args.region_id}-{slugify(name)}",
-                "slug": slugify(name),
+                "id": f"{args.region_id}-{slug}",
+                "slug": slug,
                 "name": name,
                 "kind": "trail",
                 "activities": ["mountain-biking"],
