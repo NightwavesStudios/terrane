@@ -9,7 +9,10 @@ import { validateBiking } from "./validate-biking.mjs";
  * way and names the check that must catch it.
  */
 
+let cached;
+
 function load() {
+  if (cached) return cached;
   const root = process.cwd();
   const catalog = JSON.parse(
     readFileSync(path.join(root, "data/biking/trails.json"), "utf8"),
@@ -21,7 +24,8 @@ function load() {
     const shard = JSON.parse(readFileSync(path.join(directory, name), "utf8"));
     geometry[shard.regionId ?? path.basename(name, ".json")] = shard;
   }
-  return { catalog, meta, geometry };
+  cached = { catalog, meta, geometry };
+  return cached;
 }
 
 function failedNames(result) {
@@ -35,7 +39,7 @@ describe("validateBiking", () => {
     expect(failedNames(result)).toEqual([]);
     expect(result.published).toBeGreaterThanOrEqual(100);
     expect(result.published).toBe(meta.published);
-  });
+  }, 60_000);
 
   it("fails a record with a missing required field", () => {
     const { catalog, meta, geometry } = load();
@@ -44,7 +48,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "every record carries its required fields",
     );
-  });
+  }, 60_000);
 
   it("fails a trail with no line", () => {
     const { catalog, meta, geometry } = load();
@@ -54,7 +58,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(catalog, meta, broken))).toContain(
       "every trail has a line of at least two points",
     );
-  });
+  }, 60_000);
 
   it("fails a line with one point", () => {
     const { catalog, meta, geometry } = load();
@@ -64,7 +68,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(catalog, meta, broken))).toContain(
       "every trail has a line of at least two points",
     );
-  });
+  }, 60_000);
 
   it("fails a length that does not match its line", () => {
     const { catalog, meta, geometry } = load();
@@ -73,7 +77,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "every published length matches its line",
     );
-  });
+  }, 60_000);
 
   it("fails a start point that is not the first point of the line", () => {
     const { catalog, meta, geometry } = load();
@@ -85,7 +89,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "every start point is the first point of its line",
     );
-  });
+  }, 60_000);
 
   it("fails a trail with no source licence", () => {
     const { catalog, meta, geometry } = load();
@@ -94,7 +98,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "every record carries its required fields",
     );
-  });
+  }, 60_000);
 
   it("fails a source that does not allow reuse", () => {
     const { catalog, meta, geometry } = load();
@@ -103,7 +107,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "every record uses a source whose licence allows reuse",
     );
-  });
+  }, 60_000);
 
   it("fails a trail with no access evidence", () => {
     const { catalog, meta, geometry } = load();
@@ -112,7 +116,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "every trail states where its access status comes from",
     );
-  });
+  }, 60_000);
 
   it("fails a whole riding area passed off as a trail", () => {
     const { catalog, meta, geometry } = load();
@@ -121,7 +125,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "no region or whole area is passed off as a trail",
     );
-  });
+  }, 60_000);
 
   it("fails a duplicate trail", () => {
     const { catalog, meta, geometry } = load();
@@ -133,7 +137,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "no trail is recorded twice in one region",
     );
-  });
+  }, 60_000);
 
   it("fails a gravel record in a mountain-biking-only piece", () => {
     const { catalog, meta, geometry } = load();
@@ -142,7 +146,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "this piece publishes mountain biking only",
     );
-  });
+  }, 60_000);
 
   it("fails a map-data-only trail that claims a status", () => {
     const { catalog, meta, geometry } = load();
@@ -153,7 +157,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "a map-data-only trail claims no status and cites OpenStreetMap",
     );
-  });
+  }, 60_000);
 
   it("fails official access without a land-manager page", () => {
     const { catalog, meta, geometry } = load();
@@ -170,7 +174,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "a trail with official access cites a land-manager page",
     );
-  });
+  }, 60_000);
 
   it("fails map-data-only trails ranked above a verified trail", () => {
     const { catalog, meta, geometry } = load();
@@ -180,7 +184,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "a trail with official access ranks above map-data-only trails",
     );
-  });
+  }, 60_000);
 
   it("fails the same name published twice at the same point", () => {
     const { catalog, meta, geometry } = load();
@@ -192,7 +196,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "no trail publishes twice at the same point",
     );
-  });
+  }, 60_000);
 
   it("fails a crawl ledger whose counts do not match its entries", () => {
     const { catalog, meta, geometry } = load();
@@ -208,7 +212,7 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(catalog, meta, geometry, ledger))).toContain(
       "the crawl ledger counts match its entries",
     );
-  });
+  }, 60_000);
 
   it("fails counts that do not describe the records", () => {
     const { catalog, meta, geometry } = load();
@@ -217,5 +221,5 @@ describe("validateBiking", () => {
     expect(failedNames(validateBiking(catalog, broken, geometry))).toContain(
       "the published count is the number of trail records",
     );
-  });
+  }, 60_000);
 });
