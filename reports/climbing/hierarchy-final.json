@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55151,
-    "mapPointsBefore": 10976,
-    "mapPointsAfter": 10968,
-    "drawnBefore": 10976,
-    "drawnAfter": 10968,
-    "sectionsBefore": 43574,
-    "sectionsAfter": 43582,
+    "publishedRows": 55181,
+    "mapPointsBefore": 10998,
+    "mapPointsAfter": 10990,
+    "drawnBefore": 10998,
+    "drawnAfter": 10990,
+    "sectionsBefore": 43582,
+    "sectionsAfter": 43590,
     "regions": 601,
-    "familiesChanged": 3,
+    "familiesChanged": 5,
     "movedToSection": 8,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 8
+    "exactCoordinateSiblings": 1,
+    "distinctCoordinateSections": 7
   },
   "suppressedRegionalDefaults": [
     {
@@ -45,16 +45,30 @@
     {
       "key": "107907050",
       "name": "Rjukan",
-      "beforeMapPoints": 5,
-      "afterMapPoints": 1,
-      "changedRows": 4
-    },
-    {
-      "key": "107403668",
-      "name": "Weesen",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
+    },
+    {
+      "key": "107907072",
+      "name": "Bø i Telemark",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "106551199",
+      "name": "Albigna Valley",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "203872608",
+      "name": "Brochne Burg",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
     },
     {
       "key": "203779004",
@@ -66,60 +80,60 @@
   ],
   "moved": [
     {
-      "name": "Bølgen",
-      "key": "108429368",
+      "name": "Gausta Area",
+      "key": "108435110",
       "cragKey": "107907050",
       "cragName": "Rjukan",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Hauptsektor",
-      "key": "203789953",
+      "name": "Gygrestolen",
+      "key": "107907088",
+      "cragKey": "107907072",
+      "cragName": "Bø i Telemark",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Kleine Wand",
+      "key": "203826543",
       "cragKey": "203779004",
       "cragName": "Schollberg – Atcha",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Krokan",
-      "key": "107992597",
+      "name": "Linker Burggraben",
+      "key": "203873580",
+      "cragKey": "203872608",
+      "cragName": "Brochne Burg",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Lower Gorge",
+      "key": "125805135",
       "cragKey": "107907050",
       "cragName": "Rjukan",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Ozzimosis",
-      "key": "108430318",
+      "name": "Rjukan Center",
+      "key": "110043501",
       "cragKey": "107907050",
       "cragName": "Rjukan",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sektor Betlispfeiler",
-      "key": "107790894",
-      "cragKey": "107403668",
-      "cragName": "Weesen",
+      "name": "Spazzacaldeira",
+      "key": "109340722",
+      "cragKey": "106551199",
+      "cragName": "Albigna Valley",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sektor Galerie",
-      "key": "107403697",
-      "cragKey": "107403668",
-      "cragName": "Weesen",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sektor Wald",
-      "key": "107403671",
-      "cragKey": "107403668",
-      "cragName": "Weesen",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Upper Gorge",
-      "key": "108426566",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
-      "exactCoordinateSibling": false
+      "name": "Tveiten",
+      "key": "107907162",
+      "cragKey": "107907072",
+      "cragName": "Bø i Telemark",
+      "exactCoordinateSibling": true
     }
   ],
   "gained": []

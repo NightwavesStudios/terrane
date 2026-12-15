@@ -5,8 +5,8 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 55384,
-    "published": 55151,
+    "checked": 55414,
+    "published": 55181,
     "blocked": 233,
     "blockedByReason": {
       "duplicate_identity": 110,
@@ -28,9 +28,9 @@
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 18,
     "accessWordingReview": 8,
-    "activityUnresolved": 5720,
+    "activityUnresolved": 5750,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 5702,
+      "source_only_no_activity": 5732,
       "facility_like_name_without_activity": 18
     },
     "samples": {
@@ -290,9 +290,9 @@
         }
       ],
       "activityUnresolved": {
-        "count": 5725,
+        "count": 5755,
         "byReason": {
-          "source_only_no_activity": 5702,
+          "source_only_no_activity": 5732,
           "facility_like_name_without_activity": 18
         },
         "samples": [
@@ -428,15 +428,15 @@
     ]
   },
   "counts": {
-    "total": 55384,
-    "published": 55151,
+    "total": 55414,
+    "published": 55181,
     "duplicateSuppressed": 110,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 5720,
+    "sourceOnly": 5750,
     "suppressed": 233,
     "evidenceBlocked": 4,
     "admissionBlocked": 115,
@@ -446,21 +446,21 @@
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 91,
-    "activityUnresolved": 5720,
+    "activityUnresolved": 5750,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 18,
     "accessWordingReview": 8,
     "roots": 8107,
-    "mountainProjectLinked": 35385,
+    "mountainProjectLinked": 35415,
     "openBetaLinked": 41137,
     "osmELEMENTLinked": 8294,
-    "tier1": 41663,
+    "tier1": 41693,
     "tier2": 8294,
     "tier3": 5194,
     "withDisciplines": 49431,
-    "withRegion": 47427,
-    "mappedCoordinates": 55072,
+    "withRegion": 47457,
+    "mappedCoordinates": 55102,
     "coarseCoordinates": 79,
     "missingCoordinates": 0,
     "countries": 79
@@ -480,7 +480,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 5720,
+      "activityUnresolvedPublished": 5750,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
@@ -505,8 +505,8 @@
     "verified": 451,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 5720,
-    "activityUnresolved": 5720,
+    "sourceOnly": 5750,
+    "activityUnresolved": 5750,
     "blocked": 233,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
