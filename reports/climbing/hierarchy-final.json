@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55667,
-    "mapPointsBefore": 11212,
-    "mapPointsAfter": 11187,
-    "drawnBefore": 11212,
-    "drawnAfter": 11187,
-    "sectionsBefore": 43855,
-    "sectionsAfter": 43880,
+    "publishedRows": 55697,
+    "mapPointsBefore": 11217,
+    "mapPointsAfter": 11192,
+    "drawnBefore": 11217,
+    "drawnAfter": 11192,
+    "sectionsBefore": 43880,
+    "sectionsAfter": 43905,
     "regions": 600,
-    "familiesChanged": 12,
+    "familiesChanged": 10,
     "movedToSection": 25,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 3,
-    "distinctCoordinateSections": 22
+    "exactCoordinateSiblings": 2,
+    "distinctCoordinateSections": 23
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,43 +43,43 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "117782648",
-      "name": "Hochschwab Area",
-      "beforeMapPoints": 7,
+      "key": "112524231",
+      "name": "Area 1 - Kamari",
+      "beforeMapPoints": 5,
       "afterMapPoints": 1,
-      "changedRows": 6
+      "changedRows": 4
     },
     {
-      "key": "114354761",
-      "name": "Klanci East",
+      "key": "121531293",
+      "name": "Dachstein area",
+      "beforeMapPoints": 5,
+      "afterMapPoints": 1,
+      "changedRows": 4
+    },
+    {
+      "key": "106850677",
+      "name": "Galgeberget",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
     },
     {
-      "key": "126262424",
-      "name": "Cave",
+      "key": "107179710",
+      "name": "Ladiko",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "202782745",
+      "name": "Gamos",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
     },
     {
-      "key": "121531293",
-      "name": "Dachstein area",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "126250826",
-      "name": "Galatiani",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "123551985",
-      "name": "Pezonda",
+      "key": "114354761",
+      "name": "Klanci East",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
@@ -92,36 +92,22 @@
       "changedRows": 2
     },
     {
-      "key": "201029356",
-      "name": "Snake Valley",
+      "key": "123280363",
+      "name": "Totes Gebirge",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
     },
     {
-      "key": "202779943",
-      "name": "Aghios Mamas",
-      "beforeMapPoints": 2,
+      "key": "114435893",
+      "name": "Veliki Čuk",
+      "beforeMapPoints": 3,
       "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 2
     },
     {
-      "key": "202782745",
-      "name": "Gamos",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "202300799",
-      "name": "Helvete Gorge",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "124797623",
-      "name": "Småbakkan",
+      "key": "122556872",
+      "name": "Lavanttaler Alpen",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -129,178 +115,178 @@
   ],
   "moved": [
     {
-      "name": "A/12 Hidrogliser",
-      "key": "114400674",
+      "name": "A/11 Colibri",
+      "key": "124932899",
       "cragKey": "114354761",
       "cragName": "Klanci East",
       "exactCoordinateSibling": false
     },
     {
-      "name": "A/15 Zumbul",
-      "key": "114412553",
+      "name": "A/8 - Olimp",
+      "key": "117271202",
       "cragKey": "114354761",
       "cragName": "Klanci East",
       "exactCoordinateSibling": false
     },
     {
-      "name": "A/7 - Hram",
-      "key": "115182990",
-      "cragKey": "114354761",
-      "cragName": "Klanci East",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Arne",
-      "key": "107992606",
+      "name": "Fission Bowl",
+      "key": "107992618",
       "cragKey": "107907050",
       "cragName": "Rjukan",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Brandstein",
-      "key": "122912899",
-      "cragKey": "117782648",
-      "cragName": "Hochschwab Area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Burgstallwand",
-      "key": "126630135",
-      "cragKey": "121531293",
-      "cragName": "Dachstein area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Calcite Cave",
-      "key": "107338680",
-      "cragKey": "126250826",
-      "cragName": "Galatiani",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Cave Main",
-      "key": "107112567",
-      "cragKey": "126262424",
-      "cragName": "Cave",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Eora Cave",
-      "key": "123536453",
-      "cragKey": "123551985",
-      "cragName": "Pezonda",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Festlbeilstein",
-      "key": "121362167",
-      "cragKey": "117782648",
-      "cragName": "Hochschwab Area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Grimming",
-      "key": "121531467",
-      "cragKey": "121531293",
-      "cragName": "Dachstein area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Hochblaser",
-      "key": "119469579",
-      "cragKey": "117782648",
-      "cragName": "Hochschwab Area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Kalte Mauer",
-      "key": "120937875",
-      "cragKey": "117782648",
-      "cragName": "Hochschwab Area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Kjøkkentrappa",
-      "key": "107992610",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "La Vague",
-      "key": "202779967",
-      "cragKey": "202779943",
-      "cragName": "Aghios Mamas",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Lemon Crumble Wall",
-      "key": "123559763",
-      "cragKey": "123551985",
-      "cragName": "Pezonda",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Middle Gorge",
-      "key": "202300828",
-      "cragKey": "202300799",
-      "cragName": "Helvete Gorge",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Reservoir Dogs",
-      "key": "123477339",
-      "cragKey": "126250826",
-      "cragName": "Galatiani",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sevasti",
-      "key": "126261550",
-      "cragKey": "126262424",
-      "cragName": "Cave",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Gym",
-      "key": "201029371",
-      "cragKey": "201029356",
-      "cragName": "Snake Valley",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Wall",
-      "key": "203883742",
-      "cragKey": "201029356",
-      "cragName": "Snake Valley",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Upper Terassen",
-      "key": "124797646",
-      "cragKey": "124797623",
-      "cragName": "Småbakkan",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Vordernberger Griesmauer",
-      "key": "119568524",
-      "cragKey": "117782648",
-      "cragName": "Hochschwab Area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Wetzsteinkogel",
-      "key": "123421508",
-      "cragKey": "117782648",
-      "cragName": "Hochschwab Area",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "White Spirit",
-      "key": "202782758",
+      "name": "Gamos Main",
+      "key": "204022275",
       "cragKey": "202782745",
       "cragName": "Gamos",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Große Bischofsmütze",
+      "key": "201669306",
+      "cragKey": "121531293",
+      "cragName": "Dachstein area",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "H/2 - North West Face",
+      "key": "117240185",
+      "cragKey": "114435893",
+      "cragName": "Veliki Čuk",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Handalm",
+      "key": "122556950",
+      "cragKey": "122556872",
+      "cragName": "Lavanttaler Alpen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Hochkesselkopf",
+      "key": "126630403",
+      "cragKey": "121531293",
+      "cragName": "Dachstein area",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Jungfrausturz",
+      "key": "201370411",
+      "cragKey": "121531293",
+      "cragName": "Dachstein area",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Ladiko Cave",
+      "key": "107179763",
+      "cragKey": "107179710",
+      "cragName": "Ladiko",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Left Wall",
+      "key": "107179736",
+      "cragKey": "107179710",
+      "cragName": "Ladiko",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Lilla Galgeberget",
+      "key": "106850680",
+      "cragKey": "106850677",
+      "cragName": "Galgeberget",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Loser",
+      "key": "123280416",
+      "cragKey": "123280363",
+      "cragName": "Totes Gebirge",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "North Face",
+      "key": "114435902",
+      "cragKey": "114435893",
+      "cragName": "Veliki Čuk",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Right Wall",
+      "key": "107180477",
+      "cragKey": "107179710",
+      "cragName": "Ladiko",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Ruby",
+      "key": "203611388",
+      "cragKey": "202782745",
+      "cragName": "Gamos",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sector 1",
+      "key": "112813161",
+      "cragKey": "112524231",
+      "cragName": "Area 1 - Kamari",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sector 2",
+      "key": "112813466",
+      "cragKey": "112524231",
+      "cragName": "Area 1 - Kamari",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sector 3",
+      "key": "112815824",
+      "cragKey": "112524231",
+      "cragName": "Area 1 - Kamari",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sector 4",
+      "key": "117927651",
+      "cragKey": "112524231",
+      "cragName": "Area 1 - Kamari",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Stora Galgeberget - South Wall",
+      "key": "119691152",
+      "cragKey": "106850677",
+      "cragName": "Galgeberget",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Stora Galgeberget - West Wall",
+      "key": "106850693",
+      "cragKey": "106850677",
+      "cragName": "Galgeberget",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Tauplitz",
+      "key": "123285097",
+      "cragKey": "123280363",
+      "cragName": "Totes Gebirge",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Tipp and Topp",
+      "key": "107992622",
+      "cragKey": "107907050",
+      "cragName": "Rjukan",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Türlspitz-Group",
+      "key": "201691596",
+      "cragKey": "121531293",
+      "cragName": "Dachstein area",
       "exactCoordinateSibling": false
     }
   ],
