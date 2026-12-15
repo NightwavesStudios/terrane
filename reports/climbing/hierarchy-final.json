@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55318,
-    "mapPointsBefore": 11098,
-    "mapPointsAfter": 11085,
-    "drawnBefore": 11098,
-    "drawnAfter": 11085,
-    "sectionsBefore": 43619,
-    "sectionsAfter": 43632,
+    "publishedRows": 55347,
+    "mapPointsBefore": 11114,
+    "mapPointsAfter": 11093,
+    "drawnBefore": 11114,
+    "drawnAfter": 11093,
+    "sectionsBefore": 43632,
+    "sectionsAfter": 43653,
     "regions": 601,
-    "familiesChanged": 5,
-    "movedToSection": 13,
+    "familiesChanged": 2,
+    "movedToSection": 21,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
     "exactCoordinateSiblings": 3,
-    "distinctCoordinateSections": 10
+    "distinctCoordinateSections": 18
   },
   "suppressedRegionalDefaults": [
     {
@@ -45,16 +45,9 @@
     {
       "key": "112079025",
       "name": "Leonidio",
-      "beforeMapPoints": 6,
+      "beforeMapPoints": 20,
       "afterMapPoints": 1,
-      "changedRows": 5
-    },
-    {
-      "key": "107770696",
-      "name": "Bergell",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
+      "changedRows": 19
     },
     {
       "key": "110748026",
@@ -62,113 +55,155 @@
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
-    },
-    {
-      "key": "202252331",
-      "name": "Nybegynnerjelet/Signalisen",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "109414223",
-      "name": "Harbak",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "Crash of the Titans",
-      "key": "113838856",
+      "name": "Africa",
+      "key": "118009456",
       "cragKey": "112079025",
       "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Hada",
-      "key": "113823311",
+      "name": "Agios Andreas",
+      "key": "123330601",
       "cragKey": "112079025",
       "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Hanshelleren",
-      "key": "110878019",
+      "name": "Arcadia",
+      "key": "121510881",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Dornröschen",
+      "key": "113842332",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Douvari (on Kokkinovrachos)",
+      "key": "114217222",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Glasøyfjellet",
+      "key": "124272188",
       "cragKey": "110748026",
       "cragName": "Flatanger",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Namaste",
-      "key": "113813585",
+      "name": "Hot Rock",
+      "key": "113846516",
       "cragKey": "112079025",
       "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Nybegynnerjelet",
-      "key": "202252337",
-      "cragKey": "202252331",
-      "cragName": "Nybegynnerjelet/Signalisen",
+      "name": "Kokkinovrachos - Hospital/Red Rock",
+      "key": "118031782",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Kokkinovrachos Main (Orama / Petalo...)",
+      "key": "118144965",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Maison de Chevres",
+      "key": "114195890",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Piz Badile, North-East Wall",
-      "key": "111709420",
-      "cragKey": "107770696",
-      "cragName": "Bergell",
-      "exactCoordinateSibling": false
+      "name": "Limeri",
+      "key": "114195851",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": true
     },
     {
-      "name": "Pizzi Gemelli",
-      "key": "112556528",
-      "cragKey": "107770696",
-      "cragName": "Bergell",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sabaton",
-      "key": "113836320",
+      "name": "Montanejos Climbing Garden",
+      "key": "123814302",
       "cragKey": "112079025",
       "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sandmaelen",
-      "key": "111973150",
+      "name": "Multi-Pitches",
+      "key": "115446930",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Nifada",
+      "key": "114195918",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Olympos",
+      "key": "121509082",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Panagia",
+      "key": "118168787",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Rocspot",
+      "key": "114295444",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Saint Nicholas",
+      "key": "118116104",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sigi",
+      "key": "121819121",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sjøveggen (The Sea Wall)",
+      "key": "124833440",
       "cragKey": "110748026",
       "cragName": "Flatanger",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sciora Dafora (or Sciora di Fuori)",
-      "key": "111709466",
-      "cragKey": "107770696",
-      "cragName": "Bergell",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Signalisen",
-      "key": "202252374",
-      "cragKey": "202252331",
-      "cragName": "Nybegynnerjelet/Signalisen",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Skiadianiko",
-      "key": "113827195",
+      "name": "Solárium",
+      "key": "121819097",
       "cragKey": "112079025",
       "cragName": "Leonidio",
       "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Cave",
-      "key": "109414415",
-      "cragKey": "109414223",
-      "cragName": "Harbak",
-      "exactCoordinateSibling": true
     }
   ],
   "gained": []
