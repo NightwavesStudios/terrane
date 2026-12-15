@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55266,
-    "mapPointsBefore": 11059,
-    "mapPointsAfter": 11052,
-    "drawnBefore": 11059,
-    "drawnAfter": 11052,
-    "sectionsBefore": 43606,
-    "sectionsAfter": 43613,
+    "publishedRows": 55292,
+    "mapPointsBefore": 11078,
+    "mapPointsAfter": 11072,
+    "drawnBefore": 11078,
+    "drawnAfter": 11072,
+    "sectionsBefore": 43613,
+    "sectionsAfter": 43619,
     "regions": 601,
-    "familiesChanged": 5,
-    "movedToSection": 7,
+    "familiesChanged": 3,
+    "movedToSection": 6,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 7
+    "distinctCoordinateSections": 6
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,29 +43,15 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "108258753",
-      "name": "Hommeland",
-      "beforeMapPoints": 3,
+      "key": "108447440",
+      "name": "Romsdal",
+      "beforeMapPoints": 5,
       "afterMapPoints": 1,
-      "changedRows": 2
+      "changedRows": 4
     },
     {
-      "key": "106855226",
-      "name": "Magic Wood",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "202598616",
-      "name": "Dalane",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "108277180",
-      "name": "Gloppedalsura",
+      "key": "108447437",
+      "name": "Nordmøre",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -80,52 +66,45 @@
   ],
   "moved": [
     {
-      "name": "Beach",
-      "key": "113349916",
-      "cragKey": "106855226",
-      "cragName": "Magic Wood",
+      "name": "Hornaksla",
+      "key": "113167269",
+      "cragKey": "108447440",
+      "cragName": "Romsdal",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Jøssingfjord",
-      "key": "202598625",
-      "cragKey": "202598616",
-      "cragName": "Dalane",
+      "name": "Mongejura",
+      "key": "124837773",
+      "cragKey": "108447440",
+      "cragName": "Romsdal",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Molladalen",
-      "key": "109418690",
+      "name": "Romsdalhorn(et)",
+      "key": "112811082",
+      "cragKey": "108447440",
+      "cragName": "Romsdal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sunndal Municipality",
+      "key": "109791757",
+      "cragKey": "108447437",
+      "cragName": "Nordmøre",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Trolltindene",
+      "key": "108447443",
+      "cragKey": "108447440",
+      "cragName": "Romsdal",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Valderøy",
+      "key": "201015897",
       "cragKey": "108447434",
       "cragName": "Sunnmøre",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Nordveggen - The North Face",
-      "key": "108277192",
-      "cragKey": "108277180",
-      "cragName": "Gloppedalsura",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sektor Mitte",
-      "key": "111710142",
-      "cragKey": "106855226",
-      "cragName": "Magic Wood",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Svaet",
-      "key": "108258759",
-      "cragKey": "108258753",
-      "cragName": "Hommeland",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Veggen (The Wall)",
-      "key": "108258799",
-      "cragKey": "108258753",
-      "cragName": "Hommeland",
       "exactCoordinateSibling": false
     }
   ],
