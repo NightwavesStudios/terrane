@@ -1050,6 +1050,16 @@ body {
   font-size: 8.5px;
 }
 
+/* The area, the region and the access badge are one line. The badge wraps
+   under the text on a narrow screen rather than sitting in a row of its own. */
+.list-index__main p.list-index__where {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px 10px;
+  overflow: visible;
+}
+
 .list-index__meta {
   display: block;
   margin-top: 9px;

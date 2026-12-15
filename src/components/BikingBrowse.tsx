@@ -29,8 +29,26 @@ function categoryFromParam(value: string | null): BikingActivity {
   return found?.id ?? "mountain-biking";
 }
 
+/* The area and the region, said once. A trail with no named system keeps the
+   region as its area, so the two values are the same string; it reads once. */
 function rowMeta(trail: BikeTrail): string {
-  return [trail.parentArea ?? "Riding area not published", trail.region].join(" · ");
+  const area = (trail.parentArea ?? "").trim();
+  const region = (trail.region ?? "").trim();
+  if (area && region && area.toLowerCase() !== region.toLowerCase()) {
+    return `${area} · ${region}`;
+  }
+  return region || area || "Riding area not published";
+}
+
+/* Every row states its access: a verified land-manager page, or map data only.
+   The badge sits on the row's own line, so it never reads as a second row. */
+function AccessBadge({ trail }: { trail: BikeTrail }) {
+  const official = trail.accessKind === "official";
+  return (
+    <span className={`poi-badge${official ? "" : " poi-badge--quiet"}`}>
+      {trailAccessLabel(trail)}
+    </span>
+  );
 }
 
 function TrailRow({ trail }: { trail: BikeTrail }) {
@@ -38,12 +56,10 @@ function TrailRow({ trail }: { trail: BikeTrail }) {
     <Link to={`/cycling/${trail.slug}`} className="list-index__row">
       <div className="list-index__main">
         <h2>{trail.name}</h2>
-        <p>{rowMeta(trail)}</p>
-        {trail.accessKind === "map-only" ? (
-          <p className="page-footnote">
-            <span className="poi-badge poi-badge--quiet">{trailAccessLabel(trail)}</span>
-          </p>
-        ) : null}
+        <p className="list-index__where">
+          <span>{rowMeta(trail)}</span>
+          <AccessBadge trail={trail} />
+        </p>
       </div>
       <div className="list-index__progress">
         <span className="list-index__meta">{difficultyLabel(trail)}</span>

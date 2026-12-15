@@ -16,7 +16,13 @@
  *      bbox, which joins the OSM ways of one named trail into one line and
  *      writes the worksheet and the geometry shard;
  *   3. count the trails, the official ones and the map-data-only ones, and
- *      record them.
+ *      record them;
+ *   4. delete the extract at once. A finished extract is never kept: a world
+ *      crawl would fill the disk. One extract can serve more than one region
+ *      of a batch (British Columbia holds Whistler and Fernie), so the file
+ *      goes as soon as the last region that names it is collected, and it is
+ *      fetched only once while those regions run. The extract also goes when
+ *      a region fails.
  *
  * Access comes from `data/biking/crawl/access.json`: a region with a verified
  * land-manager or operator page is `official`; a region without one is
@@ -32,7 +38,17 @@
  *   npm run biking:crawl -- --ids bend-oregon,sedona-arizona
  *   npm run biking:crawl -- --list
  */
-import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import {
+  createReadStream,
+  createWriteStream,
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  rmSync,
+  statSync,
+  writeFileSync,
+} from "node:fs";
+import { pipeline } from "node:stream/promises";
 import { spawn } from "node:child_process";
 import path from "node:path";
 import process from "node:process";
@@ -45,6 +61,9 @@ const CACHE_DIR = path.join(ROOT, ".cache", "biking", "crawl");
 const RECORD_DIR = path.join(ROOT, "data", "biking", "records");
 const EXTRACT_ROOT = "https://download.geofabrik.de";
 const MIN_EXTRACT_BYTES = 1_000_000;
+/* One connection to Geofabrik is slow. Six byte ranges in parallel fill the
+   file in a fraction of the time, which is what a 1.25 GB province needs. */
+const DOWNLOAD_PARTS = 6;
 
 function readJson(file, fallback) {
   if (!existsSync(file)) return fallback;
@@ -82,20 +101,104 @@ function run(command, args, options = {}) {
   });
 }
 
-/** The extract file, downloaded first when the cache does not hold it. */
+/** The full size the server states for an extract, or null when it does not say. */
+async function remoteExtractSize(url) {
+  const result = await run("curl", ["-sIL", "--retry", "3", url]);
+  const match = /content-length:\s*(\d+)/i.exec(result.stdout);
+  return match ? Number(match[1]) : null;
+}
+
+/**
+ * Download one extract in parallel byte ranges and join them in order. The
+ * parts are deleted as they are joined, so the disk holds the finished file
+ * and the parts still to read, never two whole copies.
+ */
+async function fetchInParts(url, file, expected) {
+  const span = Math.ceil(expected / DOWNLOAD_PARTS);
+  const parts = [];
+  const jobs = [];
+  for (let index = 0; index < DOWNLOAD_PARTS; index += 1) {
+    const start = index * span;
+    if (start > expected - 1) break;
+    const end = Math.min(start + span - 1, expected - 1);
+    const part = `${file}.part-${index}`;
+    parts.push(part);
+    jobs.push(
+      run("curl", ["-sL", "--retry", "3", "-r", `${start}-${end}`, "-o", part, url], {
+        stdio: "ignore",
+      }),
+    );
+  }
+  const results = await Promise.all(jobs);
+  const bad = results.filter((result) => result.status !== 0).length;
+  if (bad) {
+    for (const part of parts) rmSync(part, { force: true });
+    throw new Error(`the extract ${url} could not be fetched (${bad} of ${parts.length} parts)`);
+  }
+  rmSync(file, { force: true });
+  const out = createWriteStream(file);
+  /* Each part adds its own listeners to the one stream; that is expected. */
+  out.setMaxListeners(0);
+  for (const part of parts) {
+    await pipeline(createReadStream(part), out, { end: false });
+    rmSync(part, { force: true });
+  }
+  await new Promise((resolve, reject) => {
+    out.end((error) => (error ? reject(error) : resolve()));
+  });
+}
+
+/**
+ * The extract file, downloaded first when the cache does not hold all of it.
+ * A half-written file from a stopped run is not a usable extract: it reads as
+ * `PBF error: unexpected EOF`. The file is kept only when its size is the size
+ * the server states, and a short file is fetched again in parts.
+ */
 export async function ensureExtract(extract) {
   const file = path.join(CACHE_DIR, cacheName(extract));
-  if (existsSync(file) && statSync(file).size > MIN_EXTRACT_BYTES) return file;
-  mkdirSync(CACHE_DIR, { recursive: true });
   const url = `${EXTRACT_ROOT}/${extract}-latest.osm.pbf`;
-  console.log(`crawl: fetch ${url}`);
-  const result = await run("curl", ["-sL", "--retry", "3", "-C", "-", "-o", file, url], {
-    stdio: "ignore",
-  });
-  if (result.status !== 0 || !existsSync(file) || statSync(file).size <= MIN_EXTRACT_BYTES) {
+  mkdirSync(CACHE_DIR, { recursive: true });
+  const expected = await remoteExtractSize(url);
+  if (existsSync(file) && statSync(file).size > MIN_EXTRACT_BYTES) {
+    if (expected === null || statSync(file).size === expected) return file;
+    console.log(`crawl: discard a short copy of ${url}`);
+    rmSync(file, { force: true });
+  }
+  console.log(`crawl: fetch ${url}${expected ? ` (${(expected / 1e6).toFixed(0)} MB)` : ""}`);
+  if (expected && expected > MIN_EXTRACT_BYTES) {
+    await fetchInParts(url, file, expected);
+  } else {
+    await run("curl", ["-sL", "--retry", "3", "-o", file, url], { stdio: "ignore" });
+  }
+  if (!existsSync(file) || statSync(file).size <= MIN_EXTRACT_BYTES) {
     throw new Error(`the extract ${url} could not be fetched`);
   }
+  if (expected !== null && statSync(file).size !== expected) {
+    throw new Error(
+      `the extract ${url} is ${statSync(file).size} bytes, not the ${expected} the server states`,
+    );
+  }
   return file;
+}
+
+/** The extract downloads that are running, so a shared extract is fetched once. */
+const inflight = new Map();
+
+/** Delete a finished extract and return the bytes it held. */
+export function removeExtract(file) {
+  if (!file || !existsSync(file)) return 0;
+  const bytes = statSync(file).size;
+  rmSync(file, { force: true });
+  return bytes;
+}
+
+/* One download per extract, shared by every region of the batch that names it. */
+async function ensureSharedExtract(extract) {
+  if (!inflight.has(extract)) {
+    const download = ensureExtract(extract).finally(() => inflight.delete(extract));
+    inflight.set(extract, download);
+  }
+  return inflight.get(extract);
 }
 
 /** Run the collector for one region and return its worksheet. */
@@ -203,6 +306,12 @@ async function main() {
   );
   let finished = 0;
   let failed = 0;
+  let freed = 0;
+  /* How many regions of this batch still need each extract. */
+  const pendingExtracts = new Map();
+  for (const region of batch) {
+    pendingExtracts.set(region.extract, (pendingExtracts.get(region.extract) ?? 0) + 1);
+  }
 
   async function work(region, index) {
     console.log(`\ncrawl: [${index + 1}/${batch.length}] ${region.region}`);
@@ -214,8 +323,9 @@ async function main() {
       bbox: region.bbox,
       batch: today(),
     };
+    let pbf = null;
     try {
-      const pbf = await ensureExtract(region.extract);
+      pbf = await ensureSharedExtract(region.extract);
       const sheet = await collectRegion(region, pbf);
       const counts = regionCounts(sheet);
       const decision = access[region.id] ?? {
@@ -248,6 +358,20 @@ async function main() {
       ledger.failed.push({ ...entry, failed: today(), error: error.message });
       failed += 1;
       console.error(`crawl: ${region.id} failed — ${error.message}`);
+    } finally {
+      /* The trails and their lines are on disk. When no other region of this
+         batch needs the same extract, delete it and free the space. */
+      const left = (pendingExtracts.get(region.extract) ?? 1) - 1;
+      pendingExtracts.set(region.extract, left);
+      if (left <= 0 && pbf) {
+        const bytes = removeExtract(pbf);
+        freed += bytes;
+        if (bytes) {
+          console.log(
+            `crawl: removed the ${region.extract} extract (${(bytes / 1e6).toFixed(0)} MB)`,
+          );
+        }
+      }
     }
     writeLedger(ledger, regions);
   }
@@ -270,7 +394,8 @@ async function main() {
   const queued = regions.filter((region) => !doneIdsNow.has(region.id) && !failedIdsNow.has(region.id));
   console.log(
     `\ncrawl: batch finished ${finished}/${batch.length}, ${failed} failed. ` +
-      `${doneIdsNow.size} regions done, ${failedIdsNow.size} failed, ${queued.length} still queued.`,
+      `${doneIdsNow.size} regions done, ${failedIdsNow.size} failed, ${queued.length} still queued. ` +
+      `${(freed / 1e6).toFixed(0)} MB of extracts deleted.`,
   );
   if (queued.length) console.log(`crawl: next batch — npm run biking:crawl -- --batch ${options.batch}`);
   return 0;

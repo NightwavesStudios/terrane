@@ -42,12 +42,13 @@ sources are the climbing, via ferrata and alpine sources listed below.
 | [geoBoundaries NZL ADM1](https://www.geoboundaries.org/) | Surf-break region join (North Island) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | geoBoundaries, boundaries from NZ Stats | Attribution. Boundary only. |
 | [geoBoundaries ZAF ADM1](https://www.geoboundaries.org/) | Surf-break province join (Western Cape) | [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/) | geoBoundaries, boundaries from OCHA ROSEA and the South African Municipal Demarcation Board | Attribution. Boundary only. |
 | [geoBoundaries](https://www.geoboundaries.org/) ADM1/ADM2, one file per country in the surfing queue | Surf-break region join for the world crawl | ODbL 1.0, CC BY 4.0, CC BY 2.5, CC0 1.0, Etalab 2.0 or public domain, exactly as the country file states | geoBoundaries, with the publisher it names per country | Attribution, and share-alike where the file is ODbL. A share-alike file that cannot be reconciled with the ODbL catalogue is refused, and the queue says why. Boundary only, never a surf fact. |
-| Municipal and land-manager pages | Access evidence for crawled regions: Whistler, Durango, Bentonville, Deschutes National Forest, Forestry and Land Scotland, Natural Resources Wales, Tasmania Parks and Wildlife, Stellenbosch Municipality | Government work, attributed | The named agency | Facts are quoted and attributed. Each page is one row in `data/biking/sources.json`. |
+| Municipal and land-manager pages | Access evidence for crawled regions: Whistler, Durango, Bentonville, Deschutes National Forest, Forestry and Land Scotland, Natural Resources Wales, Tasmania Parks and Wildlife, Stellenbosch Municipality, Lake Tahoe Basin Management Unit, Roanoke Parks and Recreation, Alberta Parks (Canmore Nordic Centre), Sépaq (Parc du Mont-Sainte-Anne) | Government work, attributed | The named agency | Facts are quoted and attributed. Each page is one row in `data/biking/sources.json`. |
 | Operator and trail-association pages | Access evidence where the operator runs the riding: Squamish Off-Road Cycling Association, Nevis Range, Bike Kingdom Lenzerheide, Verbier 4Vallées | Operator page, facts only | The named operator | Facts are quoted and attributed; no text or image is copied. |
 
 The world crawl reads the smallest Geofabrik extract that holds a region. An
-extract is cached in `.cache/biking/crawl` and is never committed; only the
-worksheets, the geometry and the crawl ledger are. MTB Project and Trailforks
+extract is cached in `.cache/biking/crawl`, deleted as soon as the last region
+that names it is collected, and never committed; only the worksheets, the
+geometry and the crawl ledger are. MTB Project and Trailforks
 remain unlicensed for reuse and are not read.
 
 The basemap is [OpenFreeMap](https://openfreemap.org/) vector tiles from

@@ -1,0 +1,2520 @@
+{
+ "regionId": "mont-sainte-anne-quebec",
+ "region": "Mont-Sainte-Anne, Quebec",
+ "country": "Canada",
+ "generated": "2026-12-14",
+ "bbox": [
+  47.02,
+  -70.92,
+  47.18,
+  -70.72
+ ],
+ "method": "OpenStreetMap extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. Access comes from the page recorded below.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-14"
+ },
+ "areas": [
+  {
+   "id": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "slug": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "name": "Mont-Sainte-Anne, Quebec",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "trails": 54,
+   "source": {
+    "name": "S\u00e9paq \u2014 Parc du Mont-Sainte-Anne, Mountain biking",
+    "url": "https://www.sepaq.com/en/destinations/parc-mont-sainte-anne/activities/mountain-biking",
+    "tier": 3,
+    "licence": "government-work-attribution",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "mont-sainte-anne-quebec-xcmsa",
+   "slug": "mont-sainte-anne-quebec-xcmsa",
+   "name": "xcMSA",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "trails": 15,
+   "source": {
+    "name": "S\u00e9paq \u2014 Parc du Mont-Sainte-Anne, Mountain biking",
+    "url": "https://www.sepaq.com/en/destinations/parc-mont-sainte-anne/activities/mountain-biking",
+    "tier": 3,
+    "licence": "government-work-attribution",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "mont-sainte-anne-quebec-10-coupe-du-monde-boucle",
+   "slug": "10-coupe-du-monde-boucle",
+   "name": "10 Coupe du Monde boucle",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 3.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 3.6 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-11-la-faux-pas",
+   "slug": "11-la-faux-pas",
+   "name": "11 La Faux Pas",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 3.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 1, 3.5 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-12-l-arche-du-boise",
+   "slug": "12-l-arche-du-boise",
+   "name": "12 L'Arche du Bois\u00e9",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 3.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 3, 3.1 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-13-l-enduro-sud",
+   "slug": "13-l-enduro-sud",
+   "name": "13 L'Enduro Sud",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "0",
+     "2"
+    ]
+   },
+   "lengthKm": 3.1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 2, 3.1 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-14-le-sentier-du-moulin",
+   "slug": "14-le-sentier-du-moulin",
+   "name": "14 Le Sentier du Moulin",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 6.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 6.1 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-15-sentier-jean-larose",
+   "slug": "15-sentier-jean-larose",
+   "name": "15 Sentier Jean Larose",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 0, 2.0 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-16-la-lisiere",
+   "slug": "16-la-lisiere",
+   "name": "16 La Lisi\u00e8re",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 1.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 1.1 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-17-la-bo-bi-ki-ni",
+   "slug": "17-la-bo-bi-ki-ni",
+   "name": "17 La Bo-bi-ki-ni",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 0.6 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-18-le-raccourci",
+   "slug": "18-le-raccourci",
+   "name": "18 Le Raccourci",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 0.9 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-19-la-coup-de-foudre",
+   "slug": "19-la-coup-de-foudre",
+   "name": "19 La coup de Foudre",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 1.6 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-20-liberte-55",
+   "slug": "20-liberte-55",
+   "name": "20 Libert\u00e9 55",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 0.8 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-21-la-cairn",
+   "slug": "21-la-cairn",
+   "name": "21 La Cairn",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 1.1 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-22-l-indiana-jones",
+   "slug": "22-l-indiana-jones",
+   "name": "22 L'Indiana Jones",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 3.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 3, 3.1 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-23-la-basse-amazone",
+   "slug": "23-la-basse-amazone",
+   "name": "23 La Basse Amazone",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.04,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 4.0 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-25-la-mal-buchee",
+   "slug": "25-la-mal-buchee",
+   "name": "25 La Mal B\u00fbch\u00e9e",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 0.5 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-26-l-erabliere",
+   "slug": "26-l-erabliere",
+   "name": "26 L'\u00c9rabli\u00e8re",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 1.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 4, 1.8 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-27-l-echappee",
+   "slug": "27-l-echappee",
+   "name": "27 L'\u00c9chapp\u00e9e",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 2.3 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-28-l-arete",
+   "slug": "28-l-arete",
+   "name": "28 L'Ar\u00eate",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 1.6 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-29-la-zappa",
+   "slug": "29-la-zappa",
+   "name": "29 La Zappa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 1.16,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 4, 1.2 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-31-la-rapide",
+   "slug": "31-la-rapide",
+   "name": "31 La Rapide",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 1.6 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-32-le-ruisseau-rouge-33la-harvey",
+   "slug": "32-le-ruisseau-rouge-33la-harvey",
+   "name": "32 Le Ruisseau Rouge/33La Harvey",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 2, 2.4 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-32-33-le-ruisseau-rouge",
+   "slug": "32-33-le-ruisseau-rouge",
+   "name": "32+33 Le Ruisseau Rouge",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.06,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 2, 2.1 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-33-la-harvey",
+   "slug": "33-la-harvey",
+   "name": "33 La Harvey",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 2, 4.0 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-35",
+   "slug": "35",
+   "name": "35",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 2, 0.7 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-35-multifonctionnelle",
+   "slug": "35-multifonctionnelle",
+   "name": "35 Multifonctionnelle",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Cycleway in Mont-Sainte-Anne, Quebec, MTB scale 0, 0.6 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-37-la-montee-st-hilaire",
+   "slug": "37-la-montee-st-hilaire",
+   "name": "37 La Mont\u00e9e St-Hilaire",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 2, 2.6 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-38",
+   "slug": "38",
+   "name": "38",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 2, 0.9 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-39-la-court-chemin",
+   "slug": "39-la-court-chemin",
+   "name": "39 La Court Chemin",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 0.8 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-40-la-spirale",
+   "slug": "40-la-spirale",
+   "name": "40 La Spirale",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 1.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 1.2 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-41-le-marais-nord",
+   "slug": "41-le-marais-nord",
+   "name": "41 Le Marais Nord",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 0.9 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-43-la-boucle-d-or",
+   "slug": "43-la-boucle-d-or",
+   "name": "43 La Boucle d'Or",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 1, 1.3 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-44-la-chevy",
+   "slug": "44-la-chevy",
+   "name": "44 La Chevy",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 0.8 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-45-la-boite-a-lunch",
+   "slug": "45-la-boite-a-lunch",
+   "name": "45 La Bo\u00eete \u00e0 Lunch",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 0.5 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-46-la-fondeur",
+   "slug": "46-la-fondeur",
+   "name": "46 La Fondeur",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 2, 0.5 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-47-liberte-65",
+   "slug": "47-liberte-65",
+   "name": "47 Libert\u00e9 65",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 0.6 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-48-l-avenue-royale",
+   "slug": "48-l-avenue-royale",
+   "name": "48 L'Avenue Royale",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 0.5 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-49-la-germaine",
+   "slug": "49-la-germaine",
+   "name": "49 La Germaine",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 1.4 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-50-la-yable",
+   "slug": "50-la-yable",
+   "name": "50 La Yable",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 4, 0.5 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-51-la-bouttaboutte",
+   "slug": "51-la-bouttaboutte",
+   "name": "51 La Bouttaboutte",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 4.1 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-52-la-passe-du-suisse",
+   "slug": "52-la-passe-du-suisse",
+   "name": "52 La Passe du Suisse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 0.5 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-54-la-crampante",
+   "slug": "54-la-crampante",
+   "name": "54 La Crampante",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 0.7 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-54-la-souterraine",
+   "slug": "54-la-souterraine",
+   "name": "54 La Souterraine",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 0.5 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-55-la-bella-coala",
+   "slug": "55-la-bella-coala",
+   "name": "55 La Bella Coala",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 0.9 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-56-la-dryade",
+   "slug": "56-la-dryade",
+   "name": "56 La Dryade",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 2.8 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-57-la-riverside",
+   "slug": "57-la-riverside",
+   "name": "57 La Riverside",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 0.9 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-58-la-2-0",
+   "slug": "58-la-2-0",
+   "name": "58 La 2.0",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 1.6 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-59-la-2-5",
+   "slug": "59-la-2-5",
+   "name": "59 La 2.5",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 0.8 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-60-la-penelope",
+   "slug": "60-la-penelope",
+   "name": "60 La P\u00e9n\u00e9lope",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 5.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 4, 5.0 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-61-la-demi-lune",
+   "slug": "61-la-demi-lune",
+   "name": "61 La Demi-Lune",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 4, 0.4 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-62-la-keuleuleu",
+   "slug": "62-la-keuleuleu",
+   "name": "62 La Keuleuleu",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 0.4 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-63-la-longue-rive",
+   "slug": "63-la-longue-rive",
+   "name": "63 La Longue Rive",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 3, 1.6 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-64-l-adorila",
+   "slug": "64-l-adorila",
+   "name": "64 L'Adorila",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 0.4 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-65-la-belzemire",
+   "slug": "65-la-belzemire",
+   "name": "65 La Belz\u00e9mire",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, IMBA 2, 0.9 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-66-el-presidente",
+   "slug": "66-el-presidente",
+   "name": "66 El Presidente",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 0.8 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-72-la-chousse",
+   "slug": "72-la-chousse",
+   "name": "72 La Chousse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, IMBA 2, 0.3 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-74-la-passe-a-chaton",
+   "slug": "74-la-passe-a-chaton",
+   "name": "74 La Passe \u00e0 Chaton",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, IMBA 2, 0.9 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-b-la-2",
+   "slug": "b-la-2",
+   "name": "B La \"2\"",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 1.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 4, 1.1 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-c-la-barbelee",
+   "slug": "c-la-barbelee",
+   "name": "C La Barbel\u00e9e",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 4, 0.8 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-chemin-d-acces",
+   "slug": "chemin-d-acces",
+   "name": "Chemin d'Acc\u00e8s",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "two-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Track in Mont-Sainte-Anne, Quebec, MTB scale 0, 1.1 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-e-l-inuk",
+   "slug": "e-l-inuk",
+   "name": "E L'Inuk",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 4, 0.9 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-g-la-grisante",
+   "slug": "g-la-grisante",
+   "name": "G La Grisante",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 1, 3.3 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-i-la-vietnam",
+   "slug": "i-la-vietnam",
+   "name": "I La Vietnam",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 2.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 2.4 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-jct",
+   "slug": "jct",
+   "name": "JCT",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 2, 0.4 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-l-l-ancienne",
+   "slug": "l-l-ancienne",
+   "name": "L L'Ancienne",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 4, 0.4 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-la-super-bueno",
+   "slug": "la-super-bueno",
+   "name": "La Super Bueno",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, IMBA 3, 0.6 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-le-chemin-d-acces",
+   "slug": "le-chemin-d-acces",
+   "name": "Le Chemin d'Acc\u00e8s",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 3.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Track in Mont-Sainte-Anne, Quebec, MTB scale 0, 3.6 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-m-la-bapteme",
+   "slug": "m-la-bapteme",
+   "name": "M La Bapt\u00eame",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.96,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 1.0 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-passe-des-etudiants",
+   "slug": "passe-des-etudiants",
+   "name": "Passe des \u00c9tudiants",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mont-Sainte-Anne, Quebec",
+   "parentAreaId": "mont-sainte-anne-quebec-mont-sainte-anne-quebec",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in Mont-Sainte-Anne, Quebec, MTB scale 2, 0.4 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  },
+  {
+   "id": "mont-sainte-anne-quebec-sentier-du-versand-nord",
+   "slug": "sentier-du-versand-nord",
+   "name": "Sentier du Versand Nord",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "xcMSA",
+   "parentAreaId": "mont-sainte-anne-quebec-xcmsa",
+   "routes": [
+    "MTB Mont Sainte-Anne"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 2.25,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "seasonal",
+   "statusBasis": "The S\u00e9paq page for Parc du Mont-Sainte-Anne states more than 100 kilometres of mountain biking trails and gives the 2026 season as 15 May to 12 October; a trail pass is required.",
+   "accessNote": "Managed trails in a provincial park. Riding is allowed in the stated season during opening hours only; a day or season pass is required.",
+   "summary": "Singletrack in xcMSA, MTB scale 2, 2.2 km.",
+   "accessSourceId": "sepaq-mont-sainte-anne-mtb"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "11 La Faux Plats",
+   "parent": "xcMSA",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "12",
+   "parent": "xcMSA",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "12 L'Arche du Bois\u00e9",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.79,
+   "reason": "same name as xcMSA"
+  },
+  {
+   "name": "13 L'Enduro Sud",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.71,
+   "reason": "same name as xcMSA"
+  },
+  {
+   "name": "15 sentier Jean Larose",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.64,
+   "reason": "same name as xcMSA"
+  },
+  {
+   "name": "23 La Basse Amazone",
+   "parent": "xcMSA",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "24 Enduro Nord",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "31 La Rapide",
+   "parent": "xcMSA",
+   "lengthKm": 0.51,
+   "reason": "same name as Mont-Sainte-Anne, Quebec"
+  },
+  {
+   "name": "32 Le Ruisseau Rouge",
+   "parent": "xcMSA",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "35 Multifonctionnelle",
+   "parent": "xcMSA",
+   "lengthKm": 0.61,
+   "reason": "same name as Mont-Sainte-Anne, Quebec"
+  },
+  {
+   "name": "36 La Mont\u00e9e des Seigneurs",
+   "parent": "xcMSA",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "37 La Mont\u00e9e St-Hilaire",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 1.49,
+   "reason": "same name as xcMSA"
+  },
+  {
+   "name": "40 La Spirale (raccourci)",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "41 Le Marais Nord",
+   "parent": "xcMSA",
+   "lengthKm": 0.36,
+   "reason": "same name as Mont-Sainte-Anne, Quebec"
+  },
+  {
+   "name": "45 La Bo\u00eete \u00e0 Lunch",
+   "parent": "xcMSA",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "46 La Fondeur",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "65 Peace and Destroy",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "66 La Coupe",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "72 La Chousse",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "73 La Cr\u00eame",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Acc\u00e8s Pont Delisle",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "JCT",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "JTC",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Lien",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Georges",
+   "parent": "xcMSA",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Marie-Jos\u00e9e",
+   "parent": "xcMSA",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Renaud",
+   "parent": "Mont-Sainte-Anne, Quebec",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Mar\u00e9cage",
+   "parent": "xcMSA",
+   "lengthKm": 0.01,
+   "reason": "length"
+  }
+ ]
+}
