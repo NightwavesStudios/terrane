@@ -1,0 +1,110 @@
+{
+ "regionId": "kyrgyzstan",
+ "region": "Kyrgyzstan",
+ "country": "Kyrgyzstan",
+ "generated": "2026-12-15",
+ "bbox": [
+  39.15136,
+  69.25507,
+  43.2812,
+  80.2771
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-15"
+ },
+ "areas": [
+  {
+   "id": "kyrgyzstan-kyrgyzstan",
+   "slug": "kyrgyzstan-kyrgyzstan",
+   "name": "Kyrgyzstan",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "kyrgyzstan-wild-cherry",
+   "slug": "wild-cherry",
+   "name": "Wild Cherry",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kyrgyzstan",
+   "parentAreaId": "kyrgyzstan-kyrgyzstan",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kyrgyzstan, MTB scale 1, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "kyrgyzstan-100",
+   "slug": "100",
+   "name": "\u041d\u0430 100 \u043e\u0437\u0451\u0440",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kyrgyzstan",
+   "parentAreaId": "kyrgyzstan-kyrgyzstan",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 39.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Kyrgyzstan, difficulty not published, 39.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "\u0411\u0440\u043e\u0434",
+   "parent": "Kyrgyzstan",
+   "lengthKm": 0.01,
+   "reason": "length"
+  }
+ ]
+}

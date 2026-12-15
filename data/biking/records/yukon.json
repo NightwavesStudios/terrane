@@ -1,0 +1,4162 @@
+{
+ "regionId": "yukon",
+ "region": "Yukon",
+ "country": "Canada",
+ "generated": "2026-12-15",
+ "bbox": [
+  59.99739,
+  -141.2389,
+  70.16293,
+  -123.8021
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-15"
+ },
+ "areas": [
+  {
+   "id": "yukon-wnc",
+   "slug": "yukon-wnc",
+   "name": "WNC",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "yukon-wnsc",
+   "slug": "yukon-wnsc",
+   "name": "WNSC",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 6,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "yukon-yukon",
+   "slug": "yukon-yukon",
+   "name": "Yukon",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 130,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "yukon-24h-of-light",
+   "slug": "24h-of-light",
+   "name": "24h of Light",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "24h of Light"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 3.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-7-5k",
+   "slug": "7-5k",
+   "name": "7.5K",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "WNSC",
+   "parentAreaId": "yukon-wnsc",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.3,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in WNSC, difficulty not published, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-ak-dnr",
+   "slug": "ak-dnr",
+   "name": "AK DNR",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Destination Carcross lists the trail on Montana Mountain (Alaskan Dinner / AK DNR, Caribou, Fox, Grouse, Rabbit, Black Bear, Grizzly Bear, Wolf), says trails are hand-built singletrack on Carcross/Tagish First Nation traditional territory, bans motorized vehicles and e-bikes, requires riding in the signed direction, gives bikers yield to hikers and requires dogs on leash.",
+   "accessNote": "Montana Mountain trail. No motorized vehicles or e-bikes; ride only in the signed direction; yield to hikers; keep dogs on leash; leave no trace.",
+   "summary": "Singletrack in Yukon, IMBA 1, 0.8 km.",
+   "accessSourceId": "destination-carcross-montana"
+  },
+  {
+   "id": "yukon-adit-lane",
+   "slug": "adit-lane",
+   "name": "Adit Lane",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.18,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Yukon, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-alligator-lake-trail",
+   "slug": "alligator-lake-trail",
+   "name": "Alligator Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 27.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Yukon, difficulty not published, 27.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-aspen-for-it",
+   "slug": "aspen-for-it",
+   "name": "Aspen For It",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Aspen For it"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-b-s",
+   "slug": "b-s",
+   "name": "B&S",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 3, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-birch",
+   "slug": "birch",
+   "name": "Birch",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Birch"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-black-bear",
+   "slug": "black-bear",
+   "name": "Black Bear",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Destination Carcross lists the trail on Montana Mountain (Alaskan Dinner / AK DNR, Caribou, Fox, Grouse, Rabbit, Black Bear, Grizzly Bear, Wolf), says trails are hand-built singletrack on Carcross/Tagish First Nation traditional territory, bans motorized vehicles and e-bikes, requires riding in the signed direction, gives bikers yield to hikers and requires dogs on leash.",
+   "accessNote": "Montana Mountain trail. No motorized vehicles or e-bikes; ride only in the signed direction; yield to hikers; keep dogs on leash; leave no trace.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.6 km.",
+   "accessSourceId": "destination-carcross-montana"
+  },
+  {
+   "id": "yukon-blair-witch",
+   "slug": "blair-witch",
+   "name": "Blair Witch",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Blair Witch"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-blowdown",
+   "slug": "blowdown",
+   "name": "Blowdown",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-blue-s-brother",
+   "slug": "blue-s-brother",
+   "name": "Blue's Brother",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-boobie-trap",
+   "slug": "boobie-trap",
+   "name": "Boobie Trap",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-boogaloo-heights",
+   "slug": "boogaloo-heights",
+   "name": "Boogaloo Heights",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-boogaloo-lakes",
+   "slug": "boogaloo-lakes",
+   "name": "Boogaloo Lakes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-boogaloo-north",
+   "slug": "boogaloo-north",
+   "name": "Boogaloo North",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-bouncing-bunny",
+   "slug": "bouncing-bunny",
+   "name": "Bouncing Bunny",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Bouncing Bunny"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-broken-truck",
+   "slug": "broken-truck",
+   "name": "Broken Truck",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-bypass-trail",
+   "slug": "bypass-trail",
+   "name": "Bypass Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-calypso-canyon",
+   "slug": "calypso-canyon",
+   "name": "Calypso Canyon",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Calypso Canyon"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.06,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-can-can",
+   "slug": "can-can",
+   "name": "Can Can",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Can Can"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-cantlie-road",
+   "slug": "cantlie-road",
+   "name": "Cantlie Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 5.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Yukon, difficulty not published, 5.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-cantlie-road-connector",
+   "slug": "cantlie-road-connector",
+   "name": "Cantlie Road Connector",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 1, 3.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-caribou",
+   "slug": "caribou",
+   "name": "Caribou",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Destination Carcross lists the trail on Montana Mountain (Alaskan Dinner / AK DNR, Caribou, Fox, Grouse, Rabbit, Black Bear, Grizzly Bear, Wolf), says trails are hand-built singletrack on Carcross/Tagish First Nation traditional territory, bans motorized vehicles and e-bikes, requires riding in the signed direction, gives bikers yield to hikers and requires dogs on leash.",
+   "accessNote": "Montana Mountain trail. No motorized vehicles or e-bikes; ride only in the signed direction; yield to hikers; keep dogs on leash; leave no trace.",
+   "summary": "Singletrack in Yukon, IMBA 1, 0.8 km.",
+   "accessSourceId": "destination-carcross-montana"
+  },
+  {
+   "id": "yukon-chadburn-blue",
+   "slug": "chadburn-blue",
+   "name": "Chadburn Blue",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-chadburn-blue-north",
+   "slug": "chadburn-blue-north",
+   "name": "Chadburn Blue North",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 5.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 5.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-chadburn-green",
+   "slug": "chadburn-green",
+   "name": "Chadburn Green",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-chadburn-red-ski",
+   "slug": "chadburn-red-ski",
+   "name": "Chadburn Red Ski",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-chadburn-yellow-north",
+   "slug": "chadburn-yellow-north",
+   "name": "Chadburn Yellow North",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.25,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-copper",
+   "slug": "copper",
+   "name": "Copper",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "WNC",
+   "parentAreaId": "yukon-wnc",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in WNC, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-copper-ridge-trail",
+   "slug": "copper-ridge-trail",
+   "name": "Copper Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 3.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-copper-mcintyre-ridge-trail",
+   "slug": "copper-mcintyre-ridge-trail",
+   "name": "Copper-McIntyre Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Copper-McIntyre Ridge"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 1, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-cousins-connector",
+   "slug": "cousins-connector",
+   "name": "Cousins Connector",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-cranky-frankie",
+   "slug": "cranky-frankie",
+   "name": "Cranky Frankie",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-dog",
+   "slug": "dog",
+   "name": "Dog",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "WNC",
+   "parentAreaId": "yukon-wnc",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in WNC, IMBA 1, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-downtown-boogaloo",
+   "slug": "downtown-boogaloo",
+   "name": "Downtown Boogaloo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-easy-money",
+   "slug": "easy-money",
+   "name": "Easy Money",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 3, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-el-camino",
+   "slug": "el-camino",
+   "name": "El Camino",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 3, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-el-guapo",
+   "slug": "el-guapo",
+   "name": "El Guapo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "WNSC",
+   "parentAreaId": "yukon-wnsc",
+   "routes": [
+    "EL Guapo"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in WNSC, IMBA 3, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-fat-tire-fever",
+   "slug": "fat-tire-fever",
+   "name": "Fat Tire Fever",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 5.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 5.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-fetish",
+   "slug": "fetish",
+   "name": "Fetish",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Fetish"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-fox",
+   "slug": "fox",
+   "name": "Fox",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.0,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Destination Carcross lists the trail on Montana Mountain (Alaskan Dinner / AK DNR, Caribou, Fox, Grouse, Rabbit, Black Bear, Grizzly Bear, Wolf), says trails are hand-built singletrack on Carcross/Tagish First Nation traditional territory, bans motorized vehicles and e-bikes, requires riding in the signed direction, gives bikers yield to hikers and requires dogs on leash.",
+   "accessNote": "Montana Mountain trail. No motorized vehicles or e-bikes; ride only in the signed direction; yield to hikers; keep dogs on leash; leave no trace.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.0 km.",
+   "accessSourceId": "destination-carcross-montana"
+  },
+  {
+   "id": "yukon-fraser-loop",
+   "slug": "fraser-loop",
+   "name": "Fraser Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "WNSC",
+   "parentAreaId": "yukon-wnsc",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in WNSC, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-gates-trail",
+   "slug": "gates-trail",
+   "name": "Gates Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-girlfriend",
+   "slug": "girlfriend",
+   "name": "Girlfriend",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 3.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 3, 3.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-go-t",
+   "slug": "go-t",
+   "name": "Go-T",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-goat",
+   "slug": "goat",
+   "name": "Goat",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Travel Yukon names the trail among Yukon mountain-bike routes: Goat on Montana Mountain, Money Shot (700 m descent) on Grey Mountain and the Yukon River Trail; the pages present these as riding trails, and riders should check local signs and conditions.",
+   "accessNote": "Yukon mountain-bike trail. Check local signs and trail conditions; yield to hikers and do not ride wet, muddy trails.",
+   "summary": "Singletrack in Yukon, IMBA 3, 0.8 km.",
+   "accessSourceId": "travel-yukon-biking"
+  },
+  {
+   "id": "yukon-grey-mountain-summit-trail",
+   "slug": "grey-mountain-summit-trail",
+   "name": "Grey Mountain Summit Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 3.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 3, 3.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-grey-to-cantlie",
+   "slug": "grey-to-cantlie",
+   "name": "Grey to Cantlie",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-grizzly-bear",
+   "slug": "grizzly-bear",
+   "name": "Grizzly Bear",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Destination Carcross lists the trail on Montana Mountain (Alaskan Dinner / AK DNR, Caribou, Fox, Grouse, Rabbit, Black Bear, Grizzly Bear, Wolf), says trails are hand-built singletrack on Carcross/Tagish First Nation traditional territory, bans motorized vehicles and e-bikes, requires riding in the signed direction, gives bikers yield to hikers and requires dogs on leash.",
+   "accessNote": "Montana Mountain trail. No motorized vehicles or e-bikes; ride only in the signed direction; yield to hikers; keep dogs on leash; leave no trace.",
+   "summary": "Singletrack in Yukon, IMBA 3, 0.8 km.",
+   "accessSourceId": "destination-carcross-montana"
+  },
+  {
+   "id": "yukon-grouse",
+   "slug": "grouse",
+   "name": "Grouse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Destination Carcross lists the trail on Montana Mountain (Alaskan Dinner / AK DNR, Caribou, Fox, Grouse, Rabbit, Black Bear, Grizzly Bear, Wolf), says trails are hand-built singletrack on Carcross/Tagish First Nation traditional territory, bans motorized vehicles and e-bikes, requires riding in the signed direction, gives bikers yield to hikers and requires dogs on leash.",
+   "accessNote": "Montana Mountain trail. No motorized vehicles or e-bikes; ride only in the signed direction; yield to hikers; keep dogs on leash; leave no trace.",
+   "summary": "Singletrack in Yukon, IMBA 1, 1.5 km.",
+   "accessSourceId": "destination-carcross-montana"
+  },
+  {
+   "id": "yukon-haeckel-hill-dh",
+   "slug": "haeckel-hill-dh",
+   "name": "Haeckel Hill DH",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 4.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 4, 4.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-hawk-ridge",
+   "slug": "hawk-ridge",
+   "name": "Hawk Ridge",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Hawwk Ridge"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-heart-break-hill",
+   "slug": "heart-break-hill",
+   "name": "Heart Break Hill",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.23,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-hidden-lakes-east",
+   "slug": "hidden-lakes-east",
+   "name": "Hidden Lakes East",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.86,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-hidden-lakes-west",
+   "slug": "hidden-lakes-west",
+   "name": "Hidden Lakes West",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-hidden-loop",
+   "slug": "hidden-loop",
+   "name": "Hidden Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-hilarious",
+   "slug": "hilarious",
+   "name": "Hilarious",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-hospital-ridge-trail",
+   "slug": "hospital-ridge-trail",
+   "name": "Hospital Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.86,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-juicy",
+   "slug": "juicy",
+   "name": "Juicy",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 3.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-katima-trail",
+   "slug": "katima-trail",
+   "name": "Katima Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Katima Trail"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-lakes-trail",
+   "slug": "lakes-trail",
+   "name": "Lakes Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 5.16,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 5.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-lakes-trail-connector",
+   "slug": "lakes-trail-connector",
+   "name": "Lakes Trail Connector",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-lammers-loop",
+   "slug": "lammers-loop",
+   "name": "Lammers Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Lammers Loop"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 1, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-logan-s-run",
+   "slug": "logan-s-run",
+   "name": "Logan's Run",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Logans's Run"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-long-lake-heights",
+   "slug": "long-lake-heights",
+   "name": "Long Lake Heights",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-long-lake-ridge",
+   "slug": "long-lake-ridge",
+   "name": "Long Lake Ridge",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-lower-boogaloo",
+   "slug": "lower-boogaloo",
+   "name": "Lower Boogaloo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.26,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-lower-canyon-city-trail",
+   "slug": "lower-canyon-city-trail",
+   "name": "Lower Canyon City Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.22,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-lower-copper-ridge",
+   "slug": "lower-copper-ridge",
+   "name": "Lower Copper Ridge",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-lower-riverdale-trail",
+   "slug": "lower-riverdale-trail",
+   "name": "Lower Riverdale Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.81,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-lower-rocky-canyon",
+   "slug": "lower-rocky-canyon",
+   "name": "Lower Rocky Canyon",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Lower Rocky Canyon"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-lower-roller-coaster",
+   "slug": "lower-roller-coaster",
+   "name": "Lower Roller Coaster",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-lower-wolverine",
+   "slug": "lower-wolverine",
+   "name": "Lower Wolverine",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-mad-to-the-max",
+   "slug": "mad-to-the-max",
+   "name": "Mad to the Max",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-magic-carpet-ride",
+   "slug": "magic-carpet-ride",
+   "name": "Magic Carpet Ride",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-magnusson-green",
+   "slug": "magnusson-green",
+   "name": "Magnusson Green",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.32,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 3.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-magnusson-red",
+   "slug": "magnusson-red",
+   "name": "Magnusson Red",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 3.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-magnusson-yellow",
+   "slug": "magnusson-yellow",
+   "name": "Magnusson Yellow",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-mcdonald-creek-trail",
+   "slug": "mcdonald-creek-trail",
+   "name": "McDonald Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 7.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 7.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-mcintyre-ascent",
+   "slug": "mcintyre-ascent",
+   "name": "McIntyre Ascent",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "WNSC",
+   "parentAreaId": "yukon-wnsc",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 5.16,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in WNSC, difficulty not published, 5.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-midnight-access",
+   "slug": "midnight-access",
+   "name": "Midnight Access",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.96,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Yukon, IMBA 1, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-midnight-express",
+   "slug": "midnight-express",
+   "name": "Midnight Express",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-midnight-run",
+   "slug": "midnight-run",
+   "name": "Midnight Run",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Midnight Run"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-money-shot",
+   "slug": "money-shot",
+   "name": "Money Shot",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 1.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Travel Yukon names the trail among Yukon mountain-bike routes: Goat on Montana Mountain, Money Shot (700 m descent) on Grey Mountain and the Yukon River Trail; the pages present these as riding trails, and riders should check local signs and conditions.",
+   "accessNote": "Yukon mountain-bike trail. Check local signs and trail conditions; yield to hikers and do not ride wet, muddy trails.",
+   "summary": "Singletrack in Yukon, IMBA 4, 1.7 km.",
+   "accessSourceId": "travel-yukon-biking"
+  },
+  {
+   "id": "yukon-montana-mountain-trail",
+   "slug": "montana-mountain-trail",
+   "name": "Montana Mountain Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 5.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Yukon, difficulty not published, 5.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-moose",
+   "slug": "moose",
+   "name": "Moose",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-mother-t",
+   "slug": "mother-t",
+   "name": "Mother-T",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.31,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 4.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-mountain-hero-sam-mcgee-trail",
+   "slug": "mountain-hero-sam-mcgee-trail",
+   "name": "Mountain Hero (Sam McGee) Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 7.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, MTB scale 3, 7.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-mountain-hero-overlook",
+   "slug": "mountain-hero-overlook",
+   "name": "Mountain Hero Overlook",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-my-trail",
+   "slug": "my-trail",
+   "name": "My Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 3.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 3, 3.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-no-shirt-no-service",
+   "slug": "no-shirt-no-service",
+   "name": "No Shirt, No Service",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-payback",
+   "slug": "payback",
+   "name": "Payback",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-pine-street-extension-multi-use-trail",
+   "slug": "pine-street-extension-multi-use-trail",
+   "name": "Pine Street Extension multi-use trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-porcupine",
+   "slug": "porcupine",
+   "name": "Porcupine",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-porcupine-ridge",
+   "slug": "porcupine-ridge",
+   "name": "Porcupine Ridge",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Porcupine Ridge"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 5.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 6.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-porcupine-to-copper-ridge-connector",
+   "slug": "porcupine-to-copper-ridge-connector",
+   "name": "Porcupine to Copper Ridge Connector",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-powerline",
+   "slug": "powerline",
+   "name": "Powerline",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 8.04,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Yukon, difficulty not published, 8.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-quickie-north",
+   "slug": "quickie-north",
+   "name": "Quickie North",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Quickie Circuit"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-quickie-south",
+   "slug": "quickie-south",
+   "name": "Quickie South",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Quickie Circuit"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.06,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-quiller",
+   "slug": "quiller",
+   "name": "Quiller",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-r-d-north",
+   "slug": "r-d-north",
+   "name": "R&D North",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "R&D North"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.26,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-r-d-south",
+   "slug": "r-d-south",
+   "name": "R&D South",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "R&D South"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-rip",
+   "slug": "rip",
+   "name": "RIP",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-rabbit",
+   "slug": "rabbit",
+   "name": "Rabbit",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Destination Carcross lists the trail on Montana Mountain (Alaskan Dinner / AK DNR, Caribou, Fox, Grouse, Rabbit, Black Bear, Grizzly Bear, Wolf), says trails are hand-built singletrack on Carcross/Tagish First Nation traditional territory, bans motorized vehicles and e-bikes, requires riding in the signed direction, gives bikers yield to hikers and requires dogs on leash.",
+   "accessNote": "Montana Mountain trail. No motorized vehicles or e-bikes; ride only in the signed direction; yield to hikers; keep dogs on leash; leave no trace.",
+   "summary": "Singletrack in Yukon, IMBA 1, 1.6 km.",
+   "accessSourceId": "destination-carcross-montana"
+  },
+  {
+   "id": "yukon-rebirth",
+   "slug": "rebirth",
+   "name": "Rebirth",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Rebirth"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-rehab",
+   "slug": "rehab",
+   "name": "Rehab",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.06,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-reimer-reason",
+   "slug": "reimer-reason",
+   "name": "Reimer Reason",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Reimer Reason"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.0,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-rock-lobster",
+   "slug": "rock-lobster",
+   "name": "Rock Lobster",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 4, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-rocky-canyon",
+   "slug": "rocky-canyon",
+   "name": "Rocky Canyon",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Rocky Canyon"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-sfd",
+   "slug": "sfd",
+   "name": "SFD",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 3, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-sidewinder",
+   "slug": "sidewinder",
+   "name": "Sidewinder",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-south-paw",
+   "slug": "south-paw",
+   "name": "South Paw",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-sparkie",
+   "slug": "sparkie",
+   "name": "Sparkie",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Sparkie"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-starbucks-revenge",
+   "slug": "starbucks-revenge",
+   "name": "Starbucks Revenge",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 4.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-street-to-mount-haldane-trail",
+   "slug": "street-to-mount-haldane-trail",
+   "name": "Street to Mount Haldane Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Yukon, difficulty not published, 2.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-sundog",
+   "slug": "sundog",
+   "name": "Sundog",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "WNSC",
+   "parentAreaId": "yukon-wnsc",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in WNSC, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-the-collective",
+   "slug": "the-collective",
+   "name": "The Collective",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "The Collective"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-the-dream",
+   "slug": "the-dream",
+   "name": "The Dream",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 6.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 6.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-tr-ochek-national-historic-site-of-canada",
+   "slug": "tr-ochek-national-historic-site-of-canada",
+   "name": "Tr'ochek National Historic Site of Canada",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.26,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Yukon, MTB scale 2, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-trans-canada-trail",
+   "slug": "trans-canada-trail",
+   "name": "Trans Canada Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Trans Canada Trail"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 8.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 8.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-two-burnt-trees",
+   "slug": "two-burnt-trees",
+   "name": "Two Burnt Trees",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Two Burnt Trees"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-upper-boogaloo",
+   "slug": "upper-boogaloo",
+   "name": "Upper Boogaloo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.23,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-upper-dei-kwaan",
+   "slug": "upper-dei-kwaan",
+   "name": "Upper Dei Kw\u00e1an",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-upper-riverdale-trail",
+   "slug": "upper-riverdale-trail",
+   "name": "Upper Riverdale Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.0,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-upper-rocky-canyon",
+   "slug": "upper-rocky-canyon",
+   "name": "Upper Rocky Canyon",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [
+    "Upper Rocky Canyon"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-upper-roller-coaster",
+   "slug": "upper-roller-coaster",
+   "name": "Upper Roller Coaster",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-upper-wolverine",
+   "slug": "upper-wolverine",
+   "name": "Upper Wolverine",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 3, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-upper-lower-goat",
+   "slug": "upper-lower-goat",
+   "name": "Upper/Lower Goat",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 3, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-viewpoint-road",
+   "slug": "viewpoint-road",
+   "name": "Viewpoint Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 3.22,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Yukon, MTB scale 0, 3.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-wayne-s-world",
+   "slug": "wayne-s-world",
+   "name": "Wayne's World",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 6.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 6.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-wetlands-bypass",
+   "slug": "wetlands-bypass",
+   "name": "Wetlands Bypass",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Yukon, IMBA 1, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-whiskey-jack",
+   "slug": "whiskey-jack",
+   "name": "Whiskey Jack",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "WNSC",
+   "parentAreaId": "yukon-wnsc",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in WNSC, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-wolf",
+   "slug": "wolf",
+   "name": "Wolf",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Destination Carcross lists the trail on Montana Mountain (Alaskan Dinner / AK DNR, Caribou, Fox, Grouse, Rabbit, Black Bear, Grizzly Bear, Wolf), says trails are hand-built singletrack on Carcross/Tagish First Nation traditional territory, bans motorized vehicles and e-bikes, requires riding in the signed direction, gives bikers yield to hikers and requires dogs on leash.",
+   "accessNote": "Montana Mountain trail. No motorized vehicles or e-bikes; ride only in the signed direction; yield to hikers; keep dogs on leash; leave no trace.",
+   "summary": "Singletrack in Yukon, IMBA 3, 0.7 km.",
+   "accessSourceId": "destination-carcross-montana"
+  },
+  {
+   "id": "yukon-wood-cutters-road",
+   "slug": "wood-cutters-road",
+   "name": "Wood Cutters Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-yellow-brick-road",
+   "slug": "yellow-brick-road",
+   "name": "Yellow Brick Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, difficulty not published, 3.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-your-trail",
+   "slug": "your-trail",
+   "name": "Your Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.0,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yukon, IMBA 2, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "yukon-yukon-river-trail",
+   "slug": "yukon-river-trail",
+   "name": "Yukon River Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yukon",
+   "parentAreaId": "yukon-yukon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 7.21,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Travel Yukon names the trail among Yukon mountain-bike routes: Goat on Montana Mountain, Money Shot (700 m descent) on Grey Mountain and the Yukon River Trail; the pages present these as riding trails, and riders should check local signs and conditions.",
+   "accessNote": "Yukon mountain-bike trail. Check local signs and trail conditions; yield to hikers and do not ride wet, muddy trails.",
+   "summary": "Singletrack in Yukon, difficulty not published, 7.2 km.",
+   "accessSourceId": "travel-yukon-biking"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Becker Creek Crossing",
+   "parent": "Yukon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chadburn Red Ski",
+   "parent": "CLST",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Copper",
+   "parent": "WNSC",
+   "lengthKm": 0.92,
+   "reason": "same name as WNC"
+  },
+  {
+   "name": "Easy Money (Left)",
+   "parent": "Yukon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Hawk Connector",
+   "parent": "Yukon",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Lichen it",
+   "parent": "Yukon",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Long Lake Hights",
+   "parent": "Yukon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Canyon City Trail",
+   "parent": "CLST",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Magic Carpet Ride Ascent",
+   "parent": "Yukon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "McIntyre Ascent",
+   "parent": "Yukon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "McIntyre Descent",
+   "parent": "WNSC",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "More Money",
+   "parent": "Yukon",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Quickie",
+   "parent": "Yukon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "R&D",
+   "parent": "Yukon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Single Track Shortcut",
+   "parent": "Yukon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Skyline Trail",
+   "parent": "WNSC",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Sparkie Midnight Connector",
+   "parent": "Yukon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  }
+ ]
+}
