@@ -1,0 +1,31 @@
+{
+ "regionId": "sunday-river-maine",
+ "note": "Access only. Trail names, lines and difficulty stay from OpenStreetMap; the Inland Woods + Trails community forests and Bethel Village Trails summer pages cover four named trails. The other 4 mapped trails stay map-only (Sunday River Resort states it does not offer mountain biking on-site, and the remaining names are not listed on the pages read).",
+ "method": "OpenStreetMap extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. Access comes from the page recorded below.",
+ "trailOverrides": {
+  "Flux": {
+   "source": "woodsandtrails-community-forests",
+   "status": "open",
+   "statusBasis": "The Inland Woods + Trails community forests page lists Flux (easy/intermediate, two-way traffic, 0.74 mi) as a single-track bike trail in the Bethel Community Forest and Bingham Forest network, and states bikes have the right-of-way on single-track bike trails and are not allowed on hiking-only trails.",
+   "accessNote": "Bethel Community Forest / Bingham Forest single-track bike trail. Two-way traffic; bikes are not allowed on hiking-only trails."
+  },
+  "Tribute": {
+   "source": "woodsandtrails-community-forests",
+   "status": "open",
+   "statusBasis": "The Inland Woods + Trails community forests page lists Tribute (intermediate, one-way traffic, 1.95 mi) as a single-track bike trail in the Bethel Community Forest and Bingham Forest network, and states bikes have the right-of-way on single-track bike trails and are not allowed on hiking-only trails.",
+   "accessNote": "Bethel Community Forest / Bingham Forest single-track bike trail. One-way traffic; bikes are not allowed on hiking-only trails."
+  },
+  "Bingham Loop": {
+   "source": "woodsandtrails-bethel-village-trails-summer",
+   "status": "open",
+   "statusBasis": "The Inland Woods + Trails Bethel Village Trails summer page lists Bingham Loop (easy/intermediate, 1 mi) as a single-track bike trail in the Bethel Village Trails summer network and states motorized vehicles are prohibited on all trails.",
+   "accessNote": "Bethel Village Trails single-track bike trail. Check local rules and give way to other users."
+  },
+  "Grover's Grind": {
+   "source": "woodsandtrails-bethel-village-trails-summer",
+   "status": "open",
+   "statusBasis": "The Inland Woods + Trails Bethel Village Trails summer page lists Grover's Grind (1.7 mi) as a double-track multiple-use pathway/woods road and states authorized vehicles may be present on double-track roads and motorized vehicles are prohibited on all trails.",
+   "accessNote": "Bethel Village Trails double-track multiple-use path. Authorized vehicles may be present."
+  }
+ }
+}

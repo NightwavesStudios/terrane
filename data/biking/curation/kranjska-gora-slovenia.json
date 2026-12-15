@@ -1,0 +1,19 @@
+{
+ "regionId": "kranjska-gora-slovenia",
+ "note": "Access only. Trail names, lines and difficulty stay from OpenStreetMap; the Kranjska Gora bike park page names the Morning Wood and North Shore trail sections. The other 7 mapped trails stay map-only.",
+ "method": "OpenStreetMap extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. Access comes from the page recorded below.",
+ "trailOverrides": {
+  "Morning Wood": {
+   "source": "kranjska-gora-bike-park",
+   "status": "open",
+   "statusBasis": "The Kranjska Gora bike park page describes Morning Wood (hard) as a downhill trail section in the forest on the left side of the bike park with roots and wooden bridges.",
+   "accessNote": "Kranjska Gora Bike Park trail section. Lift-served bike park; check opening hours, ticket and helmet rules before riding."
+  },
+  "North Shore": {
+   "source": "kranjska-gora-bike-park",
+   "status": "open",
+   "statusBasis": "The Kranjska Gora bike park page describes North Shore (hard) as a newly built 2026 collection of technical sections that is part of the downhill trail in the bike park.",
+   "accessNote": "Kranjska Gora Bike Park trail section. Lift-served bike park; check opening hours, ticket and helmet rules before riding."
+  }
+ }
+}

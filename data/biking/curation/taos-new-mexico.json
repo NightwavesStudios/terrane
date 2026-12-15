@@ -1,0 +1,31 @@
+{
+ "regionId": "taos-new-mexico",
+ "note": "Access only. Trail names, lines and difficulty stay from OpenStreetMap; U.S. Forest Service Carson National Forest trail pages cover four named trails. The other 3 mapped trails stay map-only.",
+ "method": "OpenStreetMap extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. Access comes from the page recorded below.",
+ "trailOverrides": {
+  "South Boundary Trail": {
+   "source": "usfs-carson-south-boundary-trail",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service Carson National Forest South Boundary Trail page describes the trail as one of the state's best mountain bike rides, lists Biking and E-Biking among its recreation opportunities, and gives a recommended season of spring and summer for hiking and mountain biking.",
+   "accessNote": "Carson National Forest trail shared with hikers, horse riders and e-bikes. Recommended spring and summer; stay on the trail and give way to other users."
+  },
+  "South Boundary Trail (164)": {
+   "source": "usfs-carson-south-boundary-trail",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service Carson National Forest South Boundary Trail page describes the trail as one of the state's best mountain bike rides, lists Biking and E-Biking among its recreation opportunities, and gives a recommended season of spring and summer for hiking and mountain biking. The page gives Trail Number 164.",
+   "accessNote": "Carson National Forest trail shared with hikers, horse riders and e-bikes. Recommended spring and summer; stay on the trail and give way to other users."
+  },
+  "Devisadero Loop Trail": {
+   "source": "usfs-carson-devisadero-trail",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service Carson National Forest Devisadero Trail page states the out-and-back loop trail is primarily used by hikers and mountain bikers.",
+   "accessNote": "Carson National Forest trail shared with hikers. Stay on the trail and give way to other users."
+  },
+  "North Boundary Trail (495)": {
+   "source": "usfs-carson-north-boundary-trail",
+   "status": "open",
+   "statusBasis": "The U.S. Forest Service Carson National Forest North Boundary Trail page states the right fork at the Devisadero Loop junction is easier on a mountain bike and gives a recommended season of summer and fall for hiking, biking and horseback.",
+   "accessNote": "Carson National Forest trail shared with hikers and horse riders. Recommended summer and fall; stay on the trail."
+  }
+ }
+}
