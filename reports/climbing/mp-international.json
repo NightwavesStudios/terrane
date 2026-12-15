@@ -2,43 +2,36 @@
   "generatedAt": "2026-12-15",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 5712,
-  "directoryAreas": 5664,
-  "queueRemaining": 664,
-  "batchesSoFar": 191,
+  "areasSeen": 5742,
+  "directoryAreas": 5694,
+  "queueRemaining": 634,
+  "batchesSoFar": 192,
   "lastBatch": {
-    "number": 191,
+    "number": 192,
     "roots": [
       "106660030"
     ],
-    "startedAt": "2026-12-15T02:41:17.209Z",
-    "finishedAt": "2026-12-15T03:11:31.634Z",
-    "durationSeconds": 1814,
+    "startedAt": "2026-12-15T03:14:57.033Z",
+    "finishedAt": "2026-12-15T03:45:12.109Z",
+    "durationSeconds": 1815,
     "pagesProcessed": 30,
     "networkFetches": 30,
     "cacheHits": 0,
     "failures": 0,
     "areasWithFacts": 30,
     "countriesTouched": [
-      "Bosnia and Herzegovina",
-      "Cyprus",
-      "Denmark",
-      "Faroe Islands",
-      "Finland",
-      "Gibraltar",
-      "Kosovo",
-      "Netherlands",
-      "Northern Ireland",
-      "Serbia"
+      "Andorra",
+      "Estonia",
+      "Norway"
     ],
-    "queueRemaining": 664
+    "queueRemaining": 634
   },
   "coverage": {
-    "directoryIdsWithRow": 5664,
-    "rowsAdded": 5497,
+    "directoryIdsWithRow": 5694,
+    "rowsAdded": 5527,
     "matchedByMpIdOrLocation": 167,
-    "addedRowsStillPresent": 5497,
-    "addedRowsWithMapPoint": 1590,
+    "addedRowsStillPresent": 5527,
+    "addedRowsWithMapPoint": 1620,
     "addedRowsMergedOrBlocked": 3907,
     "addedThisPass": 30,
     "matchedThisPass": 1
@@ -95,10 +88,10 @@
     },
     {
       "country": "Norway",
-      "directoryAreas": 59,
-      "rows": 59,
-      "mapPoints": 30,
-      "added": 59
+      "directoryAreas": 85,
+      "rows": 85,
+      "mapPoints": 56,
+      "added": 85
     },
     {
       "country": "Poland",
@@ -283,6 +276,20 @@
       "added": 3
     },
     {
+      "country": "Andorra",
+      "directoryAreas": 2,
+      "rows": 2,
+      "mapPoints": 2,
+      "added": 2
+    },
+    {
+      "country": "Estonia",
+      "directoryAreas": 2,
+      "rows": 2,
+      "mapPoints": 2,
+      "added": 2
+    },
+    {
       "country": "Ukraine",
       "directoryAreas": 2,
       "rows": 2,
@@ -415,8 +422,8 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 298,
       "mpIdShare": 0,
-      "harvestedAreas": 59,
-      "rowsNow": 357,
+      "harvestedAreas": 85,
+      "rowsNow": 383,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -867,6 +874,18 @@
         "Kosovo": 3,
         "Netherlands": 1,
         "Finland": 3
+      }
+    },
+    {
+      "at": "2026-12-15T03:45:25.536Z",
+      "batch": 192,
+      "directoryAreas": 5694,
+      "added": 30,
+      "matched": 1,
+      "addedCountries": {
+        "Norway": 26,
+        "Estonia": 2,
+        "Andorra": 2
       }
     }
   ]

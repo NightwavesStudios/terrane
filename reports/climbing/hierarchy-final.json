@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 54709,
-    "mapPointsBefore": 10687,
-    "mapPointsAfter": 10685,
-    "drawnBefore": 10687,
-    "drawnAfter": 10685,
-    "sectionsBefore": 43543,
-    "sectionsAfter": 43545,
-    "regions": 479,
-    "familiesChanged": 2,
-    "movedToSection": 2,
+    "publishedRows": 54947,
+    "mapPointsBefore": 10801,
+    "mapPointsAfter": 10775,
+    "drawnBefore": 10801,
+    "drawnAfter": 10775,
+    "sectionsBefore": 43545,
+    "sectionsAfter": 43571,
+    "regions": 601,
+    "familiesChanged": 10,
+    "movedToSection": 26,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 1,
-    "distinctCoordinateSections": 1
+    "exactCoordinateSiblings": 0,
+    "distinctCoordinateSections": 26
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,15 +43,71 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "105967163",
-      "name": "Dolomites",
+      "key": "114592865",
+      "name": "Paradiset",
+      "beforeMapPoints": 8,
+      "afterMapPoints": 1,
+      "changedRows": 7
+    },
+    {
+      "key": "106872365",
+      "name": "Djupfjord",
+      "beforeMapPoints": 6,
+      "afterMapPoints": 1,
+      "changedRows": 5
+    },
+    {
+      "key": "106850819",
+      "name": "Festvåg",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "109335011",
+      "name": "Gandalf",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "114621037",
+      "name": "Kallebukta",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "114616561",
+      "name": "Rorvika",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "114619583",
+      "name": "The Coast",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "124704081",
+      "name": "Vågakallen",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "127107304",
+      "name": "Lofoten Boulders",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
     },
     {
-      "key": "202830931",
-      "name": "Padaro",
+      "key": "202074293",
+      "name": "Svolvær",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -59,18 +115,186 @@
   ],
   "moved": [
     {
-      "name": "Cascata",
-      "key": "124689570",
-      "cragKey": "105967163",
-      "cragName": "Dolomites",
+      "name": "Apa",
+      "key": "114621041",
+      "cragKey": "114621037",
+      "cragName": "Kallebukta",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Las Reinas",
-      "key": "202860969",
-      "cragKey": "202830931",
-      "cragName": "Padaro",
-      "exactCoordinateSibling": true
+      "name": "Bare blåbær",
+      "key": "201310053",
+      "cragKey": "106872365",
+      "cragName": "Djupfjord",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Butter Arms",
+      "key": "114801119",
+      "cragKey": "114592865",
+      "cragName": "Paradiset",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Coley Smoke",
+      "key": "201310050",
+      "cragKey": "106872365",
+      "cragName": "Djupfjord",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Cornflakesveggen",
+      "key": "124926083",
+      "cragKey": "114621037",
+      "cragName": "Kallebukta",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Dammen",
+      "key": "114592911",
+      "cragKey": "114592865",
+      "cragName": "Paradiset",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Fjellvåken",
+      "key": "201495182",
+      "cragKey": "106872365",
+      "cragName": "Djupfjord",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Gandalf Main",
+      "key": "201331146",
+      "cragKey": "109335011",
+      "cragName": "Gandalf",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Geitvika",
+      "key": "114621027",
+      "cragKey": "114619583",
+      "cragName": "The Coast",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Guns 'n' Roses",
+      "key": "201331149",
+      "cragKey": "109335011",
+      "cragName": "Gandalf",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Jomfru Pillaren",
+      "key": "114619596",
+      "cragKey": "114619583",
+      "cragName": "The Coast",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Kingfisher Area",
+      "key": "200239683",
+      "cragKey": "127107304",
+      "cragName": "Lofoten Boulders",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Lille Festvåg",
+      "key": "114616758",
+      "cragKey": "106850819",
+      "cragName": "Festvåg",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Living in Paradise",
+      "key": "114593007",
+      "cragKey": "114592865",
+      "cragName": "Paradiset",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Lower Wall",
+      "key": "114616574",
+      "cragKey": "114616561",
+      "cragName": "Rorvika",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Main Cliff",
+      "key": "114801051",
+      "cragKey": "114592865",
+      "cragName": "Paradiset",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Myggapillaren",
+      "key": "201310093",
+      "cragKey": "124704081",
+      "cragName": "Vågakallen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Nordryggen",
+      "key": "201310096",
+      "cragKey": "124704081",
+      "cragName": "Vågakallen",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sjøsvaet",
+      "key": "201310075",
+      "cragKey": "106872365",
+      "cragName": "Djupfjord",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Store Festvåg",
+      "key": "106850824",
+      "cragKey": "106850819",
+      "cragName": "Festvåg",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Storsvaet",
+      "key": "114801071",
+      "cragKey": "114592865",
+      "cragName": "Paradiset",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Svenske diedret Area",
+      "key": "114592965",
+      "cragKey": "114592865",
+      "cragName": "Paradiset",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Svolværgeita",
+      "key": "106850907",
+      "cragKey": "202074293",
+      "cragName": "Svolvær",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Boulders",
+      "key": "114592878",
+      "cragKey": "114592865",
+      "cragName": "Paradiset",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Two Faces Buttress",
+      "key": "108234178",
+      "cragKey": "106872365",
+      "cragName": "Djupfjord",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Upper Wall",
+      "key": "114616565",
+      "cragKey": "114616561",
+      "cragName": "Rorvika",
+      "exactCoordinateSibling": false
     }
   ],
   "gained": []
