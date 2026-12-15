@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55210,
-    "mapPointsBefore": 11019,
-    "mapPointsAfter": 11011,
-    "drawnBefore": 11019,
-    "drawnAfter": 11011,
-    "sectionsBefore": 43590,
-    "sectionsAfter": 43598,
+    "publishedRows": 55239,
+    "mapPointsBefore": 11040,
+    "mapPointsAfter": 11032,
+    "drawnBefore": 11040,
+    "drawnAfter": 11032,
+    "sectionsBefore": 43598,
+    "sectionsAfter": 43606,
     "regions": 601,
     "familiesChanged": 3,
     "movedToSection": 8,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 8
+    "exactCoordinateSiblings": 4,
+    "distinctCoordinateSections": 4
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,8 +43,8 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "107907072",
-      "name": "Bø i Telemark",
+      "key": "107992701",
+      "name": "Kjerag",
       "beforeMapPoints": 5,
       "afterMapPoints": 1,
       "changedRows": 4
@@ -57,8 +57,8 @@
       "changedRows": 3
     },
     {
-      "key": "108081805",
-      "name": "Sauherad",
+      "key": "108095873",
+      "name": "Bersagel",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -66,60 +66,60 @@
   ],
   "moved": [
     {
-      "name": "Akkerhaugen",
-      "key": "108081813",
-      "cragKey": "108081805",
-      "cragName": "Sauherad",
+      "name": "Dale",
+      "key": "108095920",
+      "cragKey": "108095873",
+      "cragName": "Bersagel",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Biopfeiler",
-      "key": "109343319",
+      "name": "Lyseveggen",
+      "key": "107992709",
+      "cragKey": "107992701",
+      "cragName": "Kjerag",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Nordveggen (The North Wall)",
+      "key": "107992717",
+      "cragKey": "107992701",
+      "cragName": "Kjerag",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Placche del Lago aka Seeplatten",
+      "key": "111812915",
       "cragKey": "106551199",
       "cragName": "Albigna Valley",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Erikstein",
-      "key": "108499203",
-      "cragKey": "107907072",
-      "cragName": "Bø i Telemark",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "mai cragget (The 17th of May crag)",
-      "key": "107954794",
-      "cragKey": "107907072",
-      "cragName": "Bø i Telemark",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Piz Balzet",
-      "key": "109340746",
+      "name": "Punta Albigna",
+      "key": "109343325",
       "cragKey": "106551199",
       "cragName": "Albigna Valley",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Pizzo Balzetto",
-      "key": "109343322",
+      "name": "Smellveggen",
+      "key": "107992706",
+      "cragKey": "107992701",
+      "cragName": "Kjerag",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Torre del Piz dal Päl",
+      "key": "111820644",
       "cragKey": "106551199",
       "cragName": "Albigna Valley",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Skoe",
-      "key": "108096067",
-      "cragKey": "107907072",
-      "cragName": "Bø i Telemark",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Uvdal",
-      "key": "107907171",
-      "cragKey": "107907072",
-      "cragName": "Bø i Telemark",
-      "exactCoordinateSibling": false
+      "name": "Vestlige Bastion (Western Bastion)",
+      "key": "108091579",
+      "cragKey": "107992701",
+      "cragName": "Kjerag",
+      "exactCoordinateSibling": true
     }
   ],
   "gained": []
