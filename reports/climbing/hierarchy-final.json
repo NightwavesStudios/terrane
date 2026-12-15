@@ -2,15 +2,15 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55492,
-    "mapPointsBefore": 11195,
-    "mapPointsAfter": 11172,
-    "drawnBefore": 11195,
-    "drawnAfter": 11172,
-    "sectionsBefore": 43697,
-    "sectionsAfter": 43720,
+    "publishedRows": 55521,
+    "mapPointsBefore": 11201,
+    "mapPointsAfter": 11178,
+    "drawnBefore": 11201,
+    "drawnAfter": 11178,
+    "sectionsBefore": 43720,
+    "sectionsAfter": 43743,
     "regions": 600,
-    "familiesChanged": 6,
+    "familiesChanged": 8,
     "movedToSection": 23,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
@@ -43,43 +43,57 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "107278723",
-      "name": "Ötztal",
-      "beforeMapPoints": 7,
+      "key": "107246770",
+      "name": "Telendos Island",
+      "beforeMapPoints": 11,
       "afterMapPoints": 1,
-      "changedRows": 6
+      "changedRows": 10
     },
     {
-      "key": "107182258",
-      "name": "Poets",
+      "key": "113628393",
+      "name": "Martinswand",
       "beforeMapPoints": 6,
       "afterMapPoints": 1,
       "changedRows": 5
     },
     {
-      "key": "107182509",
-      "name": "Summertime",
-      "beforeMapPoints": 6,
+      "key": "107263021",
+      "name": "Arginonta",
+      "beforeMapPoints": 3,
       "afterMapPoints": 1,
-      "changedRows": 5
-    },
-    {
-      "key": "106798807",
-      "name": "Ghost Kitchen",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
+      "changedRows": 2
     },
     {
       "key": "108422400",
       "name": "Wilder Kaiser",
-      "beforeMapPoints": 4,
+      "beforeMapPoints": 3,
       "afterMapPoints": 1,
-      "changedRows": 3
+      "changedRows": 2
     },
     {
-      "key": "108243975",
-      "name": "Zams",
+      "key": "109220867",
+      "name": "Achensee",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "106701952",
+      "name": "Anica kuk",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "114559746",
+      "name": "Nösslach",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "107182509",
+      "name": "Summertime",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -87,164 +101,164 @@
   ],
   "moved": [
     {
-      "name": "Aegean Islands",
-      "key": "125055224",
-      "cragKey": "106798807",
-      "cragName": "Ghost Kitchen",
+      "name": "Dschungelbuch",
+      "key": "113628410",
+      "cragKey": "113628393",
+      "cragName": "Martinswand",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Atlantis",
-      "key": "123508769",
-      "cragKey": "106798807",
-      "cragName": "Ghost Kitchen",
+      "name": "Eros",
+      "key": "113572740",
+      "cragKey": "107246770",
+      "cragName": "Telendos Island",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Burschlwand",
-      "key": "108243978",
-      "cragKey": "108243975",
-      "cragName": "Zams",
+      "name": "Fire Wall",
+      "key": "107801232",
+      "cragKey": "107263021",
+      "cragName": "Arginonta",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Fleischbank",
-      "key": "112385870",
-      "cragKey": "108422400",
-      "cragName": "Wilder Kaiser",
+      "name": "Glaros",
+      "key": "122394213",
+      "cragKey": "107246770",
+      "cragName": "Telendos Island",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Frischmann Hütte",
-      "key": "112363811",
-      "cragKey": "107278723",
-      "cragName": "Ötztal",
+      "name": "Grottenwegwand",
+      "key": "118705070",
+      "cragKey": "113628393",
+      "cragName": "Martinswand",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Haiming Klettergarten",
-      "key": "124662756",
-      "cragKey": "107278723",
-      "cragName": "Ötztal",
+      "name": "Infrared Wall",
+      "key": "107263070",
+      "cragKey": "107263021",
+      "cragName": "Arginonta",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Haiming-Simmering Oktopus wall",
-      "key": "124662676",
-      "cragKey": "107278723",
-      "cragName": "Ötztal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Iannis",
-      "key": "107334916",
-      "cragKey": "107182258",
-      "cragName": "Poets",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Kaunergrat",
-      "key": "124662389",
-      "cragKey": "107278723",
-      "cragName": "Ötztal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Local Freezer",
-      "key": "107801192",
-      "cragKey": "107182509",
-      "cragName": "Summertime",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Magoulias Wall",
-      "key": "108435662",
-      "cragKey": "107182509",
-      "cragName": "Summertime",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Main",
-      "key": "107182514",
-      "cragKey": "107182509",
-      "cragName": "Summertime",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Oetz",
-      "key": "203443153",
-      "cragKey": "107278723",
-      "cragName": "Ötztal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Oetzerau (Ötzerau)",
-      "key": "114586436",
-      "cragKey": "107278723",
-      "cragName": "Ötztal",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Poets Left",
-      "key": "107182281",
-      "cragKey": "107182258",
-      "cragName": "Poets",
+      "name": "Irox",
+      "key": "107246793",
+      "cragKey": "107246770",
+      "cragName": "Telendos Island",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Poets Main",
-      "key": "107182273",
-      "cragKey": "107182258",
-      "cragName": "Poets",
+      "name": "Kopfkraxe",
+      "key": "203752721",
+      "cragKey": "108422400",
+      "cragName": "Wilder Kaiser",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Lambda",
+      "key": "108412464",
+      "cragKey": "107246770",
+      "cragName": "Telendos Island",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Martinswand (main wall)",
+      "key": "113628449",
+      "cragKey": "113628393",
+      "cragName": "Martinswand",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Poets Right",
-      "key": "107182294",
-      "cragKey": "107182258",
-      "cragName": "Poets",
+      "name": "Miltiadis",
+      "key": "111352099",
+      "cragKey": "107246770",
+      "cragName": "Telendos Island",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Summer Wine",
-      "key": "117345780",
+      "name": "Nikoleta",
+      "key": "123488574",
       "cragKey": "107182509",
       "cragName": "Summertime",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Tonga Cave",
-      "key": "112834243",
-      "cragKey": "107182509",
-      "cragName": "Summertime",
+      "name": "North Face",
+      "key": "203150799",
+      "cragKey": "107246770",
+      "cragName": "Telendos Island",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Törlwand",
-      "key": "114046526",
+      "name": "ÖAV Klettergarten",
+      "key": "122833610",
+      "cragKey": "113628393",
+      "cragName": "Martinswand",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pescatore",
+      "key": "107246889",
+      "cragKey": "107246770",
+      "cragName": "Telendos Island",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Rofan Range",
+      "key": "119058320",
+      "cragKey": "109220867",
+      "cragName": "Achensee",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Saubichl",
+      "key": "201716535",
       "cragKey": "108422400",
       "cragName": "Wilder Kaiser",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Totenkirchl",
-      "key": "113323165",
-      "cragKey": "108422400",
-      "cragName": "Wilder Kaiser",
+      "name": "Schleicherplatte",
+      "key": "122833528",
+      "cragKey": "113628393",
+      "cragName": "Martinswand",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Utopia Cave",
-      "key": "115677725",
-      "cragKey": "106798807",
-      "cragName": "Ghost Kitchen",
+      "name": "South Face",
+      "key": "107264201",
+      "cragKey": "107246770",
+      "cragName": "Telendos Island",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Zeus",
-      "key": "107263766",
-      "cragKey": "107182258",
-      "cragName": "Poets",
+      "name": "St. Constantine",
+      "key": "118080040",
+      "cragKey": "107246770",
+      "cragName": "Telendos Island",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Strada Del Sole Area",
+      "key": "114559758",
+      "cragKey": "114559746",
+      "cragName": "Nösslach",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Stup G17-20",
+      "key": "114492794",
+      "cragKey": "106701952",
+      "cragName": "Anica kuk",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Three Caves",
+      "key": "107263868",
+      "cragKey": "107246770",
+      "cragName": "Telendos Island",
       "exactCoordinateSibling": false
     }
   ],
