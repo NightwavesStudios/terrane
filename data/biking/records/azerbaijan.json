@@ -1,0 +1,85 @@
+{
+ "regionId": "azerbaijan",
+ "region": "Azerbaijan",
+ "country": "Azerbaijan",
+ "generated": "2026-12-15",
+ "bbox": [
+  38.3854,
+  44.75006,
+  42.18784,
+  51.35558
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-15"
+ },
+ "areas": [
+  {
+   "id": "azerbaijan-azerbaijan",
+   "slug": "azerbaijan-azerbaijan",
+   "name": "Azerbaijan",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "azerbaijan-yol",
+   "slug": "yol",
+   "name": "yol",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Azerbaijan",
+   "parentAreaId": "azerbaijan-azerbaijan",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Azerbaijan, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "G\u00fcll\u00fck M\u0259scidi yolu",
+   "parent": "Azerbaijan",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "S\u0259m\u0259d B\u0259y Mehmandarov k\u00fc\u00e7\u0259si",
+   "parent": "Azerbaijan",
+   "lengthKm": 0.07,
+   "reason": "length"
+  }
+ ]
+}

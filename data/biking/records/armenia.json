@@ -1,0 +1,85 @@
+{
+ "regionId": "armenia",
+ "region": "Armenia",
+ "country": "Armenia",
+ "generated": "2026-12-15",
+ "bbox": [
+  38.83743,
+  43.43821,
+  41.31029,
+  46.64262
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-15"
+ },
+ "areas": [
+  {
+   "id": "armenia-armenia",
+   "slug": "armenia-armenia",
+   "name": "Armenia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "armenia-halidzor-hiking-trail",
+   "slug": "halidzor-hiking-trail",
+   "name": "\u0540\u0561\u056c\u056b\u0571\u0578\u0580 \u0561\u0580\u0577\u0561\u057e\u0561\u0575\u056b\u0576 \u0561\u0580\u0561\u0570\u0565\u057f",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Armenia",
+   "parentAreaId": "armenia-armenia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Armenia, MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Arajadzor - Arevashat",
+   "parent": "Armenia",
+   "lengthKm": 0.34,
+   "reason": "length"
+  }
+ ]
+}
