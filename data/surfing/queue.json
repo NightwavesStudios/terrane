@@ -2140,13 +2140,22 @@
    "country": "China",
    "iso": "CHN",
    "adm": 1,
-   "shapes": null,
+   "shapes": [
+    "Guangzhou Province"
+   ],
    "prefix": "cn-gd",
    "extract": "asia/china/guangdong/guangdong",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries CHN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "china-guangxi",
@@ -2280,13 +2289,22 @@
    "country": "Japan",
    "iso": "JPN",
    "adm": 1,
-   "shapes": null,
+   "shapes": [
+    "Hokkaido"
+   ],
    "prefix": "jp-hokkaido",
    "extract": "asia/japan/hokkaido/hokkaido",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries JPN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "japan-tohoku",
@@ -2294,13 +2312,27 @@
    "country": "Japan",
    "iso": "JPN",
    "adm": 1,
-   "shapes": null,
+   "shapes": [
+    "Aomori",
+    "Iwate",
+    "Miyagi",
+    "Akita",
+    "Yamagata",
+    "Fukushima"
+   ],
    "prefix": "jp-tohoku",
    "extract": "asia/japan/tohoku/tohoku",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries JPN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "japan-kanto",
@@ -2337,13 +2369,30 @@
    "country": "Japan",
    "iso": "JPN",
    "adm": 1,
-   "shapes": null,
+   "shapes": [
+    "Niigata",
+    "Toyama",
+    "Ishikawa Prefecture",
+    "Fukui Prefecture",
+    "Yamanashi",
+    "Nagano",
+    "Gifu Prefecture",
+    "Shizuoka",
+    "Aichi Prefecture"
+   ],
    "prefix": "jp-chubu",
    "extract": "asia/japan/chubu/chubu",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 3 nodes in region. Culled: business tag shop=sports (3). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 3,
+    "inRegion": 3,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries JPN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "japan-kansai",
@@ -2351,13 +2400,28 @@
    "country": "Japan",
    "iso": "JPN",
    "adm": 1,
-   "shapes": null,
+   "shapes": [
+    "Shiga",
+    "Kyoto Prefecture",
+    "Osaka Prefecture",
+    "Hyogo Prefecture",
+    "Nara Prefecture",
+    "Wakayama Prefecture",
+    "Mie Prefecture"
+   ],
    "prefix": "jp-kansai",
    "extract": "asia/japan/kansai/kansai",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries JPN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "japan-chugoku",
@@ -2479,10 +2543,17 @@
    "shapes": null,
    "prefix": "it-sud",
    "extract": "europe/italy/sud/sud",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: another water sport Campi School Windsurf Kayak canoa (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries ITA ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "italy-isole",
@@ -3800,10 +3871,17 @@
    "shapes": null,
    "prefix": "kr",
    "extract": "asia/south-korea/south-korea",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 14 nodes in region. Culled: business tag shop=sports (14). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 14,
+    "inRegion": 14,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries KOR ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "liberia",
@@ -4248,10 +4326,17 @@
    "shapes": null,
    "prefix": "tw",
    "extract": "asia/taiwan/taiwan",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: no name (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries TWN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "tanzania",
