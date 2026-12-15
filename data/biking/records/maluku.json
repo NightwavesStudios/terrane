@@ -1,0 +1,79 @@
+{
+ "regionId": "maluku",
+ "region": "Maluku",
+ "country": "Indonesia",
+ "generated": "2026-12-15",
+ "bbox": [
+  -9.5249,
+  123.8928,
+  3.72723,
+  135.412
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-15"
+ },
+ "areas": [
+  {
+   "id": "maluku-maluku",
+   "slug": "maluku-maluku",
+   "name": "Maluku",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "maluku-jalan-lingkar-hutumuri-utara",
+   "slug": "jalan-lingkar-hutumuri-utara",
+   "name": "Jalan Lingkar Hutumuri Utara",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Maluku",
+   "parentAreaId": "maluku-maluku",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Maluku, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Jalan Dinding Berbunga Stadion",
+   "parent": "Maluku",
+   "lengthKm": 0.06,
+   "reason": "length"
+  }
+ ]
+}

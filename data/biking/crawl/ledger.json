@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 578,
-  "done": 134,
+  "done": 164,
   "failed": 0,
-  "queued": 444,
-  "trails": 5548,
-  "official": 3408,
-  "mapOnly": 2140,
-  "withheld": 2291,
-  "areas": 178,
-  "empty": 16
+  "queued": 414,
+  "trails": 5734,
+  "official": 3429,
+  "mapOnly": 2305,
+  "withheld": 2681,
+  "areas": 190,
+  "empty": 34
  },
  "queued": [
-  {
-   "id": "sao-tome-and-principe",
-   "region": "S\u00e3o Tom\u00e9 and Principe",
-   "country": "S\u00e3o Tom\u00e9 and Principe"
-  },
-  {
-   "id": "micronesia",
-   "region": "Federated States of Micronesia",
-   "country": "Federated States of Micronesia"
-  },
-  {
-   "id": "bermuda-bm",
-   "region": "Bermuda",
-   "country": "Bermuda"
-  },
-  {
-   "id": "kiribati",
-   "region": "Kiribati",
-   "country": "Kiribati"
-  },
-  {
-   "id": "seychelles",
-   "region": "Seychelles",
-   "country": "Seychelles"
-  },
-  {
-   "id": "macau",
-   "region": "Macau",
-   "country": "China"
-  },
-  {
-   "id": "us-us-virgin-islands",
-   "region": "United States Virgin Islands",
-   "country": "United States Virgin Islands"
-  },
-  {
-   "id": "svalbard-janmayen",
-   "region": "Svalbard and Jan Mayen",
-   "country": "Norway"
-  },
-  {
-   "id": "samoa",
-   "region": "Samoa",
-   "country": "Samoa"
-  },
-  {
-   "id": "maldives",
-   "region": "Maldives",
-   "country": "Maldives"
-  },
-  {
-   "id": "tonga",
-   "region": "Tonga",
-   "country": "Tonga"
-  },
-  {
-   "id": "marshall-islands",
-   "region": "Marshall Islands",
-   "country": "Marshall Islands"
-  },
-  {
-   "id": "falkland-islands-fk",
-   "region": "Falkland Islands",
-   "country": "Falkland Islands"
-  },
-  {
-   "id": "equatorial-guinea",
-   "region": "Equatorial Guinea",
-   "country": "Equatorial Guinea"
-  },
-  {
-   "id": "djibouti",
-   "region": "Djibouti",
-   "country": "Djibouti"
-  },
-  {
-   "id": "guinea-bissau",
-   "region": "Guinea-Bissau",
-   "country": "Guinea-Bissau"
-  },
-  {
-   "id": "solomon-islands",
-   "region": "Solomon Islands",
-   "country": "Solomon Islands"
-  },
-  {
-   "id": "guyane",
-   "region": "Guyane",
-   "country": "Guyane"
-  },
-  {
-   "id": "tianjin",
-   "region": "Tianjin",
-   "country": "China"
-  },
-  {
-   "id": "us-district-of-columbia",
-   "region": "District of Columbia",
-   "country": "United States of America"
-  },
-  {
-   "id": "bremen",
-   "region": "Bremen",
-   "country": "Germany"
-  },
-  {
-   "id": "suriname",
-   "region": "Suriname",
-   "country": "Suriname"
-  },
-  {
-   "id": "us-delaware",
-   "region": "Delaware",
-   "country": "United States of America"
-  },
-  {
-   "id": "bhutan",
-   "region": "Bhutan",
-   "country": "Bhutan"
-  },
-  {
-   "id": "turkmenistan",
-   "region": "Turkmenistan",
-   "country": "Turkmenistan"
-  },
-  {
-   "id": "gabon",
-   "region": "Gabon",
-   "country": "Gabon"
-  },
-  {
-   "id": "shanghai",
-   "region": "Shanghai",
-   "country": "China"
-  },
-  {
-   "id": "greenland",
-   "region": "Greenland",
-   "country": "Greenland"
-  },
-  {
-   "id": "maluku",
-   "region": "Maluku",
-   "country": "Indonesia"
-  },
-  {
-   "id": "jilin",
-   "region": "Jilin",
-   "country": "China"
-  },
   {
    "id": "liaoning",
    "region": "Liaoning",
@@ -2633,6 +2483,52 @@
    "note": "trails carry the verified page for the region"
   },
   {
+   "id": "bermuda-bm",
+   "region": "Bermuda",
+   "country": "Bermuda",
+   "extract": "europe/united-kingdom/bermuda/bermuda",
+   "bbox": [
+    32.25962,
+    -64.86284,
+    32.38691,
+    -64.66831
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Bermuda Tourism Authority names the Bermuda Railway Trail National Park for walking and pedal biking, but no MTB trail network is published and no mapped trail exists; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
+  },
+  {
+   "id": "bhutan",
+   "region": "Bhutan",
+   "country": "Bhutan",
+   "extract": "asia/bhutan/bhutan",
+   "bbox": [
+    26.6948,
+    88.73917,
+    28.25372,
+    92.13159
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Bhutan tourism and the state operator list guided cycling tours on roads and tracks with no official trail registry; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 2 withheld (length); do not retry"
+  },
+  {
    "id": "bike-park-wales-wales",
    "region": "BikePark Wales, Merthyr Tydfil",
    "country": "United Kingdom",
@@ -2675,6 +2571,29 @@
    "official": 0,
    "mapOnly": 1,
    "withheld": 2,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "bremen",
+   "region": "Bremen",
+   "country": "Germany",
+   "extract": "europe/germany/bremen/bremen",
+   "bbox": [
+    53.01034,
+    8.48096,
+    53.61063,
+    8.99127
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Umweltbetrieb Bremen says cycling is allowed in green spaces and the city publishes cycle routes, green-space paths, Bike it! touring loops and a mobile pumptrack, but no official page designates a named mountain-bike trail; the 117 mapped lines are streets, levees, ditches and field paths, so all stay map-only",
+   "source": null,
+   "trails": 117,
+   "official": 0,
+   "mapOnly": 117,
+   "withheld": 360,
    "areas": 1,
    "note": "trails publish as map data only"
   },
@@ -2955,6 +2874,29 @@
    "note": "trails carry the verified page for the region"
   },
   {
+   "id": "djibouti",
+   "region": "Djibouti",
+   "country": "Djibouti",
+   "extract": "africa/djibouti/djibouti",
+   "bbox": [
+    10.88824,
+    41.76177,
+    12.82615,
+    43.84569
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Agence Nationale du Tourisme pages mention VTT at the Arta campement on the piste de Djamah Aden and document the faille site, but no official page names Piste campement de la faille or states that cycling is allowed on the mapped line, so it stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "donovaly-slovakia",
    "region": "Donovaly, Slovakia",
    "country": "Slovakia",
@@ -3068,6 +3010,52 @@
    "withheld": 1,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "equatorial-guinea",
+   "region": "Equatorial Guinea",
+   "country": "Equatorial Guinea",
+   "extract": "africa/equatorial-guinea/equatorial-guinea",
+   "bbox": [
+    -1.79267,
+    5.16563,
+    4.14713,
+    11.42338
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; the Ministry of Tourism lists national parks and viewpoints, and forest trails need a permit and guide; no named MTB trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "falkland-islands-fk",
+   "region": "Falkland Islands",
+   "country": "Falkland Islands",
+   "extract": "europe/united-kingdom/falklands/falklands",
+   "bbox": [
+    -52.30801,
+    -61.14502,
+    -51.26992,
+    -57.7918
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; the Falkland Islands Tourist Board describes mountain biking as informal and growing and publishes walking routes; Hill Cove Mountains National Park has no cycling provision; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
    "id": "falun-sweden",
@@ -3254,6 +3242,29 @@
    "note": "trails carry the verified page: Stadt Freiburg mountain bike page for the city forest (Stadtwald)"
   },
   {
+   "id": "gabon",
+   "region": "Gabon",
+   "country": "Gabon",
+   "extract": "africa/gabon/gabon",
+   "bbox": [
+    -5.9958,
+    7.38973,
+    2.32572,
+    14.55139
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "ANPN requires an access form for tourism activity in protected areas and no ANPN, tourism or Libreville page names Promenade zone nord or states that cycling is allowed there; the official seafront project is the pedestrian Promenade de la Baie des Rois, so the 1 mapped line stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "garmisch-germany",
    "region": "Garmisch-Partenkirchen, Germany",
    "country": "Germany",
@@ -3300,6 +3311,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "greenland",
+   "region": "Greenland",
+   "country": "Greenland",
+   "extract": "north-america/greenland/greenland",
+   "bbox": [
+    58.67169,
+    -75.3894,
+    84.44358,
+    -9.45438
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Visit Greenland describes backcountry riding on roads, gravel tractor roads and dirt tracks, with expedition permits, and no designated named MTB trails; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "grobnik-croatia",
    "region": "Grobnik, Croatia",
    "country": "Croatia",
@@ -3323,6 +3357,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "guinea-bissau",
+   "region": "Guinea-Bissau",
+   "country": "Guinea-Bissau",
+   "extract": "africa/guinea-bissau/guinea-bissau",
+   "bbox": [
+    10.14494,
+    -16.96427,
+    12.6936,
+    -13.62923
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; IBAP park pages list canoe trips, trekking and birding and mention bicycles as rental transport only; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "guyana",
    "region": "Guyana",
    "country": "Guyana",
@@ -3344,6 +3401,29 @@
    "withheld": 4,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "guyane",
+   "region": "Guyane",
+   "country": "Guyane",
+   "extract": "europe/france/guyane/guyane",
+   "bbox": [
+    2.09312,
+    -54.62299,
+    6.37029,
+    -50.8667
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Parc naturel r\u00e9gional de la Guyane Sentiers \u00e0 d\u00e9couvrir page and CNES Sentiers page for Sentier du Golf; the other 2 mapped trails stay map-only",
+   "source": "pnr-guyane-sentiers",
+   "trails": 3,
+   "official": 1,
+   "mapOnly": 2,
+   "withheld": 1,
+   "areas": 1,
+   "note": "trails carry the verified page: Parc naturel r\u00e9gional de la Guyane Sentiers \u00e0 d\u00e9couvrir page and CNES Sentiers page for Sentier du Golf; the other 2 mapped trails stay map-only"
   },
   {
    "id": "hainan",
@@ -3530,6 +3610,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
   },
   {
+   "id": "jilin",
+   "region": "Jilin",
+   "country": "China",
+   "extract": "asia/china/jilin/jilin",
+   "bbox": [
+    40.78952,
+    121.6276,
+    46.31469,
+    131.3514
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Jilin and Changbaishan government pages name a cycling park, a 365 km slow greenway and a race course, with mountain-bike use planned but no named MTB trails; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "johannesburg-south-africa",
    "region": "Johannesburg, South Africa",
    "country": "South Africa",
@@ -3597,6 +3700,29 @@
    "withheld": 11,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 11 withheld (length); do not retry"
+  },
+  {
+   "id": "kiribati",
+   "region": "Kiribati",
+   "country": "Kiribati",
+   "extract": "australia-oceania/kiribati/kiribati",
+   "bbox": [
+    -13.83833,
+    -180,
+    6.47228,
+    180
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Kiribati National Tourism Office pages list diving, surfing, fishing and boating plus guesthouse bike rental, but no named cycling or MTB trails and none of the 6 generic mapped path names (Bush path, Ocean Path, Oceanroad, Oceanside, Road to Maneaba, Sportsfield road); all stay map-only",
+   "source": null,
+   "trails": 6,
+   "official": 0,
+   "mapOnly": 6,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "kranjska-gora-slovenia",
@@ -3806,6 +3932,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "macau",
+   "region": "Macau",
+   "country": "China",
+   "extract": "asia/china/macau/macau",
+   "bbox": [
+    22.07546,
+    113.5272,
+    22.21708,
+    113.6325
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; IAM prohibits cycling on forest and hill walking trails and provides cycle paths plus bike parks and a pump track; no mapped MTB trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "macedonia",
    "region": "North Macedonia",
    "country": "North Macedonia",
@@ -3852,6 +4001,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "maldives",
+   "region": "Maldives",
+   "country": "Maldives",
+   "extract": "asia/maldives/maldives",
+   "bbox": [
+    -1.36,
+    71.7,
+    7.69,
+    74.5
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Vilamendhoo's official operator pages list land sports with no cycling activity or named path, and the Visit Maldives destination guide names no trail; mapped Vilamendhoo Inner Pathways is a resort walkway descriptor, so it stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "malta",
    "region": "Malta",
    "country": "Malta",
@@ -3873,6 +4045,29 @@
    "withheld": 8,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 8 withheld (length); do not retry"
+  },
+  {
+   "id": "maluku",
+   "region": "Maluku",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/maluku/maluku",
+   "bbox": [
+    -9.5249,
+    123.8928,
+    3.72723,
+    135.412
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Maluku provincial tourism and the Ministry of Tourism Hutumuri village page list cultural and coastal attractions with no MTB trail; mapped Jalan Lingkar Hutumuri Utara is a road, so it stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 1,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "manali-india",
@@ -3912,6 +4107,29 @@
    "finished": "2026-12-15",
    "access": "map-only",
    "accessScope": "no land-manager or operator page was read for this bbox, so no access claim is made",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "marshall-islands",
+   "region": "Marshall Islands",
+   "country": "Marshall Islands",
+   "extract": "australia-oceania/marshall-islands/marshall-islands",
+   "bbox": [
+    1.77731,
+    156.8453,
+    17.94606,
+    175.5118
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; the tourism office mentions walking and cycling around Majuro but lists no trail names or MTB inventory; do not retry",
    "source": null,
    "trails": 0,
    "official": 0,
@@ -3965,6 +4183,29 @@
    "withheld": 4,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "micronesia",
+   "region": "Federated States of Micronesia",
+   "country": "Federated States of Micronesia",
+   "extract": "australia-oceania/micronesia/micronesia",
+   "bbox": [
+    -1.14744,
+    135.3124,
+    13.21917,
+    165.6345
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Visit Micronesia lists hiking peaks and island trekking only, and a UN paper describes mountain biking as a future possibility; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
    "id": "moldova",
@@ -4519,6 +4760,29 @@
    "note": "trails carry the verified page: Bureau of Land Management Salida Mountain Trail System page, with the Salida Mountain Trails seasonal closure page for five named trails"
   },
   {
+   "id": "samoa",
+   "region": "Samoa",
+   "country": "Samoa",
+   "extract": "australia-oceania/samoa/samoa",
+   "bbox": [
+    -15.87838,
+    -174.5114,
+    -10.96083,
+    -170.5427
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Samoa Tourism mentions generic single-track without names or maps, and MNRE reserves list walking trails only; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "santa-cruz-california",
    "region": "Santa Cruz, California",
    "country": "United States",
@@ -4588,6 +4852,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "sao-tome-and-principe",
+   "region": "S\u00e3o Tom\u00e9 and Principe",
+   "country": "S\u00e3o Tom\u00e9 and Principe",
+   "extract": "africa/sao-tome-and-principe/sao-tome-and-principe",
+   "bbox": [
+    -0.52556,
+    5.27392,
+    2.44029,
+    8.36699
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; PNOST park rules require an accredited guide and signposted walking trails, and S\u00e3o Tom\u00e9 tourism lists trekking only; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "sedona-arizona",
    "region": "Sedona, Arizona",
    "country": "United States",
@@ -4632,6 +4919,52 @@
    "withheld": 4,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 4 withheld (length); do not retry"
+  },
+  {
+   "id": "seychelles",
+   "region": "Seychelles",
+   "country": "Seychelles",
+   "extract": "africa/seychelles/seychelles",
+   "bbox": [
+    -12.55844,
+    45.68495,
+    -3.17239,
+    57.57433
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Seychelles Parks and Gardens Authority's List of Official Nature Trails and Morne Seychellois page list official hiking trails (Copolia, Mare Aux Cochons, Trois Fr\u00e8res, Anse Major, Salazie, Dans Gallas, Morne Blanc) and do not name All\u00e9e Kersley; Tourism Seychelles trail guides name no cycling trail, so the 1 mapped line stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "shanghai",
+   "region": "Shanghai",
+   "country": "China",
+   "extract": "asia/china/shanghai/shanghai",
+   "bbox": [
+    30.6391,
+    120.847,
+    31.88455,
+    123.679
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Shanghai and Jiading government pages name a 4.75 km mountain-bike track at Jiabei Country Park's ParkCycling town and roads named \u67ab\u9999\u5927\u9053 and \u67ab\u6797\u8def, but no official page names \u67ab\u9999\u8def; the 1 mapped line stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 1,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "singltrek-pod-smrkem-czechia",
@@ -4701,6 +5034,29 @@
    "withheld": 16,
    "areas": 1,
    "note": "trails carry the verified page: Bike Republic S\u00f6lden bike tickets and bike rules pages for the Bike Republic S\u00f6lden network"
+  },
+  {
+   "id": "solomon-islands",
+   "region": "Solomon Islands",
+   "country": "Solomon Islands",
+   "extract": "australia-oceania/solomon-islands/solomon-islands",
+   "bbox": [
+    -16.12694,
+    154.5856,
+    -4.13994,
+    173.5934
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Tourism Solomons lists trekking and push-bike tracks without names, and a mountain-bike trail map is a future plan only; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
    "id": "squamish-british-columbia",
@@ -4864,6 +5220,52 @@
    "note": "trails carry the verified page: Inland Woods + Trails community forests and Bethel Village Trails summer pages for four named trails; the other 4 mapped trails stay map-only"
   },
   {
+   "id": "suriname",
+   "region": "Suriname",
+   "country": "Suriname",
+   "extract": "south-america/suriname/suriname",
+   "bbox": [
+    1.81677,
+    -58.08461,
+    7.7617,
+    -53.32819
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Suriname Tourism lists road cycling and events plus hiking, with no named MTB trails; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "svalbard-janmayen",
+   "region": "Svalbard and Jan Mayen",
+   "country": "Norway",
+   "extract": "europe/norway/svalbard-janmayen/svalbard-janmayen",
+   "bbox": [
+    70.26127,
+    -10.49539,
+    81.05183,
+    35.34074
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; the Governor of Svalbard and Visit Svalbard cover roads, gravel tracks and guided fatbike tours, with bicycling regulated in protected areas and no named MTB trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "sydney-new-south-wales",
    "region": "Sydney, New South Wales",
    "country": "Australia",
@@ -4979,6 +5381,29 @@
    "note": "trails carry the verified page for the region"
   },
   {
+   "id": "tianjin",
+   "region": "Tianjin",
+   "country": "China",
+   "extract": "asia/china/tianjin/tianjin",
+   "bbox": [
+    38.55327,
+    116.6944,
+    40.25307,
+    118.063
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Tianjin pages name a 15.8 km Haihe road cycle path, road cycling events and future cycling paths, with no named MTB trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "tokai-south-africa",
    "region": "Tokai, Cape Town",
    "country": "South Africa",
@@ -5000,6 +5425,29 @@
    "withheld": 6,
    "areas": 1,
    "note": "trails carry the verified page: TokaiMTB trail-association pages and approved trail map for four named trails; the other 3 mapped trails stay map-only"
+  },
+  {
+   "id": "tonga",
+   "region": "Tonga",
+   "country": "Tonga",
+   "extract": "australia-oceania/tonga/tonga",
+   "bbox": [
+    -25.68413,
+    -178.6487,
+    -14.15464,
+    -171.3053
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Tonga Tourism covers bike rental and road riding, with no named MTB trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
    "id": "trysil-norway",
@@ -5048,6 +5496,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "turkmenistan",
+   "region": "Turkmenistan",
+   "country": "Turkmenistan",
+   "extract": "asia/turkmenistan/turkmenistan",
+   "bbox": [
+    35.12355,
+    51.83271,
+    42.81253,
+    66.72272
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; government pages list paved bike paths and bike trails as fitness infrastructure and over 200 hiking routes, with no named MTB trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "tweed-valley-scotland",
    "region": "Tweed Valley, Scotland",
    "country": "United Kingdom",
@@ -5071,6 +5542,52 @@
    "note": "trails carry the verified page for the region"
   },
   {
+   "id": "us-delaware",
+   "region": "Delaware",
+   "country": "United States of America",
+   "extract": "north-america/us/delaware/delaware",
+   "bbox": [
+    38.45043,
+    -75.78974,
+    39.84262,
+    -74.98401
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Delaware State Parks Trail Category: Biking page for 18 named trails at Cape Henlopen, Delaware Seashore, Lums Pond, Trap Pond, Brandywine Creek, White Clay Creek and Alapocas Run/Bellevue; the other 19 mapped trails stay map-only",
+   "source": "delaware-state-parks-biking-trails",
+   "trails": 37,
+   "official": 18,
+   "mapOnly": 19,
+   "withheld": 10,
+   "areas": 1,
+   "note": "trails carry the verified page: Delaware State Parks Trail Category: Biking page for 18 named trails at Cape Henlopen, Delaware Seashore, Lums Pond, Trap Pond, Brandywine Creek, White Clay Creek and Alapocas Run/Bellevue; the other 19 mapped trails stay map-only"
+  },
+  {
+   "id": "us-district-of-columbia",
+   "region": "District of Columbia",
+   "country": "United States of America",
+   "extract": "north-america/us/district-of-columbia/district-of-columbia",
+   "bbox": [
+    38.79099,
+    -77.1201,
+    38.99603,
+    -76.90906
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "National Park Service C&O Canal bicycle page and Fort Circle Hiker/Biker Trail page for Chesapeake and Ohio Canal Trail and Hiker Biker Trail; the other 12 mapped trails stay map-only",
+   "source": "nps-choh-bicycle",
+   "trails": 14,
+   "official": 2,
+   "mapOnly": 12,
+   "withheld": 14,
+   "areas": 1,
+   "note": "trails carry the verified page: National Park Service C&O Canal bicycle page and Fort Circle Hiker/Biker Trail page for Chesapeake and Ohio Canal Trail and Hiker Biker Trail; the other 12 mapped trails stay map-only"
+  },
+  {
    "id": "us-hawaii",
    "region": "Hawaii",
    "country": "United States of America",
@@ -5092,6 +5609,29 @@
    "withheld": 16,
    "areas": 3,
    "note": "trails carry the verified page: Hawai\u02bbi DLNR N\u0101 Ala Hele Maui Nui trail list and Makawao Forest Reserve management plan for the Kahakapao Loop Trail; the other 52 mapped trails stay map-only"
+  },
+  {
+   "id": "us-us-virgin-islands",
+   "region": "United States Virgin Islands",
+   "country": "United States Virgin Islands",
+   "extract": "north-america/us/us-virgin-islands/us-virgin-islands",
+   "bbox": [
+    17.28246,
+    -65.17502,
+    18.48596,
+    -63.95554
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "USVI Tourism names Carambola Trumbull Trail as a hike only (mapped spelling Trumble), the Virgin Islands Trail Alliance Windsor Farm MOU allows walking and biking on the network but names no trails, and NPS pages list no bike trail; all 3 mapped lines stay map-only",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "utrechtse-heuvelrug-netherlands",

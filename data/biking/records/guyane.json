@@ -1,0 +1,135 @@
+{
+ "regionId": "guyane",
+ "region": "Guyane",
+ "country": "Guyane",
+ "generated": "2026-12-15",
+ "bbox": [
+  2.09312,
+  -54.62299,
+  6.37029,
+  -50.8667
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-15"
+ },
+ "areas": [
+  {
+   "id": "guyane-guyane",
+   "slug": "guyane-guyane",
+   "name": "Guyane",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "guyane-chemin-marecageux",
+   "slug": "chemin-marecageux",
+   "name": "Chemin mar\u00e9cageux",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Guyane",
+   "parentAreaId": "guyane-guyane",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.22,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Guyane, MTB scale 2, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "guyane-sentier-du-golf",
+   "slug": "sentier-du-golf",
+   "name": "Sentier du Golf",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Guyane",
+   "parentAreaId": "guyane-guyane",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "The Parc naturel r\u00e9gional de la Guyane Sentiers \u00e0 d\u00e9couvrir page lists Sentier du Golf as a 4.4 km loop from the CSG parking area, and the land operator CNES describes the same 4.4 km zone de loisirs loop near the golf course as suitable for VTT; the neighbouring Savanes/Eb\u00e8ne trails are guided-visit only.",
+   "accessNote": "Sentier du Golf loop from the CSG parking area near Kourou. Open and free; stay on the marked loop and respect CSG site rules.",
+   "summary": "Singletrack in Guyane, difficulty not published, 2.7 km.",
+   "accessSourceId": "pnr-guyane-sentiers"
+  },
+  {
+   "id": "guyane-voie-verte-de-cayenne",
+   "slug": "voie-verte-de-cayenne",
+   "name": "Voie verte de Cayenne",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Guyane",
+   "parentAreaId": "guyane-guyane",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Guyane, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Piste Saut Maman Valentin",
+   "parent": "Guyane",
+   "lengthKm": 0.14,
+   "reason": "length"
+  }
+ ]
+}

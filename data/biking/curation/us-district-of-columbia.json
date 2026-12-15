@@ -1,0 +1,19 @@
+{
+ "regionId": "us-district-of-columbia",
+ "note": "Access only. Trail names, lines and difficulty stay from OpenStreetMap; the official page named in the access record covers the mapped trails listed below. The other 12 mapped trails stay map-only.",
+ "method": "OpenStreetMap extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. Access comes from the page recorded below.",
+ "trailOverrides": {
+  "Chesapeake and Ohio Canal Trail": {
+   "source": "nps-choh-bicycle",
+   "status": "open",
+   "statusBasis": "The National Park Service Chesapeake & Ohio Canal National Historical Park biking page states bicycle riding is permitted on the canal towpath, and DC DDOT Existing Trails lists the C&O Canal Trail; the mapped line follows the canal towpath.",
+   "accessNote": "C&O Canal towpath. Bicycles are permitted on the towpath only: 15 mph max, ride single file, yield to pedestrians and horses, and walk bikes over aqueducts and through tunnels."
+  },
+  "Hiker Biker Trail": {
+   "source": "nps-fort-circle-hiker-biker",
+   "status": "open",
+   "statusBasis": "The National Park Service page for the Civil War Defenses of Washington Hiker/Biker Trail lists the Fort Circle Hiker/Biker Trail through Fort Dupont and states that biking is allowed although the terrain is unpaved.",
+   "accessNote": "NPS Fort Circle Hiker/Biker Trail in Fort Dupont. Unpaved shared trail; watch for walkers and follow park daylight rules."
+  }
+ }
+}
