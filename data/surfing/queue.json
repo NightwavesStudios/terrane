@@ -1854,10 +1854,17 @@
    "shapes": null,
    "prefix": "us-ri",
    "extract": "north-america/us/rhode-island/rhode-island",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries USA ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "us-south-carolina",
@@ -1868,10 +1875,17 @@
    "shapes": null,
    "prefix": "us-sc",
    "extract": "north-america/us/south-carolina/south-carolina",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 2 nodes in region. Culled: business tag shop=sports (2). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 2,
+    "inRegion": 2,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries USA ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "us-texas",
@@ -1910,10 +1924,17 @@
    "shapes": null,
    "prefix": "us-wa",
    "extract": "north-america/us/washington/washington",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 3 nodes in region. Culled: business tag shop=sports (3). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 3,
+    "inRegion": 3,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries USA ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "canada-british-columbia",
@@ -1924,10 +1945,17 @@
    "shapes": null,
    "prefix": "ca-bc",
    "extract": "north-america/canada/british-columbia/british-columbia",
-   "status": "pending",
+   "status": "done",
    "reason": null,
-   "counts": null,
-   "thin": false
+   "counts": {
+    "osmNodes": 14,
+    "inRegion": 14,
+    "outsideRegion": 0,
+    "published": 7
+   },
+   "thin": false,
+   "boundarySource": "geoBoundaries CAN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "canada-new-brunswick",
@@ -1952,10 +1980,17 @@
    "shapes": null,
    "prefix": "ca-nl",
    "extract": "north-america/canada/newfoundland-and-labrador/newfoundland-and-labrador",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries CAN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "canada-nova-scotia",
@@ -1966,10 +2001,17 @@
    "shapes": null,
    "prefix": "ca-ns",
    "extract": "north-america/canada/nova-scotia/nova-scotia",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries CAN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "canada-prince-edward-island",
@@ -2327,13 +2369,28 @@
    "country": "Japan",
    "iso": "JPN",
    "adm": 1,
-   "shapes": null,
+   "shapes": [
+    "Fukuoka Prefecture",
+    "Saga Prefecture",
+    "Nagasaki Prefecture",
+    "Kumamoto",
+    "Oita",
+    "Miyazaki Prefecture",
+    "Kagoshima Prefecture"
+   ],
    "prefix": "jp-kyushu",
    "extract": "asia/japan/kyushu/kyushu",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 1 clean break from 1 node in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "published": 1
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries JPN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "italy-nord-ovest",
@@ -2425,13 +2482,24 @@
    "country": "Norway",
    "iso": "NOR",
    "adm": 1,
-   "shapes": null,
+   "shapes": [
+    "Rogaland",
+    "Vestland",
+    "Møre og Romsdal"
+   ],
    "prefix": "no-vest",
    "extract": "europe/norway/vestlandet/vestlandet",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business tag shop=sports (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries NOR ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "norway-sorlandet",

@@ -25,6 +25,7 @@ The next batch is the same command: it starts at the first pending entry.
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import json
 import pathlib
 import subprocess
@@ -54,7 +55,7 @@ GEO_CACHE = pathlib.Path("/tmp/geo")
 OSM_CACHE = pathlib.Path("/tmp/osm")
 API = "https://www.geoboundaries.org/api/current/gbOpen/{iso}/ADM{adm}/"
 CHUNK = 16 * 1024 * 1024
-STREAMS = 16
+STREAMS = 32
 
 
 class SkipRegion(Exception):
@@ -71,6 +72,13 @@ LICENCE_MAP = (
     ("cc0", ("CC0 1.0", "https://creativecommons.org/publicdomain/zero/1.0/")),
     ("etalab", ("Etalab Open Licence 2.0", "https://www.etalab.gouv.fr/licence-ouverte-open-licence/")),
     ("public domain", ("Public domain", "https://www.geoboundaries.org/")),
+    (
+        "open government canada",
+        (
+            "Open Government Licence – Canada 2.0",
+            "https://open.canada.ca/en/open-government-licence-canada",
+        ),
+    ),
 )
 
 
@@ -131,7 +139,7 @@ def download(url: str, dest: pathlib.Path) -> None:
             return
         for _ in range(5):
             try:
-                with open_url(url, range_header=f"bytes={start}-{end}", timeout=300) as response:
+                with open_url(url, range_header=f"bytes={start}-{end}", timeout=60) as response:
                     data = response.read()
                 if len(data) == want:
                     target.write_bytes(data)
@@ -141,17 +149,8 @@ def download(url: str, dest: pathlib.Path) -> None:
                     errors.append(str(error))
         raise RuntimeError(f"chunk {index} failed")
 
-    threads = []
-    next_index = 0
-    while next_index < total or threads:
-        while next_index < total and len(threads) < STREAMS:
-            thread = threading.Thread(target=one, args=(next_index,))
-            thread.start()
-            threads.append(thread)
-            next_index += 1
-        for thread in list(threads):
-            thread.join()
-            threads.remove(thread)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=STREAMS) as pool:
+        list(pool.map(one, range(total)))
     pieces = sorted(part.iterdir())
     if sum(piece.stat().st_size for piece in pieces) != size:
         raise RuntimeError(f"{dest.name}: chunk sum mismatch")

@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-15",
- "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Australia, Brazil, Colombia, Mexico, Madagascar, Chile, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
+ "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Canada, Australia, Brazil, Colombia, Mexico, Madagascar, Chile, Fiji, French Polynesia, Ireland, Japan, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
  "regions": [
   "Andalucía",
   "Australia (rest)",
@@ -8,6 +8,7 @@
   "Braga",
   "Brazil",
   "Bretagne",
+  "British Columbia",
   "California",
   "Chile",
   "Colombia",
@@ -21,6 +22,7 @@
   "Ireland",
   "Java",
   "Kenya",
+  "Kyūshū",
   "Landes",
   "Leiria",
   "Lisboa",
@@ -67,6 +69,18 @@
    "obligation": "Attribution. No share-alike.",
    "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-can-adm1",
+   "name": "geoBoundaries CAN ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+   "tier": "map-data",
+   "licence": "Open Government Licence – Canada 2.0",
+   "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+   "attribution": "geoBoundaries, boundaries from Statistics Canada (StatCan)",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-15"
   },
   {
    "id": "geoboundaries-chl-adm1",
@@ -151,6 +165,18 @@
    "obligation": "Attribution. No share-alike.",
    "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-jpn-adm1",
+   "name": "geoBoundaries JPN ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-15"
   },
   {
    "id": "geoboundaries-ken-adm1",
@@ -1562,6 +1588,62 @@
    "published": true
   },
   {
+   "id": "ca-bc-chicken-s",
+   "slug": "chicken-s",
+   "name": "Chicken's",
+   "country": "Canada",
+   "region": "British Columbia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 48.4991,
+    "lon": -124.30093,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-13139806817",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/13139806817",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-13139806817",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/13139806817",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-can-adm1",
+     "name": "geoBoundaries CAN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+     "tier": "map-data",
+     "licence": "Open Government Licence – Canada 2.0",
+     "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-13139806817",
+    "country": "osm-node-13139806817",
+    "coordinates": "osm-node-13139806817",
+    "region": "geoboundaries-can-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "fj-cloudbreak",
    "slug": "cloudbreak",
    "name": "Cloudbreak",
@@ -1674,6 +1756,62 @@
     "country": "osm-node-5503496324",
     "coordinates": "osm-node-5503496324",
     "region": "geoboundaries-zaf-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "ca-bc-cove",
+   "slug": "cove",
+   "name": "Cove",
+   "country": "Canada",
+   "region": "British Columbia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 50.72221,
+    "lon": -127.49138,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5183023518",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5183023518",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5183023518",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5183023518",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-can-adm1",
+     "name": "geoBoundaries CAN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+     "tier": "map-data",
+     "licence": "Open Government Licence – Canada 2.0",
+     "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5183023518",
+    "country": "osm-node-5183023518",
+    "coordinates": "osm-node-5183023518",
+    "region": "geoboundaries-can-adm1"
    },
    "published": true
   },
@@ -2126,6 +2264,62 @@
    "published": true
   },
   {
+   "id": "ca-bc-first-s",
+   "slug": "first-s",
+   "name": "First's",
+   "country": "Canada",
+   "region": "British Columbia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 48.49736,
+    "lon": -124.30041,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-13139806819",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/13139806819",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-13139806819",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/13139806819",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-can-adm1",
+     "name": "geoBoundaries CAN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+     "tier": "map-data",
+     "licence": "Open Government Licence – Canada 2.0",
+     "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-13139806819",
+    "country": "osm-node-13139806819",
+    "coordinates": "osm-node-13139806819",
+    "region": "geoboundaries-can-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "au-rest-forth-rock-groin",
    "slug": "forth-rock-groin",
    "name": "Forth Rock Groin",
@@ -2570,6 +2764,62 @@
     "country": "osm-node-5503496323",
     "coordinates": "osm-node-5503496323",
     "region": "geoboundaries-zaf-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "ca-bc-jordan-river-point",
+   "slug": "jordan-river-point",
+   "name": "Jordan River Point",
+   "country": "Canada",
+   "region": "British Columbia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 48.41931,
+    "lon": -124.05669,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-13139806816",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/13139806816",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-13139806816",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/13139806816",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-can-adm1",
+     "name": "geoBoundaries CAN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+     "tier": "map-data",
+     "licence": "Open Government Licence – Canada 2.0",
+     "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-13139806816",
+    "country": "osm-node-13139806816",
+    "coordinates": "osm-node-13139806816",
+    "region": "geoboundaries-can-adm1"
    },
    "published": true
   },
@@ -5885,6 +6135,62 @@
    "published": true
   },
   {
+   "id": "ca-bc-second-s",
+   "slug": "second-s",
+   "name": "Second's",
+   "country": "Canada",
+   "region": "British Columbia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 48.49988,
+    "lon": -124.30374,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-13139806818",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/13139806818",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-13139806818",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/13139806818",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-can-adm1",
+     "name": "geoBoundaries CAN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+     "tier": "map-data",
+     "licence": "Open Government Licence – Canada 2.0",
+     "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-13139806818",
+    "country": "osm-node-13139806818",
+    "coordinates": "osm-node-13139806818",
+    "region": "geoboundaries-can-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "us-ca-sewer-peak",
    "slug": "sewer-peak",
    "name": "Sewer Peak",
@@ -5937,6 +6243,62 @@
     "country": "osm-node-2330850551",
     "coordinates": "osm-node-2330850551",
     "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "ca-bc-sewers",
+   "slug": "sewers",
+   "name": "Sewers",
+   "country": "Canada",
+   "region": "British Columbia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 48.42147,
+    "lon": -124.05615,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-13139806820",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/13139806820",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-13139806820",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/13139806820",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-can-adm1",
+     "name": "geoBoundaries CAN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+     "tier": "map-data",
+     "licence": "Open Government Licence – Canada 2.0",
+     "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-13139806820",
+    "country": "osm-node-13139806820",
+    "coordinates": "osm-node-13139806820",
+    "region": "geoboundaries-can-adm1"
    },
    "published": true
   },
@@ -7613,6 +7975,62 @@
    "published": true
   },
   {
+   "id": "ca-bc-wyo-point",
+   "slug": "wyo-point",
+   "name": "Wyo Point",
+   "country": "Canada",
+   "region": "British Columbia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 48.99276,
+    "lon": -125.59014,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-4371550071",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/4371550071",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-4371550071",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/4371550071",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-can-adm1",
+     "name": "geoBoundaries CAN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+     "tier": "map-data",
+     "licence": "Open Government Licence – Canada 2.0",
+     "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-4371550071",
+    "country": "osm-node-4371550071",
+    "coordinates": "osm-node-4371550071",
+    "region": "geoboundaries-can-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "id-rest-yo-yo-s",
    "slug": "yo-yo-s",
    "name": "Yo Yo's",
@@ -7777,6 +8195,62 @@
     "country": "osm-node-5379467682",
     "coordinates": "osm-node-5379467682",
     "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "jp-kyushu-break-13371547944",
+   "slug": "break-13371547944",
+   "name": "木崎浜サーフポイント",
+   "country": "Japan",
+   "region": "Kyūshū",
+   "breakType": null,
+   "coordinates": {
+    "lat": 31.82824,
+    "lon": 131.45289,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-13371547944",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/13371547944",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-13371547944",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/13371547944",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-jpn-adm1",
+     "name": "geoBoundaries JPN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-13371547944",
+    "country": "osm-node-13371547944",
+    "coordinates": "osm-node-13371547944",
+    "region": "geoboundaries-jpn-adm1"
    },
    "published": true
   }

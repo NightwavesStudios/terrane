@@ -1,0 +1,290 @@
+{
+ "region": "British Columbia",
+ "regionId": "canada-british-columbia",
+ "country": "Canada",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/north-america/canada/british-columbia/british-columbia-latest.osm.pbf. Region from the geoBoundaries CAN ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-15",
+ "checkedAt": "2026-12-15",
+ "osmSnapshot": "2026-12-14",
+ "osmUrl": "https://download.geofabrik.de/north-america/canada/british-columbia/british-columbia-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 14,
+  "inRegion": 14,
+  "outsideRegion": 0,
+  "ways": 3,
+  "relations": 1,
+  "culled": {
+   "business tag shop=sports": 6,
+   "business tag club=sport": 1
+  },
+  "duplicates": 0,
+  "published": 7
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "geoboundaries-can-adm1",
+   "name": "geoBoundaries CAN ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+   "tier": "map-data",
+   "licence": "Open Government Licence – Canada 2.0",
+   "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+   "attribution": "geoBoundaries, boundaries from Statistics Canada (StatCan)",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-15"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "ca-bc-chicken-s",
+   "slug": "chicken-s",
+   "name": "Chicken's",
+   "country": "Canada",
+   "region": "British Columbia",
+   "regionSource": {
+    "id": "geoboundaries-can-adm1",
+    "name": "geoBoundaries CAN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+    "tier": "map-data",
+    "licence": "Open Government Licence – Canada 2.0",
+    "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+    "retrieved": "2026-12-15"
+   },
+   "osm": {
+    "type": "node",
+    "id": 13139806817
+   },
+   "coordinates": {
+    "lat": 48.4991,
+    "lon": -124.30093,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "ca-bc-cove",
+   "slug": "cove",
+   "name": "Cove",
+   "country": "Canada",
+   "region": "British Columbia",
+   "regionSource": {
+    "id": "geoboundaries-can-adm1",
+    "name": "geoBoundaries CAN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+    "tier": "map-data",
+    "licence": "Open Government Licence – Canada 2.0",
+    "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+    "retrieved": "2026-12-15"
+   },
+   "osm": {
+    "type": "node",
+    "id": 5183023518
+   },
+   "coordinates": {
+    "lat": 50.72221,
+    "lon": -127.49138,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "ca-bc-first-s",
+   "slug": "first-s",
+   "name": "First's",
+   "country": "Canada",
+   "region": "British Columbia",
+   "regionSource": {
+    "id": "geoboundaries-can-adm1",
+    "name": "geoBoundaries CAN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+    "tier": "map-data",
+    "licence": "Open Government Licence – Canada 2.0",
+    "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+    "retrieved": "2026-12-15"
+   },
+   "osm": {
+    "type": "node",
+    "id": 13139806819
+   },
+   "coordinates": {
+    "lat": 48.49736,
+    "lon": -124.30041,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "ca-bc-jordan-river-point",
+   "slug": "jordan-river-point",
+   "name": "Jordan River Point",
+   "country": "Canada",
+   "region": "British Columbia",
+   "regionSource": {
+    "id": "geoboundaries-can-adm1",
+    "name": "geoBoundaries CAN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+    "tier": "map-data",
+    "licence": "Open Government Licence – Canada 2.0",
+    "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+    "retrieved": "2026-12-15"
+   },
+   "osm": {
+    "type": "node",
+    "id": 13139806816
+   },
+   "coordinates": {
+    "lat": 48.41931,
+    "lon": -124.05669,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "ca-bc-second-s",
+   "slug": "second-s",
+   "name": "Second's",
+   "country": "Canada",
+   "region": "British Columbia",
+   "regionSource": {
+    "id": "geoboundaries-can-adm1",
+    "name": "geoBoundaries CAN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+    "tier": "map-data",
+    "licence": "Open Government Licence – Canada 2.0",
+    "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+    "retrieved": "2026-12-15"
+   },
+   "osm": {
+    "type": "node",
+    "id": 13139806818
+   },
+   "coordinates": {
+    "lat": 48.49988,
+    "lon": -124.30374,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "ca-bc-sewers",
+   "slug": "sewers",
+   "name": "Sewers",
+   "country": "Canada",
+   "region": "British Columbia",
+   "regionSource": {
+    "id": "geoboundaries-can-adm1",
+    "name": "geoBoundaries CAN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+    "tier": "map-data",
+    "licence": "Open Government Licence – Canada 2.0",
+    "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+    "retrieved": "2026-12-15"
+   },
+   "osm": {
+    "type": "node",
+    "id": 13139806820
+   },
+   "coordinates": {
+    "lat": 48.42147,
+    "lon": -124.05615,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "ca-bc-wyo-point",
+   "slug": "wyo-point",
+   "name": "Wyo Point",
+   "country": "Canada",
+   "region": "British Columbia",
+   "regionSource": {
+    "id": "geoboundaries-can-adm1",
+    "name": "geoBoundaries CAN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/CAN/ADM1/",
+    "tier": "map-data",
+    "licence": "Open Government Licence – Canada 2.0",
+    "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+    "retrieved": "2026-12-15"
+   },
+   "osm": {
+    "type": "node",
+    "id": 4371550071
+   },
+   "coordinates": {
+    "lat": 48.99276,
+    "lon": -125.59014,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-15"
+  }
+ ]
+}
