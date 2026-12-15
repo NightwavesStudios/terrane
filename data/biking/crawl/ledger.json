@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 578,
-  "done": 164,
+  "done": 194,
   "failed": 0,
-  "queued": 414,
-  "trails": 5734,
-  "official": 3429,
-  "mapOnly": 2305,
-  "withheld": 2681,
-  "areas": 190,
-  "empty": 34
+  "queued": 384,
+  "trails": 6495,
+  "official": 3458,
+  "mapOnly": 3037,
+  "withheld": 2954,
+  "areas": 214,
+  "empty": 45
  },
  "queued": [
-  {
-   "id": "liaoning",
-   "region": "Liaoning",
-   "country": "China"
-  },
-  {
-   "id": "guizhou",
-   "region": "Guizhou",
-   "country": "China"
-  },
-  {
-   "id": "swaziland",
-   "region": "eSwatini",
-   "country": "eSwatini"
-  },
-  {
-   "id": "karlovarsky",
-   "region": "Karlovarsk\u00fd kraj",
-   "country": "Czechia"
-  },
-  {
-   "id": "mauritania",
-   "region": "Mauritania",
-   "country": "Mauritania"
-  },
-  {
-   "id": "western-sahara-eh",
-   "region": "Western Sahara",
-   "country": "Western Sahara"
-  },
-  {
-   "id": "chongqing",
-   "region": "Chongqing",
-   "country": "China"
-  },
-  {
-   "id": "jordan",
-   "region": "Jordan",
-   "country": "Jordan"
-  },
-  {
-   "id": "eritrea",
-   "region": "Eritrea",
-   "country": "Eritrea"
-  },
-  {
-   "id": "shanxi",
-   "region": "Shanxi",
-   "country": "China"
-  },
-  {
-   "id": "congo-brazzaville",
-   "region": "Republic of the Congo",
-   "country": "Republic of the Congo"
-  },
-  {
-   "id": "antarctica",
-   "region": "Antarctica",
-   "country": "Antarctica"
-  },
-  {
-   "id": "qinghai",
-   "region": "Qinghai",
-   "country": "China"
-  },
-  {
-   "id": "el-salvador",
-   "region": "El Salvador",
-   "country": "El Salvador"
-  },
-  {
-   "id": "murcia",
-   "region": "Murcia",
-   "country": "Spain"
-  },
-  {
-   "id": "cantabria",
-   "region": "Cantabria",
-   "country": "Spain"
-  },
-  {
-   "id": "papua",
-   "region": "Papua",
-   "country": "Indonesia"
-  },
-  {
-   "id": "flevoland",
-   "region": "Flevoland",
-   "country": "Netherlands"
-  },
-  {
-   "id": "panama",
-   "region": "Panama",
-   "country": "Panama"
-  },
-  {
-   "id": "asturias",
-   "region": "Asturias",
-   "country": "Spain"
-  },
-  {
-   "id": "liberia",
-   "region": "Liberia",
-   "country": "Liberia"
-  },
-  {
-   "id": "heilongjiang",
-   "region": "Heilongjiang",
-   "country": "China"
-  },
-  {
-   "id": "beijing",
-   "region": "Beijing",
-   "country": "China"
-  },
-  {
-   "id": "navarra",
-   "region": "Navarra",
-   "country": "Spain"
-  },
-  {
-   "id": "hong-kong",
-   "region": "Hong Kong",
-   "country": "China"
-  },
-  {
-   "id": "hong-kong-s-a-r-hk",
-   "region": "Hong Kong S.A.R.",
-   "country": "Hong Kong S.A.R."
-  },
-  {
-   "id": "extremadura",
-   "region": "Extremadura",
-   "country": "Spain"
-  },
-  {
-   "id": "crimean-fed-district",
-   "region": "Crimean Federal District",
-   "country": "Russia"
-  },
-  {
-   "id": "cambodia",
-   "region": "Cambodia",
-   "country": "Cambodia"
-  },
-  {
-   "id": "inner-mongolia",
-   "region": "Inner Mongolia",
-   "country": "China"
-  },
   {
    "id": "fujian",
    "region": "Fujian",
@@ -2230,6 +2080,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "antarctica",
+   "region": "Antarctica",
+   "country": "Antarctica",
+   "extract": "antarctica/antarctica",
+   "bbox": [
+    -90,
+    -180,
+    -60,
+    180
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Antarctic Treaty and IAATO rules require permits and environmental assessment, prohibit landing on moss/lichen and list no cycling activity; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "are-sweden",
    "region": "Are, Sweden",
    "country": "Sweden",
@@ -2274,6 +2147,29 @@
    "withheld": 8,
    "areas": 2,
    "note": "trails carry the verified page: U.S. Forest Service Ashland Watershed Trails page and City of Ashland Parks & Trails page for the Ashland watershed trail system"
+  },
+  {
+   "id": "asturias",
+   "region": "Asturias",
+   "country": "Spain",
+   "extract": "europe/spain/asturias/asturias",
+   "bbox": [
+    42.87886,
+    -7.18858,
+    44.01101,
+    -4.39956
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Turismo Asturias and Principado pages for Senda del Oso, V\u00eda verde del valle de Tur\u00f3n and V\u00eda Romana de la Carisa; the other 80 mapped trails stay map-only",
+   "source": "turismoasturias-senda-oso",
+   "trails": 83,
+   "official": 3,
+   "mapOnly": 80,
+   "withheld": 51,
+   "areas": 2,
+   "note": "trails carry the verified page: Turismo Asturias and Principado pages for Senda del Oso, V\u00eda verde del valle de Tur\u00f3n and V\u00eda Romana de la Carisa; the other 80 mapped trails stay map-only"
   },
   {
    "id": "austin-texas",
@@ -2389,6 +2285,29 @@
    "withheld": 2,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "beijing",
+   "region": "Beijing",
+   "country": "China",
+   "extract": "asia/china/beijing/beijing",
+   "bbox": [
+    39.44083,
+    115.4155,
+    41.06382,
+    117.5095
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Beijing parks pages name the free Lao Shan Olympic mountain-bike course and the 4 km Lao Shan smart cycling loop, with no mapped MTB trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
   },
   {
    "id": "belize",
@@ -2713,6 +2632,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "cambodia",
+   "region": "Cambodia",
+   "country": "Cambodia",
+   "extract": "asia/cambodia/cambodia",
+   "bbox": [
+    8.85809,
+    101.8522,
+    14.71875,
+    107.6397
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Cambodia Tourism Board and Ministry of Tourism pages for Koh Rong list hiking paths and no cycling trails, and the only official MTB area found is Chi Phat; none of the 5 mapped names (Long Beach path, Trail to Lonely beach, Vietnam Beach Path, Zirconium Mines' path, local dirt track) is named, so all stay map-only",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 2,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "canmore-alberta",
    "region": "Canmore, Alberta",
    "country": "Canada",
@@ -2736,6 +2678,29 @@
    "note": "trails carry the verified page for the region"
   },
   {
+   "id": "cantabria",
+   "region": "Cantabria",
+   "country": "Spain",
+   "extract": "europe/spain/cantabria/cantabria",
+   "bbox": [
+    42.75458,
+    -4.86162,
+    43.86548,
+    -3.14498
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Red de Caminos Naturales page for Camino Natural del Ebro; the other 29 mapped trails stay map-only",
+   "source": "caminosnaturales-ebro",
+   "trails": 30,
+   "official": 1,
+   "mapOnly": 29,
+   "withheld": 19,
+   "areas": 1,
+   "note": "trails carry the verified page: Red de Caminos Naturales page for Camino Natural del Ebro; the other 29 mapped trails stay map-only"
+  },
+  {
    "id": "cape-verde",
    "region": "Cabo Verde",
    "country": "Cabo Verde",
@@ -2755,6 +2720,52 @@
    "official": 0,
    "mapOnly": 3,
    "withheld": 1,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "chongqing",
+   "region": "Chongqing",
+   "country": "China",
+   "extract": "asia/china/chongqing/chongqing",
+   "bbox": [
+    28.15132,
+    105.283,
+    32.20641,
+    110.2004
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Chongqing government pages name the 30 km \u793c\u5609\u5c71\u57ce\u6b65\u9053 cycling loop and temporary race courses, with no mapped MTB trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "congo-brazzaville",
+   "region": "Republic of the Congo",
+   "country": "Republic of the Congo",
+   "extract": "africa/congo-brazzaville/congo-brazzaville",
+   "bbox": [
+    -5.19588,
+    10.94417,
+    3.74093,
+    18.66783
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Republic of the Congo tourism ministry pages cover river, culture and park tourism, with no cycling or mountain-bike trail inventory and no named Route de Pako; the mapped line stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
   },
@@ -2803,6 +2814,29 @@
    "withheld": 15,
    "areas": 3,
    "note": "trails carry the verified page: Crested Butte Mountain Bike Park page"
+  },
+  {
+   "id": "crimean-fed-district",
+   "region": "Crimean Federal District",
+   "country": "Russia",
+   "extract": "russia/crimean-fed-district/crimean-fed-district",
+   "bbox": [
+    44.13411,
+    32.15053,
+    46.28118,
+    36.68355
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "The Ministry of Resorts and Tourism of Crimea lists long-distance bike routes (Karabi, Tarhankut-Bakhchisaray, Sudak and others), but not \u0411\u0430\u0439\u0440\u0430\u043a\u043b\u044b or a trail numbered 190; both mapped lines stay map-only",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 5,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "cyprus",
@@ -3012,6 +3046,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "el-salvador",
+   "region": "El Salvador",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    12.03598,
+    -90.50091,
+    14.45762,
+    -87.58438
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "El Salvador Travel Parque Bicentenario page and MARN resolution for Senda Peatonal y Ciclista; the other 8 mapped trails stay map-only",
+   "source": "mitur-parque-bicentenario",
+   "trails": 9,
+   "official": 1,
+   "mapOnly": 8,
+   "withheld": 6,
+   "areas": 1,
+   "note": "trails carry the verified page: El Salvador Travel Parque Bicentenario page and MARN resolution for Senda Peatonal y Ciclista; the other 8 mapped trails stay map-only"
+  },
+  {
    "id": "equatorial-guinea",
    "region": "Equatorial Guinea",
    "country": "Equatorial Guinea",
@@ -3033,6 +3090,52 @@
    "withheld": 0,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "eritrea",
+   "region": "Eritrea",
+   "country": "Eritrea",
+   "extract": "africa/eritrea/eritrea",
+   "bbox": [
+    12.34385,
+    36.4207,
+    18.32962,
+    43.33233
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Eritrea's Ministry of Information mentions mountain biking generally at Semenawi Bahri and road-cycling heritage, with no named MTB trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
+  },
+  {
+   "id": "extremadura",
+   "region": "Extremadura",
+   "country": "Spain",
+   "extract": "europe/spain/extremadura/extremadura",
+   "bbox": [
+    37.93851,
+    -7.54369,
+    40.48913,
+    -4.64241
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Extremadura BTT and V\u00edas Verdes pages for Camino Natural del Tajo, V\u00eda Verde de las Vegas del Guadiana and V\u00eda Verde Mina La Jayona; the other 197 mapped trails stay map-only",
+   "source": "extremadurabtt-camino-tajo",
+   "trails": 200,
+   "official": 3,
+   "mapOnly": 197,
+   "withheld": 28,
+   "areas": 3,
+   "note": "trails carry the verified page: Extremadura BTT and V\u00edas Verdes pages for Camino Natural del Tajo, V\u00eda Verde de las Vegas del Guadiana and V\u00eda Verde Mina La Jayona; the other 197 mapped trails stay map-only"
   },
   {
    "id": "falkland-islands-fk",
@@ -3171,6 +3274,29 @@
    "withheld": 36,
    "areas": 1,
    "note": "trails carry the verified page: Finale Outdoor Region bike page"
+  },
+  {
+   "id": "flevoland",
+   "region": "Flevoland",
+   "country": "Netherlands",
+   "extract": "europe/netherlands/flevoland/flevoland",
+   "bbox": [
+    52.24826,
+    5.05959,
+    52.84516,
+    6.01828
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Provincie Flevoland and Staatsbosbeheer pages for Kotterbospad; the other 7 mapped trails stay map-only",
+   "source": "flevoland-doorfietsroute-kotterbos",
+   "trails": 8,
+   "official": 1,
+   "mapOnly": 7,
+   "withheld": 27,
+   "areas": 1,
+   "note": "trails carry the verified page: Provincie Flevoland and Staatsbosbeheer pages for Kotterbospad; the other 7 mapped trails stay map-only"
   },
   {
    "id": "forest-of-dean-england",
@@ -3380,6 +3506,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "guizhou",
+   "region": "Guizhou",
+   "country": "China",
+   "extract": "asia/china/guizhou/guizhou",
+   "bbox": [
+    24.61706,
+    103.5982,
+    29.23204,
+    109.5594
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Guizhou sports bureau and General Administration of Sport pages describe the mapped \u94dc\u4ec1\u9a6c\u62c9\u677e\u667a\u6167\u8d5b\u9053 as a 42.195 km sealed intelligent marathon, cycling and roller-skating track, not a mountain-bike trail; the mapped line stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "guyana",
    "region": "Guyana",
    "country": "Guyana",
@@ -3472,6 +3621,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "heilongjiang",
+   "region": "Heilongjiang",
+   "country": "China",
+   "extract": "asia/china/heilongjiang/heilongjiang",
+   "bbox": [
+    43.41078,
+    121.15,
+    53.65559,
+    134.8036
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Heilongjiang sports pages name four forest cycling routes in Tahe and the Yabuli mountain-bike park, with no mapped MTB trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "hobart-tasmania",
    "region": "Hobart, Tasmania",
    "country": "Australia",
@@ -3493,6 +3665,52 @@
    "withheld": 19,
    "areas": 1,
    "note": "trails carry the verified page: City of Hobart riding tracks and routes page"
+  },
+  {
+   "id": "hong-kong",
+   "region": "Hong Kong",
+   "country": "China",
+   "extract": "asia/china/hong-kong/hong-kong",
+   "bbox": [
+    22.13041,
+    113.813,
+    22.56904,
+    114.506
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "AFCD designated mountain bike trail list and Harbourfront Commission East Coast Boardwalk page for Tai Tong, Siu Lam, Ho Pui, Dragon's Back and East Coast Boardwalk; the other 10 mapped trails stay map-only",
+   "source": "afcd-hk-mountain-bike-trails",
+   "trails": 15,
+   "official": 5,
+   "mapOnly": 10,
+   "withheld": 8,
+   "areas": 2,
+   "note": "trails carry the verified page: AFCD designated mountain bike trail list and Harbourfront Commission East Coast Boardwalk page for Tai Tong, Siu Lam, Ho Pui, Dragon's Back and East Coast Boardwalk; the other 10 mapped trails stay map-only"
+  },
+  {
+   "id": "hong-kong-s-a-r-hk",
+   "region": "Hong Kong S.A.R.",
+   "country": "Hong Kong S.A.R.",
+   "extract": "asia/china/hong-kong/hong-kong",
+   "bbox": [
+    22.19517,
+    113.83887,
+    22.56499,
+    114.33525
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "AFCD designated mountain bike trail list and Harbourfront Commission East Coast Boardwalk page for Tai Tong, Siu Lam, Ho Pui, Dragon's Back and East Coast Boardwalk; the other 10 mapped trails stay map-only",
+   "source": "afcd-hk-mountain-bike-trails",
+   "trails": 15,
+   "official": 5,
+   "mapOnly": 10,
+   "withheld": 8,
+   "areas": 2,
+   "note": "trails carry the verified page: AFCD designated mountain bike trail list and Harbourfront Commission East Coast Boardwalk page for Tai Tong, Siu Lam, Ho Pui, Dragon's Back and East Coast Boardwalk; the other 10 mapped trails stay map-only"
   },
   {
    "id": "hood-river-oregon",
@@ -3562,6 +3780,29 @@
    "withheld": 21,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "inner-mongolia",
+   "region": "Inner Mongolia",
+   "country": "China",
+   "extract": "asia/china/inner-mongolia/inner-mongolia",
+   "bbox": [
+    37.39962,
+    97.14328,
+    53.44515,
+    126.0767
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Inner Mongolia pages name Hulun Lake mountain-bike race courses and the 25 km Ulanhot cycling path, with no mapped MTB trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
    "id": "jackson-wyoming",
@@ -3656,6 +3897,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "jordan",
+   "region": "Jordan",
+   "country": "Jordan",
+   "extract": "asia/jordan/jordan",
+   "bbox": [
+    29.18213,
+    34.86886,
+    33.37922,
+    39.31022
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "RSCN lists year-round cycling at Azraq and Dana and the Jordan Tourism Board promotes mountain biking at Dana/Feynan, but neither names the mapped \u05d3\u05e8\u05da \u05d4\u05d7\u05d5\u05d5\u05d0\u05e8\u05d9\u05dd; RSCN's named products are Mudflat Biking Trail and Azraq Village Biking Trail, so the mapped line stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "kamloops-british-columbia",
    "region": "Kamloops, British Columbia",
    "country": "Canada",
@@ -3677,6 +3941,29 @@
    "withheld": 77,
    "areas": 5,
    "note": "trails carry the verified page: City of Kamloops page for the Kamloops Bike Ranch"
+  },
+  {
+   "id": "karlovarsky",
+   "region": "Karlovarsk\u00fd kraj",
+   "country": "Czechia",
+   "extract": "europe/czech-republic/karlovarsky/karlovarsky",
+   "bbox": [
+    49.88988,
+    12.08477,
+    50.47322,
+    13.30247
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "TrailPark Kl\u00ednovec, Bo\u017e\u00ed Dar, L\u00e1ze\u0148sk\u00e9 lesy a parky Karlovy Vary and Mari\u00e1nsk\u00e9 L\u00e1zn\u011b official pages for Baron, Bo\u017e\u00ed trail, GOEtrail and alej Svobody; the other 67 mapped trails stay map-only",
+   "source": "trailpark-klinovec-trails",
+   "trails": 71,
+   "official": 4,
+   "mapOnly": 67,
+   "withheld": 20,
+   "areas": 1,
+   "note": "trails carry the verified page: TrailPark Kl\u00ednovec, Bo\u017e\u00ed Dar, L\u00e1ze\u0148sk\u00e9 lesy a parky Karlovy Vary and Mari\u00e1nsk\u00e9 L\u00e1zn\u011b official pages for Baron, Bo\u017e\u00ed trail, GOEtrail and alej Svobody; the other 67 mapped trails stay map-only"
   },
   {
    "id": "kathmandu-nepal",
@@ -3861,6 +4148,52 @@
    "withheld": 6,
    "areas": 1,
    "note": "trails carry the verified page for the region"
+  },
+  {
+   "id": "liaoning",
+   "region": "Liaoning",
+   "country": "China",
+   "extract": "asia/china/liaoning/liaoning",
+   "bbox": [
+    38.26191,
+    118.8305,
+    43.49303,
+    125.7959
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Liaoning government pages name the annual \u67ab\u6797\u8c37 mountain-bike uphill race course, \u73af\u79c0\u6e56\u9a91\u884c\u7eff\u9053 and a Shenyang pump track, with no permanent mapped MTB trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "liberia",
+   "region": "Liberia",
+   "country": "Liberia",
+   "extract": "africa/liberia/liberia",
+   "bbox": [
+    -0.681,
+    -14.95454,
+    8.57016,
+    -7.24572
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Liberia Tourism mentions bikers on the Mount Nimba trail in general terms but publishes no named mapped MTB trail or rules; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
    "id": "liechtenstein",
@@ -4139,6 +4472,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "mauritania",
+   "region": "Mauritania",
+   "country": "Mauritania",
+   "extract": "africa/mauritania/mauritania",
+   "bbox": [
+    14.71578,
+    -17.35016,
+    27.33613,
+    -4.81606
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Office National du Tourisme pages promote trekking, camel trips and 4x4 in the Adrar, with no mountain-bike trail and no named Chemin Montant; the private Raid TransMauritania event is not an official access page, so the mapped line stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "mauritius",
    "region": "Mauritius",
    "country": "Mauritius",
@@ -4277,6 +4633,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "murcia",
+   "region": "Murcia",
+   "country": "Spain",
+   "extract": "europe/spain/murcia/murcia",
+   "bbox": [
+    37.11215,
+    -2.35125,
+    38.76024,
+    -0.24719
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Regi\u00f3n de Murcia tourism and V\u00edas Verdes pages for V\u00eda Verde del Noroeste and V\u00eda Verde de la Costera Sur; the other 96 mapped trails stay map-only",
+   "source": "murcia-via-verde-noroeste",
+   "trails": 98,
+   "official": 2,
+   "mapOnly": 96,
+   "withheld": 30,
+   "areas": 1,
+   "note": "trails carry the verified page: Regi\u00f3n de Murcia tourism and V\u00edas Verdes pages for V\u00eda Verde del Noroeste and V\u00eda Verde de la Costera Sur; the other 96 mapped trails stay map-only"
+  },
+  {
    "id": "nairobi-kenya",
    "region": "Nairobi, Kenya",
    "country": "Kenya",
@@ -4298,6 +4677,29 @@
    "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "navarra",
+   "region": "Navarra",
+   "country": "Spain",
+   "extract": "europe/spain/navarra/navarra",
+   "bbox": [
+    41.90611,
+    -2.50231,
+    43.31655,
+    -0.71652
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Visit Navarra and Red Explora Navarra pages for Bidasoko bide berdea, V\u00eda Verde del Irati and V\u00eda Verde del Taraz\u00f3nica; the other 196 mapped trails stay map-only",
+   "source": "visitnavarra-vias-verdes",
+   "trails": 199,
+   "official": 3,
+   "mapOnly": 196,
+   "withheld": 47,
+   "areas": 1,
+   "note": "trails carry the verified page: Visit Navarra and Red Explora Navarra pages for Bidasoko bide berdea, V\u00eda Verde del Irati and V\u00eda Verde del Taraz\u00f3nica; the other 196 mapped trails stay map-only"
   },
   {
    "id": "new-caledonia",
@@ -4507,6 +4909,52 @@
    "note": "trails carry the verified page: Oslo kommune Oslomarka page for the municipal forest roads and paths"
   },
   {
+   "id": "panama",
+   "region": "Panama",
+   "country": "Panama",
+   "extract": "central-america/panama/panama",
+   "bbox": [
+    6.64403,
+    -83.46462,
+    11.20708,
+    -77.08126
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Autoridad de Turismo de Panam\u00e1 page for Panama Pacifico MTB track; the other 19 mapped trails stay map-only",
+   "source": "atp-panama-pacifico-mtb",
+   "trails": 20,
+   "official": 1,
+   "mapOnly": 19,
+   "withheld": 19,
+   "areas": 1,
+   "note": "trails carry the verified page: Autoridad de Turismo de Panam\u00e1 page for Panama Pacifico MTB track; the other 19 mapped trails stay map-only"
+  },
+  {
+   "id": "papua",
+   "region": "Papua",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/papua/papua",
+   "bbox": [
+    -9.49512,
+    128.2819,
+    2.07597,
+    141.0217
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Papua provincial tourism lists trekking, hiking and parks, with no mountain-bike trails; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "parnitha-greece",
    "region": "Parnitha, Greece",
    "country": "Greece",
@@ -4643,6 +5091,29 @@
    "withheld": 13,
    "areas": 1,
    "note": "trails carry the verified page: Tourism PEI Brookvale Mountain Bike Park and Top Mountain Bike Trails pages and the Government of Prince Edward Island Confederation Trail page for Coastline, Bleu Nuit, Robinsons Island Trail System and Confederation Trail; the other 44 mapped trails stay map-only"
+  },
+  {
+   "id": "qinghai",
+   "region": "Qinghai",
+   "country": "China",
+   "extract": "asia/china/qinghai/qinghai",
+   "bbox": [
+    31.58673,
+    89.39,
+    39.22162,
+    103.0727
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Qinghai sports pages cover the road Tour of Qinghai Lake and temporary MTB race courses, with no permanent named MTB trail; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
   },
   {
    "id": "queenstown-new-zealand",
@@ -4967,6 +5438,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "shanxi",
+   "region": "Shanxi",
+   "country": "China",
+   "extract": "asia/china/shanxi/shanxi",
+   "bbox": [
+    34.57895,
+    110.2,
+    40.75116,
+    114.57
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Taiyuan and Jincheng government pages name a professional MTB race track at \u94a2\u76db\u57ce\u90ca\u68ee\u6797\u516c\u56ed, a pump track base at \u6a2a\u6cb3\u9547 and road/greenway cycling routes, but no official page names the generic mapped \u81ea\u884c\u8f66\u9053; the line stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "singltrek-pod-smrkem-czechia",
    "region": "Singltrek pod Smrkem, Czechia",
    "country": "Czechia",
@@ -5264,6 +5758,29 @@
    "withheld": 0,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "swaziland",
+   "region": "eSwatini",
+   "country": "eSwatini",
+   "extract": "africa/swaziland/swaziland",
+   "bbox": [
+    -27.31826,
+    30.78575,
+    -25.71781,
+    32.13698
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Big Game Parks' official Mlilwane Wildlife Sanctuary page says its 13 trails cover over 25 km and are open to hikers, runners, cyclists and horse riders with bike hire and registration at Reception, but it publishes no individual trail names, so mapped Horseshoe Trail stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "sydney-new-south-wales",
@@ -5747,6 +6264,29 @@
    "withheld": 21,
    "areas": 1,
    "note": "trails carry the verified page: Wellington City Council mountain biking page and Makara Peak page for council tracks in Wellington"
+  },
+  {
+   "id": "western-sahara-eh",
+   "region": "Western Sahara",
+   "country": "Western Sahara",
+   "extract": "africa/mauritania/mauritania",
+   "bbox": [
+    20.80615,
+    -17.09878,
+    27.65645,
+    -8.68213
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no mapped mountain-bike trail candidate in OpenStreetMap; Moroccan Sahara and Visit Morocco pages promote quad biking, kitesurfing, surfing and 4x4 in Dakhla, with no official mountain-bike trails; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
    "id": "whistler-british-columbia",
