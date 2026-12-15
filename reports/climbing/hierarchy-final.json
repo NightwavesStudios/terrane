@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-15",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55181,
-    "mapPointsBefore": 10998,
-    "mapPointsAfter": 10990,
-    "drawnBefore": 10998,
-    "drawnAfter": 10990,
-    "sectionsBefore": 43582,
-    "sectionsAfter": 43590,
+    "publishedRows": 55210,
+    "mapPointsBefore": 11019,
+    "mapPointsAfter": 11011,
+    "drawnBefore": 11019,
+    "drawnAfter": 11011,
+    "sectionsBefore": 43590,
+    "sectionsAfter": 43598,
     "regions": 601,
-    "familiesChanged": 5,
+    "familiesChanged": 3,
     "movedToSection": 8,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 1,
-    "distinctCoordinateSections": 7
+    "exactCoordinateSiblings": 0,
+    "distinctCoordinateSections": 8
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,36 +43,22 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "107907050",
-      "name": "Rjukan",
+      "key": "107907072",
+      "name": "Bø i Telemark",
+      "beforeMapPoints": 5,
+      "afterMapPoints": 1,
+      "changedRows": 4
+    },
+    {
+      "key": "106551199",
+      "name": "Albigna Valley",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
     },
     {
-      "key": "107907072",
-      "name": "Bø i Telemark",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "106551199",
-      "name": "Albigna Valley",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "203872608",
-      "name": "Brochne Burg",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "203779004",
-      "name": "Schollberg – Atcha",
+      "key": "108081805",
+      "name": "Sauherad",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -80,60 +66,60 @@
   ],
   "moved": [
     {
-      "name": "Gausta Area",
-      "key": "108435110",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
+      "name": "Akkerhaugen",
+      "key": "108081813",
+      "cragKey": "108081805",
+      "cragName": "Sauherad",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Gygrestolen",
-      "key": "107907088",
-      "cragKey": "107907072",
-      "cragName": "Bø i Telemark",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Kleine Wand",
-      "key": "203826543",
-      "cragKey": "203779004",
-      "cragName": "Schollberg – Atcha",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Linker Burggraben",
-      "key": "203873580",
-      "cragKey": "203872608",
-      "cragName": "Brochne Burg",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Lower Gorge",
-      "key": "125805135",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Rjukan Center",
-      "key": "110043501",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Spazzacaldeira",
-      "key": "109340722",
+      "name": "Biopfeiler",
+      "key": "109343319",
       "cragKey": "106551199",
       "cragName": "Albigna Valley",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Tveiten",
-      "key": "107907162",
+      "name": "Erikstein",
+      "key": "108499203",
       "cragKey": "107907072",
       "cragName": "Bø i Telemark",
-      "exactCoordinateSibling": true
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "mai cragget (The 17th of May crag)",
+      "key": "107954794",
+      "cragKey": "107907072",
+      "cragName": "Bø i Telemark",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Piz Balzet",
+      "key": "109340746",
+      "cragKey": "106551199",
+      "cragName": "Albigna Valley",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pizzo Balzetto",
+      "key": "109343322",
+      "cragKey": "106551199",
+      "cragName": "Albigna Valley",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Skoe",
+      "key": "108096067",
+      "cragKey": "107907072",
+      "cragName": "Bø i Telemark",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Uvdal",
+      "key": "107907171",
+      "cragKey": "107907072",
+      "cragName": "Bø i Telemark",
+      "exactCoordinateSibling": false
     }
   ],
   "gained": []
