@@ -1,0 +1,79 @@
+{
+ "regionId": "ivory-coast",
+ "region": "Ivory Coast",
+ "country": "Ivory Coast",
+ "generated": "2026-12-15",
+ "bbox": [
+  4.14192,
+  -8.63388,
+  10.75034,
+  -2.47621
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-15"
+ },
+ "areas": [
+  {
+   "id": "ivory-coast-ivory-coast",
+   "slug": "ivory-coast-ivory-coast",
+   "name": "Ivory Coast",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ivory-coast-piste-reliant-inp-centrre-a-inp-nord",
+   "slug": "piste-reliant-inp-centrre-a-inp-nord",
+   "name": "piste reliant inp-centrre \u00e0 inp-nord",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ivory Coast",
+   "parentAreaId": "ivory-coast-ivory-coast",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ivory Coast, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Pont Pieton 2",
+   "parent": "Ivory Coast",
+   "lengthKm": 0.02,
+   "reason": "length"
+  }
+ ]
+}

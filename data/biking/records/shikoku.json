@@ -1,0 +1,85 @@
+{
+ "regionId": "shikoku",
+ "region": "Shikoku",
+ "country": "Japan",
+ "generated": "2026-12-15",
+ "bbox": [
+  32.22959,
+  131.7698,
+  34.65151,
+  135.1794
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-15"
+ },
+ "areas": [
+  {
+   "id": "shikoku-shikoku",
+   "slug": "shikoku-shikoku",
+   "name": "Shikoku",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "shikoku-trail-14a6b591",
+   "slug": "trail-14a6b591",
+   "name": "\u5409\u6728\u6b69\u9053\u6a4b",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Shikoku",
+   "parentAreaId": "shikoku-shikoku",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Shikoku, difficulty not published, 4.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "\u677e\u5c711",
+   "parent": "Shikoku",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "\u677e\u5c713",
+   "parent": "Shikoku",
+   "lengthKm": 0.13,
+   "reason": "length"
+  }
+ ]
+}

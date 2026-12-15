@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 578,
-  "done": 254,
+  "done": 284,
   "failed": 0,
-  "queued": 324,
-  "trails": 11942,
-  "official": 3715,
-  "mapOnly": 8227,
-  "withheld": 5336,
-  "areas": 284,
-  "empty": 55
+  "queued": 294,
+  "trails": 15336,
+  "official": 3761,
+  "mapOnly": 11575,
+  "withheld": 6417,
+  "areas": 330,
+  "empty": 58
  },
  "queued": [
-  {
-   "id": "jiangsu",
-   "region": "Jiangsu",
-   "country": "China"
-  },
-  {
-   "id": "niger",
-   "region": "Niger",
-   "country": "Niger"
-  },
-  {
-   "id": "syria",
-   "region": "Syria",
-   "country": "Syria"
-  },
-  {
-   "id": "tunisia",
-   "region": "Tunisia",
-   "country": "Tunisia"
-  },
-  {
-   "id": "burkina-faso",
-   "region": "Burkina Faso",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "angola",
-   "region": "Angola",
-   "country": "Angola"
-  },
-  {
-   "id": "ivory-coast",
-   "region": "Ivory Coast",
-   "country": "Ivory Coast"
-  },
-  {
-   "id": "warminsko-mazurskie",
-   "region": "Wojew\u00f3dztwo warmi\u0144sko-mazurskie<br />(Warmian-Masurian Voivodeship)",
-   "country": "Poland"
-  },
-  {
-   "id": "madrid",
-   "region": "Madrid",
-   "country": "Spain"
-  },
-  {
-   "id": "botswana",
-   "region": "Botswana",
-   "country": "Botswana"
-  },
-  {
-   "id": "dominican-republic-do",
-   "region": "Dominican Republic",
-   "country": "Dominican Republic"
-  },
-  {
-   "id": "haiti-ht",
-   "region": "Haiti",
-   "country": "Haiti"
-  },
-  {
-   "id": "swietokrzyskie",
-   "region": "Wojew\u00f3dztwo \u015bwi\u0119tokrzyskie<br />(\u015awi\u0119tokrzyskie Voivodeship)",
-   "country": "Poland"
-  },
-  {
-   "id": "friesland",
-   "region": "Friesland",
-   "country": "Netherlands"
-  },
-  {
-   "id": "us-maine",
-   "region": "Maine",
-   "country": "United States of America"
-  },
-  {
-   "id": "zhejiang",
-   "region": "Zhejiang",
-   "country": "China"
-  },
-  {
-   "id": "jihomoravsky",
-   "region": "Jihomoravsk\u00fd kraj",
-   "country": "Czechia"
-  },
-  {
-   "id": "shikoku",
-   "region": "Shikoku",
-   "country": "Japan"
-  },
-  {
-   "id": "iraq",
-   "region": "Iraq",
-   "country": "Iraq"
-  },
-  {
-   "id": "north-korea",
-   "region": "North Korea",
-   "country": "North Korea"
-  },
-  {
-   "id": "us-mississippi",
-   "region": "Mississippi",
-   "country": "United States of America"
-  },
-  {
-   "id": "yunnan",
-   "region": "Yunnan",
-   "country": "China"
-  },
-  {
-   "id": "us-wyoming",
-   "region": "Wyoming",
-   "country": "United States of America"
-  },
-  {
-   "id": "aragon",
-   "region": "Arag\u00f3n",
-   "country": "Spain"
-  },
-  {
-   "id": "jihocesky",
-   "region": "Jiho\u010desk\u00fd kraj",
-   "country": "Czechia"
-  },
-  {
-   "id": "zachodniopomorskie",
-   "region": "Wojew\u00f3dztwo zachodniopomorskie<br />(West Pomeranian Voivodeship)",
-   "country": "Poland"
-  },
-  {
-   "id": "central-african-republic",
-   "region": "Central African Republic",
-   "country": "Central African Republic"
-  },
-  {
-   "id": "us-west-virginia",
-   "region": "West Virginia",
-   "country": "United States of America"
-  },
-  {
-   "id": "nova-scotia",
-   "region": "Nova Scotia",
-   "country": "Canada"
-  },
-  {
-   "id": "utrecht",
-   "region": "Utrecht",
-   "country": "Netherlands"
-  },
   {
    "id": "berlin",
    "region": "Berlin",
@@ -1757,6 +1607,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "angola",
+   "region": "Angola",
+   "country": "Angola",
+   "extract": "africa/angola/angola",
+   "bbox": [
+    -18.06508,
+    10.53848,
+    -4.32792,
+    24.10297
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the 4 mapped lines are roads (Border Post Road, Oikokola Road, Picada Fazenda Cachissapa, Rua adjacente ao rio capit\u00e3o); INBAC protected-area pages and the Huambo tourism catalogue list walking trails, while the national investment prospectus only plans unnamed eco-trails at Cabo Ledo and Mussulo, not built; all stay map-only",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 3,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "anhui",
    "region": "Anhui",
    "country": "China",
@@ -1824,6 +1697,29 @@
    "withheld": 0,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "aragon",
+   "region": "Arag\u00f3n",
+   "country": "Spain",
+   "extract": "europe/spain/aragon/aragon",
+   "bbox": [
+    39.83833,
+    -2.17907,
+    42.92677,
+    0.77256
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Gobierno de Arag\u00f3n Senderos Tur\u00edsticos and Turismo de Arag\u00f3n Arag\u00f3n Bike publish named BTT routes (BTT HU/05 Ruta 1 Oza, Ruta 2 Trail de la Sierra, Ruta 10 Garcipollera profunda, Ruta 11 La Express, Ruta 12 Paseos de Jaca, Alto G\u00e1llego BTT 01 La Sarra, 02 Los Fondos, 03 La Partacua, 04 Vuelta al Pacino, Transpirenaica E-14/E-15), and Zona Zero publishes ZZ-001 Pumariello y As Cambras and other ZZ/ZE routes; none of the 840 mapped lines matches an official route name; all stay map-only",
+   "source": null,
+   "trails": 840,
+   "official": 0,
+   "mapOnly": 840,
+   "withheld": 126,
+   "areas": 3,
+   "note": "trails publish as map data only"
   },
   {
    "id": "are-sweden",
@@ -2286,6 +2182,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "botswana",
+   "region": "Botswana",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -26.91539,
+    19.98745,
+    -17.77403,
+    29.38549
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the 2 mapped lines (OPM trail, Pandamatenga Road) are not named reserve trails; Botswana Tourism Organisation says safari lodges and game reserves offer guided mountain and trail bike tours without naming trails, and Mashatu's Cycle Mashatu rides are guided-only on elephant singletrack with no named signposted trails; both stay map-only",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "bremen",
    "region": "Bremen",
    "country": "Germany",
@@ -2399,6 +2318,29 @@
    "withheld": 70,
    "areas": 3,
    "note": "trails carry the verified page: Bromont, montagne d'exp\u00e9riences mountain biking tickets and passes page"
+  },
+  {
+   "id": "burkina-faso",
+   "region": "Burkina Faso",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    9.38411,
+    -5.52741,
+    15.09271,
+    2.41253
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the 2 mapped lines (Chemin du Jardin (Nankwo), piste) are local paths; ONTB promotes the Tour du Faso road race and the Presidency tourism page lists wildlife, hunting and cultural zones with no official named MTB trails; both stay map-only",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "burundi",
@@ -2537,6 +2479,29 @@
    "withheld": 1,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "central-african-republic",
+   "region": "Central African Republic",
+   "country": "Central African Republic",
+   "extract": "africa/central-african-republic/central-african-republic",
+   "bbox": [
+    2.20873,
+    14.40908,
+    11.03264,
+    27.47578
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the Ministry of Arts, Culture and Tourism and Dzanga-Sangha Protected Areas list gorilla tracking, forest hiking, canoeing and Ba'Aka cultural activities, and visitor terms cover only forest hiking Doli Lodge\u2013Mossapola; no cycling/MTB trails and the Central African Republic extract has no mapped candidate trails; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
    "id": "chongqing",
@@ -2765,6 +2730,29 @@
    "official": 0,
    "mapOnly": 1,
    "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "dominican-republic-do",
+   "region": "Dominican Republic",
+   "country": "Dominican Republic",
+   "extract": "central-america/haiti-and-domrep/haiti-and-domrep",
+   "bbox": [
+    17.6356,
+    -72.00039,
+    19.91397,
+    -68.33916
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the 18 mapped paths are user/local names; official tourism pages for El Choco National Park, Constanza and Jarabacoa mention mountain biking or hiking trails without naming MTB trails, and the Ministry of Environment names only hiking routes to Pico Duarte; all 18 stay map-only",
+   "source": null,
+   "trails": 18,
+   "official": 0,
+   "mapOnly": 18,
+   "withheld": 3,
    "areas": 1,
    "note": "trails publish as map data only"
   },
@@ -3229,6 +3217,29 @@
    "note": "trails carry the verified page: Stadt Freiburg mountain bike page for the city forest (Stadtwald)"
   },
   {
+   "id": "friesland",
+   "region": "Friesland",
+   "country": "Netherlands",
+   "extract": "europe/netherlands/friesland/friesland",
+   "bbox": [
+    52.76362,
+    4.59729,
+    53.68089,
+    6.42836
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Visit Friesland, Natuurmonumenten and Staatsbosbeheer publish named routes MTB route Appelscha (17.1/17.3 km), MTB route Appelscha (Bosberg) (4.3 km), MTB route Lauwersmeer/Lauwersoog (19.3/22.7 km), MTB route Beetsterzwaag (31.7/35 km, MTB vignette mandatory) and MTB route Diever Hoogersmilde (23 km, lies in Drenthe); none of the 52 mapped lines matches an official route name; all stay map-only",
+   "source": null,
+   "trails": 52,
+   "official": 0,
+   "mapOnly": 52,
+   "withheld": 58,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "fujian",
    "region": "Fujian",
    "country": "China",
@@ -3549,6 +3560,29 @@
    "withheld": 0,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "haiti-ht",
+   "region": "Haiti",
+   "country": "Haiti",
+   "extract": "central-america/haiti-and-domrep/haiti-and-domrep",
+   "bbox": [
+    18.03916,
+    -74.47813,
+    20.09365,
+    -71.64531
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the 2 mapped lines (Route Des Lacs, Route Mat Sale) are local roads; MTB Ayiti was a 2013/2014 pro-am stage race, its site is dead, and the Prime Minister bulletin records only the launch with no trail names or access rules; both stay map-only",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 2,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "hakuba-japan",
@@ -3873,6 +3907,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "iraq",
+   "region": "Iraq",
+   "country": "Iraq",
+   "extract": "asia/iraq/iraq",
+   "bbox": [
+    29.01775,
+    38.784,
+    37.39063,
+    49.55108
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the only mapped line is \u062c\u0627\u062f\u0627 \u06cc\u0627\u0631\u06cc\u06af\u06d5\u0647\u06ce; the Kurdistan Mountaineering & Climbing Federation lists mountain biking as an activity but publishes no trails, Invest Kurdistan lists unnamed planned Bicycle Tracks, and the Zagros Mountain Trail is hiking-only; the mapped line stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "islas-baleares",
    "region": "Islas Baleares",
    "country": "Spain",
@@ -3894,6 +3951,29 @@
    "withheld": 47,
    "areas": 1,
    "note": "trails carry the verified page: Consell Insular de Menorca Cam\u00ed de Cavalls page for Cam\u00ed de Cavalls; the other 116 mapped trails stay map-only"
+  },
+  {
+   "id": "ivory-coast",
+   "region": "Ivory Coast",
+   "country": "Ivory Coast",
+   "extract": "africa/ivory-coast/ivory-coast",
+   "bbox": [
+    4.14192,
+    -8.63388,
+    10.75034,
+    -2.47621
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the only mapped line is piste reliant inp-centrre \u00e0 inp-nord; OIPR's Banco National Park management plan mentions 38 km of unnamed pistes cyclables and Visit C\u00f4te d'Ivoire sells a booked Randonn\u00e9e V\u00e9lo (10,000 FCFA, helmet required) with itinerary stops L'Arboretum, L'\u00c9comus\u00e9e, La Vall\u00e9e des Silures and Boucle Est; no named MTB trail matches the mapped line; it stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 1,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "jackson-wyoming",
@@ -3942,6 +4022,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
   },
   {
+   "id": "jiangsu",
+   "region": "Jiangsu",
+   "country": "China",
+   "extract": "asia/china/jiangsu/jiangsu",
+   "bbox": [
+    30.75899,
+    116.3538,
+    35.55507,
+    122.9453
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the only mapped line is \u8d3a\u5f04; official Nanjing, Changzhou, Suzhou and Liyang government pages name venues and race courses (\u6c34\u58a8\u5927\u57dd \u8d8a\u91ce\u81ea\u884c\u8f66\u4f53\u9a8c\u56ed, \u6c5f\u5b81\u4f58\u6751 5.6 km XC loop, \u82b3\u8302\u5c71\u516c\u56ed 3.7 km event course, planned \u82cf\u5dde\u73af\u592a\u6e56\u81ea\u884c\u8f66\u8fd0\u52a8\u516c\u56ed) and road/scenic routes, with no official named MTB trail matching \u8d3a\u5f04; it stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 1,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "jiangxi",
    "region": "Jiangxi",
    "country": "China",
@@ -3963,6 +4066,52 @@
    "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "jihocesky",
+   "region": "Jiho\u010desk\u00fd kraj",
+   "country": "Czechia",
+   "extract": "europe/czech-republic/jihocesky/jihocesky",
+   "bbox": [
+    48.54292,
+    13.53386,
+    49.62122,
+    15.60644
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Ji\u017en\u00ed \u010cechy tourism names H\u0159ebenov\u00fd trail (33 km) and Zapomenut\u00e9 traily (22 km), and FRbikes/Lipno describe Singletrail Frymburk segments (1.5 km climbing, 1.6 km descending, 1.5 km natural trail) without official individual trail names; none of the 149 mapped lines (including H\u0159ebenov\u00e1 cesta and Singletrail Marta) matches an official named route; all stay map-only",
+   "source": null,
+   "trails": 149,
+   "official": 0,
+   "mapOnly": 149,
+   "withheld": 38,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "jihomoravsky",
+   "region": "Jihomoravsk\u00fd kraj",
+   "country": "Czechia",
+   "extract": "europe/czech-republic/jihomoravsky/jihomoravsky",
+   "bbox": [
+    48.61008,
+    15.54023,
+    49.63471,
+    17.64952
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Singletrail Moravsk\u00fd kras operator page for six mapped section names; the other 120 mapped trails stay map-only",
+   "source": "jihomoravsky-singlekras",
+   "trails": 126,
+   "official": 6,
+   "mapOnly": 120,
+   "withheld": 93,
+   "areas": 1,
+   "note": "trails carry the verified page: Singletrail Moravsk\u00fd kras operator page for six mapped section names; the other 120 mapped trails stay map-only"
   },
   {
    "id": "jilin",
@@ -4586,6 +4735,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "madrid",
+   "region": "Madrid",
+   "country": "Spain",
+   "extract": "europe/spain/madrid/madrid",
+   "bbox": [
+    39.88116,
+    -4.58954,
+    41.16864,
+    -3.05042
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Parque Nacional Sierra de Guadarrama BTT page for La Horizontal; the other 414 mapped trails stay map-only",
+   "source": "us-madrid-guadarrama",
+   "trails": 415,
+   "official": 1,
+   "mapOnly": 414,
+   "withheld": 101,
+   "areas": 2,
+   "note": "trails carry the verified page: Parque Nacional Sierra de Guadarrama BTT page for La Horizontal; the other 414 mapped trails stay map-only"
+  },
+  {
    "id": "madrid-spain",
    "region": "Sierra de Madrid, Spain",
    "country": "Spain",
@@ -5115,6 +5287,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "niger",
+   "region": "Niger",
+   "country": "Niger",
+   "extract": "africa/niger/niger",
+   "bbox": [
+    11.68684,
+    0.11972,
+    23.56864,
+    16.05605
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the only mapped line is Tassan'azal; the Ministry of Tourism site inventory and Embassy of Niger pages list natural and cultural sites and 400 km of game-viewing pistes in W Parc National, with no named VTT/MTB trails; the mapped line stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "nikko-japan",
    "region": "Nikko, Japan",
    "country": "Japan",
@@ -5161,6 +5356,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
   },
   {
+   "id": "north-korea",
+   "region": "North Korea",
+   "country": "North Korea",
+   "extract": "asia/north-korea/north-korea",
+   "bbox": [
+    37.61103,
+    123.697,
+    43.02043,
+    131.6447
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "no official DPRK government or park page publishes named MTB trails or a bike park; Naenara/Pyongyang Times covers only the Pyongyang bike-share scheme, and foreign operators Koryo, Uri and Young Pioneer tours run guided city and road legs with no public trails; the North Korea extract has no mapped candidate trails; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
    "id": "northern-territory",
    "region": "Northern Territory",
    "country": "Australia",
@@ -5182,6 +5400,29 @@
    "withheld": 30,
    "areas": 1,
    "note": "trails carry the verified page: Northern Territory Government mountain biking pages for Alice Springs, Charles Darwin National Park and Casuarina Coastal Reserve for Hell Line, Eastside Trail, Wirraway, Spitfire, Lee, Enfield and Bren; the other 97 mapped trails stay map-only"
+  },
+  {
+   "id": "nova-scotia",
+   "region": "Nova Scotia",
+   "country": "Canada",
+   "extract": "north-america/canada/nova-scotia/nova-scotia",
+   "bbox": [
+    42.10691,
+    -67.24728,
+    47.89793,
+    -58.22593
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Village of Bible Hill names Pat Mahaney Mountain Bike Trail, Town of Truro/Victoria Park names the Railyard park and Callus Cut, Keppoch Mountain names Chicken Cougar, Roller, Dirt Surfer, Switchcraft, Money Shot, Old School, Oldie Roller, OllieBot and Skyline, and Parks Canada names Kejimkujik's Mill Falls, Beech Grove, Flowing Waters and Ukme'k trails; none of the 163 mapped lines matches those official names; all stay map-only",
+   "source": null,
+   "trails": 163,
+   "official": 0,
+   "mapOnly": 163,
+   "withheld": 101,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "nove-mesto-na-morave-czechia",
@@ -6104,6 +6345,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "shikoku",
+   "region": "Shikoku",
+   "country": "Japan",
+   "extract": "asia/japan/shikoku/shikoku",
+   "bbox": [
+    32.22959,
+    131.7698,
+    34.65151,
+    135.1794
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the only mapped line is \u5409\u6728\u6b69\u9053\u6a4b; Sukumo city names five MTB courses (\u6771, \u897f, \u5357, \u5317, \u306f\u306a\u3061\u3083\u3093) at \u5bbf\u6bdb\u5e02\u7dcf\u5408\u904b\u52d5\u516c\u5712 (year-round 9:00\u201317:00, free, registration), Yawatahama has a 4.3 km XC course, and the Shikoku Nature Trail is a walking trail; the mapped line matches none; it stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 2,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "sierra-leone",
    "region": "Sierra Leone",
    "country": "Sierra Leone",
@@ -6495,6 +6759,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "swietokrzyskie",
+   "region": "Wojew\u00f3dztwo \u015bwi\u0119tokrzyskie<br />(\u015awi\u0119tokrzyskie Voivodeship)",
+   "country": "Poland",
+   "extract": "europe/poland/swietokrzyskie/swietokrzyskie",
+   "bbox": [
+    50.17974,
+    19.69901,
+    51.34824,
+    21.8758
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Regional tourism page for Jeleniowskie \u015acie\u017cki for six mapped trails; the other 46 mapped trails stay map-only",
+   "source": "swietokrzyskie-jeleniowskie",
+   "trails": 52,
+   "official": 6,
+   "mapOnly": 46,
+   "withheld": 17,
+   "areas": 1,
+   "note": "trails carry the verified page: Regional tourism page for Jeleniowskie \u015acie\u017cki for six mapped trails; the other 46 mapped trails stay map-only"
+  },
+  {
    "id": "sydney-new-south-wales",
    "region": "Sydney, New South Wales",
    "country": "Australia",
@@ -6516,6 +6803,29 @@
    "withheld": 15,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "syria",
+   "region": "Syria",
+   "country": "Syria",
+   "extract": "asia/syria/syria",
+   "bbox": [
+    32.3066,
+    35.28548,
+    37.32239,
+    42.38383
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the Ministry of Tourism tourism-paths pages for Damascus, Aleppo, Latakia, Tartous, Hama and Homs list car and walking cultural-nature itineraries with no cycling routes, and SANA reports the Syrian Association for Mountain Activities doing hiking, climbing and snow only; no official named MTB trails and the Syria extract has no mapped candidate trails; do not retry",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
    "id": "szczyrk-poland",
@@ -6817,6 +7127,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "tunisia",
+   "region": "Tunisia",
+   "country": "Tunisia",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    30.20864,
+    7.51396,
+    37.77474,
+    12.068
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "ONTT's cycling catalogue names VTT-suitable touring circuits (de Hannibal \u00e0 Saint Augustin, Tella, El Fernen, Dar Fatma, Andalous, Alaoui, El Alia, Kerkouene, Zitouna, Zembra) on public roads and pistes, and TransTunisia names Sidi Jedidi\u2013Latrech; none of the 4 mapped lines (Oued El Akarit, Piste Retour Lake to Tembaine, Sidi Fonkhal - Karen Khalifa, \u0637\u0631\u064a\u0642 \u062d\u064a \u0627\u0644\u0645\u0635\u062f\u0642\u064a\u0651\u0629) matches an official named route; all stay map-only",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 3,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "turkmenistan",
    "region": "Turkmenistan",
    "country": "Turkmenistan",
@@ -6953,6 +7286,52 @@
    "withheld": 16,
    "areas": 3,
    "note": "trails carry the verified page: Hawai\u02bbi DLNR N\u0101 Ala Hele Maui Nui trail list and Makawao Forest Reserve management plan for the Kahakapao Loop Trail; the other 52 mapped trails stay map-only"
+  },
+  {
+   "id": "us-maine",
+   "region": "Maine",
+   "country": "United States of America",
+   "extract": "north-america/us/maine/maine",
+   "bbox": [
+    42.85443,
+    -71.08891,
+    47.46222,
+    -66.87164
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Maine DACF state-park pages for 10 mapped trails; the other 432 mapped trails stay map-only",
+   "source": "maine-parks-bradbury",
+   "trails": 442,
+   "official": 10,
+   "mapOnly": 432,
+   "withheld": 148,
+   "areas": 5,
+   "note": "trails carry the verified page: Maine DACF state-park pages for 10 mapped trails; the other 432 mapped trails stay map-only"
+  },
+  {
+   "id": "us-mississippi",
+   "region": "Mississippi",
+   "country": "United States of America",
+   "extract": "north-america/us/mississippi/mississippi",
+   "bbox": [
+    30.04168,
+    -91.65857,
+    35.00055,
+    -88.09292
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "USFS Bethel South page for four mapped trails; the other 22 mapped trails stay map-only",
+   "source": "us-mississippi-bethel-south",
+   "trails": 26,
+   "official": 4,
+   "mapOnly": 22,
+   "withheld": 4,
+   "areas": 1,
+   "note": "trails carry the verified page: USFS Bethel South page for four mapped trails; the other 22 mapped trails stay map-only"
   },
   {
    "id": "us-new-hampshire",
@@ -7093,6 +7472,75 @@
    "note": "trails carry the verified page: Ascutney Trails, Stowe town Cady Hill, Vermont Tourism, Millstone Trails, Mobbs Farm, MAMBA, Hinesburg town forest, Vermont FPR, USFS Green Mountain and Kingdom Trails pages for 40 named trails; the other 759 mapped trails stay map-only"
   },
   {
+   "id": "us-west-virginia",
+   "region": "West Virginia",
+   "country": "United States of America",
+   "extract": "north-america/us/west-virginia/west-virginia",
+   "bbox": [
+    37.19858,
+    -82.64965,
+    40.64636,
+    -77.7141
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "West Virginia State Parks pages for 13 mapped trails; the other 436 mapped trails stay map-only",
+   "source": "wv-kanawha-trails",
+   "trails": 449,
+   "official": 13,
+   "mapOnly": 436,
+   "withheld": 113,
+   "areas": 2,
+   "note": "trails carry the verified page: West Virginia State Parks pages for 13 mapped trails; the other 436 mapped trails stay map-only"
+  },
+  {
+   "id": "us-wyoming",
+   "region": "Wyoming",
+   "country": "United States of America",
+   "extract": "north-america/us/wyoming/wyoming",
+   "bbox": [
+    40.98339,
+    -111.0576,
+    45.01216,
+    -103.9413
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "official",
+   "accessScope": "Wyoming State Parks Glendo and Curt Gowdy pages for six mapped trails; the other 406 mapped trails stay map-only",
+   "source": "us-wyoming-glendo",
+   "trails": 412,
+   "official": 6,
+   "mapOnly": 406,
+   "withheld": 100,
+   "areas": 12,
+   "note": "trails carry the verified page: Wyoming State Parks Glendo and Curt Gowdy pages for six mapped trails; the other 406 mapped trails stay map-only"
+  },
+  {
+   "id": "utrecht",
+   "region": "Utrecht",
+   "country": "Netherlands",
+   "extract": "europe/netherlands/utrecht/utrecht",
+   "bbox": [
+    51.85615,
+    4.79085,
+    52.30494,
+    5.62829
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Nationaal Park Utrechtse Heuvelrug's vignette list names Rhenen, Kwintelooijen, Specialized-Amerongen, Leersum, Cannondale-Zeist, Continental-Austerlitz, Kinderroute Austerlitz, Soest, Hoge Vuursche and Lage Vuursche, and Staatsbosbeheer names Mountainbikeroute Amerongse Berg, Austerlitz, Hoge Vuursche and Lage Vuursche; none of the 82 mapped lines matches an official route name; all stay map-only",
+   "source": null,
+   "trails": 82,
+   "official": 0,
+   "mapOnly": 82,
+   "withheld": 102,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "utrechtse-heuvelrug-netherlands",
    "region": "Utrechtse Heuvelrug, Netherlands",
    "country": "Netherlands",
@@ -7206,6 +7654,29 @@
    "withheld": 19,
    "areas": 1,
    "note": "trails carry the verified page: M\u011bsto Tel\u010d official page for three Lipky singletrail names; the other 26 mapped trails stay map-only"
+  },
+  {
+   "id": "warminsko-mazurskie",
+   "region": "Wojew\u00f3dztwo warmi\u0144sko-mazurskie<br />(Warmian-Masurian Voivodeship)",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie/warminsko-mazurskie",
+   "bbox": [
+    53.12575,
+    19.11666,
+    54.51456,
+    22.82058
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "Nadle\u015bnictwo Elbl\u0105g and Green Velo publish Szlak rowerowy MTB Kadyny (22.8 km, green, one-way) and Mazury Travel publishes MTB Bitwa o twierdz\u0119 Boyen (10.4 km, unsignposted), but none of the 27 mapped lines matches those official named trails; all stay map-only",
+   "source": null,
+   "trails": 27,
+   "official": 0,
+   "mapOnly": 27,
+   "withheld": 11,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "wellington-new-zealand",
@@ -7438,6 +7909,52 @@
    "note": "trails carry the verified page: Destination Carcross and Travel Yukon official pages for 11 named trails; the other 127 mapped trails stay map-only"
   },
   {
+   "id": "yunnan",
+   "region": "Yunnan",
+   "country": "China",
+   "extract": "asia/china/yunnan/yunnan",
+   "bbox": [
+    21.04476,
+    97.42851,
+    29.23518,
+    106.215
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the only mapped line is the generic name \u8d5b\u9053; Yunnan Sports Bureau and Culture/Tourism pages name lakeside greenways and race venues (\u6ec7\u6c60\u7eff\u9053, \u6d31\u6d77\u6d77\u897f\u751f\u6001\u5eca\u9053 46 km, \u73af\u6d31\u6d77 140 km, \u629a\u4ed9\u6e56\u7eff\u9053, \u6cf8\u6cbd\u6e56\u5927\u6d1b\u6c34\u6751\u73af\u6e56\u7eff\u9053 52 km, \u77f3\u5c4f\u5f02\u9f99\u6e56 37 km, \u7389\u9f99\u96ea\u5c71 and \u7a0b\u6d77\u6e56 race stages) but no named MTB singletrack matches the mapped line; it stays map-only",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "zachodniopomorskie",
+   "region": "Wojew\u00f3dztwo zachodniopomorskie<br />(West Pomeranian Voivodeship)",
+   "country": "Poland",
+   "extract": "europe/poland/zachodniopomorskie/zachodniopomorskie",
+   "bbox": [
+    52.61742,
+    13.99022,
+    55.00664,
+    16.98847
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the Pomorze Zachodnie cycling portal lists five general cycling routes (Velo Baltica, Blue Velo, Trasa Pojezierzy Zachodnich, Stary Kolejowy Szlak, Wok\u00f3\u0142 Zalewu Szczeci\u0144skiego), while Szczecin SBO and Stowarzyszenie Le\u015bne \u015acie\u017cki name Single Track \"Szczecin-Police Le\u015bnymi \u015acie\u017ckami\" and Bike Park Warszewo; none of the 119 mapped lines matches those names; all stay map-only",
+   "source": null,
+   "trails": 119,
+   "official": 0,
+   "mapOnly": 119,
+   "withheld": 54,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "zeeland",
    "region": "Zeeland",
    "country": "Netherlands",
@@ -7457,6 +7974,29 @@
    "official": 0,
    "mapOnly": 121,
    "withheld": 118,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
+   "id": "zhejiang",
+   "region": "Zhejiang",
+   "country": "China",
+   "extract": "asia/china/zhejiang/zhejiang",
+   "bbox": [
+    26.69164,
+    118.0206,
+    31.19078,
+    123.8379
+   ],
+   "batch": "2026-12-15",
+   "finished": "2026-12-15",
+   "access": "map-only",
+   "accessScope": "the 2 mapped lines (Gravel Up Down, \u5b81\u6ce2\u7eff\u9053) do not match official named MTB lines; Hangzhou government names \u4f55\u5bb6\u6751\u5c71\u5730\u81ea\u884c\u8f66\u8d5b\u9053 (5.59 km with \u6807\u51c6/\u4f11\u95f2/\u9ad8\u96be\u5ea6 sections), Ningbo's sports-facility directory names \u5b81\u6ce2\u5c71\u5730\u8f66\u8d8a\u91ce\u516c\u56ed (open all day, free), and Chun'an names the 4.9 km \u754c\u9996 XC venue by booking, but no official name matches the mapped lines; both stay map-only",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
   },
