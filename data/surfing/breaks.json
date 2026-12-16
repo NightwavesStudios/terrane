@@ -1,7 +1,8 @@
 {
- "generated": "2026-12-16",
- "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, Ireland, France, Mexico, Australia, El Salvador, French Polynesia, Japan, United Kingdom, Canada, Brazil, Dominican Republic, Italy, Peru, Uruguay, Costa Rica, Faroe Islands, Chile, Colombia, Panama, Seychelles, Thailand, India, Madagascar, New Caledonia, Philippines, Puerto Rico, Samoa, South Korea, Aruba, Bangladesh, Barbados, Channel Islands, China, Ecuador, Estonia, Fiji, Finland, Greece, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
+ "generated": "2026-12-17",
+ "region": "Portugal, Spain, United States, Indonesia, France, Morocco, South Africa, Ireland, Mexico, Australia, El Salvador, French Polynesia, Japan, United Kingdom, Canada, Brazil, Dominican Republic, Italy, Peru, Thailand, Uruguay, Costa Rica, Faroe Islands, South Korea, Taiwan, Chile, Colombia, Panama, Seychelles, India, Madagascar, New Caledonia, Philippines, Puerto Rico, Samoa, Aruba, Bangladesh, Barbados, Channel Islands, China, Croatia, Ecuador, Estonia, Fiji, Finland, Greece, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
  "regions": [
+  "A Coruña",
   "Andalucía",
   "Aruba",
   "Australia (rest)",
@@ -12,11 +13,13 @@
   "Bangladesh",
   "Barahona",
   "Barbados",
+  "Bizkaia",
   "Bocas del Toro",
   "Braga",
   "Brazil",
   "Bretagne",
   "British Columbia",
+  "Busan",
   "California",
   "Canarias",
   "Channel Islands",
@@ -29,6 +32,7 @@
   "Colombia",
   "Cork",
   "Crete",
+  "Cádiz",
   "Delaware",
   "Devon",
   "Donegal",
@@ -38,10 +42,13 @@
   "Estonia",
   "Faroe Islands",
   "Fiji",
+  "Finistère",
   "Finland",
   "Florida",
   "Galicia",
   "Galway",
+  "Gangwon",
+  "Gipuzkoa",
   "Gironde",
   "Guanacaste",
   "Hawaii",
@@ -68,16 +75,19 @@
   "Madeira",
   "Mahé",
   "Maldives",
+  "Manche",
   "Martinique",
   "Mauritius",
   "Mayo",
   "Mexico",
   "Michoacán",
   "Moorea",
+  "Morbihan",
   "Morocco",
   "Nayarit",
   "New Caledonia",
   "New South Wales",
+  "New Taipei",
   "Nord-Ovest",
   "Norfolk",
   "O'Higgins",
@@ -86,8 +96,11 @@
   "Peravia",
   "Peru",
   "Philippines",
+  "Pingtung",
   "Piura",
+  "Pontevedra",
   "Porto",
+  "Prachuap Khiri Khan",
   "Provence-Alpes-Côte d'Azur",
   "Puerto Plata",
   "Puerto Rico",
@@ -109,9 +122,12 @@
   "Souss-Massa",
   "South Australia",
   "Southern Zone",
+  "Split-Dalmatia",
   "Sumbawa",
+  "Surat Thani",
   "São Paulo",
   "Tahiti",
+  "Taitung",
   "Tamaulipas",
   "Tasmania",
   "Thailand",
@@ -120,6 +136,7 @@
   "Türkiye",
   "Upolu",
   "Valparaíso",
+  "Vendée",
   "Veraguas",
   "Viana do Castelo",
   "Victoria",
@@ -128,7 +145,8 @@
   "Western Australia",
   "Western Cape",
   "Wexford",
-  "Wicklow"
+  "Wicklow",
+  "Yilan"
  ],
  "note": "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
  "method": "OpenStreetMap `sport=surfing` elements from Geofabrik regional extracts. Surf schools, shops, clubs and camps are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are joined from official geoBoundaries boundary files.",
@@ -254,6 +272,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "visit-croatia-zlatni-rat",
+   "name": "Croatian National Tourist Board — Zlatni Rat",
+   "url": "https://www.visit-croatia.hr/en/destinations/central-dalmatia/island-brac/zlatni-rat",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visit-croatia.hr/en/privacy-policy.php",
+   "attribution": "Croatian National Tourist Board",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "dot-cloud-9",
    "name": "Department of Tourism — Cloud 9",
    "url": "https://www.tourism.gov.ph/explore/cloud-9/",
@@ -261,6 +291,30 @@
    "licence": "Official tourism page; facts only, no text or images reproduced",
    "licenceUrl": "https://www.tourism.gov.ph/dot/privacy-policy",
    "attribution": "Department of Tourism, Philippines",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "paysbigouden-la-torche",
+   "name": "Destination Pays Bigouden — Plage de La Torche",
+   "url": "https://www.destination-paysbigouden.com/a-voir-a-faire/activites/plage-de-la-torche-plomeur-fr-5426430",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.destination-paysbigouden.com/mentions-legales/",
+   "attribution": "Destination Pays Bigouden Sud",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "gipuzkoa-zarautz",
+   "name": "Diputación Foral de Gipuzkoa — Zarautz Beach",
+   "url": "https://www.gipuzkoa.eus/es/web/hondartzak/informacion-de-las-playas/zarautz",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.gipuzkoa.eus/es/aviso-legal",
+   "attribution": "Diputación Foral de Gipuzkoa",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
@@ -1130,6 +1184,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "i-pingtung-nanwan-beach",
+   "name": "i-Pingtung — Nanwan Beach",
+   "url": "https://www.i-pingtung.com/pingtung/view/%E5%8D%97%E7%81%A3",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.i-pingtung.com/blank-29",
+   "attribution": "Pingtung County Government",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "incrediblecrete-siteia-beach",
    "name": "Incredible Crete — Beach of Siteia",
    "url": "https://www.incrediblecrete.gr/en/place/beach-of-siteia/",
@@ -1310,6 +1376,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "morbihan-kerhillio",
+   "name": "Morbihan Tourisme — Plage de Kerhillio",
+   "url": "https://morbihan.com/a-voir-a-faire/activites-et-loisirs/plage-de-kerhillio-erdeven-fr-4407746",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://morbihan.com/mentions-legales/",
+   "attribution": "Morbihan Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "newcaledonia-tourism-ouano-beach",
    "name": "New Caledonia Tourism — Plage de Ouano – Surf Camp",
    "url": "https://www.newcaledonia.travel/offers/plage-de-ouano-surf-camp-au-nord-de-presq-i-ouano-la-foa-en-3915222",
@@ -1334,6 +1412,30 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "new-taipei-fulong-beach",
+   "name": "New Taipei City Travel — Fulong Beach",
+   "url": "https://newtaipei.travel/en/attractions/detail/111477",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://newtaipei.travel/en/siteinformation/privacy",
+   "attribution": "New Taipei City Government Tourism and Travel Department",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "normandie-siouville-hague",
+   "name": "Normandy Tourism — Plage de Siouville-Hague",
+   "url": "https://en.normandie-tourisme.fr/sports-and-leisure-activities/plage-de-siouville-hague/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://en.normandie-tourisme.fr/privacy-policy/",
+   "attribution": "Comité Régional de Tourisme de Normandie",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "stmartin-le-galion",
    "name": "Office de Tourisme de Saint-Martin — Le Galion",
    "url": "https://www.st-martin.org/us/activity/le-galion/",
@@ -1343,6 +1445,18 @@
    "attribution": "Office de Tourisme de Saint-Martin / St Martin Caraïbes",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "pays-saint-gilles-la-sauzaie",
+   "name": "Office de Tourisme du Pays de Saint-Gilles Croix de Vie — Plage de la Sauzaie",
+   "url": "https://payssaintgilles-tourisme.fr/loisir/plage-de-la-sauzaie",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.payssaintgilles-tourisme.fr/mentions-legales/",
+   "attribution": "Office de Tourisme du Pays de Saint-Gilles Croix de Vie",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
   },
   {
@@ -1574,6 +1688,30 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "taitung-jinzun-fishing-port",
+   "name": "Taitung Travel — Jinzun Fishing Port",
+   "url": "https://tour.taitung.gov.tw/en/attraction/details/692",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tour.taitung.gov.tw/en/privacy-policy",
+   "attribution": "Taitung County Government",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "thailand-tat-chaweng-beach",
+   "name": "Tourism Authority of Thailand — Chaweng Beach",
+   "url": "https://www.thailandtravel.or.jp/chaweng-beach/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.thailandtravel.or.jp/tat/privacy/",
+   "attribution": "Tourism Authority of Thailand",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "thailand-tat-kata-beach",
    "name": "Tourism Authority of Thailand — Kata Beach",
    "url": "https://www.thailandtravel.or.jp/kata-beach/",
@@ -1583,6 +1721,18 @@
    "attribution": "Tourism Authority of Thailand",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "thailand-tat-khao-takiab-beach",
+   "name": "Tourism Authority of Thailand — Khao Takiab Beach",
+   "url": "https://www.thailandtravel.or.jp/khao-takiab-beach/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.thailandtravel.or.jp/tat/privacy/",
+   "attribution": "Tourism Authority of Thailand",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
   },
   {
@@ -1694,6 +1844,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "coruna-razo-beach",
+   "name": "Turismo de A Coruña — Razo Beach",
+   "url": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/nature-and-sports/beaches/playa/razo-beach-carballo/entidad/1453797446339",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.coruna.gal/web/es/aviso-legal",
+   "attribution": "Turismo de A Coruña / Concello da Coruña",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "bahiadebanderas-playa-sayulita",
    "name": "Turismo de Bahía de Banderas — Playa Sayulita",
    "url": "https://turismo.bahiadebanderas.gob.mx/playas/playa-sayulita/",
@@ -1703,6 +1865,18 @@
    "attribution": "H. XII Ayuntamiento de Bahía de Banderas",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "turismo-galicia-a-lapa",
+   "name": "Turismo de Galicia — A Lapa",
+   "url": "https://www.turismo.gal/recurso/-/detalle/9743/a-lapa?ctre=15&langId=es_ES&tp=3",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.turismo.gal/aviso-legal",
+   "attribution": "Turismo de Galicia / Xunta de Galicia",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
   },
   {
@@ -1802,6 +1976,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "vejer-el-palmar",
+   "name": "Vejer Turismo — Playa El Palmar",
+   "url": "https://www.vejerdelafrontera.org/playa-el-palmar/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.vejerdelafrontera.org/politica-privacidad/",
+   "attribution": "Ayuntamiento de Vejer de la Frontera",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "biarritz-cote-des-basques",
    "name": "Ville de Biarritz — Côte des Basques",
    "url": "https://www.biarritz.fr/annuaires/annuaire-des-lieux-publics/lieu-public/cote-des-basques-2628",
@@ -1821,6 +2007,30 @@
    "licence": "Official tourism page; facts only, no text or images reproduced",
    "licenceUrl": "https://www.visitbarbados.org/privacy-policy",
    "attribution": "Visit Barbados / Barbados Tourism Marketing Inc.",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "visitbiscay-mundaka",
+   "name": "Visit Biscay — Mundaka",
+   "url": "https://www.visitbiscay.eus/en/-/mundaka-meca-del-surf-de-bizkaia",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitbiscay.eus/en/legal-notice",
+   "attribution": "Turismo Bilbao Bizkaia / Diputación Foral de Bizkaia",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "visitbusan-songjeong-beach",
+   "name": "Visit Busan — Songjeong Beach",
+   "url": "https://www.visitbusan.net/en/index.dornj?lang_cd=en&menuCd=DOM_000000301001001000&uc_seq=280",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.busan.go.kr/vprivacy1",
+   "attribution": "Busan Metropolitan City / Visit Busan",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
@@ -2174,6 +2384,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "visitkorea-ingu-beach",
+   "name": "VisitKorea — Ingu Beach",
+   "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112680",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593532",
+   "attribution": "Korea Tourism Organization / VisitKorea",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "visitkorea-jungmun-saekdal-beach",
    "name": "VisitKorea — Jungmun Saekdal Beach",
    "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=110920",
@@ -2231,6 +2453,18 @@
    "attribution": "World Surf League (WSL)",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "yilan-waiao-beach",
+   "name": "Yilan County Government — Wai'ao Beach",
+   "url": "https://travel.yilan.gov.tw/zh-tw/attraction/388/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://travel.yilan.gov.tw/zh-tw/privacy/",
+   "attribution": "Yilan County Government",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
   }
  ],
@@ -2400,6 +2634,53 @@
     "country": "osm-node-5793891482",
     "coordinates": "osm-node-5793891482",
     "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-a-lapa",
+   "slug": "a-lapa",
+   "name": "A Lapa",
+   "country": "Spain",
+   "region": "Pontevedra",
+   "breakType": null,
+   "coordinates": {
+    "lat": 42.43411111111111,
+    "lon": -8.870694444444444,
+    "basis": "DMS coordinates 42°26'02.8\"N 8°52'14.5\"W stated on the Turismo de Galicia page for A Lapa"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "turismo-galicia-a-lapa",
+    "name": "Turismo de Galicia — A Lapa",
+    "url": "https://www.turismo.gal/recurso/-/detalle/9743/a-lapa?ctre=15&langId=es_ES&tp=3",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.turismo.gal/aviso-legal",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "turismo-galicia-a-lapa",
+     "name": "Turismo de Galicia — A Lapa",
+     "url": "https://www.turismo.gal/recurso/-/detalle/9743/a-lapa?ctre=15&langId=es_ES&tp=3",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.turismo.gal/aviso-legal",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "turismo-galicia-a-lapa",
+    "country": "turismo-galicia-a-lapa",
+    "coordinates": "turismo-galicia-a-lapa",
+    "region": "turismo-galicia-a-lapa"
    },
    "published": true
   },
@@ -4379,6 +4660,53 @@
    "published": true
   },
   {
+   "id": "th-chaweng-beach",
+   "slug": "chaweng-beach",
+   "name": "Chaweng Beach",
+   "country": "Thailand",
+   "region": "Surat Thani",
+   "breakType": null,
+   "coordinates": {
+    "lat": 9.5323852,
+    "lon": 100.0675391,
+    "basis": "place point in the Google Maps link on the official Tourism Authority of Thailand page for Chaweng Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "thailand-tat-chaweng-beach",
+    "name": "Tourism Authority of Thailand — Chaweng Beach",
+    "url": "https://www.thailandtravel.or.jp/chaweng-beach/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.thailandtravel.or.jp/tat/privacy/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "thailand-tat-chaweng-beach",
+     "name": "Tourism Authority of Thailand — Chaweng Beach",
+     "url": "https://www.thailandtravel.or.jp/chaweng-beach/",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.thailandtravel.or.jp/tat/privacy/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "thailand-tat-chaweng-beach",
+    "country": "thailand-tat-chaweng-beach",
+    "coordinates": "thailand-tat-chaweng-beach",
+    "region": "thailand-tat-chaweng-beach"
+   },
+   "published": true
+  },
+  {
    "id": "in-south-cherai-beach",
    "slug": "cherai-beach",
    "name": "Cherai Beach",
@@ -5993,6 +6321,53 @@
    "published": true
   },
   {
+   "id": "es-el-palmar",
+   "slug": "el-palmar",
+   "name": "El Palmar",
+   "country": "Spain",
+   "region": "Cádiz",
+   "breakType": null,
+   "coordinates": {
+    "lat": 36.2253032,
+    "lon": -6.0661621,
+    "basis": "GeoCoordinates on the Vejer Turismo page for Playa El Palmar"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "vejer-el-palmar",
+    "name": "Vejer Turismo — Playa El Palmar",
+    "url": "https://www.vejerdelafrontera.org/playa-el-palmar/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.vejerdelafrontera.org/politica-privacidad/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "vejer-el-palmar",
+     "name": "Vejer Turismo — Playa El Palmar",
+     "url": "https://www.vejerdelafrontera.org/playa-el-palmar/",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.vejerdelafrontera.org/politica-privacidad/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "vejer-el-palmar",
+    "country": "vejer-el-palmar",
+    "coordinates": "vejer-el-palmar",
+    "region": "vejer-el-palmar"
+   },
+   "published": true
+  },
+  {
    "id": "sv-el-palmarcito",
    "slug": "el-palmarcito",
    "name": "El Palmarcito",
@@ -6578,6 +6953,53 @@
    "published": true
   },
   {
+   "id": "tw-fulong-beach",
+   "slug": "fulong-beach",
+   "name": "Fulong Beach",
+   "country": "Taiwan",
+   "region": "New Taipei",
+   "breakType": null,
+   "coordinates": {
+    "lat": 25.0175484,
+    "lon": 121.9451429,
+    "basis": "GeoCoordinates on the New Taipei City Travel page for Fulong Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "new-taipei-fulong-beach",
+    "name": "New Taipei City Travel — Fulong Beach",
+    "url": "https://newtaipei.travel/en/attractions/detail/111477",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://newtaipei.travel/en/siteinformation/privacy",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "new-taipei-fulong-beach",
+     "name": "New Taipei City Travel — Fulong Beach",
+     "url": "https://newtaipei.travel/en/attractions/detail/111477",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://newtaipei.travel/en/siteinformation/privacy",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "new-taipei-fulong-beach",
+    "country": "new-taipei-fulong-beach",
+    "coordinates": "new-taipei-fulong-beach",
+    "region": "new-taipei-fulong-beach"
+   },
+   "published": true
+  },
+  {
    "id": "br-galeria-viva",
    "slug": "galeria-viva",
    "name": "Galeria Viva",
@@ -7128,6 +7550,53 @@
    "published": true
   },
   {
+   "id": "kr-ingu-beach",
+   "slug": "ingu-beach",
+   "name": "Ingu Beach",
+   "country": "South Korea",
+   "region": "Gangwon",
+   "breakType": null,
+   "coordinates": {
+    "lat": 37.9702564431218,
+    "lon": 128.761916491838,
+    "basis": "GeoCoordinates on the VisitKorea page for Ingu Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitkorea-ingu-beach",
+    "name": "VisitKorea — Ingu Beach",
+    "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112680",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593532",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitkorea-ingu-beach",
+     "name": "VisitKorea — Ingu Beach",
+     "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112680",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593532",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitkorea-ingu-beach",
+    "country": "visitkorea-ingu-beach",
+    "coordinates": "visitkorea-ingu-beach",
+    "region": "visitkorea-ingu-beach"
+   },
+   "published": true
+  },
+  {
    "id": "za-ec-inside-point",
    "slug": "inside-point",
    "name": "Inside Point",
@@ -7385,6 +7854,53 @@
    "published": true
   },
   {
+   "id": "tw-jinzun",
+   "slug": "jinzun",
+   "name": "Jinzun Fishing Port",
+   "country": "Taiwan",
+   "region": "Taitung",
+   "breakType": null,
+   "coordinates": {
+    "lat": 22.9557,
+    "lon": 121.29401,
+    "basis": "Google Maps place point on the Taitung Travel page for Jinzun Fishing Port"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "taitung-jinzun-fishing-port",
+    "name": "Taitung Travel — Jinzun Fishing Port",
+    "url": "https://tour.taitung.gov.tw/en/attraction/details/692",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://tour.taitung.gov.tw/en/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "taitung-jinzun-fishing-port",
+     "name": "Taitung Travel — Jinzun Fishing Port",
+     "url": "https://tour.taitung.gov.tw/en/attraction/details/692",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://tour.taitung.gov.tw/en/privacy-policy",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "taitung-jinzun-fishing-port",
+    "country": "taitung-jinzun-fishing-port",
+    "coordinates": "taitung-jinzun-fishing-port",
+    "region": "taitung-jinzun-fishing-port"
+   },
+   "published": true
+  },
+  {
    "id": "ca-bc-jordan-river-point",
    "slug": "jordan-river-point",
    "name": "Jordan River Point",
@@ -7626,6 +8142,53 @@
     "country": "thailand-tat-kata-beach",
     "coordinates": "thailand-tat-kata-beach",
     "region": "thailand-tat-kata-beach"
+   },
+   "published": true
+  },
+  {
+   "id": "th-khao-takiap-beach",
+   "slug": "khao-takiap-beach",
+   "name": "Khao Takiab Beach",
+   "country": "Thailand",
+   "region": "Prachuap Khiri Khan",
+   "breakType": null,
+   "coordinates": {
+    "lat": 12.510005,
+    "lon": 99.9775969,
+    "basis": "place point in the Google Maps link on the official Tourism Authority of Thailand page for Khao Takiab Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "thailand-tat-khao-takiab-beach",
+    "name": "Tourism Authority of Thailand — Khao Takiab Beach",
+    "url": "https://www.thailandtravel.or.jp/khao-takiab-beach/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.thailandtravel.or.jp/tat/privacy/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "thailand-tat-khao-takiab-beach",
+     "name": "Tourism Authority of Thailand — Khao Takiab Beach",
+     "url": "https://www.thailandtravel.or.jp/khao-takiab-beach/",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.thailandtravel.or.jp/tat/privacy/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "thailand-tat-khao-takiab-beach",
+    "country": "thailand-tat-khao-takiab-beach",
+    "coordinates": "thailand-tat-khao-takiab-beach",
+    "region": "thailand-tat-khao-takiab-beach"
    },
    "published": true
   },
@@ -8143,6 +8706,53 @@
     "coordinates": "agadirsoussmassa-la-source",
     "region": "geoboundaries-mar-adm1",
     "breakType": "agadirsoussmassa-la-source"
+   },
+   "published": true
+  },
+  {
+   "id": "fr-la-torche",
+   "slug": "la-torche",
+   "name": "La Torche",
+   "country": "France",
+   "region": "Finistère",
+   "breakType": null,
+   "coordinates": {
+    "lat": 47.8384232,
+    "lon": -4.3470024,
+    "basis": "GeoCoordinates on the Destination Pays Bigouden page for Plage de La Torche"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "paysbigouden-la-torche",
+    "name": "Destination Pays Bigouden — Plage de La Torche",
+    "url": "https://www.destination-paysbigouden.com/a-voir-a-faire/activites/plage-de-la-torche-plomeur-fr-5426430",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.destination-paysbigouden.com/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "paysbigouden-la-torche",
+     "name": "Destination Pays Bigouden — Plage de La Torche",
+     "url": "https://www.destination-paysbigouden.com/a-voir-a-faire/activites/plage-de-la-torche-plomeur-fr-5426430",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.destination-paysbigouden.com/mentions-legales/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "paysbigouden-la-torche",
+    "country": "paysbigouden-la-torche",
+    "coordinates": "paysbigouden-la-torche",
+    "region": "paysbigouden-la-torche"
    },
    "published": true
   },
@@ -9593,6 +10203,100 @@
     "country": "discoverireland-mullaghmore-head",
     "coordinates": "discoverireland-mullaghmore-head",
     "region": "discoverireland-mullaghmore-head"
+   },
+   "published": true
+  },
+  {
+   "id": "es-mundaka",
+   "slug": "mundaka",
+   "name": "Mundaka",
+   "country": "Spain",
+   "region": "Bizkaia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.407778,
+    "lon": -2.697917,
+    "basis": "GeoCoordinates on the Visit Biscay page for Mundaka"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitbiscay-mundaka",
+    "name": "Visit Biscay — Mundaka",
+    "url": "https://www.visitbiscay.eus/en/-/mundaka-meca-del-surf-de-bizkaia",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitbiscay.eus/en/legal-notice",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitbiscay-mundaka",
+     "name": "Visit Biscay — Mundaka",
+     "url": "https://www.visitbiscay.eus/en/-/mundaka-meca-del-surf-de-bizkaia",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitbiscay.eus/en/legal-notice",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitbiscay-mundaka",
+    "country": "visitbiscay-mundaka",
+    "coordinates": "visitbiscay-mundaka",
+    "region": "visitbiscay-mundaka"
+   },
+   "published": true
+  },
+  {
+   "id": "tw-nanwan-beach",
+   "slug": "nanwan-beach",
+   "name": "Nanwan Beach",
+   "country": "Taiwan",
+   "region": "Pingtung",
+   "breakType": null,
+   "coordinates": {
+    "lat": 21.9593584,
+    "lon": 120.7622487,
+    "basis": "GeoCoordinates on the i-Pingtung page for Nanwan Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "i-pingtung-nanwan-beach",
+    "name": "i-Pingtung — Nanwan Beach",
+    "url": "https://www.i-pingtung.com/pingtung/view/%E5%8D%97%E7%81%A3",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.i-pingtung.com/blank-29",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "i-pingtung-nanwan-beach",
+     "name": "i-Pingtung — Nanwan Beach",
+     "url": "https://www.i-pingtung.com/pingtung/view/%E5%8D%97%E7%81%A3",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.i-pingtung.com/blank-29",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "i-pingtung-nanwan-beach",
+    "country": "i-pingtung-nanwan-beach",
+    "coordinates": "i-pingtung-nanwan-beach",
+    "region": "i-pingtung-nanwan-beach"
    },
    "published": true
   },
@@ -11165,6 +11869,147 @@
     "coordinates": "wsl-pipe-masters-guide",
     "region": "geoboundaries-usa-adm1",
     "breakType": "wsl-pipe-masters-guide"
+   },
+   "published": true
+  },
+  {
+   "id": "fr-kerhillio",
+   "slug": "kerhillio",
+   "name": "Plage de Kerhillio",
+   "country": "France",
+   "region": "Morbihan",
+   "breakType": null,
+   "coordinates": {
+    "lat": 47.6117491,
+    "lon": -3.1682969,
+    "basis": "GeoCoordinates on the Morbihan Tourisme page for Plage de Kerhillio"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "morbihan-kerhillio",
+    "name": "Morbihan Tourisme — Plage de Kerhillio",
+    "url": "https://morbihan.com/a-voir-a-faire/activites-et-loisirs/plage-de-kerhillio-erdeven-fr-4407746",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://morbihan.com/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "morbihan-kerhillio",
+     "name": "Morbihan Tourisme — Plage de Kerhillio",
+     "url": "https://morbihan.com/a-voir-a-faire/activites-et-loisirs/plage-de-kerhillio-erdeven-fr-4407746",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://morbihan.com/mentions-legales/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "morbihan-kerhillio",
+    "country": "morbihan-kerhillio",
+    "coordinates": "morbihan-kerhillio",
+    "region": "morbihan-kerhillio"
+   },
+   "published": true
+  },
+  {
+   "id": "fr-la-sauzaie",
+   "slug": "la-sauzaie",
+   "name": "Plage de la Sauzaie",
+   "country": "France",
+   "region": "Vendée",
+   "breakType": null,
+   "coordinates": {
+    "lat": 46.6386053,
+    "lon": -1.8942119,
+    "basis": "GeoCoordinates on the Office de Tourisme du Pays de Saint-Gilles Croix de Vie page for Plage de la Sauzaie"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "pays-saint-gilles-la-sauzaie",
+    "name": "Office de Tourisme du Pays de Saint-Gilles Croix de Vie — Plage de la Sauzaie",
+    "url": "https://payssaintgilles-tourisme.fr/loisir/plage-de-la-sauzaie",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.payssaintgilles-tourisme.fr/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "pays-saint-gilles-la-sauzaie",
+     "name": "Office de Tourisme du Pays de Saint-Gilles Croix de Vie — Plage de la Sauzaie",
+     "url": "https://payssaintgilles-tourisme.fr/loisir/plage-de-la-sauzaie",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.payssaintgilles-tourisme.fr/mentions-legales/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "pays-saint-gilles-la-sauzaie",
+    "country": "pays-saint-gilles-la-sauzaie",
+    "coordinates": "pays-saint-gilles-la-sauzaie",
+    "region": "pays-saint-gilles-la-sauzaie"
+   },
+   "published": true
+  },
+  {
+   "id": "fr-siouville-hague",
+   "slug": "siouville-hague",
+   "name": "Plage de Siouville-Hague",
+   "country": "France",
+   "region": "Manche",
+   "breakType": null,
+   "coordinates": {
+    "lat": 49.5584879,
+    "lon": -1.840117,
+    "basis": "GeoCoordinates on the Normandy Tourism page for Plage de Siouville-Hague"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "normandie-siouville-hague",
+    "name": "Normandy Tourism — Plage de Siouville-Hague",
+    "url": "https://en.normandie-tourisme.fr/sports-and-leisure-activities/plage-de-siouville-hague/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://en.normandie-tourisme.fr/privacy-policy/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "normandie-siouville-hague",
+     "name": "Normandy Tourism — Plage de Siouville-Hague",
+     "url": "https://en.normandie-tourisme.fr/sports-and-leisure-activities/plage-de-siouville-hague/",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://en.normandie-tourisme.fr/privacy-policy/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "normandie-siouville-hague",
+    "country": "normandie-siouville-hague",
+    "coordinates": "normandie-siouville-hague",
+    "region": "normandie-siouville-hague"
    },
    "published": true
   },
@@ -13230,6 +14075,53 @@
    "published": true
   },
   {
+   "id": "es-razo-beach",
+   "slug": "razo-beach",
+   "name": "Razo Beach",
+   "country": "Spain",
+   "region": "A Coruña",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.290202,
+    "lon": -8.705592,
+    "basis": "geo:latitude and geo:longitude meta tags on the Turismo de A Coruña page for Razo Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "coruna-razo-beach",
+    "name": "Turismo de A Coruña — Razo Beach",
+    "url": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/nature-and-sports/beaches/playa/razo-beach-carballo/entidad/1453797446339",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.coruna.gal/web/es/aviso-legal",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "coruna-razo-beach",
+     "name": "Turismo de A Coruña — Razo Beach",
+     "url": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/nature-and-sports/beaches/playa/razo-beach-carballo/entidad/1453797446339",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.coruna.gal/web/es/aviso-legal",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "coruna-razo-beach",
+    "country": "coruna-razo-beach",
+    "coordinates": "coruna-razo-beach",
+    "region": "coruna-razo-beach"
+   },
+   "published": true
+  },
+  {
    "id": "ie-red-strand",
    "slug": "red-strand",
    "name": "Red Strand",
@@ -14887,6 +15779,53 @@
     "country": "goldcoast-apex-park-snapper-rocks",
     "coordinates": "goldcoast-apex-park-snapper-rocks",
     "region": "geoboundaries-aus-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "kr-songjeong-beach",
+   "slug": "songjeong-beach",
+   "name": "Songjeong Beach",
+   "country": "South Korea",
+   "region": "Busan",
+   "breakType": null,
+   "coordinates": {
+    "lat": 35.1786,
+    "lon": 129.19966,
+    "basis": "GeoCoordinates on the Visit Busan page for Songjeong Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitbusan-songjeong-beach",
+    "name": "Visit Busan — Songjeong Beach",
+    "url": "https://www.visitbusan.net/en/index.dornj?lang_cd=en&menuCd=DOM_000000301001001000&uc_seq=280",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.busan.go.kr/vprivacy1",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitbusan-songjeong-beach",
+     "name": "Visit Busan — Songjeong Beach",
+     "url": "https://www.visitbusan.net/en/index.dornj?lang_cd=en&menuCd=DOM_000000301001001000&uc_seq=280",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.busan.go.kr/vprivacy1",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitbusan-songjeong-beach",
+    "country": "visitbusan-songjeong-beach",
+    "coordinates": "visitbusan-songjeong-beach",
+    "region": "visitbusan-songjeong-beach"
    },
    "published": true
   },
@@ -17207,6 +18146,53 @@
    "published": true
   },
   {
+   "id": "tw-waiao-beach",
+   "slug": "waiao-beach",
+   "name": "Wai'ao Beach",
+   "country": "Taiwan",
+   "region": "Yilan",
+   "breakType": null,
+   "coordinates": {
+    "lat": 24.8778107,
+    "lon": 121.8430714,
+    "basis": "GeoCoordinates on the Yilan County Government page for Wai'ao Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "yilan-waiao-beach",
+    "name": "Yilan County Government — Wai'ao Beach",
+    "url": "https://travel.yilan.gov.tw/zh-tw/attraction/388/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://travel.yilan.gov.tw/zh-tw/privacy/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "yilan-waiao-beach",
+     "name": "Yilan County Government — Wai'ao Beach",
+     "url": "https://travel.yilan.gov.tw/zh-tw/attraction/388/",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://travel.yilan.gov.tw/zh-tw/privacy/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "yilan-waiao-beach",
+    "country": "yilan-waiao-beach",
+    "coordinates": "yilan-waiao-beach",
+    "region": "yilan-waiao-beach"
+   },
+   "published": true
+  },
+  {
    "id": "kr-woljeongri-beach",
    "slug": "woljeongri-beach",
    "name": "Woljeongri Beach",
@@ -17413,6 +18399,53 @@
    "published": true
   },
   {
+   "id": "es-zarautz",
+   "slug": "zarautz",
+   "name": "Zarautz Beach",
+   "country": "Spain",
+   "region": "Gipuzkoa",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.2892916728841,
+    "lon": -2.16580960993324,
+    "basis": "Google Maps point linked from the Diputación Foral de Gipuzkoa page for Zarautz beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "gipuzkoa-zarautz",
+    "name": "Diputación Foral de Gipuzkoa — Zarautz Beach",
+    "url": "https://www.gipuzkoa.eus/es/web/hondartzak/informacion-de-las-playas/zarautz",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.gipuzkoa.eus/es/aviso-legal",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "gipuzkoa-zarautz",
+     "name": "Diputación Foral de Gipuzkoa — Zarautz Beach",
+     "url": "https://www.gipuzkoa.eus/es/web/hondartzak/informacion-de-las-playas/zarautz",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.gipuzkoa.eus/es/aviso-legal",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "gipuzkoa-zarautz",
+    "country": "gipuzkoa-zarautz",
+    "coordinates": "gipuzkoa-zarautz",
+    "region": "gipuzkoa-zarautz"
+   },
+   "published": true
+  },
+  {
    "id": "mx-zippers",
    "slug": "zippers",
    "name": "Zippers",
@@ -17465,6 +18498,53 @@
     "country": "osm-node-5984125199",
     "coordinates": "osm-node-5984125199",
     "region": "geoboundaries-mex-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "hr-zlatni-rat",
+   "slug": "zlatni-rat",
+   "name": "Zlatni Rat",
+   "country": "Croatia",
+   "region": "Split-Dalmatia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.257572,
+    "lon": 16.634129,
+    "basis": "GeoCoordinates on the Croatian National Tourist Board page for Zlatni Rat"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visit-croatia-zlatni-rat",
+    "name": "Croatian National Tourist Board — Zlatni Rat",
+    "url": "https://www.visit-croatia.hr/en/destinations/central-dalmatia/island-brac/zlatni-rat",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visit-croatia.hr/en/privacy-policy.php",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visit-croatia-zlatni-rat",
+     "name": "Croatian National Tourist Board — Zlatni Rat",
+     "url": "https://www.visit-croatia.hr/en/destinations/central-dalmatia/island-brac/zlatni-rat",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visit-croatia.hr/en/privacy-policy.php",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visit-croatia-zlatni-rat",
+    "country": "visit-croatia-zlatni-rat",
+    "coordinates": "visit-croatia-zlatni-rat",
+    "region": "visit-croatia-zlatni-rat"
    },
    "published": true
   },
