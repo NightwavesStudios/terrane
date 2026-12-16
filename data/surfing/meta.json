@@ -1,24 +1,28 @@
 {
  "generated": "2026-12-16",
- "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, France, Canada, Japan, Australia, Dominican Republic, Italy, Peru, Uruguay, Brazil, Mexico, Chile, Colombia, Madagascar, Puerto Rico, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Philippines and Senegal",
- "published": 192,
- "records": 192,
+ "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, El Salvador, French Polynesia, France, Canada, Japan, Australia, Dominican Republic, Italy, Peru, Uruguay, Brazil, Mexico, Chile, Colombia, Madagascar, Panama, Puerto Rico, Costa Rica, Fiji, Ireland, Kenya, Maldives, Mauritius, Philippines and Senegal",
+ "published": 213,
+ "records": 213,
  "breakTypes": [
   {
    "id": "not-recorded",
-   "total": 183
+   "total": 190
   },
   {
    "id": "reef",
-   "total": 5
-  },
-  {
-   "id": "beach",
-   "total": 3
+   "total": 10
   },
   {
    "id": "point",
-   "total": 1
+   "total": 6
+  },
+  {
+   "id": "beach",
+   "total": 5
+  },
+  {
+   "id": "river-mouth",
+   "total": 2
   }
  ],
  "regionCoverage": [
@@ -39,6 +43,10 @@
    "published": 13
   },
   {
+   "region": "El Salvador",
+   "published": 10
+  },
+  {
    "region": "Morocco",
    "published": 9
   },
@@ -48,6 +56,10 @@
   },
   {
    "region": "British Columbia",
+   "published": 7
+  },
+  {
+   "region": "Tahiti",
    "published": 7
   },
   {
@@ -120,6 +132,10 @@
   },
   {
    "region": "Madagascar",
+   "published": 2
+  },
+  {
+   "region": "Moorea",
    "published": 2
   },
   {
@@ -231,6 +247,10 @@
    "published": 1
   },
   {
+   "region": "Puntarenas",
+   "published": 1
+  },
+  {
    "region": "Região Autónoma da Madeira",
    "published": 1
   },
@@ -247,11 +267,15 @@
    "published": 1
   },
   {
-   "region": "Tahiti",
+   "region": "Tikehau",
    "published": 1
   },
   {
    "region": "Valparaíso",
+   "published": 1
+  },
+  {
+   "region": "Veraguas",
    "published": 1
   },
   {
@@ -287,6 +311,14 @@
   {
    "country": "South Africa",
    "published": 14
+  },
+  {
+   "country": "El Salvador",
+   "published": 10
+  },
+  {
+   "country": "French Polynesia",
+   "published": 10
   },
   {
    "country": "France",
@@ -341,15 +373,19 @@
    "published": 2
   },
   {
+   "country": "Panama",
+   "published": 2
+  },
+  {
    "country": "Puerto Rico",
    "published": 2
   },
   {
-   "country": "Fiji",
+   "country": "Costa Rica",
    "published": 1
   },
   {
-   "country": "French Polynesia",
+   "country": "Fiji",
    "published": 1
   },
   {
@@ -366,10 +402,6 @@
   },
   {
    "country": "Mauritius",
-   "published": 1
-  },
-  {
-   "country": "Panama",
    "published": 1
   },
   {
@@ -561,6 +593,10 @@
   {
    "region": "Ecuador",
    "snapshot": "2026-12-13"
+  },
+  {
+   "region": "El Salvador",
+   "snapshot": null
   },
   {
    "region": "Faro",
@@ -763,6 +799,10 @@
    "snapshot": "2026-12-13"
   },
   {
+   "region": "Mayotte",
+   "snapshot": null
+  },
+  {
    "region": "Mexico",
    "snapshot": "2026-12-13"
   },
@@ -773,6 +813,10 @@
   {
    "region": "Montenegro",
    "snapshot": "2026-12-14"
+  },
+  {
+   "region": "Moorea",
+   "snapshot": null
   },
   {
    "region": "Morocco",
@@ -903,6 +947,10 @@
    "snapshot": "2026-12-13"
   },
   {
+   "region": "Pitcairn Islands",
+   "snapshot": null
+  },
+  {
    "region": "Piura",
    "snapshot": null
   },
@@ -929,6 +977,10 @@
   {
    "region": "Puerto Rico",
    "snapshot": "2026-12-15"
+  },
+  {
+   "region": "Puntarenas",
+   "snapshot": null
   },
   {
    "region": "Queensland",
@@ -1035,6 +1087,10 @@
    "snapshot": "2026-12-15"
   },
   {
+   "region": "Tikehau",
+   "snapshot": null
+  },
+  {
    "region": "Timor-Leste",
    "snapshot": "2026-12-15"
   },
@@ -1055,6 +1111,10 @@
    "snapshot": "2026-12-15"
   },
   {
+   "region": "Tuvalu",
+   "snapshot": null
+  },
+  {
    "region": "Uruguay",
    "snapshot": "2026-12-13"
   },
@@ -1065,6 +1125,10 @@
   {
    "region": "Vanuatu",
    "snapshot": "2026-12-15"
+  },
+  {
+   "region": "Veraguas",
+   "snapshot": null
   },
   {
    "region": "Vestlandet",
@@ -1176,6 +1240,21 @@
    "decision": "published"
   },
   {
+   "region": "El Salvador",
+   "regionId": "official-el-salvador",
+   "country": "El Salvador",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 10,
+   "decision": "published"
+  },
+  {
    "region": "Morocco",
    "regionId": "morocco",
    "country": "Morocco",
@@ -1201,6 +1280,21 @@
    "outsideRegion": 0,
    "ways": 3,
    "relations": 1,
+   "duplicates": 0,
+   "published": 7,
+   "decision": "published"
+  },
+  {
+   "region": "Tahiti",
+   "regionId": "official-tahiti",
+   "country": "French Polynesia",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
    "duplicates": 0,
    "published": 7,
    "decision": "published"
@@ -1468,6 +1562,21 @@
    "osmSnapshot": "2026-12-13",
    "osmNodes": 2,
    "inRegion": 2,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 2,
+   "decision": "published"
+  },
+  {
+   "region": "Moorea",
+   "regionId": "official-moorea",
+   "country": "French Polynesia",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
    "outsideRegion": 0,
    "ways": 0,
    "relations": 0,
@@ -1896,6 +2005,21 @@
    "decision": "published"
   },
   {
+   "region": "Puntarenas",
+   "regionId": "official-costa-rica",
+   "country": "Costa Rica",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
    "region": "Rio de Janeiro",
    "regionId": "official-rio-de-janeiro",
    "country": "Brazil",
@@ -1941,8 +2065,8 @@
    "decision": "published"
   },
   {
-   "region": "Tahiti",
-   "regionId": "official-tahiti",
+   "region": "Tikehau",
+   "regionId": "official-tikehau",
    "country": "French Polynesia",
    "osmUrl": null,
    "osmSnapshot": null,
@@ -1959,6 +2083,21 @@
    "region": "Valparaíso",
    "regionId": "official-valparaiso",
    "country": "Chile",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Veraguas",
+   "regionId": "official-panama",
+   "country": "Panama",
    "osmUrl": null,
    "osmSnapshot": null,
    "osmNodes": 0,
@@ -2901,6 +3040,21 @@
    "decision": "no clean breaks"
   },
   {
+   "region": "Mayotte",
+   "regionId": "mayotte",
+   "country": "Mayotte",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
    "region": "Mississippi",
    "regionId": "us-mississippi",
    "country": "United States",
@@ -3268,6 +3422,21 @@
    "osmSnapshot": "2026-12-13",
    "osmNodes": 10,
    "inRegion": 10,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Pitcairn Islands",
+   "regionId": "pitcairn-islands",
+   "country": "Pitcairn Islands",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
    "outsideRegion": 0,
    "ways": 0,
    "relations": 0,
@@ -3666,6 +3835,21 @@
    "decision": "no clean breaks"
   },
   {
+   "region": "Tuvalu",
+   "regionId": "tuvalu",
+   "country": "Tuvalu",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
    "region": "Uruguay",
    "regionId": "uruguay",
    "country": "Uruguay",
@@ -3788,11 +3972,11 @@
  ],
  "queue": {
   "total": 266,
-  "pending": 83,
-  "done": 155,
+  "pending": 80,
+  "done": 158,
   "skipped": 28,
   "error": 0,
-  "thin": 140
+  "thin": 143
  },
  "thinRegions": [
   {
@@ -4234,6 +4418,12 @@
    "reason": "Tested: 1 clean break from 2 nodes in region. Culled: business name ION Club (1). Too thin to publish; do not retry."
   },
   {
+   "region": "Mayotte",
+   "country": "Mayotte",
+   "published": 0,
+   "reason": "Checked the official Mayotte Tourisme site and sitemap: no named surf break with a locatable point was found; lagoon beaches, diving and kitesurf only. Do not retry."
+  },
+  {
    "region": "Mississippi",
    "country": "United States",
    "published": 0,
@@ -4414,6 +4604,12 @@
    "reason": "Tested: 1 clean break from 10 nodes in region. Culled: no name (8), business tag shop=sports (1). Too thin to publish; do not retry."
   },
   {
+   "region": "Pitcairn Islands",
+   "country": "Pitcairn Islands",
+   "published": 0,
+   "reason": "Checked the official tourism website (https://www.visitpitcairn.pn/): no surf page or named surf break with a locatable point was found. Do not retry."
+  },
+  {
    "region": "Poitou-Charentes",
    "country": "France",
    "published": 0,
@@ -4586,6 +4782,12 @@
    "country": "Tunisia",
    "published": 0,
    "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Tuvalu",
+   "country": "Tuvalu",
+   "published": 0,
+   "reason": "Checked the official tourism website (https://www.timelesstuvalu.com/): no surf page or named surf break with a locatable point was found. Do not retry."
   },
   {
    "region": "Uruguay",
@@ -4815,6 +5017,126 @@
    "attribution": "Diario Oficial El Peruano",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and breaking-area coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "elsalvador-travel-el-cocal",
+   "name": "El Salvador Travel — El Cocal",
+   "url": "https://elsalvador.travel/esp/el-cocal",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://elsalvador.travel/esp/",
+   "attribution": "El Salvador Travel (CORSATUR)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "elsalvador-travel-el-palmarcito",
+   "name": "El Salvador Travel — El Palmarcito",
+   "url": "https://elsalvador.travel/esp/el-palmarcito",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://elsalvador.travel/esp/",
+   "attribution": "El Salvador Travel (CORSATUR)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "elsalvador-travel-el-sunzal",
+   "name": "El Salvador Travel — El Sunzal",
+   "url": "https://elsalvador.travel/esp/el-sunzal",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://elsalvador.travel/esp/",
+   "attribution": "El Salvador Travel (CORSATUR)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "elsalvador-travel-el-tunco",
+   "name": "El Salvador Travel — El Tunco",
+   "url": "https://elsalvador.travel/esp/el-tunco",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://elsalvador.travel/esp/",
+   "attribution": "El Salvador Travel (CORSATUR)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "elsalvador-travel-el-zonte",
+   "name": "El Salvador Travel — El Zonte",
+   "url": "https://elsalvador.travel/esp/el-zonte",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://elsalvador.travel/esp/",
+   "attribution": "El Salvador Travel (CORSATUR)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "elsalvador-travel-k59",
+   "name": "El Salvador Travel — K59",
+   "url": "https://elsalvador.travel/esp/k59",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://elsalvador.travel/esp/",
+   "attribution": "El Salvador Travel (CORSATUR)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "elsalvador-travel-las-flores",
+   "name": "El Salvador Travel — Las Flores",
+   "url": "https://elsalvador.travel/esp/las-flores",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://elsalvador.travel/esp/",
+   "attribution": "El Salvador Travel (CORSATUR)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "elsalvador-travel-mizata",
+   "name": "El Salvador Travel — Mizata",
+   "url": "https://elsalvador.travel/esp/mizata",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://elsalvador.travel/esp/",
+   "attribution": "El Salvador Travel (CORSATUR)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "elsalvador-travel-punta-roca",
+   "name": "El Salvador Travel — Punta Roca",
+   "url": "https://elsalvador.travel/esp/punta-roca",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://elsalvador.travel/esp/",
+   "attribution": "El Salvador Travel (CORSATUR)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "elsalvador-travel-san-blas",
+   "name": "El Salvador Travel — San Blas",
+   "url": "https://elsalvador.travel/esp/san-blas",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://elsalvador.travel/esp/",
+   "attribution": "El Salvador Travel (CORSATUR)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
    "retrieved": "2026-12-16"
   },
   {
@@ -5310,6 +5632,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "visitcostarica-surfing",
+   "name": "Instituto Costarricense de Turismo — Surfing in Costa Rica",
+   "url": "https://www.visitcostarica.com/things-to-do/adventure/surfing",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitcostarica.com/privacy-policy",
+   "attribution": "Instituto Costarricense de Turismo (ICT)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "osm",
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/copyright",
@@ -5370,6 +5704,90 @@
    "retrieved": "2026-12-15"
   },
   {
+   "id": "tahiti-tourisme-atiha",
+   "name": "Tahiti Tourisme — Atiha",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/moorea-la-vague-datiha-haapiti-moorea-en-en-pf-4651689",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tahiti-tourisme-haapiti",
+   "name": "Tahiti Tourisme — Haapiti",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/haapiti-passe-de-haapiti-haapiti-moorea-en-en-pf-4989057",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tahiti-tourisme-orofara",
+   "name": "Tahiti Tourisme — Orofara",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/mahina-orofara-mahina-en-en-pf-4651707",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tahiti-tourisme-papenoo",
+   "name": "Tahiti Tourisme — Papenoo",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/plage-de-papenoo-papenoo-en-en-pf-3348855",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tahiti-tourisme-pointe-venus",
+   "name": "Tahiti Tourisme — Pointe Vénus",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/mahina-pointe-venus-mahina-en-en-pf-4651704",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tahiti-tourisme-taapuna",
+   "name": "Tahiti Tourisme — Taapuna",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/punaauia-taapuna-punaauia-en-en-pf-4651699",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tahiti-tourisme-taharuu",
+   "name": "Tahiti Tourisme — Taharu'u",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/papara-taharuu-papara-en-en-pf-4651683",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "tahiti-tourisme-teahupoo",
    "name": "Tahiti Tourisme — Taiarapu-Ouest – Teahupo'o",
    "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/taiarapu-ouest-teahupoo-teahupoo-en-en-pf-4651710",
@@ -5380,6 +5798,30 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, coordinates and stated break type.",
    "retrieved": "2026-12-15"
+  },
+  {
+   "id": "tahiti-tourisme-tuheiava",
+   "name": "Tahiti Tourisme — Tuheiava",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/tuheiava-passe-de-tuheiava-tikehau-en-en-pf-4677618",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tahiti-tourisme-vairao",
+   "name": "Tahiti Tourisme — Vairao",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/taiarapu-ouest-passe-de-vairao-vairao-en-en-pf-4651702",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
   },
   {
    "id": "bahiadebanderas-playa-sayulita",
@@ -5449,6 +5891,18 @@
    "licence": "Official departmental tourism page; facts only, no text or images reproduced",
    "licenceUrl": "https://turismorocha.gub.uy/",
    "attribution": "Corporación Rochense de Turismo (Turismo Rocha)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tourismpanama-surf-spots",
+   "name": "Visit Panamá — 6 Must-Surf Spots in Panamá",
+   "url": "https://www.tourismpanama.com/blog/post/the-five-best-surfing-spots-in-panam",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.tourismpanama.com/privacy-policy/",
+   "attribution": "Autoridad de Turismo de Panamá (ATP)",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
    "retrieved": "2026-12-16"

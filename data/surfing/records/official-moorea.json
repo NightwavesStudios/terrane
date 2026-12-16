@@ -1,0 +1,115 @@
+{
+ "region": "Moorea",
+ "regionId": "official-moorea",
+ "country": "French Polynesia",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Tahiti Tourisme pages for Passe de Haapiti and La vague d'Atiha on Moorea: each page labels the site Surfing site and Reef break and links the map point. The official page is the source of the region too. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "tahiti-tourisme-haapiti",
+   "name": "Tahiti Tourisme — Haapiti",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/haapiti-passe-de-haapiti-haapiti-moorea-en-en-pf-4989057",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tahiti-tourisme-atiha",
+   "name": "Tahiti Tourisme — Atiha",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/moorea-la-vague-datiha-haapiti-moorea-en-en-pf-4651689",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "pf-haapiti",
+   "slug": "haapiti",
+   "name": "Haapiti",
+   "country": "French Polynesia",
+   "region": "Moorea",
+   "official": {
+    "id": "tahiti-tourisme-haapiti",
+    "name": "Tahiti Tourisme — Haapiti",
+    "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/haapiti-passe-de-haapiti-haapiti-moorea-en-en-pf-4989057",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -17.58042,
+    "lon": -149.864966,
+    "basis": "map point on the Tahiti Tourisme page for Haapiti"
+   },
+   "breakType": "reef",
+   "fieldSources": {
+    "breakType": "tahiti-tourisme-haapiti"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "pf-atiha",
+   "slug": "atiha",
+   "name": "Atiha",
+   "country": "French Polynesia",
+   "region": "Moorea",
+   "official": {
+    "id": "tahiti-tourisme-atiha",
+    "name": "Tahiti Tourisme — Atiha",
+    "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/moorea-la-vague-datiha-haapiti-moorea-en-en-pf-4651689",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -17.598981,
+    "lon": -149.843066,
+    "basis": "map point on the Tahiti Tourisme page for Atiha"
+   },
+   "breakType": "reef",
+   "fieldSources": {
+    "breakType": "tahiti-tourisme-atiha"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

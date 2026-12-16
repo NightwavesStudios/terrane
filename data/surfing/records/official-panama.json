@@ -1,0 +1,68 @@
+{
+ "region": "Veraguas",
+ "regionId": "official-panama",
+ "country": "Panama",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Visit Panamá official page '6 Must-Surf Spots in Panamá': the entry for Punta Santa Catalina names the break, places it on the Pacific Coast of Veraguas and embeds a See map link with the point 7.6265949, -81.2553364. The official page is the source of the region too. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "tourismpanama-surf-spots",
+   "name": "Visit Panamá — 6 Must-Surf Spots in Panamá",
+   "url": "https://www.tourismpanama.com/blog/post/the-five-best-surfing-spots-in-panam",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.tourismpanama.com/privacy-policy/",
+   "attribution": "Autoridad de Turismo de Panamá (ATP)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "pa-punta-santa-catalina",
+   "slug": "punta-santa-catalina",
+   "name": "Punta Santa Catalina",
+   "country": "Panama",
+   "region": "Veraguas",
+   "official": {
+    "id": "tourismpanama-surf-spots",
+    "name": "Visit Panamá — 6 Must-Surf Spots in Panamá",
+    "url": "https://www.tourismpanama.com/blog/post/the-five-best-surfing-spots-in-panam",
+    "tier": "authority",
+    "licence": "Official tourism board page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.tourismpanama.com/privacy-policy/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 7.6265949,
+    "lon": -81.2553364,
+    "basis": "map point in the See map link embedded in the official Visit Panamá page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

@@ -3,9 +3,9 @@
  "regionId": "official-tahiti",
  "country": "French Polynesia",
  "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
- "method": "Tahiti Tourisme page Taiarapu-Ouest - Teahupo'o: page labels the site Surfing site and Reef break and links the point -17.866565, -149.254094. The official page is the source of the region too. No OpenStreetMap node is used.",
- "retrieved": "2026-12-15",
- "checkedAt": "2026-12-15",
+ "method": "Tahiti Tourisme pages for Teahupo'o, Papenoo, Taapuna, Taharu'u, Pointe Vénus, Orofara and Vairao: each page names the site, labels it a Surfing site or surf spot, gives the break type where stated and links the map point. The official page is the source of the region too. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
  "osmSnapshot": null,
  "osmUrl": null,
  "audit": {
@@ -16,7 +16,7 @@
   "relations": 0,
   "culled": {},
   "duplicates": 0,
-  "published": 1
+  "published": 7
  },
  "licences": [
   {
@@ -30,6 +30,78 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, coordinates and stated break type.",
    "retrieved": "2026-12-15"
+  },
+  {
+   "id": "tahiti-tourisme-papenoo",
+   "name": "Tahiti Tourisme — Papenoo",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/plage-de-papenoo-papenoo-en-en-pf-3348855",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tahiti-tourisme-taapuna",
+   "name": "Tahiti Tourisme — Taapuna",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/punaauia-taapuna-punaauia-en-en-pf-4651699",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tahiti-tourisme-taharuu",
+   "name": "Tahiti Tourisme — Taharu'u",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/papara-taharuu-papara-en-en-pf-4651683",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tahiti-tourisme-pointe-venus",
+   "name": "Tahiti Tourisme — Pointe Vénus",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/mahina-pointe-venus-mahina-en-en-pf-4651704",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tahiti-tourisme-orofara",
+   "name": "Tahiti Tourisme — Orofara",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/mahina-orofara-mahina-en-en-pf-4651707",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "tahiti-tourisme-vairao",
+   "name": "Tahiti Tourisme — Vairao",
+   "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/taiarapu-ouest-passe-de-vairao-vairao-en-en-pf-4651702",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+   "attribution": "Tahiti Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
   }
  ],
  "breaks": [
@@ -58,6 +130,202 @@
     "breakType": "tahiti-tourisme-teahupoo"
    },
    "retrieved": "2026-12-15",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "pf-papenoo",
+   "slug": "papenoo",
+   "name": "Papenoo",
+   "country": "French Polynesia",
+   "region": "Tahiti",
+   "official": {
+    "id": "tahiti-tourisme-papenoo",
+    "name": "Tahiti Tourisme — Papenoo",
+    "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/plage-de-papenoo-papenoo-en-en-pf-3348855",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -17.51246,
+    "lon": -149.42436,
+    "basis": "map point on the Tahiti Tourisme page for Papenoo"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "pf-taapuna",
+   "slug": "taapuna",
+   "name": "Taapuna",
+   "country": "French Polynesia",
+   "region": "Tahiti",
+   "official": {
+    "id": "tahiti-tourisme-taapuna",
+    "name": "Tahiti Tourisme — Taapuna",
+    "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/punaauia-taapuna-punaauia-en-en-pf-4651699",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -17.602016,
+    "lon": -149.621406,
+    "basis": "map point on the Tahiti Tourisme page for Taapuna"
+   },
+   "breakType": "reef",
+   "fieldSources": {
+    "breakType": "tahiti-tourisme-taapuna"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "pf-taharuu",
+   "slug": "taharuu",
+   "name": "Taharu'u",
+   "country": "French Polynesia",
+   "region": "Tahiti",
+   "official": {
+    "id": "tahiti-tourisme-taharuu",
+    "name": "Tahiti Tourisme — Taharu'u",
+    "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/papara-taharuu-papara-en-en-pf-4651683",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -17.772698,
+    "lon": -149.480052,
+    "basis": "map point on the Tahiti Tourisme page for Taharu'u"
+   },
+   "breakType": "river-mouth",
+   "fieldSources": {
+    "breakType": "tahiti-tourisme-taharuu"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "pf-pointe-venus",
+   "slug": "pointe-venus",
+   "name": "Pointe Vénus",
+   "country": "French Polynesia",
+   "region": "Tahiti",
+   "official": {
+    "id": "tahiti-tourisme-pointe-venus",
+    "name": "Tahiti Tourisme — Pointe Vénus",
+    "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/mahina-pointe-venus-mahina-en-en-pf-4651704",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -17.496633,
+    "lon": -149.496064,
+    "basis": "map point on the Tahiti Tourisme page for Pointe Vénus"
+   },
+   "breakType": "beach",
+   "fieldSources": {
+    "breakType": "tahiti-tourisme-pointe-venus"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "pf-orofara",
+   "slug": "orofara",
+   "name": "Orofara",
+   "country": "French Polynesia",
+   "region": "Tahiti",
+   "official": {
+    "id": "tahiti-tourisme-orofara",
+    "name": "Tahiti Tourisme — Orofara",
+    "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/mahina-orofara-mahina-en-en-pf-4651707",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -17.507362,
+    "lon": -149.461131,
+    "basis": "map point on the Tahiti Tourisme page for Orofara"
+   },
+   "breakType": "beach",
+   "fieldSources": {
+    "breakType": "tahiti-tourisme-orofara"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "pf-vairao",
+   "slug": "vairao",
+   "name": "Vairao",
+   "country": "French Polynesia",
+   "region": "Tahiti",
+   "official": {
+    "id": "tahiti-tourisme-vairao",
+    "name": "Tahiti Tourisme — Vairao",
+    "url": "https://www.tahititourisme.pf/en-pf/activities/points-of-interest/taiarapu-ouest-passe-de-vairao-vairao-en-en-pf-4651702",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://tahititourisme.pf/en-pf/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -17.80161,
+    "lon": -149.313255,
+    "basis": "map point on the Tahiti Tourisme page for Vairao"
+   },
+   "breakType": "reef",
+   "fieldSources": {
+    "breakType": "tahiti-tourisme-vairao"
+   },
+   "retrieved": "2026-12-16",
    "bestSwell": null,
    "bestWind": null,
    "bestTide": null,

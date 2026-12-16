@@ -1,6 +1,6 @@
 {
  "note": "The coastal queue for the surfing catalogue. The runner takes pending entries in this order, tests each region, and marks it done or skipped. A run continues from the first pending entry, so any batch resumes where the last one stopped.",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "batch": 1,
  "regions": [
   {
@@ -3298,10 +3298,17 @@
    "shapes": null,
    "prefix": "yt",
    "extract": "europe/france/mayotte/mayotte",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Checked the official Mayotte Tourisme site and sitemap: no named surf break with a locatable point was found; lagoon beaches, diving and kitesurf only. Do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "testedAt": "2026-12-16",
+   "boundarySource": null
   },
   {
    "id": "new-caledonia",
@@ -3375,10 +3382,17 @@
    "shapes": null,
    "prefix": "pn",
    "extract": "australia-oceania/pitcairn-islands/pitcairn-islands",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Checked the official tourism website (https://www.visitpitcairn.pn/): no surf page or named surf break with a locatable point was found. Do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "testedAt": "2026-12-16",
+   "boundarySource": null
   },
   {
    "id": "wallis-and-futuna",
@@ -4642,10 +4656,17 @@
    "shapes": null,
    "prefix": "tv",
    "extract": "australia-oceania/tuvalu/tuvalu",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Checked the official tourism website (https://www.timelesstuvalu.com/): no surf page or named surf break with a locatable point was found. Do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "testedAt": "2026-12-16",
+   "boundarySource": null
   },
   {
    "id": "taiwan",
