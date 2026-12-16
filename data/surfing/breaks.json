@@ -1,8 +1,9 @@
 {
  "generated": "2026-12-16",
- "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, France, Australia, El Salvador, French Polynesia, Mexico, Japan, Canada, Dominican Republic, Italy, Peru, Uruguay, Brazil, Costa Rica, Faroe Islands, Chile, Colombia, Seychelles, Thailand, India, Madagascar, New Caledonia, Panama, Puerto Rico, Samoa, Bangladesh, China, Estonia, Fiji, Finland, Ireland, Kenya, Maldives, Mauritius, Philippines, Qatar, Senegal and Türkiye",
+ "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, France, Mexico, Australia, El Salvador, French Polynesia, Japan, Canada, Brazil, Dominican Republic, Italy, Peru, Uruguay, Costa Rica, Faroe Islands, Chile, Colombia, Seychelles, Thailand, India, Madagascar, New Caledonia, Panama, Puerto Rico, Samoa, Aruba, Bangladesh, China, Ecuador, Estonia, Fiji, Finland, Ireland, Kenya, Maldives, Mauritius, Philippines, Qatar, Senegal and Türkiye",
  "regions": [
   "Andalucía",
+  "Aruba",
   "Australia (rest)",
   "Aveiro",
   "Baja California",
@@ -16,8 +17,10 @@
   "British Columbia",
   "California",
   "Canarias",
+  "Charente-Maritime",
   "Chile",
   "Chūgoku",
+  "Colima",
   "Colombia",
   "Delaware",
   "Eastern Cape",
@@ -76,13 +79,17 @@
   "Região Autónoma da Madeira",
   "Rio de Janeiro",
   "Rocha",
+  "Santa Catarina",
+  "Santa Elena",
   "Santo Domingo",
   "Senegal",
   "Souss-Massa",
   "South Australia",
   "Southern Zone",
   "Sumbawa",
+  "São Paulo",
   "Tahiti",
+  "Tamaulipas",
   "Tasmania",
   "Thailand",
   "Tikehau",
@@ -98,6 +105,18 @@
  "note": "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
  "method": "OpenStreetMap `sport=surfing` elements from Geofabrik regional extracts. Surf schools, shops, clubs and camps are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are joined from official geoBoundaries boundary files.",
  "sources": [
+  {
+   "id": "aruba-tourism-dos-playa",
+   "name": "Aruba Tourism Authority — Dos Playa",
+   "url": "https://www.aruba.com/us/explore/dos-playa",
+   "tier": "authority",
+   "licence": "Official national tourism authority page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.aruba.com/us/terms-and-conditions",
+   "attribution": "Aruba Tourism Authority",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
   {
    "id": "bangladesh-tourism-coxs-bazar",
    "name": "Bangladesh Tourism Board — Cox's Bazar",
@@ -274,6 +293,18 @@
    "licence": "Official tourism board page; facts only, no text or images reproduced",
    "licenceUrl": "https://www.godominicanrepublic.com/privacy-policy",
    "attribution": "Ministerio de Turismo de la República Dominicana (MITUR) / GoDominicanRepublic",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "ecuador-travel-playas-montanita",
+   "name": "Ecuador Travel — Playas del Ecuador",
+   "url": "https://ecuador.travel/playas-del-ecuador/",
+   "tier": "authority",
+   "licence": "Official national tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.gob.ec/politica-privacidad-tratamiento-datos-personales",
+   "attribution": "Ecuador Travel / Ministerio de Turismo del Ecuador",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
    "retrieved": "2026-12-16"
@@ -1059,6 +1090,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "infiniment-charentes-plage-des-huttes",
+   "name": "L’Infiniment Charentes — Plage des Huttes",
+   "url": "https://www.infiniment-charentes.com/fiche-sit/plage-des-huttes-5707373",
+   "tier": "authority",
+   "licence": "Official departmental tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.infiniment-charentes.com/mentions-legales",
+   "attribution": "L’Infiniment Charentes / Département de la Charente-Maritime",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "newcaledonia-tourism-ouano-beach",
    "name": "New Caledonia Tourism — Plage de Ouano – Surf Camp",
    "url": "https://www.newcaledonia.travel/offers/plage-de-ouano-surf-camp-au-nord-de-presq-i-ouano-la-foa-en-3915222",
@@ -1102,6 +1145,18 @@
    "licence": "Official tourism page; facts only, no text or images reproduced",
    "licenceUrl": "https://www.peru.travel/en/terms-and-conditions",
    "attribution": "PROMPERÚ / Peru Travel",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "itapema-turismo-praia-grossa",
+   "name": "Prefeitura de Itapema — Turismo",
+   "url": "https://www.itapema.sc.gov.br/secretarias/turismo/turismo/",
+   "tier": "authority",
+   "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.itapema.sc.gov.br/politica-de-privacidade/",
+   "attribution": "Prefeitura de Itapema / Secretaria de Turismo",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
    "retrieved": "2026-12-16"
@@ -1491,6 +1546,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "turismo-ubatuba-praia-de-itamambuca",
+   "name": "Turismo Ubatuba — Praia de Itamambuca",
+   "url": "https://turismo.ubatuba.sp.gov.br/praias/praia-de-itamambuca/",
+   "tier": "authority",
+   "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.ubatuba.sp.gov.br/termos-de-uso",
+   "attribution": "Secretaria Municipal de Turismo de Ubatuba / Prefeitura de Ubatuba",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "biarritz-cote-des-basques",
    "name": "Ville de Biarritz — Côte des Basques",
    "url": "https://www.biarritz.fr/annuaires/annuaire-des-lieux-publics/lieu-public/cote-des-basques-2628",
@@ -1611,9 +1678,33 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "visitmexico-boca-de-pascuales",
+   "name": "Visit México — Boca de Pascuales",
+   "url": "https://visitmexico.com/es/destino/2767/boca-de-pascalos",
+   "tier": "authority",
+   "licence": "Official national tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://visitmexico.com/gmx_assets/docs__gmx_sep__tyc__gmx_dot__pdf",
+   "attribution": "Visit México / Secretaría de Turismo",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "visitmexico-playa-chacala-nayarit",
    "name": "Visit México — Playa Chacala, Nayarit",
    "url": "https://visitmexico.com/es/destino/2418/playa-chacala-nayarit",
+   "tier": "authority",
+   "licence": "Official national tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://visitmexico.com/gmx_assets/docs__gmx_sep__tyc__gmx_dot__pdf",
+   "attribution": "Visit México / Secretaría de Turismo",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "visitmexico-playa-miramar",
+   "name": "Visit México — Playa Miramar",
+   "url": "https://visitmexico.com/es/destino/2576/playa-miramar",
    "tier": "authority",
    "licence": "Official national tourism page; facts only, no text or images reproduced",
    "licenceUrl": "https://visitmexico.com/gmx_assets/docs__gmx_sep__tyc__gmx_dot__pdf",
@@ -1692,6 +1783,18 @@
    "attribution": "Visit Qatar",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "visitesposende-praia-da-ramalha",
+   "name": "Visite Esposende — Praia da Ramalha",
+   "url": "https://www.visitesposende.com/pt/fazer/praias/praia-da-ramalha",
+   "tier": "authority",
+   "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitesposende.com/pt/terms",
+   "attribution": "Visite Esposende / Município de Esposende",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
    "retrieved": "2026-12-16"
   },
   {
@@ -2862,6 +2965,53 @@
     "country": "go-turkiye-bitez-beach",
     "coordinates": "go-turkiye-bitez-beach",
     "region": "go-turkiye-bitez-beach"
+   },
+   "published": true
+  },
+  {
+   "id": "mx-boca-de-pascuales",
+   "slug": "boca-de-pascuales",
+   "name": "Boca de Pascuales",
+   "country": "Mexico",
+   "region": "Colima",
+   "breakType": null,
+   "coordinates": {
+    "lat": 18.85644,
+    "lon": -103.9603,
+    "basis": "GeoCoordinates on the Visit México page for Boca de Pascuales"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitmexico-boca-de-pascuales",
+    "name": "Visit México — Boca de Pascuales",
+    "url": "https://visitmexico.com/es/destino/2767/boca-de-pascalos",
+    "tier": "authority",
+    "licence": "Official national tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://visitmexico.com/gmx_assets/docs__gmx_sep__tyc__gmx_dot__pdf",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitmexico-boca-de-pascuales",
+     "name": "Visit México — Boca de Pascuales",
+     "url": "https://visitmexico.com/es/destino/2767/boca-de-pascalos",
+     "tier": "authority",
+     "licence": "Official national tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://visitmexico.com/gmx_assets/docs__gmx_sep__tyc__gmx_dot__pdf",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitmexico-boca-de-pascuales",
+    "country": "visitmexico-boca-de-pascuales",
+    "coordinates": "visitmexico-boca-de-pascuales",
+    "region": "visitmexico-boca-de-pascuales"
    },
    "published": true
   },
@@ -4533,6 +4683,53 @@
     "coordinates": "agadirsoussmassa-devils-rock",
     "region": "geoboundaries-mar-adm1",
     "breakType": "agadirsoussmassa-devils-rock"
+   },
+   "published": true
+  },
+  {
+   "id": "aw-dos-playa",
+   "slug": "dos-playa",
+   "name": "Dos Playa",
+   "country": "Aruba",
+   "region": "Aruba",
+   "breakType": null,
+   "coordinates": {
+    "lat": 12.50596160920289,
+    "lon": -69.91826403992991,
+    "basis": "GeoCoordinates on the Aruba Tourism Authority page for Dos Playa"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "aruba-tourism-dos-playa",
+    "name": "Aruba Tourism Authority — Dos Playa",
+    "url": "https://www.aruba.com/us/explore/dos-playa",
+    "tier": "authority",
+    "licence": "Official national tourism authority page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.aruba.com/us/terms-and-conditions",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "aruba-tourism-dos-playa",
+     "name": "Aruba Tourism Authority — Dos Playa",
+     "url": "https://www.aruba.com/us/explore/dos-playa",
+     "tier": "authority",
+     "licence": "Official national tourism authority page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.aruba.com/us/terms-and-conditions",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "aruba-tourism-dos-playa",
+    "country": "aruba-tourism-dos-playa",
+    "coordinates": "aruba-tourism-dos-playa",
+    "region": "aruba-tourism-dos-playa"
    },
    "published": true
   },
@@ -7898,6 +8095,53 @@
    "published": true
   },
   {
+   "id": "ec-montanita",
+   "slug": "montanita",
+   "name": "Montañita",
+   "country": "Ecuador",
+   "region": "Santa Elena",
+   "breakType": null,
+   "coordinates": {
+    "lat": -1.8273531,
+    "lon": -80.7554728,
+    "basis": "Google Maps place link for Montañita on the Ecuador Travel page (-1.8273531, -80.7554728)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "ecuador-travel-playas-montanita",
+    "name": "Ecuador Travel — Playas del Ecuador",
+    "url": "https://ecuador.travel/playas-del-ecuador/",
+    "tier": "authority",
+    "licence": "Official national tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.gob.ec/politica-privacidad-tratamiento-datos-personales",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "ecuador-travel-playas-montanita",
+     "name": "Ecuador Travel — Playas del Ecuador",
+     "url": "https://ecuador.travel/playas-del-ecuador/",
+     "tier": "authority",
+     "licence": "Official national tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.gob.ec/politica-privacidad-tratamiento-datos-personales",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "ecuador-travel-playas-montanita",
+    "country": "ecuador-travel-playas-montanita",
+    "coordinates": "ecuador-travel-playas-montanita",
+    "region": "ecuador-travel-playas-montanita"
+   },
+   "published": true
+  },
+  {
    "id": "id-ba-montong",
    "slug": "montong",
    "name": "Montong",
@@ -9585,6 +9829,53 @@
    "published": true
   },
   {
+   "id": "fr-plage-des-huttes",
+   "slug": "plage-des-huttes",
+   "name": "Plage des Huttes",
+   "country": "France",
+   "region": "Charente-Maritime",
+   "breakType": null,
+   "coordinates": {
+    "lat": 46.005285,
+    "lon": -1.391291,
+    "basis": "map point 46.005285, -1.391291 shown on the L’Infiniment Charentes page for Plage des Huttes"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "infiniment-charentes-plage-des-huttes",
+    "name": "L’Infiniment Charentes — Plage des Huttes",
+    "url": "https://www.infiniment-charentes.com/fiche-sit/plage-des-huttes-5707373",
+    "tier": "authority",
+    "licence": "Official departmental tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.infiniment-charentes.com/mentions-legales",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "infiniment-charentes-plage-des-huttes",
+     "name": "L’Infiniment Charentes — Plage des Huttes",
+     "url": "https://www.infiniment-charentes.com/fiche-sit/plage-des-huttes-5707373",
+     "tier": "authority",
+     "licence": "Official departmental tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.infiniment-charentes.com/mentions-legales",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "infiniment-charentes-plage-des-huttes",
+    "country": "infiniment-charentes-plage-des-huttes",
+    "coordinates": "infiniment-charentes-plage-des-huttes",
+    "region": "infiniment-charentes-plage-des-huttes"
+   },
+   "published": true
+  },
+  {
    "id": "ma-plage-des-nations",
    "slug": "plage-des-nations",
    "name": "Plage des nations",
@@ -10252,6 +10543,53 @@
    "published": true
   },
   {
+   "id": "mx-playa-miramar",
+   "slug": "playa-miramar",
+   "name": "Playa Miramar",
+   "country": "Mexico",
+   "region": "Tamaulipas",
+   "breakType": null,
+   "coordinates": {
+    "lat": 22.275088,
+    "lon": -97.792822,
+    "basis": "GeoCoordinates on the Visit México page for Playa Miramar"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitmexico-playa-miramar",
+    "name": "Visit México — Playa Miramar",
+    "url": "https://visitmexico.com/es/destino/2576/playa-miramar",
+    "tier": "authority",
+    "licence": "Official national tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://visitmexico.com/gmx_assets/docs__gmx_sep__tyc__gmx_dot__pdf",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitmexico-playa-miramar",
+     "name": "Visit México — Playa Miramar",
+     "url": "https://visitmexico.com/es/destino/2576/playa-miramar",
+     "tier": "authority",
+     "licence": "Official national tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://visitmexico.com/gmx_assets/docs__gmx_sep__tyc__gmx_dot__pdf",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitmexico-playa-miramar",
+    "country": "visitmexico-playa-miramar",
+    "coordinates": "visitmexico-playa-miramar",
+    "region": "visitmexico-playa-miramar"
+   },
+   "published": true
+  },
+  {
    "id": "cr-playa-naranjo",
    "slug": "playa-naranjo",
    "name": "Playa Naranjo",
@@ -10715,6 +11053,53 @@
    "published": true
   },
   {
+   "id": "pt-praia-da-ramalha",
+   "slug": "praia-da-ramalha",
+   "name": "Praia da Ramalha",
+   "country": "Portugal",
+   "region": "Braga",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.47415,
+    "lon": -8.7752917,
+    "basis": "DMS coordinates 41°28'26.94\"N 8°46'31.05\"O stated on the Visite Esposende page for Praia da Ramalha"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitesposende-praia-da-ramalha",
+    "name": "Visite Esposende — Praia da Ramalha",
+    "url": "https://www.visitesposende.com/pt/fazer/praias/praia-da-ramalha",
+    "tier": "authority",
+    "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitesposende.com/pt/terms",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitesposende-praia-da-ramalha",
+     "name": "Visite Esposende — Praia da Ramalha",
+     "url": "https://www.visitesposende.com/pt/fazer/praias/praia-da-ramalha",
+     "tier": "authority",
+     "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitesposende.com/pt/terms",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitesposende-praia-da-ramalha",
+    "country": "visitesposende-praia-da-ramalha",
+    "coordinates": "visitesposende-praia-da-ramalha",
+    "region": "visitesposende-praia-da-ramalha"
+   },
+   "published": true
+  },
+  {
    "id": "es-ga-praia-de-areas-os-mortos",
    "slug": "praia-de-areas-os-mortos",
    "name": "Praia de Areas - Os Mortos",
@@ -10767,6 +11152,53 @@
     "country": "osm-node-5793891479",
     "coordinates": "osm-node-5793891479",
     "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "br-praia-de-itamambuca",
+   "slug": "praia-de-itamambuca",
+   "name": "Praia de Itamambuca",
+   "country": "Brazil",
+   "region": "São Paulo",
+   "breakType": null,
+   "coordinates": {
+    "lat": -23.4019,
+    "lon": -45.0023,
+    "basis": "Coordinates stated on the Turismo Ubatuba page: Latitude -23.4019, Longitude -45.0023"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "turismo-ubatuba-praia-de-itamambuca",
+    "name": "Turismo Ubatuba — Praia de Itamambuca",
+    "url": "https://turismo.ubatuba.sp.gov.br/praias/praia-de-itamambuca/",
+    "tier": "authority",
+    "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.ubatuba.sp.gov.br/termos-de-uso",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "turismo-ubatuba-praia-de-itamambuca",
+     "name": "Turismo Ubatuba — Praia de Itamambuca",
+     "url": "https://turismo.ubatuba.sp.gov.br/praias/praia-de-itamambuca/",
+     "tier": "authority",
+     "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.ubatuba.sp.gov.br/termos-de-uso",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "turismo-ubatuba-praia-de-itamambuca",
+    "country": "turismo-ubatuba-praia-de-itamambuca",
+    "coordinates": "turismo-ubatuba-praia-de-itamambuca",
+    "region": "turismo-ubatuba-praia-de-itamambuca"
    },
    "published": true
   },
@@ -10982,6 +11414,53 @@
     "country": "osm-node-5793891463",
     "coordinates": "osm-node-5793891463",
     "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "br-praia-grossa",
+   "slug": "praia-grossa",
+   "name": "Praia Grossa",
+   "country": "Brazil",
+   "region": "Santa Catarina",
+   "breakType": null,
+   "coordinates": {
+    "lat": -27.086696,
+    "lon": -48.596327,
+    "basis": "map point -27.086696, -48.596327 shown on the Itapema municipal tourism page for Praia Grossa"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "itapema-turismo-praia-grossa",
+    "name": "Prefeitura de Itapema — Turismo",
+    "url": "https://www.itapema.sc.gov.br/secretarias/turismo/turismo/",
+    "tier": "authority",
+    "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.itapema.sc.gov.br/politica-de-privacidade/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "itapema-turismo-praia-grossa",
+     "name": "Prefeitura de Itapema — Turismo",
+     "url": "https://www.itapema.sc.gov.br/secretarias/turismo/turismo/",
+     "tier": "authority",
+     "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.itapema.sc.gov.br/politica-de-privacidade/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "itapema-turismo-praia-grossa",
+    "country": "itapema-turismo-praia-grossa",
+    "coordinates": "itapema-turismo-praia-grossa",
+    "region": "itapema-turismo-praia-grossa"
    },
    "published": true
   },
