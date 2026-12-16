@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-16",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56006,
-    "mapPointsBefore": 11319,
-    "mapPointsAfter": 11308,
-    "drawnBefore": 11319,
-    "drawnAfter": 11308,
-    "sectionsBefore": 44084,
-    "sectionsAfter": 44095,
-    "regions": 603,
-    "familiesChanged": 4,
-    "movedToSection": 11,
+    "publishedRows": 56065,
+    "mapPointsBefore": 11359,
+    "mapPointsAfter": 11353,
+    "drawnBefore": 11359,
+    "drawnAfter": 11353,
+    "sectionsBefore": 44102,
+    "sectionsAfter": 44108,
+    "regions": 604,
+    "familiesChanged": 3,
+    "movedToSection": 6,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 11
+    "distinctCoordinateSections": 6
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,29 +43,22 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "122527429",
-      "name": "Sagres",
-      "beforeMapPoints": 6,
+      "key": "120014716",
+      "name": "Tufa Sector",
+      "beforeMapPoints": 4,
       "afterMapPoints": 1,
-      "changedRows": 5
+      "changedRows": 3
     },
     {
-      "key": "116717216",
-      "name": "Rocha Da Pena",
-      "beforeMapPoints": 5,
+      "key": "124806517",
+      "name": "Súľovské Skaly",
+      "beforeMapPoints": 3,
       "afterMapPoints": 1,
-      "changedRows": 4
+      "changedRows": 2
     },
     {
-      "key": "127060259",
-      "name": "Bensafrim",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "126528194",
-      "name": "Ingrina",
+      "key": "124779022",
+      "name": "Porubka",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -73,80 +66,45 @@
   ],
   "moved": [
     {
-      "name": "Baileera",
-      "key": "122527865",
-      "cragKey": "122527429",
-      "cragName": "Sagres",
+      "name": "Lietacky",
+      "key": "124779054",
+      "cragKey": "124779022",
+      "cragName": "Porubka",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Bensafrim West",
-      "key": "127060270",
-      "cragKey": "127060259",
-      "cragName": "Bensafrim",
+      "name": "Lower Sector",
+      "key": "124504148",
+      "cragKey": "120014716",
+      "cragName": "Tufa Sector",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Calimero",
-      "key": "116717228",
-      "cragKey": "116717216",
-      "cragName": "Rocha Da Pena",
+      "name": "Middle Sector",
+      "key": "124504164",
+      "cragKey": "120014716",
+      "cragName": "Tufa Sector",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Escadas Do Inferno",
-      "key": "116717279",
-      "cragKey": "116717216",
-      "cragName": "Rocha Da Pena",
+      "name": "Obelisk",
+      "key": "124806521",
+      "cragKey": "124806517",
+      "cragName": "Súľovské Skaly",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Fortaleza de Sagres",
-      "key": "122528327",
-      "cragKey": "122527429",
-      "cragName": "Sagres",
+      "name": "Upper Sector",
+      "key": "124504221",
+      "cragKey": "120014716",
+      "cragName": "Tufa Sector",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Foz dos fornos",
-      "key": "127060565",
-      "cragKey": "122527429",
-      "cragName": "Sagres",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Main Cave",
-      "key": "126528216",
-      "cragKey": "126528194",
-      "cragName": "Ingrina",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Monitor",
-      "key": "125889340",
-      "cragKey": "116717216",
-      "cragName": "Rocha Da Pena",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "New Redoubt",
-      "key": "122528356",
-      "cragKey": "122527429",
-      "cragName": "Sagres",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Petra",
-      "key": "123906433",
-      "cragKey": "116717216",
-      "cragName": "Rocha Da Pena",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Pleasure Ledges",
-      "key": "122529471",
-      "cragKey": "122527429",
-      "cragName": "Sagres",
+      "name": "VPN",
+      "key": "124806570",
+      "cragKey": "124806517",
+      "cragName": "Súľovské Skaly",
       "exactCoordinateSibling": false
     }
   ],
