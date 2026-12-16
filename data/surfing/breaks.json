@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-16",
- "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, France, Mexico, Australia, El Salvador, French Polynesia, Japan, Canada, Brazil, Dominican Republic, Ireland, Italy, Peru, Uruguay, Costa Rica, Faroe Islands, Chile, Colombia, Panama, Seychelles, Thailand, United Kingdom, India, Madagascar, New Caledonia, Philippines, Puerto Rico, Samoa, South Korea, Aruba, Bangladesh, Barbados, Channel Islands, China, Ecuador, Estonia, Fiji, Finland, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
+ "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, Ireland, France, Mexico, Australia, El Salvador, French Polynesia, Japan, United Kingdom, Canada, Brazil, Dominican Republic, Italy, Peru, Uruguay, Costa Rica, Faroe Islands, Chile, Colombia, Panama, Seychelles, Thailand, India, Madagascar, New Caledonia, Philippines, Puerto Rico, Samoa, South Korea, Aruba, Bangladesh, Barbados, Channel Islands, China, Ecuador, Estonia, Fiji, Finland, Greece, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
  "regions": [
   "Andalucía",
   "Aruba",
@@ -28,17 +28,20 @@
   "Colima",
   "Colombia",
   "Cork",
+  "Crete",
   "Delaware",
   "Devon",
   "Donegal",
   "Eastern Cape",
   "El Salvador",
+  "Essex",
   "Estonia",
   "Faroe Islands",
   "Fiji",
   "Finland",
   "Florida",
   "Galicia",
+  "Galway",
   "Gironde",
   "Guanacaste",
   "Hawaii",
@@ -50,6 +53,7 @@
   "Java",
   "Jeju",
   "Kantō",
+  "Kent",
   "Kenya",
   "Kerry",
   "Kyūshū",
@@ -59,12 +63,14 @@
   "Leiria",
   "Limón",
   "Lisboa",
+  "Louth",
   "Madagascar",
   "Madeira",
   "Mahé",
   "Maldives",
   "Martinique",
   "Mauritius",
+  "Mayo",
   "Mexico",
   "Michoacán",
   "Moorea",
@@ -73,6 +79,7 @@
   "New Caledonia",
   "New South Wales",
   "Nord-Ovest",
+  "Norfolk",
   "O'Higgins",
   "Oaxaca",
   "Panama",
@@ -95,6 +102,7 @@
   "Santa Catarina",
   "Santa Elena",
   "Santo Domingo",
+  "Sardinia",
   "Senegal",
   "Siargao",
   "Sligo",
@@ -108,14 +116,19 @@
   "Tasmania",
   "Thailand",
   "Tikehau",
+  "Tyne and Wear",
   "Türkiye",
   "Upolu",
   "Valparaíso",
   "Veraguas",
   "Viana do Castelo",
   "Victoria",
+  "Waterford",
+  "West Sussex",
   "Western Australia",
-  "Western Cape"
+  "Western Cape",
+  "Wexford",
+  "Wicklow"
  ],
  "note": "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
  "method": "OpenStreetMap `sport=surfing` elements from Geofabrik regional extracts. Surf schools, shops, clubs and camps are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are joined from official geoBoundaries boundary files.",
@@ -248,6 +261,78 @@
    "licence": "Official tourism page; facts only, no text or images reproduced",
    "licenceUrl": "https://www.tourism.gov.ph/dot/privacy-policy",
    "attribution": "Department of Tourism, Philippines",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "discoverireland-arklow-south-beach",
+   "name": "Discover Ireland — Arklow South Beach",
+   "url": "https://www.discoverireland.ie/wicklow/arklow-south-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+   "attribution": "Discover Ireland / Fáilte Ireland",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "discoverireland-bunmahon-beach",
+   "name": "Discover Ireland — Bunmahon Beach",
+   "url": "https://www.discoverireland.ie/waterford/bunmahon-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+   "attribution": "Discover Ireland / Fáilte Ireland",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "discoverireland-carnivan-beach",
+   "name": "Discover Ireland — Carnivan Beach",
+   "url": "https://www.discoverireland.ie/wexford/carnivan-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+   "attribution": "Discover Ireland / Fáilte Ireland",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "discoverireland-carrowniskey-beach",
+   "name": "Discover Ireland — Carrowniskey Beach",
+   "url": "https://www.discoverireland.ie/mayo/carrowniskey-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+   "attribution": "Discover Ireland / Fáilte Ireland",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "discoverireland-clogherhead",
+   "name": "Discover Ireland — Clogherhead",
+   "url": "https://www.discoverireland.ie/louth/clogherhead",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+   "attribution": "Discover Ireland / Fáilte Ireland",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "discoverireland-cross-strand-beach",
+   "name": "Discover Ireland — Cross Strand Beach",
+   "url": "https://www.discoverireland.ie/mayo/cross-strand-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+   "attribution": "Discover Ireland / Fáilte Ireland",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
@@ -1045,6 +1130,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "incrediblecrete-siteia-beach",
+   "name": "Incredible Crete — Beach of Siteia",
+   "url": "https://www.incrediblecrete.gr/en/place/beach-of-siteia/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.incrediblecrete.gr/en/privacy-policy/",
+   "attribution": "Incredible Crete / Region of Crete",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "incredible-india-cherai-beach",
    "name": "Incredible India — Cherai Beach",
    "url": "https://www.incredibleindia.gov.in/en/kerala/kochi/cherai-beach",
@@ -1162,6 +1259,18 @@
    "attribution": "Instituto Costarricense de Turismo (ICT)",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "italia-rena-bianca-beach",
+   "name": "Italia.it — Rena Bianca Beach",
+   "url": "https://www.italia.it/en/sardinia/rena-bianca-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.italia.it/en/privacy-policy",
+   "attribution": "Italia.it / Italian National Tourist Board (ENIT)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
   },
   {
@@ -1741,6 +1850,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "visitessex-brightlingsea-beach",
+   "name": "Visit Essex — Brightlingsea Beach",
+   "url": "https://www.visitessex.com/things-to-do/brightlingsea-beach-p1339581",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitessex.com/information/terms-and-conditions",
+   "attribution": "Visit Essex",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "estonia-tourism-ristna-beach",
    "name": "Visit Estonia — Ristna Beach",
    "url": "https://visitestonia.com/en/ristna-beach",
@@ -1825,6 +1946,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "visitgalway-doonloughan-beach",
+   "name": "Visit Galway — Doonloughan Beach",
+   "url": "https://www.visitgalway.ie/explore/outdoors-and-recreation/beaches/doonloughan-beach/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitgalway.ie/privacy-policy/",
+   "attribution": "Visit Galway",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "visitguernsey-vazon-bay",
    "name": "Visit Guernsey — Vazon Bay",
    "url": "https://www.visitguernsey.com/experiences/activities/vazon-bay",
@@ -1844,6 +1977,18 @@
    "licence": "Official tourism page; facts only, no text or images reproduced",
    "licenceUrl": "https://www.visitisleofwight.co.uk/privacy-policy",
    "attribution": "Visit Isle of Wight",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "visitkent-joss-bay",
+   "name": "Visit Kent — Joss Bay",
+   "url": "https://www.visitkent.co.uk/businesses/joss-bay",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitkent.co.uk/visit-kent-privacy-policy",
+   "attribution": "Visit Kent",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
@@ -1933,6 +2078,30 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "visitnorthnorfolk-east-runton-beach",
+   "name": "Visit North Norfolk — East Runton Beach",
+   "url": "https://www.visitnorthnorfolk.com/see-and-do/east-runton-beach-p2311211",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitnorthnorfolk.com/information/privacy-policy",
+   "attribution": "Visit North Norfolk",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "visitnorthtyneside-tynemouth-longsands",
+   "name": "Visit North Tyneside — Tynemouth Longsands",
+   "url": "https://visitnorthtyneside.com/activities/activity/tynemouth-longsands/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://visitnorthtyneside.com/privacy-policy/",
+   "attribution": "Visit North Tyneside",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "tourismpanama-surf-spots",
    "name": "Visit Panamá — 6 Must-Surf Spots in Panamá",
    "url": "https://www.tourismpanama.com/blog/post/the-five-best-surfing-spots-in-panam",
@@ -1978,6 +2147,18 @@
    "attribution": "Visit Qatar",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "visitsoutheastengland-east-wittering-beach",
+   "name": "Visit South East England — East Wittering Beach",
+   "url": "https://www.visitsoutheastengland.com/things-to-do/east-wittering-beach-p2832481",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitsoutheastengland.com/information/privacy-policy",
+   "attribution": "Visit South East England",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
   },
   {
@@ -2528,6 +2709,53 @@
     "country": "seychelles-tourism-anse-gaulette",
     "coordinates": "seychelles-tourism-anse-gaulette",
     "region": "seychelles-tourism-anse-gaulette"
+   },
+   "published": true
+  },
+  {
+   "id": "ie-arklow-south-beach",
+   "slug": "arklow-south-beach",
+   "name": "Arklow South Beach",
+   "country": "Ireland",
+   "region": "Wicklow",
+   "breakType": null,
+   "coordinates": {
+    "lat": 52.81185983273661,
+    "lon": -6.126780941650395,
+    "basis": "GeoCoordinates on the Discover Ireland page for Arklow South Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "discoverireland-arklow-south-beach",
+    "name": "Discover Ireland — Arklow South Beach",
+    "url": "https://www.discoverireland.ie/wicklow/arklow-south-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "discoverireland-arklow-south-beach",
+     "name": "Discover Ireland — Arklow South Beach",
+     "url": "https://www.discoverireland.ie/wicklow/arklow-south-beach",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "discoverireland-arklow-south-beach",
+    "country": "discoverireland-arklow-south-beach",
+    "coordinates": "discoverireland-arklow-south-beach",
+    "region": "discoverireland-arklow-south-beach"
    },
    "published": true
   },
@@ -3509,6 +3737,100 @@
    "published": true
   },
   {
+   "id": "gb-brightlingsea-beach",
+   "slug": "brightlingsea-beach",
+   "name": "Brightlingsea Beach",
+   "country": "United Kingdom",
+   "region": "Essex",
+   "breakType": null,
+   "coordinates": {
+    "lat": 51.80586,
+    "lon": 1.0125,
+    "basis": "map point in the Visit Essex page data for Brightlingsea Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitessex-brightlingsea-beach",
+    "name": "Visit Essex — Brightlingsea Beach",
+    "url": "https://www.visitessex.com/things-to-do/brightlingsea-beach-p1339581",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitessex.com/information/terms-and-conditions",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitessex-brightlingsea-beach",
+     "name": "Visit Essex — Brightlingsea Beach",
+     "url": "https://www.visitessex.com/things-to-do/brightlingsea-beach-p1339581",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitessex.com/information/terms-and-conditions",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitessex-brightlingsea-beach",
+    "country": "visitessex-brightlingsea-beach",
+    "coordinates": "visitessex-brightlingsea-beach",
+    "region": "visitessex-brightlingsea-beach"
+   },
+   "published": true
+  },
+  {
+   "id": "ie-bunmahon-beach",
+   "slug": "bunmahon-beach",
+   "name": "Bunmahon Beach",
+   "country": "Ireland",
+   "region": "Waterford",
+   "breakType": null,
+   "coordinates": {
+    "lat": 52.1383956301313,
+    "lon": -7.36658807285224,
+    "basis": "GeoCoordinates on the Discover Ireland page for Bunmahon Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "discoverireland-bunmahon-beach",
+    "name": "Discover Ireland — Bunmahon Beach",
+    "url": "https://www.discoverireland.ie/waterford/bunmahon-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "discoverireland-bunmahon-beach",
+     "name": "Discover Ireland — Bunmahon Beach",
+     "url": "https://www.discoverireland.ie/waterford/bunmahon-beach",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "discoverireland-bunmahon-beach",
+    "country": "discoverireland-bunmahon-beach",
+    "coordinates": "discoverireland-bunmahon-beach",
+    "region": "discoverireland-bunmahon-beach"
+   },
+   "published": true
+  },
+  {
    "id": "fr-bre-cabestan-break-point",
    "slug": "cabestan-break-point",
    "name": "Cabestan break point",
@@ -3851,6 +4173,100 @@
    "published": true
   },
   {
+   "id": "ie-carnivan-beach",
+   "slug": "carnivan-beach",
+   "name": "Carnivan Beach",
+   "country": "Ireland",
+   "region": "Wexford",
+   "breakType": null,
+   "coordinates": {
+    "lat": 52.1751053,
+    "lon": -6.8366805,
+    "basis": "GeoCoordinates on the Discover Ireland page for Carnivan Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "discoverireland-carnivan-beach",
+    "name": "Discover Ireland — Carnivan Beach",
+    "url": "https://www.discoverireland.ie/wexford/carnivan-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "discoverireland-carnivan-beach",
+     "name": "Discover Ireland — Carnivan Beach",
+     "url": "https://www.discoverireland.ie/wexford/carnivan-beach",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "discoverireland-carnivan-beach",
+    "country": "discoverireland-carnivan-beach",
+    "coordinates": "discoverireland-carnivan-beach",
+    "region": "discoverireland-carnivan-beach"
+   },
+   "published": true
+  },
+  {
+   "id": "ie-carrowniskey-beach",
+   "slug": "carrowniskey-beach",
+   "name": "Carrowniskey Beach",
+   "country": "Ireland",
+   "region": "Mayo",
+   "breakType": null,
+   "coordinates": {
+    "lat": 53.7363937,
+    "lon": -9.8949181,
+    "basis": "GeoCoordinates on the Discover Ireland page for Carrowniskey Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "discoverireland-carrowniskey-beach",
+    "name": "Discover Ireland — Carrowniskey Beach",
+    "url": "https://www.discoverireland.ie/mayo/carrowniskey-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "discoverireland-carrowniskey-beach",
+     "name": "Discover Ireland — Carrowniskey Beach",
+     "url": "https://www.discoverireland.ie/mayo/carrowniskey-beach",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "discoverireland-carrowniskey-beach",
+    "country": "discoverireland-carrowniskey-beach",
+    "coordinates": "discoverireland-carrowniskey-beach",
+    "region": "discoverireland-carrowniskey-beach"
+   },
+   "published": true
+  },
+  {
    "id": "ma-cathedral-point",
    "slug": "cathedral-point",
    "name": "Cathedral Point",
@@ -4169,6 +4585,53 @@
     "coordinates": "clarence-clifton-beach",
     "region": "clarence-clifton-beach",
     "breakType": "clarence-clifton-beach"
+   },
+   "published": true
+  },
+  {
+   "id": "ie-clogherhead",
+   "slug": "clogherhead",
+   "name": "Clogherhead",
+   "country": "Ireland",
+   "region": "Louth",
+   "breakType": null,
+   "coordinates": {
+    "lat": 53.7885745,
+    "lon": -6.2344532,
+    "basis": "GeoCoordinates on the Discover Ireland page for Clogherhead"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "discoverireland-clogherhead",
+    "name": "Discover Ireland — Clogherhead",
+    "url": "https://www.discoverireland.ie/louth/clogherhead",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "discoverireland-clogherhead",
+     "name": "Discover Ireland — Clogherhead",
+     "url": "https://www.discoverireland.ie/louth/clogherhead",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "discoverireland-clogherhead",
+    "country": "discoverireland-clogherhead",
+    "coordinates": "discoverireland-clogherhead",
+    "region": "discoverireland-clogherhead"
    },
    "published": true
   },
@@ -4760,6 +5223,53 @@
    "published": true
   },
   {
+   "id": "ie-cross-strand-beach",
+   "slug": "cross-strand-beach",
+   "name": "Cross Strand Beach",
+   "country": "Ireland",
+   "region": "Mayo",
+   "breakType": null,
+   "coordinates": {
+    "lat": 53.7221562,
+    "lon": -9.8997467,
+    "basis": "GeoCoordinates on the Discover Ireland page for Cross Strand Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "discoverireland-cross-strand-beach",
+    "name": "Discover Ireland — Cross Strand Beach",
+    "url": "https://www.discoverireland.ie/mayo/cross-strand-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "discoverireland-cross-strand-beach",
+     "name": "Discover Ireland — Cross Strand Beach",
+     "url": "https://www.discoverireland.ie/mayo/cross-strand-beach",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "discoverireland-cross-strand-beach",
+    "country": "discoverireland-cross-strand-beach",
+    "coordinates": "discoverireland-cross-strand-beach",
+    "region": "discoverireland-cross-strand-beach"
+   },
+   "published": true
+  },
+  {
    "id": "gb-croyde-beach",
    "slug": "croyde-beach",
    "name": "Croyde Beach",
@@ -5094,6 +5604,53 @@
    "published": true
   },
   {
+   "id": "ie-doonloughan-beach",
+   "slug": "doonloughan-beach",
+   "name": "Doonloughan Beach",
+   "country": "Ireland",
+   "region": "Galway",
+   "breakType": null,
+   "coordinates": {
+    "lat": 53.440463,
+    "lon": -10.14435,
+    "basis": "LOCATION coordinates on the Visit Galway page for Doonloughan Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitgalway-doonloughan-beach",
+    "name": "Visit Galway — Doonloughan Beach",
+    "url": "https://www.visitgalway.ie/explore/outdoors-and-recreation/beaches/doonloughan-beach/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitgalway.ie/privacy-policy/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitgalway-doonloughan-beach",
+     "name": "Visit Galway — Doonloughan Beach",
+     "url": "https://www.visitgalway.ie/explore/outdoors-and-recreation/beaches/doonloughan-beach/",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitgalway.ie/privacy-policy/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitgalway-doonloughan-beach",
+    "country": "visitgalway-doonloughan-beach",
+    "coordinates": "visitgalway-doonloughan-beach",
+    "region": "visitgalway-doonloughan-beach"
+   },
+   "published": true
+  },
+  {
    "id": "aw-dos-playa",
    "slug": "dos-playa",
    "name": "Dos Playa",
@@ -5231,6 +5788,100 @@
     "country": "qatar-tourism-dukhan-beach",
     "coordinates": "qatar-tourism-dukhan-beach",
     "region": "qatar-tourism-dukhan-beach"
+   },
+   "published": true
+  },
+  {
+   "id": "gb-east-runton-beach",
+   "slug": "east-runton-beach",
+   "name": "East Runton Beach",
+   "country": "United Kingdom",
+   "region": "Norfolk",
+   "breakType": null,
+   "coordinates": {
+    "lat": 52.93752,
+    "lon": 1.2739,
+    "basis": "map point in the Visit North Norfolk page data for East Runton Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitnorthnorfolk-east-runton-beach",
+    "name": "Visit North Norfolk — East Runton Beach",
+    "url": "https://www.visitnorthnorfolk.com/see-and-do/east-runton-beach-p2311211",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitnorthnorfolk.com/information/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitnorthnorfolk-east-runton-beach",
+     "name": "Visit North Norfolk — East Runton Beach",
+     "url": "https://www.visitnorthnorfolk.com/see-and-do/east-runton-beach-p2311211",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitnorthnorfolk.com/information/privacy-policy",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitnorthnorfolk-east-runton-beach",
+    "country": "visitnorthnorfolk-east-runton-beach",
+    "coordinates": "visitnorthnorfolk-east-runton-beach",
+    "region": "visitnorthnorfolk-east-runton-beach"
+   },
+   "published": true
+  },
+  {
+   "id": "gb-east-wittering-beach",
+   "slug": "east-wittering-beach",
+   "name": "East Wittering Beach",
+   "country": "United Kingdom",
+   "region": "West Sussex",
+   "breakType": null,
+   "coordinates": {
+    "lat": 50.76236,
+    "lon": -0.86362,
+    "basis": "map point in the Visit South East England page data for East Wittering Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitsoutheastengland-east-wittering-beach",
+    "name": "Visit South East England — East Wittering Beach",
+    "url": "https://www.visitsoutheastengland.com/things-to-do/east-wittering-beach-p2832481",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitsoutheastengland.com/information/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitsoutheastengland-east-wittering-beach",
+     "name": "Visit South East England — East Wittering Beach",
+     "url": "https://www.visitsoutheastengland.com/things-to-do/east-wittering-beach-p2832481",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitsoutheastengland.com/information/privacy-policy",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitsoutheastengland-east-wittering-beach",
+    "country": "visitsoutheastengland-east-wittering-beach",
+    "coordinates": "visitsoutheastengland-east-wittering-beach",
+    "region": "visitsoutheastengland-east-wittering-beach"
    },
    "published": true
   },
@@ -6786,6 +7437,53 @@
     "country": "osm-node-13139806816",
     "coordinates": "osm-node-13139806816",
     "region": "geoboundaries-can-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "gb-joss-bay",
+   "slug": "joss-bay",
+   "name": "Joss Bay",
+   "country": "United Kingdom",
+   "region": "Kent",
+   "breakType": null,
+   "coordinates": {
+    "lat": 51.38108,
+    "lon": 1.443778,
+    "basis": "map point in the Visit Kent page data for Joss Bay"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitkent-joss-bay",
+    "name": "Visit Kent — Joss Bay",
+    "url": "https://www.visitkent.co.uk/businesses/joss-bay",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitkent.co.uk/visit-kent-privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitkent-joss-bay",
+     "name": "Visit Kent — Joss Bay",
+     "url": "https://www.visitkent.co.uk/businesses/joss-bay",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitkent.co.uk/visit-kent-privacy-policy",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitkent-joss-bay",
+    "country": "visitkent-joss-bay",
+    "coordinates": "visitkent-joss-bay",
+    "region": "visitkent-joss-bay"
    },
    "published": true
   },
@@ -12579,6 +13277,53 @@
    "published": true
   },
   {
+   "id": "it-rena-bianca-beach",
+   "slug": "rena-bianca-beach",
+   "name": "Rena Bianca Beach",
+   "country": "Italy",
+   "region": "Sardinia",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.0479405,
+    "lon": 9.5209649,
+    "basis": "map point in the Italia.it page data for Rena Bianca Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "italia-rena-bianca-beach",
+    "name": "Italia.it — Rena Bianca Beach",
+    "url": "https://www.italia.it/en/sardinia/rena-bianca-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.italia.it/en/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "italia-rena-bianca-beach",
+     "name": "Italia.it — Rena Bianca Beach",
+     "url": "https://www.italia.it/en/sardinia/rena-bianca-beach",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.italia.it/en/privacy-policy",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "italia-rena-bianca-beach",
+    "country": "italia-rena-bianca-beach",
+    "coordinates": "italia-rena-bianca-beach",
+    "region": "italia-rena-bianca-beach"
+   },
+   "published": true
+  },
+  {
    "id": "cl-renaca",
    "slug": "renaca",
    "name": "Reñaca",
@@ -13980,6 +14725,53 @@
     "country": "tourismpanama-silverbacks",
     "coordinates": "tourismpanama-silverbacks",
     "region": "tourismpanama-silverbacks"
+   },
+   "published": true
+  },
+  {
+   "id": "gr-siteia-beach",
+   "slug": "siteia-beach",
+   "name": "Siteia Beach",
+   "country": "Greece",
+   "region": "Crete",
+   "breakType": null,
+   "coordinates": {
+    "lat": 35.204863265197,
+    "lon": 26.110039418555,
+    "basis": "map point in the Incredible Crete page script for Beach of Siteia"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "incrediblecrete-siteia-beach",
+    "name": "Incredible Crete — Beach of Siteia",
+    "url": "https://www.incrediblecrete.gr/en/place/beach-of-siteia/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.incrediblecrete.gr/en/privacy-policy/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "incrediblecrete-siteia-beach",
+     "name": "Incredible Crete — Beach of Siteia",
+     "url": "https://www.incrediblecrete.gr/en/place/beach-of-siteia/",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.incrediblecrete.gr/en/privacy-policy/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "incrediblecrete-siteia-beach",
+    "country": "incrediblecrete-siteia-beach",
+    "coordinates": "incrediblecrete-siteia-beach",
+    "region": "incrediblecrete-siteia-beach"
    },
    "published": true
   },
@@ -15995,6 +16787,53 @@
     "coordinates": "tahiti-tourisme-tuheiava",
     "region": "tahiti-tourisme-tuheiava",
     "breakType": "tahiti-tourisme-tuheiava"
+   },
+   "published": true
+  },
+  {
+   "id": "gb-tynemouth-longsands",
+   "slug": "tynemouth-longsands",
+   "name": "Tynemouth Longsands",
+   "country": "United Kingdom",
+   "region": "Tyne and Wear",
+   "breakType": null,
+   "coordinates": {
+    "lat": 55.0237468,
+    "lon": -1.4270348,
+    "basis": "map link on the Visit North Tyneside page for Tynemouth Longsands"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitnorthtyneside-tynemouth-longsands",
+    "name": "Visit North Tyneside — Tynemouth Longsands",
+    "url": "https://visitnorthtyneside.com/activities/activity/tynemouth-longsands/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://visitnorthtyneside.com/privacy-policy/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitnorthtyneside-tynemouth-longsands",
+     "name": "Visit North Tyneside — Tynemouth Longsands",
+     "url": "https://visitnorthtyneside.com/activities/activity/tynemouth-longsands/",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://visitnorthtyneside.com/privacy-policy/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitnorthtyneside-tynemouth-longsands",
+    "country": "visitnorthtyneside-tynemouth-longsands",
+    "coordinates": "visitnorthtyneside-tynemouth-longsands",
+    "region": "visitnorthtyneside-tynemouth-longsands"
    },
    "published": true
   },

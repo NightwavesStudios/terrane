@@ -1,0 +1,111 @@
+{
+ "region": "Mayo",
+ "regionId": "ireland-mayo",
+ "country": "Ireland",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Discover Ireland pages Carrowniskey Beach and Cross Strand Beach are the sources. The Carrowniskey page calls it a well-known surfing destination with one of the only consistent breaks in the area and gives GeoCoordinates 53.7363937, -9.8949181. The Cross Strand page says it has excellent waves and is a favourite for surfers and gives GeoCoordinates 53.7221562, -9.8997467. Official pages are the source of the region too. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "discoverireland-carrowniskey-beach",
+   "name": "Discover Ireland — Carrowniskey Beach",
+   "url": "https://www.discoverireland.ie/mayo/carrowniskey-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+   "attribution": "Discover Ireland / Fáilte Ireland",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "discoverireland-cross-strand-beach",
+   "name": "Discover Ireland — Cross Strand Beach",
+   "url": "https://www.discoverireland.ie/mayo/cross-strand-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+   "attribution": "Discover Ireland / Fáilte Ireland",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "ie-carrowniskey-beach",
+   "slug": "carrowniskey-beach",
+   "name": "Carrowniskey Beach",
+   "country": "Ireland",
+   "region": "Mayo",
+   "official": {
+    "id": "discoverireland-carrowniskey-beach",
+    "name": "Discover Ireland — Carrowniskey Beach",
+    "url": "https://www.discoverireland.ie/mayo/carrowniskey-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 53.7363937,
+    "lon": -9.8949181,
+    "basis": "GeoCoordinates on the Discover Ireland page for Carrowniskey Beach"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "ie-cross-strand-beach",
+   "slug": "cross-strand-beach",
+   "name": "Cross Strand Beach",
+   "country": "Ireland",
+   "region": "Mayo",
+   "official": {
+    "id": "discoverireland-cross-strand-beach",
+    "name": "Discover Ireland — Cross Strand Beach",
+    "url": "https://www.discoverireland.ie/mayo/cross-strand-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.discoverireland.ie/info/privacy-statement",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 53.7221562,
+    "lon": -9.8997467,
+    "basis": "GeoCoordinates on the Discover Ireland page for Cross Strand Beach"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}
