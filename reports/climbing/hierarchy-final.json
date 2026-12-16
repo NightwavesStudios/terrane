@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-16",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56241,
-    "mapPointsBefore": 11438,
-    "mapPointsAfter": 11408,
-    "drawnBefore": 11438,
-    "drawnAfter": 11408,
-    "sectionsBefore": 44197,
-    "sectionsAfter": 44227,
+    "publishedRows": 56287,
+    "mapPointsBefore": 11450,
+    "mapPointsAfter": 11440,
+    "drawnBefore": 11450,
+    "drawnAfter": 11440,
+    "sectionsBefore": 44231,
+    "sectionsAfter": 44241,
     "regions": 606,
-    "familiesChanged": 3,
-    "movedToSection": 30,
+    "familiesChanged": 1,
+    "movedToSection": 10,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 30
+    "distinctCoordinateSections": 10
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,236 +43,82 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "112079055",
-      "name": "Kyparissi",
-      "beforeMapPoints": 16,
+      "key": "113492652",
+      "name": "Mainface",
+      "beforeMapPoints": 11,
       "afterMapPoints": 1,
-      "changedRows": 15
-    },
-    {
-      "key": "112079025",
-      "name": "Leonidio",
-      "beforeMapPoints": 12,
-      "afterMapPoints": 1,
-      "changedRows": 11
-    },
-    {
-      "key": "204054351",
-      "name": "Välseröd",
-      "beforeMapPoints": 5,
-      "afterMapPoints": 1,
-      "changedRows": 4
+      "changedRows": 10
     }
   ],
   "moved": [
     {
-      "name": "Babala",
-      "key": "114237851",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
+      "name": "1 - Deep South End",
+      "key": "119605998",
+      "cragKey": "113492652",
+      "cragName": "Mainface",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Balogeri",
-      "key": "124898190",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
+      "name": "2 - Mr. Puff Area",
+      "key": "113493565",
+      "cragKey": "113492652",
+      "cragName": "Mainface",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Hidden Gem",
-      "key": "126124048",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
+      "name": "2a - Lunchbucket Ledge",
+      "key": "201904256",
+      "cragKey": "113492652",
+      "cragName": "Mainface",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Jerome's House",
-      "key": "114223887",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
+      "name": "3 - Green Wall",
+      "key": "201377436",
+      "cragKey": "113492652",
+      "cragName": "Mainface",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Jupiter",
-      "key": "118153700",
-      "cragKey": "112079025",
-      "cragName": "Leonidio",
+      "name": "3a - Nate’s Nook",
+      "key": "114780711",
+      "cragKey": "113492652",
+      "cragName": "Mainface",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Kaminväggen",
-      "key": "204054389",
-      "cragKey": "204054351",
-      "cragName": "Välseröd",
+      "name": "4 - The Ramps",
+      "key": "201924466",
+      "cragKey": "113492652",
+      "cragName": "Mainface",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Kapsala",
-      "key": "114223969",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
+      "name": "5 - North Buttress",
+      "key": "113493535",
+      "cragKey": "113492652",
+      "cragName": "Mainface",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Kastraki",
-      "key": "114218589",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
+      "name": "5a - High Ledge",
+      "key": "201904323",
+      "cragKey": "113492652",
+      "cragName": "Mainface",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Main",
-      "key": "121508520",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
+      "name": "A - E-Gully",
+      "key": "113492706",
+      "cragKey": "113492652",
+      "cragName": "Mainface",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Main",
-      "key": "204329745",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Micro Theos",
-      "key": "113833748",
-      "cragKey": "112079025",
-      "cragName": "Leonidio",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Playground",
-      "key": "114218737",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Psilovrachos",
-      "key": "114223786",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Stavros",
-      "key": "114223945",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Stora Väggen",
-      "key": "204054518",
-      "cragKey": "204054351",
-      "cragName": "Välseröd",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Hideout",
-      "key": "118650485",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Love Ledge",
-      "key": "123825361",
-      "cragKey": "112079025",
-      "cragName": "Leonidio",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Theos",
-      "key": "113833722",
-      "cragKey": "112079025",
-      "cragName": "Leonidio",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Theos Cave",
-      "key": "113833736",
-      "cragKey": "112079025",
-      "cragName": "Leonidio",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Theos Pillar",
-      "key": "113833727",
-      "cragKey": "112079025",
-      "cragName": "Leonidio",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Theos Right",
-      "key": "113833764",
-      "cragKey": "112079025",
-      "cragName": "Leonidio",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Triple Tap",
-      "key": "204329741",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Twin Caves",
-      "key": "113836036",
-      "cragKey": "112079025",
-      "cragName": "Leonidio",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Twin Caves Left",
-      "key": "113836042",
-      "cragKey": "112079025",
-      "cragName": "Leonidio",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Twin Caves Middle",
-      "key": "113836065",
-      "cragKey": "112079025",
-      "cragName": "Leonidio",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Twin Caves Right",
-      "key": "113836076",
-      "cragKey": "112079025",
-      "cragName": "Leonidio",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Umuliusväggen",
-      "key": "204054450",
-      "cragKey": "204054351",
-      "cragName": "Välseröd",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Villskuddväggen",
-      "key": "204041367",
-      "cragKey": "204054351",
-      "cragName": "Välseröd",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Vlychada Beach",
-      "key": "121508731",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Watermill",
-      "key": "113853042",
-      "cragKey": "112079055",
-      "cragName": "Kyparissi",
+      "name": "B - Mini's",
+      "key": "201834568",
+      "cragKey": "113492652",
+      "cragName": "Mainface",
       "exactCoordinateSibling": false
     }
   ],
