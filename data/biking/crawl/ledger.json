@@ -8,92 +8,17 @@
  },
  "counts": {
   "regions": 578,
-  "done": 534,
+  "done": 549,
   "failed": 0,
-  "queued": 44,
-  "trails": 101156,
-  "official": 7910,
-  "mapOnly": 93246,
-  "withheld": 75012,
-  "areas": 938,
-  "empty": 118
+  "queued": 29,
+  "trails": 104805,
+  "official": 7932,
+  "mapOnly": 96873,
+  "withheld": 79768,
+  "areas": 952,
+  "empty": 119
  },
  "queued": [
-  {
-   "id": "british-indian-ocean-territory-io",
-   "region": "British Indian Ocean Territory",
-   "country": "British Indian Ocean Territory"
-  },
-  {
-   "id": "auvergne",
-   "region": "Auvergne",
-   "country": "France"
-  },
-  {
-   "id": "basse-normandie",
-   "region": "Basse-Normandie",
-   "country": "France"
-  },
-  {
-   "id": "bourgogne",
-   "region": "Bourgogne",
-   "country": "France"
-  },
-  {
-   "id": "bretagne",
-   "region": "Bretagne",
-   "country": "France"
-  },
-  {
-   "id": "centre",
-   "region": "Centre",
-   "country": "France"
-  },
-  {
-   "id": "champagne-ardenne",
-   "region": "Champagne Ardenne",
-   "country": "France"
-  },
-  {
-   "id": "corse",
-   "region": "Corse",
-   "country": "France"
-  },
-  {
-   "id": "franche-comte",
-   "region": "Franche Comte",
-   "country": "France"
-  },
-  {
-   "id": "guadeloupe",
-   "region": "Guadeloupe",
-   "country": "France"
-  },
-  {
-   "id": "haute-normandie",
-   "region": "Haute-Normandie",
-   "country": "France"
-  },
-  {
-   "id": "ile-de-france",
-   "region": "Ile-de-France",
-   "country": "France"
-  },
-  {
-   "id": "languedoc-roussillon",
-   "region": "Languedoc-Roussillon",
-   "country": "France"
-  },
-  {
-   "id": "limousin",
-   "region": "Limousin",
-   "country": "France"
-  },
-  {
-   "id": "lorraine",
-   "region": "Lorraine",
-   "country": "France"
-  },
   {
    "id": "martinique",
    "region": "Martinique",
@@ -907,6 +832,30 @@
    "sourceType": "official Land Tirol / TIRIS Radrouten Tirol MTB routes and Single Trails (Tirol coverage); no OpenStreetMap map fill"
   },
   {
+   "id": "auvergne",
+   "region": "Auvergne",
+   "country": "France",
+   "extract": "europe/france/auvergne/auvergne",
+   "bbox": [
+    44.6146,
+    2.06052,
+    46.80668,
+    4.49291
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB-specific open route-line feed: Puy-de-Dôme PDIPR is a mixed pedestrian layer with only some VTT long-distance routes, Cantal publishes VTT only in a mobile app, and Allier and Haute-Loire have no open VTT file; mapped trails stay map-only. Map fallback: 267 mapped trails stay map-only.",
+   "source": null,
+   "trails": 267,
+   "official": 0,
+   "mapOnly": 267,
+   "withheld": 161,
+   "areas": 1,
+   "note": "no MTB-specific open route-line feed: Puy-de-Dôme PDIPR is a mixed pedestrian layer with only some VTT long-distance routes, Cantal publishes VTT only in a mobile app, and Allier and Haute-Loire have no open VTT file; mapped trails stay map-only. Map fallback: 267 mapped trails stay map-only.",
+   "sourceType": "Puy-de-Dôme PDIPR is mixed pedestrian with only some GTMC VTT; Cantal VTT is app-only; Allier and Haute-Loire have no open VTT file"
+  },
+  {
    "id": "aviemore-scotland",
    "region": "Aviemore, Scotland",
    "country": "United Kingdom",
@@ -1116,6 +1065,30 @@
    "withheld": 2,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "basse-normandie",
+   "region": "Basse-Normandie",
+   "country": "France",
+   "extract": "europe/france/basse-normandie/basse-normandie",
+   "bbox": [
+    48.17802,
+    -2.08753,
+    49.88523,
+    0.97907
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB-specific open route-line feed: the Calvados open layer is a generic randonnée circuit dataset whose charter covers trail and VTT but has no VTT practice layer, and Manche and Orne offer per-route tourism GPX without an open licence; mapped trails stay map-only. Map fallback: 185 mapped trails stay map-only.",
+   "source": null,
+   "trails": 185,
+   "official": 0,
+   "mapOnly": 185,
+   "withheld": 150,
+   "areas": 1,
+   "note": "no MTB-specific open route-line feed: the Calvados open layer is a generic randonnée circuit dataset whose charter covers trail and VTT but has no VTT practice layer, and Manche and Orne offer per-route tourism GPX without an open licence; mapped trails stay map-only. Map fallback: 185 mapped trails stay map-only.",
+   "sourceType": "Calvados open layer is generic randonnée circuits with a charter covering trail and VTT; Manche and Orne VTT are per-route GPX without open licence"
   },
   {
    "id": "bayern",
@@ -1512,6 +1485,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "bourgogne",
+   "region": "Bourgogne",
+   "country": "France",
+   "extract": "europe/france/bourgogne/bourgogne",
+   "bbox": [
+    46.15484,
+    2.84328,
+    48.40136,
+    5.51997
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no usable MTB route-line feed: the Morvan open layer mixes pedestrian, equestrian and VTT long-distance routes without a practice field and the GTM route is 323 km, while the local VTT-FFC circuits have no open licence; mapped trails stay map-only. Map fallback: 318 mapped trails stay map-only.",
+   "source": null,
+   "trails": 318,
+   "official": 0,
+   "mapOnly": 318,
+   "withheld": 197,
+   "areas": 1,
+   "note": "no usable MTB route-line feed: the Morvan open layer mixes pedestrian, equestrian and VTT long-distance routes without a practice field and the GTM route is 323 km, while the local VTT-FFC circuits have no open licence; mapped trails stay map-only. Map fallback: 318 mapped trails stay map-only.",
+   "sourceType": "Morvan open layer mixes pedestrian, equestrian and VTT long-distance routes without a practice field; GTM is 323 km; local VTT-FFC circuits lack open licence"
+  },
+  {
    "id": "brandenburg",
    "region": "Brandenburg (mit Berlin)",
    "country": "Germany",
@@ -1557,6 +1554,30 @@
    "withheld": 360,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "bretagne",
+   "region": "Bretagne",
+   "country": "France",
+   "extract": "europe/france/bretagne/bretagne",
+   "bbox": [
+    47.07722,
+    -5.84885,
+    49.40025,
+    -1.01454
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no usable open MTB route-line feed: the Datarmor Lannion-Trégor VTT dataset is metadata-only with no schema or downloadable lines, and the Côtes-d'Armor PDIPR is a mixed randonnée layer; mapped trails stay map-only. Map fallback: 354 mapped trails stay map-only.",
+   "source": null,
+   "trails": 354,
+   "official": 0,
+   "mapOnly": 354,
+   "withheld": 478,
+   "areas": 1,
+   "note": "no usable open MTB route-line feed: the Datarmor Lannion-Trégor VTT dataset is metadata-only with no schema or downloadable lines, and the Côtes-d'Armor PDIPR is a mixed randonnée layer; mapped trails stay map-only. Map fallback: 354 mapped trails stay map-only.",
+   "sourceType": "Lannion-Trégor dedicated VTT dataset is metadata-only (isMetaOnly true, no schema or lines); Côtes-d'Armor PDIPR is mixed randonnée with a VTT keyword"
   },
   {
    "id": "brevard-north-carolina",
@@ -1650,6 +1671,23 @@
    "areas": 39,
    "note": "no reusable MTB route-line feed: the only BC layer with mountain-bike activity (Recreation Trails Subset, 173 MTB lines) is Access Only and not downloadable, while the open FTEN Recreation Line has no route name or MTB activity, so mapped trails stay map-only. Map fallback: 3129 mapped trails stay map-only.",
    "sourceType": "MTB-attributed Recreation Trails Subset is Access Only and not downloadable; open FTEN Recreation Line has no route name or MTB activity"
+  },
+  {
+   "id": "british-indian-ocean-territory-io",
+   "region": "British Indian Ocean Territory",
+   "country": "British Indian Ocean Territory",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no trail or MTB source: the BIOT Administration promotes only walking plantation and snorkel trails and publishes no MTB layer or open data. No map-data trails were found.",
+   "source": null,
+   "sourceType": "official site promotes only walking plantation and snorkel trails; no MTB layer or open-data portal",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no trail or MTB source: the BIOT Administration promotes only walking plantation and snorkel trails and publishes no MTB layer or open data. No map-data trails were found."
   },
   {
    "id": "british-virgin-islands-vg",
@@ -2071,6 +2109,30 @@
    "sourceType": "official state forest geoportal boundaries; no accessible named MTB route-line feed"
   },
   {
+   "id": "centre",
+   "region": "Centre",
+   "country": "France",
+   "extract": "europe/france/centre/centre",
+   "bbox": [
+    46.34591,
+    0.05154,
+    48.9423,
+    3.12993
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Eure-et-Loir VTT circuits cover 5 published trails; all map-only fill was withheld because the region has an official source.",
+   "source": "fr-centre-eure-et-loir-vtt",
+   "trails": 5,
+   "official": 5,
+   "mapOnly": 0,
+   "withheld": 771,
+   "areas": 1,
+   "note": "Official Eure-et-Loir VTT circuits cover 5 published trails; all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official Département d'Eure-et-Loir circuits VTT (Eure-et-Loir coverage); no OpenStreetMap map fill"
+  },
+  {
    "id": "centro",
    "region": "Centro",
    "country": "Italy",
@@ -2156,6 +2218,30 @@
    "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "champagne-ardenne",
+   "region": "Champagne Ardenne",
+   "country": "France",
+   "extract": "europe/france/champagne-ardenne/champagne-ardenne",
+   "bbox": [
+    47.57553,
+    3.38242,
+    50.17007,
+    5.89218
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ardennes tourism shows named VTT routes without downloadable open geometry, the parks publish PDF maps, and the only DataGrandEst Circuits VTT layer is Luxembourg data with unspecified licence; mapped trails stay map-only. Map fallback: 285 mapped trails stay map-only.",
+   "source": null,
+   "trails": 285,
+   "official": 0,
+   "mapOnly": 285,
+   "withheld": 203,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: Ardennes tourism shows named VTT routes without downloadable open geometry, the parks publish PDF maps, and the only DataGrandEst Circuits VTT layer is Luxembourg data with unspecified licence; mapped trails stay map-only. Map fallback: 285 mapped trails stay map-only.",
+   "sourceType": "Ardennes tourism shows named VTT routes without open geometry; parks publish PDF maps; DataGrandEst Circuits VTT layer is Luxembourg data with unspecified licence"
   },
   {
    "id": "chile",
@@ -2414,6 +2500,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "no trail or MTB source: the territory is almost entirely small cays and reefs, only Willis Island has resident staff and land access is prohibited. No map-data trails were found."
+  },
+  {
+   "id": "corse",
+   "region": "Corse",
+   "country": "France",
+   "extract": "europe/france/corse/corse",
+   "bbox": [
+    41.31103,
+    8.31788,
+    43.16589,
+    9.75124
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no open MTB route-line feed: data.corsica has no VTT or randonnée dataset, its only cycling layer is road cycling infrastructure, and FFC and park routes are per-route GPX or PDF without an open licence; mapped trails stay map-only. Map fallback: 31 mapped trails stay map-only.",
+   "source": null,
+   "trails": 31,
+   "official": 0,
+   "mapOnly": 31,
+   "withheld": 26,
+   "areas": 1,
+   "note": "no open MTB route-line feed: data.corsica has no VTT or randonnée dataset, its only cycling layer is road cycling infrastructure, and FFC and park routes are per-route GPX or PDF without an open licence; mapped trails stay map-only. Map fallback: 31 mapped trails stay map-only.",
+   "sourceType": "data.corsica has no VTT or randonnée dataset; its only cycling layer is road cycling infrastructure; FFC and park routes are per-route GPX or PDF without open licence"
   },
   {
    "id": "costa-rica",
@@ -3342,6 +3452,30 @@
    "note": "trails carry the verified page: resort bike page"
   },
   {
+   "id": "franche-comte",
+   "region": "Franche Comte",
+   "country": "France",
+   "extract": "europe/france/franche-comte/franche-comte",
+   "bbox": [
+    46.25975,
+    5.25076,
+    48.02537,
+    7.14439
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the regional open cycling layer covers véloroutes and voies vertes rather than VTT, and named VTT GPX on Explore Doubs and FFC pages have no reusable licence; mapped trails stay map-only. Map fallback: 325 mapped trails stay map-only.",
+   "source": null,
+   "trails": 325,
+   "official": 0,
+   "mapOnly": 325,
+   "withheld": 226,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: the regional open cycling layer covers véloroutes and voies vertes rather than VTT, and named VTT GPX on Explore Doubs and FFC pages have no reusable licence; mapped trails stay map-only. Map fallback: 325 mapped trails stay map-only.",
+   "sourceType": "regional open cycling layer covers véloroutes and voies vertes, not VTT; named VTT GPX on Explore Doubs and FFC lack reusable licence"
+  },
+  {
    "id": "freiburg-germany",
    "region": "Freiburg, Germany",
    "country": "Germany",
@@ -3711,6 +3845,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "guadeloupe",
+   "region": "Guadeloupe",
+   "country": "France",
+   "extract": "europe/france/guadeloupe/guadeloupe",
+   "bbox": [
+    15.49074,
+    -62.15241,
+    16.82426,
+    -60.60471
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Rando Guadeloupe exposes named VTT GPX, but the national park legal notice reserves all rights and bars reproduction without permission; mapped trails stay map-only. Map fallback: 10 mapped trails stay map-only.",
+   "source": null,
+   "trails": 10,
+   "official": 0,
+   "mapOnly": 10,
+   "withheld": 5,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: Rando Guadeloupe exposes named VTT GPX, but the national park legal notice reserves all rights and bars reproduction without permission; mapped trails stay map-only. Map fallback: 10 mapped trails stay map-only.",
+   "sourceType": "official Geotrek exposes named VTT GPX but park legal notice reserves all rights and bars reproduction without permission"
+  },
+  {
    "id": "guangdong",
    "region": "Guangdong (with Hong Kong and Macau)",
    "country": "China",
@@ -3985,6 +4143,30 @@
    "withheld": 208,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "haute-normandie",
+   "region": "Haute-Normandie",
+   "country": "France",
+   "extract": "europe/france/haute-normandie/haute-normandie",
+   "bbox": [
+    48.66574,
+    0.00948,
+    50.08769,
+    1.80396
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Seine-Maritime PDESI VTT routes cover 8 published trails; all map-only fill was withheld because the region has an official source.",
+   "source": "fr-haute-normandie-cd76-vtt",
+   "trails": 8,
+   "official": 8,
+   "mapOnly": 0,
+   "withheld": 201,
+   "areas": 1,
+   "note": "Official Seine-Maritime PDESI VTT routes cover 8 published trails; all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official Département de la Seine-Maritime PDESI VTT routes (Seine-Maritime coverage); no OpenStreetMap map fill"
   },
   {
    "id": "heard-island-and-mcdonald-islands-hm",
@@ -4366,6 +4548,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "no MTB route-line source: the official trail programme is pedestrian-only, TeFenua line data are road and topographic layers with no named MTB routes, and Clipperton is an uninhabited permit-controlled island. No map-data trails were found."
+  },
+  {
+   "id": "ile-de-france",
+   "region": "Ile-de-France",
+   "country": "France",
+   "extract": "europe/france/ile-de-france/ile-de-france",
+   "bbox": [
+    48.11918,
+    1.4451,
+    49.24271,
+    3.56041
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the regional park publishes named VTT GPX without an open licence, and the regional open-data cycle layer covers facilities rather than named MTB routes; mapped trails stay map-only. Map fallback: 952 mapped trails stay map-only.",
+   "source": null,
+   "trails": 952,
+   "official": 0,
+   "mapOnly": 952,
+   "withheld": 964,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: the regional park publishes named VTT GPX without an open licence, and the regional open-data cycle layer covers facilities rather than named MTB routes; mapped trails stay map-only. Map fallback: 952 mapped trails stay map-only.",
+   "sourceType": "park Geotrek publishes named VTT GPX without an open licence; regional open-data cycle layer covers OSM-derived cycle facilities, not named MTB routes"
   },
   {
    "id": "inner-mongolia",
@@ -5180,6 +5386,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "languedoc-roussillon",
+   "region": "Languedoc-Roussillon",
+   "country": "France",
+   "extract": "europe/france/languedoc-roussillon/languedoc-roussillon",
+   "bbox": [
+    42.32755,
+    1.68626,
+    44.97821,
+    4.84798
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Lunel Agglo VTT circuits cover 9 published trails; all map-only fill was withheld because the region has an official source.",
+   "source": "fr-languedoc-lunel-vtt",
+   "trails": 9,
+   "official": 9,
+   "mapOnly": 0,
+   "withheld": 829,
+   "areas": 1,
+   "note": "Official Lunel Agglo VTT circuits cover 9 published trails; all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official Office de tourisme du Pays de Lunel / Lunel Agglo VTT circuits (Lunel area coverage); no OpenStreetMap map fill"
+  },
+  {
    "id": "laos",
    "region": "Laos",
    "country": "Laos",
@@ -5479,6 +5709,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "limousin",
+   "region": "Limousin",
+   "country": "France",
+   "extract": "europe/france/limousin/limousin",
+   "bbox": [
+    44.91842,
+    0.6271,
+    46.45781,
+    2.61384
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no clearly licensed MTB route-line feed: the Millevaches park Geotrek publishes named VTT GPX, but the portal does not state an open licence, so the reuse terms are not confirmed; mapped trails stay map-only. Map fallback: 140 mapped trails stay map-only.",
+   "source": null,
+   "trails": 140,
+   "official": 0,
+   "mapOnly": 140,
+   "withheld": 119,
+   "areas": 1,
+   "note": "no clearly licensed MTB route-line feed: the Millevaches park Geotrek publishes named VTT GPX, but the portal does not state an open licence, so the reuse terms are not confirmed; mapped trails stay map-only. Map fallback: 140 mapped trails stay map-only.",
+   "sourceType": "park Geotrek publishes named VTT GPX but the portal does not state an open licence; reuse terms are only secondary evidence"
+  },
+  {
    "id": "lithuania",
    "region": "Lithuania",
    "country": "Lithuania",
@@ -5546,6 +5800,30 @@
    "withheld": 29,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "lorraine",
+   "region": "Lorraine",
+   "country": "France",
+   "extract": "europe/france/lorraine/lorraine",
+   "bbox": [
+    47.81188,
+    4.88602,
+    49.61946,
+    7.64011
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: FFC VTT pages list named routes but their terms prohibit reproduction, and the DataGrandEst Circuits VTT layer has an unspecified licence; mapped trails stay map-only. Map fallback: 760 mapped trails stay map-only.",
+   "source": null,
+   "trails": 760,
+   "official": 0,
+   "mapOnly": 760,
+   "withheld": 426,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: FFC VTT pages list named routes but their terms prohibit reproduction, and the DataGrandEst Circuits VTT layer has an unspecified licence; mapped trails stay map-only. Map fallback: 760 mapped trails stay map-only.",
+   "sourceType": "FFC pages list named routes but terms prohibit reproduction; DataGrandEst Circuits VTT layer has unspecified licence"
   },
   {
    "id": "lubelskie",
