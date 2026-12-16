@@ -1,0 +1,91 @@
+{
+ "region": "Valparaíso",
+ "regionId": "official-valparaiso",
+ "country": "Chile",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Chile Travel page Reñaca: the page names Reñaca in Viña del Mar as a beach resort ideal for surfing and its map data gives -32.9696809, -71.5456448. Region from the geoBoundaries CHL ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "chiletur-renaca",
+   "name": "Chile Travel — Reñaca",
+   "url": "https://chile.travel/en/attractions/renaca",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://chile.travel/en/privacy-policies/",
+   "attribution": "Chile Travel (SERNATUR)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "geoboundaries-chl-adm1",
+   "name": "geoBoundaries CHL ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/CHL/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 3.0 IGO",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+   "attribution": "geoBoundaries, boundaries from La Biblioteca del Congreso Nacional de Chile (BCN), OCHA ROLAC",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "cl-renaca",
+   "slug": "renaca",
+   "name": "Reñaca",
+   "country": "Chile",
+   "region": "Valparaíso",
+   "regionSource": {
+    "id": "geoboundaries-chl-adm1",
+    "name": "geoBoundaries CHL ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/CHL/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "attribution": "geoBoundaries, boundaries from La Biblioteca del Congreso Nacional de Chile (BCN), OCHA ROLAC",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "chiletur-renaca",
+    "name": "Chile Travel — Reñaca",
+    "url": "https://chile.travel/en/attractions/renaca",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://chile.travel/en/privacy-policies/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -32.9696809,
+    "lon": -71.5456448,
+    "basis": "map point in the Chile Travel page data for Reñaca"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  }
+ ]
+}

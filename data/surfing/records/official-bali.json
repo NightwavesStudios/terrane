@@ -3,7 +3,7 @@
  "regionId": "official-bali",
  "country": "Indonesia",
  "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
- "method": "Indonesia Travel page Uluwatu, Home of the Most Famous Waves in Bali: the page names Uluwatu and its map embed gives -8.804393, 115.087016 (8°48'15.8\"S 115°05'13.3\"E). Region from the geoBoundaries IDN ADM1 boundary. No OpenStreetMap node is used.",
+ "method": "Indonesia Travel pages Uluwatu, Suluban Beach and Canggu Beach: each page names the spot and its map embed gives the point. Region from the geoBoundaries IDN ADM1 boundary. No OpenStreetMap node is used.",
  "retrieved": "2026-12-16",
  "checkedAt": "2026-12-16",
  "osmSnapshot": null,
@@ -16,7 +16,7 @@
   "relations": 0,
   "culled": {},
   "duplicates": 0,
-  "published": 1
+  "published": 3
  },
  "licences": [
   {
@@ -42,6 +42,30 @@
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
    "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
+  },
+  {
+   "id": "indonesiatravel-suluban-beach",
+   "name": "Indonesia Travel — Suluban Beach: The Surfer's Paradise",
+   "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/bali---suluban-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+   "attribution": "Indonesia Travel",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "indonesiatravel-canggu-beach",
+   "name": "Indonesia Travel — Canggu Beach, The Surreal Experience of Beauty of It's Shores",
+   "url": "https://www.indonesia.travel/in/en/destination/bali-nusa-tenggara/bali/kuta---canggu-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+   "attribution": "Indonesia Travel",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
   }
  ],
  "breaks": [
@@ -76,6 +100,90 @@
     "lat": -8.804393,
     "lon": 115.087016,
     "basis": "map point on the Indonesia Travel page for Uluwatu"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  },
+  {
+   "id": "id-suluban-beach",
+   "slug": "suluban-beach",
+   "name": "Suluban Beach",
+   "country": "Indonesia",
+   "region": "Bali",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "indonesiatravel-suluban-beach",
+    "name": "Indonesia Travel — Suluban Beach: The Surfer's Paradise",
+    "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/bali---suluban-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -8.815822,
+    "lon": 115.088282,
+    "basis": "map embed point on the Indonesia Travel page for Suluban Beach"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  },
+  {
+   "id": "id-canggu-beach",
+   "slug": "canggu-beach",
+   "name": "Canggu Beach",
+   "country": "Indonesia",
+   "region": "Bali",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "indonesiatravel-canggu-beach",
+    "name": "Indonesia Travel — Canggu Beach, The Surreal Experience of Beauty of It's Shores",
+    "url": "https://www.indonesia.travel/in/en/destination/bali-nusa-tenggara/bali/kuta---canggu-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -8.66075,
+    "lon": 115.132164,
+    "basis": "map embed point on the Indonesia Travel page for Canggu Beach"
    },
    "retrieved": "2026-12-16",
    "bestSwell": null,

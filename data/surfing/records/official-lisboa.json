@@ -3,7 +3,7 @@
  "regionId": "official-lisboa",
  "country": "Portugal",
  "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
- "method": "Visit Portugal page Praia dos Coxos: the page names Coxos beach near Ribamar - Ericeira as a favourite among surfers and its map link gives 39.005363, -9.425175. Region from the geoBoundaries PRT ADM1 boundary. No OpenStreetMap node is used.",
+ "method": "Visit Portugal page Praia dos Coxos and Câmara Municipal de Mafra pages Ribeira d'Ilhas and São Lourenço: each page names the spot and states its coordinates. Region from the geoBoundaries PRT ADM1 boundary. No OpenStreetMap node is used.",
  "retrieved": "2026-12-16",
  "checkedAt": "2026-12-16",
  "osmSnapshot": null,
@@ -16,7 +16,7 @@
   "relations": 0,
   "culled": {},
   "duplicates": 0,
-  "published": 1
+  "published": 3
  },
  "licences": [
   {
@@ -42,6 +42,30 @@
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
    "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
+  },
+  {
+   "id": "cmmafra-ribeira-dilhas",
+   "name": "Câmara Municipal de Mafra — Ribeira d'Ilhas",
+   "url": "https://www.cm-mafra.pt/pages/1298?poi_id=159",
+   "tier": "authority",
+   "licence": "Official municipal page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.cm-mafra.pt/pages/364",
+   "attribution": "Câmara Municipal de Mafra",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and GPS coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "cmmafra-sao-lourenco",
+   "name": "Câmara Municipal de Mafra — São Lourenço",
+   "url": "https://www.cm-mafra.pt/pages/1298?poi_id=157",
+   "tier": "authority",
+   "licence": "Official municipal page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.cm-mafra.pt/pages/364",
+   "attribution": "Câmara Municipal de Mafra",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and GPS coordinates.",
+   "retrieved": "2026-12-16"
   }
  ],
  "breaks": [
@@ -76,6 +100,90 @@
     "lat": 39.005363,
     "lon": -9.425175,
     "basis": "map link on the Visit Portugal page for Praia dos Coxos"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  },
+  {
+   "id": "pt-ribeira-dilhas",
+   "slug": "ribeira-d-ilhas",
+   "name": "Ribeira d'Ilhas",
+   "country": "Portugal",
+   "region": "Lisboa",
+   "regionSource": {
+    "id": "geoboundaries-prt-adm1",
+    "name": "geoBoundaries PRT ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "geoBoundaries, boundaries from DG Territory",
+    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "cmmafra-ribeira-dilhas",
+    "name": "Câmara Municipal de Mafra — Ribeira d'Ilhas",
+    "url": "https://www.cm-mafra.pt/pages/1298?poi_id=159",
+    "tier": "authority",
+    "licence": "Official municipal page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.cm-mafra.pt/pages/364",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 38.988219,
+    "lon": -9.419192,
+    "basis": "GPS coordinates stated on the Câmara Municipal de Mafra page for Ribeira d'Ilhas (N 38° 59.29314', O 9° 25.15152')"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  },
+  {
+   "id": "pt-sao-lourenco",
+   "slug": "sao-lourenco",
+   "name": "São Lourenço",
+   "country": "Portugal",
+   "region": "Lisboa",
+   "regionSource": {
+    "id": "geoboundaries-prt-adm1",
+    "name": "geoBoundaries PRT ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "geoBoundaries, boundaries from DG Territory",
+    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "cmmafra-sao-lourenco",
+    "name": "Câmara Municipal de Mafra — São Lourenço",
+    "url": "https://www.cm-mafra.pt/pages/1298?poi_id=157",
+    "tier": "authority",
+    "licence": "Official municipal page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.cm-mafra.pt/pages/364",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 39.011816,
+    "lon": -9.42135,
+    "basis": "GPS coordinates stated on the Câmara Municipal de Mafra page for São Lourenço (N 39° 0.70896', O 9° 25.281')"
    },
    "retrieved": "2026-12-16",
    "bestSwell": null,

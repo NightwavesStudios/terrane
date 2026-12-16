@@ -3,7 +3,7 @@
  "regionId": "official-la-libertad",
  "country": "Peru",
  "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
- "method": "Peru Travel page Huanchaco: Surf and Totora Canoes: the page names Huanchaco as the cradle of surfing with some of the best waves in northern Peru and its map embed gives -8.0827856, -79.1193821. Region from the geoBoundaries PER ADM1 boundary. No OpenStreetMap node is used.",
+ "method": "Peru Travel page Huanchaco and El Peruano Resolución Directoral N° 0086-2016 MGP/DGCG for Rompiente de Chicama: each source names the spot and gives its coordinates. Region from the geoBoundaries PER ADM1 boundary. No OpenStreetMap node is used.",
  "retrieved": "2026-12-16",
  "checkedAt": "2026-12-16",
  "osmSnapshot": null,
@@ -16,7 +16,7 @@
   "relations": 0,
   "culled": {},
   "duplicates": 0,
-  "published": 1
+  "published": 2
  },
  "licences": [
   {
@@ -29,6 +29,18 @@
    "attribution": "PROMPERÚ / Peru Travel",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "elperuano-chicama",
+   "name": "El Peruano — Resolución Directoral N° 0086-2016 MGP/DGCG (Rompiente de Chicama)",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/1363822-1",
+   "tier": "authority",
+   "licence": "Official gazette publication; facts only, no text or images reproduced",
+   "licenceUrl": "https://busquedas.elperuano.pe/",
+   "attribution": "Diario Oficial El Peruano",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and breaking-area coordinates.",
    "retrieved": "2026-12-16"
   },
   {
@@ -76,6 +88,48 @@
     "lat": -8.0827856,
     "lon": -79.1193821,
     "basis": "map point on the Peru Travel page for Huanchaco"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  },
+  {
+   "id": "pe-chicama",
+   "slug": "chicama",
+   "name": "Chicama",
+   "country": "Peru",
+   "region": "La Libertad",
+   "regionSource": {
+    "id": "geoboundaries-per-adm1",
+    "name": "geoBoundaries PER ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/PER/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain",
+    "licenceUrl": "https://www.geoboundaries.org/",
+    "attribution": "geoBoundaries, boundaries from Wikimedia Commons",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "elperuano-chicama",
+    "name": "El Peruano — Resolución Directoral N° 0086-2016 MGP/DGCG (Rompiente de Chicama)",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/1363822-1",
+    "tier": "authority",
+    "licence": "Official gazette publication; facts only, no text or images reproduced",
+    "licenceUrl": "https://busquedas.elperuano.pe/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -7.70703,
+    "lon": -79.456078,
+    "basis": "centroid of the boundary vertices listed in Resolución Directoral N° 0086-2016 MGP/DGCG for the Chicama breaking area"
    },
    "retrieved": "2026-12-16",
    "bestSwell": null,

@@ -1,0 +1,91 @@
+{
+ "region": "Piura",
+ "regionId": "official-piura",
+ "country": "Peru",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "El Peruano Resolución Directoral N° 755-2016 MGP/DGCG for Rompiente de Cabo Blanco: the resolution names the Cabo Blanco breaking area and lists its boundary coordinates. Region from the geoBoundaries PER ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "elperuano-cabo-blanco",
+   "name": "El Peruano — Resolución Directoral N° 755-2016 MGP/DGCG (Rompiente de Cabo Blanco)",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/1424881-1",
+   "tier": "authority",
+   "licence": "Official gazette publication; facts only, no text or images reproduced",
+   "licenceUrl": "https://busquedas.elperuano.pe/",
+   "attribution": "Diario Oficial El Peruano",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and breaking-area coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "geoboundaries-per-adm1",
+   "name": "geoBoundaries PER ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/PER/ADM1/",
+   "tier": "map-data",
+   "licence": "Public domain",
+   "licenceUrl": "https://www.geoboundaries.org/",
+   "attribution": "geoBoundaries, boundaries from Wikimedia Commons",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "pe-cabo-blanco",
+   "slug": "cabo-blanco",
+   "name": "Cabo Blanco",
+   "country": "Peru",
+   "region": "Piura",
+   "regionSource": {
+    "id": "geoboundaries-per-adm1",
+    "name": "geoBoundaries PER ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/PER/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain",
+    "licenceUrl": "https://www.geoboundaries.org/",
+    "attribution": "geoBoundaries, boundaries from Wikimedia Commons",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "elperuano-cabo-blanco",
+    "name": "El Peruano — Resolución Directoral N° 755-2016 MGP/DGCG (Rompiente de Cabo Blanco)",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/1424881-1",
+    "tier": "authority",
+    "licence": "Official gazette publication; facts only, no text or images reproduced",
+    "licenceUrl": "https://busquedas.elperuano.pe/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -4.25049,
+    "lon": -81.232486,
+    "basis": "centroid of the boundary vertices listed in Resolución Directoral N° 755-2016 MGP/DGCG for the Cabo Blanco breaking area"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  }
+ ]
+}

@@ -3137,10 +3137,17 @@
    "shapes": null,
    "prefix": "tl",
    "extract": "asia/east-timor/east-timor",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries TLS ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "greenland",
@@ -3179,8 +3186,8 @@
    "shapes": null,
    "prefix": "bm",
    "extract": "europe/united-kingdom/bermuda/bermuda",
-   "status": "pending",
-   "reason": null,
+   "status": "skipped",
+   "reason": "geoBoundaries has no ADM1 file for Bermuda, so there is no boundary with a licence to name.",
    "counts": null,
    "thin": false
   },
@@ -3298,8 +3305,8 @@
    "shapes": null,
    "prefix": "nc",
    "extract": "australia-oceania/new-caledonia/new-caledonia",
-   "status": "pending",
-   "reason": null,
+   "status": "skipped",
+   "reason": "geoBoundaries has no ADM1 file for New Caledonia, so there is no boundary with a licence to name.",
    "counts": null,
    "thin": false
   },
@@ -3312,8 +3319,8 @@
    "shapes": null,
    "prefix": "ck",
    "extract": "australia-oceania/cook-islands/cook-islands",
-   "status": "pending",
-   "reason": null,
+   "status": "skipped",
+   "reason": "geoBoundaries has no ADM1 file for Cook Islands, so there is no boundary with a licence to name.",
    "counts": null,
    "thin": false
   },
@@ -3473,10 +3480,17 @@
    "shapes": null,
    "prefix": "bs",
    "extract": "central-america/bahamas/bahamas",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries BHS ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "belize",
@@ -3487,10 +3501,17 @@
    "shapes": null,
    "prefix": "bz",
    "extract": "central-america/belize/belize",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries BLZ ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "democratic-republic-of-the-congo",
@@ -3865,10 +3886,17 @@
    "shapes": null,
    "prefix": "hr",
    "extract": "europe/croatia/croatia",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 2 nodes in region. Culled: business tag amenity=surf_school (1), another water sport Windsurf Station (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 2,
+    "inRegion": 2,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries HRV ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "iraq",
@@ -4131,10 +4159,17 @@
    "shapes": null,
    "prefix": "na",
    "extract": "africa/namibia/namibia",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries NAM ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "nigeria",
@@ -4348,10 +4383,17 @@
    "shapes": null,
    "prefix": "st",
    "extract": "africa/sao-tome-and-principe/sao-tome-and-principe",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries STP ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "syria",
@@ -4404,10 +4446,17 @@
    "shapes": null,
    "prefix": "tn",
    "extract": "africa/tunisia/tunisia",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries TUN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "tonga",

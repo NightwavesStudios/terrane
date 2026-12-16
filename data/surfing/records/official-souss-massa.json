@@ -3,7 +3,7 @@
  "regionId": "official-souss-massa",
  "country": "Morocco",
  "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
- "method": "Explore Agadir Souss Massa page Surf Spot: Banana Point: the page names Banana Point, calls it a beachbreak for beginners, and states the spot coordinates 30.501677, -9.682290. Region from the geoBoundaries MAR ADM1 boundary. No OpenStreetMap node is used.",
+ "method": "Explore Agadir Souss Massa pages Surf Spot: Banana Point, La Source, Devil's Rock, Desert Point, Boilers and Tamri Beach: each page names the spot, states its coordinates and gives the stated break type where recorded. Region from the geoBoundaries MAR ADM1 boundary. No OpenStreetMap node is used.",
  "retrieved": "2026-12-16",
  "checkedAt": "2026-12-16",
  "osmSnapshot": null,
@@ -16,7 +16,7 @@
   "relations": 0,
   "culled": {},
   "duplicates": 0,
-  "published": 1
+  "published": 6
  },
  "licences": [
   {
@@ -42,6 +42,66 @@
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
    "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
+  },
+  {
+   "id": "agadirsoussmassa-la-source",
+   "name": "Explore Agadir Souss Massa — Surf Spot: La Source",
+   "url": "https://explore-agadirsoussmassa.com/en/surf-spot-la-source/",
+   "tier": "authority",
+   "licence": "Official regional tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+   "attribution": "Explore Agadir Souss Massa",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "agadirsoussmassa-devils-rock",
+   "name": "Explore Agadir Souss Massa — Surf Spot: Devil's Rock (Rocher du Diable)",
+   "url": "https://explore-agadirsoussmassa.com/en/surf-spot-devils-rock-rocher-du-diable/",
+   "tier": "authority",
+   "licence": "Official regional tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+   "attribution": "Explore Agadir Souss Massa",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "agadirsoussmassa-desert-point",
+   "name": "Explore Agadir Souss Massa — Surf Spot: Desert Point",
+   "url": "https://explore-agadirsoussmassa.com/en/surf-spot-desert-point",
+   "tier": "authority",
+   "licence": "Official regional tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+   "attribution": "Explore Agadir Souss Massa",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "agadirsoussmassa-boilers",
+   "name": "Explore Agadir Souss Massa — Surf Spot: Boilers",
+   "url": "https://explore-agadirsoussmassa.com/en/surf-spot-boilers/",
+   "tier": "authority",
+   "licence": "Official regional tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+   "attribution": "Explore Agadir Souss Massa",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "agadirsoussmassa-tamri-beach",
+   "name": "Explore Agadir Souss Massa — Surf Spot: Tamri Beach",
+   "url": "https://explore-agadirsoussmassa.com/en/surf-spot-tamri-beach/",
+   "tier": "authority",
+   "licence": "Official regional tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+   "attribution": "Explore Agadir Souss Massa",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
   }
  ],
  "breaks": [
@@ -74,7 +134,7 @@
    },
    "coordinates": {
     "lat": 30.501677,
-    "lon": -9.682290,
+    "lon": -9.68229,
     "basis": "coordinates stated on the Explore Agadir Souss Massa page for Banana Point"
    },
    "breakType": "beach",
@@ -89,6 +149,225 @@
    "difficulty": null,
    "accessNote": null,
    "hazards": []
+  },
+  {
+   "id": "ma-la-source",
+   "slug": "la-source",
+   "name": "La Source",
+   "country": "Morocco",
+   "region": "Souss-Massa",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "agadirsoussmassa-la-source",
+    "name": "Explore Agadir Souss Massa — Surf Spot: La Source",
+    "url": "https://explore-agadirsoussmassa.com/en/surf-spot-la-source/",
+    "tier": "authority",
+    "licence": "Official regional tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 30.549004,
+    "lon": -9.733166,
+    "basis": "coordinates stated on the Explore Agadir Souss Massa page for La Source"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": "reef",
+   "fieldSources": {
+    "breakType": "agadirsoussmassa-la-source"
+   }
+  },
+  {
+   "id": "ma-devils-rock",
+   "slug": "devils-rock",
+   "name": "Devil's Rock",
+   "country": "Morocco",
+   "region": "Souss-Massa",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "agadirsoussmassa-devils-rock",
+    "name": "Explore Agadir Souss Massa — Surf Spot: Devil's Rock (Rocher du Diable)",
+    "url": "https://explore-agadirsoussmassa.com/en/surf-spot-devils-rock-rocher-du-diable/",
+    "tier": "authority",
+    "licence": "Official regional tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 30.506887,
+    "lon": -9.688171,
+    "basis": "coordinates stated on the Explore Agadir Souss Massa page for Devil's Rock"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": "beach",
+   "fieldSources": {
+    "breakType": "agadirsoussmassa-devils-rock"
+   }
+  },
+  {
+   "id": "ma-desert-point",
+   "slug": "desert-point",
+   "name": "Desert Point",
+   "country": "Morocco",
+   "region": "Souss-Massa",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "agadirsoussmassa-desert-point",
+    "name": "Explore Agadir Souss Massa — Surf Spot: Desert Point",
+    "url": "https://explore-agadirsoussmassa.com/en/surf-spot-desert-point",
+    "tier": "authority",
+    "licence": "Official regional tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 30.622788,
+    "lon": -9.816133,
+    "basis": "coordinates stated on the Explore Agadir Souss Massa page for Desert Point"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  },
+  {
+   "id": "ma-boilers",
+   "slug": "boilers",
+   "name": "Boilers",
+   "country": "Morocco",
+   "region": "Souss-Massa",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "agadirsoussmassa-boilers",
+    "name": "Explore Agadir Souss Massa — Surf Spot: Boilers",
+    "url": "https://explore-agadirsoussmassa.com/en/surf-spot-boilers/",
+    "tier": "authority",
+    "licence": "Official regional tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 30.624934,
+    "lon": -9.878516,
+    "basis": "coordinates stated on the Explore Agadir Souss Massa page for Boilers"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  },
+  {
+   "id": "ma-tamri-beach",
+   "slug": "tamri-beach",
+   "name": "Tamri Beach",
+   "country": "Morocco",
+   "region": "Souss-Massa",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "agadirsoussmassa-tamri-beach",
+    "name": "Explore Agadir Souss Massa — Surf Spot: Tamri Beach",
+    "url": "https://explore-agadirsoussmassa.com/en/surf-spot-tamri-beach/",
+    "tier": "authority",
+    "licence": "Official regional tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 30.708054,
+    "lon": -9.85583,
+    "basis": "coordinates stated on the Explore Agadir Souss Massa page for Tamri Beach"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": "beach",
+   "fieldSources": {
+    "breakType": "agadirsoussmassa-tamri-beach"
+   }
   }
  ]
 }

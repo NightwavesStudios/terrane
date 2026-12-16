@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-16",
- "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Canada, Japan, Australia, Italy, Brazil, Mexico, Colombia, Chile, Madagascar, Peru, Puerto Rico, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Philippines and Senegal",
+ "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, France, Canada, Japan, Australia, Italy, Brazil, Mexico, Peru, Chile, Colombia, Madagascar, Puerto Rico, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Philippines and Senegal",
  "regions": [
   "Andalucía",
   "Australia (rest)",
@@ -42,6 +42,7 @@
   "Panama",
   "Peru",
   "Philippines",
+  "Piura",
   "Porto",
   "Provence-Alpes-Côte d'Azur",
   "Puerto Rico",
@@ -51,6 +52,7 @@
   "Senegal",
   "Souss-Massa",
   "Tahiti",
+  "Valparaíso",
   "Viana do Castelo",
   "Victoria",
   "Western Cape"
@@ -59,9 +61,45 @@
  "method": "OpenStreetMap `sport=surfing` elements from Geofabrik regional extracts. Surf schools, shops, clubs and camps are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are joined from official geoBoundaries boundary files.",
  "sources": [
   {
+   "id": "cmmafra-ribeira-dilhas",
+   "name": "Câmara Municipal de Mafra — Ribeira d'Ilhas",
+   "url": "https://www.cm-mafra.pt/pages/1298?poi_id=159",
+   "tier": "authority",
+   "licence": "Official municipal page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.cm-mafra.pt/pages/364",
+   "attribution": "Câmara Municipal de Mafra",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and GPS coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "cmmafra-sao-lourenco",
+   "name": "Câmara Municipal de Mafra — São Lourenço",
+   "url": "https://www.cm-mafra.pt/pages/1298?poi_id=157",
+   "tier": "authority",
+   "licence": "Official municipal page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.cm-mafra.pt/pages/364",
+   "attribution": "Câmara Municipal de Mafra",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and GPS coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "chiletur-punta-de-lobos",
    "name": "Chile Travel — Punta de Lobos",
    "url": "https://chile.travel/en/attractions/punta-de-lobos",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://chile.travel/en/privacy-policies/",
+   "attribution": "Chile Travel (SERNATUR)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "chiletur-renaca",
+   "name": "Chile Travel — Reñaca",
+   "url": "https://chile.travel/en/attractions/renaca",
    "tier": "authority",
    "licence": "Official tourism page; facts only, no text or images reproduced",
    "licenceUrl": "https://chile.travel/en/privacy-policies/",
@@ -95,9 +133,93 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "elperuano-chicama",
+   "name": "El Peruano — Resolución Directoral N° 0086-2016 MGP/DGCG (Rompiente de Chicama)",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/1363822-1",
+   "tier": "authority",
+   "licence": "Official gazette publication; facts only, no text or images reproduced",
+   "licenceUrl": "https://busquedas.elperuano.pe/",
+   "attribution": "Diario Oficial El Peruano",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and breaking-area coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "elperuano-cabo-blanco",
+   "name": "El Peruano — Resolución Directoral N° 755-2016 MGP/DGCG (Rompiente de Cabo Blanco)",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/1424881-1",
+   "tier": "authority",
+   "licence": "Official gazette publication; facts only, no text or images reproduced",
+   "licenceUrl": "https://busquedas.elperuano.pe/",
+   "attribution": "Diario Oficial El Peruano",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and breaking-area coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "agadirsoussmassa-banana-point",
    "name": "Explore Agadir Souss Massa — Surf Spot: Banana Point",
    "url": "https://explore-agadirsoussmassa.com/en/surf-spot-banana-point/",
+   "tier": "authority",
+   "licence": "Official regional tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+   "attribution": "Explore Agadir Souss Massa",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "agadirsoussmassa-boilers",
+   "name": "Explore Agadir Souss Massa — Surf Spot: Boilers",
+   "url": "https://explore-agadirsoussmassa.com/en/surf-spot-boilers/",
+   "tier": "authority",
+   "licence": "Official regional tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+   "attribution": "Explore Agadir Souss Massa",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "agadirsoussmassa-desert-point",
+   "name": "Explore Agadir Souss Massa — Surf Spot: Desert Point",
+   "url": "https://explore-agadirsoussmassa.com/en/surf-spot-desert-point",
+   "tier": "authority",
+   "licence": "Official regional tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+   "attribution": "Explore Agadir Souss Massa",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "agadirsoussmassa-devils-rock",
+   "name": "Explore Agadir Souss Massa — Surf Spot: Devil's Rock (Rocher du Diable)",
+   "url": "https://explore-agadirsoussmassa.com/en/surf-spot-devils-rock-rocher-du-diable/",
+   "tier": "authority",
+   "licence": "Official regional tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+   "attribution": "Explore Agadir Souss Massa",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "agadirsoussmassa-la-source",
+   "name": "Explore Agadir Souss Massa — Surf Spot: La Source",
+   "url": "https://explore-agadirsoussmassa.com/en/surf-spot-la-source/",
+   "tier": "authority",
+   "licence": "Official regional tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+   "attribution": "Explore Agadir Souss Massa",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "agadirsoussmassa-tamri-beach",
+   "name": "Explore Agadir Souss Massa — Surf Spot: Tamri Beach",
+   "url": "https://explore-agadirsoussmassa.com/en/surf-spot-tamri-beach/",
    "tier": "authority",
    "licence": "Official regional tourism page; facts only, no text or images reproduced",
    "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
@@ -462,6 +584,30 @@
    "licence": "Official tourism page; facts only, no text or images reproduced",
    "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
    "attribution": "Canary Islands Tourism",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "indonesiatravel-canggu-beach",
+   "name": "Indonesia Travel — Canggu Beach, The Surreal Experience of Beauty of It's Shores",
+   "url": "https://www.indonesia.travel/in/en/destination/bali-nusa-tenggara/bali/kuta---canggu-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+   "attribution": "Indonesia Travel",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "indonesiatravel-suluban-beach",
+   "name": "Indonesia Travel — Suluban Beach: The Surfer's Paradise",
+   "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/bali---suluban-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+   "attribution": "Indonesia Travel",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
    "retrieved": "2026-12-16"
@@ -1416,6 +1562,65 @@
    "published": true
   },
   {
+   "id": "ma-boilers",
+   "slug": "boilers",
+   "name": "Boilers",
+   "country": "Morocco",
+   "region": "Souss-Massa",
+   "breakType": null,
+   "coordinates": {
+    "lat": 30.624934,
+    "lon": -9.878516,
+    "basis": "coordinates stated on the Explore Agadir Souss Massa page for Boilers"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "agadirsoussmassa-boilers",
+    "name": "Explore Agadir Souss Massa — Surf Spot: Boilers",
+    "url": "https://explore-agadirsoussmassa.com/en/surf-spot-boilers/",
+    "tier": "authority",
+    "licence": "Official regional tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "agadirsoussmassa-boilers",
+     "name": "Explore Agadir Souss Massa — Surf Spot: Boilers",
+     "url": "https://explore-agadirsoussmassa.com/en/surf-spot-boilers/",
+     "tier": "authority",
+     "licence": "Official regional tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-mar-adm1",
+     "name": "geoBoundaries MAR ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+     "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "agadirsoussmassa-boilers",
+    "country": "agadirsoussmassa-boilers",
+    "coordinates": "agadirsoussmassa-boilers",
+    "region": "geoboundaries-mar-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "us-ca-bombora",
    "slug": "bombora",
    "name": "Bombora",
@@ -1640,6 +1845,65 @@
    "published": true
   },
   {
+   "id": "pe-cabo-blanco",
+   "slug": "cabo-blanco",
+   "name": "Cabo Blanco",
+   "country": "Peru",
+   "region": "Piura",
+   "breakType": null,
+   "coordinates": {
+    "lat": -4.25049,
+    "lon": -81.232486,
+    "basis": "centroid of the boundary vertices listed in Resolución Directoral N° 755-2016 MGP/DGCG for the Cabo Blanco breaking area"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "elperuano-cabo-blanco",
+    "name": "El Peruano — Resolución Directoral N° 755-2016 MGP/DGCG (Rompiente de Cabo Blanco)",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/1424881-1",
+    "tier": "authority",
+    "licence": "Official gazette publication; facts only, no text or images reproduced",
+    "licenceUrl": "https://busquedas.elperuano.pe/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "elperuano-cabo-blanco",
+     "name": "El Peruano — Resolución Directoral N° 755-2016 MGP/DGCG (Rompiente de Cabo Blanco)",
+     "url": "https://busquedas.elperuano.pe/dispositivo/NL/1424881-1",
+     "tier": "authority",
+     "licence": "Official gazette publication; facts only, no text or images reproduced",
+     "licenceUrl": "https://busquedas.elperuano.pe/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-per-adm1",
+     "name": "geoBoundaries PER ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PER/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain",
+     "licenceUrl": "https://www.geoboundaries.org/",
+     "attribution": "geoBoundaries, boundaries from Wikimedia Commons",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "elperuano-cabo-blanco",
+    "country": "elperuano-cabo-blanco",
+    "coordinates": "elperuano-cabo-blanco",
+    "region": "geoboundaries-per-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "cl-caleta-los-piures",
    "slug": "caleta-los-piures",
    "name": "Caleta Los Piures",
@@ -1692,6 +1956,65 @@
     "country": "osm-node-2645054132",
     "coordinates": "osm-node-2645054132",
     "region": "geoboundaries-chl-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "id-canggu-beach",
+   "slug": "canggu-beach",
+   "name": "Canggu Beach",
+   "country": "Indonesia",
+   "region": "Bali",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.66075,
+    "lon": 115.132164,
+    "basis": "map embed point on the Indonesia Travel page for Canggu Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "indonesiatravel-canggu-beach",
+    "name": "Indonesia Travel — Canggu Beach, The Surreal Experience of Beauty of It's Shores",
+    "url": "https://www.indonesia.travel/in/en/destination/bali-nusa-tenggara/bali/kuta---canggu-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "indonesiatravel-canggu-beach",
+     "name": "Indonesia Travel — Canggu Beach, The Surreal Experience of Beauty of It's Shores",
+     "url": "https://www.indonesia.travel/in/en/destination/bali-nusa-tenggara/bali/kuta---canggu-beach",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+     "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "indonesiatravel-canggu-beach",
+    "country": "indonesiatravel-canggu-beach",
+    "coordinates": "indonesiatravel-canggu-beach",
+    "region": "geoboundaries-idn-adm1"
    },
    "published": true
   },
@@ -1916,6 +2239,65 @@
     "country": "osm-node-3685989444",
     "coordinates": "osm-node-3685989444",
     "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pe-chicama",
+   "slug": "chicama",
+   "name": "Chicama",
+   "country": "Peru",
+   "region": "La Libertad",
+   "breakType": null,
+   "coordinates": {
+    "lat": -7.70703,
+    "lon": -79.456078,
+    "basis": "centroid of the boundary vertices listed in Resolución Directoral N° 0086-2016 MGP/DGCG for the Chicama breaking area"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "elperuano-chicama",
+    "name": "El Peruano — Resolución Directoral N° 0086-2016 MGP/DGCG (Rompiente de Chicama)",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/1363822-1",
+    "tier": "authority",
+    "licence": "Official gazette publication; facts only, no text or images reproduced",
+    "licenceUrl": "https://busquedas.elperuano.pe/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "elperuano-chicama",
+     "name": "El Peruano — Resolución Directoral N° 0086-2016 MGP/DGCG (Rompiente de Chicama)",
+     "url": "https://busquedas.elperuano.pe/dispositivo/NL/1363822-1",
+     "tier": "authority",
+     "licence": "Official gazette publication; facts only, no text or images reproduced",
+     "licenceUrl": "https://busquedas.elperuano.pe/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-per-adm1",
+     "name": "geoBoundaries PER ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PER/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain",
+     "licenceUrl": "https://www.geoboundaries.org/",
+     "attribution": "geoBoundaries, boundaries from Wikimedia Commons",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "elperuano-chicama",
+    "country": "elperuano-chicama",
+    "coordinates": "elperuano-chicama",
+    "region": "geoboundaries-per-adm1"
    },
    "published": true
   },
@@ -2483,6 +2865,125 @@
     "country": "osm-node-9723709136",
     "coordinates": "osm-node-9723709136",
     "region": "geoboundaries-mar-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "ma-desert-point",
+   "slug": "desert-point",
+   "name": "Desert Point",
+   "country": "Morocco",
+   "region": "Souss-Massa",
+   "breakType": null,
+   "coordinates": {
+    "lat": 30.622788,
+    "lon": -9.816133,
+    "basis": "coordinates stated on the Explore Agadir Souss Massa page for Desert Point"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "agadirsoussmassa-desert-point",
+    "name": "Explore Agadir Souss Massa — Surf Spot: Desert Point",
+    "url": "https://explore-agadirsoussmassa.com/en/surf-spot-desert-point",
+    "tier": "authority",
+    "licence": "Official regional tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "agadirsoussmassa-desert-point",
+     "name": "Explore Agadir Souss Massa — Surf Spot: Desert Point",
+     "url": "https://explore-agadirsoussmassa.com/en/surf-spot-desert-point",
+     "tier": "authority",
+     "licence": "Official regional tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-mar-adm1",
+     "name": "geoBoundaries MAR ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+     "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "agadirsoussmassa-desert-point",
+    "country": "agadirsoussmassa-desert-point",
+    "coordinates": "agadirsoussmassa-desert-point",
+    "region": "geoboundaries-mar-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "ma-devils-rock",
+   "slug": "devils-rock",
+   "name": "Devil's Rock",
+   "country": "Morocco",
+   "region": "Souss-Massa",
+   "breakType": "beach",
+   "coordinates": {
+    "lat": 30.506887,
+    "lon": -9.688171,
+    "basis": "coordinates stated on the Explore Agadir Souss Massa page for Devil's Rock"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "agadirsoussmassa-devils-rock",
+    "name": "Explore Agadir Souss Massa — Surf Spot: Devil's Rock (Rocher du Diable)",
+    "url": "https://explore-agadirsoussmassa.com/en/surf-spot-devils-rock-rocher-du-diable/",
+    "tier": "authority",
+    "licence": "Official regional tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "agadirsoussmassa-devils-rock",
+     "name": "Explore Agadir Souss Massa — Surf Spot: Devil's Rock (Rocher du Diable)",
+     "url": "https://explore-agadirsoussmassa.com/en/surf-spot-devils-rock-rocher-du-diable/",
+     "tier": "authority",
+     "licence": "Official regional tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-mar-adm1",
+     "name": "geoBoundaries MAR ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+     "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "agadirsoussmassa-devils-rock",
+    "country": "agadirsoussmassa-devils-rock",
+    "coordinates": "agadirsoussmassa-devils-rock",
+    "region": "geoboundaries-mar-adm1",
+    "breakType": "agadirsoussmassa-devils-rock"
    },
    "published": true
   },
@@ -3961,6 +4462,66 @@
     "country": "osm-node-6205812098",
     "coordinates": "osm-node-6205812098",
     "region": "geoboundaries-col-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "ma-la-source",
+   "slug": "la-source",
+   "name": "La Source",
+   "country": "Morocco",
+   "region": "Souss-Massa",
+   "breakType": "reef",
+   "coordinates": {
+    "lat": 30.549004,
+    "lon": -9.733166,
+    "basis": "coordinates stated on the Explore Agadir Souss Massa page for La Source"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "agadirsoussmassa-la-source",
+    "name": "Explore Agadir Souss Massa — Surf Spot: La Source",
+    "url": "https://explore-agadirsoussmassa.com/en/surf-spot-la-source/",
+    "tier": "authority",
+    "licence": "Official regional tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "agadirsoussmassa-la-source",
+     "name": "Explore Agadir Souss Massa — Surf Spot: La Source",
+     "url": "https://explore-agadirsoussmassa.com/en/surf-spot-la-source/",
+     "tier": "authority",
+     "licence": "Official regional tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-mar-adm1",
+     "name": "geoBoundaries MAR ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+     "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "agadirsoussmassa-la-source",
+    "country": "agadirsoussmassa-la-source",
+    "coordinates": "agadirsoussmassa-la-source",
+    "region": "geoboundaries-mar-adm1",
+    "breakType": "agadirsoussmassa-la-source"
    },
    "published": true
   },
@@ -6893,6 +7454,124 @@
    "published": true
   },
   {
+   "id": "cl-renaca",
+   "slug": "renaca",
+   "name": "Reñaca",
+   "country": "Chile",
+   "region": "Valparaíso",
+   "breakType": null,
+   "coordinates": {
+    "lat": -32.9696809,
+    "lon": -71.5456448,
+    "basis": "map point in the Chile Travel page data for Reñaca"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "chiletur-renaca",
+    "name": "Chile Travel — Reñaca",
+    "url": "https://chile.travel/en/attractions/renaca",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://chile.travel/en/privacy-policies/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "chiletur-renaca",
+     "name": "Chile Travel — Reñaca",
+     "url": "https://chile.travel/en/attractions/renaca",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://chile.travel/en/privacy-policies/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-chl-adm1",
+     "name": "geoBoundaries CHL ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/CHL/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 3.0 IGO",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+     "attribution": "geoBoundaries, boundaries from La Biblioteca del Congreso Nacional de Chile (BCN), OCHA ROLAC",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "chiletur-renaca",
+    "country": "chiletur-renaca",
+    "coordinates": "chiletur-renaca",
+    "region": "geoboundaries-chl-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-ribeira-dilhas",
+   "slug": "ribeira-d-ilhas",
+   "name": "Ribeira d'Ilhas",
+   "country": "Portugal",
+   "region": "Lisboa",
+   "breakType": null,
+   "coordinates": {
+    "lat": 38.988219,
+    "lon": -9.419192,
+    "basis": "GPS coordinates stated on the Câmara Municipal de Mafra page for Ribeira d'Ilhas (N 38° 59.29314', O 9° 25.15152')"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "cmmafra-ribeira-dilhas",
+    "name": "Câmara Municipal de Mafra — Ribeira d'Ilhas",
+    "url": "https://www.cm-mafra.pt/pages/1298?poi_id=159",
+    "tier": "authority",
+    "licence": "Official municipal page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.cm-mafra.pt/pages/364",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "cmmafra-ribeira-dilhas",
+     "name": "Câmara Municipal de Mafra — Ribeira d'Ilhas",
+     "url": "https://www.cm-mafra.pt/pages/1298?poi_id=159",
+     "tier": "authority",
+     "licence": "Official municipal page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.cm-mafra.pt/pages/364",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "attribution": "geoBoundaries, boundaries from DG Territory",
+     "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "cmmafra-ribeira-dilhas",
+    "country": "cmmafra-ribeira-dilhas",
+    "coordinates": "cmmafra-ribeira-dilhas",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "it-isole-s-arena-scoada",
    "slug": "s-arena-scoada",
    "name": "S' Arena Scoada",
@@ -7340,6 +8019,65 @@
     "country": "osm-node-5503496321",
     "coordinates": "osm-node-5503496321",
     "region": "geoboundaries-zaf-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-sao-lourenco",
+   "slug": "sao-lourenco",
+   "name": "São Lourenço",
+   "country": "Portugal",
+   "region": "Lisboa",
+   "breakType": null,
+   "coordinates": {
+    "lat": 39.011816,
+    "lon": -9.42135,
+    "basis": "GPS coordinates stated on the Câmara Municipal de Mafra page for São Lourenço (N 39° 0.70896', O 9° 25.281')"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "cmmafra-sao-lourenco",
+    "name": "Câmara Municipal de Mafra — São Lourenço",
+    "url": "https://www.cm-mafra.pt/pages/1298?poi_id=157",
+    "tier": "authority",
+    "licence": "Official municipal page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.cm-mafra.pt/pages/364",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "cmmafra-sao-lourenco",
+     "name": "Câmara Municipal de Mafra — São Lourenço",
+     "url": "https://www.cm-mafra.pt/pages/1298?poi_id=157",
+     "tier": "authority",
+     "licence": "Official municipal page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.cm-mafra.pt/pages/364",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "attribution": "geoBoundaries, boundaries from DG Territory",
+     "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "cmmafra-sao-lourenco",
+    "country": "cmmafra-sao-lourenco",
+    "coordinates": "cmmafra-sao-lourenco",
+    "region": "geoboundaries-prt-adm1"
    },
    "published": true
   },
@@ -8243,6 +8981,65 @@
    "published": true
   },
   {
+   "id": "id-suluban-beach",
+   "slug": "suluban-beach",
+   "name": "Suluban Beach",
+   "country": "Indonesia",
+   "region": "Bali",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.815822,
+    "lon": 115.088282,
+    "basis": "map embed point on the Indonesia Travel page for Suluban Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "indonesiatravel-suluban-beach",
+    "name": "Indonesia Travel — Suluban Beach: The Surfer's Paradise",
+    "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/bali---suluban-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "indonesiatravel-suluban-beach",
+     "name": "Indonesia Travel — Suluban Beach: The Surfer's Paradise",
+     "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/bali---suluban-beach",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+     "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "indonesiatravel-suluban-beach",
+    "country": "indonesiatravel-suluban-beach",
+    "coordinates": "indonesiatravel-suluban-beach",
+    "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "id-rest-supershit",
    "slug": "supershit",
    "name": "Supershit",
@@ -8631,6 +9428,66 @@
     "country": "osm-node-9723624872",
     "coordinates": "osm-node-9723624872",
     "region": "geoboundaries-mar-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "ma-tamri-beach",
+   "slug": "tamri-beach",
+   "name": "Tamri Beach",
+   "country": "Morocco",
+   "region": "Souss-Massa",
+   "breakType": "beach",
+   "coordinates": {
+    "lat": 30.708054,
+    "lon": -9.85583,
+    "basis": "coordinates stated on the Explore Agadir Souss Massa page for Tamri Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "agadirsoussmassa-tamri-beach",
+    "name": "Explore Agadir Souss Massa — Surf Spot: Tamri Beach",
+    "url": "https://explore-agadirsoussmassa.com/en/surf-spot-tamri-beach/",
+    "tier": "authority",
+    "licence": "Official regional tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "agadirsoussmassa-tamri-beach",
+     "name": "Explore Agadir Souss Massa — Surf Spot: Tamri Beach",
+     "url": "https://explore-agadirsoussmassa.com/en/surf-spot-tamri-beach/",
+     "tier": "authority",
+     "licence": "Official regional tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-mar-adm1",
+     "name": "geoBoundaries MAR ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+     "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "agadirsoussmassa-tamri-beach",
+    "country": "agadirsoussmassa-tamri-beach",
+    "coordinates": "agadirsoussmassa-tamri-beach",
+    "region": "geoboundaries-mar-adm1",
+    "breakType": "agadirsoussmassa-tamri-beach"
    },
    "published": true
   },
