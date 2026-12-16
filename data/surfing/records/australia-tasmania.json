@@ -1,0 +1,70 @@
+{
+ "region": "Tasmania",
+ "regionId": "australia-tasmania",
+ "country": "Australia",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "City of Clarence page Clifton Beach: the page lists surfing as a popular activity, states waves average 1 to 1.5 m, and gives the map location [147.5244848, -42.9910667] in its page data. Official page is the source of the region too. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "clarence-clifton-beach",
+   "name": "City of Clarence — Clifton Beach",
+   "url": "https://www.ccc.tas.gov.au/facility/clifton-beach/",
+   "tier": "authority",
+   "licence": "Official city council page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.ccc.tas.gov.au/disclaimer/",
+   "attribution": "City of Clarence",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and stated break type.",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "au-clifton-beach",
+   "slug": "clifton-beach",
+   "name": "Clifton Beach",
+   "country": "Australia",
+   "region": "Tasmania",
+   "official": {
+    "id": "clarence-clifton-beach",
+    "name": "City of Clarence — Clifton Beach",
+    "url": "https://www.ccc.tas.gov.au/facility/clifton-beach/",
+    "tier": "authority",
+    "licence": "Official city council page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.ccc.tas.gov.au/disclaimer/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -42.9910667,
+    "lon": 147.5244848,
+    "basis": "map location [147.5244848, -42.9910667] in the City of Clarence Clifton Beach page data (longitude, latitude order)"
+   },
+   "breakType": "beach",
+   "fieldSources": {
+    "breakType": "clarence-clifton-beach"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

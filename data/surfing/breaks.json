@@ -1,9 +1,10 @@
 {
  "generated": "2026-12-16",
- "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, El Salvador, French Polynesia, France, Japan, Canada, Australia, Dominican Republic, Italy, Peru, Uruguay, Brazil, Faroe Islands, Mexico, Chile, Colombia, Seychelles, Thailand, India, Madagascar, New Caledonia, Panama, Puerto Rico, Samoa, Bangladesh, China, Costa Rica, Estonia, Fiji, Finland, Ireland, Kenya, Maldives, Mauritius, Philippines, Qatar, Senegal and Türkiye",
+ "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, Australia, El Salvador, French Polynesia, France, Japan, Canada, Dominican Republic, Mexico, Italy, Peru, Uruguay, Brazil, Faroe Islands, Chile, Colombia, Costa Rica, Seychelles, Thailand, India, Madagascar, New Caledonia, Panama, Puerto Rico, Samoa, Bangladesh, China, Estonia, Fiji, Finland, Ireland, Kenya, Maldives, Mauritius, Philippines, Qatar, Senegal and Türkiye",
  "regions": [
   "Andalucía",
   "Australia (rest)",
+  "Baja California",
   "Bali",
   "Bangladesh",
   "Barahona",
@@ -25,6 +26,7 @@
   "Finland",
   "Florida",
   "Galicia",
+  "Guanacaste",
   "Hawaii",
   "Hong Kong",
   "Indonesia (rest)",
@@ -38,6 +40,7 @@
   "La Libertad",
   "Landes",
   "Leiria",
+  "Limón",
   "Lisboa",
   "Madagascar",
   "Mahé",
@@ -51,6 +54,7 @@
   "New South Wales",
   "Nord-Ovest",
   "O'Higgins",
+  "Oaxaca",
   "Panama",
   "Peravia",
   "Peru",
@@ -69,8 +73,11 @@
   "Santo Domingo",
   "Senegal",
   "Souss-Massa",
+  "South Australia",
   "Southern Zone",
+  "Sumbawa",
   "Tahiti",
+  "Tasmania",
   "Thailand",
   "Tikehau",
   "Türkiye",
@@ -79,6 +86,7 @@
   "Veraguas",
   "Viana do Castelo",
   "Victoria",
+  "Western Australia",
   "Western Cape"
  ],
  "note": "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
@@ -142,6 +150,18 @@
    "attribution": "Chile Travel (SERNATUR)",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "clarence-clifton-beach",
+   "name": "City of Clarence — Clifton Beach",
+   "url": "https://www.ccc.tas.gov.au/facility/clifton-beach/",
+   "tier": "authority",
+   "licence": "Official city council page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.ccc.tas.gov.au/disclaimer/",
+   "attribution": "City of Clarence",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and stated break type.",
    "retrieved": "2026-12-16"
   },
   {
@@ -913,6 +933,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "indonesiatravel-lakey-beach",
+   "name": "Indonesia Travel — Lakey Beach: Surf Lover's Wonderful Paradise",
+   "url": "https://www.indonesia.travel/us/en/destination/bali-nusa-tenggara/west-nusa-tenggara/sumbawa---lakey-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+   "attribution": "Indonesia Travel",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "indonesiatravel-suluban-beach",
    "name": "Indonesia Travel — Suluban Beach: The Surfer's Paradise",
    "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/bali---suluban-beach",
@@ -940,6 +972,30 @@
    "id": "visitcostarica-surfing",
    "name": "Instituto Costarricense de Turismo — Surfing in Costa Rica",
    "url": "https://www.visitcostarica.com/things-to-do/adventure/surfing",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitcostarica.com/privacy-policy",
+   "attribution": "Instituto Costarricense de Turismo (ICT)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "visitcostarica-witchs-rock",
+   "name": "Instituto Costarricense de Turismo — The Charm of Witch's Rock",
+   "url": "https://www.visitcostarica.com/blog/charm-witchs-rock",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitcostarica.com/privacy-policy",
+   "attribution": "Instituto Costarricense de Turismo (ICT)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "visitcostarica-caribbean-attractions",
+   "name": "Instituto Costarricense de Turismo — Tourist Attractions in Caribbean",
+   "url": "https://www.visitcostarica.com/where-to-go/caribbean/tourist-atractions-in-caribbean",
    "tier": "authority",
    "licence": "Official tourism board page; facts only, no text or images reproduced",
    "licenceUrl": "https://www.visitcostarica.com/privacy-policy",
@@ -1054,6 +1110,18 @@
    "attribution": "South African Tourism",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "southaustralia-surfers-beach-streaky-bay",
+   "name": "South Australia — Surfers Beach - Streaky Bay",
+   "url": "https://southaustralia.com/products/eyre-peninsula/attraction/surfers-beach-streaky-bay",
+   "tier": "authority",
+   "licence": "Official state tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://southaustralia.com/disclaimer",
+   "attribution": "South Australian Tourism Commission",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and stated break type.",
    "retrieved": "2026-12-16"
   },
   {
@@ -1261,6 +1329,30 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "westernaustralia-jakes-point",
+   "name": "Tourism Western Australia — Jakes Point",
+   "url": "https://www.westernaustralia.com/en/attraction/jakes-point/56b268e92cbcbe7073ae293e",
+   "tier": "authority",
+   "licence": "Official state tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.westernaustralia.com/en/pages/terms-of-use",
+   "attribution": "Tourism Western Australia",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "westernaustralia-surfers-point",
+   "name": "Tourism Western Australia — Surfers Point",
+   "url": "https://www.westernaustralia.com/en/attraction/surfers-point/599a5aac9c65640d71d7835b",
+   "tier": "authority",
+   "licence": "Official state tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.westernaustralia.com/en/pages/terms-of-use",
+   "attribution": "Tourism Western Australia",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "bahiadebanderas-playa-sayulita",
    "name": "Turismo de Bahía de Banderas — Playa Sayulita",
    "url": "https://turismo.bahiadebanderas.gob.mx/playas/playa-sayulita/",
@@ -1414,6 +1506,30 @@
    "attribution": "Visit Finland",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, GeoCoordinates and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "visitmexico-playas-de-rosarito",
+   "name": "Visit México — Playas de Rosarito",
+   "url": "https://visitmexico.com/en/destino/18223/esplayas-de-rosaritoenplayas-de-rosarito",
+   "tier": "authority",
+   "licence": "Official federal tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://visitmexico.com/gmx_assets/docs__gmx_sep__tyc__gmx_dot__pdf",
+   "attribution": "Secretaría de Turismo de México (Visit México)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "visitmexico-zipolite",
+   "name": "Visit México — Zipolite, Oaxaca",
+   "url": "https://visitmexico.com/en/destino/2501/zipolite-oaxaca",
+   "tier": "authority",
+   "licence": "Official federal tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://visitmexico.com/gmx_assets/docs__gmx_sep__tyc__gmx_dot__pdf",
+   "attribution": "Secretaría de Turismo de México (Visit México)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
    "retrieved": "2026-12-16"
   },
   {
@@ -3428,6 +3544,54 @@
     "country": "osm-node-13139806817",
     "coordinates": "osm-node-13139806817",
     "region": "geoboundaries-can-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "au-clifton-beach",
+   "slug": "clifton-beach",
+   "name": "Clifton Beach",
+   "country": "Australia",
+   "region": "Tasmania",
+   "breakType": "beach",
+   "coordinates": {
+    "lat": -42.9910667,
+    "lon": 147.5244848,
+    "basis": "map location [147.5244848, -42.9910667] in the City of Clarence Clifton Beach page data (longitude, latitude order)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "clarence-clifton-beach",
+    "name": "City of Clarence — Clifton Beach",
+    "url": "https://www.ccc.tas.gov.au/facility/clifton-beach/",
+    "tier": "authority",
+    "licence": "Official city council page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.ccc.tas.gov.au/disclaimer/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "clarence-clifton-beach",
+     "name": "City of Clarence — Clifton Beach",
+     "url": "https://www.ccc.tas.gov.au/facility/clifton-beach/",
+     "tier": "authority",
+     "licence": "Official city council page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.ccc.tas.gov.au/disclaimer/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "clarence-clifton-beach",
+    "country": "clarence-clifton-beach",
+    "coordinates": "clarence-clifton-beach",
+    "region": "clarence-clifton-beach",
+    "breakType": "clarence-clifton-beach"
    },
    "published": true
   },
@@ -5663,6 +5827,54 @@
    "published": true
   },
   {
+   "id": "au-jakes-point",
+   "slug": "jakes-point",
+   "name": "Jakes Point",
+   "country": "Australia",
+   "region": "Western Australia",
+   "breakType": "reef",
+   "coordinates": {
+    "lat": -27.7352587,
+    "lon": 114.1491471,
+    "basis": "GeoCoordinates in the Tourism Western Australia page data for Jakes Point"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "westernaustralia-jakes-point",
+    "name": "Tourism Western Australia — Jakes Point",
+    "url": "https://www.westernaustralia.com/en/attraction/jakes-point/56b268e92cbcbe7073ae293e",
+    "tier": "authority",
+    "licence": "Official state tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.westernaustralia.com/en/pages/terms-of-use",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "westernaustralia-jakes-point",
+     "name": "Tourism Western Australia — Jakes Point",
+     "url": "https://www.westernaustralia.com/en/attraction/jakes-point/56b268e92cbcbe7073ae293e",
+     "tier": "authority",
+     "licence": "Official state tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.westernaustralia.com/en/pages/terms-of-use",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "westernaustralia-jakes-point",
+    "country": "westernaustralia-jakes-point",
+    "coordinates": "westernaustralia-jakes-point",
+    "region": "westernaustralia-jakes-point",
+    "breakType": "westernaustralia-jakes-point"
+   },
+   "published": true
+  },
+  {
    "id": "ca-bc-jordan-river-point",
    "slug": "jordan-river-point",
    "name": "Jordan River Point",
@@ -6383,6 +6595,53 @@
     "country": "osm-node-10973923405",
     "coordinates": "osm-node-10973923405",
     "region": "geoboundaries-fra-adm2"
+   },
+   "published": true
+  },
+  {
+   "id": "id-lakey-beach",
+   "slug": "lakey-beach",
+   "name": "Lakey Beach",
+   "country": "Indonesia",
+   "region": "Sumbawa",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.745694,
+    "lon": 118.8105,
+    "basis": "DMS coordinates 8°44'44.5\"S 118°48'37.8\"E in the Google Maps embed on the official Indonesia Travel Lakey Beach page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "indonesiatravel-lakey-beach",
+    "name": "Indonesia Travel — Lakey Beach: Surf Lover's Wonderful Paradise",
+    "url": "https://www.indonesia.travel/us/en/destination/bali-nusa-tenggara/west-nusa-tenggara/sumbawa---lakey-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "indonesiatravel-lakey-beach",
+     "name": "Indonesia Travel — Lakey Beach: Surf Lover's Wonderful Paradise",
+     "url": "https://www.indonesia.travel/us/en/destination/bali-nusa-tenggara/west-nusa-tenggara/sumbawa---lakey-beach",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "indonesiatravel-lakey-beach",
+    "country": "indonesiatravel-lakey-beach",
+    "coordinates": "indonesiatravel-lakey-beach",
+    "region": "indonesiatravel-lakey-beach"
    },
    "published": true
   },
@@ -9550,6 +9809,100 @@
    "published": true
   },
   {
+   "id": "cr-playa-naranjo",
+   "slug": "playa-naranjo",
+   "name": "Playa Naranjo",
+   "country": "Costa Rica",
+   "region": "Guanacaste",
+   "breakType": null,
+   "coordinates": {
+    "lat": 10.7951995,
+    "lon": -85.6792831,
+    "basis": "Playa Naranjo placemark in the Instituto Costarricense de Turismo surf map embedded on the official ICT surfing page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitcostarica-witchs-rock",
+    "name": "Instituto Costarricense de Turismo — The Charm of Witch's Rock",
+    "url": "https://www.visitcostarica.com/blog/charm-witchs-rock",
+    "tier": "authority",
+    "licence": "Official tourism board page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitcostarica.com/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitcostarica-witchs-rock",
+     "name": "Instituto Costarricense de Turismo — The Charm of Witch's Rock",
+     "url": "https://www.visitcostarica.com/blog/charm-witchs-rock",
+     "tier": "authority",
+     "licence": "Official tourism board page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitcostarica.com/privacy-policy",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitcostarica-witchs-rock",
+    "country": "visitcostarica-witchs-rock",
+    "coordinates": "visitcostarica-witchs-rock",
+    "region": "visitcostarica-witchs-rock"
+   },
+   "published": true
+  },
+  {
+   "id": "cr-playa-puerto-viejo",
+   "slug": "playa-puerto-viejo",
+   "name": "Playa Puerto Viejo",
+   "country": "Costa Rica",
+   "region": "Limón",
+   "breakType": null,
+   "coordinates": {
+    "lat": 9.6611693,
+    "lon": -82.7582932,
+    "basis": "Puerto Viejo placemark in the Instituto Costarricense de Turismo surf map embedded on the official ICT surfing page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitcostarica-caribbean-attractions",
+    "name": "Instituto Costarricense de Turismo — Tourist Attractions in Caribbean",
+    "url": "https://www.visitcostarica.com/where-to-go/caribbean/tourist-atractions-in-caribbean",
+    "tier": "authority",
+    "licence": "Official tourism board page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitcostarica.com/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitcostarica-caribbean-attractions",
+     "name": "Instituto Costarricense de Turismo — Tourist Attractions in Caribbean",
+     "url": "https://www.visitcostarica.com/where-to-go/caribbean/tourist-atractions-in-caribbean",
+     "tier": "authority",
+     "licence": "Official tourism board page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitcostarica.com/privacy-policy",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitcostarica-caribbean-attractions",
+    "country": "visitcostarica-caribbean-attractions",
+    "coordinates": "visitcostarica-caribbean-attractions",
+    "region": "visitcostarica-caribbean-attractions"
+   },
+   "published": true
+  },
+  {
    "id": "mx-playa-sayulita",
    "slug": "playa-sayulita",
    "name": "Playa Sayulita",
@@ -9605,6 +9958,53 @@
     "country": "bahiadebanderas-playa-sayulita",
     "coordinates": "bahiadebanderas-playa-sayulita",
     "region": "geoboundaries-mex-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "mx-playa-zipolite",
+   "slug": "playa-zipolite",
+   "name": "Playa Zipolite",
+   "country": "Mexico",
+   "region": "Oaxaca",
+   "breakType": null,
+   "coordinates": {
+    "lat": 15.664578594657815,
+    "lon": -96.5205979608607,
+    "basis": "GeoCoordinates in the Visit México page data for Zipolite, Oaxaca"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitmexico-zipolite",
+    "name": "Visit México — Zipolite, Oaxaca",
+    "url": "https://visitmexico.com/en/destino/2501/zipolite-oaxaca",
+    "tier": "authority",
+    "licence": "Official federal tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://visitmexico.com/gmx_assets/docs__gmx_sep__tyc__gmx_dot__pdf",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitmexico-zipolite",
+     "name": "Visit México — Zipolite, Oaxaca",
+     "url": "https://visitmexico.com/en/destino/2501/zipolite-oaxaca",
+     "tier": "authority",
+     "licence": "Official federal tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://visitmexico.com/gmx_assets/docs__gmx_sep__tyc__gmx_dot__pdf",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitmexico-zipolite",
+    "country": "visitmexico-zipolite",
+    "coordinates": "visitmexico-zipolite",
+    "region": "visitmexico-zipolite"
    },
    "published": true
   },
@@ -10635,6 +11035,53 @@
     "country": "newcaledonia-tourism-roche-percee",
     "coordinates": "newcaledonia-tourism-roche-percee",
     "region": "newcaledonia-tourism-roche-percee"
+   },
+   "published": true
+  },
+  {
+   "id": "mx-rosarito-beach",
+   "slug": "rosarito-beach",
+   "name": "Rosarito Beach",
+   "country": "Mexico",
+   "region": "Baja California",
+   "breakType": null,
+   "coordinates": {
+    "lat": 32.365888,
+    "lon": -117.069643,
+    "basis": "GeoCoordinates in the Visit México page data for Playas de Rosarito"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitmexico-playas-de-rosarito",
+    "name": "Visit México — Playas de Rosarito",
+    "url": "https://visitmexico.com/en/destino/18223/esplayas-de-rosaritoenplayas-de-rosarito",
+    "tier": "authority",
+    "licence": "Official federal tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://visitmexico.com/gmx_assets/docs__gmx_sep__tyc__gmx_dot__pdf",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitmexico-playas-de-rosarito",
+     "name": "Visit México — Playas de Rosarito",
+     "url": "https://visitmexico.com/en/destino/18223/esplayas-de-rosaritoenplayas-de-rosarito",
+     "tier": "authority",
+     "licence": "Official federal tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://visitmexico.com/gmx_assets/docs__gmx_sep__tyc__gmx_dot__pdf",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitmexico-playas-de-rosarito",
+    "country": "visitmexico-playas-de-rosarito",
+    "coordinates": "visitmexico-playas-de-rosarito",
+    "region": "visitmexico-playas-de-rosarito"
    },
    "published": true
   },
@@ -12477,6 +12924,101 @@
     "country": "osm-node-5346590227",
     "coordinates": "osm-node-5346590227",
     "region": "geoboundaries-pan-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "au-surfers-beach",
+   "slug": "surfers-beach",
+   "name": "Surfers Beach",
+   "country": "Australia",
+   "region": "South Australia",
+   "breakType": "beach",
+   "coordinates": {
+    "lat": -32.994378266466974,
+    "lon": 134.20569851190152,
+    "basis": "GeoCoordinates in the South Australia page data for Surfers Beach - Streaky Bay"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "southaustralia-surfers-beach-streaky-bay",
+    "name": "South Australia — Surfers Beach - Streaky Bay",
+    "url": "https://southaustralia.com/products/eyre-peninsula/attraction/surfers-beach-streaky-bay",
+    "tier": "authority",
+    "licence": "Official state tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://southaustralia.com/disclaimer",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "southaustralia-surfers-beach-streaky-bay",
+     "name": "South Australia — Surfers Beach - Streaky Bay",
+     "url": "https://southaustralia.com/products/eyre-peninsula/attraction/surfers-beach-streaky-bay",
+     "tier": "authority",
+     "licence": "Official state tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://southaustralia.com/disclaimer",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "southaustralia-surfers-beach-streaky-bay",
+    "country": "southaustralia-surfers-beach-streaky-bay",
+    "coordinates": "southaustralia-surfers-beach-streaky-bay",
+    "region": "southaustralia-surfers-beach-streaky-bay",
+    "breakType": "southaustralia-surfers-beach-streaky-bay"
+   },
+   "published": true
+  },
+  {
+   "id": "au-surfers-point",
+   "slug": "surfers-point",
+   "name": "Surfers Point",
+   "country": "Australia",
+   "region": "Western Australia",
+   "breakType": null,
+   "coordinates": {
+    "lat": -33.9765805,
+    "lon": 114.9910413,
+    "basis": "GeoCoordinates in the Tourism Western Australia page data for Surfers Point"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "westernaustralia-surfers-point",
+    "name": "Tourism Western Australia — Surfers Point",
+    "url": "https://www.westernaustralia.com/en/attraction/surfers-point/599a5aac9c65640d71d7835b",
+    "tier": "authority",
+    "licence": "Official state tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.westernaustralia.com/en/pages/terms-of-use",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "westernaustralia-surfers-point",
+     "name": "Tourism Western Australia — Surfers Point",
+     "url": "https://www.westernaustralia.com/en/attraction/surfers-point/599a5aac9c65640d71d7835b",
+     "tier": "authority",
+     "licence": "Official state tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.westernaustralia.com/en/pages/terms-of-use",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "westernaustralia-surfers-point",
+    "country": "westernaustralia-surfers-point",
+    "coordinates": "westernaustralia-surfers-point",
+    "region": "westernaustralia-surfers-point"
    },
    "published": true
   },

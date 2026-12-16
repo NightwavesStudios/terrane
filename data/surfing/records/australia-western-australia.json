@@ -1,0 +1,113 @@
+{
+ "region": "Western Australia",
+ "regionId": "australia-western-australia",
+ "country": "Australia",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Tourism Western Australia pages Surfers Point and Jakes Point: each page names the surf break and gives GeoCoordinates in its page data. The Jakes Point page describes Jakes as a left-hand reef break and a designated National Surfing Reserve. Official pages are the source of the region too. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "westernaustralia-surfers-point",
+   "name": "Tourism Western Australia — Surfers Point",
+   "url": "https://www.westernaustralia.com/en/attraction/surfers-point/599a5aac9c65640d71d7835b",
+   "tier": "authority",
+   "licence": "Official state tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.westernaustralia.com/en/pages/terms-of-use",
+   "attribution": "Tourism Western Australia",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "westernaustralia-jakes-point",
+   "name": "Tourism Western Australia — Jakes Point",
+   "url": "https://www.westernaustralia.com/en/attraction/jakes-point/56b268e92cbcbe7073ae293e",
+   "tier": "authority",
+   "licence": "Official state tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.westernaustralia.com/en/pages/terms-of-use",
+   "attribution": "Tourism Western Australia",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and stated break type.",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "au-surfers-point",
+   "slug": "surfers-point",
+   "name": "Surfers Point",
+   "country": "Australia",
+   "region": "Western Australia",
+   "official": {
+    "id": "westernaustralia-surfers-point",
+    "name": "Tourism Western Australia — Surfers Point",
+    "url": "https://www.westernaustralia.com/en/attraction/surfers-point/599a5aac9c65640d71d7835b",
+    "tier": "authority",
+    "licence": "Official state tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.westernaustralia.com/en/pages/terms-of-use",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -33.9765805,
+    "lon": 114.9910413,
+    "basis": "GeoCoordinates in the Tourism Western Australia page data for Surfers Point"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "au-jakes-point",
+   "slug": "jakes-point",
+   "name": "Jakes Point",
+   "country": "Australia",
+   "region": "Western Australia",
+   "official": {
+    "id": "westernaustralia-jakes-point",
+    "name": "Tourism Western Australia — Jakes Point",
+    "url": "https://www.westernaustralia.com/en/attraction/jakes-point/56b268e92cbcbe7073ae293e",
+    "tier": "authority",
+    "licence": "Official state tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.westernaustralia.com/en/pages/terms-of-use",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -27.7352587,
+    "lon": 114.1491471,
+    "basis": "GeoCoordinates in the Tourism Western Australia page data for Jakes Point"
+   },
+   "breakType": "reef",
+   "fieldSources": {
+    "breakType": "westernaustralia-jakes-point"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}
