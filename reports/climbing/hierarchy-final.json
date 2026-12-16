@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-16",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56181,
-    "mapPointsBefore": 11433,
-    "mapPointsAfter": 11405,
-    "drawnBefore": 11433,
-    "drawnAfter": 11405,
-    "sectionsBefore": 44142,
-    "sectionsAfter": 44170,
+    "publishedRows": 56241,
+    "mapPointsBefore": 11438,
+    "mapPointsAfter": 11408,
+    "drawnBefore": 11438,
+    "drawnAfter": 11408,
+    "sectionsBefore": 44197,
+    "sectionsAfter": 44227,
     "regions": 606,
-    "familiesChanged": 11,
-    "movedToSection": 28,
+    "familiesChanged": 3,
+    "movedToSection": 30,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 3,
-    "distinctCoordinateSections": 25
+    "exactCoordinateSiblings": 0,
+    "distinctCoordinateSections": 30
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,278 +43,236 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "107907050",
-      "name": "Rjukan",
-      "beforeMapPoints": 7,
+      "key": "112079055",
+      "name": "Kyparissi",
+      "beforeMapPoints": 16,
       "afterMapPoints": 1,
-      "changedRows": 6
+      "changedRows": 15
     },
     {
-      "key": "107403727",
-      "name": "Ponte Brolla",
-      "beforeMapPoints": 6,
+      "key": "112079025",
+      "name": "Leonidio",
+      "beforeMapPoints": 12,
       "afterMapPoints": 1,
-      "changedRows": 5
+      "changedRows": 11
     },
     {
-      "key": "106906490",
-      "name": "Decin, Right bank of Elbe River",
-      "beforeMapPoints": 4,
+      "key": "204054351",
+      "name": "Välseröd",
+      "beforeMapPoints": 5,
       "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "111830699",
-      "name": "Lagalb",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "108038528",
-      "name": "Nufenen Pass",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "113473964",
-      "name": "Před skály",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "202453466",
-      "name": "The Outer Hebrides",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "204340244",
-      "name": "Ardez",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "109327571",
-      "name": "Bernina",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "110854325",
-      "name": "Rätikon",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "113475806",
-      "name": "Zadní skály",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 4
     }
   ],
   "moved": [
     {
-      "name": "Bølgen",
-      "key": "108430303",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
+      "name": "Babala",
+      "key": "114237851",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Buku tower",
-      "key": "113474368",
-      "cragKey": "113473964",
-      "cragName": "Před skály",
+      "name": "Balogeri",
+      "key": "124898190",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Cassina Baggia",
-      "key": "106294922",
-      "cragKey": "108038528",
-      "cragName": "Nufenen Pass",
+      "name": "Hidden Gem",
+      "key": "126124048",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Casteliere",
-      "key": "107403730",
-      "cragKey": "107403727",
-      "cragName": "Ponte Brolla",
+      "name": "Jerome's House",
+      "key": "114223887",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Druhá tower",
-      "key": "113475763",
-      "cragKey": "113473964",
-      "cragName": "Před skály",
+      "name": "Jupiter",
+      "key": "118153700",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Ei",
-      "key": "111832649",
-      "cragKey": "111830699",
-      "cragName": "Lagalb",
+      "name": "Kaminväggen",
+      "key": "204054389",
+      "cragKey": "204054351",
+      "cragName": "Välseröd",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Guarsay Mor",
-      "key": "202494590",
-      "cragKey": "202453466",
-      "cragName": "The Outer Hebrides",
+      "name": "Kapsala",
+      "key": "114223969",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Kouty",
-      "key": "113475811",
-      "cragKey": "113475806",
-      "cragName": "Zadní skály",
+      "name": "Kastraki",
+      "key": "114218589",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Kvitåa and Stampebekken",
-      "key": "108429394",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
+      "name": "Main",
+      "key": "121508520",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Mala Basta Wall",
-      "key": "106906506",
-      "cragKey": "106906490",
-      "cragName": "Decin, Right bank of Elbe River",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Monte Garzo",
-      "key": "107719984",
-      "cragKey": "107403727",
-      "cragName": "Ponte Brolla",
+      "name": "Main",
+      "key": "204329745",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Ost",
-      "key": "204345838",
-      "cragKey": "204340244",
-      "cragName": "Ardez",
+      "name": "Micro Theos",
+      "key": "113833748",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Paraid Melna AKA yellow wall",
-      "key": "116067976",
-      "cragKey": "111830699",
-      "cragName": "Lagalb",
+      "name": "Playground",
+      "key": "114218737",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Pizzo Forcella",
-      "key": "106294945",
-      "cragKey": "108038528",
-      "cragName": "Nufenen Pass",
+      "name": "Psilovrachos",
+      "key": "114223786",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Placca di Tegna",
-      "key": "107720175",
-      "cragKey": "107403727",
-      "cragName": "Ponte Brolla",
+      "name": "Stavros",
+      "key": "114223945",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Poncione di Ruino",
-      "key": "108038545",
-      "cragKey": "108038528",
-      "cragName": "Nufenen Pass",
+      "name": "Stora Väggen",
+      "key": "204054518",
+      "cragKey": "204054351",
+      "cragName": "Välseröd",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Rubha An Droma",
-      "key": "202494340",
-      "cragKey": "202453466",
-      "cragName": "The Outer Hebrides",
+      "name": "The Hideout",
+      "key": "118650485",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Schweizereck",
-      "key": "110854341",
-      "cragKey": "110854325",
-      "cragName": "Rätikon",
+      "name": "The Love Ledge",
+      "key": "123825361",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Settore Est",
-      "key": "107403733",
-      "cragKey": "107403727",
-      "cragName": "Ponte Brolla",
+      "name": "Theos",
+      "key": "113833722",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sperone",
-      "key": "107720144",
-      "cragKey": "107403727",
-      "cragName": "Ponte Brolla",
+      "name": "Theos Cave",
+      "key": "113833736",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Steinbockweg",
-      "key": "117644146",
-      "cragKey": "111830699",
-      "cragName": "Lagalb",
+      "name": "Theos Pillar",
+      "key": "113833727",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "The Crag",
-      "key": "108429384",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
+      "name": "Theos Right",
+      "key": "113833764",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "The Trun",
-      "key": "106906519",
-      "cragKey": "106906490",
-      "cragName": "Decin, Right bank of Elbe River",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Trefirefemman",
-      "key": "108430290",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
+      "name": "Triple Tap",
+      "key": "204329741",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Tschierva crag",
-      "key": "109327786",
-      "cragKey": "109327571",
-      "cragName": "Bernina",
+      "name": "Twin Caves",
+      "key": "113836036",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Velka Basta Wall",
-      "key": "106906527",
-      "cragKey": "106906490",
-      "cragName": "Decin, Right bank of Elbe River",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Verdens Ende and Juledagsfossen",
-      "key": "123763121",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
+      "name": "Twin Caves Left",
+      "key": "113836042",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Vermork Bridge",
-      "key": "114114757",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
+      "name": "Twin Caves Middle",
+      "key": "113836065",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Twin Caves Right",
+      "key": "113836076",
+      "cragKey": "112079025",
+      "cragName": "Leonidio",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Umuliusväggen",
+      "key": "204054450",
+      "cragKey": "204054351",
+      "cragName": "Välseröd",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Villskuddväggen",
+      "key": "204041367",
+      "cragKey": "204054351",
+      "cragName": "Välseröd",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Vlychada Beach",
+      "key": "121508731",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Watermill",
+      "key": "113853042",
+      "cragKey": "112079055",
+      "cragName": "Kyparissi",
       "exactCoordinateSibling": false
     }
   ],

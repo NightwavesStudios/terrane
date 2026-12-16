@@ -4,15 +4,15 @@ Generated: 2026-12-16
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **7,031**
-- Areas with a usable point: **6,983**
-- Directory ids with a row: **6,982**
-- Rows added by this source: **6,762**
-- New rows that still carry a map point: **2,226**
+- Directory areas seen: **7,091**
+- Areas with a usable point: **7,043**
+- Directory ids with a row: **7,042**
+- Rows added by this source: **6,822**
+- New rows that still carry a map point: **2,229**
 - Matched to an existing crag: **221**
-- Queue remaining: **267**
+- Queue remaining: **219**
 
-Last batch: 235, 30 pages in 1815s, 30 network and 0 cache.
+Last batch: 237, 30 pages in 1814s, 30 network and 0 cache.
 
 ## New map points per country
 
@@ -23,15 +23,15 @@ Last batch: 235, 30 pages in 1815s, 30 network and 0 cache.
 | United Kingdom | 919 | 919 | 154 | 914 |
 | France | 829 | 829 | 262 | 776 |
 | Germany | 789 | 788 | 337 | 757 |
-| Greece | 329 | 329 | 141 | 324 |
+| Greece | 355 | 355 | 141 | 350 |
 | Switzerland | 322 | 322 | 147 | 303 |
-| Norway | 239 | 239 | 108 | 237 |
+| Norway | 256 | 256 | 108 | 254 |
 | Austria | 166 | 166 | 65 | 156 |
-| Croatia | 129 | 129 | 76 | 123 |
+| Croatia | 138 | 138 | 79 | 132 |
 | Slovenia | 97 | 97 | 63 | 97 |
 | Portugal | 98 | 98 | 38 | 80 |
 | Ireland | 74 | 74 | 40 | 74 |
-| Sweden | 67 | 67 | 49 | 63 |
+| Sweden | 75 | 75 | 49 | 71 |
 | Poland | 68 | 68 | 32 | 57 |
 | Hungary | 42 | 42 | 12 | 42 |
 | Montenegro | 39 | 39 | 28 | 39 |
@@ -73,16 +73,16 @@ Last batch: 235, 30 pages in 1815s, 30 network and 0 cache.
 | Switzerland | 624 | 0 | 322 | below the MP id share threshold; the next batch adds more areas |
 | Austria | 497 | 0 | 166 | below the MP id share threshold; the next batch adds more areas |
 | South Africa | 482 | 0 | 0 | not reached: no International directory page harvested for this country yet |
-| Norway | 298 | 0 | 239 | below the MP id share threshold; the next batch adds more areas |
+| Norway | 298 | 0 | 256 | below the MP id share threshold; the next batch adds more areas |
 | Spain | 233 | 0 | 1419 | below the MP id share threshold; the next batch adds more areas |
-| Greece | 155 | 0 | 329 | below the MP id share threshold; the next batch adds more areas |
+| Greece | 155 | 0 | 355 | below the MP id share threshold; the next batch adds more areas |
 | Portugal | 121 | 0 | 98 | below the MP id share threshold; the next batch adds more areas |
 | Australia | 94 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Finland | 83 | 0 | 5 | below the MP id share threshold; the next batch adds more areas |
 | United Kingdom | 83 | 0 | 919 | below the MP id share threshold; the next batch adds more areas |
-| Sweden | 71 | 0 | 67 | below the MP id share threshold; the next batch adds more areas |
+| Sweden | 71 | 0 | 75 | below the MP id share threshold; the next batch adds more areas |
 | New Zealand | 58 | 0 | 0 | not reached: no International directory page harvested for this country yet |
 | Slovakia | 55 | 0 | 20 | below the MP id share threshold; the next batch adds more areas |
-| Croatia | 49 | 0 | 129 | below the MP id share threshold; the next batch adds more areas |
+| Croatia | 49 | 0 | 138 | below the MP id share threshold; the next batch adds more areas |
 | Slovenia | 43 | 0 | 97 | below the MP id share threshold; the next batch adds more areas |
 
