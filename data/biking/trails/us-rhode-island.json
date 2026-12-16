@@ -598,55 +598,6 @@
    "published": true
   },
   {
-   "id": "us-rhode-island-border-trail",
-   "slug": "border-trail-us-rhode-island",
-   "name": "Border Trail",
-   "kind": "trail",
-   "activities": [
-    "mountain-biking"
-   ],
-   "parentArea": "Rhode Island",
-   "parentAreaId": "us-rhode-island-rhode-island",
-   "routes": [],
-   "trailType": "path",
-   "difficulty": null,
-   "lengthKm": 2.22,
-   "ascentM": null,
-   "descentM": null,
-   "surface": "dirt",
-   "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
-   "summary": "Singletrack in Rhode Island, difficulty not published, 2.2 km.",
-   "accessSourceId": "osm",
-   "regionId": "us-rhode-island",
-   "region": "Rhode Island",
-   "country": "United States of America",
-   "accessSource": {
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/copyright",
-    "tier": 2,
-    "licence": "ODbL-1.0",
-    "retrieved": "2026-12-14"
-   },
-   "start": {
-    "lon": -71.7988,
-    "lat": 41.98824
-   },
-   "geometryFile": "us-rhode-island.json",
-   "sourceId": "osm",
-   "source": {
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/copyright",
-    "tier": 2,
-    "licence": "ODbL-1.0",
-    "retrieved": "2026-12-14"
-   },
-   "published": true
-  },
-  {
    "id": "us-rhode-island-bottle",
    "slug": "bottle",
    "name": "Bottle",
@@ -5252,7 +5203,7 @@
   },
   {
    "id": "us-rhode-island-single-track",
-   "slug": "single-track",
+   "slug": "single-track-us-rhode-island",
    "name": "Single Track",
    "kind": "trail",
    "activities": [
@@ -6108,55 +6059,6 @@
    "published": true
   },
   {
-   "id": "us-rhode-island-wakefield-pond-road",
-   "slug": "wakefield-pond-road",
-   "name": "Wakefield Pond Road",
-   "kind": "trail",
-   "activities": [
-    "mountain-biking"
-   ],
-   "parentArea": "Rhode Island",
-   "parentAreaId": "us-rhode-island-rhode-island",
-   "routes": [],
-   "trailType": "track",
-   "difficulty": null,
-   "lengthKm": 1.97,
-   "ascentM": null,
-   "descentM": null,
-   "surface": "gravel",
-   "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
-   "summary": "Track in Rhode Island, difficulty not published, 2.0 km.",
-   "accessSourceId": "osm",
-   "regionId": "us-rhode-island",
-   "region": "Rhode Island",
-   "country": "United States of America",
-   "accessSource": {
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/copyright",
-    "tier": 2,
-    "licence": "ODbL-1.0",
-    "retrieved": "2026-12-14"
-   },
-   "start": {
-    "lon": -71.7983,
-    "lat": 41.96058
-   },
-   "geometryFile": "us-rhode-island.json",
-   "sourceId": "osm",
-   "source": {
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/copyright",
-    "tier": 2,
-    "licence": "ODbL-1.0",
-    "retrieved": "2026-12-14"
-   },
-   "published": true
-  },
-  {
    "id": "us-rhode-island-warm-up-trail",
    "slug": "warm-up-trail",
    "name": "Warm Up Trail",
@@ -6490,6 +6392,22 @@
   }
  ],
  "withheld": [
+  {
+   "id": "us-rhode-island-border-trail",
+   "name": "Border Trail",
+   "region": "Rhode Island",
+   "reasons": [
+    "duplicate name at the same point (also in us-connecticut)"
+   ]
+  },
+  {
+   "id": "us-rhode-island-wakefield-pond-road",
+   "name": "Wakefield Pond Road",
+   "region": "Rhode Island",
+   "reasons": [
+    "duplicate name at the same point (also in us-connecticut)"
+   ]
+  },
   {
    "name": "Arcadiawhite trail",
    "region": "Rhode Island",

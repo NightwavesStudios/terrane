@@ -604,55 +604,6 @@
    "published": true
   },
   {
-   "id": "us-north-dakota-great-trail-of-canada",
-   "slug": "great-trail-of-canada",
-   "name": "Great Trail of Canada",
-   "kind": "trail",
-   "activities": [
-    "mountain-biking"
-   ],
-   "parentArea": "North Dakota",
-   "parentAreaId": "us-north-dakota-north-dakota",
-   "routes": [],
-   "trailType": "path",
-   "difficulty": null,
-   "lengthKm": 19.65,
-   "ascentM": null,
-   "descentM": null,
-   "surface": "unpaved",
-   "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
-   "summary": "Singletrack in North Dakota, difficulty not published, 19.6 km.",
-   "accessSourceId": "osm",
-   "regionId": "us-north-dakota",
-   "region": "North Dakota",
-   "country": "United States of America",
-   "accessSource": {
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/copyright",
-    "tier": 2,
-    "licence": "ODbL-1.0",
-    "retrieved": "2026-12-14"
-   },
-   "start": {
-    "lon": -97.25777,
-    "lat": 49.00068
-   },
-   "geometryFile": "us-north-dakota.json",
-   "sourceId": "osm",
-   "source": {
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/copyright",
-    "tier": 2,
-    "licence": "ODbL-1.0",
-    "retrieved": "2026-12-14"
-   },
-   "published": true
-  },
-  {
    "id": "us-north-dakota-hankinson-hills-trail",
    "slug": "hankinson-hills-trail",
    "name": "Hankinson Hills Trail",
@@ -1268,6 +1219,14 @@
   }
  ],
  "withheld": [
+  {
+   "id": "us-north-dakota-great-trail-of-canada",
+   "name": "Great Trail of Canada",
+   "region": "North Dakota",
+   "reasons": [
+    "duplicate name at the same point (also in manitoba)"
+   ]
+  },
   {
    "name": "1237A",
    "region": "North Dakota",

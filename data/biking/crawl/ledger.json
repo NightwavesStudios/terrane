@@ -8,92 +8,17 @@
  },
  "counts": {
   "regions": 578,
-  "done": 374,
+  "done": 389,
   "failed": 0,
-  "queued": 204,
-  "trails": 38083,
-  "official": 4019,
-  "mapOnly": 34064,
-  "withheld": 15661,
-  "areas": 521,
-  "empty": 63
+  "queued": 189,
+  "trails": 40070,
+  "official": 4045,
+  "mapOnly": 36025,
+  "withheld": 16954,
+  "areas": 538,
+  "empty": 64
  },
  "queued": [
-  {
-   "id": "malopolskie",
-   "region": "Województwo małopolskie<br />(Lesser Poland Voivodeship)",
-   "country": "Poland"
-  },
-  {
-   "id": "noord-brabant",
-   "region": "Noord-Brabant",
-   "country": "Netherlands"
-  },
-  {
-   "id": "sudan",
-   "region": "Sudan",
-   "country": "Sudan"
-  },
-  {
-   "id": "manitoba",
-   "region": "Manitoba",
-   "country": "Canada"
-  },
-  {
-   "id": "centro-oeste",
-   "region": "Centro-Oeste",
-   "country": "Brazil"
-  },
-  {
-   "id": "zuid-holland",
-   "region": "Zuid-Holland",
-   "country": "Netherlands"
-  },
-  {
-   "id": "isole",
-   "region": "Isole",
-   "country": "Italy"
-  },
-  {
-   "id": "us-connecticut",
-   "region": "Connecticut",
-   "country": "United States of America"
-  },
-  {
-   "id": "us-maryland",
-   "region": "Maryland",
-   "country": "United States of America"
-  },
-  {
-   "id": "cameroon",
-   "region": "Cameroon",
-   "country": "Cameroon"
-  },
-  {
-   "id": "western-zone",
-   "region": "Western Zone",
-   "country": "India"
-  },
-  {
-   "id": "lithuania",
-   "region": "Lithuania",
-   "country": "Lithuania"
-  },
-  {
-   "id": "northern-zone",
-   "region": "Northern Zone",
-   "country": "India"
-  },
-  {
-   "id": "kazakhstan",
-   "region": "Kazakhstan",
-   "country": "Kazakhstan"
-  },
-  {
-   "id": "iran",
-   "region": "Iran",
-   "country": "Iran"
-  },
   {
    "id": "chugoku",
    "region": "Chūgoku region",
@@ -1085,7 +1010,7 @@
    "mapOnly": 0,
    "withheld": 12,
    "areas": 1,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: national resource body visitor centre page"
   },
   {
    "id": "afghanistan",
@@ -1154,7 +1079,7 @@
    "mapOnly": 0,
    "withheld": 10,
    "areas": 1,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: Alpe d'Huez page for the bike park, which states its signposted mountain bike trails"
   },
   {
    "id": "andalucia",
@@ -1637,7 +1562,7 @@
    "mapOnly": 0,
    "withheld": 17,
    "areas": 3,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: forest trailhead page that states mountain biking"
   },
   {
    "id": "benin",
@@ -1683,7 +1608,7 @@
    "mapOnly": 0,
    "withheld": 175,
    "areas": 5,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: city mountain biking page"
   },
   {
    "id": "berlin",
@@ -2100,6 +2025,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "cameroon",
+   "region": "Cameroon",
+   "country": "Cameroon",
+   "extract": "africa/cameroon/cameroon",
+   "bbox": [
+    1.64566,
+    8.33,
+    13.09278,
+    16.20312
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "The official Mount Cameroon National Park page states the park is currently accessible only on foot and that mountain biking could be developed outside the park or on certain sections inside the park in future; no official MTB trail network or permission exists, so all mapped trails stay map-only",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 1,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "canmore-alberta",
    "region": "Canmore, Alberta",
    "country": "Canada",
@@ -2120,7 +2068,7 @@
    "mapOnly": 0,
    "withheld": 54,
    "areas": 2,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: provincial park page for the Canmore Nordic Centre, which states mountain biking on its trail network"
   },
   {
    "id": "cantabria",
@@ -2236,6 +2184,29 @@
    "withheld": 0,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "centro-oeste",
+   "region": "Centro-Oeste",
+   "country": "Brazil",
+   "extract": "south-america/brazil/centro-oeste/centro-oeste",
+   "bbox": [
+    -24.18381,
+    -61.66496,
+    -7.31733,
+    -45.87758
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "ICMBio Parque Nacional de Brasília visitation page names mapped Trilha Cristal Água and Arco Brasília / Trilha União route for cycling; the other 11 mapped trails stay map-only",
+   "source": "icmbio-parna-brasilia-visitacao",
+   "trails": 13,
+   "official": 2,
+   "mapOnly": 11,
+   "withheld": 10,
+   "areas": 1,
+   "note": "trails carry the verified page: ICMBio Parque Nacional de Brasília visitation page names mapped Trilha Cristal Água and Arco Brasília / Trilha União route for cycling; the other 11 mapped trails stay map-only"
   },
   {
    "id": "chad",
@@ -2488,7 +2459,7 @@
    "mapOnly": 0,
    "withheld": 7,
    "areas": 1,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: state parks mountain biking page that names Blue Derby"
   },
   {
    "id": "djibouti",
@@ -2649,7 +2620,7 @@
    "mapOnly": 0,
    "withheld": 56,
    "areas": 10,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: city trails page"
   },
   {
    "id": "east-burke-vermont",
@@ -3063,7 +3034,7 @@
    "mapOnly": 0,
    "withheld": 27,
    "areas": 1,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: Forestry England page for the Forest of Dean Cycle Centre, which states its mountain bike trails"
   },
   {
    "id": "fort-william-scotland",
@@ -3086,7 +3057,7 @@
    "mapOnly": 0,
    "withheld": 10,
    "areas": 1,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: resort bike page"
   },
   {
    "id": "freiburg-germany",
@@ -4032,6 +4003,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "iran",
+   "region": "Iran",
+   "country": "Iran",
+   "extract": "asia/iran/iran",
+   "bbox": [
+    24.03947,
+    44.02303,
+    39.79045,
+    63.35413
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "Official Iran tourism pages mention cycling only as a generic resort or recreation amenity; no Department of Environment, forest service or park page designates mapped MTB trails or states mountain biking is permitted, so all mapped trails stay map-only",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 9,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "iraq",
    "region": "Iraq",
    "country": "Iraq",
@@ -4076,6 +4070,29 @@
    "withheld": 47,
    "areas": 1,
    "note": "trails carry the verified page: Consell Insular de Menorca Camí de Cavalls page for Camí de Cavalls; the other 116 mapped trails stay map-only"
+  },
+  {
+   "id": "isole",
+   "region": "Isole",
+   "country": "Italy",
+   "extract": "europe/italy/isole/isole",
+   "bbox": [
+    35.07638,
+    7.71845,
+    41.51893,
+    15.70887
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Madonie Park Authority page names mapped Sentiero dei carbonai, and Visit Sicily names mapped Dorsale dei Nebrodi; the other 416 mapped trails stay map-only",
+   "source": "parco-madonie-mtb",
+   "trails": 418,
+   "official": 2,
+   "mapOnly": 416,
+   "withheld": 133,
+   "areas": 1,
+   "note": "trails carry the verified page: Madonie Park Authority page names mapped Sentiero dei carbonai, and Visit Sicily names mapped Dorsale dei Nebrodi; the other 416 mapped trails stay map-only"
   },
   {
    "id": "israel-il",
@@ -4423,6 +4440,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 11 withheld (length); do not retry"
   },
   {
+   "id": "kazakhstan",
+   "region": "Kazakhstan",
+   "country": "Kazakhstan",
+   "extract": "asia/kazakhstan/kazakhstan",
+   "bbox": [
+    40.55346,
+    46.42304,
+    55.50799,
+    87.35359
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "Ile-Alatau State National Nature Park, Kokshetau and Kolsay official park pages name cycling routes (Mynzhylki, Eagle's Nest, Assy, BAL, Kok-Zhailau, Butakovka, Kolsay Lakes), but none of the 5 mapped trail names matches an official named route; all 5 stay map-only",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 0,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "kiribati",
    "region": "Kiribati",
    "country": "Kiribati",
@@ -4696,7 +4736,7 @@
    "mapOnly": 0,
    "withheld": 31,
    "areas": 2,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: bike park page"
   },
   {
    "id": "leogang-austria",
@@ -4719,7 +4759,7 @@
    "mapOnly": 0,
    "withheld": 6,
    "areas": 1,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: bike park operator page for Leogang, which states its lines and trails"
   },
   {
    "id": "lesotho",
@@ -4881,6 +4921,29 @@
    "withheld": 396,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "lithuania",
+   "region": "Lithuania",
+   "country": "Lithuania",
+   "extract": "europe/lithuania/lithuania",
+   "bbox": [
+    53.89221,
+    20.61859,
+    56.45329,
+    26.83873
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Lithuanian protected-area and municipal pages cover 3 mapped trails (Bubiai - Kurtuvėnai, Žvėrinčiaus miško dviračių trasa (Birštonas-Prienai) and Saulės Takas); the other 56 mapped trails stay map-only",
+   "source": "lt-zemaitijosstd-kurtuvenai",
+   "trails": 59,
+   "official": 3,
+   "mapOnly": 56,
+   "withheld": 44,
+   "areas": 1,
+   "note": "trails carry the verified page: Official Lithuanian protected-area and municipal pages cover 3 mapped trails (Bubiai - Kurtuvėnai, Žvėrinčiaus miško dviračių trasa (Birštonas-Prienai) and Saulės Takas); the other 56 mapped trails stay map-only"
   },
   {
    "id": "livigno-italy",
@@ -5182,6 +5245,29 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "malopolskie",
+   "region": "Województwo małopolskie<br />(Lesser Poland Voivodeship)",
+   "country": "Poland",
+   "extract": "europe/poland/malopolskie/malopolskie",
+   "bbox": [
+    49.16487,
+    19.07492,
+    50.53221,
+    21.43328
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "The official Małopolska bicycle portal and the Myślenice city page name 7 mapped trails (Włóczykij, Mącicielka, Zazdrośnica, Rozbójnik, Rodzinny Flow, Snajper Sekcja 1 and MTB Mosorny Groń); the other 114 mapped trails stay map-only",
+   "source": "malopolska-na-rowery-mtb",
+   "trails": 121,
+   "official": 7,
+   "mapOnly": 114,
+   "withheld": 95,
+   "areas": 1,
+   "note": "trails carry the verified page: The official Małopolska bicycle portal and the Myślenice city page name 7 mapped trails (Włóczykij, Mącicielka, Zazdrośnica, Rozbójnik, Rodzinny Flow, Snajper Sekcja 1 and MTB Mosorny Groń); the other 114 mapped trails stay map-only"
+  },
+  {
    "id": "malta",
    "region": "Malta",
    "country": "Malta",
@@ -5249,6 +5335,29 @@
    "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "manitoba",
+   "region": "Manitoba",
+   "country": "Canada",
+   "extract": "north-america/canada/manitoba/manitoba",
+   "bbox": [
+    48.99056,
+    -102.014,
+    60.00845,
+    -88.12183
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Manitoba Parks trails page for mapped Oak Ridge trail at Birds Hill; the other 93 mapped trails stay map-only",
+   "source": "mb-parks-trails",
+   "trails": 94,
+   "official": 1,
+   "mapOnly": 93,
+   "withheld": 40,
+   "areas": 2,
+   "note": "trails carry the verified page: Manitoba Parks trails page for mapped Oak Ridge trail at Birds Hill; the other 93 mapped trails stay map-only"
   },
   {
    "id": "marrakech-morocco",
@@ -5478,7 +5587,7 @@
    "mapOnly": 0,
    "withheld": 28,
    "areas": 2,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: park operator page for Parc du Mont-Sainte-Anne, which states mountain biking on its trail network"
   },
   {
    "id": "montenegro",
@@ -5757,6 +5866,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
   },
   {
+   "id": "noord-brabant",
+   "region": "Noord-Brabant",
+   "country": "Netherlands",
+   "extract": "europe/netherlands/noord-brabant/noord-brabant",
+   "bbox": [
+    51.21808,
+    4.18915,
+    51.83181,
+    6.04935
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "VisitBrabant, Staatsbosbeheer and Natuurmonumenten publish official Brabant MTB routes (Witrijtroute, Palsroute, Giersbergen, De Loonse en Drunense Duinen, Herperduin, Stadsbos013 and others), but none of the 337 mapped line names matches an official route name; all 337 stay map-only",
+   "source": null,
+   "trails": 337,
+   "official": 0,
+   "mapOnly": 337,
+   "withheld": 389,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "noord-holland",
    "region": "Noord-Holland",
    "country": "Netherlands",
@@ -5870,6 +6002,29 @@
    "withheld": 30,
    "areas": 1,
    "note": "trails carry the verified page: Northern Territory Government mountain biking pages for Alice Springs, Charles Darwin National Park and Casuarina Coastal Reserve for Hell Line, Eastside Trail, Wirraway, Spitfire, Lee, Enfield and Bren; the other 97 mapped trails stay map-only"
+  },
+  {
+   "id": "northern-zone",
+   "region": "Northern Zone",
+   "country": "India",
+   "extract": "asia/india/northern-zone/northern-zone",
+   "bbox": [
+    23.04688,
+    69.43908,
+    35.73091,
+    79.48883
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "Himachal Pradesh Tourism, Uttarakhand Tourism, Leh district and Incredible India publish mountain-biking or cycling pages, but none of the 16 mapped village, forest and lakeside path names in Himachal Pradesh matches an official named MTB trail or route; all 16 stay map-only",
+   "source": null,
+   "trails": 16,
+   "official": 0,
+   "mapOnly": 16,
+   "withheld": 16,
+   "areas": 1,
+   "note": "trails publish as map data only"
   },
   {
    "id": "nova-scotia",
@@ -6490,7 +6645,7 @@
    "mapOnly": 0,
    "withheld": 14,
    "areas": 1,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: Portes du Soleil page for the cross-border mountain bike area, which states its trails and lifts"
   },
   {
    "id": "praha",
@@ -6651,7 +6806,7 @@
    "mapOnly": 0,
    "withheld": 4,
    "areas": 1,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: city parks page for Carvins Cove Natural Reserve, which states mountain biking on its trail network"
   },
   {
    "id": "rotorua-new-zealand",
@@ -7410,7 +7565,7 @@
    "mapOnly": 0,
    "withheld": 135,
    "areas": 2,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: trail association page for the Squamish trail network"
   },
   {
    "id": "sri-lanka",
@@ -7502,7 +7657,7 @@
    "mapOnly": 0,
    "withheld": 54,
    "areas": 1,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: municipality tourism page"
   },
   {
    "id": "stowe-vermont",
@@ -7549,6 +7704,29 @@
    "withheld": 102,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "sudan",
+   "region": "Sudan",
+   "country": "Sudan",
+   "extract": "africa/sudan/sudan",
+   "bbox": [
+    8.65375,
+    21.781,
+    22.34706,
+    39.62781
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "No official Sudanese government, park or land-manager page states that mountain biking is allowed or names mapped MTB trails; the extract also has no named mountain-bike-tagged trail to publish",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
    "id": "sulawesi",
@@ -7801,7 +7979,7 @@
    "mapOnly": 0,
    "withheld": 12,
    "areas": 2,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: forest biking page for the Lake Tahoe Basin Management Unit, which states mountain biking on its trails"
   },
   {
    "id": "tajikistan",
@@ -7893,7 +8071,7 @@
    "mapOnly": 0,
    "withheld": 6,
    "areas": 1,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: resort page for the Thredbo Mountain Bike Park, which states its trails"
   },
   {
    "id": "thueringen",
@@ -8169,7 +8347,7 @@
    "mapOnly": 0,
    "withheld": 40,
    "areas": 1,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: forest park mountain biking page"
   },
   {
    "id": "uruguay",
@@ -8262,6 +8440,29 @@
    "withheld": 296,
    "areas": 6,
    "note": "trails carry the verified page: Arkansas State Parks Devil's Den State Park Monument Trail page for 7 mapped trails; the other 541 mapped trails stay map-only"
+  },
+  {
+   "id": "us-connecticut",
+   "region": "Connecticut",
+   "country": "United States of America",
+   "extract": "north-america/us/connecticut/connecticut",
+   "bbox": [
+    40.96401,
+    -73.72889,
+    42.05229,
+    -71.7853
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "CT DEEP states mountain bikes can be used on all designated multi-use trails in state parks and forests, and its park pages name Lookout Trail, Eastwoods and West Crest at Chatfield Hollow; none of those names appears among the 194 mapped trails, and the mapped Pachaug Enduro Trail is the forest's 58-mile enduro motorcycle trail, not a designated multi-use mountain-bike trail; all 194 stay map-only",
+   "source": null,
+   "trails": 194,
+   "official": 0,
+   "mapOnly": 194,
+   "withheld": 42,
+   "areas": 2,
+   "note": "trails publish as map data only"
   },
   {
    "id": "us-delaware",
@@ -8492,6 +8693,29 @@
    "withheld": 148,
    "areas": 5,
    "note": "trails carry the verified page: Maine DACF state-park pages for 10 mapped trails; the other 432 mapped trails stay map-only"
+  },
+  {
+   "id": "us-maryland",
+   "region": "Maryland",
+   "country": "United States of America",
+   "extract": "north-america/us/maryland/maryland",
+   "bbox": [
+    37.88396,
+    -79.48857,
+    39.72684,
+    -74.95408
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Maryland DNR pages cover 11 mapped trails (Margraff Blue, Orange, Purple, Red and White trails; Poplar Lick Trail; White Loop; Tilly Trail; Susquehanna Ridge Trail and its red variant; Lookout Trail); the other 639 mapped trails stay map-only",
+   "source": "md-dnr-lets-go-biking",
+   "trails": 650,
+   "official": 11,
+   "mapOnly": 639,
+   "withheld": 284,
+   "areas": 2,
+   "note": "trails carry the verified page: Maryland DNR pages cover 11 mapped trails (Margraff Blue, Orange, Purple, Red and White trails; Poplar Lick Trail; White Loop; Tilly Trail; Susquehanna Ridge Trail and its red variant; Lookout Trail); the other 639 mapped trails stay map-only"
   },
   {
    "id": "us-mississippi",
@@ -9158,7 +9382,7 @@
    "mapOnly": 0,
    "withheld": 8,
    "areas": 1,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: destination mountain biking page"
   },
   {
    "id": "vysocina",
@@ -9299,6 +9523,29 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "western-zone",
+   "region": "Western Zone",
+   "country": "India",
+   "extract": "asia/india/western-zone/western-zone",
+   "bbox": [
+    14.38929,
+    67.67457,
+    24.71756,
+    80.91362
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "Kerala Tourism and Forest Department, Karnataka Tourism, Goa Forest Department and Gujarat Tourism publish mountain-biking or cycling pages, but none of the 17 mapped Maharashtra and Gujarat trail names matches an official named MTB trail or route; all 17 stay map-only",
+   "source": null,
+   "trails": 17,
+   "official": 0,
+   "mapOnly": 17,
+   "withheld": 8,
+   "areas": 1,
+   "note": "trails publish as map data only"
+  },
+  {
    "id": "whistler-british-columbia",
    "region": "Whistler, British Columbia",
    "country": "Canada",
@@ -9319,7 +9566,7 @@
    "mapOnly": 0,
    "withheld": 90,
    "areas": 7,
-   "note": "trails carry the verified page for the region"
+   "note": "trails carry the verified page: municipal multi-use trail network"
   },
   {
    "id": "whitefish-montana",
@@ -9642,6 +9889,29 @@
    "withheld": 17,
    "areas": 1,
    "note": "trails carry the verified page: Bike Aréna Vsetín, Visit Valašsko, Slavex Trails and Trail U Jericha official pages for nine named trails; the other 19 mapped trails stay map-only"
+  },
+  {
+   "id": "zuid-holland",
+   "region": "Zuid-Holland",
+   "country": "Netherlands",
+   "extract": "europe/netherlands/zuid-holland/zuid-holland",
+   "bbox": [
+    51.64252,
+    3.34533,
+    52.47611,
+    5.03239
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "Staatsbosbeheer publishes Mountainbikeroute Broekpolder Vlaardingen and Mountainbikeroute Noordwijk, Natuurmonumenten publishes MTB-route Kop van Goeree, and Recreatieschap op Voorne-Putten publishes MTB Oostvoornse Meer; none of the 56 mapped line names matches an official route name, so all 56 stay map-only",
+   "source": null,
+   "trails": 56,
+   "official": 0,
+   "mapOnly": 56,
+   "withheld": 222,
+   "areas": 1,
+   "note": "trails publish as map data only"
   }
  ],
  "failed": []

@@ -1,0 +1,104 @@
+{
+ "regionId": "cameroon",
+ "region": "Cameroon",
+ "country": "Cameroon",
+ "generated": "2026-12-16",
+ "bbox": [
+  1.64566,
+  8.33,
+  13.09278,
+  16.20312
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-16"
+ },
+ "areas": [
+  {
+   "id": "cameroon-cameroon",
+   "slug": "cameroon-cameroon",
+   "name": "Cameroon",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "cameroon-menloh-maloume-lissai",
+   "slug": "menloh-maloume-lissai",
+   "name": "Menloh Maloume - Lissai",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cameroon",
+   "parentAreaId": "cameroon-cameroon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Cameroon, difficulty not published, 4.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "cameroon-route-agricole-song-ngombi",
+   "slug": "route-agricole-song-ngombi",
+   "name": "Route Agricole Song Ngombi",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cameroon",
+   "parentAreaId": "cameroon-cameroon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.25,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Cameroon, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Voie d'acc\u00e8s aux Cascades Libanga (site n\u00b02)",
+   "parent": "Cameroon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  }
+ ]
+}

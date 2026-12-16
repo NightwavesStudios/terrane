@@ -33,7 +33,7 @@
  * one bad bbox cannot stop the other 29.
  *
  * Usage:
- *   npm run biking:crawl -- --batch 30
+ *   npm run biking:crawl -- --batch 15
  *   npm run biking:crawl -- --batch 5 --retry
  *   npm run biking:crawl -- --ids bend-oregon,sedona-arizona
  *   npm run biking:crawl -- --list
@@ -327,7 +327,7 @@ export function regionCounts(sheet) {
 }
 
 function parseArgs(argv) {
-  const options = { batch: 30, retry: false, list: false, ids: null, concurrency: 3 };
+  const options = { batch: 15, retry: false, list: false, ids: null, concurrency: 3 };
   for (let index = 0; index < argv.length; index += 1) {
     const arg = argv[index];
     if (arg === "--batch") options.batch = Number(argv[++index]);
@@ -340,7 +340,7 @@ function parseArgs(argv) {
     else if (arg.startsWith("--concurrency=")) options.concurrency = Number(arg.slice(14));
     else if (arg === "--help" || arg === "-h") {
       console.log(
-        "usage: npm run biking:crawl -- --batch 30 [--concurrency 3] [--retry] [--ids a,b] [--list]",
+        "usage: npm run biking:crawl -- --batch 15 [--concurrency 3] [--retry] [--ids a,b] [--list]",
       );
       process.exit(0);
     } else {

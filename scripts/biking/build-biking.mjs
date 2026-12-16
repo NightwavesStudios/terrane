@@ -29,7 +29,7 @@
  * Usage:
  *   npm run biking:build
  */
-import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync, rmSync } from "node:fs";
+import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync, rmSync, statSync } from "node:fs";
 import path from "node:path";
 import process from "node:process";
 
@@ -41,6 +41,10 @@ const TRAILS_DIR = path.join(ROOT, "data", "biking", "trails");
 const INDEX_FILE = path.join(TRAILS_DIR, "index.json");
 const OLD_CATALOG_FILE = path.join(ROOT, "data", "biking", "trails.json");
 const META_FILE = path.join(ROOT, "data", "biking", "meta.json");
+const LEDGER_FILE = path.join(ROOT, "data", "biking", "crawl", "ledger.json");
+/* A region file larger than this is too big to keep growing. The build records
+   it in the ledger so the region is split before more trails are added. */
+const MAX_REGION_FILE_BYTES = 8 * 1024 * 1024;
 
 export const ACTIVITIES = ["mountain-biking", "gravel-cycling", "road-cycling"];
 export const KINDS = ["trail", "riding-area", "bike-park"];
@@ -410,12 +414,44 @@ function main() {
   writeFileSync(INDEX_FILE, `${JSON.stringify(index, null, 1)}\n`);
   rmSync(OLD_CATALOG_FILE, { force: true });
   writeFileSync(META_FILE, `${JSON.stringify(meta, null, 1)}\n`);
+  /* Check the largest region file after the build. Over 8 MB, stop adding to
+     that region and note it in the crawl ledger as needing a further split. */
+  const oversized = shardsByOrder
+    .map((shard) => ({
+      regionId: shard.regionId,
+      bytes: statSync(path.join(TRAILS_DIR, `${shard.regionId}.json`)).size,
+    }))
+    .filter((item) => item.bytes > MAX_REGION_FILE_BYTES);
+  if (oversized.length && existsSync(LEDGER_FILE)) {
+    const ledger = readJson(LEDGER_FILE);
+    let changed = false;
+    for (const item of oversized) {
+      const entry = (ledger.done ?? []).find((row) => row.id === item.regionId);
+      if (!entry) continue;
+      entry.needsSplit = true;
+      entry.splitFileBytes = item.bytes;
+      const note = `region file is ${item.bytes} bytes, over the 8 MB limit: stop adding to this region and split it further`;
+      entry.note = entry.note && !entry.note.includes(note) ? `${entry.note}; ${note}` : entry.note ?? note;
+      changed = true;
+      console.log(`biking: ${item.regionId} region file is ${item.bytes} bytes, over 8 MB — stop adding and split further`);
+    }
+    if (changed) writeFileSync(LEDGER_FILE, `${JSON.stringify(ledger, null, 1)}\n`);
+  }
   console.log(
     `biking: ${published.length} published trails, ${withheld.length} withheld, ` +
       `${areas.length} riding areas, ${meta.totalKm} km`,
   );
   for (const region of meta.regions) {
     console.log(`biking: ${region.region} — ${region.trails} trails`);
+  }
+  const largest = shardsByOrder
+    .map((shard) => ({
+      regionId: shard.regionId,
+      bytes: statSync(path.join(TRAILS_DIR, `${shard.regionId}.json`)).size,
+    }))
+    .sort((left, right) => right.bytes - left.bytes)[0];
+  if (largest) {
+    console.log(`biking: largest region file ${largest.regionId}.json — ${largest.bytes} bytes`);
   }
 }
 

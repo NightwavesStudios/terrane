@@ -544,7 +544,7 @@
   },
   {
    "id": "saskatchewan-batka-major-trail",
-   "slug": "batka-major-trail",
+   "slug": "batka-major-trail-saskatchewan",
    "name": "Batka Major Trail",
    "kind": "trail",
    "activities": [
@@ -4774,7 +4774,7 @@
   },
   {
    "id": "saskatchewan-moose-lake-trail",
-   "slug": "moose-lake-trail",
+   "slug": "moose-lake-trail-saskatchewan",
    "name": "Moose Lake Trail",
    "kind": "trail",
    "activities": [
@@ -7081,7 +7081,7 @@
   },
   {
    "id": "saskatchewan-snoman-trail",
-   "slug": "snoman-trail",
+   "slug": "snoman-trail-saskatchewan",
    "name": "Snoman Trail",
    "kind": "trail",
    "activities": [
@@ -7749,55 +7749,6 @@
    "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
    "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
    "summary": "Singletrack in QuackXC, difficulty not published, 1.4 km.",
-   "accessSourceId": "osm",
-   "regionId": "saskatchewan",
-   "region": "Saskatchewan",
-   "country": "Canada",
-   "accessSource": {
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/copyright",
-    "tier": 2,
-    "licence": "ODbL-1.0",
-    "retrieved": "2026-12-14"
-   },
-   "start": {
-    "lon": -101.591,
-    "lat": 51.56764
-   },
-   "geometryFile": "saskatchewan.json",
-   "sourceId": "osm",
-   "source": {
-    "name": "OpenStreetMap",
-    "url": "https://www.openstreetmap.org/copyright",
-    "tier": 2,
-    "licence": "ODbL-1.0",
-    "retrieved": "2026-12-14"
-   },
-   "published": true
-  },
-  {
-   "id": "saskatchewan-tamarack-trail",
-   "slug": "tamarack-trail",
-   "name": "Tamarack Trail",
-   "kind": "trail",
-   "activities": [
-    "mountain-biking"
-   ],
-   "parentArea": "QuackXC",
-   "parentAreaId": "saskatchewan-quackxc",
-   "routes": [],
-   "trailType": "path",
-   "difficulty": null,
-   "lengthKm": 5.32,
-   "ascentM": null,
-   "descentM": null,
-   "surface": "ground",
-   "direction": null,
-   "accessKind": "map-only",
-   "status": "unverified",
-   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
-   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
-   "summary": "Singletrack in QuackXC, difficulty not published, 5.3 km.",
    "accessSourceId": "osm",
    "regionId": "saskatchewan",
    "region": "Saskatchewan",
@@ -9876,6 +9827,14 @@
   }
  ],
  "withheld": [
+  {
+   "id": "saskatchewan-tamarack-trail",
+   "name": "Tamarack Trail",
+   "region": "Saskatchewan",
+   "reasons": [
+    "duplicate name at the same point (also in manitoba)"
+   ]
+  },
   {
    "name": "Access to South Hut",
    "region": "Saskatchewan",

@@ -47,20 +47,25 @@ every region. **A later run starts where the last one stopped**: a region in
 `ledger.done` is skipped.
 
 ```bash
-npm run biking:crawl -- --batch 30          # the next 30 regions
-npm run biking:crawl -- --batch 30 --retry  # the next 30, failed ones included
+npm run biking:crawl -- --batch 15          # the next 15 regions
+npm run biking:crawl -- --batch 15 --retry  # the next 15, failed ones included
 npm run biking:crawl -- --list              # what the next batch would be
 npm run biking:crawl -- --ids bend-oregon,sedona-arizona
 ```
 
-The runner makes sure the region's Geofabrik extract is in
-`.cache/biking/crawl`, then runs the collector on it. Extracts are cache, never
-committed. A region that fails is recorded with its error and the batch
-continues, so one bad bbox cannot stop the other 29.
+The runner works 15 regions per batch. Each batch spends most of its source
+work on official land-manager and government trail pages and uses map data to
+fill gaps; map-only trails stay published below the official ones. The runner
+makes sure the region's Geofabrik extract is in `.cache/biking/crawl`, then runs
+the collector on it. Extracts are cache, never committed. A region that fails
+is recorded with its error and the batch continues, so one bad bbox cannot stop
+the others.
 
 `ledger.json` says what is still queued, by name, so a person can read the
 progress without opening the queue. `counts` sums the trails, the official
-trails, the map-data-only trails, the withheld records and the areas.
+trails, the map-data-only trails, the withheld records and the areas. If a built
+region file passes 8 MB, the build marks that region in the ledger as
+`needsSplit`; stop adding trails to it and split it further.
 
 Per region the collector keeps an OpenStreetMap way when it carries a
 mountain-bike signal: `mtb:scale`, `mtb:scale:imba` or `mtb:type`; `mtb=yes`
@@ -195,7 +200,7 @@ checked for them.
 ## Refresh
 
 ```bash
-npm run biking:crawl -- --batch 30   # collect the next regions
+npm run biking:crawl -- --batch 15   # collect the next regions
 npm run biking:build                 # build the trail index, region files and meta.json
 npm run validate:biking              # the gate
 ```

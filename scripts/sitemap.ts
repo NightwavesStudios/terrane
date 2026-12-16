@@ -10,12 +10,11 @@
  * Shape: one index and four child files, because the site publishes more than
  * 50,000 pages and a single sitemap may hold at most 50,000 URLs.
  *
- *   sitemap-places.xml    a climbing place with its own map point, and a
- *                         mountain-biking trail
+ *   sitemap-places.xml    a climbing place with its own map point
  *   sitemap-sections.xml  a crag's own areas and sections, which keep a page
  *   sitemap-guides.xml    via ferrata routes and alpine objectives
- *   sitemap-pages.xml     cave and surf-break pages, curated place pages and
- *                         index pages
+ *   sitemap-pages.xml     mountain-biking trails, cave and surf-break pages,
+ *                         curated place pages and index pages
  *
  * Only public pages are listed. Account, moderation, saved-list and error pages
  * are absent, and robots.txt disallows them.
@@ -208,7 +207,7 @@ export async function buildSitemap(): Promise<{
   const lastmod = buildDate();
   const climbing = await climbingPaths();
   const groups: Record<"places" | "sections" | "guides" | "pages", string[]> = {
-    places: [...climbing.places, ...(await bikingPaths())],
+    places: [...climbing.places],
     sections: climbing.sections,
     guides: [...(await ferrataPaths()), ...(await alpinePaths())],
     pages: [
@@ -217,6 +216,7 @@ export async function buildSitemap(): Promise<{
       ...PLACES.map((place) => `/places/${place.slug}`),
       ...(await cavingPaths()),
       ...(await surfingPaths()),
+      ...(await bikingPaths()),
     ],
   };
 
@@ -280,9 +280,9 @@ export function buildRobots(): string {
 export function sitemapSummary(counts: SitemapCounts): string {
   return [
     `${counts.total} URLs`,
-    `${counts.places} climbing places and biking trails`,
+    `${counts.places} climbing places`,
     `${counts.sections} areas and sections`,
     `${counts.guides} ferrata routes and alpine objectives`,
-    `${counts.pages} caves, surf breaks, curated places and index pages`,
+    `${counts.pages} biking trails, caves, surf breaks, curated places and index pages`,
   ].join(" · ");
 }
