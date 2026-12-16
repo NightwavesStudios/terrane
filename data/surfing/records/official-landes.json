@@ -1,0 +1,91 @@
+{
+ "region": "Landes",
+ "regionId": "official-landes",
+ "country": "France",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Guide des Landes page Plage de la Gravière Hossegor: the page names the beach at Hossegor, lists a surf school among its services and states GPS coordinates 43°40'29.28\"N, 1°26'27.4\"W (43.6748, -1.440944). Region from the geoBoundaries FRA ADM2 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "guide-des-landes-plage-de-la-graviere",
+   "name": "Guide des Landes — Plage de la Gravière Hossegor",
+   "url": "https://www.guide-des-landes.com/fr/tourisme/decouvrir/plages-des-landes/hossegor-126/plage-de-la-graviere-hossegor-2742.html",
+   "tier": "authority",
+   "licence": "Official tourism guide page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.guide-des-landes.com/fr/mentions-legales.html",
+   "attribution": "Guide des Landes",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and GPS coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "geoboundaries-fra-adm2",
+   "name": "geoBoundaries FRA ADM2",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+   "tier": "map-data",
+   "licence": "Etalab Open Licence 2.0",
+   "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+   "attribution": "geoBoundaries, boundaries from IGN-F (France)",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Department boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "fr-la-graviere",
+   "slug": "la-graviere",
+   "name": "La Gravière",
+   "country": "France",
+   "region": "Landes",
+   "regionSource": {
+    "id": "geoboundaries-fra-adm2",
+    "name": "geoBoundaries FRA ADM2",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+    "tier": "map-data",
+    "licence": "Etalab Open Licence 2.0",
+    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+    "attribution": "geoBoundaries, boundaries from IGN-F (France)",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Department boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "guide-des-landes-plage-de-la-graviere",
+    "name": "Guide des Landes — Plage de la Gravière Hossegor",
+    "url": "https://www.guide-des-landes.com/fr/tourisme/decouvrir/plages-des-landes/hossegor-126/plage-de-la-graviere-hossegor-2742.html",
+    "tier": "authority",
+    "licence": "Official tourism guide page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.guide-des-landes.com/fr/mentions-legales.html",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 43.6748,
+    "lon": -1.440944,
+    "basis": "GPS coordinates stated on the Guide des Landes page (43°40'29.28\"N, 1°26'27.4\"W)"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  }
+ ]
+}

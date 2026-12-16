@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-16",
- "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Canada, Japan, Italy, Australia, Brazil, Colombia, Mexico, Madagascar, Puerto Rico, Chile, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
+ "region": "Portugal, United States, Spain, Indonesia, South Africa, France, Morocco, Canada, Japan, Australia, Italy, Brazil, Colombia, Mexico, Chile, Madagascar, Puerto Rico, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
  "regions": [
   "Andalucía",
   "Australia (rest)",
@@ -10,6 +10,7 @@
   "Bretagne",
   "British Columbia",
   "California",
+  "Canarias",
   "Chile",
   "Colombia",
   "Delaware",
@@ -35,12 +36,14 @@
   "Morocco",
   "New South Wales",
   "Nord-Ovest",
+  "O'Higgins",
   "Panama",
   "Peru",
   "Philippines",
   "Porto",
   "Provence-Alpes-Côte d'Azur",
   "Puerto Rico",
+  "Queensland",
   "Região Autónoma da Madeira",
   "Senegal",
   "Tahiti",
@@ -50,6 +53,30 @@
  "note": "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
  "method": "OpenStreetMap `sport=surfing` elements from Geofabrik regional extracts. Surf schools, shops, clubs and camps are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are joined from official geoBoundaries boundary files.",
  "sources": [
+  {
+   "id": "chiletur-punta-de-lobos",
+   "name": "Chile Travel — Punta de Lobos",
+   "url": "https://chile.travel/en/attractions/punta-de-lobos",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://chile.travel/en/privacy-policies/",
+   "attribution": "Chile Travel (SERNATUR)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "goldcoast-apex-park-snapper-rocks",
+   "name": "City of Gold Coast — Apex Park (Snapper Rocks)",
+   "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Apex-Park-Snapper-Rocks",
+   "tier": "authority",
+   "licence": "Official city park page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.goldcoast.qld.gov.au/Terms-of-Use",
+   "attribution": "City of Gold Coast",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and coordinates.",
+   "retrieved": "2026-12-16"
+  },
   {
    "id": "geoboundaries-aus-adm1",
    "name": "geoBoundaries AUS ADM1",
@@ -117,9 +144,9 @@
    "tier": "map-data",
    "licence": "CC BY 4.0",
    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "geoBoundaries, boundaries from the Instituto Geográfico Nacional (Spain)",
+   "attribution": "geoBoundaries, boundaries from Instituto de Geografico Nacional",
    "obligation": "Attribution. No share-alike.",
-   "role": "Autonomous-community boundary join for the region field.",
+   "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
   },
   {
@@ -363,6 +390,54 @@
    "retrieved": "2026-12-14"
   },
   {
+   "id": "guide-des-landes-plage-de-la-graviere",
+   "name": "Guide des Landes — Plage de la Gravière Hossegor",
+   "url": "https://www.guide-des-landes.com/fr/tourisme/decouvrir/plages-des-landes/hossegor-126/plage-de-la-graviere-hossegor-2742.html",
+   "tier": "authority",
+   "licence": "Official tourism guide page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.guide-des-landes.com/fr/mentions-legales.html",
+   "attribution": "Guide des Landes",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and GPS coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "hellocanaryislands-el-confital",
+   "name": "Hello Canary Islands — Surf at El Confital",
+   "url": "https://www.hellocanaryislands.com/surfing/gran-canaria/surf-at-el-confital",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+   "attribution": "Canary Islands Tourism",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "hellocanaryislands-el-quemao",
+   "name": "Hello Canary Islands — Surfing in El Quemao",
+   "url": "https://www.hellocanaryislands.com/surfing/lanzarote/surfing-in-el-quemao/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+   "attribution": "Canary Islands Tourism",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "hellocanaryislands-san-juan",
+   "name": "Hello Canary Islands — Surfing the left hand wave in San Juan",
+   "url": "https://www.hellocanaryislands.com/surfing/lanzarote/surfing-the-left-hand-wave-in-san-juan",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+   "attribution": "Canary Islands Tourism",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "osm",
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/copyright",
@@ -409,6 +484,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
    "retrieved": "2026-12-15"
+  },
+  {
+   "id": "visitportugal-praia-dos-coxos",
+   "name": "Visit Portugal — Praia dos Coxos",
+   "url": "https://www.visitportugal.com/en/node/141901",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitportugal.com/en/termos-e-condicoes",
+   "attribution": "Turismo de Portugal / Visit Portugal",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
   },
   {
    "id": "wsl-pipe-masters-guide",
@@ -2012,6 +2099,65 @@
    "published": true
   },
   {
+   "id": "pt-coxos",
+   "slug": "coxos",
+   "name": "Coxos",
+   "country": "Portugal",
+   "region": "Lisboa",
+   "breakType": null,
+   "coordinates": {
+    "lat": 39.005363,
+    "lon": -9.425175,
+    "basis": "map link on the Visit Portugal page for Praia dos Coxos"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitportugal-praia-dos-coxos",
+    "name": "Visit Portugal — Praia dos Coxos",
+    "url": "https://www.visitportugal.com/en/node/141901",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitportugal.com/en/termos-e-condicoes",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitportugal-praia-dos-coxos",
+     "name": "Visit Portugal — Praia dos Coxos",
+     "url": "https://www.visitportugal.com/en/node/141901",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitportugal.com/en/termos-e-condicoes",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-prt-adm1",
+     "name": "geoBoundaries PRT ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "attribution": "geoBoundaries, boundaries from DG Territory",
+     "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitportugal-praia-dos-coxos",
+    "country": "visitportugal-praia-dos-coxos",
+    "coordinates": "visitportugal-praia-dos-coxos",
+    "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "pt-crazy-left",
    "slug": "crazy-left",
    "name": "Crazy Left",
@@ -2176,6 +2322,124 @@
     "country": "osm-node-9723709136",
     "coordinates": "osm-node-9723709136",
     "region": "geoboundaries-mar-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-el-confital",
+   "slug": "el-confital",
+   "name": "El Confital",
+   "country": "Spain",
+   "region": "Canarias",
+   "breakType": null,
+   "coordinates": {
+    "lat": 28.158359,
+    "lon": -15.43509,
+    "basis": "map point on the Hello Canary Islands page for El Confital"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "hellocanaryislands-el-confital",
+    "name": "Hello Canary Islands — Surf at El Confital",
+    "url": "https://www.hellocanaryislands.com/surfing/gran-canaria/surf-at-el-confital",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "hellocanaryislands-el-confital",
+     "name": "Hello Canary Islands — Surf at El Confital",
+     "url": "https://www.hellocanaryislands.com/surfing/gran-canaria/surf-at-el-confital",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "attribution": "geoBoundaries, boundaries from Instituto de Geografico Nacional",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "hellocanaryislands-el-confital",
+    "country": "hellocanaryislands-el-confital",
+    "coordinates": "hellocanaryislands-el-confital",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-el-quemao",
+   "slug": "el-quemao",
+   "name": "El Quemao",
+   "country": "Spain",
+   "region": "Canarias",
+   "breakType": null,
+   "coordinates": {
+    "lat": 29.109788,
+    "lon": -13.666961,
+    "basis": "map point on the Hello Canary Islands page for El Quemao"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "hellocanaryislands-el-quemao",
+    "name": "Hello Canary Islands — Surfing in El Quemao",
+    "url": "https://www.hellocanaryislands.com/surfing/lanzarote/surfing-in-el-quemao/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "hellocanaryislands-el-quemao",
+     "name": "Hello Canary Islands — Surfing in El Quemao",
+     "url": "https://www.hellocanaryislands.com/surfing/lanzarote/surfing-in-el-quemao/",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "attribution": "geoBoundaries, boundaries from Instituto de Geografico Nacional",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "hellocanaryislands-el-quemao",
+    "country": "hellocanaryislands-el-quemao",
+    "coordinates": "hellocanaryislands-el-quemao",
+    "region": "geoboundaries-esp-adm1"
    },
    "published": true
   },
@@ -3072,6 +3336,65 @@
     "country": "osm-node-5503496327",
     "coordinates": "osm-node-5503496327",
     "region": "geoboundaries-zaf-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "fr-la-graviere",
+   "slug": "la-graviere",
+   "name": "La Gravière",
+   "country": "France",
+   "region": "Landes",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.6748,
+    "lon": -1.440944,
+    "basis": "GPS coordinates stated on the Guide des Landes page (43°40'29.28\"N, 1°26'27.4\"W)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "guide-des-landes-plage-de-la-graviere",
+    "name": "Guide des Landes — Plage de la Gravière Hossegor",
+    "url": "https://www.guide-des-landes.com/fr/tourisme/decouvrir/plages-des-landes/hossegor-126/plage-de-la-graviere-hossegor-2742.html",
+    "tier": "authority",
+    "licence": "Official tourism guide page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.guide-des-landes.com/fr/mentions-legales.html",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "guide-des-landes-plage-de-la-graviere",
+     "name": "Guide des Landes — Plage de la Gravière Hossegor",
+     "url": "https://www.guide-des-landes.com/fr/tourisme/decouvrir/plages-des-landes/hossegor-126/plage-de-la-graviere-hossegor-2742.html",
+     "tier": "authority",
+     "licence": "Official tourism guide page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.guide-des-landes.com/fr/mentions-legales.html",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-fra-adm2",
+     "name": "geoBoundaries FRA ADM2",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+     "tier": "map-data",
+     "licence": "Etalab Open Licence 2.0",
+     "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+     "attribution": "geoBoundaries, boundaries from IGN-F (France)",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Department boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "guide-des-landes-plage-de-la-graviere",
+    "country": "guide-des-landes-plage-de-la-graviere",
+    "coordinates": "guide-des-landes-plage-de-la-graviere",
+    "region": "geoboundaries-fra-adm2"
    },
    "published": true
   },
@@ -5827,6 +6150,65 @@
    "published": true
   },
   {
+   "id": "cl-punta-de-lobos",
+   "slug": "punta-de-lobos",
+   "name": "Punta de Lobos",
+   "country": "Chile",
+   "region": "O'Higgins",
+   "breakType": null,
+   "coordinates": {
+    "lat": -34.4254853,
+    "lon": -72.0429245,
+    "basis": "map point in the Chile Travel page data for Punta de Lobos"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "chiletur-punta-de-lobos",
+    "name": "Chile Travel — Punta de Lobos",
+    "url": "https://chile.travel/en/attractions/punta-de-lobos",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://chile.travel/en/privacy-policies/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "chiletur-punta-de-lobos",
+     "name": "Chile Travel — Punta de Lobos",
+     "url": "https://chile.travel/en/attractions/punta-de-lobos",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://chile.travel/en/privacy-policies/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-chl-adm1",
+     "name": "geoBoundaries CHL ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/CHL/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 3.0 IGO",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+     "attribution": "geoBoundaries, boundaries from La Biblioteca del Congreso Nacional de Chile (BCN), OCHA ROLAC",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "chiletur-punta-de-lobos",
+    "country": "chiletur-punta-de-lobos",
+    "coordinates": "chiletur-punta-de-lobos",
+    "region": "geoboundaries-chl-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "co-punta-roca",
    "slug": "punta-roca",
    "name": "Punta Roca",
@@ -6326,6 +6708,65 @@
     "name": "osm-node-5793891486",
     "country": "osm-node-5793891486",
     "coordinates": "osm-node-5793891486",
+    "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-san-juan",
+   "slug": "san-juan",
+   "name": "San Juan",
+   "country": "Spain",
+   "region": "Canarias",
+   "breakType": null,
+   "coordinates": {
+    "lat": 29.12719,
+    "lon": -13.57433,
+    "basis": "map point on the Hello Canary Islands page for the left hand wave in San Juan"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "hellocanaryislands-san-juan",
+    "name": "Hello Canary Islands — Surfing the left hand wave in San Juan",
+    "url": "https://www.hellocanaryislands.com/surfing/lanzarote/surfing-the-left-hand-wave-in-san-juan",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "hellocanaryislands-san-juan",
+     "name": "Hello Canary Islands — Surfing the left hand wave in San Juan",
+     "url": "https://www.hellocanaryislands.com/surfing/lanzarote/surfing-the-left-hand-wave-in-san-juan",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-esp-adm1",
+     "name": "geoBoundaries ESP ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "attribution": "geoBoundaries, boundaries from Instituto de Geografico Nacional",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "hellocanaryislands-san-juan",
+    "country": "hellocanaryislands-san-juan",
+    "coordinates": "hellocanaryislands-san-juan",
     "region": "geoboundaries-esp-adm1"
    },
    "published": true
@@ -6831,6 +7272,65 @@
     "country": "osm-node-9723634622",
     "coordinates": "osm-node-9723634622",
     "region": "geoboundaries-mar-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "au-snapper-rocks",
+   "slug": "snapper-rocks",
+   "name": "Snapper Rocks",
+   "country": "Australia",
+   "region": "Queensland",
+   "breakType": null,
+   "coordinates": {
+    "lat": -28.16232,
+    "lon": 153.54974,
+    "basis": "coordinates stated on the City of Gold Coast Apex Park (Snapper Rocks) page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "goldcoast-apex-park-snapper-rocks",
+    "name": "City of Gold Coast — Apex Park (Snapper Rocks)",
+    "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Apex-Park-Snapper-Rocks",
+    "tier": "authority",
+    "licence": "Official city park page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.goldcoast.qld.gov.au/Terms-of-Use",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "goldcoast-apex-park-snapper-rocks",
+     "name": "City of Gold Coast — Apex Park (Snapper Rocks)",
+     "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Apex-Park-Snapper-Rocks",
+     "tier": "authority",
+     "licence": "Official city park page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.goldcoast.qld.gov.au/Terms-of-Use",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-aus-adm1",
+     "name": "geoBoundaries AUS ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "attribution": "geoBoundaries, boundaries from Australian Bureau of Statistics",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "goldcoast-apex-park-snapper-rocks",
+    "country": "goldcoast-apex-park-snapper-rocks",
+    "coordinates": "goldcoast-apex-park-snapper-rocks",
+    "region": "geoboundaries-aus-adm1"
    },
    "published": true
   },

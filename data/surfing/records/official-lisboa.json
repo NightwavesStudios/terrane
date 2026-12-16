@@ -1,0 +1,91 @@
+{
+ "region": "Lisboa",
+ "regionId": "official-lisboa",
+ "country": "Portugal",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Visit Portugal page Praia dos Coxos: the page names Coxos beach near Ribamar - Ericeira as a favourite among surfers and its map link gives 39.005363, -9.425175. Region from the geoBoundaries PRT ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "visitportugal-praia-dos-coxos",
+   "name": "Visit Portugal — Praia dos Coxos",
+   "url": "https://www.visitportugal.com/en/node/141901",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitportugal.com/en/termos-e-condicoes",
+   "attribution": "Turismo de Portugal / Visit Portugal",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "geoboundaries-prt-adm1",
+   "name": "geoBoundaries PRT ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from DG Territory",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "pt-coxos",
+   "slug": "coxos",
+   "name": "Coxos",
+   "country": "Portugal",
+   "region": "Lisboa",
+   "regionSource": {
+    "id": "geoboundaries-prt-adm1",
+    "name": "geoBoundaries PRT ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "geoBoundaries, boundaries from DG Territory",
+    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "visitportugal-praia-dos-coxos",
+    "name": "Visit Portugal — Praia dos Coxos",
+    "url": "https://www.visitportugal.com/en/node/141901",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitportugal.com/en/termos-e-condicoes",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 39.005363,
+    "lon": -9.425175,
+    "basis": "map link on the Visit Portugal page for Praia dos Coxos"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  }
+ ]
+}

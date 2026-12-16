@@ -1,0 +1,91 @@
+{
+ "region": "Queensland",
+ "regionId": "official-queensland",
+ "country": "Australia",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "City of Gold Coast Apex Park (Snapper Rocks) page: the page names the iconic Snapper Rocks surf break at Coolangatta and states the park coordinates -28.16232, 153.54974. Region from the geoBoundaries AUS ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "goldcoast-apex-park-snapper-rocks",
+   "name": "City of Gold Coast — Apex Park (Snapper Rocks)",
+   "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Apex-Park-Snapper-Rocks",
+   "tier": "authority",
+   "licence": "Official city park page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.goldcoast.qld.gov.au/Terms-of-Use",
+   "attribution": "City of Gold Coast",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "geoboundaries-aus-adm1",
+   "name": "geoBoundaries AUS ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from Australian Bureau of Statistics",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "au-snapper-rocks",
+   "slug": "snapper-rocks",
+   "name": "Snapper Rocks",
+   "country": "Australia",
+   "region": "Queensland",
+   "regionSource": {
+    "id": "geoboundaries-aus-adm1",
+    "name": "geoBoundaries AUS ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "geoBoundaries, boundaries from Australian Bureau of Statistics",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "goldcoast-apex-park-snapper-rocks",
+    "name": "City of Gold Coast — Apex Park (Snapper Rocks)",
+    "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Apex-Park-Snapper-Rocks",
+    "tier": "authority",
+    "licence": "Official city park page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.goldcoast.qld.gov.au/Terms-of-Use",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -28.16232,
+    "lon": 153.54974,
+    "basis": "coordinates stated on the City of Gold Coast Apex Park (Snapper Rocks) page"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  }
+ ]
+}

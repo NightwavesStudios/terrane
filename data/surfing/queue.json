@@ -1896,10 +1896,17 @@
    "shapes": null,
    "prefix": "us-tx",
    "extract": "north-america/us/texas/texas",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: leisure=water_park (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries USA ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "us-virginia",
@@ -1910,10 +1917,17 @@
    "shapes": null,
    "prefix": "us-va",
    "extract": "north-america/us/virginia/virginia",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business tag shop=sports (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries USA ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "us-washington",
@@ -2029,10 +2043,17 @@
    "shapes": null,
    "prefix": "ca-pe",
    "extract": "north-america/canada/prince-edward-island/prince-edward-island",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries CAN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "canada-quebec",

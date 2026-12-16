@@ -1,0 +1,199 @@
+{
+ "region": "Canarias",
+ "regionId": "official-canarias",
+ "country": "Spain",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Hello Canary Islands tourism pages: each page names one surf spot and gives its map point (El Quemao 29.109788, -13.666961; El Confital 28.158359, -15.43509; the left hand wave in San Juan 29.12719, -13.57433). Region from the geoBoundaries ESP ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 3
+ },
+ "licences": [
+  {
+   "id": "hellocanaryislands-el-quemao",
+   "name": "Hello Canary Islands — Surfing in El Quemao",
+   "url": "https://www.hellocanaryislands.com/surfing/lanzarote/surfing-in-el-quemao/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+   "attribution": "Canary Islands Tourism",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "hellocanaryislands-el-confital",
+   "name": "Hello Canary Islands — Surf at El Confital",
+   "url": "https://www.hellocanaryislands.com/surfing/gran-canaria/surf-at-el-confital",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+   "attribution": "Canary Islands Tourism",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "hellocanaryislands-san-juan",
+   "name": "Hello Canary Islands — Surfing the left hand wave in San Juan",
+   "url": "https://www.hellocanaryislands.com/surfing/lanzarote/surfing-the-left-hand-wave-in-san-juan",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+   "attribution": "Canary Islands Tourism",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "geoboundaries-esp-adm1",
+   "name": "geoBoundaries ESP ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "geoBoundaries, boundaries from Instituto de Geografico Nacional",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "es-el-quemao",
+   "slug": "el-quemao",
+   "name": "El Quemao",
+   "country": "Spain",
+   "region": "Canarias",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "geoBoundaries, boundaries from Instituto de Geografico Nacional",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "hellocanaryislands-el-quemao",
+    "name": "Hello Canary Islands — Surfing in El Quemao",
+    "url": "https://www.hellocanaryislands.com/surfing/lanzarote/surfing-in-el-quemao/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 29.109788,
+    "lon": -13.666961,
+    "basis": "map point on the Hello Canary Islands page for El Quemao"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  },
+  {
+   "id": "es-el-confital",
+   "slug": "el-confital",
+   "name": "El Confital",
+   "country": "Spain",
+   "region": "Canarias",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "geoBoundaries, boundaries from Instituto de Geografico Nacional",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "hellocanaryislands-el-confital",
+    "name": "Hello Canary Islands — Surf at El Confital",
+    "url": "https://www.hellocanaryislands.com/surfing/gran-canaria/surf-at-el-confital",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 28.158359,
+    "lon": -15.43509,
+    "basis": "map point on the Hello Canary Islands page for El Confital"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  },
+  {
+   "id": "es-san-juan",
+   "slug": "san-juan",
+   "name": "San Juan",
+   "country": "Spain",
+   "region": "Canarias",
+   "regionSource": {
+    "id": "geoboundaries-esp-adm1",
+    "name": "geoBoundaries ESP ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "geoBoundaries, boundaries from Instituto de Geografico Nacional",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "hellocanaryislands-san-juan",
+    "name": "Hello Canary Islands — Surfing the left hand wave in San Juan",
+    "url": "https://www.hellocanaryislands.com/surfing/lanzarote/surfing-the-left-hand-wave-in-san-juan",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.hellocanaryislands.com/legal-information/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 29.12719,
+    "lon": -13.57433,
+    "basis": "map point on the Hello Canary Islands page for the left hand wave in San Juan"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  }
+ ]
+}

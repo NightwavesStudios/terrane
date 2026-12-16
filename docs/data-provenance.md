@@ -230,7 +230,7 @@ it. The catalogue is offered under the ODbL.
 | Layer | Records | Source | Licence | Check date |
 |---|---:|---|---|---|
 | Surf breaks | see `data/surfing/meta.json` | OpenStreetMap `sport=surfing` nodes (Geofabrik regional extracts) | ODbL 1.0 | 14–15 Dec 2026 |
-| Named breaks | 5 records | Official tourism, park and contest pages: World Surf League event guides, Tahiti Tourisme, Visit Portugal and Surf Coast Shire | Official pages; facts only, no text or images reproduced | 15 Dec 2026 |
+| Named breaks | 12 records | Official tourism, city park, tourism-guide and contest pages: World Surf League event guides, Tahiti Tourisme, Visit Portugal, Surf Coast Shire, City of Gold Coast, Hello Canary Islands, Guide des Landes and Chile Travel | Official pages; facts only, no text or images reproduced | 15–16 Dec 2026 |
 | Region join | same records | geoBoundaries ADM1/ADM2 per country (districts, states, communities, departments, provinces) | ODbL 1.0, CC BY 4.0, CC BY 3.0, CC BY 3.0 IGO, Open Government Licence – Canada 2.0, Etalab 2.0, public domain | 14–15 Dec 2026 |
 
 **Admission.** A record needs a name, a node point, the source element URL and
@@ -242,10 +242,10 @@ not published: a break is a point, not a beach polygon or a coastline.
 **Unknown stays unknown.** The catalogue publishes name, country, region and the
 point. It states no break type, swell window, wind, tide, season, difficulty,
 hazard or access note unless a source states it. OpenStreetMap records carry no
-such fact. Five named breaks are published from official tourism, park or
-contest pages, and take only the facts those pages state (four pages name a reef
-break). Their worksheets are `data/surfing/records/official-*.json`, one per
-region, and the cited pages and licence notes are in
+such fact. Twelve named breaks are published from official tourism, city park,
+tourism-guide and contest pages, and take only the facts those pages state
+(four pages name a reef break). Their worksheets are
+`data/surfing/records/official-*.json`, one per region, and the cited pages and licence notes are in
 `data/surfing/sources.json`. `npm run validate:surfing` fails when a fact is
 claimed from map data.
 
