@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-16",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55962,
-    "mapPointsBefore": 11306,
-    "mapPointsAfter": 11290,
-    "drawnBefore": 11306,
-    "drawnAfter": 11290,
-    "sectionsBefore": 44056,
-    "sectionsAfter": 44072,
-    "regions": 600,
-    "familiesChanged": 5,
-    "movedToSection": 16,
+    "publishedRows": 56006,
+    "mapPointsBefore": 11319,
+    "mapPointsAfter": 11308,
+    "drawnBefore": 11319,
+    "drawnAfter": 11308,
+    "sectionsBefore": 44084,
+    "sectionsAfter": 44095,
+    "regions": 603,
+    "familiesChanged": 4,
+    "movedToSection": 11,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 2,
-    "distinctCoordinateSections": 14
+    "exactCoordinateSiblings": 0,
+    "distinctCoordinateSections": 11
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,36 +43,29 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "124055397",
-      "name": "Serra do Sicó (Pombal)",
-      "beforeMapPoints": 8,
+      "key": "122527429",
+      "name": "Sagres",
+      "beforeMapPoints": 6,
       "afterMapPoints": 1,
-      "changedRows": 7
+      "changedRows": 5
     },
     {
-      "key": "125553798",
-      "name": "Montesinho (Moimenta) Potential Bouldering",
-      "beforeMapPoints": 7,
+      "key": "116717216",
+      "name": "Rocha Da Pena",
+      "beforeMapPoints": 5,
       "afterMapPoints": 1,
-      "changedRows": 6
+      "changedRows": 4
     },
     {
-      "key": "123956179",
-      "name": "Montejunto",
+      "key": "127060259",
+      "name": "Bensafrim",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
     },
     {
-      "key": "124596794",
-      "name": "Peniche",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "124055347",
-      "name": "Sintra",
+      "key": "126528194",
+      "name": "Ingrina",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -80,116 +73,81 @@
   ],
   "moved": [
     {
-      "name": "A Hike with Sub-Areas Located",
-      "key": "125587121",
-      "cragKey": "125553798",
-      "cragName": "Montesinho (Moimenta) Potential Bouldering",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Árvore",
-      "key": "124094560",
-      "cragKey": "124055397",
-      "cragName": "Serra do Sicó (Pombal)",
+      "name": "Baileera",
+      "key": "122527865",
+      "cragKey": "122527429",
+      "cragName": "Sagres",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Bivaque do Caracol",
-      "key": "124094564",
-      "cragKey": "124055397",
-      "cragName": "Serra do Sicó (Pombal)",
+      "name": "Bensafrim West",
+      "key": "127060270",
+      "cragKey": "127060259",
+      "cragName": "Bensafrim",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Carreiro da Furninha",
-      "key": "124596797",
-      "cragKey": "124596794",
-      "cragName": "Peniche",
+      "name": "Calimero",
+      "key": "116717228",
+      "cragKey": "116717216",
+      "cragName": "Rocha Da Pena",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Caveira",
-      "key": "124094539",
-      "cragKey": "124055397",
-      "cragName": "Serra do Sicó (Pombal)",
+      "name": "Escadas Do Inferno",
+      "key": "116717279",
+      "cragKey": "116717216",
+      "cragName": "Rocha Da Pena",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Group \"A\" Bldrs",
-      "key": "125566851",
-      "cragKey": "125553798",
-      "cragName": "Montesinho (Moimenta) Potential Bouldering",
+      "name": "Fortaleza de Sagres",
+      "key": "122528327",
+      "cragKey": "122527429",
+      "cragName": "Sagres",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Group \"B\" Bldrs",
-      "key": "125566877",
-      "cragKey": "125553798",
-      "cragName": "Montesinho (Moimenta) Potential Bouldering",
+      "name": "Foz dos fornos",
+      "key": "127060565",
+      "cragKey": "122527429",
+      "cragName": "Sagres",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Group \"C\" Boulders",
-      "key": "125566894",
-      "cragKey": "125553798",
-      "cragName": "Montesinho (Moimenta) Potential Bouldering",
+      "name": "Main Cave",
+      "key": "126528216",
+      "cragKey": "126528194",
+      "cragName": "Ingrina",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Group \"D\" and \"D'\" Bldrs",
-      "key": "125566913",
-      "cragKey": "125553798",
-      "cragName": "Montesinho (Moimenta) Potential Bouldering",
+      "name": "Monitor",
+      "key": "125889340",
+      "cragKey": "116717216",
+      "cragName": "Rocha Da Pena",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Microondas",
-      "key": "124093907",
-      "cragKey": "124055397",
-      "cragName": "Serra do Sicó (Pombal)",
+      "name": "New Redoubt",
+      "key": "122528356",
+      "cragKey": "122527429",
+      "cragName": "Sagres",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Montejunto Novo",
-      "key": "123956224",
-      "cragKey": "123956179",
-      "cragName": "Montejunto",
+      "name": "Petra",
+      "key": "123906433",
+      "cragKey": "116717216",
+      "cragName": "Rocha Da Pena",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Parque",
-      "key": "124094554",
-      "cragKey": "124055397",
-      "cragName": "Serra do Sicó (Pombal)",
+      "name": "Pleasure Ledges",
+      "key": "122529471",
+      "cragKey": "122527429",
+      "cragName": "Sagres",
       "exactCoordinateSibling": false
-    },
-    {
-      "name": "Pedra Amarela",
-      "key": "124055433",
-      "cragKey": "124055347",
-      "cragName": "Sintra",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Redinha",
-      "key": "124055413",
-      "cragKey": "124055397",
-      "cragName": "Serra do Sicó (Pombal)",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Smooth Face Boulder",
-      "key": "125566904",
-      "cragKey": "125553798",
-      "cragName": "Montesinho (Moimenta) Potential Bouldering",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Vale de Poios",
-      "key": "124093898",
-      "cragKey": "124055397",
-      "cragName": "Serra do Sicó (Pombal)",
-      "exactCoordinateSibling": true
     }
   ],
   "gained": []
