@@ -1,0 +1,37 @@
+{
+ "regionId": "us-kentucky",
+ "note": "Access only. Trail names, lines and difficulty stay from OpenStreetMap; the official pages named in the access record cover the mapped trails listed below. The other 185 mapped trails stay map-only.",
+ "method": "OpenStreetMap extract (Geofabrik) ways with a mountain-bike tag, grouped by name and joined into one line per trail. Access comes from the page recorded below.",
+ "trailOverrides": {
+  "Canal Loop Trail": {
+   "source": "usfs-lbl-trails",
+   "status": "open",
+   "statusBasis": "The official USFS Land Between the Lakes trails page names Canal Loop Trail and describes it for mountain biking or hiking; e-bikes are not permitted on trails and temporary closures may apply.",
+   "accessNote": "Land Between the Lakes National Recreation Area. No e-bikes; stay on open trails and check USFS closure notices; yield to other users."
+  },
+  "Central Hardwoods Scenic Trail": {
+   "source": "usfs-lbl-trails",
+   "status": "open",
+   "statusBasis": "The official USFS Land Between the Lakes trails page names Central Hardwoods Scenic Trail and describes it for mountain biking or hiking; e-bikes are not permitted on trails and temporary closures may apply.",
+   "accessNote": "Land Between the Lakes National Recreation Area. No e-bikes; stay on open trails and check USFS closure notices; yield to other users."
+  },
+  "North/South Trail": {
+   "source": "usfs-lbl-trails",
+   "status": "open",
+   "statusBasis": "The official USFS Land Between the Lakes trails page names North/South Trail \u2013 North End and describes it for mountain biking or hiking; e-bikes are not permitted on trails and temporary closures may apply. The official page gives it as North/South Trail \u2013 North End; the mapped name is North/South Trail. Only the North End section is open to mountain bikes; the South End is hiker-only.",
+   "accessNote": "Land Between the Lakes National Recreation Area. No e-bikes; stay on open trails and check USFS closure notices; yield to other users. Only the northern section (North End) is open to biking; the southern section is hiker-only."
+  },
+  "Kentucky Trail": {
+   "source": "usfs-nps-big-south-fork-biking",
+   "status": "open",
+   "statusBasis": "The official NPS Big South Fork mountain-biking page names Kentucky Trail among trails where bicycles are allowed; e-bikes are not allowed on this trail.",
+   "accessNote": "Big South Fork National River and Recreation Area. Bicycles only, no e-bikes; yield to equestrians and hikers; follow park rules and check trail conditions."
+  },
+  "Prestonsburg Passage": {
+   "source": "ky-state-parks-mtb",
+   "status": "open",
+   "statusBasis": "The official Kentucky State Parks mountain-bike destinations page names Prestonsburg Passage Rail Trail among its rail-trail and mountain-bike destinations. The official page gives it as Prestonsburg Passage Rail Trail; the mapped name is Prestonsburg Passage.",
+   "accessNote": "Prestonsburg Passage Rail Trail. Multi-use rail trail; yield to other users and follow local trail rules."
+  }
+ }
+}
