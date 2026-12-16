@@ -274,14 +274,18 @@ function siteFilesPlugin(): Plugin {
 }
 
 /**
- * The 60 MB biking trails catalogue is too large for Vite's test module
- * transform (Rolldown cannot return the parsed AST through napi). Test mode
- * loads the same JSON file at runtime instead; development and the build keep
- * the normal JSON pipeline, including named exports for the other catalogues.
+ * The biking catalogue is too large for Vite's test module transform: 349
+ * region trail files plus their geometry files are about 160 MB of JSON, and
+ * holding the transformed modules for all of them pushes a test worker past
+ * the machine's memory. Test mode loads the same JSON files at runtime
+ * instead; development and the build keep the normal JSON pipeline, including
+ * named exports for the other catalogues.
  */
 function testBikingTrailsLoader(): Plugin {
-  const trailsFile = path.resolve("data/biking/trails.json");
-  const virtualId = "\0virtual:biking-trails-data.js";
+  const dataDir = path.resolve("data/biking");
+  const trailsDir = path.join(dataDir, "trails") + path.sep;
+  const geometryDir = path.join(dataDir, "geometry") + path.sep;
+  const virtualPrefix = "\0virtual:biking-data/";
   return {
     name: "terrane-test-biking-trails",
     enforce: "pre",
@@ -289,13 +293,20 @@ function testBikingTrailsLoader(): Plugin {
       return mode === "test";
     },
     resolveId(source, importer) {
-      if (!importer) return null;
-      const resolved = path.resolve(path.dirname(importer), source);
-      return resolved === trailsFile ? virtualId : null;
+      const resolved = importer
+        ? path.resolve(path.dirname(importer), source)
+        : path.resolve(source);
+      if (!resolved.endsWith(".json")) return null;
+      if (!resolved.startsWith(trailsDir) && !resolved.startsWith(geometryDir)) {
+        return null;
+      }
+      return virtualPrefix + path.relative(dataDir, resolved) + ".js";
     },
     load(id) {
-      if (id !== virtualId) return undefined;
-      return `import { readFileSync } from "node:fs";\nexport default JSON.parse(readFileSync(${JSON.stringify(trailsFile)}, "utf8"));\n`;
+      if (!id.startsWith(virtualPrefix)) return undefined;
+      const relative = id.slice(virtualPrefix.length).replace(/\.js$/, "");
+      const file = path.join(dataDir, relative);
+      return `import { readFileSync } from "node:fs";\nexport default JSON.parse(readFileSync(${JSON.stringify(file)}, "utf8"));\n`;
     },
   };
 }
