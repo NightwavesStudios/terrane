@@ -1,0 +1,111 @@
+{
+ "region": "New Caledonia",
+ "regionId": "official-newcaledonia",
+ "country": "New Caledonia",
+ "note": "Official tourism board pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "New Caledonia Tourism offer pages for Roche Percée beach and Plage de Ouano – Surf Camp: each page gives the beach map point; Roche Percée beach is described for surfing, and Ouano beach is listed as a top surf spot on the official New Caledonia Tourism surfing guide. The official page is the source of the region too. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "newcaledonia-tourism-roche-percee",
+   "name": "New Caledonia Tourism — Roche Percée beach",
+   "url": "https://www.newcaledonia.travel/offers/roche-percee-beach-bourail-en-5845252",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.newcaledonia.travel/en/privacy-policy",
+   "attribution": "New Caledonia Tourism",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "newcaledonia-tourism-ouano-beach",
+   "name": "New Caledonia Tourism — Plage de Ouano – Surf Camp",
+   "url": "https://www.newcaledonia.travel/offers/plage-de-ouano-surf-camp-au-nord-de-presq-i-ouano-la-foa-en-3915222",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.newcaledonia.travel/en/privacy-policy",
+   "attribution": "New Caledonia Tourism",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name and map point; Ouano beach is named as a top surf spot on the official New Caledonia Tourism surfing guide.",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "nc-roche-percee",
+   "slug": "roche-percee",
+   "name": "Roche Percée",
+   "country": "New Caledonia",
+   "region": "New Caledonia",
+   "official": {
+    "id": "newcaledonia-tourism-roche-percee",
+    "name": "New Caledonia Tourism — Roche Percée beach",
+    "url": "https://www.newcaledonia.travel/offers/roche-percee-beach-bourail-en-5845252",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.newcaledonia.travel/en/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -21.611936,
+    "lon": 165.461916,
+    "basis": "map point on the New Caledonia Tourism offer page for Roche Percée beach"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "nc-ouano-beach",
+   "slug": "ouano-beach",
+   "name": "Ouano Beach",
+   "country": "New Caledonia",
+   "region": "New Caledonia",
+   "official": {
+    "id": "newcaledonia-tourism-ouano-beach",
+    "name": "New Caledonia Tourism — Plage de Ouano – Surf Camp",
+    "url": "https://www.newcaledonia.travel/offers/plage-de-ouano-surf-camp-au-nord-de-presq-i-ouano-la-foa-en-3915222",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.newcaledonia.travel/en/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -21.84699,
+    "lon": 165.810077,
+    "basis": "map point on the New Caledonia Tourism offer page for Plage de Ouano – Surf Camp, a beach named as a top surf spot on the official New Caledonia Tourism surfing guide"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

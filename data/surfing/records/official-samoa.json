@@ -1,0 +1,111 @@
+{
+ "region": "Upolu",
+ "regionId": "official-samoa",
+ "country": "Samoa",
+ "note": "Official tourism board pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Samoa Tourism Authority activity pages for Aganoa Black Sand Beach and Salamumu Beach: each page describes surfing at the beach and embeds its map point in a Google Maps iframe. The official page is the source of the region too. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "samoa-tourism-aganoa",
+   "name": "Samoa Tourism Authority — Aganoa Black Sand Beach",
+   "url": "https://www.samoa.travel/plan-book/activities/aganoa-black-sand-beach/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.samoa.travel/pagepreview/privacy",
+   "attribution": "Samoa Tourism Authority",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "samoa-tourism-salamumu",
+   "name": "Samoa Tourism Authority — Salamumu Beach",
+   "url": "https://www.samoa.travel/plan-book/activities/salamumu-beach/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.samoa.travel/pagepreview/privacy",
+   "attribution": "Samoa Tourism Authority",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "ws-aganoa-black-sand-beach",
+   "slug": "aganoa-black-sand-beach",
+   "name": "Aganoa Black Sand Beach",
+   "country": "Samoa",
+   "region": "Upolu",
+   "official": {
+    "id": "samoa-tourism-aganoa",
+    "name": "Samoa Tourism Authority — Aganoa Black Sand Beach",
+    "url": "https://www.samoa.travel/plan-book/activities/aganoa-black-sand-beach/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.samoa.travel/pagepreview/privacy",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -14.03276,
+    "lon": -171.76544,
+    "basis": "map point in the Google Maps iframe on the Samoa Tourism Authority page for Aganoa Black Sand Beach"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "ws-salamumu-beach",
+   "slug": "salamumu-beach",
+   "name": "Salamumu Beach",
+   "country": "Samoa",
+   "region": "Upolu",
+   "official": {
+    "id": "samoa-tourism-salamumu",
+    "name": "Samoa Tourism Authority — Salamumu Beach",
+    "url": "https://www.samoa.travel/plan-book/activities/salamumu-beach/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.samoa.travel/pagepreview/privacy",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -14.00464,
+    "lon": -171.91256,
+    "basis": "map point in the Google Maps iframe on the Samoa Tourism Authority page for Salamumu Beach"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}
