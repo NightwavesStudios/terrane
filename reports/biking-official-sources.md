@@ -679,3 +679,45 @@ Official sources checked (recorded with URLs in `data/biking/sources.json`; none
 | Ceuta | 0 map-only | 0 | 0 | No official MTB route-line feed: CNIG IMBA returns zero features for Ceuta and the city Centro BTT was still being designed; no map trails were found. |
 | Monaco | 0 map-only | 0 | 0 | No MTB route-line source: the official open-data catalogue has no MTB trail layer, the trails guide is app-based without bulk GPX/GeoJSON, and cycling material covers urban cycle paths; no map trails were found. |
 | Melilla | 1 map-only | 1 | 0 | No official MTB route-line feed: CNIG IMBA returns zero features for Melilla and official open-data and tourism sources list events and itineraries without a named MTB route layer; Sendero "Barranco del Nano" stays map-only. |
+
+## Next main queue batch: 15 regions, official-first checks plus map fallback (2026-12-16, seventh batch)
+
+This batch covers 14 island and territory regions plus Alsace and Aquitaine in France. Official-first checks found no usable open named MTB route-line feed for any region. All mapped trails therefore stay map-only with the existing badge; no region has an official source, so no map-only fill was withheld under the official-source rule. The batch adds 1,291 map-only trails and 9 riding areas, with 853 entries withheld (length checks and same-name/same-point duplicates).
+
+The British Indian Ocean Territory queued entry names the 1.6 GB `australia-oceania` parent extract, which needs about 40 minutes per scan on this VM. I carried it at the front of the queue for the next round and used Aquitaine as the 15th region of this batch instead. The ledger has 534 done, 0 failed and 44 queued, with BIOT first in the queue.
+
+Official sources checked (recorded with URLs in `data/biking/sources.json`; none has a usable open named MTB route-line feed):
+
+- Palau — PALARIS Data Hub and PacIOOS roads: https://palaris-palaugis.hub.arcgis.com/search?q=trail
+- Saint Helena, Ascension and Tristan da Cunha — Saint Helena Government GIS Section and tourism: https://sainthelena.gov.sh/st-helena/government/portfolios/central-support-services/the-geographical-information-system-gis-section/
+- Cook Islands — CookGeo and Infrastructure Cook Islands: https://cookgeo.gov.ck/
+- American Samoa — American Samoa GIS and National Park of American Samoa trails: https://www.nps.gov/npsa/planyourvisit/trails.htm
+- Anguilla — Government of Anguilla sports and Visit Anguilla: https://www.gov.ai/resources/community-sports-sports-directorate
+- Antigua and Barbuda — Visit Antigua and Barbuda Hike 365 guide and OECS GeoHUB: https://www.visitantiguabarbuda.com/wp-content/uploads/2024/11/hike-365-2021-1.pdf
+- Aruba — Aruba Tourism Authority and Aruba Conservation Foundation: https://www.aruba.com/us/things-to-do/sports-and-golf/mountain-biking
+- Barbados — Barbados Geoportal, Lands and Surveys and Barbados Trailway: https://geoportal-bds-lsdept.hub.arcgis.com/
+- British Virgin Islands — BVI NGIS and National Parks Trust: https://www.bvimapping.gov.vg/portal/home/group.html?id=a2ac68b984cc493990f8ecd6f08fbcb6
+- Cayman Islands — Cayman Lands and Survey NGIS and Visit Cayman Islands: https://www.caymanlandinfo.ky/sections/ngis
+- Comoros — Office National du Tourisme and Comoros Country Data Hub: https://comorostourism.com/
+- Curaçao — Kadaster Curaçao and Central Bureau of Statistics: https://leafwebmap.kadaster.cw/
+- Dominica — Dominica Forestry, Wildlife and Parks and Waitukubuli National Trail: https://forestry.gov.dm/sites
+- Alsace — FFC VTT sites, Visit Alsace, Collectivité européenne d'Alsace open data, IGN, ONF and Parc des Ballons des Vosges: https://sitesvtt.ffc.fr/mentions-legales/
+- Aquitaine — PIGMA Nouvelle-Aquitaine, FFC VTT sites and Nouvelle-Aquitaine departments and EPCI: https://www.pigma.org/portail/fr/jeux-de-donnees/les-espaces-vtt-de-la-charente/info
+
+| Region | Official / map fallback | Published trails | Withheld | One-line result or reason |
+| --- | --- | ---: | ---: | --- |
+| Palau | 2 map-only | 2 | 0 | No reusable MTB route-line source: the only official trail layer is a 47-line hiking-trail Feature Service under a custom licence with no MTB designation, and cycling is on roads; mapped trails stay map-only. |
+| Saint Helena, Ascension and Tristan da Cunha | 0 map-only | 0 | 0 | No MTB route-line source: government GIS trail data are not openly licensed, the 25 Post Box Walks are walking routes published as text or PDF, and work on MTB trails is only starting; no map trails were found. |
+| Cook Islands | 0 map-only | 0 | 1 | No MTB route-line source: CookGeo publishes LiDAR, imagery and infrastructure layers without trails and riding uses the back roads; one candidate (Beach Access) was rejected for length, and no trails were published. |
+| American Samoa | 1 map-only | 1 | 0 | No MTB route-line source: ASGIS has no trail dataset, National Park of American Samoa trails are hiking routes, and bicycling is a regulated use; the mapped trail stays map-only. |
+| Anguilla | 0 map-only | 0 | 0 | No MTB route-line source: no official trail or bike dataset was found, and official sports pages cover road cycling on quiet roads; no map trails were found. |
+| Antigua and Barbuda | 0 map-only | 0 | 0 | No reusable MTB route-line source: the official Hike 365 guide gives descriptions and maps with third-party Wikiloc links, not open line geometry; no map trails were found. |
+| Aruba | 3 map-only | 3 | 0 | No MTB route-line feed: official tourism names trails and publishes PDF guides without GPX/GeoJSON/WFS layers, and Arikok National Park trails are managed as hiking paths; mapped trails stay map-only. |
+| Barbados | 2 map-only | 2 | 1 | No MTB route-line source: the Geoportal has cadastral, planning and roads layers, track datasets are commercial and not MTB routes, and the Barbados Trailway has project maps only; one candidate was rejected for length; mapped trails stay map-only. |
+| British Virgin Islands | 0 map-only | 0 | 0 | No reusable MTB route-line source: BVI NGIS publishes environmental and planning data without a named MTB route layer, and National Parks Trust material is park and hiking information; no map trails were found. |
+| Cayman Islands | 1 map-only | 1 | 0 | No MTB route-line feed: official tourism lists road and coastal cycling loops, not named MTB trails with geometry, and the NGIS has no MTB layer; the mapped trail stays map-only. |
+| Comoros | 2 map-only | 2 | 0 | No MTB route-line source: national tourism content is hiking and general nature, and the Comoros data hub has no MTB trail layer; mapped trails stay map-only. |
+| Curaçao | 2 map-only | 2 | 1 | No MTB route-line feed: official Kadaster GIS and statistics portals provide cadastral and statistical data without named MTB route geometry; one candidate was rejected for length; mapped trails stay map-only. |
+| Dominica | 0 map-only | 0 | 2 | No MTB route-line source: the official trail system is the Waitukubuli hiking trail, and Forestry data have no named MTB route layer; two candidates were rejected for length, and no trails were published. |
+| Alsace | 651 map-only | 651 | 427 | No reusable MTB route-line feed: FFC VTT terms prohibit reproduction and database creation, Alsace open data covers cycling infrastructure, and no open consolidated VTT dataset was found; 395 candidates failed length and 32 duplicated an existing point; mapped trails stay map-only. |
+| Aquitaine | 627 map-only | 627 | 421 | No open MTB route-line feed: FFC VTT sites publish per-circuit GPX without a bulk feed or open licence, PIGMA downloadable VTT lines cover Charente outside Aquitaine and Gironde ESI is search-only; 404 candidates failed length and 17 duplicated an existing point; mapped trails stay map-only. |

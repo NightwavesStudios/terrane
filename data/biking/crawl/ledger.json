@@ -8,96 +8,21 @@
  },
  "counts": {
   "regions": 578,
-  "done": 519,
+  "done": 534,
   "failed": 0,
-  "queued": 59,
-  "trails": 99865,
+  "queued": 44,
+  "trails": 101156,
   "official": 7910,
-  "mapOnly": 91955,
-  "withheld": 74159,
-  "areas": 929,
-  "empty": 112
+  "mapOnly": 93246,
+  "withheld": 75012,
+  "areas": 938,
+  "empty": 118
  },
  "queued": [
-  {
-   "id": "palau",
-   "region": "Palau",
-   "country": "Palau"
-  },
-  {
-   "id": "saint-helena-ascension-and-tristan-da-cunha",
-   "region": "Saint Helena",
-   "country": "Saint Helena"
-  },
-  {
-   "id": "cook-islands",
-   "region": "Cook Islands",
-   "country": "Cook Islands"
-  },
-  {
-   "id": "american-samoa-as",
-   "region": "American Samoa",
-   "country": "American Samoa"
-  },
-  {
-   "id": "anguilla-ai",
-   "region": "Anguilla",
-   "country": "Anguilla"
-  },
-  {
-   "id": "antigua-and-barbuda-ag",
-   "region": "Antigua and Barbuda",
-   "country": "Antigua and Barbuda"
-  },
-  {
-   "id": "aruba-aw",
-   "region": "Aruba",
-   "country": "Aruba"
-  },
-  {
-   "id": "barbados-bb",
-   "region": "Barbados",
-   "country": "Barbados"
-  },
   {
    "id": "british-indian-ocean-territory-io",
    "region": "British Indian Ocean Territory",
    "country": "British Indian Ocean Territory"
-  },
-  {
-   "id": "british-virgin-islands-vg",
-   "region": "British Virgin Islands",
-   "country": "British Virgin Islands"
-  },
-  {
-   "id": "cayman-islands-ky",
-   "region": "Cayman Islands",
-   "country": "Cayman Islands"
-  },
-  {
-   "id": "comoros-km",
-   "region": "Comoros",
-   "country": "Comoros"
-  },
-  {
-   "id": "curacao-cw",
-   "region": "Curaçao",
-   "country": "Curaçao"
-  },
-  {
-   "id": "dominica-dm",
-   "region": "Dominica",
-   "country": "Dominica"
-  },
-  {
-   "id": "alsace",
-   "region": "Alsace",
-   "country": "France"
-  },
-  {
-   "id": "aquitaine",
-   "region": "Aquitaine",
-   "country": "France"
   },
   {
    "id": "auvergne",
@@ -504,6 +429,54 @@
    "note": "trails carry the verified page: Alpe d'Huez page for the bike park, which states its signposted mountain bike trails"
   },
   {
+   "id": "alsace",
+   "region": "Alsace",
+   "country": "France",
+   "extract": "europe/france/alsace/alsace",
+   "bbox": [
+    47.41798,
+    6.83892,
+    49.07898,
+    8.23546
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: FFC VTT sites publish named circuits but their terms prohibit reproduction and database creation, Alsace open data covers cycling infrastructure, and no open consolidated VTT route dataset was found; mapped trails stay map-only. Map fallback: 651 mapped trails stay map-only.",
+   "source": null,
+   "trails": 651,
+   "official": 0,
+   "mapOnly": 651,
+   "withheld": 427,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: FFC VTT sites publish named circuits but their terms prohibit reproduction and database creation, Alsace open data covers cycling infrastructure, and no open consolidated VTT route dataset was found; mapped trails stay map-only. Map fallback: 651 mapped trails stay map-only.",
+   "sourceType": "FFC VTT circuits exist but terms prohibit reproduction and database creation; CeA open data covers cycling infrastructure not VTT; IGN and ONF open data have no MTB routes"
+  },
+  {
+   "id": "american-samoa-as",
+   "region": "American Samoa",
+   "country": "American Samoa",
+   "extract": "australia-oceania/american-oceania/american-oceania",
+   "bbox": [
+    -14.35977,
+    -170.82051,
+    -14.25742,
+    -170.56812
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: ASGIS has no trail dataset, National Park of American Samoa trails are hiking routes, and bicycling is a regulated use. Map fallback: 1 mapped trail stays map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no MTB route-line source: ASGIS has no trail dataset, National Park of American Samoa trails are hiking routes, and bicycling is a regulated use. Map fallback: 1 mapped trail stays map-only.",
+   "sourceType": "ASGIS has no trail dataset; NPSA trails are hiking routes and bicycling is a regulated use"
+  },
+  {
    "id": "andalucia",
    "region": "Andalucía",
    "country": "Spain",
@@ -573,6 +546,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "anguilla-ai",
+   "region": "Anguilla",
+   "country": "Anguilla",
+   "extract": "central-america/central-america",
+   "bbox": [
+    18.17139,
+    -63.16001,
+    18.26973,
+    -62.97959
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: no official trail or bike dataset was found, and official sports pages cover road cycling on quiet roads. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no MTB route-line source: no official trail or bike dataset was found, and official sports pages cover road cycling on quiet roads. No map-data trails were found.",
+   "sourceType": "no trail or bike dataset found; official sports pages cover road cycling on quiet roads"
+  },
+  {
    "id": "anhui",
    "region": "Anhui",
    "country": "China",
@@ -640,6 +637,47 @@
    "withheld": 0,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "antigua-and-barbuda-ag",
+   "region": "Antigua and Barbuda",
+   "country": "Antigua and Barbuda",
+   "extract": "central-america/central-america",
+   "bbox": [
+    16.99717,
+    -61.88711,
+    17.71406,
+    -61.68603
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line source: the official Hike 365 national trail guide gives descriptions and maps with third-party Wikiloc links, not open line geometry. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line source: the official Hike 365 national trail guide gives descriptions and maps with third-party Wikiloc links, not open line geometry. No map-data trails were found.",
+   "sourceType": "official Hike 365 guide gives descriptions and maps with third-party Wikiloc links; no open route-line feed"
+  },
+  {
+   "id": "aquitaine",
+   "region": "Aquitaine",
+   "country": "France",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no open MTB route-line feed for Aquitaine: FFC VTT sites publish per-circuit GPX without a bulk feed or open licence, PIGMA's only downloadable VTT lines cover Charente outside Aquitaine and Gironde ESI is search-only, and departmental and EPCI GPX lack reuse terms; mapped trails stay map-only. Map fallback: 627 mapped trails stay map-only.",
+   "source": null,
+   "sourceType": "PIGMA downloadable VTT lines cover Charente only; Gironde ESI is search-only; FFC VTT and local GPX are per circuit without a bulk feed or open licence",
+   "trails": 627,
+   "official": 0,
+   "mapOnly": 627,
+   "withheld": 421,
+   "areas": 1,
+   "note": "no open MTB route-line feed for Aquitaine: FFC VTT sites publish per-circuit GPX without a bulk feed or open licence, PIGMA's only downloadable VTT lines cover Charente outside Aquitaine and Gironde ESI is search-only, and departmental and EPCI GPX lack reuse terms; mapped trails stay map-only. Map fallback: 627 mapped trails stay map-only."
   },
   {
    "id": "aragon",
@@ -733,6 +771,30 @@
    "withheld": 1,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "aruba-aw",
+   "region": "Aruba",
+   "country": "Aruba",
+   "extract": "central-america/central-america",
+   "bbox": [
+    12.423,
+    -70.06611,
+    12.61411,
+    -69.8957
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed: official tourism names trails and publishes PDF guides without GPX/GeoJSON/WFS layers, and Arikok National Park trails are managed as hiking paths. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no MTB route-line feed: official tourism names trails and publishes PDF guides without GPX/GeoJSON/WFS layers, and Arikok National Park trails are managed as hiking paths. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "tourism names trails and PDF guides without GPX/GeoJSON/WFS layers; Arikok trails are managed as hiking paths"
   },
   {
    "id": "ashland-oregon",
@@ -1007,6 +1069,30 @@
    "areas": 1,
    "note": "no accessible named route-line feed: BFIS and NSDI geoportals hold forest/land-cover and infrastructure layers only, with no trail lines. Map fallback: 5 mapped trails stay map-only.",
    "sourceType": "official forest/land-cover geoportal; no accessible named MTB route-line feed"
+  },
+  {
+   "id": "barbados-bb",
+   "region": "Barbados",
+   "country": "Barbados",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.06221,
+    -59.64668,
+    13.31768,
+    -59.42764
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: the Barbados Geoportal has cadastral, planning and roads layers, track datasets are commercial and not MTB routes, and the Barbados Trailway has project maps only. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 1,
+   "areas": 1,
+   "note": "no MTB route-line source: the Barbados Geoportal has cadastral, planning and roads layers, track datasets are commercial and not MTB routes, and the Barbados Trailway has project maps only. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "geoportal has cadastral, planning and roads layers; track datasets are commercial and not MTB routes; Trailway project maps only"
   },
   {
    "id": "bariloche-argentina",
@@ -1566,6 +1652,30 @@
    "sourceType": "MTB-attributed Recreation Trails Subset is Access Only and not downloadable; open FTEN Recreation Line has no route name or MTB activity"
   },
   {
+   "id": "british-virgin-islands-vg",
+   "region": "British Virgin Islands",
+   "country": "British Virgin Islands",
+   "extract": "central-america/central-america",
+   "bbox": [
+    18.39912,
+    -64.69512,
+    18.75269,
+    -64.27358
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line source: BVI NGIS publishes environmental and planning data without a named MTB route layer, and National Parks Trust material is park and hiking information. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line source: BVI NGIS publishes environmental and planning data without a named MTB route layer, and National Parks Trust material is park and hiking information. No map-data trails were found.",
+   "sourceType": "NGIS publishes environmental and planning data without a named MTB route layer; NPT trail material is park and hiking information"
+  },
+  {
    "id": "bromont-quebec",
    "region": "Bromont, Quebec",
    "country": "Canada",
@@ -1890,6 +2000,30 @@
    "note": "official PDF catalogue and park GPX/KML pages; no single route-line feed. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists."
   },
   {
+   "id": "cayman-islands-ky",
+   "region": "Cayman Islands",
+   "country": "Cayman Islands",
+   "extract": "central-america/central-america",
+   "bbox": [
+    19.27188,
+    -81.41909,
+    19.76572,
+    -79.74228
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed: official tourism lists road and coastal cycling loops, not named MTB trails with geometry, and the NGIS has no MTB layer. Map fallback: 1 mapped trail stays map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no MTB route-line feed: official tourism lists road and coastal cycling loops, not named MTB trails with geometry, and the NGIS has no MTB layer. Map fallback: 1 mapped trail stays map-only.",
+   "sourceType": "official tourism lists road and coastal cycling loops, not named MTB trails with geometry; NGIS has no MTB layer"
+  },
+  {
    "id": "central-african-republic",
    "region": "Central African Republic",
    "country": "Central African Republic",
@@ -2177,6 +2311,30 @@
    "sourceType": "official regional planning entity GPX circuits; no open licence or bulk feed"
   },
   {
+   "id": "comoros-km",
+   "region": "Comoros",
+   "country": "Comoros",
+   "extract": "africa/comores/comores",
+   "bbox": [
+    -12.36826,
+    43.22666,
+    -11.36846,
+    44.52676
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: national tourism content is hiking and general nature, and the Comoros data hub has no MTB trail layer. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no MTB route-line source: national tourism content is hiking and general nature, and the Comoros data hub has no MTB trail layer. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "tourism content is hiking and general nature; national data hub has no MTB trail layer"
+  },
+  {
    "id": "congo-brazzaville",
    "region": "Republic of the Congo",
    "country": "Republic of the Congo",
@@ -2222,6 +2380,23 @@
    "areas": 1,
    "note": "no accessible named route-line feed: ICCN and CARPE portals publish protected-area polygons and forest layers only, with no trail or cycling lines. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "official protected-area/forest portals; no trail-line feed"
+  },
+  {
+   "id": "cook-islands",
+   "region": "Cook Islands",
+   "country": "Cook Islands",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: CookGeo publishes LiDAR, imagery and infrastructure layers without trails, and riding uses the back roads. No map-data trails were found.",
+   "source": null,
+   "sourceType": "CookGeo publishes LiDAR, imagery and infrastructure layers without trails; riding uses back roads",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no MTB route-line source: CookGeo publishes LiDAR, imagery and infrastructure layers without trails, and riding uses the back roads. No map-data trails were found."
   },
   {
    "id": "coral-sea-islands",
@@ -2354,6 +2529,30 @@
    "withheld": 4,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "curacao-cw",
+   "region": "Curaçao",
+   "country": "Curaçao",
+   "extract": "central-america/central-america",
+   "bbox": [
+    12.04546,
+    -69.15889,
+    12.38027,
+    -68.75107
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed: official Kadaster GIS and statistics portals provide cadastral and statistical data without named MTB route geometry. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 1,
+   "areas": 1,
+   "note": "no MTB route-line feed: official Kadaster GIS and statistics portals provide cadastral and statistical data without named MTB route geometry. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "official GIS and statistical portals provide cadastral and statistical data without named MTB route geometry"
   },
   {
    "id": "cyprus",
@@ -2493,6 +2692,30 @@
    "withheld": 219,
    "areas": 1,
    "note": "trails carry the verified page: Lasy Państwowe Nadleśnictwo Międzylesie Singletrack Glacensis page for mapped Pętla Międzylesie and Singletrack Glacensis operator page for mapped Singletrack Glacensis Pętla Jagodna; the other 391 mapped trails stay map-only"
+  },
+  {
+   "id": "dominica-dm",
+   "region": "Dominica",
+   "country": "Dominica",
+   "extract": "central-america/central-america",
+   "bbox": [
+    15.22729,
+    -61.48115,
+    15.63311,
+    -61.25107
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: the official trail system is the Waitukubuli hiking trail, and Forestry data have no named MTB route layer. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no MTB route-line source: the official trail system is the Waitukubuli hiking trail, and Forestry data have no named MTB route layer. No map-data trails were found.",
+   "sourceType": "official trail system is the Waitukubuli hiking trail; no named MTB route layer"
   },
   {
    "id": "dominican-republic-do",
@@ -7273,6 +7496,23 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "palau",
+   "region": "Palau",
+   "country": "Palau",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line source: the only official trail layer is a hiking-trail dataset under a custom licence with no MTB designation, and Palau cycling is on roads. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "sourceType": "only official trail layer is a 47-line hiking-trail Feature Service under a custom licence with no MTB designation; cycling is on roads",
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no reusable MTB route-line source: the only official trail layer is a hiking-trail dataset under a custom licence with no MTB designation, and Palau cycling is on roads. Map fallback: 2 mapped trails stay map-only."
+  },
+  {
    "id": "palestine-ps",
    "region": "Palestine",
    "country": "Palestine",
@@ -8078,6 +8318,23 @@
    "withheld": 701,
    "areas": 1,
    "note": "trails carry the verified page: Bikepark Bodetal operator trail overview for mapped Brunhildenritt, Harzer Roller, Bodopass and Rosstrappen-Downhill (winter closure); Harz tourism route names do not match mapped trails; the other 795 mapped trails stay map-only"
+  },
+  {
+   "id": "saint-helena-ascension-and-tristan-da-cunha",
+   "region": "Saint Helena",
+   "country": "Saint Helena",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: government GIS trail data are not openly licensed, the 25 Post Box Walks are walking routes published as text or PDF, and work on MTB trails is only starting. No map-data trails were found.",
+   "source": null,
+   "sourceType": "GIS trail data are not openly licensed; 25 Post Box Walks are published as text or PDF; MTB trail work only starting",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no MTB route-line source: government GIS trail data are not openly licensed, the 25 Post Box Walks are walking routes published as text or PDF, and work on MTB trails is only starting. No map-data trails were found."
   },
   {
    "id": "salida-colorado",
