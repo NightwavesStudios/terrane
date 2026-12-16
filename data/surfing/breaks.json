@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-16",
- "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Canada, Japan, Australia, Italy, Brazil, Colombia, Mexico, Madagascar, Chile, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
+ "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Canada, Japan, Italy, Australia, Brazil, Colombia, Mexico, Madagascar, Puerto Rico, Chile, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
  "regions": [
   "Andalucía",
   "Australia (rest)",
@@ -34,11 +34,13 @@
   "Mexico",
   "Morocco",
   "New South Wales",
+  "Nord-Ovest",
   "Panama",
   "Peru",
   "Philippines",
   "Porto",
   "Provence-Alpes-Côte d'Azur",
+  "Puerto Rico",
   "Região Autónoma da Madeira",
   "Senegal",
   "Tahiti",
@@ -299,6 +301,18 @@
    "obligation": "Attribution. No share-alike.",
    "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
+  },
+  {
+   "id": "geoboundaries-pri-adm2",
+   "name": "geoBoundaries PRI ADM2",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/PRI/ADM2/",
+   "tier": "map-data",
+   "licence": "Public domain",
+   "licenceUrl": "https://www.geoboundaries.org/",
+   "attribution": "geoBoundaries, boundaries from United States Census Bureau, MAF/TIGER",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-15"
   },
   {
    "id": "geoboundaries-prt-adm1",
@@ -2222,6 +2236,62 @@
    "published": true
   },
   {
+   "id": "pr-fiji",
+   "slug": "fiji",
+   "name": "Fiji",
+   "country": "Puerto Rico",
+   "region": "Puerto Rico",
+   "breakType": null,
+   "coordinates": {
+    "lat": 18.46925,
+    "lon": -66.08979,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-4545892157",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/4545892157",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-4545892157",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/4545892157",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-pri-adm2",
+     "name": "geoBoundaries PRI ADM2",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRI/ADM2/",
+     "tier": "map-data",
+     "licence": "Public domain",
+     "licenceUrl": "https://www.geoboundaries.org/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-4545892157",
+    "country": "osm-node-4545892157",
+    "coordinates": "osm-node-4545892157",
+    "region": "geoboundaries-pri-adm2"
+   },
+   "published": true
+  },
+  {
    "id": "us-hi-first-bay",
    "slug": "first-bay",
    "name": "First Bay",
@@ -3058,6 +3128,62 @@
     "country": "osm-node-2785641712",
     "coordinates": "osm-node-2785641712",
     "region": "geoboundaries-fra-adm2"
+   },
+   "published": true
+  },
+  {
+   "id": "pr-la-ocho",
+   "slug": "la-ocho",
+   "name": "La Ocho",
+   "country": "Puerto Rico",
+   "region": "Puerto Rico",
+   "breakType": null,
+   "coordinates": {
+    "lat": 18.46927,
+    "lon": -66.09221,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-4545892158",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/4545892158",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-4545892158",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/4545892158",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-pri-adm2",
+     "name": "geoBoundaries PRI ADM2",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PRI/ADM2/",
+     "tier": "map-data",
+     "licence": "Public domain",
+     "licenceUrl": "https://www.geoboundaries.org/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-4545892158",
+    "country": "osm-node-4545892158",
+    "coordinates": "osm-node-4545892158",
+    "region": "geoboundaries-pri-adm2"
    },
    "published": true
   },
@@ -6257,6 +6383,62 @@
     "country": "osm-node-5503496321",
     "coordinates": "osm-node-5503496321",
     "region": "geoboundaries-zaf-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "it-nw-secca",
+   "slug": "secca",
+   "name": "Secca",
+   "country": "Italy",
+   "region": "Nord-Ovest",
+   "breakType": null,
+   "coordinates": {
+    "lat": 44.3579,
+    "lon": 8.57677,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "osm-node-5346415026",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/5346415026",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "retrieved": "2026-12-15"
+   },
+   "sources": [
+    {
+     "id": "osm-node-5346415026",
+     "name": "OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5346415026",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "retrieved": "2026-12-15"
+    },
+    {
+     "id": "geoboundaries-ita-adm1",
+     "name": "geoBoundaries ITA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "osm-node-5346415026",
+    "country": "osm-node-5346415026",
+    "coordinates": "osm-node-5346415026",
+    "region": "geoboundaries-ita-adm1"
    },
    "published": true
   },

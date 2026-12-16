@@ -1,0 +1,119 @@
+{
+ "region": "Puerto Rico",
+ "regionId": "puerto-rico",
+ "country": "Puerto Rico",
+ "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
+ "method": "https://download.geofabrik.de/north-america/us/puerto-rico/puerto-rico-latest.osm.pbf. Region from the geoBoundaries PRI ADM2 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
+ "retrieved": "2026-12-15",
+ "checkedAt": "2026-12-15",
+ "osmSnapshot": "2026-12-15",
+ "osmUrl": "https://download.geofabrik.de/north-america/us/puerto-rico/puerto-rico-latest.osm.pbf",
+ "audit": {
+  "osmNodes": 5,
+  "inRegion": 5,
+  "outsideRegion": 0,
+  "ways": 1,
+  "relations": 0,
+  "culled": {
+   "business tag shop=sports": 3
+  },
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "osm",
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "© OpenStreetMap contributors",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+   "role": "Break name and takeoff point.",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "geoboundaries-pri-adm2",
+   "name": "geoBoundaries PRI ADM2",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/PRI/ADM2/",
+   "tier": "map-data",
+   "licence": "Public domain",
+   "licenceUrl": "https://www.geoboundaries.org/",
+   "attribution": "geoBoundaries, boundaries from United States Census Bureau, MAF/TIGER",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-15"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "pr-fiji",
+   "slug": "fiji",
+   "name": "Fiji",
+   "country": "Puerto Rico",
+   "region": "Puerto Rico",
+   "regionSource": {
+    "id": "geoboundaries-pri-adm2",
+    "name": "geoBoundaries PRI ADM2",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/PRI/ADM2/",
+    "tier": "map-data",
+    "licence": "Public domain",
+    "licenceUrl": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-15"
+   },
+   "osm": {
+    "type": "node",
+    "id": 4545892157
+   },
+   "coordinates": {
+    "lat": 18.46925,
+    "lon": -66.08979,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "pr-la-ocho",
+   "slug": "la-ocho",
+   "name": "La Ocho",
+   "country": "Puerto Rico",
+   "region": "Puerto Rico",
+   "regionSource": {
+    "id": "geoboundaries-pri-adm2",
+    "name": "geoBoundaries PRI ADM2",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/PRI/ADM2/",
+    "tier": "map-data",
+    "licence": "Public domain",
+    "licenceUrl": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-15"
+   },
+   "osm": {
+    "type": "node",
+    "id": 4545892158
+   },
+   "coordinates": {
+    "lat": 18.46927,
+    "lon": -66.09221,
+    "basis": "mapped surf spot point (OpenStreetMap)"
+   },
+   "breakType": null,
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "retrieved": "2026-12-15"
+  }
+ ]
+}
