@@ -1,0 +1,5208 @@
+{
+ "regionId": "nord-norge",
+ "region": "Nord-Norge<br />(Northern Norway)",
+ "country": "Norway",
+ "generated": "2026-12-16",
+ "bbox": [
+  64.93917,
+  7.8402,
+  72.4056,
+  33.63965
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 37 routes from Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) (33 added, 2 mapped trails upgraded official); OpenStreetMap map fallback keeps all other mapped trails.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-16"
+ },
+ "areas": [
+  {
+   "id": "nord-norge-nord-norge-br-northern-norway",
+   "slug": "nord-norge-nord-norge-br-northern-norway",
+   "name": "Nord-Norge<br />(Northern Norway)",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 126,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "nord-norge-lwn",
+   "slug": "nord-norge-lwn",
+   "name": "lwn",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "nord-norge-kartverket-offroad",
+   "slug": "kartverket-turrutebasen-off-road-cycling-routes-nord-norge",
+   "name": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS marks these routes with spesialSykkelrutetype 2 (MTB off-road) or 3 (alpine/facility cycling).",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "trails": 33,
+   "source": {
+    "name": "Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge)",
+    "url": "https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-16"
+   },
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  }
+ ],
+ "trails": [
+  {
+   "id": "nord-norge-alta-10-toppers-haldde",
+   "slug": "alta-10-toppers-haldde",
+   "name": "Alta 10-toppers, Haldde",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "lwn",
+   "parentAreaId": "nord-norge-lwn",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 7.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in lwn, MTB scale 1, 7.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-alta-10-toppers-lille-raipas",
+   "slug": "alta-10-toppers-lille-raipas",
+   "name": "Alta 10-toppers, Lille Raipas",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "lwn",
+   "parentAreaId": "nord-norge-lwn",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 2.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "wood",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in lwn, MTB scale 1, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-alta-10-toppers-utsiktspunkt-skoddavarre",
+   "slug": "alta-10-toppers-utsiktspunkt-skoddavarre",
+   "name": "Alta 10-toppers, Utsiktspunkt Skoddavarre",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "lwn",
+   "parentAreaId": "nord-norge-lwn",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0-",
+    "values": [
+     "0-"
+    ]
+   },
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in lwn, MTB scale 0-, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-andenesmarka",
+   "slug": "andenesmarka",
+   "name": "Andenesmarka",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "wood",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-appelsinstein-hueh-gda",
+   "slug": "appelsinstein-hueh-gda",
+   "name": "Appelsinstein-Huehøgda",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-barmarksl-ype",
+   "slug": "barmarksl-ype",
+   "name": "Barmarksløype",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 9.18,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 9.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-bertnesskaret",
+   "slug": "bertnesskaret",
+   "name": "Bertnesskaret",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-black-backside",
+   "slug": "black-backside",
+   "name": "Black Backside",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), IMBA 4, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-blue-uphill",
+   "slug": "blue-uphill",
+   "name": "Blue Uphill",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), IMBA 2, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-bod-markas-bestevenner",
+   "slug": "bod-markas-bestevenner",
+   "name": "Bodømarkas bestevenner",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-bollo",
+   "slug": "bollo",
+   "name": "Bollo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-braaap",
+   "slug": "braaap",
+   "name": "Braaap!",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), IMBA 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-byl-ypa",
+   "slug": "byl-ypa",
+   "name": "Byløypa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "0-",
+     "1",
+     "1-"
+    ]
+   },
+   "lengthKm": 3.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 3.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-crazy-moose",
+   "slug": "crazy-moose",
+   "name": "Crazy Moose",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Nord-Norge<br />(Northern Norway), MTB scale 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-dalbergstien",
+   "slug": "dalbergstien",
+   "name": "Dalbergstien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 2.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-deiligveien",
+   "slug": "deiligveien",
+   "name": "Deiligveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-demingveien",
+   "slug": "demingveien",
+   "name": "Demingveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 2.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-dyrlia",
+   "slug": "dyrlia",
+   "name": "Dyrlia",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-elgtrakket",
+   "slug": "elgtrakket",
+   "name": "Elgtråkket",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-fjellveien",
+   "slug": "fjellveien",
+   "name": "Fjellveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 3.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Sandsøy vel, route no. Turløype 22 på Sands.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 3.6 km.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16). Map geometry remains OpenStreetMap.",
+   "licenceLine": "Map geometry licence: ODbL-1.0 — https://www.openstreetmap.org/copyright. Access source licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-fjellveien-vre",
+   "slug": "fjellveien-vre",
+   "name": "Fjellveien Øvre",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-folkeparken",
+   "slug": "folkeparken",
+   "name": "Folkeparken",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 2.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-framsida",
+   "slug": "framsida",
+   "name": "Framsida",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "1",
+     "3"
+    ]
+   },
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 3, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-frostfjellryggen",
+   "slug": "frostfjellryggen",
+   "name": "Frostfjellryggen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 1.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-gambogdalen",
+   "slug": "gambogdalen",
+   "name": "Gambogdalen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 3.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 3.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-geriljastien",
+   "slug": "geriljastien",
+   "name": "Geriljastien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-gj-khotellet-15-treriksr-ysa",
+   "slug": "gj-khotellet-15-treriksr-ysa",
+   "name": "Gjøkhotellet (15) - Treriksrøysa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 4.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), difficulty not published, 4.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-gondolen-e-push-bike-uphill",
+   "slug": "gondolen-e-push-bike-uphill",
+   "name": "Gondolen / E-/Push-Bike Uphill",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-gahkkorluodda",
+   "slug": "gahkkorluodda",
+   "name": "Gáhkkorluodda",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 2.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-han-tykje-back-jumpline",
+   "slug": "han-tykje-back-jumpline",
+   "name": "Han tykje / Back Jumpline",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-haraldholmen",
+   "slug": "haraldholmen",
+   "name": "Haraldholmen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.32,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "pebblestone",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-harstadvatnet",
+   "slug": "harstadvatnet",
+   "name": "Harstadvatnet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), IMBA 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-hestetrakket",
+   "slug": "hestetrakket",
+   "name": "Hestetråkket",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.99,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-hestvegen",
+   "slug": "hestvegen",
+   "name": "Hestvegen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "0+"
+    ]
+   },
+   "lengthKm": 3.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 3.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-himmelstien",
+   "slug": "himmelstien",
+   "name": "Himmelstien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 9.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 9.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-hoill-brillan",
+   "slug": "hoill-brillan",
+   "name": "Hoill Brillan",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-holmvassasvegen",
+   "slug": "holmvassasvegen",
+   "name": "Holmvassåsvegen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 3.98,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), difficulty not published, 4.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-h-sbl-sat-red-uphill",
+   "slug": "h-sbl-sat-red-uphill",
+   "name": "Hæsblæsat / Red Uphill",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-jakelikollen",
+   "slug": "jakelikollen",
+   "name": "Jakelikollen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-jordfallet",
+   "slug": "jordfallet",
+   "name": "Jordfallet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-jorrakjosen",
+   "slug": "jorrakjosen",
+   "name": "Jorrakjosen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "pebblestone",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 3, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-junkerfjellet-de-luxe",
+   "slug": "junkerfjellet-de-luxe",
+   "name": "Junkerfjellet de luxe",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-juvstien",
+   "slug": "juvstien",
+   "name": "Juvstien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-j-raholmstien",
+   "slug": "j-raholmstien",
+   "name": "Jøraholmstien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-kaldslettstien",
+   "slug": "kaldslettstien",
+   "name": "Kaldslettstien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "0",
+     "2"
+    ]
+   },
+   "lengthKm": 2.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-kalottireitti",
+   "slug": "kalottireitti",
+   "name": "Kalottireitti",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-kantarellen",
+   "slug": "kantarellen",
+   "name": "Kantarellen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 1.1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-keisermarsjen",
+   "slug": "keisermarsjen",
+   "name": "Keisermarsjen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 3, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-keiserstien",
+   "slug": "keiserstien",
+   "name": "Keiserstien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-killiveien",
+   "slug": "killiveien",
+   "name": "Killiveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-kyststien",
+   "slug": "kyststien",
+   "name": "Kyststien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-kayranivaveien",
+   "slug": "kayranivaveien",
+   "name": "Käyränivaveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 3.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), difficulty not published, 3.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-langstillajordet",
+   "slug": "langstillajordet",
+   "name": "Langstillajordet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-langstillastien",
+   "slug": "langstillastien",
+   "name": "Langstillastien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-langvannet-anleggsveien",
+   "slug": "langvannet-anleggsveien",
+   "name": "Langvannet Anleggsveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 3.99,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 2, 4.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-langvannet-rundt-storkulpen",
+   "slug": "langvannet-rundt-storkulpen",
+   "name": "Langvannet Rundt Storkulpen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-langvannet-over-moen",
+   "slug": "langvannet-over-moen",
+   "name": "Langvannet-Over Moen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-langvannsstien-h-yre",
+   "slug": "langvannsstien-h-yre",
+   "name": "Langvannsstien høyre",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 5.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 5.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-lang-ra-appelsinsteinen",
+   "slug": "lang-ra-appelsinsteinen",
+   "name": "Langøra-Appelsinsteinen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-lang-ra-bunkersbyen",
+   "slug": "lang-ra-bunkersbyen",
+   "name": "Langøra-Bunkersbyen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-lang-ra-elvenes",
+   "slug": "lang-ra-elvenes",
+   "name": "Langøra-Elvenes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-linavegen",
+   "slug": "linavegen",
+   "name": "Linavegen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-lyngdalen",
+   "slug": "lyngdalen",
+   "name": "Lyngdalen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "0-",
+     "1"
+    ]
+   },
+   "lengthKm": 2.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-lysl-ypa",
+   "slug": "lysl-ypa",
+   "name": "Lysløypa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0+",
+    "values": [
+     "0+"
+    ]
+   },
+   "lengthKm": 2.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Leka IL, route no. Sy_17.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0+, 2.4 km.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16). Map geometry remains OpenStreetMap.",
+   "licenceLine": "Map geometry licence: ODbL-1.0 — https://www.openstreetmap.org/copyright. Access source licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-lysl-ypa-bj-rnevatn-skihytta",
+   "slug": "lysl-ypa-bj-rnevatn-skihytta",
+   "name": "Lysløypa Bjørnevatn-Skihytta",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 2.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Nord-Norge<br />(Northern Norway), MTB scale 0, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-lysl-ypa-i-kabelvag",
+   "slug": "lysl-ypa-i-kabelvag",
+   "name": "Lysløypa i Kabelvåg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-l-psfjellet",
+   "slug": "l-psfjellet",
+   "name": "Løpsfjellet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-l-psfjellet-myklebostad",
+   "slug": "l-psfjellet-myklebostad",
+   "name": "Løpsfjellet - Myklebostad",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 3, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-malabarisk-back-enduro",
+   "slug": "malabarisk-back-enduro",
+   "name": "Malabarisk / Back Enduro",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-malmveien",
+   "slug": "malmveien",
+   "name": "Malmveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 4.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 5.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-mellab-r-blue-flow",
+   "slug": "mellab-r-blue-flow",
+   "name": "Mellabær / Blue Flow",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 0.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-mellamokkastien",
+   "slug": "mellamokkastien",
+   "name": "Mellamokkastien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-mellamokkaveien",
+   "slug": "mellamokkaveien",
+   "name": "Mellamokkaveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-mellomveien",
+   "slug": "mellomveien",
+   "name": "Mellomveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1",
+     "3"
+    ]
+   },
+   "lengthKm": 0.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-mikkelholmen",
+   "slug": "mikkelholmen",
+   "name": "Mikkelholmen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 1.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-moaveien",
+   "slug": "moaveien",
+   "name": "Moaveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-museotie",
+   "slug": "museotie",
+   "name": "Museotie",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-musvannet-svardalsasen",
+   "slug": "musvannet-svardalsasen",
+   "name": "Musvannet - Svardalsåsen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.31,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-nedre-malmveien",
+   "slug": "nedre-malmveien",
+   "name": "Nedre Malmveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-nedre-maze-ragesluoppal",
+   "slug": "nedre-maze-ragesluoppal",
+   "name": "Nedre-Máze - Rágesluoppal",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.22,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-nesveien",
+   "slug": "nesveien",
+   "name": "Nesveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-nonsbul-ypa",
+   "slug": "nonsbul-ypa",
+   "name": "Nonsbuløypa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "wood",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 3.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-nordlandshagen",
+   "slug": "nordlandshagen",
+   "name": "Nordlandshagen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-nordlysbuen",
+   "slug": "nordlysbuen",
+   "name": "Nordlysbuen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.04,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 3, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-north-shore",
+   "slug": "north-shore",
+   "name": "North Shore",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), IMBA 2, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-omundbakkan",
+   "slug": "omundbakkan",
+   "name": "Omundbakkan",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 0.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-ornesveien",
+   "slug": "ornesveien",
+   "name": "Ornesveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-parasl-ypa",
+   "slug": "parasl-ypa",
+   "name": "Parasløypa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-peis-pa-blue-uphill",
+   "slug": "peis-pa-blue-uphill",
+   "name": "Peis På / Blue Uphill",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), IMBA 2, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-petajasaari",
+   "slug": "petajasaari",
+   "name": "Petajasaari",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-pinfjellet",
+   "slug": "pinfjellet",
+   "name": "Pinfjellet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 0.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-pinsevennstien",
+   "slug": "pinsevennstien",
+   "name": "Pinsevennstien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 1.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-presten",
+   "slug": "presten",
+   "name": "Presten",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-prestevann-hueh-gda",
+   "slug": "prestevann-hueh-gda",
+   "name": "Prestevann Ø - Huehøgda",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-rundt-gr-ten",
+   "slug": "rundt-gr-ten",
+   "name": "Rundt Grøten",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), IMBA 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-russeveien",
+   "slug": "russeveien",
+   "name": "Russeveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 3.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 3, 4.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-r-dfisen",
+   "slug": "r-dfisen",
+   "name": "Rødfisen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-skardalsvegen",
+   "slug": "skardalsvegen",
+   "name": "Skardalsvegen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-skumleskogen",
+   "slug": "skumleskogen",
+   "name": "Skumleskogen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-skytterhusfjellet-prestevann-st",
+   "slug": "skytterhusfjellet-prestevann-st",
+   "name": "Skytterhusfjellet-Prestevann Øst",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-slengbakken",
+   "slug": "slengbakken",
+   "name": "Slengbakken",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-sm-rdalskammen",
+   "slug": "sm-rdalskammen",
+   "name": "Smørdalskammen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-sorrisnivastien",
+   "slug": "sorrisnivastien",
+   "name": "Sorrisnivastien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-spektralen",
+   "slug": "spektralen",
+   "name": "Spektralen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 4, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-stabbursdalen-vanssjavri",
+   "slug": "stabbursdalen-vanssjavri",
+   "name": "Stabbursdalen - Vánššjávri",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-steindalsbreen-hytta",
+   "slug": "steindalsbreen-hytta",
+   "name": "Steindalsbreen hytta",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "0",
+     "1",
+     "3"
+    ]
+   },
+   "lengthKm": 1.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 3, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-sti-tverrelvdalen-lille-raipas",
+   "slug": "sti-tverrelvdalen-lille-raipas",
+   "name": "Sti Tverrelvdalen - Lille Raipas",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1+",
+    "values": [
+     "1",
+     "1+",
+     "2+"
+    ]
+   },
+   "lengthKm": 1.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1+, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-storlia",
+   "slug": "storlia",
+   "name": "Storlia",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.81,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 0, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-storliryggen",
+   "slug": "storliryggen",
+   "name": "Storliryggen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-strandveien",
+   "slug": "strandveien",
+   "name": "Strandveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 1, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-superstien",
+   "slug": "superstien",
+   "name": "Superstien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 3.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-svartdalsasen-landsasbanen-sykkelsti",
+   "slug": "svartdalsasen-landsasbanen-sykkelsti",
+   "name": "Svartdalsåsen - Landsåsbanen \"Sykkelsti\"",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), IMBA 3, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-svartdalsasen-skytterbanen",
+   "slug": "svartdalsasen-skytterbanen",
+   "name": "Svartdalsåsen - Skytterbanen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-s-kkf-rsp-lt-green-family",
+   "slug": "s-kkf-rsp-lt-green-family",
+   "name": "Søkkførspælt / Green Family",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-tanahorn",
+   "slug": "tanahorn",
+   "name": "Tanahorn",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 3.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-telegrafdalen-ketilvarden",
+   "slug": "telegrafdalen-ketilvarden",
+   "name": "Telegrafdalen-Ketilvarden",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 5.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 5.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-trollstien",
+   "slug": "trollstien",
+   "name": "Trollstien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 3, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-tr-nderloam",
+   "slug": "tr-nderloam",
+   "name": "Trønderloam",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-turistvegen",
+   "slug": "turistvegen",
+   "name": "Turistvegen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0-",
+    "values": [
+     "0-"
+    ]
+   },
+   "lengthKm": 1.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 0-, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-vei-til-annasvannet-og-lundstr-mvannet",
+   "slug": "vei-til-annasvannet-og-lundstr-mvannet",
+   "name": "Vei til Annasvannet og Lundstrømvannet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-veien-til-haldi-karasjok",
+   "slug": "veien-til-haldi-karasjok",
+   "name": "Veien til Haldi (Karasjok)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 1.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-verigas-appelsinsteien",
+   "slug": "verigas-appelsinsteien",
+   "name": "Verigas-Appelsinsteien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-verigas-hueh-gda",
+   "slug": "verigas-hueh-gda",
+   "name": "Verigas-Huehøgda",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 2, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-vag-yvannet-s-r",
+   "slug": "vag-yvannet-s-r",
+   "name": "Vågøyvannet sør",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-vag-yvatnet-direkte",
+   "slug": "vag-yvatnet-direkte",
+   "name": "Vågøyvatnet direkte",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 3, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-vag-yvatnet-s-r",
+   "slug": "vag-yvatnet-s-r",
+   "name": "Vågøyvatnet sør",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-ramstad-ramsund",
+   "slug": "ramstad-ramsund",
+   "name": "ramstad - ramsund",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-aideguora-ruossavarrai",
+   "slug": "aideguora-ruossavarrai",
+   "name": "Áideguora Ruoššavárrái",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nord-Norge<br />(Northern Norway), MTB scale 1, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-sterelvdalen",
+   "slug": "sterelvdalen",
+   "name": "Østerelvdalen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nord-Norge<br />(Northern Norway)",
+   "parentAreaId": "nord-norge-nord-norge-br-northern-norway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1-",
+    "values": [
+     "1-"
+    ]
+   },
+   "lengthKm": 3.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nord-Norge<br />(Northern Norway), MTB scale 1-, 3.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nord-norge-beaskadas",
+   "slug": "beaskadas",
+   "name": "Beaskádas",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 6.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Sykkelbyen Alta, route no. Sy_20161129.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Beaskádas, 6.3 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-langnesveien",
+   "slug": "langnesveien",
+   "name": "Langnesveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 2.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Sandsøy vel, route no. Turløype 23 på Sands.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Langnesveien, 2.5 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-strandl-ype",
+   "slug": "strandl-ype",
+   "name": "Strandløype",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 3.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Sandsøy vel, route no. Turløype 24 på Sands.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Strandløype, 3.0 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-vetten",
+   "slug": "vetten",
+   "name": "Vetten",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 2.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Sandsøy vel, route no. Turløype 20 på Sands.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Vetten, 2.7 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-hallevika",
+   "slug": "hallevika",
+   "name": "Hallevika",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 1.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Sandsøy vel, route no. Turløype 25 på Sands.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Hallevika, 1.5 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-kafjorddalen",
+   "slug": "kafjorddalen",
+   "name": "Kåfjorddalen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 28.16,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Nord-Troms Friluftsråd/Visit Lyngenfjord, route no. 9.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Kåfjorddalen, 28.2 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-kids-loop",
+   "slug": "kids-loop",
+   "name": "Kids Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 3 (cycling in an alpine or other facilitated facility), maintained by Stokmarknes Idrettslag Terrengsykkelklubb, route no. 9.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Kids Loop, 0.6 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade G.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-olderdalen-rundt",
+   "slug": "olderdalen-rundt",
+   "name": "Olderdalen rundt",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 1.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Nord-Troms Friluftsråd/Visit Lyngenfjord, route no. 10.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Olderdalen rundt, 1.1 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-andrevarden",
+   "slug": "andrevarden",
+   "name": "Andrevarden",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 3.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Nord-Troms Friluftsråd/Visit Lyngenfjord, route no. 13 A.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Andrevarden, 3.3 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-truisku",
+   "slug": "truisku",
+   "name": "Truisku",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 1.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Nord-Troms Friluftsråd/Visit Lyngenfjord, route no. 12.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Truisku, 1.7 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-sarafossen",
+   "slug": "sarafossen",
+   "name": "Sarafossen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 1.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Nord-Troms Friluftsråd, route no. 14.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Sarafossen, 1.1 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-holmstad-jennestad",
+   "slug": "holmstad-jennestad",
+   "name": "Holmstad - Jennestad",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 7.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Vesterålen friluftsråd, route no. 18707419002.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Holmstad - Jennestad, 7.8 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-lundefjell",
+   "slug": "lundefjell",
+   "name": "Lundefjell",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 4.16,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Nord-Troms Friluftsråd/Visit Lyngenfjord, route no. 13 B.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Lundefjell, 4.2 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-bremnesset",
+   "slug": "bremnesset",
+   "name": "Bremnesset",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 0.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Leka IL, route no. Sy_12.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Bremnesset, 0.8 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade G.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-leka-rundt",
+   "slug": "leka-rundt",
+   "name": "Leka rundt",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 0.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Fylkeskommunen, route no. Sy_10.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Leka rundt, 0.8 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-yvatn-lysvatnet-sandvatnet",
+   "slug": "yvatn-lysvatnet-sandvatnet",
+   "name": "Øyvatn - Lysvatnet - Sandvatnet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 4.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Midtre Skånland Bygdeutvikling turløypelag, route no. MHFT053.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Øyvatn - Lysvatnet - Sandvatnet, 4.2 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-kj-nna-kollan-evenskjer",
+   "slug": "kj-nna-kollan-evenskjer",
+   "name": "Kjønna - Kollan/Evenskjer",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 3.22,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Evenskjer løypelag, route no. MHFT051.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Kjønna - Kollan/Evenskjer, 3.2 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-skanlandsmarka",
+   "slug": "skanlandsmarka",
+   "name": "Skånlandsmarka",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 3.25,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Evenskjer løypelag, route no. MHFT051.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Skånlandsmarka, 3.2 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade G.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-evenskjer-kollan",
+   "slug": "evenskjer-kollan",
+   "name": "Evenskjer - Kollan",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 2.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Evenskjer løypelag, route no. MHFT051.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Evenskjer - Kollan, 2.9 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade G.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-steinsland-kj-nna-evenskjermarka",
+   "slug": "steinsland-kj-nna-evenskjermarka",
+   "name": "Steinsland - Kjønna, Evenskjermarka",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 2.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Evenskjer løypelag, route no. MHFT051.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Steinsland - Kjønna, Evenskjermarka, 2.8 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade G.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-steinsland-svartvannet-evenskjermarka",
+   "slug": "steinsland-svartvannet-evenskjermarka",
+   "name": "Steinsland-Svartvannet, Evenskjermarka",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 3.1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Evenskjer løypelag, route no. MHFT051.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Steinsland-Svartvannet, Evenskjermarka, 3.1 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade G.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-lamsosstien",
+   "slug": "lamsosstien",
+   "name": "Lamsosstien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 2.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Midtre Skånland Bygdeutvikling turløypelag, route no. MHFT053.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Lamsosstien, 2.1 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-asen-rundt",
+   "slug": "asen-rundt",
+   "name": "Åsen rundt",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 5.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Midtre Skånland Bygdeutvikling turløypelag, route no. MHFT053.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Åsen rundt, 5.0 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-h-gasen",
+   "slug": "h-gasen",
+   "name": "Høgåsen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 1.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Midtre Skånland Bygdeutvikling turløypelag, route no. MHFT053.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Høgåsen, 2.0 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-tortenbakken",
+   "slug": "tortenbakken",
+   "name": "Tortenbakken",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 0.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Midtre Skånland Bygdeutvikling turløypelag, route no. MHFT053.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Tortenbakken, 0.9 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-r-dlih-gda",
+   "slug": "r-dlih-gda",
+   "name": "Rødlihøgda",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 1.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Midtre Skånland Bygdeutvikling turløypelag, route no. MHFT053.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Rødlihøgda, 1.4 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-sandfjellet",
+   "slug": "sandfjellet",
+   "name": "Sandfjellet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 3.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Midtre Skånland Bygdeutvikling turløypelag, route no. MHFT053.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Sandfjellet, 3.2 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-r-dlih-gda-tortenbakken",
+   "slug": "r-dlih-gda-tortenbakken",
+   "name": "Rødlihøgda / Tortenbakken",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Midtre Skånland Bygdeutvikling turløypelag, route no. MHFT053.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Rødlihøgda / Tortenbakken, 0.4 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-toviktinden",
+   "slug": "toviktinden",
+   "name": "Toviktinden",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 2.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Ti på topp Harstad, route no. MHFT052.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Toviktinden, 2.0 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-family-green-uphill",
+   "slug": "family-green-uphill",
+   "name": "Family Green Uphill",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Stokmarknes Idrettslag Terrengsykkelklubb, route no. 11.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Family Green Uphill, 0.6 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade G.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-green-fun-rollercoaster",
+   "slug": "green-fun-rollercoaster",
+   "name": "Green Fun Rollercoaster",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 0.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (MTB off-road), maintained by Stokmarknes Idrettslag Terrengsykkelklubb, route no. 12.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Green Fun Rollercoaster, 0.4 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade G.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-vbp-magic-blue-flow",
+   "slug": "vbp-magic-blue-flow",
+   "name": "VBP Magic Blue Flow",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 1.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 3 (cycling in an alpine or other facilitated facility), maintained by Stokmarknes Idrettslag Terrengsykkelklubb, route no. 2.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "VBP Magic Blue Flow, 1.5 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "nord-norge-vbp-red-fun-enduro",
+   "slug": "vbp-red-fun-enduro",
+   "name": "VBP Red Fun Enduro",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes (Nord-Norge)",
+   "parentAreaId": "nord-norge-kartverket-offroad",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 0.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 3 (cycling in an alpine or other facilitated facility), maintained by Stokmarknes Idrettslag Terrengsykkelklubb, route no. 3a-5.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "VBP Red Fun Enduro, 0.5 km official Nord-Norge<br />(Northern Norway) mountain-bike route, Turrutebasen route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceId": "no-kartverket-turrutebasen-nord-norge",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "0,75 km",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "1,1 km",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Barduvegen",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Bieskkángeaidnu",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Blue Backside",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Bolleveien",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Cedarsveien",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Dalbergveien",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Dyrliryggen",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Fritzz",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Frostfjellet - variant",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Green Backside",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Hochlinvegen",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Hopp og sving",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Hoppbakkveien",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Høgliaskogen",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Høgliatoppen",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Jernbaneveien",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Jorra rock garden",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Jøger / Green Uphill",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Kinoveien",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Krøkkat / Black Uphill",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Langbakken",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Maze - Stuoraoaivi",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Miutijohka polkusilta",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "OviRaishiin-connection",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Pinflow",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Rallarvegen",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Red Fun",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rock Garden",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Snarveg",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Sør-Herøyveien",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Tulltak / Red Fun",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Tøvat / Black Tech Uphill",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "slash",
+   "parent": "Nord-Norge<br />(Northern Norway)",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Black Jumpline",
+   "lengthKm": 0.23,
+   "reason": "official line is shorter than 0.35 km minimum"
+  },
+  {
+   "name": "Red Jumpline",
+   "lengthKm": 0.34,
+   "reason": "official line is shorter than 0.35 km minimum"
+  }
+ ]
+}

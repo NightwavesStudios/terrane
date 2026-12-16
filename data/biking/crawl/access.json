@@ -2038,6 +2038,96 @@
    "source": null,
    "sourceType": "official ArcGIS trail lines and tourism circuit shapefiles; no MTB-specific route-line feed",
    "scope": "no accessible named MTB route-line feed: the official Senderos de Chile layer has named trail lines without bicycle/MTB attributes, and SECTRA/SERNATUR feeds cover urban cycleways or touring circuits. Map fallback: 107 mapped trails stay map-only."
+  },
+  "bangladesh": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official forest/land-cover geoportal; no accessible named MTB route-line feed",
+   "scope": "no accessible named route-line feed: BFIS and NSDI geoportals hold forest/land-cover and infrastructure layers only, with no trail lines. Map fallback: 5 mapped trails stay map-only."
+  },
+  "kansai": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official road-cycling KML and prefectural PDF maps; no MTB route-line feed",
+   "scope": "no accessible named MTB route-line feed: the MLIT KML is one on-road Pacific Coast cycle route and prefectural cycling routes are PDFs or web maps without MTB lines. Map fallback: 2 mapped trails stay map-only."
+  },
+  "us-georgia": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official GADNR WMA ArcGIS trail lines with Bike yes/no; no licence or MTB designation; State Parks PDFs only",
+   "scope": "no reusable MTB route-line feed: the GADNR WMA layer marks Bike yes/no only (no MTB designation or stated licence), and Georgia State Parks publishes PDF maps only; mapped trails stay map-only. Map fallback: 573 mapped trails stay map-only."
+  },
+  "us-illinois": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official IDOT bicycle facility inventory; no MTB designation or IDNR trail-line feed",
+   "scope": "no MTB route-line feed: IDOT's inventory lists off-road unpaved facilities without a mountain-bike designation or formal open licence, and IDNR publishes PDF maps only; mapped trails stay map-only. Map fallback: 218 mapped trails stay map-only."
+  },
+  "us-washington": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official state trails ArcGIS layers with bicycle permission; no MTB designation or open licence",
+   "scope": "no MTB-designated route-line feed harvested: Washington State Parks and RCO layers mark bicycle permission only with custom licence terms, so the mapped trails stay map-only. Map fallback: 2104 mapped trails stay map-only."
+  },
+  "uganda": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official forest-reserve GIS and tourism geoportal; no trail-line feed",
+   "scope": "no accessible named route-line feed: NFA offers only a forest-reserve shapefile and the national geoportal holds park boundaries without trails. Map fallback: 23 mapped trails stay map-only."
+  },
+  "centro": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official regional pages with per-itinerary MTB KMZ/GPX; no single reusable route-line feed",
+   "scope": "no reusable MTB route-line feed: Toscana publishes individual MTB itinerary KMZ files without a stated licence, and regional trail WFS/shapefiles are pedestrian/CAI routes only; mapped trails stay map-only. Map fallback: 1543 mapped trails stay map-only."
+  },
+  "vatican-va": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "no official trail source found; no accessible named route-line feed",
+   "scope": "no official trail source: no Vatican trail or cycling geodata portal exists and the map fallback returned no trails. No map-data trails were found."
+  },
+  "northwest-territories": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official NWT roads feature service with trail code and Parks Canada trail layer; no cycling/MTB designation",
+   "scope": "no MTB route-line feed: the NWT roads layer includes a generic RTRLLIN trail code without cycling/MTB attributes and Parks Canada has 0 trail features in the NWT bbox; mapped trails stay map-only. Map fallback: 5 mapped trails stay map-only."
+  },
+  "us-colorado": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official COTREX/CPW ArcGIS trail lines with bicycle permission; no MTB-specific designation",
+   "scope": "no MTB-specific route-line feed harvested: COTREX and CPW trail layers mark bicycle permission only (no mountain-bike grade or designation) under custom licence terms; mapped trails stay map-only. Map fallback: 3080 mapped trails stay map-only."
+  },
+  "madagascar": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official park web pages with circuit tables; no route-line feed",
+   "scope": "no accessible named route-line feed: Madagascar National Parks lists park circuits as HTML tables without geometry or GPX/KMZ, and Andohahela's bicycle trail is text only. Map fallback: 5 mapped trails stay map-only."
+  },
+  "new-zealand": {
+   "access": "official",
+   "source": "nz-doc-tracks-mtb",
+   "sourceType": "official DOC Tracks Open Data MTB-graded tracks plus OpenStreetMap map fallback for gaps",
+   "scope": "Official DOC Tracks Open Data mountain-bike graded tracks cover 306 published trails; the other 1198 mapped New Zealand trails stay map-only."
+  },
+  "nord-norge": {
+   "access": "official",
+   "source": "no-kartverket-turrutebasen-nord-norge",
+   "sourceType": "official Kartverket Turrutebasen WFS off-road cycling routes plus OpenStreetMap map fallback for gaps",
+   "scope": "Official Kartverket Turrutebasen off-road WFS routes cover 35 published trails; the other 127 mapped Nord-Norge trails stay map-only."
+  },
+  "nepal": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official geoportal and park web pages; no trail-line feed",
+   "scope": "no accessible named route-line feed: the national geoportal holds boundaries and topography, and DNPWC park pages list trails as plain text without GPX/KML. Map fallback: 26 mapped trails stay map-only."
+  },
+  "congo-democratic-republic": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official protected-area/forest portals; no trail-line feed",
+   "scope": "no accessible named route-line feed: ICCN and CARPE portals publish protected-area polygons and forest layers only, with no trail or cycling lines. Map fallback: 1 mapped trails stay map-only."
   }
  }
 }

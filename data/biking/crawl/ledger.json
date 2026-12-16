@@ -8,92 +8,17 @@
  },
  "counts": {
   "regions": 578,
-  "done": 444,
+  "done": 459,
   "failed": 0,
-  "queued": 134,
-  "trails": 47236,
-  "official": 4927,
-  "mapOnly": 42309,
-  "withheld": 20244,
-  "areas": 585,
-  "empty": 95
+  "queued": 119,
+  "trails": 56487,
+  "official": 5268,
+  "mapOnly": 51219,
+  "withheld": 24922,
+  "areas": 780,
+  "empty": 96
  },
  "queued": [
-  {
-   "id": "bangladesh",
-   "region": "Bangladesh",
-   "country": "Bangladesh"
-  },
-  {
-   "id": "kansai",
-   "region": "Kansai region (a.k.a. Kinki region)",
-   "country": "Japan"
-  },
-  {
-   "id": "us-georgia",
-   "region": "Georgia",
-   "country": "United States of America"
-  },
-  {
-   "id": "us-illinois",
-   "region": "Illinois",
-   "country": "United States of America"
-  },
-  {
-   "id": "us-washington",
-   "region": "Washington",
-   "country": "United States of America"
-  },
-  {
-   "id": "uganda",
-   "region": "Uganda",
-   "country": "Uganda"
-  },
-  {
-   "id": "centro",
-   "region": "Centro",
-   "country": "Italy"
-  },
-  {
-   "id": "vatican-va",
-   "region": "Vatican",
-   "country": "Vatican"
-  },
-  {
-   "id": "northwest-territories",
-   "region": "Northwest Territories",
-   "country": "Canada"
-  },
-  {
-   "id": "us-colorado",
-   "region": "Colorado",
-   "country": "United States of America"
-  },
-  {
-   "id": "madagascar",
-   "region": "Madagascar",
-   "country": "Madagascar"
-  },
-  {
-   "id": "new-zealand",
-   "region": "New Zealand",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nord-norge",
-   "region": "Nord-Norge<br />(Northern Norway)",
-   "country": "Norway"
-  },
-  {
-   "id": "nepal",
-   "region": "Nepal",
-   "country": "Nepal"
-  },
-  {
-   "id": "congo-democratic-republic",
-   "region": "Democratic Republic of the Congo",
-   "country": "Democratic Republic of the Congo"
-  },
   {
    "id": "ireland-and-northern-ireland",
    "region": "Ireland",
@@ -1247,6 +1172,30 @@
    "note": "trails carry the verified page: Coillte Ballyhoura Mountain Bike Trail page and Coillte cycling page for the waymarked Ballyhoura trails"
   },
   {
+   "id": "bangladesh",
+   "region": "Bangladesh",
+   "country": "Bangladesh",
+   "extract": "asia/bangladesh/bangladesh",
+   "bbox": [
+    18.58403,
+    87.99765,
+    26.64677,
+    92.69714
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible named route-line feed: BFIS and NSDI geoportals hold forest/land-cover and infrastructure layers only, with no trail lines. Map fallback: 5 mapped trails stay map-only.",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 17,
+   "areas": 1,
+   "note": "no accessible named route-line feed: BFIS and NSDI geoportals hold forest/land-cover and infrastructure layers only, with no trail lines. Map fallback: 5 mapped trails stay map-only.",
+   "sourceType": "official forest/land-cover geoportal; no accessible named MTB route-line feed"
+  },
+  {
    "id": "bariloche-argentina",
    "region": "Bariloche, Argentina",
    "country": "Argentina",
@@ -2103,6 +2052,30 @@
    "sourceType": "official state forest geoportal boundaries; no accessible named MTB route-line feed"
   },
   {
+   "id": "centro",
+   "region": "Centro",
+   "country": "Italy",
+   "extract": "europe/italy/centro/centro",
+   "bbox": [
+    40.21443,
+    9.30646,
+    44.4797,
+    14.66855
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Toscana publishes individual MTB itinerary KMZ files without a stated licence, and regional trail WFS/shapefiles are pedestrian/CAI routes only; mapped trails stay map-only. Map fallback: 1543 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1543,
+   "official": 0,
+   "mapOnly": 1543,
+   "withheld": 576,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: Toscana publishes individual MTB itinerary KMZ files without a stated licence, and regional trail WFS/shapefiles are pedestrian/CAI routes only; mapped trails stay map-only. Map fallback: 1543 mapped trails stay map-only.",
+   "sourceType": "official regional pages with per-itinerary MTB KMZ/GPX; no single reusable route-line feed"
+  },
+  {
    "id": "centro-oeste",
    "region": "Centro-Oeste",
    "country": "Brazil",
@@ -2265,6 +2238,30 @@
    "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "congo-democratic-republic",
+   "region": "Democratic Republic of the Congo",
+   "country": "Democratic Republic of the Congo",
+   "extract": "africa/congo-democratic-republic/congo-democratic-republic",
+   "bbox": [
+    -13.5006,
+    11.88343,
+    5.4014,
+    31.33569
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible named route-line feed: ICCN and CARPE portals publish protected-area polygons and forest layers only, with no trail or cycling lines. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 1,
+   "areas": 1,
+   "note": "no accessible named route-line feed: ICCN and CARPE portals publish protected-area polygons and forest layers only, with no trail or cycling lines. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "official protected-area/forest portals; no trail-line feed"
   },
   {
    "id": "costa-rica",
@@ -4479,6 +4476,30 @@
    "note": "trails carry the verified page: City of Kamloops page for the Kamloops Bike Ranch"
   },
   {
+   "id": "kansai",
+   "region": "Kansai region (a.k.a. Kinki region)",
+   "country": "Japan",
+   "extract": "asia/japan/kansai/kansai",
+   "bbox": [
+    33.07898,
+    133.9644,
+    36.4582,
+    137.6573
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible named MTB route-line feed: the MLIT KML is one on-road Pacific Coast cycle route and prefectural cycling routes are PDFs or web maps without MTB lines. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 2,
+   "areas": 1,
+   "note": "no accessible named MTB route-line feed: the MLIT KML is one on-road Pacific Coast cycle route and prefectural cycling routes are PDFs or web maps without MTB lines. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "official road-cycling KML and prefectural PDF maps; no MTB route-line feed"
+  },
+  {
    "id": "karlovarsky",
    "region": "Karlovarský kraj",
    "country": "Czechia",
@@ -5287,6 +5308,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "madagascar",
+   "region": "Madagascar",
+   "country": "Madagascar",
+   "extract": "africa/madagascar/madagascar",
+   "bbox": [
+    -26.5823,
+    42.30124,
+    -11.02746,
+    51.14843
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible named route-line feed: Madagascar National Parks lists park circuits as HTML tables without geometry or GPX/KMZ, and Andohahela's bicycle trail is text only. Map fallback: 5 mapped trails stay map-only.",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 1,
+   "areas": 1,
+   "note": "no accessible named route-line feed: Madagascar National Parks lists park circuits as HTML tables without geometry or GPX/KMZ, and Andohahela's bicycle trail is text only. Map fallback: 5 mapped trails stay map-only.",
+   "sourceType": "official park web pages with circuit tables; no route-line feed"
+  },
+  {
    "id": "madrid",
    "region": "Madrid",
    "country": "Spain",
@@ -6005,6 +6050,30 @@
    "note": "trails carry the verified page: Visit Navarra and Red Explora Navarra pages for Bidasoko bide berdea, Vía Verde del Irati and Vía Verde del Tarazónica; the other 196 mapped trails stay map-only"
   },
   {
+   "id": "nepal",
+   "region": "Nepal",
+   "country": "Nepal",
+   "extract": "asia/nepal/nepal",
+   "bbox": [
+    26.3445,
+    80.04913,
+    30.47822,
+    88.22213
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible named route-line feed: the national geoportal holds boundaries and topography, and DNPWC park pages list trails as plain text without GPX/KML. Map fallback: 26 mapped trails stay map-only.",
+   "source": null,
+   "trails": 26,
+   "official": 0,
+   "mapOnly": 26,
+   "withheld": 42,
+   "areas": 1,
+   "note": "no accessible named route-line feed: the national geoportal holds boundaries and topography, and DNPWC park pages list trails as plain text without GPX/KML. Map fallback: 26 mapped trails stay map-only.",
+   "sourceType": "official geoportal and park web pages; no trail-line feed"
+  },
+  {
    "id": "new-brunswick",
    "region": "New Brunswick",
    "country": "Canada",
@@ -6073,6 +6142,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "official web pages and PDF maps; no bulk route-line feed. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists."
+  },
+  {
+   "id": "new-zealand",
+   "region": "New Zealand",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -56.75268,
+    -179.989,
+    -28.488,
+    179.9999
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official DOC Tracks Open Data mountain-bike graded tracks cover 306 published trails; the other 1198 mapped New Zealand trails stay map-only.",
+   "source": "nz-doc-tracks-mtb",
+   "trails": 1504,
+   "official": 306,
+   "mapOnly": 1198,
+   "withheld": 651,
+   "areas": 10,
+   "note": "Official DOC Tracks Open Data mountain-bike graded tracks cover 306 published trails; the other 1198 mapped New Zealand trails stay map-only.",
+   "sourceType": "official DOC Tracks Open Data MTB-graded tracks plus OpenStreetMap map fallback for gaps"
   },
   {
    "id": "newfoundland-and-labrador",
@@ -6237,6 +6330,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "nord-norge",
+   "region": "Nord-Norge<br />(Northern Norway)",
+   "country": "Norway",
+   "extract": "europe/norway/nord-norge/nord-norge",
+   "bbox": [
+    64.93917,
+    7.8402,
+    72.4056,
+    33.63965
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Kartverket Turrutebasen off-road WFS routes cover 35 published trails; the other 127 mapped Nord-Norge trails stay map-only.",
+   "source": "no-kartverket-turrutebasen-nord-norge",
+   "trails": 162,
+   "official": 35,
+   "mapOnly": 127,
+   "withheld": 37,
+   "areas": 3,
+   "note": "Official Kartverket Turrutebasen off-road WFS routes cover 35 published trails; the other 127 mapped Nord-Norge trails stay map-only.",
+   "sourceType": "official Kartverket Turrutebasen WFS off-road cycling routes plus OpenStreetMap map fallback for gaps"
+  },
+  {
    "id": "norte",
    "region": "Norte",
    "country": "Brazil",
@@ -6350,6 +6467,30 @@
    "withheld": 16,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "northwest-territories",
+   "region": "Northwest Territories",
+   "country": "Canada",
+   "extract": "north-america/canada/northwest-territories/northwest-territories",
+   "bbox": [
+    59.9896,
+    -136.6974,
+    81.65483,
+    -101.976
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed: the NWT roads layer includes a generic RTRLLIN trail code without cycling/MTB attributes and Parks Canada has 0 trail features in the NWT bbox; mapped trails stay map-only. Map fallback: 5 mapped trails stay map-only.",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 3,
+   "areas": 1,
+   "note": "no MTB route-line feed: the NWT roads layer includes a generic RTRLLIN trail code without cycling/MTB attributes and Parks Canada has 0 trail features in the NWT bbox; mapped trails stay map-only. Map fallback: 5 mapped trails stay map-only.",
+   "sourceType": "official NWT roads feature service with trail code and Parks Canada trail layer; no cycling/MTB designation"
   },
   {
    "id": "nova-scotia",
@@ -9083,6 +9224,30 @@
    "note": "trails carry the verified page: forest park mountain biking page"
   },
   {
+   "id": "uganda",
+   "region": "Uganda",
+   "country": "Uganda",
+   "extract": "africa/uganda/uganda",
+   "bbox": [
+    -1.48731,
+    29.57056,
+    4.25055,
+    35.01031
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible named route-line feed: NFA offers only a forest-reserve shapefile and the national geoportal holds park boundaries without trails. Map fallback: 23 mapped trails stay map-only.",
+   "source": null,
+   "trails": 23,
+   "official": 0,
+   "mapOnly": 23,
+   "withheld": 8,
+   "areas": 1,
+   "note": "no accessible named route-line feed: NFA offers only a forest-reserve shapefile and the national geoportal holds park boundaries without trails. Map fallback: 23 mapped trails stay map-only.",
+   "sourceType": "official forest-reserve GIS and tourism geoportal; no trail-line feed"
+  },
+  {
    "id": "united-arab-emirates-ae",
    "region": "United Arab Emirates",
    "country": "United Arab Emirates",
@@ -9223,6 +9388,30 @@
    "note": "trails carry the verified page: Arkansas State Parks Devil's Den State Park Monument Trail page for 7 mapped trails; the other 541 mapped trails stay map-only"
   },
   {
+   "id": "us-colorado",
+   "region": "Colorado",
+   "country": "United States of America",
+   "extract": "north-america/us/colorado/colorado",
+   "bbox": [
+    36.98943,
+    -109.0631,
+    41.00388,
+    -102.0355
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB-specific route-line feed harvested: COTREX and CPW trail layers mark bicycle permission only (no mountain-bike grade or designation) under custom licence terms; mapped trails stay map-only. Map fallback: 3080 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3080,
+   "official": 0,
+   "mapOnly": 3080,
+   "withheld": 1447,
+   "areas": 69,
+   "note": "no MTB-specific route-line feed harvested: COTREX and CPW trail layers mark bicycle permission only (no mountain-bike grade or designation) under custom licence terms; mapped trails stay map-only. Map fallback: 3080 mapped trails stay map-only.",
+   "sourceType": "official COTREX/CPW ArcGIS trail lines with bicycle permission; no MTB-specific designation"
+  },
+  {
    "id": "us-connecticut",
    "region": "Connecticut",
    "country": "United States of America",
@@ -9292,6 +9481,30 @@
    "note": "trails carry the verified page: National Park Service C&O Canal bicycle page and Fort Circle Hiker/Biker Trail page for Chesapeake and Ohio Canal Trail and Hiker Biker Trail; the other 12 mapped trails stay map-only"
   },
   {
+   "id": "us-georgia",
+   "region": "Georgia (US state)",
+   "country": "United States of America",
+   "extract": "north-america/us/georgia/georgia",
+   "bbox": [
+    30.35365,
+    -85.6068,
+    35.00356,
+    -80.74313
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the GADNR WMA layer marks Bike yes/no only (no MTB designation or stated licence), and Georgia State Parks publishes PDF maps only; mapped trails stay map-only. Map fallback: 573 mapped trails stay map-only.",
+   "source": null,
+   "trails": 573,
+   "official": 0,
+   "mapOnly": 573,
+   "withheld": 674,
+   "areas": 5,
+   "note": "no reusable MTB route-line feed: the GADNR WMA layer marks Bike yes/no only (no MTB designation or stated licence), and Georgia State Parks publishes PDF maps only; mapped trails stay map-only. Map fallback: 573 mapped trails stay map-only.",
+   "sourceType": "official GADNR WMA ArcGIS trail lines with Bike yes/no; no licence or MTB designation; State Parks PDFs only"
+  },
+  {
    "id": "us-hawaii",
    "region": "Hawaii",
    "country": "United States of America",
@@ -9336,6 +9549,30 @@
    "withheld": 348,
    "areas": 19,
    "note": "trails carry the verified page: operator and land-manager pages for mapped trails at Schweitzer (16), Tamarack (10), Brundage (18), Sun Valley (3) and Bogus Basin (6), City of Boise Ridge to Rivers (2) and USFS Payette (1 mapped Goose Creek Trail) cover 56 of the 3,061 mapped trails; the other 3,005 mapped trails stay map-only"
+  },
+  {
+   "id": "us-illinois",
+   "region": "Illinois",
+   "country": "United States of America",
+   "extract": "north-america/us/illinois/illinois",
+   "bbox": [
+    36.96731,
+    -91.51608,
+    42.50941,
+    -87.49264
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed: IDOT's inventory lists off-road unpaved facilities without a mountain-bike designation or formal open licence, and IDNR publishes PDF maps only; mapped trails stay map-only. Map fallback: 218 mapped trails stay map-only.",
+   "source": null,
+   "trails": 218,
+   "official": 0,
+   "mapOnly": 218,
+   "withheld": 140,
+   "areas": 1,
+   "note": "no MTB route-line feed: IDOT's inventory lists off-road unpaved facilities without a mountain-bike designation or formal open licence, and IDNR publishes PDF maps only; mapped trails stay map-only. Map fallback: 218 mapped trails stay map-only.",
+   "sourceType": "official IDOT bicycle facility inventory; no MTB designation or IDNR trail-line feed"
   },
   {
    "id": "us-indiana",
@@ -10057,6 +10294,30 @@
    "note": "trails carry the verified page: Ascutney Trails, Stowe town Cady Hill, Vermont Tourism, Millstone Trails, Mobbs Farm, MAMBA, Hinesburg town forest, Vermont FPR, USFS Green Mountain and Kingdom Trails pages for 40 named trails; the other 759 mapped trails stay map-only"
   },
   {
+   "id": "us-washington",
+   "region": "Washington",
+   "country": "United States of America",
+   "extract": "north-america/us/washington/washington",
+   "bbox": [
+    45.53882,
+    -126.7423,
+    49.00708,
+    -116.9115
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB-designated route-line feed harvested: Washington State Parks and RCO layers mark bicycle permission only with custom licence terms, so the mapped trails stay map-only. Map fallback: 2104 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2104,
+   "official": 0,
+   "mapOnly": 2104,
+   "withheld": 1079,
+   "areas": 99,
+   "note": "no MTB-designated route-line feed harvested: Washington State Parks and RCO layers mark bicycle permission only with custom licence terms, so the mapped trails stay map-only. Map fallback: 2104 mapped trails stay map-only.",
+   "sourceType": "official state trails ArcGIS layers with bicycle permission; no MTB designation or open licence"
+  },
+  {
    "id": "us-west-virginia",
    "region": "West Virginia",
    "country": "United States of America",
@@ -10286,6 +10547,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "vatican-va",
+   "region": "Vatican",
+   "country": "Vatican",
+   "extract": "europe/italy/centro/centro",
+   "bbox": [
+    41.89756,
+    12.42754,
+    41.9062,
+    12.43916
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no official trail source: no Vatican trail or cycling geodata portal exists and the map fallback returned no trails. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no official trail source: no Vatican trail or cycling geodata portal exists and the map fallback returned no trails. No map-data trails were found.",
+   "sourceType": "no official trail source found; no accessible named route-line feed"
   },
   {
    "id": "venezuela",

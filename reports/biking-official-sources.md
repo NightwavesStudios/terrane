@@ -543,3 +543,25 @@ The next 15 queued regions after the thin/no-source settlement were worked at th
 | Central Zone (India) | 6 map-only trails | 6 | 1 | No official route-line feed: state forest geoportals publish administrative and protected-area boundaries only. |
 | Belarus | 3 map-only trails | 3 | 3 | No reusable official route-line feed: Naroch National Park GPX bundles sit behind Google Drive links without a licence. |
 | Chile | 107 map-only trails | 107 | 71 | No MTB-specific route-line feed: Senderos de Chile has named trail lines without bicycle/MTB attributes; SECTRA and SERNATUR cover urban cycleways or touring circuits. |
+
+## Next main queue batch: 15 regions, official-first checks plus map fallback (2026-12-16)
+
+The next 15 queued regions were worked at the crawl batch limit of 15. Official land-manager, park and government sources were checked first; Nord-Norge (Kartverket Turrutebasen WFS off-road routes, 35) and New Zealand (DOC Tracks Open Data MTB-graded tracks, 306) yielded named route-line feeds (341 official trails), and the existing OpenStreetMap fallback supplied trails for the gaps and for the other 13 regions. Vatican City has zero trails and is recorded in the ledger with source type and the reason below. Seven hundred and sixty-seven new-region mapped records duplicated older city or region records at the same name and point and were withheld in the audit list, so no existing published record was removed or changed.
+
+| Region | Official / map fallback | Published trails | Withheld | One-line result or reason |
+| --- | --- | ---: | ---: | --- |
+| Bangladesh | 5 map-only | 5 | 17 | No official route-line feed: BFIS and NSDI geoportals hold forest/land-cover and infrastructure layers only. |
+| Kansai | 2 map-only | 2 | 2 | No MTB route-line feed: the MLIT KML is one on-road Pacific Coast cycle route and prefectural routes are PDFs or web maps. |
+| Georgia (US state) | 573 map-only | 573 | 674 | No reusable MTB route-line feed: GADNR WMA marks Bike yes/no only without a stated licence, and State Parks publishes PDF maps. |
+| Illinois | 218 map-only | 218 | 140 | No MTB route-line feed: IDOT off-road unpaved inventory lacks an MTB designation or open licence, and IDNR uses PDF maps. |
+| Washington | 2104 map-only | 2104 | 1079 | No MTB-designated feed harvested: State Parks and RCO layers mark bicycle permission only under custom licence terms. |
+| Uganda | 23 map-only | 23 | 8 | No accessible route-line feed: NFA offers a forest-reserve shapefile only and the national geoportal holds park boundaries. |
+| Centro (Italy) | 1543 map-only | 1543 | 576 | No reusable MTB feed: Toscana per-itinerary KMZ files lack a stated licence, and regional WFS/shapefiles are pedestrian/CAI routes. |
+| Vatican City | 0 trails (zero-trail) | 0 | 0 | Zero trails: no official Vatican trail or cycling geodata source exists, and the map fallback returned 0 trails. |
+| Northwest Territories | 5 map-only | 5 | 3 | No MTB route-line feed: NWT roads layer has a generic RTRLLIN trail code without cycling/MTB attributes; Parks Canada has 0 features there. |
+| Colorado | 3080 map-only | 3080 | 1447 | No MTB-specific feed harvested: COTREX and CPW layers mark bicycle permission only (no MTB grade) under custom licence terms. |
+| Madagascar | 5 map-only | 5 | 1 | No route-line feed: Madagascar National Parks lists circuits as HTML tables without geometry or GPX/KMZ. |
+| New Zealand | 306 official + 1198 map-only | 1504 | 651 | Official DOC Tracks Open Data MTB-graded tracks added 306 official trails; OSM fallback keeps 1,198 map-only trails. |
+| Nord-Norge | 35 official + 127 map-only | 162 | 37 | Official Kartverket Turrutebasen WFS off-road routes added 35 official trails; OSM fallback keeps 127 map-only trails. |
+| Nepal | 26 map-only | 26 | 42 | No route-line feed: the national geoportal holds boundaries/topography and DNPWC lists trails as plain text. |
+| Democratic Republic of the Congo | 1 map-only | 1 | 1 | No route-line feed: ICCN and CARPE publish protected-area polygons and forest layers only. |

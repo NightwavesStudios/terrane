@@ -3991,5 +3991,170 @@
   "retrieved": "2026-12-16",
   "reusable": true,
   "note": "Official Municipality of Penteli mountain-bike page lists numbered MTB routes with GPX zip downloads; names and geometry retrieved 2026-12-16."
+ },
+ "no-kartverket-turrutebasen-nord-norge": {
+  "name": "Kartverket — Turrutebasen (Sykkelrute WFS, Nord-Norge)",
+  "url": "https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute",
+  "tier": 3,
+  "licence": "CC-BY-4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Kartverket",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Turrutebasen machine-readable WFS (app:Sykkelrute). Bbox set to the queue region Nord-Norge; filtered to spesialSykkelrutetype 2 (MTB off-road) and 3 (alpine/facility cycling) and grouped by route name. Retrieved 2026-12-16."
+ },
+ "nz-doc-tracks-mtb": {
+  "name": "Department of Conservation (DOC) — DOC Tracks Open Data (MTB-graded tracks)",
+  "url": "https://doc-deptconservation.opendata.arcgis.com/datasets/8de802e1239c4906947c3b4b8a98c1e3/about",
+  "tier": 3,
+  "licence": "CC-BY-4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Department of Conservation (DOC), New Zealand",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "DOC Tracks Open Data FeatureServer layer 0; filtered to WEB_MTB_CATEGORY present and USER_STATUS OPEN (312 of 319 MTB-graded named tracks); geometry and names retrieved 2026-12-16."
+ },
+ "bd-bfis-geoportal": {
+  "name": "Bangladesh Forest Department / BFIS GeoPortal and NSDI — forest and land layers",
+  "url": "http://geoportal.bforest.gov.bd/",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "http://geoportal.bforest.gov.bd/",
+  "attribution": "Bangladesh Forest Department / BFIS GeoPortal and NSDI — forest and land layers",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no accessible named route-line feed: BFIS and NSDI geoportals hold forest/land-cover and infrastructure layers only, with no trail lines."
+ },
+ "jp-mlit-kinki-cycle-route": {
+  "name": "MLIT Kinki Regional Development Bureau — Pacific Coast Cycling Road KML and prefectural cycling maps",
+  "url": "https://www.kkr.mlit.go.jp/road/pcr/map",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://www.kkr.mlit.go.jp/road/pcr/map",
+  "attribution": "MLIT Kinki Regional Development Bureau — Pacific Coast Cycling Road KML and prefectural cycling maps",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no accessible named MTB route-line feed: the MLIT KML is one on-road Pacific Coast cycle route and prefectural cycling routes are PDFs or web maps without MTB lines."
+ },
+ "us-ga-dnr-wma-trails": {
+  "name": "Georgia DNR Wildlife Resources — WMA Trails (Bike yes/no)",
+  "url": "https://gis-gadnrwrd.opendata.arcgis.com/maps/f5fa9e43dabf4e11977daa78b6698bb7",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://gis-gadnrwrd.opendata.arcgis.com/maps/f5fa9e43dabf4e11977daa78b6698bb7",
+  "attribution": "Georgia DNR Wildlife Resources — WMA Trails (Bike yes/no)",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no reusable MTB route-line feed: the GADNR WMA layer marks Bike yes/no only (no MTB designation or stated licence), and Georgia State Parks publishes PDF maps only; mapped trails stay map-only."
+ },
+ "us-il-idot-bike-inventory": {
+  "name": "Illinois DOT — Bicycle Facility Inventory System (off-road unpaved trails)",
+  "url": "https://idot.illinois.gov/transportation-system/transportation-management/planning/active-transport-projects/bike-plan/bicycle-facility-inventory-system.html",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://idot.illinois.gov/transportation-system/transportation-management/planning/active-transport-projects/bike-plan/bicycle-facility-inventory-system.html",
+  "attribution": "Illinois DOT — Bicycle Facility Inventory System (off-road unpaved trails)",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no MTB route-line feed: IDOT's inventory lists off-road unpaved facilities without a mountain-bike designation or formal open licence, and IDNR publishes PDF maps only; mapped trails stay map-only."
+ },
+ "us-wa-state-parks-trails": {
+  "name": "Washington State Parks / Recreation and Conservation Office — trails databases",
+  "url": "https://geo.wa.gov/datasets/wa-stateparks::parks-trails",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://geo.wa.gov/datasets/wa-stateparks::parks-trails",
+  "attribution": "Washington State Parks / Recreation and Conservation Office — trails databases",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no MTB-designated route-line feed harvested: Washington State Parks and RCO layers mark bicycle permission only with custom licence terms, so the mapped trails stay map-only."
+ },
+ "ug-nfa-geoportal": {
+  "name": "National Forestry Authority Uganda — GIS, Mapping and Inventory",
+  "url": "https://nfa.go.ug/gis-mapping-inventory",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://nfa.go.ug/gis-mapping-inventory",
+  "attribution": "National Forestry Authority Uganda — GIS, Mapping and Inventory",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no accessible named route-line feed: NFA offers only a forest-reserve shapefile and the national geoportal holds park boundaries without trails."
+ },
+ "it-centro-toscana-mtb-kmz": {
+  "name": "Regione Toscana / Emilia-Romagna — hiking and MTB itinerary pages",
+  "url": "https://www.regione.toscana.it/itinerario-naturalistico-toscano",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://www.regione.toscana.it/itinerario-naturalistico-toscano",
+  "attribution": "Regione Toscana / Emilia-Romagna — hiking and MTB itinerary pages",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no reusable MTB route-line feed: Toscana publishes individual MTB itinerary KMZ files without a stated licence, and regional trail WFS/shapefiles are pedestrian/CAI routes only; mapped trails stay map-only."
+ },
+ "none-vatican-va": {
+  "name": "No official trail source — Vatican City State",
+  "url": "https://www.vaticanstate.va/",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://www.vaticanstate.va/",
+  "attribution": "No official trail source — Vatican City State",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no official trail source: no Vatican trail or cycling geodata portal exists and the map fallback returned no trails."
+ },
+ "ca-nwt-geomatics-roads": {
+  "name": "GNWT Centre for Geomatics / Parks Canada — NWT Roads and Trails APCA",
+  "url": "https://services1.arcgis.com/ZIL9uO234SBBPGL7/ArcGIS/rest/services/Northwest_Territories_Roads/FeatureServer/2",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://services1.arcgis.com/ZIL9uO234SBBPGL7/ArcGIS/rest/services/Northwest_Territories_Roads/FeatureServer/2",
+  "attribution": "GNWT Centre for Geomatics / Parks Canada — NWT Roads and Trails APCA",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no MTB route-line feed: the NWT roads layer includes a generic RTRLLIN trail code without cycling/MTB attributes and Parks Canada has 0 trail features in the NWT bbox; mapped trails stay map-only."
+ },
+ "us-co-cotrex-trails": {
+  "name": "Colorado Parks and Wildlife — COTREX Trails / CPW Trail Segments",
+  "url": "https://geodata.colorado.gov/datasets/CPW::cotrex-trails-1",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://geodata.colorado.gov/datasets/CPW::cotrex-trails-1",
+  "attribution": "Colorado Parks and Wildlife — COTREX Trails / CPW Trail Segments",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no MTB-specific route-line feed harvested: COTREX and CPW trail layers mark bicycle permission only (no mountain-bike grade or designation) under custom licence terms; mapped trails stay map-only."
+ },
+ "mg-parcs-madagascar-circuits": {
+  "name": "Madagascar National Parks — park circuits; protectedareas.mg",
+  "url": "https://parcs-madagascar.com/en/parc/tsingy-de-bemaraha-2",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://parcs-madagascar.com/en/parc/tsingy-de-bemaraha-2",
+  "attribution": "Madagascar National Parks — park circuits; protectedareas.mg",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no accessible named route-line feed: Madagascar National Parks lists park circuits as HTML tables without geometry or GPX/KMZ, and Andohahela's bicycle trail is text only."
+ },
+ "np-survey-geoportal": {
+  "name": "Survey Department National Geoportal / DNPWC — park pages",
+  "url": "https://nationalgeoportal.gov.np/",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://nationalgeoportal.gov.np/",
+  "attribution": "Survey Department National Geoportal / DNPWC — park pages",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no accessible named route-line feed: the national geoportal holds boundaries and topography, and DNPWC park pages list trails as plain text without GPX/KML."
+ },
+ "cd-iccn-protected-areas": {
+  "name": "ICCN / CARPE — protected areas and forest layers",
+  "url": "https://carpe-worldresources.opendata.arcgis.com/",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://carpe-worldresources.opendata.arcgis.com/",
+  "attribution": "ICCN / CARPE — protected areas and forest layers",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no accessible named route-line feed: ICCN and CARPE portals publish protected-area polygons and forest layers only, with no trail or cycling lines."
  }
 }

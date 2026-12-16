@@ -230,7 +230,8 @@ function siteFilesPlugin(): Plugin {
     configureServer(server) {
       server.middlewares.use((request, response, next) => {
         const url = (request.url ?? "").split("?")[0];
-        if (!SITE_FILE_PATHS.has(url)) {
+        const isSitemapPageChunk = /^\/sitemap-pages-\d+\.xml$/.test(url);
+        if (!SITE_FILE_PATHS.has(url) && !isSitemapPageChunk) {
           next();
           return;
         }

@@ -220,28 +220,38 @@ export async function buildSitemap(): Promise<{
     ],
   };
 
-  const children: SitemapFile[] = (
-    [
-      ["sitemap-places.xml", groups.places],
-      ["sitemap-sections.xml", groups.sections],
-      ["sitemap-guides.xml", groups.guides],
-      ["sitemap-pages.xml", groups.pages],
-    ] as const
-  ).map(([fileName, paths]) => {
-    const unique = [...new Set(paths)];
-    if (unique.length > URL_LIMIT) {
+  const uniqueGroups = {
+    places: [...new Set(groups.places)],
+    sections: [...new Set(groups.sections)],
+    guides: [...new Set(groups.guides)],
+    pages: [...new Set(groups.pages)],
+  };
+
+  const specs: [string, string[]][] = [
+    ["sitemap-places.xml", uniqueGroups.places],
+    ["sitemap-sections.xml", uniqueGroups.sections],
+    ["sitemap-guides.xml", uniqueGroups.guides],
+  ];
+  for (let offset = 0; offset < uniqueGroups.pages.length; offset += URL_LIMIT) {
+    const index = offset / URL_LIMIT;
+    const fileName = index === 0 ? "sitemap-pages.xml" : `sitemap-pages-${index + 1}.xml`;
+    specs.push([fileName, uniqueGroups.pages.slice(offset, offset + URL_LIMIT)]);
+  }
+
+  const children: SitemapFile[] = specs.map(([fileName, paths]) => {
+    if (paths.length > URL_LIMIT) {
       throw new Error(
-        `${fileName} holds ${unique.length} URLs; one sitemap may hold ${URL_LIMIT}. Split it further.`,
+        `${fileName} holds ${paths.length} URLs; one sitemap may hold ${URL_LIMIT}. Split it further.`,
       );
     }
-    return { fileName, xml: urlsetXml(origin, lastmod, unique), count: unique.length };
+    return { fileName, xml: urlsetXml(origin, lastmod, paths), count: paths.length };
   });
 
   const counts: SitemapCounts = {
-    places: children[0].count,
-    sections: children[1].count,
-    guides: children[2].count,
-    pages: children[3].count,
+    places: uniqueGroups.places.length,
+    sections: uniqueGroups.sections.length,
+    guides: uniqueGroups.guides.length,
+    pages: uniqueGroups.pages.length,
     total: children.reduce((total, child) => total + child.count, 0),
   };
 
