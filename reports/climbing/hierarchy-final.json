@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-16",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56065,
-    "mapPointsBefore": 11359,
-    "mapPointsAfter": 11353,
-    "drawnBefore": 11359,
-    "drawnAfter": 11353,
-    "sectionsBefore": 44102,
-    "sectionsAfter": 44108,
-    "regions": 604,
-    "familiesChanged": 3,
-    "movedToSection": 6,
+    "publishedRows": 56122,
+    "mapPointsBefore": 11396,
+    "mapPointsAfter": 11381,
+    "drawnBefore": 11396,
+    "drawnAfter": 11381,
+    "sectionsBefore": 44121,
+    "sectionsAfter": 44136,
+    "regions": 605,
+    "familiesChanged": 7,
+    "movedToSection": 15,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 6
+    "distinctCoordinateSections": 15
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,22 +43,50 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "120014716",
-      "name": "Tufa Sector",
+      "key": "122686046",
+      "name": "Hammerbruddet",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
     },
     {
-      "key": "124806517",
-      "name": "Súľovské Skaly",
+      "key": "201431087",
+      "name": "Lower Cove",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "116580964",
+      "name": "Moseløkken Stenbrud",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "109131904",
+      "name": "Cuilcagh",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
     },
     {
-      "key": "124779022",
-      "name": "Porubka",
+      "key": "122685641",
+      "name": "Vang Granitbrud",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "109159448",
+      "name": "Brimstones",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "201164945",
+      "name": "Hen Mountain",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -66,45 +94,108 @@
   ],
   "moved": [
     {
-      "name": "Lietacky",
-      "key": "124779054",
-      "cragKey": "124779022",
-      "cragName": "Porubka",
+      "name": "Bambi",
+      "key": "124842811",
+      "cragKey": "122686046",
+      "cragName": "Hammerbruddet",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Lower Sector",
-      "key": "124504148",
-      "cragKey": "120014716",
-      "cragName": "Tufa Sector",
+      "name": "Bowlingvæggen",
+      "key": "122577315",
+      "cragKey": "116580964",
+      "cragName": "Moseløkken Stenbrud",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Middle Sector",
-      "key": "124504164",
-      "cragKey": "120014716",
-      "cragName": "Tufa Sector",
+      "name": "Brimstone Edge",
+      "key": "109167361",
+      "cragKey": "109159448",
+      "cragName": "Brimstones",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Obelisk",
-      "key": "124806521",
-      "cragKey": "124806517",
-      "cragName": "Súľovské Skaly",
+      "name": "Chip Og Vaeggen",
+      "key": "124842855",
+      "cragKey": "122686046",
+      "cragName": "Hammerbruddet",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Upper Sector",
-      "key": "124504221",
-      "cragKey": "120014716",
-      "cragName": "Tufa Sector",
+      "name": "Croc Rock",
+      "key": "109134415",
+      "cragKey": "109131904",
+      "cragName": "Cuilcagh",
       "exactCoordinateSibling": false
     },
     {
-      "name": "VPN",
-      "key": "124806570",
-      "cragKey": "124806517",
-      "cragName": "Súľovské Skaly",
+      "name": "Den Røde Væg",
+      "key": "122685916",
+      "cragKey": "122685641",
+      "cragName": "Vang Granitbrud",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "First corner",
+      "key": "201431179",
+      "cragKey": "201431087",
+      "cragName": "Lower Cove",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "First Things First",
+      "key": "109156738",
+      "cragKey": "109131904",
+      "cragName": "Cuilcagh",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Las Vegas Væggen",
+      "key": "122685711",
+      "cragKey": "122685641",
+      "cragName": "Vang Granitbrud",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Laustvæggen",
+      "key": "116580967",
+      "cragKey": "116580964",
+      "cragName": "Moseløkken Stenbrud",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Plankebøffen",
+      "key": "201187230",
+      "cragKey": "122686046",
+      "cragName": "Hammerbruddet",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Second Corner",
+      "key": "203556761",
+      "cragKey": "201431087",
+      "cragName": "Lower Cove",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Skolevæggen",
+      "key": "122704516",
+      "cragKey": "116580964",
+      "cragName": "Moseløkken Stenbrud",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Summit Tor",
+      "key": "201165052",
+      "cragKey": "201164945",
+      "cragName": "Hen Mountain",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Third Corner",
+      "key": "203556804",
+      "cragKey": "201431087",
+      "cragName": "Lower Cove",
       "exactCoordinateSibling": false
     }
   ],
