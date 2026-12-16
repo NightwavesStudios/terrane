@@ -4,15 +4,15 @@ Generated: 2026-12-16
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **7,151**
-- Areas with a usable point: **7,101**
-- Directory ids with a row: **7,099**
-- Rows added by this source: **6,868**
-- New rows that still carry a map point: **2,261**
-- Matched to an existing crag: **233**
-- Queue remaining: **307**
+- Directory areas seen: **7,211**
+- Areas with a usable point: **7,161**
+- Directory ids with a row: **7,159**
+- Rows added by this source: **6,884**
+- New rows that still carry a map point: **2,272**
+- Matched to an existing crag: **277**
+- Queue remaining: **272**
 
-Last batch: 239, 30 pages in 1815s, 30 network and 0 cache.
+Last batch: 241, 30 pages in 1817s, 30 network and 0 cache.
 
 ## New map points per country
 
@@ -32,8 +32,8 @@ Last batch: 239, 30 pages in 1815s, 30 network and 0 cache.
 | Portugal | 98 | 98 | 38 | 80 |
 | Ireland | 74 | 74 | 40 | 74 |
 | Sweden | 75 | 75 | 49 | 71 |
+| Canada | 118 | 117 | 73 | 62 |
 | Poland | 68 | 68 | 32 | 57 |
-| Canada | 58 | 57 | 38 | 46 |
 | Hungary | 42 | 42 | 12 | 42 |
 | Montenegro | 39 | 39 | 28 | 39 |
 | Albania | 37 | 37 | 29 | 36 |
@@ -65,7 +65,7 @@ Last batch: 239, 30 pages in 1815s, 30 network and 0 cache.
 
 | Country | Rows | Rows with an MP id | Harvested areas | Reason |
 | --- | ---: | ---: | ---: | --- |
-| Canada | 2971 | 0 | 58 | below the MP id share threshold; the next batch adds more areas |
+| Canada | 2971 | 0 | 118 | below the MP id share threshold; the next batch adds more areas |
 | Germany | 1494 | 0 | 789 | below the MP id share threshold; the next batch adds more areas |
 | France | 1191 | 0 | 829 | below the MP id share threshold; the next batch adds more areas |
 | Poland | 1171 | 0 | 68 | below the MP id share threshold; the next batch adds more areas |

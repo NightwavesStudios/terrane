@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-16",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56287,
-    "mapPointsBefore": 11450,
-    "mapPointsAfter": 11440,
-    "drawnBefore": 11450,
-    "drawnAfter": 11440,
-    "sectionsBefore": 44231,
-    "sectionsAfter": 44241,
+    "publishedRows": 56303,
+    "mapPointsBefore": 11456,
+    "mapPointsAfter": 11451,
+    "drawnBefore": 11456,
+    "drawnAfter": 11451,
+    "sectionsBefore": 44241,
+    "sectionsAfter": 44246,
     "regions": 606,
-    "familiesChanged": 1,
-    "movedToSection": 10,
+    "familiesChanged": 3,
+    "movedToSection": 5,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 10
+    "exactCoordinateSiblings": 3,
+    "distinctCoordinateSections": 2
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,82 +43,61 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "113492652",
-      "name": "Mainface",
-      "beforeMapPoints": 11,
+      "key": "201290621",
+      "name": "River Wall",
+      "beforeMapPoints": 3,
       "afterMapPoints": 1,
-      "changedRows": 10
+      "changedRows": 2
+    },
+    {
+      "key": "126621460",
+      "name": "Summerville Bay",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "123763842",
+      "name": "Walton-East Sector Ice",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "1 - Deep South End",
-      "key": "119605998",
-      "cragKey": "113492652",
-      "cragName": "Mainface",
+      "name": "Coffee Boulder",
+      "key": "126621484",
+      "cragKey": "126621460",
+      "cragName": "Summerville Bay",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Lower River Wall",
+      "key": "201290737",
+      "cragKey": "201290621",
+      "cragName": "River Wall",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Seal Boulders",
+      "key": "126621474",
+      "cragKey": "126621460",
+      "cragName": "Summerville Bay",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Slab City",
+      "key": "123763864",
+      "cragKey": "123763842",
+      "cragName": "Walton-East Sector Ice",
       "exactCoordinateSibling": false
     },
     {
-      "name": "2 - Mr. Puff Area",
-      "key": "113493565",
-      "cragKey": "113492652",
-      "cragName": "Mainface",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "2a - Lunchbucket Ledge",
-      "key": "201904256",
-      "cragKey": "113492652",
-      "cragName": "Mainface",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "3 - Green Wall",
-      "key": "201377436",
-      "cragKey": "113492652",
-      "cragName": "Mainface",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "3a - Nate’s Nook",
-      "key": "114780711",
-      "cragKey": "113492652",
-      "cragName": "Mainface",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "4 - The Ramps",
-      "key": "201924466",
-      "cragKey": "113492652",
-      "cragName": "Mainface",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "5 - North Buttress",
-      "key": "113493535",
-      "cragKey": "113492652",
-      "cragName": "Mainface",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "5a - High Ledge",
-      "key": "201904323",
-      "cragKey": "113492652",
-      "cragName": "Mainface",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "A - E-Gully",
-      "key": "113492706",
-      "cragKey": "113492652",
-      "cragName": "Mainface",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "B - Mini's",
-      "key": "201834568",
-      "cragKey": "113492652",
-      "cragName": "Mainface",
+      "name": "Upper River Wall",
+      "key": "201290633",
+      "cragKey": "201290621",
+      "cragName": "River Wall",
       "exactCoordinateSibling": false
     }
   ],
