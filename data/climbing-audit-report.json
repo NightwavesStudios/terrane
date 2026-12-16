@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "source": "OpenBeta + English Wikipedia/Wikidata + admission audit",
   "method": "Every source row is classified. Published rows must be a real climbing place with a public source page (an exact Mountain Project area id or an exact Wikipedia article); known closure/private/no-access and facility/tour-product rows are blocked; numeric source-only rows stay published with the activity gap stated; unverified OpenBeta UUID rows with no per-record page are quarantined rather than shown without a citation. Verified requires an exact article title, a Wikidata point within 2 km, a non-settlement item and a climbing-area or climbable-landform category. Recorded means OpenBeta aggregates at least one climb under the area or a descendant.",
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 55960,
-    "published": 55727,
+    "checked": 55990,
+    "published": 55757,
     "blocked": 233,
     "blockedByReason": {
       "duplicate_identity": 110,
@@ -28,9 +28,9 @@
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 19,
     "accessWordingReview": 8,
-    "activityUnresolved": 6296,
+    "activityUnresolved": 6326,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 6277,
+      "source_only_no_activity": 6307,
       "facility_like_name_without_activity": 19
     },
     "samples": {
@@ -296,9 +296,9 @@
         }
       ],
       "activityUnresolved": {
-        "count": 6301,
+        "count": 6331,
         "byReason": {
-          "source_only_no_activity": 6277,
+          "source_only_no_activity": 6307,
           "facility_like_name_without_activity": 19
         },
         "samples": [
@@ -434,15 +434,15 @@
     ]
   },
   "counts": {
-    "total": 55960,
-    "published": 55727,
+    "total": 55990,
+    "published": 55757,
     "duplicateSuppressed": 110,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 6296,
+    "sourceOnly": 6326,
     "suppressed": 233,
     "evidenceBlocked": 4,
     "admissionBlocked": 115,
@@ -452,21 +452,21 @@
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 91,
-    "activityUnresolved": 6296,
+    "activityUnresolved": 6326,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 19,
     "accessWordingReview": 8,
-    "roots": 8119,
-    "mountainProjectLinked": 35961,
+    "roots": 8121,
+    "mountainProjectLinked": 35991,
     "openBetaLinked": 41137,
     "osmELEMENTLinked": 8294,
-    "tier1": 42239,
+    "tier1": 42269,
     "tier2": 8294,
     "tier3": 5194,
     "withDisciplines": 49431,
-    "withRegion": 48003,
-    "mappedCoordinates": 55648,
+    "withRegion": 48033,
+    "mappedCoordinates": 55678,
     "coarseCoordinates": 79,
     "missingCoordinates": 0,
     "countries": 79
@@ -486,7 +486,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 6296,
+      "activityUnresolvedPublished": 6326,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
@@ -511,8 +511,8 @@
     "verified": 451,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 6296,
-    "activityUnresolved": 6296,
+    "sourceOnly": 6326,
+    "activityUnresolved": 6326,
     "blocked": 233,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."

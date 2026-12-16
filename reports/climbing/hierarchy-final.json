@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55727,
-    "mapPointsBefore": 11222,
-    "mapPointsAfter": 11195,
-    "drawnBefore": 11222,
-    "drawnAfter": 11195,
-    "sectionsBefore": 43905,
-    "sectionsAfter": 43932,
+    "publishedRows": 55757,
+    "mapPointsBefore": 11225,
+    "mapPointsAfter": 11206,
+    "drawnBefore": 11225,
+    "drawnAfter": 11206,
+    "sectionsBefore": 43932,
+    "sectionsAfter": 43951,
     "regions": 600,
-    "familiesChanged": 12,
-    "movedToSection": 27,
+    "familiesChanged": 7,
+    "movedToSection": 19,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 4,
-    "distinctCoordinateSections": 23
+    "exactCoordinateSiblings": 0,
+    "distinctCoordinateSections": 19
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,43 +43,36 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "113223760",
-      "name": "Stångehuvud",
+      "key": "107920326",
+      "name": "Mt. Parnitha",
+      "beforeMapPoints": 7,
+      "afterMapPoints": 1,
+      "changedRows": 6
+    },
+    {
+      "key": "119431886",
+      "name": "Hohe Wand",
       "beforeMapPoints": 5,
       "afterMapPoints": 1,
       "changedRows": 4
     },
     {
-      "key": "107920326",
-      "name": "Mt. Parnitha",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "117705719",
-      "name": "Rax-Schneeberg-Group",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "107907050",
-      "name": "Rjukan",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "108488742",
-      "name": "Agios Farago",
+      "key": "113224961",
+      "name": "Brappersberget",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
     },
     {
-      "key": "111568571",
-      "name": "Peilstein",
+      "key": "110648535",
+      "name": "Mt. Penteli",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "107907050",
+      "name": "Rjukan",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
@@ -92,36 +85,8 @@
       "changedRows": 2
     },
     {
-      "key": "202923049",
-      "name": "Theriso Gorge",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "123296694",
-      "name": "Vaganac Sectors",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "118231281",
-      "name": "Voulismeno Aloni",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "119431886",
-      "name": "Hohe Wand",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "123280363",
-      "name": "Totes Gebirge",
+      "key": "107770696",
+      "name": "Bergell",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -129,192 +94,136 @@
   ],
   "moved": [
     {
-      "name": "A Muerte",
-      "key": "122138927",
-      "cragKey": "108488742",
-      "cragName": "Agios Farago",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Albatros Nest",
-      "key": "112357164",
-      "cragKey": "202923049",
-      "cragName": "Theriso Gorge",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Apenati Alogopetra",
-      "key": "201995821",
+      "name": "Alogopetra",
+      "key": "202314562",
       "cragKey": "107920326",
       "cragName": "Mt. Parnitha",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Area Völlerin",
-      "key": "119432049",
+      "name": "Area Fuchsloch",
+      "key": "122343165",
       "cragKey": "119431886",
       "cragName": "Hohe Wand",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Bullen",
-      "key": "107992639",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Chouni",
-      "key": "200634690",
+      "name": "Arma",
+      "key": "204011242",
       "cragKey": "107920326",
       "cragName": "Mt. Parnitha",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Fadenwände",
-      "key": "120547892",
-      "cragKey": "117705719",
-      "cragName": "Rax-Schneeberg-Group",
+      "name": "Blindtarmen and Juvsøyla",
+      "key": "108426575",
+      "cragKey": "107907050",
+      "cragName": "Rjukan",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Ferata South Buttress, North Face",
-      "key": "123296763",
-      "cragKey": "123296694",
-      "cragName": "Vaganac Sectors",
+      "name": "Dionysos",
+      "key": "119546717",
+      "cragKey": "110648535",
+      "cragName": "Mt. Penteli",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Fyli",
-      "key": "201997621",
+      "name": "Freestanding Tower",
+      "key": "106883431",
+      "cragKey": "106883416",
+      "cragName": "Šuplja Stina (aka Cliffbase)",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Giannoula Gorge",
+      "key": "202074381",
       "cragKey": "107920326",
       "cragName": "Mt. Parnitha",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Garden",
-      "key": "106883423",
+      "name": "Gkoura Gorge",
+      "key": "204246570",
+      "cragKey": "107920326",
+      "cragName": "Mt. Parnitha",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Große Kanzel",
+      "key": "120555429",
+      "cragKey": "119431886",
+      "cragName": "Hohe Wand",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Harbour",
+      "key": "110557870",
       "cragKey": "106883416",
       "cragName": "Šuplja Stina (aka Cliffbase)",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Kvartsväggen",
-      "key": "113224017",
-      "cragKey": "113223760",
-      "cragName": "Stångehuvud",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Las Boulas",
-      "key": "122138930",
-      "cragKey": "108488742",
-      "cragName": "Agios Farago",
+      "name": "Hochkogel",
+      "key": "200392590",
+      "cragKey": "119431886",
+      "cragName": "Hohe Wand",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Lilla Munkevik",
-      "key": "113224075",
-      "cragKey": "113223760",
-      "cragName": "Stångehuvud",
+      "name": "Little Wall",
+      "key": "122531558",
+      "cragKey": "113224961",
+      "cragName": "Brappersberget",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Loswand",
-      "key": "120547062",
-      "cragKey": "117705719",
-      "cragName": "Rax-Schneeberg-Group",
+      "name": "Pan's Cave Trail",
+      "key": "202074426",
+      "cragKey": "107920326",
+      "cragName": "Mt. Parnitha",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Lower Area",
-      "key": "118231311",
-      "cragKey": "118231281",
-      "cragName": "Voulismeno Aloni",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Lucky Lisa",
-      "key": "107992658",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Munkevik",
-      "key": "113224149",
-      "cragKey": "113223760",
-      "cragName": "Stångehuvud",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Munkeviksdalen",
-      "key": "113224212",
-      "cragKey": "113223760",
-      "cragName": "Stångehuvud",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Mystiko Monopati (Hidden Path)",
-      "key": "112241587",
-      "cragKey": "202923049",
-      "cragName": "Theriso Gorge",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Nye Vemorkfoss",
-      "key": "108426569",
+      "name": "Sabotørfossen and Der Graue",
+      "key": "108426572",
       "cragKey": "107907050",
       "cragName": "Rjukan",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Peilstein Hauptwände (main wall)",
-      "key": "111568716",
-      "cragKey": "111568571",
-      "cragName": "Peilstein",
+      "name": "Sfendali",
+      "key": "203040773",
+      "cragKey": "107920326",
+      "cragName": "Mt. Parnitha",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Pine",
-      "key": "106883426",
-      "cragKey": "106883416",
-      "cragName": "Šuplja Stina (aka Cliffbase)",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Radijator",
-      "key": "123378441",
-      "cragKey": "123296694",
-      "cragName": "Vaganac Sectors",
+      "name": "Sibligades",
+      "key": "121129127",
+      "cragKey": "110648535",
+      "cragName": "Mt. Penteli",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Stadelwand",
-      "key": "124928455",
-      "cragKey": "117705719",
-      "cragName": "Rax-Schneeberg-Group",
+      "name": "Sonnenuhrwand",
+      "key": "119432338",
+      "cragKey": "119431886",
+      "cragName": "Hohe Wand",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Thalhofergrat",
-      "key": "127264884",
-      "cragKey": "111568571",
-      "cragName": "Peilstein",
+      "name": "South Wall",
+      "key": "122531555",
+      "cragKey": "113224961",
+      "cragName": "Brappersberget",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Trisselwand",
-      "key": "201370028",
-      "cragKey": "123280363",
-      "cragName": "Totes Gebirge",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Upper Area",
-      "key": "118231314",
-      "cragKey": "118231281",
-      "cragName": "Voulismeno Aloni",
+      "name": "Torre Innominata di Cacciabella",
+      "key": "201532091",
+      "cragKey": "107770696",
+      "cragName": "Bergell",
       "exactCoordinateSibling": false
     }
   ],
