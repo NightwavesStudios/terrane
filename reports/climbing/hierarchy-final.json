@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-16",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55785,
-    "mapPointsBefore": 11234,
-    "mapPointsAfter": 11215,
-    "drawnBefore": 11234,
-    "drawnAfter": 11215,
-    "sectionsBefore": 43951,
-    "sectionsAfter": 43970,
+    "publishedRows": 55844,
+    "mapPointsBefore": 11260,
+    "mapPointsAfter": 11245,
+    "drawnBefore": 11260,
+    "drawnAfter": 11245,
+    "sectionsBefore": 43984,
+    "sectionsAfter": 43999,
     "regions": 600,
-    "familiesChanged": 11,
-    "movedToSection": 19,
+    "familiesChanged": 5,
+    "movedToSection": 15,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 1,
-    "distinctCoordinateSections": 18
+    "exactCoordinateSiblings": 8,
+    "distinctCoordinateSections": 7
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,78 +43,36 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "124925784",
-      "name": "Mt. Ymittos",
-      "beforeMapPoints": 6,
+      "key": "106790317",
+      "name": "Bajót",
+      "beforeMapPoints": 7,
       "afterMapPoints": 1,
-      "changedRows": 5
+      "changedRows": 6
     },
     {
-      "key": "203026966",
-      "name": "Björkberget",
+      "key": "125093264",
+      "name": "Rocher du Castel (Pont a Lesse)",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "201518689",
+      "name": "Rochers de Sy",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "106756120",
+      "name": "Tündér Szikla",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
     },
     {
-      "key": "112079025",
-      "name": "Leonidio",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "110648535",
-      "name": "Mt. Penteli",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "107907050",
-      "name": "Rjukan",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "109327571",
-      "name": "Bernina",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "203076313",
-      "name": "Brofjället",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "120547776",
-      "name": "Flatzer Wand",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "106883416",
-      "name": "Šuplja Stina (aka Cliffbase)",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "116670488",
-      "name": "Vela Stiniva Crags",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "200394149",
-      "name": "Wachau",
+      "key": "106781630",
+      "name": "Tardosbánya",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -122,136 +80,108 @@
   ],
   "moved": [
     {
-      "name": "Achleitenwand",
-      "key": "200394163",
-      "cragKey": "200394149",
-      "cragName": "Wachau",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Corn Boval",
-      "key": "109327580",
-      "cragKey": "109327571",
-      "cragName": "Bernina",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Damari",
-      "key": "202548906",
-      "cragKey": "110648535",
-      "cragName": "Mt. Penteli",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Elona",
-      "key": "113827529",
-      "cragKey": "112079025",
-      "cragName": "Leonidio",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Karavi",
-      "key": "124925804",
-      "cragKey": "124925784",
-      "cragName": "Mt. Ymittos",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Lelaki",
-      "key": "126239379",
-      "cragKey": "124925784",
-      "cragName": "Mt. Ymittos",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Lilla Väggen",
-      "key": "203076337",
-      "cragKey": "203076313",
-      "cragName": "Brofjället",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Lipton",
-      "key": "108426581",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Mars",
-      "key": "113813398",
-      "cragKey": "112079025",
-      "cragName": "Leonidio",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Nedre Väggen",
-      "key": "203065853",
-      "cragKey": "203026966",
-      "cragName": "Björkberget",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Ntouka",
-      "key": "201007232",
-      "cragKey": "124925784",
-      "cragName": "Mt. Ymittos",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sector C - The Cave",
-      "key": "116691092",
-      "cragKey": "116670488",
-      "cragName": "Vela Stiniva Crags",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sesi",
-      "key": "125248946",
-      "cragKey": "124925784",
-      "cragName": "Mt. Ymittos",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Shadow",
-      "key": "113743067",
-      "cragKey": "106883416",
-      "cragName": "Šuplja Stina (aka Cliffbase)",
+      "name": "Árnyas Fal",
+      "key": "106783158",
+      "cragKey": "106781630",
+      "cragName": "Tardosbánya",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Spilia Daveli",
-      "key": "124914289",
-      "cragKey": "110648535",
-      "cragName": "Mt. Penteli",
+      "name": "Castel 1",
+      "key": "125093298",
+      "cragKey": "125093264",
+      "cragName": "Rocher du Castel (Pont a Lesse)",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Castel 2",
+      "key": "125093551",
+      "cragKey": "125093264",
+      "cragName": "Rocher du Castel (Pont a Lesse)",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sunshine",
-      "key": "120547803",
-      "cragKey": "120547776",
-      "cragName": "Flatzer Wand",
+      "name": "Castel 5",
+      "key": "125093684",
+      "cragKey": "125093264",
+      "cragName": "Rocher du Castel (Pont a Lesse)",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Toppväggen",
-      "key": "203026972",
-      "cragKey": "203026966",
-      "cragName": "Björkberget",
+      "name": "Északi Fal",
+      "key": "106796238",
+      "cragKey": "106790317",
+      "cragName": "Bajót",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Hátsó Fal",
+      "key": "106798419",
+      "cragKey": "106790317",
+      "cragName": "Bajót",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Jankovics barlang",
+      "key": "112196457",
+      "cragKey": "106790317",
+      "cragName": "Bajót",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Trappfoss",
-      "key": "108426578",
-      "cragKey": "107907050",
-      "cragName": "Rjukan",
+      "name": "La Cathédrale",
+      "key": "201519159",
+      "cragKey": "201518689",
+      "cragName": "Rochers de Sy",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Vrachokipos",
-      "key": "125429053",
-      "cragKey": "124925784",
-      "cragName": "Mt. Ymittos",
+      "name": "Manóvár",
+      "key": "106756133",
+      "cragKey": "106756120",
+      "cragName": "Tündér Szikla",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Nagy fal",
+      "key": "112196534",
+      "cragKey": "106790317",
+      "cragName": "Bajót",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pokol Fal",
+      "key": "106792537",
+      "cragKey": "106790317",
+      "cragName": "Bajót",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Rocher du Banc",
+      "key": "201519093",
+      "cragKey": "201518689",
+      "cragName": "Rochers de Sy",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Szívek Fala",
+      "key": "106790348",
+      "cragKey": "106790317",
+      "cragName": "Bajót",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Tündér Tömb",
+      "key": "106756155",
+      "cragKey": "106756120",
+      "cragName": "Tündér Szikla",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Vignobles",
+      "key": "201518699",
+      "cragKey": "201518689",
+      "cragName": "Rochers de Sy",
       "exactCoordinateSibling": false
     }
   ],

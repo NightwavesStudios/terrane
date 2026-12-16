@@ -4,15 +4,15 @@ Generated: 2026-12-16
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **6,611**
-- Areas with a usable point: **6,563**
-- Directory ids with a row: **6,563**
-- Rows added by this source: **6,365**
-- New rows that still carry a map point: **2,053**
-- Matched to an existing crag: **198**
-- Queue remaining: **475**
+- Directory areas seen: **6,671**
+- Areas with a usable point: **6,623**
+- Directory ids with a row: **6,622**
+- Rows added by this source: **6,424**
+- New rows that still carry a map point: **2,066**
+- Matched to an existing crag: **199**
+- Queue remaining: **446**
 
-Last batch: 221, 30 pages in 1818s, 30 network and 0 cache.
+Last batch: 223, 30 pages in 1816s, 30 network and 0 cache.
 
 ## New map points per country
 
@@ -22,30 +22,30 @@ Last batch: 221, 30 pages in 1818s, 30 network and 0 cache.
 | Italy | 983 | 983 | 291 | 950 |
 | United Kingdom | 917 | 917 | 154 | 912 |
 | France | 829 | 829 | 262 | 776 |
-| Germany | 789 | 789 | 338 | 757 |
-| Greece | 329 | 329 | 150 | 324 |
-| Switzerland | 308 | 308 | 148 | 289 |
-| Norway | 233 | 233 | 110 | 231 |
-| Austria | 166 | 166 | 67 | 156 |
-| Croatia | 129 | 129 | 78 | 123 |
+| Germany | 789 | 788 | 337 | 757 |
+| Greece | 329 | 329 | 141 | 324 |
+| Switzerland | 308 | 308 | 147 | 289 |
+| Norway | 233 | 233 | 108 | 231 |
+| Austria | 166 | 166 | 65 | 156 |
+| Croatia | 129 | 129 | 76 | 123 |
 | Slovenia | 97 | 97 | 63 | 97 |
-| Sweden | 67 | 67 | 52 | 63 |
+| Sweden | 67 | 67 | 49 | 63 |
 | Poland | 68 | 68 | 32 | 57 |
+| Belgium | 31 | 31 | 14 | 30 |
 | Iceland | 30 | 30 | 28 | 30 |
 | Ireland | 28 | 28 | 21 | 28 |
+| Malta | 27 | 27 | 20 | 27 |
+| Hungary | 26 | 26 | 10 | 26 |
 | Russia | 25 | 25 | 14 | 25 |
 | Czech Republic | 20 | 20 | 15 | 20 |
 | Montenegro | 15 | 15 | 8 | 15 |
 | Slovakia | 12 | 12 | 9 | 12 |
 | Albania | 11 | 11 | 6 | 11 |
-| Malta | 10 | 10 | 6 | 10 |
-| Hungary | 9 | 9 | 2 | 9 |
 | North Macedonia | 7 | 7 | 2 | 7 |
 | Bosnia and Herzegovina | 6 | 6 | 1 | 6 |
 | Bulgaria | 6 | 6 | 3 | 6 |
 | Portugal | 6 | 6 | 2 | 6 |
 | Romania | 6 | 6 | 2 | 6 |
-| Belgium | 5 | 5 | 3 | 5 |
 | Cyprus | 5 | 5 | 2 | 5 |
 | Serbia | 5 | 5 | 2 | 5 |
 | Northern Ireland | 4 | 4 | 1 | 4 |
