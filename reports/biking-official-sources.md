@@ -1,6 +1,6 @@
 # Official biking trail sources: next 40 queued regions
 
-Survey date: 2026-12-16. Survey only: no trail records, geometry, counts, ledger entries, access rules or gates were changed.
+Survey date: 2026-12-16. The source survey itself changed no trail records, geometry, counts, ledger entries, access rules or gates. The harvest that followed the survey is summarised at the end of this report.
 
 These are the next 40 regions in the crawl queue, in queue order.
 
@@ -437,4 +437,55 @@ Close runners-up: Minnesota DNR's 26,963-record trails feature service/zip, Ohio
 - Some counts are stated by the agency, some are from scanning official pages, and some remain unverified where a site blocked access or a dataset was too large to download. Those cases are marked in the region text.
 - Segment-level datasets (Michigan, Ohio, Minnesota, Scotland) contain many loop pieces; the honest trail count is lower than the raw feature count and needs deduplication by trail name/network before import.
 - Official touring/road routes are listed in the source inventory, but they do not fix the MTB mix unless imported with care and kept distinct from purpose-built off-road trails.
-- No new trails were added, no records or counts were changed, and no gate or test setup was touched.
+- The survey itself added no trails, changed no records or counts, and touched no gate or test setup. The separate harvest of the good-source regions is recorded below.
+
+## Harvest outcome (2026-12-16)
+
+Machine-readable official line feeds were harvested for eight good-source regions; the other seven good-source regions had no accessible named route-line feed, so no trail records were created there and no map shapes were substituted.
+
+| Region | Official trails published | Notes |
+|---|---|---|
+| Michigan | 149 | MI DNR Biking Trails feature service, Mountain Biking filter; 24 segments/short lines rejected |
+| Ohio | 151 | OH ODNR Parks Trails feature service, MntnBike filter; 61 rejected |
+| Minnesota | 91 | MN DNR Minnesota Trails feature service, use_mntbik=1; 39 rejected |
+| Oregon | 187 | Oregon Metro RLIS Trails feature service, MTNBIKE=Yes; Portland metro only; 69 rejected |
+| Victoria | 93 | DataVic Recreation Tracks WFS, m_activity=Y; 14 rejected |
+| Scotland | 94 | FLS National Forest Estate Recreation Routes, Mountain Bike/Downhill; 28 rejected |
+| Arizona | 77 | USFS EDW TrailNFS lines cross-referenced to 89 Coconino NF Biking page trail titles; 3 withheld |
+| Sachsen | 8 | TMGS Sachsen mountain-biking page tour GPX downloads; 3 long routes over 60 km rejected |
+| Serbia, Singapore, UAE, New South Wales, Cataluña, Wisconsin, Massachusetts | 0 | Official pages/datasets exist, but no accessible named route-line feed was harvested in this pass; no map shapes were added |
+
+Total newly published official trails: 850 (149 + 151 + 91 + 187 + 93 + 94 + 77 + 8).
+
+## What would make the thin and no-source regions good
+
+### Thin source (22 regions)
+
+- **Chūgoku region** — a machine-readable or GPX inventory of its ~3–5 official MTB sites with trail names and route lines; current maps are mostly road/cycling courses.
+- **Morocco** — an official Parc National d'Ifrane or tourism/forest agency list of 15+ named VTT trails with GPX/route lines instead of ~8–12 described routes.
+- **Eastern Zone** — the Sikkim Tourism/forest department publishing 15+ named MTB routes with GPX/route lines, not 5–9 route descriptions.
+- **Zambia** — Zambia Tourism or the forestry/parks agency publishing a named MTB trail network with 15+ routes and GPX/route lines; currently 0–2 named official routes.
+- **Brunei** — the Forestry Department publishing its park trail network as 15+ named MTB trails with route lines; the current page has ~5–10 features without a usable trail list.
+- **Malaysia** — Tourism Malaysia or state parks publishing 15+ named MTB trail routes with lines/GPX, not a brochure of 26 sites.
+- **Vestlandet (Western Norway)** — Kartverket/Statens vegvesen publishing a machine-readable bike-filtered Turrutebasen feed with 15+ named off-road MTB routes and lines; the current 4 GPX routes are road routes.
+- **Bahrain** — SCYS/tourism publishing 15+ named off-road MTB trails with GPX/lines beyond the Nasser bin Hamad Loop.
+- **Oman** — the Ministry of Heritage & Tourism publishing named MTB trail lines/GPX; currently 0 named trails.
+- **Qatar** — the Qatar Cycling Federation/Visit Qatar publishing 15+ named MTB trail routes with lines; current pages list ~8–12 places/tracks at most.
+- **Saudi Arabia** — ASDA, RCU or Sports Boulevard publishing a consolidated list of 15+ named MTB routes with GPX/lines (currently ~6–10 nationally).
+- **Peru** — SERNANP or the tourism/culture ministry publishing 15+ named off-road cycling routes with lines/GPX; current sources give 2–4 protected-area routes plus urban lanes.
+- **Newfoundland and Labrador** — Parks Canada/NL T'Railway publishing 15+ named MTB or off-road routes with GPX lines; current ~6–8 entries are mostly touring/rail-trail.
+- **Rheinland-Pfalz** — Landesforsten or the state Tourenplaner publishing a machine-readable inventory of 15+ named MTB trails with GPX/lines; current trail-park links do not give verified route lines.
+- **Sumatra** — the Ministry of Tourism or forest parks publishing 15+ named MTB routes with GPX/lines; current ~2 sites have no route geometry.
+- **Myanmar** — the Ministry of Hotels and Tourism or park operators publishing 15+ named MTB routes with lines/GPX; currently 0 named official trails.
+- **South Korea** — MOIS or the Korea Forest Service publishing an official MTB singletrack inventory with GPX/lines; bike.go.kr has 100+ mostly road/touring routes.
+- **Brandenburg (mit Berlin)** — Berlin/TMB publishing 15+ named off-road MTB trail lines/GPX; current 20 Berlin routes are road routes and there are 0 official singletracks.
+- **Województwo mazowieckie** — MROT or Kampinoski National Park publishing GPX/lines for 15+ named MTB trails rather than touring routes and park links.
+- **Tōhoku region** — prefectural cycling bodies or the forestry agency publishing 15+ named MTB trails with GPX/lines; current official sources are mostly named road routes.
+- **Slovenia** — the Slovenia Forest Service or parks publishing a machine-readable inventory of 15+ named MTB trails with lines/GPX; current pages list ~10–20 routes with sparse geometry.
+- **Kyūshū** — Cycling OITA or prefectural/forest agencies publishing 15+ named MTB trails with GPX/lines; current source lists 4 official MTB trails.
+
+### No official source (3 regions)
+
+- **Mozambique** — any official parks/forest/tourism dataset or trail page that names 15+ MTB trails and gives route lines/GPX; none was found.
+- **Kuwait** — an official tourism/sports authority or park MTB trail inventory with 15+ named trails and route lines/GPX; none was found.
+- **Algeria** — an official national park/tourism MTB inventory with 15+ named trails and route lines/GPX; none was found.

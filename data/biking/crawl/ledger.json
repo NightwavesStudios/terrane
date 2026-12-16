@@ -8,15 +8,15 @@
  },
  "counts": {
   "regions": 578,
-  "done": 389,
+  "done": 404,
   "failed": 0,
-  "queued": 189,
-  "trails": 40070,
-  "official": 4045,
+  "queued": 174,
+  "trails": 40920,
+  "official": 4895,
   "mapOnly": 36025,
-  "withheld": 16954,
-  "areas": 538,
-  "empty": 64
+  "withheld": 17195,
+  "areas": 546,
+  "empty": 71
  },
  "queued": [
   {
@@ -25,19 +25,9 @@
    "country": "Japan"
   },
   {
-   "id": "serbia",
-   "region": "Republic of Serbia",
-   "country": "Republic of Serbia"
-  },
-  {
    "id": "morocco",
    "region": "Morocco",
    "country": "Morocco"
-  },
-  {
-   "id": "victoria",
-   "region": "Victoria",
-   "country": "Australia"
   },
   {
    "id": "eastern-zone",
@@ -58,16 +48,6 @@
    "id": "malaysia-my",
    "region": "Malaysia",
    "country": "Malaysia"
-  },
-  {
-   "id": "singapore-sg",
-   "region": "Singapore",
-   "country": "Singapore"
-  },
-  {
-   "id": "us-oregon",
-   "region": "Oregon",
-   "country": "United States of America"
   },
   {
    "id": "mozambique",
@@ -105,11 +85,6 @@
    "country": "Saudi Arabia"
   },
   {
-   "id": "united-arab-emirates-ae",
-   "region": "United Arab Emirates",
-   "country": "United Arab Emirates"
-  },
-  {
    "id": "peru",
    "region": "Peru",
    "country": "Peru"
@@ -118,21 +93,6 @@
    "id": "newfoundland-and-labrador",
    "region": "Newfoundland and Labrador",
    "country": "Canada"
-  },
-  {
-   "id": "sachsen",
-   "region": "Sachsen",
-   "country": "Germany"
-  },
-  {
-   "id": "new-south-wales",
-   "region": "New South Wales (with ACT and JBT)",
-   "country": "Australia"
-  },
-  {
-   "id": "cataluna",
-   "region": "Cataluña",
-   "country": "Spain"
   },
   {
    "id": "rheinland-pfalz",
@@ -150,19 +110,9 @@
    "country": "Myanmar"
   },
   {
-   "id": "us-minnesota",
-   "region": "Minnesota",
-   "country": "United States of America"
-  },
-  {
    "id": "south-korea",
    "region": "South Korea",
    "country": "South Korea"
-  },
-  {
-   "id": "us-wisconsin",
-   "region": "Wisconsin",
-   "country": "United States of America"
   },
   {
    "id": "brandenburg",
@@ -180,16 +130,6 @@
    "country": "Poland"
   },
   {
-   "id": "us-arizona",
-   "region": "Arizona",
-   "country": "United States of America"
-  },
-  {
-   "id": "us-massachusetts",
-   "region": "Massachusetts",
-   "country": "United States of America"
-  },
-  {
    "id": "tohoku",
    "region": "Tōhoku region",
    "country": "Japan"
@@ -203,21 +143,6 @@
    "id": "kyushu",
    "region": "Kyūshū",
    "country": "Japan"
-  },
-  {
-   "id": "us-michigan",
-   "region": "Michigan",
-   "country": "United States of America"
-  },
-  {
-   "id": "us-ohio",
-   "region": "Ohio",
-   "country": "United States of America"
-  },
-  {
-   "id": "scotland",
-   "region": "Scotland",
-   "country": "United Kingdom"
   },
   {
    "id": "thailand",
@@ -2161,6 +2086,30 @@
    "withheld": 297,
    "areas": 2,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "cataluna",
+   "region": "Cataluña",
+   "country": "Spain",
+   "extract": "europe/spain/cataluna/cataluna",
+   "bbox": [
+    40.21245,
+    0.15638,
+    42.8632,
+    4.17479
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "official PDF catalogue and park GPX/KML pages; no single route-line feed. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists.",
+   "source": "es-cat-btt-centres",
+   "sourceType": "official trail pages/PDF maps/dataset listed but no accessible route-line feed with named MTB trail lines harvested",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "official PDF catalogue and park GPX/KML pages; no single route-line feed. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists."
   },
   {
    "id": "central-african-republic",
@@ -5774,6 +5723,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "new-south-wales",
+   "region": "New South Wales (with ACT and JBT)",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/new-south-wales/new-south-wales",
+   "bbox": [
+    -37.75984,
+    140.9948,
+    -28.13898,
+    160.0747
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "official web pages and PDF maps; no bulk route-line feed. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists.",
+   "source": "au-nsw-mtb-networks",
+   "sourceType": "official trail pages/PDF maps/dataset listed but no accessible route-line feed with named MTB trail lines harvested",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "official web pages and PDF maps; no bulk route-line feed. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists."
+  },
+  {
    "id": "nicaragua",
    "region": "Nicaragua",
    "country": "Nicaragua",
@@ -6878,6 +6851,30 @@
    "note": "trails carry the verified page: Landeshauptstadt Saarbrücken page for Angry Jens; the other 112 mapped trails stay map-only"
   },
   {
+   "id": "sachsen",
+   "region": "Sachsen",
+   "country": "Germany",
+   "extract": "europe/germany/sachsen/sachsen",
+   "bbox": [
+    50.16658,
+    11.86685,
+    51.68735,
+    15.05078
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "official tour pages with per-tour GPX/PDF downloads; harvested from the TMGS mountain-biking page Harvested 8 official trails with name and route line.",
+   "source": "de-sachsen-mtb-tours",
+   "sourceType": "official tour pages with per-tour GPX downloads (TMGS Sachsen tour database)",
+   "trails": 8,
+   "official": 8,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 1,
+   "note": "official tour pages with per-tour GPX/PDF downloads; harvested from the TMGS mountain-biking page Harvested 8 official trails with name and route line."
+  },
+  {
    "id": "sachsen-anhalt",
    "region": "Sachsen-Anhalt",
    "country": "Germany",
@@ -7085,6 +7082,30 @@
    "note": "trails carry the verified page: Schleswig-Holstein Landesforsten Hütti-Trail page and Naturpark Hüttener Berge pages for 4 mapped Hütti-Trail segments; the other 557 mapped trails stay map-only"
   },
   {
+   "id": "scotland",
+   "region": "Scotland",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/scotland/scotland",
+   "bbox": [
+    54.54001,
+    -14.86155,
+    61.13564,
+    0.21605
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Recreation Routes feature service (FLS); filtered to published Mountain Bike and Downhill routes and grouped by route name. Retrieved 2026-12-16. Harvested 94 official trails with name and route line.",
+   "source": "sc-fls-recreation-routes",
+   "sourceType": "machine-readable ArcGIS REST feature service (FLS National Forest Estate Recreation Routes); filtered Mountain Bike and Downhill route types",
+   "trails": 94,
+   "official": 94,
+   "mapOnly": 0,
+   "withheld": 28,
+   "areas": 1,
+   "note": "Official Recreation Routes feature service (FLS); filtered to published Mountain Bike and Downhill routes and grouped by route name. Retrieved 2026-12-16. Harvested 94 official trails with name and route line."
+  },
+  {
    "id": "sedona-arizona",
    "region": "Sedona, Arizona",
    "country": "United States",
@@ -7152,6 +7173,30 @@
    "withheld": 4,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 4 withheld (length); do not retry"
+  },
+  {
+   "id": "serbia",
+   "region": "Republic of Serbia",
+   "country": "Republic of Serbia",
+   "extract": "europe/serbia/serbia",
+   "bbox": [
+    42.22979,
+    18.80894,
+    46.19207,
+    23.01035
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "official web pages; one GPX file; no bulk dataset. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists.",
+   "source": "rs-parks-bike-routes",
+   "sourceType": "official trail pages/PDF maps/dataset listed but no accessible route-line feed with named MTB trail lines harvested",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "official web pages; one GPX file; no bulk dataset. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists."
   },
   {
    "id": "seychelles",
@@ -7336,6 +7381,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "singapore-sg",
+   "region": "Singapore",
+   "country": "Singapore",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    1.26538,
+    103.65019,
+    1.44707,
+    103.99639
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "official web pages and PDF maps; no route-line feed. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists.",
+   "source": "sg-nparks-mtb-trails",
+   "sourceType": "official trail pages/PDF maps/dataset listed but no accessible route-line feed with named MTB trail lines harvested",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "official web pages and PDF maps; no route-line feed. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists."
   },
   {
    "id": "singltrek-pod-smrkem-czechia",
@@ -8350,6 +8419,30 @@
    "note": "trails carry the verified page: forest park mountain biking page"
   },
   {
+   "id": "united-arab-emirates-ae",
+   "region": "United Arab Emirates",
+   "country": "United Arab Emirates",
+   "extract": "asia/gcc-states/gcc-states",
+   "bbox": [
+    22.62148,
+    51.56836,
+    26.06816,
+    56.38799
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "official web pages and PDF route table; no route-line feed. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists.",
+   "source": "ae-dubai-municipality-mtb",
+   "sourceType": "official trail pages/PDF maps/dataset listed but no accessible route-line feed with named MTB trail lines harvested",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "official web pages and PDF route table; no route-line feed. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists."
+  },
+  {
    "id": "uruguay",
    "region": "Uruguay",
    "country": "Uruguay",
@@ -8417,6 +8510,30 @@
    "withheld": 52,
    "areas": 5,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "us-arizona",
+   "region": "Arizona",
+   "country": "United States of America",
+   "extract": "north-america/us/arizona/arizona",
+   "bbox": [
+    31.32659,
+    -114.8224,
+    37.00596,
+    -109.0437
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official USFS EDW Trans_Trail_NFS_Publish feature service; clipped to Coconino National Forest administrative unit 0304 with bicycle use enabled and grouped by trail name/number. Retrieved 2026-12-16. Harvested 78 named trails with official lines; 77 published and 1 duplicate withheld.",
+   "source": "usfs-edw-trails-arizona",
+   "sourceType": "machine-readable ArcGIS REST feature service (USFS EDW TrailNFS Publish) cross-referenced to the official Coconino NF Biking page list; admin unit 0304, grouped by trail name/number",
+   "trails": 77,
+   "official": 77,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 1,
+   "note": "Official USFS EDW Trans_Trail_NFS_Publish feature service; clipped to Coconino National Forest administrative unit 0304 with bicycle use enabled and grouped by trail name/number. Retrieved 2026-12-16. Harvested 78 named trails with official lines; 77 published and 1 duplicate withheld."
   },
   {
    "id": "us-arkansas",
@@ -8718,6 +8835,78 @@
    "note": "trails carry the verified page: Maryland DNR pages cover 11 mapped trails (Margraff Blue, Orange, Purple, Red and White trails; Poplar Lick Trail; White Loop; Tilly Trail; Susquehanna Ridge Trail and its red variant; Lookout Trail); the other 639 mapped trails stay map-only"
   },
   {
+   "id": "us-massachusetts",
+   "region": "Massachusetts",
+   "country": "United States of America",
+   "extract": "north-america/us/massachusetts/massachusetts",
+   "bbox": [
+    40.88291,
+    -73.51096,
+    42.88768,
+    -68.73438
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "official web pages/PDF maps and ArcGIS layer; layer has no mountain-bike-use attribute. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists.",
+   "source": "us-ma-dcr-mtb",
+   "sourceType": "official trail pages/PDF maps/dataset listed but no accessible route-line feed with named MTB trail lines harvested",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "official web pages/PDF maps and ArcGIS layer; layer has no mountain-bike-use attribute. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists."
+  },
+  {
+   "id": "us-michigan",
+   "region": "Michigan",
+   "country": "United States of America",
+   "extract": "north-america/us/michigan/michigan",
+   "bbox": [
+    41.69439,
+    -90.41981,
+    48.35021,
+    -82.06913
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Michigan DNR designated biking trails feature layer; filtered to mountain-biking uses (Biking contains Mountain Biking). Geometry and names from the DNR layer, retrieved 2026-12-16. Harvested 149 official trails with name and route line.",
+   "source": "mi-dnr-biking-trails",
+   "sourceType": "machine-readable ArcGIS REST feature service (DNR Biking Trails); line segments grouped by trail name",
+   "trails": 149,
+   "official": 149,
+   "mapOnly": 0,
+   "withheld": 24,
+   "areas": 1,
+   "note": "Official Michigan DNR designated biking trails feature layer; filtered to mountain-biking uses (Biking contains Mountain Biking). Geometry and names from the DNR layer, retrieved 2026-12-16. Harvested 149 official trails with name and route line."
+  },
+  {
+   "id": "us-minnesota",
+   "region": "Minnesota",
+   "country": "United States of America",
+   "extract": "north-america/us/minnesota/minnesota",
+   "bbox": [
+    43.49909,
+    -97.24987,
+    49.40714,
+    -89.48612
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Minnesota DNR State Park Trails Roads feature service; filtered to use_mntbik = 1, grouped by trail name. Segment-level geometry joined into one line per trail; retrieved 2026-12-16. Harvested 91 official trails with name and route line.",
+   "source": "mn-dnr-minnesota-trails",
+   "sourceType": "machine-readable ArcGIS REST feature service (Minnesota Trails: Division of Parks and Trails); segments grouped by trail name",
+   "trails": 91,
+   "official": 91,
+   "mapOnly": 0,
+   "withheld": 39,
+   "areas": 1,
+   "note": "Official Minnesota DNR State Park Trails Roads feature service; filtered to use_mntbik = 1, grouped by trail name. Segment-level geometry joined into one line per trail; retrieved 2026-12-16. Harvested 91 official trails with name and route line."
+  },
+  {
    "id": "us-mississippi",
    "region": "Mississippi",
    "country": "United States of America",
@@ -8925,6 +9114,30 @@
    "note": "trails carry the verified page: USDA Forest Service Dakota Prairie Grasslands pages for mapped Maah Daah Hey Trail and Long X Trail; the other 23 mapped trails stay map-only"
   },
   {
+   "id": "us-ohio",
+   "region": "Ohio",
+   "country": "United States of America",
+   "extract": "north-america/us/ohio/ohio",
+   "bbox": [
+    38.40076,
+    -84.8219,
+    42.33584,
+    -80.50521
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official ODNR Parks/DNAP trails feature service; filtered to PRIMARY_TYPE = MntnBike. Geometry and trail attributes retrieved 2026-12-16. Harvested 151 official trails with name and route line.",
+   "source": "oh-odnr-parks-trails",
+   "sourceType": "machine-readable ArcGIS REST feature service (ODNR Parks Trails and Trailheads); segments grouped by trail name and managed area",
+   "trails": 151,
+   "official": 151,
+   "mapOnly": 0,
+   "withheld": 61,
+   "areas": 1,
+   "note": "Official ODNR Parks/DNAP trails feature service; filtered to PRIMARY_TYPE = MntnBike. Geometry and trail attributes retrieved 2026-12-16. Harvested 151 official trails with name and route line."
+  },
+  {
    "id": "us-oklahoma",
    "region": "Oklahoma",
    "country": "United States of America",
@@ -8946,6 +9159,30 @@
    "withheld": 50,
    "areas": 1,
    "note": "trails carry the verified page: Lake McMurtry trail page for mapped Red Trail, Yellow Trail, Green Trail and Lake McMurtry Orange Trail (Orange Trail); OKC, Turkey Mountain, Ponca City and Brushy Lake pages name no mapped trail names; the other 95 mapped trails stay map-only"
+  },
+  {
+   "id": "us-oregon",
+   "region": "Oregon",
+   "country": "United States of America",
+   "extract": "north-america/us/oregon/oregon",
+   "bbox": [
+    41.9634,
+    -126.3879,
+    46.30349,
+    -116.4545
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Oregon Metro RLIS Trails feature service; filtered to MTNBIKE = Yes and grouped by trail name. Coverage is Portland-metro regional trails, not all of Oregon; retrieved 2026-12-16. Harvested 187 official trails with name and route line.",
+   "source": "or-metro-rlis-trails",
+   "sourceType": "machine-readable ArcGIS REST feature service (Oregon Metro RLIS Trails); segments grouped by trail name; covers Portland metro only",
+   "trails": 187,
+   "official": 187,
+   "mapOnly": 0,
+   "withheld": 69,
+   "areas": 1,
+   "note": "Official Oregon Metro RLIS Trails feature service; filtered to MTNBIKE = Yes and grouped by trail name. Coverage is Portland-metro regional trails, not all of Oregon; retrieved 2026-12-16. Harvested 187 official trails with name and route line."
   },
   {
    "id": "us-puerto-rico",
@@ -9153,6 +9390,30 @@
    "withheld": 113,
    "areas": 2,
    "note": "trails carry the verified page: West Virginia State Parks pages for 13 mapped trails; the other 436 mapped trails stay map-only"
+  },
+  {
+   "id": "us-wisconsin",
+   "region": "Wisconsin",
+   "country": "United States of America",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    42.48899,
+    -92.89089,
+    47.41451,
+    -86.20021
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "official web pages/PDF maps and feature layer; layer query unavailable and mostly rail-trail segments. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists.",
+   "source": "us-wi-dnr-biking",
+   "sourceType": "official trail pages/PDF maps/dataset listed but no accessible route-line feed with named MTB trail lines harvested",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "official web pages/PDF maps and feature layer; layer query unavailable and mostly rail-trail segments. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists."
   },
   {
    "id": "us-wyoming",
@@ -9383,6 +9644,30 @@
    "withheld": 8,
    "areas": 1,
    "note": "trails carry the verified page: destination mountain biking page"
+  },
+  {
+   "id": "victoria",
+   "region": "Victoria",
+   "country": "Australia",
+   "extract": "australia-oceania/australia/victoria/victoria",
+   "bbox": [
+    -39.23224,
+    140.9574,
+    -33.97931,
+    150.4683
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official DataVic Recreation Tracks WFS layer open-data-platform:recweb_tracks; filtered to m_activity = Y (mountain-bike activity). Retrieved 2026-12-16. Harvested 93 official trails with name and route line.",
+   "source": "au-vic-deeca-recweb-tracks",
+   "sourceType": "machine-readable WFS/GeoJSON (DataVic Recreation Tracks, recweb_tracks); filtered m_activity=Y",
+   "trails": 93,
+   "official": 93,
+   "mapOnly": 0,
+   "withheld": 14,
+   "areas": 1,
+   "note": "Official DataVic Recreation Tracks WFS layer open-data-platform:recweb_tracks; filtered to m_activity = Y (mountain-bike activity). Retrieved 2026-12-16. Harvested 93 official trails with name and route line."
   },
   {
    "id": "vysocina",
