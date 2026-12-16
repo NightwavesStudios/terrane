@@ -8,92 +8,17 @@
  },
  "counts": {
   "regions": 578,
-  "done": 489,
+  "done": 504,
   "failed": 0,
-  "queued": 89,
-  "trails": 86277,
-  "official": 6245,
-  "mapOnly": 80032,
-  "withheld": 44530,
-  "areas": 842,
-  "empty": 96
+  "queued": 74,
+  "trails": 99864,
+  "official": 7910,
+  "mapOnly": 91954,
+  "withheld": 74159,
+  "areas": 928,
+  "empty": 98
  },
  "queued": [
-  {
-   "id": "finland",
-   "region": "Finland",
-   "country": "Finland"
-  },
-  {
-   "id": "austria",
-   "region": "Austria",
-   "country": "Austria"
-  },
-  {
-   "id": "bayern",
-   "region": "Bayern",
-   "country": "Germany"
-  },
-  {
-   "id": "sudeste",
-   "region": "Sudeste",
-   "country": "Brazil"
-  },
-  {
-   "id": "ukraine",
-   "region": "Ukraine",
-   "country": "Ukraine"
-  },
-  {
-   "id": "java",
-   "region": "Java",
-   "country": "Indonesia"
-  },
-  {
-   "id": "nordrhein-westfalen",
-   "region": "Nordrhein-Westfalen",
-   "country": "Germany"
-  },
-  {
-   "id": "ontario",
-   "region": "Ontario",
-   "country": "Canada"
-  },
-  {
-   "id": "sweden",
-   "region": "Sweden",
-   "country": "Sweden"
-  },
-  {
-   "id": "quebec",
-   "region": "Quebec",
-   "country": "Canada"
-  },
-  {
-   "id": "british-columbia",
-   "region": "British Columbia",
-   "country": "Canada"
-  },
-  {
-   "id": "us-california",
-   "region": "California",
-   "country": "United States of America"
-  },
-  {
-   "id": "nunavut",
-   "region": "Nunavut",
-   "country": "Canada"
-  },
-  {
-   "id": "england",
-   "region": "England",
-   "country": "United Kingdom"
-  },
-  {
-   "id": "ashmore-cartier",
-   "region": "Ashmore and Cartier Islands",
-   "country": "Australia"
-  },
   {
    "id": "ile-de-clipperton",
    "region": "French Polynesia",
@@ -908,6 +833,23 @@
    "note": "trails carry the verified page: U.S. Forest Service Ashland Watershed Trails page and City of Ashland Parks & Trails page for the Ashland watershed trail system"
   },
   {
+   "id": "ashmore-cartier",
+   "region": "Ashmore and Cartier Islands",
+   "country": "Australia",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no trail or MTB source: the territory is uninhabited coral cays with marine-park zones and no roads, trails or cycling access; no map trails were found. No map-data trails were found.",
+   "source": null,
+   "sourceType": "uninhabited coral cays managed as marine park zones; no roads, trails or cycling access",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no trail or MTB source: the territory is uninhabited coral cays with marine-park zones and no roads, trails or cycling access; no map trails were found. No map-data trails were found."
+  },
+  {
    "id": "asturias",
    "region": "Asturias",
    "country": "Spain",
@@ -952,6 +894,30 @@
    "withheld": 17,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "austria",
+   "region": "Austria",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    46.36979,
+    9.52678,
+    49.02403,
+    17.16408
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Land Tirol / TIRIS open MTB routes and Single Trails cover 736 published trails in Tirol; all map-only fill was withheld because the region has an official source.",
+   "source": "at-tirol-radrouten",
+   "trails": 736,
+   "official": 736,
+   "mapOnly": 0,
+   "withheld": 4062,
+   "areas": 1,
+   "note": "Official Land Tirol / TIRIS open MTB routes and Single Trails cover 736 published trails in Tirol; all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official Land Tirol / TIRIS Radrouten Tirol MTB routes and Single Trails (Tirol coverage); no OpenStreetMap map fill"
   },
   {
    "id": "aviemore-scotland",
@@ -1139,6 +1105,30 @@
    "withheld": 2,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "bayern",
+   "region": "Bayern",
+   "country": "Germany",
+   "extract": "europe/germany/bayern/bayern",
+   "bbox": [
+    47.26543,
+    8.97519,
+    50.56623,
+    13.84947
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official LDBV Mountainbikewege cover 438 published trails; all map-only fill was withheld because the region has an official source.",
+   "source": "de-by-ldbv-mountainbikewege",
+   "trails": 438,
+   "official": 438,
+   "mapOnly": 0,
+   "withheld": 5540,
+   "areas": 1,
+   "note": "Official LDBV Mountainbikewege cover 438 published trails; all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official LDBV OpenData Freizeitwege Mountainbikewege; no OpenStreetMap map fill"
   },
   {
    "id": "beijing",
@@ -1625,6 +1615,30 @@
    "withheld": 38,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "british-columbia",
+   "region": "British Columbia",
+   "country": "Canada",
+   "extract": "north-america/canada/british-columbia/british-columbia",
+   "bbox": [
+    46.41459,
+    -141.7761,
+    60.00678,
+    -114.049
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the only BC layer with mountain-bike activity (Recreation Trails Subset, 173 MTB lines) is Access Only and not downloadable, while the open FTEN Recreation Line has no route name or MTB activity, so mapped trails stay map-only. Map fallback: 3129 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3129,
+   "official": 0,
+   "mapOnly": 3129,
+   "withheld": 2068,
+   "areas": 39,
+   "note": "no reusable MTB route-line feed: the only BC layer with mountain-bike activity (Recreation Trails Subset, 173 MTB lines) is Access Only and not downloadable, while the open FTEN Recreation Line has no route name or MTB activity, so mapped trails stay map-only. Map fallback: 3129 mapped trails stay map-only.",
+   "sourceType": "MTB-attributed Recreation Trails Subset is Access Only and not downloadable; open FTEN Recreation Line has no route name or MTB activity"
   },
   {
    "id": "bromont-quebec",
@@ -2742,6 +2756,30 @@
    "note": "trails carry the verified page: El Salvador Travel Parque Bicentenario page and MARN resolution for Senda Peatonal y Ciclista; the other 8 mapped trails stay map-only"
   },
   {
+   "id": "england",
+   "region": "England",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/england/england",
+   "bbox": [
+    49.57808,
+    -7.10119,
+    56.06997,
+    2.24994
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Forestry England Recreation Routes cover 162 published trails; all map-only fill was withheld because the region has an official source.",
+   "source": "uk-en-forestry-england-routes",
+   "trails": 162,
+   "official": 162,
+   "mapOnly": 0,
+   "withheld": 5432,
+   "areas": 1,
+   "note": "Official Forestry England Recreation Routes cover 162 published trails; all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official Forestry England Recreation Routes (Mountain Bike, Downhill, Cross Country; Official status); no OpenStreetMap map fill"
+  },
+  {
    "id": "equatorial-guinea",
    "region": "Equatorial Guinea",
    "country": "Equatorial Guinea",
@@ -2993,6 +3031,30 @@
    "withheld": 36,
    "areas": 1,
    "note": "trails carry the verified page: Finale Outdoor Region bike page"
+  },
+  {
+   "id": "finland",
+   "region": "Finland",
+   "country": "Finland",
+   "extract": "europe/finland/finland",
+   "bbox": [
+    59.28783,
+    19.02427,
+    70.09959,
+    31.6159
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Lipas type 4411 active MTB routes cover 299 published trails; all map-only fill was withheld because the region has an official source.",
+   "source": "fi-lipas-mtb",
+   "trails": 299,
+   "official": 299,
+   "mapOnly": 0,
+   "withheld": 3059,
+   "areas": 1,
+   "note": "Official Lipas type 4411 active MTB routes cover 299 published trails; all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official Lipas national outdoor-route register (type 4411 Maastopyöräilyreitit); no OpenStreetMap map fill"
   },
   {
    "id": "flevoland",
@@ -4285,6 +4347,30 @@
    "withheld": 1,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
+  },
+  {
+   "id": "java",
+   "region": "Java",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/java/java",
+   "bbox": [
+    -9.54115,
+    104.1394,
+    -3.95194,
+    116.5814
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible MTB route-line feed: national and Jakarta open data are tabular or point data, and park agencies publish hiking PDFs and points without an MTB route layer, so mapped trails stay map-only. Map fallback: 25 mapped trails stay map-only.",
+   "source": null,
+   "trails": 25,
+   "official": 0,
+   "mapOnly": 25,
+   "withheld": 45,
+   "areas": 1,
+   "note": "no accessible MTB route-line feed: national and Jakarta open data are tabular or point data, and park agencies publish hiking PDFs and points without an MTB route layer, so mapped trails stay map-only. Map fallback: 25 mapped trails stay map-only.",
+   "sourceType": "national and Jakarta open data are tabular or point data; park agencies publish hiking PDFs and points without an MTB route layer"
   },
   {
    "id": "jiangsu",
@@ -6540,6 +6626,30 @@
    "sourceType": "official ICMBio park trail KML/GPX pages under CC BY-ND 3.0; MMA RedeTrilhas CSV has no geometry"
   },
   {
+   "id": "nordrhein-westfalen",
+   "region": "Nordrhein-Westfalen",
+   "country": "Germany",
+   "extract": "europe/germany/nordrhein-westfalen/nordrhein-westfalen",
+   "bbox": [
+    50.32088,
+    5.86442,
+    52.53345,
+    9.46831
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB-specific route-line feed: TFIS NRW has no Radwege or MTB collection and Radnetz NRW is a signed general cycle network, while MTB trails are regionally signed and not in a state dataset, so mapped trails stay map-only. Map fallback: 2308 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2308,
+   "official": 0,
+   "mapOnly": 2308,
+   "withheld": 3765,
+   "areas": 1,
+   "note": "no MTB-specific route-line feed: TFIS NRW has no Radwege or MTB collection and Radnetz NRW is a signed general cycle network, while MTB trails are regionally signed and not in a state dataset, so mapped trails stay map-only. Map fallback: 2308 mapped trails stay map-only.",
+   "sourceType": "TFIS NRW has no Radwege or MTB collection; Radnetz NRW covers general signed cycle routes; MTB signage is regional and not in a state dataset"
+  },
+  {
    "id": "norte",
    "region": "Norte",
    "country": "Brazil",
@@ -6725,6 +6835,30 @@
    "note": "no named mountain-bike way in the bbox"
   },
   {
+   "id": "nunavut",
+   "region": "Nunavut",
+   "country": "Canada",
+   "extract": "north-america/canada/nunavut/nunavut",
+   "bbox": [
+    51.1268,
+    -120.737,
+    84.95198,
+    -53.26943
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed: Parks Canada Trails APCA has zero biking trails in Nunavut and Nunavut Parks publishes PDF park maps without route geometry, so mapped trails stay map-only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no MTB route-line feed: Parks Canada Trails APCA has zero biking trails in Nunavut and Nunavut Parks publishes PDF park maps without route geometry, so mapped trails stay map-only. No map-data trails were found.",
+   "sourceType": "Parks Canada Trails APCA has zero biking trails in Nunavut; Nunavut Parks publishes PDF park maps without route geometry"
+  },
+  {
    "id": "nusa-tenggara",
    "region": "Nusa-Tenggara",
    "country": "Indonesia",
@@ -6862,6 +6996,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "no accessible named route-line feed: MHT's mountain-activities page has only a generic MTB paragraph, and its open-data file lists POIs, not trail lines. No map-data shapes or point-only records were added."
+  },
+  {
+   "id": "ontario",
+   "region": "Ontario",
+   "country": "Canada",
+   "extract": "north-america/canada/ontario/ontario",
+   "bbox": [
+    41.66009,
+    -95.15965,
+    57.50826,
+    -74.30998
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB-specific feed harvested: LIO OTN Segment records Cycling or multi-use only without a mountain-bike designation and mixes rail and road trails, so mapped trails stay map-only. Map fallback: 972 mapped trails stay map-only.",
+   "source": null,
+   "trails": 972,
+   "official": 0,
+   "mapOnly": 972,
+   "withheld": 469,
+   "areas": 18,
+   "note": "no MTB-specific feed harvested: LIO OTN Segment records Cycling or multi-use only without a mountain-bike designation and mixes rail and road trails, so mapped trails stay map-only. Map fallback: 972 mapped trails stay map-only.",
+   "sourceType": "Ontario Trail Network line layer with PERMITTED_USES Cycling or multi-use only; no mountain-bike designation"
   },
   {
    "id": "opolskie",
@@ -7511,6 +7669,30 @@
    "withheld": 1,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
+  },
+  {
+   "id": "quebec",
+   "region": "Quebec",
+   "country": "Canada",
+   "extract": "north-america/canada/quebec/quebec",
+   "bbox": [
+    44.98552,
+    -79.8404,
+    62.6262,
+    -57.08908
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Sépaq Sentiers estivaux trails cover 30 published trails in Sépaq parks; all map-only fill was withheld because the region has an official source.",
+   "source": "ca-qc-sepaq-sentiers",
+   "trails": 30,
+   "official": 30,
+   "mapOnly": 0,
+   "withheld": 2722,
+   "areas": 1,
+   "note": "Official Sépaq Sentiers estivaux trails cover 30 published trails in Sépaq parks; all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official Sépaq Sentiers estivaux MTB trails (Sépaq park coverage); no OpenStreetMap map fill"
   },
   {
    "id": "queensland",
@@ -8861,6 +9043,30 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "sudeste",
+   "region": "Sudeste",
+   "country": "Brazil",
+   "extract": "south-america/brazil/sudeste/sudeste",
+   "bbox": [
+    -25.4993,
+    -53.1189,
+    -14.22445,
+    -28.19195
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MMA RedeTrilhas is a CSV of attributes without geometry, São Paulo's named MTB trail pages have no GPX/GeoJSON or licence, and municipal trail layers lack an open licence, so mapped trails stay map-only. Map fallback: 418 mapped trails stay map-only.",
+   "source": null,
+   "trails": 418,
+   "official": 0,
+   "mapOnly": 418,
+   "withheld": 108,
+   "areas": 2,
+   "note": "no reusable MTB route-line feed: MMA RedeTrilhas is a CSV of attributes without geometry, São Paulo's named MTB trail pages have no GPX/GeoJSON or licence, and municipal trail layers lack an open licence, so mapped trails stay map-only. Map fallback: 418 mapped trails stay map-only.",
+   "sourceType": "federal RedeTrilhas CSV attributes only; São Paulo protected-area MTB pages HTML only; municipal GPX layers lack an open licence"
+  },
+  {
    "id": "sul",
    "region": "Sul",
    "country": "Brazil",
@@ -9045,6 +9251,30 @@
    "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "sweden",
+   "region": "Sweden",
+   "country": "Sweden",
+   "extract": "europe/sweden/sweden",
+   "bbox": [
+    55.02652,
+    10.54138,
+    69.06643,
+    24.22472
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB-specific feed harvested: Naturvårdsverket open data model generic Cykelled and Vandringsled inside protected areas without a mountain-bike class or complete national coverage, so mapped trails stay map-only. Map fallback: 1187 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1187,
+   "official": 0,
+   "mapOnly": 1187,
+   "withheld": 1565,
+   "areas": 3,
+   "note": "no MTB-specific feed harvested: Naturvårdsverket open data model generic Cykelled and Vandringsled inside protected areas without a mountain-bike class or complete national coverage, so mapped trails stay map-only. Map fallback: 1187 mapped trails stay map-only.",
+   "sourceType": "Naturvårdsverket CC0 trail data models generic Cykelled and Vandringsled in protected areas; no mountain-bike class"
   },
   {
    "id": "swietokrzyskie",
@@ -9698,6 +9928,30 @@
    "sourceType": "official forest-reserve GIS and tourism geoportal; no trail-line feed"
   },
   {
+   "id": "ukraine",
+   "region": "Ukraine",
+   "country": "Ukraine",
+   "extract": "europe/ukraine/ukraine",
+   "bbox": [
+    44.00862,
+    22.13264,
+    52.3865,
+    40.23811
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed: open data cover urban cycling lanes, state tourism lists road itineraries and the Zakarpattia register is a PDF without route geometry or MTB designation, so mapped trails stay map-only. Map fallback: 22 mapped trails stay map-only.",
+   "source": null,
+   "trails": 22,
+   "official": 0,
+   "mapOnly": 22,
+   "withheld": 19,
+   "areas": 1,
+   "note": "no MTB route-line feed: open data cover urban cycling lanes, state tourism lists road itineraries and the Zakarpattia register is a PDF without route geometry or MTB designation, so mapped trails stay map-only. Map fallback: 22 mapped trails stay map-only.",
+   "sourceType": "Kyiv open GeoJSON covers urban cycling lanes; state tourism lists road itineraries; Zakarpattia register is PDF/HTML without geometry"
+  },
+  {
    "id": "united-arab-emirates-ae",
    "region": "United Arab Emirates",
    "country": "United Arab Emirates",
@@ -9836,6 +10090,30 @@
    "withheld": 296,
    "areas": 6,
    "note": "trails carry the verified page: Arkansas State Parks Devil's Den State Park Monument Trail page for 7 mapped trails; the other 541 mapped trails stay map-only"
+  },
+  {
+   "id": "us-california",
+   "region": "California",
+   "country": "United States of America",
+   "extract": "north-america/us/california/california",
+   "bbox": [
+    32.48171,
+    -125.8935,
+    42.01618,
+    -114.1291
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB-specific feed harvested: California State Parks routes mark Hike and Bike or multi-use without an MTB designation, and the CC0 USFS trail layer has bicycle management fields but no MTB-specific route type or consistent statewide attributes, so mapped trails stay map-only. Map fallback: 3861 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3861,
+   "official": 0,
+   "mapOnly": 3861,
+   "withheld": 775,
+   "areas": 16,
+   "note": "no MTB-specific feed harvested: California State Parks routes mark Hike and Bike or multi-use without an MTB designation, and the CC0 USFS trail layer has bicycle management fields but no MTB-specific route type or consistent statewide attributes, so mapped trails stay map-only. Map fallback: 3861 mapped trails stay map-only.",
+   "sourceType": "California State Parks routes mark Hike and Bike or multi-use without an MTB designation; CC0 USFS trail layer has bicycle management fields but no MTB-specific route type"
   },
   {
    "id": "us-colorado",

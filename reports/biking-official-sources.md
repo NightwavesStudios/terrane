@@ -609,3 +609,33 @@ The next 15 queued regions were worked at the crawl batch limit of 15. Official 
 | Nigeria | 6 map-only | 6 | 10 | No route-line feed: the Nigeria National Park Service site lists parks and visitor activities without trail geometry or a download; mapped trails stay map-only. |
 | Texas | 699 map-only | 699 | 332 | No reusable MTB-specific feed: TPWD's State Parks Trails layer records TrailUse as biking or multi-use without a mountain-bike designation, and its licence states the data is not intended for profit; mapped trails stay map-only. |
 | Åland | 2 map-only | 2 | 1 | No reusable MTB route-line feed: Visit Åland's map shows hiking and nature trails where cycling is not allowed plus general road cycling routes, while the Åland cycling strategy is a PDF plan without route geometry; mapped trails stay map-only. |
+
+## Next main queue batch: 15 regions, official-first checks plus map fallback (2026-12-16, fifth batch)
+
+The next 15 queued regions were worked at the crawl batch limit of 15. Official land-manager, park and government sources were checked first. Five regions have a usable official source: Lipas type 4411 in Finland, Land Tirol Radrouten Tirol in Austria, LDBV Mountainbikewege in Bayern, Sépaq Sentiers estivaux in Quebec and Forestry England Recreation Routes in England. These supplied 1665 official trails after length and overlap checks. The rules for this batch say not to add map fill in a region with an official source, so all map-only candidates in those five regions were withheld and not published. The other 10 regions use the OpenStreetMap map fallback for 11,922 map-only trails (13,587 published trails in this batch). The new-region records withheld 29,629 entries, including 889 overlap duplicates, rejected official routes, map-only candidates withheld under the official-source rule, and the existing crawl withholdings.
+
+New official sources:
+
+- Finland — Lipas national sports and outdoor-route register, Maastopyöräilyreitit type 4411: https://www.jyu.fi/fi/liikunta/yhteistyo/lipas-liikunnan-paikkatietojarjestelma/avoimet-rajapinnat-ja-ladattavat-lipas-aineistot (API https://api.lipas.fi/v2/sports-sites?type-codes=4411), CC-BY-4.0.
+- Austria — Land Tirol / TIRIS Radrouten Tirol: https://data-tiris.opendata.arcgis.com/datasets/tiris::radrouten-tirol, CC0-1.0.
+- Bayern — Bayerische Vermessungsverwaltung OpenData Freizeitwege Mountainbikewege: https://geodaten.bayern.de/opengeodata, CC-BY-4.0.
+- Quebec — Sépaq Sentiers estivaux: https://www.donneesquebec.ca/recherche/dataset/sentiers-estivaux, CC-BY-4.0.
+- England — Forestry England Recreation Routes: https://www.data.gov.uk/dataset/forestry-england-recreation-routes, OGL-UK-3.0.
+
+| Region | Official / map fallback | Published trails | Withheld | One-line result or reason |
+| --- | --- | ---: | ---: | --- |
+| Finland | 299 official | 299 | 3059 | Official Lipas Maastopyöräilyreitit type 4411 active routes cover 299 official trails; all map-only fill was withheld because the region has an official source. |
+| Austria | 736 official | 736 | 4062 | Official Land Tirol / TIRIS Radrouten Tirol MTB routes and Single Trails cover 736 official trails in Tirol (no Austria-wide open feed was found); all map-only fill was withheld because the region has an official source. |
+| Bayern | 438 official | 438 | 5540 | Official LDBV OpenData Mountainbikewege cover 438 official trails; all map-only fill was withheld because the region has an official source. |
+| Sudeste | 418 map-only | 418 | 108 | No reusable MTB route-line feed: MMA RedeTrilhas is a CSV of attributes without geometry, São Paulo's named MTB trail pages have no GPX/GeoJSON or licence, and municipal trail layers lack an open licence; mapped trails stay map-only. |
+| Ukraine | 22 map-only | 22 | 19 | No MTB route-line feed: open data cover urban cycling lanes, state tourism lists road itineraries and the Zakarpattia register is a PDF without route geometry or MTB designation; mapped trails stay map-only. |
+| Java | 25 map-only | 25 | 45 | No accessible MTB route-line feed: national and Jakarta open data are tabular or point data, and park agencies publish hiking PDFs and points without an MTB route layer; mapped trails stay map-only. |
+| Nordrhein-Westfalen | 2308 map-only | 2308 | 3765 | No MTB-specific route-line feed: TFIS NRW has no Radwege or MTB collection and Radnetz NRW is a signed general cycle network, while MTB trails are regionally signed and not in a state dataset; mapped trails stay map-only. |
+| Ontario | 972 map-only | 972 | 469 | No MTB-specific feed harvested: LIO OTN Segment records Cycling or multi-use only without a mountain-bike designation and mixes rail and road trails; mapped trails stay map-only. |
+| Sweden | 1187 map-only | 1187 | 1565 | No MTB-specific feed harvested: Naturvårdsverket open data model generic Cykelled and Vandringsled inside protected areas without a mountain-bike class or complete national coverage; mapped trails stay map-only. |
+| Quebec | 30 official | 30 | 2722 | Official Sépaq Sentiers estivaux (Usager Vélo de montagne) cover 30 official trails in Sépaq parks; all map-only fill was withheld because the region has an official source. |
+| British Columbia | 3129 map-only | 3129 | 2068 | No reusable MTB route-line feed: the only BC layer with mountain-bike activity (Recreation Trails Subset, 173 MTB lines) is Access Only and not downloadable, while the open FTEN Recreation Line has no route name or MTB activity; mapped trails stay map-only. |
+| California | 3861 map-only | 3861 | 775 | No MTB-specific feed harvested: California State Parks routes mark Hike and Bike or multi-use without an MTB designation, and the CC0 USFS trail layer has bicycle management fields but no MTB-specific route type or consistent statewide attributes; mapped trails stay map-only. |
+| Nunavut | 0 | 0 | 0 | No MTB route-line feed: Parks Canada Trails APCA has zero biking trails in Nunavut and Nunavut Parks publishes PDF park maps without route geometry; no map trails were found. |
+| England | 162 official | 162 | 5432 | Official Forestry England Recreation Routes (Mountain Bike, Downhill, Cross Country; Official status) cover 162 official trails; all map-only fill was withheld because the region has an official source. |
+| Ashmore and Cartier Islands | 0 | 0 | 0 | No trail or MTB source: the territory is uninhabited coral cays with marine-park zones and no roads, trails or cycling access; the 22 KB Geofabrik extract had no trails. |

@@ -1,0 +1,806 @@
+{
+ "regionId": "ukraine",
+ "region": "Ukraine",
+ "country": "Ukraine",
+ "generated": "2026-12-16",
+ "bbox": [
+  44.00862,
+  22.13264,
+  52.3865,
+  40.23811
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-16"
+ },
+ "areas": [
+  {
+   "id": "ukraine-ukraine",
+   "slug": "ukraine-ukraine",
+   "name": "Ukraine",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 22,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ukraine-100",
+   "slug": "100",
+   "name": "\"100 миль\" грунтовий марафон",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ukraine, difficulty not published, 4.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-111",
+   "slug": "111",
+   "name": "111",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 3.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ukraine, difficulty not published, 3.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-cross-country",
+   "slug": "cross-country",
+   "name": "Cross Country",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [
+    "Cross Country"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Ukraine, MTB scale 2, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-dh",
+   "slug": "dh",
+   "name": "DH",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [
+    "DH - Болотна"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "5",
+    "values": [
+     "5"
+    ]
+   },
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Ukraine, MTB scale 5, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-dh-5",
+   "slug": "dh-5",
+   "name": "DH - 5",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ukraine, MTB scale 2, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-dh-a-line",
+   "slug": "dh-a-line",
+   "name": "DH A-line",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [
+    "Кантрійний Тандем"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Ukraine, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-enduro",
+   "slug": "enduro",
+   "name": "Enduro",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [
+    "Enduro"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 2.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Ukraine, difficulty not published, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-fainastezhkatrail",
+   "slug": "fainastezhkatrail",
+   "name": "FainaStezhkaTrail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [
+    "FainaStezhkaTrail"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ukraine, difficulty not published, 4.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-forest-gravel-road",
+   "slug": "forest-gravel-road",
+   "name": "Forest gravel road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ukraine, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-forrest-road",
+   "slug": "forrest-road",
+   "name": "Forrest road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ukraine, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-kt-forest-b-bs",
+   "slug": "kt-forest-b-bs",
+   "name": "KT Forest B〰bs (заросли)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ukraine, MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-kt",
+   "slug": "kt",
+   "name": "KT понад яром",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ukraine, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-ktrail-no1",
+   "slug": "ktrail-no1",
+   "name": "KTrail №1",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "1",
+     "3"
+    ]
+   },
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ukraine, MTB scale 3, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-kozyreva-flow-trail",
+   "slug": "kozyreva-flow-trail",
+   "name": "Kozyreva \"Flow\" Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ukraine, MTB scale 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-mtb-spot",
+   "slug": "mtb-spot",
+   "name": "MTB spot",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ukraine, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-mini-downhill-track",
+   "slug": "mini-downhill-track",
+   "name": "Mini downhill track",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Ukraine, MTB scale 3, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-super-mario",
+   "slug": "super-mario",
+   "name": "Super Mario",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [
+    "Super Mario"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 1.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Ukraine, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-trail",
+   "slug": "trail",
+   "name": "Trail - Джерело",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 1.32,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Ukraine, MTB scale 2, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-2",
+   "slug": "2",
+   "name": "Трейл 2 Білі гачки",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ukraine, MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-6",
+   "slug": "6",
+   "name": "Трейл 6 Від озера",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ukraine, MTB scale 1, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-8",
+   "slug": "8",
+   "name": "Трейл 8 Змійка",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.81,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ukraine, MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ukraine-trail-a2cbea61",
+   "slug": "trail-a2cbea61",
+   "name": "Чорна",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ukraine",
+   "parentAreaId": "ukraine-ukraine",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "lengthKm": 16.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Ukraine, MTB scale 0, 16.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "0.0m-0.2m",
+   "parent": "Ukraine",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "130/134/137",
+   "parent": "Ukraine",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "166",
+   "parent": "Ukraine",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "18",
+   "parent": "Ukraine",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "505",
+   "parent": "Ukraine",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "54",
+   "parent": "Ukraine",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "KT Uphill",
+   "parent": "Ukraine",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "MTB trail",
+   "parent": "Ukraine",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Вовчинець фрірайд",
+   "parent": "lcn",
+   "lengthKm": 0.97,
+   "reason": "same name as Ukraine"
+  },
+  {
+   "name": "До Соколового Ока",
+   "parent": "lwn",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Потерна №3",
+   "parent": "Ukraine",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Потерна №4",
+   "parent": "Ukraine",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Стежка у 3 школі",
+   "parent": "Ukraine",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Трейл 14 Чорні гачки",
+   "parent": "Ukraine",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Трейл 14.2 Чорні гачки",
+   "parent": "Ukraine",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Трейл 17 Лісний",
+   "parent": "Ukraine",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Трейл 22",
+   "parent": "Ukraine",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "вулиця 172 Стрілецької Дивізії",
+   "parent": "Ukraine",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "190",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

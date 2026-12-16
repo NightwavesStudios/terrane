@@ -4486,5 +4486,170 @@
   "retrieved": "2026-12-16",
   "reusable": true,
   "note": "Official-first check 2026-12-16: no reusable MTB route-line feed: Visit Åland's map shows hiking and nature trails where cycling is not allowed plus general road cycling routes, while the Åland cycling strategy is a PDF plan without route geometry, so mapped trails stay map-only."
+ },
+ "fi-lipas-mtb": {
+  "name": "Lipas — valtakunnallinen liikuntapaikkatietojärjestelmä, Maastopyöräilyreitit (type 4411)",
+  "url": "https://www.jyu.fi/fi/liikunta/yhteistyo/lipas-liikunnan-paikkatietojarjestelma/avoimet-rajapinnat-ja-ladattavat-lipas-aineistot",
+  "tier": 3,
+  "licence": "CC-BY-4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Lipas / University of Jyväskylä",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Lipas national sports and outdoor-route register (University of Jyväskylä; feeds Metsähallitus Luontoon.fi), route type 4411 Maastopyöräilyreitit; active named routes with WGS84 LineString geometry from api.lipas.fi/v2/sports-sites?type-codes=4411. Retrieved 2026-12-16."
+ },
+ "at-tirol-radrouten": {
+  "name": "Land Tirol / TIRIS — Radrouten Tirol (Mountainbikestrecken und Single Trails)",
+  "url": "https://data-tiris.opendata.arcgis.com/datasets/tiris::radrouten-tirol",
+  "tier": 3,
+  "licence": "CC0-1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Land Tirol / TIRIS",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "TIRIS OGD feature service Radrouten_Tirol, open MTB routes (Mountainbikestrecke and Single Trail) with route number, name and line geometry; CC0 metadata on ArcGIS hub item. Retrieved 2026-12-16."
+ },
+ "de-by-ldbv-mountainbikewege": {
+  "name": "Bayerische Vermessungsverwaltung (LDBV) — OpenData Freizeitwege: Mountainbikewege",
+  "url": "https://geodaten.bayern.de/opengeodata",
+  "tier": 3,
+  "licence": "CC-BY-4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Datenquelle: Bayerische Vermessungsverwaltung – geodaten.bayern.de",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "LDBV OpenData Freizeitwege Mountainbikewege shapefile (ETRS89 UTM32N), named signposted MTB routes with ID, region and line geometry; CC BY 4.0. Retrieved 2026-12-16."
+ },
+ "ca-qc-sepaq-sentiers": {
+  "name": "Société des établissements de plein air du Québec (Sépaq) — Sentiers estivaux",
+  "url": "https://www.donneesquebec.ca/recherche/dataset/sentiers-estivaux",
+  "tier": 3,
+  "licence": "CC-BY-4.0",
+  "licenceUrl": "https://www.donneesquebec.ca/licence/#cc-by",
+  "attribution": "Sépaq / Données Québec",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Sépaq Sentiers estivaux GeoJSON (EPSG:32198, converted to WGS84), filtered to Usager Vélo de montagne; named trails in Sépaq parks with line geometry under CC BY 4.0. Retrieved 2026-12-16."
+ },
+ "uk-en-forestry-england-routes": {
+  "name": "Forestry England — Recreation Routes",
+  "url": "https://www.data.gov.uk/dataset/forestry-england-recreation-routes",
+  "tier": 3,
+  "licence": "OGL-UK-3.0",
+  "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "attribution": "© Forestry Commission / Forestry England",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Forestry England Recreation Routes FeatureServer, filtered to Cycling route types Mountain Bike, Downhill and Cross Country with Official status; named routes with line geometry under Open Government Licence v3.0. Retrieved 2026-12-16."
+ },
+ "br-sudeste-mma-semil-mtb": {
+  "name": "MMA RedeTrilhas / São Paulo SEMIL Guia de Áreas Protegidas / municipal open data",
+  "url": "https://dados.mma.gov.br/dataset/trilhas-integrantes-da-rede-nacional-de-trilhas-de-longo-curso-e-conectividade-redetrilhas",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://dados.mma.gov.br/dataset/trilhas-integrantes-da-rede-nacional-de-trilhas-de-longo-curso-e-conectividade-redetrilhas",
+  "attribution": "MMA RedeTrilhas / São Paulo SEMIL Guia de Áreas Protegidas / municipal open data",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no reusable MTB route-line feed: MMA RedeTrilhas is a CSV of attributes without geometry, São Paulo's named MTB trail pages have no GPX/GeoJSON or licence, and municipal trail layers lack an open licence, so mapped trails stay map-only."
+ },
+ "ua-data-gov-kyiv-zakarpattia": {
+  "name": "data.gov.ua / Kyiv city bicycleNetwork / Zakarpattia tourism register",
+  "url": "https://data.gov.ua/dataset/1ed86587-43c0-4a82-baa2-e0aa7b90cd71",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://data.gov.ua/dataset/1ed86587-43c0-4a82-baa2-e0aa7b90cd71",
+  "attribution": "data.gov.ua / Kyiv city bicycleNetwork / Zakarpattia tourism register",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no MTB route-line feed: open data cover urban cycling lanes, state tourism lists road itineraries and the Zakarpattia register is a PDF without route geometry or MTB designation, so mapped trails stay map-only."
+ },
+ "id-java-open-data-klhk-jakarta": {
+  "name": "data.go.id / KLHK EGIS / Satudata Jakarta",
+  "url": "https://egis.kemenlh.go.id/",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://egis.kemenlh.go.id/",
+  "attribution": "data.go.id / KLHK EGIS / Satudata Jakarta",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no accessible MTB route-line feed: national and Jakarta open data are tabular or point data, and park agencies publish hiking PDFs and points without an MTB route layer, so mapped trails stay map-only."
+ },
+ "de-nrw-tfis-radnetz": {
+  "name": "TFIS NRW / Radnetz NRW / Wald und Holz NRW",
+  "url": "https://ogc-api.nrw.de/tfis/v1/collections",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://ogc-api.nrw.de/tfis/v1/collections",
+  "attribution": "TFIS NRW / Radnetz NRW / Wald und Holz NRW",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no MTB-specific route-line feed: TFIS NRW has no Radwege or MTB collection and Radnetz NRW is a signed general cycle network, while MTB trails are regionally signed and not in a state dataset, so mapped trails stay map-only."
+ },
+ "ca-on-lio-otn": {
+  "name": "Land Information Ontario — Ontario Trail Network (OTN) Segment",
+  "url": "https://geohub.lio.gov.on.ca/datasets/mnrf::ontario-trail-network-otn-segment",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://geohub.lio.gov.on.ca/datasets/mnrf::ontario-trail-network-otn-segment",
+  "attribution": "Land Information Ontario — Ontario Trail Network (OTN) Segment",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no MTB-specific feed harvested: LIO OTN Segment records Cycling or multi-use only without a mountain-bike designation and mixes rail and road trails, so mapped trails stay map-only."
+ },
+ "se-naturvardsverket-leder": {
+  "name": "Naturvårdsverket — Leder och friluftsanordningar",
+  "url": "https://geodata.naturvardsverket.se/leder_friluftsliv/wfs?",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://geodata.naturvardsverket.se/leder_friluftsliv/wfs?",
+  "attribution": "Naturvårdsverket — Leder och friluftsanordningar",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no MTB-specific feed harvested: Naturvårdsverket open data model generic Cykelled and Vandringsled inside protected areas without a mountain-bike class or complete national coverage, so mapped trails stay map-only."
+ },
+ "ca-bc-rstbc-trails": {
+  "name": "Recreation Sites and Trails BC / DataBC — Recreational Trails",
+  "url": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-and-trails-rstbc-recreational-trails",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-and-trails-rstbc-recreational-trails",
+  "attribution": "Recreation Sites and Trails BC / DataBC — Recreational Trails",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no reusable MTB route-line feed: the only BC layer with mountain-bike activity (Recreation Trails Subset, 173 MTB lines) is Access Only and not downloadable, while the open FTEN Recreation Line has no route name or MTB activity, so mapped trails stay map-only."
+ },
+ "us-ca-parks-usfs-trails": {
+  "name": "California State Parks Recreational Routes / USDA Forest Service National Forest System Trails",
+  "url": "https://gis.data.cnra.ca.gov/datasets/csparks::recreational-routes-1",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://gis.data.cnra.ca.gov/datasets/csparks::recreational-routes-1",
+  "attribution": "California State Parks Recreational Routes / USDA Forest Service National Forest System Trails",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no MTB-specific feed harvested: California State Parks routes mark Hike and Bike or multi-use without an MTB designation, and the CC0 USFS trail layer has bicycle management fields but no MTB-specific route type or consistent statewide attributes, so mapped trails stay map-only."
+ },
+ "ca-nu-parks-canada-trails": {
+  "name": "Parks Canada — Trails APCA / Nunavut Parks",
+  "url": "https://open.canada.ca/data/en/dataset/64a90e8d-5bc0-4027-8645-b5881b4068d4",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://open.canada.ca/data/en/dataset/64a90e8d-5bc0-4027-8645-b5881b4068d4",
+  "attribution": "Parks Canada — Trails APCA / Nunavut Parks",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no MTB route-line feed: Parks Canada Trails APCA has zero biking trails in Nunavut and Nunavut Parks publishes PDF park maps without route geometry, so mapped trails stay map-only."
+ },
+ "au-ashmore-cartier-parks": {
+  "name": "Parks Australia — Ashmore Reef and Cartier Island Marine Parks",
+  "url": "https://australianmarineparks.gov.au/parks/north-west-marine-parks-network/ashmore-reef-marine-park",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://australianmarineparks.gov.au/parks/north-west-marine-parks-network/ashmore-reef-marine-park",
+  "attribution": "Parks Australia — Ashmore Reef and Cartier Island Marine Parks",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no trail or MTB source: the territory is uninhabited coral cays with marine-park zones and no roads, trails or cycling access; no map trails were found."
  }
 }
