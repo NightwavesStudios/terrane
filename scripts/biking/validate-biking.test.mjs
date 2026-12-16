@@ -28,6 +28,38 @@ function load() {
   return cached;
 }
 
+function cloneTrail(trail) {
+  return {
+    ...trail,
+    activities: [...(trail.activities ?? [])],
+    difficulty: trail.difficulty
+      ? { ...trail.difficulty, values: [...(trail.difficulty.values ?? [])] }
+      : trail.difficulty,
+    start: trail.start ? { ...trail.start } : trail.start,
+    source: { ...trail.source },
+    accessSource: trail.accessSource ? { ...trail.accessSource } : trail.accessSource,
+  };
+}
+
+function cloneCatalog(catalog, index = 0) {
+  return {
+    ...catalog,
+    trails: catalog.trails.map((trail, position) =>
+      position === index ? cloneTrail(trail) : trail,
+    ),
+  };
+}
+
+function cloneGeometry(geometry, regionId) {
+  return {
+    ...geometry,
+    [regionId]: {
+      ...geometry[regionId],
+      lines: { ...geometry[regionId].lines },
+    },
+  };
+}
+
 function failedNames(result) {
   return result.checks.filter((check) => !check.ok).map((check) => check.name);
 }
@@ -43,7 +75,7 @@ describe("validateBiking", () => {
 
   it("fails a record with a missing required field", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(catalog);
+    const broken = cloneCatalog(catalog);
     delete broken.trails[0].accessNote;
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "every record carries its required fields",
@@ -52,8 +84,8 @@ describe("validateBiking", () => {
 
   it("fails a trail with no line", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(geometry);
     const first = catalog.trails[0];
+    const broken = cloneGeometry(geometry, first.regionId);
     delete broken[first.regionId].lines[first.id];
     expect(failedNames(validateBiking(catalog, meta, broken))).toContain(
       "every trail has a line of at least two points",
@@ -62,8 +94,8 @@ describe("validateBiking", () => {
 
   it("fails a line with one point", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(geometry);
     const first = catalog.trails[0];
+    const broken = cloneGeometry(geometry, first.regionId);
     broken[first.regionId].lines[first.id] = broken[first.regionId].lines[first.id].slice(0, 1);
     expect(failedNames(validateBiking(catalog, meta, broken))).toContain(
       "every trail has a line of at least two points",
@@ -72,7 +104,7 @@ describe("validateBiking", () => {
 
   it("fails a length that does not match its line", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(catalog);
+    const broken = cloneCatalog(catalog);
     broken.trails[0].lengthKm = broken.trails[0].lengthKm * 3 + 5;
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "every published length matches its line",
@@ -81,7 +113,7 @@ describe("validateBiking", () => {
 
   it("fails a start point that is not the first point of the line", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(catalog);
+    const broken = cloneCatalog(catalog);
     broken.trails[0].start = {
       lat: broken.trails[0].start.lat + 0.01,
       lon: broken.trails[0].start.lon,
@@ -93,7 +125,7 @@ describe("validateBiking", () => {
 
   it("fails a trail with no source licence", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(catalog);
+    const broken = cloneCatalog(catalog);
     broken.trails[0].source.licence = "";
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "every record carries its required fields",
@@ -102,7 +134,7 @@ describe("validateBiking", () => {
 
   it("fails a source that does not allow reuse", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(catalog);
+    const broken = cloneCatalog(catalog);
     broken.trails[0].sourceId = "mtbproject";
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "every record uses a source whose licence allows reuse",
@@ -111,7 +143,7 @@ describe("validateBiking", () => {
 
   it("fails a trail with no access evidence", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(catalog);
+    const broken = cloneCatalog(catalog);
     delete broken.trails[0].statusBasis;
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "every trail states where its access status comes from",
@@ -120,7 +152,7 @@ describe("validateBiking", () => {
 
   it("fails a whole riding area passed off as a trail", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(catalog);
+    const broken = cloneCatalog(catalog);
     broken.trails[0].name = broken.trails[0].parentArea;
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "no region or whole area is passed off as a trail",
@@ -129,7 +161,7 @@ describe("validateBiking", () => {
 
   it("fails a duplicate trail", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(catalog);
+    const broken = cloneCatalog(catalog);
     const copy = structuredClone(broken.trails[0]);
     copy.id = `${copy.id}-copy`;
     copy.slug = `${copy.slug}-copy`;
@@ -141,7 +173,7 @@ describe("validateBiking", () => {
 
   it("fails a gravel record in a mountain-biking-only piece", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(catalog);
+    const broken = cloneCatalog(catalog);
     broken.trails[0].activities = ["gravel-cycling"];
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
       "this piece publishes mountain biking only",
@@ -150,8 +182,9 @@ describe("validateBiking", () => {
 
   it("fails a map-data-only trail that claims a status", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(catalog);
-    const mapOnly = broken.trails.find((trail) => trail.accessKind === "map-only");
+    const mapOnlyIndex = catalog.trails.findIndex((trail) => trail.accessKind === "map-only");
+    const broken = cloneCatalog(catalog, mapOnlyIndex);
+    const mapOnly = broken.trails[mapOnlyIndex];
     expect(mapOnly).toBeTruthy();
     mapOnly.status = "open";
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
@@ -161,8 +194,9 @@ describe("validateBiking", () => {
 
   it("fails official access without a land-manager page", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(catalog);
-    const official = broken.trails.find((trail) => trail.accessKind === "official");
+    const officialIndex = catalog.trails.findIndex((trail) => trail.accessKind === "official");
+    const broken = cloneCatalog(catalog, officialIndex);
+    const official = broken.trails[officialIndex];
     expect(official).toBeTruthy();
     official.accessSource = {
       name: "OpenStreetMap",
@@ -178,7 +212,7 @@ describe("validateBiking", () => {
 
   it("fails map-data-only trails ranked above a verified trail", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(catalog);
+    const broken = cloneCatalog(catalog);
     const last = broken.trails.pop();
     broken.trails.unshift(last);
     expect(failedNames(validateBiking(broken, meta, geometry))).toContain(
@@ -188,7 +222,7 @@ describe("validateBiking", () => {
 
   it("fails the same name published twice at the same point", () => {
     const { catalog, meta, geometry } = load();
-    const broken = structuredClone(catalog);
+    const broken = cloneCatalog(catalog);
     const copy = structuredClone(broken.trails[0]);
     copy.id = `${copy.id}-copy`;
     copy.slug = `${copy.slug}-copy`;
