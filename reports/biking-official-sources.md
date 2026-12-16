@@ -565,3 +565,25 @@ The next 15 queued regions were worked at the crawl batch limit of 15. Official 
 | Nord-Norge | 35 official + 127 map-only | 162 | 37 | Official Kartverket Turrutebasen WFS off-road routes added 35 official trails; OSM fallback keeps 127 map-only trails. |
 | Nepal | 26 map-only | 26 | 42 | No route-line feed: the national geoportal holds boundaries/topography and DNPWC lists trails as plain text. |
 | Democratic Republic of the Congo | 1 map-only | 1 | 1 | No route-line feed: ICCN and CARPE publish protected-area polygons and forest layers only. |
+
+## Next main queue batch: 15 regions, official-first checks plus map fallback (2026-12-16, third batch)
+
+The next 15 queued regions were worked at the crawl batch limit of 15. Official land-manager, park and government sources were checked first; Kartverket Turrutebasen WFS in Østlandet, Sport Ireland National Trails Register in Ireland and GeoFA Facilitet_linje in Denmark supplied named MTB route lines (241 official trails), and the existing OpenStreetMap fallback supplied trails for gaps and for the other 12 regions (8553 map-only trails). The third-batch overlap filter withheld new-region records that duplicate older city or region records at the same name and point, so no existing published record was removed or changed.
+
+| Region | Official / map fallback | Published trails | Withheld | One-line result or reason |
+| --- | --- | ---: | ---: | --- |
+| Ireland and Northern Ireland | 20 official + 184 map-only | 204 | 97 | Official Sport Ireland National Trails Register added 20 official MTB trails in the Republic; Northern Ireland's Cycle NI Routes cover one council only with no MTB designation, so OSM fallback keeps 184 map-only trails. |
+| South Africa | 166 map-only | 166 | 245 | No reusable MTB route-line feed: SANParks publishes official Garden Route MTB KMZ routes, but its website terms forbid reuse without written consent; mapped trails stay map-only. |
+| Sud (Southern Italy) | 401 map-only | 401 | 181 | No accessible route-line feed: MASE NaturaItalia lists MTB and GPX itineraries under CC-BY-4.0, but its public API returned metadata without line geometry or bulk GPX; mapped trails stay map-only. |
+| Virginia | 934 map-only | 934 | 309 | No reusable MTB route-line feed: DCR State Trails marks MB users without a stated licence and says the data is not authoritative; mapped trails stay map-only. |
+| Portugal | 679 map-only | 679 | 466 | No MTB-specific route-line feed harvested: Turismo de Portugal open-data routes are general cycling/touring lines under CC-BY-4.0 with no BTT or MTB designation; mapped trails stay map-only. |
+| North Carolina | 570 map-only | 570 | 234 | No reusable MTB route-line feed: state park trail data are non-spatial CSV/PDF tables and NC OneMap recreation layers cover paddle routes only; mapped trails stay map-only. |
+| Sul (Southern Brazil) | 74 map-only | 74 | 60 | No reusable MTB route-line feed: Paraná Pedala MTB GPX links lack a stated licence, and the Santa Catarina and Rio Grande do Sul trail portals publish no route geometry or open licence; mapped trails stay map-only. |
+| Argentina | 133 map-only | 133 | 128 | No reusable MTB route-line feed: Nahuel Huapi MTB GPX/KML/GeoJSON has no stated licence and the APN open-data catalogue has no route geometry; mapped trails stay map-only. |
+| Nordeste (Northeast Brazil) | 34 map-only | 34 | 39 | No reusable MTB route-line feed: ICMBio's Ubajara bike trail page has no track download and its CC BY-ND 3.0 site licence forbids derivatives; MMA's RedeTrilhas file has no geometry; mapped trails stay map-only. |
+| Østlandet (Eastern Norway) | 5 official + 796 map-only | 801 | 410 | Official Kartverket Turrutebasen WFS off-road routes cover 5 official trails; OSM fallback keeps 796 map-only trails. |
+| Denmark | 216 official + 1330 map-only | 1546 | 751 | Official GeoFA Facilitet_linje Mountainbikerute (code 4) routes cover 216 official trails; OSM fallback keeps 1330 map-only trails. |
+| New York | 1054 map-only | 1054 | 407 | No reusable MTB route-line feed: NYSDEC's MTB trails layer forbids distribution to third parties and the State Parks trail layer is non-commercial only; mapped trails stay map-only. |
+| Niedersachsen (mit Bremen) | 2195 map-only | 2195 | 3080 | No land-manager MTB route-line feed: the Niedersachsen tourism hub lists open-licensed Mountainbike tours, but it is not a trail inventory, mixes ordinary bike tours, and bulk API access needs a key; mapped trails stay map-only. |
+| Chūbu | 2 map-only | 2 | 11 | No accessible MTB route-line feed: official MTB course pages publish static maps, PDFs or third-party links under reserved copyright with no GPX/KML/GeoJSON dataset; mapped trails stay map-only. |
+| Kantō | 1 map-only | 1 | 3 | No accessible MTB route-line feed: official MTB course pages publish PDFs and road-cycling maps under reserved copyright with no GPX/KML/GeoJSON dataset; mapped trails stay map-only. |

@@ -4156,5 +4156,170 @@
   "retrieved": "2026-12-16",
   "reusable": true,
   "note": "Official-first check 2026-12-16: no accessible named route-line feed: ICCN and CARPE portals publish protected-area polygons and forest layers only, with no trail or cycling lines."
+ },
+ "no-kartverket-turrutebasen-ostlandet": {
+  "name": "Kartverket — Turrutebasen (Sykkelrute WFS, Østlandet)",
+  "url": "https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute",
+  "tier": 3,
+  "licence": "CC-BY-4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Kartverket",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Turrutebasen machine-readable WFS (app:Sykkelrute). Bbox set to the queue region Østlandet; filtered to spesialSykkelrutetype 2 (MTB off-road) and 3 (alpine/facility cycling) and grouped by route name. Retrieved 2026-12-16."
+ },
+ "ie-sport-ireland-trails-mtb": {
+  "name": "Sport Ireland — Get Ireland Active National Trails Register (Mountain Biking Trail routes)",
+  "url": "https://data.gov.ie/dataset/getirelandactive_trailroutes",
+  "tier": 3,
+  "licence": "CC-BY-4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Get Ireland Active – Sport Ireland",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Sport Ireland GetIrelandActiveTrailRoutes FeatureServer layer 0; filtered to TrailActivity='Cycling Off Road' and TrailType='Mountain Biking Trail' (20 named routes with line geometry). Retrieved 2026-12-16."
+ },
+ "dk-geofa-mtb-routes": {
+  "name": "GeoDanmark / SDFI — GeoFA Facilitet_linje (Mountainbikerute, code 4)",
+  "url": "https://geofa.geodanmark.dk/ows/fkg/fkg",
+  "tier": 3,
+  "licence": "CC-BY-4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "GeoDanmark / SDFI (GeoFA)",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "GeoFA SQL/GeoJSON API table fkg.t_5802_fac_li filtered to rute_ty_k=4 (Mountainbikerute) and a non-empty name; 300 line features grouped by route name. Retrieved 2026-12-16."
+ },
+ "za-sanparks-garden-route-mtb": {
+  "name": "South African National Parks (SANParks) — Garden Route mountain-bike routes and website terms",
+  "url": "https://www.sanparks.org/parks/garden-route/what-to-do/activities/mountain-biking",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://www.sanparks.org/parks/garden-route/what-to-do/activities/mountain-biking",
+  "attribution": "South African National Parks (SANParks) — Garden Route mountain-bike routes and website terms",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no reusable MTB route-line feed: SANParks publishes official Garden Route MTB KMZ routes, but its website terms forbid reproduction or distribution without written consent, so mapped trails stay map-only."
+ },
+ "it-mase-naturaitalia-mtb": {
+  "name": "MASE NaturaItalia — park itineraries (PERCORSO MTB / GPX)",
+  "url": "https://naturaitalia.mase.gov.it/public/parchi-naturali/EUAP0852/itinerari",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://naturaitalia.mase.gov.it/public/parchi-naturali/EUAP0852/itinerari",
+  "attribution": "MASE NaturaItalia — park itineraries (PERCORSO MTB / GPX)",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no accessible route-line feed: NaturaItalia park pages list MTB and GPX itineraries under CC-BY-4.0, but the public itinerary API returned list and detail metadata without geometry or bulk GPX files, so mapped trails stay map-only."
+ },
+ "us-va-dcr-state-trails": {
+  "name": "Virginia DCR — State Trails (VAStateTrails)",
+  "url": "https://trails-vdcr.hub.arcgis.com/datasets/46513549b18141c5a5b378b9daed298c_0/about",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://trails-vdcr.hub.arcgis.com/datasets/46513549b18141c5a5b378b9daed298c_0/about",
+  "attribution": "Virginia DCR — State Trails (VAStateTrails)",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no reusable MTB route-line feed: DCR's State Trails layer marks MB users, but it states no licence and is not authoritative, so mapped trails stay map-only."
+ },
+ "pt-turismo-portugal-cycling-routes": {
+  "name": "Turismo de Portugal — Opendata cycling routes (Outras Rotas Cycling / Grandes Rotas Cycling)",
+  "url": "https://dadosabertos.turismoportugal.pt/datasets/turismoportugal::outras-rotas-cycling",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://dadosabertos.turismoportugal.pt/datasets/turismoportugal::outras-rotas-cycling",
+  "attribution": "Turismo de Portugal — Opendata cycling routes (Outras Rotas Cycling / Grandes Rotas Cycling)",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no MTB-specific route-line feed harvested: Turismo de Portugal open-data routes under CC-BY-4.0 are general cycling and touring routes with no BTT or MTB designation, so mapped trails stay map-only."
+ },
+ "us-nc-state-parks-trails": {
+  "name": "North Carolina State Parks / NC OneMap Recreation — trail pages and layers",
+  "url": "https://www.ncparks.gov/state-parks/dismal-swamp-state-park/trails",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://www.ncparks.gov/state-parks/dismal-swamp-state-park/trails",
+  "attribution": "North Carolina State Parks / NC OneMap Recreation — trail pages and layers",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no reusable MTB route-line feed: state park trails are non-spatial CSV/PDF tables with trail-use text and the NC OneMap recreation layers cover paddle routes only, so mapped trails stay map-only."
+ },
+ "br-sul-parana-trilhas-sc": {
+  "name": "Paraná Pedala Paraná / Santa Catarina Trilhas SC / Rio Grande do Sul state trails",
+  "url": "https://www.esporte.pr.gov.br/PedalaParana/Rota-do-Rosario-MTB",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://www.esporte.pr.gov.br/PedalaParana/Rota-do-Rosario-MTB",
+  "attribution": "Paraná Pedala Paraná / Santa Catarina Trilhas SC / Rio Grande do Sul state trails",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no reusable MTB route-line feed: Paraná Pedala MTB pages offer GPX through Google Drive without a stated licence, and the Santa Catarina and Rio Grande do Sul trail portals publish no route geometry or open licence, so mapped trails stay map-only."
+ },
+ "ar-apn-nahuel-huapi-mtb": {
+  "name": "Administración de Parques Nacionales — Nahuel Huapi MTB route (Paco Etchegaray) and SIB maps",
+  "url": "https://nahuelhuapi.gov.ar/paco-etchegaray-inicio-desde-el-cerro-catedral-bariloche",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://nahuelhuapi.gov.ar/paco-etchegaray-inicio-desde-el-cerro-catedral-bariloche",
+  "attribution": "Administración de Parques Nacionales — Nahuel Huapi MTB route (Paco Etchegaray) and SIB maps",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no reusable MTB route-line feed: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence, and the APN open-data catalogue has no route geometry, so mapped trails stay map-only."
+ },
+ "br-icmbio-trilhas": {
+  "name": "ICMBio — national park trail pages and geoservices; MMA RedeTrilhas",
+  "url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/caatinga/lista-de-ucs/parna-de-ubajara/trilha-cara-suja-bike",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/caatinga/lista-de-ucs/parna-de-ubajara/trilha-cara-suja-bike",
+  "attribution": "ICMBio — national park trail pages and geoservices; MMA RedeTrilhas",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no reusable MTB route-line feed: ICMBio's Ubajara bike trail page has no track download and its site licence CC BY-ND 3.0 forbids derivatives, while MMA's RedeTrilhas file is a plan without geometry, so mapped trails stay map-only."
+ },
+ "us-ny-dec-mtb-trails": {
+  "name": "New York State DEC — Mountain Bike Trails (DEC_Trails layer 4)",
+  "url": "https://data.gis.ny.gov/datasets/nysdec::mountain-bike-trails/about",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://data.gis.ny.gov/datasets/nysdec::mountain-bike-trails/about",
+  "attribution": "New York State DEC — Mountain Bike Trails (DEC_Trails layer 4)",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no reusable MTB route-line feed: NYSDEC's Mountain Bike Trails layer is MTB-specific, but its terms forbid distribution to third parties; the State Parks trail layer is non-commercial only, so mapped trails stay map-only."
+ },
+ "de-nds-hub-mountainbike": {
+  "name": "Niedersachsen Hub / Tourismusnetzwerk — open-data Mountainbike tours",
+  "url": "https://pages.et4.de/de/open-data-niedersachsen-tourismus/default/search/All/Lat:52.3759/Lng:9.7320/category:%22Mountainbike%22/radius:500000",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://pages.et4.de/de/open-data-niedersachsen-tourismus/default/search/All/Lat:52.3759/Lng:9.7320/category:%22Mountainbike%22/radius:500000",
+  "attribution": "Niedersachsen Hub / Tourismusnetzwerk — open-data Mountainbike tours",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no land-manager MTB route-line feed: the Niedersachsen tourism hub lists open-licensed Mountainbike tours, but it is not a land-manager trail inventory, some entries are ordinary bike tours, and bulk API access needs a key, so mapped trails stay map-only."
+ },
+ "jp-chubu-mtb-courses": {
+  "name": "Chūbu municipal and prefectural MTB courses (Azumino, Norikura, Nagano/Saku)",
+  "url": "https://www.city.azumino.nagano.jp/soshiki/1300/86105.html",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://www.city.azumino.nagano.jp/soshiki/1300/86105.html",
+  "attribution": "Chūbu municipal and prefectural MTB courses (Azumino, Norikura, Nagano/Saku)",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no accessible MTB route-line feed: official Chūbu MTB course pages publish static maps, PDFs or third-party links under reserved copyright with no GPX/KML/GeoJSON dataset, so mapped trails stay map-only."
+ },
+ "jp-kanto-mtb-courses": {
+  "name": "Kantō municipal/prefectural MTB courses (Hitachiota Furusato no Mori, Gunma, Saitama)",
+  "url": "https://www.city.hitachiota.ibaraki.jp/miryoku/asobu/outdoor/page000248.html",
+  "tier": 3,
+  "licence": "government-work-attribution",
+  "licenceUrl": "https://www.city.hitachiota.ibaraki.jp/miryoku/asobu/outdoor/page000248.html",
+  "attribution": "Kantō municipal/prefectural MTB courses (Hitachiota Furusato no Mori, Gunma, Saitama)",
+  "retrieved": "2026-12-16",
+  "reusable": true,
+  "note": "Official-first check 2026-12-16: no accessible MTB route-line feed: official Kantō MTB course pages publish PDF maps and road-cycling maps under reserved copyright with no GPX/KML/GeoJSON dataset, so mapped trails stay map-only."
  }
 }

@@ -1,0 +1,111 @@
+{
+ "regionId": "kanto",
+ "region": "Kantō region",
+ "country": "Japan",
+ "trails": [
+  {
+   "id": "kanto-1002",
+   "slug": "1002",
+   "name": "市道1002号線",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kantō region",
+   "parentAreaId": "kanto-kanto-region",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 4.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Kantō region, difficulty not published, 4.9 km.",
+   "accessSourceId": "osm",
+   "regionId": "kanto",
+   "region": "Kantō region",
+   "country": "Japan",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 139.41162,
+    "lat": 36.76186
+   },
+   "geometryFile": "kanto.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "kanto-kanto-region",
+   "slug": "kanto-kanto-region",
+   "name": "Kantō region",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "kanto",
+   "region": "Kantō region",
+   "country": "Japan"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "Promenade Satoyama",
+   "region": "Kantō region",
+   "parentArea": "Kantō region",
+   "lengthKm": 0.22,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "野川サイクリング道路 (Nogawa Cycling Road)",
+   "region": "Kantō region",
+   "parentArea": "Kantō region",
+   "lengthKm": 0.35,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "平成橋",
+   "region": "Kantō region",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  }
+ ]
+}
