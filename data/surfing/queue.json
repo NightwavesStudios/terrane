@@ -2948,10 +2948,17 @@
    "shapes": null,
    "prefix": "ps",
    "extract": "asia/israel-and-palestine/israel-and-palestine",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 2 nodes in region. Culled: no name (2). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 2,
+    "inRegion": 2,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries PSE ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "haiti",
@@ -2962,10 +2969,17 @@
    "shapes": null,
    "prefix": "ht",
    "extract": "central-america/haiti-and-domrep/haiti-and-domrep",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries HTI ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "dominican-republic",
@@ -3718,10 +3732,17 @@
    "shapes": null,
    "prefix": "ge",
    "extract": "europe/georgia/georgia",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries GEO ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "ghana",

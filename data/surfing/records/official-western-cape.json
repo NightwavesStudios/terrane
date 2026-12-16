@@ -1,0 +1,91 @@
+{
+ "region": "Western Cape",
+ "regionId": "official-western-cape",
+ "country": "South Africa",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "South African Tourism article Muizenberg Beach - Surf's up: the page names Muizenberg Beach as Cape Town's best-known surfing beach, with sand bottom and gentle rolling waves, and gives the point -34.1095705, 18.4657752 in its geo.position metadata. Region from the geoBoundaries ZAF ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "southafricantourism-muizenberg",
+   "name": "South African Tourism — Muizenberg Beach - Surf’s up",
+   "url": "https://www.southafrica.net/za/en/travel/article/muizenberg-beach-surf-s-up",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.southafrica.net/za/en/travel/page/terms-and-conditions",
+   "attribution": "South African Tourism",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "geoboundaries-zaf-adm1",
+   "name": "geoBoundaries ZAF ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 3.0 IGO",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+   "attribution": "geoBoundaries, boundaries from OCHA ROSEA, South African Municipal Demarcation Board",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "za-muizenberg-beach",
+   "slug": "muizenberg-beach",
+   "name": "Muizenberg Beach",
+   "country": "South Africa",
+   "region": "Western Cape",
+   "regionSource": {
+    "id": "geoboundaries-zaf-adm1",
+    "name": "geoBoundaries ZAF ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "attribution": "geoBoundaries, boundaries from OCHA ROSEA, South African Municipal Demarcation Board",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "southafricantourism-muizenberg",
+    "name": "South African Tourism — Muizenberg Beach - Surf’s up",
+    "url": "https://www.southafrica.net/za/en/travel/article/muizenberg-beach-surf-s-up",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.southafrica.net/za/en/travel/page/terms-and-conditions",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -34.1095705,
+    "lon": 18.4657752,
+    "basis": "point stated on the South African Tourism page for Muizenberg Beach (geo.position metadata)"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  }
+ ]
+}

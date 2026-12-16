@@ -1,0 +1,91 @@
+{
+ "region": "Bali",
+ "regionId": "official-bali",
+ "country": "Indonesia",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Indonesia Travel page Uluwatu, Home of the Most Famous Waves in Bali: the page names Uluwatu and its map embed gives -8.804393, 115.087016 (8°48'15.8\"S 115°05'13.3\"E). Region from the geoBoundaries IDN ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "indonesiatravel-uluwatu",
+   "name": "Indonesia Travel — Uluwatu, Home of the Most Famous Waves in Bali",
+   "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/uluwatu",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+   "attribution": "Indonesia Travel",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "geoboundaries-idn-adm1",
+   "name": "geoBoundaries IDN ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "id-uluwatu",
+   "slug": "uluwatu",
+   "name": "Uluwatu",
+   "country": "Indonesia",
+   "region": "Bali",
+   "regionSource": {
+    "id": "geoboundaries-idn-adm1",
+    "name": "geoBoundaries IDN ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "indonesiatravel-uluwatu",
+    "name": "Indonesia Travel — Uluwatu, Home of the Most Famous Waves in Bali",
+    "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/uluwatu",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -8.804393,
+    "lon": 115.087016,
+    "basis": "map point on the Indonesia Travel page for Uluwatu"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  }
+ ]
+}

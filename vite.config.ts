@@ -4,7 +4,8 @@ import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { gzipSync } from "node:zlib";
 import react from "@vitejs/plugin-react";
-import { defineConfig, type Plugin } from "vite";
+import type { Plugin } from "vite";
+import { defineConfig } from "vitest/config";
 import { createApp } from "./src/server/app";
 import { MemoryRepository } from "./src/server/memory-repository";
 import { buildMapCells, type MapCellArtifacts } from "./scripts/map-cells";
@@ -272,7 +273,40 @@ function siteFilesPlugin(): Plugin {
   };
 }
 
+/**
+ * The 60 MB biking trails catalogue is too large for Vite's test module
+ * transform (Rolldown cannot return the parsed AST through napi). Test mode
+ * loads the same JSON file at runtime instead; development and the build keep
+ * the normal JSON pipeline, including named exports for the other catalogues.
+ */
+function testBikingTrailsLoader(): Plugin {
+  const trailsFile = path.resolve("data/biking/trails.json");
+  const virtualId = "\0virtual:biking-trails-data.js";
+  return {
+    name: "terrane-test-biking-trails",
+    enforce: "pre",
+    apply(_config, { mode }) {
+      return mode === "test";
+    },
+    resolveId(source, importer) {
+      if (!importer) return null;
+      const resolved = path.resolve(path.dirname(importer), source);
+      return resolved === trailsFile ? virtualId : null;
+    },
+    load(id) {
+      if (id !== virtualId) return undefined;
+      return `import { readFileSync } from "node:fs";\nexport default JSON.parse(readFileSync(${JSON.stringify(trailsFile)}, "utf8"));\n`;
+    },
+  };
+}
+
 export default defineConfig({
+  test: {
+    /* The biking slug test scans 36,865 trails with loadTrail() and takes
+       about 20 seconds in the full run; the default 5 second limit is too
+       short for it. */
+    testTimeout: 60_000,
+  },
   build: {
     /* MapLibre is a lazy 1 MB chunk (292 kB gzip) requested only after the
        initial route paints; the main bundle is ~1.3 MB because it carries the
@@ -288,6 +322,7 @@ export default defineConfig({
     },
   },
   plugins: [
+    testBikingTrailsLoader(),
     react(),
     gzippedCatalogues(),
     mapCellFiles(),

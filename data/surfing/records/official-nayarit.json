@@ -1,0 +1,91 @@
+{
+ "region": "Nayarit",
+ "regionId": "official-nayarit",
+ "country": "Mexico",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Turismo de Bahía de Banderas page Playa Sayulita: the page calls Sayulita the surf capital of Nayarit and links the map point 20.870982, -105.443058 for Playa Sayulita. Region from the geoBoundaries MEX ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "bahiadebanderas-playa-sayulita",
+   "name": "Turismo de Bahía de Banderas — Playa Sayulita",
+   "url": "https://turismo.bahiadebanderas.gob.mx/playas/playa-sayulita/",
+   "tier": "authority",
+   "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://transparencia.bahiadebanderas.gob.mx/?page_id=6369",
+   "attribution": "H. XII Ayuntamiento de Bahía de Banderas",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "geoboundaries-mex-adm1",
+   "name": "geoBoundaries MEX ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/MEX/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 3.0 IGO",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+   "attribution": "geoBoundaries, boundaries from Instituto Nacional de Estadística y Geografía (INEGI)",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "mx-playa-sayulita",
+   "slug": "playa-sayulita",
+   "name": "Playa Sayulita",
+   "country": "Mexico",
+   "region": "Nayarit",
+   "regionSource": {
+    "id": "geoboundaries-mex-adm1",
+    "name": "geoBoundaries MEX ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MEX/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 3.0 IGO",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "attribution": "geoBoundaries, boundaries from Instituto Nacional de Estadística y Geografía (INEGI)",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "bahiadebanderas-playa-sayulita",
+    "name": "Turismo de Bahía de Banderas — Playa Sayulita",
+    "url": "https://turismo.bahiadebanderas.gob.mx/playas/playa-sayulita/",
+    "tier": "authority",
+    "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://transparencia.bahiadebanderas.gob.mx/?page_id=6369",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 20.870982,
+    "lon": -105.443058,
+    "basis": "map point on the Turismo de Bahía de Banderas page for Playa Sayulita"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  }
+ ]
+}

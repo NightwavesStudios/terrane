@@ -3,7 +3,7 @@
  "regionId": "official-hawaii",
  "country": "United States",
  "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
- "method": "World Surf League event guide for the Billabong Pipe Masters: location Banzai Pipeline, North Shore, Hawaii and coordinates 21°40' N, 158°03' W. Region from the geoBoundaries USA ADM1 boundary. No OpenStreetMap node is used.",
+ "method": "World Surf League event guides: the Billabong Pipe Masters guide gives Banzai Pipeline, North Shore, Hawaii at 21°40' N, 158°03' W; the Target Maui Pro guide gives Honolua Bay, Maui, Hawaii at 21°0'47\"N 156°38'18\"W and calls it a righthand pointbreak. Region from the geoBoundaries USA ADM1 boundary. No OpenStreetMap node is used.",
  "retrieved": "2026-12-15",
  "checkedAt": "2026-12-15",
  "osmSnapshot": null,
@@ -16,7 +16,7 @@
   "relations": 0,
   "culled": {},
   "duplicates": 0,
-  "published": 1
+  "published": 2
  },
  "licences": [
   {
@@ -30,6 +30,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, coordinates and stated break type.",
    "retrieved": "2026-12-15"
+  },
+  {
+   "id": "wsl-target-maui-pro-guide",
+   "name": "World Surf League — Guide: Target Maui Pro",
+   "url": "https://www.worldsurfleague.com/posts/76426/guide-honolua-target-maui-pro",
+   "tier": "authority",
+   "licence": "Official contest page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+   "attribution": "World Surf League (WSL)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
   },
   {
    "id": "geoboundaries-usa-adm1",
@@ -80,6 +92,50 @@
     "breakType": "wsl-pipe-masters-guide"
    },
    "retrieved": "2026-12-15",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "us-hi-honolua-bay",
+   "slug": "honolua-bay",
+   "name": "Honolua Bay",
+   "country": "United States",
+   "region": "Hawaii",
+   "regionSource": {
+    "id": "geoboundaries-usa-adm1",
+    "name": "geoBoundaries USA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain (US Government work)",
+    "licenceUrl": "https://www.usa.gov/government-copyright",
+    "attribution": "geoBoundaries, boundaries from the United States Census Bureau",
+    "obligation": "No permission needed. Attribution is given as a courtesy.",
+    "role": "State boundary join for the region field."
+   },
+   "official": {
+    "id": "wsl-target-maui-pro-guide",
+    "name": "World Surf League — Guide: Target Maui Pro",
+    "url": "https://www.worldsurfleague.com/posts/76426/guide-honolua-target-maui-pro",
+    "tier": "authority",
+    "licence": "Official contest page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 21.013056,
+    "lon": -156.638333,
+    "basis": "point stated by the World Surf League event guide (21°0'47\"N 156°38'18\"W)"
+   },
+   "breakType": "point",
+   "fieldSources": {
+    "breakType": "wsl-target-maui-pro-guide"
+   },
+   "retrieved": "2026-12-16",
    "bestSwell": null,
    "bestWind": null,
    "bestTide": null,

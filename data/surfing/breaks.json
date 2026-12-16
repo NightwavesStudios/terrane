@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-16",
- "region": "Portugal, United States, Spain, Indonesia, South Africa, France, Morocco, Canada, Japan, Australia, Italy, Brazil, Colombia, Mexico, Chile, Madagascar, Puerto Rico, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Peru, Philippines and Senegal",
+ "region": "Portugal, United States, Indonesia, Spain, South Africa, Morocco, France, Canada, Japan, Australia, Italy, Brazil, Mexico, Colombia, Chile, Madagascar, Peru, Puerto Rico, Fiji, French Polynesia, Ireland, Kenya, Maldives, Mauritius, Panama, Philippines and Senegal",
  "regions": [
   "Andalucía",
   "Australia (rest)",
@@ -26,6 +26,7 @@
   "Kantō",
   "Kenya",
   "Kyūshū",
+  "La Libertad",
   "Landes",
   "Leiria",
   "Lisboa",
@@ -34,6 +35,7 @@
   "Mauritius",
   "Mexico",
   "Morocco",
+  "Nayarit",
   "New South Wales",
   "Nord-Ovest",
   "O'Higgins",
@@ -45,10 +47,13 @@
   "Puerto Rico",
   "Queensland",
   "Região Autónoma da Madeira",
+  "Rio de Janeiro",
   "Senegal",
+  "Souss-Massa",
   "Tahiti",
   "Viana do Castelo",
-  "Victoria"
+  "Victoria",
+  "Western Cape"
  ],
  "note": "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
  "method": "OpenStreetMap `sport=surfing` elements from Geofabrik regional extracts. Surf schools, shops, clubs and camps are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are joined from official geoBoundaries boundary files.",
@@ -75,6 +80,30 @@
    "attribution": "City of Gold Coast",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "goldcoast-roughton-park-kirra",
+   "name": "City of Gold Coast — Roughton Park",
+   "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Roughton-Park",
+   "tier": "authority",
+   "licence": "Official city park page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.goldcoast.qld.gov.au/Terms-of-Use",
+   "attribution": "City of Gold Coast",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and coordinates.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "agadirsoussmassa-banana-point",
+   "name": "Explore Agadir Souss Massa — Surf Spot: Banana Point",
+   "url": "https://explore-agadirsoussmassa.com/en/surf-spot-banana-point/",
+   "tier": "authority",
+   "licence": "Official regional tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+   "attribution": "Explore Agadir Souss Massa",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
    "retrieved": "2026-12-16"
   },
   {
@@ -180,9 +209,9 @@
    "tier": "map-data",
    "licence": "ODbL 1.0",
    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "geoBoundaries, boundaries from OpenStreetMap and Wambacher",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
-   "role": "Province boundary join for the region field.",
+   "role": "Boundary join for the region field.",
    "retrieved": "2026-12-14"
   },
   {
@@ -438,6 +467,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "indonesiatravel-uluwatu",
+   "name": "Indonesia Travel — Uluwatu, Home of the Most Famous Waves in Bali",
+   "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/uluwatu",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+   "attribution": "Indonesia Travel",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "osm",
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/copyright",
@@ -448,6 +489,42 @@
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
    "role": "Break name and takeoff point.",
    "retrieved": "2026-12-15"
+  },
+  {
+   "id": "perutravel-huanchaco",
+   "name": "Peru Travel — Huanchaco: Surf and Totora Canoes",
+   "url": "https://www.peru.travel/attractions/huanchaco",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.peru.travel/en/terms-and-conditions",
+   "attribution": "PROMPERÚ / Peru Travel",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "saquarema-turismo-itauna",
+   "name": "Prefeitura de Saquarema — Turismo",
+   "url": "https://www.saquarema.rj.gov.br/turismo",
+   "tier": "authority",
+   "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://saquarema.rj.gov.br/lgpd/",
+   "attribution": "Prefeitura Municipal de Saquarema",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "southafricantourism-muizenberg",
+   "name": "South African Tourism — Muizenberg Beach - Surf’s up",
+   "url": "https://www.southafrica.net/za/en/travel/article/muizenberg-beach-surf-s-up",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.southafrica.net/za/en/travel/page/terms-and-conditions",
+   "attribution": "South African Tourism",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
   },
   {
    "id": "surfcoast-bells-beach-reserve",
@@ -472,6 +549,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, coordinates and stated break type.",
    "retrieved": "2026-12-15"
+  },
+  {
+   "id": "bahiadebanderas-playa-sayulita",
+   "name": "Turismo de Bahía de Banderas — Playa Sayulita",
+   "url": "https://turismo.bahiadebanderas.gob.mx/playas/playa-sayulita/",
+   "tier": "authority",
+   "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://transparencia.bahiadebanderas.gob.mx/?page_id=6369",
+   "attribution": "H. XII Ayuntamiento de Bahía de Banderas",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
   },
   {
    "id": "visitportugal-praia-do-norte-nazare",
@@ -520,6 +609,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, coordinates and stated break type.",
    "retrieved": "2026-12-15"
+  },
+  {
+   "id": "wsl-target-maui-pro-guide",
+   "name": "World Surf League — Guide: Target Maui Pro",
+   "url": "https://www.worldsurfleague.com/posts/76426/guide-honolua-target-maui-pro",
+   "tier": "authority",
+   "licence": "Official contest page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+   "attribution": "World Surf League (WSL)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
   }
  ],
  "breaks": [
@@ -1080,6 +1181,66 @@
     "country": "osm-node-3530101528",
     "coordinates": "osm-node-3530101528",
     "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "ma-banana-point",
+   "slug": "banana-point",
+   "name": "Banana Point",
+   "country": "Morocco",
+   "region": "Souss-Massa",
+   "breakType": "beach",
+   "coordinates": {
+    "lat": 30.501677,
+    "lon": -9.68229,
+    "basis": "coordinates stated on the Explore Agadir Souss Massa page for Banana Point"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "agadirsoussmassa-banana-point",
+    "name": "Explore Agadir Souss Massa — Surf Spot: Banana Point",
+    "url": "https://explore-agadirsoussmassa.com/en/surf-spot-banana-point/",
+    "tier": "authority",
+    "licence": "Official regional tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "agadirsoussmassa-banana-point",
+     "name": "Explore Agadir Souss Massa — Surf Spot: Banana Point",
+     "url": "https://explore-agadirsoussmassa.com/en/surf-spot-banana-point/",
+     "tier": "authority",
+     "licence": "Official regional tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-mar-adm1",
+     "name": "geoBoundaries MAR ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+     "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "agadirsoussmassa-banana-point",
+    "country": "agadirsoussmassa-banana-point",
+    "coordinates": "agadirsoussmassa-banana-point",
+    "region": "geoboundaries-mar-adm1",
+    "breakType": "agadirsoussmassa-banana-point"
    },
    "published": true
   },
@@ -2948,6 +3109,66 @@
    "published": true
   },
   {
+   "id": "us-hi-honolua-bay",
+   "slug": "honolua-bay",
+   "name": "Honolua Bay",
+   "country": "United States",
+   "region": "Hawaii",
+   "breakType": "point",
+   "coordinates": {
+    "lat": 21.013056,
+    "lon": -156.638333,
+    "basis": "point stated by the World Surf League event guide (21°0'47\"N 156°38'18\"W)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "wsl-target-maui-pro-guide",
+    "name": "World Surf League — Guide: Target Maui Pro",
+    "url": "https://www.worldsurfleague.com/posts/76426/guide-honolua-target-maui-pro",
+    "tier": "authority",
+    "licence": "Official contest page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "wsl-target-maui-pro-guide",
+     "name": "World Surf League — Guide: Target Maui Pro",
+     "url": "https://www.worldsurfleague.com/posts/76426/guide-honolua-target-maui-pro",
+     "tier": "authority",
+     "licence": "Official contest page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.worldsurfleague.com/pages/terms-of-use",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-usa-adm1",
+     "name": "geoBoundaries USA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain (US Government work)",
+     "licenceUrl": "https://www.usa.gov/government-copyright",
+     "attribution": "geoBoundaries, boundaries from the United States Census Bureau",
+     "obligation": "No permission needed. Attribution is given as a courtesy.",
+     "role": "State boundary join for the region field.",
+     "retrieved": "2026-12-15"
+    }
+   ],
+   "fieldSources": {
+    "name": "wsl-target-maui-pro-guide",
+    "country": "wsl-target-maui-pro-guide",
+    "coordinates": "wsl-target-maui-pro-guide",
+    "region": "geoboundaries-usa-adm1",
+    "breakType": "wsl-target-maui-pro-guide"
+   },
+   "published": true
+  },
+  {
    "id": "id-rest-hook",
    "slug": "hook",
    "name": "Hook",
@@ -3000,6 +3221,65 @@
     "country": "osm-node-7157543331",
     "coordinates": "osm-node-7157543331",
     "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pe-huanchaco",
+   "slug": "huanchaco",
+   "name": "Huanchaco",
+   "country": "Peru",
+   "region": "La Libertad",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.0827856,
+    "lon": -79.1193821,
+    "basis": "map point on the Peru Travel page for Huanchaco"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "perutravel-huanchaco",
+    "name": "Peru Travel — Huanchaco: Surf and Totora Canoes",
+    "url": "https://www.peru.travel/attractions/huanchaco",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.peru.travel/en/terms-and-conditions",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "perutravel-huanchaco",
+     "name": "Peru Travel — Huanchaco: Surf and Totora Canoes",
+     "url": "https://www.peru.travel/attractions/huanchaco",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.peru.travel/en/terms-and-conditions",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-per-adm1",
+     "name": "geoBoundaries PER ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/PER/ADM1/",
+     "tier": "map-data",
+     "licence": "Public domain",
+     "licenceUrl": "https://www.geoboundaries.org/",
+     "attribution": "geoBoundaries, boundaries from Wikimedia Commons",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "perutravel-huanchaco",
+    "country": "perutravel-huanchaco",
+    "coordinates": "perutravel-huanchaco",
+    "region": "geoboundaries-per-adm1"
    },
    "published": true
   },
@@ -3172,6 +3452,65 @@
    "published": true
   },
   {
+   "id": "br-itauna",
+   "slug": "itauna",
+   "name": "Itaúna",
+   "country": "Brazil",
+   "region": "Rio de Janeiro",
+   "breakType": null,
+   "coordinates": {
+    "lat": -22.9346323,
+    "lon": -42.4865342,
+    "basis": "map point on the Prefeitura de Saquarema Turismo page for Associação de Surf (Praia de Itaúna)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "saquarema-turismo-itauna",
+    "name": "Prefeitura de Saquarema — Turismo",
+    "url": "https://www.saquarema.rj.gov.br/turismo",
+    "tier": "authority",
+    "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://saquarema.rj.gov.br/lgpd/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "saquarema-turismo-itauna",
+     "name": "Prefeitura de Saquarema — Turismo",
+     "url": "https://www.saquarema.rj.gov.br/turismo",
+     "tier": "authority",
+     "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://saquarema.rj.gov.br/lgpd/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-bra-adm1",
+     "name": "geoBoundaries BRA ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/BRA/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 2.5",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+     "attribution": "geoBoundaries, boundaries from geoBoundaries, Wikimedia Commons",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "saquarema-turismo-itauna",
+    "country": "saquarema-turismo-itauna",
+    "coordinates": "saquarema-turismo-itauna",
+    "region": "geoboundaries-bra-adm1"
+   },
+   "published": true
+  },
+  {
    "id": "ca-bc-jordan-river-point",
    "slug": "jordan-river-point",
    "name": "Jordan River Point",
@@ -3280,6 +3619,65 @@
     "country": "osm-node-5793891492",
     "coordinates": "osm-node-5793891492",
     "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "au-kirra",
+   "slug": "kirra",
+   "name": "Kirra",
+   "country": "Australia",
+   "region": "Queensland",
+   "breakType": null,
+   "coordinates": {
+    "lat": -28.167371,
+    "lon": 153.5292286,
+    "basis": "coordinates stated on the City of Gold Coast Roughton Park page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "goldcoast-roughton-park-kirra",
+    "name": "City of Gold Coast — Roughton Park",
+    "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Roughton-Park",
+    "tier": "authority",
+    "licence": "Official city park page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.goldcoast.qld.gov.au/Terms-of-Use",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "goldcoast-roughton-park-kirra",
+     "name": "City of Gold Coast — Roughton Park",
+     "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Roughton-Park",
+     "tier": "authority",
+     "licence": "Official city park page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.goldcoast.qld.gov.au/Terms-of-Use",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-aus-adm1",
+     "name": "geoBoundaries AUS ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "attribution": "geoBoundaries, boundaries from Australian Bureau of Statistics",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "goldcoast-roughton-park-kirra",
+    "country": "goldcoast-roughton-park-kirra",
+    "coordinates": "goldcoast-roughton-park-kirra",
+    "region": "geoboundaries-aus-adm1"
    },
    "published": true
   },
@@ -4459,6 +4857,65 @@
     "country": "osm-node-2678339185",
     "coordinates": "osm-node-2678339185",
     "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "za-muizenberg-beach",
+   "slug": "muizenberg-beach",
+   "name": "Muizenberg Beach",
+   "country": "South Africa",
+   "region": "Western Cape",
+   "breakType": null,
+   "coordinates": {
+    "lat": -34.1095705,
+    "lon": 18.4657752,
+    "basis": "point stated on the South African Tourism page for Muizenberg Beach (geo.position metadata)"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "southafricantourism-muizenberg",
+    "name": "South African Tourism — Muizenberg Beach - Surf’s up",
+    "url": "https://www.southafrica.net/za/en/travel/article/muizenberg-beach-surf-s-up",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.southafrica.net/za/en/travel/page/terms-and-conditions",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "southafricantourism-muizenberg",
+     "name": "South African Tourism — Muizenberg Beach - Surf’s up",
+     "url": "https://www.southafrica.net/za/en/travel/article/muizenberg-beach-surf-s-up",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.southafrica.net/za/en/travel/page/terms-and-conditions",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-zaf-adm1",
+     "name": "geoBoundaries ZAF ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 3.0 IGO",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+     "attribution": "geoBoundaries, boundaries from OCHA ROSEA, South African Municipal Demarcation Board",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "southafricantourism-muizenberg",
+    "country": "southafricantourism-muizenberg",
+    "coordinates": "southafricantourism-muizenberg",
+    "region": "geoboundaries-zaf-adm1"
    },
    "published": true
   },
@@ -5698,6 +6155,65 @@
     "country": "osm-node-6294552157",
     "coordinates": "osm-node-6294552157",
     "region": "geoboundaries-per-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "mx-playa-sayulita",
+   "slug": "playa-sayulita",
+   "name": "Playa Sayulita",
+   "country": "Mexico",
+   "region": "Nayarit",
+   "breakType": null,
+   "coordinates": {
+    "lat": 20.870982,
+    "lon": -105.443058,
+    "basis": "map point on the Turismo de Bahía de Banderas page for Playa Sayulita"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "bahiadebanderas-playa-sayulita",
+    "name": "Turismo de Bahía de Banderas — Playa Sayulita",
+    "url": "https://turismo.bahiadebanderas.gob.mx/playas/playa-sayulita/",
+    "tier": "authority",
+    "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://transparencia.bahiadebanderas.gob.mx/?page_id=6369",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "bahiadebanderas-playa-sayulita",
+     "name": "Turismo de Bahía de Banderas — Playa Sayulita",
+     "url": "https://turismo.bahiadebanderas.gob.mx/playas/playa-sayulita/",
+     "tier": "authority",
+     "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://transparencia.bahiadebanderas.gob.mx/?page_id=6369",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-mex-adm1",
+     "name": "geoBoundaries MEX ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/MEX/ADM1/",
+     "tier": "map-data",
+     "licence": "CC BY 3.0 IGO",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+     "attribution": "geoBoundaries, boundaries from Instituto Nacional de Estadística y Geografía (INEGI)",
+     "obligation": "Attribution. No share-alike.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "bahiadebanderas-playa-sayulita",
+    "country": "bahiadebanderas-playa-sayulita",
+    "coordinates": "bahiadebanderas-playa-sayulita",
+    "region": "geoboundaries-mex-adm1"
    },
    "published": true
   },
@@ -8723,6 +9239,65 @@
     "country": "osm-node-5503496302",
     "coordinates": "osm-node-5503496302",
     "region": "geoboundaries-zaf-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "id-uluwatu",
+   "slug": "uluwatu",
+   "name": "Uluwatu",
+   "country": "Indonesia",
+   "region": "Bali",
+   "breakType": null,
+   "coordinates": {
+    "lat": -8.804393,
+    "lon": 115.087016,
+    "basis": "map point on the Indonesia Travel page for Uluwatu"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "indonesiatravel-uluwatu",
+    "name": "Indonesia Travel — Uluwatu, Home of the Most Famous Waves in Bali",
+    "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/uluwatu",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "indonesiatravel-uluwatu",
+     "name": "Indonesia Travel — Uluwatu, Home of the Most Famous Waves in Bali",
+     "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/uluwatu",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.indonesia.travel/gb-en/terms-conditions/",
+     "retrieved": "2026-12-16"
+    },
+    {
+     "id": "geoboundaries-idn-adm1",
+     "name": "geoBoundaries IDN ADM1",
+     "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+     "tier": "map-data",
+     "licence": "ODbL 1.0",
+     "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+     "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+     "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+     "role": "Boundary join for the region field.",
+     "retrieved": "2026-12-14"
+    }
+   ],
+   "fieldSources": {
+    "name": "indonesiatravel-uluwatu",
+    "country": "indonesiatravel-uluwatu",
+    "coordinates": "indonesiatravel-uluwatu",
+    "region": "geoboundaries-idn-adm1"
    },
    "published": true
   },

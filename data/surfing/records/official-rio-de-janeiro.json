@@ -1,0 +1,91 @@
+{
+ "region": "Rio de Janeiro",
+ "regionId": "official-rio-de-janeiro",
+ "country": "Brazil",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Prefeitura de Saquarema Turismo page: the page calls Saquarema the 'Capital Nacional do Surf' and lists Associação de Surf (Praia de Itaúna) with a Google Maps link at -22.9346323, -42.4865342. Region from the geoBoundaries BRA ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "saquarema-turismo-itauna",
+   "name": "Prefeitura de Saquarema — Turismo",
+   "url": "https://www.saquarema.rj.gov.br/turismo",
+   "tier": "authority",
+   "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://saquarema.rj.gov.br/lgpd/",
+   "attribution": "Prefeitura Municipal de Saquarema",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "geoboundaries-bra-adm1",
+   "name": "geoBoundaries BRA ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/BRA/ADM1/",
+   "tier": "map-data",
+   "licence": "CC BY 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+   "attribution": "geoBoundaries, boundaries from geoBoundaries, Wikimedia Commons",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "br-itauna",
+   "slug": "itauna",
+   "name": "Itaúna",
+   "country": "Brazil",
+   "region": "Rio de Janeiro",
+   "regionSource": {
+    "id": "geoboundaries-bra-adm1",
+    "name": "geoBoundaries BRA ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/BRA/ADM1/",
+    "tier": "map-data",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "attribution": "geoBoundaries, boundaries from geoBoundaries, Wikimedia Commons",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "saquarema-turismo-itauna",
+    "name": "Prefeitura de Saquarema — Turismo",
+    "url": "https://www.saquarema.rj.gov.br/turismo",
+    "tier": "authority",
+    "licence": "Official municipal tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://saquarema.rj.gov.br/lgpd/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -22.9346323,
+    "lon": -42.4865342,
+    "basis": "map point on the Prefeitura de Saquarema Turismo page for Associação de Surf (Praia de Itaúna)"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  }
+ ]
+}

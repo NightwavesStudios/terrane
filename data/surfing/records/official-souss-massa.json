@@ -1,0 +1,94 @@
+{
+ "region": "Souss-Massa",
+ "regionId": "official-souss-massa",
+ "country": "Morocco",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Explore Agadir Souss Massa page Surf Spot: Banana Point: the page names Banana Point, calls it a beachbreak for beginners, and states the spot coordinates 30.501677, -9.682290. Region from the geoBoundaries MAR ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "agadirsoussmassa-banana-point",
+   "name": "Explore Agadir Souss Massa — Surf Spot: Banana Point",
+   "url": "https://explore-agadirsoussmassa.com/en/surf-spot-banana-point/",
+   "tier": "authority",
+   "licence": "Official regional tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+   "attribution": "Explore Agadir Souss Massa",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, coordinates and stated break type.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "geoboundaries-mar-adm1",
+   "name": "geoBoundaries MAR ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+   "tier": "map-data",
+   "licence": "ODbL 1.0",
+   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "ma-banana-point",
+   "slug": "banana-point",
+   "name": "Banana Point",
+   "country": "Morocco",
+   "region": "Souss-Massa",
+   "regionSource": {
+    "id": "geoboundaries-mar-adm1",
+    "name": "geoBoundaries MAR ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "tier": "map-data",
+    "licence": "ODbL 1.0",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+    "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "agadirsoussmassa-banana-point",
+    "name": "Explore Agadir Souss Massa — Surf Spot: Banana Point",
+    "url": "https://explore-agadirsoussmassa.com/en/surf-spot-banana-point/",
+    "tier": "authority",
+    "licence": "Official regional tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://explore-agadirsoussmassa.com/en/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 30.501677,
+    "lon": -9.682290,
+    "basis": "coordinates stated on the Explore Agadir Souss Massa page for Banana Point"
+   },
+   "breakType": "beach",
+   "fieldSources": {
+    "breakType": "agadirsoussmassa-banana-point"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

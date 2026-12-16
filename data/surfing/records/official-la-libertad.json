@@ -1,0 +1,91 @@
+{
+ "region": "La Libertad",
+ "regionId": "official-la-libertad",
+ "country": "Peru",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Peru Travel page Huanchaco: Surf and Totora Canoes: the page names Huanchaco as the cradle of surfing with some of the best waves in northern Peru and its map embed gives -8.0827856, -79.1193821. Region from the geoBoundaries PER ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "perutravel-huanchaco",
+   "name": "Peru Travel — Huanchaco: Surf and Totora Canoes",
+   "url": "https://www.peru.travel/attractions/huanchaco",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.peru.travel/en/terms-and-conditions",
+   "attribution": "PROMPERÚ / Peru Travel",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "geoboundaries-per-adm1",
+   "name": "geoBoundaries PER ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/PER/ADM1/",
+   "tier": "map-data",
+   "licence": "Public domain",
+   "licenceUrl": "https://www.geoboundaries.org/",
+   "attribution": "geoBoundaries, boundaries from Wikimedia Commons",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "pe-huanchaco",
+   "slug": "huanchaco",
+   "name": "Huanchaco",
+   "country": "Peru",
+   "region": "La Libertad",
+   "regionSource": {
+    "id": "geoboundaries-per-adm1",
+    "name": "geoBoundaries PER ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/PER/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain",
+    "licenceUrl": "https://www.geoboundaries.org/",
+    "attribution": "geoBoundaries, boundaries from Wikimedia Commons",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-14"
+   },
+   "official": {
+    "id": "perutravel-huanchaco",
+    "name": "Peru Travel — Huanchaco: Surf and Totora Canoes",
+    "url": "https://www.peru.travel/attractions/huanchaco",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.peru.travel/en/terms-and-conditions",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": -8.0827856,
+    "lon": -79.1193821,
+    "basis": "map point on the Peru Travel page for Huanchaco"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  }
+ ]
+}
