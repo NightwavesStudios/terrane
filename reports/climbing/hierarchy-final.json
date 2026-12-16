@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-16",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55904,
-    "mapPointsBefore": 11290,
-    "mapPointsAfter": 11265,
-    "drawnBefore": 11290,
-    "drawnAfter": 11265,
-    "sectionsBefore": 44014,
-    "sectionsAfter": 44039,
+    "publishedRows": 55962,
+    "mapPointsBefore": 11306,
+    "mapPointsAfter": 11290,
+    "drawnBefore": 11306,
+    "drawnAfter": 11290,
+    "sectionsBefore": 44056,
+    "sectionsAfter": 44072,
     "regions": 600,
-    "familiesChanged": 4,
-    "movedToSection": 25,
+    "familiesChanged": 5,
+    "movedToSection": 16,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 1,
-    "distinctCoordinateSections": 24
+    "exactCoordinateSiblings": 2,
+    "distinctCoordinateSections": 14
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,209 +43,153 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "107548927",
-      "name": "Dalkey Quarry",
-      "beforeMapPoints": 18,
+      "key": "124055397",
+      "name": "Serra do Sicó (Pombal)",
+      "beforeMapPoints": 8,
       "afterMapPoints": 1,
-      "changedRows": 17
+      "changedRows": 7
     },
     {
-      "key": "106779500",
-      "name": "Ballykeefe Quarry",
-      "beforeMapPoints": 4,
+      "key": "125553798",
+      "name": "Montesinho (Moimenta) Potential Bouldering",
+      "beforeMapPoints": 7,
       "afterMapPoints": 1,
-      "changedRows": 3
+      "changedRows": 6
     },
     {
-      "key": "126325179",
-      "name": "Dog's Bay",
-      "beforeMapPoints": 4,
+      "key": "123956179",
+      "name": "Montejunto",
+      "beforeMapPoints": 2,
       "afterMapPoints": 1,
-      "changedRows": 3
+      "changedRows": 1
     },
     {
-      "key": "111216511",
-      "name": "Glendalough",
-      "beforeMapPoints": 3,
+      "key": "124596794",
+      "name": "Peniche",
+      "beforeMapPoints": 2,
       "afterMapPoints": 1,
-      "changedRows": 2
+      "changedRows": 1
+    },
+    {
+      "key": "124055347",
+      "name": "Sintra",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "#1 The Entrance Wall",
-      "key": "117509443",
-      "cragKey": "106779500",
-      "cragName": "Ballykeefe Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "#2 The Bay of Pigs",
-      "key": "117516839",
-      "cragKey": "106779500",
-      "cragName": "Ballykeefe Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "#3 Long Traverse Ledge",
-      "key": "117730946",
-      "cragKey": "106779500",
-      "cragName": "Ballykeefe Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Arrow Head",
-      "key": "124518515",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Base Camp",
-      "key": "124518541",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Big Jim",
-      "key": "117002409",
-      "cragKey": "111216511",
-      "cragName": "Glendalough",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Bing Bong",
-      "key": "126325457",
-      "cragKey": "126325179",
-      "cragName": "Dog's Bay",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Blazing Saddles Area",
-      "key": "123745912",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Central Buttress",
-      "key": "116818146",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "East Valley",
-      "key": "124690034",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Ivy Chimney",
-      "key": "116818263",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Jameson 10 Wall",
-      "key": "116818254",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Paradise Lost Slab",
-      "key": "116818244",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Pilaster",
-      "key": "116818275",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Rocks Galore",
-      "key": "126325203",
-      "cragKey": "126325179",
-      "cragName": "Dog's Bay",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Stereo Tentacles Area",
-      "key": "124518503",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Eliminates",
-      "key": "116818309",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Ghost Slab",
-      "key": "116818298",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Ruins",
-      "key": "111216527",
-      "cragKey": "111216511",
-      "cragName": "Glendalough",
+      "name": "A Hike with Sub-Areas Located",
+      "key": "125587121",
+      "cragKey": "125553798",
+      "cragName": "Montesinho (Moimenta) Potential Bouldering",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Thrust Wall",
-      "key": "124518536",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
+      "name": "Árvore",
+      "key": "124094560",
+      "cragKey": "124055397",
+      "cragName": "Serra do Sicó (Pombal)",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Tower Ridge",
-      "key": "116818202",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
+      "name": "Bivaque do Caracol",
+      "key": "124094564",
+      "cragKey": "124055397",
+      "cragName": "Serra do Sicó (Pombal)",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Upper Boulders",
-      "key": "126325300",
-      "cragKey": "126325179",
-      "cragName": "Dog's Bay",
+      "name": "Carreiro da Furninha",
+      "key": "124596797",
+      "cragKey": "124596794",
+      "cragName": "Peniche",
       "exactCoordinateSibling": false
     },
     {
-      "name": "West Valley",
-      "key": "124690026",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
+      "name": "Caveira",
+      "key": "124094539",
+      "cragKey": "124055397",
+      "cragName": "Serra do Sicó (Pombal)",
       "exactCoordinateSibling": false
     },
     {
-      "name": "White Wall",
-      "key": "116818199",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
+      "name": "Group \"A\" Bldrs",
+      "key": "125566851",
+      "cragKey": "125553798",
+      "cragName": "Montesinho (Moimenta) Potential Bouldering",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Winder's Slab",
-      "key": "116818250",
-      "cragKey": "107548927",
-      "cragName": "Dalkey Quarry",
+      "name": "Group \"B\" Bldrs",
+      "key": "125566877",
+      "cragKey": "125553798",
+      "cragName": "Montesinho (Moimenta) Potential Bouldering",
       "exactCoordinateSibling": false
+    },
+    {
+      "name": "Group \"C\" Boulders",
+      "key": "125566894",
+      "cragKey": "125553798",
+      "cragName": "Montesinho (Moimenta) Potential Bouldering",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Group \"D\" and \"D'\" Bldrs",
+      "key": "125566913",
+      "cragKey": "125553798",
+      "cragName": "Montesinho (Moimenta) Potential Bouldering",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Microondas",
+      "key": "124093907",
+      "cragKey": "124055397",
+      "cragName": "Serra do Sicó (Pombal)",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Montejunto Novo",
+      "key": "123956224",
+      "cragKey": "123956179",
+      "cragName": "Montejunto",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Parque",
+      "key": "124094554",
+      "cragKey": "124055397",
+      "cragName": "Serra do Sicó (Pombal)",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pedra Amarela",
+      "key": "124055433",
+      "cragKey": "124055347",
+      "cragName": "Sintra",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Redinha",
+      "key": "124055413",
+      "cragKey": "124055397",
+      "cragName": "Serra do Sicó (Pombal)",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Smooth Face Boulder",
+      "key": "125566904",
+      "cragKey": "125553798",
+      "cragName": "Montesinho (Moimenta) Potential Bouldering",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Vale de Poios",
+      "key": "124093898",
+      "cragKey": "124055397",
+      "cragName": "Serra do Sicó (Pombal)",
+      "exactCoordinateSibling": true
     }
   ],
   "gained": []
