@@ -540,10 +540,17 @@
       "shapes": null,
       "prefix": "ws",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Queue entry already covered by records/official-samoa.json, which publishes Aganoa Black Sand Beach and Salamumu Beach from Samoa Tourism Authority pages. No new breaks added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "el-salvador",
@@ -580,10 +587,17 @@
       "shapes": null,
       "prefix": "re",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Ouest tourism surf page (https://www.ouest-lareunion.com/surf) names Boucan Canot, Roches Noires, Trois Bassins and Saint-Leu gauche as surf spots but gives no coordinates. Official reunion.fr beach pages give coordinates for Boucan Canot, Roches Noires and Saint-Leu but do not name a surf break. What would work: an official Ouest tourism or municipal page with a map point for a named surf spot. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "channel-islands",
@@ -594,10 +608,17 @@
       "shapes": null,
       "prefix": "gg",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Visit Guernsey page Vazon Bay says 'Great for Surfing!' and its View Map link gives 49.4701250935926, -2.6064419746399. Published 1 official-source break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 1
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "scotland",
@@ -3448,10 +3469,17 @@
       "shapes": null,
       "prefix": "bm",
       "extract": "europe/united-kingdom/bermuda/bermuda",
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Go To Bermuda article (https://www.gotobermuda.com/plan/inspiration/article/windsurfing-kiteboarding-surfing-in-bermuda) mentions surfing but names no surf break with a point. What would work: an official Bermuda Tourism page with a map point for a named break, or government survey coordinates. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "falkland-islands",
@@ -3518,10 +3546,17 @@
       "shapes": null,
       "prefix": "gp",
       "extract": "europe/france/guadeloupe/guadeloupe",
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Guadeloupe Tourism page (https://en.guadeloupe-tourisme.com/105/spot-de-damencourt-le-moule) names Damencourt as the most consistent surf spot but gives no coordinates. What would work: an official Guadeloupe Tourism page with a map point for Damencourt, or municipal or ONF coordinates. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "martinique",
@@ -3532,10 +3567,17 @@
       "shapes": null,
       "prefix": "mq",
       "extract": "europe/france/martinique/martinique",
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Martinique Tour page Plage de l'Anse Bonneville says it is the beach for surfers in Martinique and an excellent surfing spot; its GeoCoordinates give 14.76997817, -60.89844396. Published 1 official-source break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 1
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "french-guiana",
@@ -3581,10 +3623,17 @@
       "shapes": null,
       "prefix": "nc",
       "extract": "australia-oceania/new-caledonia/new-caledonia",
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Queue entry already covered by records/official-newcaledonia.json, which publishes Roche Percée and Ouano Beach from New Caledonia Tourism pages. No new breaks added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "cook-islands",
@@ -3595,10 +3644,17 @@
       "shapes": null,
       "prefix": "ck",
       "extract": "australia-oceania/cook-islands/cook-islands",
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Cook Islands Tourism page (https://cookislands.travel/experiences/water/surfing-bodyboarding) lists Nikao Social Centre, SS Maitai, Club Raro, Matavera Point and Avana Passage but gives no coordinates. What would work: an official Cook Islands Tourism page with a map point for a named break, or government survey coordinates. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "niue",
@@ -4442,10 +4498,17 @@
       "shapes": null,
       "prefix": "jm",
       "extract": "central-america/jamaica/jamaica",
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Visit Jamaica page (https://www.visitjamaica.com/experiences/things-to-do/outdoor-activities/surfing/) names Jamnesia, Bull Bay and Boston Bay but gives no coordinates. What would work: an official Jamaica Tourist Board page with a map point for a named break, or government survey coordinates. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "jordan",
@@ -5373,10 +5436,17 @@
       "shapes": null,
       "prefix": "ag",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Antigua and Barbuda page (https://www.visitantiguabarbuda.com/things-to-do/jabberwock-beach/) says Jabberwock Beach is used for body and wind surfing and kitesurfing, with no clean surf break point. What would work: an official tourism page with a map point for a named surf break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "barbados",
@@ -5387,10 +5457,17 @@
       "shapes": null,
       "prefix": "bb",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Visit Barbados page The Soup Bowl names it one of the most loved surfing spots in the Caribbean and its Google Maps embed gives 13.214167, -59.523611. Published 1 official-source break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 1
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "dominica",
@@ -5443,10 +5520,17 @@
       "shapes": null,
       "prefix": "lc",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Saint Lucia blog (https://stlucia.org/en/blog/surfing-in-saint-lucia-on-the-waves-of-the-atlantic) names Cas en Bas Beach for surfing but gives no coordinates. What would work: an official Saint Lucia Tourism page with a map point for Cas en Bas or a named break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "saint-vincent-and-the-grenadines",
@@ -5457,10 +5541,17 @@
       "shapes": null,
       "prefix": "vc",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official SVG Tourism Authority page (https://tourism.gov.vc/tourism/index.php/diving-a-watersports/64-water-sports) names Shipping Bay and Blue Lagoon for surfing but gives no coordinates. What would work: an official SVG Tourism Authority page with a map point for a named break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "trinidad-and-tobago",
@@ -5471,10 +5562,17 @@
       "shapes": null,
       "prefix": "tt",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Tobago Tourism page (https://visittobago.gov.tt/sea-beaches/mount-irvine-bay) says Mount Irvine Bay waves are ideal for surfing from December to March but gives no coordinates. What would work: an official Tobago Tourism Agency page with a map point for Mount Irvine Bay or a named break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "isle-of-man",
@@ -8096,10 +8194,17 @@
       "shapes": null,
       "prefix": "br-pa",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official SETUR Pará PDF (http://www.setur.pa.gov.br/sites/default/files/pdf/iot_maracana_novembro.pdf) gives coordinates for Praia da Caixa D'água and Algodoal but mentions surf only as a hostel service, not a named break. Official SETUR pages name Salinópolis and Bragança beaches without a surf break point. What would work: an official Pará tourism page with a map point for a named surf break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "mexico-sonora",
@@ -8110,10 +8215,17 @@
       "shapes": null,
       "prefix": "mx-son",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Visit Sonora guide (https://www.visitsonora.mx/files/guia-turistica-sonora.pdf) and pages name Puerto Peñasco and San Carlos beaches for water sports but give no named surf break point. What would work: an official Sonora tourism page with a map point for a named surf break such as Playa Mirador. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "argentina-chubut",
@@ -8124,10 +8236,17 @@
       "shapes": null,
       "prefix": "ar-chu",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Chubut Patagonia page (https://chubutpatagonia.gob.ar/en/experiencia/nuestras-playas) and Argentina tourism pages name Playa Unión for surf and kite surf but give no coordinates. What would work: an official Chubut tourism page with a map point for Playa Unión or another named surf break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "argentina-rio-negro",
@@ -8138,10 +8257,17 @@
       "shapes": null,
       "prefix": "ar-rn",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Río Negro tourism pages (https://turismo.rionegro.gov.ar/localidad/playas-doradas_201 and https://turismo.rionegro.gov.ar/localidad/las-grutas_203) name kitesurf and windsurf but no named surf break point. What would work: an official Río Negro tourism page with a map point for a named surf break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "argentina-santa-cruz",
@@ -8152,10 +8278,17 @@
       "shapes": null,
       "prefix": "ar-sc",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Santa Cruz Patagonia pages and PDF (https://www.santacruzpatagonia.gob.ar/multimedia/capacitaciones/Ruta_del_viento.pdf) list beaches for fishing and recreation but give no named surf break point. What would work: an official Santa Cruz tourism page with a map point for a named surf break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "argentina-tierra-del-fuego",
@@ -8166,10 +8299,17 @@
       "shapes": null,
       "prefix": "ar-tf",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Tierra del Fuego government site (https://www.tierradelfuego.gob.ar/) and Argentina tourism pages name beaches but give no named surf break point. What would work: an official Tierra del Fuego tourism page with a map point for a named surf break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "chile-aysen",
@@ -8180,10 +8320,17 @@
       "shapes": null,
       "prefix": "cl-ai",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Chile Travel beach pages (https://www.chile.travel/que-hacer/playas) mention water sports but give no named surf break point in Aysén. What would work: an official Chile Travel or municipal page with a map point for a named surf break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "chile-magallanes",
@@ -8194,10 +8341,17 @@
       "shapes": null,
       "prefix": "cl-ma",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Chile Travel beach pages (https://www.chile.travel/que-hacer/playas) mention water sports but give no named surf break point in Magallanes. What would work: an official Chile Travel or municipal page with a map point for a named surf break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "peru-tacna",
@@ -8208,10 +8362,17 @@
       "shapes": null,
       "prefix": "pe-tac",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Peru Travel Tacna page (https://www.peru.travel/en/destinations/tacna) and MINCETUR ficha 494 name Boca del Río and El Planchón for swimming, board sports and fishing but give no surf break coordinates. What would work: an official Peru Travel or MINCETUR page with a map point for a named surf break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "portugal-coimbra",
@@ -8222,10 +8383,17 @@
       "shapes": null,
       "prefix": "pt-coi",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Turismo Centro de Portugal Coimbra subregional guide page 41 lists surf, kitesurf, windsurf and bodyboard and says Praia do Cabedelo hosted international competitions; page 42 gives Praia do Cabedelo GPS 40.139740, -8.862763. Published 1 official-source break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 1
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "morocco-guelmim-oued-noun",
@@ -8236,10 +8404,17 @@
       "shapes": null,
       "prefix": "ma-gon",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Visit Morocco guide (https://www.visitmorocco.com/sites/default/files/atoms/files/maroc_ocean_wave_20250804_20251103_pbi_en_1.pdf) names Mirleft for surf but gives no coordinates. What would work: an official Visit Morocco or municipal page with a map point for a named Mirleft break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "morocco-laayoune-sakia-el-hamra",
@@ -8250,10 +8425,17 @@
       "shapes": null,
       "prefix": "ma-lsh",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Visit Morocco pages list Laayoune as a destination but give no named surf break point. What would work: an official Visit Morocco or municipal page with a map point for a named surf break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "morocco-dakhla-oued-ed-dahab",
@@ -8264,10 +8446,17 @@
       "shapes": null,
       "prefix": "ma-doe",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Visit Morocco Dakhla pages (https://www.visitmorocco.com/en/travel/dakhla/sport and https://www.visitmorocco.com/en/travel/dakhla/beach) name Foum El Bouir and Pointe de Dragon for surf but give no coordinates. What would work: an official Visit Morocco page with a map point for Foum El Bouir or Pointe de Dragon. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "india-andaman-and-nicobar-islands",
@@ -8278,10 +8467,17 @@
       "shapes": null,
       "prefix": "in-an",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Andaman and Nicobar tourism pages checked; no named surf break with a point was found. What would work: an official Andaman and Nicobar Tourism page with a map point for a named surf break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "india-lakshadweep",
@@ -8292,10 +8488,17 @@
       "shapes": null,
       "prefix": "in-ld",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Lakshadweep tourism page (https://lakshadweep.gov.in/tourism/adventures) lists windsurfing and a wave surfing board rental but gives no named surf break point. What would work: an official Lakshadweep Tourism page with a map point for a named surf break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "indonesia-nias",
@@ -8306,10 +8509,17 @@
       "shapes": null,
       "prefix": "id-nias",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Indonesia Travel pages name Sorake and Lagundri as surf breaks but give no coordinates; the old official page returns 404. What would work: an official Indonesia Travel or Nias Regency tourism page with a map point for Sorake or Lagundri. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "indonesia-simeulue",
@@ -8725,6 +8935,846 @@
       "adm": 1,
       "shapes": null,
       "prefix": "fj-vl",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "saba",
+      "label": "Saba",
+      "country": "Saba",
+      "iso": "BES",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "bq-sa",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "sint-eustatius",
+      "label": "Sint Eustatius",
+      "country": "Sint Eustatius",
+      "iso": "BES",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "bq-se",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "saint-pierre-and-miquelon",
+      "label": "Saint Pierre and Miquelon",
+      "country": "Saint Pierre and Miquelon",
+      "iso": "SPM",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "pm",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "christmas-island",
+      "label": "Christmas Island",
+      "country": "Christmas Island",
+      "iso": "CXR",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "cx",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "cocos-keeling-islands",
+      "label": "Cocos (Keeling) Islands",
+      "country": "Cocos (Keeling) Islands",
+      "iso": "CCK",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "cc",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "norfolk-island",
+      "label": "Norfolk Island",
+      "country": "Norfolk Island",
+      "iso": "NFK",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "nf",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "new-zealand-stewart-island",
+      "label": "Stewart Island",
+      "country": "New Zealand",
+      "iso": "NZL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "nz-st",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "new-zealand-chatham-islands",
+      "label": "Chatham Islands",
+      "country": "New Zealand",
+      "iso": "NZL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "nz-ch",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "ecuador-galapagos",
+      "label": "Galápagos",
+      "country": "Ecuador",
+      "iso": "ECU",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ec-ga",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "chile-easter-island",
+      "label": "Easter Island",
+      "country": "Chile",
+      "iso": "CHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "cl-ei",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "colombia-san-andres",
+      "label": "San Andrés",
+      "country": "Colombia",
+      "iso": "COL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "co-sa",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "brazil-fernando-de-noronha",
+      "label": "Fernando de Noronha",
+      "country": "Brazil",
+      "iso": "BRA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "br-fn",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "canada-ontario",
+      "label": "Ontario",
+      "country": "Canada",
+      "iso": "CAN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ca-on",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "canada-manitoba",
+      "label": "Manitoba",
+      "country": "Canada",
+      "iso": "CAN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ca-mb",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "canada-nunavut",
+      "label": "Nunavut",
+      "country": "Canada",
+      "iso": "CAN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ca-nu",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "canada-yukon",
+      "label": "Yukon",
+      "country": "Canada",
+      "iso": "CAN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ca-yt",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "canada-northwest-territories",
+      "label": "Northwest Territories",
+      "country": "Canada",
+      "iso": "CAN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ca-nt",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "us-michigan",
+      "label": "Michigan",
+      "country": "United States",
+      "iso": "USA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "us-mi",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "us-wisconsin",
+      "label": "Wisconsin",
+      "country": "United States",
+      "iso": "USA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "us-wi",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "us-minnesota",
+      "label": "Minnesota",
+      "country": "United States",
+      "iso": "USA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "us-mn",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "us-illinois",
+      "label": "Illinois",
+      "country": "United States",
+      "iso": "USA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "us-il",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "us-indiana",
+      "label": "Indiana",
+      "country": "United States",
+      "iso": "USA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "us-in",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "us-ohio",
+      "label": "Ohio",
+      "country": "United States",
+      "iso": "USA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "us-oh",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "us-pennsylvania",
+      "label": "Pennsylvania",
+      "country": "United States",
+      "iso": "USA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "us-pa",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "indonesia-sulawesi",
+      "label": "Sulawesi",
+      "country": "Indonesia",
+      "iso": "IDN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "id-sl",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "indonesia-flores",
+      "label": "Flores",
+      "country": "Indonesia",
+      "iso": "IDN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "id-fl",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "indonesia-timor",
+      "label": "Timor",
+      "country": "Indonesia",
+      "iso": "IDN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "id-tm",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "indonesia-papua",
+      "label": "Papua",
+      "country": "Indonesia",
+      "iso": "IDN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "id-pa",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "indonesia-kalimantan",
+      "label": "Kalimantan",
+      "country": "Indonesia",
+      "iso": "IDN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "id-ka",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "indonesia-halmahera",
+      "label": "Halmahera",
+      "country": "Indonesia",
+      "iso": "IDN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "id-ha",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-luzon",
+      "label": "Luzon",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-lu",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-visayas",
+      "label": "Visayas",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-vi",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-mindanao",
+      "label": "Mindanao",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-mi",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-palawan",
+      "label": "Palawan",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-pa",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-cebu",
+      "label": "Cebu",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-ce",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-bohol",
+      "label": "Bohol",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-bo",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-samar",
+      "label": "Samar",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-sa",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-leyte",
+      "label": "Leyte",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-le",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-panay",
+      "label": "Panay",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-pn",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-negros",
+      "label": "Negros",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-ne",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-mindoro",
+      "label": "Mindoro",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-md",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-batanes",
+      "label": "Batanes",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-bt",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "india-gujarat",
+      "label": "Gujarat",
+      "country": "India",
+      "iso": "IND",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "in-gj",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "india-maharashtra",
+      "label": "Maharashtra",
+      "country": "India",
+      "iso": "IND",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "in-mh",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "india-goa",
+      "label": "Goa",
+      "country": "India",
+      "iso": "IND",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "in-ga",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "india-karnataka",
+      "label": "Karnataka",
+      "country": "India",
+      "iso": "IND",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "in-ka",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "india-kerala",
+      "label": "Kerala",
+      "country": "India",
+      "iso": "IND",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "in-kl",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "india-tamil-nadu",
+      "label": "Tamil Nadu",
+      "country": "India",
+      "iso": "IND",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "in-tn",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "india-andhra-pradesh",
+      "label": "Andhra Pradesh",
+      "country": "India",
+      "iso": "IND",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "in-ap",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "india-odisha",
+      "label": "Odisha",
+      "country": "India",
+      "iso": "IND",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "in-od",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "india-west-bengal",
+      "label": "West Bengal",
+      "country": "India",
+      "iso": "IND",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "in-wb",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "kenya-mombasa",
+      "label": "Mombasa",
+      "country": "Kenya",
+      "iso": "KEN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ke-ms",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "kenya-kwale",
+      "label": "Kwale",
+      "country": "Kenya",
+      "iso": "KEN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ke-kw",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "kenya-kilifi",
+      "label": "Kilifi",
+      "country": "Kenya",
+      "iso": "KEN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ke-kf",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "kenya-tana-river",
+      "label": "Tana River",
+      "country": "Kenya",
+      "iso": "KEN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ke-tr",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "kenya-lamu",
+      "label": "Lamu",
+      "country": "Kenya",
+      "iso": "KEN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ke-la",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "tanzania-pwani",
+      "label": "Pwani",
+      "country": "Tanzania",
+      "iso": "TZA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "tz-pw",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "tanzania-dar-es-salaam",
+      "label": "Dar es Salaam",
+      "country": "Tanzania",
+      "iso": "TZA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "tz-ds",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "tanzania-tanga",
+      "label": "Tanga",
+      "country": "Tanzania",
+      "iso": "TZA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "tz-tg",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "tanzania-mtwara",
+      "label": "Mtwara",
+      "country": "Tanzania",
+      "iso": "TZA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "tz-mt",
       "extract": null,
       "status": "pending",
       "reason": null,

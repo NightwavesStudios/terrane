@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-16",
- "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, France, Mexico, Australia, El Salvador, French Polynesia, Japan, Canada, Brazil, Dominican Republic, Italy, Peru, Uruguay, Costa Rica, Faroe Islands, Chile, Colombia, Seychelles, Thailand, India, Madagascar, New Caledonia, Panama, Puerto Rico, Samoa, Aruba, Bangladesh, China, Ecuador, Estonia, Fiji, Finland, Ireland, Kenya, Maldives, Mauritius, Philippines, Qatar, Saint Martin, Senegal and Türkiye",
+ "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, France, Mexico, Australia, El Salvador, French Polynesia, Japan, Canada, Brazil, Dominican Republic, Italy, Peru, Uruguay, Costa Rica, Faroe Islands, Chile, Colombia, Seychelles, Thailand, India, Madagascar, New Caledonia, Panama, Puerto Rico, Samoa, Aruba, Bangladesh, Barbados, Channel Islands, China, Ecuador, Estonia, Fiji, Finland, Ireland, Kenya, Maldives, Martinique, Mauritius, Philippines, Qatar, Saint Martin, Senegal and Türkiye",
  "regions": [
   "Andalucía",
   "Aruba",
@@ -11,15 +11,18 @@
   "Bali",
   "Bangladesh",
   "Barahona",
+  "Barbados",
   "Braga",
   "Brazil",
   "Bretagne",
   "British Columbia",
   "California",
   "Canarias",
+  "Channel Islands",
   "Charente-Maritime",
   "Chile",
   "Chūgoku",
+  "Coimbra",
   "Colima",
   "Colombia",
   "Delaware",
@@ -52,6 +55,7 @@
   "Madeira",
   "Mahé",
   "Maldives",
+  "Martinique",
   "Mauritius",
   "Mexico",
   "Michoacán",
@@ -1103,6 +1107,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "martinique-tour-anse-bonneville",
+   "name": "Martinique Tour — Plage de l'Anse Bonneville",
+   "url": "https://en.martinique-tour.com/offres/plage-de-lanse-bonneville-la-trinite-en-1399511/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.martinique-tour.com/mentions-legales/",
+   "attribution": "Martinique Tour / Comité Martiniquais du Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "newcaledonia-tourism-ouano-beach",
    "name": "New Caledonia Tourism — Plage de Ouano – Surf Camp",
    "url": "https://www.newcaledonia.travel/offers/plage-de-ouano-surf-camp-au-nord-de-presq-i-ouano-la-foa-en-3915222",
@@ -1463,6 +1479,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "turismo-centro-coimbra-cabedelo",
+   "name": "Turismo Centro de Portugal — Guia Subregional de Coimbra 2024",
+   "url": "https://turismodocentro.pt/wp-content/uploads/2024/02/Guia-Subregional-Coimbra_2024.pdf",
+   "tier": "authority",
+   "licence": "Official regional tourism guide; facts only, no text or images reproduced",
+   "licenceUrl": "https://turismodocentro.pt/politica-de-privacidade/",
+   "attribution": "Turismo Centro de Portugal",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "bahiadebanderas-playa-sayulita",
    "name": "Turismo de Bahía de Banderas — Playa Sayulita",
    "url": "https://turismo.bahiadebanderas.gob.mx/playas/playa-sayulita/",
@@ -1583,6 +1611,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "visitbarbados-soup-bowl",
+   "name": "Visit Barbados — The Soup Bowl",
+   "url": "https://www.visitbarbados.org/the-soup-bowl",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitbarbados.org/privacy-policy",
+   "attribution": "Visit Barbados / Barbados Tourism Marketing Inc.",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "estonia-tourism-ristna-beach",
    "name": "Visit Estonia — Ristna Beach",
    "url": "https://visitestonia.com/en/ristna-beach",
@@ -1664,6 +1704,18 @@
    "attribution": "Visit Finland",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, GeoCoordinates and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "visitguernsey-vazon-bay",
+   "name": "Visit Guernsey — Vazon Bay",
+   "url": "https://www.visitguernsey.com/experiences/activities/vazon-bay",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitguernsey.com/privacy-policy",
+   "attribution": "Visit Guernsey",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
   },
   {
@@ -2228,6 +2280,53 @@
     "country": "osm-node-6447811159",
     "coordinates": "osm-node-6447811159",
     "region": "geoboundaries-mar-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "mq-anse-bonneville",
+   "slug": "anse-bonneville",
+   "name": "Anse Bonneville",
+   "country": "Martinique",
+   "region": "Martinique",
+   "breakType": null,
+   "coordinates": {
+    "lat": 14.76997817,
+    "lon": -60.89844396,
+    "basis": "GeoCoordinates on the Martinique Tour page for Plage de l'Anse Bonneville"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "martinique-tour-anse-bonneville",
+    "name": "Martinique Tour — Plage de l'Anse Bonneville",
+    "url": "https://en.martinique-tour.com/offres/plage-de-lanse-bonneville-la-trinite-en-1399511/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.martinique-tour.com/mentions-legales/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "martinique-tour-anse-bonneville",
+     "name": "Martinique Tour — Plage de l'Anse Bonneville",
+     "url": "https://en.martinique-tour.com/offres/plage-de-lanse-bonneville-la-trinite-en-1399511/",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.martinique-tour.com/mentions-legales/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "martinique-tour-anse-bonneville",
+    "country": "martinique-tour-anse-bonneville",
+    "coordinates": "martinique-tour-anse-bonneville",
+    "region": "martinique-tour-anse-bonneville"
    },
    "published": true
   },
@@ -11319,6 +11418,53 @@
    "published": true
   },
   {
+   "id": "pt-praia-do-cabedelo",
+   "slug": "praia-do-cabedelo",
+   "name": "Praia do Cabedelo",
+   "country": "Portugal",
+   "region": "Coimbra",
+   "breakType": null,
+   "coordinates": {
+    "lat": 40.13974,
+    "lon": -8.862763,
+    "basis": "GPS coordinates 40.139740, -8.862763 stated on page 42 of the Turismo Centro de Portugal Coimbra guide for Praia do Cabedelo"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "turismo-centro-coimbra-cabedelo",
+    "name": "Turismo Centro de Portugal — Guia Subregional de Coimbra 2024",
+    "url": "https://turismodocentro.pt/wp-content/uploads/2024/02/Guia-Subregional-Coimbra_2024.pdf",
+    "tier": "authority",
+    "licence": "Official regional tourism guide; facts only, no text or images reproduced",
+    "licenceUrl": "https://turismodocentro.pt/politica-de-privacidade/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "turismo-centro-coimbra-cabedelo",
+     "name": "Turismo Centro de Portugal — Guia Subregional de Coimbra 2024",
+     "url": "https://turismodocentro.pt/wp-content/uploads/2024/02/Guia-Subregional-Coimbra_2024.pdf",
+     "tier": "authority",
+     "licence": "Official regional tourism guide; facts only, no text or images reproduced",
+     "licenceUrl": "https://turismodocentro.pt/politica-de-privacidade/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "turismo-centro-coimbra-cabedelo",
+    "country": "turismo-centro-coimbra-cabedelo",
+    "coordinates": "turismo-centro-coimbra-cabedelo",
+    "region": "turismo-centro-coimbra-cabedelo"
+   },
+   "published": true
+  },
+  {
    "id": "pt-praia-do-guincho",
    "slug": "praia-do-guincho",
    "name": "Praia do Guincho",
@@ -13325,6 +13471,53 @@
     "country": "goldcoast-apex-park-snapper-rocks",
     "coordinates": "goldcoast-apex-park-snapper-rocks",
     "region": "geoboundaries-aus-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "bb-soup-bowl",
+   "slug": "soup-bowl",
+   "name": "Soup Bowl",
+   "country": "Barbados",
+   "region": "Barbados",
+   "breakType": null,
+   "coordinates": {
+    "lat": 13.214167,
+    "lon": -59.523611,
+    "basis": "map point in the Google Maps embed on the Visit Barbados page for The Soup Bowl"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitbarbados-soup-bowl",
+    "name": "Visit Barbados — The Soup Bowl",
+    "url": "https://www.visitbarbados.org/the-soup-bowl",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitbarbados.org/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitbarbados-soup-bowl",
+     "name": "Visit Barbados — The Soup Bowl",
+     "url": "https://www.visitbarbados.org/the-soup-bowl",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitbarbados.org/privacy-policy",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitbarbados-soup-bowl",
+    "country": "visitbarbados-soup-bowl",
+    "coordinates": "visitbarbados-soup-bowl",
+    "region": "visitbarbados-soup-bowl"
    },
    "published": true
   },
@@ -15388,6 +15581,53 @@
     "country": "incredible-india-varkala-beach",
     "coordinates": "incredible-india-varkala-beach",
     "region": "incredible-india-varkala-beach"
+   },
+   "published": true
+  },
+  {
+   "id": "gg-vazon-bay",
+   "slug": "vazon-bay",
+   "name": "Vazon Bay",
+   "country": "Channel Islands",
+   "region": "Channel Islands",
+   "breakType": null,
+   "coordinates": {
+    "lat": 49.4701250935926,
+    "lon": -2.6064419746399,
+    "basis": "map link on the Visit Guernsey page for Vazon Bay"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitguernsey-vazon-bay",
+    "name": "Visit Guernsey — Vazon Bay",
+    "url": "https://www.visitguernsey.com/experiences/activities/vazon-bay",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitguernsey.com/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "visitguernsey-vazon-bay",
+     "name": "Visit Guernsey — Vazon Bay",
+     "url": "https://www.visitguernsey.com/experiences/activities/vazon-bay",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitguernsey.com/privacy-policy",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitguernsey-vazon-bay",
+    "country": "visitguernsey-vazon-bay",
+    "coordinates": "visitguernsey-vazon-bay",
+    "region": "visitguernsey-vazon-bay"
    },
    "published": true
   },
