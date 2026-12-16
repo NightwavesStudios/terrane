@@ -489,3 +489,35 @@ Total newly published official trails: 850 (149 + 151 + 91 + 187 + 93 + 94 + 77 
 - **Mozambique** — any official parks/forest/tourism dataset or trail page that names 15+ MTB trails and gives route lines/GPX; none was found.
 - **Kuwait** — an official tourism/sports authority or park MTB trail inventory with 15+ named trails and route lines/GPX; none was found.
 - **Algeria** — an official national park/tourism MTB inventory with 15+ named trails and route lines/GPX; none was found.
+
+## Next queued batch: thin-region route-line checks (2026-12-16)
+
+The next 25 queued regions — all 22 thin-source regions and all 3 no-source regions from the survey — were checked one at a time for an accessible named route-line feed. Vestlandet has one and yielded 6 official trails; the other 24 were recorded in the ledger with source type and zero trails. No map-shape or point-only records were added.
+
+| Region | Result | Source type | One-line reason |
+|---|---|---|---|
+| Chūgoku region | 0 trails | official prefecture web pages and PDF cycling maps | No accessible named route-line feed: Daisen's MTB page has photos/map images only and the Tokuji outdoor-centre page gives course text without GPX/KML; prefecture cycling maps are road-cycling PDFs. |
+| Morocco | 0 trails | official park web page and topoguide PDF | No accessible named route-line feed: Ifrane's VTT page links images and a Google Maps pin, and the topoguide is a PDF; no GPX/KML/GeoJSON route lines. |
+| Eastern Zone | 0 trails | official tourism web page | No accessible named route-line feed: Sikkim Tourism lists routes a–d as text without distances, maps or GPX/KML lines. |
+| Zambia | 0 trails | official tourism web pages | No accessible named route-line feed: Nyika National Park page mentions mountain biking only, with no named trail lines or GPX. |
+| Brunei | 0 trails | official forestry web page | No accessible named route-line feed: the Forestry Department recreation-parks page (currently returning 404) gives park names only, with no trail lines or GPX. |
+| Malaysia | 0 trails | official tourism brochure/web page | No accessible named route-line feed: the Tourism Malaysia brochure lists 26 MTB sites, not named trails, and gives no GPX/KML/GeoJSON lines. |
+| Mozambique | 0 trails | no official trail source found | No official source: ANAC, Maputo and Gorongosa pages mention cycling or fat-bike activities but give no named trail lines or dataset. |
+| Vestlandet (Western Norway) | 6 official trails | machine-readable WFS/GML (Kartverket Turrutebasen app:Sykkelrute), filtered to spesialSykkelrutetype 2 (off-road) and 3 (alpine/facility), grouped by route name | Harvested: 6 named off-road routes with lines (Hallingspretten, Rota del 1, Storlifjell, Tottenskogen, Turbotråkket Red Fox, Turløyper Stryn - Sykkel). |
+| Bahrain | 0 trails | official government web page | No accessible named route-line feed: the SCYS page describes one 50 km loop but provides no GPX/KML or per-trail line data. |
+| Kuwait | 0 trails | no official trail source found | No official source: no official cycling or mountain-bike trail page/dataset was found; Al Shaheed Park rules prohibit bicycles. |
+| Oman | 0 trails | official tourism web page and POI spreadsheet | No accessible named route-line feed: MHT's mountain-activities page has only a generic MTB paragraph, and its open-data file lists POIs, not trail lines. |
+| Qatar | 0 trails | official federation web pages | No accessible named route-line feed: QCF names off-road areas rather than trails, and Visit Qatar lists venues without GPX/KML lines. |
+| Saudi Arabia | 0 trails | official PDF guide and web pages | No accessible named route-line feed: the ASDA guide lists three trails with coordinates but no route lines, and AlUla pages provide no GPX/KML. |
+| Peru | 0 trails | official protected-areas web pages | No accessible named route-line feed: SERNANP cycling pages name 2–4 routes without lines; the only CSV is Lima urban cycle lanes. |
+| Newfoundland and Labrador | 0 trails | official web pages and KML centreline | No accessible named MTB route-line feed: Gros Morne gives named routes without lines, and the T'Railway KML is one multi-use rail-trail centreline over the 60 km gate limit. |
+| Rheinland-Pfalz | 0 trails | official state forestry web page and trail-park links | No accessible named route-line feed: the official Landesforsten page lists about 15 trail parks and links out only; the state Tourenplaner could not be reached, and the 20 GPX tours are association-run rather than an official feed. |
+| Sumatra | 0 trails | official tourism web pages | No accessible named route-line feed: Jadesta and Sisparnas pages describe two MTB sites only and publish no route geometry or GPX. |
+| Myanmar | 0 trails | official tourism web pages | No accessible named route-line feed: MoHT ecotourism pages mention cycling at sites without named trails, distances or GPX lines. |
+| South Korea | 0 trails | official web pages, CSV and WMS/OpenAPI listing | No accessible named MTB route-line feed: bike.go.kr and data.go.kr list road/touring routes and the WMS/OpenAPI needs a service key; no MTB-specific named line feed was found. |
+| Brandenburg (mit Berlin) | 0 trails | official GPX downloads for road/urban cycling routes | No accessible named MTB route-line feed: Berlin offers GPX downloads for 20 paved road/urban routes only, and Brandenburg pages list touring routes without official singletracks. |
+| Algeria | 0 trails | no official trail source found | No official source: tourism directorate circuit pages and DGF park pages describe scenic or hiking itineraries only; no named MTB trail lines or dataset was found. |
+| Województwo mazowieckie | 0 trails | official regional cycling atlas PDF and national park web pages | No accessible named route-line feed: MROT's atlas is a PDF with touring/gravel routes, and Kampinoski PN lists 11 bike trails without GPX/KML lines. |
+| Tōhoku region | 0 trails | official prefecture web pages, PDF maps and course databases | No accessible named MTB route-line feed: prefectural pages and MLIT provide road/touring maps and PDFs; no official MTB route lines or GPX feed was found. |
+| Slovenia | 0 trails | official-promoted platform web pages and booking links | No accessible named route-line feed: Slovenia Outdoor's MTB page links booking experiences and map-detail URLs that return no route data; no GPX/KML route-line feed was accessible. |
+| Kyūshū | 0 trails | official prefecture/tourism web pages | No accessible named route-line feed: Cycling OITA lists 4 MTB trails as text without distances, maps or GPX/KML lines. |

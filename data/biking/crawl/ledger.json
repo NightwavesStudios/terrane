@@ -8,142 +8,17 @@
  },
  "counts": {
   "regions": 578,
-  "done": 404,
+  "done": 429,
   "failed": 0,
-  "queued": 174,
-  "trails": 40920,
-  "official": 4895,
+  "queued": 149,
+  "trails": 40926,
+  "official": 4901,
   "mapOnly": 36025,
   "withheld": 17195,
-  "areas": 546,
-  "empty": 71
+  "areas": 547,
+  "empty": 95
  },
  "queued": [
-  {
-   "id": "chugoku",
-   "region": "Chūgoku region",
-   "country": "Japan"
-  },
-  {
-   "id": "morocco",
-   "region": "Morocco",
-   "country": "Morocco"
-  },
-  {
-   "id": "eastern-zone",
-   "region": "Eastern Zone",
-   "country": "India"
-  },
-  {
-   "id": "zambia",
-   "region": "Zambia",
-   "country": "Zambia"
-  },
-  {
-   "id": "brunei-bn",
-   "region": "Brunei",
-   "country": "Brunei"
-  },
-  {
-   "id": "malaysia-my",
-   "region": "Malaysia",
-   "country": "Malaysia"
-  },
-  {
-   "id": "mozambique",
-   "region": "Mozambique",
-   "country": "Mozambique"
-  },
-  {
-   "id": "vestlandet",
-   "region": "Vestlandet<br />(Western Norway)",
-   "country": "Norway"
-  },
-  {
-   "id": "bahrain-bh",
-   "region": "Bahrain",
-   "country": "Bahrain"
-  },
-  {
-   "id": "kuwait-kw",
-   "region": "Kuwait",
-   "country": "Kuwait"
-  },
-  {
-   "id": "oman-om",
-   "region": "Oman",
-   "country": "Oman"
-  },
-  {
-   "id": "qatar-qa",
-   "region": "Qatar",
-   "country": "Qatar"
-  },
-  {
-   "id": "saudi-arabia-sa",
-   "region": "Saudi Arabia",
-   "country": "Saudi Arabia"
-  },
-  {
-   "id": "peru",
-   "region": "Peru",
-   "country": "Peru"
-  },
-  {
-   "id": "newfoundland-and-labrador",
-   "region": "Newfoundland and Labrador",
-   "country": "Canada"
-  },
-  {
-   "id": "rheinland-pfalz",
-   "region": "Rheinland-Pfalz",
-   "country": "Germany"
-  },
-  {
-   "id": "sumatra",
-   "region": "Sumatra",
-   "country": "Indonesia"
-  },
-  {
-   "id": "myanmar",
-   "region": "Myanmar",
-   "country": "Myanmar"
-  },
-  {
-   "id": "south-korea",
-   "region": "South Korea",
-   "country": "South Korea"
-  },
-  {
-   "id": "brandenburg",
-   "region": "Brandenburg (mit Berlin)",
-   "country": "Germany"
-  },
-  {
-   "id": "algeria",
-   "region": "Algeria",
-   "country": "Algeria"
-  },
-  {
-   "id": "mazowieckie",
-   "region": "Województwo mazowieckie<br />(Mazovian Voivodeship)",
-   "country": "Poland"
-  },
-  {
-   "id": "tohoku",
-   "region": "Tōhoku region",
-   "country": "Japan"
-  },
-  {
-   "id": "slovenia",
-   "region": "Slovenia",
-   "country": "Slovenia"
-  },
-  {
-   "id": "kyushu",
-   "region": "Kyūshū",
-   "country": "Japan"
-  },
   {
    "id": "thailand",
    "region": "Thailand",
@@ -984,6 +859,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "algeria",
+   "region": "Algeria",
+   "country": "Algeria",
+   "extract": "africa/algeria/algeria",
+   "bbox": [
+    18.92874,
+    -8.7049,
+    37.77284,
+    12.03598
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no official source: tourism directorate circuit pages and DGF park pages describe scenic or hiking itineraries only; no named MTB trail lines or dataset was found. No map-data shapes or point-only records were added.",
+   "source": null,
+   "sourceType": "no official trail source found; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no official source: tourism directorate circuit pages and DGF park pages describe scenic or hiking itineraries only; no named MTB trail lines or dataset was found. No map-data shapes or point-only records were added."
+  },
+  {
    "id": "alpe-dhuez-france",
    "region": "Alpe d'Huez, France",
    "country": "France",
@@ -1350,6 +1249,30 @@
    "withheld": 2,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 2 withheld (length); do not retry"
+  },
+  {
+   "id": "bahrain-bh",
+   "region": "Bahrain",
+   "country": "Bahrain",
+   "extract": "asia/gcc-states/gcc-states",
+   "bbox": [
+    25.80679,
+    50.45244,
+    26.24644,
+    50.61748
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: the SCYS page describes one 50 km loop but provides no GPX/KML or per-trail line data. No map-data shapes or point-only records were added.",
+   "source": "bh-scys-nasser-loop",
+   "sourceType": "official government web page; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: the SCYS page describes one 50 km loop but provides no GPX/KML or per-trail line data. No map-data shapes or point-only records were added."
   },
   {
    "id": "ballyhoura-ireland",
@@ -1720,6 +1643,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "brandenburg",
+   "region": "Brandenburg (mit Berlin)",
+   "country": "Germany",
+   "extract": "europe/germany/brandenburg/brandenburg",
+   "bbox": [
+    51.35613,
+    11.26064,
+    53.56295,
+    14.77495
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named MTB route-line feed: Berlin offers GPX downloads for 20 paved road/urban routes only, and Brandenburg pages list touring routes without official singletracks. No map-data shapes or point-only records were added.",
+   "source": "de-berlin-radrouten-gpx",
+   "sourceType": "official GPX downloads for road/urban cycling routes; no MTB route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named MTB route-line feed: Berlin offers GPX downloads for 20 paved road/urban routes only, and Brandenburg pages list touring routes without official singletracks. No map-data shapes or point-only records were added."
+  },
+  {
    "id": "bremen",
    "region": "Bremen",
    "country": "Germany",
@@ -1833,6 +1780,30 @@
    "withheld": 70,
    "areas": 3,
    "note": "trails carry the verified page: Bromont, montagne d'expériences mountain biking tickets and passes page"
+  },
+  {
+   "id": "brunei-bn",
+   "region": "Brunei",
+   "country": "Brunei",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    4.02398,
+    114.06387,
+    5.02236,
+    115.32676
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: the Forestry Department recreation-parks page (currently returning 404) gives park names only, with no trail lines or GPX. No map-data shapes or point-only records were added.",
+   "source": "bn-forestry-recreation-parks",
+   "sourceType": "official forestry web page; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: the Forestry Department recreation-parks page (currently returning 404) gives park names only, with no trail lines or GPX. No map-data shapes or point-only records were added."
   },
   {
    "id": "bulgaria",
@@ -2202,6 +2173,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "chugoku",
+   "region": "Chūgoku region",
+   "country": "Japan",
+   "extract": "asia/japan/chugoku/chugoku",
+   "bbox": [
+    33.54225,
+    129.8975,
+    36.9681,
+    134.5244
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: Daisen's MTB page has photos/map images only and the Tokuji outdoor-centre page gives course text without GPX/KML; prefecture cycling maps are road-cycling PDFs. No map-data shapes or point-only records were added.",
+   "source": "jp-chugoku-cycling",
+   "sourceType": "official prefecture web pages and PDF cycling maps; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: Daisen's MTB page has photos/map images only and the Tokuji outdoor-centre page gives course text without GPX/KML; prefecture cycling maps are road-cycling PDFs. No map-data shapes or point-only records were added."
   },
   {
    "id": "congo-brazzaville",
@@ -2616,6 +2611,30 @@
    "withheld": 1,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "eastern-zone",
+   "region": "Eastern Zone",
+   "country": "India",
+   "extract": "asia/india/eastern-zone/eastern-zone",
+   "bbox": [
+    17.78056,
+    81.36749,
+    27.52837,
+    89.91829
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: Sikkim Tourism lists routes a–d as text without distances, maps or GPX/KML lines. No map-data shapes or point-only records were added.",
+   "source": "in-sikkim-tourism-mtb",
+   "sourceType": "official tourism web page; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: Sikkim Tourism lists routes a–d as text without distances, maps or GPX/KML lines. No map-data shapes or point-only records were added."
   },
   {
    "id": "ecuador",
@@ -4504,6 +4523,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "kuwait-kw",
+   "region": "Kuwait",
+   "country": "Kuwait",
+   "extract": "asia/gcc-states/gcc-states",
+   "bbox": [
+    28.53315,
+    46.53144,
+    30.09731,
+    48.44248
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no official source: no official cycling or mountain-bike trail page/dataset was found; Al Shaheed Park rules prohibit bicycles. No map-data shapes or point-only records were added.",
+   "source": null,
+   "sourceType": "no official trail source found; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no official source: no official cycling or mountain-bike trail page/dataset was found; Al Shaheed Park rules prohibit bicycles. No map-data shapes or point-only records were added."
+  },
+  {
    "id": "kyrgyzstan",
    "region": "Kyrgyzstan",
    "country": "Kyrgyzstan",
@@ -4525,6 +4568,30 @@
    "withheld": 1,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "kyushu",
+   "region": "Kyūshū",
+   "country": "Japan",
+   "extract": "asia/japan/kyushu/kyushu",
+   "bbox": [
+    21.38691,
+    122.5814,
+    35.09724,
+    132.8044
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: Cycling OITA lists 4 MTB trails as text without distances, maps or GPX/KML lines. No map-data shapes or point-only records were added.",
+   "source": "jp-kyushu-oita-mtb",
+   "sourceType": "official prefecture/tourism web pages; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: Cycling OITA lists 4 MTB trails as text without distances, maps or GPX/KML lines. No map-data shapes or point-only records were added."
   },
   {
    "id": "la-rioja",
@@ -5148,6 +5215,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "malaysia-my",
+   "region": "Malaysia",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    0.86196,
+    99.64629,
+    7.35166,
+    119.26631
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: the Tourism Malaysia brochure lists 26 MTB sites, not named trails, and gives no GPX/KML/GeoJSON lines. No map-data shapes or point-only records were added.",
+   "source": "my-tourism-malaysia-mtb",
+   "sourceType": "official tourism brochure/web page; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: the Tourism Malaysia brochure lists 26 MTB sites, not named trails, and gives no GPX/KML/GeoJSON lines. No map-data shapes or point-only records were added."
+  },
+  {
    "id": "maldives",
    "region": "Maldives",
    "country": "Maldives",
@@ -5424,6 +5515,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "mazowieckie",
+   "region": "Województwo mazowieckie<br />(Mazovian Voivodeship)",
+   "country": "Poland",
+   "extract": "europe/poland/mazowieckie/mazowieckie",
+   "bbox": [
+    50.98451,
+    19.23355,
+    53.5116,
+    23.15637
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: MROT's atlas is a PDF with touring/gravel routes, and Kampinoski PN lists 11 bike trails without GPX/KML lines. No map-data shapes or point-only records were added.",
+   "source": "pl-mazowsze-cycling-atlas",
+   "sourceType": "official regional cycling atlas PDF and national park web pages; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: MROT's atlas is a PDF with touring/gravel routes, and Kampinoski PN lists 11 bike trails without GPX/KML lines. No map-data shapes or point-only records were added."
+  },
+  {
    "id": "mecklenburg-vorpommern",
    "region": "Mecklenburg-Vorpommern",
    "country": "Germany",
@@ -5585,6 +5700,54 @@
    "note": "trails carry the verified page: Ski areál Bílá official bike-park page for two named trails; the other 39 mapped trails stay map-only"
   },
   {
+   "id": "morocco",
+   "region": "Morocco",
+   "country": "Morocco",
+   "extract": "africa/morocco/morocco",
+   "bbox": [
+    20.40373,
+    -18.1835,
+    36.06077,
+    -0.99358
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: Ifrane's VTT page links images and a Google Maps pin, and the topoguide is a PDF; no GPX/KML/GeoJSON route lines. No map-data shapes or point-only records were added.",
+   "source": "ma-ifrane-vtt",
+   "sourceType": "official park web page and topoguide PDF; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: Ifrane's VTT page links images and a Google Maps pin, and the topoguide is a PDF; no GPX/KML/GeoJSON route lines. No map-data shapes or point-only records were added."
+  },
+  {
+   "id": "mozambique",
+   "region": "Mozambique",
+   "country": "Mozambique",
+   "extract": "africa/mozambique/mozambique",
+   "bbox": [
+    -26.93837,
+    30.20742,
+    -9.98621,
+    42.53489
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no official source: ANAC, Maputo and Gorongosa pages mention cycling or fat-bike activities but give no named trail lines or dataset. No map-data shapes or point-only records were added.",
+   "source": null,
+   "sourceType": "no official trail source found; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no official source: ANAC, Maputo and Gorongosa pages mention cycling or fat-bike activities but give no named trail lines or dataset. No map-data shapes or point-only records were added."
+  },
+  {
    "id": "murcia",
    "region": "Murcia",
    "country": "Spain",
@@ -5606,6 +5769,30 @@
    "withheld": 30,
    "areas": 1,
    "note": "trails carry the verified page: Región de Murcia tourism and Vías Verdes pages for Vía Verde del Noroeste and Vía Verde de la Costera Sur; the other 96 mapped trails stay map-only"
+  },
+  {
+   "id": "myanmar",
+   "region": "Myanmar",
+   "country": "Myanmar",
+   "extract": "asia/myanmar/myanmar",
+   "bbox": [
+    9.51021,
+    90.65133,
+    28.57476,
+    101.1971
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: MoHT ecotourism pages mention cycling at sites without named trails, distances or GPX lines. No map-data shapes or point-only records were added.",
+   "source": "mm-moht-ecotourism",
+   "sourceType": "official tourism web pages; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: MoHT ecotourism pages mention cycling at sites without named trails, distances or GPX lines. No map-data shapes or point-only records were added."
   },
   {
    "id": "nairobi-kenya",
@@ -5745,6 +5932,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "official web pages and PDF maps; no bulk route-line feed. Surveyed 2026-12-16; not harvested into trail records because no accessible route-line feed with MTB trail lines was found. No named MTB trail with an accessible official route line was harvested in this pass; no map-data shapes were added because an official source exists."
+  },
+  {
+   "id": "newfoundland-and-labrador",
+   "region": "Newfoundland and Labrador",
+   "country": "Canada",
+   "extract": "north-america/canada/newfoundland-and-labrador/newfoundland-and-labrador",
+   "bbox": [
+    44.45787,
+    -67.87079,
+    60.50864,
+    -44.17684
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named MTB route-line feed: Gros Morne gives named routes without lines, and the T'Railway KML is one multi-use rail-trail centreline over the 60 km gate limit. No map-data shapes or point-only records were added.",
+   "source": "ca-nl-trailway-parks",
+   "sourceType": "official web pages and KML centreline; no accessible named MTB route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named MTB route-line feed: Gros Morne gives named routes without lines, and the T'Railway KML is one multi-use rail-trail centreline over the 60 km gate limit. No map-data shapes or point-only records were added."
   },
   {
    "id": "nicaragua",
@@ -6161,6 +6372,30 @@
    "note": "trails carry the verified page: Rychlebské stezky official operator pages for 23 named trails and Superflow sections; the other 29 mapped trails stay map-only"
   },
   {
+   "id": "oman-om",
+   "region": "Oman",
+   "country": "Oman",
+   "extract": "asia/gcc-states/gcc-states",
+   "bbox": [
+    16.64839,
+    51.97764,
+    26.35635,
+    59.8375
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: MHT's mountain-activities page has only a generic MTB paragraph, and its open-data file lists POIs, not trail lines. No map-data shapes or point-only records were added.",
+   "source": "om-mht-mountain-activities",
+   "sourceType": "official tourism web page and POI spreadsheet; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: MHT's mountain-activities page has only a generic MTB paragraph, and its open-data file lists POIs, not trail lines. No map-data shapes or point-only records were added."
+  },
+  {
    "id": "opolskie",
    "region": "Województwo opolskie<br />(Opole Voivodeship)",
    "country": "Poland",
@@ -6483,6 +6718,30 @@
    "note": "trails carry the verified page: City of Kalamunda cycling page for the Kalamunda Railway Heritage Trail; the other 19 mapped trails stay map-only"
   },
   {
+   "id": "peru",
+   "region": "Peru",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -20.30552,
+    -86.02509,
+    0.06005,
+    -68.55439
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: SERNANP cycling pages name 2–4 routes without lines; the only CSV is Lima urban cycle lanes. No map-data shapes or point-only records were added.",
+   "source": "pe-sernanp-ciclismo",
+   "sourceType": "official protected-areas web pages; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: SERNANP cycling pages name 2–4 routes without lines; the only CSV is Lima urban cycle lanes. No map-data shapes or point-only records were added."
+  },
+  {
    "id": "plzensky",
    "region": "Plzeňský kraj",
    "country": "Czechia",
@@ -6667,6 +6926,30 @@
    "note": "trails carry the verified page: Tourism PEI Brookvale Mountain Bike Park and Top Mountain Bike Trails pages and the Government of Prince Edward Island Confederation Trail page for Coastline, Bleu Nuit, Robinsons Island Trail System and Confederation Trail; the other 44 mapped trails stay map-only"
   },
   {
+   "id": "qatar-qa",
+   "region": "Qatar",
+   "country": "Qatar",
+   "extract": "asia/gcc-states/gcc-states",
+   "bbox": [
+    24.56465,
+    50.75459,
+    26.15327,
+    51.60889
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: QCF names off-road areas rather than trails, and Visit Qatar lists venues without GPX/KML lines. No map-data shapes or point-only records were added.",
+   "source": "qa-qcf-cycling-routes",
+   "sourceType": "official federation web pages; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: QCF names off-road areas rather than trails, and Visit Qatar lists venues without GPX/KML lines. No map-data shapes or point-only records were added."
+  },
+  {
    "id": "qinghai",
    "region": "Qinghai",
    "country": "China",
@@ -6757,6 +7040,30 @@
    "withheld": 3,
    "areas": 1,
    "note": "trails carry the verified page: Revelstoke Cycling Association riding page for the network on Mount Macpherson, Boulder Mountain, Sunnyside and Frisby Ridge"
+  },
+  {
+   "id": "rheinland-pfalz",
+   "region": "Rheinland-Pfalz",
+   "country": "Germany",
+   "extract": "europe/germany/rheinland-pfalz/rheinland-pfalz",
+   "bbox": [
+    48.96377,
+    6.10913,
+    50.94404,
+    8.51123
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: the official Landesforsten page lists about 15 trail parks and links out only; the state Tourenplaner could not be reached, and the 20 GPX tours are association-run rather than an official feed. No map-data shapes or point-only records were added.",
+   "source": "de-rlp-landesforsten-mtb",
+   "sourceType": "official state forestry web page and trail-park links; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: the official Landesforsten page lists about 15 trail parks and links out only; the state Tourenplaner could not be reached, and the 20 GPX tours are association-run rather than an official feed. No map-data shapes or point-only records were added."
   },
   {
    "id": "roanoke-virginia",
@@ -7057,6 +7364,30 @@
    "withheld": 95,
    "areas": 7,
    "note": "trails carry the verified page: Parks Canada Prince Albert National Park cycling page for mapped Spruce River Highlands Trails; the other 196 mapped trails stay map-only"
+  },
+  {
+   "id": "saudi-arabia-sa",
+   "region": "Saudi Arabia",
+   "country": "Saudi Arabia",
+   "extract": "asia/gcc-states/gcc-states",
+   "bbox": [
+    16.37178,
+    34.61621,
+    32.12451,
+    55.64102
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: the ASDA guide lists three trails with coordinates but no route lines, and AlUla pages provide no GPX/KML. No map-data shapes or point-only records were added.",
+   "source": "sa-saudi-cycling-guide",
+   "sourceType": "official PDF guide and web pages; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: the ASDA guide lists three trails with coordinates but no route lines, and AlUla pages provide no GPX/KML. No map-data shapes or point-only records were added."
   },
   {
    "id": "schleswig-holstein",
@@ -7476,6 +7807,30 @@
    "note": "trails carry the verified page: Szczyrk Enduro Trails / Szczyrk Bike Park operator trail list for mapped Bestyja, HipHopa (flow) MTB Trail (Hip-HopA Flow) and Otik MTB Trail; the other 298 mapped trails stay map-only"
   },
   {
+   "id": "slovenia",
+   "region": "Slovenia",
+   "country": "Slovenia",
+   "extract": "europe/slovenia/slovenia",
+   "bbox": [
+    45.42081,
+    13.30509,
+    46.87956,
+    16.60034
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: Slovenia Outdoor's MTB page links booking experiences and map-detail URLs that return no route data; no GPX/KML route-line feed was accessible. No map-data shapes or point-only records were added.",
+   "source": "si-slovenia-outdoor-mtb",
+   "sourceType": "official-promoted platform web pages and booking links; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: Slovenia Outdoor's MTB page links booking experiences and map-detail URLs that return no route data; no GPX/KML route-line feed was accessible. No map-data shapes or point-only records were added."
+  },
+  {
    "id": "solden-austria",
    "region": "Solden, Austria",
    "country": "Austria",
@@ -7589,6 +7944,30 @@
    "withheld": 168,
    "areas": 2,
    "note": "trails carry the verified page: NPWS South Australia and ORSR official pages for six named trails; the other 534 mapped trails stay map-only"
+  },
+  {
+   "id": "south-korea",
+   "region": "South Korea",
+   "country": "South Korea",
+   "extract": "asia/south-korea/south-korea",
+   "bbox": [
+    32.36076,
+    124.3188,
+    38.64966,
+    132.3386
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named MTB route-line feed: bike.go.kr and data.go.kr list road/touring routes and the WMS/OpenAPI needs a service key; no MTB-specific named line feed was found. No map-data shapes or point-only records were added.",
+   "source": "kr-mois-bike-routes",
+   "sourceType": "official web pages, CSV and WMS/OpenAPI listing; no accessible named MTB route-line feed without a key",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named MTB route-line feed: bike.go.kr and data.go.kr list road/touring routes and the WMS/OpenAPI needs a service key; no MTB-specific named line feed was found. No map-data shapes or point-only records were added."
   },
   {
    "id": "south-sudan",
@@ -7819,6 +8198,30 @@
    "withheld": 1,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "sumatra",
+   "region": "Sumatra",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sumatra/sumatra",
+   "bbox": [
+    -7.16993,
+    92.76481,
+    6.99933,
+    109.7524
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: Jadesta and Sisparnas pages describe two MTB sites only and publish no route geometry or GPX. No map-data shapes or point-only records were added.",
+   "source": "id-jadesta-mtb",
+   "sourceType": "official tourism web pages; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: Jadesta and Sisparnas pages describe two MTB sites only and publish no route geometry or GPX. No map-data shapes or point-only records were added."
   },
   {
    "id": "sun-valley-idaho",
@@ -8233,6 +8636,30 @@
    "withheld": 3,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 3 withheld (length); do not retry"
+  },
+  {
+   "id": "tohoku",
+   "region": "Tōhoku region",
+   "country": "Japan",
+   "extract": "asia/japan/tohoku/tohoku",
+   "bbox": [
+    36.52861,
+    138.9325,
+    41.64179,
+    142.8782
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named MTB route-line feed: prefectural pages and MLIT provide road/touring maps and PDFs; no official MTB route lines or GPX feed was found. No map-data shapes or point-only records were added.",
+   "source": "jp-tohoku-cycling-maps",
+   "sourceType": "official prefecture web pages, PDF maps and course databases; no accessible named MTB route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named MTB route-line feed: prefectural pages and MLIT provide road/touring maps and PDFs; no official MTB route lines or GPX feed was found. No map-data shapes or point-only records were added."
   },
   {
    "id": "tokai-south-africa",
@@ -9646,6 +10073,30 @@
    "note": "trails carry the verified page: destination mountain biking page"
   },
   {
+   "id": "vestlandet",
+   "region": "Vestlandet<br />(Western Norway)",
+   "country": "Norway",
+   "extract": "europe/norway/vestlandet/vestlandet",
+   "bbox": [
+    57.63122,
+    2.32908,
+    65.12362,
+    9.37466
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Turrutebasen machine-readable WFS (app:Sykkelrute). Bbox set to the queue region Vestlandet; filtered to spesialSykkelrutetype 2 (cycling off maintained road/path) and 3 (alpine/facility) and grouped by route name. Fetched 2026-12-16. Harvested 6 official routes with name and route line.",
+   "source": "no-kartverket-turrutebasen",
+   "sourceType": "machine-readable WFS/GML (Kartverket Turrutebasen app:Sykkelrute), filtered to spesialSykkelrutetype 2 (off-road) and 3 (alpine/facility), grouped by route name",
+   "trails": 6,
+   "official": 6,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 1,
+   "note": "Turrutebasen machine-readable WFS (app:Sykkelrute). Bbox set to the queue region Vestlandet; filtered to spesialSykkelrutetype 2 (cycling off maintained road/path) and 3 (alpine/facility) and grouped by route name. Fetched 2026-12-16. Harvested 6 official routes with name and route line."
+  },
+  {
    "id": "victoria",
    "region": "Victoria",
    "country": "Australia",
@@ -10082,6 +10533,30 @@
    "withheld": 54,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "zambia",
+   "region": "Zambia",
+   "country": "Zambia",
+   "extract": "africa/zambia/zambia",
+   "bbox": [
+    -18.08777,
+    21.98982,
+    -8.23948,
+    33.71773
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "no accessible named route-line feed: Nyika National Park page mentions mountain biking only, with no named trail lines or GPX. No map-data shapes or point-only records were added.",
+   "source": "zm-zambia-tourism-biking",
+   "sourceType": "official tourism web pages; no accessible named route-line feed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no accessible named route-line feed: Nyika National Park page mentions mountain biking only, with no named trail lines or GPX. No map-data shapes or point-only records were added."
   },
   {
    "id": "zeeland",

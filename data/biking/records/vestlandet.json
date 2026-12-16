@@ -1,0 +1,205 @@
+{
+ "regionId": "vestlandet",
+ "region": "Vestlandet<br />(Western Norway)",
+ "country": "Norway",
+ "generated": "2026-12-16",
+ "bbox": [
+  57.63122,
+  2.32908,
+  65.12362,
+  9.37466
+ ],
+ "method": "Official harvest: machine-readable WFS/GML (Kartverket Turrutebasen app:Sykkelrute), filtered to spesialSykkelrutetype 2 (off-road) and 3 (alpine/facility), grouped by route name. One record per named route; source geometry joined into one route line and simplified to 5 decimal degrees.",
+ "source": {
+  "id": "no-kartverket-turrutebasen",
+  "name": "Kartverket — Turrutebasen (Sykkelrute WFS)",
+  "url": "https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute",
+  "licence": "CC-BY-4.0",
+  "tier": 3,
+  "retrieved": "2026-12-16"
+ },
+ "areas": [
+  {
+   "id": "vestlandet-official-trails",
+   "slug": "kartverket-turrutebasen-off-road-cycling-routes",
+   "name": "Kartverket Turrutebasen off-road cycling routes",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS marks these routes with spesialSykkelrutetype 2 (cycling off maintained road/path) or 3 (alpine/facility cycling).",
+   "accessNote": "Official Norwegian off-road cycle routes from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "trails": 6,
+   "source": {
+    "name": "Kartverket — Turrutebasen (Sykkelrute WFS)",
+    "url": "https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-16"
+   },
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  }
+ ],
+ "trails": [
+  {
+   "id": "vestlandet-hallingspretten",
+   "slug": "hallingspretten",
+   "name": "Hallingspretten",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes",
+   "parentAreaId": "vestlandet-official-trails",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 1.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 3 (cycling in an alpine or other facilitated facility), maintained by Ål Stibyggarlag, route no. Sy_221116_01.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Hallingspretten, 1.4 km official Norway off-road cycle route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "vestlandet-rota-del-1",
+   "slug": "rota-del-1",
+   "name": "Rota del 1",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes",
+   "parentAreaId": "vestlandet-official-trails",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 1.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 3 (cycling in an alpine or other facilitated facility), maintained by Ål Stibyggarlag, route no. Sy_221116_02.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Rota del 1, 1.6 km official Norway off-road cycle route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "vestlandet-storlifjell",
+   "slug": "storlifjell",
+   "name": "Storlifjell",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes",
+   "parentAreaId": "vestlandet-official-trails",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 9.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (cycling off maintained road or path), maintained by Villmarkseventyret, route no. Sy_20250202_01.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Storlifjell, 9.3 km official Norway off-road cycle route, grade R.",
+   "accessSourceId": "no-kartverket-turrutebasen",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "vestlandet-tottenskogen",
+   "slug": "tottenskogen",
+   "name": "Tottenskogen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes",
+   "parentAreaId": "vestlandet-official-trails",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 1.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (cycling off maintained road or path), maintained by Hemsedal Idrettslag, route no. 1.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Tottenskogen, 1.4 km official Norway off-road cycle route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "vestlandet-turbotrakket-red-fox",
+   "slug": "turbotrakket-red-fox",
+   "name": "Turbotråkket Red Fox",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes",
+   "parentAreaId": "vestlandet-official-trails",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 0.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (cycling off maintained road or path), maintained by DNT | DNT Sør, route no. Sy_20231026_01.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Turbotråkket Red Fox, 0.8 km official Norway off-road cycle route, grade B.",
+   "accessSourceId": "no-kartverket-turrutebasen",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  },
+  {
+   "id": "vestlandet-turl-yper-stryn-sykkel",
+   "slug": "turl-yper-stryn-sykkel",
+   "name": "Turløyper Stryn - Sykkel",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kartverket Turrutebasen off-road cycling routes",
+   "parentAreaId": "vestlandet-official-trails",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 11.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Kartverket Turrutebasen WFS records this route as spesialSykkelrutetype 2 (cycling off maintained road or path), maintained by Turløyper Stryn, route no. Sy_20240528_1.",
+   "accessNote": "Official Norwegian off-road cycle route from Kartverket Turrutebasen. Follow signs, land rules and seasonal closures.",
+   "summary": "Turløyper Stryn - Sykkel, 11.7 km official Norway off-road cycle route, grade I.",
+   "accessSourceId": "no-kartverket-turrutebasen",
+   "sourceLine": "Source: Kartverket — Turrutebasen (Sykkelrute WFS) — https://wfs.geonorge.no/skwms1/wfs.turogfriluftsruter?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:Sykkelrute (retrieved 2026-12-16).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Kartverket."
+  }
+ ],
+ "rejected": []
+}
