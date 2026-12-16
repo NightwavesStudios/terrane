@@ -2913,10 +2913,17 @@
    "shapes": null,
    "prefix": "gm",
    "extract": "africa/senegal-and-gambia/senegal-and-gambia",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: leisure=sports_centre (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 5,
+    "inRegion": 1,
+    "outsideRegion": 4,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries GMB ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "israel",
@@ -3200,8 +3207,8 @@
    "shapes": null,
    "prefix": "fk",
    "extract": "europe/united-kingdom/falklands/falklands",
-   "status": "pending",
-   "reason": null,
+   "status": "skipped",
+   "reason": "geoBoundaries has no ADM1 file for Falkland Islands, so there is no boundary with a licence to name.",
    "counts": null,
    "thin": false
   },
@@ -3263,8 +3270,8 @@
    "shapes": null,
    "prefix": "mq",
    "extract": "europe/france/martinique/martinique",
-   "status": "pending",
-   "reason": null,
+   "status": "skipped",
+   "reason": "geoBoundaries has no ADM1 file for Martinique, so there is no boundary with a licence to name.",
    "counts": null,
    "thin": false
   },
@@ -3277,8 +3284,8 @@
    "shapes": null,
    "prefix": "gf",
    "extract": "europe/france/guyane/guyane",
-   "status": "pending",
-   "reason": null,
+   "status": "skipped",
+   "reason": "geoBoundaries has no ADM1 file for French Guiana, so there is no boundary with a licence to name.",
    "counts": null,
    "thin": false
   },
@@ -3333,10 +3340,17 @@
    "shapes": null,
    "prefix": "nu",
    "extract": "australia-oceania/niue/niue",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries NIU ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "tokelau",
@@ -3347,8 +3361,8 @@
    "shapes": null,
    "prefix": "tk",
    "extract": "australia-oceania/tokelau/tokelau",
-   "status": "pending",
-   "reason": null,
+   "status": "skipped",
+   "reason": "geoBoundaries has no ADM1 file for Tokelau, so there is no boundary with a licence to name.",
    "counts": null,
    "thin": false
   },
@@ -3389,10 +3403,17 @@
    "shapes": null,
    "prefix": "ao",
    "extract": "africa/angola/angola",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries AGO ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "bosnia-and-herzegovina",
@@ -3466,10 +3487,17 @@
    "shapes": null,
    "prefix": "bj",
    "extract": "africa/benin/benin",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries BEN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "bahamas",
@@ -3550,10 +3578,17 @@
    "shapes": null,
    "prefix": "ci",
    "extract": "africa/ivory-coast/ivory-coast",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries CIV ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "cameroon",
@@ -3564,10 +3599,17 @@
    "shapes": null,
    "prefix": "cm",
    "extract": "africa/cameroon/cameroon",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries CMR ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "cuba",
@@ -3578,10 +3620,17 @@
    "shapes": null,
    "prefix": "cu",
    "extract": "central-america/cuba/cuba",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries CUB ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "germany",
@@ -3739,8 +3788,8 @@
    "shapes": null,
    "prefix": "ga",
    "extract": "africa/gabon/gabon",
-   "status": "pending",
-   "reason": null,
+   "status": "skipped",
+   "reason": "boundary licence is share-alike (Creative Commons Attribution-ShareAlike 3.0 Unported)",
    "counts": null,
    "thin": false
   },
@@ -3774,8 +3823,8 @@
    "shapes": null,
    "prefix": "gh",
    "extract": "africa/ghana/ghana",
-   "status": "pending",
-   "reason": null,
+   "status": "skipped",
+   "reason": "boundary licence is share-alike (Creative Commons Attribution-ShareAlike 2.0)",
    "counts": null,
    "thin": false
   },
@@ -3788,10 +3837,17 @@
    "shapes": null,
    "prefix": "gn",
    "extract": "africa/guinea/guinea",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries GIN ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "equatorial-guinea",
@@ -3830,10 +3886,17 @@
    "shapes": null,
    "prefix": "gt",
    "extract": "central-america/guatemala/guatemala",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business tag club=sport (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries GTM ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "guinea-bissau",
@@ -3844,10 +3907,17 @@
    "shapes": null,
    "prefix": "gw",
    "extract": "africa/guinea-bissau/guinea-bissau",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries GNB ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "guyana",
@@ -3858,10 +3928,17 @@
    "shapes": null,
    "prefix": "gy",
    "extract": "south-america/guyana/guyana",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries GUY ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "honduras",
@@ -3872,10 +3949,17 @@
    "shapes": null,
    "prefix": "hn",
    "extract": "central-america/honduras/honduras",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries HND ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "croatia",
@@ -3956,8 +4040,8 @@
    "shapes": null,
    "prefix": "jm",
    "extract": "central-america/jamaica/jamaica",
-   "status": "pending",
-   "reason": null,
+   "status": "skipped",
+   "reason": "boundary licence is share-alike (Creative Commons Attribution-ShareAlike 2.0)",
    "counts": null,
    "thin": false
   },
@@ -3998,10 +4082,17 @@
    "shapes": null,
    "prefix": "ki",
    "extract": "australia-oceania/kiribati/kiribati",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries KIR ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "north-korea",
@@ -4047,10 +4138,17 @@
    "shapes": null,
    "prefix": "lr",
    "extract": "africa/liberia/liberia",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries LBR ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "lithuania",
@@ -4117,10 +4215,17 @@
    "shapes": null,
    "prefix": "mh",
    "extract": "australia-oceania/marshall-islands/marshall-islands",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries MHL ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "myanmar",
@@ -4229,10 +4334,17 @@
    "shapes": null,
    "prefix": "pg",
    "extract": "australia-oceania/papua-new-guinea/papua-new-guinea",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries PNG ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "pakistan",
@@ -4271,10 +4383,17 @@
    "shapes": null,
    "prefix": "pw",
    "extract": "australia-oceania/palau/palau",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries PLW ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "romania",
@@ -4299,10 +4418,17 @@
    "shapes": null,
    "prefix": "sb",
    "extract": "australia-oceania/solomon-islands/solomon-islands",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries SLB ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "sudan",
@@ -4369,10 +4495,17 @@
    "shapes": null,
    "prefix": "sr",
    "extract": "south-america/suriname/suriname",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries SUR ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "sao-tome-and-principe",
@@ -4418,10 +4551,17 @@
    "shapes": null,
    "prefix": "tg",
    "extract": "africa/togo/togo",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries TGO ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "thailand",
@@ -4467,10 +4607,17 @@
    "shapes": null,
    "prefix": "to",
    "extract": "australia-oceania/tonga/tonga",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries TON ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "turkiye",
@@ -4530,10 +4677,17 @@
    "shapes": null,
    "prefix": "tz",
    "extract": "africa/tanzania/tanzania",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries TZA ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "ukraine",
@@ -4586,10 +4740,17 @@
    "shapes": null,
    "prefix": "vu",
    "extract": "australia-oceania/vanuatu/vanuatu",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: no name (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries VUT ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "yemen",

@@ -1,0 +1,91 @@
+{
+ "region": "Barahona",
+ "regionId": "official-dr-barahona",
+ "country": "Dominican Republic",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Dominican Republic Tourism page surf-bahoruco-beach: the page names Bahoruco Beach for its large waves and gives its Get Directions point. Region from the geoBoundaries DOM ADM1 boundary. No OpenStreetMap node is used.",
+ "retrieved": "2026-12-16",
+ "checkedAt": "2026-12-16",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "godomrep-bahoruco",
+   "name": "Dominican Republic Tourism \u2014 Surf, Bahoruco Beach",
+   "url": "https://www.godominicanrepublic.com/things-to-do/surf-bahoruco-beach",
+   "tier": "authority",
+   "licence": "Official tourism board page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.godominicanrepublic.com/privacy-policy",
+   "attribution": "Ministerio de Turismo de la Rep\u00fablica Dominicana (MITUR) / GoDominicanRepublic",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "geoboundaries-dom-adm1",
+   "name": "geoBoundaries DOM ADM1",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/DOM/ADM1/",
+   "tier": "map-data",
+   "licence": "Public domain",
+   "licenceUrl": "https://www.geoboundaries.org/",
+   "attribution": "geoBoundaries, boundaries from Natural Earth",
+   "obligation": "Attribution. No share-alike.",
+   "role": "Boundary join for the region field.",
+   "retrieved": "2026-12-15"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "do-bahoruco",
+   "slug": "bahoruco-beach",
+   "name": "Surf, Bahoruco Beach",
+   "country": "Dominican Republic",
+   "region": "Barahona",
+   "regionSource": {
+    "id": "geoboundaries-dom-adm1",
+    "name": "geoBoundaries DOM ADM1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/DOM/ADM1/",
+    "tier": "map-data",
+    "licence": "Public domain",
+    "licenceUrl": "https://www.geoboundaries.org/",
+    "attribution": "geoBoundaries, boundaries from Natural Earth",
+    "obligation": "Attribution. No share-alike.",
+    "role": "Boundary join for the region field.",
+    "retrieved": "2026-12-15"
+   },
+   "official": {
+    "id": "godomrep-bahoruco",
+    "name": "Dominican Republic Tourism \u2014 Surf, Bahoruco Beach",
+    "url": "https://www.godominicanrepublic.com/things-to-do/surf-bahoruco-beach",
+    "tier": "authority",
+    "licence": "Official tourism board page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.godominicanrepublic.com/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "coordinates": {
+    "lat": 18.0762196145,
+    "lon": -71.0925507545,
+    "basis": "map point on the Dominican Republic Tourism page for Surf, Bahoruco Beach"
+   },
+   "retrieved": "2026-12-16",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": [],
+   "breakType": null
+  }
+ ]
+}
