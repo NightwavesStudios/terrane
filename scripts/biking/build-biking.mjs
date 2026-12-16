@@ -196,6 +196,11 @@ export function buildCatalogue(sheets, sources) {
         else seenPoints.set(pointKey, sheet.regionId);
       }
 
+      const trailSourceId = trail.sourceId ?? source.id;
+      const trailSourceEntry = sources[trailSourceId];
+      if (!trailSourceEntry) {
+        throw new Error(`${file}: source "${trailSourceId}" is not in sources.json`);
+      }
       const record = {
         ...trail,
         slug,
@@ -210,14 +215,14 @@ export function buildCatalogue(sheets, sources) {
         lengthKm: lengthKm === null ? null : Number(lengthKm.toFixed(2)),
         start: start ? { lon: start[0], lat: start[1] } : null,
         geometryFile: `${sheet.regionId}.json`,
-        sourceId: source.id,
+        sourceId: trailSourceId,
         accessSourceId,
         source: {
-          name: sourceEntry.name,
-          url: sourceEntry.url,
-          tier: sourceEntry.tier,
-          licence: sourceEntry.licence,
-          retrieved: sourceEntry.retrieved ?? sheet.generated,
+          name: trailSourceEntry.name,
+          url: trailSourceEntry.url,
+          tier: trailSourceEntry.tier,
+          licence: trailSourceEntry.licence,
+          retrieved: trailSourceEntry.retrieved ?? sheet.generated,
         },
         published: problems.length === 0,
       };

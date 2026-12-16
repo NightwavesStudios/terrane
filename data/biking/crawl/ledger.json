@@ -8,92 +8,17 @@
  },
  "counts": {
   "regions": 578,
-  "done": 429,
+  "done": 444,
   "failed": 0,
-  "queued": 149,
-  "trails": 40926,
-  "official": 4901,
-  "mapOnly": 36025,
-  "withheld": 17195,
-  "areas": 547,
+  "queued": 134,
+  "trails": 47236,
+  "official": 4927,
+  "mapOnly": 42309,
+  "withheld": 20244,
+  "areas": 585,
   "empty": 95
  },
  "queued": [
-  {
-   "id": "thailand",
-   "region": "Thailand",
-   "country": "Thailand"
-  },
-  {
-   "id": "hungary",
-   "region": "Hungary",
-   "country": "Hungary"
-  },
-  {
-   "id": "taiwan",
-   "region": "Taiwan",
-   "country": "Taiwan"
-  },
-  {
-   "id": "romania",
-   "region": "Romania",
-   "country": "Romania"
-  },
-  {
-   "id": "vietnam",
-   "region": "Vietnam",
-   "country": "Vietnam"
-  },
-  {
-   "id": "colombia",
-   "region": "Colombia",
-   "country": "Colombia"
-  },
-  {
-   "id": "greece",
-   "region": "Greece",
-   "country": "Greece"
-  },
-  {
-   "id": "hessen",
-   "region": "Hessen",
-   "country": "Germany"
-  },
-  {
-   "id": "slovakia",
-   "region": "Slovakia",
-   "country": "Slovakia"
-  },
-  {
-   "id": "us-pennsylvania",
-   "region": "Pennsylvania",
-   "country": "United States of America"
-  },
-  {
-   "id": "kenya",
-   "region": "Kenya",
-   "country": "Kenya"
-  },
-  {
-   "id": "alberta",
-   "region": "Alberta",
-   "country": "Canada"
-  },
-  {
-   "id": "central-zone",
-   "region": "Central Zone",
-   "country": "India"
-  },
-  {
-   "id": "belarus",
-   "region": "Belarus",
-   "country": "Belarus"
-  },
-  {
-   "id": "chile",
-   "region": "Chile",
-   "country": "Chile"
-  },
   {
    "id": "bangladesh",
    "region": "Bangladesh",
@@ -859,6 +784,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "alberta",
+   "region": "Alberta",
+   "country": "Canada",
+   "extract": "north-america/canada/alberta/alberta",
+   "bbox": [
+    48.99251,
+    -120.0043,
+    60.00254,
+    -110.0018
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible MTB-specific route-line feed: the official designated and provincial trails layer has no bicycle/MTB attribute and says names are not authoritative, so the mapped trails stay map-only. Map fallback: 1086 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1086,
+   "official": 0,
+   "mapOnly": 1086,
+   "withheld": 488,
+   "areas": 19,
+   "note": "no accessible MTB-specific route-line feed: the official designated and provincial trails layer has no bicycle/MTB attribute and says names are not authoritative, so the mapped trails stay map-only. Map fallback: 1086 mapped trails stay map-only.",
+   "sourceType": "official ArcGIS/Open Data designated provincial trails; no MTB-specific attribute or route-line feed"
+  },
+  {
    "id": "algeria",
    "region": "Algeria",
    "country": "Algeria",
@@ -1342,6 +1291,30 @@
    "withheld": 1,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
+  },
+  {
+   "id": "belarus",
+   "region": "Belarus",
+   "country": "Belarus",
+   "extract": "europe/belarus/belarus",
+   "bbox": [
+    51.23441,
+    23.1748,
+    56.17385,
+    32.76947
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible reusable route-line feed: Naroch National Park's GPX bundles sit behind Google Drive links without a licence, and the park pages give route descriptions only. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 3,
+   "areas": 1,
+   "note": "no accessible reusable route-line feed: Naroch National Park's GPX bundles sit behind Google Drive links without a licence, and the park pages give route descriptions only. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "official park pages with bundled GPX via cloud links; no accessible reusable feed"
   },
   {
    "id": "belize",
@@ -2106,6 +2079,30 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "central-zone",
+   "region": "Central Zone",
+   "country": "India",
+   "extract": "asia/india/central-zone/central-zone",
+   "bbox": [
+    17.77092,
+    74.01489,
+    31.49075,
+    84.64657
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible named MTB route-line feed: state forest geoportals publish administrative and protected-area boundaries only, with no trail line data. Map fallback: 6 mapped trails stay map-only.",
+   "source": null,
+   "trails": 6,
+   "official": 0,
+   "mapOnly": 6,
+   "withheld": 1,
+   "areas": 1,
+   "note": "no accessible named MTB route-line feed: state forest geoportals publish administrative and protected-area boundaries only, with no trail line data. Map fallback: 6 mapped trails stay map-only.",
+   "sourceType": "official state forest geoportal boundaries; no accessible named MTB route-line feed"
+  },
+  {
    "id": "centro-oeste",
    "region": "Centro-Oeste",
    "country": "Brazil",
@@ -2150,6 +2147,30 @@
    "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "chile",
+   "region": "Chile",
+   "country": "Chile",
+   "extract": "south-america/chile/chile",
+   "bbox": [
+    -58.45195,
+    -113.2233,
+    -17.45743,
+    -65.5141
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible named MTB route-line feed: the official Senderos de Chile layer has named trail lines without bicycle/MTB attributes, and SECTRA/SERNATUR feeds cover urban cycleways or touring circuits. Map fallback: 107 mapped trails stay map-only.",
+   "source": null,
+   "trails": 107,
+   "official": 0,
+   "mapOnly": 107,
+   "withheld": 71,
+   "areas": 1,
+   "note": "no accessible named MTB route-line feed: the official Senderos de Chile layer has named trail lines without bicycle/MTB attributes, and SECTRA/SERNATUR feeds cover urban cycleways or touring circuits. Map fallback: 107 mapped trails stay map-only.",
+   "sourceType": "official ArcGIS trail lines and tourism circuit shapefiles; no MTB-specific route-line feed"
   },
   {
    "id": "chongqing",
@@ -2197,6 +2218,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "no accessible named route-line feed: Daisen's MTB page has photos/map images only and the Tokuji outdoor-centre page gives course text without GPX/KML; prefecture cycling maps are road-cycling PDFs. No map-data shapes or point-only records were added."
+  },
+  {
+   "id": "colombia",
+   "region": "Colombia",
+   "country": "Colombia",
+   "extract": "south-america/colombia/colombia",
+   "bbox": [
+    -4.25732,
+    -83.23104,
+    16.41924,
+    -66.81472
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable official route-line feed: RAP-E publishes 8 MTB-capable GPX circuits on a web page with no stated open licence, so the mapped trails stay map-only. Map fallback: 83 mapped trails stay map-only.",
+   "source": null,
+   "trails": 83,
+   "official": 0,
+   "mapOnly": 83,
+   "withheld": 49,
+   "areas": 1,
+   "note": "no reusable official route-line feed: RAP-E publishes 8 MTB-capable GPX circuits on a web page with no stated open licence, so the mapped trails stay map-only. Map fallback: 83 mapped trails stay map-only.",
+   "sourceType": "official regional planning entity GPX circuits; no open licence or bulk feed"
   },
   {
    "id": "congo-brazzaville",
@@ -3304,6 +3349,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "greece",
+   "region": "Greece",
+   "country": "Greece",
+   "extract": "europe/greece/greece",
+   "bbox": [
+    34.59111,
+    18.97064,
+    41.74954,
+    29.65683
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official Municipality of Penteli GPX routes cover 5 published trails; the other 34 mapped Greece trails stay map-only.",
+   "source": "gr-penteli-mtb",
+   "trails": 39,
+   "official": 5,
+   "mapOnly": 34,
+   "withheld": 15,
+   "areas": 2,
+   "note": "Official Municipality of Penteli GPX routes cover 5 published trails; the other 34 mapped Greece trails stay map-only.",
+   "sourceType": "official Penteli municipality MTB GPX routes plus OpenStreetMap map fallback for gaps"
+  },
+  {
    "id": "greenland",
    "region": "Greenland",
    "country": "Greenland",
@@ -3718,6 +3787,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "hessen",
+   "region": "Hessen",
+   "country": "Germany",
+   "extract": "europe/germany/hessen/hessen",
+   "bbox": [
+    49.39321,
+    7.76802,
+    51.65916,
+    10.24595
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible named MTB route-line feed: HessenForst and the state Radroutenplaner offer per-tour GPX or shapefiles on request, and the open cycling WFS holds road infrastructure only. Map fallback: 1780 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1780,
+   "official": 0,
+   "mapOnly": 1780,
+   "withheld": 1300,
+   "areas": 2,
+   "note": "no accessible named MTB route-line feed: HessenForst and the state Radroutenplaner offer per-tour GPX or shapefiles on request, and the open cycling WFS holds road infrastructure only. Map fallback: 1780 mapped trails stay map-only.",
+   "sourceType": "official forestry/cycling-planner pages with per-tour GPX; no MTB route-line feed"
+  },
+  {
    "id": "hobart-tasmania",
    "region": "Hobart, Tasmania",
    "country": "Australia",
@@ -3923,6 +4016,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "hungary",
+   "region": "Hungary",
+   "country": "Hungary",
+   "extract": "europe/hungary/hungary",
+   "bbox": [
+    45.73207,
+    16.10845,
+    48.58921,
+    22.90649
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no single accessible named MTB route-line feed: state forestry and BalatonBike365 publish individual GPX links without a reusable list or licence, so the mapped trails stay map-only. Map fallback: 248 mapped trails stay map-only.",
+   "source": null,
+   "trails": 248,
+   "official": 0,
+   "mapOnly": 248,
+   "withheld": 204,
+   "areas": 1,
+   "note": "no single accessible named MTB route-line feed: state forestry and BalatonBike365 publish individual GPX links without a reusable list or licence, so the mapped trails stay map-only. Map fallback: 248 mapped trails stay map-only.",
+   "sourceType": "official forestry/tourism pages with per-route GPX; no single accessible named route-line feed"
   },
   {
    "id": "iceland",
@@ -4429,6 +4546,30 @@
    "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "kenya",
+   "region": "Kenya",
+   "country": "Kenya",
+   "extract": "africa/kenya/kenya",
+   "bbox": [
+    -4.81628,
+    33.8679,
+    4.62993,
+    41.97685
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible named route-line feed: Karura Forest publishes a PDF map only and KFS/NFMS portals hold protected-area data without trail lines. Map fallback: 15 mapped trails stay map-only.",
+   "source": null,
+   "trails": 15,
+   "official": 0,
+   "mapOnly": 15,
+   "withheld": 20,
+   "areas": 1,
+   "note": "no accessible named route-line feed: Karura Forest publishes a PDF map only and KFS/NFMS portals hold protected-area data without trail lines. Map fallback: 15 mapped trails stay map-only.",
+   "sourceType": "official forest pages and PDF map; no accessible named route-line feed"
   },
   {
    "id": "kiribati",
@@ -7089,6 +7230,30 @@
    "note": "trails carry the verified page: city parks page for Carvins Cove Natural Reserve, which states mountain biking on its trail network"
   },
   {
+   "id": "romania",
+   "region": "Romania",
+   "country": "Romania",
+   "extract": "europe/romania/romania",
+   "bbox": [
+    43.61247,
+    20.24181,
+    48.26948,
+    30.27896
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "official",
+   "accessScope": "Official park GPX feeds cover 21 published trails (Piatra Craiului 11 and Munții Măcinului 10); the other 847 mapped Romania trails stay map-only.",
+   "source": "ro-pcrai-bike-trails",
+   "trails": 868,
+   "official": 21,
+   "mapOnly": 847,
+   "withheld": 252,
+   "areas": 4,
+   "note": "Official park GPX feeds cover 21 published trails (Piatra Craiului 11 and Munții Măcinului 10); the other 847 mapped Romania trails stay map-only.",
+   "sourceType": "official national park GPX routes (Piatra Craiului 11, Munții Măcinului 10) plus OpenStreetMap map fallback for gaps"
+  },
+  {
    "id": "rotorua-new-zealand",
    "region": "Rotorua, New Zealand",
    "country": "New Zealand",
@@ -7807,6 +7972,30 @@
    "note": "trails carry the verified page: Szczyrk Enduro Trails / Szczyrk Bike Park operator trail list for mapped Bestyja, HipHopa (flow) MTB Trail (Hip-HopA Flow) and Otik MTB Trail; the other 298 mapped trails stay map-only"
   },
   {
+   "id": "slovakia",
+   "region": "Slovakia",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    47.72646,
+    16.83071,
+    49.6186,
+    22.57051
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed: national park pages list cycle routes as text and cykloportal.sk restricts reuse, so the mapped trails stay map-only. Map fallback: 58 mapped trails stay map-only.",
+   "source": null,
+   "trails": 58,
+   "official": 0,
+   "mapOnly": 58,
+   "withheld": 34,
+   "areas": 1,
+   "note": "no reusable official MTB route-line feed: national park pages list cycle routes as text and cykloportal.sk restricts reuse, so the mapped trails stay map-only. Map fallback: 58 mapped trails stay map-only.",
+   "sourceType": "official park pages and national cycling register with per-route GPX; no reusable MTB route-line feed"
+  },
+  {
    "id": "slovenia",
    "region": "Slovenia",
    "country": "Slovenia",
@@ -8454,6 +8643,30 @@
    "note": "trails carry the verified page: forest biking page for the Lake Tahoe Basin Management Unit, which states mountain biking on its trails"
   },
   {
+   "id": "taiwan",
+   "region": "Taiwan",
+   "country": "Taiwan",
+   "extract": "asia/taiwan/taiwan",
+   "bbox": [
+    20.72799,
+    118.1036,
+    26.60305,
+    122.9312
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible named MTB route-line feed: the official forest-road KML has 83 named roads but no mountain-bike designation, and the cycling-route feed covers paved cycleways only. Map fallback: 9 mapped trails stay map-only.",
+   "source": null,
+   "trails": 9,
+   "official": 0,
+   "mapOnly": 9,
+   "withheld": 23,
+   "areas": 1,
+   "note": "no accessible named MTB route-line feed: the official forest-road KML has 83 named roads but no mountain-bike designation, and the cycling-route feed covers paved cycleways only. Map fallback: 9 mapped trails stay map-only.",
+   "sourceType": "official KML/SHP forest-road dataset and cycling-route JSON; no MTB-designated route-line feed"
+  },
+  {
    "id": "tajikistan",
    "region": "Tajikistan",
    "country": "Tajikistan",
@@ -8521,6 +8734,30 @@
    "withheld": 87,
    "areas": 1,
    "note": "trails carry the verified page: Official Blue Derby, George Town, St Helens, Wild Mersey, Wellington Park, City of Hobart, Clarence, Discover Tasmania, CCMBC, PWS Dial Range, West Coast Council and Maydena Bike Park pages for 116 named trails; the other 386 mapped trails stay map-only"
+  },
+  {
+   "id": "thailand",
+   "region": "Thailand",
+   "country": "Thailand",
+   "extract": "asia/thailand/thailand",
+   "bbox": [
+    5.59788,
+    97.13562,
+    20.46875,
+    105.6392
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible named MTB route-line feed: DNP park pages list attractions without trail lines and the open bike-lane data covers Bangkok street lanes only. Map fallback: 20 mapped trails stay map-only.",
+   "source": null,
+   "trails": 20,
+   "official": 0,
+   "mapOnly": 20,
+   "withheld": 16,
+   "areas": 1,
+   "note": "no accessible named MTB route-line feed: DNP park pages list attractions without trail lines and the open bike-lane data covers Bangkok street lanes only. Map fallback: 20 mapped trails stay map-only.",
+   "sourceType": "official park pages and urban bike-lane dataset; no accessible named MTB route-line feed"
   },
   {
    "id": "thredbo-new-south-wales",
@@ -9612,6 +9849,30 @@
    "note": "Official Oregon Metro RLIS Trails feature service; filtered to MTNBIKE = Yes and grouped by trail name. Coverage is Portland-metro regional trails, not all of Oregon; retrieved 2026-12-16. Harvested 187 official trails with name and route line."
   },
   {
+   "id": "us-pennsylvania",
+   "region": "Pennsylvania",
+   "country": "United States of America",
+   "extract": "north-america/us/pennsylvania/pennsylvania",
+   "bbox": [
+    39.6644,
+    -80.52275,
+    42.51649,
+    -74.68761
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "official DCNR State Park Trails layer lists MtnBike Permitted/Promoted trails but its ArcGIS hosts timed out from this environment, so the mapped trails stay map-only. Map fallback: 1967 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1967,
+   "official": 0,
+   "mapOnly": 1967,
+   "withheld": 561,
+   "areas": 1,
+   "note": "official DCNR State Park Trails layer lists MtnBike Permitted/Promoted trails but its ArcGIS hosts timed out from this environment, so the mapped trails stay map-only. Map fallback: 1967 mapped trails stay map-only.",
+   "sourceType": "official DCNR ArcGIS trail layer with MtnBike attribute; endpoint unreachable from this environment"
+  },
+  {
    "id": "us-puerto-rico",
    "region": "Puerto Rico",
    "country": "Puerto Rico",
@@ -10119,6 +10380,30 @@
    "withheld": 14,
    "areas": 1,
    "note": "Official DataVic Recreation Tracks WFS layer open-data-platform:recweb_tracks; filtered to m_activity = Y (mountain-bike activity). Retrieved 2026-12-16. Harvested 93 official trails with name and route line."
+  },
+  {
+   "id": "vietnam",
+   "region": "Vietnam",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    7.38224,
+    102.0959,
+    23.40214,
+    114.6423
+   ],
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no accessible named route-line feed: official tourism pages describe cycling destinations without named trail geometry or GPX/KML. Map fallback: 21 mapped trails stay map-only.",
+   "source": null,
+   "trails": 21,
+   "official": 0,
+   "mapOnly": 21,
+   "withheld": 12,
+   "areas": 1,
+   "note": "no accessible named route-line feed: official tourism pages describe cycling destinations without named trail geometry or GPX/KML. Map fallback: 21 mapped trails stay map-only.",
+   "sourceType": "official tourism web pages; no accessible named route-line feed"
   },
   {
    "id": "vysocina",

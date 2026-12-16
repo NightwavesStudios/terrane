@@ -1,0 +1,153 @@
+{
+ "regionId": "belarus",
+ "region": "Belarus",
+ "country": "Belarus",
+ "generated": "2026-12-16",
+ "bbox": [
+  51.23441,
+  23.1748,
+  56.17385,
+  32.76947
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 mapped trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-16"
+ },
+ "areas": [
+  {
+   "id": "belarus-belarus",
+   "slug": "belarus-belarus",
+   "name": "Belarus",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "belarus-promenada-nadbuzanska",
+   "slug": "promenada-nadbuzanska",
+   "name": "Promenada Nadbużańska",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Belarus",
+   "parentAreaId": "belarus-belarus",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paving_stones",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Belarus, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "belarus-vulica-praudy",
+   "slug": "vulica-praudy",
+   "name": "Аварыйны",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Belarus",
+   "parentAreaId": "belarus-belarus",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1",
+     "4"
+    ]
+   },
+   "lengthKm": 7.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Belarus, MTB scale 0, 7.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "belarus-1",
+   "slug": "1",
+   "name": "вуліца 1 Мая",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Belarus",
+   "parentAreaId": "belarus-belarus",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paving_stones",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Belarus, MTB scale 0, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Траса 44",
+   "parent": "Belarus",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Траса 62",
+   "parent": "Belarus",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Musteikos-Pogarendos kelias",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

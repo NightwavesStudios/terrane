@@ -521,3 +521,25 @@ The next 25 queued regions — all 22 thin-source regions and all 3 no-source re
 | Tōhoku region | 0 trails | official prefecture web pages, PDF maps and course databases | No accessible named MTB route-line feed: prefectural pages and MLIT provide road/touring maps and PDFs; no official MTB route lines or GPX feed was found. |
 | Slovenia | 0 trails | official-promoted platform web pages and booking links | No accessible named route-line feed: Slovenia Outdoor's MTB page links booking experiences and map-detail URLs that return no route data; no GPX/KML route-line feed was accessible. |
 | Kyūshū | 0 trails | official prefecture/tourism web pages | No accessible named route-line feed: Cycling OITA lists 4 MTB trails as text without distances, maps or GPX/KML lines. |
+
+## Next main queue batch: 15 regions, official-first checks plus map fallback (2026-12-16)
+
+The next 15 queued regions after the thin/no-source settlement were worked at the crawl batch limit of 15. Official land-manager, park and government sources were checked first; Romania and Greece yielded named route-line GPX feeds (26 official routes), and the existing OpenStreetMap fallback supplied trails for the gaps and for the other 13 regions. Two hundred and three new-region mapped records duplicated older city/region records at the same name and point and were withheld in the audit list, so no existing published record was removed or changed. All 15 regions have at least 3 published trails, so there are no zero-trail regions in this batch.
+
+| Region | Official / map fallback | Published trails | Withheld | One-line result or reason |
+| --- | --- | ---: | ---: | --- |
+| Thailand | 20 map-only trails | 20 | 16 | No official route-line feed: DNP pages give attractions only and the open bike-lane data covers Bangkok street lanes only. |
+| Hungary | 248 map-only trails | 248 | 204 | No single official MTB route-line feed: state forestry and BalatonBike365 give individual GPX links without a reusable list or licence. |
+| Taiwan | 9 map-only trails | 9 | 23 | No MTB route-line feed: official forest-road KML has 83 named roads without MTB designation, and the cycling feed is paved cycleways only. |
+| Romania | 21 official + 847 map-only | 868 | 252 | Official park GPX feeds harvested 21 routes: Piatra Craiului 11 (MTB routes) and Munții Măcinului 10 (cycling routes); OSM fallback keeps 847 map-only trails. |
+| Vietnam | 21 map-only trails | 21 | 12 | No official route-line feed: tourism pages describe cycling destinations without named trail geometry or GPX/KML. |
+| Colombia | 83 map-only trails | 83 | 49 | No reusable official feed: RAP-E lists 8 MTB-capable GPX circuits with no stated open licence. |
+| Greece | 5 official + 34 map-only | 39 | 15 | Official municipality GPX harvest added 5 Penteli MTB routes; OSM fallback keeps 34 map-only trails. |
+| Hessen | 1780 map-only trails | 1780 | 1300 | No MTB route-line feed: HessenForst and the state Radroutenplaner give per-tour GPX or shapefiles on request, and the open WFS is road infrastructure only. |
+| Slovakia | 58 map-only trails | 58 | 34 | No reusable official MTB feed: national park pages list cycle routes as text and cykloportal.sk restricts reuse. |
+| Pennsylvania | 1967 map-only trails | 1967 | 561 | No official line harvested: DCNR State Park Trails layer has MtnBike Permitted/Promoted trails, but both ArcGIS hosts timed out from this environment. |
+| Kenya | 15 map-only trails | 15 | 20 | No official route-line feed: Karura Forest publishes a PDF map only and KFS/NFMS portals have no trail lines. |
+| Alberta | 1086 map-only trails | 1086 | 488 | No MTB-specific route-line feed: the official designated and provincial trails layer has no bicycle/MTB attribute and names are not authoritative. |
+| Central Zone (India) | 6 map-only trails | 6 | 1 | No official route-line feed: state forest geoportals publish administrative and protected-area boundaries only. |
+| Belarus | 3 map-only trails | 3 | 3 | No reusable official route-line feed: Naroch National Park GPX bundles sit behind Google Drive links without a licence. |
+| Chile | 107 map-only trails | 107 | 71 | No MTB-specific route-line feed: Senderos de Chile has named trail lines without bicycle/MTB attributes; SECTRA and SERNATUR cover urban cycleways or touring circuits. |
