@@ -1,0 +1,440 @@
+# Official biking trail sources: next 40 queued regions
+
+Survey date: 2026-12-16. Survey only: no trail records, geometry, counts, ledger entries, access rules or gates were changed.
+
+These are the next 40 regions in the crawl queue, in queue order.
+
+## Verdict scale
+
+- **good source**: an official land-manager, government, forest/park district or state/national inventory has a usable inventory of roughly 15 or more distinct named mountain-bike/off-road trails, or a machine-readable official MTB trail dataset/API from which they can be extracted.
+- **thin source**: an official source exists, but gives fewer than roughly 15 real MTB/off-road trails, only road/touring routes, or only sparse page information without a usable trail list.
+- **no official source**: no usable official trail listing or dataset was found.
+
+Counts are conservative estimates. "Segments" are not the same as distinct trails, and "named sites" are not trail names. Official road/touring inventories are recorded because they exist, but they are not treated as a good mountain-bike source unless the region also has a substantial off-road/MTB inventory.
+
+## Summary
+
+| # | Region | Country | Verdict | Best source | Honest estimate |
+|---|---|---|---|---|---|
+| 1 | Chūgoku region | Japan | thin source | Chūgoku Governors' Council cycling map PDFs | ~65 road/cycling courses; ~3–5 MTB sites |
+| 2 | Republic of Serbia | Republic of Serbia | good source | NP Tara, Fruška Gora and Skijališta Srbije pages | ~25–30 unique named bike routes, mostly manual pages |
+| 3 | Morocco | Morocco | thin source | Parc National d'Ifrane VTT and topoguide | ~8–12 named/described routes |
+| 4 | Victoria | Australia | good source | DEECA Recreation Tracks + FFMVic/Parks Victoria | 90+ state-forest trail names; 100–150 named trail segments |
+| 5 | Eastern Zone | India | thin source | Government of Sikkim Tourism MTB page | ~5–9 named routes |
+| 6 | Zambia | Zambia | thin source | Zambia Tourism Agency pages | 0–2 named official routes |
+| 7 | Brunei | Brunei | thin source | Forestry Department recreation parks page | ~5–10 named features, no usable trail list |
+| 8 | Malaysia | Malaysia | thin source | Tourism Malaysia MTB brochure | 26 named sites, not trails |
+| 9 | Singapore | Singapore | good source | NParks Bukit Timah and Chestnut pages/PDFs | 3 systems; 32 named graded segments |
+| 10 | Oregon | United States | good source | USFS/BLM pages + Oregon Metro RLIS | hundreds of named MTB trails/systems |
+| 11 | Mozambique | Mozambique | no official source | — | 0 official named bike trails |
+| 12 | Vestlandet (Western Norway) | Norway | thin source | Kartverket Turrutebasen + Statens vegvesen | 4 official GPX road routes; bike subset in Turrutebasen unverified |
+| 13 | Bahrain | Bahrain | thin source | SCYS Nasser bin Hamad Loop | 1 main track + ~3 short urban lanes |
+| 14 | Kuwait | Kuwait | no official source | — | 0 official named trails |
+| 15 | Oman | Oman | thin source | Ministry of Heritage & Tourism page | 0 named trails |
+| 16 | Qatar | Qatar | thin source | Qatar Cycling Federation + Visit Qatar | ~8–12 places/tracks at most |
+| 17 | Saudi Arabia | Saudi Arabia | thin source | ASDA, RCU and Sports Boulevard pages | ~6–10 named routes nationally |
+| 18 | United Arab Emirates | United Arab Emirates | good source | Dubai Municipality Hatta/Mushrif + RTA | 24 MTB routes/tracks + ~15 urban tracks |
+| 19 | Peru | Peru | thin source | SERNANP cycling pages; Lima open-data CSV | 2–4 protected-area bike routes; urban lanes only in CSV |
+| 20 | Newfoundland and Labrador | Canada | thin source | Parks Canada + NL T'Railway | ~6–8 official entries |
+| 21 | Sachsen (Saxony) | Germany | good source | TMGS MTB tours + tour GPX/PDF pages | ~20–30 named MTB routes |
+| 22 | New South Wales (with ACT and JBT) | Australia | good source | Forestry Corp NSW, NPWS, ACT Stromlo | 100+ named MTB trails/runs; 27 state-forest networks |
+| 23 | Cataluña (Catalonia) | Spain | good source | ACT BTT centres + Parcs Naturals | 311 signed BTT routes in 18 centres; 20–40 park bike GPX |
+| 24 | Rheinland-Pfalz | Germany | thin source | Landesforsten RLP + state Tourenplaner | ~15 official trail-park links; official route count unverified |
+| 25 | Sumatra | Indonesia | thin source | Ministry of Tourism Jadesta/Sisparnas | ~2 named MTB sites, 0 route geometries |
+| 26 | Myanmar | Myanmar | thin source | Ministry of Hotels and Tourism ecotourism pages | 0 named official trails |
+| 27 | Minnesota | United States | good source | MN DNR Trails feature service/API + zip | 26,963 records (all trail types); 15+ distinct MTB trails/units |
+| 28 | South Korea | South Korea | thin source | MOIS bike.go.kr + data.go.kr CSV/API | 100+ named cycling routes; little official MTB singletrack |
+| 29 | Wisconsin | United States | good source | WI DNR biking tables + State Trail Segments layer | ~36 named trails/systems; 10 purpose-built MTB properties |
+| 30 | Brandenburg (mit Berlin) | Germany | thin source | Berlin Radrouten GPX + TMB Brandenburg | 20 Berlin GPX routes; 0 official MTB singletracks |
+| 31 | Algeria | Algeria | no official source | — | 0 official trails |
+| 32 | Województwo mazowieckie | Poland | thin source | MROT cycling atlas + Kampinoski PN | 25 touring routes + 11 park bike trails |
+| 33 | Arizona | United States | good source | USFS Coconino NF + FS national trails data | 89 Coconino NF MTB trails; 100+ statewide |
+| 34 | Massachusetts | United States | good source | DCR 37 MTB locations + MassGIS trails layer | 37 properties; 100+ named trails |
+| 35 | Tōhoku region | Japan | thin source | Prefectural cycling maps + MLIT model routes | 50+ named road routes; essentially no official MTB inventory |
+| 36 | Slovenia | Slovenia | thin source | Slovenia Outdoor + PZS database | ~10–20 named off-road/MTB routes |
+| 37 | Kyūshū | Japan | thin source | Cycling OITA MTB pages | 4 official MTB trails |
+| 38 | Michigan | United States | good source | Michigan DNR Biking Trails GeoJSON/REST | 2,544 MTB segments; 100+ distinct named trails |
+| 39 | Ohio | United States | good source | ODNR Parks Trails shapefile/REST | 758 MTB segments; 20–40+ distinct named trails |
+| 40 | Scotland | United Kingdom | good source | FLS recreation routes dataset + FLS trail pages | 60–100+ named MTB trails |
+
+Verdict totals: **15 good sources, 22 thin sources, 3 with no official source**.
+
+## Region details
+
+### 1. Chūgoku region — Japan — thin source
+
+- **Chūgoku Governors' Council cycling panel (Hiroshima Prefecture secretariat)** — PDF cycling maps for the five prefectures, ~65 named courses. Format: file download (PDF). <https://pref.hiroshima.lg.jp/soshiki/78/chugoku5ken-cycling.html>; Japanese map <https://www.pref.hiroshima.lg.jp/uploaded/attachment/664087.pdf>; English map <https://www.pref.hiroshima.lg.jp/uploaded/attachment/664059.pdf>. The courses are mostly public-road and former-rail routes, not MTB singletrack.
+- **Shimane Prefecture** — 11 Shimane courses plus 3 cross-prefecture routes, per-course PDFs. Format: web list + PDF files. <https://www.pref.shimane.lg.jp/tourism/tourist/kankou/jigyo/cycling/cyclingmap/map.html>
+- **Yamaguchi Prefecture / Cycleken Yamaguchi** — 12 routes / 13 courses including Ato MTB & SL. Format: web pages + PDF/maps. <https://cycleken-yamaguchi.com/support/cycle-root>
+- **Okayama Prefecture** — 8 recommended routes. Format: web pages + PDF. <https://www.pref.okayama.jp/page/454902.html> and <https://okayama-kanko.jp/hareiro-cycling/>
+- **Tottori Prefecture** — cycling map pages and PDF. Format: web page + PDF. <http://www.pref.tottori.lg.jp/dd.aspx?menuid=178915> and <https://www.pref.tottori.lg.jp/secure/1355204/low_TUR-eng_ura.pdf>
+- **Hiroshima Prefecture** — Yamanami Kaidō (187 km) plus 10 Hiroshima loop courses; a separate 62-course "Enjoy! Cycling MAP" is at <https://dive-hiroshima.com/feature/cycling>. Format: PDF/web. <https://www.pref.hiroshima.lg.jp/soshiki/98/yamanami-map.html>
+- **MTB-specific official sites** — Daisen Town's forest MTB loop (1 loop, 3.3 km): <https://tourismdaisen.com/info/news/mtb_trail_course>. National Yamaguchi Tokuji Youth Outdoor Centre's three MTB courses: <https://tokuji.niye.go.jp/facility/mountainbiking>. Hiroshima's planned Akiōta MTB courses (2 courses) are in a prefectural assembly PDF: <https://www.pref.hiroshima.lg.jp/uploaded/attachment/690643.pdf>.
+
+Honest count: about 65 named official cycling courses (road/gravel), but only **about 3–5 MTB-specific sites/courses**. Verdict: **thin source** for mountain-bike trails.
+
+### 2. Republic of Serbia — Republic of Serbia — good source
+
+- **JP Nacionalni park Tara** — 3–4 marked routes on the park page with one GPS track download (<https://nptara.rs/images/download/ZS-B1-ruta.rar>). Format: web list + GPS file. <https://nptara.rs/za-posetioce/turizam-i-rekreacija/biciklisticke-rute.html>. The park's "Tarocikl" page states **24 bicycle trails** and 420 km, published on a paper map/CD at info points; the individual trails are not marked or listed online. <https://www.nptara.rs/vesti/8-page.html>
+- **National Tourism Organisation of Serbia** — 4 maintained Tara routes. Format: web page. <https://www.serbia.travel/en/tara-national-park>
+- **JP Nacionalni park Fruška Gora** — park biking page (my fetch was blocked by its interstitial; GPX/KMZ availability unverified). Format: web page. <https://npfruskagora.co.rs/en/biking/> and <https://www.serbia.travel/en/fruska-gora-national-park>
+- **Turistička organizacija Novi Sad** — 2 short + 3 medium named loops plus longer routes (Zmajevac 9 km, Iriški venac 8 km, "jug" 33 km, "istok" 35 km). Format: web page list. <https://novisad.travel/biciklisticke-rute-fruskom-gorom/>
+- **JP Skijališta Srbije** — Kopaonik: 2 XC routes and 3 downhill bike-park trails; status pages also list 3 bike trails on Stara Planina. Format: web list. <https://www.skijalistasrbije.rs/sr/planinski-biciklizam> and <https://www.skijalistasrbije.rs/en/summer-activities>
+
+Honest count: ~25–30 unique named bike routes across official park/resort sites (NP Tara 24 offline Tarocikl trails, Fruška Gora ~8–10, Kopaonik 5, others); only ~17–19 have online names/detail and one has a public GPS file. Verdict: **good source**, but it requires manual aggregation and the 24-trail Tarocikl map is offline only.
+
+### 3. Morocco — thin source
+
+- **Parc National d'Ifrane (ANEF/High Commission for Water, Forests)** — VTT page: >230 km of trails in 3 route families, 3 JPG maps, no named list or GPX. Format: web page + images. <https://ifrane.pnm.ma/randonnee-vtt/>
+- **Parc National d'Ifrane topoguide** — official topoguide PDF with the 7-stage "Grande randonnée du PNI" (17–24 km each), explicitly open to VTT; whether more day circuits are in the PDF is unverified. Format: file download (PDF). <https://ifrane.pnm.ma/wp-content/uploads/2025/10/topoguide.pdf>
+- **Parc National Khénifra** — VTT page with no named routes. Format: web page. <https://khenifra.pnm.ma/vtt-2/>
+- **CRT Agadir Souss-Massa** — 5 VTT posts including 3 named circuits (Igmir–El Kasba 35 km, Tizoughine–Tifnoute 35 km, Gorges Ait Mansour–Tafraoute 75 km). Format: web pages. <https://explore-agadirsoussmassa.com/en/category/to-do/sport-nature/cycling-mountain-biking>
+- **ONMT / Visit Morocco** — generic trekking/cycling pages, no trail list. Format: web page + PDF. <https://visitmorocco.com/fr/experiences/sport/randonnees-et-trek> and <https://www.visitmorocco.com/sites/default/files/atoms/files/def_maroc_trek_0810_251026_ok_vf.pdf>
+
+Honest count: **~8–12 named or described routes at most**, mostly an Ifrane traverse plus 3 Agadir circuits. No machine-readable data. Verdict: **thin source**.
+
+### 4. Victoria — Australia — good source
+
+- **DEECA / DataVic — "Recreation Tracks"** — official statewide Vicmap TR_ROAD extract of walking/cycling/mountain-biking tracks in State Forest, regularly updated. Format: machine-readable dataset download. <https://discover.data.vic.gov.au/dataset/recreation-tracks>
+- **Forest Fire Management Victoria / DEECA — Explore Outdoors** — official "over 90 trails in state forests" and per-network trail tables (e.g. Forrest, 25 named trails with distance and difficulty). Format: web tables. <https://www.ffm.vic.gov.au/recreational-activities/mountain-biking>, <https://exploreoutdoors.vic.gov.au/activities/mountain-biking>, <https://www.exploreoutdoors.vic.gov.au/activities/mountain-biking/forrest-mountain-bike-trails>
+- **Parks Victoria** — park MTB pages and PDF fact sheets (e.g. Lysterfield, You Yangs, Dandenong Ranges/Silvan). Format: web lists + PDF files. <https://www.parks.vic.gov.au/things-to-do/mountain-biking>, <https://www.parks.vic.gov.au/places-to-see/parks/lysterfield-park/things-to-do/mountain-bike-trails-in-lysterfield-park>, <https://www.parks.vic.gov.au/places-to-see/parks/you-yangs-regional-park>, <https://www.parks.vic.gov.au/places-to-see/parks/dandenong-ranges-national-park>
+
+Honest count: 90+ purpose-built trail names in state forests alone, plus Parks Victoria networks; **100–150 named trail segments across 20+ networks** (many stacked loops/segments). Verdict: **good source**.
+
+### 5. Eastern Zone — India — thin source
+
+Note: "Eastern Zone" is not a label used by any trail source found; this search used the Eastern Zonal Council grouping, including Sikkim, West Bengal, Jharkhand and Odisha.
+
+- **Government of Sikkim, Tourism & Civil Aviation Department** — mountain-biking page lists routes a–d and one long state circuit; no distances, map or GPX. Format: web page listing. <https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtourism-civil-aviation-department/adventure-tourism>
+- **Sikkim Tourism** — MTB described, no route list; regulation SOP PDF. Format: web page/PDF. <http://sikkimtourism.gov.in/Public/ThingsToDo/AdventureTourism> and <https://www.sikkimtourism.gov.in/assets/files/notice/sat-sop-2026.pdf>
+- **West Bengal Tourism** — Singalila National Park adventure page lists cycling as an activity, no trails. Format: web page. <https://www.wbtourism.gov.in/Adventure/details?id=63d80f25e4bbd858c20633c6>
+- **Ministry of Tourism / Incredible India** — ~4 named informal cycling routes around Ranchi. Format: web article. <https://www.incredibleindia.gov.in/en/jharkhand/ranchi/cycling-routes-around-ranchi>
+- **JICA feasibility report** — records planned or partly built Forest Department MTB trails (~28 km Singba–Yumesamdong; ~50 km Hee-Goan–Uttaray), not a published inventory. Format: PDF. <https://openjicareport.jica.go.jp/pdf/11965985.pdf>
+
+Honest count: **~5–9 named routes**, mostly long road/village traverses; no official maps, GPX or datasets. Verdict: **thin source**.
+
+### 6. Zambia — thin source
+
+- **Zambia Tourism Agency** — Nyika National Park page mentions mountain biking, no trail names. Format: web page. <https://www.zambiatourism.com/activities/nyika-national-park/>
+- **Zambia Tourism** — one event route (Susi Chuma Mountain Bike Challenge). Format: web article. <https://www.zambiatourism.com/susi-chuma-mountain-bike-challenge>
+- **Zambia Tourism / national tourism master plan** — policy PDF says MTB/hiking trails still need to be mapped with NHCC; no route data. Format: file download (PDF). <https://www.zambia.travel/MarketingDownloads/master_plan.pdf>
+- **Ministry of Tourism / DNPW** — park pages describe wildlife, no bicycle trails. Format: web pages. <https://www.mot.gov.zm/dnpw>
+
+Honest count: **0–2 named official routes**. Real MTB networks exist, but official pages do not inventory them. Verdict: **thin source** (official activity mentions only; effectively no usable official trail list).
+
+### 7. Brunei — thin source
+
+- **Forestry Department, Ministry of Primary Resources & Tourism** — lists 8 forest recreation parks (Bukit Shahbandar, Berakas, Tumpuan Telisai, Sungai Liang, Luangan Lalak, Pulau Selirong, Bukit Patoi, Ulu Temburong NP), with no trail names, lengths or maps. Format: web page table. <https://www.forestry.gov.bn/SitePages/Forest%20Recreation.aspx>
+- **Brunei Tourism** — Bukit Shahbandar "Nine Hills" description, no trail list. Format: web page. <https://www.bruneitourism.com/places/bukit-shahbandar-recreational-park>
+- **Government of Brunei / explorebrunei.gov.bn** — parks and cycling paths, qualitative only. Format: web pages. <https://www.explorebrunei.gov.bn/recreational-brunei-muara>
+- **Brunei Tourism mini-guide** — promotional PDF names only a private operator. Format: PDF. <https://www.bruneitourism.com/wp-content/uploads/2024/04/Mini-Guide-Brochure_English.pdf>
+
+Honest count: **~5–10 named features at most** (Nine Hills and a few named trails), with no lengths, difficulty, maps or GPX. Verdict: **thin source**.
+
+### 8. Malaysia — thin source
+
+- **Malaysia Tourism Promotion Board (Tourism Malaysia)** — "Adventure with Nature – Mountain Biking" brochure lists **26 named MTB sites** nationwide with locality only; no per-trail names, grades, lengths or geometry. Format: web page list/brochure. <https://ebrochures.malaysia.travel/en/adventure-with-nature/mountain-biking>
+- **Tourism Malaysia** — Bike Tourism page lists ~9 road/homestay touring routes, not MTB, no data files. Format: web page. <https://www.tourism.gov.my/index.php/niche/bike-tourism>
+- **Perbadanan Putrajaya** — Taman Cabaran MTB page has only hours/fees, no trail list. Format: web page. <https://ppj.gov.my/second-page/taman-cabaran-wall-climbing-skateboard-mtb>
+- **Penang Forestry Department** — one-sentence downhill MTB mention at Taman Rimba Bukit Mertajam. Format: web page. <https://jhn.penang.gov.my/index.php/en/taman-rimba-bukit-mertajam>
+
+Honest count: 26 named **sites**, not trails; one park page with about 6 generic trail types. No official state/national trail inventory or downloadable dataset found. Verdict: **thin source**.
+
+### 9. Singapore — Singapore — good source
+
+- **National Parks Board (NParks), Bukit Timah Nature Reserve** — 7 km MTB trail with **23 named sections** and grades; trail map PDF available. Format: web page + PDF map. <https://www.nparks.gov.sg/visit/parks/bukit-timah-nature-reserve/activities/mountain-biking>, <https://www.nparks.gov.sg/docs/default-source/parks-docs/bukit-timah-nature-reserve/bukit-timah-mountain-bike-trail.pdf?sfvrsn=308c4194_1>
+- **NParks, Chestnut Nature Park** — 8.2 km, 2 loops (Northern and Southern); the Southern loop PDF names **9 segments** (Palm Slope, Pandan Plains, Over the Moon, Downhill Rush, Rocky Arc, Cannonball Run, Chestnut Express, Coconut Berms, Lalang Flats). Northern loop names not verified. Format: web page + PDF maps. <https://www.nparks.gov.sg/visit/parks/chestnut-nature-park/activities/mountain-biking>
+- **NParks, Ketam Mountain Bike Park (Pulau Ubin)** — 10 km, 45 ha, internationally rated; per-trail names not published. Format: web page. <https://pulau-ubin.nparks.gov.sg/activities/cycling>
+- **NParks Park Connector Network** — official list of named park connectors; urban shared paths, not MTB. Format: web list. <https://pcn.nparks.gov.sg/the-pcn-experience/glossary>
+
+Honest count: **3 MTB systems; 32 named graded mapped segments** (23 Bukit Timah + 9 Chestnut South), plus the 10 km Ketam network without published trail names. No GeoJSON, GPX or API found. Verdict: **good source** (borderline: the 32 are named trail sections, not 32 separate parks; do not split short links into artificial trails).
+
+### 10. Oregon — United States — good source
+
+- **USFS Willamette National Forest** — biking opportunities page shows 127 results (trails and trailheads, e.g. Alpine Trail #3450). Format: web listing with per-trail pages. <https://www.fs.usda.gov/r06/willamette/recreation/opportunities/biking>
+- **USFS Ochoco National Forest & Crooked River National Grassland** — 26 named mountain-biking trails/sites. Format: web listing. <https://www.fs.usda.gov/r06/ochoco/recreation/opportunities/biking>
+- **BLM Oregon** — mountain-bike pages for Alsea Falls (12.5 mi), Mountain of the Rogue (13.5 mi), Sandy Ridge (17 mi), plus national list. Format: web pages; no per-trail counts. <https://www.blm.gov/programs/recreation/mountainbike>, <https://www.blm.gov/programs/recreation/mountainbike/mnt-of-rogue>, <http://www.blm.gov/programs/recreation/mountainbike/sandyridge>
+- **Oregon Department of Forestry, Tillamook State Forest OHV** — PDF maps and GPX files by trail class; motorized OHV trails, not MTB-specific. Format: PDF + GPX downloads. <https://www.oregon.gov/odf/recreation/Pages/motorizedtrails.aspx>
+- **Oregon Metro RLIS "Trails"** — ArcGIS feature layer, 28,834 records, fields include MTNBIKE, HIKE, AGENCYNAME, MILEAGE, TRAILNAME; Portland-metro extent only. Format: machine-readable feature layer/API. <https://rlisdiscovery.oregonmetro.gov/datasets/trails-1>
+- **OPRD** — 18 designated Scenic Bikeways (paved touring), state trails plan and planning-level Signature Trails inventory. Format: web pages/PDFs. <https://www.oregon.gov/oprd/bwt/pages/bwt-bikeways.aspx>, <https://stateparks.oregon.gov/index.cfm?do=things-to-do.scenic-bikeways>, <https://storymaps.arcgis.com/stories/5b97c8df3f774263bdcbb64df350ebed>
+
+Honest count: **hundreds of named MTB trails/systems** (127 Willamette biking items, 26 Ochoco, three BLM ride systems, Oakridge/Bend networks); Metro RLIS MTB subset not quantified. Bulk USFS/BLM shapefile URL not confirmed. Verdict: **good source**.
+
+### 11. Mozambique — Mozambique — no official source
+
+- **ANAC (Administração Nacional das Áreas de Conservação)** — park and investment PDFs mention mountain-biking "potential" or trails in Zinave, with no route names or geometry. Format: web pages/PDF. <https://www.anac.gov.mz/parques/gorongosa>, <https://www.anac.gov.mz/wp-content/uploads/2021/08/Nature-based-Tourism-2020.pdf>
+- **Parque Nacional de Maputo** — one fat-bike rides activity page; park map PDF shows a fat-biking legend and 4x4 tracks, not cycling trails. Format: web page/PDF. <https://parquemaputo.gov.mz/en/explore/activities/fat-bike-rides>, <https://parquemaputo.gov.mz/wp-content/uploads/2024/11/240824_entry_-BRO_051124_Eng.pdf>
+- **Gorongosa National Park** — guided biking activity mentioned; bicycles require prior arrangement. Format: web pages. <https://gorongosa.org/2024-activities>, <https://gorongosa.org/things-to-know-2/>
+
+Honest count: **0 named official bike trails or datasets**. Verdict: **no official source**.
+
+### 12. Vestlandet (Western Norway) — Norway — thin source
+
+- **Kartverket, Turrutebasen** — national route database supplied by municipalities/counties; machine-readable FGDB, GML, GPX, PostGIS, SOSI per county/municipality, plus WFS with a dedicated `app:Sykkelrute` feature type; weekly updates and open licence. The number of `app:Sykkelrute` features in Vestland could not be verified. Format: machine-readable dataset + WFS API. <https://kartkatalog.geonorge.no/metadata/turrutebasen/d1422d17-6d95-4ef1-96ab-8af31744dd63>, <https://www.kartverket.no/api-og-data/friluftsliv>, <https://register.geonorge.no/dok-statusregisteret/turrutebasen/d1422d17-6d95-4ef1-96ab-8af31744dd63>
+- **Statens vegvesen** — 9 National Cycle Routes with GPX per stage; per Vestland county PDF, 4 routes run in or into Vestland (Kystruta, Fjord og fjell, Rallarvegen, Sognefjellet). These are low-traffic road touring routes. Format: web pages + GPX downloads. <https://www.vegvesen.no/trafikkinformasjon/reiseinformasjon/sykkelruter>, <https://www.vegvesen.no/en/traffic-information/traffic-information/national-cycle-routes>, <https://www.vestlandfylke.no/globalassets/inv-fylkesveg/rtp/reiseliv-og-infrastruktur-i-vestland.pdf>
+
+Honest count: **4 official GPX cycle routes** in-region (road), zero official singletrack records identified; Turrutebasen bike-route count in Vestland unknown and requires downloading the county file. Verdict: **thin source**.
+
+### 13. Bahrain — thin source
+
+- **Supreme Council for Youth and Sports (SCYS)** — Nasser bin Hamad Loop, 50 km dedicated cycling/walking/running loop at Zallaq; no per-trail breakdown or GPX. Format: web page. <https://scys.gov.bh/en/category-nasser-bin-hammad-pathway>
+- **Bahrain Tourism** — same single loop, tourism description only. Format: web page. <https://www.bahrain.com/en/the-nasser-bin-hamad-loop>
+- **Ministry of Transportation and Telecommunications** — confirms an official cycling track at Madinat Salman, no length given. Format: web page. <https://www.mtt.gov.bh/news/transportation-ministry-organises-cyclethon-mark-world-bicycle-day>
+- **Ministry of Municipalities Affairs and Agriculture** — Al-Juffair walkway includes a 2.5 km cycling lane. Format: web page. <https://www.mun.gov.bh/newportal/en/municipal-affairs/projects/development-prince-saud-al-faisal-walkway>
+
+Honest count: **1 substantial dedicated track + ~3 short urban lanes**, no MTB singletrack inventory or dataset. Verdict: **thin source**.
+
+### 14. Kuwait — Kuwait — no official source
+
+- No official Kuwaiti page or dataset listing cycling or mountain-bike trails was found. The only park-level official rules page found, **Al Shaheed Park**, prohibits bicycles inside. Format: web page. <https://alshaheedpark.kw/en/about-us/rules-regulation/>
+- Press and third-party sources mention proposed but unbuilt lanes and bike parks; Arabic-language government sites were not exhaustively searched.
+
+Honest count: **0 official named trails or datasets**. Verdict: **no official source**.
+
+### 15. Oman — Oman — thin source
+
+- **Ministry of Heritage and Tourism (MHT)** — Experience Oman mountain-activities page has one generic mountain-biking paragraph, no trail names or distances. Format: web page. <https://experienceoman.om/en/things-to-do-categories/mountain-activities>
+- **MHT Open Data** — tourism attractions and points-of-interest XLSX with 491 POIs; not downloaded, likely POIs rather than trails. Format: file download (XLSX). <https://mht.gov.om/en/open-data/mht-open-data/list-of-touirsm-attractions-and-point-of-interest/>
+
+Honest count: **0 named official trails**. Verdict: **thin source** (official page exists but gives no usable trail list).
+
+### 16. Qatar — Qatar — thin source
+
+- **Qatar Cycling and Triathlon Federation** — off-road page names 7 off-road areas (Zekreet, Inland Sea, Al Khor, Fuwairit, etc.) as areas, with no fixed trail inventory, grades or GPX; road page lists ~3–5 road/family routes. Format: web pages. <https://qatarcycling.org/cycling/where-to-ride-off-road>, <https://qatarcycling.org/cycling/where-to-ride>
+- **Visit Qatar** — ~5–6 named venues/tracks (Olympic Cycling Track 33 km, 5/6 Park 1.1 km, Lusail Circuit 5.3 km, Al Bidda Park, Dukhan, HIA road). Format: web page. <https://visitqatar.com/intl-en/things-to-do/get-inspired/cycling>
+- **Ministry of Transport** — updated Qatar Bicycle Master Plan news, plan-level only, no route list or dataset. Format: web page. <https://mot.gov.qa/en/news/MOTLaunchesUpdatedQatarBicycleMasterPlan>
+- **Qatar Foundation, Education City** — one 4 km off-road mountain-bike loop. Format: web page. <https://educationcity.qa/venue/mountain-bike-trail>
+
+Honest count: **~8–12 distinct places/tracks at most**; the federation names areas, not trails. Verdict: **thin source**.
+
+### 17. Saudi Arabia — thin source
+
+- **Aseer Region Development Authority (ASDA)** — outdoor activities guide PDF lists 3 MTB trails with distance and coordinates: Al-Okass Trail, Husaak Trail (Tabab, 3.3 km), Adventure Destination Trail (Tanumah, 5.6 km). Format: PDF download. <https://dmmo-website-asda.oss-me-central-1.aliyuncs.com//assets/outdoor-activities-guide-english.pdf>
+- **Royal Commission for AlUla (RCU)** — ~3 named routes: 45 km Inter-Urban Cycling Track, 26 km Wheels Hub–Hegra trail, 68 km network. Format: web page. <https://www.experiencealula.com/en/about/features/cycling-in-alula>
+- **Sports Boulevard Foundation** — ~3 cycling zones; Sands Sports Park 45 km including XC/MTB tracks, Wadi Hanifah 13–20 km, Wadi Al Sulai 75 km cycle paths. Format: web pages. <https://sportsboulevard.sa/en/destinations>, <https://sportsboulevard.sa/en/districts/sand-sports-park>
+- **Saudi Tourism Authority** — Sands Sports Park entry. Format: web page. <https://www.visitsaudi.com/en/riyadh/attractions/sands-sports-park>
+
+Honest count: **~6–10 named cycling routes/trails nationally**; no MTB singletrack inventory. Verdict: **thin source**.
+
+### 18. United Arab Emirates — United Arab Emirates — good source
+
+- **Dubai Municipality** — Hatta mountain trails: **21 numbered graded cycling routes** over 53 km (4 green, 6 blue, 8 red, 3 black); Mushrif National Park hub has 3 named tracks (green/blue/red) totalling 50 km plus a skills area. Format: web pages; a Dubai Municipality trail-map PDF with a per-route distance/height-gain/duration table is linked from Visit Hatta. <https://www.dm.gov.ae/hattas-longest-mountain-trails-completed-to-boost-uaes-local-tourism>, <https://www.dm.gov.ae/dubai_more/discover-hattas-mountain-trails>, <https://www.dm.gov.ae/2025/05/07/mushrif-hub-launched-in-mushrif-national-park>
+- **Visit Hatta** — mountain-biking page hosting the Dubai Municipality MTB trail map PDF. Format: web page + PDF map. <https://www.visithatta.com/en/play/mount-biking>
+- **Dubai RTA** — ~15 named urban cycling tracks (Al Qoz, Al Safouh, Dubai Canal, Marina, Jumeirah, Khawaneej, Meydan, Mushrif, Al Qudra, etc.) in a 162 km master plan. Format: web page list. <https://rta.ae/wps/portal/rta/ae/home/about-rta/cycling-track>
+- **Ministry of Climate Change & Environment** — Hatta Mountain Conservation Reserve page, qualitative only. Format: web page. <https://moccae.gov.ae/en/knowledge/ecotourism/hatta-mountain-conservation-reserve>
+
+Honest count: **24 official MTB routes/tracks** (21 Hatta graded routes + 3 Mushrif tracks), plus ~15 urban tracks. Routes are numbered by grade rather than uniquely named; no GPX, GeoJSON or shapefile published. Verdict: **good source**.
+
+### 19. Peru — Peru — thin source
+
+- **Municipalidad Metropolitana de Lima / national open data** — existing cycle lanes CSV: 323.43 km of urban ciclovías across 34 districts with route/segment names and lengths. Format: machine-readable CSV. Not mountain-bike trails. <https://www.datosabiertos.gob.pe/dataset/ciclovías-existentes-en-lima-metropolitana-municipalidad-metropolitana-de-lima-mml>, <https://www.datosabiertos.gob.pe/sites/default/files/CICLOVIAS%20EXISTENTES.csv>
+- **SERNANP (national protected-areas agency)** — cycling activity page and protected-area pages name ~2–4 routes (Huascarán: Punta Olímpica, Portachuelo–Llanganuco; Paracas: Circuito Norte 26 km). Format: web pages + PDF tourist maps. <https://visitaareasnaturales.sernanp.gob.pe/actividad/ciclismo>, <https://visitaareasnaturales.sernanp.gob.pe/anps/parque-nacional-huascaran>, <https://visitaareasnaturales.sernanp.gob.pe/anps/reserva-nacional-de-paracas>
+- **PromPerú** — 5 inspirational bicycle routes, no geometry. Format: web article. <https://www.peru.travel/stories/5-peruvian-routes-you-can-explore-by-bicycle>
+
+Honest count: **2–4 official protected-area bike routes** plus 5 promoted routes; the only usable machine-readable cycling data is urban cycle lanes. Verdict: **thin source** for mountain-bike trails.
+
+### 20. Newfoundland and Labrador — Canada — thin source
+
+- **Parks Canada, Gros Morne National Park** — 4–5 named cycling routes with distance/elevation/difficulty; the park states there are no specifically designed bike trails. Format: web page. <https://www.parks.canada.ca/pn-np/nl/grosmorne/activ/experiences/cycle>
+- **NL Tourism, Culture, Arts & Recreation / Parks Division** — T'Railway long-distance multi-use trail (~883–900 km) with KML/KMZ centreline download. Format: web page + KML/KMZ file. <https://www.gov.nl.ca/tcar/home/parks/trailway>, <https://gov.nl.ca/tcar/files/TRailwayPP.zip>
+- **ParksNL** — boundary shapefiles for 32 provincial parks only, no trail geometry; parks are described as having "some trails suitable for biking". Format: web page + boundary files. <https://www.parksnl.ca/about-us>
+- **NL tourism site** — ~3 WCCA trails/areas promoted as attractions (Duncan's Multi-Directional 4.4 km, The Way She Goes 3.8 km, West Coast MTB Trails 30 km network; links to wccanl.ca, which is an association, not official). Format: web pages. <https://www.newfoundlandlabrador.com/plan-and-book/attractions/36379131>, <https://www.newfoundlandlabrador.com/plan-and-book/attractions/36379182>, <https://www.newfoundlandlabrador.com/plan-and-book/attractions/36379184>
+
+Honest count: **~6–8 official entries**. The province's larger MTB networks live with associations and on Trailforks, not on government pages. Verdict: **thin source**.
+
+### 21. Sachsen (Saxony) — Germany — good source
+
+- **Tourismus Marketing Gesellschaft Sachsen (TMGS, state-owned)** — mountain-biking page and tour database with ~10 named MTB tours/areas plus hotspot write-ups (Stoneman Miriquidi 162 km, BLOCKLINE 142 km, Rabenberg trails, Sylke-Otto-Tour, Ulrich-Wehling-Tour, Talsperrenrunde Carlsfeld, XTERRA Trail Olbersdorf; Rabenberg ~6 trails, Schöneck 5 trails). Individual tour pages provide GPX (including reversed) and PDF export, length, climb, difficulty and surface; verified on the Black Raven page. Format: web pages + GPX/PDF downloads. <https://www.sachsen-tourismus.de/euer-erlebnis/natururlaub/mountainbiken>, <https://www.sachsen-tourismus.de/tour/trailcenterr-rabenberg-black-raven>
+- **TMGS / LTV Sachsen** — SaxTrack brochure and Sax Trax guide to the same hotspots. Format: PDF download. <https://sachsen-tourismus.de/fileadmin/mediendatenbank_ALT/mediendatenbank/bilder/vertrieb/kataloge/2020-saxtracks.pdf>
+- **Staatsbetrieb Sachsenforst** — ~4,000 km of forest roads released for biking, but no route list; PDF is conduct rules only. Format: web page + PDF. <https://www.sbs.sachsen.de/erholung-im-wald-8291.html>
+- **Free State of Saxony / tourism network** — state-commissioned MTB tourism master plan naming hotspots and operators; planning inventory, not geometry. Format: PDF. <https://sachsen.tourismusnetzwerk.info/download/infrastruktur/2021-08-06__Fachplanung_MTB-Tourismus_Sachsen__Endfassung_Web_.pdf>
+
+Honest count: **~20–30 distinct named MTB routes** obtainable with geometry via GPX/PDF (Rabenberg ~6, Schöneck 5, Stoneman 1, BLOCKLINE 3 loops/15 stages, ~6 regional tours). No single complete list or open-data MTB layer found. Verdict: **good source**.
+
+### 22. New South Wales (with ACT and JBT) — Australia — good source
+
+- **Forestry Corporation of NSW** — "Mountain biking in NSW State forests" lists **27 named MTB networks/parks**, with some counts: Bom Bom 87 trails/~30 km, Mogo Trails 72 trails/125 km, Narooma 54 trails/85 km, Kyogle 17 trails, Jolly Nose 70 km, Gravity Eden 58 km, Kalateenee 25–30 km, Ourimbah 18+ km. Individual trail names are mostly held by clubs and not published. Format: web page listing. <https://www.forestrycorporation.com.au/visit/mountain-biking-in-nsw-state-forests>, <https://www.forestrycorporation.com.au/visiting/activities/mountain-bike-riding>
+- **NSW National Parks (NPWS)** — cycling search returns 17–19 items; Kembla Mountain Bike Trails PDF details ~25 named runs (4 green, 13 blue, 8 black); Whian Whian 6 trails/46 km. Format: web pages + PDF maps. <https://nationalparks.nsw.gov.au/things-to-do/search?categories=cycling>, <https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/maps/1-mip-bespoke-pdf-maps/kembla-mountain-bike-trails-map.pdf>
+- **ACT Government, Stromlo Forest Park** — trail and loop pages plus park maps with **~35 named trails** and 6 suggested loops. Format: PDF maps. <https://www.stromloforestpark.act.gov.au/visit/activities/bike/mountain-biking/trails-and-loops>, <https://www.stromloforestpark.act.gov.au/visit/park-maps>
+- **ACT Parks, Canberra Centenary Trail** — 8 section PDFs, shared bike/hike route. Format: web page/PDF. <https://www.parks.act.gov.au/find-a-park/canberra-centenary-trail>
+- **Parks Australia, Booderee National Park (JBT)** — cycling permitted only on fire trails and formed roads; no named MTB trail list. Format: web pages + park map PDF. <https://booderee.gov.au/plan/getting-here/getting-around/>, <https://booderee.gov.au/plan/plan-your-trip/maps/>
+
+Honest count: **100+ named MTB trails/runs** across official pages and PDFs (~35 Stromlo, ~25 Kembla, 6 Whian Whian, others), plus 27 state-forest networks without individual names. No official statewide machine-readable MTB trail layer found. Verdict: **good source**.
+
+### 23. Cataluña (Catalonia) — Spain — good source
+
+- **Parcs Naturals de Catalunya (Generalitat)** — park itinerary pages with PDF + KML + GPX. Serra de Montsant has 20 itineraries including one explicit BTT route ("La Volta a Montsant en BTT", 96 km, KML/GPX zip); Alt Pirineu publishes a BTT route list PDF (P1–P15+); Ter-Freser points to the Ripollès BTT centre's 21 routes. Format: web pages + PDF/KML/GPX downloads. <https://parcsnaturals.gencat.cat/es/xarxa-de-parcs/serra-montsant/gaudeix-del-parc/equipaments-i-itineraris/itineraris>, <https://parcsnaturals.gencat.cat/web/.content/Xarxa-de-parcs/alt_pirineu/coneix-nostra-feina/centre-de-documentacio/biblioteca_digital/publicacions_divulgatives/planol-alpi/Rutes-BTT.pdf>, <https://parcsnaturals.gencat.cat/es/xarxa-de-parcs/ter-freser/gaudeix-del-parc/equipaments-i-itineraris/itineraris/rutes-btt>
+- **Agència Catalana de Turisme (ACT)** — "Centres BTT Catalunya" catalogues state **18 centres, 311 routes, >6,000 km signposted**, with per-centre named route tables. Format: PDF downloads. <https://www.act.gencat.cat/wp-content/uploads/2014/10/01_Cataleg-BTT-CAT_AR-V3_14.pdf>, <https://act.gencat.cat/content/dam/catalunyacom/infotur/en/documents/mapaguia-btt-2019-eng.pdf>
+- **catalunya.com (ACT)** — route pages for centres such as Val d'Aran. Format: web pages. <https://www.catalunya.com/ca/continguts/rutes-itineraris/xarxa-del-centre-de-btt-de-la-val-daran-24-1-11594>
+
+Honest count: **311 signed BTT routes in 18 centres** (official PDF catalogue, dated 2014/2019); genuine bike-tagged park GPX plausibly 20–40. No current single official route index or open-data GeoJSON found. Verdict: **good source**.
+
+### 24. Rheinland-Pfalz (Rhineland-Palatinate) — Germany — thin source
+
+- **Landesforsten Rheinland-Pfalz** — mountain-biking page lists ~15 named legal trails/trail parks with outbound links only (TrailPark Vulkaneifel, Trailpark Erbeskopf, Flowtrail Stromberg, Celtic Trails Stromberg, Hardtlines Bad Kreuznach, Bikepark Wissen, Waldmeister-Trail Hunsrück, Devil's Rock Hennweiler, Mountainbikepark Pfälzerwald, etc.); no routes, GPX or geometry. Format: web page listing. <https://www.wald.rlp.de/erleben/waldbesuch/mountainbiking>
+- **LBM / Interior Ministry, radfahren.rlp.de** — everyday cycle network and route planner (~16,000 km), not an MTB inventory. Format: web page/planner. <https://radfahren.rlp.de/radnetz>, <https://radfahren.rlp.de/radnetz/1/radroutenplaner>
+- **Rheinland-Pfalz Tourismus GmbH** — state tour planner advertises a mountain-bike/nature category with PDF/GPS download; filtered MTB list and route count could not be loaded. Format: web page/planner. <https://tourenplaner-rheinland-pfalz.de/de/>, <https://www.rlp-tourismus.com/de/service/tourenplaner-rheinland-pfalz>
+- **Mountainbikepark Pfälzerwald e.V.** — association, not government, but publishes **20 signposted tours** with GPX plus a 90 km Trans Pfälzerwald and bike-park links; Pfälzerwald tourism cites over 900 km signposted. Format: web pages with GPX. <https://mountainbikepark-pfaelzerwald.de/touren.html>, <https://www.pfaelzerwald-tourismus.de/mountainbiken.html>
+
+Honest count: official state page gives ~15 trail-park **places** with no route data; the usable 20-tour GPX inventory is association-run; official Tourenplaner count unverified. Verdict: **thin source**.
+
+### 25. Sumatra — Indonesia — thin source
+
+- **Ministry of Tourism, Jadesta** — one named MTB track, "Jalur Track Mountain Bike", Desa Wisata Batupalano, Agam, West Sumatra: 6.2 km track (3 km concrete/rocky climb, 3.2 km dirt descent). Format: web page. <https://jadesta.kemenpar.go.id/atraksi/jalur_track_mountain_bike>
+- **Ministry of Tourism, Sisparnas** — one named downhill site, "Track Downhill Mountain Bike Bukit Sulap", Lubuklinggau, South Sumatra (operating since 2016), no trail data. Format: web page. <https://sisparnas.kemenpar.go.id/p/38346>
+- **Provincial tourism offices** (e.g. West Sumatra and North Sumatra) report bike events, not route inventories. Format: web pages. <https://dispar.sumbarprov.go.id/>, <https://sumutprov.go.id>
+
+Honest count: **~2 named MTB sites, 0 route geometries**. Verdict: **thin source**.
+
+### 26. Myanmar — Myanmar — thin source
+
+- **Ministry of Hotels and Tourism** — ecotourism pages list designated sites and mention cycling as an available activity at places such as Indawgyi and Inle, with no route names, distances or maps. Format: web pages. <https://tourism.gov.mm/en/ecotourism>, <https://tourism.gov.mm/en/tourism-categories/ecotourism>
+- **Forest Department / ecotourism policy** — 21-site policy and management strategy PDF, no cycling routes. Format: PDF download. <https://forestdepartment.gov.mm/sites/default/files/Documents/Myanmar%20Ecotourism%20Policy%20and%20Management%20Strategy%20for%20PAs.pdf>
+- **MoHT maps** — state/region tourist map PDFs, no cycling layer. Format: PDF. <https://tourism.gov.mm/en/maps>
+- **MoHT ecotourism brochure** — mentions bicycle riding at Indawgyi/Inle. Format: PDF. <https://admin.tourism.gov.mm/storage/Brochures%20and%20Pamphlets/Ecotourism.pdf>
+
+Honest count: **0 named official trails**; only sparse activity mentions. Verdict: **thin source**.
+
+### 27. Minnesota — United States — good source
+
+- **Minnesota DNR — "Minnesota Trails: Division of Parks and Trails"** — 26,963 records, segment-level (trails + state park roads + campground spurs); attributes include trail_name, alt_name, treadway, public_use, use_hike/hiking; tagged mountain biking/bicycling; exact MTB-filtered count unverified. Format: machine-readable ArcGIS Feature Service/API, zip download and metadata PDF. <https://gis.data.mn.gov/datasets/c90e8f624b714e3498a4c21b4e52df32_0/about>, <https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_dnr/trans_state_park_trails_roads/FeatureServer/0>, <https://operations.gis.data.mn.gov/api/publicdownload/download/834/trans_state_park_trails_roads.zip>
+- **Minnesota DNR, A-Z state trails list** — ~25 state trails with uses; MTB-flagged examples include Alex Laveau, Casey Jones, C.J. Ramstad/North Shore (153 mi), Cuyuna Lakes. Format: web table. <https://www.dnr.state.mn.us/state-trails/list.html>
+- **Minnesota DNR, mountain biking in state forests** — ~40 state forests plus 8 named Dorer units/trails; network-level. Format: web page. <https://www.dnr.state.mn.us/state_forests/biking_list.html>
+- **Minnesota DNR, Cuyuna Country State Recreation Area** — flagship purpose-built MTB system page; trail-name count unverified. Format: web page. <https://www.dnr.state.mn.us/state-parks/cuyuna/mtn-biking.html>
+- **MnDOT Bikeways in Minnesota** — linked bikeway map/dataset for aggregation. Format: web map/dataset. <https://gis.data.mn.gov/maps/404867a86c554fa2b28c238e0346087d>
+
+Honest count: comfortably **15+ distinct official MTB trails/systems** from DNR pages, plus a machine-readable 26,963-record segment layer (all trail types; MTB-only count unverified). Verdict: **good source**.
+
+### 28. South Korea — South Korea — thin source
+
+- **Ministry of the Interior and Safety (MOIS), bike.go.kr** — National Cross-Country Bike Routes: 12–13 named long-distance routes (1,857 km certified; 낙동강 385 km, 금강 146 km, 새재 100 km). Format: web pages. <https://www.bike.go.kr/content.do?key=2008068854028>
+- **MOIS, bike.go.kr "100 beautiful bike routes"** — 100 named cycling routes grouped by province, with PDF download. Format: web page + PDF. <https://bike.go.kr/content.do?key=2008069223071>, <https://bike.go.kr/resource/bike/file/100.pdf>
+- **Public Data Portal / MOIS** — CSV download of lat/long for the 13 national routes and certification centres/facilities. Format: file download (CSV). <https://www.data.go.kr/data/3038533/fileData.do>
+- **MOIS, data.go.kr bike-route WMS** — WMS API for national and local bike routes with line geometry. Format: machine-readable WMS API. <https://www.data.go.kr/data/15149582/openapi.do>
+- **Korea Tourism Organization, Durunubi** — bike course pages with GPX downloads, but the site states non-Korea-Trail bike content is being withdrawn; the data.go.kr API now covers only 284 walking courses. Format: web pages + GPX/API. <https://www.durunubi.kr>, <https://www.data.go.kr/data/15101974/openapi.do>
+- **Korea Forest Service** — mountain-biking page has no trail list, only history/etiquette text and boards. Format: web page. <https://www.forest.go.kr/kfsweb/kfi/kfs/cms/cmsView.do?mn=AR02_02_07_02&cmsId=FC_001383>
+- **Wonju local government** — Wonju Mountain Bike Park: 6 downhill courses/10 km plus 34 km XC. Format: web page. <https://www.wonju.go.kr/www/contents.do?key=6035>
+- **Korea Forest Trail Support Centre, data.go.kr** — GPX by the 6 national forest trails, walking only. Format: file download (GPX). <https://www.data.go.kr/data/15108080/fileData.do>
+
+Honest count: **~100 named cycling routes plus 13 national routes with CSV/API**, but mostly road/touring; official MTB-specific inventory is thin (Wonju 6 DH + 34 km XC, plus local parks). Verdict: **thin source** for mountain-bike trails (good for road/touring).
+
+### 29. Wisconsin — United States — good source
+
+- **Wisconsin DNR** — biking page with three tables: 10 constructed MTB properties, 26 off-road bike properties, ~30+ named touring/state trails, plus per-property PDF maps. Format: web page + PDF maps. <https://dnr.wisconsin.gov/topic/parks/recreation/biking>
+- **WI DNR / ArcGIS Open Data** — "State Trail Segments" feature layer/REST, 254 rows of segmented rail-trail/state-trail line pieces (mostly not MTB); downloadable. Format: machine-readable feature layer/API. <https://data-wi-dnr.opendata.arcgis.com/datasets/state-trail-segments/about>, <https://dnrmaps.wi.gov/arcgis/rest/services/PR_TRAILS/PR_STATE_TRAILS_NETWORK_PLAN_WTM_Ext/MapServer/0>
+- **WI DNR property pages**, e.g. Kettle Moraine South — named loops and connectors (Emma Carlin, John Muir) with trail maps. Format: web page + PDF maps. <https://dnr.wisconsin.gov/topic/parks/kms/recreation/biking>
+
+Honest count: **~36 named trails/trail systems** (10 purpose-built MTB properties, 26 off-road properties, ~30 touring trails); loop names are only on park pages/PDFs and the 254 feature rows are rail-trail segments. Verdict: **good source**.
+
+### 30. Brandenburg (mit Berlin) — Germany — thin source
+
+- **Senatsverwaltung für Umwelt, Verkehr und Klimaschutz (Berlin)** — GPX downloads for 20 routes: 7 radial, 4 tangential, 3 Mauerweg, 5 Radfernwege plus 7z bundle; all paved/urban. Format: GPX files. <https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/verkehrsplanung/radverkehr/radverkehrsnetz/radrouten/gpx/>
+- **TMB Tourismus-Marketing Brandenburg** — cycling page/tour database with ~560 tours, 29 Radfernwege and 30 regional routes; mostly touring, GPX availability unverified. Format: web page/tour database. <https://www.reiseland-brandenburg.de/aktivitaeten-erlebnisse/aktiv-natur/radfahren>
+- **Landesbetrieb Forst Brandenburg / geoportal.brandenburg.de** — forest structures WMS (districts, compartments, rescue points), no trail attributes. Format: WMS service. <https://geoportal.brandenburg.de>, <https://brandenburg-forst.de/ogc/fs?request=GetCapabilities>
+- **Land Brandenburg sports-facility database** — lists facilities such as BikePark Perleberg and BMX Plessa, no routes. Format: web page. <https://sportstaetten.brandenburg.de/radsportanlagen>
+- **Berliner Forsten** — excursion pages with a couple of forest bike tours. Format: web pages. <https://www.berlin.de/forsten/walderlebnis/ausflugstipps>
+
+Honest count: 20 Berlin GPX routes (paved/urban), 29 long-distance + 30 regional Brandenburg touring routes; **0 official MTB singletracks found**. Verdict: **thin source** for mountain-bike trails.
+
+### 31. Algeria — Algeria — no official source
+
+- **Wildaya tourism directorates** — tourist circuit pages list scenic/driving/hiking itineraries, not cycling trails and no geometry. Format: web pages. <https://jijel.mta.gov.dz/en/our-tourist-circuits>, <https://tizi-ouzou.mta.gov.dz/fr/nos-circuits-touristiques>, <https://bordj-bou-arreridj.mta.gov.dz/fr/nos-circuits>
+- **Direction Générale des Forêts (DGF)** — national park pages give area/flora/fauna only, no trail list. Format: web page. <http://dgf.org.dz/fr/structure/parc-national-de-théniet-el-had>
+- No national trail dataset or government MTB inventory found.
+
+Honest count: **0 official trails**. Verdict: **no official source**.
+
+### 32. Województwo mazowieckie — Poland — thin source
+
+- **Mazowiecka Regionalna Organizacja Turystyczna (MROT)** — official regional cycling atlas PDF with **25 named routes** (Chojnowski Szlak Rowerowy 30 km, Kampinoski Szlak Rowerowy 134 km, Mazovian Gravel 529 km, Pętla dookoła Warszawy 529 km, Szlak Skrwy 94 km, etc.); individual GPX files referenced but per-route download pages not verified. Format: PDF download (Polish and English). <https://mazowsze.travel/wp-content/uploads/2024/08/atlas_rowerowy_mazowsze_na_rowery_MROT.pdf>, <https://mazowsze.travel/wp-content/uploads/2025/03/MAZOVIA-ON-BIKE-CYCLING-ATLAS.pdf>
+- **Kampinoski Park Narodowy** — official **11 bike trails / 206 km**, with trail pages and maps. Format: web listing + maps. <https://kampn.gov.pl/turystyka-rowerowa>, <https://kampn.gov.pl/english-version>, <https://kampn.gov.pl/trasy-turystyczne>
+
+Honest count: **25 atlas touring/gravel routes plus 11 park bike trails** (about 25–36 named trails); only one MTB-type reference found, no official MTB singletrack inventory. Verdict: **thin source** for mountain-bike trails (good for touring/gravel).
+
+### 33. Arizona — United States — good source
+
+- **USDA Forest Service, Coconino National Forest** — biking page lists **"Biking – Mountain (89)"** named trails with per-trail pages; district trail tables also available. Format: web listing + per-trail pages. <https://www.fs.usda.gov/r03/coconino/recreation/opportunities/biking>, <https://www.fs.usda.gov/r03/coconino/recreation/trails>
+- **USDA Forest Service national NFS Trails data** — machine-readable geodatabase/shapefile and map service covering Arizona forests; attribute completeness varies by forest. Format: machine-readable dataset download/map service. <https://data.fs.usda.gov/geodata/edw/datasets.php?xmlKeyword=trails>
+- **City of Peoria / Maricopa County** — ArcGIS REST "County Trail System" feature layer(s); feature count unverified. Format: machine-readable REST feature layer. <https://gis.peoriaaz.gov/arcgis/rest/services/CD/PublicTrails/FeatureServer/3>, <https://gis.peoriaaz.gov/arcgis/rest/services/PM/pmCommDev/MapServer/195>
+- **Coconino County Parks & Recreation** — web page and PDF maps for ~10 named trails (Fort Tuthill flow trails, Rogers Lake, etc.). Format: web page + PDF maps. <https://coconino.az.gov/282/Trails>
+
+Honest count: **89 officially listed Coconino NF MTB trails** plus other forest/county trails; conservative **100+ distinct named MTB/multi-use trails in Arizona** from official sources, with the national FS dataset as the machine-readable route in. Verdict: **good source**.
+
+### 34. Massachusetts — United States — good source
+
+- **Department of Conservation and Recreation (DCR), Mass.gov** — "Mountain biking trails in Massachusetts" lists **37 official MTB locations**; DCR trail maps index provides dozens of per-property PDF trail maps. Format: web listing + PDF maps. <https://www.mass.gov/mountain-biking-trails-in-massachusetts/locations>, <https://www.mass.gov/lists/dcr-trail-maps>
+- **MassGIS / DCR Roads and Trails** — ArcGIS feature service and shapefile (`dcrtrails.zip`) of authorized DCR trails and roads; line count and per-trail name completeness unverified. Format: machine-readable feature service/shapefile. <https://www.mass.gov/info-details/massgis-data-department-of-conservation-and-recreation-roads-trails>, <https://gis.data.mass.gov/datasets/dcr-roads-and-trails-arcs-feature-service/about>
+- **MassGIS / DCR / MARPA statewide trails database hub** — aggregated statewide trails feature service/download; MassGIS warns attributes are incomplete/inconsistent. Format: feature service/download. <https://ma-statewide-trails-database-hub-massgis.hub.arcgis.com/>
+- **MassGIS / MassDOT bicycle trails** — shapefile of shared-use paths and bike lanes; paved facilities, not MTB. Format: shapefile. <https://www.mass.gov/info-details/massgis-data-bicycle-trails>
+
+Honest count: **37 official DCR MTB locations**, realistically **100+ named MTB trails** through property PDFs and the roads/trails layer. Verdict: **good source**.
+
+### 35. Tōhoku region — Japan — thin source
+
+- **Yamagata Prefecture** — 1 base route plus 17 regional cycling routes (753.6 km). Format: PDF map. <https://www.pref.yamagata.jp/documents/35691/07_yamagatazao-bicycle-siryou6.pdf>
+- **Iwate Prefecture** — 4 base routes (~1,340 km), PDF cycling maps and web maps. Format: web page + PDFs. <http://www.pref.iwate.jp/kendozukuri/douro/bicycle/1061685.html>
+- **Akita Prefecture** — 24 named cycling courses, PDF map and RideWithGPS links. Format: web page + PDF. <https://www.pref.akita.lg.jp/pages/archive/80888>
+- **Fukushima Prefecture** — 7 wide-area routes plus ~5 model routes (Iwaki-Nanahama 53 km, Okukuji 75 km, Hibara-ko 31 km, Inawashiro-ko 56/59 km). Format: web pages + PDF maps. <https://www.pref.fukushima.lg.jp/site/cycling/kouikiroute.html>, <https://www.pref.fukushima.lg.jp/site/cycling/model.html>
+- **Aomori Prefecture cycling site** — web course database by area, municipality, distance and difficulty. Format: web course DB. <https://aomori-cycling.com/course>
+- **MLIT** — national Good Cycle Japan model-route list; 6 Tōhoku entries with PDFs. Format: web list + PDF. <http://www.mlit.go.jp/road/bicycleuse/good-cycle-japan/model_route>
+- **Tōhoku Regional Forest Office** — recreation forest table (116 sites; 5 forest sports forests including cycling) with no trail lists. Format: web table. <https://www.rinya.maff.go.jp/tohoku/policy/business/management/hozen/rec_mori.html>
+
+Honest count: **50+ named official cycling routes** across Tōhoku prefectures, almost all on-road; official MTB/off-road trail inventory is essentially absent. Verdict: **thin source** for mountain-bike trails.
+
+### 36. Slovenia — Slovenia — thin source
+
+- **Slovenia Outdoor / Aktivna Slovenija GIZ** (national outdoor platform promoted by the Slovenian Tourist Board) — MTB trails and parks pages with per-route GPX downloads; ~10–20 featured MTB routes/parks including the 1,800 km STKP split into 43 stages, Juliana Bike 7 stages, Trans Slovenia 1 & 2, Trans Karavanke 5 stages, Krvavec 6 trails, Jamnica 9 trails, Golovec, Kočevje, Maribor Pohorje, Rogla. Format: web listing + GPX downloads. <https://slovenia-outdoor.com/en/experiences/cycling/mountain-biking>, <https://slovenia-outdoor.com/map-detail/?id=40081077>
+- **Slovenian Tourist Board (slovenia.info)** — mountain-biking destination and story pages; ~10 regional blurbs linking to local tourist boards. Format: web pages. <https://www.slovenia.info/en/things-to-do/active-holidays/biking/mountain-biking>, <https://www.slovenia.info/en/stories/top-mountain-bike-adventures>
+- **Alpine Association of Slovenia (PZS)** — maPZS web map/database shows 2,605 routes of all types (hiking, climbing, bike, tour bike) and STKP 43 stages; MTB subset unverified. Format: web map/database. <https://mapzs.pzs.si/>, <https://stkp.pzs.si/pregled-etap/>
+- **DRSI national cycle network** — route site states its data comes from OpenStreetMap; road/touring connections, not MTB. Format: web map. <https://kolesarske-poti.si/o-podatkih>
+
+Honest count: **~10–20 genuinely named off-road/MTB routes**; STKP/Juliana/Trans Karavanke stages belong to long routes, not separate trails. No ZGS forest service or government MTB GIS layer found. Verdict: **thin source**.
+
+### 37. Kyūshū — Japan — thin source
+
+- **Oita Prefecture, Cycling OITA** — "Trail Mountain Bike" lists **4 MTB routes** (1 loop at Ume, ~1 km; 3 descents at Oita Kenmin no Mori: 5 km, 3 km, 16.7 km). Format: web pages only. <https://www.cycling-oita.jp/trail/>, <https://www.cycling-oita.jp/en/trail/>
+- **Kyushu–Yamaguchi Cycle Tourism Promotion Committee / Kumamoto Prefecture** — Kyushu cycle map PDF with 4 long-distance road routes; Kumamoto PDF lists ~8 regional road routes. Format: PDF downloads. <https://www.pref.kumamoto.jp/soshiki/69/79623.html>, <https://www.welcomekyushu.jp/cycle-in-kyushu/en/cyclemap/img/pdf_pamphlet.pdf>, <https://www.pref.kumamoto.jp/uploaded/life/1927_760354_misc.pdf>
+- **Kumamoto Prefecture** — Yatsushiro/Minamata cycling map PDF with 4 road routes. Format: PDF. <https://www.pref.kumamoto.jp/site/kennan/166557.html>
+
+Honest count: **4 official MTB trails** in 2 sites, web-page only with no geometry/GPX; the remaining official routes are road cycling maps. Verdict: **thin source**.
+
+### 38. Michigan — United States — good source
+
+- **Michigan DNR, designated biking trails layer** — 3,012 segments; queried subtype counts: Mountain Biking 2,470 + Mountain Biking Excluding E-Bikes 74 = **2,544 MTB segments**, plus 468 all-bike segments; fields include PrimaryTrailName, Surface, TreadType, Ownership, Administrator, Restrictions. Format: machine-readable GeoJSON/shapefile download + REST API. <https://gis-midnr.opendata.arcgis.com/datasets/midnr::michigan-dnr-designated-biking-trails-new/about>, <https://gisagodnr.state.mi.us/arcgis/rest/services/DNR/DNRTrailsOPENDATA/FeatureServer/3>
+- **Michigan DNR, full trails layer and trail map extents** — context layers with 4,185 trail records and 384 map extents. Format: GeoJSON/shapefile/API. <https://gis-midnr.opendata.arcgis.com/datasets/michigan-dnr-trails-simplified-new>, <https://gis-midnr.opendata.arcgis.com/datasets/michigan-dnr-trail-map-extents-new>
+- **Michigan DNR, Hiking and biking** — human-readable trail listings, closures and interactive app. Format: web page. <https://www.michigan.gov/dnr/things-to-do/hike-and-bike>
+
+Honest count: **100+ distinct named MTB trails/systems** (2,544 MTB segments; sample names include Pontiac Lake, Yankee Springs, Highland, Kalkaska, Brighton Torn Shirt, Maybury, Hoeft, Bass River, Island Lake Blue Trail, Lakeport, Black Mountain Pathway, Ogemaw Hills, Seven Lakes). Verdict: **good source**.
+
+### 39. Ohio — United States — good source
+
+- **ODNR, Trails and Trailheads (Parks & Watercraft and DNAP)** — statewide shapefile/zip and REST; queried PRIMARY_TYPE counts: HikeWalk 2,107, Equestrian 1,115, **MntnBike 758**, MultiUse 350, Snowmobile 122, HuntFishAccess 24; fields include trail name, manager, surface, primary type, configuration, difficulty. Format: machine-readable shapefile/zip + REST API. <https://gis-odnr.opendata.arcgis.com/documents/daf1199e12294b84b128e8e711df81f9>, <https://gis.ohiodnr.gov/geodata/Statewide/Parks_Trails_Trailheads.zip>, <https://gis.ohiodnr.gov/arcgis/rest/services/DSP_Services/Parks_DNAP_Trails/MapServer/3>
+- **ODNR Division of Forestry trails/trailheads** — state-forest trails layer including Mohican MTB Trail; MTB count unverified. Format: shapefile/zip. <https://hub.arcgis.com/documents/f387676f34554e248c859cea50e43500>, <https://gis.ohiodnr.gov/geodata/Statewide/Forestry_Trails_Trailheads.zip>
+- **ODNR mountain-biking pages and Trails+ Ohio plan** — web listings state more than 250 miles of state-park biking trails and ~450 miles of public MTB trails statewide. Format: web pages + PDF. <https://ohiodnr.gov/wps/portal/gov/odnr/go-and-do/find-a-trail/mountain-biking>, <https://ohiodnr.gov/discover-and-learn/safety-conservation/about-odnr/division-parks-watercraft/explore-ohio-state-parks/osp-mountain-biking>, <https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/engineering/designguidelines/doetrails.pdf>
+- **ODNR DETOUR trails app** — searchable web/mobile map including partner trails; no bulk download found. Format: web app. <https://detourtrails.ohiodnr.gov/>
+
+Honest count: **758 MTB segments**; conservative **20–40+ distinct named MTB trails/systems** managed by ODNR, with heavy loop/segment splitting; partner trails are additional. Verdict: **good source**.
+
+### 40. Scotland — United Kingdom — good source
+
+- **Forestry and Land Scotland (FLS)** — mountain-biking hub and destination pages list named graded trails across 15+ centres and dozens of trails, including Glentress, Innerleithen, Laggan Wolftrax, Moray Monster Trails, Carron Valley, Dalbeattie, Forest of Ae, Balblair and the 7stanes group. Format: web pages. <https://forestryandland.gov.scot/visit/activities/mountain-biking>, <https://forestryandland.gov.scot/visit/destinations/glentress/bike>, <https://forestryandland.gov.scot/visit/destinations/laggan-wolftrax/bike>, <https://forestryandland.gov.scot/visit/moray-monster-trails>, <https://forestryandland.gov.scot/visit/activities/mountain-biking/7stanes/what-are-the-7stanes>
+- **Forestry Commission / Forest Research, National Forest Estate Recreation Routes GB** — Scotland-extent dataset of promoted recreation routes; line segments with Route Type (Walking/Cycling), Route Subtype (Mountain Bike, Downhill, Cross Country, Road Bike, Family), usage, name and grade (Green/Blue/Red/Black/Orange). Format: GeoJSON/shapefile via ArcGIS Open Data + WMS. Record count not verified; data.gov.uk shows "No Licence Provided" while the portal states OGL v3. <https://www.data.gov.uk/dataset/190a3f73-8b2e-416d-9434-35e127ffbfa8/national-forest-estate-recreation-routes-gb>, <https://data-forestry.opendata.arcgis.com/>
+- **NatureScot / Scotland's Great Trails** — 29 national long-distance routes, mostly walker/MTB-able shared routes, not dedicated MTB singletrack. Format: web page + PDF map. <https://www.nature.scot/enjoying-outdoors/routes-explore/scotlands-great-trails>, <http://www.nature.scot/doc/scotlands-great-trails-map>
+- **VisitScotland** — mountain-biking marketing page pointing to FLS centres; no trail inventory. Format: web page. <https://www.visitscotland.com/things-to-do/active-adventure/cycling/mountain-biking>
+
+Honest count: **60–100+ named MTB trails** across ~15–20 FLS trail centres; the GIS layer is segment-level and its raw feature count is unverified. Verdict: **good source**.
+
+## Three strongest sources found
+
+1. **Michigan DNR — DNR Biking Trails** (machine-readable, MTB-specific). GeoJSON/shapefile download and REST API, 3,012 segments including **2,544 mountain-biking segments**, with trail name, surface, tread, ownership, administrator and restrictions. Conservative estimate: **100+ distinct named MTB trails/systems**. <https://gis-midnr.opendata.arcgis.com/datasets/midnr::michigan-dnr-designated-biking-trails-new/about>, <https://gisagodnr.state.mi.us/arcgis/rest/services/DNR/DNRTrailsOPENDATA/FeatureServer/3>
+2. **Scotland — National Forest Estate Recreation Routes GB** (Forestry Commission / Forest Research). GeoJSON/shapefile via ArcGIS Open Data and WMS, Scotland extent, with explicit Mountain Bike/Downhill/Cross Country route subtypes, route names and trail grades; **60–100+ named MTB trails** across FLS centres. Record count still needs a download check. <https://www.data.gov.uk/dataset/190a3f73-8b2e-416d-9434-35e127ffbfa8/national-forest-estate-recreation-routes-gb>, <https://data-forestry.opendata.arcgis.com/>
+3. **Victoria — DEECA Recreation Tracks + Explore Outdoors** (machine-readable dataset plus named MTB trail lists). Statewide Vicmap recreation-track dataset covering State Forest, backed by official FFMVic/Parks Victoria pages naming **90+ state-forest trails** and **100–150 named trail segments across 20+ networks**. <https://discover.data.vic.gov.au/dataset/recreation-tracks>, <https://exploreoutdoors.vic.gov.au/activities/mountain-biking>
+
+Close runners-up: Minnesota DNR's 26,963-record trails feature service/zip, Ohio ODNR's 758 MTB segments with shapefile/REST, Cataluña's official 311-route BTT catalogue, and NSW Forestry Corporation/NPWS/ACT Stromlo for named MTB networks and runs.
+
+## Caveats from the survey
+
+- Some counts are stated by the agency, some are from scanning official pages, and some remain unverified where a site blocked access or a dataset was too large to download. Those cases are marked in the region text.
+- Segment-level datasets (Michigan, Ohio, Minnesota, Scotland) contain many loop pieces; the honest trail count is lower than the raw feature count and needs deduplication by trail name/network before import.
+- Official touring/road routes are listed in the source inventory, but they do not fix the MTB mix unless imported with care and kept distinct from purpose-built off-road trails.
+- No new trails were added, no records or counts were changed, and no gate or test setup was touched.
