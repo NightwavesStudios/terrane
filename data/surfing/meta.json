@@ -407,6 +407,14 @@
    "snapshot": "2026-12-14"
   },
   {
+   "region": "Denmark",
+   "snapshot": "2026-12-14"
+  },
+  {
+   "region": "Dominican Republic",
+   "snapshot": "2026-12-15"
+  },
+  {
    "region": "Eastern Cape",
    "snapshot": "2026-12-13"
   },
@@ -444,6 +452,10 @@
   },
   {
    "region": "Hainan",
+   "snapshot": "2026-12-14"
+  },
+  {
+   "region": "Haute-Normandie",
    "snapshot": "2026-12-14"
   },
   {
@@ -588,6 +600,10 @@
   },
   {
    "region": "Nord-Norge",
+   "snapshot": "2026-12-14"
+  },
+  {
+   "region": "Nord-Pas-de-Calais",
    "snapshot": "2026-12-14"
   },
   {
@@ -1611,6 +1627,36 @@
    "decision": "no clean breaks"
   },
   {
+   "region": "Denmark",
+   "regionId": "denmark",
+   "country": "Denmark",
+   "osmUrl": "https://download.geofabrik.de/europe/denmark/denmark-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 12,
+   "inRegion": 12,
+   "outsideRegion": 0,
+   "ways": 3,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Dominican Republic",
+   "regionId": "dominican-republic",
+   "country": "Dominican Republic",
+   "osmUrl": "https://download.geofabrik.de/central-america/haiti-and-domrep/haiti-and-domrep-latest.osm.pbf",
+   "osmSnapshot": "2026-12-15",
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 1,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
    "region": "Ecuador",
    "regionId": "ecuador",
    "country": "Ecuador",
@@ -1690,6 +1736,21 @@
    "regionId": "china-hainan",
    "country": "China",
    "osmUrl": "https://download.geofabrik.de/asia/china/hainan/hainan-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Haute-Normandie",
+   "regionId": "france-haute-normandie",
+   "country": "France",
+   "osmUrl": "https://download.geofabrik.de/europe/france/haute-normandie/haute-normandie-latest.osm.pbf",
    "osmSnapshot": "2026-12-14",
    "osmNodes": 0,
    "inRegion": 0,
@@ -1975,6 +2036,21 @@
    "regionId": "norway-nord-norge",
    "country": "Norway",
    "osmUrl": "https://download.geofabrik.de/europe/norway/nord-norge/nord-norge-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 1,
+   "inRegion": 1,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 0,
+   "decision": "no clean breaks"
+  },
+  {
+   "region": "Nord-Pas-de-Calais",
+   "regionId": "france-nord-pas-de-calais",
+   "country": "France",
+   "osmUrl": "https://download.geofabrik.de/europe/france/nord-pas-de-calais/nord-pas-de-calais-latest.osm.pbf",
    "osmSnapshot": "2026-12-14",
    "osmNodes": 1,
    "inRegion": 1,
@@ -2423,11 +2499,11 @@
  ],
  "queue": {
   "total": 266,
-  "pending": 143,
-  "done": 107,
-  "skipped": 16,
+  "pending": 137,
+  "done": 111,
+  "skipped": 18,
   "error": 0,
-  "thin": 92
+  "thin": 96
  },
  "thinRegions": [
   {
@@ -2569,6 +2645,18 @@
    "reason": "Tested: 1 clean break from 1 node in region. Too thin to publish; do not retry."
   },
   {
+   "region": "Denmark",
+   "country": "Denmark",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 12 nodes in region. Culled: business tag club=sport (3), leisure=sports_centre (2), business name Bornholm Surf Shop (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Dominican Republic",
+   "country": "Dominican Republic",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
    "region": "Ecuador",
    "country": "Ecuador",
    "published": 0,
@@ -2607,6 +2695,12 @@
   {
    "region": "Hainan",
    "country": "China",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
+  },
+  {
+   "region": "Haute-Normandie",
+   "country": "France",
    "published": 0,
    "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry."
   },
@@ -2777,6 +2871,12 @@
    "country": "Norway",
    "published": 0,
    "reason": "Tested: 0 clean breaks from 1 node in region. Culled: leisure=sports_centre (1). Too thin to publish; do not retry."
+  },
+  {
+   "region": "Nord-Pas-de-Calais",
+   "country": "France",
+   "published": 0,
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business tag shop=sports (1). Too thin to publish; do not retry."
   },
   {
    "region": "North Carolina",

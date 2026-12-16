@@ -2781,13 +2781,23 @@
    "country": "France",
    "iso": "FRA",
    "adm": 2,
-   "shapes": null,
+   "shapes": [
+    "Eure",
+    "Seine-Maritime"
+   ],
    "prefix": "fr-hn",
    "extract": "europe/france/haute-normandie/haute-normandie",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries FRA ADM2",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "france-nord-pas-de-calais",
@@ -2795,13 +2805,23 @@
    "country": "France",
    "iso": "FRA",
    "adm": 2,
-   "shapes": null,
+   "shapes": [
+    "Nord",
+    "Pas-de-Calais"
+   ],
    "prefix": "fr-npdc",
    "extract": "europe/france/nord-pas-de-calais/nord-pas-de-calais",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 1 node in region. Culled: business tag shop=sports (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries FRA ADM2",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "france-picardie",
@@ -2905,10 +2925,17 @@
    "shapes": null,
    "prefix": "do",
    "extract": "central-america/haiti-and-domrep/haiti-and-domrep",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 0 nodes in region. Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries DOM ADM1",
+   "testedAt": "2026-12-15"
   },
   {
    "id": "malaysia",
@@ -3115,8 +3142,8 @@
    "shapes": null,
    "prefix": "pr",
    "extract": "north-america/us/puerto-rico/puerto-rico",
-   "status": "pending",
-   "reason": null,
+   "status": "skipped",
+   "reason": "geoBoundaries has no ADM1 file for Puerto Rico, so there is no boundary with a licence to name.",
    "counts": null,
    "thin": false
   },
@@ -3465,8 +3492,8 @@
    "shapes": null,
    "prefix": "de",
    "extract": "europe/germany/germany",
-   "status": "pending",
-   "reason": null,
+   "status": "skipped",
+   "reason": "boundary licence is not on the accepted list (Data license Germany - Attribution - Version 2.0)",
    "counts": null,
    "thin": false
   },
@@ -3493,10 +3520,17 @@
    "shapes": null,
    "prefix": "dk",
    "extract": "europe/denmark/denmark",
-   "status": "pending",
-   "reason": null,
-   "counts": null,
-   "thin": false
+   "status": "done",
+   "reason": "Tested: 0 clean breaks from 12 nodes in region. Culled: business tag club=sport (3), leisure=sports_centre (2), business name Bornholm Surf Shop (1). Too thin to publish; do not retry.",
+   "counts": {
+    "osmNodes": 12,
+    "inRegion": 12,
+    "outsideRegion": 0,
+    "published": 0
+   },
+   "thin": true,
+   "boundarySource": "geoBoundaries DNK ADM1",
+   "testedAt": "2026-12-16"
   },
   {
    "id": "algeria",
@@ -3790,7 +3824,8 @@
    "status": "pending",
    "reason": null,
    "counts": null,
-   "thin": false
+   "thin": false,
+   "boundarySource": "geoBoundaries ISL ADM1"
   },
   {
    "id": "jamaica",
@@ -4035,7 +4070,8 @@
    "status": "pending",
    "reason": null,
    "counts": null,
-   "thin": false
+   "thin": false,
+   "boundarySource": "geoBoundaries NLD ADM1"
   },
   {
    "id": "nauru",

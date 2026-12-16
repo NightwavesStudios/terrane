@@ -266,7 +266,7 @@ def assign_region(point: Point, polygons: list[tuple[str, object]]) -> tuple[str
 
 
 OTHER_WATER_NAME = re.compile(
-    r"\b(kite|kitesurf|kitesurfing|windsurf|windsurfing|sup|paddle|paddling|kayak|kayaking)\b"
+    r"\b(kite|kitesurf|kitesurfing|kitespot|kite spot|kiteboarding|windsurf|windsurfing|sup|paddle|paddling|kayak|kayaking)\b"
 )
 
 
