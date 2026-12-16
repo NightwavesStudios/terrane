@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-16",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 55844,
-    "mapPointsBefore": 11260,
-    "mapPointsAfter": 11245,
-    "drawnBefore": 11260,
-    "drawnAfter": 11245,
-    "sectionsBefore": 43984,
-    "sectionsAfter": 43999,
+    "publishedRows": 55904,
+    "mapPointsBefore": 11290,
+    "mapPointsAfter": 11265,
+    "drawnBefore": 11290,
+    "drawnAfter": 11265,
+    "sectionsBefore": 44014,
+    "sectionsAfter": 44039,
     "regions": 600,
-    "familiesChanged": 5,
-    "movedToSection": 15,
+    "familiesChanged": 4,
+    "movedToSection": 25,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 8,
-    "distinctCoordinateSections": 7
+    "exactCoordinateSiblings": 1,
+    "distinctCoordinateSections": 24
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,145 +43,208 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "106790317",
-      "name": "Bajót",
-      "beforeMapPoints": 7,
+      "key": "107548927",
+      "name": "Dalkey Quarry",
+      "beforeMapPoints": 18,
       "afterMapPoints": 1,
-      "changedRows": 6
+      "changedRows": 17
     },
     {
-      "key": "125093264",
-      "name": "Rocher du Castel (Pont a Lesse)",
+      "key": "106779500",
+      "name": "Ballykeefe Quarry",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
     },
     {
-      "key": "201518689",
-      "name": "Rochers de Sy",
+      "key": "126325179",
+      "name": "Dog's Bay",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
     },
     {
-      "key": "106756120",
-      "name": "Tündér Szikla",
+      "key": "111216511",
+      "name": "Glendalough",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
-    },
-    {
-      "key": "106781630",
-      "name": "Tardosbánya",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "Árnyas Fal",
-      "key": "106783158",
-      "cragKey": "106781630",
-      "cragName": "Tardosbánya",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Castel 1",
-      "key": "125093298",
-      "cragKey": "125093264",
-      "cragName": "Rocher du Castel (Pont a Lesse)",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Castel 2",
-      "key": "125093551",
-      "cragKey": "125093264",
-      "cragName": "Rocher du Castel (Pont a Lesse)",
+      "name": "#1 The Entrance Wall",
+      "key": "117509443",
+      "cragKey": "106779500",
+      "cragName": "Ballykeefe Quarry",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Castel 5",
-      "key": "125093684",
-      "cragKey": "125093264",
-      "cragName": "Rocher du Castel (Pont a Lesse)",
+      "name": "#2 The Bay of Pigs",
+      "key": "117516839",
+      "cragKey": "106779500",
+      "cragName": "Ballykeefe Quarry",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Északi Fal",
-      "key": "106796238",
-      "cragKey": "106790317",
-      "cragName": "Bajót",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Hátsó Fal",
-      "key": "106798419",
-      "cragKey": "106790317",
-      "cragName": "Bajót",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Jankovics barlang",
-      "key": "112196457",
-      "cragKey": "106790317",
-      "cragName": "Bajót",
+      "name": "#3 Long Traverse Ledge",
+      "key": "117730946",
+      "cragKey": "106779500",
+      "cragName": "Ballykeefe Quarry",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Cathédrale",
-      "key": "201519159",
-      "cragKey": "201518689",
-      "cragName": "Rochers de Sy",
+      "name": "Arrow Head",
+      "key": "124518515",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Manóvár",
-      "key": "106756133",
-      "cragKey": "106756120",
-      "cragName": "Tündér Szikla",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Nagy fal",
-      "key": "112196534",
-      "cragKey": "106790317",
-      "cragName": "Bajót",
+      "name": "Base Camp",
+      "key": "124518541",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Pokol Fal",
-      "key": "106792537",
-      "cragKey": "106790317",
-      "cragName": "Bajót",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Rocher du Banc",
-      "key": "201519093",
-      "cragKey": "201518689",
-      "cragName": "Rochers de Sy",
+      "name": "Big Jim",
+      "key": "117002409",
+      "cragKey": "111216511",
+      "cragName": "Glendalough",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Szívek Fala",
-      "key": "106790348",
-      "cragKey": "106790317",
-      "cragName": "Bajót",
+      "name": "Bing Bong",
+      "key": "126325457",
+      "cragKey": "126325179",
+      "cragName": "Dog's Bay",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Blazing Saddles Area",
+      "key": "123745912",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Central Buttress",
+      "key": "116818146",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "East Valley",
+      "key": "124690034",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Ivy Chimney",
+      "key": "116818263",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Jameson 10 Wall",
+      "key": "116818254",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Paradise Lost Slab",
+      "key": "116818244",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pilaster",
+      "key": "116818275",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Rocks Galore",
+      "key": "126325203",
+      "cragKey": "126325179",
+      "cragName": "Dog's Bay",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Stereo Tentacles Area",
+      "key": "124518503",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Eliminates",
+      "key": "116818309",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Ghost Slab",
+      "key": "116818298",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Ruins",
+      "key": "111216527",
+      "cragKey": "111216511",
+      "cragName": "Glendalough",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Tündér Tömb",
-      "key": "106756155",
-      "cragKey": "106756120",
-      "cragName": "Tündér Szikla",
-      "exactCoordinateSibling": true
+      "name": "Thrust Wall",
+      "key": "124518536",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
     },
     {
-      "name": "Vignobles",
-      "key": "201518699",
-      "cragKey": "201518689",
-      "cragName": "Rochers de Sy",
+      "name": "Tower Ridge",
+      "key": "116818202",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Upper Boulders",
+      "key": "126325300",
+      "cragKey": "126325179",
+      "cragName": "Dog's Bay",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "West Valley",
+      "key": "124690026",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "White Wall",
+      "key": "116818199",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Winder's Slab",
+      "key": "116818250",
+      "cragKey": "107548927",
+      "cragName": "Dalkey Quarry",
       "exactCoordinateSibling": false
     }
   ],
