@@ -112,18 +112,26 @@ async function alpineMetas(): Promise<PageMeta[]> {
 
 /** The published mountain-biking trails, as the sitemap lists them. */
 async function trailMetas(): Promise<PageMeta[]> {
-  const raw = await readFile(path.join(ROOT, "data", "biking", "trails.json"), "utf8");
-  const catalog = JSON.parse(raw) as {
-    trails?: {
-      slug: string;
-      name: string;
-      region: string;
-      country: string;
-      summary: string;
-      start: { lat: number; lon: number };
-    }[];
+  interface TrailMetaRow {
+    slug: string;
+    name: string;
+    region: string;
+    country: string;
+    summary: string;
+    start: { lat: number; lon: number };
+  }
+  const directory = path.join(ROOT, "data", "biking", "trails");
+  const index = JSON.parse(await readFile(path.join(directory, "index.json"), "utf8")) as {
+    regions?: { file: string; trails?: number }[];
   };
-  return (catalog.trails ?? []).map((trail) =>
+  const trails: TrailMetaRow[] = [];
+  for (const row of index.regions ?? []) {
+    if (!row.trails) continue;
+    const raw = await readFile(path.join(directory, row.file), "utf8");
+    const shard = JSON.parse(raw) as { trails?: TrailMetaRow[] };
+    trails.push(...(shard.trails ?? []));
+  }
+  return trails.map((trail) =>
     trailPageMeta({
       slug: trail.slug,
       name: trail.name,

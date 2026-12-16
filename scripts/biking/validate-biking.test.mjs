@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { validateBiking } from "./validate-biking.mjs";
+import { loadCatalogue, validateBiking } from "./validate-biking.mjs";
 
 /**
  * The biking gate has to fail for the reasons it claims, not only pass on the
@@ -14,9 +14,7 @@ let cached;
 function load() {
   if (cached) return cached;
   const root = process.cwd();
-  const catalog = JSON.parse(
-    readFileSync(path.join(root, "data/biking/trails.json"), "utf8"),
-  );
+  const { catalog } = loadCatalogue(root);
   const meta = JSON.parse(readFileSync(path.join(root, "data/biking/meta.json"), "utf8"));
   const geometry = {};
   const directory = path.join(root, "data/biking/geometry");

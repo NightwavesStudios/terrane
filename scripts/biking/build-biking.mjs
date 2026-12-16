@@ -29,7 +29,7 @@
  * Usage:
  *   npm run biking:build
  */
-import { readFileSync, readdirSync, writeFileSync, existsSync } from "node:fs";
+import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync, rmSync } from "node:fs";
 import path from "node:path";
 import process from "node:process";
 
@@ -37,7 +37,9 @@ const ROOT = process.cwd();
 const RECORD_DIR = path.join(ROOT, "data", "biking", "records");
 const GEOMETRY_DIR = path.join(ROOT, "data", "biking", "geometry");
 const SOURCE_FILE = path.join(ROOT, "data", "biking", "sources.json");
-const OUT_FILE = path.join(ROOT, "data", "biking", "trails.json");
+const TRAILS_DIR = path.join(ROOT, "data", "biking", "trails");
+const INDEX_FILE = path.join(TRAILS_DIR, "index.json");
+const OLD_CATALOG_FILE = path.join(ROOT, "data", "biking", "trails.json");
 const META_FILE = path.join(ROOT, "data", "biking", "meta.json");
 
 export const ACTIVITIES = ["mountain-biking", "gravel-cycling", "road-cycling"];
@@ -320,7 +322,93 @@ function main() {
     ),
   };
 
-  writeFileSync(OUT_FILE, `${JSON.stringify(out, null, 1)}\n`);
+  const regionMeta = new Map();
+  const regionOrder = new Map();
+  let order = 0;
+  for (const { sheet } of sheets) {
+    if (regionMeta.has(sheet.region)) {
+      throw new Error(`duplicate region name ${sheet.region}`);
+    }
+    regionMeta.set(sheet.region, {
+      regionId: sheet.regionId,
+      region: sheet.region,
+      country: sheet.country,
+    });
+    regionOrder.set(sheet.regionId, order);
+    order += 1;
+  }
+  const shardMap = new Map();
+  const shardFor = (regionId, region, country) => {
+    let shard = shardMap.get(regionId);
+    if (!shard) {
+      shard = { regionId, region, country, trails: [], areas: [], withheld: [] };
+      shardMap.set(regionId, shard);
+    } else if (shard.region !== region || shard.country !== country) {
+      throw new Error(`${regionId}: region metadata does not match across records`);
+    }
+    return shard;
+  };
+  for (const trail of published) {
+    shardFor(trail.regionId, trail.region, trail.country).trails.push(trail);
+  }
+  for (const area of areas) {
+    shardFor(area.regionId, area.region, area.country).areas.push(area);
+  }
+  for (const item of withheld) {
+    const metaForRegion = regionMeta.get(item.region);
+    if (!metaForRegion) {
+      throw new Error(`withheld record ${item.name ?? "?"} has unknown region ${item.region}`);
+    }
+    shardFor(metaForRegion.regionId, metaForRegion.region, metaForRegion.country).withheld.push(item);
+  }
+  const shardsByOrder = [...shardMap.values()].sort(
+    (left, right) => (regionOrder.get(left.regionId) ?? 0) - (regionOrder.get(right.regionId) ?? 0),
+  );
+  const regionIndexRows = shardsByOrder.map((shard) => {
+    const official = shard.trails.filter((trail) => trail.accessKind === "official").length;
+    return {
+      regionId: shard.regionId,
+      region: shard.region,
+      country: shard.country,
+      file: `${shard.regionId}.json`,
+      trails: shard.trails.length,
+      official,
+      mapOnly: shard.trails.length - official,
+      areas: shard.areas.length,
+      withheld: shard.withheld.length,
+    };
+  });
+  const index = {
+    generated: out.generated,
+    note: out.note,
+    method: out.method,
+    activities: out.activities,
+    kinds: out.kinds,
+    statuses: out.statuses,
+    accessKinds: out.accessKinds,
+    sources: out.sources,
+    counts: {
+      published: published.length,
+      official: accessCounts.official,
+      mapOnly: accessCounts["map-only"],
+      areas: areas.length,
+      withheld: withheld.length,
+      regions: regionIndexRows.length,
+    },
+    regions: regionIndexRows,
+  };
+  mkdirSync(TRAILS_DIR, { recursive: true });
+  const keep = new Set(["index.json", ...shardsByOrder.map((shard) => `${shard.regionId}.json`)]);
+  for (const name of readdirSync(TRAILS_DIR)) {
+    if (name.endsWith(".json") && !keep.has(name)) {
+      rmSync(path.join(TRAILS_DIR, name), { force: true });
+    }
+  }
+  for (const shard of shardsByOrder) {
+    writeFileSync(path.join(TRAILS_DIR, `${shard.regionId}.json`), `${JSON.stringify(shard, null, 1)}\n`);
+  }
+  writeFileSync(INDEX_FILE, `${JSON.stringify(index, null, 1)}\n`);
+  rmSync(OLD_CATALOG_FILE, { force: true });
   writeFileSync(META_FILE, `${JSON.stringify(meta, null, 1)}\n`);
   console.log(
     `biking: ${published.length} published trails, ${withheld.length} withheld, ` +

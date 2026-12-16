@@ -1,0 +1,93 @@
+{
+ "regionId": "shanghai",
+ "region": "Shanghai",
+ "country": "China",
+ "trails": [
+  {
+   "id": "shanghai-liuzhou-road",
+   "slug": "liuzhou-road",
+   "name": "枫香路",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Shanghai",
+   "parentAreaId": "shanghai-shanghai",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Shanghai, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm",
+   "regionId": "shanghai",
+   "region": "Shanghai",
+   "country": "China",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 121.37194,
+    "lat": 31.34546
+   },
+   "geometryFile": "shanghai.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "shanghai-shanghai",
+   "slug": "shanghai-shanghai",
+   "name": "Shanghai",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "shanghai",
+   "region": "Shanghai",
+   "country": "China"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "西井街29弄",
+   "region": "Shanghai",
+   "parentArea": "Shanghai",
+   "lengthKm": 0.06,
+   "reasons": [
+    "length"
+   ]
+  }
+ ]
+}

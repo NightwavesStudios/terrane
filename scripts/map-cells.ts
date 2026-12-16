@@ -347,6 +347,7 @@ interface TrailRecord {
   kind?: string;
   region?: string;
   lengthKm?: number;
+  accessKind?: string;
 }
 
 /** One geometry file per region: one line per trail id, and any area outline. */
@@ -367,21 +368,35 @@ interface TrailGeometry {
 async function trailLines(): Promise<{ row: TrailCellRow }[]> {
   const directory = path.join(ROOT, "data", "biking", "geometry");
   if (!existsSync(directory)) return [];
-  const catalog = await readJson<{ trails?: TrailRecord[] }>(
-    "data/biking/trails.json",
-  );
+  const index = await readJson<{
+    regions?: { regionId: string; file: string; trails?: number }[];
+  }>("data/biking/trails/index.json");
+  if (!index) return [];
+  const trails: TrailRecord[] = [];
   const lineById = new Map<string, [number, number][]>();
-  for (const file of await readdir(directory)) {
-    if (!file.endsWith(".json")) continue;
-    const geometry = await readJson<TrailGeometry>(`data/biking/geometry/${file}`);
+  for (const region of index.regions ?? []) {
+    if (!region.trails) continue;
+    const shard = await readJson<{ trails?: TrailRecord[] }>(
+      `data/biking/trails/${region.file}`,
+    );
+    trails.push(...(shard?.trails ?? []));
+    const geometry = await readJson<TrailGeometry>(
+      `data/biking/geometry/${region.regionId}.json`,
+    );
     for (const [id, line] of Object.entries(geometry?.lines ?? {})) {
       if (!Array.isArray(line) || line.length < 2) continue;
       lineById.set(id, line);
     }
   }
+  trails.sort(
+    (left, right) =>
+      Number(right.accessKind === "official") -
+        Number(left.accessKind === "official") ||
+      String(left.name ?? "").localeCompare(String(right.name ?? "")),
+  );
   const rows: { row: TrailCellRow }[] = [];
   let unlined = 0;
-  for (const trail of catalog?.trails ?? []) {
+  for (const trail of trails) {
     if (!trail.slug) continue;
     /* The geometry is keyed by the record id, which carries its region. */
     const line = lineById.get(trail.id ?? trail.slug);

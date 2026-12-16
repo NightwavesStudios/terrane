@@ -1,0 +1,158 @@
+{
+ "regionId": "tibet",
+ "region": "Tibet",
+ "country": "China",
+ "trails": [
+  {
+   "id": "tibet-dhaugaun-to-soti",
+   "slug": "dhaugaun-to-soti",
+   "name": "Dhaugaun To Soti",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Tibet",
+   "parentAreaId": "tibet-tibet",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Tibet, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm",
+   "regionId": "tibet",
+   "region": "Tibet",
+   "country": "China",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 83.31494,
+    "lat": 29.34943
+   },
+   "geometryFile": "tibet.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  },
+  {
+   "id": "tibet-falgaun-to-shimen",
+   "slug": "falgaun-to-shimen",
+   "name": "Falgaun to Shimen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Tibet",
+   "parentAreaId": "tibet-tibet",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 8.06,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Tibet, MTB scale 1, 8.1 km.",
+   "accessSourceId": "osm",
+   "regionId": "tibet",
+   "region": "Tibet",
+   "country": "China",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 83.27377,
+    "lat": 29.39032
+   },
+   "geometryFile": "tibet.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "tibet-tibet",
+   "slug": "tibet-tibet",
+   "name": "Tibet",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "tibet",
+   "region": "Tibet",
+   "country": "China"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "Chhamdang to Tinje",
+   "region": "Tibet",
+   "parentArea": "Tibet",
+   "lengthKm": 0.09,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Jho Bridge",
+   "region": "Tibet",
+   "parentArea": "Tibet",
+   "lengthKm": 0.05,
+   "reasons": [
+    "length"
+   ]
+  }
+ ]
+}

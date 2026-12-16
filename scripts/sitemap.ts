@@ -144,11 +144,25 @@ async function surfingPaths(): Promise<string[]> {
  * A withheld trail has no page and stays out of the sitemap.
  */
 async function bikingPaths(): Promise<string[]> {
-  const file = path.join(ROOT, "data", "biking", "trails.json");
-  const catalog = JSON.parse(await readFile(file, "utf8")) as {
-    trails?: { slug: string }[];
+  const directory = path.join(ROOT, "data", "biking", "trails");
+  const index = JSON.parse(await readFile(path.join(directory, "index.json"), "utf8")) as {
+    regions?: { file: string; trails?: number }[];
   };
-  return (catalog.trails ?? []).map((trail) => `/cycling/${trail.slug}`);
+  const trails: { slug: string; name?: string; accessKind?: string }[] = [];
+  for (const row of index.regions ?? []) {
+    if (!row.trails) continue;
+    const shard = JSON.parse(await readFile(path.join(directory, row.file), "utf8")) as {
+      trails?: { slug: string; name?: string; accessKind?: string }[];
+    };
+    trails.push(...(shard.trails ?? []));
+  }
+  trails.sort(
+    (left, right) =>
+      Number(right.accessKind === "official") -
+        Number(left.accessKind === "official") ||
+      String(left.name ?? "").localeCompare(String(right.name ?? "")),
+  );
+  return trails.map((trail) => `/cycling/${trail.slug}`);
 }
 
 export interface SitemapCounts {

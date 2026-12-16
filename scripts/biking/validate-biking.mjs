@@ -29,7 +29,8 @@ import { readFileSync, readdirSync, existsSync } from "node:fs";
 import path from "node:path";
 import process from "node:process";
 
-export const CATALOG_FILE = "data/biking/trails.json";
+export const CATALOG_FILE = "data/biking/trails/index.json";
+export const TRAILS_DIR = "data/biking/trails";
 export const META_FILE = "data/biking/meta.json";
 export const SOURCE_FILE = "data/biking/sources.json";
 export const GEOMETRY_DIR = "data/biking/geometry";
@@ -105,6 +106,53 @@ export function lineLengthKm(line) {
 /** The tolerance a published length has against its own line. */
 export function lengthToleranceKm(lengthKm) {
   return Math.max(0.15, lengthKm * 0.15);
+}
+
+function compareCatalogueTrails(left, right) {
+  const rank = (trail) => (trail.accessKind === "official" ? 0 : 1);
+  return rank(left) - rank(right) || left.name.localeCompare(right.name);
+}
+
+/**
+ * Read the index, then the region files it lists. The catalogue is assembled in
+ * the old published order so the validator sees the same records as before.
+ * Pass `regionIds` to load only the regions a caller needs.
+ */
+export function loadCatalogue(root = process.cwd(), regionIds = null) {
+  const indexPath = path.join(root, CATALOG_FILE);
+  const index = JSON.parse(readFileSync(indexPath, "utf8"));
+  const wanted = regionIds ? new Set(regionIds) : null;
+  const rows = (index.regions ?? []).filter((row) => !wanted || wanted.has(row.regionId));
+  const trails = [];
+  const areas = [];
+  const withheld = [];
+  for (const row of rows) {
+    const file = path.join(root, TRAILS_DIR, row.file);
+    if (!existsSync(file)) throw new Error(`${TRAILS_DIR}/${row.file} is missing`);
+    const shard = JSON.parse(readFileSync(file, "utf8"));
+    if (shard.regionId !== row.regionId) {
+      throw new Error(`${row.file} is for ${shard.regionId}, not ${row.regionId}`);
+    }
+    trails.push(...(shard.trails ?? []));
+    areas.push(...(shard.areas ?? []));
+    withheld.push(...(shard.withheld ?? []));
+  }
+  trails.sort(compareCatalogueTrails);
+  areas.sort((left, right) => left.name.localeCompare(right.name));
+  const catalog = {
+    generated: index.generated,
+    note: index.note,
+    method: index.method,
+    activities: index.activities,
+    kinds: index.kinds,
+    statuses: index.statuses,
+    accessKinds: index.accessKinds,
+    sources: index.sources,
+    areas,
+    trails,
+    withheld,
+  };
+  return { index, catalog };
 }
 
 /**
@@ -539,7 +587,7 @@ function main() {
       process.exit(1);
     }
   }
-  const catalog = JSON.parse(readFileSync(path.join(root, CATALOG_FILE), "utf8"));
+  const { catalog } = loadCatalogue(root);
   const meta = JSON.parse(readFileSync(path.join(root, META_FILE), "utf8"));
   const declared = JSON.parse(readFileSync(path.join(root, SOURCE_FILE), "utf8"));
   const ledgerFile = path.join(root, LEDGER_FILE);

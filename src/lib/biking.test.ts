@@ -11,8 +11,20 @@ import {
   trailLine,
   trailsByArea,
 } from "./biking";
-import catalog from "../../data/biking/trails.json";
+import index from "../../data/biking/trails/index.json";
 import meta from "../../data/biking/meta.json";
+
+const REGION_MODULES = import.meta.glob<{ trails?: { slug: string }[] }>(
+  "../../data/biking/trails/*.json",
+  { eager: true, import: "default" },
+);
+const catalog = {
+  trails: index.regions.flatMap((row) => {
+    const shard = REGION_MODULES[`../../data/biking/trails/${row.file}`];
+    if (!shard) throw new Error(`missing region file ${row.file}`);
+    return shard.trails ?? [];
+  }),
+};
 
 /**
  * The biking catalogue the app serves. The data gate proves the records are

@@ -1,4 +1,4 @@
-import catalog from "../../data/biking/trails.json";
+import index from "../../data/biking/trails/index.json";
 
 /**
  * The mountain-biking catalogue.
@@ -93,8 +93,20 @@ interface GeometryShard {
   lines: Record<string, [number, number][]>;
 }
 
+interface TrailShard {
+  regionId: string;
+  region: string;
+  country: string;
+  trails: BikeTrail[];
+  areas: RidingArea[];
+}
+
 const GEOMETRY = import.meta.glob<GeometryShard>(
   "../../data/biking/geometry/*.json",
+  { eager: true, import: "default" },
+);
+const REGION_SHARDS = import.meta.glob<TrailShard>(
+  "../../data/biking/trails/*.json",
   { eager: true, import: "default" },
 );
 
@@ -104,9 +116,31 @@ for (const shard of Object.values(GEOMETRY)) {
   LINES[shard.regionId] = shard.lines;
 }
 
-export const TRAILS: readonly BikeTrail[] = catalog.trails as BikeTrail[];
-export const TRAIL_COUNT = TRAILS.length;
-export const RIDING_AREAS: readonly RidingArea[] = catalog.areas as RidingArea[];
+/* The index says which region files exist and carries the counts. A list page
+   needs every region, so the loader joins the shards the index lists; a
+   region-only call reads its one shard from that map. */
+const SHARDS_BY_REGION = new Map<string, TrailShard>();
+const ALL_TRAILS: BikeTrail[] = [];
+const ALL_AREAS: RidingArea[] = [];
+for (const row of index.regions) {
+  const shard = REGION_SHARDS[`../../data/biking/trails/${row.file}`];
+  if (!shard) throw new Error(`biking: missing region shard ${row.file}`);
+  SHARDS_BY_REGION.set(row.regionId, shard);
+  ALL_TRAILS.push(...shard.trails);
+  ALL_AREAS.push(...shard.areas);
+}
+function trailRank(trail: BikeTrail): number {
+  return trail.accessKind === "official" ? 0 : 1;
+}
+ALL_TRAILS.sort(
+  (left, right) =>
+    trailRank(left) - trailRank(right) || left.name.localeCompare(right.name),
+);
+ALL_AREAS.sort((left, right) => left.name.localeCompare(right.name));
+
+export const TRAILS: readonly BikeTrail[] = ALL_TRAILS;
+export const TRAIL_COUNT = index.counts.published;
+export const RIDING_AREAS: readonly RidingArea[] = ALL_AREAS;
 
 /** The three riding categories, in the order the group lists them. */
 export const RIDING_CATEGORIES: readonly {
@@ -135,19 +169,19 @@ export function trailAccessLabel(trail: BikeTrail): string {
   return TRAIL_ACCESS_LABELS[trail.accessKind] ?? TRAIL_ACCESS_LABELS["map-only"];
 }
 
-export const OFFICIAL_TRAIL_COUNT = TRAILS.filter(
-  (trail) => trail.accessKind === "official",
-).length;
-export const MAP_ONLY_TRAIL_COUNT = TRAIL_COUNT - OFFICIAL_TRAIL_COUNT;
+export const OFFICIAL_TRAIL_COUNT = index.counts.official;
+export const MAP_ONLY_TRAIL_COUNT = index.counts.mapOnly;
+
+const TRAIL_BY_SLUG = new Map(TRAILS.map((trail) => [trail.slug, trail]));
 
 /** One trail by its stable slug. */
 export function loadTrail(slug: string): BikeTrail | undefined {
-  return TRAILS.find((trail) => trail.slug === slug);
+  return TRAIL_BY_SLUG.get(slug);
 }
 
 /** Every trail of one region, the unit the catalogue was collected in. */
 export function trailsInRegion(regionId: string): BikeTrail[] {
-  return TRAILS.filter((trail) => trail.regionId === regionId);
+  return SHARDS_BY_REGION.get(regionId)?.trails ?? [];
 }
 
 /** The line of one trail as `[lon, lat]` pairs, or null when none is stored. */

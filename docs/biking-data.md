@@ -1,9 +1,9 @@
 # Mountain biking data
 
 The biking catalogue is the second activity beside climbing. It follows the
-caving pattern: reviewed region worksheets in, one built file out, a gate in
-front of the build. Since the world crawl it is also a queue: many regions, each
-one collected the same way, worked in batches.
+caving pattern: reviewed region worksheets in, a built index plus one file per
+region out, a gate in front of the build. Since the world crawl it is also a
+queue: many regions, each one collected the same way, worked in batches.
 
 ## What a record is
 
@@ -32,10 +32,12 @@ the gate fails if a gravel or road record publishes.
 | `data/biking/records/<region>.json` | The worksheet: one entry per whole trail, no line. Written by the collector via the crawl, then reviewed. |
 | `data/biking/geometry/<region>.json` | One compact `[lon, lat]` line per trail id. Kept apart so a record diff stays readable. |
 | `data/biking/sources.json` | Source registry: tier, licence, attribution, retrieval date and whether reuse is allowed. |
-| `data/biking/trails.json` | Built: published trails, riding areas, withheld records and the source registry. |
+| `data/biking/trails/index.json` | Built: metadata, the source registry, overall counts and the list of region files with their counts. |
+| `data/biking/trails/<region>.json` | Built: published trails, riding areas and withheld records for one region. |
 | `data/biking/meta.json` | Built: counts of trails, areas, access, status, difficulty, length and region. |
 
-The app reads `trails.json`, `meta.json` and the geometry shards. Nothing else.
+The app reads the index, the region files it lists, `meta.json` and the geometry
+shards. Nothing else.
 
 ## The crawl
 
@@ -194,7 +196,7 @@ checked for them.
 
 ```bash
 npm run biking:crawl -- --batch 30   # collect the next regions
-npm run biking:build                 # build trails.json and meta.json
+npm run biking:build                 # build the trail index, region files and meta.json
 npm run validate:biking              # the gate
 ```
 

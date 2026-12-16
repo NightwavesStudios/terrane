@@ -1,0 +1,147 @@
+{
+ "regionId": "honduras",
+ "region": "Honduras",
+ "country": "Honduras",
+ "trails": [
+  {
+   "id": "honduras-lumes",
+   "slug": "lumes",
+   "name": "Lumes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Honduras",
+   "parentAreaId": "honduras-honduras",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Honduras, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm",
+   "regionId": "honduras",
+   "region": "Honduras",
+   "country": "Honduras",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": -86.89099,
+    "lat": 16.1136
+   },
+   "geometryFile": "honduras.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  },
+  {
+   "id": "honduras-sendero-hacia-la-torre-del-colibri",
+   "slug": "sendero-hacia-la-torre-del-colibri",
+   "name": "Sendero hacia la torre del colibrí",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Honduras",
+   "parentAreaId": "honduras-honduras",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Honduras, MTB scale 3, 0.8 km.",
+   "accessSourceId": "osm",
+   "regionId": "honduras",
+   "region": "Honduras",
+   "country": "Honduras",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": -88.79721,
+    "lat": 14.76704
+   },
+   "geometryFile": "honduras.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "honduras-honduras",
+   "slug": "honduras-honduras",
+   "name": "Honduras",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "honduras",
+   "region": "Honduras",
+   "country": "Honduras"
+  }
+ ],
+ "withheld": [
+  {
+   "id": "honduras-calle-el-volcancillo",
+   "name": "calle el volcancillo",
+   "region": "Honduras",
+   "reasons": [
+    "duplicate name at the same point (also in el-salvador)"
+   ]
+  }
+ ]
+}
