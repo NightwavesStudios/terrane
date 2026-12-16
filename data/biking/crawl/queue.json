@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "The world queue for the biking crawl. One entry is one riding region: a bbox inside a Geofabrik OpenStreetMap extract. The first entries are the reviewed local riding areas (level area). The rest cover every country: a country is one level-country entry, and a big country is split into its first-level states or areas (level state). Bbox is south,west,north,east. The crawl works the queue in batches and writes what it did to ledger.json, so a later run continues where the last one stopped. A region whose extract does not exist is recorded as a failure, not dropped.",
  "world": {
   "source": "https://download.geofabrik.de/index-v1.json",
@@ -746,7 +746,7 @@
    "country": "Mexico",
    "extract": "north-america/mexico",
    "bbox": [
-    17.0,
+    17,
     -96.8,
     17.16,
     -96.62
@@ -1547,7 +1547,7 @@
    "extract": "europe/malta/malta",
    "bbox": [
     35.51985,
-    14.0,
+    14,
     36.33296,
     14.8561
    ]
@@ -1644,7 +1644,7 @@
    "level": "country",
    "extract": "australia-oceania/new-caledonia/new-caledonia",
    "bbox": [
-    -25.0,
+    -25,
     157.9,
     -16.9,
     174.1
@@ -1687,9 +1687,9 @@
    "extract": "australia-oceania/fiji/fiji",
    "bbox": [
     -25.08127,
-    -180.0,
+    -180,
     -9.78332,
-    180.0
+    180
    ]
   },
   {
@@ -1890,8 +1890,8 @@
   },
   {
    "id": "sao-tome-and-principe",
-   "region": "S\u00e3o Tom\u00e9 and Principe",
-   "country": "S\u00e3o Tom\u00e9 and Principe",
+   "region": "São Tomé and Principe",
+   "country": "São Tomé and Principe",
    "countryCode": "ST",
    "level": "country",
    "extract": "africa/sao-tome-and-principe/sao-tome-and-principe",
@@ -1939,9 +1939,9 @@
    "extract": "australia-oceania/kiribati/kiribati",
    "bbox": [
     -13.83833,
-    -180.0,
+    -180,
     6.47228,
-    180.0
+    180
    ]
   },
   {
@@ -2352,7 +2352,7 @@
   },
   {
    "id": "karlovarsky",
-   "region": "Karlovarsk\u00fd kraj",
+   "region": "Karlovarský kraj",
    "country": "Czechia",
    "countryCode": "CZ",
    "level": "state",
@@ -2470,10 +2470,10 @@
    "level": "country",
    "extract": "antarctica/antarctica",
    "bbox": [
-    -90.0,
-    -180.0,
-    -60.0,
-    180.0
+    -90,
+    -180,
+    -60,
+    180
    ]
   },
   {
@@ -2870,7 +2870,7 @@
   },
   {
    "id": "liberecky",
-   "region": "Libereck\u00fd kraj",
+   "region": "Liberecký kraj",
    "country": "Czechia",
    "countryCode": "CZ",
    "level": "state",
@@ -3024,7 +3024,7 @@
   },
   {
    "id": "zlinsky",
-   "region": "Zl\u00ednsk\u00fd kraj",
+   "region": "Zlínský kraj",
    "country": "Czechia",
    "countryCode": "CZ",
    "level": "state",
@@ -3136,7 +3136,7 @@
   },
   {
    "id": "opolskie",
-   "region": "Wojew\u00f3dztwo opolskie<br />(Opole Voivodeship)",
+   "region": "Województwo opolskie<br />(Opole Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -3150,7 +3150,7 @@
   },
   {
    "id": "pardubicky",
-   "region": "Pardubick\u00fd kraj",
+   "region": "Pardubický kraj",
    "country": "Czechia",
    "countryCode": "CZ",
    "level": "state",
@@ -3234,7 +3234,7 @@
   },
   {
    "id": "olomoucky",
-   "region": "Olomouck\u00fd kraj",
+   "region": "Olomoucký kraj",
    "country": "Czechia",
    "countryCode": "CZ",
    "level": "state",
@@ -3248,7 +3248,7 @@
   },
   {
    "id": "kralovehradecky",
-   "region": "Kr\u00e1lov\u00e9hradeck\u00fd kraj",
+   "region": "Královéhradecký kraj",
    "country": "Czechia",
    "countryCode": "CZ",
    "level": "state",
@@ -3304,7 +3304,7 @@
   },
   {
    "id": "lubuskie",
-   "region": "Wojew\u00f3dztwo lubuskie<br />(Lubusz Voivodeship)",
+   "region": "Województwo lubuskie<br />(Lubusz Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -3388,7 +3388,7 @@
   },
   {
    "id": "pais-vasco",
-   "region": "Pa\u00eds Vasco",
+   "region": "País Vasco",
    "country": "Spain",
    "countryCode": "ES",
    "level": "state",
@@ -3416,7 +3416,7 @@
   },
   {
    "id": "plzensky",
-   "region": "Plze\u0148sk\u00fd kraj",
+   "region": "Plzeňský kraj",
    "country": "Czechia",
    "countryCode": "CZ",
    "level": "state",
@@ -3458,7 +3458,7 @@
   },
   {
    "id": "vysocina",
-   "region": "Kraj Vyso\u010dina",
+   "region": "Kraj Vysočina",
    "country": "Czechia",
    "countryCode": "CZ",
    "level": "state",
@@ -3514,7 +3514,7 @@
   },
   {
    "id": "sorlandet",
-   "region": "S\u00f8rlandet<br />(Southern Norway)",
+   "region": "Sørlandet<br />(Southern Norway)",
    "country": "Norway",
    "countryCode": "NO",
    "level": "state",
@@ -3542,7 +3542,7 @@
   },
   {
    "id": "podlaskie",
-   "region": "Wojew\u00f3dztwo podlaskie<br />(Podlaskie Voivodeship)",
+   "region": "Województwo podlaskie<br />(Podlaskie Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -3556,7 +3556,7 @@
   },
   {
    "id": "moravskoslezky",
-   "region": "Moravskoslezsk\u00fd kraj",
+   "region": "Moravskoslezský kraj",
    "country": "Czechia",
    "countryCode": "CZ",
    "level": "state",
@@ -3668,7 +3668,7 @@
   },
   {
    "id": "warminsko-mazurskie",
-   "region": "Wojew\u00f3dztwo warmi\u0144sko-mazurskie<br />(Warmian-Masurian Voivodeship)",
+   "region": "Województwo warmińsko-mazurskie<br />(Warmian-Masurian Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -3738,7 +3738,7 @@
   },
   {
    "id": "swietokrzyskie",
-   "region": "Wojew\u00f3dztwo \u015bwi\u0119tokrzyskie<br />(\u015awi\u0119tokrzyskie Voivodeship)",
+   "region": "Województwo świętokrzyskie<br />(Świętokrzyskie Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -3794,7 +3794,7 @@
   },
   {
    "id": "jihomoravsky",
-   "region": "Jihomoravsk\u00fd kraj",
+   "region": "Jihomoravský kraj",
    "country": "Czechia",
    "countryCode": "CZ",
    "level": "state",
@@ -3892,7 +3892,7 @@
   },
   {
    "id": "aragon",
-   "region": "Arag\u00f3n",
+   "region": "Aragón",
    "country": "Spain",
    "countryCode": "ES",
    "level": "state",
@@ -3906,7 +3906,7 @@
   },
   {
    "id": "jihocesky",
-   "region": "Jiho\u010desk\u00fd kraj",
+   "region": "Jihočeský kraj",
    "country": "Czechia",
    "countryCode": "CZ",
    "level": "state",
@@ -3920,7 +3920,7 @@
   },
   {
    "id": "zachodniopomorskie",
-   "region": "Wojew\u00f3dztwo zachodniopomorskie<br />(West Pomeranian Voivodeship)",
+   "region": "Województwo zachodniopomorskie<br />(West Pomeranian Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -4102,7 +4102,7 @@
   },
   {
    "id": "kujawsko-pomorskie",
-   "region": "Wojew\u00f3dztwo kujawsko-pomorskie<br />(Kuyavian-Pomeranian Voivodeship)",
+   "region": "Województwo kujawsko-pomorskie<br />(Kuyavian-Pomeranian Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -4186,7 +4186,7 @@
   },
   {
    "id": "ustecky",
-   "region": "\u00dasteck\u00fd kraj",
+   "region": "Ústecký kraj",
    "country": "Czechia",
    "countryCode": "CZ",
    "level": "state",
@@ -4298,7 +4298,7 @@
   },
   {
    "id": "pomorskie",
-   "region": "Wojew\u00f3dztwo pomorskie<br />(Pomeranian Voivodeship)",
+   "region": "Województwo pomorskie<br />(Pomeranian Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -4494,7 +4494,7 @@
   },
   {
    "id": "lodzkie",
-   "region": "Wojew\u00f3dztwo \u0142\u00f3dzkie<br />(\u0141\u00f3d\u017a Voivodeship)",
+   "region": "Województwo łódzkie<br />(Łódź Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -4564,7 +4564,7 @@
   },
   {
    "id": "lubelskie",
-   "region": "Wojew\u00f3dztwo lubelskie<br />(Lublin Voivodeship)",
+   "region": "Województwo lubelskie<br />(Lublin Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -4627,9 +4627,9 @@
    "extract": "north-america/us/alaska/alaska",
    "bbox": [
     49.8089,
-    -180.0,
+    -180,
     72.98845,
-    180.0
+    180
    ]
   },
   {
@@ -4732,7 +4732,7 @@
   },
   {
    "id": "podkarpackie",
-   "region": "Wojew\u00f3dztwo podkarpackie<br />(Subcarpathian Voivodeship)",
+   "region": "Województwo podkarpackie<br />(Subcarpathian Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -4802,7 +4802,7 @@
   },
   {
    "id": "wielkopolskie",
-   "region": "Wojew\u00f3dztwo wielkopolskie<br />(Greater Poland Voivodeship)",
+   "region": "Województwo wielkopolskie<br />(Greater Poland Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -4816,7 +4816,7 @@
   },
   {
    "id": "thueringen",
-   "region": "Th\u00fcringen",
+   "region": "Thüringen",
    "country": "Germany",
    "countryCode": "DE",
    "level": "state",
@@ -5026,7 +5026,7 @@
   },
   {
    "id": "castilla-y-leon",
-   "region": "Castilla y Le\u00f3n",
+   "region": "Castilla y León",
    "country": "Spain",
    "countryCode": "ES",
    "level": "state",
@@ -5054,7 +5054,7 @@
   },
   {
    "id": "stredocesky",
-   "region": "St\u0159edo\u010desk\u00fd kraj (with Praha)",
+   "region": "Středočeský kraj (with Praha)",
    "country": "Czechia",
    "countryCode": "CZ",
    "level": "state",
@@ -5082,7 +5082,7 @@
   },
   {
    "id": "dolnoslaskie",
-   "region": "Wojew\u00f3dztwo dolno\u015bl\u0105skie<br />(Lower Silesian Voivodeship)",
+   "region": "Województwo dolnośląskie<br />(Lower Silesian Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -5096,7 +5096,7 @@
   },
   {
    "id": "trondelag",
-   "region": "Tr\u00f8ndelag<br />(Central Norway)",
+   "region": "Trøndelag<br />(Central Norway)",
    "country": "Norway",
    "countryCode": "NO",
    "level": "state",
@@ -5110,7 +5110,7 @@
   },
   {
    "id": "slaskie",
-   "region": "Wojew\u00f3dztwo \u015bl\u0105skie<br />(Silesian Voivodeship)",
+   "region": "Województwo śląskie<br />(Silesian Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -5124,7 +5124,7 @@
   },
   {
    "id": "hokkaido",
-   "region": "Hokkaid\u014d",
+   "region": "Hokkaidō",
    "country": "Japan",
    "countryCode": "JP",
    "level": "state",
@@ -5180,7 +5180,7 @@
   },
   {
    "id": "andalucia",
-   "region": "Andaluc\u00eda",
+   "region": "Andalucía",
    "country": "Spain",
    "countryCode": "ES",
    "level": "state",
@@ -5250,7 +5250,7 @@
   },
   {
    "id": "malopolskie",
-   "region": "Wojew\u00f3dztwo ma\u0142opolskie<br />(Lesser Poland Voivodeship)",
+   "region": "Województwo małopolskie<br />(Lesser Poland Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -5460,7 +5460,7 @@
   },
   {
    "id": "chugoku",
-   "region": "Ch\u016bgoku region",
+   "region": "Chūgoku region",
    "country": "Japan",
    "countryCode": "JP",
    "level": "state",
@@ -5768,7 +5768,7 @@
   },
   {
    "id": "cataluna",
-   "region": "Catalu\u00f1a",
+   "region": "Cataluña",
    "country": "Spain",
    "countryCode": "ES",
    "level": "state",
@@ -5894,7 +5894,7 @@
   },
   {
    "id": "mazowieckie",
-   "region": "Wojew\u00f3dztwo mazowieckie<br />(Mazovian Voivodeship)",
+   "region": "Województwo mazowieckie<br />(Mazovian Voivodeship)",
    "country": "Poland",
    "countryCode": "PL",
    "level": "state",
@@ -5936,7 +5936,7 @@
   },
   {
    "id": "tohoku",
-   "region": "T\u014dhoku region",
+   "region": "Tōhoku region",
    "country": "Japan",
    "countryCode": "JP",
    "level": "state",
@@ -5964,7 +5964,7 @@
   },
   {
    "id": "kyushu",
-   "region": "Ky\u016bsh\u016b",
+   "region": "Kyūshū",
    "country": "Japan",
    "countryCode": "JP",
    "level": "state",
@@ -6566,7 +6566,7 @@
   },
   {
    "id": "ostlandet",
-   "region": "\u00d8stlandet<br />(Eastern Norway)",
+   "region": "Østlandet<br />(Eastern Norway)",
    "country": "Norway",
    "countryCode": "NO",
    "level": "state",
@@ -6622,7 +6622,7 @@
   },
   {
    "id": "chubu",
-   "region": "Ch\u016bbu region",
+   "region": "Chūbu region",
    "country": "Japan",
    "countryCode": "JP",
    "level": "state",
@@ -6636,7 +6636,7 @@
   },
   {
    "id": "kanto",
-   "region": "Kant\u014d region",
+   "region": "Kantō region",
    "country": "Japan",
    "countryCode": "JP",
    "level": "state",
@@ -6748,7 +6748,7 @@
   },
   {
    "id": "baden-wuerttemberg",
-   "region": "Baden-W\u00fcrttemberg",
+   "region": "Baden-Württemberg",
    "country": "Germany",
    "countryCode": "DE",
    "level": "state",
@@ -7070,9 +7070,9 @@
   },
   {
    "id": "ile-de-clipperton",
-   "region": "French Polynesia",
-   "country": "French Polynesia",
-   "countryCode": "PF",
+   "region": "Clipperton Island",
+   "country": "Clipperton Island",
+   "countryCode": "CP",
    "level": "country",
    "extract": "australia-oceania/ile-de-clipperton/ile-de-clipperton",
    "bbox": [
@@ -7203,9 +7203,9 @@
    "extract": "australia-oceania/tuvalu/tuvalu",
    "bbox": [
     -13.24039,
-    -180.0,
+    -180,
     -4.06165,
-    180.0
+    180
    ]
   },
   {
@@ -7448,8 +7448,8 @@
   },
   {
    "id": "curacao-cw",
-   "region": "Cura\u00e7ao",
-   "country": "Cura\u00e7ao",
+   "region": "Curaçao",
+   "country": "Curaçao",
    "countryCode": "CW",
    "level": "country",
    "extract": "central-america/central-america",

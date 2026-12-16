@@ -8,92 +8,17 @@
  },
  "counts": {
   "regions": 578,
-  "done": 504,
+  "done": 519,
   "failed": 0,
-  "queued": 74,
-  "trails": 99864,
+  "queued": 59,
+  "trails": 99865,
   "official": 7910,
-  "mapOnly": 91954,
+  "mapOnly": 91955,
   "withheld": 74159,
-  "areas": 928,
-  "empty": 98
+  "areas": 929,
+  "empty": 112
  },
  "queued": [
-  {
-   "id": "ile-de-clipperton",
-   "region": "French Polynesia",
-   "country": "French Polynesia"
-  },
-  {
-   "id": "heard-island-and-mcdonald-islands-hm",
-   "region": "Heard Island and McDonald Islands",
-   "country": "Heard Island and McDonald Islands"
-  },
-  {
-   "id": "pitcairn-islands",
-   "region": "Pitcairn Islands",
-   "country": "Pitcairn Islands"
-  },
-  {
-   "id": "tokelau",
-   "region": "Tokelau",
-   "country": "Tokelau"
-  },
-  {
-   "id": "coral-sea-islands",
-   "region": "Coral Sea Islands",
-   "country": "Australia"
-  },
-  {
-   "id": "christmas-island",
-   "region": "Christmas Island",
-   "country": "Australia"
-  },
-  {
-   "id": "cocos-islands",
-   "region": "Cocos (Keeling) Islands",
-   "country": "Australia"
-  },
-  {
-   "id": "nauru",
-   "region": "Nauru",
-   "country": "Nauru"
-  },
-  {
-   "id": "norfolk-island-nf",
-   "region": "Norfolk Island",
-   "country": "Norfolk Island"
-  },
-  {
-   "id": "tuvalu",
-   "region": "Tuvalu",
-   "country": "Tuvalu"
-  },
-  {
-   "id": "niue",
-   "region": "Niue",
-   "country": "Niue"
-  },
-  {
-   "id": "wallis-et-futuna",
-   "region": "Wallis and Futuna",
-   "country": "Wallis and Futuna"
-  },
-  {
-   "id": "ceuta",
-   "region": "Ceuta",
-   "country": "Spain"
-  },
-  {
-   "id": "monaco",
-   "region": "Monaco",
-   "country": "Monaco"
-  },
-  {
-   "id": "melilla",
-   "region": "Melilla",
-   "country": "Spain"
-  },
   {
    "id": "palau",
    "region": "Palau",
@@ -2059,6 +1984,23 @@
    "note": "trails carry the verified page: ICMBio Parque Nacional de Brasília visitation page names mapped Trilha Cristal Água and Arco Brasília / Trilha União route for cycling; the other 11 mapped trails stay map-only"
   },
   {
+   "id": "ceuta",
+   "region": "Ceuta",
+   "country": "Spain",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no official MTB route-line feed: CNIG IMBA returns zero features for Ceuta and the city Centro BTT was still being designed. No map-data trails were found.",
+   "source": null,
+   "sourceType": "CNIG IMBA returns zero features for Ceuta; city Centro BTT was still being designed; no named MTB route-line layer",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no official MTB route-line feed: CNIG IMBA returns zero features for Ceuta and the city Centro BTT was still being designed. No map-data trails were found."
+  },
+  {
    "id": "chad",
    "region": "Chad",
    "country": "Chad",
@@ -2129,6 +2071,23 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "christmas-island",
+   "region": "Christmas Island",
+   "country": "Australia",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB-specific route-line feed: official tourism promotes MTB riding on shared roads and walking tracks, and the open line dataset is the general road and field-track network, not named MTB routes. No map-data trails were found.",
+   "source": null,
+   "sourceType": "official tourism promotes MTB on shared roads and walking tracks; open line data are the general road and field-track network, not named MTB routes",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no MTB-specific route-line feed: official tourism promotes MTB riding on shared roads and walking tracks, and the open line dataset is the general road and field-track network, not named MTB routes. No map-data trails were found."
+  },
+  {
    "id": "chubu",
    "region": "Chūbu region",
    "country": "Japan",
@@ -2175,6 +2134,23 @@
    "withheld": 0,
    "areas": 0,
    "note": "no accessible named route-line feed: Daisen's MTB page has photos/map images only and the Tokuji outdoor-centre page gives course text without GPX/KML; prefecture cycling maps are road-cycling PDFs. No map-data shapes or point-only records were added."
+  },
+  {
+   "id": "cocos-islands",
+   "region": "Cocos (Keeling) Islands",
+   "country": "Australia",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: official spatial data cover roads and contours without MTB routes, and off-road cycling appears only as a future master-plan action. No map-data trails were found.",
+   "source": null,
+   "sourceType": "official spatial data cover roads and contours without MTB routes; off-road cycling appears only as a future master-plan action",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no MTB route-line source: official spatial data cover roads and contours without MTB routes, and off-road cycling appears only as a future master-plan action. No map-data trails were found."
   },
   {
    "id": "colombia",
@@ -2246,6 +2222,23 @@
    "areas": 1,
    "note": "no accessible named route-line feed: ICCN and CARPE portals publish protected-area polygons and forest layers only, with no trail or cycling lines. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "official protected-area/forest portals; no trail-line feed"
+  },
+  {
+   "id": "coral-sea-islands",
+   "region": "Coral Sea Islands",
+   "country": "Australia",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no trail or MTB source: the territory is almost entirely small cays and reefs, only Willis Island has resident staff and land access is prohibited. No map-data trails were found.",
+   "source": null,
+   "sourceType": "small cays and reefs; only Willis Island has resident staff and land access is prohibited; islands closed",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no trail or MTB source: the territory is almost entirely small cays and reefs, only Willis Island has resident staff and land access is prohibited. No map-data trails were found."
   },
   {
    "id": "costa-rica",
@@ -3771,6 +3764,23 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "heard-island-and-mcdonald-islands-hm",
+   "region": "Heard Island and McDonald Islands",
+   "country": "Heard Island and McDonald Islands",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no trail or MTB source: Heard and McDonald Islands are an uninhabited strict nature reserve with permit-controlled access for low-impact walking only and no cycling or trails. No map-data trails were found.",
+   "source": null,
+   "sourceType": "uninhabited strict nature reserve; permit-controlled access for low-impact walking only; no cycling or trails",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no trail or MTB source: Heard and McDonald Islands are an uninhabited strict nature reserve with permit-controlled access for low-impact walking only and no cycling or trails. No map-data trails were found."
+  },
+  {
    "id": "hebei",
    "region": "Hebei (with Beijing and Tianjin)",
    "country": "China",
@@ -4116,6 +4126,23 @@
    "withheld": 21,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "ile-de-clipperton",
+   "region": "Clipperton Island",
+   "country": "Clipperton Island",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: the official trail programme is pedestrian-only, TeFenua line data are road and topographic layers with no named MTB routes, and Clipperton is an uninhabited permit-controlled island. No map-data trails were found.",
+   "source": null,
+   "sourceType": "pedestrian trail programme only; TeFenua line data are roads and topography; Clipperton is an uninhabited permit-controlled island",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no MTB route-line source: the official trail programme is pedestrian-only, TeFenua line data are road and topographic layers with no named MTB routes, and Clipperton is an uninhabited permit-controlled island. No map-data trails were found."
   },
   {
    "id": "inner-mongolia",
@@ -5876,6 +5903,23 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "melilla",
+   "region": "Melilla",
+   "country": "Spain",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no official MTB route-line feed: CNIG IMBA returns zero features for Melilla and official open-data and tourism sources list events and itineraries without a named MTB route layer; mapped trails stay map-only. Map fallback: 1 mapped trail stays map-only.",
+   "source": null,
+   "sourceType": "CNIG IMBA returns zero features for Melilla; official open data and tourism list events and itineraries without a named MTB route-line layer",
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no official MTB route-line feed: CNIG IMBA returns zero features for Melilla and official open-data and tourism sources list events and itineraries without a named MTB route layer; mapped trails stay map-only. Map fallback: 1 mapped trail stays map-only."
+  },
+  {
    "id": "mexico",
    "region": "Mexico",
    "country": "Mexico",
@@ -5944,6 +5988,23 @@
    "withheld": 5,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "monaco",
+   "region": "Monaco",
+   "country": "Monaco",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: the official open-data catalogue has no MTB trail layer, the trails guide is app-based without bulk GPX/GeoJSON, and cycling material covers urban cycle paths. No map-data trails were found.",
+   "source": null,
+   "sourceType": "open-data catalogue has no MTB trail layer; trails guide is app-based without bulk GPX/GeoJSON; cycling material covers urban cycle paths",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no MTB route-line source: the official open-data catalogue has no MTB trail layer, the trails guide is app-based without bulk GPX/GeoJSON, and cycling material covers urban cycle paths. No map-data trails were found."
   },
   {
    "id": "mongolia",
@@ -6177,6 +6238,23 @@
    "withheld": 1,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "nauru",
+   "region": "Nauru",
+   "country": "Nauru",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: official visitor and environment data cover transport and land and environment layers, with no named MTB trail geometry. No map-data trails were found.",
+   "source": null,
+   "sourceType": "visitor information covers general transport; environment data portal has land and environment layers without named MTB trail geometry",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no MTB route-line source: official visitor and environment data cover transport and land and environment layers, with no named MTB trail geometry. No map-data trails were found."
   },
   {
    "id": "navarra",
@@ -6484,6 +6562,23 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
   },
   {
+   "id": "niue",
+   "region": "Niue",
+   "country": "Niue",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line source: the official island map shows bike-track lines only on a static PDF with no GPX/GeoJSON/WFS download or open licence. No map-data trails were found.",
+   "source": null,
+   "sourceType": "bike-track lines appear only on a static PDF map with no GPX/GeoJSON/WFS download or open licence",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line source: the official island map shows bike-track lines only on a static PDF with no GPX/GeoJSON/WFS download or open licence. No map-data trails were found."
+  },
+  {
    "id": "noord-brabant",
    "region": "Noord-Brabant",
    "country": "Netherlands",
@@ -6648,6 +6743,23 @@
    "areas": 1,
    "note": "no MTB-specific route-line feed: TFIS NRW has no Radwege or MTB collection and Radnetz NRW is a signed general cycle network, while MTB trails are regionally signed and not in a state dataset, so mapped trails stay map-only. Map fallback: 2308 mapped trails stay map-only.",
    "sourceType": "TFIS NRW has no Radwege or MTB collection; Radnetz NRW covers general signed cycle routes; MTB signage is regional and not in a state dataset"
+  },
+  {
+   "id": "norfolk-island-nf",
+   "region": "Norfolk Island",
+   "country": "Norfolk Island",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: the MTB network is a consultant-proposed masterplan, not a live route dataset, and official pages publish walking tracks and general cycling only. No map-data trails were found.",
+   "source": null,
+   "sourceType": "MTB network is a consultant-proposed masterplan, not a live route dataset; official pages publish walking tracks and general cycling only",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no MTB route-line source: the MTB network is a consultant-proposed masterplan, not a live route dataset, and official pages publish walking tracks and general cycling only. No map-data trails were found."
   },
   {
    "id": "norte",
@@ -7414,6 +7526,23 @@
    "areas": 1,
    "note": "no accessible MTB route-line feed: official Philippine tourism pages describe MTB parks and trails in text with no GPX/KML/GeoJSON dataset or stated open licence, so mapped trails stay map-only. Map fallback: 41 mapped trails stay map-only.",
    "sourceType": "official tourism and environment pages describe MTB parks and trails in text; no route-line download or open licence"
+  },
+  {
+   "id": "pitcairn-islands",
+   "region": "Pitcairn Islands",
+   "country": "Pitcairn Islands",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: official visitor activities are walking and eco-trails plus quad-bike tours, with no designated MTB network or published route geometry. No map-data trails were found.",
+   "source": null,
+   "sourceType": "official visitor activities are walking and eco-trails plus quad-bike tours; no named MTB network or route geometry",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no MTB route-line source: official visitor activities are walking and eco-trails plus quad-bike tours, with no designated MTB network or published route geometry. No map-data trails were found."
   },
   {
    "id": "plzensky",
@@ -9719,6 +9848,23 @@
    "note": "trails carry the verified page: TokaiMTB trail-association pages and approved trail map for four named trails; the other 3 mapped trails stay map-only"
   },
   {
+   "id": "tokelau",
+   "region": "Tokelau",
+   "country": "Tokelau",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no trail or MTB source: the government publishes no trail dataset or MTB network, and transport is by boat and a few vehicles on coral tracks. No map-data trails were found.",
+   "source": null,
+   "sourceType": "no trail dataset or marked MTB network; transport by boat and a few vehicles on coral tracks",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no trail or MTB source: the government publishes no trail dataset or MTB network, and transport is by boat and a few vehicles on coral tracks. No map-data trails were found."
+  },
+  {
    "id": "tonga",
    "region": "Tonga",
    "country": "Tonga",
@@ -9879,6 +10025,23 @@
    "withheld": 0,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "tuvalu",
+   "region": "Tuvalu",
+   "country": "Tuvalu",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: official tourism promotes motorbike and scooter touring, and the national ArcGIS hub has no MTB route layer. No map-data trails were found.",
+   "source": null,
+   "sourceType": "official tourism promotes motorbike and scooter touring; national ArcGIS hub has no MTB route layer",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no MTB route-line source: official tourism promotes motorbike and scooter touring, and the national ArcGIS hub has no MTB route layer. No map-data trails were found."
   },
   {
    "id": "tweed-valley-scotland",
@@ -11583,6 +11746,23 @@
    "withheld": 93,
    "areas": 1,
    "note": "trails carry the verified page: Natural Resources Wales Cwm Carn pages (4 mapped trails) and Brechfa Byrgwm/Abergorlech pages (4 mapped trails) cover 8 of the 249 mapped trails; the other 241 mapped trails stay map-only"
+  },
+  {
+   "id": "wallis-et-futuna",
+   "region": "Wallis and Futuna",
+   "country": "Wallis and Futuna",
+   "batch": "2026-12-16",
+   "finished": "2026-12-16",
+   "access": "map-only",
+   "accessScope": "no MTB route-line source: official route content is hiking itineraries and official maps are PDF tourist maps without MTB geometry or an open geospatial service. No map-data trails were found.",
+   "source": null,
+   "sourceType": "official route content is hiking itineraries; official maps are PDF tourist maps without MTB geometry or open geospatial service",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no MTB route-line source: official route content is hiking itineraries and official maps are PDF tourist maps without MTB geometry or an open geospatial service. No map-data trails were found."
   },
   {
    "id": "warminsko-mazurskie",

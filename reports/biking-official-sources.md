@@ -639,3 +639,43 @@ New official sources:
 | Nunavut | 0 | 0 | 0 | No MTB route-line feed: Parks Canada Trails APCA has zero biking trails in Nunavut and Nunavut Parks publishes PDF park maps without route geometry; no map trails were found. |
 | England | 162 official | 162 | 5432 | Official Forestry England Recreation Routes (Mountain Bike, Downhill, Cross Country; Official status) cover 162 official trails; all map-only fill was withheld because the region has an official source. |
 | Ashmore and Cartier Islands | 0 | 0 | 0 | No trail or MTB source: the territory is uninhabited coral cays with marine-park zones and no roads, trails or cycling access; the 22 KB Geofabrik extract had no trails. |
+
+## Next main queue batch: 15 regions, official-first checks plus map fallback (2026-12-16, sixth batch)
+
+The next 15 queued regions were small island territories and the Spanish enclaves Ceuta and Melilla, plus Monaco. All 15 Geofabrik extracts are below the crawler's 1 MB minimum, so the crawler marked them failed. I downloaded each small extract and ran the collector directly. The 15 extracts are valid PBF files of 43 KB to 804 KB. Official-first checks found no usable named MTB route-line feed for any region. Fourteen regions have no mapped trails in the extract; Melilla has one mapped trail, Sendero "Barranco del Nano" (1.6 km), which stays map-only with the existing badge. The batch adds 1 published trail, 1 riding area and 0 withheld entries. The queue id `ile-de-clipperton` was labelled French Polynesia in error; its bbox is Clipperton Island. I corrected the queue and record label to Clipperton Island so it does not clash with the separate French Polynesia region.
+
+Official sources checked (recorded with URLs in `data/biking/sources.json`; none has a usable named MTB route-line feed):
+
+- Clipperton Island — Service du tourisme de Polynésie française, TeFenua open data and Ministère des Outre-Mer: https://www.tefenua.data.gov.pf/
+- Heard Island and McDonald Islands — Australian Antarctic Program: https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island
+- Pitcairn Islands — Pitcairn Islands Tourism and UK FCDO: https://www.visitpitcairn.pn/activities
+- Tokelau — Tokelau Government: https://www.tokelau.org.nz/Tokelau+Government/Visiting+Tokelau/Tourist+Information.html
+- Coral Sea Islands — Australian Department of Infrastructure and Parks Australia: https://www.infrastructure.gov.au/territories-regions/territories/coral-sea-islands
+- Christmas Island — Parks Australia, Christmas Island Tourism and WA Landgate road network: https://christmasislandnationalpark.gov.au/things-do/activities/walks
+- Cocos (Keeling) Islands — Cocos tourism and WA Landgate: https://catalogue.data.wa.gov.au/dataset/cocos-keeling-islands-data-list
+- Nauru — Nauru Government and Nauru Environment Data Portal: https://nauru-data.sprep.org/
+- Norfolk Island — Norfolk Island Regional Council and Parks Australia: https://norfolkislandnationalpark.gov.au/things-do/walks
+- Tuvalu — Timeless Tuvalu and Tuvalu Country Data Hub: https://tuvalu-country-data-hub1-sdg.hub.arcgis.com/
+- Niue — Niue Tourism official island map: https://www.niueisland.com/library/files/niuemapnew.pdf
+- Wallis and Futuna — Tourisme à Wallis et Futuna and Préfecture cartographies: https://www.wallis-futuna.travel/a-voir-a-faire/itineraires-conseilles/16-itineraires-wallis
+- Ceuta — IDECeuta, Ciudad de Ceuta and CNIG IMBA: https://ide.ceuta.es/
+- Monaco — Monaco Open Data, Your Monaco and official cycling pages: https://data.gouvernement.mc/catalogue
+- Melilla — Melilla Open Data, Melilla Turismo and CNIG IMBA: https://melilla-datosabiertos.tao.es/dataset
+
+| Region | Official / map fallback | Published trails | Withheld | One-line result or reason |
+| --- | --- | ---: | ---: | --- |
+| Clipperton Island | 0 map-only | 0 | 0 | No MTB route-line source: the official trail programme is pedestrian-only, TeFenua line data are road and topographic layers with no named MTB routes, and Clipperton is an uninhabited permit-controlled island; no map trails were found. |
+| Heard Island and McDonald Islands | 0 map-only | 0 | 0 | No trail or MTB source: an uninhabited strict nature reserve with permit-controlled access for low-impact walking only and no cycling or trails; no map trails were found. |
+| Pitcairn Islands | 0 map-only | 0 | 0 | No MTB route-line source: official visitor activities are walking and eco-trails plus quad-bike tours, with no designated MTB network or published route geometry; no map trails were found. |
+| Tokelau | 0 map-only | 0 | 0 | No trail or MTB source: the government publishes no trail dataset or MTB network, and transport is by boat and a few vehicles on coral tracks; no map trails were found. |
+| Coral Sea Islands | 0 map-only | 0 | 0 | No trail or MTB source: the territory is almost entirely small cays and reefs, only Willis Island has resident staff and land access is prohibited; no map trails were found. |
+| Christmas Island | 0 map-only | 0 | 0 | No MTB-specific route-line feed: official tourism promotes MTB riding on shared roads and walking tracks, and the open line dataset is the general road and field-track network, not named MTB routes; no map trails were found. |
+| Cocos (Keeling) Islands | 0 map-only | 0 | 0 | No MTB route-line source: official spatial data cover roads and contours without MTB routes, and off-road cycling appears only as a future master-plan action; no map trails were found. |
+| Nauru | 0 map-only | 0 | 0 | No MTB route-line source: official visitor and environment data cover transport and land and environment layers, with no named MTB trail geometry; no map trails were found. |
+| Norfolk Island | 0 map-only | 0 | 0 | No MTB route-line source: the MTB network is a consultant-proposed masterplan, not a live route dataset, and official pages publish walking tracks and general cycling only; no map trails were found. |
+| Tuvalu | 0 map-only | 0 | 0 | No MTB route-line source: official tourism promotes motorbike and scooter touring, and the national ArcGIS hub has no MTB route layer; no map trails were found. |
+| Niue | 0 map-only | 0 | 0 | No reusable MTB route-line source: the official island map shows bike-track lines only on a static PDF with no GPX/GeoJSON/WFS download or open licence; no map trails were found. |
+| Wallis and Futuna | 0 map-only | 0 | 0 | No MTB route-line source: official route content is hiking itineraries and official maps are PDF tourist maps without MTB geometry or an open geospatial service; no map trails were found. |
+| Ceuta | 0 map-only | 0 | 0 | No official MTB route-line feed: CNIG IMBA returns zero features for Ceuta and the city Centro BTT was still being designed; no map trails were found. |
+| Monaco | 0 map-only | 0 | 0 | No MTB route-line source: the official open-data catalogue has no MTB trail layer, the trails guide is app-based without bulk GPX/GeoJSON, and cycling material covers urban cycle paths; no map trails were found. |
+| Melilla | 1 map-only | 1 | 0 | No official MTB route-line feed: CNIG IMBA returns zero features for Melilla and official open-data and tourism sources list events and itineraries without a named MTB route layer; Sendero "Barranco del Nano" stays map-only. |
