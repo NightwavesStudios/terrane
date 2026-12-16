@@ -540,9 +540,10 @@
       "shapes": null,
       "prefix": "ws",
       "extract": null,
-      "status": "skipped",
-      "reason": "The geoBoundaries ADM1 file is CC BY-SA 3.0. Share-alike cannot be reconciled with the ODbL catalogue, so no boundary is stored.",
-      "counts": null
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
     },
     {
       "id": "el-salvador",
@@ -579,9 +580,10 @@
       "shapes": null,
       "prefix": "re",
       "extract": null,
-      "status": "skipped",
-      "reason": "geoBoundaries has no ADM1 file for Réunion, so there is no boundary with a licence to name.",
-      "counts": null
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
     },
     {
       "id": "channel-islands",
@@ -592,9 +594,10 @@
       "shapes": null,
       "prefix": "gg",
       "extract": null,
-      "status": "skipped",
-      "reason": "No Geofabrik extract and no geoBoundaries ADM1 file for the Channel Islands.",
-      "counts": null
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
     },
     {
       "id": "scotland",
@@ -3445,8 +3448,8 @@
       "shapes": null,
       "prefix": "bm",
       "extract": "europe/united-kingdom/bermuda/bermuda",
-      "status": "skipped",
-      "reason": "geoBoundaries has no ADM1 file for Bermuda, so there is no boundary with a licence to name.",
+      "status": "pending",
+      "reason": null,
       "counts": null,
       "thin": false
     },
@@ -3515,8 +3518,8 @@
       "shapes": null,
       "prefix": "gp",
       "extract": "europe/france/guadeloupe/guadeloupe",
-      "status": "skipped",
-      "reason": "geoBoundaries has no ADM1 file for Guadeloupe, so there is no boundary with a licence to name.",
+      "status": "pending",
+      "reason": null,
       "counts": null,
       "thin": false
     },
@@ -3529,8 +3532,8 @@
       "shapes": null,
       "prefix": "mq",
       "extract": "europe/france/martinique/martinique",
-      "status": "skipped",
-      "reason": "geoBoundaries has no ADM1 file for Martinique, so there is no boundary with a licence to name.",
+      "status": "pending",
+      "reason": null,
       "counts": null,
       "thin": false
     },
@@ -3578,8 +3581,8 @@
       "shapes": null,
       "prefix": "nc",
       "extract": "australia-oceania/new-caledonia/new-caledonia",
-      "status": "skipped",
-      "reason": "geoBoundaries has no ADM1 file for New Caledonia, so there is no boundary with a licence to name.",
+      "status": "pending",
+      "reason": null,
       "counts": null,
       "thin": false
     },
@@ -3592,8 +3595,8 @@
       "shapes": null,
       "prefix": "ck",
       "extract": "australia-oceania/cook-islands/cook-islands",
-      "status": "skipped",
-      "reason": "geoBoundaries has no ADM1 file for Cook Islands, so there is no boundary with a licence to name.",
+      "status": "pending",
+      "reason": null,
       "counts": null,
       "thin": false
     },
@@ -4439,8 +4442,8 @@
       "shapes": null,
       "prefix": "jm",
       "extract": "central-america/jamaica/jamaica",
-      "status": "skipped",
-      "reason": "boundary licence is share-alike (Creative Commons Attribution-ShareAlike 2.0)",
+      "status": "pending",
+      "reason": null,
       "counts": null,
       "thin": false
     },
@@ -5370,8 +5373,8 @@
       "shapes": null,
       "prefix": "ag",
       "extract": null,
-      "status": "skipped",
-      "reason": "No Geofabrik OpenStreetMap extract is published for this country, so there is no extract to test.",
+      "status": "pending",
+      "reason": null,
       "counts": null,
       "thin": false
     },
@@ -5384,8 +5387,8 @@
       "shapes": null,
       "prefix": "bb",
       "extract": null,
-      "status": "skipped",
-      "reason": "No Geofabrik OpenStreetMap extract is published for this country, so there is no extract to test.",
+      "status": "pending",
+      "reason": null,
       "counts": null,
       "thin": false
     },
@@ -5440,8 +5443,8 @@
       "shapes": null,
       "prefix": "lc",
       "extract": null,
-      "status": "skipped",
-      "reason": "No Geofabrik OpenStreetMap extract is published for this country, so there is no extract to test.",
+      "status": "pending",
+      "reason": null,
       "counts": null,
       "thin": false
     },
@@ -5454,8 +5457,8 @@
       "shapes": null,
       "prefix": "vc",
       "extract": null,
-      "status": "skipped",
-      "reason": "No Geofabrik OpenStreetMap extract is published for this country, so there is no extract to test.",
+      "status": "pending",
+      "reason": null,
       "counts": null,
       "thin": false
     },
@@ -5468,8 +5471,8 @@
       "shapes": null,
       "prefix": "tt",
       "extract": null,
-      "status": "skipped",
-      "reason": "No Geofabrik OpenStreetMap extract is published for this country, so there is no extract to test.",
+      "status": "pending",
+      "reason": null,
       "counts": null,
       "thin": false
     },
@@ -5762,10 +5765,17 @@
       "shapes": null,
       "prefix": "au-qld",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-queensland.json (Snapper Rocks and Kirra) under regionId official-queensland; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "indonesia-sumba",
@@ -5818,10 +5828,17 @@
       "shapes": null,
       "prefix": "br-rj",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-rio-de-janeiro.json (Itaúna) under regionId official-rio-de-janeiro; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "brazil-santa-catarina",
@@ -5937,10 +5954,17 @@
       "shapes": null,
       "prefix": "pt-lei",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-leiria.json (Nazaré) under regionId official-leiria; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "portugal-madeira",
@@ -6014,10 +6038,17 @@
       "shapes": null,
       "prefix": "ma-sm",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-souss-massa.json (Banana Point, La Source, Devil's Rock, Desert Point, Boilers and Tamri Beach) under regionId official-souss-massa; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "morocco-marrakesh-safi",
@@ -6175,10 +6206,17 @@
       "shapes": null,
       "prefix": "cl-vs",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-valparaiso.json (Reñaca) under regionId official-valparaiso; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "chile-ohiggins",
@@ -6189,10 +6227,17 @@
       "shapes": null,
       "prefix": "cl-li",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-ohiggins.json (Punta de Lobos) under regionId official-ohiggins; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "chile-maule",
@@ -6308,10 +6353,17 @@
       "shapes": null,
       "prefix": "pe-lal",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-la-libertad.json (Huanchaco and Chicama) under regionId official-la-libertad; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "peru-piura",
@@ -6322,10 +6374,17 @@
       "shapes": null,
       "prefix": "pe-piu",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-piura.json (Cabo Blanco and Máncora) under regionId official-piura; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "peru-lima",
@@ -6546,10 +6605,17 @@
       "shapes": null,
       "prefix": "br-es",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official Espírito Santo and Guarapari pages: they name praias for surf, but give no coordinates or break point. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "brazil-parana",
@@ -6560,10 +6626,17 @@
       "shapes": null,
       "prefix": "br-pr",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official Paraná tourism and IAT pages: they name Pico de Matinhos and new surf points, but give no coordinates or break point. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "brazil-ceara",
@@ -6616,10 +6689,17 @@
       "shapes": null,
       "prefix": "pf-moo",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-moorea.json (Haapiti and Atiha) under regionId official-moorea; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "french-polynesia-tikehau",
@@ -6630,10 +6710,17 @@
       "shapes": null,
       "prefix": "pf-tik",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-tikehau.json (Tuheiava) under regionId official-tikehau; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "western-sahara",
@@ -6959,10 +7046,17 @@
       "shapes": null,
       "prefix": "br-ap",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked the official Amapá tourism portal: no named surf break with a locatable point found. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "brazil-maranhao",
@@ -6973,10 +7067,17 @@
       "shapes": null,
       "prefix": "br-ma",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official São Luís tourism pages: surf is common on several beaches, but no surf break or point is named. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "brazil-piaui",
@@ -6987,10 +7088,17 @@
       "shapes": null,
       "prefix": "br-pi",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official Piauí tourism pages: no named surf break with a locatable point found. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "brazil-rio-grande-do-norte",
@@ -7001,10 +7109,17 @@
       "shapes": null,
       "prefix": "br-rn",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official Natal PDF Circuito de Natal em Coordenadas: Praia dos Artistas is named for surf, but the maps give no coordinate text for the beach. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "brazil-paraiba",
@@ -7015,10 +7130,17 @@
       "shapes": null,
       "prefix": "br-pb",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official João Pessoa tourism pages: the surf page describes surf but names no break with a locatable point. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "brazil-alagoas",
@@ -7029,10 +7151,17 @@
       "shapes": null,
       "prefix": "br-al",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official Maceió page Posto 7: it names a surf practice point, but gives no coordinates or map point. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "brazil-sergipe",
@@ -7043,10 +7172,17 @@
       "shapes": null,
       "prefix": "br-se",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official Aracaju news page: Praia do Havaizinho is named for surf, but no coordinates or map point are given. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "argentina-buenos-aires",
@@ -7099,10 +7235,17 @@
       "shapes": null,
       "prefix": "uy-ro",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-rocha.json (Playa La Aguada, Playa La Balconada, Playa de Costa Azul, Playa del Barco and Playa del Rivero) under regionId official-rocha; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "uruguay-canelones",
@@ -7365,10 +7508,17 @@
       "shapes": null,
       "prefix": "sv-ll",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-el-salvador.json (Punta Roca, El Tunco, El Zonte, El Palmarcito, El Cocal, Las Flores, San Blas, K59, El Sunzal and Mizata) under regionId official-el-salvador; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "el-salvador-sonsonate",
@@ -7400,10 +7550,17 @@
       "shapes": null,
       "prefix": "do-pp",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-dr-puerto-plata.json (Playa Encuentro and Playa Grande) under regionId official-dr-puerto-plata; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "dominican-republic-barahona",
@@ -7414,10 +7571,17 @@
       "shapes": null,
       "prefix": "do-bh",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-dr-barahona.json (Bahoruco Beach) under regionId official-dr-barahona; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "dominican-republic-la-altagracia",
@@ -7428,10 +7592,17 @@
       "shapes": null,
       "prefix": "do-la",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-dr-la-altagracia.json (Macao Beach) under regionId official-dr-la-altagracia; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "dominican-republic-peravia",
@@ -7442,10 +7613,17 @@
       "shapes": null,
       "prefix": "do-pr",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-dr-peravia.json (Patos Beach) under regionId official-dr-peravia; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "dominican-republic-santo-domingo",
@@ -7456,10 +7634,17 @@
       "shapes": null,
       "prefix": "do-sd",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Already covered by official-dr-santo-domingo.json (La Boya Beach) under regionId official-dr-santo-domingo; no duplicate break added. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "chile-arica-y-parinacota",
@@ -7491,10 +7676,17 @@
       "shapes": null,
       "prefix": "cl-ta",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official Chile Travel Iquique page: Cavancha is named for surfing, but no coordinates or break point are given. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "chile-antofagasta",
@@ -7505,10 +7697,17 @@
       "shapes": null,
       "prefix": "cl-an",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official Chile Travel Antofagasta page: waves for surfing are mentioned, but no named break or point is given. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "chile-atacama",
@@ -7519,10 +7718,17 @@
       "shapes": null,
       "prefix": "cl-at",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official Chile Travel Atacama pages: Portofino, Flamenco and El Pulpo are named for surf, but no coordinates or break point are given. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "chile-coquimbo",
@@ -7533,10 +7739,17 @@
       "shapes": null,
       "prefix": "cl-co",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official Chile Travel Coquimbo pages: Totoralillo is named for surf, but no coordinates or break point are given. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "chile-nuble",
@@ -7547,10 +7760,17 @@
       "shapes": null,
       "prefix": "cl-nb",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official Chile Travel pages: no named surf break with a locatable point found for Ñuble. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "peru-lambayeque",
@@ -7603,10 +7823,17 @@
       "shapes": null,
       "prefix": "pe-are",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official Peru Travel and MINCETUR pages: Mejía and Jihuay are named for surf or water sports, but no surf break point is given. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "peru-moquegua",
@@ -7617,10 +7844,17 @@
       "shapes": null,
       "prefix": "pe-moq",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Checked official Peru Travel Moquegua pages: Ilo beaches are listed for calm water and camping, with no named surf break or point. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2026-12-16",
+      "boundarySource": null
     },
     {
       "id": "peru-callao",
@@ -7852,6 +8086,650 @@
       "thin": true,
       "testedAt": "2026-12-16",
       "boundarySource": null
+    },
+    {
+      "id": "brazil-para",
+      "label": "Pará",
+      "country": "Brazil",
+      "iso": "BRA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "br-pa",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "mexico-sonora",
+      "label": "Sonora",
+      "country": "Mexico",
+      "iso": "MEX",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "mx-son",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "argentina-chubut",
+      "label": "Chubut",
+      "country": "Argentina",
+      "iso": "ARG",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ar-chu",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "argentina-rio-negro",
+      "label": "Río Negro",
+      "country": "Argentina",
+      "iso": "ARG",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ar-rn",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "argentina-santa-cruz",
+      "label": "Santa Cruz",
+      "country": "Argentina",
+      "iso": "ARG",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ar-sc",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "argentina-tierra-del-fuego",
+      "label": "Tierra del Fuego",
+      "country": "Argentina",
+      "iso": "ARG",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ar-tf",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "chile-aysen",
+      "label": "Aysén",
+      "country": "Chile",
+      "iso": "CHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "cl-ai",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "chile-magallanes",
+      "label": "Magallanes",
+      "country": "Chile",
+      "iso": "CHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "cl-ma",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "peru-tacna",
+      "label": "Tacna",
+      "country": "Peru",
+      "iso": "PER",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "pe-tac",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "portugal-coimbra",
+      "label": "Coimbra",
+      "country": "Portugal",
+      "iso": "PRT",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "pt-coi",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "morocco-guelmim-oued-noun",
+      "label": "Guelmim-Oued Noun",
+      "country": "Morocco",
+      "iso": "MAR",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ma-gon",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "morocco-laayoune-sakia-el-hamra",
+      "label": "Laâyoune-Sakia El Hamra",
+      "country": "Morocco",
+      "iso": "MAR",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ma-lsh",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "morocco-dakhla-oued-ed-dahab",
+      "label": "Dakhla-Oued Ed-Dahab",
+      "country": "Morocco",
+      "iso": "MAR",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ma-doe",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "india-andaman-and-nicobar-islands",
+      "label": "Andaman and Nicobar Islands",
+      "country": "India",
+      "iso": "IND",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "in-an",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "india-lakshadweep",
+      "label": "Lakshadweep",
+      "country": "India",
+      "iso": "IND",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "in-ld",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "indonesia-nias",
+      "label": "Nias",
+      "country": "Indonesia",
+      "iso": "IDN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "id-nias",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "indonesia-simeulue",
+      "label": "Simeulue",
+      "country": "Indonesia",
+      "iso": "IDN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "id-smr",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "indonesia-rote",
+      "label": "Rote",
+      "country": "Indonesia",
+      "iso": "IDN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "id-rot",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-siargao",
+      "label": "Siargao",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-sia",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-la-union",
+      "label": "La Union",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-lun",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "philippines-aurora",
+      "label": "Aurora",
+      "country": "Philippines",
+      "iso": "PHL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ph-aur",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "japan-okinawa",
+      "label": "Okinawa",
+      "country": "Japan",
+      "iso": "JPN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "jp-oki",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "south-korea-jeju",
+      "label": "Jeju",
+      "country": "South Korea",
+      "iso": "KOR",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "kr-jeju",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "england-devon",
+      "label": "Devon",
+      "country": "United Kingdom",
+      "iso": "GBR",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "gb-dev",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "england-dorset",
+      "label": "Dorset",
+      "country": "United Kingdom",
+      "iso": "GBR",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "gb-dor",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "england-north-yorkshire",
+      "label": "North Yorkshire",
+      "country": "United Kingdom",
+      "iso": "GBR",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "gb-nyo",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "england-northumberland",
+      "label": "Northumberland",
+      "country": "United Kingdom",
+      "iso": "GBR",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "gb-nbl",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "england-cumbria",
+      "label": "Cumbria",
+      "country": "United Kingdom",
+      "iso": "GBR",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "gb-cum",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "england-isle-of-wight",
+      "label": "Isle of Wight",
+      "country": "United Kingdom",
+      "iso": "GBR",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "gb-iow",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "england-isles-of-scilly",
+      "label": "Isles of Scilly",
+      "country": "United Kingdom",
+      "iso": "GBR",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "gb-ios",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "ireland-donegal",
+      "label": "Donegal",
+      "country": "Ireland",
+      "iso": "IRL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ie-dl",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "ireland-sligo",
+      "label": "Sligo",
+      "country": "Ireland",
+      "iso": "IRL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ie-so",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "ireland-clare",
+      "label": "Clare",
+      "country": "Ireland",
+      "iso": "IRL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ie-ce",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "ireland-kerry",
+      "label": "Kerry",
+      "country": "Ireland",
+      "iso": "IRL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ie-ky",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "ireland-cork",
+      "label": "Cork",
+      "country": "Ireland",
+      "iso": "IRL",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "ie-co",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "panama-bocas-del-toro",
+      "label": "Bocas del Toro",
+      "country": "Panama",
+      "iso": "PAN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "pa-bt",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "panama-veraguas",
+      "label": "Veraguas",
+      "country": "Panama",
+      "iso": "PAN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "pa-ve",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "panama-cocle",
+      "label": "Coclé",
+      "country": "Panama",
+      "iso": "PAN",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "pa-cc",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "papua-new-guinea-new-ireland",
+      "label": "New Ireland",
+      "country": "Papua New Guinea",
+      "iso": "PNG",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "pg-ni",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "papua-new-guinea-madang",
+      "label": "Madang",
+      "country": "Papua New Guinea",
+      "iso": "PNG",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "pg-mad",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "papua-new-guinea-west-new-britain",
+      "label": "West New Britain",
+      "country": "Papua New Guinea",
+      "iso": "PNG",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "pg-wnb",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "mozambique-inhambane",
+      "label": "Inhambane",
+      "country": "Mozambique",
+      "iso": "MOZ",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "mz-inh",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "mozambique-maputo",
+      "label": "Maputo",
+      "country": "Mozambique",
+      "iso": "MOZ",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "mz-mp",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "tanzania-zanzibar",
+      "label": "Zanzibar",
+      "country": "Tanzania",
+      "iso": "TZA",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "tz-zan",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "bahamas-eleuthera",
+      "label": "Eleuthera",
+      "country": "Bahamas",
+      "iso": "BHS",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "bs-ele",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
+    },
+    {
+      "id": "fiji-viti-levu",
+      "label": "Viti Levu",
+      "country": "Fiji",
+      "iso": "FJI",
+      "adm": 1,
+      "shapes": null,
+      "prefix": "fj-vl",
+      "extract": null,
+      "status": "pending",
+      "reason": null,
+      "counts": null,
+      "thin": false
     }
   ]
 }
