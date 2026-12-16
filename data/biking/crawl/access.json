@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "The access decision for each crawled region. official: a land-manager or operator page on the manager's own domain states that mountain biking is allowed or available for the area, and the page was read from this machine. map-only: no such page, so the trails publish with the map-data-only badge and rank below the verified ones. single-trail: a page was found for one named trail only, so the region stays map-only until the per-trail pass.",
  "regions": {
   "whistler-british-columbia": {
@@ -1250,6 +1250,133 @@
   "utrecht": {
    "access": "map-only",
    "scope": "Nationaal Park Utrechtse Heuvelrug's vignette list names Rhenen, Kwintelooijen, Specialized-Amerongen, Leersum, Cannondale-Zeist, Continental-Austerlitz, Kinderroute Austerlitz, Soest, Hoge Vuursche and Lage Vuursche, and Staatsbosbeheer names Mountainbikeroute Amerongse Berg, Austerlitz, Hoge Vuursche and Lage Vuursche; none of the 82 mapped lines matches an official route name; all stay map-only"
+  },
+  "berlin": {
+   "access": "map-only",
+   "scope": "Berliner Forsten pages for Hobrechtswald and M\u00fcggelberge describe multi-use forest paths and mention mountain bikers on the former Rodelbahn, but no official land-manager page names a designated MTB trail among the 95 mapped lines; all stay map-only"
+  },
+  "limburg": {
+   "access": "map-only",
+   "scope": "MOZL (Stichting Mountainbike Ontwikkeling Zuid-Limburg) routes page lists 25 official routes (including Grensmaasvallei Family Ride, Valkenburg (Cauberg)-route and Parkstad: Brunssummerheide-route) with a rules page, but none of the 493 mapped line names matches an official route name; all stay map-only"
+  },
+  "us-arkansas": {
+   "access": "official",
+   "scope": "Arkansas State Parks Devil's Den State Park Monument Trail page for 7 mapped trails; the other 541 mapped trails stay map-only",
+   "source": "ar-state-parks-devils-den"
+  },
+  "us-nebraska": {
+   "access": "official",
+   "scope": "Nebraska Game & Parks Platte River State Park page and 2024 mountain-bike trail map for 7 mapped trails; the other 76 mapped trails stay map-only",
+   "source": "ne-platte-river-mtb"
+  },
+  "us-montana": {
+   "access": "map-only",
+   "scope": "Montana FWP pages for Lewis & Clark Caverns State Park list biking and a 2021 trail guide names Cave Gulch, East Side, Middle View, Fishing Access/Limespur, DanMor Gypsum Mine, Greer Gulch and Nature Loop (Greer Gulch and Nature Loop closed to biking), but none of the 834 mapped lines in the Montana extract matches those park trail names; all stay map-only"
+  },
+  "georgia": {
+   "access": "map-only",
+   "scope": "National Parks of Georgia Borjomi-Kharagauli bike-tour page names Likani Valley, St. Andrew Trail, Kvabiskhevi Trail, Nikoloz Romanovi Trail, Footprint Trail, Panorama Trail, Shepherds' Trail and Zekari Overpass Trail, but none of the 6 mapped lines matches those names; all stay map-only"
+  },
+  "gambia-gm": {
+   "access": "map-only",
+   "scope": "Gambia Tourism Board official country guide and Ninki Nanka Trail product manual describe guided bike tours (Ninki Nanka Trail, Bike Tours of Janjanbureh and Villages) and no specific MTB trail; the only mapped line Route Mansarenko - Karang Baa - Karang does not match; stays map-only"
+  },
+  "senegal-sn": {
+   "access": "map-only",
+   "scope": "Licensed operator Casamance VTT lists guided MTB excursions (Excursion MTB \u2013 For\u00eat Class\u00e9e ref A03, Excursion Boukott MTB ref A05, Excursion VTT \u2013 Oulouf ref A02; booking required, max 12), but none of the 5 mapped lines matches those operator route names; all stay map-only"
+  },
+  "kujawsko-pomorskie": {
+   "access": "map-only",
+   "scope": "Kuyavian-Pomeranian regional portal (Urz\u0105d Marsza\u0142kowski) names MTB routes Przez Pa\u0142uki MTB (37.2 km) and G\u00f3ry \u0141osiowe (15.6 km), but none of the 64 mapped line names matches those routes; all stay map-only"
+  },
+  "castilla-la-mancha": {
+   "access": "official",
+   "scope": "Castilla-La Mancha protected-area BTT 02 page for mapped Ruta del R\u00edo Zarzas; the other 347 mapped trails stay map-only",
+   "source": "clm-alto-tajo-zarzas"
+  },
+  "hebei": {
+   "access": "map-only",
+   "scope": "Thaiwoo Ski Resort operator pages list a summer family mountain-bike road tour and a bike park with difficulty classes but name no individual trail; Hebei Sports Bureau names Super green in a news-style article, not a trail operator page; the Hebei extract has no mapped candidate trails; do not retry"
+  },
+  "sichuan": {
+   "access": "map-only",
+   "scope": "Siguniangshan Scenic Area Administration page names a 10 km mountain-bike route at Renshenguoping in Shuangqiaogou and lists two event-only race courses; neither of the 2 mapped lines (012, \u5173\u95e8\u77f3) matches; both stay map-only"
+  },
+  "north-eastern-zone": {
+   "access": "map-only",
+   "scope": "Sikkim Tourism and Civil Aviation Department adventure-tourism page names five long MTB itineraries (for example Gangtok\u2013Rumtek\u2013Sang\u2013Sirwani\u2013Temi...); none of the 2 mapped lines (Farm Road, Gorkhey to Bhareng Trek route) matches; both stay map-only"
+  },
+  "afghanistan": {
+   "access": "map-only",
+   "scope": "no readable official Afghan government, park, forestry or tourism-operator page names a mountain-bike trail; bamiyantourism.gov.af was unreachable and ATIS/Visit Bamyan are travel guides, not land-manager pages; the Afghanistan extract has no mapped candidate trails; do not retry"
+  },
+  "ustecky": {
+   "access": "map-only",
+   "scope": "\u00dasteck\u00fd kraj regional authority page names P\u00e1nevn\u00ed cyklotrasa (105 km through Kada\u0148\u2013Chomutov\u2013Most\u2013B\u00edlina\u2013Teplice\u2013\u00dast\u00ed nad Labem, suitable for MTB), but none of the 160 mapped line names matches; all stay map-only"
+  },
+  "galicia": {
+   "access": "map-only",
+   "scope": "Ribeira Sacra official tourism portal lists BTT routes (Circular de Nogueira, Circular da Teixeira, Circular dos bosques e vi\u00f1as, F\u00e1brica da Luz, Os Torgais, Circular de Parada) and Xunta turismo.gal lists 12 numbered MTB routes; none of the 237 mapped line names matches those official routes; all stay map-only"
+  },
+  "overijssel": {
+   "access": "map-only",
+   "scope": "Staatsbosbeheer names Mountainbikeroute Hardenberg (22 km), Natuurmonumenten names MTB-route rondom Oldenzaal (35.7 km, MTB vignette recommended), IJssellandschap describes four linked Salland routes over Wechelerveld, Spijkvoorde, Landgoed de Bannink, de Kiekenbelt, de Oostermaet and de Zandbelt, and VisitSalland lists eight routes (Hellendoorn, Holterberg, IJsselland, Oostermaet, Reggedal, Rijssen, Salland, Wechelerveld); none of the 278 mapped lines is named as an official route (Track Wechelerveld and Track Zandbelt are local path names, not route names); all stay map-only"
+  },
+  "western-australia": {
+   "access": "official",
+   "scope": "DBCA Wambenger Trails page for mapped Sika Trail; the other 214 mapped trails stay map-only",
+   "source": "wa-dbca-wambenger-trails"
+  },
+  "ghana": {
+   "access": "map-only",
+   "scope": "Ghana Tourism Authority Visit Ghana page says Kyabobo National Park offers mountain biking (a 4-hour ride around Breast Mountain to Keri village) and Forestry Commission says biking at Kyabobo, but no official page names a mapped trail; the only 2 mapped lines (Adakabo Path, Gyamanfo-Ekwaku Road) do not match; both stay map-only"
+  },
+  "saskatchewan": {
+   "access": "official",
+   "scope": "Parks Canada Prince Albert National Park cycling page for mapped Spruce River Highlands Trails; the other 196 mapped trails stay map-only",
+   "source": "parks-canada-prince-albert-cycling"
+  },
+  "guinea": {
+   "access": "map-only",
+   "scope": "no official Guinean land-manager, protected-area, forestry or tourism-operator page names a mountain-bike trail; Office National du Tourisme, Guinea Development Board and APIP list hiking/cultural tours and the national tourism strategy mentions VTT only as a general policy; the Guinea extract has no mapped candidate trails; do not retry"
+  },
+  "us-kansas": {
+   "access": "map-only",
+   "scope": "Kansas Department of Wildlife and Parks page names Switchgrass Bike Trail / Wilson Lake Mountain Bike Trail (Hell Creek Area), 24.5 mi at Hell Creek with a winter trailhead access restriction; none of the 188 mapped line names matches Switchgrass or Wilson Lake (Hell Creek Loop is a separate mapped loop); all stay map-only"
+  },
+  "pomorskie": {
+   "access": "map-only",
+   "scope": "BigFoot Works operator page for Nadle\u015bnictwo Gda\u0144sk names six zones (Bajkowe, Malinowe, Spacerowe, Elektryczne, Zwierzyniec, Ambona) and the Belfer skill park covering 36 singletracks about 18 km, with mandatory certified helmet, working brakes/front suspension, one-way trails and daylight-only riding; the page does not name individual mapped trails, and none of the 71 mapped lines matches an official trail name; all stay map-only"
+  },
+  "shaanxi": {
+   "access": "map-only",
+   "scope": "Official Chinese sports and forest-park pages mention Huangling National Forest Park as a mountain-bike race venue (14th National Games) and an 18 km race track at Yingpan Village, Liuba, and Shaanxi Sports Bureau describes an urban 13.8 km commuter cycle route; no official page states public MTB access for a mapped trail; the only mapped line \u7530\u95f4\u5c0f\u9053 stays map-only"
+  },
+  "israel-il": {
+   "access": "map-only",
+   "scope": "KKL-JNF Ben Shemen Forest routes page names three constructed mountain-bike single-tracks (Herzl Single Track about 10.5 km, Anava Single Track about 24 km, Hadid Single Track about 11 km), but none of the 16 mapped line names matches those tracks; all stay map-only"
+  },
+  "palestine-ps": {
+   "access": "map-only",
+   "scope": "Mahmiyat reserve-trails portal names Wadi Qana Reserve Trail (7 km, easy, walking and biking allowed) as the only West Bank reserve trail listing biking; none of the 11 mapped line names matches Wadi Qana; all stay map-only"
+  },
+  "us-nevada": {
+   "access": "official",
+   "scope": "BLM Sloan Canyon NCA trail handout for 5 mapped numbered trails and USFS Humboldt-Toiyabe Halo Trail page for Halo Trail; the other 491 mapped trails stay map-only",
+   "source": "blm-sloan-canyon-handout"
+  },
+  "estonia": {
+   "access": "map-only",
+   "scope": "RMK (State Forest Management Centre) cycling-trail pages name Laskev\u00e4lja (43 km), K\u00e4smu (11.6 km), Kaiu (45 km), M\u00f5niste (55 km) and Agusalu (about 38 km) cycling trails and cycling/walking trails such as K\u00fctioru, Oandu\u2013V\u00f5su, Kellissaare\u2013H\u00fcpassaare and Sakala Road; none of the 44 mapped line names matches those official trail names; all stay map-only"
+  },
+  "ecuador": {
+   "access": "official",
+   "scope": "Quito Turismo adventure-routes page for mapped El Chaqui\u00f1an; the other 38 mapped trails stay map-only",
+   "source": "ec-quito-turismo-routes"
+  },
+  "uzbekistan": {
+   "access": "map-only",
+   "scope": "uzbekistan.travel (National PR Centre) lists mountain biking as an extreme sport and a route along the spurs of the Aktau ridge near Samarkand with a mid-April to end-November season, and Ministry of Ecology park pages mention no cycling trail; no official page names a mapped trail; the 3 mapped lines (Ferma Ko\u2018chasi, Ibn Sino 2 - ko'cha, Piyodalar yo`li) stay map-only"
   }
  }
 }
