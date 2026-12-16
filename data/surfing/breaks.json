@@ -1,10 +1,11 @@
 {
  "generated": "2026-12-16",
- "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, El Salvador, French Polynesia, France, Canada, Japan, Australia, Dominican Republic, Italy, Peru, Uruguay, Brazil, Faroe Islands, Mexico, Chile, Colombia, Seychelles, Thailand, Madagascar, New Caledonia, Panama, Puerto Rico, Samoa, Costa Rica, Estonia, Fiji, Finland, Ireland, Kenya, Maldives, Mauritius, Philippines, Qatar and Senegal",
+ "region": "Portugal, United States, Indonesia, Spain, Morocco, South Africa, El Salvador, French Polynesia, France, Japan, Canada, Australia, Dominican Republic, Italy, Peru, Uruguay, Brazil, Faroe Islands, Mexico, Chile, Colombia, Seychelles, Thailand, India, Madagascar, New Caledonia, Panama, Puerto Rico, Samoa, Bangladesh, China, Costa Rica, Estonia, Fiji, Finland, Ireland, Kenya, Maldives, Mauritius, Philippines, Qatar, Senegal and Türkiye",
  "regions": [
   "Andalucía",
   "Australia (rest)",
   "Bali",
+  "Bangladesh",
   "Barahona",
   "Braga",
   "Brazil",
@@ -13,6 +14,7 @@
   "California",
   "Canarias",
   "Chile",
+  "Chūgoku",
   "Colombia",
   "Delaware",
   "Eastern Cape",
@@ -24,6 +26,7 @@
   "Florida",
   "Galicia",
   "Hawaii",
+  "Hong Kong",
   "Indonesia (rest)",
   "Ireland",
   "Isole",
@@ -66,9 +69,11 @@
   "Santo Domingo",
   "Senegal",
   "Souss-Massa",
+  "Southern Zone",
   "Tahiti",
   "Thailand",
   "Tikehau",
+  "Türkiye",
   "Upolu",
   "Valparaíso",
   "Veraguas",
@@ -79,6 +84,18 @@
  "note": "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
  "method": "OpenStreetMap `sport=surfing` elements from Geofabrik regional extracts. Surf schools, shops, clubs and camps are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are joined from official geoBoundaries boundary files.",
  "sources": [
+  {
+   "id": "bangladesh-tourism-coxs-bazar",
+   "name": "Bangladesh Tourism Board — Cox's Bazar",
+   "url": "https://beautifulbangladesh.gov.bd/district-destination/coxsbazar/sea-beaches/12",
+   "tier": "authority",
+   "licence": "Official government tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://beautifulbangladesh.gov.bd/",
+   "attribution": "Bangladesh Tourism Board",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
   {
    "id": "cmmafra-ribeira-dilhas",
    "name": "Câmara Municipal de Mafra — Ribeira d'Ilhas",
@@ -452,6 +469,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "hong-kong-fpf-big-wave-bay-beach",
+   "name": "Film Promotion and Facilitation Section, Create Hong Kong — Big Wave Bay Beach",
+   "url": "https://fpf.ccidahk.gov.hk/en/location/detail.php?id=572",
+   "tier": "authority",
+   "licence": "Official Hong Kong government page; facts only, no text or images reproduced",
+   "licenceUrl": "https://fpf.ccidahk.gov.hk/en/important_notice/copyright.html",
+   "attribution": "Film Promotion and Facilitation Section, Cultural and Creative Industries Development Agency, Hong Kong",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, map point and big-wave surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "geoboundaries-aus-adm1",
    "name": "geoBoundaries AUS ADM1",
    "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
@@ -788,6 +817,18 @@
    "retrieved": "2026-12-14"
   },
   {
+   "id": "go-turkiye-bitez-beach",
+   "name": "Go Türkiye — 6-Day Surf & Road Trip Along Türkiye’s Coast",
+   "url": "https://goturkiye.com/routes/6-day-surf-road-trip-turkiye-coast",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://goturkiye.com/privacy-policy",
+   "attribution": "Go Türkiye (Türkiye Tourism Promotion and Development Agency)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, route map point and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "guide-des-landes-plage-de-la-graviere",
    "name": "Guide des Landes — Plage de la Gravière Hossegor",
    "url": "https://www.guide-des-landes.com/fr/tourisme/decouvrir/plages-des-landes/hossegor-126/plage-de-la-graviere-hossegor-2742.html",
@@ -836,6 +877,30 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "incredible-india-cherai-beach",
+   "name": "Incredible India — Cherai Beach",
+   "url": "https://www.incredibleindia.gov.in/en/kerala/kochi/cherai-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.incredibleindia.gov.in/en/privacy-policy",
+   "attribution": "Ministry of Tourism, Government of India",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, GeoCoordinates and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "incredible-india-varkala-beach",
+   "name": "Incredible India — Varkala Beach",
+   "url": "https://incredibleindia.gov.in/en/kerala/varkala/varkala-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.incredibleindia.gov.in/en/privacy-policy",
+   "attribution": "Ministry of Tourism, Government of India",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, GeoCoordinates and surfing statement.",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "indonesiatravel-canggu-beach",
    "name": "Indonesia Travel — Canggu Beach, The Surreal Experience of Beauty of It's Shores",
    "url": "https://www.indonesia.travel/in/en/destination/bali-nusa-tenggara/bali/kuta---canggu-beach",
@@ -881,6 +946,18 @@
    "attribution": "Instituto Costarricense de Turismo (ICT)",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "japan-travel-iwami-seaside-park",
+   "name": "Japan National Tourism Organization — Iwami Seaside Park",
+   "url": "https://www.japan.travel/en/spot/2321/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.japan.travel/en/us/privacy-policy/",
+   "attribution": "Japan National Tourism Organization (JNTO)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, map point and surf statement.",
    "retrieved": "2026-12-16"
   },
   {
@@ -2418,6 +2495,100 @@
    "published": true
   },
   {
+   "id": "cn-hk-big-wave-bay-beach",
+   "slug": "big-wave-bay-beach",
+   "name": "Big Wave Bay Beach",
+   "country": "China",
+   "region": "Hong Kong",
+   "breakType": null,
+   "coordinates": {
+    "lat": 22.246877672410832,
+    "lon": 114.24772046738377,
+    "basis": "Hong Kong GeoInfo Map point linked on the official Film Promotion and Facilitation Section page for Big Wave Bay Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "hong-kong-fpf-big-wave-bay-beach",
+    "name": "Film Promotion and Facilitation Section, Create Hong Kong — Big Wave Bay Beach",
+    "url": "https://fpf.ccidahk.gov.hk/en/location/detail.php?id=572",
+    "tier": "authority",
+    "licence": "Official Hong Kong government page; facts only, no text or images reproduced",
+    "licenceUrl": "https://fpf.ccidahk.gov.hk/en/important_notice/copyright.html",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "hong-kong-fpf-big-wave-bay-beach",
+     "name": "Film Promotion and Facilitation Section, Create Hong Kong — Big Wave Bay Beach",
+     "url": "https://fpf.ccidahk.gov.hk/en/location/detail.php?id=572",
+     "tier": "authority",
+     "licence": "Official Hong Kong government page; facts only, no text or images reproduced",
+     "licenceUrl": "https://fpf.ccidahk.gov.hk/en/important_notice/copyright.html",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "hong-kong-fpf-big-wave-bay-beach",
+    "country": "hong-kong-fpf-big-wave-bay-beach",
+    "coordinates": "hong-kong-fpf-big-wave-bay-beach",
+    "region": "hong-kong-fpf-big-wave-bay-beach"
+   },
+   "published": true
+  },
+  {
+   "id": "tr-bitez-beach",
+   "slug": "bitez-beach",
+   "name": "Bitez Beach",
+   "country": "Türkiye",
+   "region": "Türkiye",
+   "breakType": null,
+   "coordinates": {
+    "lat": 37.033333,
+    "lon": 27.383333,
+    "basis": "Bitez Bay location point in the route data on the official Go Türkiye surf route page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "go-turkiye-bitez-beach",
+    "name": "Go Türkiye — 6-Day Surf & Road Trip Along Türkiye’s Coast",
+    "url": "https://goturkiye.com/routes/6-day-surf-road-trip-turkiye-coast",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://goturkiye.com/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "go-turkiye-bitez-beach",
+     "name": "Go Türkiye — 6-Day Surf & Road Trip Along Türkiye’s Coast",
+     "url": "https://goturkiye.com/routes/6-day-surf-road-trip-turkiye-coast",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://goturkiye.com/privacy-policy",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "go-turkiye-bitez-beach",
+    "country": "go-turkiye-bitez-beach",
+    "coordinates": "go-turkiye-bitez-beach",
+    "region": "go-turkiye-bitez-beach"
+   },
+   "published": true
+  },
+  {
    "id": "ma-boilers",
    "slug": "boilers",
    "name": "Boilers",
@@ -3099,6 +3270,53 @@
    "published": true
   },
   {
+   "id": "in-south-cherai-beach",
+   "slug": "cherai-beach",
+   "name": "Cherai Beach",
+   "country": "India",
+   "region": "Southern Zone",
+   "breakType": null,
+   "coordinates": {
+    "lat": 10.143302337897813,
+    "lon": 76.17822608381113,
+    "basis": "GeoCoordinates on the official Incredible India page for Cherai Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "incredible-india-cherai-beach",
+    "name": "Incredible India — Cherai Beach",
+    "url": "https://www.incredibleindia.gov.in/en/kerala/kochi/cherai-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.incredibleindia.gov.in/en/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "incredible-india-cherai-beach",
+     "name": "Incredible India — Cherai Beach",
+     "url": "https://www.incredibleindia.gov.in/en/kerala/kochi/cherai-beach",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.incredibleindia.gov.in/en/privacy-policy",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "incredible-india-cherai-beach",
+    "country": "incredible-india-cherai-beach",
+    "coordinates": "incredible-india-cherai-beach",
+    "region": "incredible-india-cherai-beach"
+   },
+   "published": true
+  },
+  {
    "id": "pe-chicama",
    "slug": "chicama",
    "name": "Chicama",
@@ -3494,6 +3712,53 @@
     "country": "osm-node-1128854959",
     "coordinates": "osm-node-1128854959",
     "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "bd-coxs-bazar-beach",
+   "slug": "coxs-bazar-beach",
+   "name": "Cox's Bazar Beach",
+   "country": "Bangladesh",
+   "region": "Bangladesh",
+   "breakType": null,
+   "coordinates": {
+    "lat": 21.464561,
+    "lon": 91.946559,
+    "basis": "Google Maps point linked on the official Bangladesh Tourism Board page for Cox's Bazar"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "bangladesh-tourism-coxs-bazar",
+    "name": "Bangladesh Tourism Board — Cox's Bazar",
+    "url": "https://beautifulbangladesh.gov.bd/district-destination/coxsbazar/sea-beaches/12",
+    "tier": "authority",
+    "licence": "Official government tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://beautifulbangladesh.gov.bd/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "bangladesh-tourism-coxs-bazar",
+     "name": "Bangladesh Tourism Board — Cox's Bazar",
+     "url": "https://beautifulbangladesh.gov.bd/district-destination/coxsbazar/sea-beaches/12",
+     "tier": "authority",
+     "licence": "Official government tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://beautifulbangladesh.gov.bd/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "bangladesh-tourism-coxs-bazar",
+    "country": "bangladesh-tourism-coxs-bazar",
+    "coordinates": "bangladesh-tourism-coxs-bazar",
+    "region": "bangladesh-tourism-coxs-bazar"
    },
    "published": true
   },
@@ -5347,6 +5612,53 @@
     "country": "saquarema-turismo-itauna",
     "coordinates": "saquarema-turismo-itauna",
     "region": "geoboundaries-bra-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "jp-chugoku-iwami-seaside-park",
+   "slug": "iwami-seaside-park",
+   "name": "Iwami Seaside Park",
+   "country": "Japan",
+   "region": "Chūgoku",
+   "breakType": null,
+   "coordinates": {
+    "lat": 34.9503622,
+    "lon": 132.1222173,
+    "basis": "Google Maps point embedded on the official Japan Travel page for Iwami Seaside Park"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "japan-travel-iwami-seaside-park",
+    "name": "Japan National Tourism Organization — Iwami Seaside Park",
+    "url": "https://www.japan.travel/en/spot/2321/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.japan.travel/en/us/privacy-policy/",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "japan-travel-iwami-seaside-park",
+     "name": "Japan National Tourism Organization — Iwami Seaside Park",
+     "url": "https://www.japan.travel/en/spot/2321/",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.japan.travel/en/us/privacy-policy/",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "japan-travel-iwami-seaside-park",
+    "country": "japan-travel-iwami-seaside-park",
+    "coordinates": "japan-travel-iwami-seaside-park",
+    "region": "japan-travel-iwami-seaside-park"
    },
    "published": true
   },
@@ -13411,6 +13723,53 @@
     "country": "osm-node-5793891465",
     "coordinates": "osm-node-5793891465",
     "region": "geoboundaries-esp-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "in-south-varkala-beach",
+   "slug": "varkala-beach",
+   "name": "Varkala Beach",
+   "country": "India",
+   "region": "Southern Zone",
+   "breakType": null,
+   "coordinates": {
+    "lat": 8.7347923,
+    "lon": 76.6982496,
+    "basis": "GeoCoordinates on the official Incredible India page for Varkala Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "incredible-india-varkala-beach",
+    "name": "Incredible India — Varkala Beach",
+    "url": "https://incredibleindia.gov.in/en/kerala/varkala/varkala-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.incredibleindia.gov.in/en/privacy-policy",
+    "retrieved": "2026-12-16"
+   },
+   "sources": [
+    {
+     "id": "incredible-india-varkala-beach",
+     "name": "Incredible India — Varkala Beach",
+     "url": "https://incredibleindia.gov.in/en/kerala/varkala/varkala-beach",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.incredibleindia.gov.in/en/privacy-policy",
+     "retrieved": "2026-12-16"
+    }
+   ],
+   "fieldSources": {
+    "name": "incredible-india-varkala-beach",
+    "country": "incredible-india-varkala-beach",
+    "coordinates": "incredible-india-varkala-beach",
+    "region": "incredible-india-varkala-beach"
    },
    "published": true
   },

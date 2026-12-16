@@ -1,0 +1,68 @@
+{
+  "region": "Türkiye",
+  "regionId": "turkiye",
+  "country": "Türkiye",
+  "note": "Official tourism pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "Official Go Türkiye surf route names Bitez Beach for surfing and gives the Bitez Bay location point in its route data; other route stops name districts without a break point. No OpenStreetMap node is used.",
+  "retrieved": "2026-12-16",
+  "checkedAt": "2026-12-16",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "go-turkiye-bitez-beach",
+      "name": "Go Türkiye — 6-Day Surf & Road Trip Along Türkiye’s Coast",
+      "url": "https://goturkiye.com/routes/6-day-surf-road-trip-turkiye-coast",
+      "tier": "authority",
+      "licence": "Official tourism page; facts only, no text or images reproduced",
+      "licenceUrl": "https://goturkiye.com/privacy-policy",
+      "attribution": "Go Türkiye (Türkiye Tourism Promotion and Development Agency)",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, route map point and surfing statement.",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "tr-bitez-beach",
+      "slug": "bitez-beach",
+      "name": "Bitez Beach",
+      "country": "Türkiye",
+      "region": "Türkiye",
+      "official": {
+        "id": "go-turkiye-bitez-beach",
+        "name": "Go Türkiye — 6-Day Surf & Road Trip Along Türkiye’s Coast",
+        "url": "https://goturkiye.com/routes/6-day-surf-road-trip-turkiye-coast",
+        "tier": "authority",
+        "licence": "Official tourism page; facts only, no text or images reproduced",
+        "licenceUrl": "https://goturkiye.com/privacy-policy",
+        "retrieved": "2026-12-16"
+      },
+      "coordinates": {
+        "lat": 37.033333,
+        "lon": 27.383333,
+        "basis": "Bitez Bay location point in the route data on the official Go Türkiye surf route page"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-16",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}
