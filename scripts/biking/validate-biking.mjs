@@ -461,7 +461,8 @@ export function validateBiking(catalog, meta, geometry = {}, ledger = null) {
   );
 
   /* ── withheld records ──────────────────────────────────────────────────── */
-  const leaked = withheld.filter((record) => trails.some((trail) => trail.id === record.id));
+  const trailIds = new Set(trails.map((trail) => trail.id));
+  const leaked = withheld.filter((record) => trailIds.has(record.id));
   check(
     "a withheld record is not published",
     leaked.length === 0,
