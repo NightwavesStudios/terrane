@@ -1,0 +1,112 @@
+{
+ "regionId": "san-marino-sm",
+ "region": "San Marino",
+ "country": "San Marino",
+ "generated": "2026-12-16",
+ "bbox": [
+  43.89409,
+  12.39687,
+  43.98975,
+  12.51465
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 mapped trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-16"
+ },
+ "areas": [
+  {
+   "id": "san-marino-sm-san-marino",
+   "slug": "san-marino-sm-san-marino",
+   "name": "San Marino",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "san-marino-sm-ciclabile-della-valmarecchia",
+   "slug": "ciclabile-della-valmarecchia",
+   "name": "Ciclabile della Valmarecchia",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "San Marino",
+   "parentAreaId": "san-marino-sm-san-marino",
+   "routes": [
+    "Alta Via dei Parchi MTB - Tappa 28",
+    "Ciclovia Val Marecchia"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 2.3,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in San Marino, MTB scale 0, 2.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Strada Molino della Polvere",
+   "parent": "San Marino",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pegge",
+   "parent": "San Marino",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Via Stanguiliano",
+   "parent": "San Marino",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Fondo Vigna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero V3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bruciato di sotto",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

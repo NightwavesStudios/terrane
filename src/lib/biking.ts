@@ -189,6 +189,24 @@ export function trailLine(trail: BikeTrail): [number, number][] | null {
   return LINES[trail.regionId]?.[trail.id] ?? null;
 }
 
+/** Load one region's geometry shard on demand for the trail page. */
+export async function loadTrailLine(
+  trail: BikeTrail,
+): Promise<[number, number][] | null> {
+  const cached = trailLine(trail);
+  if (cached) return cached;
+  if (typeof fetch !== "function") return null;
+  try {
+    const response = await fetch(`/data/biking/geometry/${trail.regionId}.json`);
+    if (!response.ok) return null;
+    const shard = (await response.json()) as GeometryShard;
+    LINES[trail.regionId] = shard.lines ?? {};
+    return trailLine(trail);
+  } catch {
+    return null;
+  }
+}
+
 /** The difficulty exactly as the source states it, or null. */
 export function difficultyLabel(trail: BikeTrail): string {
   if (!trail.difficulty) return "Not published";

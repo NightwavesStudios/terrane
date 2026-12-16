@@ -1,5 +1,5 @@
 import { getRequestListener } from "@hono/node-server";
-import { readFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync } from "node:fs";
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { gzipSync } from "node:zlib";
@@ -282,6 +282,67 @@ function siteFilesPlugin(): Plugin {
  * instead; development and the build keep the normal JSON pipeline, including
  * named exports for the other catalogues.
  */
+/**
+ * The biking geometry files are about 190 MB of JSON and only one region is
+ * needed when a trail page opens. Keep them out of the JS bundle: the build
+ * emits the files under dist/data/biking/geometry and the trail page fetches
+ * its region shard. Tests keep the normal JSON loader so trailLine() stays
+ * synchronous there.
+ */
+function bikingGeometryAssets(): Plugin {
+  const geometryDir = path.resolve("data/biking/geometry");
+  const geometryPrefix = geometryDir + path.sep;
+  const virtualPrefix = "\0virtual:biking-geometry-empty/";
+  return {
+    name: "terrane-biking-geometry-assets",
+    enforce: "pre",
+    apply(_config, { mode }) {
+      return mode !== "test";
+    },
+    resolveId(source, importer) {
+      if (!importer) return null;
+      const resolved = path.resolve(path.dirname(importer), source);
+      if (!resolved.startsWith(geometryPrefix) || !resolved.endsWith(".json")) {
+        return null;
+      }
+      return virtualPrefix + path.basename(resolved) + ".js";
+    },
+    load(id) {
+      if (!id.startsWith(virtualPrefix)) return undefined;
+      return "export default { regionId: \"\", lines: {} };";
+    },
+    configureServer(server) {
+      server.middlewares.use((request, response, next) => {
+        const url = (request.url ?? "").split("?")[0];
+        const match = /^\/data\/biking\/geometry\/([a-z0-9-]+\.json)$/.exec(url);
+        if (!match) {
+          next();
+          return;
+        }
+        const file = path.join(geometryDir, match[1]);
+        if (!existsSync(file)) {
+          response.statusCode = 404;
+          response.end("Not found");
+          return;
+        }
+        response.statusCode = 200;
+        response.setHeader("content-type", "application/json; charset=utf-8");
+        response.setHeader("cache-control", "no-cache");
+        response.end(readFileSync(file));
+      });
+    },
+    writeBundle() {
+      const outDir = path.resolve("dist/data/biking/geometry");
+      mkdirSync(outDir, { recursive: true });
+      for (const file of readdirSync(geometryDir)) {
+        if (file.endsWith(".json")) {
+          copyFileSync(path.join(geometryDir, file), path.join(outDir, file));
+        }
+      }
+    },
+  };
+}
+
 function testBikingTrailsLoader(): Plugin {
   const dataDir = path.resolve("data/biking");
   const trailsDir = path.join(dataDir, "trails") + path.sep;
@@ -334,6 +395,7 @@ export default defineConfig({
     },
   },
   plugins: [
+    bikingGeometryAssets(),
     testBikingTrailsLoader(),
     react(),
     gzippedCatalogues(),

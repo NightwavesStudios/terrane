@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import PageHeader from "../components/PageHeader";
@@ -10,6 +11,7 @@ import {
   trailTypeLabel,
   lineSketch,
   loadTrail,
+  loadTrailLine,
   trailLengthLabel,
   trailLine,
   type BikeTrail,
@@ -35,7 +37,22 @@ function value(text: string | number | null | undefined, unit = ""): string {
 }
 
 function TrailSketch({ trail }: { trail: BikeTrail }) {
-  const line = trailLine(trail);
+  const [line, setLine] = useState<[number, number][] | null>(() =>
+    trailLine(trail),
+  );
+  useEffect(() => {
+    let active = true;
+    const cached = trailLine(trail);
+    setLine(cached);
+    if (!cached) {
+      loadTrailLine(trail).then((next) => {
+        if (active) setLine(next);
+      });
+    }
+    return () => {
+      active = false;
+    };
+  }, [trail]);
   if (!line) return null;
   const path = lineSketch(line);
   if (!path) return null;
