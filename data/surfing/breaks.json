@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17",
- "region": "Spain, Portugal, United States, France, Indonesia, Japan, Morocco, South Africa, Australia, Ireland, Mexico, El Salvador, French Polynesia, Canada, Thailand, United Kingdom, Brazil, Dominican Republic, Italy, New Zealand, Peru, South Korea, Taiwan, Uruguay, Costa Rica, Faroe Islands, Panama, Chile, Colombia, Denmark, India, New Caledonia, Philippines, Seychelles, Sweden, Greece, Madagascar, Puerto Rico, Samoa, Aruba, Bangladesh, Barbados, Channel Islands, China, Christmas Island, Croatia, Ecuador, Estonia, Fiji, Finland, Jamaica, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
+ "region": "Spain, Portugal, United States, France, Indonesia, Japan, Morocco, South Africa, Australia, Ireland, Mexico, El Salvador, French Polynesia, Canada, Thailand, United Kingdom, Brazil, Dominican Republic, Italy, New Zealand, Peru, South Korea, Taiwan, Uruguay, Costa Rica, Denmark, Faroe Islands, Panama, Chile, Colombia, India, Netherlands, New Caledonia, Philippines, Seychelles, Sweden, Greece, Madagascar, Puerto Rico, Samoa, Aruba, Bangladesh, Barbados, Channel Islands, China, Christmas Island, Croatia, Ecuador, Estonia, Fiji, Finland, Germany, Jamaica, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
  "regions": [
   "A Coruña",
   "Alicante",
@@ -100,6 +100,7 @@
   "Loire-Atlantique",
   "Los Santos",
   "Louth",
+  "Lower Saxony",
   "Lugo",
   "Luzon",
   "Madagascar",
@@ -126,6 +127,7 @@
   "Norfolk",
   "North Aegean",
   "North Denmark",
+  "North Holland",
   "Northland",
   "O'Higgins",
   "Oaxaca",
@@ -200,7 +202,9 @@
   "Western Cape",
   "Wexford",
   "Wicklow",
-  "Yilan"
+  "Yilan",
+  "Zealand",
+  "Zeeland"
  ],
  "note": "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
  "method": "OpenStreetMap `sport=surfing` elements from Geofabrik regional extracts. Surf schools, shops, clubs and camps are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are joined from official geoBoundaries boundary files.",
@@ -1730,6 +1734,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "de-nlga-dollart-bohrinsel",
+   "name": "NLGA Niedersachsen — Nordsee Dollart Dyksterhusen Bohrinsel",
+   "url": "https://www.apps.nlga.niedersachsen.de/batlas/index.php?b=DENI_PR_TK25_2609_02&p=bx",
+   "tier": "authority",
+   "licence": "Official state bathing-water site; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.apps.nlga.niedersachsen.de/batlas/index.php?p=hi",
+   "attribution": "Niedersächsisches Landesgesundheitsamt (NLGA)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "States swimming and surfing are possible at the Bohrinsel at high tide and gives its coordinates.",
+   "retrieved": "2026-12-17"
+  },
+  {
    "id": "normandie-siouville-hague",
    "name": "Normandy Tourism — Plage de Siouville-Hague",
    "url": "https://en.normandie-tourisme.fr/sports-and-leisure-activities/plage-de-siouville-hague/",
@@ -3014,6 +3030,18 @@
    "retrieved": "2026-12-17"
   },
   {
+   "id": "nl-visitzandvoort-zandvoort-beach",
+   "name": "Visit Zandvoort — Zandvoort Beach",
+   "url": "https://visitzandvoort.com/locations/zandvoort-beach",
+   "tier": "authority",
+   "licence": "Official local tourism site; facts only, no text or images reproduced",
+   "licenceUrl": "https://visitzandvoort.com/privacy/",
+   "attribution": "Visit Zandvoort",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Names Zandvoort Beach with surfers and waves and gives its Google Maps beach point.",
+   "retrieved": "2026-12-17"
+  },
+  {
    "tier": "authority",
    "licence": "Official national tourism site; facts only, no text or images reproduced",
    "licenceUrl": "https://www.visitdenmark.com/dataprotection",
@@ -3036,6 +3064,18 @@
    "name": "VisitDenmark — Surf spot by the south pier in Hvide Sande",
    "url": "https://www.visitdenmark.com/denmark/plan-your-trip/surfspot-by-the-south-pier-in-hvide-sande-gdk1111641",
    "role": "Names Sydmolen as a top wave spot for surfers and gives its Get Directions map point."
+  },
+  {
+   "id": "dk-visitdenmark-elkenore",
+   "name": "VisitDenmark — Surf spot: Elkenøre Strand",
+   "url": "https://www.visitdenmark.com/denmark/plan-your-trip/surf-spot-elkenore-strand-gdk977617",
+   "tier": "authority",
+   "licence": "Official national tourism site; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitdenmark.com/dataprotection",
+   "attribution": "VisitDenmark",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Names Elkenøre Strand as a surf spot with waves between sand banks and gives its Get Directions map point.",
+   "retrieved": "2026-12-17"
   },
   {
    "tier": "authority",
@@ -3168,6 +3208,30 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
+  },
+  {
+   "id": "nl-zeeland-7-golven",
+   "name": "Zeeland.com — 50. De 7 Golven",
+   "url": "https://www.zeeland.com/nl-nl/visit/2327_nl/50-de-7-golven",
+   "tier": "authority",
+   "licence": "Official provincial tourism site; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.zeeland.com/nl-nl/privacy-statement",
+   "attribution": "Zeeland Visit",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "States wind and wave surfing are allowed at De 7 Golven and gives its beach-exit route point.",
+   "retrieved": "2026-12-17"
+  },
+  {
+   "id": "nl-zeeland-berkenbos",
+   "name": "Zeeland.com — 64. Berkenbos",
+   "url": "https://www.zeeland.com/nl-nl/visit/2331_nl/64-berkenbos",
+   "tier": "authority",
+   "licence": "Official provincial tourism site; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.zeeland.com/nl-nl/privacy-statement",
+   "attribution": "Zeeland Visit",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "States wind and wave surfing are allowed at Berkenbos and gives its beach-exit route point.",
+   "retrieved": "2026-12-17"
   },
   {
    "id": "japan-kochitabi-ikumi",
@@ -4538,6 +4602,53 @@
     "country": "surfcoast-bells-beach-reserve",
     "coordinates": "surfcoast-bells-beach-reserve",
     "region": "geoboundaries-aus-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "nl-zee-berkenbos",
+   "slug": "berkenbos",
+   "name": "Berkenbos",
+   "country": "Netherlands",
+   "region": "Zeeland",
+   "breakType": null,
+   "coordinates": {
+    "lat": 51.578189849853516,
+    "lon": 3.5295510292053223,
+    "basis": "Bekijk route link for beach exit 64. Berkenbos, Oostkapelle, on the official Zeeland.com page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "nl-zeeland-berkenbos",
+    "name": "Zeeland.com — 64. Berkenbos",
+    "url": "https://www.zeeland.com/nl-nl/visit/2331_nl/64-berkenbos",
+    "tier": "authority",
+    "licence": "Official provincial tourism site; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.zeeland.com/nl-nl/privacy-statement",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "nl-zeeland-berkenbos",
+     "name": "Zeeland.com — 64. Berkenbos",
+     "url": "https://www.zeeland.com/nl-nl/visit/2331_nl/64-berkenbos",
+     "tier": "authority",
+     "licence": "Official provincial tourism site; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.zeeland.com/nl-nl/privacy-statement",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "nl-zeeland-berkenbos",
+    "country": "nl-zeeland-berkenbos",
+    "coordinates": "nl-zeeland-berkenbos",
+    "region": "nl-zeeland-berkenbos"
    },
    "published": true
   },
@@ -6752,6 +6863,53 @@
    "published": true
   },
   {
+   "id": "nl-zee-de-7-golven",
+   "slug": "de-7-golven",
+   "name": "De 7 Golven",
+   "country": "Netherlands",
+   "region": "Zeeland",
+   "breakType": null,
+   "coordinates": {
+    "lat": 51.56290054321289,
+    "lon": 3.48917293548584,
+    "basis": "Bekijk route link for beach exit 50. De 7 Golven, Domburg, on the official Zeeland.com page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "nl-zeeland-7-golven",
+    "name": "Zeeland.com — 50. De 7 Golven",
+    "url": "https://www.zeeland.com/nl-nl/visit/2327_nl/50-de-7-golven",
+    "tier": "authority",
+    "licence": "Official provincial tourism site; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.zeeland.com/nl-nl/privacy-statement",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "nl-zeeland-7-golven",
+     "name": "Zeeland.com — 50. De 7 Golven",
+     "url": "https://www.zeeland.com/nl-nl/visit/2327_nl/50-de-7-golven",
+     "tier": "authority",
+     "licence": "Official provincial tourism site; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.zeeland.com/nl-nl/privacy-statement",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "nl-zeeland-7-golven",
+    "country": "nl-zeeland-7-golven",
+    "coordinates": "nl-zeeland-7-golven",
+    "region": "nl-zeeland-7-golven"
+   },
+   "published": true
+  },
+  {
    "id": "ma-desert-point",
    "slug": "desert-point",
    "name": "Desert Point",
@@ -7655,6 +7813,53 @@
     "country": "osm-node-3659150483",
     "coordinates": "osm-node-3659150483",
     "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "dk-zea-elkenore",
+   "slug": "elkenore-strand",
+   "name": "Elkenøre Strand",
+   "country": "Denmark",
+   "region": "Zealand",
+   "breakType": null,
+   "coordinates": {
+    "lat": 54.7129,
+    "lon": 11.995699999,
+    "basis": "Get Directions destination 54.7129, 11.995699999 on the official VisitDenmark Surf spot: Elkenøre Strand page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "dk-visitdenmark-elkenore",
+    "name": "VisitDenmark — Surf spot: Elkenøre Strand",
+    "url": "https://www.visitdenmark.com/denmark/plan-your-trip/surf-spot-elkenore-strand-gdk977617",
+    "tier": "authority",
+    "licence": "Official national tourism site; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitdenmark.com/dataprotection",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "dk-visitdenmark-elkenore",
+     "name": "VisitDenmark — Surf spot: Elkenøre Strand",
+     "url": "https://www.visitdenmark.com/denmark/plan-your-trip/surf-spot-elkenore-strand-gdk977617",
+     "tier": "authority",
+     "licence": "Official national tourism site; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitdenmark.com/dataprotection",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "dk-visitdenmark-elkenore",
+    "country": "dk-visitdenmark-elkenore",
+    "coordinates": "dk-visitdenmark-elkenore",
+    "region": "dk-visitdenmark-elkenore"
    },
    "published": true
   },
@@ -12271,6 +12476,53 @@
     "country": "faroe-islands-tourism-nolsoy",
     "coordinates": "faroe-islands-tourism-nolsoy",
     "region": "faroe-islands-tourism-surfing"
+   },
+   "published": true
+  },
+  {
+   "id": "de-ni-dollart-bohrinsel",
+   "slug": "dollart-dyksterhusen-bohrinsel",
+   "name": "Nordsee Dollart Dyksterhusen Bohrinsel",
+   "country": "Germany",
+   "region": "Lower Saxony",
+   "breakType": null,
+   "coordinates": {
+    "lat": 53.294,
+    "lon": 7.2293,
+    "basis": "Coordinates in the data block of the official Niedersachsen bathing-water page for Nordsee Dollart Dyksterhusen Bohrinsel"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "de-nlga-dollart-bohrinsel",
+    "name": "NLGA Niedersachsen — Nordsee Dollart Dyksterhusen Bohrinsel",
+    "url": "https://www.apps.nlga.niedersachsen.de/batlas/index.php?b=DENI_PR_TK25_2609_02&p=bx",
+    "tier": "authority",
+    "licence": "Official state bathing-water site; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.apps.nlga.niedersachsen.de/batlas/index.php?p=hi",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "de-nlga-dollart-bohrinsel",
+     "name": "NLGA Niedersachsen — Nordsee Dollart Dyksterhusen Bohrinsel",
+     "url": "https://www.apps.nlga.niedersachsen.de/batlas/index.php?b=DENI_PR_TK25_2609_02&p=bx",
+     "tier": "authority",
+     "licence": "Official state bathing-water site; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.apps.nlga.niedersachsen.de/batlas/index.php?p=hi",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "de-nlga-dollart-bohrinsel",
+    "country": "de-nlga-dollart-bohrinsel",
+    "coordinates": "de-nlga-dollart-bohrinsel",
+    "region": "de-nlga-dollart-bohrinsel"
    },
    "published": true
   },
@@ -21731,6 +21983,53 @@
     "country": "osm-node-7157533373",
     "coordinates": "osm-node-7157533373",
     "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "nl-nho-zandvoort",
+   "slug": "zandvoort-beach",
+   "name": "Zandvoort Beach",
+   "country": "Netherlands",
+   "region": "North Holland",
+   "breakType": null,
+   "coordinates": {
+    "lat": 52.37311384960363,
+    "lon": 4.524432530832971,
+    "basis": "View on Google Maps link for Zandvoort Beach on the official Visit Zandvoort page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "nl-visitzandvoort-zandvoort-beach",
+    "name": "Visit Zandvoort — Zandvoort Beach",
+    "url": "https://visitzandvoort.com/locations/zandvoort-beach",
+    "tier": "authority",
+    "licence": "Official local tourism site; facts only, no text or images reproduced",
+    "licenceUrl": "https://visitzandvoort.com/privacy/",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "nl-visitzandvoort-zandvoort-beach",
+     "name": "Visit Zandvoort — Zandvoort Beach",
+     "url": "https://visitzandvoort.com/locations/zandvoort-beach",
+     "tier": "authority",
+     "licence": "Official local tourism site; facts only, no text or images reproduced",
+     "licenceUrl": "https://visitzandvoort.com/privacy/",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "nl-visitzandvoort-zandvoort-beach",
+    "country": "nl-visitzandvoort-zandvoort-beach",
+    "coordinates": "nl-visitzandvoort-zandvoort-beach",
+    "region": "nl-visitzandvoort-zandvoort-beach"
    },
    "published": true
   },
