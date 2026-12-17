@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-17",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56581,
-    "mapPointsBefore": 11665,
-    "mapPointsAfter": 11660,
-    "drawnBefore": 11665,
-    "drawnAfter": 11660,
-    "sectionsBefore": 44308,
-    "sectionsAfter": 44313,
+    "publishedRows": 56617,
+    "mapPointsBefore": 11690,
+    "mapPointsAfter": 11680,
+    "drawnBefore": 11690,
+    "drawnAfter": 11680,
+    "sectionsBefore": 44319,
+    "sectionsAfter": 44329,
     "regions": 608,
-    "familiesChanged": 1,
-    "movedToSection": 5,
+    "familiesChanged": 2,
+    "movedToSection": 10,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 5
+    "exactCoordinateSiblings": 1,
+    "distinctCoordinateSections": 9
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,8 +43,15 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "108303788",
-      "name": "Cal-Cheak",
+      "key": "203080470",
+      "name": "Paradise Alley",
+      "beforeMapPoints": 6,
+      "afterMapPoints": 1,
+      "changedRows": 5
+    },
+    {
+      "key": "202346259",
+      "name": "Road Rage",
       "beforeMapPoints": 6,
       "afterMapPoints": 1,
       "changedRows": 5
@@ -52,38 +59,73 @@
   ],
   "moved": [
     {
-      "name": "Hindsight Wall",
-      "key": "124699151",
-      "cragKey": "108303788",
-      "cragName": "Cal-Cheak",
+      "name": "Lower Tier Left",
+      "key": "202346325",
+      "cragKey": "202346259",
+      "cragName": "Road Rage",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Huckleberry Lane",
-      "key": "108303803",
-      "cragKey": "108303788",
-      "cragName": "Cal-Cheak",
+      "name": "Lower Tier Right",
+      "key": "202346278",
+      "cragKey": "202346259",
+      "cragName": "Road Rage",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Leave of Absence",
-      "key": "126629869",
-      "cragKey": "108303788",
-      "cragName": "Cal-Cheak",
+      "name": "Middle Tier",
+      "key": "202346355",
+      "cragKey": "202346259",
+      "cragName": "Road Rage",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Lost Legends Wall",
-      "key": "126668791",
-      "cragKey": "108303788",
-      "cragName": "Cal-Cheak",
+      "name": "Upper Tier Left",
+      "key": "202346461",
+      "cragKey": "202346259",
+      "cragName": "Road Rage",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Magic Kingdom",
-      "key": "114524924",
-      "cragKey": "108303788",
-      "cragName": "Cal-Cheak",
+      "name": "Upper Tier Right",
+      "key": "202346573",
+      "cragKey": "202346259",
+      "cragName": "Road Rage",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Wall 1",
+      "key": "203225028",
+      "cragKey": "203080470",
+      "cragName": "Paradise Alley",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Wall 3",
+      "key": "203099711",
+      "cragKey": "203080470",
+      "cragName": "Paradise Alley",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Wall 4",
+      "key": "203099647",
+      "cragKey": "203080470",
+      "cragName": "Paradise Alley",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Wall 5",
+      "key": "203080553",
+      "cragKey": "203080470",
+      "cragName": "Paradise Alley",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Wall 6",
+      "key": "203081830",
+      "cragKey": "203080470",
+      "cragName": "Paradise Alley",
       "exactCoordinateSibling": false
     }
   ],
