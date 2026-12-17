@@ -1,0 +1,53 @@
+{
+ "regionId": "al-korce",
+ "region": "Korçë",
+ "country": "Albania",
+ "generated": "2026-12-17",
+ "bbox": [
+  40.08102,
+  20.29316,
+  41.08627,
+  21.03668
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-17"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Rruga Lekas Marjan",
+   "parent": "Korçë",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Shëtitorja Fan Noli",
+   "parent": "Korçë",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Drenovë-Bradvicë",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foot Path to Ivan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Road to Cardhak",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rruga e Kaurëve",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

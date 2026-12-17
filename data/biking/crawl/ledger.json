@@ -8,142 +8,17 @@
  },
  "counts": {
   "regions": 3534,
-  "done": 778,
+  "done": 803,
   "failed": 0,
-  "queued": 2756,
-  "trails": 107379,
+  "queued": 2731,
+  "trails": 107380,
   "official": 8238,
-  "mapOnly": 99141,
-  "withheld": 89385,
-  "areas": 987,
-  "empty": 313
+  "mapOnly": 99142,
+  "withheld": 89485,
+  "areas": 988,
+  "empty": 337
  },
  "queued": [
-  {
-   "id": "mk-veles",
-   "region": "Veles",
-   "country": "North Macedonia"
-  },
-  {
-   "id": "mk-demir-kapija",
-   "region": "Demir Kapija",
-   "country": "North Macedonia"
-  },
-  {
-   "id": "mk-vinica",
-   "region": "Vinica",
-   "country": "North Macedonia"
-  },
-  {
-   "id": "mk-bosilovo",
-   "region": "Bosilovo",
-   "country": "North Macedonia"
-  },
-  {
-   "id": "mk-radovis",
-   "region": "Radoviš",
-   "country": "North Macedonia"
-  },
-  {
-   "id": "mk-vasilevo",
-   "region": "Vasilevo",
-   "country": "North Macedonia"
-  },
-  {
-   "id": "mk-konce",
-   "region": "Konče",
-   "country": "North Macedonia"
-  },
-  {
-   "id": "al-diber",
-   "region": "Dibër",
-   "country": "Albania"
-  },
-  {
-   "id": "al-kukes",
-   "region": "Kukës",
-   "country": "Albania"
-  },
-  {
-   "id": "al-korce",
-   "region": "Korçë",
-   "country": "Albania"
-  },
-  {
-   "id": "al-elbasan",
-   "region": "Elbasan",
-   "country": "Albania"
-  },
-  {
-   "id": "al-gjirokaster",
-   "region": "Gjirokastër",
-   "country": "Albania"
-  },
-  {
-   "id": "al-vlore",
-   "region": "Vlorë",
-   "country": "Albania"
-  },
-  {
-   "id": "al-shkoder",
-   "region": "Shkodër",
-   "country": "Albania"
-  },
-  {
-   "id": "al-fier",
-   "region": "Fier",
-   "country": "Albania"
-  },
-  {
-   "id": "al-tirane",
-   "region": "Tiranë",
-   "country": "Albania"
-  },
-  {
-   "id": "al-durres",
-   "region": "Durrës",
-   "country": "Albania"
-  },
-  {
-   "id": "al-lezhe",
-   "region": "Lezhë",
-   "country": "Albania"
-  },
-  {
-   "id": "al-berat",
-   "region": "Berat",
-   "country": "Albania"
-  },
-  {
-   "id": "md-briceni",
-   "region": "Briceni",
-   "country": "Moldova"
-  },
-  {
-   "id": "md-edinet",
-   "region": "Edineţ",
-   "country": "Moldova"
-  },
-  {
-   "id": "md-riscani",
-   "region": "Rîşcani",
-   "country": "Moldova"
-  },
-  {
-   "id": "md-glodeni",
-   "region": "Glodeni",
-   "country": "Moldova"
-  },
-  {
-   "id": "md-falesti",
-   "region": "Făleşti",
-   "country": "Moldova"
-  },
-  {
-   "id": "md-ungheni",
-   "region": "Ungheni",
-   "country": "Moldova"
-  },
   {
    "id": "md-nisporeni",
    "region": "Nisporeni",
@@ -14039,6 +13914,294 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "al-berat",
+   "region": "Berat",
+   "country": "Albania",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    40.35526,
+    19.73035,
+    40.88169,
+    20.44261
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "sourceType": "Albanian Trails (AKZM) exports GPX/KML/GeoJSON for hiking trails but has no MTB-designated routes and no reuse licence; akt.gov.al gives descriptive cycling pages only; ASIG geoportal and opendata.gov.al have no trail layer or cycling dataset; Berat's 11 bike trails are PDF maps with no vector download or licence; Cross Border Biking has no downloadable files; Transdinarica tracks are paid"
+  },
+  {
+   "id": "al-diber",
+   "region": "Dibër",
+   "country": "Albania",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    41.32158,
+    19.80389,
+    41.8992,
+    20.55092
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "sourceType": "Albanian Trails (AKZM) exports GPX/KML/GeoJSON for hiking trails but has no MTB-designated routes and no reuse licence; akt.gov.al gives descriptive cycling pages only; ASIG geoportal and opendata.gov.al have no trail layer or cycling dataset; Berat's 11 bike trails are PDF maps with no vector download or licence; Cross Border Biking has no downloadable files; Transdinarica tracks are paid"
+  },
+  {
+   "id": "al-durres",
+   "region": "Durrës",
+   "country": "Albania",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    41.24399,
+    19.39324,
+    41.58997,
+    19.91112
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "sourceType": "Albanian Trails (AKZM) exports GPX/KML/GeoJSON for hiking trails but has no MTB-designated routes and no reuse licence; akt.gov.al gives descriptive cycling pages only; ASIG geoportal and opendata.gov.al have no trail layer or cycling dataset; Berat's 11 bike trails are PDF maps with no vector download or licence; Cross Border Biking has no downloadable files; Transdinarica tracks are paid"
+  },
+  {
+   "id": "al-elbasan",
+   "region": "Elbasan",
+   "country": "Albania",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    40.71568,
+    19.66922,
+    41.38869,
+    20.60239
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "sourceType": "Albanian Trails (AKZM) exports GPX/KML/GeoJSON for hiking trails but has no MTB-designated routes and no reuse licence; akt.gov.al gives descriptive cycling pages only; ASIG geoportal and opendata.gov.al have no trail layer or cycling dataset; Berat's 11 bike trails are PDF maps with no vector download or licence; Cross Border Biking has no downloadable files; Transdinarica tracks are paid"
+  },
+  {
+   "id": "al-fier",
+   "region": "Fier",
+   "country": "Albania",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    40.42089,
+    19.30437,
+    41.07044,
+    19.90491
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "sourceType": "Albanian Trails (AKZM) exports GPX/KML/GeoJSON for hiking trails but has no MTB-designated routes and no reuse licence; akt.gov.al gives descriptive cycling pages only; ASIG geoportal and opendata.gov.al have no trail layer or cycling dataset; Berat's 11 bike trails are PDF maps with no vector download or licence; Cross Border Biking has no downloadable files; Transdinarica tracks are paid"
+  },
+  {
+   "id": "al-gjirokaster",
+   "region": "Gjirokastër",
+   "country": "Albania",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    39.78429,
+    19.75862,
+    40.52729,
+    20.61536
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "sourceType": "Albanian Trails (AKZM) exports GPX/KML/GeoJSON for hiking trails but has no MTB-designated routes and no reuse licence; akt.gov.al gives descriptive cycling pages only; ASIG geoportal and opendata.gov.al have no trail layer or cycling dataset; Berat's 11 bike trails are PDF maps with no vector download or licence; Cross Border Biking has no downloadable files; Transdinarica tracks are paid"
+  },
+  {
+   "id": "al-korce",
+   "region": "Korçë",
+   "country": "Albania",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    40.08102,
+    20.29316,
+    41.08627,
+    21.03668
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 6,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "sourceType": "Albanian Trails (AKZM) exports GPX/KML/GeoJSON for hiking trails but has no MTB-designated routes and no reuse licence; akt.gov.al gives descriptive cycling pages only; ASIG geoportal and opendata.gov.al have no trail layer or cycling dataset; Berat's 11 bike trails are PDF maps with no vector download or licence; Cross Border Biking has no downloadable files; Transdinarica tracks are paid"
+  },
+  {
+   "id": "al-kukes",
+   "region": "Kukës",
+   "country": "Albania",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    41.82065,
+    19.78761,
+    42.55777,
+    20.59929
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 8,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "Albanian Trails (AKZM) exports GPX/KML/GeoJSON for hiking trails but has no MTB-designated routes and no reuse licence; akt.gov.al gives descriptive cycling pages only; ASIG geoportal and opendata.gov.al have no trail layer or cycling dataset; Berat's 11 bike trails are PDF maps with no vector download or licence; Cross Border Biking has no downloadable files; Transdinarica tracks are paid"
+  },
+  {
+   "id": "al-lezhe",
+   "region": "Lezhë",
+   "country": "Albania",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    41.55705,
+    19.46236,
+    42.02821,
+    20.26753
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 6,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "sourceType": "Albanian Trails (AKZM) exports GPX/KML/GeoJSON for hiking trails but has no MTB-designated routes and no reuse licence; akt.gov.al gives descriptive cycling pages only; ASIG geoportal and opendata.gov.al have no trail layer or cycling dataset; Berat's 11 bike trails are PDF maps with no vector download or licence; Cross Border Biking has no downloadable files; Transdinarica tracks are paid"
+  },
+  {
+   "id": "al-shkoder",
+   "region": "Shkodër",
+   "country": "Albania",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    41.83571,
+    19.27203,
+    42.65481,
+    20.24288
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 61,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "sourceType": "Albanian Trails (AKZM) exports GPX/KML/GeoJSON for hiking trails but has no MTB-designated routes and no reuse licence; akt.gov.al gives descriptive cycling pages only; ASIG geoportal and opendata.gov.al have no trail layer or cycling dataset; Berat's 11 bike trails are PDF maps with no vector download or licence; Cross Border Biking has no downloadable files; Transdinarica tracks are paid"
+  },
+  {
+   "id": "al-tirane",
+   "region": "Tiranë",
+   "country": "Albania",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    41.00932,
+    19.4406,
+    41.50982,
+    20.23575
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "sourceType": "Albanian Trails (AKZM) exports GPX/KML/GeoJSON for hiking trails but has no MTB-designated routes and no reuse licence; akt.gov.al gives descriptive cycling pages only; ASIG geoportal and opendata.gov.al have no trail layer or cycling dataset; Berat's 11 bike trails are PDF maps with no vector download or licence; Cross Border Biking has no downloadable files; Transdinarica tracks are paid"
+  },
+  {
+   "id": "al-vlore",
+   "region": "Vlorë",
+   "country": "Albania",
+   "extract": "europe/albania/albania",
+   "bbox": [
+    39.63701,
+    19.28956,
+    40.65873,
+    20.29958
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: AKZM GPX/KML are hiking trails with no licence, akt.gov.al has no files, ASIG and opendata have no trail layer or dataset, Berat bike trails are PDF only with no licence, Cross Border Biking has no downloads, and Transdinarica tracks are paid. No map-data trails were found.",
+   "sourceType": "Albanian Trails (AKZM) exports GPX/KML/GeoJSON for hiking trails but has no MTB-designated routes and no reuse licence; akt.gov.al gives descriptive cycling pages only; ASIG geoportal and opendata.gov.al have no trail layer or cycling dataset; Berat's 11 bike trails are PDF maps with no vector download or licence; Cross Border Biking has no downloadable files; Transdinarica tracks are paid"
+  },
+  {
    "id": "aland-ax",
    "region": "Aland",
    "country": "Aland",
@@ -21041,6 +21204,150 @@
    "note": "no accessible named route-line feed: MROT's atlas is a PDF with touring/gravel routes, and Kampinoski PN lists 11 bike trails without GPX/KML lines. No map-data shapes or point-only records were added."
   },
   {
+   "id": "md-briceni",
+   "region": "Briceni",
+   "country": "Moldova",
+   "extract": "europe/moldova/moldova",
+   "bbox": [
+    48.12141,
+    26.61789,
+    48.39968,
+    27.31154
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: moldova.travel GPX are road/gravel touring routes with no reuse permission, turism.gov.md has no geometry or licence, dataset.gov.md has no trail dataset, AGCC has no trail layer, and Moldsilva publishes no files. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: moldova.travel GPX are road/gravel touring routes with no reuse permission, turism.gov.md has no geometry or licence, dataset.gov.md has no trail dataset, AGCC has no trail layer, and Moldsilva publishes no files. No map-data trails were found.",
+   "sourceType": "moldova.travel publishes GPX for C2-C5 road/gravel touring routes but its terms forbid reuse without permission; turism.gov.md bicycle routes give village lists and a Google Maps link only, without geometry or a reuse licence; dataset.gov.md has no cycling or trail datasets; the AGCC portal has no trail layer; Moldsilva publishes route descriptions without files"
+  },
+  {
+   "id": "md-edinet",
+   "region": "Edineţ",
+   "country": "Moldova",
+   "extract": "europe/moldova/moldova",
+   "bbox": [
+    47.9421,
+    27.0343,
+    48.30289,
+    27.56181
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: moldova.travel GPX are road/gravel touring routes with no reuse permission, turism.gov.md has no geometry or licence, dataset.gov.md has no trail dataset, AGCC has no trail layer, and Moldsilva publishes no files. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: moldova.travel GPX are road/gravel touring routes with no reuse permission, turism.gov.md has no geometry or licence, dataset.gov.md has no trail dataset, AGCC has no trail layer, and Moldsilva publishes no files. No map-data trails were found.",
+   "sourceType": "moldova.travel publishes GPX for C2-C5 road/gravel touring routes but its terms forbid reuse without permission; turism.gov.md bicycle routes give village lists and a Google Maps link only, without geometry or a reuse licence; dataset.gov.md has no cycling or trail datasets; the AGCC portal has no trail layer; Moldsilva publishes route descriptions without files"
+  },
+  {
+   "id": "md-falesti",
+   "region": "Făleşti",
+   "country": "Moldova",
+   "extract": "europe/moldova/moldova",
+   "bbox": [
+    47.36739,
+    27.4294,
+    47.77362,
+    28.01708
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: moldova.travel GPX are road/gravel touring routes with no reuse permission, turism.gov.md has no geometry or licence, dataset.gov.md has no trail dataset, AGCC has no trail layer, and Moldsilva publishes no files. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: moldova.travel GPX are road/gravel touring routes with no reuse permission, turism.gov.md has no geometry or licence, dataset.gov.md has no trail dataset, AGCC has no trail layer, and Moldsilva publishes no files. No map-data trails were found.",
+   "sourceType": "moldova.travel publishes GPX for C2-C5 road/gravel touring routes but its terms forbid reuse without permission; turism.gov.md bicycle routes give village lists and a Google Maps link only, without geometry or a reuse licence; dataset.gov.md has no cycling or trail datasets; the AGCC portal has no trail layer; Moldsilva publishes route descriptions without files"
+  },
+  {
+   "id": "md-glodeni",
+   "region": "Glodeni",
+   "country": "Moldova",
+   "extract": "europe/moldova/moldova",
+   "bbox": [
+    47.57813,
+    27.27201,
+    47.86736,
+    27.86014
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: moldova.travel GPX are road/gravel touring routes with no reuse permission, turism.gov.md has no geometry or licence, dataset.gov.md has no trail dataset, AGCC has no trail layer, and Moldsilva publishes no files. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: moldova.travel GPX are road/gravel touring routes with no reuse permission, turism.gov.md has no geometry or licence, dataset.gov.md has no trail dataset, AGCC has no trail layer, and Moldsilva publishes no files. No map-data trails were found.",
+   "sourceType": "moldova.travel publishes GPX for C2-C5 road/gravel touring routes but its terms forbid reuse without permission; turism.gov.md bicycle routes give village lists and a Google Maps link only, without geometry or a reuse licence; dataset.gov.md has no cycling or trail datasets; the AGCC portal has no trail layer; Moldsilva publishes route descriptions without files"
+  },
+  {
+   "id": "md-riscani",
+   "region": "Rîşcani",
+   "country": "Moldova",
+   "extract": "europe/moldova/moldova",
+   "bbox": [
+    47.75068,
+    27.1607,
+    48.12042,
+    27.95279
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: moldova.travel GPX are road/gravel touring routes with no reuse permission, turism.gov.md has no geometry or licence, dataset.gov.md has no trail dataset, AGCC has no trail layer, and Moldsilva publishes no files. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: moldova.travel GPX are road/gravel touring routes with no reuse permission, turism.gov.md has no geometry or licence, dataset.gov.md has no trail dataset, AGCC has no trail layer, and Moldsilva publishes no files. No map-data trails were found.",
+   "sourceType": "moldova.travel publishes GPX for C2-C5 road/gravel touring routes but its terms forbid reuse without permission; turism.gov.md bicycle routes give village lists and a Google Maps link only, without geometry or a reuse licence; dataset.gov.md has no cycling or trail datasets; the AGCC portal has no trail layer; Moldsilva publishes route descriptions without files"
+  },
+  {
+   "id": "md-ungheni",
+   "region": "Ungheni",
+   "country": "Moldova",
+   "extract": "europe/moldova/moldova",
+   "bbox": [
+    47.01548,
+    27.58872,
+    47.46796,
+    28.2258
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: moldova.travel GPX are road/gravel touring routes with no reuse permission, turism.gov.md has no geometry or licence, dataset.gov.md has no trail dataset, AGCC has no trail layer, and Moldsilva publishes no files. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: moldova.travel GPX are road/gravel touring routes with no reuse permission, turism.gov.md has no geometry or licence, dataset.gov.md has no trail dataset, AGCC has no trail layer, and Moldsilva publishes no files. No map-data trails were found.",
+   "sourceType": "moldova.travel publishes GPX for C2-C5 road/gravel touring routes but its terms forbid reuse without permission; turism.gov.md bicycle routes give village lists and a Google Maps link only, without geometry or a reuse licence; dataset.gov.md has no cycling or trail datasets; the AGCC portal has no trail layer; Moldsilva publishes route descriptions without files"
+  },
+  {
    "id": "me-andrijevica",
    "region": "Andrijevica",
    "country": "Montenegro",
@@ -21800,6 +22107,30 @@
    "sourceType": "NP Mavrovo publishes free marked-trail GPX but states no reuse licence; the CC BY 4.0 geoportal has only topographic/cadastral layers; the national open-data portal has no trail dataset; municipal pages publish no named MTB geometry"
   },
   {
+   "id": "mk-bosilovo",
+   "region": "Bosilovo",
+   "country": "North Macedonia",
+   "extract": "europe/macedonia/macedonia",
+   "bbox": [
+    41.39158,
+    22.67358,
+    41.56943,
+    22.85941
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
+   "sourceType": "NP Mavrovo publishes free marked-trail GPX but states no reuse licence; the CC BY 4.0 geoportal has only topographic/cadastral layers; the national open-data portal has no trail dataset; municipal pages publish no named MTB geometry"
+  },
+  {
    "id": "mk-brod",
    "region": "Brod",
    "country": "North Macedonia",
@@ -22109,6 +22440,30 @@
    "withheld": 0,
    "areas": 1,
    "note": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "NP Mavrovo publishes free marked-trail GPX but states no reuse licence; the CC BY 4.0 geoportal has only topographic/cadastral layers; the national open-data portal has no trail dataset; municipal pages publish no named MTB geometry"
+  },
+  {
+   "id": "mk-demir-kapija",
+   "region": "Demir Kapija",
+   "country": "North Macedonia",
+   "extract": "europe/macedonia/macedonia",
+   "bbox": [
+    41.27683,
+    22.08313,
+    41.4893,
+    22.34905
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
    "sourceType": "NP Mavrovo publishes free marked-trail GPX but states no reuse licence; the CC BY 4.0 geoportal has only topographic/cadastral layers; the national open-data portal has no trail dataset; municipal pages publish no named MTB geometry"
   },
   {
@@ -22491,6 +22846,30 @@
    "official": 0,
    "mapOnly": 0,
    "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
+   "sourceType": "NP Mavrovo publishes free marked-trail GPX but states no reuse licence; the CC BY 4.0 geoportal has only topographic/cadastral layers; the national open-data portal has no trail dataset; municipal pages publish no named MTB geometry"
+  },
+  {
+   "id": "mk-konce",
+   "region": "Konče",
+   "country": "North Macedonia",
+   "extract": "europe/macedonia/macedonia",
+   "bbox": [
+    41.42295,
+    22.25914,
+    41.59875,
+    22.50894
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
    "areas": 0,
    "note": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
    "sourceType": "NP Mavrovo publishes free marked-trail GPX but states no reuse licence; the CC BY 4.0 geoportal has only topographic/cadastral layers; the national open-data portal has no trail dataset; municipal pages publish no named MTB geometry"
@@ -22952,6 +23331,30 @@
    "sourceType": "NP Mavrovo publishes free marked-trail GPX but states no reuse licence; the CC BY 4.0 geoportal has only topographic/cadastral layers; the national open-data portal has no trail dataset; municipal pages publish no named MTB geometry"
   },
   {
+   "id": "mk-radovis",
+   "region": "Radoviš",
+   "country": "North Macedonia",
+   "extract": "europe/macedonia/macedonia",
+   "bbox": [
+    41.50734,
+    22.29128,
+    41.77037,
+    22.64454
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
+   "sourceType": "NP Mavrovo publishes free marked-trail GPX but states no reuse licence; the CC BY 4.0 geoportal has only topographic/cadastral layers; the national open-data portal has no trail dataset; municipal pages publish no named MTB geometry"
+  },
+  {
    "id": "mk-rankovce",
    "region": "Rankovce",
    "country": "North Macedonia",
@@ -23336,6 +23739,54 @@
    "sourceType": "NP Mavrovo publishes free marked-trail GPX but states no reuse licence; the CC BY 4.0 geoportal has only topographic/cadastral layers; the national open-data portal has no trail dataset; municipal pages publish no named MTB geometry"
   },
   {
+   "id": "mk-vasilevo",
+   "region": "Vasilevo",
+   "country": "North Macedonia",
+   "extract": "europe/macedonia/macedonia",
+   "bbox": [
+    41.4567,
+    22.49964,
+    41.6341,
+    22.73208
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
+   "sourceType": "NP Mavrovo publishes free marked-trail GPX but states no reuse licence; the CC BY 4.0 geoportal has only topographic/cadastral layers; the national open-data portal has no trail dataset; municipal pages publish no named MTB geometry"
+  },
+  {
+   "id": "mk-veles",
+   "region": "Veles",
+   "country": "North Macedonia",
+   "extract": "europe/macedonia/macedonia",
+   "bbox": [
+    41.60191,
+    21.56998,
+    41.9116,
+    21.86144
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
+   "sourceType": "NP Mavrovo publishes free marked-trail GPX but states no reuse licence; the CC BY 4.0 geoportal has only topographic/cadastral layers; the national open-data portal has no trail dataset; municipal pages publish no named MTB geometry"
+  },
+  {
    "id": "mk-vevcani",
    "region": "Vevčani",
    "country": "North Macedonia",
@@ -23345,6 +23796,30 @@
     20.49544,
     41.25354,
     20.62663
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: NP Mavrovo GPX has no licence, the open geoportal has no trail layer, the open-data portal has no trail dataset, and municipal pages publish no named MTB geometry. No map-data trails were found.",
+   "sourceType": "NP Mavrovo publishes free marked-trail GPX but states no reuse licence; the CC BY 4.0 geoportal has only topographic/cadastral layers; the national open-data portal has no trail dataset; municipal pages publish no named MTB geometry"
+  },
+  {
+   "id": "mk-vinica",
+   "region": "Vinica",
+   "country": "North Macedonia",
+   "extract": "europe/macedonia/macedonia",
+   "bbox": [
+    41.72712,
+    22.43525,
+    41.9871,
+    22.71317
    ],
    "batch": "2026-12-17",
    "finished": "2026-12-17",

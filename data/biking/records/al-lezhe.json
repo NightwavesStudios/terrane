@@ -1,0 +1,53 @@
+{
+ "regionId": "al-lezhe",
+ "region": "Lezhë",
+ "country": "Albania",
+ "generated": "2026-12-17",
+ "bbox": [
+  41.55705,
+  19.46236,
+  42.02821,
+  20.26753
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-17"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Preci",
+   "parent": "Lezhë",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Shelqetja",
+   "parent": "Lezhë",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Old Ungrej road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pjetri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pulti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rruga e Tyrbes",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
