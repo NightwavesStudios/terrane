@@ -1,0 +1,87 @@
+{
+ "regionId": "mk-mavrovo-and-rostusa",
+ "region": "Mavrovo and Rostusa",
+ "country": "North Macedonia",
+ "generated": "2026-12-17",
+ "bbox": [
+  41.47349,
+  20.50038,
+  41.80006,
+  20.89736
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-17"
+ },
+ "areas": [
+  {
+   "id": "mk-mavrovo-and-rostusa-mavrovo-and-rostusa",
+   "slug": "mk-mavrovo-and-rostusa-mavrovo-and-rostusa",
+   "name": "Mavrovo and Rostusa",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "mk-mavrovo-and-rostusa-trail-f4eb181d",
+   "slug": "trail-f4eb181d",
+   "name": "Бистра - Кнежино",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mavrovo and Rostusa",
+   "parentAreaId": "mk-mavrovo-and-rostusa-mavrovo-and-rostusa",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 13.26,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Mavrovo and Rostusa, MTB scale 1, 13.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Tabla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "d",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

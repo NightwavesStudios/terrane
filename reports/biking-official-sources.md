@@ -996,3 +996,17 @@ Batch 14 adds **0 published trails**, **0 riding areas** and **10 withheld entri
 Totals after batch 14: **106,134 published trails** (8,347 official, 97,787 map-only), **994 riding areas**, **91,302 withheld**, **611 sources**. Queue: **3,534 regions — 703 done, 0 failed, 2,831 queued** (next is `mk-debar`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 35 MB Montenegro and 30 MB North Macedonia extracts were deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 14 is committed locally and held for the next round because main was pushed at 05:54 UTC, less than an hour before this commit.
+
+## Batch 15: 25 North Macedonia municipalities
+
+The held batch-14 commit `b02fa97` was rebased onto the current remote head `5709b88` (main had moved with a surf commit) and pushed to `main` once as `1234ffd` at 06:56 UTC; `validate:biking` passed 41 checks after the rebase.
+
+Batch 15 worked the next 25 admin-1 entries in queue order on 2026-12-17, all North Macedonia municipalities starting at Debar: Debar, Mavrovo and Rostusa, Gostivar, Vevčani, Ohrid, Debarca, Resen, Novo Selo, Dojran, Valandovo, Strumitsa, Bogdanci, Gevgelija, Kavadartsi, Novaci, Prilep, Bitola, Lipkovo, Čučer Sandevo, Gjorče Petrov, Saraj, Jegunovce, Tearce, Tetovo and Bogovinje.
+
+Official check: no reusable open MTB route-line feed exists for North Macedonia. National Park Mavrovo publishes free GPX of marked trails, but states no reuse licence; the national geoportal (CC BY 4.0/CC0, WFS) has only topographic and cadastral layers; the open-data portal has no trail dataset; municipal pages publish no named MTB geometry. Sources checked: https://nipp.katastar.gov.mk/nipp2/liczenczi/, https://npmavrovo.mk/gpx, https://data.gov.mk. Each municipality records this check and any mapped trails stay map-only with the existing badge.
+
+The crawl found **7 map-only candidates** in 5 municipalities: Mavrovo and Rostusa (3), Ohrid (1), Debarca (1), Resen (1) and Bitola (1). The overlap filter withheld **4 duplicates** of existing country/admin-1 records at the same name and point: Mavrovo and Rostusa (2), Ohrid (1) and Debarca (1). Three genuinely new map-only trails stay published: 1 each in Mavrovo and Rostusa, Resen and Bitola. Batch 15 adds **3 published trails** (all map-only), **3 riding areas** and **4 withheld entries**; existing records are unchanged (North Macedonia country record unchanged).
+
+Totals after batch 15: **106,137 published trails** (8,347 official, 97,790 map-only), **997 riding areas**, **91,306 withheld**, **636 sources**. Queue: **3,534 regions — 728 done, 0 failed, 2,806 queued** (next is `mk-vrapciste`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 30 MB North Macedonia extract was deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 15 is committed locally and held for the next round because main was pushed at 06:56 UTC, less than an hour before this commit.
