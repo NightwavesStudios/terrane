@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17",
- "region": "Spain, Portugal, United States, France, Indonesia, Japan, Morocco, South Africa, Australia, Ireland, Mexico, El Salvador, French Polynesia, Canada, Thailand, United Kingdom, Brazil, Dominican Republic, Italy, New Zealand, Peru, South Korea, Taiwan, Uruguay, Barbados, Costa Rica, Denmark, Faroe Islands, Panama, Chile, Colombia, India, Netherlands, New Caledonia, Philippines, Seychelles, Sweden, Greece, Madagascar, Puerto Rico, Samoa, Aruba, Bangladesh, Channel Islands, China, Christmas Island, Croatia, Ecuador, Estonia, Fiji, Finland, Germany, Jamaica, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
+ "region": "Spain, Portugal, United States, France, Indonesia, Japan, Morocco, South Africa, Australia, Ireland, Mexico, El Salvador, French Polynesia, Canada, Thailand, United Kingdom, Brazil, Dominican Republic, Italy, New Zealand, Peru, South Korea, Taiwan, Uruguay, Barbados, Costa Rica, Denmark, Faroe Islands, Panama, Chile, Colombia, Estonia, India, Netherlands, New Caledonia, Philippines, Seychelles, Sweden, Greece, Madagascar, Puerto Rico, Samoa, Aruba, Bangladesh, Channel Islands, China, Christmas Island, Croatia, Ecuador, Fiji, Finland, Germany, Jamaica, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
  "regions": [
   "A Coruña",
   "Alicante",
@@ -104,6 +104,8 @@
   "Lower Saxony",
   "Lugo",
   "Luzon",
+  "Lääne",
+  "Lääne-Viru",
   "Madagascar",
   "Madeira",
   "Mahé",
@@ -1916,6 +1918,18 @@
    "retrieved": "2026-12-17"
   },
   {
+   "id": "ee-rmk-perakula",
+   "name": "RMK — Peraküla campsite (Peraküla beach)",
+   "url": "https://rmk.ee/en/exploring-nature/where-to-go/perakula-campsite",
+   "tier": "authority",
+   "licence": "Official state forest management agency site; facts only, no text or images reproduced",
+   "licenceUrl": "https://rmk.ee/en/privacy-policy/",
+   "attribution": "Riigimetsa Majandamise Keskus (RMK)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Names Peraküla beach, states the sea is suitable for surfers and publishes the site coordinates.",
+   "retrieved": "2026-12-17"
+  },
+  {
    "id": "samoa-tourism-aganoa",
    "name": "Samoa Tourism Authority — Aganoa Black Sand Beach",
    "url": "https://www.samoa.travel/plan-book/activities/aganoa-black-sand-beach/",
@@ -2706,6 +2720,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
+  },
+  {
+   "id": "ee-ve-kunda",
+   "name": "Visit Estonia — Kunda Beach",
+   "url": "https://visitestonia.com/en/kunda-beach",
+   "tier": "authority",
+   "licence": "Official national tourism site; facts only, no text or images reproduced",
+   "licenceUrl": "https://visitestonia.com/en/traveltrade/privacy-policy-and-cookie-rules",
+   "attribution": "Visit Estonia (Estonian Business and Innovation Agency)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Names Kunda Beach, states it hosts a surf school for surfing and gives its object coordinates.",
+   "retrieved": "2026-12-17"
   },
   {
    "id": "estonia-tourism-ristna-beach",
@@ -10110,6 +10136,53 @@
    "published": true
   },
   {
+   "id": "ee-laa2-kunda",
+   "slug": "kunda-beach",
+   "name": "Kunda Beach",
+   "country": "Estonia",
+   "region": "Lääne-Viru",
+   "breakType": null,
+   "coordinates": {
+    "lat": 59.52013628932968,
+    "lon": 26.541295051574707,
+    "basis": "Coordinates in the official Visit Estonia object data for Kunda Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "ee-ve-kunda",
+    "name": "Visit Estonia — Kunda Beach",
+    "url": "https://visitestonia.com/en/kunda-beach",
+    "tier": "authority",
+    "licence": "Official national tourism site; facts only, no text or images reproduced",
+    "licenceUrl": "https://visitestonia.com/en/traveltrade/privacy-policy-and-cookie-rules",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "ee-ve-kunda",
+     "name": "Visit Estonia — Kunda Beach",
+     "url": "https://visitestonia.com/en/kunda-beach",
+     "tier": "authority",
+     "licence": "Official national tourism site; facts only, no text or images reproduced",
+     "licenceUrl": "https://visitestonia.com/en/traveltrade/privacy-policy-and-cookie-rules",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "ee-ve-kunda",
+    "country": "ee-ve-kunda",
+    "coordinates": "ee-ve-kunda",
+    "region": "ee-ve-kunda"
+   },
+   "published": true
+  },
+  {
    "id": "do-la-boya",
    "slug": "la-boya-beach",
    "name": "La Boya Beach",
@@ -13801,6 +13874,53 @@
     "country": "osm-node-7204452693",
     "coordinates": "osm-node-7204452693",
     "region": "geoboundaries-fra-adm2"
+   },
+   "published": true
+  },
+  {
+   "id": "ee-laa-perakula",
+   "slug": "perakula-beach",
+   "name": "Peraküla Beach",
+   "country": "Estonia",
+   "region": "Lääne",
+   "breakType": null,
+   "coordinates": {
+    "lat": 59.221491,
+    "lon": 23.603008,
+    "basis": "Coordinates on the official RMK Peraküla campsite page for the beachfront site on Peraküla beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "ee-rmk-perakula",
+    "name": "RMK — Peraküla campsite (Peraküla beach)",
+    "url": "https://rmk.ee/en/exploring-nature/where-to-go/perakula-campsite",
+    "tier": "authority",
+    "licence": "Official state forest management agency site; facts only, no text or images reproduced",
+    "licenceUrl": "https://rmk.ee/en/privacy-policy/",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "ee-rmk-perakula",
+     "name": "RMK — Peraküla campsite (Peraküla beach)",
+     "url": "https://rmk.ee/en/exploring-nature/where-to-go/perakula-campsite",
+     "tier": "authority",
+     "licence": "Official state forest management agency site; facts only, no text or images reproduced",
+     "licenceUrl": "https://rmk.ee/en/privacy-policy/",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "ee-rmk-perakula",
+    "country": "ee-rmk-perakula",
+    "coordinates": "ee-rmk-perakula",
+    "region": "ee-rmk-perakula"
    },
    "published": true
   },
