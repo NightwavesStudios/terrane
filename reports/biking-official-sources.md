@@ -1010,3 +1010,17 @@ The crawl found **7 map-only candidates** in 5 municipalities: Mavrovo and Rostu
 Totals after batch 15: **106,137 published trails** (8,347 official, 97,790 map-only), **997 riding areas**, **91,306 withheld**, **636 sources**. Queue: **3,534 regions — 728 done, 0 failed, 2,806 queued** (next is `mk-vrapciste`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 30 MB North Macedonia extract was deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 15 is committed locally and held for the next round because main was pushed at 06:56 UTC, less than an hour before this commit.
+
+## Batch 16: 25 more North Macedonia municipalities
+
+The held batch-15 commit `8fbf927` was rebased onto the current remote head (main had moved twice: `2efe3f9` International batches 248 and 249, then `7cdffa3` a surf commit) and pushed to `main` once as `33b4129` at 07:58 UTC; `validate:biking` passed 41 checks after the rebase.
+
+Batch 16 worked the next 25 admin-1 entries in queue order on 2026-12-17, all North Macedonia municipalities starting at Vrapčište: Vrapcište, Kriva Palanka, Rankovce, Staro Nagoričane, Kumanovo, Delčevo, Makedonska Kamenica, Berovo, Pehčevo, Želino, Brvenica, Brod, Oslomej, Sopište, Karpoš, Šuto Orizari, Butel, Čair, Centar, Zajas, Dolneni, Krivogaštani, Mogila, Čaška and Rosoman.
+
+Official check: no reusable open MTB route-line feed exists for North Macedonia. NP Mavrovo publishes free GPX of marked trails, but states no reuse licence; the national geoportal (CC BY 4.0/CC0, WFS) has only topographic and cadastral layers; the open-data portal has no trail dataset; municipal pages publish no named MTB geometry. Sources checked: https://nipp.katastar.gov.mk/nipp2/liczenczi/, https://npmavrovo.mk/gpx, https://data.gov.mk. Each municipality records this check and any mapped trails stay map-only with the existing badge.
+
+The crawl found **12 map-only candidates** in 6 municipalities: Delčevo (1), Brod (1), Oslomej (1), Karpoš (1), Centar (1) and Zajas (7). The overlap filter withheld **10 duplicates** of existing records at the same name and point: Brod (1), Delčevo (1), Oslomej (1) and Zajas (7). Two genuinely new map-only trails stay published: 1 each in Karpoš and Centar. Batch 16 adds **2 published trails** (both map-only), **2 riding areas** and **10 withheld entries**; existing records are unchanged.
+
+Totals after batch 16: **106,139 published trails** (8,347 official, 97,792 map-only), **999 riding areas**, **91,316 withheld**, **661 sources**. Queue: **3,534 regions — 753 done, 0 failed, 2,781 queued** (next is `mk-negotino`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 30 MB North Macedonia extract was deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 16 is committed locally and held for the next round because main was pushed at 07:58 UTC, less than an hour before this commit.
