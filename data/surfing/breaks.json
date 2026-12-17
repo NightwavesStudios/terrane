@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17",
- "region": "Spain, Portugal, United States, Indonesia, France, Morocco, South Africa, Ireland, Mexico, Australia, El Salvador, French Polynesia, Japan, Thailand, United Kingdom, Canada, Brazil, Dominican Republic, Italy, Peru, South Korea, Uruguay, Costa Rica, Faroe Islands, Taiwan, Chile, Colombia, Panama, Seychelles, India, Madagascar, New Caledonia, Philippines, Puerto Rico, Samoa, Aruba, Bangladesh, Barbados, Channel Islands, China, Croatia, Ecuador, Estonia, Fiji, Finland, Greece, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
+ "region": "Spain, Portugal, United States, Indonesia, France, Morocco, South Africa, Ireland, Mexico, Australia, El Salvador, French Polynesia, Canada, Japan, Thailand, United Kingdom, Brazil, Dominican Republic, Italy, Peru, South Korea, Uruguay, Costa Rica, Faroe Islands, Taiwan, Chile, Colombia, Panama, Seychelles, India, Madagascar, New Caledonia, Philippines, Puerto Rico, Samoa, Aruba, Bangladesh, Barbados, Channel Islands, China, Christmas Island, Croatia, Ecuador, Estonia, Fiji, Finland, Greece, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
  "regions": [
   "A Coruña",
   "Alicante",
@@ -29,6 +29,7 @@
   "Channel Islands",
   "Charente-Maritime",
   "Chile",
+  "Christmas Island",
   "Chūgoku",
   "Clare",
   "Coimbra",
@@ -45,6 +46,7 @@
   "Essex",
   "Estonia",
   "Faroe Islands",
+  "Fernando de Noronha",
   "Fiji",
   "Finistère",
   "Finland",
@@ -103,6 +105,7 @@
   "Norfolk",
   "O'Higgins",
   "Oaxaca",
+  "Ontario",
   "Panama",
   "Peravia",
   "Peru",
@@ -1151,6 +1154,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "noronha-cacimba-do-padre",
+   "name": "Governo de Fernando de Noronha — Praia da Cacimba do Padre",
+   "url": "https://www.noronha.pe.gov.br/turismo/praias-e-baias/praia-da-cacimba-do-padre/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.noronha.pe.gov.br/lgpd/politica-de-privacidade/",
+   "attribution": "Governo de Fernando de Noronha",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-17"
+  },
+  {
    "id": "guide-des-landes-plage-de-la-graviere",
    "name": "Guide des Landes — Plage de la Gravière Hossegor",
    "url": "https://www.guide-des-landes.com/fr/tourisme/decouvrir/plages-des-landes/hossegor-126/plage-de-la-graviere-hossegor-2742.html",
@@ -1403,6 +1418,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "kincardine-station-beach",
+   "name": "Municipality of Kincardine Tourism — Station Beach",
+   "url": "https://visitkincardine.ca/profile/station-beach/2129",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://visitkincardine.ca/privacy.php",
+   "attribution": "Municipality of Kincardine Tourism",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-17"
+  },
+  {
    "id": "newcaledonia-tourism-ouano-beach",
    "name": "New Caledonia Tourism — Plage de Ouano – Surf Camp",
    "url": "https://www.newcaledonia.travel/offers/plage-de-ouano-surf-camp-au-nord-de-presq-i-ouano-la-foa-en-3915222",
@@ -1497,6 +1524,18 @@
    "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
    "role": "Break name and takeoff point.",
    "retrieved": "2026-12-15"
+  },
+  {
+   "id": "parks-australia-flying-fish-cove",
+   "name": "Parks Australia — Flying Fish Cove, Christmas Island National Park",
+   "url": "https://christmasislandnationalpark.gov.au/things-do/activities/beaches/flying-fish-cove/",
+   "tier": "authority",
+   "licence": "Official park page; facts only, no text or images reproduced",
+   "licenceUrl": "https://parksaustralia.gov.au/privacy-notice/",
+   "attribution": "Parks Australia — Christmas Island National Park",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-17"
   },
   {
    "id": "perutravel-huanchaco",
@@ -7088,6 +7127,53 @@
     "country": "osm-node-13139806819",
     "coordinates": "osm-node-13139806819",
     "region": "geoboundaries-can-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "cx-flying-fish-cove",
+   "slug": "flying-fish-cove",
+   "name": "Flying Fish Cove",
+   "country": "Christmas Island",
+   "region": "Christmas Island",
+   "breakType": null,
+   "coordinates": {
+    "lat": -10.429908,
+    "lon": 105.669384,
+    "basis": "Google Maps point linked from the Parks Australia page for Flying Fish Cove"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "parks-australia-flying-fish-cove",
+    "name": "Parks Australia — Flying Fish Cove, Christmas Island National Park",
+    "url": "https://christmasislandnationalpark.gov.au/things-do/activities/beaches/flying-fish-cove/",
+    "tier": "authority",
+    "licence": "Official park page; facts only, no text or images reproduced",
+    "licenceUrl": "https://parksaustralia.gov.au/privacy-notice/",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "parks-australia-flying-fish-cove",
+     "name": "Parks Australia — Flying Fish Cove, Christmas Island National Park",
+     "url": "https://christmasislandnationalpark.gov.au/things-do/activities/beaches/flying-fish-cove/",
+     "tier": "authority",
+     "licence": "Official park page; facts only, no text or images reproduced",
+     "licenceUrl": "https://parksaustralia.gov.au/privacy-notice/",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "parks-australia-flying-fish-cove",
+    "country": "parks-australia-flying-fish-cove",
+    "coordinates": "parks-australia-flying-fish-cove",
+    "region": "parks-australia-flying-fish-cove"
    },
    "published": true
   },
@@ -13997,6 +14083,53 @@
    "published": true
   },
   {
+   "id": "br-cacimba-do-padre",
+   "slug": "praia-da-cacimba-do-padre",
+   "name": "Praia da Cacimba do Padre",
+   "country": "Brazil",
+   "region": "Fernando de Noronha",
+   "breakType": null,
+   "coordinates": {
+    "lat": -3.8499677,
+    "lon": -32.4388862,
+    "basis": "Google Maps street-view point linked from the Governo de Fernando de Noronha page for Praia da Cacimba do Padre"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "noronha-cacimba-do-padre",
+    "name": "Governo de Fernando de Noronha — Praia da Cacimba do Padre",
+    "url": "https://www.noronha.pe.gov.br/turismo/praias-e-baias/praia-da-cacimba-do-padre/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.noronha.pe.gov.br/lgpd/politica-de-privacidade/",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "noronha-cacimba-do-padre",
+     "name": "Governo de Fernando de Noronha — Praia da Cacimba do Padre",
+     "url": "https://www.noronha.pe.gov.br/turismo/praias-e-baias/praia-da-cacimba-do-padre/",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.noronha.pe.gov.br/lgpd/politica-de-privacidade/",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "noronha-cacimba-do-padre",
+    "country": "noronha-cacimba-do-padre",
+    "coordinates": "noronha-cacimba-do-padre",
+    "region": "noronha-cacimba-do-padre"
+   },
+   "published": true
+  },
+  {
    "id": "pt-praia-da-ramalha",
    "slug": "praia-da-ramalha",
    "name": "Praia da Ramalha",
@@ -17062,6 +17195,53 @@
     "country": "osm-node-11920200401",
     "coordinates": "osm-node-11920200401",
     "region": "geoboundaries-mdg-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "ca-on-station-beach",
+   "slug": "station-beach",
+   "name": "Station Beach",
+   "country": "Canada",
+   "region": "Ontario",
+   "breakType": null,
+   "coordinates": {
+    "lat": 44.17574,
+    "lon": -81.640684,
+    "basis": "map point in the Open in Google Maps link on the Municipality of Kincardine Tourism page for Station Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "kincardine-station-beach",
+    "name": "Municipality of Kincardine Tourism — Station Beach",
+    "url": "https://visitkincardine.ca/profile/station-beach/2129",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://visitkincardine.ca/privacy.php",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "kincardine-station-beach",
+     "name": "Municipality of Kincardine Tourism — Station Beach",
+     "url": "https://visitkincardine.ca/profile/station-beach/2129",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://visitkincardine.ca/privacy.php",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "kincardine-station-beach",
+    "country": "kincardine-station-beach",
+    "coordinates": "kincardine-station-beach",
+    "region": "kincardine-station-beach"
    },
    "published": true
   },
