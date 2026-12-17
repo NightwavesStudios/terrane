@@ -1116,3 +1116,19 @@ Each region records its check and any mapped trails stay map-only with the exist
 Totals after batch 22: **106,146 published trails** (8,347 official, 97,799 map-only), **1,006 riding areas**, **91,512 withheld**, **811 sources**. Queue: **3,534 regions — 903 done, 0 failed, 2,631 queued** (next is `vu-malampa`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Faroe Islands, Belize, Fiji, Guyana and Vanuatu extracts (67 MB total) were deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 22 is committed locally and held for the next round because main was pushed at 14:04 UTC, less than an hour before this commit.
+
+## Batch 23: last 4 Vanuatu provinces and 21 Bahamas districts
+
+The held batch-22 commit `517e4ac` was rebased onto the current remote head `a559f80` (main had moved with a Sweden/Denmark surf commit) and pushed to `main` once as `e7143fa` at 15:05 UTC; `validate:biking` passed 41 checks after the rebase.
+
+Batch 23 worked the next 25 admin-1 entries in queue order on 2026-12-17: the last 4 Vanuatu provinces (Malampa, Sanma, Penama, Torba; this completes the Vanuatu admin-1 queue) and 21 Bahamas districts (Inagua, Mayaguana, Acklins, Crooked Island and Long Cay, Exuma, Long Island, Rum Cay, Black Point, San Salvador, Central Andros, Mangrove Cay, South Andros, Cat Island, New Providence, North Andros, Central Eleuthera, North Eleuthera, South Eleuthera, Berry Islands, Moore's Island, City of Freeport).
+
+Official check — Vanuatu: unchanged from batch 22; no reusable open MTB route-line feed (VTO has static maps and an operator listing with no geometry or licence; the lands GeoNode is hazard-focused; the environment portal has no recreation dataset; DEPC and PIPAP show boundaries only; the city council publishes a PDF map).
+
+Official check — The Bahamas: no reusable open MTB route-line feed. BNGIS's map publication page disclaims any right to use and offers on-screen maps only, with no trails layer, and its ArcGIS demo hub has zero datasets and an empty terms link; Bahamas.com lists private bike operators with map markers only; the Bahamas National Trust publishes hiking-only pages and an embedded map under all rights reserved; Clifton Heritage Authority lists hiking and tours without files; the Forestry Unit publishes no trail dataset; no national open-data portal exists; Grand Bahama Port Authority GIS data are CC BY 4.0 but cover roads, parcels and services only, with recreation as 20 point features and no trails; the GFNY Bahamas GPX is a private road event with no licence. Sources checked: https://www.bngis.gov.bs/map-publication-domain, https://bngis-esriven.hub.arcgis.com/, https://www.bahamas.com/plan-your-trip/things-to-do/biking-nature-tour, https://bnt.bs/explore/what-do-you-want-to-do/, https://www.cliftonheritageauthority.com/about-clifton-heritage, https://github.com/GBPA/gis-datafiles.
+
+Each region records its check and any mapped trails stay map-only with the existing badge. The crawl found **0 trails and 0 withheld candidates** in all 25 regions. Batch 23 adds **0 published trails, 0 riding areas and 0 withheld entries**, and 25 new check sources; existing records are unchanged.
+
+Totals after batch 23: **106,146 published trails** (8,347 official, 97,799 map-only), **1,006 riding areas**, **91,512 withheld**, **836 sources**. Queue: **3,534 regions — 928 done, 0 failed, 2,606 queued** (next is `bs-west-grand-bahama`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 8 MB Vanuatu and 14 MB Bahamas extracts (22 MB total) were deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 23 is committed locally and held for the next round because main was pushed at 15:05 UTC, less than an hour before this commit.
