@@ -1,0 +1,55 @@
+{
+ "regionId": "cr-alajuela",
+ "region": "Alajuela",
+ "country": "Costa Rica",
+ "generated": "2026-12-17",
+ "bbox": [
+  9.82452,
+  -85.44119,
+  11.07041,
+  -84.15773
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-17"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Puente de hamaca San Rafael",
+   "parent": "Alajuela",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Finca La Bella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calle Guabo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calle La Lechería",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calle Ramírez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calle Reserva Huaravito",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calle de los Arias",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
