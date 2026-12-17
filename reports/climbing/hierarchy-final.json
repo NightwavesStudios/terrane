@@ -2,15 +2,15 @@
   "generatedAt": "2026-12-17",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56508,
-    "mapPointsBefore": 11604,
-    "mapPointsAfter": 11600,
-    "drawnBefore": 11604,
-    "drawnAfter": 11600,
-    "sectionsBefore": 44296,
-    "sectionsAfter": 44300,
+    "publishedRows": 56546,
+    "mapPointsBefore": 11638,
+    "mapPointsAfter": 11634,
+    "drawnBefore": 11638,
+    "drawnAfter": 11634,
+    "sectionsBefore": 44300,
+    "sectionsAfter": 44304,
     "regions": 608,
-    "familiesChanged": 3,
+    "familiesChanged": 1,
     "movedToSection": 4,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
@@ -43,54 +43,40 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "126889649",
-      "name": "Beverly's Hill",
-      "beforeMapPoints": 3,
+      "key": "109283982",
+      "name": "John's Family Nature Conservancy Regional Park",
+      "beforeMapPoints": 5,
       "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "200236387",
-      "name": "Burnaby Mountain Boulders",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "126070439",
-      "name": "Crescent Beach",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 4
     }
   ],
   "moved": [
     {
-      "name": "Beverly's Hill - Lower Tier",
-      "key": "126889698",
-      "cragKey": "126889649",
-      "cragName": "Beverly's Hill",
+      "name": "Eastern Flank / Macho Crap",
+      "key": "118781843",
+      "cragKey": "109283982",
+      "cragName": "John's Family Nature Conservancy Regional Park",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Beverly's Hill - Upper Tier",
-      "key": "126889686",
-      "cragKey": "126889649",
-      "cragName": "Beverly's Hill",
+      "name": "Easy West End",
+      "key": "124360335",
+      "cragKey": "109283982",
+      "cragName": "John's Family Nature Conservancy Regional Park",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Choss Ball",
-      "key": "200236394",
-      "cragKey": "200236387",
-      "cragName": "Burnaby Mountain Boulders",
+      "name": "Wandering Wall",
+      "key": "124360371",
+      "cragKey": "109283982",
+      "cragName": "John's Family Nature Conservancy Regional Park",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Train Bridge",
-      "key": "126070442",
-      "cragKey": "126070439",
-      "cragName": "Crescent Beach",
+      "name": "Yellow Wall",
+      "key": "124364707",
+      "cragKey": "109283982",
+      "cragName": "John's Family Nature Conservancy Regional Park",
       "exactCoordinateSibling": false
     }
   ],
