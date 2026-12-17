@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-17",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56405,
-    "mapPointsBefore": 11521,
-    "mapPointsAfter": 11515,
-    "drawnBefore": 11521,
-    "drawnAfter": 11515,
-    "sectionsBefore": 44278,
-    "sectionsAfter": 44284,
+    "publishedRows": 56432,
+    "mapPointsBefore": 11542,
+    "mapPointsAfter": 11535,
+    "drawnBefore": 11542,
+    "drawnAfter": 11535,
+    "sectionsBefore": 44284,
+    "sectionsAfter": 44291,
     "regions": 606,
-    "familiesChanged": 1,
-    "movedToSection": 6,
+    "familiesChanged": 2,
+    "movedToSection": 7,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 6
+    "distinctCoordinateSections": 7
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,54 +43,68 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "113841217",
-      "name": "Gonzales Creek",
+      "key": "108922411",
+      "name": "Horne Lake",
       "beforeMapPoints": 7,
       "afterMapPoints": 1,
       "changedRows": 6
+    },
+    {
+      "key": "126533086",
+      "name": "Garibaldi Highlands",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "Fantastic Mr. Fox Boulders",
-      "key": "114806568",
-      "cragKey": "113841217",
-      "cragName": "Gonzales Creek",
+      "name": "Amphitheatre",
+      "key": "201845498",
+      "cragKey": "108922411",
+      "cragName": "Horne Lake",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Kitten Crag",
-      "key": "126616777",
-      "cragKey": "113841217",
-      "cragName": "Gonzales Creek",
+      "name": "Biker Boulders",
+      "key": "126535054",
+      "cragKey": "126533086",
+      "cragName": "Garibaldi Highlands",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Little Half Dome",
-      "key": "201527236",
-      "cragKey": "113841217",
-      "cragName": "Gonzales Creek",
+      "name": "Century Wall",
+      "key": "201845518",
+      "cragKey": "108922411",
+      "cragName": "Horne Lake",
       "exactCoordinateSibling": false
     },
     {
-      "name": "North Creek Boulders",
-      "key": "126202287",
-      "cragKey": "113841217",
-      "cragName": "Gonzales Creek",
+      "name": "Easter Egg Wall",
+      "key": "201884200",
+      "cragKey": "108922411",
+      "cragName": "Horne Lake",
       "exactCoordinateSibling": false
     },
     {
-      "name": "On Again Off Again Boulders",
-      "key": "126795700",
-      "cragKey": "113841217",
-      "cragName": "Gonzales Creek",
+      "name": "Orange Wall",
+      "key": "201884164",
+      "cragKey": "108922411",
+      "cragName": "Horne Lake",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Small World",
-      "key": "201599121",
-      "cragKey": "113841217",
-      "cragName": "Gonzales Creek",
+      "name": "Supervisor Wall",
+      "key": "201884193",
+      "cragKey": "108922411",
+      "cragName": "Horne Lake",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Boss Wall",
+      "key": "201845514",
+      "cragKey": "108922411",
+      "cragName": "Horne Lake",
       "exactCoordinateSibling": false
     }
   ],
