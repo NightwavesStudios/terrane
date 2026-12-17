@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-17",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56546,
-    "mapPointsBefore": 11638,
-    "mapPointsAfter": 11634,
-    "drawnBefore": 11638,
-    "drawnAfter": 11634,
-    "sectionsBefore": 44300,
-    "sectionsAfter": 44304,
+    "publishedRows": 56581,
+    "mapPointsBefore": 11665,
+    "mapPointsAfter": 11660,
+    "drawnBefore": 11665,
+    "drawnAfter": 11660,
+    "sectionsBefore": 44308,
+    "sectionsAfter": 44313,
     "regions": 608,
     "familiesChanged": 1,
-    "movedToSection": 4,
+    "movedToSection": 5,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 4
+    "distinctCoordinateSections": 5
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,40 +43,47 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "109283982",
-      "name": "John's Family Nature Conservancy Regional Park",
-      "beforeMapPoints": 5,
+      "key": "108303788",
+      "name": "Cal-Cheak",
+      "beforeMapPoints": 6,
       "afterMapPoints": 1,
-      "changedRows": 4
+      "changedRows": 5
     }
   ],
   "moved": [
     {
-      "name": "Eastern Flank / Macho Crap",
-      "key": "118781843",
-      "cragKey": "109283982",
-      "cragName": "John's Family Nature Conservancy Regional Park",
+      "name": "Hindsight Wall",
+      "key": "124699151",
+      "cragKey": "108303788",
+      "cragName": "Cal-Cheak",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Easy West End",
-      "key": "124360335",
-      "cragKey": "109283982",
-      "cragName": "John's Family Nature Conservancy Regional Park",
+      "name": "Huckleberry Lane",
+      "key": "108303803",
+      "cragKey": "108303788",
+      "cragName": "Cal-Cheak",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Wandering Wall",
-      "key": "124360371",
-      "cragKey": "109283982",
-      "cragName": "John's Family Nature Conservancy Regional Park",
+      "name": "Leave of Absence",
+      "key": "126629869",
+      "cragKey": "108303788",
+      "cragName": "Cal-Cheak",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Yellow Wall",
-      "key": "124364707",
-      "cragKey": "109283982",
-      "cragName": "John's Family Nature Conservancy Regional Park",
+      "name": "Lost Legends Wall",
+      "key": "126668791",
+      "cragKey": "108303788",
+      "cragName": "Cal-Cheak",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Magic Kingdom",
+      "key": "114524924",
+      "cragKey": "108303788",
+      "cragName": "Cal-Cheak",
       "exactCoordinateSibling": false
     }
   ],
