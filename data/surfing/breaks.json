@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17",
- "region": "Spain, Portugal, United States, France, Indonesia, Japan, Morocco, South Africa, Australia, Ireland, Mexico, El Salvador, French Polynesia, Canada, Thailand, United Kingdom, Brazil, Dominican Republic, Italy, New Zealand, Peru, South Korea, Taiwan, Uruguay, Costa Rica, Faroe Islands, Panama, Chile, Colombia, India, New Caledonia, Philippines, Seychelles, Greece, Madagascar, Puerto Rico, Samoa, Aruba, Bangladesh, Barbados, Channel Islands, China, Christmas Island, Croatia, Ecuador, Estonia, Fiji, Finland, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
+ "region": "Spain, Portugal, United States, France, Indonesia, Japan, Morocco, South Africa, Australia, Ireland, Mexico, El Salvador, French Polynesia, Canada, Thailand, United Kingdom, Brazil, Dominican Republic, Italy, New Zealand, Peru, South Korea, Taiwan, Uruguay, Costa Rica, Faroe Islands, Panama, Chile, Colombia, India, New Caledonia, Philippines, Seychelles, Greece, Madagascar, Puerto Rico, Samoa, Aruba, Bangladesh, Barbados, Channel Islands, China, Christmas Island, Croatia, Ecuador, Estonia, Fiji, Finland, Jamaica, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
  "regions": [
   "A Coruña",
   "Alicante",
@@ -134,6 +134,7 @@
   "Pingtung",
   "Piura",
   "Pontevedra",
+  "Portland",
   "Porto",
   "Prachuap Khiri Khan",
   "Provence-Alpes-Côte d'Azur",
@@ -1578,6 +1579,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
+  },
+  {
+   "id": "jm-visitjamaica-boston",
+   "name": "Jamaica Tourist Board — Visit Jamaica, Boston (Portland)",
+   "url": "https://www.visitjamaica.com/listing/boston/515",
+   "tier": "authority",
+   "licence": "Official tourism board site; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitjamaica.com/terms-of-use/",
+   "attribution": "Jamaica Tourist Board — Visit Jamaica",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-17"
   },
   {
    "id": "japan-travel-iwami-seaside-park",
@@ -4713,6 +4726,53 @@
     "country": "osm-node-5503496326",
     "coordinates": "osm-node-5503496326",
     "region": "geoboundaries-zaf-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "jm-por-boston-beach",
+   "slug": "boston-beach",
+   "name": "Boston Beach",
+   "country": "Jamaica",
+   "region": "Portland",
+   "breakType": null,
+   "coordinates": {
+    "lat": 18.158779,
+    "lon": -76.356096,
+    "basis": "Get Directions destination on the official Visit Jamaica Boston listing page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "jm-visitjamaica-boston",
+    "name": "Jamaica Tourist Board — Visit Jamaica, Boston (Portland)",
+    "url": "https://www.visitjamaica.com/listing/boston/515",
+    "tier": "authority",
+    "licence": "Official tourism board site; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitjamaica.com/terms-of-use/",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "jm-visitjamaica-boston",
+     "name": "Jamaica Tourist Board — Visit Jamaica, Boston (Portland)",
+     "url": "https://www.visitjamaica.com/listing/boston/515",
+     "tier": "authority",
+     "licence": "Official tourism board site; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitjamaica.com/terms-of-use/",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "jm-visitjamaica-boston",
+    "country": "jm-visitjamaica-boston",
+    "coordinates": "jm-visitjamaica-boston",
+    "region": "jm-visitjamaica-boston"
    },
    "published": true
   },
