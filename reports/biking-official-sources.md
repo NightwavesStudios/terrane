@@ -1206,3 +1206,19 @@ Each region records its check and any mapped trails stay map-only with the exist
 Totals after batch 27: **106,146 published trails** (8,347 official, 97,799 map-only), **1,006 riding areas**, **91,621 withheld**, **936 sources**. Queue: **3,534 regions — 1,028 done, 0 failed, 2,506 queued** (next is `ws-atua`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 3 MB USVI, 3 MB Seychelles and 3 MB Samoa extracts (9 MB total) were deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 27 is committed locally and held for the next round because main was pushed at 19:18 UTC, less than an hour before this commit.
+
+## Batch 28: last 5 Samoa districts, first 20 Maldives atolls
+
+The held batch-27 commit `6775ee8` was rebased onto the current remote head `21be8ea` (main had moved with International batches 260 and 261) and pushed to `main` once as `a49a10c` at 20:18 UTC; `validate:biking` passed 41 checks after the rebase.
+
+Batch 28 worked the next 25 admin-1 entries in queue order on 2026-12-17: the last 5 Samoa districts (Atua, Va'a-o-Fonoti, Tuamasaga, A'ana, Aiga-i-le-Tai; this completes Samoa with 11 districts) and 20 Maldives atolls (Addu, Gnaviyani, Gaafu Dhaalu, Gaafu Alifu, Alifu Dhaalu, Kaafu, Alifu Alifu, Baa, Lhaviyani, Raa, Shaviyani, Laamu, Thaa, Dhaalu, Meemu, Faafu, Vaavu, Malé, Noonu, Haa Dhaalu).
+
+Official check — Samoa: unchanged from batch 27; no reusable open MTB route-line feed (STA has prose and PDF leaflets; MNRE releases spatial data only by signed licence agreement with no trail layer; the lands site has no downloads; the Country Data Hub has no trail data; the environment portal's trail layers are OpenStreetMap extracts; Outdoor Samoa sells paid road itineraries).
+
+Official check — Maldives: no reusable open MTB route-line feed. OneMap publishes island, reef, lagoon, control point and protected-area layers under its Data Usage License but no road, trail, cycleway or route layer; the HDC GIS portal's Hulhumalé Road Centerline is a plain urban road layer with no cycle attribute and no licence, and marked bicycle lanes on Malé and Hulhumalé roads are not published as a named network layer; Visit Maldives and atoll sites describe scenic cycling in prose without maps or geometry under all rights reserved; Addu City Council's land-use plan shows a proposed bicycle route as a map-only PDF without digital geometry or licence; the EPA protected-areas portal uses JPG maps only; data.gov.mv is statistical with no transport-line data; Malé City's ESCAP guidelines propose cycling infrastructure as text only. Sources checked: https://readme.onemap.mv/, https://services7.arcgis.com/yvCbn3q8PPtPLZIM/arcgis/rest/services?f=json, https://gis.hdc.mv/index.html, https://visitmaldives.com/en/places/addu-nature-park, https://adducity.gov.mv/media/uploads/1749544980.pdf.
+
+Each region records its check and any mapped trails stay map-only with the existing badge. The crawl found **no candidate trails** in any of the 25 regions and no short candidates failed the length filter; the overlap filter dropped nothing. All 25 regions are recorded as checked with zero published trails. Batch 28 adds **0 published trails, 0 riding areas and 0 withheld entries**; existing records are unchanged.
+
+Totals after batch 28: **106,146 published trails** (8,347 official, 97,799 map-only), **1,006 riding areas**, **91,621 withheld**, **961 sources**. Queue: **3,534 regions — 1,053 done, 0 failed, 2,481 queued** (next is `mv-haa-alifu`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 3 MB Samoa and 4 MB Maldives extracts (7 MB total) were deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 28 is committed locally and held for the next round because main was pushed at 20:18 UTC, less than an hour before this commit.
