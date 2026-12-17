@@ -1,0 +1,111 @@
+{
+ "region": "Västernorrland",
+ "regionId": "sweden-vasternorrland",
+ "country": "Sweden",
+ "note": "Official municipal, regional or national tourism pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Official Mitt Härnösand surfing page names Smitingen and Notsand as surf spots on Härnön and links the Notsand map point. The official Höga Kusten page for Smitingens havsbad says many surfers come in autumn and winter and links the Smitingen map point. Both pages are official sources. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-17",
+ "checkedAt": "2026-12-17",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "se-mittharnosand-surfa",
+   "name": "Mitt Härnösand — Surfa (Härnösands kommun)",
+   "url": "https://mittharnosand.se/upplev/friluftsaktiviteter/surfa",
+   "tier": "authority",
+   "licence": "Official municipal site; facts only, no text or images reproduced",
+   "licenceUrl": "https://mittharnosand.se/om-cookies",
+   "attribution": "Härnösands kommun — Mitt Härnösand",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Names Smitingen and Notsand as surf spots and gives the Notsand map point.",
+   "retrieved": "2026-12-17"
+  },
+  {
+   "id": "se-hogakusten-smitingen",
+   "name": "Höga Kusten — Smitingens havsbad",
+   "url": "https://www.hogakusten.com/sv/smitingens-havsbad",
+   "tier": "authority",
+   "licence": "Official regional tourism site; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.hogakusten.com/sites/cb_hogakusten/files/2018-05/H%C3%B6ga%20Kusten%20Turism%20AB%20sekretesspolicy.pdf",
+   "attribution": "Höga Kusten Turism AB",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "States many surfers come to Smitingen in autumn and winter and gives its map point.",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "se-vno-notsand",
+   "slug": "notsand",
+   "name": "Notsand",
+   "country": "Sweden",
+   "region": "Västernorrland",
+   "official": {
+    "id": "se-mittharnosand-surfa",
+    "name": "Mitt Härnösand — Surfa (Härnösands kommun)",
+    "url": "https://mittharnosand.se/upplev/friluftsaktiviteter/surfa",
+    "tier": "authority",
+    "licence": "Official municipal site; facts only, no text or images reproduced",
+    "licenceUrl": "https://mittharnosand.se/om-cookies",
+    "retrieved": "2026-12-17"
+   },
+   "coordinates": {
+    "lat": 62.6111907,
+    "lon": 18.0511111,
+    "basis": "Google Maps place link Notsandsstrand on the official Mitt Härnösand surfing page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-17",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "se-vno-smitingen",
+   "slug": "smitingen",
+   "name": "Smitingen",
+   "country": "Sweden",
+   "region": "Västernorrland",
+   "official": {
+    "id": "se-hogakusten-smitingen",
+    "name": "Höga Kusten — Smitingens havsbad",
+    "url": "https://www.hogakusten.com/sv/smitingens-havsbad",
+    "tier": "authority",
+    "licence": "Official regional tourism site; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.hogakusten.com/sites/cb_hogakusten/files/2018-05/H%C3%B6ga%20Kusten%20Turism%20AB%20sekretesspolicy.pdf",
+    "retrieved": "2026-12-17"
+   },
+   "coordinates": {
+    "lat": 62.599463957691,
+    "lon": 18.031053543091,
+    "basis": "Google Maps place link Smitingen on the official Höga Kusten page for Smitingens havsbad"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-17",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}
