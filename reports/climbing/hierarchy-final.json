@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-17",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56432,
-    "mapPointsBefore": 11542,
-    "mapPointsAfter": 11535,
-    "drawnBefore": 11542,
-    "drawnAfter": 11535,
-    "sectionsBefore": 44284,
-    "sectionsAfter": 44291,
+    "publishedRows": 56468,
+    "mapPointsBefore": 11571,
+    "mapPointsAfter": 11566,
+    "drawnBefore": 11571,
+    "drawnAfter": 11566,
+    "sectionsBefore": 44291,
+    "sectionsAfter": 44296,
     "regions": 606,
-    "familiesChanged": 2,
-    "movedToSection": 7,
+    "familiesChanged": 4,
+    "movedToSection": 5,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 7
+    "distinctCoordinateSections": 5
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,15 +43,29 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "108922411",
-      "name": "Horne Lake",
-      "beforeMapPoints": 7,
+      "key": "200915884",
+      "name": "ƛ̓əpustoʔas (place to climb up)",
+      "beforeMapPoints": 3,
       "afterMapPoints": 1,
-      "changedRows": 6
+      "changedRows": 2
     },
     {
-      "key": "126533086",
-      "name": "Garibaldi Highlands",
+      "key": "122835215",
+      "name": "Mt. Benson",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "123107813",
+      "name": "Nanaimo River - Sunny Side",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "201463313",
+      "name": "Nimpkish",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -59,52 +73,38 @@
   ],
   "moved": [
     {
-      "name": "Amphitheatre",
-      "key": "201845498",
-      "cragKey": "108922411",
-      "cragName": "Horne Lake",
+      "name": "Ǧugʷəmēyas Dᶻunuq̓ʷa (Dᶻunuq̓ʷa’s Face) - Upper Crag",
+      "key": "201347486",
+      "cragKey": "200915884",
+      "cragName": "ƛ̓əpustoʔas (place to climb up)",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Biker Boulders",
-      "key": "126535054",
-      "cragKey": "126533086",
-      "cragName": "Garibaldi Highlands",
+      "name": "Ǧugʷəmēyas sa Bək̓ʷəs (Face of the Bək̓ʷəs) - Lower Crag",
+      "key": "200915974",
+      "cragKey": "200915884",
+      "cragName": "ƛ̓əpustoʔas (place to climb up)",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Century Wall",
-      "key": "201845518",
-      "cragKey": "108922411",
-      "cragName": "Horne Lake",
+      "name": "Northwood Bluffs",
+      "key": "122835222",
+      "cragKey": "122835215",
+      "cragName": "Mt. Benson",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Easter Egg Wall",
-      "key": "201884200",
-      "cragKey": "108922411",
-      "cragName": "Horne Lake",
+      "name": "Pinder Peak",
+      "key": "201463333",
+      "cragKey": "201463313",
+      "cragName": "Nimpkish",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Orange Wall",
-      "key": "201884164",
-      "cragKey": "108922411",
-      "cragName": "Horne Lake",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Supervisor Wall",
-      "key": "201884193",
-      "cragKey": "108922411",
-      "cragName": "Horne Lake",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Boss Wall",
-      "key": "201845514",
-      "cragKey": "108922411",
-      "cragName": "Horne Lake",
+      "name": "Powerline Wall",
+      "key": "126743000",
+      "cragKey": "123107813",
+      "cragName": "Nanaimo River - Sunny Side",
       "exactCoordinateSibling": false
     }
   ],
