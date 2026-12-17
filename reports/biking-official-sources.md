@@ -946,3 +946,17 @@ Held batch-10 commit `a32f3b3` was rebased onto the remote head `438f267` and pu
 Totals after batch 11: **106,134 published trails** (8,347 official, 97,787 map-only), **994 riding areas**, **91,286 withheld**, **536 sources**. Queue: **3,534 regions — 628 done, 0 failed, 2,906 queued** (next is `mt-marsaskala`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
 
 Large extracts were deleted after use (Geofabrik Iceland 65 MB, Malta 9 MB); the batch-10/11 feed extracts were 2.5 MB and were removed. `.cache/biking/crawl` holds only 7.7 MB of old small extracts.
+
+## Batch 12: next 25 Malta local councils
+
+The held batch-11 commit `cfa70a4` was pushed to `main` once at 03:50 UTC after main had been idle for more than an hour (last push 02:50 UTC); the remote head had not moved, so no rebase was needed.
+
+Batch 12 worked the next 25 admin-1 entries in queue order on 2026-12-17, all Malta local councils starting at Marsaskala: Marsaskala, Żabbar, Xgħajra, San Lawrenz, Kerċem, Munxar, Sannat, Għajnsielem, Qala, Nadur, Xagħra, Żebbuġ, Għasri, Għarb, Victoria (Malta), Fontana (Gozo), Xewkija, Mosta, Lija, Attard, Mtarfa, Mdina, Żebbuġ (Malta), Qormi and Swieqi.
+
+Official check: the Malta check from batch 11 applies to every council. Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry; Majjistral's GPX is for walking trails. No reusable open MTB route-line feed exists. Source checked: https://geohub.gov.mt/, https://www.visitmalta.com/en/cycling/, https://ambjentmaltatest.gov.mt/what-we-do/environmental-projects/malta-national-trails.
+
+The crawl produced **0 trails** for all 25 councils after the 0.35–60 km length filter: **2 entries withheld** for length, in Żabbar (1) and Żebbuġ (Malta) (1). Each council records its official-source check and has no map-only trails to publish. Batch 12 adds **0 published trails**, **0 riding areas** and **2 withheld entries**; no existing record changed.
+
+Totals after batch 12: **106,134 published trails** (8,347 official, 97,787 map-only), **994 riding areas**, **91,288 withheld**, **561 sources**. Queue: **3,534 regions — 653 done, 0 failed, 2,881 queued** (next is `mt-g-arg-ur`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 9 MB Malta extract was deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 12 is committed locally and held for the next round because main was pushed at 03:50 UTC, less than an hour before this commit.
