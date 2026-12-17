@@ -5,8 +5,8 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 56579,
-    "published": 56345,
+    "checked": 56593,
+    "published": 56359,
     "blocked": 234,
     "blockedByReason": {
       "duplicate_identity": 110,
@@ -28,9 +28,9 @@
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 19,
     "accessWordingReview": 8,
-    "activityUnresolved": 6914,
+    "activityUnresolved": 6928,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 6895,
+      "source_only_no_activity": 6909,
       "facility_like_name_without_activity": 19
     },
     "samples": {
@@ -302,9 +302,9 @@
         }
       ],
       "activityUnresolved": {
-        "count": 6919,
+        "count": 6933,
         "byReason": {
-          "source_only_no_activity": 6895,
+          "source_only_no_activity": 6909,
           "facility_like_name_without_activity": 19
         },
         "samples": [
@@ -317,6 +317,18 @@
           {
             "key": "105894734",
             "name": "Cape Clear",
+            "country": "Canada",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105910912",
+            "name": "Ronin's Corner",
+            "country": "Canada",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105951007",
+            "name": "Split Beaver",
             "country": "Canada",
             "reason": "source_only_no_activity"
           },
@@ -415,18 +427,6 @@
             "name": "North West Highlands",
             "country": "United Kingdom",
             "reason": "source_only_no_activity"
-          },
-          {
-            "key": "106007080",
-            "name": "Glen Nevis",
-            "country": "United Kingdom",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "106007083",
-            "name": "Cairngorms",
-            "country": "United Kingdom",
-            "reason": "source_only_no_activity"
           }
         ],
         "note": "These rows remain published as source-only with their activity gap stated. They are not counted as activity-verified."
@@ -440,15 +440,15 @@
     ]
   },
   "counts": {
-    "total": 56579,
-    "published": 56345,
+    "total": 56593,
+    "published": 56359,
     "duplicateSuppressed": 110,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 6914,
+    "sourceOnly": 6928,
     "suppressed": 234,
     "evidenceBlocked": 4,
     "admissionBlocked": 116,
@@ -458,21 +458,21 @@
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 91,
-    "activityUnresolved": 6914,
+    "activityUnresolved": 6928,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 19,
     "accessWordingReview": 8,
-    "roots": 8191,
-    "mountainProjectLinked": 36579,
+    "roots": 8205,
+    "mountainProjectLinked": 36593,
     "openBetaLinked": 41137,
     "osmELEMENTLinked": 8294,
-    "tier1": 42857,
+    "tier1": 42871,
     "tier2": 8294,
     "tier3": 5194,
     "withDisciplines": 49431,
-    "withRegion": 48621,
-    "mappedCoordinates": 56266,
+    "withRegion": 48635,
+    "mappedCoordinates": 56280,
     "coarseCoordinates": 79,
     "missingCoordinates": 0,
     "countries": 79
@@ -492,7 +492,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 6914,
+      "activityUnresolvedPublished": 6928,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
@@ -517,8 +517,8 @@
     "verified": 451,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 6914,
-    "activityUnresolved": 6914,
+    "sourceOnly": 6928,
+    "activityUnresolved": 6928,
     "blocked": 234,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
@@ -1372,6 +1372,12 @@
         "parentKey": null
       },
       {
+        "key": "105910912",
+        "name": "Ronin's Corner",
+        "country": "Canada",
+        "parentKey": null
+      },
+      {
         "key": "106007104",
         "name": "The Lake District",
         "country": "United Kingdom",
@@ -1468,22 +1474,16 @@
         "parentKey": "106400228"
       },
       {
+        "key": "106427840",
+        "name": "Funarama",
+        "country": "Canada",
+        "parentKey": null
+      },
+      {
         "key": "106491136",
         "name": "Settore C",
         "country": "Italy",
         "parentKey": "106491123"
-      },
-      {
-        "key": "106509184",
-        "name": "Twin Chimneys Area",
-        "country": "United Kingdom",
-        "parentKey": "106504817"
-      },
-      {
-        "key": "106509344",
-        "name": "Saliva Buttress",
-        "country": "United Kingdom",
-        "parentKey": "106504807"
       }
     ],
     "quarantinedWithoutDirectoryIdentity": [
