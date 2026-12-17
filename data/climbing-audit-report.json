@@ -5,8 +5,8 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 56725,
-    "published": 56487,
+    "checked": 56769,
+    "published": 56531,
     "blocked": 238,
     "blockedByReason": {
       "duplicate_identity": 110,
@@ -28,9 +28,9 @@
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 20,
     "accessWordingReview": 8,
-    "activityUnresolved": 7056,
+    "activityUnresolved": 7100,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 7036,
+      "source_only_no_activity": 7080,
       "facility_like_name_without_activity": 20
     },
     "samples": {
@@ -308,9 +308,9 @@
         }
       ],
       "activityUnresolved": {
-        "count": 7061,
+        "count": 7105,
         "byReason": {
-          "source_only_no_activity": 7036,
+          "source_only_no_activity": 7080,
           "facility_like_name_without_activity": 20
         },
         "samples": [
@@ -329,6 +329,12 @@
           {
             "key": "105910912",
             "name": "Ronin's Corner",
+            "country": "Canada",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105946462",
+            "name": "Skaha Bluffs",
             "country": "Canada",
             "reason": "source_only_no_activity"
           },
@@ -427,12 +433,6 @@
             "name": "Scotland",
             "country": "United Kingdom",
             "reason": "source_only_no_activity"
-          },
-          {
-            "key": "106007077",
-            "name": "North West Highlands",
-            "country": "United Kingdom",
-            "reason": "source_only_no_activity"
           }
         ],
         "note": "These rows remain published as source-only with their activity gap stated. They are not counted as activity-verified."
@@ -446,15 +446,15 @@
     ]
   },
   "counts": {
-    "total": 56725,
-    "published": 56487,
+    "total": 56769,
+    "published": 56531,
     "duplicateSuppressed": 110,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 7056,
+    "sourceOnly": 7100,
     "suppressed": 238,
     "evidenceBlocked": 4,
     "admissionBlocked": 120,
@@ -464,21 +464,21 @@
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 95,
-    "activityUnresolved": 7056,
+    "activityUnresolved": 7100,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 20,
     "accessWordingReview": 8,
-    "roots": 8310,
-    "mountainProjectLinked": 36721,
+    "roots": 8348,
+    "mountainProjectLinked": 36765,
     "openBetaLinked": 41137,
     "osmELEMENTLinked": 8294,
-    "tier1": 42999,
+    "tier1": 43043,
     "tier2": 8294,
     "tier3": 5194,
     "withDisciplines": 49431,
-    "withRegion": 48763,
-    "mappedCoordinates": 56408,
+    "withRegion": 48807,
+    "mappedCoordinates": 56452,
     "coarseCoordinates": 79,
     "missingCoordinates": 0,
     "countries": 79
@@ -498,7 +498,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 7056,
+      "activityUnresolvedPublished": 7100,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
@@ -523,8 +523,8 @@
     "verified": 451,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 7056,
-    "activityUnresolved": 7056,
+    "sourceOnly": 7100,
+    "activityUnresolved": 7100,
     "blocked": 238,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."

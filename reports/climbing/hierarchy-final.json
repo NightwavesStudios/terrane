@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-17",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56468,
-    "mapPointsBefore": 11571,
-    "mapPointsAfter": 11566,
-    "drawnBefore": 11571,
-    "drawnAfter": 11566,
-    "sectionsBefore": 44291,
-    "sectionsAfter": 44296,
-    "regions": 606,
-    "familiesChanged": 4,
-    "movedToSection": 5,
+    "publishedRows": 56508,
+    "mapPointsBefore": 11604,
+    "mapPointsAfter": 11600,
+    "drawnBefore": 11604,
+    "drawnAfter": 11600,
+    "sectionsBefore": 44296,
+    "sectionsAfter": 44300,
+    "regions": 608,
+    "familiesChanged": 3,
+    "movedToSection": 4,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 5
+    "distinctCoordinateSections": 4
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,29 +43,22 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "200915884",
-      "name": "ƛ̓əpustoʔas (place to climb up)",
+      "key": "126889649",
+      "name": "Beverly's Hill",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
     },
     {
-      "key": "122835215",
-      "name": "Mt. Benson",
+      "key": "200236387",
+      "name": "Burnaby Mountain Boulders",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
     },
     {
-      "key": "123107813",
-      "name": "Nanaimo River - Sunny Side",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "201463313",
-      "name": "Nimpkish",
+      "key": "126070439",
+      "name": "Crescent Beach",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -73,38 +66,31 @@
   ],
   "moved": [
     {
-      "name": "Ǧugʷəmēyas Dᶻunuq̓ʷa (Dᶻunuq̓ʷa’s Face) - Upper Crag",
-      "key": "201347486",
-      "cragKey": "200915884",
-      "cragName": "ƛ̓əpustoʔas (place to climb up)",
+      "name": "Beverly's Hill - Lower Tier",
+      "key": "126889698",
+      "cragKey": "126889649",
+      "cragName": "Beverly's Hill",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Ǧugʷəmēyas sa Bək̓ʷəs (Face of the Bək̓ʷəs) - Lower Crag",
-      "key": "200915974",
-      "cragKey": "200915884",
-      "cragName": "ƛ̓əpustoʔas (place to climb up)",
+      "name": "Beverly's Hill - Upper Tier",
+      "key": "126889686",
+      "cragKey": "126889649",
+      "cragName": "Beverly's Hill",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Northwood Bluffs",
-      "key": "122835222",
-      "cragKey": "122835215",
-      "cragName": "Mt. Benson",
+      "name": "Choss Ball",
+      "key": "200236394",
+      "cragKey": "200236387",
+      "cragName": "Burnaby Mountain Boulders",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Pinder Peak",
-      "key": "201463333",
-      "cragKey": "201463313",
-      "cragName": "Nimpkish",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Powerline Wall",
-      "key": "126743000",
-      "cragKey": "123107813",
-      "cragName": "Nanaimo River - Sunny Side",
+      "name": "Train Bridge",
+      "key": "126070442",
+      "cragKey": "126070439",
+      "cragName": "Crescent Beach",
       "exactCoordinateSibling": false
     }
   ],
