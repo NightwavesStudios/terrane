@@ -2,8 +2,8 @@
  "region": "Taranaki",
  "regionId": "new-zealand-taranaki",
  "country": "New Zealand",
- "note": "No official tourism page for a named surf break with a locatable point was found. Surf schools, shops and other water sports are not recorded.",
- "method": "Official Taranaki tourism page names Stent Road Surf Break with a surfing statement but gives only the road address, no coordinates or map point; the council plan layer is not published with a licensed point on the same page. What would work: an official Taranaki page naming a surf break with a map point. Do not retry.",
+ "note": "Official council report gives a named surf break, a surfing statement, a break coordinate and licence terms. Facts are limited to what the cited report states; no surf school, shop or other water sport is recorded.",
+ "method": "Taranaki Regional Council's report Taranaki Surf Breaks of National Significance (MetOcean Solutions, 2016) lists Stent Road as a nationally significant headland reef break with location 1667003.61E, 5658226.38N in NZTM2000. The coordinates were converted to WGS84 (-39.22266664, 173.77622140) by standard inverse transverse Mercator (central meridian 173 degrees East, false easting 1,600,000 m, false northing 10,000,000 m). Licence terms are on the Council's About this website page. The report is the source of the region too. No boundary join and no OpenStreetMap node is used.",
  "retrieved": "2026-12-17",
  "checkedAt": "2026-12-17",
  "osmSnapshot": null,
@@ -16,8 +16,53 @@
   "relations": 0,
   "culled": {},
   "duplicates": 0,
-  "published": 0
+  "published": 1
  },
- "licences": [],
- "breaks": []
+ "licences": [
+  {
+   "id": "nz-trc-surf-breaks-national",
+   "name": "Taranaki Regional Council — Taranaki Surf Breaks of National Significance",
+   "url": "https://www.trc.govt.nz/assets/Documents/Plans-policies/CoastalPlanReview/SurfBreaks.PDF",
+   "tier": "authority",
+   "licence": "Official council report; facts only, no text or images reproduced",
+   "licenceUrl": "https://trc.govt.nz/council/contact-us/about-this-website/",
+   "attribution": "Taranaki Regional Council / MetOcean Solutions",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "nz-tar-stent-road",
+   "slug": "stent-road",
+   "name": "Stent Road",
+   "country": "New Zealand",
+   "region": "Taranaki",
+   "official": {
+    "id": "nz-trc-surf-breaks-national",
+    "name": "Taranaki Regional Council — Taranaki Surf Breaks of National Significance",
+    "url": "https://www.trc.govt.nz/assets/Documents/Plans-policies/CoastalPlanReview/SurfBreaks.PDF",
+    "tier": "authority",
+    "licence": "Official council report; facts only, no text or images reproduced",
+    "licenceUrl": "https://trc.govt.nz/council/contact-us/about-this-website/",
+    "retrieved": "2026-12-17"
+   },
+   "coordinates": {
+    "lat": -39.22266663548655,
+    "lon": 173.77622140116512,
+    "basis": "NZTM2000 easting 1667003.61 m, northing 5658226.38 m for Stent Road in the Taranaki Regional Council report, converted to WGS84 by inverse transverse Mercator (central meridian 173 degrees East, false easting 1,600,000 m, false northing 10,000,000 m)"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-17",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
 }
