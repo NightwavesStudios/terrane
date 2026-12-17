@@ -1,0 +1,68 @@
+{
+ "region": "Northland",
+ "regionId": "new-zealand-northland",
+ "country": "New Zealand",
+ "note": "Official tourism, council or park page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Northland Regional Council's Proposed Regional Plan (Decisions Version) maps the feature Peaks (Tokanui) - Shipwreck Bay (Te Kohanga) at Tauroa Point, Ahipara as a Nationally Significant Surf Break. The point 173.11592284772948, -35.17229565691103 is the centroid of that mapped surf-break area. The dataset is the source of the region too. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-17",
+ "checkedAt": "2026-12-17",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "nz-nrc-surf-breaks",
+   "name": "Northland Regional Council — Nationally Significant Surf Break",
+   "url": "https://data-nrcgis.opendata.arcgis.com/datasets/nationally-significant-surf-break-3/about",
+   "tier": "authority",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Northland Regional Council",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "nz-nl-shipwreck-bay",
+   "slug": "shipwreck-bay-te-kohanga",
+   "name": "Shipwreck Bay (Te Kōhanga)",
+   "country": "New Zealand",
+   "region": "Northland",
+   "official": {
+    "id": "nz-nrc-surf-breaks",
+    "name": "Northland Regional Council — Nationally Significant Surf Break",
+    "url": "https://data-nrcgis.opendata.arcgis.com/datasets/nationally-significant-surf-break-3/about",
+    "tier": "authority",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-17"
+   },
+   "coordinates": {
+    "lat": -35.17229565691103,
+    "lon": 173.11592284772948,
+    "basis": "Centroid of the mapped surf-break area for Peaks (Tokanui) - Shipwreck Bay (Te Kohanga) in the Northland Regional Council Proposed Regional Plan (Decisions Version) layer"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-17",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

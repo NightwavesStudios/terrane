@@ -1,0 +1,68 @@
+{
+ "region": "Bay of Plenty",
+ "regionId": "new-zealand-bay-of-plenty",
+ "country": "New Zealand",
+ "note": "Official tourism, council or park page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Bay of Plenty Regional Council's official Surf Breaks dataset maps regionally significant surf breaks from the Regional Coastal Environment Plan. Its feature Main Beach (Beach) gives the point 176.17982068194209, -37.630553179070986 at Mount Maunganui, matching Tourism Bay of Plenty's Mount Maunganui Main Beach. The dataset is the source of the region too. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-17",
+ "checkedAt": "2026-12-17",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "nz-boprc-surf-breaks",
+   "name": "Bay of Plenty Regional Council — Surf Breaks",
+   "url": "https://maps.boprc.govt.nz/datasets/BOPRC::surf-breaks-1/about",
+   "tier": "authority",
+   "licence": "CC BY-ND 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+   "attribution": "Bay of Plenty Regional Council",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "nz-bp-main-beach",
+   "slug": "mount-maunganui-main-beach",
+   "name": "Main Beach (Mount Maunganui)",
+   "country": "New Zealand",
+   "region": "Bay of Plenty",
+   "official": {
+    "id": "nz-boprc-surf-breaks",
+    "name": "Bay of Plenty Regional Council — Surf Breaks",
+    "url": "https://maps.boprc.govt.nz/datasets/BOPRC::surf-breaks-1/about",
+    "tier": "authority",
+    "licence": "CC BY-ND 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+    "retrieved": "2026-12-17"
+   },
+   "coordinates": {
+    "lat": -37.630553179070986,
+    "lon": 176.1798206819421,
+    "basis": "Mapped surf-break point for feature Main Beach (Beach) in the Bay of Plenty Regional Council Surf Breaks layer"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-17",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}
