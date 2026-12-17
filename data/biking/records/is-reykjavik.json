@@ -1,0 +1,215 @@
+{
+ "regionId": "is-reykjavik",
+ "region": "Reykjavík",
+ "country": "Iceland",
+ "generated": "2026-12-17",
+ "bbox": [
+  64.00145,
+  -22.12418,
+  64.27567,
+  -21.60605
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 19 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-17"
+ },
+ "areas": [
+  {
+   "id": "is-reykjavik-reykjavik",
+   "slug": "is-reykjavik-reykjavik",
+   "name": "Reykjavík",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "is-reykjavik-linuvegur",
+   "slug": "linuvegur",
+   "name": "Línuvegur",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Reykjavík",
+   "parentAreaId": "is-reykjavik-reykjavik",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 5.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Reykjavík, MTB scale 2, 5.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Borgarstígur",
+   "parent": "Reykjavík",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Brunnstígur",
+   "parent": "Reykjavík",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Brákarsund",
+   "parent": "Reykjavík",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Gamla Reykjanesbraut",
+   "parent": "Reykjavík",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Hamraborg",
+   "parent": "Reykjavík",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Kópavogsháls",
+   "parent": "Reykjavík",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rafstöðvarvegur",
+   "parent": "Reykjavík",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Vatnsveituvegur",
+   "parent": "Reykjavík",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Árleið",
+   "parent": "Reykjavík",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Öskustígur",
+   "parent": "Reykjavík",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Bæjarleið",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eyjaleið",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamli Keflavíkuvegur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamli Keflavíkuvegurinn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Garðahraunsstígur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Garðastekksstígur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grímsgata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gufunesstígur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gul leið",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hraunstígur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jaðarinn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kelduleið",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kársnesstígur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mánaleið",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Selhryggsstígur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strandleið",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sólarleið",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vatnsendaborgarslóð",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Þvottalaugavegur",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

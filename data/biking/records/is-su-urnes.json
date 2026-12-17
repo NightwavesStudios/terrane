@@ -1,0 +1,172 @@
+{
+ "regionId": "is-su-urnes",
+ "region": "Suðurnes",
+ "country": "Iceland",
+ "generated": "2026-12-17",
+ "bbox": [
+  63.80915,
+  -22.73681,
+  64.08975,
+  -21.65239
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 15 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-17"
+ },
+ "areas": [
+  {
+   "id": "is-su-urnes-su-urnes",
+   "slug": "is-su-urnes-su-urnes",
+   "name": "Suðurnes",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "is-su-urnes-ja-arinn",
+   "slug": "ja-arinn",
+   "name": "Jaðarinn",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Suðurnes",
+   "parentAreaId": "is-su-urnes-su-urnes",
+   "routes": [
+    "Jaðarinn"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 8.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Suðurnes, MTB scale 0, 8.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "is-su-urnes-strandlei",
+   "slug": "strandlei",
+   "name": "Strandleið",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Suðurnes",
+   "parentAreaId": "is-su-urnes-su-urnes",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Suðurnes, difficulty not published, 3.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Gamla Reykjanesbraut",
+   "parent": "Suðurnes",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Almenningsvegur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamli Keflavíkuvegur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamli Keflavíkuvegurinn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Garðahraunsstígur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grímsgata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gul leið",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gönguleið A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gönguleið B",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gönguleið C",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hraunstígur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Línuvegur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reykjavegur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stapastígur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vatnsendaborgarslóð",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ástarbraut",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

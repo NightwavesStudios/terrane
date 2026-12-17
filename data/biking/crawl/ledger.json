@@ -8,142 +8,17 @@
  },
  "counts": {
   "regions": 3534,
-  "done": 603,
+  "done": 628,
   "failed": 0,
-  "queued": 2931,
-  "trails": 107365,
-  "official": 8237,
-  "mapOnly": 99128,
-  "withheld": 89212,
-  "areas": 975,
-  "empty": 150
+  "queued": 2906,
+  "trails": 107371,
+  "official": 8238,
+  "mapOnly": 99133,
+  "withheld": 89342,
+  "areas": 979,
+  "empty": 171
  },
  "queued": [
-  {
-   "id": "is-austurland",
-   "region": "Austurland",
-   "country": "Iceland"
-  },
-  {
-   "id": "is-su-urland",
-   "region": "Suðurland",
-   "country": "Iceland"
-  },
-  {
-   "id": "is-su-urnes",
-   "region": "Suðurnes",
-   "country": "Iceland"
-  },
-  {
-   "id": "is-reykjavik",
-   "region": "Reykjavík",
-   "country": "Iceland"
-  },
-  {
-   "id": "is-hofu-borgarsv-i",
-   "region": "Höfuðborgarsvæði",
-   "country": "Iceland"
-  },
-  {
-   "id": "is-vesturland",
-   "region": "Vesturland",
-   "country": "Iceland"
-  },
-  {
-   "id": "is-vestfir-ir",
-   "region": "Vestfirðir",
-   "country": "Iceland"
-  },
-  {
-   "id": "is-nor-urland-vestra",
-   "region": "Norðurland vestra",
-   "country": "Iceland"
-  },
-  {
-   "id": "is-nor-urland-eystra",
-   "region": "Norðurland eystra",
-   "country": "Iceland"
-  },
-  {
-   "id": "mt-kalkara",
-   "region": "Kalkara",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-valletta",
-   "region": "Valletta",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-sliema",
-   "region": "Sliema",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-san-giljan",
-   "region": "San Giljan",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-pembroke",
-   "region": "Pembroke",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-naxxar",
-   "region": "Naxxar",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-san-pawl-il-bahar",
-   "region": "San Pawl il-Bahar",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-mellie-a",
-   "region": "Mellieħa",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-mgarr",
-   "region": "Mġarr",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-rabat",
-   "region": "Rabat",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-dingli",
-   "region": "Dingli",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-siggiewi",
-   "region": "Siġġiewi",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-qrendi",
-   "region": "Qrendi",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-zurrieq",
-   "region": "Żurrieq",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-birzebbuga",
-   "region": "Birżebbuġa",
-   "country": "Malta"
-  },
-  {
-   "id": "mt-marsaxlokk",
-   "region": "Marsaxlokk",
-   "country": "Malta"
-  },
   {
    "id": "mt-marsaskala",
    "region": "Marsaskala",
@@ -19554,6 +19429,222 @@
    "sourceType": "official Sport Ireland National Trails Register mountain-bike trails plus OpenStreetMap map fallback for gaps"
   },
   {
+   "id": "is-austurland",
+   "region": "Austurland",
+   "country": "Iceland",
+   "extract": "europe/iceland/iceland",
+   "bbox": [
+    63.77299,
+    -17.38754,
+    65.98627,
+    -13.50292
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official Ferðamálastofa MTB route covers 1 published trail in Austurland; all map-only fill was withheld because the region has an official source.",
+   "source": "is-ferdamalastofa-mtb",
+   "trails": 1,
+   "official": 1,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 1,
+   "note": "Official Ferðamálastofa MTB route covers 1 published trail in Austurland; all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official Ferðamálastofa trail registry open GPX (Mountain Biking Trail – Hallormsstaður, Austurland); no OpenStreetMap map fill"
+  },
+  {
+   "id": "is-hofu-borgarsv-i",
+   "region": "Höfuðborgarsvæði",
+   "country": "Iceland",
+   "extract": "europe/iceland/iceland",
+   "bbox": [
+    63.9994,
+    -21.9303,
+    64.39899,
+    -21.14343
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 22,
+   "areas": 1,
+   "note": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "Ferðamálastofa open route registry has one named MTB route, in Austurland; its routes here are general urban, asphalt or mixed-use walking/cycling paths, and LMÍ/Reykjavík open geodata have no MTB trail layer"
+  },
+  {
+   "id": "is-nor-urland-eystra",
+   "region": "Norðurland eystra",
+   "country": "Iceland",
+   "extract": "europe/iceland/iceland",
+   "bbox": [
+    64.47196,
+    -19.07877,
+    66.56415,
+    -14.56363
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 10,
+   "areas": 0,
+   "note": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. No map-data trails were found.",
+   "sourceType": "Ferðamálastofa open route registry has one named MTB route, in Austurland; its routes here are general urban, asphalt or mixed-use walking/cycling paths, and LMÍ/Reykjavík open geodata have no MTB trail layer"
+  },
+  {
+   "id": "is-nor-urland-vestra",
+   "region": "Norðurland vestra",
+   "country": "Iceland",
+   "extract": "europe/iceland/iceland",
+   "bbox": [
+    64.75005,
+    -21.11994,
+    66.15799,
+    -18.35117
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. No map-data trails were found.",
+   "sourceType": "Ferðamálastofa open route registry has one named MTB route, in Austurland; its routes here are general urban, asphalt or mixed-use walking/cycling paths, and LMÍ/Reykjavík open geodata have no MTB trail layer"
+  },
+  {
+   "id": "is-reykjavik",
+   "region": "Reykjavík",
+   "country": "Iceland",
+   "extract": "europe/iceland/iceland",
+   "bbox": [
+    64.00145,
+    -22.12418,
+    64.27567,
+    -21.60605
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 29,
+   "areas": 1,
+   "note": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "Ferðamálastofa open route registry has one named MTB route, in Austurland; its routes here are general urban, asphalt or mixed-use walking/cycling paths, and LMÍ/Reykjavík open geodata have no MTB trail layer"
+  },
+  {
+   "id": "is-su-urland",
+   "region": "Suðurland",
+   "country": "Iceland",
+   "extract": "europe/iceland/iceland",
+   "bbox": [
+    63.39672,
+    -21.93198,
+    64.88061,
+    -16.87661
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 30,
+   "areas": 0,
+   "note": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. No map-data trails were found.",
+   "sourceType": "Ferðamálastofa open route registry has one named MTB route, in Austurland; its routes here are general urban, asphalt or mixed-use walking/cycling paths, and LMÍ/Reykjavík open geodata have no MTB trail layer"
+  },
+  {
+   "id": "is-su-urnes",
+   "region": "Suðurnes",
+   "country": "Iceland",
+   "extract": "europe/iceland/iceland",
+   "bbox": [
+    63.80915,
+    -22.73681,
+    64.08975,
+    -21.65239
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 16,
+   "areas": 1,
+   "note": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "Ferðamálastofa open route registry has one named MTB route, in Austurland; its routes here are general urban, asphalt or mixed-use walking/cycling paths, and LMÍ/Reykjavík open geodata have no MTB trail layer"
+  },
+  {
+   "id": "is-vestfir-ir",
+   "region": "Vestfirðir",
+   "country": "Iceland",
+   "extract": "europe/iceland/iceland",
+   "bbox": [
+    64.97236,
+    -24.53991,
+    66.46699,
+    -20.98422
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 18,
+   "areas": 0,
+   "note": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. No map-data trails were found.",
+   "sourceType": "Ferðamálastofa open route registry has one named MTB route, in Austurland; its routes here are general urban, asphalt or mixed-use walking/cycling paths, and LMÍ/Reykjavík open geodata have no MTB trail layer"
+  },
+  {
+   "id": "is-vesturland",
+   "region": "Vesturland",
+   "country": "Iceland",
+   "extract": "europe/iceland/iceland",
+   "bbox": [
+    64.29731,
+    -24.06005,
+    65.50184,
+    -19.79269
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no MTB route-line feed for this region: the Ferðamálastofa open registry has only one named MTB route, in Austurland, and its bicycle routes here are general urban or mixed-use paths; LMÍ and Reykjavík open geodata have no MTB trail layer. No map-data trails were found.",
+   "sourceType": "Ferðamálastofa open route registry has one named MTB route, in Austurland; its routes here are general urban, asphalt or mixed-use walking/cycling paths, and LMÍ/Reykjavík open geodata have no MTB trail layer"
+  },
+  {
    "id": "islas-baleares",
    "region": "Islas Baleares",
    "country": "Spain",
@@ -22013,6 +22104,390 @@
    "withheld": 0,
    "areas": 0,
    "note": "no official source: ANAC, Maputo and Gorongosa pages mention cycling or fat-bike activities but give no named trail lines or dataset. No map-data shapes or point-only records were added."
+  },
+  {
+   "id": "mt-birzebbuga",
+   "region": "Birżebbuġa",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.80121,
+    14.49762,
+    35.83985,
+    14.54026
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-dingli",
+   "region": "Dingli",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.83953,
+    14.36481,
+    35.86795,
+    14.3986
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-kalkara",
+   "region": "Kalkara",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.88156,
+    14.51945,
+    35.89804,
+    14.54803
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-marsaxlokk",
+   "region": "Marsaxlokk",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.82899,
+    14.52463,
+    35.84606,
+    14.56582
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-mellie-a",
+   "region": "Mellieħa",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.92557,
+    14.32203,
+    35.99364,
+    14.4058
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-mgarr",
+   "region": "Mġarr",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.89517,
+    14.34089,
+    35.9363,
+    14.40422
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-naxxar",
+   "region": "Naxxar",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.90346,
+    14.4202,
+    35.96257,
+    14.4649
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-pembroke",
+   "region": "Pembroke",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.91943,
+    14.4625,
+    35.94656,
+    14.50143
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-qrendi",
+   "region": "Qrendi",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.81628,
+    14.42882,
+    35.83926,
+    14.46813
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-rabat",
+   "region": "Rabat",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.85908,
+    14.34262,
+    35.90523,
+    14.41635
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-san-giljan",
+   "region": "San Giljan",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.90468,
+    14.48203,
+    35.93038,
+    14.51039
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-san-pawl-il-bahar",
+   "region": "San Pawl il-Bahar",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.90819,
+    14.37168,
+    35.96785,
+    14.43822
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-siggiewi",
+   "region": "Siġġiewi",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.82258,
+    14.38918,
+    35.86529,
+    14.47049
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-sliema",
+   "region": "Sliema",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.89872,
+    14.49288,
+    35.9246,
+    14.51401
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-valletta",
+   "region": "Valletta",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.88896,
+    14.50156,
+    35.90082,
+    14.5249
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
+  },
+  {
+   "id": "mt-zurrieq",
+   "region": "Żurrieq",
+   "country": "Malta",
+   "extract": "europe/malta/malta",
+   "bbox": [
+    35.80942,
+    14.45358,
+    35.83837,
+    14.5125
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: official portals publish road cycle lanes or walking trails without an open MTB route layer, and VisitMalta gives cycling routes as text only. No map-data trails were found.",
+   "sourceType": "Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry"
   },
   {
    "id": "murcia",

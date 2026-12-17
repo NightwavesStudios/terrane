@@ -899,3 +899,50 @@ Totals after batch 10: **106,128 published trails** (8,346 official, 97,782 map-
 Large temporary extracts were deleted after use (Geofabrik Andorra 4 MB, Cyprus 38 MB, plus batch-9 and batch-10 downloaded feed/extract files); `.cache/biking/crawl` holds only 7.7 MB of old small extracts.
 
 Decision needed from Chris: because the build keeps one trail per name and point across the whole catalogue, admin-1 regions will stay thin or empty wherever their map-only trails already exist in the parent country record. If admin-1 pages should show the trails already published at country level, the cross-region duplicate policy needs to allow nested admin-1/country repeats; otherwise future admin-1 batches will mainly add official routes and genuinely new map-only trails.
+
+## Batch 11: next 25 admin-1 regions (Iceland and Malta)
+
+Chris confirmed the one-trail-per-name-and-point rule stays: admin-1 regions must not repeat trails already published in their parent country record. Batch 11 worked the next 25 admin-1 entries in queue order on 2026-12-17: Iceland's 9 regions and the first 16 Malta local councils.
+
+### Official checks
+
+- **Iceland — Ferðamálastofa (Icelandic Tourist Board), trail registry / Út um allt open GPX API** (https://www.ferdamalastofa.is/en/moya/routes; API https://prod.ferdamalastofa.apis.stefna.is/routes). The registry data are open and free for reuse through the web service. The API has 255 routes (20 type `bike`, 24 type `walkandbike`). Only one entry is explicitly an MTB route: **Mountain Biking Trail – Hallormsstaður** (`Fjallahjólaleið - Hallormsstaður`, route id `0543f6ef-eb84-43a7-8b08-f557eb4c49ba`), about 5 km in Hallormsstaðaskógur forest, Múlaþing, Austurland. Its official GPX from the route detail response has 810 track points and stitches to 5.06 km. It is published as **1 official route in Austurland** under licence `government-work-attribution` (open web-service reuse terms); all map-only fill in Austurland is withheld (no map-only candidates were found there). The other 8 Iceland regions have no named MTB route in the registry: their registry bicycle routes are general urban, asphalt or mixed-use walking/cycling paths, and LMÍ/Reykjavík open geodata publish no MTB trail layer. They record that check and keep map-only trails (subject to the duplicate rule).
+- **Malta (16 councils) — no reusable open MTB route-line feed.** Malta GeoHub and Transport Malta publish on-road cycle lanes and Buskett paths under a custom licence; VisitMalta lists three cycling routes as text only; Ambjent Malta's 16 national trails are walking routes without open geometry, and Majjistral's GPX is for walking trails. Source checked: https://geohub.gov.mt/, https://www.visitmalta.com/en/cycling/, https://ambjentmaltatest.gov.mt/what-we-do/environmental-projects/malta-national-trails. Mapped trails stay map-only; the crawl found 0 trails after the 0.35–60 km length filter (4 candidates rejected for length).
+
+### Batch 11 result table
+
+| Region | Official / map fallback | Published trails | Withheld | One-line result or reason |
+| --- | --- | ---: | ---: | --- |
+| Austurland | 1 official | 1 | 0 | Official Ferðamálastofa GPX Mountain Biking Trail – Hallormsstaður (5.06 km); all map-only fill withheld under the official-source rule (none found). |
+| Suðurland | 0 map-only | 0 | 30 | No named MTB route in the registry for this region; 21 map-only candidates duplicate the existing Iceland country or admin-1 points and stay withheld, 9 failed length checks. |
+| Suðurnes | 2 map-only | 2 | 16 | Registry bicycle routes here are general paths, not MTB; 2 genuinely new OSM trails stay map-only (badged), 15 duplicates and 1 length check withheld. |
+| Reykjavík | 1 map-only | 1 | 29 | No regional MTB route in the registry; 1 genuinely new OSM trail stays map-only, 19 duplicates and 10 length checks withheld. |
+| Höfuðborgarsvæði | 2 map-only | 2 | 22 | No regional MTB route in the registry; 2 genuinely new OSM trails stay map-only, 15 duplicates and 7 length checks withheld. |
+| Vesturland | 0 map-only | 0 | 1 | No regional MTB route in the registry and no map-only trails after the length check. |
+| Vestfirðir | 0 map-only | 0 | 18 | No regional MTB route in the registry; 13 map-only candidates duplicate existing Iceland country/admin-1 points, 5 failed length checks. |
+| Norðurland vestra | 0 map-only | 0 | 0 | No regional MTB route in the registry and no map-only trails were found. |
+| Norðurland eystra | 0 map-only | 0 | 10 | No regional MTB route in the registry; 7 map-only candidates duplicate existing points, 3 failed length checks. |
+| Kalkara | 0 map-only | 0 | 0 | No reusable MTB route-line feed; no map-only trails found. |
+| Valletta | 0 map-only | 0 | 0 | No reusable MTB route-line feed; no map-only trails found. |
+| Sliema | 0 map-only | 0 | 0 | No reusable MTB route-line feed; no map-only trails found. |
+| San Ġiljan | 0 map-only | 0 | 1 | No reusable MTB route-line feed; no map-only trails after 1 length rejection. |
+| Pembroke | 0 map-only | 0 | 0 | No reusable MTB route-line feed; no map-only trails found. |
+| Naxxar | 0 map-only | 0 | 1 | No reusable MTB route-line feed; no map-only trails after 1 length rejection. |
+| San Pawl il-Baħar | 0 map-only | 0 | 0 | No reusable MTB route-line feed; no map-only trails found. |
+| Mellieħa | 0 map-only | 0 | 1 | No reusable MTB route-line feed; no map-only trails after 1 length rejection. |
+| Mġarr | 0 map-only | 0 | 0 | No reusable MTB route-line feed; no map-only trails found. |
+| Rabat | 0 map-only | 0 | 0 | No reusable MTB route-line feed; no map-only trails found. |
+| Dingli | 0 map-only | 0 | 0 | No reusable MTB route-line feed; no map-only trails found. |
+| Siġġiewi | 0 map-only | 0 | 1 | No reusable MTB route-line feed; no map-only trails after 1 length rejection. |
+| Qrendi | 0 map-only | 0 | 0 | No reusable MTB route-line feed; no map-only trails found. |
+| Żurrieq | 0 map-only | 0 | 0 | No reusable MTB route-line feed; no map-only trails found. |
+| Birżebbuġa | 0 map-only | 0 | 0 | No reusable MTB route-line feed; no map-only trails found. |
+| Marsaxlokk | 0 map-only | 0 | 0 | No reusable MTB route-line feed; no map-only trails found. |
+
+Batch 11 adds **6 published trails** (1 official, 5 map-only), **4 riding areas** (Austurland, Suðurnes, Reykjavík, Höfuðborgarsvæði) and **130 withheld entries**. All 25 regions were crawled and settled; no region failed. The overlap filter withheld 90 Iceland map-only trails that duplicate existing country/admin-1 records at the same name and point; existing records are unchanged (Iceland 52, Malta 0 published trails).
+
+Held batch-10 commit `a32f3b3` was rebased onto the remote head `438f267` and pushed to `main` once at 02:50 UTC after main had been idle for more than an hour; `validate:biking` passed 41 checks after the rebase. Batch 11 is committed locally and held for the next round because main was pushed at 02:50 UTC.
+
+Totals after batch 11: **106,134 published trails** (8,347 official, 97,787 map-only), **994 riding areas**, **91,286 withheld**, **536 sources**. Queue: **3,534 regions — 628 done, 0 failed, 2,906 queued** (next is `mt-marsaskala`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
+
+Large extracts were deleted after use (Geofabrik Iceland 65 MB, Malta 9 MB); the batch-10/11 feed extracts were 2.5 MB and were removed. `.cache/biking/crawl` holds only 7.7 MB of old small extracts.
