@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-17",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56303,
-    "mapPointsBefore": 11456,
-    "mapPointsAfter": 11451,
-    "drawnBefore": 11456,
-    "drawnAfter": 11451,
-    "sectionsBefore": 44241,
-    "sectionsAfter": 44246,
+    "publishedRows": 56345,
+    "mapPointsBefore": 11469,
+    "mapPointsAfter": 11465,
+    "drawnBefore": 11469,
+    "drawnAfter": 11465,
+    "sectionsBefore": 44270,
+    "sectionsAfter": 44274,
     "regions": 606,
-    "familiesChanged": 3,
-    "movedToSection": 5,
+    "familiesChanged": 1,
+    "movedToSection": 4,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 3,
-    "distinctCoordinateSections": 2
+    "exactCoordinateSiblings": 1,
+    "distinctCoordinateSections": 3
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,61 +43,40 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "201290621",
-      "name": "River Wall",
-      "beforeMapPoints": 3,
+      "key": "202610700",
+      "name": "Legacy Walls",
+      "beforeMapPoints": 5,
       "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "126621460",
-      "name": "Summerville Bay",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "123763842",
-      "name": "Walton-East Sector Ice",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 4
     }
   ],
   "moved": [
     {
-      "name": "Coffee Boulder",
-      "key": "126621484",
-      "cragKey": "126621460",
-      "cragName": "Summerville Bay",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Lower River Wall",
-      "key": "201290737",
-      "cragKey": "201290621",
-      "cragName": "River Wall",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Seal Boulders",
-      "key": "126621474",
-      "cragKey": "126621460",
-      "cragName": "Summerville Bay",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Slab City",
-      "key": "123763864",
-      "cragKey": "123763842",
-      "cragName": "Walton-East Sector Ice",
+      "name": "Cody Wall",
+      "key": "204312724",
+      "cragKey": "202610700",
+      "cragName": "Legacy Walls",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Upper River Wall",
-      "key": "201290633",
-      "cragKey": "201290621",
-      "cragName": "River Wall",
+      "name": "Craig Wall",
+      "key": "204221914",
+      "cragKey": "202610700",
+      "cragName": "Legacy Walls",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Gutowsky Wall",
+      "key": "204221941",
+      "cragKey": "202610700",
+      "cragName": "Legacy Walls",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Stover Wall",
+      "key": "204299888",
+      "cragKey": "202610700",
+      "cragName": "Legacy Walls",
       "exactCoordinateSibling": false
     }
   ],
