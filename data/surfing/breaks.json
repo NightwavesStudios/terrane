@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17",
- "region": "Spain, Portugal, United States, Indonesia, France, Morocco, South Africa, Ireland, Mexico, Australia, El Salvador, French Polynesia, Canada, Japan, Thailand, United Kingdom, Brazil, Dominican Republic, Italy, Peru, South Korea, Uruguay, Costa Rica, Faroe Islands, Taiwan, Chile, Colombia, India, Panama, Philippines, Seychelles, Madagascar, New Caledonia, Puerto Rico, Samoa, Aruba, Bangladesh, Barbados, Channel Islands, China, Christmas Island, Croatia, Ecuador, Estonia, Fiji, Finland, Greece, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
+ "region": "Spain, Portugal, United States, Indonesia, France, Morocco, South Africa, Ireland, Mexico, Australia, El Salvador, French Polynesia, Canada, Japan, Thailand, United Kingdom, Brazil, Dominican Republic, Italy, Peru, South Korea, Uruguay, Costa Rica, Faroe Islands, Panama, Taiwan, Chile, Colombia, India, Philippines, Seychelles, Greece, Madagascar, New Caledonia, Puerto Rico, Samoa, Aruba, Bangladesh, Barbados, Channel Islands, China, Christmas Island, Croatia, Ecuador, Estonia, Fiji, Finland, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
  "regions": [
   "A Coruña",
   "Alicante",
@@ -81,6 +81,7 @@
   "Leiria",
   "Limón",
   "Lisboa",
+  "Los Santos",
   "Louth",
   "Lugo",
   "Luzon",
@@ -105,6 +106,7 @@
   "New Taipei",
   "Nord-Ovest",
   "Norfolk",
+  "North Aegean",
   "O'Higgins",
   "Oaxaca",
   "Ontario",
@@ -2452,6 +2454,18 @@
    "retrieved": "2026-12-16"
   },
   {
+   "id": "greece-visit-lesvos-kambos-beach",
+   "name": "Visit Lesvos — Kambos Beach",
+   "url": "https://www.visitlesvos.gr/en/pois/kambos",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitlesvos.gr/en/privacy-policy/",
+   "attribution": "Visit Lesvos",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-17"
+  },
+  {
    "id": "visitmadeira-surfing-paul-do-mar",
    "name": "Visit Madeira — Surfing in Paul do Mar",
    "url": "https://visitmadeira.com/en/what-to-do/sea-lovers/activities/surf/surfing-in-paul-do-mar",
@@ -2570,6 +2584,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
    "retrieved": "2026-12-16"
+  },
+  {
+   "id": "panama-visit-panama-es-playa-venao",
+   "name": "Visit Panamá — Descubre el Surf de Clase Mundial en Panamá",
+   "url": "https://es.tourismpanama.com/blog/post/mejores-cinco-spots-de-surf-de-panam",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://es.tourismpanama.com/politica-de-privacidad/",
+   "attribution": "Visit Panamá / Autoridad de Turismo de Panamá",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-17"
   },
   {
    "id": "visitportugal-praia-do-norte-nazare",
@@ -8500,6 +8526,53 @@
    "published": true
   },
   {
+   "id": "gr-nae-kambos-beach",
+   "slug": "kambos-beach",
+   "name": "Kambos Beach",
+   "country": "Greece",
+   "region": "North Aegean",
+   "breakType": null,
+   "coordinates": {
+    "lat": 39.27851356147751,
+    "lon": 25.99760546537799,
+    "basis": "Leaflet map marker coordinates on the Visit Lesvos page for Kambos Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "greece-visit-lesvos-kambos-beach",
+    "name": "Visit Lesvos — Kambos Beach",
+    "url": "https://www.visitlesvos.gr/en/pois/kambos",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitlesvos.gr/en/privacy-policy/",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "greece-visit-lesvos-kambos-beach",
+     "name": "Visit Lesvos — Kambos Beach",
+     "url": "https://www.visitlesvos.gr/en/pois/kambos",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.visitlesvos.gr/en/privacy-policy/",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "greece-visit-lesvos-kambos-beach",
+    "country": "greece-visit-lesvos-kambos-beach",
+    "coordinates": "greece-visit-lesvos-kambos-beach",
+    "region": "greece-visit-lesvos-kambos-beach"
+   },
+   "published": true
+  },
+  {
    "id": "th-kata-beach",
    "slug": "kata-beach",
    "name": "Kata Beach",
@@ -13889,6 +13962,53 @@
     "country": "bahiadebanderas-playa-sayulita",
     "coordinates": "bahiadebanderas-playa-sayulita",
     "region": "geoboundaries-mex-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "pa-ls-playa-venao",
+   "slug": "playa-venao",
+   "name": "Playa Venao",
+   "country": "Panama",
+   "region": "Los Santos",
+   "breakType": null,
+   "coordinates": {
+    "lat": 7.432407,
+    "lon": -80.1955268,
+    "basis": "Google Maps place point linked from the Visit Panamá surfing guide for Playa Venao"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "panama-visit-panama-es-playa-venao",
+    "name": "Visit Panamá — Descubre el Surf de Clase Mundial en Panamá",
+    "url": "https://es.tourismpanama.com/blog/post/mejores-cinco-spots-de-surf-de-panam",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://es.tourismpanama.com/politica-de-privacidad/",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "panama-visit-panama-es-playa-venao",
+     "name": "Visit Panamá — Descubre el Surf de Clase Mundial en Panamá",
+     "url": "https://es.tourismpanama.com/blog/post/mejores-cinco-spots-de-surf-de-panam",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://es.tourismpanama.com/politica-de-privacidad/",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "panama-visit-panama-es-playa-venao",
+    "country": "panama-visit-panama-es-playa-venao",
+    "coordinates": "panama-visit-panama-es-playa-venao",
+    "region": "panama-visit-panama-es-playa-venao"
    },
    "published": true
   },
