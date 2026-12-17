@@ -1,0 +1,78 @@
+{
+ "regionId": "sint-maarten-sx",
+ "region": "Sint Maarten",
+ "country": "Sint Maarten",
+ "generated": "2026-12-17",
+ "bbox": [
+  18.01919,
+  -63.12471,
+  18.06894,
+  -63.01118
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-17"
+ },
+ "areas": [
+  {
+   "id": "sint-maarten-sx-sint-maarten",
+   "slug": "sint-maarten-sx-sint-maarten",
+   "name": "Sint Maarten",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "sint-maarten-sx-sentry-hill-trail",
+   "slug": "sentry-hill-trail",
+   "name": "Sentry Hill Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sint Maarten",
+   "parentAreaId": "sint-maarten-sx-sint-maarten",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sint Maarten, MTB scale 3, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": []
+}

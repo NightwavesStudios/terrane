@@ -1,0 +1,109 @@
+{
+ "regionId": "jersey-je",
+ "region": "Jersey",
+ "country": "Jersey",
+ "generated": "2026-12-16",
+ "bbox": [
+  49.16982,
+  -2.23584,
+  49.26636,
+  -2.00991
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-16"
+ },
+ "areas": [
+  {
+   "id": "jersey-je-jersey",
+   "slug": "jersey-je-jersey",
+   "name": "Jersey",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "jersey-je-cycle-route-1",
+   "slug": "cycle-route-1",
+   "name": "Cycle Route 1",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Jersey",
+   "parentAreaId": "jersey-je-jersey",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Jersey, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Charri\u00e8re Huet",
+   "parent": "Jersey",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Corbiere Railway Walk",
+   "parent": "Jersey",
+   "lengthKm": 0.0,
+   "reason": "length"
+  },
+  {
+   "name": "Les Charri\u00e8res",
+   "parent": "Jersey",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Oxford Road",
+   "parent": "Jersey",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Royal Court Road",
+   "parent": "Jersey",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "St Aubin's Bay Promenade",
+   "parent": "Jersey",
+   "lengthKm": 0.02,
+   "reason": "length"
+  }
+ ]
+}

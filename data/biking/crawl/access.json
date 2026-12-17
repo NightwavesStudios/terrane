@@ -2668,6 +2668,180 @@
    "source": null,
    "sourceType": "official site promotes only walking plantation and snorkel trails; no MTB layer or open-data portal",
    "scope": "no trail or MTB source: the BIOT Administration promotes only walking plantation and snorkel trails and publishes no MTB layer or open data. No map-data trails were found."
+  },
+  "martinique": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "CTM RIGMA ArcGIS Hub search returns no VTT dataset; official material is walking-trail maps and tourism prose",
+   "scope": "no MTB route-line feed: CTM RIGMA has no VTT dataset and official material is walking-trail maps and tourism prose without an open VTT line layer. No map-data trails were found."
+  },
+  "mayotte": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "tourism development schema describes VTT as confidential and unstructured; no VTT open layer or FFC VTT site",
+   "scope": "no MTB route-line feed: the official tourism schema describes VTT as confidential and unstructured, and there is no FFC VTT site or open VTT line dataset. Map fallback: 13 mapped trails stay map-only."
+  },
+  "midi-pyrenees": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "named VTT routes exist as per-route GPX on FFC and Tarn Geotrek, but FFC terms bar reproduction and no open-licence bulk VTT layer was found",
+   "scope": "no open-licence MTB route-line feed: FFC pages list named VTT routes with per-route GPX but their terms bar reproduction, and Tarn Geotrek offers per-route GPX without an open bulk VTT layer. Map fallback: 683 mapped trails stay map-only."
+  },
+  "nord-pas-de-calais": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "open layers cover véloroutes, voies vertes or mixed PDIPR walking/ride routes, not named VTT circuit lines; FFC routes are per-route GPX without open licence",
+   "scope": "no MTB-specific open route-line feed: open layers cover véloroutes, voies vertes or mixed PDIPR routes rather than named VTT circuits, and FFC routes are per-route GPX without an open licence. Map fallback: 595 mapped trails stay map-only."
+  },
+  "pays-de-la-loire": {
+   "access": "official",
+   "source": "fr-pays-de-la-loire-lo44-pdipr-vtt",
+   "sourceType": "official Département de Loire-Atlantique PDIPR VTT-tagged routes (Loire-Atlantique coverage); no OpenStreetMap map fill",
+   "scope": "Official Loire-Atlantique PDIPR VTT routes cover 242 published trails; all map-only fill was withheld because the region has an official source."
+  },
+  "picardie": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "PDIPR is not published as open data in Oise or Somme; Aisne VTT circuits are per-page GPX without a licence",
+   "scope": "no usable open MTB route-line feed: Oise and Somme PDIPR layers are not open data, and Aisne VTT circuits are per-page GPX without an open licence. Map fallback: 599 mapped trails stay map-only."
+  },
+  "poitou-charentes": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "PIGMA metadata marks an open licence but anonymous WFS returns 401 and the download returns 403, so no public machine-readable lines are available; the département GPX zip has no stated open licence",
+   "scope": "no usable open MTB route-line feed: the PIGMA Tour Charente VTT dataset is view-only (WFS 401, download 403) and the département GPX archive has no stated open licence. Map fallback: 256 mapped trails stay map-only."
+  },
+  "provence-alpes-cote-d-azur": {
+   "access": "official",
+   "source": "fr-paca-nice-vtt",
+   "sourceType": "official Métropole Nice Côte d'Azur VTT sentiers (Nice metropolitan coverage); no OpenStreetMap map fill",
+   "scope": "Official Nice Côte d'Azur VTT sentiers cover 30 published trails; all map-only fill was withheld because the region has an official source."
+  },
+  "reunion": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "ONF named VTT circuits have per-page GPX without a reuse licence; the regional open-data layer has only one VTT record",
+   "scope": "no reusable MTB route-line feed: ONF publishes named VTT circuits only as per-page GPX without a reuse licence, and the regional open-data layer has only one VTT record. Map fallback: 81 mapped trails stay map-only."
+  },
+  "rhone-alpes": {
+   "access": "official",
+   "source": "fr-rhone-alpes-isere-pdesi-vtt",
+   "sourceType": "official Département de l'Isère PDESI VTT routes (Besse coverage); no OpenStreetMap map fill",
+   "scope": "Official Isère PDESI VTT routes cover 4 published trails; all map-only fill was withheld because the region has an official source."
+  },
+  "french-southern-and-antarctic-lands-tf": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "no permanent population; access strictly controlled; no recreational trail or MTB data published",
+   "scope": "no trail or MTB source: the TAAF has no permanent population, access is strictly controlled, and no recreational trail or MTB data is published. Map fallback: 13 mapped trails stay map-only."
+  },
+  "grenada-gd": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official tourism lists Grand Etang hiking trails only; no named MTB geometry or open feed",
+   "scope": "no MTB route-line feed: official tourism lists Grand Etang hiking trails only and publishes no named MTB geometry or open feed. No map-data trails were found."
+  },
+  "guam-gu": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "GovGuam GIS layers cover roads, parcels, environment and hazards; no trail or MTB route-line layer",
+   "scope": "no MTB route-line feed: GovGuam GIS layers cover roads, parcels, environment and hazards and publish no trail or MTB route layer. No map-data trails were found."
+  },
+  "guernsey-gg": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official material is quiet-lane and cycle-touring leaflets and an app; no MTB trail geometry or open feed",
+   "scope": "no MTB route-line feed: official material is quiet-lane and cycle-touring leaflets and an app, with no MTB trail geometry or open feed. No map-data trails were found."
+  },
+  "isle-of-man-im": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "open catalogue exposes a WalkingRoutes dataset, not MTB; official MTB maps are copyright PDFs",
+   "scope": "no MTB route-line feed: the MannGIS open catalogue exposes WalkingRoutes rather than MTB routes, and official MTB maps are copyright PDFs. Map fallback: 3 mapped trails stay map-only."
+  },
+  "jersey-je": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official maps cover the signed cycle network and countryside access, not named MTB routes; open catalogue is tabular without a spatial trail layer",
+   "scope": "no MTB route-line feed: official maps cover the signed cycle network and countryside access rather than named MTB routes, and the open catalogue has no spatial trail layer. Map fallback: 1 mapped trails stay map-only."
+  },
+  "kosovo-xk": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "named MTB routes have public GPX but no stated open or reuse licence; Kosovo Geoportal has no trail layer",
+   "scope": "no reusable MTB route-line feed: Peja and Accursed Mountains publish named MTB GPX without a stated open or reuse licence, and the Kosovo Geoportal has no trail layer. Map fallback: 5 mapped trails stay map-only."
+  },
+  "montserrat-ms": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official tourism lists hiking trails only; the development plan only proposes a future mountain-bike trail",
+   "scope": "no MTB route-line feed: official tourism lists hiking trails only and the development plan only proposes a future mountain-bike trail. No map-data trails were found."
+  },
+  "northern-mariana-islands-mp": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "parks page lists facilities; CNMI BECQ open data has no named MTB route lines",
+   "scope": "no MTB route-line feed: the CNMI parks page lists facilities and the BECQ open-data portal has no named MTB route lines. No map-data trails were found."
+  },
+  "saint-barthelemy-bl": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official tourism promotes hiking trails and reserves; no MTB route geometry or open feed",
+   "scope": "no MTB route-line feed: official tourism promotes hiking trails and reserves and publishes no MTB route geometry or open feed. No map-data trails were found."
+  },
+  "saint-kitts-and-nevis-kn": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official tourism lists inland and hiking attractions; no named MTB dataset or GPX feed",
+   "scope": "no MTB route-line feed: official tourism lists inland and hiking attractions and publishes no named MTB dataset or GPX feed. No map-data trails were found."
+  },
+  "saint-lucia-lc": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "tourism points to private Bike St Lucia trails; no public or open line geometry; the open-data portal is reported offline",
+   "scope": "no public MTB route-line feed: tourism points to private Bike St Lucia trails with no public line geometry, and the open-data portal is reported offline. Map fallback: 2 mapped trails stay map-only."
+  },
+  "saint-martin-mf": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official tourism describes hiking and trail routes; no MTB GPX or open dataset",
+   "scope": "no MTB route-line feed: official tourism describes hiking and trail routes and publishes no MTB GPX or open dataset. Map fallback: 1 mapped trails stay map-only."
+  },
+  "saint-pierre-and-miquelon-pm": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official page lists 15 maintained hiking trails; no MTB routes or line-geometry feed",
+   "scope": "no MTB route-line feed: the collectivité lists 15 maintained hiking trails and publishes no MTB routes or line-geometry feed. No map-data trails were found."
+  },
+  "saint-vincent-and-the-grenadines-vc": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "tourism mentions bike trips generally; no named MTB geometry or open data",
+   "scope": "no MTB route-line feed: tourism mentions bike trips generally and publishes no named MTB geometry or open data. No map-data trails were found."
+  },
+  "south-georgia-and-the-islands-gs": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "SGGIS is environmental and spatial mapping; there are no residents, visitor landings are regulated, and there are no MTB trails",
+   "scope": "no trail or MTB source: SGGIS is environmental and spatial mapping, there are no residents, and visitor landings are regulated with no MTB trails. No map-data trails were found."
+  },
+  "sint-maarten-sx": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "open portal allows reuse but has no trail or MTB dataset; the Bellevue Trail has no GPX or line data",
+   "scope": "no MTB route-line feed: the VROMI open portal allows reuse but has no trail or MTB dataset, and the Bellevue Trail has no GPX or line data. Map fallback: 1 mapped trails stay map-only."
+  },
+  "trinidad-and-tobago-tt": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official open-data search returns zero datasets for trail; tourism describes Tobago MTB trails without GPX or line data",
+   "scope": "no MTB route-line feed: Data.gov.tt has zero trail datasets and tourism describes Tobago MTB trails without GPX or line data. Map fallback: 1 mapped trails stay map-only."
+  },
+  "turks-and-caicos-islands-tc": {
+   "access": "map-only",
+   "source": null,
+   "sourceType": "official portal has zero datasets for trail; tourism strategy mentions cycling without route-line data",
+   "scope": "no MTB route-line feed: the Turks and Caicos Data Portal has zero trail datasets and the tourism strategy mentions cycling without route-line data. No map-data trails were found."
   }
  }
 }

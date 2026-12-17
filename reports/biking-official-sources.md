@@ -766,3 +766,84 @@ Official sources checked with no usable MTB-specific open feed (recorded with UR
 | Languedoc-Roussillon | 9 official | 9 | 829 | Official Lunel Agglo VTT circuits cover 9 trails under Licence Ouverte 2.0; all 486 map-only candidates were withheld because the region has an official source. |
 | Limousin | 140 map-only | 140 | 119 | No clearly licensed MTB route-line feed: the Millevaches park Geotrek publishes named VTT GPX, but the portal does not state an open licence, so the reuse terms are not confirmed; mapped trails stay map-only. |
 | Lorraine | 760 map-only | 760 | 426 | No reusable MTB route-line feed: FFC VTT pages list named routes but their terms prohibit reproduction, and the DataGrandEst Circuits VTT layer has an unspecified licence; mapped trails stay map-only. |
+
+## Last queue batch: 29 regions, official-first checks plus map fallback (2026-12-17, ninth batch)
+
+This batch completes the last 29 regions of the original 578-region world queue. Three open official VTT feeds pass the checks: Loire-Atlantique PDIPR VTT-tagged routes (242 official routes in Pays de la Loire; 563 map-only candidates withheld), Nice Côte d'Azur VTT sentiers (30 official routes in Provence-Alpes-Côte d'Azur; 1,448 map-only candidates withheld) and Isère PDESI VTT (4 official routes at Besse in Rhône-Alpes; 2,375 map-only candidates withheld). Those three regions publish official trails only and withhold all OpenStreetMap map-only fill. The other 26 regions have no usable open official MTB route-line feed and keep 2,254 map-only trails with the existing badge. The overlap filter withheld 60 same-name/same-point duplicates (Midi-Pyrénées 18, Nord-Pas-de-Calais 20, Picardie 19, Poitou-Charentes 3). The batch adds 2,530 published trails, 17 riding areas and 9,010 withheld entries.
+
+The 29 regions were completed with the Geofabrik Central America extract for the Caribbean region scans. For Saint-Pierre-et-Miquelon, French Southern and Antarctic Lands, and South Georgia and the Islands, the Geofabrik parent extract download failed; I read the same OSM data through small tiled OSM API extracts, ran the same collector, and deleted the temporary files. All large extracts were deleted after reading. The French Southern and Antarctic Lands scan found 13 map-only OSM trails (5 rejected for length) on Kerguelen; they stay map-only because the TAAF publishes no trail or MTB source.
+
+Official sources used:
+
+- Pays de la Loire — Département de Loire-Atlantique, PDIPR itinéraires de promenade et de randonnée, records filtered to `usag_vtt=1`: https://data.loire-atlantique.fr/explore/dataset/224400028_itineraires-de-promenade-et-de-randonnee-en-loire-atlantique-pdipr/ (Licence Ouverte 2.0).
+- Provence-Alpes-Côte d'Azur — Métropole Nice Côte d'Azur, Cartographie des sentiers VTT des communes de la métropole: https://opendata.nicecotedazur.org/data/fr/dataset/cartographie-des-sentiers-vtt-des-communes-de-la-metropole (Licence Ouverte).
+- Rhône-Alpes — Département de l'Isère, PDESI VTT: https://opendata.isere.fr/explore/dataset/pdesi_vtt/ (Licence Ouverte 2.0).
+
+Official sources checked with no usable open MTB route-line feed (recorded with URLs in `data/biking/sources.json`):
+
+- Poitou-Charentes — PIGMA Tour Charente VTT Secteurs / Département de la Charente sportsdenature16: https://www.pigma.org/portail/fr/jeux-de-donnees/tour-charente-vtt---etapes/info (metadata says open licence, but anonymous WFS returns 401 and download 403; the département GPX archive has no stated open licence).
+- Martinique — CTM RIGMA / Martinique Tourisme / FFC Sites VTT Martinique: https://ctm-geodata-sigmactm972.hub.arcgis.com/search?q=VTT
+- Mayotte — Mayotte Tourisme / FFC Sites VTT Mayotte: https://www.mayotte-tourisme.com/
+- Midi-Pyrénées — FFC Sites VTT Occitanie / Tourisme Occitanie / Tarn Pleine Nature Geotrek: https://sitesvtt.ffc.fr/localisation/occitanie
+- Nord-Pas-de-Calais — FFC Sites VTT Hauts-de-France / Hauts-de-France open data / Pas-de-Calais PDIPR: https://sitesvtt.ffc.fr/localisation/hauts-de-france
+- Picardie — Oise open data / Somme and Aisne tourism / FFC VTT Hauts-de-France: https://sitesvtt.ffc.fr/localisation/hauts-de-france
+- Réunion — ONF Réunion VTT networks / Région Réunion open data: https://www.onf.fr/vivre-la-foret/+/16b8::pistes-vtt-et-vttae-au-volcan-la-reunion.html
+- French Southern and Antarctic Lands — Terres australes et antarctiques françaises (TAAF): https://www.taaf.fr/
+- Grenada — Grenada Tourism Authority, Grand Etang: https://www.puregrenada.com/grand-etang-national-park-forest-reserve
+- Guam — Guam Bureau of Statistics and Plans GIS: https://bsp.guam.gov/gis
+- Guernsey — States of Guernsey Walking & Cycling: https://www.gov.gg/cycling
+- Isle of Man — Isle of Man Government MannGIS Open Data: https://opendata-manngis.opendata.arcgis.com/
+- Jersey — Government of Jersey cycling routes: https://www.gov.je/Environment/ClimateEmergency/TacklingTransport/CyclingWalking/pages/cyclingroutesandjourneyplanning.aspx
+- Kosovo — Peja Tourism / Accursed Mountains biking trails / Kosovo Geoportal: https://accursed-mountains.me/north-to-west-biking-trail
+- Montserrat — Montserrat Tourism Authority, hiking: https://www.visitmontserrat.com/hiking
+- Northern Mariana Islands — CNMI DLNR Parks & Recreation: https://dlnr.cnmi.gov/parks-and-recreation.html
+- Saint Barthélemy — Saint Barth Tourisme: https://www.saintbarth-tourisme.com/discover
+- Saint Kitts and Nevis — St Kitts Tourism Authority, inland explorations: https://visitstkitts.kn/things-to-do/inland-explorations
+- Saint Lucia — Saint Lucia Tourism Authority: https://www.stlucia.org/en/sustainable-tourism-in-action
+- Saint Martin — Saint-Martin Tourism Office: https://www.st-martin.org/blog/trail-randonnee-saint-martin
+- Saint Pierre and Miquelon — Collectivité Territoriale de Saint-Pierre-et-Miquelon, sentiers: https://www.spm-ct975.fr/a-votre-service/environnement/les-sentiers
+- Saint Vincent and the Grenadines — Discover SVG, eco-adventures: https://discoversvg.com/what-to-do/eco-adventures
+- Sint Maarten — Government of Sint Maarten VROMI Open Data: https://gis-vromi-sxm.opendata.arcgis.com/
+- South Georgia and the Islands — Government of South Georgia and South Sandwich Islands GIS: https://gov.gs/gis
+- Trinidad and Tobago — Data.gov.tt: https://data.gov.tt/
+- Turks and Caicos Islands — Turks and Caicos Data Portal: https://dataportal.gov.tc/
+
+| Region | Official / map fallback | Published trails | Withheld | One-line result or reason |
+| --- | --- | ---: | ---: | --- |
+| French Southern and Antarctic Lands | 13 map-only | 13 | 5 | No trail or MTB source: the TAAF has no permanent population and publishes no trail or MTB data; 13 OSM map-only trails stay map-only and 5 were rejected for length. |
+| Grenada | 0 map-only | 0 | 1 | No MTB route-line feed: official tourism lists Grand Etang hiking trails only and publishes no named MTB geometry or open feed; no map trails were found. |
+| Guam | 0 map-only | 0 | 0 | No MTB route-line feed: GovGuam GIS layers cover roads, parcels, environment and hazards and publish no trail or MTB route layer; no map trails were found. |
+| Guernsey | 0 map-only | 0 | 1 | No MTB route-line feed: official material is quiet-lane and cycle-touring leaflets and an app, with no MTB trail geometry or open feed; no map trails were found. |
+| Isle of Man | 3 map-only | 3 | 0 | No MTB route-line feed: the MannGIS open catalogue exposes WalkingRoutes rather than MTB routes, and official MTB maps are copyright PDFs; mapped trails stay map-only. |
+| Jersey | 1 map-only | 1 | 6 | No MTB route-line feed: official maps cover the signed cycle network and countryside access rather than named MTB routes, and the open catalogue has no spatial trail layer; mapped trails stay map-only. |
+| Kosovo | 5 map-only | 5 | 1 | No reusable MTB route-line feed: Peja and Accursed Mountains publish named MTB GPX without a stated open or reuse licence, and the Kosovo Geoportal has no trail layer; mapped trails stay map-only. |
+| Martinique | 0 map-only | 0 | 1 | No MTB route-line feed: CTM RIGMA has no VTT dataset and official material is walking-trail maps and tourism prose without an open VTT line layer; no map trails were found. |
+| Mayotte | 13 map-only | 13 | 13 | No MTB route-line feed: the official tourism schema describes VTT as confidential and unstructured, and there is no FFC VTT site or open VTT line dataset; mapped trails stay map-only. |
+| Midi-Pyrénées | 683 map-only | 683 | 531 | No open-licence MTB route-line feed: FFC pages list named VTT routes with per-route GPX but their terms bar reproduction, and Tarn Geotrek offers per-route GPX without an open bulk VTT layer; mapped trails stay map-only. |
+| Montserrat | 0 map-only | 0 | 0 | No MTB route-line feed: official tourism lists hiking trails only and the development plan only proposes a future mountain-bike trail; no map trails were found. |
+| Nord-Pas-de-Calais | 595 map-only | 595 | 557 | No MTB-specific open route-line feed: open layers cover véloroutes, voies vertes or mixed PDIPR routes rather than named VTT circuits, and FFC routes are per-route GPX without an open licence; mapped trails stay map-only. |
+| Northern Mariana Islands | 0 map-only | 0 | 0 | No MTB route-line feed: the CNMI parks page lists facilities and the BECQ open-data portal has no named MTB route lines; no map trails were found. |
+| Pays de la Loire | 242 official | 242 | 1250 | Official Loire-Atlantique PDIPR itineraries marked `usag_vtt=1` cover 242 trails under Licence Ouverte 2.0; 563 map-only candidates were withheld because the region has an official source. |
+| Picardie | 599 map-only | 599 | 282 | No usable open MTB route-line feed: Oise and Somme PDIPR layers are not open data, and Aisne VTT circuits are per-page GPX without an open licence; mapped trails stay map-only. |
+| Poitou-Charentes | 256 map-only | 256 | 274 | No usable open MTB route-line feed: the PIGMA Tour Charente VTT dataset is view-only (WFS 401, download 403) and the département GPX archive has no stated open licence; mapped trails stay map-only. |
+| Provence-Alpes-Côte d'Azur | 30 official | 30 | 2143 | Official Nice Côte d'Azur VTT sentiers cover 30 trails under Licence Ouverte; 1,448 map-only candidates were withheld because the region has an official source. |
+| Réunion | 81 map-only | 81 | 17 | No reusable MTB route-line feed: ONF publishes named VTT circuits only as per-page GPX without a reuse licence, and the regional open-data layer has only one VTT record; mapped trails stay map-only. |
+| Rhône-Alpes | 4 official | 4 | 3926 | Official Isère PDESI VTT routes at Besse cover 4 trails under Licence Ouverte 2.0; 2,375 map-only candidates were withheld because the region has an official source. |
+| Saint Barthélemy | 0 map-only | 0 | 0 | No MTB route-line feed: official tourism promotes hiking trails and reserves and publishes no MTB route geometry or open feed; no map trails were found. |
+| Saint Kitts and Nevis | 0 map-only | 0 | 0 | No MTB route-line feed: official tourism lists inland and hiking attractions and publishes no named MTB dataset or GPX feed; no map trails were found. |
+| Saint Lucia | 2 map-only | 2 | 0 | No public MTB route-line feed: tourism points to private Bike St Lucia trails with no public line geometry, and the open-data portal is reported offline; mapped trails stay map-only. |
+| Saint Martin | 1 map-only | 1 | 0 | No MTB route-line feed: official tourism describes hiking and trail routes and publishes no MTB GPX or open dataset; mapped trails stay map-only. |
+| Saint Pierre and Miquelon | 0 map-only | 0 | 0 | No MTB route-line feed: the collectivité lists 15 maintained hiking trails and publishes no MTB routes or line-geometry feed; no map trails were found. |
+| Saint Vincent and the Grenadines | 0 map-only | 0 | 0 | No MTB route-line feed: tourism mentions bike trips generally and publishes no named MTB geometry or open data; no map trails were found. |
+| Sint Maarten | 1 map-only | 1 | 0 | No MTB route-line feed: the VROMI open portal allows reuse but has no trail or MTB dataset, and the Bellevue Trail has no GPX or line data; mapped trails stay map-only. |
+| South Georgia and the Islands | 0 map-only | 0 | 0 | No trail or MTB source: SGGIS is environmental and spatial mapping, there are no residents, and visitor landings are regulated with no MTB trails; no map trails were found. |
+| Trinidad and Tobago | 1 map-only | 1 | 2 | No MTB route-line feed: Data.gov.tt has zero trail datasets and tourism describes Tobago MTB trails without GPX or line data; mapped trails stay map-only. |
+| Turks and Caicos Islands | 0 map-only | 0 | 0 | No MTB route-line feed: the Turks and Caicos Data Portal has zero trail datasets and the tourism strategy mentions cycling without route-line data; no map trails were found. |
+
+## Queue widened: admin-1 areas below the country level (2026-12-17)
+
+The queue now continues below the country layer. Using Natural Earth 10m Admin 1 – States, Provinces (public domain, https://www.naturalearthdata.com/about/terms-of-use/; GeoJSON https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_1_states_provinces.geojson) and `scripts/biking/widen-queue-admin1.mjs`, I appended 2,956 level-admin1 regions covering 174 of the 199 country entries that still had only a country-level entry. Each new entry reuses its country's Geofabrik extract and takes its bbox from the Natural Earth admin-1 geometry. Two Fiji divisions that cross the antimeridian were split into west and east entries with real bboxes.
+
+Twenty-five small countries and territories have only a country-level Natural Earth admin-1 row or no separate row, so they stay at country level: Kiribati (KI), Falkland Islands (FK), Guyane (GF), Western Sahara (EH), Antarctica (AQ), Puerto Rico (PR), Vatican (VA), Clipperton Island (CP), Heard Island and McDonald Islands (HM), Pitcairn Islands (PN), Tokelau (TK), Norfolk Island (NF), Tuvalu (TV), Niue (NU), Monaco (MC), Aruba (AW), British Indian Ocean Territory (IO), British Virgin Islands (VG), Cayman Islands (KY), Curaçao (CW), Guam (GU), Isle of Man (IM), Jersey (JE), Saint Barthélemy (BL) and Sint Maarten (SX). Countries that already had state or reviewed local area entries were left unchanged.
+
+Queue after batch 9: **3,534 regions — 578 done, 0 failed, 2,956 queued** (104 area, 222 country, 252 state, 2,956 admin1).
