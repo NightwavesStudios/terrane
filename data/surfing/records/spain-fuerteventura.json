@@ -1,0 +1,111 @@
+{
+ "region": "Fuerteventura",
+ "regionId": "spain-fuerteventura",
+ "country": "Spain",
+ "note": "Official tourism, park or contest page only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "Official Visit Fuerteventura surf page El Hierro and beach page La Pared name surf breaks, state surfing at each and give Google Maps points 28.740252, -13.952561 and 28.214567, -14.221458. The La Pared page names Viejo Rey beach as the surfing capital. The pages are the source of the region too. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-17",
+ "checkedAt": "2026-12-17",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "spain-visitfuerteventura-el-hierro",
+   "name": "Visit Fuerteventura — Surfing at El Hierro",
+   "url": "https://www.visitfuerteventura.com/en/surfing/fuerteventura/surfing-at-el-hierro",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitfuerteventura.com/en/fuerteventura/legal-information/",
+   "attribution": "Turismo de Canarias / Fuerteventura (Promotur Turismo Canarias, S.A.)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-17"
+  },
+  {
+   "id": "spain-visitfuerteventura-la-pared",
+   "name": "Visit Fuerteventura — La Pared beach",
+   "url": "https://www.visitfuerteventura.com/en/beaches/fuerteventura/la-pared-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitfuerteventura.com/en/fuerteventura/legal-information/",
+   "attribution": "Turismo de Canarias / Fuerteventura (Promotur Turismo Canarias, S.A.)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-17"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "es-fv-el-hierro",
+   "slug": "el-hierro",
+   "name": "El Hierro",
+   "country": "Spain",
+   "region": "Fuerteventura",
+   "official": {
+    "id": "spain-visitfuerteventura-el-hierro",
+    "name": "Visit Fuerteventura — Surfing at El Hierro",
+    "url": "https://www.visitfuerteventura.com/en/surfing/fuerteventura/surfing-at-el-hierro",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitfuerteventura.com/en/fuerteventura/legal-information/",
+    "retrieved": "2026-12-17"
+   },
+   "coordinates": {
+    "lat": 28.740252,
+    "lon": -13.952561,
+    "basis": "Google Maps point on the official Visit Fuerteventura surfing page for El Hierro"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-17",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "es-fv-viejo-rey",
+   "slug": "viejo-rey",
+   "name": "Viejo Rey",
+   "country": "Spain",
+   "region": "Fuerteventura",
+   "official": {
+    "id": "spain-visitfuerteventura-la-pared",
+    "name": "Visit Fuerteventura — La Pared beach",
+    "url": "https://www.visitfuerteventura.com/en/beaches/fuerteventura/la-pared-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitfuerteventura.com/en/fuerteventura/legal-information/",
+    "retrieved": "2026-12-17"
+   },
+   "coordinates": {
+    "lat": 28.214567,
+    "lon": -14.221458,
+    "basis": "Google Maps point on the official Visit Fuerteventura page for La Pared beach, where the page locates Viejo Rey beach"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-17",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}
