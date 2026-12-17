@@ -4,15 +4,15 @@ Generated: 2026-12-17
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **7,391**
-- Areas with a usable point: **7,341**
-- Directory ids with a row: **7,339**
-- Rows added by this source: **6,962**
-- New rows that still carry a map point: **2,321**
-- Matched to an existing crag: **379**
-- Queue remaining: **306**
+- Directory areas seen: **7,451**
+- Areas with a usable point: **7,401**
+- Directory ids with a row: **7,399**
+- Rows added by this source: **6,987**
+- New rows that still carry a map point: **2,336**
+- Matched to an existing crag: **414**
+- Queue remaining: **297**
 
-Last batch: 247, 30 pages in 1816s, 30 network and 0 cache.
+Last batch: 249, 4 pages in 242s, 4 network and 0 cache.
 
 ## New map points per country
 
@@ -26,8 +26,8 @@ Last batch: 247, 30 pages in 1816s, 30 network and 0 cache.
 | Greece | 355 | 355 | 141 | 350 |
 | Switzerland | 322 | 322 | 147 | 303 |
 | Norway | 256 | 256 | 108 | 254 |
+| Canada | 358 | 357 | 138 | 165 |
 | Austria | 166 | 166 | 65 | 156 |
-| Canada | 298 | 297 | 123 | 140 |
 | Croatia | 138 | 138 | 79 | 132 |
 | Slovenia | 97 | 97 | 63 | 97 |
 | Portugal | 98 | 98 | 38 | 80 |
@@ -65,7 +65,7 @@ Last batch: 247, 30 pages in 1816s, 30 network and 0 cache.
 
 | Country | Rows | Rows with an MP id | Harvested areas | Reason |
 | --- | ---: | ---: | ---: | --- |
-| Canada | 2971 | 0 | 298 | below the MP id share threshold; the next batch adds more areas |
+| Canada | 2971 | 0 | 358 | below the MP id share threshold; the next batch adds more areas |
 | Germany | 1494 | 0 | 789 | below the MP id share threshold; the next batch adds more areas |
 | France | 1191 | 0 | 829 | below the MP id share threshold; the next batch adds more areas |
 | Poland | 1171 | 0 | 68 | below the MP id share threshold; the next batch adds more areas |

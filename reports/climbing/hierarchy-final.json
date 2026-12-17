@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-17",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56345,
-    "mapPointsBefore": 11469,
-    "mapPointsAfter": 11465,
-    "drawnBefore": 11469,
-    "drawnAfter": 11465,
-    "sectionsBefore": 44270,
-    "sectionsAfter": 44274,
+    "publishedRows": 56405,
+    "mapPointsBefore": 11521,
+    "mapPointsAfter": 11515,
+    "drawnBefore": 11521,
+    "drawnAfter": 11515,
+    "sectionsBefore": 44278,
+    "sectionsAfter": 44284,
     "regions": 606,
     "familiesChanged": 1,
-    "movedToSection": 4,
+    "movedToSection": 6,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 1,
-    "distinctCoordinateSections": 3
+    "exactCoordinateSiblings": 0,
+    "distinctCoordinateSections": 6
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,40 +43,54 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "202610700",
-      "name": "Legacy Walls",
-      "beforeMapPoints": 5,
+      "key": "113841217",
+      "name": "Gonzales Creek",
+      "beforeMapPoints": 7,
       "afterMapPoints": 1,
-      "changedRows": 4
+      "changedRows": 6
     }
   ],
   "moved": [
     {
-      "name": "Cody Wall",
-      "key": "204312724",
-      "cragKey": "202610700",
-      "cragName": "Legacy Walls",
+      "name": "Fantastic Mr. Fox Boulders",
+      "key": "114806568",
+      "cragKey": "113841217",
+      "cragName": "Gonzales Creek",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Craig Wall",
-      "key": "204221914",
-      "cragKey": "202610700",
-      "cragName": "Legacy Walls",
+      "name": "Kitten Crag",
+      "key": "126616777",
+      "cragKey": "113841217",
+      "cragName": "Gonzales Creek",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Gutowsky Wall",
-      "key": "204221941",
-      "cragKey": "202610700",
-      "cragName": "Legacy Walls",
-      "exactCoordinateSibling": true
+      "name": "Little Half Dome",
+      "key": "201527236",
+      "cragKey": "113841217",
+      "cragName": "Gonzales Creek",
+      "exactCoordinateSibling": false
     },
     {
-      "name": "Stover Wall",
-      "key": "204299888",
-      "cragKey": "202610700",
-      "cragName": "Legacy Walls",
+      "name": "North Creek Boulders",
+      "key": "126202287",
+      "cragKey": "113841217",
+      "cragName": "Gonzales Creek",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "On Again Off Again Boulders",
+      "key": "126795700",
+      "cragKey": "113841217",
+      "cragName": "Gonzales Creek",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Small World",
+      "key": "201599121",
+      "cragKey": "113841217",
+      "cragName": "Gonzales Creek",
       "exactCoordinateSibling": false
     }
   ],
