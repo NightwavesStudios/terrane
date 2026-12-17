@@ -1,0 +1,47 @@
+{
+ "regionId": "md-orhei",
+ "region": "Orhei",
+ "country": "Moldova",
+ "generated": "2026-12-17",
+ "bbox": [
+  47.20255,
+  28.52072,
+  47.59906,
+  29.1105
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-17"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Forest road",
+   "parent": "Orhei",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "George",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Traseu Banda Galbena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Traseul Forestier Curchi-Donici",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "дорога",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

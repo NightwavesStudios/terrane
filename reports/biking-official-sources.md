@@ -1056,3 +1056,17 @@ Each region records its check and any mapped trails stay map-only with the exist
 Totals after batch 18: **106,143 published trails** (8,347 official, 97,796 map-only), **1,003 riding areas**, **91,429 withheld**, **711 sources**. Queue: **3,534 regions — 803 done, 0 failed, 2,731 queued** (next is `md-nisporeni`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 30 MB North Macedonia, 55 MB Albania and 102 MB Moldova extracts (187 MB total) were deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 18 is committed locally and held for the next round because main was pushed at 10:00 UTC, less than an hour before this commit.
+
+## Batch 19: 25 Moldova districts
+
+The held batch-18 commit `c7519d4` was rebased onto the current remote head `79a3d2a` (main had moved with a Timor-Leste/PNG/Solomon Islands closing commit) and pushed to `main` once as `9c29847` at 11:00 UTC; `validate:biking` passed 41 checks after the rebase.
+
+Batch 19 worked the next 25 admin-1 entries in queue order on 2026-12-17, all Moldovan districts starting at Nisporeni: Nisporeni, Hîncesti, Leova, Cantemir, Cahul, Ocniţa, Donduşeni, Soroca, Camenca, Rezina, Stîngă Nistrului, Grigoriopol, Bender, Ştefan Vodă, Căuşeni, Cimişlia, Basarabeasca, Taraclia, Comrat, Criuleni, Străşeni, Anenii Noi, Orhei, Transnistria and Chişinău.
+
+Official check: no reusable open MTB route-line feed exists for Moldova. moldova.travel (ANTRIM) publishes GPX for the C2–C5 road/gravel touring routes, but its terms forbid reuse without permission and they are not MTB singletrack; turism.gov.md's bicycle routes give ordered village lists and a Google Maps link only, with no GPX/KML/GeoJSON and no licence; dataset.gov.md has no cycling or trail datasets; the AGCC geospatial fund has no trail layer; Moldsilva publishes narrative descriptions without geometry or licence. Sources checked: https://moldova.travel/en/cycling-routes-in-moldova, https://moldova.travel/en/g/terms-and-conditions.md, https://turism.gov.md/en/trasee-turistice/tipul-bicicleta/, https://dataset.gov.md/ro/dataset?q=ciclism, https://moldsilva.gov.md/. Each district records this check and any mapped trails stay map-only with the existing badge.
+
+The crawl found **14 map-only candidates** in 6 districts: Nisporeni (1), Rezina (1), Stîngă Nistrului (2), Criuleni (3), Străşeni (3) and Orhei (4). Seven candidates failed the length filter (Hîncesti 1, Leova 1, Cimişlia 1, Străşeni 1, Anenii Noi 1, Orhei 1, Chişinău 1). The overlap filter withheld **11 duplicates** of existing country records at the same name and point: Nisporeni (1), Stîngă Nistrului (2), Criuleni (2), Străşeni (2) and Orhei (4). Three genuinely new map-only trails stay published: 1 each in Rezina, Criuleni and Străşeni. Batch 19 adds **3 published trails** (all map-only), **3 riding areas** and **18 withheld entries**; existing records are unchanged.
+
+Totals after batch 19: **106,146 published trails** (8,347 official, 97,799 map-only), **1,006 riding areas**, **91,447 withheld**, **736 sources**. Queue: **3,534 regions — 828 done, 0 failed, 2,706 queued** (next is `md-telenesti`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 102 MB Moldova extract was deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 19 is committed locally and held for the next round because main was pushed at 11:00 UTC, less than an hour before this commit.
