@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17",
- "region": "Spain, Portugal, United States, Indonesia, France, Morocco, South Africa, Ireland, Mexico, Australia, El Salvador, French Polynesia, Canada, Japan, Thailand, United Kingdom, Brazil, Dominican Republic, Italy, Peru, South Korea, Uruguay, Costa Rica, Faroe Islands, Taiwan, Chile, Colombia, Panama, Seychelles, India, Madagascar, New Caledonia, Philippines, Puerto Rico, Samoa, Aruba, Bangladesh, Barbados, Channel Islands, China, Christmas Island, Croatia, Ecuador, Estonia, Fiji, Finland, Greece, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
+ "region": "Spain, Portugal, United States, Indonesia, France, Morocco, South Africa, Ireland, Mexico, Australia, El Salvador, French Polynesia, Canada, Japan, Thailand, United Kingdom, Brazil, Dominican Republic, Italy, Peru, South Korea, Uruguay, Costa Rica, Faroe Islands, Taiwan, Chile, Colombia, India, Panama, Philippines, Seychelles, Madagascar, New Caledonia, Puerto Rico, Samoa, Aruba, Bangladesh, Barbados, Channel Islands, China, Christmas Island, Croatia, Ecuador, Estonia, Fiji, Finland, Greece, Kenya, Maldives, Martinique, Mauritius, Qatar, Saint Martin, Senegal and Türkiye",
  "regions": [
   "A Coruña",
   "Alicante",
@@ -72,6 +72,7 @@
   "Kantō",
   "Kent",
   "Kenya",
+  "Kerala",
   "Kerry",
   "Kyūshū",
   "La Altagracia",
@@ -82,6 +83,7 @@
   "Lisboa",
   "Louth",
   "Lugo",
+  "Luzon",
   "Madagascar",
   "Madeira",
   "Mahé",
@@ -312,6 +314,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-16"
+  },
+  {
+   "id": "dot-bagasbas-beach",
+   "name": "Department of Tourism, Republic of the Philippines — Bagasbas Beach",
+   "url": "https://www.tourism.gov.ph/explore/bagasbas-beach",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.tourism.gov.ph/dot/privacy-policy/",
+   "attribution": "Department of Tourism, Republic of the Philippines",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-17"
   },
   {
    "id": "paysbigouden-la-torche",
@@ -1380,6 +1394,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, map point and surf statement.",
    "retrieved": "2026-12-16"
+  },
+  {
+   "id": "kerala-tourism-lighthouse-beach",
+   "name": "Kerala Tourism — Lighthouse Beach, Kovalam",
+   "url": "https://www.keralatourism.org/destination/lighthouse-beach-kovalam/432/",
+   "tier": "authority",
+   "licence": "Official tourism page; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.keralatourism.org/privacy-policy/",
+   "attribution": "Kerala Tourism, Government of Kerala",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, location, map point and surfing statement.",
+   "retrieved": "2026-12-17"
   },
   {
    "id": "infiniment-charentes-plage-des-huttes",
@@ -3487,6 +3513,53 @@
     "country": "osm-node-5793891498",
     "coordinates": "osm-node-5793891498",
     "region": "geoboundaries-prt-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "ph-bagasbas-beach",
+   "slug": "bagasbas-beach",
+   "name": "Bagasbas Beach",
+   "country": "Philippines",
+   "region": "Luzon",
+   "breakType": null,
+   "coordinates": {
+    "lat": 14.134723,
+    "lon": 122.98447,
+    "basis": "destination point in the Get Directions link on the official Department of Tourism page for Bagasbas Beach"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "dot-bagasbas-beach",
+    "name": "Department of Tourism, Republic of the Philippines — Bagasbas Beach",
+    "url": "https://www.tourism.gov.ph/explore/bagasbas-beach",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.tourism.gov.ph/dot/privacy-policy/",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "dot-bagasbas-beach",
+     "name": "Department of Tourism, Republic of the Philippines — Bagasbas Beach",
+     "url": "https://www.tourism.gov.ph/explore/bagasbas-beach",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.tourism.gov.ph/dot/privacy-policy/",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "dot-bagasbas-beach",
+    "country": "dot-bagasbas-beach",
+    "coordinates": "dot-bagasbas-beach",
+    "region": "dot-bagasbas-beach"
    },
    "published": true
   },
@@ -9550,6 +9623,53 @@
     "country": "osm-node-3373999536",
     "coordinates": "osm-node-3373999536",
     "region": "geoboundaries-usa-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "in-kl-lighthouse-beach",
+   "slug": "lighthouse-beach-kovalam",
+   "name": "Lighthouse Beach",
+   "country": "India",
+   "region": "Kerala",
+   "breakType": null,
+   "coordinates": {
+    "lat": 8.383394,
+    "lon": 76.982134,
+    "basis": "GeoCoordinates and Google Maps point on the Kerala Tourism destination page for Lighthouse Beach, Kovalam"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "kerala-tourism-lighthouse-beach",
+    "name": "Kerala Tourism — Lighthouse Beach, Kovalam",
+    "url": "https://www.keralatourism.org/destination/lighthouse-beach-kovalam/432/",
+    "tier": "authority",
+    "licence": "Official tourism page; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.keralatourism.org/privacy-policy/",
+    "retrieved": "2026-12-17"
+   },
+   "sources": [
+    {
+     "id": "kerala-tourism-lighthouse-beach",
+     "name": "Kerala Tourism — Lighthouse Beach, Kovalam",
+     "url": "https://www.keralatourism.org/destination/lighthouse-beach-kovalam/432/",
+     "tier": "authority",
+     "licence": "Official tourism page; facts only, no text or images reproduced",
+     "licenceUrl": "https://www.keralatourism.org/privacy-policy/",
+     "retrieved": "2026-12-17"
+    }
+   ],
+   "fieldSources": {
+    "name": "kerala-tourism-lighthouse-beach",
+    "country": "kerala-tourism-lighthouse-beach",
+    "coordinates": "kerala-tourism-lighthouse-beach",
+    "region": "kerala-tourism-lighthouse-beach"
    },
    "published": true
   },
