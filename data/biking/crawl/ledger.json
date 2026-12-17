@@ -1,145 +1,24 @@
 {
  "updated": "2026-12-17",
  "note": "The crawl ledger. `done` is what each finished region produced, `failed` is what could not be read and why, `queued` is what is still to do. A run skips a region that is in `done`, so the crawl continues from here.",
- "queue": "data/biking/crawl/queue.json",
+ "queue": {
+  "file": "data/biking/crawl/queue.json",
+  "updated": "2026-12-17",
+  "regions": 3534
+ },
  "counts": {
   "regions": 3534,
-  "done": 578,
+  "done": 603,
   "failed": 0,
-  "queued": 2956,
-  "trails": 107335,
-  "official": 8208,
-  "mapOnly": 99127,
-  "withheld": 88778,
-  "areas": 969,
-  "empty": 131
+  "queued": 2931,
+  "trails": 107365,
+  "official": 8237,
+  "mapOnly": 99128,
+  "withheld": 89212,
+  "areas": 975,
+  "empty": 150
  },
  "queued": [
-  {
-   "id": "ad-ordino",
-   "region": "Ordino",
-   "country": "Andorra"
-  },
-  {
-   "id": "ad-canillo",
-   "region": "Canillo",
-   "country": "Andorra"
-  },
-  {
-   "id": "ad-encamp",
-   "region": "Encamp",
-   "country": "Andorra"
-  },
-  {
-   "id": "ad-la-massana",
-   "region": "La Massana",
-   "country": "Andorra"
-  },
-  {
-   "id": "ad-sant-julia-de-loria",
-   "region": "Sant Julià de Lòria",
-   "country": "Andorra"
-  },
-  {
-   "id": "ad-escaldes-engordany",
-   "region": "Escaldes-Engordany",
-   "country": "Andorra"
-  },
-  {
-   "id": "ad-andorra-la-vella",
-   "region": "Andorra la Vella",
-   "country": "Andorra"
-  },
-  {
-   "id": "li-triesen",
-   "region": "Triesen",
-   "country": "Liechtenstein"
-  },
-  {
-   "id": "li-schaan",
-   "region": "Schaan",
-   "country": "Liechtenstein"
-  },
-  {
-   "id": "li-triesenberg",
-   "region": "Triesenberg",
-   "country": "Liechtenstein"
-  },
-  {
-   "id": "li-balzers",
-   "region": "Balzers",
-   "country": "Liechtenstein"
-  },
-  {
-   "id": "li-planken",
-   "region": "Planken",
-   "country": "Liechtenstein"
-  },
-  {
-   "id": "li-eschen",
-   "region": "Eschen",
-   "country": "Liechtenstein"
-  },
-  {
-   "id": "li-mauren",
-   "region": "Mauren",
-   "country": "Liechtenstein"
-  },
-  {
-   "id": "li-schellenberg",
-   "region": "Schellenberg",
-   "country": "Liechtenstein"
-  },
-  {
-   "id": "li-ruggell",
-   "region": "Ruggell",
-   "country": "Liechtenstein"
-  },
-  {
-   "id": "li-vaduz",
-   "region": "Vaduz",
-   "country": "Liechtenstein"
-  },
-  {
-   "id": "li-gamprin",
-   "region": "Gamprin",
-   "country": "Liechtenstein"
-  },
-  {
-   "id": "lu-diekirch",
-   "region": "Diekirch",
-   "country": "Luxembourg"
-  },
-  {
-   "id": "lu-grevenmacher",
-   "region": "Grevenmacher",
-   "country": "Luxembourg"
-  },
-  {
-   "id": "cy-larnaca",
-   "region": "Larnaca",
-   "country": "Cyprus"
-  },
-  {
-   "id": "cy-famagusta",
-   "region": "Famagusta",
-   "country": "Cyprus"
-  },
-  {
-   "id": "cy-nicosia",
-   "region": "Nicosia",
-   "country": "Cyprus"
-  },
-  {
-   "id": "cy-limassol",
-   "region": "Limassol",
-   "country": "Cyprus"
-  },
-  {
-   "id": "cy-paphos",
-   "region": "Paphos",
-   "country": "Cyprus"
-  },
   {
    "id": "is-austurland",
    "region": "Austurland",
@@ -14821,6 +14700,174 @@
    "note": "trails carry the verified page: Stromlo Forest Park downhill and jumps trails page and Parks ACT Canberra Centenary Trail page for nine named trails; the other 367 mapped trails stay map-only"
   },
   {
+   "id": "ad-andorra-la-vella",
+   "region": "Andorra la Vella",
+   "country": "Andorra",
+   "extract": "europe/andorra/andorra",
+   "bbox": [
+    42.48903,
+    1.48719,
+    42.53811,
+    1.55635
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 13,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. No map-data trails were found.",
+   "sourceType": "Visit Andorra lists named MTB routes with per-route GPX and the IDE Andorra geoportal has no BTT route layer; the site reserves all rights and the geoportal legal notice bars reproduction without authorisation"
+  },
+  {
+   "id": "ad-canillo",
+   "region": "Canillo",
+   "country": "Andorra",
+   "extract": "europe/andorra/andorra",
+   "bbox": [
+    42.53989,
+    1.55561,
+    42.62192,
+    1.76509
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 17,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. No map-data trails were found.",
+   "sourceType": "Visit Andorra lists named MTB routes with per-route GPX and the IDE Andorra geoportal has no BTT route layer; the site reserves all rights and the geoportal legal notice bars reproduction without authorisation"
+  },
+  {
+   "id": "ad-encamp",
+   "region": "Encamp",
+   "country": "Andorra",
+   "extract": "europe/andorra/andorra",
+   "bbox": [
+    42.49051,
+    1.55561,
+    42.57455,
+    1.71709
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 12,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. No map-data trails were found.",
+   "sourceType": "Visit Andorra lists named MTB routes with per-route GPX and the IDE Andorra geoportal has no BTT route layer; the site reserves all rights and the geoportal legal notice bars reproduction without authorisation"
+  },
+  {
+   "id": "ad-escaldes-engordany",
+   "region": "Escaldes-Engordany",
+   "country": "Andorra",
+   "extract": "europe/andorra/andorra",
+   "bbox": [
+    42.45307,
+    1.49909,
+    42.53886,
+    1.65698
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 11,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. No map-data trails were found.",
+   "sourceType": "Visit Andorra lists named MTB routes with per-route GPX and the IDE Andorra geoportal has no BTT route layer; the site reserves all rights and the geoportal legal notice bars reproduction without authorisation"
+  },
+  {
+   "id": "ad-la-massana",
+   "region": "La Massana",
+   "country": "Andorra",
+   "extract": "europe/andorra/andorra",
+   "bbox": [
+    42.50407,
+    1.40646,
+    42.60205,
+    1.55635
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 35,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. No map-data trails were found.",
+   "sourceType": "Visit Andorra lists named MTB routes with per-route GPX and the IDE Andorra geoportal has no BTT route layer; the site reserves all rights and the geoportal legal notice bars reproduction without authorisation"
+  },
+  {
+   "id": "ad-ordino",
+   "region": "Ordino",
+   "country": "Andorra",
+   "extract": "europe/andorra/andorra",
+   "bbox": [
+    42.56265,
+    1.45141,
+    42.64936,
+    1.59874
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 2,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "Visit Andorra lists named MTB routes with per-route GPX and the IDE Andorra geoportal has no BTT route layer; the site reserves all rights and the geoportal legal notice bars reproduction without authorisation"
+  },
+  {
+   "id": "ad-sant-julia-de-loria",
+   "region": "Sant Julià de Lòria",
+   "country": "Andorra",
+   "extract": "europe/andorra/andorra",
+   "bbox": [
+    42.42868,
+    1.40759,
+    42.51803,
+    1.57494
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 10,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: named MTB routes have per-route GPX on Visit Andorra under all-rights-reserved terms, and the IDE Andorra geoportal publishes no BTT route layer or open bulk feed. No map-data trails were found.",
+   "sourceType": "Visit Andorra lists named MTB routes with per-route GPX and the IDE Andorra geoportal has no BTT route layer; the site reserves all rights and the geoportal legal notice bars reproduction without authorisation"
+  },
+  {
    "id": "afan-forest-wales",
    "region": "Afan Forest, Wales",
    "country": "United Kingdom",
@@ -17294,6 +17341,126 @@
    "areas": 1,
    "note": "no MTB route-line feed: official Kadaster GIS and statistics portals provide cadastral and statistical data without named MTB route geometry. Map fallback: 2 mapped trails stay map-only.",
    "sourceType": "official GIS and statistical portals provide cadastral and statistical data without named MTB route geometry"
+  },
+  {
+   "id": "cy-famagusta",
+   "region": "Famagusta",
+   "country": "Cyprus",
+   "extract": "europe/cyprus/cyprus",
+   "bbox": [
+    34.96199,
+    33.799,
+    35.07305,
+    34.09913
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: VisitCyprus lists 23 Mountain Bike routes with per-route GPX under all-rights-reserved terms, and the open portal has only walking nature trails and road cycleways. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: VisitCyprus lists 23 Mountain Bike routes with per-route GPX under all-rights-reserved terms, and the open portal has only walking nature trails and road cycleways. No map-data trails were found.",
+   "sourceType": "VisitCyprus publishes 23 named Mountain Bike routes with per-route GPX under all-rights-reserved terms; data.gov.cy has CC BY 4.0 walking nature trails and road cycleways, not MTB routes"
+  },
+  {
+   "id": "cy-larnaca",
+   "region": "Larnaca",
+   "country": "Cyprus",
+   "extract": "europe/cyprus/cyprus",
+   "bbox": [
+    34.70734,
+    33.13005,
+    35.07305,
+    33.89627
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: VisitCyprus lists 23 Mountain Bike routes with per-route GPX under all-rights-reserved terms, and the open portal has only walking nature trails and road cycleways. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: VisitCyprus lists 23 Mountain Bike routes with per-route GPX under all-rights-reserved terms, and the open portal has only walking nature trails and road cycleways. No map-data trails were found.",
+   "sourceType": "VisitCyprus publishes 23 named Mountain Bike routes with per-route GPX under all-rights-reserved terms; data.gov.cy has CC BY 4.0 walking nature trails and road cycleways, not MTB routes"
+  },
+  {
+   "id": "cy-limassol",
+   "region": "Limassol",
+   "country": "Cyprus",
+   "extract": "europe/cyprus/cyprus",
+   "bbox": [
+    34.62502,
+    32.63742,
+    34.96079,
+    33.27255
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: VisitCyprus lists 23 Mountain Bike routes with per-route GPX under all-rights-reserved terms, and the open portal has only walking nature trails and road cycleways. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 21,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: VisitCyprus lists 23 Mountain Bike routes with per-route GPX under all-rights-reserved terms, and the open portal has only walking nature trails and road cycleways. No map-data trails were found.",
+   "sourceType": "VisitCyprus publishes 23 named Mountain Bike routes with per-route GPX under all-rights-reserved terms; data.gov.cy has CC BY 4.0 walking nature trails and road cycleways, not MTB routes"
+  },
+  {
+   "id": "cy-nicosia",
+   "region": "Nicosia",
+   "country": "Cyprus",
+   "extract": "europe/cyprus/cyprus",
+   "bbox": [
+    34.87973,
+    32.56538,
+    35.1994,
+    33.52062
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: VisitCyprus lists 23 Mountain Bike routes with per-route GPX under all-rights-reserved terms, and the open portal has only walking nature trails and road cycleways. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 20,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: VisitCyprus lists 23 Mountain Bike routes with per-route GPX under all-rights-reserved terms, and the open portal has only walking nature trails and road cycleways. No map-data trails were found.",
+   "sourceType": "VisitCyprus publishes 23 named Mountain Bike routes with per-route GPX under all-rights-reserved terms; data.gov.cy has CC BY 4.0 walking nature trails and road cycleways, not MTB routes"
+  },
+  {
+   "id": "cy-paphos",
+   "region": "Paphos",
+   "country": "Cyprus",
+   "extract": "europe/cyprus/cyprus",
+   "bbox": [
+    34.66089,
+    32.27174,
+    35.17805,
+    32.78341
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: VisitCyprus lists 23 Mountain Bike routes with per-route GPX under all-rights-reserved terms, and the open portal has only walking nature trails and road cycleways. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: VisitCyprus lists 23 Mountain Bike routes with per-route GPX under all-rights-reserved terms, and the open portal has only walking nature trails and road cycleways. No map-data trails were found.",
+   "sourceType": "VisitCyprus publishes 23 named Mountain Bike routes with per-route GPX under all-rights-reserved terms; data.gov.cy has CC BY 4.0 walking nature trails and road cycleways, not MTB routes"
   },
   {
    "id": "cyprus",
@@ -20363,6 +20530,270 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "li-balzers",
+   "region": "Balzers",
+   "country": "Liechtenstein",
+   "extract": "europe/liechtenstein/liechtenstein",
+   "bbox": [
+    47.05553,
+    9.47589,
+    47.16083,
+    9.60951
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "source": "li-llv-radrouten",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 33,
+   "areas": 0,
+   "note": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official LLV Liechtenstein open WFS Radrouten Liechtenstein layer (Mountainbike Liechtenstein routes, OGD BY – CC BY); no OpenStreetMap map fill"
+  },
+  {
+   "id": "li-eschen",
+   "region": "Eschen",
+   "country": "Liechtenstein",
+   "extract": "europe/liechtenstein/liechtenstein",
+   "bbox": [
+    47.19061,
+    9.50825,
+    47.22527,
+    9.56291
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "source": "li-llv-radrouten",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 13,
+   "areas": 0,
+   "note": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official LLV Liechtenstein open WFS Radrouten Liechtenstein layer (Mountainbike Liechtenstein routes, OGD BY – CC BY); no OpenStreetMap map fill"
+  },
+  {
+   "id": "li-gamprin",
+   "region": "Gamprin",
+   "country": "Liechtenstein",
+   "extract": "europe/liechtenstein/liechtenstein",
+   "bbox": [
+    47.19135,
+    9.48643,
+    47.22893,
+    9.53105
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "source": "li-llv-radrouten",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 7,
+   "areas": 0,
+   "note": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official LLV Liechtenstein open WFS Radrouten Liechtenstein layer (Mountainbike Liechtenstein routes, OGD BY – CC BY); no OpenStreetMap map fill"
+  },
+  {
+   "id": "li-mauren",
+   "region": "Mauren",
+   "country": "Liechtenstein",
+   "extract": "europe/liechtenstein/liechtenstein",
+   "bbox": [
+    47.21081,
+    9.51993,
+    47.23482,
+    9.55433
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "source": "li-llv-radrouten",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official LLV Liechtenstein open WFS Radrouten Liechtenstein layer (Mountainbike Liechtenstein routes, OGD BY – CC BY); no OpenStreetMap map fill"
+  },
+  {
+   "id": "li-planken",
+   "region": "Planken",
+   "country": "Liechtenstein",
+   "extract": "europe/liechtenstein/liechtenstein",
+   "bbox": [
+    47.14797,
+    9.52994,
+    47.19969,
+    9.56711
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "source": "li-llv-radrouten",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official LLV Liechtenstein open WFS Radrouten Liechtenstein layer (Mountainbike Liechtenstein routes, OGD BY – CC BY); no OpenStreetMap map fill"
+  },
+  {
+   "id": "li-ruggell",
+   "region": "Ruggell",
+   "country": "Liechtenstein",
+   "extract": "europe/liechtenstein/liechtenstein",
+   "bbox": [
+    47.22471,
+    9.49704,
+    47.2628,
+    9.53418
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "source": "li-llv-radrouten",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official LLV Liechtenstein open WFS Radrouten Liechtenstein layer (Mountainbike Liechtenstein routes, OGD BY – CC BY); no OpenStreetMap map fill"
+  },
+  {
+   "id": "li-schaan",
+   "region": "Schaan",
+   "country": "Liechtenstein",
+   "extract": "europe/liechtenstein/liechtenstein",
+   "bbox": [
+    47.06298,
+    9.48498,
+    47.19692,
+    9.61416
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "source": "li-llv-radrouten",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 43,
+   "areas": 0,
+   "note": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official LLV Liechtenstein open WFS Radrouten Liechtenstein layer (Mountainbike Liechtenstein routes, OGD BY – CC BY); no OpenStreetMap map fill"
+  },
+  {
+   "id": "li-schellenberg",
+   "region": "Schellenberg",
+   "country": "Liechtenstein",
+   "extract": "europe/liechtenstein/liechtenstein",
+   "bbox": [
+    47.22527,
+    9.51937,
+    47.25118,
+    9.5471
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "source": "li-llv-radrouten",
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "Official LLV Liechtenstein Radrouten layer covers this municipality with 0 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official LLV Liechtenstein open WFS Radrouten Liechtenstein layer (Mountainbike Liechtenstein routes, OGD BY – CC BY); no OpenStreetMap map fill"
+  },
+  {
+   "id": "li-triesen",
+   "region": "Triesen",
+   "country": "Liechtenstein",
+   "extract": "europe/liechtenstein/liechtenstein",
+   "bbox": [
+    47.0524,
+    9.50286,
+    47.13073,
+    9.58825
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official LLV Liechtenstein Radrouten layer covers this municipality with 1 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "source": "li-llv-radrouten",
+   "trails": 1,
+   "official": 1,
+   "mapOnly": 0,
+   "withheld": 15,
+   "areas": 1,
+   "note": "Official LLV Liechtenstein Radrouten layer covers this municipality with 1 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official LLV Liechtenstein open WFS Radrouten Liechtenstein layer (Mountainbike Liechtenstein routes, OGD BY – CC BY); no OpenStreetMap map fill"
+  },
+  {
+   "id": "li-triesenberg",
+   "region": "Triesenberg",
+   "country": "Liechtenstein",
+   "extract": "europe/liechtenstein/liechtenstein",
+   "bbox": [
+    47.07759,
+    9.52716,
+    47.16076,
+    9.61572
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official LLV Liechtenstein Radrouten layer covers this municipality with 1 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "source": "li-llv-radrouten",
+   "trails": 1,
+   "official": 1,
+   "mapOnly": 0,
+   "withheld": 13,
+   "areas": 1,
+   "note": "Official LLV Liechtenstein Radrouten layer covers this municipality with 1 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official LLV Liechtenstein open WFS Radrouten Liechtenstein layer (Mountainbike Liechtenstein routes, OGD BY – CC BY); no OpenStreetMap map fill"
+  },
+  {
+   "id": "li-vaduz",
+   "region": "Vaduz",
+   "country": "Liechtenstein",
+   "extract": "europe/liechtenstein/liechtenstein",
+   "bbox": [
+    47.0868,
+    9.49553,
+    47.1691,
+    9.59834
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official LLV Liechtenstein Radrouten layer covers this municipality with 1 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "source": "li-llv-radrouten",
+   "trails": 1,
+   "official": 1,
+   "mapOnly": 0,
+   "withheld": 29,
+   "areas": 1,
+   "note": "Official LLV Liechtenstein Radrouten layer covers this municipality with 1 published Mountainbike Liechtenstein route(s); all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official LLV Liechtenstein open WFS Radrouten Liechtenstein layer (Mountainbike Liechtenstein routes, OGD BY – CC BY); no OpenStreetMap map fill"
+  },
+  {
    "id": "liaoning",
    "region": "Liaoning",
    "country": "China",
@@ -20616,6 +21047,54 @@
    "areas": 1,
    "note": "no reusable MTB route-line feed: FFC VTT pages list named routes but their terms prohibit reproduction, and the DataGrandEst Circuits VTT layer has an unspecified licence; mapped trails stay map-only. Map fallback: 760 mapped trails stay map-only.",
    "sourceType": "FFC pages list named routes but terms prohibit reproduction; DataGrandEst Circuits VTT layer has unspecified licence"
+  },
+  {
+   "id": "lu-diekirch",
+   "region": "Diekirch",
+   "country": "Luxembourg",
+   "extract": "europe/luxembourg/luxembourg",
+   "bbox": [
+    49.70581,
+    5.71493,
+    50.17498,
+    6.29557
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official Luxembourg Circuits VTT layer covers this district with 18 published named VTT route(s); all map-only fill was withheld because the region has an official source.",
+   "source": "lu-data-public-vtt",
+   "trails": 18,
+   "official": 18,
+   "mapOnly": 0,
+   "withheld": 65,
+   "areas": 1,
+   "note": "Official Luxembourg Circuits VTT layer covers this district with 18 published named VTT route(s); all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official data.public.lu / geoportail.lu Circuits VTT layer (CC0 1.0), routes assigned by line majority to the district; no OpenStreetMap map fill"
+  },
+  {
+   "id": "lu-grevenmacher",
+   "region": "Grevenmacher",
+   "country": "Luxembourg",
+   "extract": "europe/luxembourg/luxembourg",
+   "bbox": [
+    49.45535,
+    6.17464,
+    49.84862,
+    6.50258
+   ],
+   "batch": "2026-12-17",
+   "finished": "2026-12-17",
+   "access": "official",
+   "accessScope": "Official Luxembourg Circuits VTT layer covers this district with 8 published named VTT route(s); all map-only fill was withheld because the region has an official source.",
+   "source": "lu-data-public-vtt",
+   "trails": 8,
+   "official": 8,
+   "mapOnly": 0,
+   "withheld": 53,
+   "areas": 1,
+   "note": "Official Luxembourg Circuits VTT layer covers this district with 8 published named VTT route(s); all map-only fill was withheld because the region has an official source.",
+   "sourceType": "official data.public.lu / geoportail.lu Circuits VTT layer (CC0 1.0), routes assigned by line majority to the district; no OpenStreetMap map fill"
   },
   {
    "id": "lubelskie",

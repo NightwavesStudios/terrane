@@ -847,3 +847,55 @@ The queue now continues below the country layer. Using Natural Earth 10m Admin 1
 Twenty-five small countries and territories have only a country-level Natural Earth admin-1 row or no separate row, so they stay at country level: Kiribati (KI), Falkland Islands (FK), Guyane (GF), Western Sahara (EH), Antarctica (AQ), Puerto Rico (PR), Vatican (VA), Clipperton Island (CP), Heard Island and McDonald Islands (HM), Pitcairn Islands (PN), Tokelau (TK), Norfolk Island (NF), Tuvalu (TV), Niue (NU), Monaco (MC), Aruba (AW), British Indian Ocean Territory (IO), British Virgin Islands (VG), Cayman Islands (KY), Curaçao (CW), Guam (GU), Isle of Man (IM), Jersey (JE), Saint Barthélemy (BL) and Sint Maarten (SX). Countries that already had state or reviewed local area entries were left unchanged.
 
 Queue after batch 9: **3,534 regions — 578 done, 0 failed, 2,956 queued** (104 area, 222 country, 252 state, 2,956 admin1).
+
+## Batch 10: first 25 admin-1 regions (Andorra, Liechtenstein, Luxembourg, Cyprus)
+
+Worked the queue front in order on 2026-12-17: all 7 Andorra parishes, all 11 Liechtenstein municipalities, the 2 queued Luxembourg districts (Diekirch, Grevenmacher) and all 5 Cyprus districts. Official sources were checked first. Two open national VTT route-line feeds pass the checks and withhold all OpenStreetMap map-only fill in their admin-1 regions:
+
+- **Liechtenstein — Amt für Tiefbau und Geoinformation (LLV), Radrouten Liechtenstein WFS** (`ms:li.atg.radrouten-liechtenstein`, https://service.geo.llv.li/service/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=ms:li.atg.radrouten-liechtenstein), OGD BY – CC BY (https://service.geo.llv.li/download/ogd.txt). The GeoJSON layer has 4 features: 3 named **Mountainbike Liechtenstein** routes (Wildschloss-Tour 9.6 km, Lawena-Tour 8.7 km, Triesenberg-Tour 27.4 km) and the road cycle route **Rheindammradweg** (art `Radroute FL`), which is not an MTB route and is excluded. Each route is assigned to the municipality containing most vertices of its line: Vaduz (Wildschloss-Tour), Triesen (Lawena-Tour) and Triesenberg (Triesenberg-Tour). The other 8 municipalities stay at 0 published trails and all their map-only candidates are withheld because the official source covers Liechtenstein.
+- **Luxembourg — Ministère de l'Économie – Direction générale du tourisme, Sentiers cyclables: Circuits VTT** (https://data.public.lu/fr/datasets/sentiers-cyclables-circuits-vtt/, data https://data.geoportail.lu/mymaps?category=8&format=geojson), **CC0 1.0**. The national Pistes_VTT GeoJSON has 50 line features that join into 37 named routes. Assigning each route to the district containing most vertices gives **18 routes in Diekirch** and **8 routes in Grevenmacher**; 11 routes lie in the unqueued Luxembourg district (one of those, RedRock Mountain Bike Trail – Lalléngerbierg – Gaalgebierg, joins to 67.8 km and would exceed the 60 km single-trail cap). Route names keep the official circuit name with the `Pistes_VTT :` category prefix removed; `Pistes_VTT : Grevenmacher` becomes `Grevenmacher VTT`.
+
+Official checks found no reusable MTB route-line feed for the other 12 regions:
+
+- **Andorra (7 parishes):** Visit Andorra lists named MTB routes with per-route GPX, but the site reserves all rights; IDE Andorra Cartografia publishes only general topographic products with no BTT route layer and a legal notice barring reproduction without authorisation. Source checked: https://visitandorra.com/en/nature-sports/search/mountain-biking-routes-in-andorra and https://www.cartografia.ad/.
+- **Cyprus (5 districts):** VisitCyprus lists 23 Mountain Bike routes with per-route GPX under all-rights-reserved terms of use; data.gov.cy has CC BY 4.0 walking nature trails and traffic4cyprus cycleways, not MTB routes. Source checked: https://www.visitcyprus.com/discover-cyprus/routes/cycling-routes-routes and https://data.gov.cy/.
+
+### Batch 10 result table
+
+| Region | Official / map fallback | Published trails | Withheld | One-line result or reason |
+| --- | --- | ---: | ---: | --- |
+| Ordino | 1 map-only | 1 | 2 | No reusable MTB route-line feed (Visit Andorra per-route GPX is all-rights-reserved; IDE Andorra has no BTT layer); 1 new OSM trail stays map-only, 2 duplicate existing country points and are withheld. |
+| Canillo | 0 map-only | 0 | 17 | No reusable MTB route-line feed; map-only candidates duplicate the existing Andorra country record at the same name and point, so they stay withheld and the existing record is unchanged. |
+| Encamp | 0 map-only | 0 | 12 | Same Andorra check; map-only candidates are withheld as duplicates of existing country/admin-1 points or failed length checks. |
+| La Massana | 0 map-only | 0 | 35 | Same Andorra check; map-only candidates are withheld as duplicates of existing country/admin-1 points or failed length checks. |
+| Sant Julià de Lòria | 0 map-only | 0 | 10 | Same Andorra check; map-only candidates are withheld as duplicates of existing country/admin-1 points or failed length checks. |
+| Escaldes-Engordany | 0 map-only | 0 | 11 | Same Andorra check; map-only candidates are withheld as duplicates of existing country/admin-1 points or failed length checks. |
+| Andorra la Vella | 0 map-only | 0 | 13 | Same Andorra check; map-only candidates are withheld as duplicates of existing country/admin-1 points or failed length checks. |
+| Triesen | 1 official | 1 | 15 | LLV Mountainbike Liechtenstein Lawena-Tour; 10 map-only candidates withheld under the official-source rule, 5 rejected for length. |
+| Schaan | 0 official | 0 | 43 | LLV Radrouten Liechtenstein covers the municipality but has no MTB route assigned there; all 30 map-only candidates withheld under the official-source rule (13 rejected for length). |
+| Triesenberg | 1 official | 1 | 13 | LLV Mountainbike Liechtenstein Triesenberg-Tour; 10 map-only candidates withheld, 3 rejected for length. |
+| Balzers | 0 official | 0 | 33 | LLV official source covers the municipality with 0 assigned MTB routes; all 21 map-only candidates withheld (12 rejected for length). |
+| Planken | 0 official | 0 | 5 | LLV official source covers the municipality with 0 assigned MTB routes; all 5 map-only candidates withheld. |
+| Eschen | 0 official | 0 | 13 | LLV official source covers the municipality with 0 assigned MTB routes; all 9 map-only candidates withheld (4 rejected for length). |
+| Mauren | 0 official | 0 | 4 | LLV official source covers the municipality with 0 assigned MTB routes; all 2 map-only candidates withheld (2 rejected for length). |
+| Schellenberg | 0 official | 0 | 3 | LLV official source covers the municipality with 0 assigned MTB routes; 1 map-only candidate withheld (2 rejected for length). |
+| Ruggell | 0 official | 0 | 1 | LLV official source covers the municipality with 0 assigned MTB routes; 1 map-only candidate withheld. |
+| Vaduz | 1 official | 1 | 29 | LLV Mountainbike Liechtenstein Wildschloss-Tour; 19 map-only candidates withheld, 10 rejected for length. |
+| Gamprin | 0 official | 0 | 7 | LLV official source covers the municipality with 0 assigned MTB routes; all 5 map-only candidates withheld (2 rejected for length). |
+| Diekirch | 18 official | 18 | 65 | data.public.lu Circuits VTT (CC0 1.0) assigns 18 named routes to Diekirch; all 50 map-only candidates withheld under the official-source rule, 15 rejected for length. |
+| Grevenmacher | 8 official | 8 | 53 | data.public.lu Circuits VTT (CC0 1.0) assigns 8 named routes to Grevenmacher; all 38 map-only candidates withheld under the official-source rule, 15 rejected for length. |
+| Larnaca | 0 map-only | 0 | 5 | No reusable MTB route-line feed (VisitCyprus GPX is all-rights-reserved; open portal has walking trails and cycleways only); map-only candidates duplicate the existing Cyprus country record and stay withheld. |
+| Famagusta | 0 map-only | 0 | 0 | No reusable MTB route-line feed and no map-only trails were found. |
+| Nicosia | 0 map-only | 0 | 20 | Same Cyprus check; map-only candidates duplicate existing country/admin-1 points or failed length checks and stay withheld. |
+| Limassol | 0 map-only | 0 | 21 | Same Cyprus check; map-only candidates duplicate existing country/admin-1 points or failed length checks and stay withheld. |
+| Paphos | 0 map-only | 0 | 4 | Same Cyprus check; map-only candidates duplicate existing country/admin-1 points or failed length checks and stay withheld. |
+
+Batch 10 adds **30 published trails** (29 official, 1 map-only), **6 riding areas** (Ordino; Vaduz, Triesen, Triesenberg; Diekirch, Grevenmacher) and **434 withheld entries**. All 25 regions were crawled and settled; no region failed.
+
+The one-trail-one-point duplicate rule keeps existing published records unchanged. For admin-1 regions nested inside an already published country, most OSM map-only candidates repeat the parent country record at the same name and point: 123 of the 124 map-only candidates in the 12 Andorra/Cyprus regions were withheld as duplicates, so only the new Ordino trail could be published. All existing country records remain unchanged (Andorra 50, Cyprus 26, Liechtenstein 46, Luxembourg 130 published trails). The overlap filter also removes same-name/same-point duplicates between the new admin-1 regions themselves.
+
+Totals after batch 10: **106,128 published trails** (8,346 official, 97,782 map-only), **990 riding areas**, **91,156 withheld**, **511 sources**. Queue: **3,534 regions — 603 done, 0 failed, 2,931 queued** (still in admin-1 order). `npm run validate:biking` passed 41 checks; `npm run build` passed.
+
+Large temporary extracts were deleted after use (Geofabrik Andorra 4 MB, Cyprus 38 MB, plus batch-9 and batch-10 downloaded feed/extract files); `.cache/biking/crawl` holds only 7.7 MB of old small extracts.
+
+Decision needed from Chris: because the build keeps one trail per name and point across the whole catalogue, admin-1 regions will stay thin or empty wherever their map-only trails already exist in the parent country record. If admin-1 pages should show the trails already published at country level, the cross-region duplicate policy needs to allow nested admin-1/country repeats; otherwise future admin-1 batches will mainly add official routes and genuinely new map-only trails.

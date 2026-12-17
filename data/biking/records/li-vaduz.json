@@ -1,0 +1,213 @@
+{
+ "regionId": "li-vaduz",
+ "region": "Vaduz",
+ "country": "Liechtenstein",
+ "generated": "2026-12-17",
+ "bbox": [
+  47.0868,
+  9.49553,
+  47.1691,
+  9.59834
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 1 routes from Amt für Tiefbau und Geoinformation (LLV), Liechtenstein — Radrouten Liechtenstein / Mountainbike Liechtenstein (1 added, 0 mapped trails upgraded official, 0 rejected); 19 OpenStreetMap map-only trails withheld so the region has no map fill.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-17"
+ },
+ "areas": [
+  {
+   "id": "li-vaduz-mountainbike-liechtenstein",
+   "slug": "vaduz-official-mountainbike-liechtenstein-routes",
+   "name": "Vaduz official Mountainbike Liechtenstein routes",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Amt für Tiefbau und Geoinformation (LLV) publishes Radrouten Liechtenstein and Mountainbike Liechtenstein on the open LLV geodata WFS under OGD BY – CC BY; each route is assigned to the municipality that contains most vertices of its line.",
+   "accessNote": "Official Liechtenstein Mountainbike Liechtenstein route from the LLV open WFS. Follow signs and land rules.",
+   "trails": 1,
+   "source": {
+    "name": "Amt für Tiefbau und Geoinformation (LLV), Liechtenstein — Radrouten Liechtenstein / Mountainbike Liechtenstein",
+    "url": "https://service.geo.llv.li/service/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=ms:li.atg.radrouten-liechtenstein",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-17"
+   },
+   "sourceLine": "Source: Amt für Tiefbau und Geoinformation (LLV), Liechtenstein — Radrouten Liechtenstein / Mountainbike Liechtenstein — https://service.geo.llv.li/service/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=ms:li.atg.radrouten-liechtenstein (retrieved 2026-12-17).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://service.geo.llv.li/download/ogd.txt. Amt für Tiefbau und Geoinformation (LLV), Liechtenstein."
+  }
+ ],
+ "trails": [
+  {
+   "id": "li-vaduz-wildschloss-tour",
+   "slug": "wildschloss-tour",
+   "name": "Wildschloss-Tour",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Vaduz official Mountainbike Liechtenstein routes",
+   "parentAreaId": "li-vaduz-mountainbike-liechtenstein",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 9.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Amt für Tiefbau und Geoinformation (LLV) lists this as a Mountainbike Liechtenstein route starting at Vaduz, 11,000 m listed length, 503 m ascent, updated 2026-08-26.",
+   "accessNote": "Official Liechtenstein Mountainbike Liechtenstein route from the LLV open WFS. Follow signs and land rules.",
+   "summary": "Wildschloss-Tour, 9.6 km official Vaduz mountain-bike route, Mountainbike Liechtenstein route starting at Vaduz.",
+   "accessSourceId": "li-llv-radrouten",
+   "sourceId": "li-llv-radrouten",
+   "sourceLine": "Source: Amt für Tiefbau und Geoinformation (LLV), Liechtenstein — Radrouten Liechtenstein / Mountainbike Liechtenstein — https://service.geo.llv.li/service/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=ms:li.atg.radrouten-liechtenstein (retrieved 2026-12-17).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://service.geo.llv.li/download/ogd.txt. Amt für Tiefbau und Geoinformation (LLV), Liechtenstein."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alte Landstrasse",
+   "parent": "Vaduz",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Auweg",
+   "parent": "Vaduz",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Galgenweg",
+   "parent": "Vaduz",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Gartnetschweg",
+   "parent": "Vaduz",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Lawinabroeckle",
+   "parent": "Vaduz",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Letziweg",
+   "parent": "Vaduz",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Lochgass",
+   "parent": "Vaduz",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Sückastrasse",
+   "parent": "Vaduz",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Under Rüttigass",
+   "parent": "Vaduz",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Wasserpark Walserbünt",
+   "parent": "Vaduz",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Bündaweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Chranchweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Erbistrasse",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Felbaweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Färchaneggweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Iraggellstrasse",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Knebelbrugg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Neufeldweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Prufatschengstrasse",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Quaderröfiweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Quadretschaweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Rheindamm",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Rüttileweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Saminaweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Teufiweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Valünastrasse",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Vorderprufatschengstrasse",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Werlaweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Wildschlossweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  }
+ ]
+}

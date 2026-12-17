@@ -1,0 +1,43 @@
+{
+ "regionId": "cy-paphos",
+ "region": "Paphos",
+ "country": "Cyprus",
+ "generated": "2026-12-17",
+ "bbox": [
+  34.66089,
+  32.27174,
+  35.17805,
+  32.78341
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-17"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Εδουάρδοu.K",
+   "parent": "Paphos",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Agiou Mavrikiou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Venetian bridges trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gialia Nature Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

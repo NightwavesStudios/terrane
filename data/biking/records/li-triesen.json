@@ -1,0 +1,147 @@
+{
+ "regionId": "li-triesen",
+ "region": "Triesen",
+ "country": "Liechtenstein",
+ "generated": "2026-12-17",
+ "bbox": [
+  47.0524,
+  9.50286,
+  47.13073,
+  9.58825
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 1 routes from Amt für Tiefbau und Geoinformation (LLV), Liechtenstein — Radrouten Liechtenstein / Mountainbike Liechtenstein (1 added, 0 mapped trails upgraded official, 0 rejected); 10 OpenStreetMap map-only trails withheld so the region has no map fill.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-17"
+ },
+ "areas": [
+  {
+   "id": "li-triesen-mountainbike-liechtenstein",
+   "slug": "triesen-official-mountainbike-liechtenstein-routes",
+   "name": "Triesen official Mountainbike Liechtenstein routes",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Amt für Tiefbau und Geoinformation (LLV) publishes Radrouten Liechtenstein and Mountainbike Liechtenstein on the open LLV geodata WFS under OGD BY – CC BY; each route is assigned to the municipality that contains most vertices of its line.",
+   "accessNote": "Official Liechtenstein Mountainbike Liechtenstein route from the LLV open WFS. Follow signs and land rules.",
+   "trails": 1,
+   "source": {
+    "name": "Amt für Tiefbau und Geoinformation (LLV), Liechtenstein — Radrouten Liechtenstein / Mountainbike Liechtenstein",
+    "url": "https://service.geo.llv.li/service/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=ms:li.atg.radrouten-liechtenstein",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-17"
+   },
+   "sourceLine": "Source: Amt für Tiefbau und Geoinformation (LLV), Liechtenstein — Radrouten Liechtenstein / Mountainbike Liechtenstein — https://service.geo.llv.li/service/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=ms:li.atg.radrouten-liechtenstein (retrieved 2026-12-17).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://service.geo.llv.li/download/ogd.txt. Amt für Tiefbau und Geoinformation (LLV), Liechtenstein."
+  }
+ ],
+ "trails": [
+  {
+   "id": "li-triesen-lawena-tour",
+   "slug": "lawena-tour",
+   "name": "Lawena-Tour",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Triesen official Mountainbike Liechtenstein routes",
+   "parentAreaId": "li-triesen-mountainbike-liechtenstein",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 8.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Amt für Tiefbau und Geoinformation (LLV) lists this as a Mountainbike Liechtenstein route starting at Triesen, 9,000 m listed length, 1266 m ascent, updated 2026-08-26.",
+   "accessNote": "Official Liechtenstein Mountainbike Liechtenstein route from the LLV open WFS. Follow signs and land rules.",
+   "summary": "Lawena-Tour, 8.7 km official Triesen mountain-bike route, Mountainbike Liechtenstein route starting at Triesen.",
+   "accessSourceId": "li-llv-radrouten",
+   "sourceId": "li-llv-radrouten",
+   "sourceLine": "Source: Amt für Tiefbau und Geoinformation (LLV), Liechtenstein — Radrouten Liechtenstein / Mountainbike Liechtenstein — https://service.geo.llv.li/service/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=ms:li.atg.radrouten-liechtenstein (retrieved 2026-12-17).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://service.geo.llv.li/download/ogd.txt. Amt für Tiefbau und Geoinformation (LLV), Liechtenstein."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Galgenweg",
+   "parent": "Triesen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Gartnetschweg",
+   "parent": "Triesen",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Guschasattelweg",
+   "parent": "Triesen",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Lawinabroeckle",
+   "parent": "Triesen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Sückastrasse",
+   "parent": "Triesen",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Landstrasse",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Ans Trail",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Bündaweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Felbaweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Knebelbrugg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Prufatschengstrasse",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Rheindamm",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Teufiweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Valünastrasse",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Werlaweg",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  }
+ ]
+}
