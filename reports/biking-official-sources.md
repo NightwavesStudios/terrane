@@ -1024,3 +1024,17 @@ The crawl found **12 map-only candidates** in 6 municipalities: Delčevo (1), Br
 Totals after batch 16: **106,139 published trails** (8,347 official, 97,792 map-only), **999 riding areas**, **91,316 withheld**, **661 sources**. Queue: **3,534 regions — 753 done, 0 failed, 2,781 queued** (next is `mk-negotino`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 30 MB North Macedonia extract was deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 16 is committed locally and held for the next round because main was pushed at 07:58 UTC, less than an hour before this commit.
+
+## Batch 17: 25 more North Macedonia municipalities
+
+The held batch-16 commit `a930cb6` was rebased onto the current remote head `00f247f` (main had moved with a surf queue widening commit) and pushed to `main` once as `8c4b6a7` at 08:59 UTC; `validate:biking` passed 41 checks after the rebase.
+
+Batch 17 worked the next 25 admin-1 entries in queue order on 2026-12-17, all North Macedonia municipalities starting at Negotino: Negotino, Drugovo, Gazi Baba, Kruševo, Demir Hisar, Aerodrom, Studeničani, Kisela Voda, Probištip, Češinovo-Obleševo, Aračinovo, Zelenikovo, Kičevo, Plasnica, Vraneštica, Skopje, Lozovo, Sveti Nikole, Gradsko, Kratovo, Ilinden, Karbinci, Štip, Kočani and Zrnovci.
+
+Official check: no reusable open MTB route-line feed exists for North Macedonia. NP Mavrovo publishes free GPX of marked trails, but states no reuse licence; the national geoportal (CC BY 4.0/CC0, WFS) has only topographic and cadastral layers; the open-data portal has no trail dataset; municipal pages publish no named MTB geometry. Sources checked: https://nipp.katastar.gov.mk/nipp2/liczenczi/, https://npmavrovo.mk/gpx, https://data.gov.mk. Each municipality records this check and any mapped trails stay map-only with the existing badge.
+
+The crawl found **14 map-only candidates** in 7 municipalities: Drugovo (8), Kruševo (1), Demir Hisar (1), Kičevo (1), Karbinci (1), Štip (1) and Kočani (1). Two candidates failed the length filter (Karbinci 1, Štip 1). The overlap filter withheld **11 duplicates** of existing records at the same name and point: Drugovo (7), Kruševo (1), Karbinci (1), Štip (1) and Kočani (1). Three genuinely new map-only trails stay published: 1 each in Drugovo, Demir Hisar and Kičevo. Batch 17 adds **3 published trails** (all map-only), **3 riding areas** and **13 withheld entries**; existing records are unchanged.
+
+Totals after batch 17: **106,142 published trails** (8,347 official, 97,795 map-only), **1,002 riding areas**, **91,329 withheld**, **686 sources**. Queue: **3,534 regions — 778 done, 0 failed, 2,756 queued** (next is `mk-veles`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 30 MB North Macedonia extract was deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 17 is committed locally and held for the next round because main was pushed at 08:59 UTC, less than an hour before this commit.
