@@ -1,0 +1,35 @@
+{
+ "regionId": "me-kolasin",
+ "region": "Kolašin",
+ "country": "Montenegro",
+ "generated": "2026-12-17",
+ "bbox": [
+  42.66192,
+  19.19989,
+  42.93449,
+  19.67899
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-17"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "pristupna staza ka željezničkom stajalištu",
+   "parent": "Kolašin",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Vranjštica-Bačko drdo",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

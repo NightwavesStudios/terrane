@@ -974,3 +974,25 @@ The crawl produced **0 trails** for all 25 councils after the 0.35–60 km lengt
 Totals after batch 13: **106,134 published trails** (8,347 official, 97,787 map-only), **994 riding areas**, **91,292 withheld**, **586 sources**. Queue: **3,534 regions — 678 done, 0 failed, 2,856 queued** (next is `mt-msida`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 9 MB Malta extract was deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 13 is committed locally and held for the next round because main was pushed at 04:53 UTC, less than an hour before this commit.
+
+## Batch 14: 2 Malta councils, 21 Montenegro municipalities, 2 North Macedonia municipalities
+
+The held batch-13 commit `0679233` was rebased onto the current remote head `4ef071e` (main had moved with two surf commits during the push window) and pushed to `main` once as `6f32df4` at 05:54 UTC; `validate:biking` passed 41 checks after the rebase.
+
+Batch 14 worked the next 25 admin-1 entries in queue order on 2026-12-17: Malta's last 2 councils (Msida, Birgu), all 21 Montenegro municipalities in the queue (Herceg Novi, Rožaje, Berane, Plav, Pljevlja, Bijelo Polje, Žabljak, Plužine, Nikšić, Kotor, Andrijevica, Podgorica, Bar, Ulcinj, Budva, Tivat, Mojkovac, Cetinje, Šavnik, Kolašin, Danilovgrad), and North Macedonia's Struga and Centar Župa.
+
+### Official checks
+
+- **Malta (Msida, Birgu):** the same Malta check applies. No reusable open MTB route-line feed exists; source checked: https://geohub.gov.mt/.
+- **Montenegro (21 municipalities) — no reusable open MTB route-line feed.** The National Tourism Organisation's montenegro.travel lists 5 national bike routes with GPX, but its terms limit content to personal/non-commercial use; TO Kolašin lists 6 local MTB trails with GPX without licence terms; National Parks of Montenegro and Žabljak publish MTB route descriptions or PDFs without vector geometry, and Herceg Novi's decision names 9 MTB trails with lengths only. The open Register of Mountain Trails (staze.me, GPX/GeoJSON/CSV/API) covers hiking trails only, with no MTB class. Sources checked: https://www.montenegro.travel/en/explore-montenegro/nature-and-adventure/biking-in-montenegro, https://kolasin.me/en/bicycle-paths/, https://staze.me/preuzimanje/, https://nparkovi.me/parks/Lovcen/active_holidays.
+- **North Macedonia (Struga, Centar Župa) — no reusable open MTB route-line feed.** National Park Mavrovo publishes free GPX of marked trails, but states no reuse licence and its routes do not cover Struga or Centar Župa. The national geoportal (CC BY 4.0/CC0, WFS) has only topographic and cadastral layers, the open-data portal has no trail dataset, and the two councils publish no MTB geometry. Sources checked: https://nipp.katastar.gov.mk/nipp2/liczenczi/, https://npmavrovo.mk/gpx, https://data.gov.mk.
+
+### Batch 14 result
+
+The crawl found **6 map-only candidates** in Montenegro: Plav (2), Andrijevica (2), Podgorica (1) and Kolašin (1). All 6 duplicate the existing Montenegro country record at the same name and point, so the overlap filter withheld them to keep existing records unchanged. Four more candidates failed the length filter: Berane 1, Podgorica 2 and Kolašin 1. All other regions had no trails after the crawl filter. No region has an official source, so every record carries the map-data-only badge where present; all 25 records have 0 published trails.
+
+Batch 14 adds **0 published trails**, **0 riding areas** and **10 withheld entries**. Existing records are unchanged (Montenegro 4, North Macedonia 11, Malta 0 published trails).
+
+Totals after batch 14: **106,134 published trails** (8,347 official, 97,787 map-only), **994 riding areas**, **91,302 withheld**, **611 sources**. Queue: **3,534 regions — 703 done, 0 failed, 2,831 queued** (next is `mk-debar`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 35 MB Montenegro and 30 MB North Macedonia extracts were deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 14 is committed locally and held for the next round because main was pushed at 05:54 UTC, less than an hour before this commit.
