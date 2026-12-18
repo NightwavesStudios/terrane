@@ -8,142 +8,17 @@
  },
  "counts": {
   "regions": 3534,
-  "done": 1628,
+  "done": 1653,
   "failed": 0,
-  "queued": 1906,
+  "queued": 1881,
   "trails": 107407,
   "official": 8253,
   "mapOnly": 99154,
-  "withheld": 89939,
+  "withheld": 89940,
   "areas": 1006,
-  "empty": 1144
+  "empty": 1169
  },
  "queued": [
-  {
-   "id": "sy-hamah",
-   "region": "Hamah",
-   "country": "Syria"
-  },
-  {
-   "id": "sy-damascus",
-   "region": "Damascus",
-   "country": "Syria"
-  },
-  {
-   "id": "bf-tapoa",
-   "region": "Tapoa",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-kompienga",
-   "region": "Kompienga",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-leraba",
-   "region": "Léraba",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-komoe",
-   "region": "Komoé",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-poni",
-   "region": "Poni",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-noumbiel",
-   "region": "Noumbiel",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-oudalan",
-   "region": "Oudalan",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-soum",
-   "region": "Soum",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-loroum",
-   "region": "Loroum",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-yatenga",
-   "region": "Yatenga",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-sourou",
-   "region": "Sourou",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-kossi",
-   "region": "Kossi",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-banwa",
-   "region": "Banwa",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-houet",
-   "region": "Houet",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-kenedougou",
-   "region": "Kénédougou",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-seno",
-   "region": "Séno",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-yagha",
-   "region": "Yagha",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-komondjari",
-   "region": "Komondjari",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-koulpelogo",
-   "region": "Koulpélogo",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-boulgou",
-   "region": "Boulgou",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-nahouri",
-   "region": "Nahouri",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-sissili",
-   "region": "Sissili",
-   "country": "Burkina Faso"
-  },
-  {
-   "id": "bf-ioba",
-   "region": "Ioba",
-   "country": "Burkina Faso"
-  },
   {
    "id": "bf-bale",
    "region": "Balé",
@@ -13322,6 +13197,558 @@
    "withheld": 1,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 1 withheld (length); do not retry"
+  },
+  {
+   "id": "bf-banwa",
+   "region": "Banwa",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    11.71686,
+    -4.65274,
+    12.73899,
+    -3.56371
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-boulgou",
+   "region": "Boulgou",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    10.90797,
+    -0.92392,
+    11.98976,
+    0.0506
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-houet",
+   "region": "Houet",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    10.68689,
+    -4.79384,
+    12.08234,
+    -3.58613
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-ioba",
+   "region": "Ioba",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    10.698,
+    -3.30269,
+    11.34995,
+    -2.63666
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-kenedougou",
+   "region": "Kénédougou",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    10.81006,
+    -5.50733,
+    12.03726,
+    -4.54664
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-komoe",
+   "region": "Komoé",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    9.58296,
+    -5.14604,
+    10.89024,
+    -3.6891
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-komondjari",
+   "region": "Komondjari",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    12.3163,
+    0.2473,
+    13.08578,
+    1.30481
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-kompienga",
+   "region": "Kompienga",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    10.93324,
+    0.37478,
+    11.91808,
+    1.42321
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-kossi",
+   "region": "Kossi",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    12.37627,
+    -4.35107,
+    13.49993,
+    -3.42625
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-koulpelogo",
+   "region": "Koulpélogo",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    11.02581,
+    -0.16771,
+    11.78517,
+    0.57622
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-leraba",
+   "region": "Léraba",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    10.29134,
+    -5.52258,
+    11.04847,
+    -4.94719
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-loroum",
+   "region": "Loroum",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    13.51698,
+    -2.67626,
+    14.28091,
+    -1.73079
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-nahouri",
+   "region": "Nahouri",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    10.96623,
+    -1.64501,
+    11.5348,
+    -0.69062
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-noumbiel",
+   "region": "Noumbiel",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    9.39188,
+    -3.20764,
+    10.11022,
+    -2.68921
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-oudalan",
+   "region": "Oudalan",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    14.14263,
+    -1.04314,
+    15.07991,
+    0.22084
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-poni",
+   "region": "Poni",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    9.84113,
+    -3.9904,
+    10.74459,
+    -2.75438
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-seno",
+   "region": "Séno",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    13.49657,
+    -0.64202,
+    14.43554,
+    0.49993
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-sissili",
+   "region": "Sissili",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    10.98606,
+    -2.80419,
+    11.90953,
+    -1.41355
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-soum",
+   "region": "Soum",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    13.72927,
+    -2.08501,
+    14.81806,
+    -0.55079
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-sourou",
+   "region": "Sourou",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    12.78646,
+    -3.47679,
+    13.71705,
+    -2.44258
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-tapoa",
+   "region": "Tapoa",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    11.38869,
+    1.19975,
+    12.83851,
+    2.39017
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-yagha",
+   "region": "Yagha",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    12.9497,
+    0.0615,
+    13.85102,
+    1.26869
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
+  },
+  {
+   "id": "bf-yatenga",
+   "region": "Yatenga",
+   "country": "Burkina Faso",
+   "extract": "africa/burkina-faso/burkina-faso",
+   "bbox": [
+    13.02936,
+    -2.93047,
+    14.14173,
+    -1.71989
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Tourism and IGB tourism pages describe destinations and circuits in text and general tourist maps; IGB's digital bases are the BNDT topographic base and BDOT land-cover base, which publish roads, localities, hydrography and land cover but no recreational trail or cycling layer and no open route files; OSM/HDX roads are not an official route-line feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "IGB publishes the BNDT topographic base, BDOT land-cover base and a general tourist map series at 1:300,000 to 1:1,000,000 covering roads, localities, hydrography and land cover, with no trail or cycling layer and no downloadable route files; the SDG Data Hub holds statistical layers; tourism pages describe circuits in text and community GPX platforms are not official"
   },
   {
    "id": "bhutan",
@@ -42597,6 +43024,30 @@
    "sourceType": "Ministry of Tourism Tourism Paths pages describe multi-day itineraries for governorates in text without coordinates, maps or downloadable GPX/KML tracks; no open official geospatial trail layer exists; road layers from OpenStreetMap and the UN Geoportal are not an official trail feed, and community GPX platforms are not official"
   },
   {
+   "id": "sy-damascus",
+   "region": "Damascus",
+   "country": "Syria",
+   "extract": "asia/syria/syria",
+   "bbox": [
+    33.46069,
+    36.18316,
+    33.56408,
+    36.35209
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ministry of Tourism Tourism Paths pages give day-by-day text itineraries for governorates without coordinates, route lines or GPX/KML downloads; no open official geospatial trail layer exists; OpenStreetMap and UN Geoportal roads are not an official MTB route feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Ministry of Tourism Tourism Paths pages give day-by-day text itineraries for governorates without coordinates, route lines or GPX/KML downloads; no open official geospatial trail layer exists; OpenStreetMap and UN Geoportal roads are not an official MTB route feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "Ministry of Tourism Tourism Paths pages describe multi-day itineraries for governorates in text without coordinates, maps or downloadable GPX/KML tracks; no open official geospatial trail layer exists; road layers from OpenStreetMap and the UN Geoportal are not an official trail feed, and community GPX platforms are not official"
+  },
+  {
    "id": "sy-dar-a",
    "region": "Dar`a",
    "country": "Syria",
@@ -42630,6 +43081,30 @@
     39.24203,
     36.46367,
     41.30846
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ministry of Tourism Tourism Paths pages give day-by-day text itineraries for governorates without coordinates, route lines or GPX/KML downloads; no open official geospatial trail layer exists; OpenStreetMap and UN Geoportal roads are not an official MTB route feed; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Ministry of Tourism Tourism Paths pages give day-by-day text itineraries for governorates without coordinates, route lines or GPX/KML downloads; no open official geospatial trail layer exists; OpenStreetMap and UN Geoportal roads are not an official MTB route feed; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "Ministry of Tourism Tourism Paths pages describe multi-day itineraries for governorates in text without coordinates, maps or downloadable GPX/KML tracks; no open official geospatial trail layer exists; road layers from OpenStreetMap and the UN Geoportal are not an official trail feed, and community GPX platforms are not official"
+  },
+  {
+   "id": "sy-hamah",
+   "region": "Hamah",
+   "country": "Syria",
+   "extract": "asia/syria/syria",
+   "bbox": [
+    34.84981,
+    36.13684,
+    35.75593,
+    38.30307
    ],
    "batch": "2026-12-18",
    "finished": "2026-12-18",
