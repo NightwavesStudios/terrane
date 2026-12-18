@@ -1,0 +1,71 @@
+{
+ "region": "Troms",
+ "regionId": "norway-troms",
+ "country": "Norway",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official Visit Tromsø page for Grøtfjord states: \"Grøtfjord har også gode forhold for surfing og padling, men forholdene på yttersiden av Kvaløya kan være krevende.\" The page structured data has GeoCoordinates latitude 69.777824409036597 and longitude 18.5386562347412, provider Visit Tromsø-Region, identifier cbis:24573. The footer links Personvern and Bestillingsvilkår, and Visit Tromsø-Region AS runs the region’s official tourist information and is owned partly by Tromsø Kommune. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-18",
+ "checkedAt": "2026-12-18",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "visit-tromso-grotfjord",
+   "name": "Visit Tromsø — Grøtfjord",
+   "url": "https://visittromso.no/no/grotfjord",
+   "tier": "authority",
+   "licence": "Official regional tourism site; privacy statement and booking terms linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://visittromso.no/no/personvernerklaering",
+   "attribution": "Visit Tromsø-Region AS",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "no-tro-grotfjord",
+   "slug": "grotfjord",
+   "name": "Grøtfjord",
+   "country": "Norway",
+   "region": "Troms",
+   "official": {
+    "id": "visit-tromso-grotfjord",
+    "name": "Visit Tromsø — Grøtfjord",
+    "url": "https://visittromso.no/no/grotfjord",
+    "tier": "authority",
+    "licence": "Official regional tourism site; privacy statement and booking terms linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://visittromso.no/no/personvernerklaering",
+    "attribution": "Visit Tromsø-Region AS",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 69.7778244090366,
+    "lon": 18.5386562347412,
+    "basis": "GeoCoordinates in structured data on the official Visit Tromsø Grøtfjord page (provider Visit Tromsø-Region, cbis:24573)"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}
