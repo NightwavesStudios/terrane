@@ -1,0 +1,84 @@
+{
+ "regionId": "hk-sai-kung",
+ "region": "Sai Kung",
+ "country": "Hong Kong S.A.R.",
+ "generated": "2026-12-18",
+ "bbox": [
+  22.25829,
+  114.22309,
+  22.44627,
+  114.4013
+ ],
+ "method": "Official harvest: machine-readable GeoJSON line dataset from AFCD on the CSDI Portal: Mountain Bike Trails and Practice Ground in Country Parks. One record per official trail id; 24 official line rows grouped into 16 named trails. Lines assigned to the district with the largest share of official line length; multi-part geometry stitched at 60 m into the longest continuous official line without connectors. Map-only OpenStreetMap candidates (1) are withheld because an official source covers Hong Kong; no map fill is published.",
+ "source": {
+  "name": "Agriculture, Fisheries and Conservation Department (AFCD) — Mountain Bike Trails and Practice Ground in Country Parks (CSDI Portal)",
+  "url": "https://portal.csdi.gov.hk/csdi-webpage/dataset/afcd_rcd_1635142692775_46557",
+  "tier": 3,
+  "licence": "csdi-portal-terms",
+  "retrieved": "2026-12-18",
+  "id": "hk-afcd-mtb-trails"
+ },
+ "areas": [
+  {
+   "id": "hk-sai-kung-afcd-mtb-trails",
+   "slug": "afcd-mountain-bike-trails-sai-kung",
+   "name": "Mountain bike trails in Sai Kung",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Hong Kong AFCD publishes these designated mountain bike trails in Sai Kung in its Mountain Bike Trails and Practice Ground in Country Parks dataset on the CSDI Portal.",
+   "accessNote": "Official Hong Kong AFCD designated mountain bike trails. Follow AFCD notices, country park rules and any Sunday or public holiday closure.",
+   "trails": 1,
+   "source": {
+    "name": "Agriculture, Fisheries and Conservation Department (AFCD) — Mountain Bike Trails and Practice Ground in Country Parks (CSDI Portal)",
+    "url": "https://portal.csdi.gov.hk/csdi-webpage/dataset/afcd_rcd_1635142692775_46557",
+    "tier": 3,
+    "licence": "csdi-portal-terms",
+    "retrieved": "2026-12-18",
+    "id": "hk-afcd-mtb-trails"
+   },
+   "sourceLine": "Source: Agriculture, Fisheries and Conservation Department (AFCD) — Mountain Bike Trails and Practice Ground in Country Parks (CSDI Portal) — https://portal.csdi.gov.hk/csdi-webpage/dataset/afcd_rcd_1635142692775_46557 (retrieved 2026-12-18).",
+   "licenceLine": "Licence: csdi-portal-terms — https://portal.csdi.gov.hk/csdi-webpage/doc/TNC. Agriculture, Fisheries and Conservation Department (AFCD), Government of the Hong Kong Special Administrative Region; Common Spatial Data Infrastructure (CSDI) Portal."
+  }
+ ],
+ "trails": [
+  {
+   "id": "hk-sai-kung-high-junk-peak-mountain-bike-trail",
+   "slug": "high-junk-peak-mountain-bike-trail",
+   "name": "High Junk Peak Mountain Bike Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mountain bike trails in Sai Kung",
+   "parentAreaId": "hk-sai-kung-afcd-mtb-trails",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "difficulty": null,
+   "lengthKm": 4.99,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Hong Kong AFCD's Mountain Bike Trails page lists this designated mountain bike trail in Clear Water Bay Country Park, and the AFCD dataset on the CSDI Portal publishes its official line (row id mb_15). AFCD rates it Blue Grade. Not open on Sundays and public holidays.",
+   "accessNote": "Official Hong Kong AFCD designated mountain bike trail in Clear Water Bay Country Park. Not open on Sundays and public holidays. Follow AFCD notices and country park rules.",
+   "summary": "Clear Water Bay Country Park, Sai Kung, Hong Kong. Official AFCD mountain bike trail, Blue Grade, 5.0 km.",
+   "accessSourceId": "hk-afcd-mtb-trails",
+   "sourceId": "hk-afcd-mtb-trails",
+   "sourceLine": "Source: Agriculture, Fisheries and Conservation Department (AFCD) — Mountain Bike Trails and Practice Ground in Country Parks (CSDI Portal) — https://portal.csdi.gov.hk/csdi-webpage/dataset/afcd_rcd_1635142692775_46557 (retrieved 2026-12-18).",
+   "licenceLine": "Licence: csdi-portal-terms — https://portal.csdi.gov.hk/csdi-webpage/doc/TNC. Agriculture, Fisheries and Conservation Department (AFCD), Government of the Hong Kong Special Administrative Region; Common Spatial Data Infrastructure (CSDI) Portal."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "釣魚翁越野單車徑",
+   "lengthKm": 1.39,
+   "reason": "map-only candidate withheld: Hong Kong has an official AFCD mountain-bike route-line dataset, so no map fill is published"
+  }
+ ]
+}

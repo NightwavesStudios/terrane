@@ -1,0 +1,31 @@
+{
+ "regionId": "hk-eastern",
+ "region": "Eastern",
+ "country": "Hong Kong S.A.R.",
+ "generated": "2026-12-18",
+ "bbox": [
+  22.24889,
+  114.17888,
+  22.29186,
+  114.25147
+ ],
+ "method": "Official harvest: machine-readable GeoJSON line dataset from AFCD on the CSDI Portal: Mountain Bike Trails and Practice Ground in Country Parks. One record per official trail id; 24 official line rows grouped into 16 named trails. Lines assigned to the district with the largest share of official line length; multi-part geometry stitched at 60 m into the longest continuous official line without connectors. Map-only OpenStreetMap candidates (1) are withheld because an official source covers Hong Kong; no map fill is published.",
+ "source": {
+  "name": "Agriculture, Fisheries and Conservation Department (AFCD) — Mountain Bike Trails and Practice Ground in Country Parks (CSDI Portal)",
+  "url": "https://portal.csdi.gov.hk/csdi-webpage/dataset/afcd_rcd_1635142692775_46557",
+  "tier": 3,
+  "licence": "csdi-portal-terms",
+  "retrieved": "2026-12-18",
+  "id": "hk-afcd-mtb-trails"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "東岸板道 East Coast Boardwalk",
+   "parent": "Eastern",
+   "lengthKm": 0.26,
+   "reason": "length"
+  }
+ ]
+}

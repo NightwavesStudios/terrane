@@ -1,0 +1,169 @@
+{
+ "regionId": "hk-islands",
+ "region": "Islands",
+ "country": "Hong Kong S.A.R.",
+ "generated": "2026-12-18",
+ "bbox": [
+  22.17707,
+  113.83733,
+  22.31616,
+  114.15463
+ ],
+ "method": "Official harvest: machine-readable GeoJSON line dataset from AFCD on the CSDI Portal: Mountain Bike Trails and Practice Ground in Country Parks. One record per official trail id; 24 official line rows grouped into 16 named trails. Lines assigned to the district with the largest share of official line length; multi-part geometry stitched at 60 m into the longest continuous official line without connectors. Map-only OpenStreetMap candidates (1) are withheld because an official source covers Hong Kong; no map fill is published.",
+ "source": {
+  "name": "Agriculture, Fisheries and Conservation Department (AFCD) — Mountain Bike Trails and Practice Ground in Country Parks (CSDI Portal)",
+  "url": "https://portal.csdi.gov.hk/csdi-webpage/dataset/afcd_rcd_1635142692775_46557",
+  "tier": 3,
+  "licence": "csdi-portal-terms",
+  "retrieved": "2026-12-18",
+  "id": "hk-afcd-mtb-trails"
+ },
+ "areas": [
+  {
+   "id": "hk-islands-afcd-mtb-trails",
+   "slug": "afcd-mountain-bike-trails-islands",
+   "name": "Mountain bike trails in Islands",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Hong Kong AFCD publishes these designated mountain bike trails in Islands in its Mountain Bike Trails and Practice Ground in Country Parks dataset on the CSDI Portal.",
+   "accessNote": "Official Hong Kong AFCD designated mountain bike trails. Follow AFCD notices, country park rules and any Sunday or public holiday closure.",
+   "trails": 4,
+   "source": {
+    "name": "Agriculture, Fisheries and Conservation Department (AFCD) — Mountain Bike Trails and Practice Ground in Country Parks (CSDI Portal)",
+    "url": "https://portal.csdi.gov.hk/csdi-webpage/dataset/afcd_rcd_1635142692775_46557",
+    "tier": 3,
+    "licence": "csdi-portal-terms",
+    "retrieved": "2026-12-18",
+    "id": "hk-afcd-mtb-trails"
+   },
+   "sourceLine": "Source: Agriculture, Fisheries and Conservation Department (AFCD) — Mountain Bike Trails and Practice Ground in Country Parks (CSDI Portal) — https://portal.csdi.gov.hk/csdi-webpage/dataset/afcd_rcd_1635142692775_46557 (retrieved 2026-12-18).",
+   "licenceLine": "Licence: csdi-portal-terms — https://portal.csdi.gov.hk/csdi-webpage/doc/TNC. Agriculture, Fisheries and Conservation Department (AFCD), Government of the Hong Kong Special Administrative Region; Common Spatial Data Infrastructure (CSDI) Portal."
+  }
+ ],
+ "trails": [
+  {
+   "id": "hk-islands-chi-ma-wan-mountain-bike-trail",
+   "slug": "chi-ma-wan-mountain-bike-trail",
+   "name": "Chi Ma Wan Mountain Bike Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mountain bike trails in Islands",
+   "parentAreaId": "hk-islands-afcd-mtb-trails",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "difficulty": null,
+   "lengthKm": 14.23,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Hong Kong AFCD's Mountain Bike Trails page lists this designated mountain bike trail in Lantau South Country Park, and the AFCD dataset on the CSDI Portal publishes its official line (row id mb_12). AFCD rates it Blue to Black Diamond Grade.",
+   "accessNote": "Official Hong Kong AFCD designated mountain bike trail in Lantau South Country Park. Follow AFCD notices and country park rules.",
+   "summary": "Lantau South Country Park, Islands, Hong Kong. Official AFCD mountain bike trail, Blue to Black Diamond Grade, 14.2 km.",
+   "accessSourceId": "hk-afcd-mtb-trails",
+   "sourceId": "hk-afcd-mtb-trails",
+   "sourceLine": "Source: Agriculture, Fisheries and Conservation Department (AFCD) — Mountain Bike Trails and Practice Ground in Country Parks (CSDI Portal) — https://portal.csdi.gov.hk/csdi-webpage/dataset/afcd_rcd_1635142692775_46557 (retrieved 2026-12-18).",
+   "licenceLine": "Licence: csdi-portal-terms — https://portal.csdi.gov.hk/csdi-webpage/doc/TNC. Agriculture, Fisheries and Conservation Department (AFCD), Government of the Hong Kong Special Administrative Region; Common Spatial Data Infrastructure (CSDI) Portal."
+  },
+  {
+   "id": "hk-islands-mui-wo-mountain-bike-practice-ground",
+   "slug": "mui-wo-mountain-bike-practice-ground",
+   "name": "Mui Wo Mountain Bike Practice Ground",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mountain bike trails in Islands",
+   "parentAreaId": "hk-islands-afcd-mtb-trails",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "difficulty": null,
+   "lengthKm": 5.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Hong Kong AFCD's Mountain Bike Trails page lists this mountain bike practice ground in Lantau South Country Park, and the AFCD dataset on the CSDI Portal publishes its official line (row id mb_18).",
+   "accessNote": "Official Hong Kong AFCD mountain bike practice ground in Lantau South Country Park. Follow AFCD notices and country park rules.",
+   "summary": "Lantau South Country Park, Islands, Hong Kong. Official AFCD mountain bike practice ground, 5.9 km.",
+   "accessSourceId": "hk-afcd-mtb-trails",
+   "sourceId": "hk-afcd-mtb-trails",
+   "sourceLine": "Source: Agriculture, Fisheries and Conservation Department (AFCD) — Mountain Bike Trails and Practice Ground in Country Parks (CSDI Portal) — https://portal.csdi.gov.hk/csdi-webpage/dataset/afcd_rcd_1635142692775_46557 (retrieved 2026-12-18).",
+   "licenceLine": "Licence: csdi-portal-terms — https://portal.csdi.gov.hk/csdi-webpage/doc/TNC. Agriculture, Fisheries and Conservation Department (AFCD), Government of the Hong Kong Special Administrative Region; Common Spatial Data Infrastructure (CSDI) Portal."
+  },
+  {
+   "id": "hk-islands-mui-wo-to-pui-o-mountain-bike-trail",
+   "slug": "mui-wo-to-pui-o-mountain-bike-trail",
+   "name": "Mui Wo to Pui O Mountain Bike Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mountain bike trails in Islands",
+   "parentAreaId": "hk-islands-afcd-mtb-trails",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "difficulty": null,
+   "lengthKm": 3.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Hong Kong AFCD's Mountain Bike Trails page lists this designated mountain bike trail in Lantau South Country Park, and the AFCD dataset on the CSDI Portal publishes its official line (row id mb_13).",
+   "accessNote": "Official Hong Kong AFCD designated mountain bike trail in Lantau South Country Park. Follow AFCD notices and country park rules.",
+   "summary": "Lantau South Country Park, Islands, Hong Kong. Official AFCD mountain bike trail, 3.7 km.",
+   "accessSourceId": "hk-afcd-mtb-trails",
+   "sourceId": "hk-afcd-mtb-trails",
+   "sourceLine": "Source: Agriculture, Fisheries and Conservation Department (AFCD) — Mountain Bike Trails and Practice Ground in Country Parks (CSDI Portal) — https://portal.csdi.gov.hk/csdi-webpage/dataset/afcd_rcd_1635142692775_46557 (retrieved 2026-12-18).",
+   "licenceLine": "Licence: csdi-portal-terms — https://portal.csdi.gov.hk/csdi-webpage/doc/TNC. Agriculture, Fisheries and Conservation Department (AFCD), Government of the Hong Kong Special Administrative Region; Common Spatial Data Infrastructure (CSDI) Portal."
+  },
+  {
+   "id": "hk-islands-pui-o-to-kau-ling-chung-mountain-bike-trail",
+   "slug": "pui-o-to-kau-ling-chung-mountain-bike-trail",
+   "name": "Pui O to Kau Ling Chung Mountain Bike Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mountain bike trails in Islands",
+   "parentAreaId": "hk-islands-afcd-mtb-trails",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "difficulty": null,
+   "lengthKm": 16.81,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Hong Kong AFCD's Mountain Bike Trails page lists this designated mountain bike trail in Lantau South Country Park, and the AFCD dataset on the CSDI Portal publishes its official line (row id mb_11). AFCD rates it White Grade.",
+   "accessNote": "Official Hong Kong AFCD designated mountain bike trail in Lantau South Country Park. Follow AFCD notices and country park rules.",
+   "summary": "Lantau South Country Park, Islands, Hong Kong. Official AFCD mountain bike trail, White Grade, 16.8 km.",
+   "accessSourceId": "hk-afcd-mtb-trails",
+   "sourceId": "hk-afcd-mtb-trails",
+   "sourceLine": "Source: Agriculture, Fisheries and Conservation Department (AFCD) — Mountain Bike Trails and Practice Ground in Country Parks (CSDI Portal) — https://portal.csdi.gov.hk/csdi-webpage/dataset/afcd_rcd_1635142692775_46557 (retrieved 2026-12-18).",
+   "licenceLine": "Licence: csdi-portal-terms — https://portal.csdi.gov.hk/csdi-webpage/doc/TNC. Agriculture, Fisheries and Conservation Department (AFCD), Government of the Hong Kong Special Administrative Region; Common Spatial Data Infrastructure (CSDI) Portal."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Tot Track",
+   "parent": "Islands",
+   "lengthKm": 0.04,
+   "reason": "length"
+  }
+ ]
+}
