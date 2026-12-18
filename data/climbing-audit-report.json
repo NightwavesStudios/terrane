@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "source": "OpenBeta + English Wikipedia/Wikidata + admission audit",
   "method": "Every source row is classified. Published rows must be a real climbing place with a public source page (an exact Mountain Project area id or an exact Wikipedia article); known closure/private/no-access and facility/tour-product rows are blocked; numeric source-only rows stay published with the activity gap stated; unverified OpenBeta UUID rows with no per-record page are quarantined rather than shown without a citation. Verified requires an exact article title, a Wikidata point within 2 km, a non-settlement item and a climbing-area or climbable-landform category. Recorded means OpenBeta aggregates at least one climb under the area or a descendant.",
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 56897,
-    "published": 56659,
+    "checked": 56922,
+    "published": 56684,
     "blocked": 238,
     "blockedByReason": {
       "duplicate_identity": 110,
@@ -26,12 +26,12 @@
     "facilityContainersWithoutActivity": 0,
     "facilityContainersBlocked": 5,
     "reparentedChildren": 0,
-    "unresolvedFacilityNames": 20,
+    "unresolvedFacilityNames": 21,
     "accessWordingReview": 8,
-    "activityUnresolved": 7228,
+    "activityUnresolved": 7253,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 7208,
-      "facility_like_name_without_activity": 20
+      "source_only_no_activity": 7232,
+      "facility_like_name_without_activity": 21
     },
     "samples": {
       "blockedByReason": {
@@ -155,6 +155,12 @@
           "name": "Sex Shop",
           "kind": "shop",
           "country": "Spain"
+        },
+        {
+          "key": "112210158",
+          "name": "The Cocktail Bar",
+          "kind": "bar",
+          "country": "Canada"
         },
         {
           "key": "113331719",
@@ -308,10 +314,10 @@
         }
       ],
       "activityUnresolved": {
-        "count": 7233,
+        "count": 7258,
         "byReason": {
-          "source_only_no_activity": 7208,
-          "facility_like_name_without_activity": 20
+          "source_only_no_activity": 7232,
+          "facility_like_name_without_activity": 21
         },
         "samples": [
           {
@@ -446,15 +452,15 @@
     ]
   },
   "counts": {
-    "total": 56897,
-    "published": 56659,
+    "total": 56922,
+    "published": 56684,
     "duplicateSuppressed": 110,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 7228,
+    "sourceOnly": 7253,
     "suppressed": 238,
     "evidenceBlocked": 4,
     "admissionBlocked": 120,
@@ -464,21 +470,21 @@
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 95,
-    "activityUnresolved": 7228,
+    "activityUnresolved": 7253,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
-    "unresolvedFacilityNames": 20,
+    "unresolvedFacilityNames": 21,
     "accessWordingReview": 8,
-    "roots": 8447,
-    "mountainProjectLinked": 36893,
+    "roots": 8472,
+    "mountainProjectLinked": 36918,
     "openBetaLinked": 41137,
     "osmELEMENTLinked": 8294,
-    "tier1": 43171,
+    "tier1": 43196,
     "tier2": 8294,
     "tier3": 5194,
     "withDisciplines": 49431,
-    "withRegion": 48935,
-    "mappedCoordinates": 56580,
+    "withRegion": 48960,
+    "mappedCoordinates": 56605,
     "coarseCoordinates": 79,
     "missingCoordinates": 0,
     "countries": 79
@@ -498,13 +504,13 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 7228,
+      "activityUnresolvedPublished": 7253,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
       "reparentedChildren": 0,
       "publishedWithoutSourceUrl": 0,
-      "unresolvedFacilityNames": 20,
+      "unresolvedFacilityNames": 21,
       "accessWordingReview": 8,
       "verifiedBlocked": 0
     },
@@ -523,8 +529,8 @@
     "verified": 451,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 7228,
-    "activityUnresolved": 7228,
+    "sourceOnly": 7253,
+    "activityUnresolved": 7253,
     "blocked": 238,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."

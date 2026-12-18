@@ -5,11 +5,11 @@
  * OpenBeta publishes its climbing data under CC0 1.0. Each record keeps the
  * place name, hierarchy, coordinates, source key and discipline totals.
  *
- * 56,659 of 56,897 source records are published.
+ * 56,684 of 56,922 source records are published.
  * 451 are independently verified (451 verification identities;
  * 0 suppressed as duplicate copies) by an exact English Wikipedia article,
  * a Wikidata point within 2 km and a climbing-area or climbable-landform
- * category. 49,431 carry recorded-climb evidence; 7,228 are
+ * category. 49,431 carry recorded-climb evidence; 7,253 are
  * source-only and say so. 41,137 rows cite their exact OpenBeta area page. 238 are blocked by the admission audit
  * (known closure/private/no-access, facility/tour product, unusable, a
  * synthetic source row with no directory identity, or no exact source page)
@@ -18,34 +18,34 @@
  * shards with audit code 0.
  */
 export const CLIMBING_SPOTS_META = {
-  generatedAt: "2026-12-17",
-  count: 56659,
-  sourceCount: 56897,
+  generatedAt: "2026-12-18",
+  count: 56684,
+  sourceCount: 56922,
   verified: 451,
   verificationIdentities: 451,
   verifiedDuplicateSuppressed: 0,
   recorded: 49431,
   activityContainers: 0,
-  sourceOnly: 7228,
+  sourceOnly: 7253,
   suppressed: 238,
   duplicateSuppressed: 110,
   evidenceBlocked: 4,
   admissionBlocked: 120,
   facilityBlocked: 11,
   closureBlocked: 95,
-  activityUnresolved: 7228,
-  roots: 8447,
-  mountainProjectLinked: 36893,
+  activityUnresolved: 7253,
+  roots: 8472,
+  mountainProjectLinked: 36918,
   openBetaLinked: 41137,
   osmElementLinked: 8294,
-  tier1: 43171,
+  tier1: 43196,
   tier2: 8294,
   withDisciplines: 49431,
-  withRegion: 48935,
+  withRegion: 48960,
   /* A whole-degree source point is a regional default, not a surveyed crag;
      0,0 is treated as missing. The records stay in the catalogue, but neither
      class is used for distance or globe placement. */
-  mappedCoordinates: 56580,
+  mappedCoordinates: 56605,
   coarseCoordinates: 79,
   missingCoordinates: 0,
   countries: 79,
