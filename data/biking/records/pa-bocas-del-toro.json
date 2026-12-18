@@ -1,0 +1,77 @@
+{
+ "regionId": "pa-bocas-del-toro",
+ "region": "Bocas del Toro",
+ "country": "Panama",
+ "generated": "2026-12-18",
+ "bbox": [
+  8.80879,
+  -82.94429,
+  9.60272,
+  -82.00675
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-18"
+ },
+ "areas": [
+  {
+   "id": "pa-bocas-del-toro-bocas-del-toro",
+   "slug": "pa-bocas-del-toro-bocas-del-toro",
+   "name": "Bocas del Toro",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pa-bocas-del-toro-calle-juventino-garcia-del-cid",
+   "slug": "calle-juventino-garcia-del-cid",
+   "name": "Calle Juventino Garcia Del Cid",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bocas del Toro",
+   "parentAreaId": "pa-bocas-del-toro-bocas-del-toro",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bocas del Toro, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Calle Secundaria Parque Nacional Volcán Barú",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
