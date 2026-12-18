@@ -1,0 +1,117 @@
+{
+ "region": "Brittany",
+ "regionId": "france-brittany",
+ "country": "France",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official Tourisme Bretagne pages describe two breaks. Plage du Kérou states: \"Une vraie plage de surfeurs avec des vagues et une bonne prise au vent…\" and \"spot réputé pour ses vagues. Il est possible d’y pratiquer le surf, le stand-up paddle et le beach-volley.\" with schema.org GeoCoordinates 47.7683203,-3.5643982. Plage de Dourveil states: \"Lorsque les conditions sont réunies, c’est un excellent spot de surf pour débuter ou pour la pratique du longboard.\" with schema.org GeoCoordinates 47.7944759,-3.8131141. Both footers visibly link \"Mentions légales\" and \"Politique de confidentialité\". No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-18",
+ "checkedAt": "2026-12-18",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "tourismebretagne-kerou",
+   "name": "Tourisme Bretagne — Plage du Kérou",
+   "url": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-du-kerou-clohars-carnoet-fr-1981409",
+   "tier": "authority",
+   "licence": "Official Brittany tourism website; legal notice and privacy policy linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.tourismebretagne.com/mentions-legales/",
+   "attribution": "Tourisme Bretagne (Comité Régional du Tourisme de Bretagne)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "tourismebretagne-dourveil",
+   "name": "Tourisme Bretagne — Plage de Dourveil",
+   "url": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-dourveil-nevez-fr-1981525",
+   "tier": "authority",
+   "licence": "Official Brittany tourism website; legal notice and privacy policy linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.tourismebretagne.com/mentions-legales/",
+   "attribution": "Tourisme Bretagne (Comité Régional du Tourisme de Bretagne)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "fr-bre-plage-du-kerou",
+   "slug": "plage-du-kerou",
+   "name": "Plage du Kérou",
+   "country": "France",
+   "region": "Brittany",
+   "official": {
+    "id": "tourismebretagne-kerou",
+    "name": "Tourisme Bretagne — Plage du Kérou",
+    "url": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-du-kerou-clohars-carnoet-fr-1981409",
+    "tier": "authority",
+    "licence": "Official Brittany tourism website; legal notice and privacy policy linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.tourismebretagne.com/mentions-legales/",
+    "attribution": "Tourisme Bretagne (Comité Régional du Tourisme de Bretagne)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 47.7683203,
+    "lon": -3.5643982,
+    "basis": "schema.org GeoCoordinates on the official Tourisme Bretagne page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "fr-bre-plage-de-dourveil",
+   "slug": "plage-de-dourveil",
+   "name": "Plage de Dourveil",
+   "country": "France",
+   "region": "Brittany",
+   "official": {
+    "id": "tourismebretagne-dourveil",
+    "name": "Tourisme Bretagne — Plage de Dourveil",
+    "url": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-dourveil-nevez-fr-1981525",
+    "tier": "authority",
+    "licence": "Official Brittany tourism website; legal notice and privacy policy linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.tourismebretagne.com/mentions-legales/",
+    "attribution": "Tourisme Bretagne (Comité Régional du Tourisme de Bretagne)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 47.7944759,
+    "lon": -3.8131141,
+    "basis": "schema.org GeoCoordinates on the official Tourisme Bretagne page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

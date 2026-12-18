@@ -1,0 +1,71 @@
+{
+ "region": "Vestland",
+ "regionId": "norway-vestland",
+ "country": "Norway",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official Visit Norway page states: \"Hoddevik is one of the most spectacular beaches in Western Norway – and one of the best surf spots in the country.\" and \"In Hoddevik, you can walk barefoot on soft white sand while powerful Atlantic waves roll ashore.\" The page schema has TouristAttraction GeoCoordinates at latitude 62.1237941 and longitude 5.1608276; the footer links legal disclaimer and privacy policy. Direct scripted requests receive HTTP 403 from Cloudflare; the page was verified through a web reader. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-18",
+ "checkedAt": "2026-12-18",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "visitnorway-hoddevik",
+   "name": "Visit Norway — Hoddevik",
+   "url": "https://www.visitnorway.com/listings/hoddevik-a-world-class-surf-destination-in-western-norway/212794/",
+   "tier": "authority",
+   "licence": "Official Norwegian national tourism website; legal disclaimer and privacy policy linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.visitnorway.com/info/legal-disclaimer/",
+   "attribution": "Visit Norway / Innovation Norway",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "no-ves-hoddevik",
+   "slug": "hoddevik",
+   "name": "Hoddevik",
+   "country": "Norway",
+   "region": "Vestland",
+   "official": {
+    "id": "visitnorway-hoddevik",
+    "name": "Visit Norway — Hoddevik",
+    "url": "https://www.visitnorway.com/listings/hoddevik-a-world-class-surf-destination-in-western-norway/212794/",
+    "tier": "authority",
+    "licence": "Official Norwegian national tourism website; legal disclaimer and privacy policy linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.visitnorway.com/info/legal-disclaimer/",
+    "attribution": "Visit Norway / Innovation Norway",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 62.1237941,
+    "lon": 5.1608276,
+    "basis": "schema.org TouristAttraction GeoCoordinates on the official Visit Norway page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

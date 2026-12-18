@@ -1,0 +1,117 @@
+{
+ "region": "Graciosa",
+ "regionId": "portugal-graciosa",
+ "country": "Portugal",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official Turismo dos Açores page for Baía da Barra is labelled \"Surf\" and states: \"A Baía da Barra é um spot de direitas e esquerdas...\" with Coordenadas 39.083317,-27.992615. The Calhau Miúdo page is also labelled \"Surf\" and states: \"Spot mais consistente da Ilha, funciona com várias ondulações do quadrante norte. Possui um pico de direitas e esquerdas a meio da baía...\" with Coordenadas 39.084621,-28.055613. Both footers visibly link \"Termos e Condições\" and \"Política de Privacidade\", and state \"Esta é uma presença online oficial do Governo dos Açores\". Direct scripted requests receive HTTP 403 from Cloudflare; pages were verified through a web reader. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-18",
+ "checkedAt": "2026-12-18",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "azores-tourism-baia-da-barra",
+   "name": "Turismo dos Açores — Baía da Barra",
+   "url": "https://turismo.azores.gov.pt/pin/baia-da-barra-surf",
+   "tier": "authority",
+   "licence": "Official Government of the Azores tourism portal; terms and conditions linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://turismo.azores.gov.pt/termos-e-condicoes-de-uso/",
+   "attribution": "Governo dos Açores — Direção Regional do Turismo (Turismo dos Açores)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "azores-tourism-calhau-miudo",
+   "name": "Turismo dos Açores — Calhau Miúdo",
+   "url": "https://turismo.azores.gov.pt/pin/calhau-miudo/",
+   "tier": "authority",
+   "licence": "Official Government of the Azores tourism portal; terms and conditions linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://turismo.azores.gov.pt/termos-e-condicoes-de-uso/",
+   "attribution": "Governo dos Açores — Direção Regional do Turismo (Turismo dos Açores)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "pt-gra-baia-da-barra",
+   "slug": "baia-da-barra",
+   "name": "Baía da Barra",
+   "country": "Portugal",
+   "region": "Graciosa",
+   "official": {
+    "id": "azores-tourism-baia-da-barra",
+    "name": "Turismo dos Açores — Baía da Barra",
+    "url": "https://turismo.azores.gov.pt/pin/baia-da-barra-surf",
+    "tier": "authority",
+    "licence": "Official Government of the Azores tourism portal; terms and conditions linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://turismo.azores.gov.pt/termos-e-condicoes-de-uso/",
+    "attribution": "Governo dos Açores — Direção Regional do Turismo (Turismo dos Açores)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 39.083317,
+    "lon": -27.992615,
+    "basis": "Coordenadas block on the official Turismo dos Açores page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "pt-gra-calhau-miudo",
+   "slug": "calhau-miudo",
+   "name": "Calhau Miúdo",
+   "country": "Portugal",
+   "region": "Graciosa",
+   "official": {
+    "id": "azores-tourism-calhau-miudo",
+    "name": "Turismo dos Açores — Calhau Miúdo",
+    "url": "https://turismo.azores.gov.pt/pin/calhau-miudo/",
+    "tier": "authority",
+    "licence": "Official Government of the Azores tourism portal; terms and conditions linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://turismo.azores.gov.pt/termos-e-condicoes-de-uso/",
+    "attribution": "Governo dos Açores — Direção Regional do Turismo (Turismo dos Açores)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 39.084621,
+    "lon": -28.055613,
+    "basis": "Coordenadas block on the official Turismo dos Açores page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "region": "San Diego",
+ "regionId": "usa-san-diego",
+ "country": "United States",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official City of San Diego page states: \"The rocky shore of Windansea Beach is perhaps best known for its beautiful scenery and surf breaks created by underwater reefs.\" and \"This makes it a popular location for surfing\". Its \"Map of Windansea Beach\" link carries latitude 32.832298 and longitude -117.282974, and the footer visibly links \"Privacy Policy\". No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-18",
+ "checkedAt": "2026-12-18",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "sandiego-windansea",
+   "name": "City of San Diego — Windansea Beach",
+   "url": "https://www.sandiego.gov/lifeguards/beaches/windan",
+   "tier": "authority",
+   "licence": "Official City of San Diego website; privacy policy linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.sandiego.gov/privacy-policy",
+   "attribution": "City of San Diego Lifeguard Services",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "us-sd-windansea-beach",
+   "slug": "windansea-beach",
+   "name": "Windansea Beach",
+   "country": "United States",
+   "region": "San Diego",
+   "official": {
+    "id": "sandiego-windansea",
+    "name": "City of San Diego — Windansea Beach",
+    "url": "https://www.sandiego.gov/lifeguards/beaches/windan",
+    "tier": "authority",
+    "licence": "Official City of San Diego website; privacy policy linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.sandiego.gov/privacy-policy",
+    "attribution": "City of San Diego Lifeguard Services",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 32.832298,
+    "lon": -117.282974,
+    "basis": "Map of Windansea Beach link coordinates on the official City of San Diego page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

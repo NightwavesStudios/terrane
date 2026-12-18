@@ -1,0 +1,117 @@
+{
+ "region": "Flores",
+ "regionId": "portugal-flores",
+ "country": "Portugal",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official Turismo dos Açores pages are labelled \"Surf\". Fajã Grande states: \"Situada na baía da Fajã Grande, de frente para a cascata do Poço do Bacalhau, é uma onda que, com tamanho intermédio, quebra essencialmente para a esquerda...\" with Coordenadas 39.461944,-31.259167. Fajãzinha states: \"Pico de direita de ondas grandes e tubulares situada no canto norte da fajã. Entradas e saídas pelas pedras, com alguma dificuldade.\" with Coordenadas 39.439444,-31.261944. Both footers visibly link \"Termos e Condições\" and \"Política de Privacidade\" with \"Esta é uma presença online oficial do Governo dos Açores\". Direct scripted requests receive HTTP 403 from Cloudflare; pages were verified through a web reader. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-18",
+ "checkedAt": "2026-12-18",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "azores-tourism-faja-grande",
+   "name": "Turismo dos Açores — Fajã Grande",
+   "url": "https://turismo.azores.gov.pt/pin/faja-grande-surf/",
+   "tier": "authority",
+   "licence": "Official Government of the Azores tourism portal; terms and conditions linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://turismo.azores.gov.pt/termos-e-condicoes-de-uso/",
+   "attribution": "Governo dos Açores — Direção Regional do Turismo (Turismo dos Açores)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "azores-tourism-fajazinha",
+   "name": "Turismo dos Açores — Fajãzinha",
+   "url": "https://turismo.azores.gov.pt/pin/fajazinha/",
+   "tier": "authority",
+   "licence": "Official Government of the Azores tourism portal; terms and conditions linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://turismo.azores.gov.pt/termos-e-condicoes-de-uso/",
+   "attribution": "Governo dos Açores — Direção Regional do Turismo (Turismo dos Açores)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "pt-flo-faja-grande",
+   "slug": "faja-grande",
+   "name": "Fajã Grande",
+   "country": "Portugal",
+   "region": "Flores",
+   "official": {
+    "id": "azores-tourism-faja-grande",
+    "name": "Turismo dos Açores — Fajã Grande",
+    "url": "https://turismo.azores.gov.pt/pin/faja-grande-surf/",
+    "tier": "authority",
+    "licence": "Official Government of the Azores tourism portal; terms and conditions linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://turismo.azores.gov.pt/termos-e-condicoes-de-uso/",
+    "attribution": "Governo dos Açores — Direção Regional do Turismo (Turismo dos Açores)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 39.461944,
+    "lon": -31.259167,
+    "basis": "Coordenadas block on the official Turismo dos Açores page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "pt-flo-fajazinha",
+   "slug": "fajazinha",
+   "name": "Fajãzinha",
+   "country": "Portugal",
+   "region": "Flores",
+   "official": {
+    "id": "azores-tourism-fajazinha",
+    "name": "Turismo dos Açores — Fajãzinha",
+    "url": "https://turismo.azores.gov.pt/pin/fajazinha/",
+    "tier": "authority",
+    "licence": "Official Government of the Azores tourism portal; terms and conditions linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://turismo.azores.gov.pt/termos-e-condicoes-de-uso/",
+    "attribution": "Governo dos Açores — Direção Regional do Turismo (Turismo dos Açores)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 39.439444,
+    "lon": -31.261944,
+    "basis": "Coordenadas block on the official Turismo dos Açores page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}
