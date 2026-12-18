@@ -1452,3 +1452,19 @@ Each region records its check and any mapped trails stay map-only with the exist
 Totals after batch 41: **106,169 published trails** (8,362 official, 97,807 map-only), **1,020 riding areas**, **91,779 withheld**, **1,269 sources**. Queue: **3,534 regions — 1,378 done, 0 failed, 2,156 queued** (next is `az-ucar`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 47 MB Azerbaijan extract was deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 41 is committed locally and held for the next round because main was pushed at 09:34 UTC, less than an hour before this commit.
+
+## Batch 42: 13 Azerbaijan districts and all 12 Benin departments
+
+The held batch-41 commit `15c65e84` was pushed to `main` after the idle window. At 10:34 UTC remote `main` was `3b29ba01` (commit time 09:34:24 UTC) and had been idle for an hour. The first push was rejected because remote `main` had moved to `9733bceb` (commit time 09:50:52 UTC, "Close 30 Palau, Qatar, Congo, Romania, Saint Helena and Saint Kitts regions"). I fetched, rebased onto `9733bceb`, `validate:biking` passed 41 checks, and the push succeeded once as `edf395c1` at 10:35 UTC on 2026-12-18.
+
+Batch 42 worked the next 25 admin-1 entries in queue order on 2026-12-18: 13 Azerbaijan districts (Ucar, Qobustan, İsmayıllı, Yevlakh Rayon, Gəncə, Mingəçevir, Göyçay, Ağdaş, Ağcabədi, Stepanakert, Yevlakh, Naftalan and Şəki (Azerbaijan)) followed by all 12 Benin departments (Alibori, Borgou, Plateau, Collines, Ouémé, Atakora, Donga, Zou, Kouffo, Mono, Atlantique and Littoral). The Azerbaijan queue is empty and the Benin queue is now complete; the queue next continues at `tj-leninabad` in Tajikistan.
+
+Official check — Azerbaijan: unchanged from batches 39-41 and applied to the 13 districts; no reusable MTB route-line feed (see batch 39 findings and sources).
+
+Official check — Benin: IGN Benin (Institut Géographique National) publishes 14 open GeoJSON datasets in its national catalogue under Licence Ouverte 2.0 (Etalab): administrative limits (communes, departments, arrondissements), localities and chef-lieux, protected areas (Parc W, Pendjari and hunting zones), hydrography, GNSS stations, and three transport layers — motorable tracks (pistes carrossables), classified road network and complete road network. The protected areas and hydrography layers are extracts of OpenStreetMap. No dataset contains recreational trails, mountain-bike routes or cycle tracks, so there is no reusable MTB route-line feed. National park and tourism pages describe guided safari and walking circuits without downloadable tracks, and community GPX sites are not official. Sources checked: https://ign.bj/donnees, https://ign.bj/legal/licences, https://abe.bj/geoportail.
+
+Each region records its check and any mapped trails stay map-only with the existing badge. The crawl found **3 short map-only candidates**, all rejected by the length filter: Ouémé had 1 (Ponceau de Gbèdjromèdé, 0.01 km) and Atlantique had 2 (Chemin partagé piétons et cyclistes, 0.06 km; Rue des Résidences, 0.20 km). All 13 Azerbaijan districts and the other 10 Benin departments had no candidates, and the overlap filter dropped none. Batch 42 adds **0 published trails, 0 riding areas and 3 withheld entries** (all length), and adds 25 official-check sources.
+
+Totals after batch 42: **106,169 published trails** (8,362 official, 97,807 map-only), **1,020 riding areas**, **91,782 withheld**, **1,294 sources**. Queue: **3,534 regions — 1,403 done, 0 failed, 2,131 queued** (next is `tj-leninabad`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 47 MB Azerbaijan extract and 49 MB Benin extract were deleted after the crawl (96 MB total); `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 42 is committed locally and held for the next round because main was pushed at 10:35 UTC, less than an hour before this commit.
