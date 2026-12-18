@@ -8,142 +8,17 @@
  },
  "counts": {
   "regions": 3534,
-  "done": 1278,
+  "done": 1303,
   "failed": 0,
-  "queued": 2256,
-  "trails": 107404,
+  "queued": 2231,
+  "trails": 107406,
   "official": 8253,
-  "mapOnly": 99151,
-  "withheld": 89819,
-  "areas": 1003,
-  "empty": 797
+  "mapOnly": 99153,
+  "withheld": 89826,
+  "areas": 1005,
+  "empty": 820
  },
  "queued": [
-  {
-   "id": "ye-lahij",
-   "region": "Lahij",
-   "country": "Yemen"
-  },
-  {
-   "id": "ye-adan",
-   "region": "`Adan",
-   "country": "Yemen"
-  },
-  {
-   "id": "ye-abyan",
-   "region": "Abyan",
-   "country": "Yemen"
-  },
-  {
-   "id": "ye-shabwah",
-   "region": "Shabwah",
-   "country": "Yemen"
-  },
-  {
-   "id": "ye-ma-rib",
-   "region": "Ma'rib",
-   "country": "Yemen"
-  },
-  {
-   "id": "ye-sana-a",
-   "region": "Sana'a",
-   "country": "Yemen"
-  },
-  {
-   "id": "ye-raymah",
-   "region": "Raymah",
-   "country": "Yemen"
-  },
-  {
-   "id": "ye-al-bayda",
-   "region": "Al Bayda'",
-   "country": "Yemen"
-  },
-  {
-   "id": "ye-amran",
-   "region": "Amran",
-   "country": "Yemen"
-  },
-  {
-   "id": "ye-al-dali",
-   "region": "Al Dali'",
-   "country": "Yemen"
-  },
-  {
-   "id": "ye-ibb",
-   "region": "Ibb",
-   "country": "Yemen"
-  },
-  {
-   "id": "ye-al-mahwit",
-   "region": "Al Mahwit",
-   "country": "Yemen"
-  },
-  {
-   "id": "ye-dhamar",
-   "region": "Dhamar",
-   "country": "Yemen"
-  },
-  {
-   "id": "ye-amanat-al-asimah",
-   "region": "Amanat Al Asimah",
-   "country": "Yemen"
-  },
-  {
-   "id": "bi-muyinga",
-   "region": "Muyinga",
-   "country": "Burundi"
-  },
-  {
-   "id": "bi-kirundo",
-   "region": "Kirundo",
-   "country": "Burundi"
-  },
-  {
-   "id": "bi-ngozi",
-   "region": "Ngozi",
-   "country": "Burundi"
-  },
-  {
-   "id": "bi-cibitoke",
-   "region": "Cibitoke",
-   "country": "Burundi"
-  },
-  {
-   "id": "bi-kayanza",
-   "region": "Kayanza",
-   "country": "Burundi"
-  },
-  {
-   "id": "bi-cankuzo",
-   "region": "Cankuzo",
-   "country": "Burundi"
-  },
-  {
-   "id": "bi-ruyigi",
-   "region": "Ruyigi",
-   "country": "Burundi"
-  },
-  {
-   "id": "bi-rutana",
-   "region": "Rutana",
-   "country": "Burundi"
-  },
-  {
-   "id": "bi-makamba",
-   "region": "Makamba",
-   "country": "Burundi"
-  },
-  {
-   "id": "bi-bubanza",
-   "region": "Bubanza",
-   "country": "Burundi"
-  },
-  {
-   "id": "bi-bujumbura-rural",
-   "region": "Bujumbura Rural",
-   "country": "Burundi"
-  },
   {
    "id": "bi-bujumbura-mairie",
    "region": "Bujumbura Mairie",
@@ -12959,6 +12834,270 @@
    "withheld": 2,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; 2 withheld (length); do not retry"
+  },
+  {
+   "id": "bi-bubanza",
+   "region": "Bubanza",
+   "country": "Burundi",
+   "extract": "africa/burundi/burundi",
+   "bbox": [
+    -3.31106,
+    29.21411,
+    -2.91104,
+    29.55874
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "sourceType": "the Ministry of Tourism / ONT site has an empty documentation page, no interactive map, no VTT/MTB content and no GPX/KML/GeoJSON; OBPE publishes news and a 2016 Kibira prose guide with schematic maps and no coordinates, and Kibira and Ruvubu park plans list trail names and lengths only with a georeferenced park map still to be produced; IGEBU's price list marks every product paid, leaves the shapefile/GeoTIFF column blank and offers no free download or open licence; the Bureau de Centralisation Geomatique (BCG) shares data by signed convention only and its tourist-map viewer exposes no retrievable export or licence; INSBU Burundi Open Data has an open licence but statistics only with no geospatial or route layers; the World Bank Burundi Roads layer is a 2009 national road inventory, not named MTB routes"
+  },
+  {
+   "id": "bi-bujumbura-rural",
+   "region": "Bujumbura Rural",
+   "country": "Burundi",
+   "extract": "africa/burundi/burundi",
+   "bbox": [
+    -3.72949,
+    29.20667,
+    -3.25717,
+    29.60422
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "sourceType": "the Ministry of Tourism / ONT site has an empty documentation page, no interactive map, no VTT/MTB content and no GPX/KML/GeoJSON; OBPE publishes news and a 2016 Kibira prose guide with schematic maps and no coordinates, and Kibira and Ruvubu park plans list trail names and lengths only with a georeferenced park map still to be produced; IGEBU's price list marks every product paid, leaves the shapefile/GeoTIFF column blank and offers no free download or open licence; the Bureau de Centralisation Geomatique (BCG) shares data by signed convention only and its tourist-map viewer exposes no retrievable export or licence; INSBU Burundi Open Data has an open licence but statistics only with no geospatial or route layers; the World Bank Burundi Roads layer is a 2009 national road inventory, not named MTB routes"
+  },
+  {
+   "id": "bi-cankuzo",
+   "region": "Cankuzo",
+   "country": "Burundi",
+   "extract": "africa/burundi/burundi",
+   "bbox": [
+    -3.3831,
+    30.28893,
+    -2.899,
+    30.83396
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "sourceType": "the Ministry of Tourism / ONT site has an empty documentation page, no interactive map, no VTT/MTB content and no GPX/KML/GeoJSON; OBPE publishes news and a 2016 Kibira prose guide with schematic maps and no coordinates, and Kibira and Ruvubu park plans list trail names and lengths only with a georeferenced park map still to be produced; IGEBU's price list marks every product paid, leaves the shapefile/GeoTIFF column blank and offers no free download or open licence; the Bureau de Centralisation Geomatique (BCG) shares data by signed convention only and its tourist-map viewer exposes no retrievable export or licence; INSBU Burundi Open Data has an open licence but statistics only with no geospatial or route layers; the World Bank Burundi Roads layer is a 2009 national road inventory, not named MTB routes"
+  },
+  {
+   "id": "bi-cibitoke",
+   "region": "Cibitoke",
+   "country": "Burundi",
+   "extract": "africa/burundi/burundi",
+   "bbox": [
+    -3.10419,
+    28.98689,
+    -2.59462,
+    29.49487
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "sourceType": "the Ministry of Tourism / ONT site has an empty documentation page, no interactive map, no VTT/MTB content and no GPX/KML/GeoJSON; OBPE publishes news and a 2016 Kibira prose guide with schematic maps and no coordinates, and Kibira and Ruvubu park plans list trail names and lengths only with a georeferenced park map still to be produced; IGEBU's price list marks every product paid, leaves the shapefile/GeoTIFF column blank and offers no free download or open licence; the Bureau de Centralisation Geomatique (BCG) shares data by signed convention only and its tourist-map viewer exposes no retrievable export or licence; INSBU Burundi Open Data has an open licence but statistics only with no geospatial or route layers; the World Bank Burundi Roads layer is a 2009 national road inventory, not named MTB routes"
+  },
+  {
+   "id": "bi-kayanza",
+   "region": "Kayanza",
+   "country": "Burundi",
+   "extract": "africa/burundi/burundi",
+   "bbox": [
+    -3.20032,
+    29.44468,
+    -2.78768,
+    29.878
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "sourceType": "the Ministry of Tourism / ONT site has an empty documentation page, no interactive map, no VTT/MTB content and no GPX/KML/GeoJSON; OBPE publishes news and a 2016 Kibira prose guide with schematic maps and no coordinates, and Kibira and Ruvubu park plans list trail names and lengths only with a georeferenced park map still to be produced; IGEBU's price list marks every product paid, leaves the shapefile/GeoTIFF column blank and offers no free download or open licence; the Bureau de Centralisation Geomatique (BCG) shares data by signed convention only and its tourist-map viewer exposes no retrievable export or licence; INSBU Burundi Open Data has an open licence but statistics only with no geospatial or route layers; the World Bank Burundi Roads layer is a 2009 national road inventory, not named MTB routes"
+  },
+  {
+   "id": "bi-kirundo",
+   "region": "Kirundo",
+   "country": "Burundi",
+   "extract": "africa/burundi/burundi",
+   "bbox": [
+    -2.78097,
+    29.90373,
+    -2.3166,
+    30.42619
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "sourceType": "the Ministry of Tourism / ONT site has an empty documentation page, no interactive map, no VTT/MTB content and no GPX/KML/GeoJSON; OBPE publishes news and a 2016 Kibira prose guide with schematic maps and no coordinates, and Kibira and Ruvubu park plans list trail names and lengths only with a georeferenced park map still to be produced; IGEBU's price list marks every product paid, leaves the shapefile/GeoTIFF column blank and offers no free download or open licence; the Bureau de Centralisation Geomatique (BCG) shares data by signed convention only and its tourist-map viewer exposes no retrievable export or licence; INSBU Burundi Open Data has an open licence but statistics only with no geospatial or route layers; the World Bank Burundi Roads layer is a 2009 national road inventory, not named MTB routes"
+  },
+  {
+   "id": "bi-makamba",
+   "region": "Makamba",
+   "country": "Burundi",
+   "extract": "africa/burundi/burundi",
+   "bbox": [
+    -4.46334,
+    29.36722,
+    -3.94271,
+    30.17585
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "sourceType": "the Ministry of Tourism / ONT site has an empty documentation page, no interactive map, no VTT/MTB content and no GPX/KML/GeoJSON; OBPE publishes news and a 2016 Kibira prose guide with schematic maps and no coordinates, and Kibira and Ruvubu park plans list trail names and lengths only with a georeferenced park map still to be produced; IGEBU's price list marks every product paid, leaves the shapefile/GeoTIFF column blank and offers no free download or open licence; the Bureau de Centralisation Geomatique (BCG) shares data by signed convention only and its tourist-map viewer exposes no retrievable export or licence; INSBU Burundi Open Data has an open licence but statistics only with no geospatial or route layers; the World Bank Burundi Roads layer is a 2009 national road inventory, not named MTB routes"
+  },
+  {
+   "id": "bi-muyinga",
+   "region": "Muyinga",
+   "country": "Burundi",
+   "extract": "africa/burundi/burundi",
+   "bbox": [
+    -3.14508,
+    30.07809,
+    -2.30306,
+    30.5546
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "sourceType": "the Ministry of Tourism / ONT site has an empty documentation page, no interactive map, no VTT/MTB content and no GPX/KML/GeoJSON; OBPE publishes news and a 2016 Kibira prose guide with schematic maps and no coordinates, and Kibira and Ruvubu park plans list trail names and lengths only with a georeferenced park map still to be produced; IGEBU's price list marks every product paid, leaves the shapefile/GeoTIFF column blank and offers no free download or open licence; the Bureau de Centralisation Geomatique (BCG) shares data by signed convention only and its tourist-map viewer exposes no retrievable export or licence; INSBU Burundi Open Data has an open licence but statistics only with no geospatial or route layers; the World Bank Burundi Roads layer is a 2009 national road inventory, not named MTB routes"
+  },
+  {
+   "id": "bi-ngozi",
+   "region": "Ngozi",
+   "country": "Burundi",
+   "extract": "africa/burundi/burundi",
+   "bbox": [
+    -3.08694,
+    29.60505,
+    -2.63795,
+    30.18703
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "sourceType": "the Ministry of Tourism / ONT site has an empty documentation page, no interactive map, no VTT/MTB content and no GPX/KML/GeoJSON; OBPE publishes news and a 2016 Kibira prose guide with schematic maps and no coordinates, and Kibira and Ruvubu park plans list trail names and lengths only with a georeferenced park map still to be produced; IGEBU's price list marks every product paid, leaves the shapefile/GeoTIFF column blank and offers no free download or open licence; the Bureau de Centralisation Geomatique (BCG) shares data by signed convention only and its tourist-map viewer exposes no retrievable export or licence; INSBU Burundi Open Data has an open licence but statistics only with no geospatial or route layers; the World Bank Burundi Roads layer is a 2009 national road inventory, not named MTB routes"
+  },
+  {
+   "id": "bi-rutana",
+   "region": "Rutana",
+   "country": "Burundi",
+   "extract": "africa/burundi/burundi",
+   "bbox": [
+    -4.13551,
+    29.88162,
+    -3.63585,
+    30.385
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "sourceType": "the Ministry of Tourism / ONT site has an empty documentation page, no interactive map, no VTT/MTB content and no GPX/KML/GeoJSON; OBPE publishes news and a 2016 Kibira prose guide with schematic maps and no coordinates, and Kibira and Ruvubu park plans list trail names and lengths only with a georeferenced park map still to be produced; IGEBU's price list marks every product paid, leaves the shapefile/GeoTIFF column blank and offers no free download or open licence; the Bureau de Centralisation Geomatique (BCG) shares data by signed convention only and its tourist-map viewer exposes no retrievable export or licence; INSBU Burundi Open Data has an open licence but statistics only with no geospatial or route layers; the World Bank Burundi Roads layer is a 2009 national road inventory, not named MTB routes"
+  },
+  {
+   "id": "bi-ruyigi",
+   "region": "Ruyigi",
+   "country": "Burundi",
+   "extract": "africa/burundi/burundi",
+   "bbox": [
+    -3.70434,
+    30.03809,
+    -3.18518,
+    30.64043
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Ministry of Tourism/ONT has no map or download, OBPE and park plans publish prose and schematic maps without coordinates, IGEBU products are paid with no open licence or shapefiles, BCG shares by convention only, INSBU open data is statistics only, and the World Bank roads layer is a general road inventory. No map-data trails were found.",
+   "sourceType": "the Ministry of Tourism / ONT site has an empty documentation page, no interactive map, no VTT/MTB content and no GPX/KML/GeoJSON; OBPE publishes news and a 2016 Kibira prose guide with schematic maps and no coordinates, and Kibira and Ruvubu park plans list trail names and lengths only with a georeferenced park map still to be produced; IGEBU's price list marks every product paid, leaves the shapefile/GeoTIFF column blank and offers no free download or open licence; the Bureau de Centralisation Geomatique (BCG) shares data by signed convention only and its tourist-map viewer exposes no retrievable export or licence; INSBU Burundi Open Data has an open licence but statistics only with no geospatial or route layers; the World Bank Burundi Roads layer is a 2009 national road inventory, not named MTB routes"
   },
   {
    "id": "bike-park-wales-wales",
@@ -40946,6 +41085,102 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "ye-abyan",
+   "region": "Abyan",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    12.93618,
+    45.09946,
+    14.30243,
+    47.32448
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
+   "id": "ye-adan",
+   "region": "`Adan",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    12.67015,
+    44.41469,
+    12.92471,
+    45.09319
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
+   "id": "ye-al-bayda",
+   "region": "Al Bayda'",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    13.8228,
+    44.63038,
+    14.81426,
+    46.04384
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
+   "id": "ye-al-dali",
+   "region": "Al Dali'",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    13.5168,
+    44.40693,
+    14.22166,
+    45.18048
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
    "id": "ye-al-hudaydah",
    "region": "Al Hudaydah",
    "country": "Yemen",
@@ -41018,6 +41253,102 @@
    "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
   },
   {
+   "id": "ye-al-mahwit",
+   "region": "Al Mahwit",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    15.04425,
+    43.31387,
+    15.56368,
+    43.98422
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
+   "id": "ye-amanat-al-asimah",
+   "region": "Amanat Al Asimah",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    15.29338,
+    44.1198,
+    15.61192,
+    44.39942
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
+   "id": "ye-amran",
+   "region": "Amran",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    15.50474,
+    43.59551,
+    16.67898,
+    44.42585
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
+   "id": "ye-dhamar",
+   "region": "Dhamar",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    14.07604,
+    43.53159,
+    15.02937,
+    44.86871
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
    "id": "ye-hadramawt",
    "region": "Hadramawt",
    "country": "Yemen",
@@ -41066,6 +41397,102 @@
    "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
   },
   {
+   "id": "ye-ibb",
+   "region": "Ibb",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    13.70301,
+    43.68429,
+    14.44356,
+    44.71802
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
+   "id": "ye-lahij",
+   "region": "Lahij",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    12.59805,
+    43.53075,
+    14.03181,
+    45.41168
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
+   "id": "ye-ma-rib",
+   "region": "Ma'rib",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    14.49772,
+    44.64247,
+    16.14969,
+    46.83273
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
+   "id": "ye-raymah",
+   "region": "Raymah",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    14.37432,
+    43.53453,
+    14.93402,
+    43.98143
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
    "id": "ye-sa-dah",
    "region": "Sa`dah",
    "country": "Yemen",
@@ -41085,6 +41512,54 @@
    "official": 0,
    "mapOnly": 0,
    "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
+   "id": "ye-sana-a",
+   "region": "Sana'a",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    14.75623,
+    43.57102,
+    16.05701,
+    45.16492
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
+  },
+  {
+   "id": "ye-shabwah",
+   "region": "Shabwah",
+   "country": "Yemen",
+   "extract": "asia/yemen/yemen",
+   "bbox": [
+    13.63279,
+    45.52542,
+    15.67517,
+    48.68149
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
    "areas": 0,
    "note": "no reusable MTB route-line feed: YRSGISC and GASUP publish no geodata downloads and reserve all rights, CSO/OCHA layers are administrative polygons only, environment and Socotra sources publish protected-area polygons and PDF maps without routes, tourism pages are prose or raster maps without MTB products, and no national open-data portal or geoportal exists. No map-data trails were found.",
    "sourceType": "the Yemen Remote Sensing and GIS Centre (YRSGISC) and the General Authority for Lands, Survey and Urban Planning (GASUP) publish no geodata download area, web service or trail layer and reserve all rights; the Central Statistical Organization GIS Center interactive maps are coming soon and its OCHA-released COD-AB geometry is administrative boundaries only under CC BY 3.0 IGO; the Ministry of Water and Environment / CBD Clearing-House and the Socotra World Heritage nomination publish protected-area polygons and PDF maps without routes or an open licence; the Yemen Tourism Promotion Board adventure pages and National Information Centre maps are prose or raster images without GPS lines or MTB products; no national open-data portal or official geoportal exists"
