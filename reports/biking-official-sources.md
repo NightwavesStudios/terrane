@@ -1549,3 +1549,26 @@ The other 19 regions had no candidates. Batch 46 adds **0 published trails, 0 ri
 Totals after batch 46: **106,169 published trails** (8,362 official, 97,807 map-only), **1,020 riding areas**, **91,830 withheld**, **1,394 sources**. Queue: **3,534 regions — 1,503 done, 0 failed, 2,031 queued** (next is `mn-bulgan`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Uruguay (57 MB) and Mongolia (63 MB) extracts were deleted after the crawl (120 MB total); `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 46 is committed locally and held for the next round because main was pushed at 14:35 UTC, less than an hour before this commit.
+
+## Batch 47: remaining 13 Mongolia aimags, all 5 Togo regions and first 7 Nicaragua departments
+
+The held batch-46 commit `ee1f62de` was pushed to `main` after the one-hour idle window. Remote `main` had moved to `87873534` (commit time 14:36:07 UTC, "Add International batches 276 and 277."). I fetched, rebased onto `87873534`, `validate:biking` passed 41 checks, re-checked the head at 15:36 UTC (still `87873534`), and the push succeeded once as `5a33fe84` at 15:36 UTC on 2026-12-18.
+
+Batch 47 worked the next 25 admin-1 entries in queue order on 2026-12-18: the remaining 13 Mongolia aimags (Bulgan, Uvs, Selenge, Dzavhan, Hentiy, Darhan-Uul, Töv, Arhangay, Orhon, Dundgovi, Övörhangay, Govĭ-Sümber and Ulaanbaatar), all 5 Togo regions (Savanes, Kara, Centre (Togo), Plateaux (Togo) and Maritime) and the first 7 Nicaragua departments (Rio San Juan, Atlántico Norte, Jinotega, Nueva Segovia, Chinandega, Madriz and Rivas). The Mongolia and Togo queues are now complete; the queue next continues at `ni-atlantico-sur` in Nicaragua.
+
+Official check — Mongolia: unchanged from batch 46 and applied to the 13 remaining aimags; no reusable MTB route-line feed (Ministry and tourism pages describe cycling tours without route lines; ALAGaC and the Open Data Portal have basic spatial data but no trail layer). Sources: https://en.gazar.gov.mn/p/oron-zajn-neelttej-g-gd-l, https://www.nsdi.gov.mn/.
+
+Official check — Togo: geodata.gouv.tg publishes 177 public infrastructure datasets (CSV, XLSX, KML, GeoJSON, SHP) across 15 sectors including culture/tourism, transport and sport, but they cover socio-economic infrastructure — classified roads, road network, sidewalks, transport buildings, sports facilities, protected forests — with no recreational trails or MTB routes. opendata.gouv.tg holds statistics and administrative datasets. Togo Tourisme describes VTT as an activity without route files; the Togo Jungle Challenge article describes an event without GPX tracks; community GPX sites are not official. No reusable official MTB route-line feed exists. Sources: https://geodata.gouv.tg/donnees, https://geodata.gouv.tg/informations-juridiques, http://opendata.gouv.tg/, https://togotourisme.tg/destinations/region-des-plateaux.
+
+Official check — Nicaragua: INTUR news and Visit Nicaragua cycling pages describe routes and events in text without downloadable tracks; INETER's IDEC geospatial portal publishes cadastre, boundaries and base layers but no MTB trail layer; community GPX platforms are not official. No reusable official MTB route-line feed exists. Sources: https://www.intur.gob.ni/2016/03/15/ciclismo-montana-recreativo, https://www.visitanicaragua.com/en/donde-hacer-ciclismo-en-nicaragua, https://idec.ineter.gob.ni/.
+
+Each region records its check and any mapped trails stay map-only with the existing badge. The crawl found candidates in 4 regions:
+- **Kara and Centre (Togo):** each had 3 short map-only candidates — Acceso a parking (0.03 km), Senda de acceso (0.24 km) and acceso principal (0.02 km) — all withheld by the length filter.
+- **Madriz (Nicaragua):** Carretera al Salto (2.12 km) withheld by the overlap filter as a duplicate of an existing region record at the same name and point.
+- **Chinandega (Nicaragua):** Pikin Guerrero - Apastepe (6.92 km) and Volcán San Cristóbal (2.64 km) withheld by the overlap filter as duplicates.
+
+The other 21 regions had no candidates. Batch 47 adds **0 published trails, 0 riding areas and 9 withheld entries** (6 length and 3 duplicate), and adds 25 official-check sources; the overlap filter dropped 3.
+
+Totals after batch 47: **106,169 published trails** (8,362 official, 97,807 map-only), **1,020 riding areas**, **91,839 withheld**, **1,419 sources**. Queue: **3,534 regions — 1,528 done, 0 failed, 2,006 queued** (next is `ni-atlantico-sur`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Mongolia (63 MB), Togo (63 MB) and Nicaragua (63 MB) extracts were deleted after the crawl (189 MB total); `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 47 is committed locally and held for the next round because main was pushed at 15:36 UTC, less than an hour before this commit.
