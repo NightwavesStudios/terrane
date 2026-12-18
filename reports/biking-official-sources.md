@@ -1617,3 +1617,23 @@ The other 20 regions — including Santiago de Cuba, all 5 Rwanda provinces and 
 Totals after batch 49: **106,169 published trails** (8,362 official, 97,807 map-only), **1,020 riding areas**, **91,878 withheld**, **1,469 sources**. Queue: **3,534 regions — 1,578 done, 0 failed, 1,956 queued** (next is `ly-an-nuqat-al-khams`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Cuba (64 MB), Rwanda (70 MB), Honduras (74 MB) and Libya (77 MB) extracts were deleted after the crawl (285 MB total); `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 49 is committed locally and held for the next round because main was pushed at 18:51 UTC, less than an hour before this commit.
+
+## Batch 50: remaining 21 Libya districts and first 4 Kyrgyzstan provinces
+
+The held batch-49 commit `69fa200c` was pushed to `main` as `e3d0d606` at 20:18 UTC on 2026-12-18. Remote `main` moved to `87cef6c9` (commit time 19:18:11 UTC, "Add International batches 282 and 283.") while this batch was prepared; the held commit was rebased onto `87cef6c9`, `validate:biking` passed 41 checks, and it was pushed once at 20:18 UTC after the head was re-checked and main had been idle for more than an hour.
+
+Batch 50 worked the next 25 admin-1 entries in queue order on 2026-12-18: the remaining 21 Libya districts (An Nuqat al Khams, Al Kufrah, Murzuq, Al Butnan, Ajdabiya, Ash Shati', Ghat, Surt, Misratah, Al Marqab, Tajura' wa an Nawahi al Arba, Az Zawiyah, Al Qubbah, Al Jabal al Akhdar, Al Marj, Benghazi, Al Jifarah, Mizdah, Al Jufrah, Sabha and Wadi al Hayaa; this completes the Libya queue entries) and the first 4 Kyrgyzstan provinces (Ysyk-Köl, Naryn, Osh and Chuy). The queue next continues at `kg-talas` in Kyrgyzstan.
+
+Official check — Libya: unchanged from batch 49 and applied to the 21 remaining districts; no reusable MTB route-line feed (Visit Libya presents destinations in text and images without route lines or GPX; no open geospatial trail layer; community GPX sites are not official). Sources: https://tidclibya2026.github.io/visitlibya/experiences.html, https://tidclibya2026.github.io/visitlibya/index.html.
+
+Official check — Kyrgyzstan: the State Agency for Tourism Development (tourism.gov.kg) publishes tourism statistics, strategy and destination promotion without route-line files; Visit Kyrgyzstan describes mountain-bike rides in text without GPX downloads; the Destination Jyrgalan Kyrgyzstan Biking Trails catalog is a PDF without vector tracks; Silk Road Mountain Race tracks sit on a private event's Ride with GPS account; the national geoportal publishes base, cadastral and thematic layers but no MTB trail layer; freebike.kg and other GPX sites are community platforms, not official. No reusable official MTB route-line feed exists. Sources: https://tourism.gov.kg/, https://visitkyrgyzstan.org/mountain-biking, https://jyrgalan.com/what-to-do/mountain-biking, https://visitkyrgyzstan.org/destinations.
+
+Each region records its check and any mapped trails stay map-only with the existing badge. The crawl found candidates only in 2 Kyrgyzstan provinces:
+- **Ysyk-Köl:** one map-only candidate, На 100 озёр (0.38 km), passed the length filter and the overlap filter and is published with the map-only badge, with 1 riding area.
+- **Chuy:** Брод (0.01 km) was withheld by the length filter, and Wild Cherry (0.87 km) was withheld by the overlap filter as a duplicate of an existing region record at the same name and point.
+
+The other 23 regions, including all 21 Libya districts, Naryn and Osh, had no candidates. Batch 50 adds **1 published map-only trail, 1 riding area and 2 withheld entries** (1 length and 1 duplicate), and adds 25 official-check sources; the overlap filter dropped 1.
+
+Totals after batch 50: **106,170 published trails** (8,362 official, 97,808 map-only), **1,021 riding areas**, **91,880 withheld**, **1,494 sources**. Queue: **3,534 regions — 1,603 done, 0 failed, 1,931 queued** (next is `kg-talas`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Libya and Kyrgyzstan extracts were deleted after the crawl (crawl reports 154 MB deleted; the files were listed as 77 MB and 78 MB); `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 50 is committed locally and held for the next round because main was pushed at 20:18 UTC, less than an hour before this commit.

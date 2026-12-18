@@ -1,0 +1,35 @@
+{
+ "regionId": "kg-chuy",
+ "region": "Chuy",
+ "country": "Kyrgyzstan",
+ "generated": "2026-12-18",
+ "bbox": [
+  41.86437,
+  73.06896,
+  43.2617,
+  77.2223
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-18"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Брод",
+   "parent": "Chuy",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Wild Cherry",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
