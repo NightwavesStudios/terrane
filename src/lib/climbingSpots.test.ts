@@ -273,9 +273,10 @@ describe("climbing spot catalogue", () => {
       coordinates.mapped + coordinates.coarse + coordinates.missing,
     ).toBe(CLIMBING_SPOTS_META.count);
 
-    /* The audit fixes replaced 33 whole-degree map points and left 79 coarse
-       source rows, all sections; the page relies on this count. */
-    expect(coordinates.coarse).toBe(79);
+    /* The audit fixes replaced 33 whole-degree map points and left 80 coarse
+       source rows (79 after batch 282, plus one new coarse row); the page
+       relies on this count. */
+    expect(coordinates.coarse).toBe(80);
     expect(coordinates.missing).toBeLessThan(10);
   });
 
