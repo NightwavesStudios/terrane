@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "The crawl ledger. `done` is what each finished region produced, `failed` is what could not be read and why, `queued` is what is still to do. A run skips a region that is in `done`, so the crawl continues from here.",
  "queue": {
   "file": "data/biking/crawl/queue.json",
@@ -8,142 +8,17 @@
  },
  "counts": {
   "regions": 3534,
-  "done": 1128,
+  "done": 1153,
   "failed": 0,
-  "queued": 2406,
+  "queued": 2381,
   "trails": 107383,
   "official": 8238,
   "mapOnly": 99145,
-  "withheld": 89683,
+  "withheld": 89686,
   "areas": 991,
-  "empty": 659
+  "empty": 684
  },
  "queued": [
-  {
-   "id": "ga-ogooue-ivindo",
-   "region": "Ogooué-Ivindo",
-   "country": "Gabon"
-  },
-  {
-   "id": "ga-haut-ogooue",
-   "region": "Haut-Ogooué",
-   "country": "Gabon"
-  },
-  {
-   "id": "ga-ogooue-lolo",
-   "region": "Ogooué-Lolo",
-   "country": "Gabon"
-  },
-  {
-   "id": "ga-ngounie",
-   "region": "Ngounié",
-   "country": "Gabon"
-  },
-  {
-   "id": "ga-nyanga",
-   "region": "Nyanga",
-   "country": "Gabon"
-  },
-  {
-   "id": "ga-estuaire",
-   "region": "Estuaire",
-   "country": "Gabon"
-  },
-  {
-   "id": "ga-ogooue-maritime",
-   "region": "Ogooué-Maritime",
-   "country": "Gabon"
-  },
-  {
-   "id": "ga-moyen-ogooue",
-   "region": "Moyen-Ogooué",
-   "country": "Gabon"
-  },
-  {
-   "id": "gl-kommuneqarfik-sermersooq",
-   "region": "Kommuneqarfik Sermersooq",
-   "country": "Greenland"
-  },
-  {
-   "id": "gl-nationalparken",
-   "region": "Nationalparken",
-   "country": "Greenland"
-  },
-  {
-   "id": "gl-qaasuitsup-kommunia",
-   "region": "Qaasuitsup Kommunia",
-   "country": "Greenland"
-  },
-  {
-   "id": "gl-pituffik",
-   "region": "Pituffik",
-   "country": "Greenland"
-  },
-  {
-   "id": "gl-qeqqata-kommunia",
-   "region": "Qeqqata Kommunia",
-   "country": "Greenland"
-  },
-  {
-   "id": "gl-kommune-kujalleq",
-   "region": "Kommune Kujalleq",
-   "country": "Greenland"
-  },
-  {
-   "id": "sz-lubombo",
-   "region": "Lubombo",
-   "country": "eSwatini"
-  },
-  {
-   "id": "sz-hhohho",
-   "region": "Hhohho",
-   "country": "eSwatini"
-  },
-  {
-   "id": "sz-manzini",
-   "region": "Manzini",
-   "country": "eSwatini"
-  },
-  {
-   "id": "sz-shiselweni",
-   "region": "Shiselweni",
-   "country": "eSwatini"
-  },
-  {
-   "id": "mr-tiris-zemmour",
-   "region": "Tiris Zemmour",
-   "country": "Mauritania"
-  },
-  {
-   "id": "mr-dakhlet-nouadhibou",
-   "region": "Dakhlet Nouadhibou",
-   "country": "Mauritania"
-  },
-  {
-   "id": "mr-adrar",
-   "region": "Adrar",
-   "country": "Mauritania"
-  },
-  {
-   "id": "mr-brakna",
-   "region": "Brakna",
-   "country": "Mauritania"
-  },
-  {
-   "id": "mr-trarza",
-   "region": "Trarza",
-   "country": "Mauritania"
-  },
-  {
-   "id": "mr-gorgol",
-   "region": "Gorgol",
-   "country": "Mauritania"
-  },
-  {
-   "id": "mr-guidimaka",
-   "region": "Guidimaka",
-   "country": "Mauritania"
-  },
   {
    "id": "mr-hodh-ech-chargui",
    "region": "Hodh ech Chargui",
@@ -18711,6 +18586,198 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "ga-estuaire",
+   "region": "Estuaire",
+   "country": "Gabon",
+   "extract": "africa/gabon/gabon",
+   "bbox": [
+    -0.578,
+    9.29884,
+    1.06126,
+    10.97399
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "sourceType": "ANPN park pages could not be retrieved and park trails appear as named walks in reports without coordinate files, while Minkebe's management plan lists trail geometry as a data gap; AGEOS publishes news and service descriptions for an imagery geoportal with no public vector catalogue or licence; no national geoportal or open data portal exists and Gabon Eco offers statistical indicators only; UGEO is a university GeoNode whose 12 layers are OSM and GADM derivatives; tourism sites are promotional or a hobby Vercel map with point markers only; the WRI Atlas Forestier roads and park boundaries are unlicensed for redistribution and not MTB routes; Gabon VTT and Nomad coverage is journalistic with no geometry"
+  },
+  {
+   "id": "ga-haut-ogooue",
+   "region": "Haut-Ogooué",
+   "country": "Gabon",
+   "extract": "africa/gabon/gabon",
+   "bbox": [
+    -2.5016,
+    12.74101,
+    0.04067,
+    14.49899
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "sourceType": "ANPN park pages could not be retrieved and park trails appear as named walks in reports without coordinate files, while Minkebe's management plan lists trail geometry as a data gap; AGEOS publishes news and service descriptions for an imagery geoportal with no public vector catalogue or licence; no national geoportal or open data portal exists and Gabon Eco offers statistical indicators only; UGEO is a university GeoNode whose 12 layers are OSM and GADM derivatives; tourism sites are promotional or a hobby Vercel map with point markers only; the WRI Atlas Forestier roads and park boundaries are unlicensed for redistribution and not MTB routes; Gabon VTT and Nomad coverage is journalistic with no geometry"
+  },
+  {
+   "id": "ga-moyen-ogooue",
+   "region": "Moyen-Ogooué",
+   "country": "Gabon",
+   "extract": "africa/gabon/gabon",
+   "bbox": [
+    -1.25548,
+    9.56188,
+    0.23528,
+    11.58284
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "sourceType": "ANPN park pages could not be retrieved and park trails appear as named walks in reports without coordinate files, while Minkebe's management plan lists trail geometry as a data gap; AGEOS publishes news and service descriptions for an imagery geoportal with no public vector catalogue or licence; no national geoportal or open data portal exists and Gabon Eco offers statistical indicators only; UGEO is a university GeoNode whose 12 layers are OSM and GADM derivatives; tourism sites are promotional or a hobby Vercel map with point markers only; the WRI Atlas Forestier roads and park boundaries are unlicensed for redistribution and not MTB routes; Gabon VTT and Nomad coverage is journalistic with no geometry"
+  },
+  {
+   "id": "ga-ngounie",
+   "region": "Ngounié",
+   "country": "Gabon",
+   "extract": "africa/gabon/gabon",
+   "bbox": [
+    -2.805,
+    9.8724,
+    -0.57537,
+    12.49978
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "sourceType": "ANPN park pages could not be retrieved and park trails appear as named walks in reports without coordinate files, while Minkebe's management plan lists trail geometry as a data gap; AGEOS publishes news and service descriptions for an imagery geoportal with no public vector catalogue or licence; no national geoportal or open data portal exists and Gabon Eco offers statistical indicators only; UGEO is a university GeoNode whose 12 layers are OSM and GADM derivatives; tourism sites are promotional or a hobby Vercel map with point markers only; the WRI Atlas Forestier roads and park boundaries are unlicensed for redistribution and not MTB routes; Gabon VTT and Nomad coverage is journalistic with no geometry"
+  },
+  {
+   "id": "ga-nyanga",
+   "region": "Nyanga",
+   "country": "Gabon",
+   "extract": "africa/gabon/gabon",
+   "bbox": [
+    -3.93686,
+    9.96172,
+    -2.25376,
+    11.95491
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "sourceType": "ANPN park pages could not be retrieved and park trails appear as named walks in reports without coordinate files, while Minkebe's management plan lists trail geometry as a data gap; AGEOS publishes news and service descriptions for an imagery geoportal with no public vector catalogue or licence; no national geoportal or open data portal exists and Gabon Eco offers statistical indicators only; UGEO is a university GeoNode whose 12 layers are OSM and GADM derivatives; tourism sites are promotional or a hobby Vercel map with point markers only; the WRI Atlas Forestier roads and park boundaries are unlicensed for redistribution and not MTB routes; Gabon VTT and Nomad coverage is journalistic with no geometry"
+  },
+  {
+   "id": "ga-ogooue-ivindo",
+   "region": "Ogooué-Ivindo",
+   "country": "Gabon",
+   "extract": "africa/gabon/gabon",
+   "bbox": [
+    -0.75349,
+    11.28012,
+    1.43444,
+    14.46809
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "sourceType": "ANPN park pages could not be retrieved and park trails appear as named walks in reports without coordinate files, while Minkebe's management plan lists trail geometry as a data gap; AGEOS publishes news and service descriptions for an imagery geoportal with no public vector catalogue or licence; no national geoportal or open data portal exists and Gabon Eco offers statistical indicators only; UGEO is a university GeoNode whose 12 layers are OSM and GADM derivatives; tourism sites are promotional or a hobby Vercel map with point markers only; the WRI Atlas Forestier roads and park boundaries are unlicensed for redistribution and not MTB routes; Gabon VTT and Nomad coverage is journalistic with no geometry"
+  },
+  {
+   "id": "ga-ogooue-lolo",
+   "region": "Ogooué-Lolo",
+   "country": "Gabon",
+   "extract": "africa/gabon/gabon",
+   "bbox": [
+    -1.92489,
+    11.49783,
+    0.28143,
+    13.559
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "sourceType": "ANPN park pages could not be retrieved and park trails appear as named walks in reports without coordinate files, while Minkebe's management plan lists trail geometry as a data gap; AGEOS publishes news and service descriptions for an imagery geoportal with no public vector catalogue or licence; no national geoportal or open data portal exists and Gabon Eco offers statistical indicators only; UGEO is a university GeoNode whose 12 layers are OSM and GADM derivatives; tourism sites are promotional or a hobby Vercel map with point markers only; the WRI Atlas Forestier roads and park boundaries are unlicensed for redistribution and not MTB routes; Gabon VTT and Nomad coverage is journalistic with no geometry"
+  },
+  {
+   "id": "ga-ogooue-maritime",
+   "region": "Ogooué-Maritime",
+   "country": "Gabon",
+   "extract": "africa/gabon/gabon",
+   "bbox": [
+    -2.74541,
+    8.69557,
+    -0.27165,
+    10.60714
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ANPN has no public trail geometry, AGEOS is imagery only, no national geoportal or open-data portal exists, UGEO is OSM-derived, tourism content is promotional, and the Atlas Forestier layers are roads and boundaries under restrictive terms. No map-data trails were found.",
+   "sourceType": "ANPN park pages could not be retrieved and park trails appear as named walks in reports without coordinate files, while Minkebe's management plan lists trail geometry as a data gap; AGEOS publishes news and service descriptions for an imagery geoportal with no public vector catalogue or licence; no national geoportal or open data portal exists and Gabon Eco offers statistical indicators only; UGEO is a university GeoNode whose 12 layers are OSM and GADM derivatives; tourism sites are promotional or a hobby Vercel map with point markers only; the WRI Atlas Forestier roads and park boundaries are unlicensed for redistribution and not MTB routes; Gabon VTT and Nomad coverage is journalistic with no geometry"
+  },
+  {
    "id": "ga-wouleu-ntem",
    "region": "Wouleu-Ntem",
    "country": "Gabon",
@@ -18940,6 +19007,150 @@
    "withheld": 13,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "gl-kommune-kujalleq",
+   "region": "Kommune Kujalleq",
+   "country": "Greenland",
+   "extract": "north-america/greenland/greenland",
+   "bbox": [
+    59.79263,
+    -48.24267,
+    62.75959,
+    -42.08239
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable named MTB route-line feed: SDFI and Asiaq open layers are unnamed paths and tracks, NunaGIS and Grunddata have no trail layer, tourism bodies have prose or PDF maps, and hiking GPX files carry copyright with no reuse licence. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable named MTB route-line feed: SDFI and Asiaq open layers are unnamed paths and tracks, NunaGIS and Grunddata have no trail layer, tourism bodies have prose or PDF maps, and hiking GPX files carry copyright with no reuse licence. No map-data trails were found.",
+   "sourceType": "Dataforsyningen's Åbent Land Grønland is CC BY 4.0 with GeoPackage line objects for unnamed roads, wheel tracks and paths, and Asiaq settlement basic maps have paths with free attribution terms, but neither has named routes, route IDs or cycling designations; NunaGIS web services list no trail or cycling layer; Naalakkersuisut Grunddata registers cover addresses, buildings, place names and areas without paths; Visit Greenland describes MTB areas in prose with no route files or licence; hiking.gl, Arctic Circle Trail and Visit Nuuk publish hiking GPX tracks under copyright with no reuse licence; South Greenland publishes PDF map sheets only; Qeqqata's Arctic Circle road and Avannaata's municipal plan trail networks are text and PDF maps only"
+  },
+  {
+   "id": "gl-kommuneqarfik-sermersooq",
+   "region": "Kommuneqarfik Sermersooq",
+   "country": "Greenland",
+   "extract": "north-america/greenland/greenland",
+   "bbox": [
+    60.96455,
+    -52.19456,
+    71.94284,
+    -21.4768
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable named MTB route-line feed: SDFI and Asiaq open layers are unnamed paths and tracks, NunaGIS and Grunddata have no trail layer, tourism bodies have prose or PDF maps, and hiking GPX files carry copyright with no reuse licence. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable named MTB route-line feed: SDFI and Asiaq open layers are unnamed paths and tracks, NunaGIS and Grunddata have no trail layer, tourism bodies have prose or PDF maps, and hiking GPX files carry copyright with no reuse licence. No map-data trails were found.",
+   "sourceType": "Dataforsyningen's Åbent Land Grønland is CC BY 4.0 with GeoPackage line objects for unnamed roads, wheel tracks and paths, and Asiaq settlement basic maps have paths with free attribution terms, but neither has named routes, route IDs or cycling designations; NunaGIS web services list no trail or cycling layer; Naalakkersuisut Grunddata registers cover addresses, buildings, place names and areas without paths; Visit Greenland describes MTB areas in prose with no route files or licence; hiking.gl, Arctic Circle Trail and Visit Nuuk publish hiking GPX tracks under copyright with no reuse licence; South Greenland publishes PDF map sheets only; Qeqqata's Arctic Circle road and Avannaata's municipal plan trail networks are text and PDF maps only"
+  },
+  {
+   "id": "gl-nationalparken",
+   "region": "Nationalparken",
+   "country": "Greenland",
+   "extract": "north-america/greenland/greenland",
+   "bbox": [
+    70.99959,
+    -61.85064,
+    83.6341,
+    -11.37682
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable named MTB route-line feed: SDFI and Asiaq open layers are unnamed paths and tracks, NunaGIS and Grunddata have no trail layer, tourism bodies have prose or PDF maps, and hiking GPX files carry copyright with no reuse licence. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable named MTB route-line feed: SDFI and Asiaq open layers are unnamed paths and tracks, NunaGIS and Grunddata have no trail layer, tourism bodies have prose or PDF maps, and hiking GPX files carry copyright with no reuse licence. No map-data trails were found.",
+   "sourceType": "Dataforsyningen's Åbent Land Grønland is CC BY 4.0 with GeoPackage line objects for unnamed roads, wheel tracks and paths, and Asiaq settlement basic maps have paths with free attribution terms, but neither has named routes, route IDs or cycling designations; NunaGIS web services list no trail or cycling layer; Naalakkersuisut Grunddata registers cover addresses, buildings, place names and areas without paths; Visit Greenland describes MTB areas in prose with no route files or licence; hiking.gl, Arctic Circle Trail and Visit Nuuk publish hiking GPX tracks under copyright with no reuse licence; South Greenland publishes PDF map sheets only; Qeqqata's Arctic Circle road and Avannaata's municipal plan trail networks are text and PDF maps only"
+  },
+  {
+   "id": "gl-pituffik",
+   "region": "Pituffik",
+   "country": "Greenland",
+   "extract": "north-america/greenland/greenland",
+   "bbox": [
+    76.30082,
+    -69.0795,
+    76.60075,
+    -67.64282
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable named MTB route-line feed: SDFI and Asiaq open layers are unnamed paths and tracks, NunaGIS and Grunddata have no trail layer, tourism bodies have prose or PDF maps, and hiking GPX files carry copyright with no reuse licence. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable named MTB route-line feed: SDFI and Asiaq open layers are unnamed paths and tracks, NunaGIS and Grunddata have no trail layer, tourism bodies have prose or PDF maps, and hiking GPX files carry copyright with no reuse licence. No map-data trails were found.",
+   "sourceType": "Dataforsyningen's Åbent Land Grønland is CC BY 4.0 with GeoPackage line objects for unnamed roads, wheel tracks and paths, and Asiaq settlement basic maps have paths with free attribution terms, but neither has named routes, route IDs or cycling designations; NunaGIS web services list no trail or cycling layer; Naalakkersuisut Grunddata registers cover addresses, buildings, place names and areas without paths; Visit Greenland describes MTB areas in prose with no route files or licence; hiking.gl, Arctic Circle Trail and Visit Nuuk publish hiking GPX tracks under copyright with no reuse licence; South Greenland publishes PDF map sheets only; Qeqqata's Arctic Circle road and Avannaata's municipal plan trail networks are text and PDF maps only"
+  },
+  {
+   "id": "gl-qaasuitsup-kommunia",
+   "region": "Qaasuitsup Kommunia",
+   "country": "Greenland",
+   "extract": "north-america/greenland/greenland",
+   "bbox": [
+    67.49482,
+    -73.05724,
+    81.22834,
+    -43.99997
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable named MTB route-line feed: SDFI and Asiaq open layers are unnamed paths and tracks, NunaGIS and Grunddata have no trail layer, tourism bodies have prose or PDF maps, and hiking GPX files carry copyright with no reuse licence. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable named MTB route-line feed: SDFI and Asiaq open layers are unnamed paths and tracks, NunaGIS and Grunddata have no trail layer, tourism bodies have prose or PDF maps, and hiking GPX files carry copyright with no reuse licence. No map-data trails were found.",
+   "sourceType": "Dataforsyningen's Åbent Land Grønland is CC BY 4.0 with GeoPackage line objects for unnamed roads, wheel tracks and paths, and Asiaq settlement basic maps have paths with free attribution terms, but neither has named routes, route IDs or cycling designations; NunaGIS web services list no trail or cycling layer; Naalakkersuisut Grunddata registers cover addresses, buildings, place names and areas without paths; Visit Greenland describes MTB areas in prose with no route files or licence; hiking.gl, Arctic Circle Trail and Visit Nuuk publish hiking GPX tracks under copyright with no reuse licence; South Greenland publishes PDF map sheets only; Qeqqata's Arctic Circle road and Avannaata's municipal plan trail networks are text and PDF maps only"
+  },
+  {
+   "id": "gl-qeqqata-kommunia",
+   "region": "Qeqqata Kommunia",
+   "country": "Greenland",
+   "extract": "north-america/greenland/greenland",
+   "bbox": [
+    64.57183,
+    -53.96491,
+    67.76923,
+    -43.99997
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable named MTB route-line feed: SDFI and Asiaq open layers are unnamed paths and tracks, NunaGIS and Grunddata have no trail layer, tourism bodies have prose or PDF maps, and hiking GPX files carry copyright with no reuse licence. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable named MTB route-line feed: SDFI and Asiaq open layers are unnamed paths and tracks, NunaGIS and Grunddata have no trail layer, tourism bodies have prose or PDF maps, and hiking GPX files carry copyright with no reuse licence. No map-data trails were found.",
+   "sourceType": "Dataforsyningen's Åbent Land Grønland is CC BY 4.0 with GeoPackage line objects for unnamed roads, wheel tracks and paths, and Asiaq settlement basic maps have paths with free attribution terms, but neither has named routes, route IDs or cycling designations; NunaGIS web services list no trail or cycling layer; Naalakkersuisut Grunddata registers cover addresses, buildings, place names and areas without paths; Visit Greenland describes MTB areas in prose with no route files or licence; hiking.gl, Arctic Circle Trail and Visit Nuuk publish hiking GPX tracks under copyright with no reuse licence; South Greenland publishes PDF map sheets only; Qeqqata's Arctic Circle road and Avannaata's municipal plan trail networks are text and PDF maps only"
   },
   {
    "id": "gq-annobon",
@@ -27094,6 +27305,174 @@
    "note": "no official source: ANAC, Maputo and Gorongosa pages mention cycling or fat-bike activities but give no named trail lines or dataset. No map-data shapes or point-only records were added."
   },
   {
+   "id": "mr-adrar",
+   "region": "Adrar",
+   "country": "Mauritania",
+   "extract": "africa/mauritania/mauritania",
+   "bbox": [
+    18.55701,
+    -14.2956,
+    24.27597,
+    -6.37163
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "sourceType": "the Office National du Tourisme publishes prose region pages about trekking, camel and 4x4 tourism without a VTT page, GPX or geometry and no licence; Parc National du Banc d'Arguin holds boundary coordinates in text and management plans promise GIS capacity without published route data under all rights reserved; the Open Data for Africa portal has statistical tables under open terms but no geospatial layers; no national open-data portal runs under the 2023 data strategy; TAMKIN is a private statistical platform without route data; Ramsar and UNESCO hold site polygons and centroids only; the Raid TransMauritania fatbike event keeps its GPS traces private for registered participants"
+  },
+  {
+   "id": "mr-brakna",
+   "region": "Brakna",
+   "country": "Mauritania",
+   "extract": "africa/mauritania/mauritania",
+   "bbox": [
+    16.1185,
+    -14.94893,
+    18.55701,
+    -12.31023
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "sourceType": "the Office National du Tourisme publishes prose region pages about trekking, camel and 4x4 tourism without a VTT page, GPX or geometry and no licence; Parc National du Banc d'Arguin holds boundary coordinates in text and management plans promise GIS capacity without published route data under all rights reserved; the Open Data for Africa portal has statistical tables under open terms but no geospatial layers; no national open-data portal runs under the 2023 data strategy; TAMKIN is a private statistical platform without route data; Ramsar and UNESCO hold site polygons and centroids only; the Raid TransMauritania fatbike event keeps its GPS traces private for registered participants"
+  },
+  {
+   "id": "mr-dakhlet-nouadhibou",
+   "region": "Dakhlet Nouadhibou",
+   "country": "Mauritania",
+   "extract": "africa/mauritania/mauritania",
+   "bbox": [
+    19.40827,
+    -17.08118,
+    21.33323,
+    -14.17319
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "sourceType": "the Office National du Tourisme publishes prose region pages about trekking, camel and 4x4 tourism without a VTT page, GPX or geometry and no licence; Parc National du Banc d'Arguin holds boundary coordinates in text and management plans promise GIS capacity without published route data under all rights reserved; the Open Data for Africa portal has statistical tables under open terms but no geospatial layers; no national open-data portal runs under the 2023 data strategy; TAMKIN is a private statistical platform without route data; Ramsar and UNESCO hold site polygons and centroids only; the Raid TransMauritania fatbike event keeps its GPS traces private for registered participants"
+  },
+  {
+   "id": "mr-gorgol",
+   "region": "Gorgol",
+   "country": "Mauritania",
+   "extract": "africa/mauritania/mauritania",
+   "bbox": [
+    15.13114,
+    -13.72278,
+    16.8583,
+    -12.00489
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "sourceType": "the Office National du Tourisme publishes prose region pages about trekking, camel and 4x4 tourism without a VTT page, GPX or geometry and no licence; Parc National du Banc d'Arguin holds boundary coordinates in text and management plans promise GIS capacity without published route data under all rights reserved; the Open Data for Africa portal has statistical tables under open terms but no geospatial layers; no national open-data portal runs under the 2023 data strategy; TAMKIN is a private statistical platform without route data; Ramsar and UNESCO hold site polygons and centroids only; the Raid TransMauritania fatbike event keeps its GPS traces private for registered participants"
+  },
+  {
+   "id": "mr-guidimaka",
+   "region": "Guidimaka",
+   "country": "Mauritania",
+   "extract": "africa/mauritania/mauritania",
+   "bbox": [
+    14.7344,
+    -12.74664,
+    16.05543,
+    -11.50033
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "sourceType": "the Office National du Tourisme publishes prose region pages about trekking, camel and 4x4 tourism without a VTT page, GPX or geometry and no licence; Parc National du Banc d'Arguin holds boundary coordinates in text and management plans promise GIS capacity without published route data under all rights reserved; the Open Data for Africa portal has statistical tables under open terms but no geospatial layers; no national open-data portal runs under the 2023 data strategy; TAMKIN is a private statistical platform without route data; Ramsar and UNESCO hold site polygons and centroids only; the Raid TransMauritania fatbike event keeps its GPS traces private for registered participants"
+  },
+  {
+   "id": "mr-tiris-zemmour",
+   "region": "Tiris Zemmour",
+   "country": "Mauritania",
+   "extract": "africa/mauritania/mauritania",
+   "bbox": [
+    21.35162,
+    -13.1655,
+    27.28542,
+    -4.82161
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "sourceType": "the Office National du Tourisme publishes prose region pages about trekking, camel and 4x4 tourism without a VTT page, GPX or geometry and no licence; Parc National du Banc d'Arguin holds boundary coordinates in text and management plans promise GIS capacity without published route data under all rights reserved; the Open Data for Africa portal has statistical tables under open terms but no geospatial layers; no national open-data portal runs under the 2023 data strategy; TAMKIN is a private statistical platform without route data; Ramsar and UNESCO hold site polygons and centroids only; the Raid TransMauritania fatbike event keeps its GPS traces private for registered participants"
+  },
+  {
+   "id": "mr-trarza",
+   "region": "Trarza",
+   "country": "Mauritania",
+   "extract": "africa/mauritania/mauritania",
+   "bbox": [
+    15.80882,
+    -16.54235,
+    19.00052,
+    -12.66907
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: ONT has prose only, PNBA holds boundaries and internal GIS plans, the statistics portal has no geodata, no national open-data portal exists, TAMKIN is private, and the fatbike event keeps its tracks private. No map-data trails were found.",
+   "sourceType": "the Office National du Tourisme publishes prose region pages about trekking, camel and 4x4 tourism without a VTT page, GPX or geometry and no licence; Parc National du Banc d'Arguin holds boundary coordinates in text and management plans promise GIS capacity without published route data under all rights reserved; the Open Data for Africa portal has statistical tables under open terms but no geospatial layers; no national open-data portal runs under the 2023 data strategy; TAMKIN is a private statistical platform without route data; Ramsar and UNESCO hold site polygons and centroids only; the Raid TransMauritania fatbike event keeps its GPS traces private for registered participants"
+  },
+  {
    "id": "mt-amrun",
    "region": "Ħamrun",
    "country": "Malta",
@@ -34677,6 +35056,102 @@
    "withheld": 0,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "sz-hhohho",
+   "region": "Hhohho",
+   "country": "eSwatini",
+   "extract": "africa/swaziland/swaziland",
+   "bbox": [
+    -26.45652,
+    30.89732,
+    -25.736,
+    31.74697
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism has prose and PDF maps under restrictive terms, ENTC publishes park rate-card PDFs, the national mapping agency has no trail download and no open-data portal exists, the DRDB GeoNode is hazard-focused, and park operators sell maps or publish PNG images without licences. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism has prose and PDF maps under restrictive terms, ENTC publishes park rate-card PDFs, the national mapping agency has no trail download and no open-data portal exists, the DRDB GeoNode is hazard-focused, and park operators sell maps or publish PNG images without licences. No map-data trails were found.",
+   "sourceType": "Eswatini Tourism Authority pages name MTB areas in prose and offer PDF tourist maps only under terms that require permission for reproduction; the Eswatini National Trust Commission park pages describe Malolotja and Mlawula trails and offer rate-card PDFs without GPX or geometry; the National Geospatial Information Authority publishes cadastral and topographic mapping without a public trail download service; no national open data portal exists and the DRDB GeoNode covers hazard and risk layers only; Big Game Parks describes 13 Mlilwane trails but sells maps in its shops and publishes only Imvelo elevation profiles; Mbuluzi Game Reserve publishes PNG maps without GPX or licence; Lubombo Eco Trails has a promotional brochure only; the World Bank road network is CC BY road centre lines, not MTB routes"
+  },
+  {
+   "id": "sz-lubombo",
+   "region": "Lubombo",
+   "country": "eSwatini",
+   "extract": "africa/swaziland/swaziland",
+   "bbox": [
+    -27.16234,
+    31.48824,
+    -25.93079,
+    32.1174
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism has prose and PDF maps under restrictive terms, ENTC publishes park rate-card PDFs, the national mapping agency has no trail download and no open-data portal exists, the DRDB GeoNode is hazard-focused, and park operators sell maps or publish PNG images without licences. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism has prose and PDF maps under restrictive terms, ENTC publishes park rate-card PDFs, the national mapping agency has no trail download and no open-data portal exists, the DRDB GeoNode is hazard-focused, and park operators sell maps or publish PNG images without licences. No map-data trails were found.",
+   "sourceType": "Eswatini Tourism Authority pages name MTB areas in prose and offer PDF tourist maps only under terms that require permission for reproduction; the Eswatini National Trust Commission park pages describe Malolotja and Mlawula trails and offer rate-card PDFs without GPX or geometry; the National Geospatial Information Authority publishes cadastral and topographic mapping without a public trail download service; no national open data portal exists and the DRDB GeoNode covers hazard and risk layers only; Big Game Parks describes 13 Mlilwane trails but sells maps in its shops and publishes only Imvelo elevation profiles; Mbuluzi Game Reserve publishes PNG maps without GPX or licence; Lubombo Eco Trails has a promotional brochure only; the World Bank road network is CC BY road centre lines, not MTB routes"
+  },
+  {
+   "id": "sz-manzini",
+   "region": "Manzini",
+   "country": "eSwatini",
+   "extract": "africa/swaziland/swaziland",
+   "bbox": [
+    -26.87774,
+    30.78291,
+    -26.15189,
+    31.69768
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism has prose and PDF maps under restrictive terms, ENTC publishes park rate-card PDFs, the national mapping agency has no trail download and no open-data portal exists, the DRDB GeoNode is hazard-focused, and park operators sell maps or publish PNG images without licences. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism has prose and PDF maps under restrictive terms, ENTC publishes park rate-card PDFs, the national mapping agency has no trail download and no open-data portal exists, the DRDB GeoNode is hazard-focused, and park operators sell maps or publish PNG images without licences. No map-data trails were found.",
+   "sourceType": "Eswatini Tourism Authority pages name MTB areas in prose and offer PDF tourist maps only under terms that require permission for reproduction; the Eswatini National Trust Commission park pages describe Malolotja and Mlawula trails and offer rate-card PDFs without GPX or geometry; the National Geospatial Information Authority publishes cadastral and topographic mapping without a public trail download service; no national open data portal exists and the DRDB GeoNode covers hazard and risk layers only; Big Game Parks describes 13 Mlilwane trails but sells maps in its shops and publishes only Imvelo elevation profiles; Mbuluzi Game Reserve publishes PNG maps without GPX or licence; Lubombo Eco Trails has a promotional brochure only; the World Bank road network is CC BY road centre lines, not MTB routes"
+  },
+  {
+   "id": "sz-shiselweni",
+   "region": "Shiselweni",
+   "country": "eSwatini",
+   "extract": "africa/swaziland/swaziland",
+   "bbox": [
+    -27.31626,
+    30.88529,
+    -26.75578,
+    31.96826
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism has prose and PDF maps under restrictive terms, ENTC publishes park rate-card PDFs, the national mapping agency has no trail download and no open-data portal exists, the DRDB GeoNode is hazard-focused, and park operators sell maps or publish PNG images without licences. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism has prose and PDF maps under restrictive terms, ENTC publishes park rate-card PDFs, the national mapping agency has no trail download and no open-data portal exists, the DRDB GeoNode is hazard-focused, and park operators sell maps or publish PNG images without licences. No map-data trails were found.",
+   "sourceType": "Eswatini Tourism Authority pages name MTB areas in prose and offer PDF tourist maps only under terms that require permission for reproduction; the Eswatini National Trust Commission park pages describe Malolotja and Mlawula trails and offer rate-card PDFs without GPX or geometry; the National Geospatial Information Authority publishes cadastral and topographic mapping without a public trail download service; no national open data portal exists and the DRDB GeoNode covers hazard and risk layers only; Big Game Parks describes 13 Mlilwane trails but sells maps in its shops and publishes only Imvelo elevation profiles; Mbuluzi Game Reserve publishes PNG maps without GPX or licence; Lubombo Eco Trails has a promotional brochure only; the World Bank road network is CC BY road centre lines, not MTB routes"
   },
   {
    "id": "szczyrk-poland",
