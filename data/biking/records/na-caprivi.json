@@ -1,0 +1,39 @@
+{
+ "regionId": "na-caprivi",
+ "region": "Caprivi",
+ "country": "Namibia",
+ "generated": "2026-12-18",
+ "bbox": [
+  -18.4782,
+  20.98645,
+  -17.47134,
+  25.25978
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-18"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Kahunikua",
+   "parent": "Caprivi",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Road Access",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
