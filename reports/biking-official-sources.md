@@ -1637,3 +1637,25 @@ The other 23 regions, including all 21 Libya districts, Naryn and Osh, had no ca
 Totals after batch 50: **106,170 published trails** (8,362 official, 97,808 map-only), **1,021 riding areas**, **91,880 withheld**, **1,494 sources**. Queue: **3,534 regions — 1,603 done, 0 failed, 1,931 queued** (next is `kg-talas`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Libya and Kyrgyzstan extracts were deleted after the crawl (crawl reports 154 MB deleted; the files were listed as 77 MB and 78 MB); `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 50 is committed locally and held for the next round because main was pushed at 20:18 UTC, less than an hour before this commit.
+
+## Batch 51: last 4 Kyrgyzstan provinces, all 8 Niger regions and first 13 Syria governorates
+
+The held batch-50 commit `0a439dbe` was pushed to `main` as `1568db7c` at 21:55 UTC on 2026-12-18. Remote `main` had moved to `5013f17c` (commit time 20:54:25 UTC, "Add International batches 284 and 285."); the held commit was rebased onto `5013f17c` as `1568db7c`, `validate:biking` passed 41 checks, the head was re-checked, and the push succeeded once at 21:55 UTC after main had been idle for more than an hour.
+
+Batch 51 worked the next 25 admin-1 entries in queue order on 2026-12-18: the last 4 Kyrgyzstan provinces (Talas, Jalal-Abad, Batken and Bishkek; this completes the Kyrgyzstan queue entries), all 8 Niger regions (Tahoua, Dosso, Diffa, Maradi, Zinder, Tillabéri, Agadez and Niamey; this completes the Niger queue entries) and the first 13 Syria governorates (UNDOF, Homs (Hims), Tartus, Rif Dimashq, Hasaka (Al Haksa), Ar Raqqah, Aleppo, Idlib, Lattakia, As Suwayda', Dar`a, Dayr Az Zawr and Quneitra). The queue next continues at `sy-hamah` in Syria.
+
+Official check — Kyrgyzstan: unchanged from batch 50 and applied to the 4 remaining provinces; no reusable MTB route-line feed (tourism agency pages have no route files; Visit Kyrgyzstan and the Jyrgalan PDF have no GPX/vector tracks; the national geoportal has no MTB trail layer; community GPX sites are not official). Sources: https://tourism.gov.kg/, https://visitkyrgyzstan.org/mountain-biking, https://jyrgalan.com/what-to-do/mountain-biking.
+
+Official check — Niger: Visit Niger and tourism pages describe attractions and circuits in text without coordinates or GPX/KML downloads. Open geospatial sources for Niger publish boundaries, World Bank and OpenStreetMap roads, and humanitarian layers, but no recreational trail or cycling layer; NigerData is a directory of platforms, and community GPX platforms or private cycling guides are not official. No reusable official MTB route-line feed exists. Sources: https://visit-niger.com/, https://nigerdata.org/, https://data.humdata.org/dataset/hotosm_ner_roads.
+
+Official check — Syria: Ministry of Tourism "Tourism Paths" pages give day-by-day text itineraries and site photographs for governorates without coordinates, route lines or GPX/KML downloads. No open official geospatial trail layer exists; road layers from OpenStreetMap and the UN Geoportal are not an official MTB route feed, and community GPX platforms are not official. No reusable official MTB route-line feed exists. Sources: https://mots.gov.sy/en/list/57225/Tourism-Paths, https://mots.gov.sy/en/page/100642/%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A-%D8%A7%D9%84%D8%AA%D9%81%D8%B5%D9%8A%D9%84%D9%8A-%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%B1%D9%8A%D9%81-%D8%AF%D9%85%D8%B4%D9%82, https://geoportal.un.org/.
+
+Each region records its check and any mapped trails stay map-only with the existing badge. The crawl found 3 map-only candidates, all withheld by the overlap filter as duplicates of existing region records at the same name and point:
+- **Bishkek (Kyrgyzstan):** Wild Cherry (0.87 km), the same trail already withheld in Chuy in batch 50.
+- **Agadez and Zinder (Niger):** Tassan'azal (6.19 km) in each region.
+
+The other 22 regions, including Talas, Jalal-Abad and Batken, the other 6 Niger regions and all 13 Syria governorates, had no candidates. The length filter dropped none. Batch 51 adds **0 published trails, 0 riding areas and 3 withheld entries** (all duplicate), and adds 25 official-check sources; the overlap filter dropped 3.
+
+Totals after batch 51: **106,170 published trails** (8,362 official, 97,808 map-only), **1,021 riding areas**, **91,883 withheld**, **1,519 sources**. Queue: **3,534 regions — 1,628 done, 0 failed, 1,906 queued** (next is `sy-hamah`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Kyrgyzstan (78 MB), Niger (82 MB) and Syria (85 MB) extracts were deleted after the crawl (245 MB total); `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 51 is committed locally and held for the next round because main was pushed at 21:55 UTC, less than an hour before this commit.
