@@ -1,0 +1,35 @@
+{
+ "regionId": "sv-morazan",
+ "region": "Morazán",
+ "country": "El Salvador",
+ "generated": "2026-12-18",
+ "bbox": [
+  13.54178,
+  -88.27417,
+  13.99287,
+  -87.93636
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-18"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Cascadas",
+   "parent": "Morazán",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "calle el volcancillo",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

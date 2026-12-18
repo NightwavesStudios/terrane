@@ -8,142 +8,17 @@
  },
  "counts": {
   "regions": 3534,
-  "done": 1178,
+  "done": 1203,
   "failed": 0,
-  "queued": 2356,
+  "queued": 2331,
   "trails": 107383,
   "official": 8238,
   "mapOnly": 99145,
-  "withheld": 89690,
+  "withheld": 89710,
   "areas": 991,
-  "empty": 709
+  "empty": 734
  },
  "queued": [
-  {
-   "id": "cg-cuvette",
-   "region": "Cuvette",
-   "country": "Republic of the Congo"
-  },
-  {
-   "id": "cg-plateaux",
-   "region": "Plateaux",
-   "country": "Republic of the Congo"
-  },
-  {
-   "id": "cg-pool",
-   "region": "Pool",
-   "country": "Republic of the Congo"
-  },
-  {
-   "id": "cg-brazzaville",
-   "region": "Brazzaville",
-   "country": "Republic of the Congo"
-  },
-  {
-   "id": "cg-bouenza",
-   "region": "Bouenza",
-   "country": "Republic of the Congo"
-  },
-  {
-   "id": "cg-niari",
-   "region": "Niari",
-   "country": "Republic of the Congo"
-  },
-  {
-   "id": "cg-kouilou",
-   "region": "Kouilou",
-   "country": "Republic of the Congo"
-  },
-  {
-   "id": "cg-sangha",
-   "region": "Sangha",
-   "country": "Republic of the Congo"
-  },
-  {
-   "id": "cg-cuvette-ouest",
-   "region": "Cuvette-Ouest",
-   "country": "Republic of the Congo"
-  },
-  {
-   "id": "cg-lekoumou",
-   "region": "Lékoumou",
-   "country": "Republic of the Congo"
-  },
-  {
-   "id": "cg-pointe-noire",
-   "region": "Pointe Noire",
-   "country": "Republic of the Congo"
-  },
-  {
-   "id": "sv-ahuachapan",
-   "region": "Ahuachapán",
-   "country": "El Salvador"
-  },
-  {
-   "id": "sv-santa-ana",
-   "region": "Santa Ana",
-   "country": "El Salvador"
-  },
-  {
-   "id": "sv-chalatenango",
-   "region": "Chalatenango",
-   "country": "El Salvador"
-  },
-  {
-   "id": "sv-cabanas",
-   "region": "Cabañas",
-   "country": "El Salvador"
-  },
-  {
-   "id": "sv-morazan",
-   "region": "Morazán",
-   "country": "El Salvador"
-  },
-  {
-   "id": "sv-san-miguel",
-   "region": "San Miguel",
-   "country": "El Salvador"
-  },
-  {
-   "id": "sv-la-union",
-   "region": "La Unión",
-   "country": "El Salvador"
-  },
-  {
-   "id": "sv-sonsonate",
-   "region": "Sonsonate",
-   "country": "El Salvador"
-  },
-  {
-   "id": "sv-la-libertad",
-   "region": "La Libertad",
-   "country": "El Salvador"
-  },
-  {
-   "id": "sv-la-paz",
-   "region": "La Paz",
-   "country": "El Salvador"
-  },
-  {
-   "id": "sv-san-vicente",
-   "region": "San Vicente",
-   "country": "El Salvador"
-  },
-  {
-   "id": "sv-usulutan",
-   "region": "Usulután",
-   "country": "El Salvador"
-  },
-  {
-   "id": "sv-cuscatlan",
-   "region": "Cuscatlán",
-   "country": "El Salvador"
-  },
-  {
-   "id": "sv-san-salvador-el-salvador",
-   "region": "San Salvador (El Salvador)",
-   "country": "El Salvador"
-  },
   {
    "id": "pa-bocas-del-toro",
    "region": "Bocas del Toro",
@@ -15872,6 +15747,150 @@
    "note": "no official MTB route-line feed: CNIG IMBA returns zero features for Ceuta and the city Centro BTT was still being designed. No map-data trails were found."
   },
   {
+   "id": "cg-bouenza",
+   "region": "Bouenza",
+   "country": "Republic of the Congo",
+   "extract": "africa/congo-brazzaville/congo-brazzaville",
+   "bbox": [
+    -4.78303,
+    12.60464,
+    -3.45581,
+    14.37735
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "sourceType": "the national IGN Africa GeoPortal has 18 datasets, all OSM-derived service layers or population data, with no trail or cycling layer; the Forest Atlas of Congo is CC BY 4.0 but its 13 datasets are forest concessions, protected areas and land-use layers with no current roads or trails; the Ministry of Tourism portal publishes site promotion without GPX or licence; the national tourism master plan PDF names river and walking circuits in Likouala and Odzala without coordinates or geometry; WCS Nouabale-Ndoki and African Parks Odzala-Kokoua describe gorilla trekking, forest walks and boat trips without cycling products or tracks; no national open-data portal with geodata exists"
+  },
+  {
+   "id": "cg-brazzaville",
+   "region": "Brazzaville",
+   "country": "Republic of the Congo",
+   "extract": "africa/congo-brazzaville/congo-brazzaville",
+   "bbox": [
+    -4.52008,
+    14.95605,
+    -3.44801,
+    15.95785
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "sourceType": "the national IGN Africa GeoPortal has 18 datasets, all OSM-derived service layers or population data, with no trail or cycling layer; the Forest Atlas of Congo is CC BY 4.0 but its 13 datasets are forest concessions, protected areas and land-use layers with no current roads or trails; the Ministry of Tourism portal publishes site promotion without GPX or licence; the national tourism master plan PDF names river and walking circuits in Likouala and Odzala without coordinates or geometry; WCS Nouabale-Ndoki and African Parks Odzala-Kokoua describe gorilla trekking, forest walks and boat trips without cycling products or tracks; no national open-data portal with geodata exists"
+  },
+  {
+   "id": "cg-cuvette",
+   "region": "Cuvette",
+   "country": "Republic of the Congo",
+   "extract": "africa/congo-brazzaville/congo-brazzaville",
+   "bbox": [
+    -2.02582,
+    14.36484,
+    0.46617,
+    17.54586
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "sourceType": "the national IGN Africa GeoPortal has 18 datasets, all OSM-derived service layers or population data, with no trail or cycling layer; the Forest Atlas of Congo is CC BY 4.0 but its 13 datasets are forest concessions, protected areas and land-use layers with no current roads or trails; the Ministry of Tourism portal publishes site promotion without GPX or licence; the national tourism master plan PDF names river and walking circuits in Likouala and Odzala without coordinates or geometry; WCS Nouabale-Ndoki and African Parks Odzala-Kokoua describe gorilla trekking, forest walks and boat trips without cycling products or tracks; no national open-data portal with geodata exists"
+  },
+  {
+   "id": "cg-cuvette-ouest",
+   "region": "Cuvette-Ouest",
+   "country": "Republic of the Congo",
+   "extract": "africa/congo-brazzaville/congo-brazzaville",
+   "bbox": [
+    -1.18573,
+    13.83123,
+    1.39108,
+    15.2853
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "sourceType": "the national IGN Africa GeoPortal has 18 datasets, all OSM-derived service layers or population data, with no trail or cycling layer; the Forest Atlas of Congo is CC BY 4.0 but its 13 datasets are forest concessions, protected areas and land-use layers with no current roads or trails; the Ministry of Tourism portal publishes site promotion without GPX or licence; the national tourism master plan PDF names river and walking circuits in Likouala and Odzala without coordinates or geometry; WCS Nouabale-Ndoki and African Parks Odzala-Kokoua describe gorilla trekking, forest walks and boat trips without cycling products or tracks; no national open-data portal with geodata exists"
+  },
+  {
+   "id": "cg-kouilou",
+   "region": "Kouilou",
+   "country": "Republic of the Congo",
+   "extract": "africa/congo-brazzaville/congo-brazzaville",
+   "bbox": [
+    -5.01963,
+    11.11402,
+    -3.50929,
+    12.78266
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "sourceType": "the national IGN Africa GeoPortal has 18 datasets, all OSM-derived service layers or population data, with no trail or cycling layer; the Forest Atlas of Congo is CC BY 4.0 but its 13 datasets are forest concessions, protected areas and land-use layers with no current roads or trails; the Ministry of Tourism portal publishes site promotion without GPX or licence; the national tourism master plan PDF names river and walking circuits in Likouala and Odzala without coordinates or geometry; WCS Nouabale-Ndoki and African Parks Odzala-Kokoua describe gorilla trekking, forest walks and boat trips without cycling products or tracks; no national open-data portal with geodata exists"
+  },
+  {
+   "id": "cg-lekoumou",
+   "region": "Lékoumou",
+   "country": "Republic of the Congo",
+   "extract": "africa/congo-brazzaville/congo-brazzaville",
+   "bbox": [
+    -4.05215,
+    12.60278,
+    -2.09708,
+    14.34272
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "sourceType": "the national IGN Africa GeoPortal has 18 datasets, all OSM-derived service layers or population data, with no trail or cycling layer; the Forest Atlas of Congo is CC BY 4.0 but its 13 datasets are forest concessions, protected areas and land-use layers with no current roads or trails; the Ministry of Tourism portal publishes site promotion without GPX or licence; the national tourism master plan PDF names river and walking circuits in Likouala and Odzala without coordinates or geometry; WCS Nouabale-Ndoki and African Parks Odzala-Kokoua describe gorilla trekking, forest walks and boat trips without cycling products or tracks; no national open-data portal with geodata exists"
+  },
+  {
    "id": "cg-likouala",
    "region": "Likouala",
    "country": "Republic of the Congo",
@@ -15891,6 +15910,126 @@
    "official": 0,
    "mapOnly": 0,
    "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "sourceType": "the national IGN Africa GeoPortal has 18 datasets, all OSM-derived service layers or population data, with no trail or cycling layer; the Forest Atlas of Congo is CC BY 4.0 but its 13 datasets are forest concessions, protected areas and land-use layers with no current roads or trails; the Ministry of Tourism portal publishes site promotion without GPX or licence; the national tourism master plan PDF names river and walking circuits in Likouala and Odzala without coordinates or geometry; WCS Nouabale-Ndoki and African Parks Odzala-Kokoua describe gorilla trekking, forest walks and boat trips without cycling products or tracks; no national open-data portal with geodata exists"
+  },
+  {
+   "id": "cg-niari",
+   "region": "Niari",
+   "country": "Republic of the Congo",
+   "extract": "africa/congo-brazzaville/congo-brazzaville",
+   "bbox": [
+    -4.88533,
+    11.52558,
+    -1.82516,
+    13.57986
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "sourceType": "the national IGN Africa GeoPortal has 18 datasets, all OSM-derived service layers or population data, with no trail or cycling layer; the Forest Atlas of Congo is CC BY 4.0 but its 13 datasets are forest concessions, protected areas and land-use layers with no current roads or trails; the Ministry of Tourism portal publishes site promotion without GPX or licence; the national tourism master plan PDF names river and walking circuits in Likouala and Odzala without coordinates or geometry; WCS Nouabale-Ndoki and African Parks Odzala-Kokoua describe gorilla trekking, forest walks and boat trips without cycling products or tracks; no national open-data portal with geodata exists"
+  },
+  {
+   "id": "cg-plateaux",
+   "region": "Plateaux",
+   "country": "Republic of the Congo",
+   "extract": "africa/congo-brazzaville/congo-brazzaville",
+   "bbox": [
+    -3.08064,
+    14.10055,
+    -0.937,
+    16.65597
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "sourceType": "the national IGN Africa GeoPortal has 18 datasets, all OSM-derived service layers or population data, with no trail or cycling layer; the Forest Atlas of Congo is CC BY 4.0 but its 13 datasets are forest concessions, protected areas and land-use layers with no current roads or trails; the Ministry of Tourism portal publishes site promotion without GPX or licence; the national tourism master plan PDF names river and walking circuits in Likouala and Odzala without coordinates or geometry; WCS Nouabale-Ndoki and African Parks Odzala-Kokoua describe gorilla trekking, forest walks and boat trips without cycling products or tracks; no national open-data portal with geodata exists"
+  },
+  {
+   "id": "cg-pointe-noire",
+   "region": "Pointe Noire",
+   "country": "Republic of the Congo",
+   "extract": "africa/congo-brazzaville/congo-brazzaville",
+   "bbox": [
+    -4.8554,
+    11.81927,
+    -4.74154,
+    11.89824
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "sourceType": "the national IGN Africa GeoPortal has 18 datasets, all OSM-derived service layers or population data, with no trail or cycling layer; the Forest Atlas of Congo is CC BY 4.0 but its 13 datasets are forest concessions, protected areas and land-use layers with no current roads or trails; the Ministry of Tourism portal publishes site promotion without GPX or licence; the national tourism master plan PDF names river and walking circuits in Likouala and Odzala without coordinates or geometry; WCS Nouabale-Ndoki and African Parks Odzala-Kokoua describe gorilla trekking, forest walks and boat trips without cycling products or tracks; no national open-data portal with geodata exists"
+  },
+  {
+   "id": "cg-pool",
+   "region": "Pool",
+   "country": "Republic of the Congo",
+   "extract": "africa/congo-brazzaville/congo-brazzaville",
+   "bbox": [
+    -4.90363,
+    13.86027,
+    -2.71746,
+    16.22746
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "sourceType": "the national IGN Africa GeoPortal has 18 datasets, all OSM-derived service layers or population data, with no trail or cycling layer; the Forest Atlas of Congo is CC BY 4.0 but its 13 datasets are forest concessions, protected areas and land-use layers with no current roads or trails; the Ministry of Tourism portal publishes site promotion without GPX or licence; the national tourism master plan PDF names river and walking circuits in Likouala and Odzala without coordinates or geometry; WCS Nouabale-Ndoki and African Parks Odzala-Kokoua describe gorilla trekking, forest walks and boat trips without cycling products or tracks; no national open-data portal with geodata exists"
+  },
+  {
+   "id": "cg-sangha",
+   "region": "Sangha",
+   "country": "Republic of the Congo",
+   "extract": "africa/congo-brazzaville/congo-brazzaville",
+   "bbox": [
+    0.04206,
+    13.12962,
+    2.72649,
+    17.04953
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
    "areas": 0,
    "note": "no reusable MTB route-line feed: the national geoportal holds OSM-derived layers only, the CC BY Forest Atlas has no route layer, tourism plans and ministry pages have prose circuits without geometry, and park sites publish no cycling tracks. No map-data trails were found.",
    "sourceType": "the national IGN Africa GeoPortal has 18 datasets, all OSM-derived service layers or population data, with no trail or cycling layer; the Forest Atlas of Congo is CC BY 4.0 but its 13 datasets are forest concessions, protected areas and land-use layers with no current roads or trails; the Ministry of Tourism portal publishes site promotion without GPX or licence; the national tourism master plan PDF names river and walking circuits in Likouala and Odzala without coordinates or geometry; WCS Nouabale-Ndoki and African Parks Odzala-Kokoua describe gorilla trekking, forest walks and boat trips without cycling products or tracks; no national open-data portal with geodata exists"
@@ -35368,6 +35507,342 @@
    "withheld": 0,
    "areas": 0,
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
+  },
+  {
+   "id": "sv-ahuachapan",
+   "region": "Ahuachapán",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.66507,
+    -90.11478,
+    14.06007,
+    -89.69586
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 6,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
+  },
+  {
+   "id": "sv-cabanas",
+   "region": "Cabañas",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.7487,
+    -88.97653,
+    14.01612,
+    -88.48801
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
+  },
+  {
+   "id": "sv-chalatenango",
+   "region": "Chalatenango",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.94636,
+    -89.42717,
+    14.41308,
+    -88.69045
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
+  },
+  {
+   "id": "sv-cuscatlan",
+   "region": "Cuscatlán",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.64229,
+    -89.16083,
+    14.07596,
+    -88.85026
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
+  },
+  {
+   "id": "sv-la-libertad",
+   "region": "La Libertad",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.41446,
+    -89.60943,
+    14.07162,
+    -89.11187
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
+  },
+  {
+   "id": "sv-la-paz",
+   "region": "La Paz",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.26608,
+    -89.14437,
+    13.67294,
+    -88.78132
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
+  },
+  {
+   "id": "sv-la-union",
+   "region": "La Unión",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.15864,
+    -88.09147,
+    13.91587,
+    -87.69319
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
+  },
+  {
+   "id": "sv-morazan",
+   "region": "Morazán",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.54178,
+    -88.27417,
+    13.99287,
+    -87.93636
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
+  },
+  {
+   "id": "sv-san-miguel",
+   "region": "San Miguel",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.1712,
+    -88.53239,
+    13.91912,
+    -88.00855
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
+  },
+  {
+   "id": "sv-san-salvador-el-salvador",
+   "region": "San Salvador (El Salvador)",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.48812,
+    -89.27411,
+    14.06821,
+    -89.02358
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
+  },
+  {
+   "id": "sv-san-vicente",
+   "region": "San Vicente",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.2593,
+    -88.89607,
+    13.81228,
+    -88.48733
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
+  },
+  {
+   "id": "sv-santa-ana",
+   "region": "Santa Ana",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.77508,
+    -89.75545,
+    14.44537,
+    -89.24651
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
+  },
+  {
+   "id": "sv-sonsonate",
+   "region": "Sonsonate",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.51306,
+    -89.95348,
+    13.90897,
+    -89.43616
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
+  },
+  {
+   "id": "sv-usulutan",
+   "region": "Usulután",
+   "country": "El Salvador",
+   "extract": "central-america/el-salvador/el-salvador",
+   "bbox": [
+    13.16043,
+    -88.81716,
+    13.69283,
+    -88.11251
+   ],
+   "batch": "2026-12-18",
+   "finished": "2026-12-18",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: tourism and ISTU have prose only, MARN and CNR layers are protected-area polygons, fee-based hazard data or general roads without trail layers, OPAMSS has urban slope analysis, the national open-data portal does not resolve, and the Esri hub is unofficial. No map-data trails were found.",
+   "sourceType": "MITUR download pages hold only PDF memories and manuals and its Ruta de las Flores branding is prose without track files or licence; ISTU park pages name Cerro Verde trails and the Madre Cacao trail restricted to mountain bikes at Walter Thilo Deininger park in prose only under all rights reserved; MARN publishes protected-area polygons under a non-commercial share-alike licence and its geo-environmental data are fee-based with hazard and hydrology layers; CNR geoportal downloads cover boundaries, roads, hydrography and relief without trail layers or an express licence; OPAMSS geoportal has San Salvador commuter slope analysis and traffic desire lines, not MTB routes; MOP/FOVIAL cycleway plans are press releases; datos.gob.sv does not resolve and the open-data policy was dropped after 2019; the Esri El Salvador en Datos hub is an unofficial demonstration"
   },
   {
    "id": "svalbard-janmayen",

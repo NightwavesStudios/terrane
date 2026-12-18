@@ -1,0 +1,39 @@
+{
+ "regionId": "sv-san-salvador-el-salvador",
+ "region": "San Salvador (El Salvador)",
+ "country": "El Salvador",
+ "generated": "2026-12-18",
+ "bbox": [
+  13.48812,
+  -89.27411,
+  14.06821,
+  -89.02358
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-18"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Camino Vecinal",
+   "parent": "San Salvador (El Salvador)",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Ruta Eco Trek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Peatonal y Ciclista",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

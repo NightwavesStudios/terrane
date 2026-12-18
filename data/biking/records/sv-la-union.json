@@ -1,0 +1,35 @@
+{
+ "regionId": "sv-la-union",
+ "region": "La Unión",
+ "country": "El Salvador",
+ "generated": "2026-12-18",
+ "bbox": [
+  13.15864,
+  -88.09147,
+  13.91587,
+  -87.69319
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-18"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Calle Hacienda Don Pedro Castellon",
+   "parent": "La Unión",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "calle del sector 11 a l atequera",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

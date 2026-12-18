@@ -1,0 +1,53 @@
+{
+ "regionId": "sv-ahuachapan",
+ "region": "Ahuachapán",
+ "country": "El Salvador",
+ "generated": "2026-12-18",
+ "bbox": [
+  13.66507,
+  -90.11478,
+  14.06007,
+  -89.69586
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-18"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Nueva calle de acceso",
+   "parent": "Ahuachapán",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Nuevo acceso",
+   "parent": "Ahuachapán",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Los Hercedes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carrera El Encuentro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carrera Tenamikilistli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta a cantón Santa Rita",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
