@@ -1594,3 +1594,26 @@ Totals after batch 48: **106,169 published trails** (8,362 official, 97,807 map-
 Duplicate candidates in recent batches: batch 40 1, batch 41 0, batch 42 0, batch 43 3, batch 44 3, batch 45 29, batch 46 5, batch 47 3 and batch 48 13 — **57 duplicate candidates across batches 40-48** (and 50 across the last four batches, 45-48), all withheld from publication by the overlap filter.
 
 Batch 48 is committed locally and held for the next round because main was pushed at 16:36 UTC, less than an hour before this commit.
+
+## Batch 49: last Cuba province, all 5 Rwanda provinces, first 18 Honduras departments and Ghadamis in Libya
+
+The held batch-48 commit `663e19ec` was pushed to `main` at 18:51 UTC on 2026-12-18. At 17:37 UTC remote `main` had moved to `b92d816f` (commit time 17:15:07 UTC, "Add 30 coastal regions and publish 22 official-source breaks"), so the commit was rebased to `281125a4` but the push waited because main had been idle for only 22 minutes. At 18:15 UTC a re-check showed main had moved again to `b95a6808` (commit time 17:51:23 UTC, "Add International batches 280 and 281."), so the wait continued until the one-hour idle window opened at 18:51:23 UTC. The held commit was rebased onto `b95a6808` as `877aae8c`, `validate:biking` passed 41 checks, the head was re-checked, and the push succeeded once as `877aae8c` at 18:51 UTC.
+
+Batch 49 worked the next 25 admin-1 entries in queue order on 2026-12-18: the last Cuba province (Santiago de Cuba; this completes the Cuba queue entries), all 5 Rwanda provinces (Eastern, Southern, Western, Northern and Kigali City; this completes the Rwanda queue entries), the first 18 Honduras departments (Ocotepeque, Lempira, Intibucá, La Paz (Honduras), Valle, Olancho, Gracias a Dios, El Paraíso, Choluteca, Cortés, Santa Bárbara, Copán, Colón (Honduras), Atlántida, Islas de la Bahía, Comayagua, Yoro and Francisco Morazán) and Ghadamis (Libya). The queue next continues at `ly-an-nuqat-al-khams` in Libya.
+
+Official check — Cuba: unchanged from batch 48 and applied to Santiago de Cuba; no reusable MTB route-line feed.
+
+Official check — Rwanda: RDB announced 11 cycling trails in 2018 and the UCI Kigali 2025 cycling guidebook offers GPX files behind QR codes, but the linked ArcGIS story is retired and neither is an open reusable route-line dataset with an open licence. The national geospatial portals (geodata.rw NSDI and geospatial.space.gov.rw) publish land, boundary, infrastructure and environmental layers but no cycling-trail layer. Community GPX platforms and tour sites are not official. No reusable official MTB route-line feed exists. Sources: https://rdb.rw/rdb-tourism-launches-mountain-biking/, https://ucikigali2025.rw/wp-content/uploads/2025/08/UCI-BOOKLET.pdf, https://geodata.rw/, https://geospatial.space.gov.rw/.
+
+Official check — Honduras: Secretaría de Turismo (IHT) pages list hiking routes by name and length in text without coordinates or downloads. SINIT's national territorial catalogue has 3,294 public layers covering base cartography, physiography and natural resources, infrastructure and social equipment, and socioeconomic data, with WMS/WFS services, but no trail or cycling layer. Community GPX platforms are not official. No reusable official MTB route-line feed exists. Sources: https://www.iht.hn/es/nueve-de-las-mejores-rutas-de-senderismo-en-honduras, https://sinit.hn/, https://sinit.hn/geoservicios.
+
+Official check — Libya: the official Visit Libya platform (Ministry of Tourism) presents destinations and experiences in text and images without route lines or GPX downloads. No open geospatial trail layer exists, and community GPX platforms and private tour operators are not official. No reusable official MTB route-line feed exists. Sources: https://tidclibya2026.github.io/visitlibya/experiences.html, https://tidclibya2026.github.io/visitlibya/index.html.
+
+Each region records its check and any mapped trails stay map-only with the existing badge. The crawl found 5 map-only candidates, all withheld by the overlap filter as duplicates of existing region records at the same name and point:
+- **Honduras:** Lempira and Copán each had Sendero hacia la torre del colibrí (0.83 km); Intibucá and La Paz each had calle el volcancillo (2.28 km); Islas de la Bahía had Lumes (1.02 km).
+
+The other 20 regions — including Santiago de Cuba, all 5 Rwanda provinces and Ghadamis — had no candidates. The length filter dropped none. Batch 49 adds **0 published trails, 0 riding areas and 5 withheld entries** (all duplicate), and adds 25 official-check sources; the overlap filter dropped 5.
+
+Totals after batch 49: **106,169 published trails** (8,362 official, 97,807 map-only), **1,020 riding areas**, **91,878 withheld**, **1,469 sources**. Queue: **3,534 regions — 1,578 done, 0 failed, 1,956 queued** (next is `ly-an-nuqat-al-khams`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Cuba (64 MB), Rwanda (70 MB), Honduras (74 MB) and Libya (77 MB) extracts were deleted after the crawl (285 MB total); `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 49 is committed locally and held for the next round because main was pushed at 18:51 UTC, less than an hour before this commit.
