@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56617,
-    "mapPointsBefore": 11690,
-    "mapPointsAfter": 11680,
-    "drawnBefore": 11690,
-    "drawnAfter": 11680,
-    "sectionsBefore": 44319,
-    "sectionsAfter": 44329,
+    "publishedRows": 56722,
+    "mapPointsBefore": 11784,
+    "mapPointsAfter": 11770,
+    "drawnBefore": 11784,
+    "drawnAfter": 11770,
+    "sectionsBefore": 44330,
+    "sectionsAfter": 44344,
     "regions": 608,
-    "familiesChanged": 2,
-    "movedToSection": 10,
+    "familiesChanged": 3,
+    "movedToSection": 14,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
-    "exactCoordinateSiblings": 1,
-    "distinctCoordinateSections": 9
+    "exactCoordinateSiblings": 0,
+    "distinctCoordinateSections": 14
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,89 +43,124 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "203080470",
-      "name": "Paradise Alley",
-      "beforeMapPoints": 6,
+      "key": "126462070",
+      "name": "Area 71 Hope",
+      "beforeMapPoints": 11,
       "afterMapPoints": 1,
-      "changedRows": 5
+      "changedRows": 10
     },
     {
-      "key": "202346259",
-      "name": "Road Rage",
-      "beforeMapPoints": 6,
+      "key": "124330768",
+      "name": "Fraser Canyon",
+      "beforeMapPoints": 4,
       "afterMapPoints": 1,
-      "changedRows": 5
+      "changedRows": 3
+    },
+    {
+      "key": "123940678",
+      "name": "Little Mountain Bouldering",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "Lower Tier Left",
-      "key": "202346325",
-      "cragKey": "202346259",
-      "cragName": "Road Rage",
+      "name": "Achelous",
+      "key": "124332687",
+      "cragKey": "124330768",
+      "cragName": "Fraser Canyon",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Lower Tier Right",
-      "key": "202346278",
-      "cragKey": "202346259",
-      "cragName": "Road Rage",
+      "name": "Azi's Boulder",
+      "key": "123940693",
+      "cragKey": "123940678",
+      "cragName": "Little Mountain Bouldering",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Middle Tier",
-      "key": "202346355",
-      "cragKey": "202346259",
-      "cragName": "Road Rage",
+      "name": "Final Fantasy Wall",
+      "key": "126462320",
+      "cragKey": "126462070",
+      "cragName": "Area 71 Hope",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Upper Tier Left",
-      "key": "202346461",
-      "cragKey": "202346259",
-      "cragName": "Road Rage",
+      "name": "Fir Ridge",
+      "key": "126462298",
+      "cragKey": "126462070",
+      "cragName": "Area 71 Hope",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Upper Tier Right",
-      "key": "202346573",
-      "cragKey": "202346259",
-      "cragName": "Road Rage",
+      "name": "Fox 3 Wall",
+      "key": "126462460",
+      "cragKey": "126462070",
+      "cragName": "Area 71 Hope",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Wall 1",
-      "key": "203225028",
-      "cragKey": "203080470",
-      "cragName": "Paradise Alley",
+      "name": "Frankenbosch Wall",
+      "key": "126462337",
+      "cragKey": "126462070",
+      "cragName": "Area 71 Hope",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Wall 3",
-      "key": "203099711",
-      "cragKey": "203080470",
-      "cragName": "Paradise Alley",
+      "name": "Garden Center Wall",
+      "key": "126462225",
+      "cragKey": "126462070",
+      "cragName": "Area 71 Hope",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Wall 4",
-      "key": "203099647",
-      "cragKey": "203080470",
-      "cragName": "Paradise Alley",
+      "name": "Gold Beach",
+      "key": "124894000",
+      "cragKey": "124330768",
+      "cragName": "Fraser Canyon",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Wall 5",
-      "key": "203080553",
-      "cragKey": "203080470",
-      "cragName": "Paradise Alley",
-      "exactCoordinateSibling": true
+      "name": "Gold Rush",
+      "key": "124332619",
+      "cragKey": "124330768",
+      "cragName": "Fraser Canyon",
+      "exactCoordinateSibling": false
     },
     {
-      "name": "Wall 6",
-      "key": "203081830",
-      "cragKey": "203080470",
-      "cragName": "Paradise Alley",
+      "name": "Old Town Road Wall",
+      "key": "126462170",
+      "cragKey": "126462070",
+      "cragName": "Area 71 Hope",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pick Up Sticks Wall",
+      "key": "126462099",
+      "cragKey": "126462070",
+      "cragName": "Area 71 Hope",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pine Ridge",
+      "key": "126466133",
+      "cragKey": "126462070",
+      "cragName": "Area 71 Hope",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Bonsai Zone",
+      "key": "126462249",
+      "cragKey": "126462070",
+      "cragName": "Area 71 Hope",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Portal Wall",
+      "key": "126462145",
+      "cragKey": "126462070",
+      "cragName": "Area 71 Hope",
       "exactCoordinateSibling": false
     }
   ],
