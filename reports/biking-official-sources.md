@@ -1525,3 +1525,27 @@ The other 16 regions, including all other PNG and Uruguay regions, had no candid
 Totals after batch 45: **106,169 published trails** (8,362 official, 97,807 map-only), **1,020 riding areas**, **91,821 withheld**, **1,369 sources**. Queue: **3,534 regions — 1,478 done, 0 failed, 2,056 queued** (next is `uy-rivera`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Papua New Guinea (55 MB), Namibia (55 MB) and Uruguay (57 MB) extracts were deleted after the crawl (167 MB total); `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 45 is committed locally and held for the next round because main was pushed at 13:35 UTC, less than an hour before this commit.
+
+## Batch 46: remaining 16 Uruguay departments and first 9 Mongolia aimags
+
+The held batch-45 commit `dc95a934` was pushed to `main` unchanged after the one-hour idle window. Remote `main` was `a3d14303` (commit time 13:35:28 UTC); I re-checked the head right before pushing, no rebase was needed, and the push succeeded once as `dc95a934` at 14:35 UTC on 2026-12-18.
+
+Batch 46 worked the next 25 admin-1 entries in queue order on 2026-12-18: the remaining 16 Uruguay departments (Rivera, Rocha, Treinta y Tres, Cerro Largo, Maldonado, Canelones, Montevideo, San José (Uruguay), Colonia, Soriano, Río Negro, Tacuarembó, Durazno, Flores, Florida (Uruguay) and Lavalleja) and the first 9 Mongolia aimags (Dornod, Bayan-Ölgiy, Hovd, Sühbaatar, Dornogovi, Govi-Altay, Bayanhongor, Ömnögovi and Hövsgöl). The Uruguay queue is now complete; the queue next continues at `mn-bulgan` in Mongolia.
+
+Official check — Uruguay: unchanged from batch 45 and applied to the 16 remaining departments; no reusable MTB route-line feed. Tourism pages describe cycling itineraries in text without GPX; the national open-data catalogue and IDE publish MTOP national roads and Montevideo urban cycle lanes/bicycle counts (bicicircuitos are commuting infrastructure, not MTB trails), but no mountain-bike trail layer. Sources: https://turismorocha.gub.uy/en/attractions/sports/cycling-and-mountain-biking-adventures-through-the-ranges-hills-and-circuits-on-two-wheels-in-rocha-uruguay, https://catalogodatos.gub.uy/dataset/intendencia-montevideo-bicicircuitos-bicicletarios, https://www.gub.uy/infraestructura-datos-espaciales/tramites-y-servicios/servicios/geoservicios.
+
+Official check — Mongolia: the Ministry of Environment and Tourism and tourism pages describe cycling tours without downloadable route lines. The Unified Open Data Portal and the ALAGaC Geodesy and Cartography Agency publish basic spatial data (geodesy, cadastre, land management, boundaries, roads, imagery) but no recreational MTB trail layer. Private guesthouse GPS track libraries and community GPX platforms are not official. No reusable official MTB route-line feed exists. Sources: https://en.gazar.gov.mn/p/oron-zajn-neelttej-g-gd-l, https://www.nsdi.gov.mn/, https://www.mongolian.travel/cycling-tours.
+
+Each region records its check and any mapped trails stay map-only with the existing badge. The crawl found map-only candidates in 6 regions; all 5 that passed the length filter were withheld by the overlap filter as duplicates of existing region records at the same name and point, and 4 short candidates were withheld by the length filter:
+- **Rocha:** Los Farolitos (0.07 km) withheld by length.
+- **Maldonado:** Camino a pequeño barranco, (0.13 km) withheld by length.
+- **Montevideo:** Del Tranvía a la Barra (0.96 km) withheld as a duplicate; La Guardia (0.14 km) withheld by length.
+- **Canelones:** Camino Mestre (0.66 km) and Del Tranvía a la Barra (0.96 km) withheld as duplicates; La Guardia (0.14 km) withheld by length.
+- **Flores:** ciclovia Jorge Batlle (2.05 km) withheld as a duplicate.
+- **Hövsgöl (Mongolia):** Хатгал - Өлхөний даваа (15.54 km) withheld as a duplicate.
+
+The other 19 regions had no candidates. Batch 46 adds **0 published trails, 0 riding areas and 9 withheld entries** (4 length and 5 duplicate), and adds 25 official-check sources; the overlap filter dropped 5.
+
+Totals after batch 46: **106,169 published trails** (8,362 official, 97,807 map-only), **1,020 riding areas**, **91,830 withheld**, **1,394 sources**. Queue: **3,534 regions — 1,503 done, 0 failed, 2,031 queued** (next is `mn-bulgan`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Uruguay (57 MB) and Mongolia (63 MB) extracts were deleted after the crawl (120 MB total); `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 46 is committed locally and held for the next round because main was pushed at 14:35 UTC, less than an hour before this commit.
