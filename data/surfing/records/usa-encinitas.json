@@ -1,0 +1,117 @@
+{
+ "region": "Encinitas",
+ "regionId": "usa-encinitas",
+ "country": "United States",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official California State Parks page for Beacon's Beach states: \"Swimming, surfing, fishing and picnicking are popular at this small, rocky beach operated by the City of Encinitas and known by locals as \\\"Beacon's Beach.\\\"\" Its Google Maps directions link carries 33.065,-117.305. The Cardiff State Beach page states: \"The site offers swimming, surfing and beachcombing.\" and \"Cardiff State Beach is a very popular surfing location in San Diego County.\" with explicit Latitude/Longitude 33.0100 / -117.2783. Both footers visibly link \"Conditions of Use\" and \"Privacy Policy\". No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-18",
+ "checkedAt": "2026-12-18",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "california-parks-beacons",
+   "name": "California State Parks — Beacon's Beach",
+   "url": "https://www.parks.ca.gov/?page_id=661",
+   "tier": "authority",
+   "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+   "attribution": "California State Parks (beach operated by the City of Encinitas)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "california-parks-cardiff",
+   "name": "California State Parks — Cardiff State Beach",
+   "url": "https://www.parks.ca.gov/?page_id=656",
+   "tier": "authority",
+   "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+   "attribution": "California State Parks",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "us-enc-beacons-beach",
+   "slug": "beacons-beach",
+   "name": "Beacon's Beach",
+   "country": "United States",
+   "region": "Encinitas",
+   "official": {
+    "id": "california-parks-beacons",
+    "name": "California State Parks — Beacon's Beach",
+    "url": "https://www.parks.ca.gov/?page_id=661",
+    "tier": "authority",
+    "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+    "attribution": "California State Parks (beach operated by the City of Encinitas)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 33.065,
+    "lon": -117.305,
+    "basis": "Google Maps directions link on the official California State Parks page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "us-enc-cardiff-state-beach",
+   "slug": "cardiff-state-beach",
+   "name": "Cardiff State Beach",
+   "country": "United States",
+   "region": "Encinitas",
+   "official": {
+    "id": "california-parks-cardiff",
+    "name": "California State Parks — Cardiff State Beach",
+    "url": "https://www.parks.ca.gov/?page_id=656",
+    "tier": "authority",
+    "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+    "attribution": "California State Parks",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 33.01,
+    "lon": -117.2783,
+    "basis": "Latitude/Longitude field on the official California State Parks page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

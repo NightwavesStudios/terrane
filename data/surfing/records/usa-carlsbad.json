@@ -1,0 +1,117 @@
+{
+ "region": "Carlsbad",
+ "regionId": "usa-carlsbad",
+ "country": "United States",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official California State Parks page for Carlsbad State Beach states: \"Quaint beach on the San Diego Coast, offering swimming, surfing, scuba diving, fishing and beachcombing.\" Its Google Maps directions link carries 33.14738,-117.34547. The South Carlsbad State Beach page states: \"San Diego Coast park featuring a popular blufftop campground with stairs leading to the beach for swimming, surfing, skin diving, fishing, and picnicking.\" with directions link 33.101801,-117.318368. Both footers visibly link \"Conditions of Use\" and \"Privacy Policy\". No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-18",
+ "checkedAt": "2026-12-18",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "california-parks-carlsbad",
+   "name": "California State Parks — Carlsbad State Beach",
+   "url": "https://www.parks.ca.gov/carlsbad",
+   "tier": "authority",
+   "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+   "attribution": "California State Parks",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "california-parks-south-carlsbad",
+   "name": "California State Parks — South Carlsbad State Beach",
+   "url": "https://www.parks.ca.gov/southcarlsbad",
+   "tier": "authority",
+   "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+   "attribution": "California State Parks",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "us-car-carlsbad-state-beach",
+   "slug": "carlsbad-state-beach",
+   "name": "Carlsbad State Beach",
+   "country": "United States",
+   "region": "Carlsbad",
+   "official": {
+    "id": "california-parks-carlsbad",
+    "name": "California State Parks — Carlsbad State Beach",
+    "url": "https://www.parks.ca.gov/carlsbad",
+    "tier": "authority",
+    "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+    "attribution": "California State Parks",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 33.14738,
+    "lon": -117.34547,
+    "basis": "Google Maps directions link on the official California State Parks page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "us-car-south-carlsbad-state-beach",
+   "slug": "south-carlsbad-state-beach",
+   "name": "South Carlsbad State Beach",
+   "country": "United States",
+   "region": "Carlsbad",
+   "official": {
+    "id": "california-parks-south-carlsbad",
+    "name": "California State Parks — South Carlsbad State Beach",
+    "url": "https://www.parks.ca.gov/southcarlsbad",
+    "tier": "authority",
+    "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+    "attribution": "California State Parks",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 33.101801,
+    "lon": -117.318368,
+    "basis": "Google Maps directions link on the official California State Parks page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}
