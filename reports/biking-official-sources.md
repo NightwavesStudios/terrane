@@ -1424,3 +1424,17 @@ Each region records its check and any mapped trails stay map-only with the exist
 Totals after batch 39: **106,169 published trails** (8,362 official, 97,807 map-only), **1,020 riding areas**, **91,770 withheld**, **1,219 sources**. Queue: **3,534 regions — 1,328 done, 0 failed, 2,206 queued** (next is `az-ordubad`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 46 MB Burundi, 46 MB Sierra Leone and 47 MB Azerbaijan extracts were deleted after the crawl (the crawler reports 140 MB total deleted); `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 39 is committed locally and held for the next round because main was pushed at 07:33 UTC, less than an hour before this commit.
+
+## Batch 40: next 25 Azerbaijan districts
+
+The held batch-39 commit `970896ac` was pushed to `main` after the one-hour idle window. The first push at 08:32 UTC was rejected because remote `main` had moved to `32b9bb5d` (commit time 07:33:37 UTC, "Close 30 Mauritius, Montenegro, Montserrat, Nauru and Nigeria regions"); I fetched, rebased onto that head, `validate:biking` passed 41 checks, and the push succeeded once as `d5f388f2` at 08:33 UTC on 2026-12-18.
+
+Batch 40 worked the next 25 admin-1 entries in queue order on 2026-12-18, all Azerbaijan districts: Ordubad, Balakən, Zaqatala, Xaçmaz, Qusar, Oğuz, Şəki, Qax, Qəbələ, Samux, İmişli, Biləsuvar, Cəlilabad, Yardımlı, Lerik, Cəbrayıl, Füzuli, Beyləqan, Astara, Dəvəçi, Siyəzən, Xizı, Sumqayıt, Bakı and Salyan. The queue next continues at `az-neftcala` in Azerbaijan.
+
+Official check — Azerbaijan: unchanged from batch 39 and applied to these 25 districts; no reusable MTB route-line feed (Azerbaijan Tourism Board trail pages offer image/PDF maps without line downloads and its terms forbid reuse; the tourism digital map is a Baku trip planner with no route export; Ministry of Ecology and Natural Resources and national park route lists describe hiking or riding routes by name and length without coordinates; opendata.az has statistics and park coordinate points but no trails; AYNA publishes a CC0 KMZ of Baku urban bicycle lanes only; the national geoportal has no public download or WFS endpoint; and resort pages have no open trail data). Sources checked: https://azerbaijan.travel/terms-conditions, https://nationalparks.az/marsrutlar, https://www.eco.gov.az/az/melumat-merkezi/tebii-servetlerimiz/milli-parklar/sahdag-milli-parki/ekoturizm/marsrutlar, https://opendata.az/, https://president.az/az/articles/view/67898.
+
+Each region records its check and any mapped trails stay map-only with the existing badge. The crawl found **1 map-only candidate**, in Xaçmaz; the other 24 districts had none. The overlap filter withheld the Xaçmaz candidate as a duplicate of an existing country record at the same name and point. Batch 40 adds **0 published trails, 0 riding areas and 1 withheld entry**, and adds 25 official-check sources.
+
+Totals after batch 40: **106,169 published trails** (8,362 official, 97,807 map-only), **1,020 riding areas**, **91,771 withheld**, **1,244 sources**. Queue: **3,534 regions — 1,353 done, 0 failed, 2,181 queued** (next is `az-neftcala`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The 47 MB Azerbaijan extract was deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 40 is committed locally and held for the next round because main was pushed at 08:33 UTC, less than an hour before this commit.
