@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-18",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56767,
-    "mapPointsBefore": 11811,
-    "mapPointsAfter": 11809,
-    "drawnBefore": 11811,
-    "drawnAfter": 11809,
-    "sectionsBefore": 44345,
-    "sectionsAfter": 44347,
+    "publishedRows": 56798,
+    "mapPointsBefore": 11840,
+    "mapPointsAfter": 11839,
+    "drawnBefore": 11840,
+    "drawnAfter": 11839,
+    "sectionsBefore": 44347,
+    "sectionsAfter": 44348,
     "regions": 611,
-    "familiesChanged": 2,
-    "movedToSection": 2,
+    "familiesChanged": 1,
+    "movedToSection": 1,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 3,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 2
+    "distinctCoordinateSections": 1
   },
   "suppressedRegionalDefaults": [
     {
@@ -43,15 +43,8 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "126245088",
-      "name": "Dinner Rock Bluffs",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "123806041",
-      "name": "High Five",
+      "key": "123230532",
+      "name": "Mount Fleet",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -59,17 +52,10 @@
   ],
   "moved": [
     {
-      "name": "Dinner Rock Bluffs Beach",
-      "key": "126245109",
-      "cragKey": "126245088",
-      "cragName": "Dinner Rock Bluffs",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "High Five Boulders",
-      "key": "123806045",
-      "cragKey": "123806041",
-      "cragName": "High Five",
+      "name": "Hermit Wall",
+      "key": "123230538",
+      "cragKey": "123230532",
+      "cragName": "Mount Fleet",
       "exactCoordinateSibling": false
     }
   ],
