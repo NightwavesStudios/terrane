@@ -1,0 +1,71 @@
+{
+ "region": "Pico",
+ "regionId": "portugal-pico",
+ "country": "Portugal",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official Turismo dos Açores page is labelled \"Surf\" and states: \"It is the best and biggest spot on the island. It starts breaking with NW swells above 3 m, being a long and powerful left with tubular sections.\" and \"It is a wave for very experienced surfers and big wave riders.\" Its Coordinates block gives latitude 38.454788 and longitude -28.143775, and the footer visibly links \"Terms and Conditions\" and \"Privacy Policy\"; the footer states \"This is an official online presence of the Government of the Azores\". Direct scripted requests receive HTTP 403 from Cloudflare; the page was verified through a web reader. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-18",
+ "checkedAt": "2026-12-18",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "azores-tourism-santo-amaro-baia-do-canto",
+   "name": "Turismo dos Açores — Santo Amaro – Baía do Canto",
+   "url": "https://turismo.azores.gov.pt/en/pin/santo-amaro-baia-do-canto",
+   "tier": "authority",
+   "licence": "Official Government of the Azores tourism portal; terms and conditions linked; facts only, no text or images reproduced",
+   "licenceUrl": "https://turismo.azores.gov.pt/en/termos-e-condicoes-de-uso/",
+   "attribution": "Governo dos Açores — Direção Regional do Turismo (Turismo dos Açores)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-18"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "pt-pic-santo-amaro-baia-do-canto",
+   "slug": "santo-amaro-baia-do-canto",
+   "name": "Santo Amaro – Baía do Canto",
+   "country": "Portugal",
+   "region": "Pico",
+   "official": {
+    "id": "azores-tourism-santo-amaro-baia-do-canto",
+    "name": "Turismo dos Açores — Santo Amaro – Baía do Canto",
+    "url": "https://turismo.azores.gov.pt/en/pin/santo-amaro-baia-do-canto",
+    "tier": "authority",
+    "licence": "Official Government of the Azores tourism portal; terms and conditions linked; facts only, no text or images reproduced",
+    "licenceUrl": "https://turismo.azores.gov.pt/en/termos-e-condicoes-de-uso/",
+    "attribution": "Governo dos Açores — Direção Regional do Turismo (Turismo dos Açores)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-18"
+   },
+   "coordinates": {
+    "lat": 38.454788,
+    "lon": -28.143775,
+    "basis": "Coordinates block on the official Turismo dos Açores page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-18",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}
