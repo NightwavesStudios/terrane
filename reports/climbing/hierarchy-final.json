@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-19",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57298,
-    "mapPointsBefore": 12245,
-    "mapPointsAfter": 12241,
-    "drawnBefore": 12245,
-    "drawnAfter": 12241,
-    "sectionsBefore": 44425,
-    "sectionsAfter": 44429,
+    "publishedRows": 57327,
+    "mapPointsBefore": 12267,
+    "mapPointsAfter": 12262,
+    "drawnBefore": 12267,
+    "drawnAfter": 12262,
+    "sectionsBefore": 44432,
+    "sectionsAfter": 44437,
     "regions": 628,
-    "familiesChanged": 3,
-    "movedToSection": 4,
+    "familiesChanged": 1,
+    "movedToSection": 5,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 4
+    "distinctCoordinateSections": 5
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,54 +57,47 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "123516549",
-      "name": "Parc des Hirondelles - OnSite Urban Boulders Climbing",
-      "beforeMapPoints": 3,
+      "key": "201132499",
+      "name": "Lac en Coeur",
+      "beforeMapPoints": 6,
       "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "204163715",
-      "name": "Ile Bellevue",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
-    },
-    {
-      "key": "201065341",
-      "name": "Jean Martucci Park - OnSite Urban Boulder",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 5
     }
   ],
   "moved": [
     {
-      "name": "Emiliana",
-      "key": "125288031",
-      "cragKey": "123516549",
-      "cragName": "Parc des Hirondelles - OnSite Urban Boulders Climbing",
+      "name": "Centre d'accueil",
+      "key": "201132548",
+      "cragKey": "201132499",
+      "cragName": "Lac en Coeur",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Éperon",
-      "key": "201065374",
-      "cragKey": "201065341",
-      "cragName": "Jean Martucci Park - OnSite Urban Boulder",
+      "name": "De la Pentecôte",
+      "key": "201132563",
+      "cragKey": "201132499",
+      "cragName": "Lac en Coeur",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Lya",
-      "key": "125287542",
-      "cragKey": "123516549",
-      "cragName": "Parc des Hirondelles - OnSite Urban Boulders Climbing",
+      "name": "Des Dédalles",
+      "key": "201132584",
+      "cragKey": "201132499",
+      "cragName": "Lac en Coeur",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Vladislav",
-      "key": "204163741",
-      "cragKey": "204163715",
-      "cragName": "Ile Bellevue",
+      "name": "La Cours des Grands",
+      "key": "201132557",
+      "cragKey": "201132499",
+      "cragName": "Lac en Coeur",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Gallerie",
+      "key": "201132578",
+      "cragKey": "201132499",
+      "cragName": "Lac en Coeur",
       "exactCoordinateSibling": false
     }
   ],

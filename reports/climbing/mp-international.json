@@ -2,12 +2,12 @@
   "generatedAt": "2026-12-19",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 9550,
-  "directoryAreas": 9500,
-  "queueRemaining": 281,
-  "batchesSoFar": 319,
+  "areasSeen": 9630,
+  "directoryAreas": 9580,
+  "queueRemaining": 280,
+  "batchesSoFar": 321,
   "lastBatch": {
-    "number": 319,
+    "number": 321,
     "roots": [
       "106135596",
       "106660030",
@@ -17,26 +17,26 @@
       "107833406",
       "113864722"
     ],
-    "startedAt": "2026-12-19T17:57:18.089Z",
-    "finishedAt": "2026-12-19T18:09:23.281Z",
-    "durationSeconds": 725,
-    "pagesProcessed": 12,
-    "networkFetches": 12,
+    "startedAt": "2026-12-19T20:15:04.950Z",
+    "finishedAt": "2026-12-19T20:55:24.110Z",
+    "durationSeconds": 2419,
+    "pagesProcessed": 40,
+    "networkFetches": 40,
     "cacheHits": 0,
     "failures": 0,
-    "areasWithFacts": 12,
+    "areasWithFacts": 40,
     "countriesTouched": [
       "Canada"
     ],
-    "queueRemaining": 281
+    "queueRemaining": 280
   },
   "coverage": {
-    "directoryIdsWithRow": 9496,
-    "rowsAdded": 7905,
-    "matchedByMpIdOrLocation": 1595,
-    "addedRowsStillPresent": 7905,
-    "addedRowsWithMapPoint": 3067,
-    "addedRowsMergedOrBlocked": 4838,
+    "directoryIdsWithRow": 9576,
+    "rowsAdded": 7930,
+    "matchedByMpIdOrLocation": 1650,
+    "addedRowsStillPresent": 7930,
+    "addedRowsWithMapPoint": 3083,
+    "addedRowsMergedOrBlocked": 4847,
     "addedThisPass": 0,
     "matchedThisPass": 0
   },
@@ -50,10 +50,10 @@
     },
     {
       "country": "Canada",
-      "directoryAreas": 2457,
-      "rows": 2454,
-      "mapPoints": 970,
-      "added": 1083
+      "directoryAreas": 2537,
+      "rows": 2534,
+      "mapPoints": 988,
+      "added": 1108
     },
     {
       "country": "Italy",
@@ -343,8 +343,8 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 2971,
       "mpIdShare": 0,
-      "harvestedAreas": 2457,
-      "rowsNow": 4033,
+      "harvestedAreas": 2537,
+      "rowsNow": 4057,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -2296,6 +2296,26 @@
       "matched": 29,
       "addedCountries": {
         "Canada": 5
+      }
+    },
+    {
+      "at": "2026-12-19T20:14:58.613Z",
+      "batch": 320,
+      "directoryAreas": 9540,
+      "added": 13,
+      "matched": 31,
+      "addedCountries": {
+        "Canada": 13
+      }
+    },
+    {
+      "at": "2026-12-19T20:56:19.907Z",
+      "batch": 321,
+      "directoryAreas": 9580,
+      "added": 12,
+      "matched": 32,
+      "addedCountries": {
+        "Canada": 12
       }
     }
   ]
