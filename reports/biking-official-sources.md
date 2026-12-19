@@ -1675,3 +1675,19 @@ Each region records its check and any mapped trails stay map-only with the exist
 Totals after batch 52: **106,170 published trails** (8,362 official, 97,808 map-only), **1,021 riding areas**, **91,884 withheld**, **1,544 sources**. Queue: **3,534 regions — 1,653 done, 0 failed, 1,881 queued** (next is `bf-bale`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Syria (85 MB) and Burkina Faso (85 MB) extracts were deleted after the crawl (170 MB total); `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 52 is committed locally and held for the next round because main was pushed at 23:21 UTC, less than an hour before this commit.
+
+## Batch 53: 22 more Burkina Faso provinces and first 3 Angola provinces
+
+The held batch-52 commit `a3c16d87` was pushed to `main` as `7e87b3b7` at 00:59 UTC on 2026-12-19. Remote `main` had moved to `6936d1b8` (commit time 23:58:08 UTC, "Add International batches 288 and 289."); the held commit was rebased onto `6936d1b8` as `7e87b3b7`, `validate:biking` passed 41 checks, the head was re-checked, and the push succeeded once at 00:59 UTC after main had been idle for more than an hour.
+
+Batch 53 worked the next 25 admin-1 entries in queue order on 2026-12-19: 22 Burkina Faso provinces (Balé, Sanguié, Tuy, Bougouriba, Mou Houn, Kouritenga, Ganzourgou, Zoundwéogo, Ziro, Boulkiemdé, Kadiogo, Oubritenga, Gourma, Gnagna, Bazéga, Kourwéogo, Nayala, Passoré, Zondoma, Namentenga, Sanmatenga and Bam) and the first 3 Angola provinces (Cabinda, Cuando Cubango and Moxico). The queue next continues at `ao-namibe` in Angola.
+
+Official check — Burkina Faso: unchanged from batch 52 and applied to the 22 provinces; no reusable MTB route-line feed (IGB BNDT/BDOT bases and tourist maps have no trail or cycling layer; tourism pages describe circuits in text; OSM/HDX roads are not an official route feed; community GPX sites are not official). Sources: https://www.igb.bf/bases-de-donnees-spatiales, https://www.igb.bf/cartes-thematiques, https://data.humdata.org/dataset/hotosm_bfa_roads.
+
+Official check — Angola: the Angola GeoPortal and IGCA topographic and administrative mapping publish base maps, old maps, boundaries, hydrography and 1:25,000 topographic sheets but no recreational trail or cycling layer and no official GPX/route downloads. Tourism pages describe destinations in text; OSM/HDX roads are not an official route-line feed and community GPX platforms are not official. No reusable official MTB route-line feed exists. Sources: https://angola-geoportal-powered-by-esri-africa.hub.arcgis.com/, https://data.humdata.org/dataset/hotosm_ago_roads.
+
+Each region records its check and any mapped trails stay map-only with the existing badge. The crawl found 2 map-only candidates, both with the same name and length: piste (1.22 km) in Sanmatenga and Bam (Burkina Faso). The overlap filter withheld both as duplicates of an existing region record at the same name and point. The other 23 regions, including all 3 Angola provinces, had no candidates; the length filter dropped none. Batch 53 adds **0 published trails, 0 riding areas and 2 withheld entries** (duplicate), and adds 25 official-check sources; the overlap filter dropped 2.
+
+Totals after batch 53: **106,170 published trails** (8,362 official, 97,808 map-only), **1,021 riding areas**, **91,886 withheld**, **1,569 sources**. Queue: **3,534 regions — 1,678 done, 0 failed, 1,856 queued** (next is `ao-namibe`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Burkina Faso (85 MB) and Angola (86 MB) extracts were deleted after the crawl (171 MB total); `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 53 is committed locally and held for the next round because main was pushed at 00:59 UTC, less than an hour before this commit.
