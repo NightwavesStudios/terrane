@@ -1,0 +1,117 @@
+{
+ "region": "Biscarrosse",
+ "regionId": "france-biscarrosse",
+ "country": "France",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official Bisca Grands Lacs pages give surf wording, og:latitude/og:longitude metadata and a Y aller directions link, and the footer visibly links \"Mentions légales\". Plage Nord states: \"Top spot de Surf — Débutants et confirmés se retrouvent ici pour surfer la vague landaise face aux dunes de Biscarrosse.\" with 44.4495376,-1.2561276. Plage Sud states it is \"le rendez-vous incontesté des locaux qui viennent caresser la vague\" with 44.4425923,-1.2569150. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-19",
+ "checkedAt": "2026-12-19",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "biscagrandslacs-plage-nord",
+   "name": "Bisca Grands Lacs — Plage Nord",
+   "url": "https://www.biscagrandslacs.com/activites/a-l-ocean/plage-nord",
+   "tier": "authority",
+   "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.biscagrandslacs.com/mentions-legales",
+   "attribution": "Office de tourisme Bisca Grands Lacs",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "biscagrandslacs-plage-sud",
+   "name": "Bisca Grands Lacs — Plage Sud",
+   "url": "https://www.biscagrandslacs.com/activites/a-l-ocean/plage-sud",
+   "tier": "authority",
+   "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.biscagrandslacs.com/mentions-legales",
+   "attribution": "Office de tourisme Bisca Grands Lacs",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "fr-bis-plage-nord-biscarrosse",
+   "slug": "plage-nord-biscarrosse",
+   "name": "Plage Nord (Biscarrosse)",
+   "country": "France",
+   "region": "Biscarrosse",
+   "official": {
+    "id": "biscagrandslacs-plage-nord",
+    "name": "Bisca Grands Lacs — Plage Nord",
+    "url": "https://www.biscagrandslacs.com/activites/a-l-ocean/plage-nord",
+    "tier": "authority",
+    "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.biscagrandslacs.com/mentions-legales",
+    "attribution": "Office de tourisme Bisca Grands Lacs",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "coordinates": {
+    "lat": 44.4495376,
+    "lon": -1.2561276,
+    "basis": "og:latitude/og:longitude metadata and Y aller directions link on the official Bisca Grands Lacs page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-19",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "fr-bis-plage-sud-biscarrosse",
+   "slug": "plage-sud-biscarrosse",
+   "name": "Plage Sud (Biscarrosse)",
+   "country": "France",
+   "region": "Biscarrosse",
+   "official": {
+    "id": "biscagrandslacs-plage-sud",
+    "name": "Bisca Grands Lacs — Plage Sud",
+    "url": "https://www.biscagrandslacs.com/activites/a-l-ocean/plage-sud",
+    "tier": "authority",
+    "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.biscagrandslacs.com/mentions-legales",
+    "attribution": "Office de tourisme Bisca Grands Lacs",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "coordinates": {
+    "lat": 44.4425923,
+    "lon": -1.256915,
+    "basis": "og:latitude/og:longitude metadata and Y aller directions link on the official Bisca Grands Lacs page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-19",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

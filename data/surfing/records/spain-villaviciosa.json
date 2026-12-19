@@ -1,0 +1,117 @@
+{
+ "region": "Villaviciosa",
+ "regionId": "spain-villaviciosa",
+ "country": "Spain",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official Turismo Asturias pages give surf wording and a Mapa GPS field, and the footer visibly links \"Aviso legal\". Playa España states: \"Su fuerte oleaje la convierte en un sitio de referencia para la práctica del surf\" with GPS 43.544838,-5.529050. Playa de Rodiles states it is popular for water sports \"como el surf y la pesca. Es una zona muy abierta, con fuerte oleaje.\" with GPS 43.533404,-5.379658. Direct curl times out from this environment; pages, points and footers were verified via reader. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-19",
+ "checkedAt": "2026-12-19",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 2
+ },
+ "licences": [
+  {
+   "id": "turismoasturias-playa-espana",
+   "name": "Turismo Asturias — Playa España",
+   "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-espana",
+   "tier": "authority",
+   "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+   "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "turismoasturias-rodiles",
+   "name": "Turismo Asturias — Playa de Rodiles",
+   "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-de-rodiles",
+   "tier": "authority",
+   "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+   "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "es-vll-playa-espana",
+   "slug": "playa-espana",
+   "name": "Playa España",
+   "country": "Spain",
+   "region": "Villaviciosa",
+   "official": {
+    "id": "turismoasturias-playa-espana",
+    "name": "Turismo Asturias — Playa España",
+    "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-espana",
+    "tier": "authority",
+    "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+    "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "coordinates": {
+    "lat": 43.544838,
+    "lon": -5.52905,
+    "basis": "Mapa GPS field on the official Turismo Asturias page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-19",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  },
+  {
+   "id": "es-vll-playa-de-rodiles",
+   "slug": "playa-de-rodiles",
+   "name": "Playa de Rodiles",
+   "country": "Spain",
+   "region": "Villaviciosa",
+   "official": {
+    "id": "turismoasturias-rodiles",
+    "name": "Turismo Asturias — Playa de Rodiles",
+    "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-de-rodiles",
+    "tier": "authority",
+    "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+    "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "coordinates": {
+    "lat": 43.533404,
+    "lon": -5.379658,
+    "basis": "Mapa GPS field on the official Turismo Asturias page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-19",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

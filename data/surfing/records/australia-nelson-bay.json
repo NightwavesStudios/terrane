@@ -1,0 +1,71 @@
+{
+ "region": "Nelson Bay",
+ "regionId": "australia-nelson-bay",
+ "country": "Australia",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official NSW National Parks page states: \"Box Beach is a surf spot located between Fingal Bay and Shoal Bay in Tomaree National Park.\" and \"Framed by scenic conical headlands, sandy Box Beach is a popular surf spot for Nelson Bay locals.\" Its JSON latitude/longitude gives -32.7314603710339,152.182491428293. The footer visibly links terms of use, privacy and copyright disclaimer. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-19",
+ "checkedAt": "2026-12-19",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "nationalparksnsw-box-beach",
+   "name": "NSW National Parks and Wildlife Service — Box Beach",
+   "url": "https://www.nationalparks.nsw.gov.au/things-to-do/surfing-spots/box-beach",
+   "tier": "authority",
+   "licence": "Official NSW National Parks and Wildlife Service page; terms of use, privacy and copyright links in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.nationalparks.nsw.gov.au/terms-of-use",
+   "attribution": "NSW National Parks and Wildlife Service",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "au-nel-box-beach",
+   "slug": "box-beach",
+   "name": "Box Beach",
+   "country": "Australia",
+   "region": "Nelson Bay",
+   "official": {
+    "id": "nationalparksnsw-box-beach",
+    "name": "NSW National Parks and Wildlife Service — Box Beach",
+    "url": "https://www.nationalparks.nsw.gov.au/things-to-do/surfing-spots/box-beach",
+    "tier": "authority",
+    "licence": "Official NSW National Parks and Wildlife Service page; terms of use, privacy and copyright links in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.nationalparks.nsw.gov.au/terms-of-use",
+    "attribution": "NSW National Parks and Wildlife Service",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "coordinates": {
+    "lat": -32.7314603710339,
+    "lon": 152.182491428293,
+    "basis": "JSON latitude/longitude on the official NSW National Parks page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-19",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

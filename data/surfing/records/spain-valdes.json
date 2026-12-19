@@ -1,0 +1,71 @@
+{
+ "region": "Valdés",
+ "regionId": "spain-valdes",
+ "country": "Spain",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official Turismo Asturias page lists \"Surf\" under services for Playa de Cueva: \"Servicios: Playa sin Humo | Aparcamiento | Servicio salvamento | Surf\". Its Mapa GPS field gives 43.549917,-6.47275. The footer visibly links \"Aviso legal\". Direct curl times out from this environment; page content, point and footer were verified via reader. No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-19",
+ "checkedAt": "2026-12-19",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "turismoasturias-cueva",
+   "name": "Turismo Asturias — Playa de Cueva",
+   "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-cueva-la-arena",
+   "tier": "authority",
+   "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+   "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "es-vld-playa-de-cueva",
+   "slug": "playa-de-cueva",
+   "name": "Playa de Cueva",
+   "country": "Spain",
+   "region": "Valdés",
+   "official": {
+    "id": "turismoasturias-cueva",
+    "name": "Turismo Asturias — Playa de Cueva",
+    "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-cueva-la-arena",
+    "tier": "authority",
+    "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+    "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "coordinates": {
+    "lat": 43.549917,
+    "lon": -6.47275,
+    "basis": "Mapa GPS field on the official Turismo Asturias page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-19",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

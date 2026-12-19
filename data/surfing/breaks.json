@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19",
- "region": "Spain, Portugal, France, United States, Brazil, Indonesia, Australia, United Kingdom, Japan, Ireland, Morocco, South Africa, Mexico, El Salvador, French Polynesia, Canada, Thailand, Dominican Republic, Italy, New Zealand, Peru, South Korea, Taiwan, Uruguay, Barbados, Costa Rica, Denmark, Faroe Islands, Norway, Panama, Chile, Colombia, Estonia, India, Netherlands, New Caledonia, Philippines, Seychelles, Sweden, Greece, Madagascar, Maldives, Puerto Rico, Samoa, Aruba, Bangladesh, Cabo Verde, Channel Islands, China, Christmas Island, Croatia, Ecuador, Fiji, Finland, Germany, Guatemala, Jamaica, Kenya, Latvia, Lithuania, Martinique, Mauritius, Qatar, Russia, Saint Martin, Senegal, Sierra Leone, Türkiye and United Arab Emirates",
+ "region": "Spain, Portugal, France, United States, Brazil, Australia, Indonesia, United Kingdom, Japan, Ireland, Morocco, South Africa, Mexico, El Salvador, French Polynesia, Canada, Thailand, Dominican Republic, Italy, New Zealand, Peru, South Korea, Taiwan, Uruguay, Barbados, Costa Rica, Denmark, Faroe Islands, Norway, Panama, Chile, Colombia, Estonia, India, Netherlands, New Caledonia, Philippines, Seychelles, Sweden, Greece, Madagascar, Maldives, Puerto Rico, Samoa, Aruba, Bangladesh, Cabo Verde, Channel Islands, China, Christmas Island, Croatia, Ecuador, Fiji, Finland, Germany, Guatemala, Jamaica, Kenya, Latvia, Lithuania, Martinique, Mauritius, Qatar, Russia, Saint Martin, Senegal, Sierra Leone, Türkiye and United Arab Emirates",
  "regions": [
   "A Coruña",
   "Aceh",
@@ -22,9 +22,11 @@
   "Barbados",
   "Barcelona",
   "Basque Country",
+  "Batemans Bay",
   "Bay of Plenty",
   "Bengkulu",
   "Bidart",
+  "Biscarrosse",
   "Bizkaia",
   "Bocas del Toro",
   "Bombinhas",
@@ -32,6 +34,7 @@
   "Braga",
   "Brazil",
   "Bretagne",
+  "Bridgend",
   "British Columbia",
   "Brittany",
   "Bundoran",
@@ -41,6 +44,7 @@
   "Canterbury",
   "Capbreton",
   "Carlsbad",
+  "Carreño",
   "Cascais",
   "Castrillón",
   "Causeway Coast and Glens",
@@ -70,11 +74,13 @@
   "East Java",
   "East Nusa Tenggara",
   "Eastern Cape",
+  "El Capitán",
   "El Hierro",
   "El Salvador",
   "Emirate of Sharjah",
   "Encinitas",
   "Escuintla",
+  "Esposende",
   "Essex",
   "Estonia",
   "Faial",
@@ -86,12 +92,14 @@
   "Fleurieu Peninsula",
   "Flores",
   "Florida",
+  "Forster",
   "Fuerteventura",
   "Fukuoka",
   "Galicia",
   "Galway",
   "Gangwon",
   "Garopaba",
+  "Gaviota",
   "Gipuzkoa",
   "Girona",
   "Gironde",
@@ -127,6 +135,7 @@
   "Kenya",
   "Kerala",
   "Kerry",
+  "Kiama",
   "Klaipėda",
   "Kochi",
   "Kyūshū",
@@ -139,6 +148,7 @@
   "Landes",
   "Lanzarote",
   "Leiria",
+  "Leo Carrillo",
   "Limón",
   "Lisboa",
   "Llanes",
@@ -161,10 +171,12 @@
   "Martinique",
   "Mauritius",
   "Mayo",
+  "McGrath",
   "Messanges",
   "Mexico",
   "Michoacán",
   "Mie",
+  "Mimizan",
   "Moliets-et-Maâ",
   "Monterey",
   "Moorea",
@@ -175,6 +187,7 @@
   "Møre og Romsdal",
   "Nakhon Si Thammarat",
   "Nayarit",
+  "Nelson Bay",
   "New Caledonia",
   "New South Wales",
   "New Taipei",
@@ -256,8 +269,10 @@
   "Southern Denmark",
   "Southern Zone",
   "Split-Dalmatia",
+  "St Ives",
   "Sumbawa",
   "Surat Thani",
+  "Swansea",
   "Sydney",
   "São Jorge",
   "São Miguel",
@@ -280,8 +295,10 @@
   "Tyne and Wear",
   "Türkiye",
   "Ubatuba",
+  "Ulladulla",
   "Upolu",
   "Valdoviño",
+  "Valdés",
   "Valparaíso",
   "Var",
   "Vendée",
@@ -290,7 +307,9 @@
   "Vestland",
   "Viana do Castelo",
   "Victoria",
+  "Vieux-Boucau-les-Bains",
   "Vila do Bispo",
+  "Villaviciosa",
   "Virginia Beach",
   "Västernorrland",
   "Waikato",
@@ -306,7 +325,8 @@
   "Yilan",
   "Yorke Peninsula",
   "Zealand",
-  "Zeeland"
+  "Zeeland",
+  "Ílhavo"
  ],
  "note": "One record per named surf break, at one takeoff point. A fact is published only when its source states it. A break with only a name and a point from OpenStreetMap shows that and nothing more.",
  "method": "OpenStreetMap `sport=surfing` elements from Geofabrik regional extracts. Surf schools, shops, clubs and camps are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: this catalogue is points. Regions are joined from official geoBoundaries boundary files.",
@@ -432,6 +452,30 @@
    "retrieved": "2026-12-19"
   },
   {
+   "id": "biscagrandslacs-plage-nord",
+   "name": "Bisca Grands Lacs — Plage Nord",
+   "url": "https://www.biscagrandslacs.com/activites/a-l-ocean/plage-nord",
+   "tier": "authority",
+   "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.biscagrandslacs.com/mentions-legales",
+   "attribution": "Office de tourisme Bisca Grands Lacs",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "biscagrandslacs-plage-sud",
+   "name": "Bisca Grands Lacs — Plage Sud",
+   "url": "https://www.biscagrandslacs.com/activites/a-l-ocean/plage-sud",
+   "tier": "authority",
+   "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.biscagrandslacs.com/mentions-legales",
+   "attribution": "Office de tourisme Bisca Grands Lacs",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
    "id": "california-parks-beacons",
    "name": "California State Parks — Beacon's Beach",
    "url": "https://www.parks.ca.gov/?page_id=661",
@@ -466,6 +510,54 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, break map point and wave-surfing statement.",
    "retrieved": "2026-12-18"
+  },
+  {
+   "id": "california-parks-el-capitan",
+   "name": "California State Parks — El Capitán State Beach",
+   "url": "https://www.parks.ca.gov/?page_id=601",
+   "tier": "authority",
+   "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+   "attribution": "California State Parks",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "california-parks-gaviota",
+   "name": "California State Parks — Gaviota State Park",
+   "url": "https://www.parks.ca.gov/?page_id=606",
+   "tier": "authority",
+   "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+   "attribution": "California State Parks",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "california-parks-leo-carrillo",
+   "name": "California State Parks — Leo Carrillo State Park",
+   "url": "https://www.parks.ca.gov/?page_id=616",
+   "tier": "authority",
+   "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+   "attribution": "California State Parks",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "california-parks-mcgrath",
+   "name": "California State Parks — McGrath State Beach",
+   "url": "https://www.parks.ca.gov/?page_id=607",
+   "tier": "authority",
+   "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+   "attribution": "California State Parks",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
   },
   {
    "id": "california-parks-morro-strand",
@@ -2316,6 +2408,18 @@
    "retrieved": "2026-12-19"
   },
   {
+   "id": "landes-atlantique-sud-grand-plage",
+   "name": "Landes Atlantique Sud — Spot de surf de la Grand' Plage",
+   "url": "https://www.landesatlantiquesud.com/loisir/spot-de-surf-de-la-grand-plage",
+   "tier": "authority",
+   "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.landesatlantiquesud.com/mentions-legales/",
+   "attribution": "Office de tourisme Landes Atlantique Sud",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
    "id": "landes-atlantique-sud-plage-nord",
    "name": "Landes Atlantique Sud — Spot de surf de la Plage Nord",
    "url": "https://www.landesatlantiquesud.com/loisir/spot-de-surf-de-la-plage-nord",
@@ -2362,6 +2466,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, break map point and wave-surfing statement.",
    "retrieved": "2026-12-18"
+  },
+  {
+   "id": "mimizan-tourisme-garluche",
+   "name": "Mimizan Tourisme — Plage de la Garluche surf competition",
+   "url": "https://www.mimizan-tourisme.com/offres/quiksilver-roxy-mimizan-surfing-games-championnat-de-france-interclub-de-surf-mimizan-plage-mimizan-fr-5618779",
+   "tier": "authority",
+   "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.mimizan-tourisme.com/mentions-legales/",
+   "attribution": "Mimizan Tourisme",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
   },
   {
    "id": "se-mittharnosand-surfa",
@@ -2496,6 +2612,18 @@
    "retrieved": "2026-12-17"
   },
   {
+   "id": "nsw-denhams-beach",
+   "name": "NSW Government — Denhams Beach",
+   "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/denhams-beach",
+   "tier": "authority",
+   "licence": "Official NSW Government page; disclaimer and privacy statement linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.nsw.gov.au/disclaimer",
+   "attribution": "NSW Government",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
    "id": "nsw-lennox-point",
    "name": "NSW Government — Lennox Point",
    "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/lennox-point-0",
@@ -2532,6 +2660,42 @@
    "retrieved": "2026-12-17"
   },
   {
+   "id": "nsw-one-mile-beach",
+   "name": "NSW Government — One Mile Beach",
+   "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/one-mile-beach",
+   "tier": "authority",
+   "licence": "Official NSW Government page; disclaimer and privacy statement linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.nsw.gov.au/disclaimer",
+   "attribution": "NSW Government",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "nsw-racecourse-beach-ulladulla",
+   "name": "NSW Government — Racecourse Beach, Ulladulla",
+   "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/racecourse-beach-ulladulla",
+   "tier": "authority",
+   "licence": "Official NSW Government page; disclaimer and privacy statement linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.nsw.gov.au/disclaimer",
+   "attribution": "NSW Government",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "nsw-surf-beach-kiama",
+   "name": "NSW Government — Surf Beach, Kiama",
+   "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/surf-beach-kiama",
+   "tier": "authority",
+   "licence": "Official NSW Government page; disclaimer and privacy statement linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.nsw.gov.au/disclaimer",
+   "attribution": "NSW Government",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
    "id": "nsw-town-beach-port-macquarie",
    "name": "NSW Government — Town Beach, Port Macquarie",
    "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/town-beach-port-macquarie",
@@ -2539,6 +2703,18 @@
    "licence": "Official NSW Government page; disclaimer and privacy statement linked in the footer; facts only, no page text or images reproduced.",
    "licenceUrl": "https://www.nsw.gov.au/disclaimer",
    "attribution": "NSW Government",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "nationalparksnsw-box-beach",
+   "name": "NSW National Parks and Wildlife Service — Box Beach",
+   "url": "https://www.nationalparks.nsw.gov.au/things-to-do/surfing-spots/box-beach",
+   "tier": "authority",
+   "licence": "Official NSW National Parks and Wildlife Service page; terms of use, privacy and copyright links in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.nationalparks.nsw.gov.au/terms-of-use",
+   "attribution": "NSW National Parks and Wildlife Service",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, break map point and wave-surfing statement.",
    "retrieved": "2026-12-19"
@@ -3456,6 +3632,18 @@
    "retrieved": "2026-12-18"
   },
   {
+   "id": "turismoasturias-cueva",
+   "name": "Turismo Asturias — Playa de Cueva",
+   "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-cueva-la-arena",
+   "tier": "authority",
+   "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+   "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
    "id": "turismoasturias-oleiros",
    "name": "Turismo Asturias — Playa de Oleiros",
    "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-de-oleiros",
@@ -3478,6 +3666,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, break map point and wave-surfing statement.",
    "retrieved": "2026-12-18"
+  },
+  {
+   "id": "turismoasturias-rodiles",
+   "name": "Turismo Asturias — Playa de Rodiles",
+   "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-de-rodiles",
+   "tier": "authority",
+   "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+   "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
   },
   {
    "id": "turismoasturias-salinas",
@@ -3507,6 +3707,30 @@
    "id": "turismoasturias-santa-marina",
    "name": "Turismo Asturias — Playa de Santa Marina",
    "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-de-ribadesella-santa-marina",
+   "tier": "authority",
+   "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+   "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "turismoasturias-xivares",
+   "name": "Turismo Asturias — Playa de Xivares",
+   "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-1-y-2-de-xivares-pena-maria",
+   "tier": "authority",
+   "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+   "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "turismoasturias-playa-espana",
+   "name": "Turismo Asturias — Playa España",
+   "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-espana",
    "tier": "authority",
    "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
    "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
@@ -4260,6 +4484,18 @@
    "retrieved": "2026-12-19"
   },
   {
+   "id": "visitcornwall-porthmeor-beach",
+   "name": "Visit Cornwall — Porthmeor Beach",
+   "url": "https://www.visitcornwall.com/things-to-do/beaches/porthmeor-beach",
+   "tier": "authority",
+   "licence": "Official Visit Cornwall page owned by Cornwall Council; privacy policy and terms linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.visitcornwall.com/privacy-policy-and-cookie-policy",
+   "attribution": "Visit Cornwall (Cornwall Council)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
    "id": "visit-corsica-capo-di-feno",
    "name": "Visit Corsica — Plage de Capo di Feno",
    "url": "https://www.visit-corsica.com/fr/Mon-sejour/Patrimoine-naturel/Tout-le-patrimoine-naturel/PLAGE-DE-CAPO-DI-FENO",
@@ -4498,6 +4734,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, break map point and wave-surfing statement.",
    "retrieved": "2026-12-18"
+  },
+  {
+   "id": "visitilhavo-praia-da-costa-nova",
+   "name": "Visit Ílhavo — Praia da Costa Nova",
+   "url": "https://www.visitilhavo.pt/o-que-te-faz-feliz/natureza-e-ciencia/poi/praia-da-costa-nova",
+   "tier": "authority",
+   "licence": "Official Portuguese municipal tourism page; privacy policy linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.visitilhavo.pt/politica-de-privacidade-e-seguranca",
+   "attribution": "Turismo de Ílhavo / Câmara Municipal de Ílhavo",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
   },
   {
    "id": "visitisleofwight-compton-bay",
@@ -4920,6 +5168,18 @@
    "retrieved": "2026-12-19"
   },
   {
+   "id": "visitwales-langland-bay",
+   "name": "Visit Wales — Langland Bay Beach",
+   "url": "https://www.visitwales.com/attraction/beach/langland-bay-beach-1443779",
+   "tier": "authority",
+   "licence": "Official Visit Wales page; privacy statement and legal information linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.visitwales.com/privacy-statement",
+   "attribution": "Visit Wales (Welsh Government)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
    "id": "visitwales-porth-neigwl",
    "name": "Visit Wales — Porth Neigwl (Hell's Mouth) Beach",
    "url": "https://www.visitwales.com/attraction/beach/porth-neigwl-hells-mouth-beach-1821373",
@@ -4927,6 +5187,18 @@
    "licence": "Official Visit Wales page; privacy statement and legal information linked in the footer; facts only, no page text or images reproduced.",
    "licenceUrl": "https://www.visitwales.com/privacy-statement",
    "attribution": "Visit Wales",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "visitwales-porthcawl-sandy-bay",
+   "name": "Visit Wales — Porthcawl Sandy Bay",
+   "url": "https://www.visitwales.com/attraction/beach/porthcawl-sandy-bay-556391",
+   "tier": "authority",
+   "licence": "Official Visit Wales page; privacy statement and legal information linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.visitwales.com/privacy-statement",
+   "attribution": "Visit Wales (Welsh Government)",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, break map point and wave-surfing statement.",
    "retrieved": "2026-12-19"
@@ -5002,6 +5274,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and map point.",
    "retrieved": "2026-12-16"
+  },
+  {
+   "id": "visitesposende-praia-de-suave-mar",
+   "name": "Visite Esposende — Praia de Suave Mar",
+   "url": "https://www.visitesposende.com/pt/fazer/praias/praia-de-suave-mar",
+   "tier": "authority",
+   "licence": "Official Portuguese municipal tourism page; privacy policy linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.visitesposende.com/pt/terms",
+   "attribution": "Câmara Municipal de Esposende / Visite Esposende",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
   },
   {
    "id": "itacare-turismo-praia-da-tiririca",
@@ -7878,6 +8162,59 @@
    "published": true
   },
   {
+   "id": "au-nel-box-beach",
+   "slug": "box-beach",
+   "name": "Box Beach",
+   "country": "Australia",
+   "region": "Nelson Bay",
+   "breakType": null,
+   "coordinates": {
+    "lat": -32.7314603710339,
+    "lon": 152.182491428293,
+    "basis": "JSON latitude/longitude on the official NSW National Parks page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "nationalparksnsw-box-beach",
+    "name": "NSW National Parks and Wildlife Service — Box Beach",
+    "url": "https://www.nationalparks.nsw.gov.au/things-to-do/surfing-spots/box-beach",
+    "tier": "authority",
+    "licence": "Official NSW National Parks and Wildlife Service page; terms of use, privacy and copyright links in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.nationalparks.nsw.gov.au/terms-of-use",
+    "attribution": "NSW National Parks and Wildlife Service",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "nationalparksnsw-box-beach",
+     "name": "NSW National Parks and Wildlife Service — Box Beach",
+     "url": "https://www.nationalparks.nsw.gov.au/things-to-do/surfing-spots/box-beach",
+     "tier": "authority",
+     "licence": "Official NSW National Parks and Wildlife Service page; terms of use, privacy and copyright links in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.nationalparks.nsw.gov.au/terms-of-use",
+     "attribution": "NSW National Parks and Wildlife Service",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "nationalparksnsw-box-beach",
+    "country": "nationalparksnsw-box-beach",
+    "coordinates": "nationalparksnsw-box-beach",
+    "region": "nationalparksnsw-box-beach"
+   },
+   "published": true
+  },
+  {
    "id": "br-sse-brava-de-boicucanga",
    "slug": "brava-de-boicucanga",
    "name": "Brava de Boiçucanga",
@@ -10350,6 +10687,59 @@
    "published": true
   },
   {
+   "id": "au-bat-denhams-beach",
+   "slug": "denhams-beach",
+   "name": "Denhams Beach",
+   "country": "Australia",
+   "region": "Batemans Bay",
+   "breakType": null,
+   "coordinates": {
+    "lat": -35.753268503308,
+    "lon": 150.21155746085,
+    "basis": "Static Google map marker and Open in maps link on the official NSW Government page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "nsw-denhams-beach",
+    "name": "NSW Government — Denhams Beach",
+    "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/denhams-beach",
+    "tier": "authority",
+    "licence": "Official NSW Government page; disclaimer and privacy statement linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.nsw.gov.au/disclaimer",
+    "attribution": "NSW Government",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "nsw-denhams-beach",
+     "name": "NSW Government — Denhams Beach",
+     "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/denhams-beach",
+     "tier": "authority",
+     "licence": "Official NSW Government page; disclaimer and privacy statement linked in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.nsw.gov.au/disclaimer",
+     "attribution": "NSW Government",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "nsw-denhams-beach",
+    "country": "nsw-denhams-beach",
+    "coordinates": "nsw-denhams-beach",
+    "region": "nsw-denhams-beach"
+   },
+   "published": true
+  },
+  {
    "id": "ma-desert-point",
    "slug": "desert-point",
    "name": "Desert Point",
@@ -10906,6 +11296,59 @@
     "country": "visitsoutheastengland-east-wittering-beach",
     "coordinates": "visitsoutheastengland-east-wittering-beach",
     "region": "visitsoutheastengland-east-wittering-beach"
+   },
+   "published": true
+  },
+  {
+   "id": "us-ecp-el-capitan-state-beach",
+   "slug": "el-capitan-state-beach",
+   "name": "El Capitán State Beach",
+   "country": "United States",
+   "region": "El Capitán",
+   "breakType": null,
+   "coordinates": {
+    "lat": 34.45971,
+    "lon": -120.02454,
+    "basis": "Get Directions Google Maps link on the official California State Parks page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "california-parks-el-capitan",
+    "name": "California State Parks — El Capitán State Beach",
+    "url": "https://www.parks.ca.gov/?page_id=601",
+    "tier": "authority",
+    "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+    "attribution": "California State Parks",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "california-parks-el-capitan",
+     "name": "California State Parks — El Capitán State Beach",
+     "url": "https://www.parks.ca.gov/?page_id=601",
+     "tier": "authority",
+     "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+     "attribution": "California State Parks",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "california-parks-el-capitan",
+    "country": "california-parks-el-capitan",
+    "coordinates": "california-parks-el-capitan",
+    "region": "california-parks-el-capitan"
    },
    "published": true
   },
@@ -12358,6 +12801,59 @@
    "published": true
   },
   {
+   "id": "us-gav-gaviota-state-park",
+   "slug": "gaviota-state-park",
+   "name": "Gaviota State Park",
+   "country": "United States",
+   "region": "Gaviota",
+   "breakType": null,
+   "coordinates": {
+    "lat": 34.473146,
+    "lon": -120.229459,
+    "basis": "Google Maps directions link on the official California State Parks page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "california-parks-gaviota",
+    "name": "California State Parks — Gaviota State Park",
+    "url": "https://www.parks.ca.gov/?page_id=606",
+    "tier": "authority",
+    "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+    "attribution": "California State Parks",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "california-parks-gaviota",
+     "name": "California State Parks — Gaviota State Park",
+     "url": "https://www.parks.ca.gov/?page_id=606",
+     "tier": "authority",
+     "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+     "attribution": "California State Parks",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "california-parks-gaviota",
+    "country": "california-parks-gaviota",
+    "coordinates": "california-parks-gaviota",
+    "region": "california-parks-gaviota"
+   },
+   "published": true
+  },
+  {
    "id": "sc-grand-police",
    "slug": "grand-police",
    "name": "Grand Police",
@@ -12401,6 +12897,59 @@
     "country": "seychelles-tourism-grand-police",
     "coordinates": "seychelles-tourism-grand-police",
     "region": "seychelles-tourism-grand-police"
+   },
+   "published": true
+  },
+  {
+   "id": "fr-vie-grand-plage-vieux-boucau",
+   "slug": "grand-plage-vieux-boucau",
+   "name": "Grand' Plage (Vieux-Boucau)",
+   "country": "France",
+   "region": "Vieux-Boucau-les-Bains",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.7870833,
+    "lon": -1.3999969,
+    "basis": "Google Maps itinerary link on the official Landes Atlantique Sud page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "landes-atlantique-sud-grand-plage",
+    "name": "Landes Atlantique Sud — Spot de surf de la Grand' Plage",
+    "url": "https://www.landesatlantiquesud.com/loisir/spot-de-surf-de-la-grand-plage",
+    "tier": "authority",
+    "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.landesatlantiquesud.com/mentions-legales/",
+    "attribution": "Office de tourisme Landes Atlantique Sud",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "landes-atlantique-sud-grand-plage",
+     "name": "Landes Atlantique Sud — Spot de surf de la Grand' Plage",
+     "url": "https://www.landesatlantiquesud.com/loisir/spot-de-surf-de-la-grand-plage",
+     "tier": "authority",
+     "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.landesatlantiquesud.com/mentions-legales/",
+     "attribution": "Office de tourisme Landes Atlantique Sud",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "landes-atlantique-sud-grand-plage",
+    "country": "landes-atlantique-sud-grand-plage",
+    "coordinates": "landes-atlantique-sud-grand-plage",
+    "region": "landes-atlantique-sud-grand-plage"
    },
    "published": true
   },
@@ -15580,6 +16129,59 @@
    "published": true
   },
   {
+   "id": "uk-swa-langland-bay-beach",
+   "slug": "langland-bay-beach",
+   "name": "Langland Bay Beach",
+   "country": "United Kingdom",
+   "region": "Swansea",
+   "breakType": null,
+   "coordinates": {
+    "lat": 51.56699,
+    "lon": -4.01237,
+    "basis": "Location block on the official Visit Wales page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitwales-langland-bay",
+    "name": "Visit Wales — Langland Bay Beach",
+    "url": "https://www.visitwales.com/attraction/beach/langland-bay-beach-1443779",
+    "tier": "authority",
+    "licence": "Official Visit Wales page; privacy statement and legal information linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.visitwales.com/privacy-statement",
+    "attribution": "Visit Wales (Welsh Government)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "visitwales-langland-bay",
+     "name": "Visit Wales — Langland Bay Beach",
+     "url": "https://www.visitwales.com/attraction/beach/langland-bay-beach-1443779",
+     "tier": "authority",
+     "licence": "Official Visit Wales page; privacy statement and legal information linked in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.visitwales.com/privacy-statement",
+     "attribution": "Visit Wales (Welsh Government)",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitwales-langland-bay",
+    "country": "visitwales-langland-bay",
+    "coordinates": "visitwales-langland-bay",
+    "region": "visitwales-langland-bay"
+   },
+   "published": true
+  },
+  {
    "id": "sv-las-flores",
    "slug": "las-flores",
    "name": "Las Flores",
@@ -15833,6 +16435,59 @@
     "country": "nsw-lennox-point",
     "coordinates": "nsw-lennox-point",
     "region": "nsw-lennox-point"
+   },
+   "published": true
+  },
+  {
+   "id": "us-leo-leo-carrillo-state-park",
+   "slug": "leo-carrillo-state-park",
+   "name": "Leo Carrillo State Park",
+   "country": "United States",
+   "region": "Leo Carrillo",
+   "breakType": null,
+   "coordinates": {
+    "lat": 34.0449,
+    "lon": -118.935,
+    "basis": "Google Maps directions link on the official California State Parks page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "california-parks-leo-carrillo",
+    "name": "California State Parks — Leo Carrillo State Park",
+    "url": "https://www.parks.ca.gov/?page_id=616",
+    "tier": "authority",
+    "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+    "attribution": "California State Parks",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "california-parks-leo-carrillo",
+     "name": "California State Parks — Leo Carrillo State Park",
+     "url": "https://www.parks.ca.gov/?page_id=616",
+     "tier": "authority",
+     "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+     "attribution": "California State Parks",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "california-parks-leo-carrillo",
+    "country": "california-parks-leo-carrillo",
+    "coordinates": "california-parks-leo-carrillo",
+    "region": "california-parks-leo-carrillo"
    },
    "published": true
   },
@@ -16940,6 +17595,59 @@
     "country": "osm-node-1412916674",
     "coordinates": "osm-node-1412916674",
     "region": "geoboundaries-idn-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "us-mcg-mcgrath-state-beach",
+   "slug": "mcgrath-state-beach",
+   "name": "McGrath State Beach",
+   "country": "United States",
+   "region": "McGrath",
+   "breakType": null,
+   "coordinates": {
+    "lat": 34.220896,
+    "lon": -119.255465,
+    "basis": "Google Maps directions link on the official California State Parks page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "california-parks-mcgrath",
+    "name": "California State Parks — McGrath State Beach",
+    "url": "https://www.parks.ca.gov/?page_id=607",
+    "tier": "authority",
+    "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+    "attribution": "California State Parks",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "california-parks-mcgrath",
+     "name": "California State Parks — McGrath State Beach",
+     "url": "https://www.parks.ca.gov/?page_id=607",
+     "tier": "authority",
+     "licence": "Official California State Parks page; conditions of use and privacy policy linked; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.parks.ca.gov/ConditionsOfUse",
+     "attribution": "California State Parks",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "california-parks-mcgrath",
+    "country": "california-parks-mcgrath",
+    "coordinates": "california-parks-mcgrath",
+    "region": "california-parks-mcgrath"
    },
    "published": true
   },
@@ -18540,6 +19248,59 @@
    "published": true
   },
   {
+   "id": "au-for-one-mile-beach",
+   "slug": "one-mile-beach",
+   "name": "One Mile Beach",
+   "country": "Australia",
+   "region": "Forster",
+   "breakType": null,
+   "coordinates": {
+    "lat": -32.1932157,
+    "lon": 152.5351177,
+    "basis": "Static Google map marker and Open in maps link on the official NSW Government page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "nsw-one-mile-beach",
+    "name": "NSW Government — One Mile Beach",
+    "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/one-mile-beach",
+    "tier": "authority",
+    "licence": "Official NSW Government page; disclaimer and privacy statement linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.nsw.gov.au/disclaimer",
+    "attribution": "NSW Government",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "nsw-one-mile-beach",
+     "name": "NSW Government — One Mile Beach",
+     "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/one-mile-beach",
+     "tier": "authority",
+     "licence": "Official NSW Government page; disclaimer and privacy statement linked in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.nsw.gov.au/disclaimer",
+     "attribution": "NSW Government",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "nsw-one-mile-beach",
+    "country": "nsw-one-mile-beach",
+    "coordinates": "nsw-one-mile-beach",
+    "region": "nsw-one-mile-beach"
+   },
+   "published": true
+  },
+  {
    "id": "pf-orofara",
    "slug": "orofara",
    "name": "Orofara",
@@ -20052,6 +20813,59 @@
    "published": true
   },
   {
+   "id": "fr-mim-plage-de-la-garluche",
+   "slug": "plage-de-la-garluche",
+   "name": "Plage de la Garluche",
+   "country": "France",
+   "region": "Mimizan",
+   "breakType": null,
+   "coordinates": {
+    "lat": 44.21475,
+    "lon": -1.29725,
+    "basis": "Directions link and geolocation data on the official Mimizan Tourisme page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "mimizan-tourisme-garluche",
+    "name": "Mimizan Tourisme — Plage de la Garluche surf competition",
+    "url": "https://www.mimizan-tourisme.com/offres/quiksilver-roxy-mimizan-surfing-games-championnat-de-france-interclub-de-surf-mimizan-plage-mimizan-fr-5618779",
+    "tier": "authority",
+    "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.mimizan-tourisme.com/mentions-legales/",
+    "attribution": "Mimizan Tourisme",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "mimizan-tourisme-garluche",
+     "name": "Mimizan Tourisme — Plage de la Garluche surf competition",
+     "url": "https://www.mimizan-tourisme.com/offres/quiksilver-roxy-mimizan-surfing-games-championnat-de-france-interclub-de-surf-mimizan-plage-mimizan-fr-5618779",
+     "tier": "authority",
+     "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.mimizan-tourisme.com/mentions-legales/",
+     "attribution": "Mimizan Tourisme",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "mimizan-tourisme-garluche",
+    "country": "mimizan-tourisme-garluche",
+    "coordinates": "mimizan-tourisme-garluche",
+    "region": "mimizan-tourisme-garluche"
+   },
+   "published": true
+  },
+  {
    "id": "fr-la-la-govelle",
    "slug": "la-govelle",
    "name": "Plage de la Govelle",
@@ -20761,6 +21575,59 @@
    "published": true
   },
   {
+   "id": "fr-bis-plage-nord-biscarrosse",
+   "slug": "plage-nord-biscarrosse",
+   "name": "Plage Nord (Biscarrosse)",
+   "country": "France",
+   "region": "Biscarrosse",
+   "breakType": null,
+   "coordinates": {
+    "lat": 44.4495376,
+    "lon": -1.2561276,
+    "basis": "og:latitude/og:longitude metadata and Y aller directions link on the official Bisca Grands Lacs page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "biscagrandslacs-plage-nord",
+    "name": "Bisca Grands Lacs — Plage Nord",
+    "url": "https://www.biscagrandslacs.com/activites/a-l-ocean/plage-nord",
+    "tier": "authority",
+    "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.biscagrandslacs.com/mentions-legales",
+    "attribution": "Office de tourisme Bisca Grands Lacs",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "biscagrandslacs-plage-nord",
+     "name": "Bisca Grands Lacs — Plage Nord",
+     "url": "https://www.biscagrandslacs.com/activites/a-l-ocean/plage-nord",
+     "tier": "authority",
+     "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.biscagrandslacs.com/mentions-legales",
+     "attribution": "Office de tourisme Bisca Grands Lacs",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "biscagrandslacs-plage-nord",
+    "country": "biscagrandslacs-plage-nord",
+    "coordinates": "biscagrandslacs-plage-nord",
+    "region": "biscagrandslacs-plage-nord"
+   },
+   "published": true
+  },
+  {
    "id": "fr-mes-plage-nord-messanges",
    "slug": "plage-nord-messanges",
    "name": "Plage Nord (Messanges)",
@@ -20863,6 +21730,59 @@
     "country": "gironde-tourisme-truc-vert",
     "coordinates": "gironde-tourisme-truc-vert",
     "region": "gironde-tourisme-truc-vert"
+   },
+   "published": true
+  },
+  {
+   "id": "fr-bis-plage-sud-biscarrosse",
+   "slug": "plage-sud-biscarrosse",
+   "name": "Plage Sud (Biscarrosse)",
+   "country": "France",
+   "region": "Biscarrosse",
+   "breakType": null,
+   "coordinates": {
+    "lat": 44.4425923,
+    "lon": -1.256915,
+    "basis": "og:latitude/og:longitude metadata and Y aller directions link on the official Bisca Grands Lacs page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "biscagrandslacs-plage-sud",
+    "name": "Bisca Grands Lacs — Plage Sud",
+    "url": "https://www.biscagrandslacs.com/activites/a-l-ocean/plage-sud",
+    "tier": "authority",
+    "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.biscagrandslacs.com/mentions-legales",
+    "attribution": "Office de tourisme Bisca Grands Lacs",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "biscagrandslacs-plage-sud",
+     "name": "Bisca Grands Lacs — Plage Sud",
+     "url": "https://www.biscagrandslacs.com/activites/a-l-ocean/plage-sud",
+     "tier": "authority",
+     "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.biscagrandslacs.com/mentions-legales",
+     "attribution": "Office de tourisme Bisca Grands Lacs",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "biscagrandslacs-plage-sud",
+    "country": "biscagrandslacs-plage-sud",
+    "coordinates": "biscagrandslacs-plage-sud",
+    "region": "biscagrandslacs-plage-sud"
    },
    "published": true
   },
@@ -21328,6 +22248,59 @@
     "country": "turismorocha-costa-azul",
     "coordinates": "turismorocha-costa-azul",
     "region": "geoboundaries-ury-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "es-vld-playa-de-cueva",
+   "slug": "playa-de-cueva",
+   "name": "Playa de Cueva",
+   "country": "Spain",
+   "region": "Valdés",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.549917,
+    "lon": -6.47275,
+    "basis": "Mapa GPS field on the official Turismo Asturias page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "turismoasturias-cueva",
+    "name": "Turismo Asturias — Playa de Cueva",
+    "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-cueva-la-arena",
+    "tier": "authority",
+    "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+    "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "turismoasturias-cueva",
+     "name": "Turismo Asturias — Playa de Cueva",
+     "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-cueva-la-arena",
+     "tier": "authority",
+     "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+     "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "turismoasturias-cueva",
+    "country": "turismoasturias-cueva",
+    "coordinates": "turismoasturias-cueva",
+    "region": "turismoasturias-cueva"
    },
    "published": true
   },
@@ -21832,6 +22805,59 @@
    "published": true
   },
   {
+   "id": "es-vll-playa-de-rodiles",
+   "slug": "playa-de-rodiles",
+   "name": "Playa de Rodiles",
+   "country": "Spain",
+   "region": "Villaviciosa",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.533404,
+    "lon": -5.379658,
+    "basis": "Mapa GPS field on the official Turismo Asturias page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "turismoasturias-rodiles",
+    "name": "Turismo Asturias — Playa de Rodiles",
+    "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-de-rodiles",
+    "tier": "authority",
+    "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+    "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "turismoasturias-rodiles",
+     "name": "Turismo Asturias — Playa de Rodiles",
+     "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-de-rodiles",
+     "tier": "authority",
+     "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+     "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "turismoasturias-rodiles",
+    "country": "turismoasturias-rodiles",
+    "coordinates": "turismoasturias-rodiles",
+    "region": "turismoasturias-rodiles"
+   },
+   "published": true
+  },
+  {
    "id": "es-cas-playa-de-salinas",
    "slug": "playa-de-salinas",
    "name": "Playa de Salinas",
@@ -22138,6 +23164,59 @@
    "published": true
   },
   {
+   "id": "es-crr-playa-de-xivares",
+   "slug": "playa-de-xivares",
+   "name": "Playa de Xivares",
+   "country": "Spain",
+   "region": "Carreño",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.569996,
+    "lon": -5.71876,
+    "basis": "Mapa GPS field on the official Turismo Asturias page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "turismoasturias-xivares",
+    "name": "Turismo Asturias — Playa de Xivares",
+    "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-1-y-2-de-xivares-pena-maria",
+    "tier": "authority",
+    "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+    "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "turismoasturias-xivares",
+     "name": "Turismo Asturias — Playa de Xivares",
+     "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-1-y-2-de-xivares-pena-maria",
+     "tier": "authority",
+     "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+     "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "turismoasturias-xivares",
+    "country": "turismoasturias-xivares",
+    "coordinates": "turismoasturias-xivares",
+    "region": "turismoasturias-xivares"
+   },
+   "published": true
+  },
+  {
    "id": "es-bajondillo",
    "slug": "bajondillo-beach",
    "name": "Playa del Bajondillo",
@@ -22359,6 +23438,59 @@
     "coordinates": "godomrep-encuentro",
     "region": "geoboundaries-dom-adm1",
     "breakType": "godomrep-encuentro"
+   },
+   "published": true
+  },
+  {
+   "id": "es-vll-playa-espana",
+   "slug": "playa-espana",
+   "name": "Playa España",
+   "country": "Spain",
+   "region": "Villaviciosa",
+   "breakType": null,
+   "coordinates": {
+    "lat": 43.544838,
+    "lon": -5.52905,
+    "basis": "Mapa GPS field on the official Turismo Asturias page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "turismoasturias-playa-espana",
+    "name": "Turismo Asturias — Playa España",
+    "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-espana",
+    "tier": "authority",
+    "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+    "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "turismoasturias-playa-espana",
+     "name": "Turismo Asturias — Playa España",
+     "url": "https://www.turismoasturias.es/descubre/costa/playas/playa-espana",
+     "tier": "authority",
+     "licence": "Official Turismo Asturias page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.turismoasturias.es/aviso-legal",
+     "attribution": "Turismo Asturias — Sociedad Pública de Gestión y Promoción Turística y Cultural del Principado de Asturias, S.A.U.",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "turismoasturias-playa-espana",
+    "country": "turismoasturias-playa-espana",
+    "coordinates": "turismoasturias-playa-espana",
+    "region": "turismoasturias-playa-espana"
    },
    "published": true
   },
@@ -23341,6 +24473,59 @@
    "published": true
   },
   {
+   "id": "uk-sti-porthmeor-beach",
+   "slug": "porthmeor-beach",
+   "name": "Porthmeor Beach",
+   "country": "United Kingdom",
+   "region": "St Ives",
+   "breakType": null,
+   "coordinates": {
+    "lat": 50.211441,
+    "lon": -5.48076,
+    "basis": "Embedded product latitude/longitude data on the official Visit Cornwall page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitcornwall-porthmeor-beach",
+    "name": "Visit Cornwall — Porthmeor Beach",
+    "url": "https://www.visitcornwall.com/things-to-do/beaches/porthmeor-beach",
+    "tier": "authority",
+    "licence": "Official Visit Cornwall page owned by Cornwall Council; privacy policy and terms linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.visitcornwall.com/privacy-policy-and-cookie-policy",
+    "attribution": "Visit Cornwall (Cornwall Council)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "visitcornwall-porthmeor-beach",
+     "name": "Visit Cornwall — Porthmeor Beach",
+     "url": "https://www.visitcornwall.com/things-to-do/beaches/porthmeor-beach",
+     "tier": "authority",
+     "licence": "Official Visit Cornwall page owned by Cornwall Council; privacy policy and terms linked in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.visitcornwall.com/privacy-policy-and-cookie-policy",
+     "attribution": "Visit Cornwall (Cornwall Council)",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitcornwall-porthmeor-beach",
+    "country": "visitcornwall-porthmeor-beach",
+    "coordinates": "visitcornwall-porthmeor-beach",
+    "region": "visitcornwall-porthmeor-beach"
+   },
+   "published": true
+  },
+  {
    "id": "br-guj-praia-branca",
    "slug": "praia-branca",
    "name": "Praia Branca",
@@ -23808,6 +24993,59 @@
     "country": "visitalgarve-cordoama",
     "coordinates": "visitalgarve-cordoama",
     "region": "visitalgarve-cordoama"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-ilh-praia-da-costa-nova",
+   "slug": "praia-da-costa-nova",
+   "name": "Praia da Costa Nova",
+   "country": "Portugal",
+   "region": "Ílhavo",
+   "breakType": null,
+   "coordinates": {
+    "lat": 40.618393,
+    "lon": -8.752794,
+    "basis": "Google Maps line and GPS on the official Visit Ílhavo page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitilhavo-praia-da-costa-nova",
+    "name": "Visit Ílhavo — Praia da Costa Nova",
+    "url": "https://www.visitilhavo.pt/o-que-te-faz-feliz/natureza-e-ciencia/poi/praia-da-costa-nova",
+    "tier": "authority",
+    "licence": "Official Portuguese municipal tourism page; privacy policy linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.visitilhavo.pt/politica-de-privacidade-e-seguranca",
+    "attribution": "Turismo de Ílhavo / Câmara Municipal de Ílhavo",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "visitilhavo-praia-da-costa-nova",
+     "name": "Visit Ílhavo — Praia da Costa Nova",
+     "url": "https://www.visitilhavo.pt/o-que-te-faz-feliz/natureza-e-ciencia/poi/praia-da-costa-nova",
+     "tier": "authority",
+     "licence": "Official Portuguese municipal tourism page; privacy policy linked in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.visitilhavo.pt/politica-de-privacidade-e-seguranca",
+     "attribution": "Turismo de Ílhavo / Câmara Municipal de Ílhavo",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitilhavo-praia-da-costa-nova",
+    "country": "visitilhavo-praia-da-costa-nova",
+    "coordinates": "visitilhavo-praia-da-costa-nova",
+    "region": "visitilhavo-praia-da-costa-nova"
    },
    "published": true
   },
@@ -24803,6 +26041,59 @@
     "country": "marinha-grande-sao-pedro-de-moel",
     "coordinates": "marinha-grande-sao-pedro-de-moel",
     "region": "marinha-grande-sao-pedro-de-moel"
+   },
+   "published": true
+  },
+  {
+   "id": "pt-esp-praia-de-suave-mar",
+   "slug": "praia-de-suave-mar",
+   "name": "Praia de Suave Mar",
+   "country": "Portugal",
+   "region": "Esposende",
+   "breakType": null,
+   "coordinates": {
+    "lat": 41.547469444,
+    "lon": -8.792077778,
+    "basis": "Localização coordinates on the official Visite Esposende page, converted from degrees, minutes and seconds"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitesposende-praia-de-suave-mar",
+    "name": "Visite Esposende — Praia de Suave Mar",
+    "url": "https://www.visitesposende.com/pt/fazer/praias/praia-de-suave-mar",
+    "tier": "authority",
+    "licence": "Official Portuguese municipal tourism page; privacy policy linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.visitesposende.com/pt/terms",
+    "attribution": "Câmara Municipal de Esposende / Visite Esposende",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "visitesposende-praia-de-suave-mar",
+     "name": "Visite Esposende — Praia de Suave Mar",
+     "url": "https://www.visitesposende.com/pt/fazer/praias/praia-de-suave-mar",
+     "tier": "authority",
+     "licence": "Official Portuguese municipal tourism page; privacy policy linked in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.visitesposende.com/pt/terms",
+     "attribution": "Câmara Municipal de Esposende / Visite Esposende",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitesposende-praia-de-suave-mar",
+    "country": "visitesposende-praia-de-suave-mar",
+    "coordinates": "visitesposende-praia-de-suave-mar",
+    "region": "visitesposende-praia-de-suave-mar"
    },
    "published": true
   },
@@ -26224,6 +27515,59 @@
    "published": true
   },
   {
+   "id": "au-ull-racecourse-beach",
+   "slug": "racecourse-beach",
+   "name": "Racecourse Beach",
+   "country": "Australia",
+   "region": "Ulladulla",
+   "breakType": null,
+   "coordinates": {
+    "lat": -35.3756739,
+    "lon": 150.4685482,
+    "basis": "Static Google map marker and Open in maps link on the official NSW Government page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "nsw-racecourse-beach-ulladulla",
+    "name": "NSW Government — Racecourse Beach, Ulladulla",
+    "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/racecourse-beach-ulladulla",
+    "tier": "authority",
+    "licence": "Official NSW Government page; disclaimer and privacy statement linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.nsw.gov.au/disclaimer",
+    "attribution": "NSW Government",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "nsw-racecourse-beach-ulladulla",
+     "name": "NSW Government — Racecourse Beach, Ulladulla",
+     "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/racecourse-beach-ulladulla",
+     "tier": "authority",
+     "licence": "Official NSW Government page; disclaimer and privacy statement linked in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.nsw.gov.au/disclaimer",
+     "attribution": "NSW Government",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "nsw-racecourse-beach-ulladulla",
+    "country": "nsw-racecourse-beach-ulladulla",
+    "coordinates": "nsw-racecourse-beach-ulladulla",
+    "region": "nsw-racecourse-beach-ulladulla"
+   },
+   "published": true
+  },
+  {
    "id": "es-ga-razo",
    "slug": "razo",
    "name": "Razo",
@@ -27477,6 +28821,59 @@
     "country": "osm-node-5503496321",
     "coordinates": "osm-node-5503496321",
     "region": "geoboundaries-zaf-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "uk-bri-sandy-bay",
+   "slug": "sandy-bay",
+   "name": "Sandy Bay",
+   "country": "United Kingdom",
+   "region": "Bridgend",
+   "breakType": null,
+   "coordinates": {
+    "lat": 51.48013,
+    "lon": -3.69897,
+    "basis": "Latitude/longitude metadata on the official Visit Wales page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "visitwales-porthcawl-sandy-bay",
+    "name": "Visit Wales — Porthcawl Sandy Bay",
+    "url": "https://www.visitwales.com/attraction/beach/porthcawl-sandy-bay-556391",
+    "tier": "authority",
+    "licence": "Official Visit Wales page; privacy statement and legal information linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.visitwales.com/privacy-statement",
+    "attribution": "Visit Wales (Welsh Government)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "visitwales-porthcawl-sandy-bay",
+     "name": "Visit Wales — Porthcawl Sandy Bay",
+     "url": "https://www.visitwales.com/attraction/beach/porthcawl-sandy-bay-556391",
+     "tier": "authority",
+     "licence": "Official Visit Wales page; privacy statement and legal information linked in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.visitwales.com/privacy-statement",
+     "attribution": "Visit Wales (Welsh Government)",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "visitwales-porthcawl-sandy-bay",
+    "country": "visitwales-porthcawl-sandy-bay",
+    "coordinates": "visitwales-porthcawl-sandy-bay",
+    "region": "visitwales-porthcawl-sandy-bay"
    },
    "published": true
   },
@@ -29609,6 +31006,59 @@
     "country": "osm-node-2601036443",
     "coordinates": "osm-node-2601036443",
     "region": "geoboundaries-zaf-adm1"
+   },
+   "published": true
+  },
+  {
+   "id": "au-kia-surf-beach-kiama",
+   "slug": "surf-beach-kiama",
+   "name": "Surf Beach, Kiama",
+   "country": "Australia",
+   "region": "Kiama",
+   "breakType": null,
+   "coordinates": {
+    "lat": -34.6766526,
+    "lon": 150.8523299,
+    "basis": "Static Google map marker and Open in maps link on the official NSW Government page"
+   },
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "hazards": [],
+   "accessNote": null,
+   "source": {
+    "id": "nsw-surf-beach-kiama",
+    "name": "NSW Government — Surf Beach, Kiama",
+    "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/surf-beach-kiama",
+    "tier": "authority",
+    "licence": "Official NSW Government page; disclaimer and privacy statement linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.nsw.gov.au/disclaimer",
+    "attribution": "NSW Government",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "sources": [
+    {
+     "id": "nsw-surf-beach-kiama",
+     "name": "NSW Government — Surf Beach, Kiama",
+     "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/surf-beach-kiama",
+     "tier": "authority",
+     "licence": "Official NSW Government page; disclaimer and privacy statement linked in the footer; facts only, no page text or images reproduced.",
+     "licenceUrl": "https://www.nsw.gov.au/disclaimer",
+     "attribution": "NSW Government",
+     "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+     "role": "Break name, break map point and wave-surfing statement.",
+     "retrieved": "2026-12-19"
+    }
+   ],
+   "fieldSources": {
+    "name": "nsw-surf-beach-kiama",
+    "country": "nsw-surf-beach-kiama",
+    "coordinates": "nsw-surf-beach-kiama",
+    "region": "nsw-surf-beach-kiama"
    },
    "published": true
   },
