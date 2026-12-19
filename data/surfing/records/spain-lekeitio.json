@@ -1,0 +1,71 @@
+{
+  "region": "Lekeitio",
+  "regionId": "spain-lekeitio",
+  "country": "Spain",
+  "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "The official Turismo Euskadi page states: \"El arenal ofrece al visitante la posibilidad de realizar numerosas actividades deportivas como surf, voleibol y vela. Karraspio es apropiada para la iniciación al surf. Necesita un swell grande para romper. Posee distintas olas que varían en función de la marea.\" Its embedded geoJSON gives 43.3628169481706,-2.49423980712891. The footer visibly links \"Información legal\". The page says Karraspio belongs to Mendexa, although it is practically in Lekeitio; the break is recorded under the adjacent-locality rule used earlier for Grants Beach and Dunbogan Beach. No boundary join and no OpenStreetMap node is used.",
+  "retrieved": "2026-12-19",
+  "checkedAt": "2026-12-19",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "euskadi-playa-de-karraspio",
+      "name": "Turismo Euskadi — Playa de Karraspio",
+      "url": "https://www.euskadi.eus/gobierno-vasco/-/es/playas-embalses-rios/playa-de-karraspio",
+      "tier": "authority",
+      "licence": "Official Euskadi.eus page of Turismo Euskadi — Gobierno Vasco; legal information linked in the footer; facts only, no page text or images are reproduced.",
+      "licenceUrl": "https://www.euskadi.eus/informacion/-/informacion-legal/",
+      "attribution": "Turismo Euskadi — Gobierno Vasco (Euskadi.eus)",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "es-lek-playa-de-karraspio",
+      "slug": "playa-de-karraspio",
+      "name": "Playa de Karraspio",
+      "country": "Spain",
+      "region": "Lekeitio",
+      "official": {
+        "id": "euskadi-playa-de-karraspio",
+        "name": "Turismo Euskadi — Playa de Karraspio",
+        "url": "https://www.euskadi.eus/gobierno-vasco/-/es/playas-embalses-rios/playa-de-karraspio",
+        "tier": "authority",
+        "licence": "Official Euskadi.eus page of Turismo Euskadi — Gobierno Vasco; legal information linked in the footer; facts only, no page text or images are reproduced.",
+        "licenceUrl": "https://www.euskadi.eus/informacion/-/informacion-legal/",
+        "attribution": "Turismo Euskadi — Gobierno Vasco (Euskadi.eus)",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-19"
+      },
+      "coordinates": {
+        "lat": 43.3628169481706,
+        "lon": -2.49423980712891,
+        "basis": "Embedded geoJSON on the official Turismo Euskadi page"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-19",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}
