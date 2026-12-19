@@ -1811,3 +1811,17 @@ Each region records its check and any mapped trails stay map-only with the exist
 Totals after batch 60: **106,175 published trails** (8,362 official, 97,813 map-only), **1,026 riding areas**, **91,983 withheld**, **1,744 sources**. Queue: **3,534 regions — 1,853 done, 0 failed, 1,681 queued** (next is `af-badghis`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Senegal/Gambia (106 MB) and Afghanistan (113 MB) extracts were deleted after the crawl (219 MB total); `.cache/biking/crawl` remains 7.7 MB.
 
 Batch 60 is committed locally and held together with the rebased batch-59 commit because remote `main` was pushed to `9e4cb4e0` less than an hour before this commit.
+
+## Batch 61: 25 Afghanistan provinces
+
+At the start of the round remote `main` was `9e4cb4e0` (commit time 14:25:32 UTC, first seen between 14:49 and 14:54 UTC), so the idle hour had not passed; the crawl started straight away at 14:55 UTC. During the round the other chats kept moving remote `main`: `a7756b1d` (about 15:30 UTC), `16e093ac` (about 16:06 UTC), `d71461de` (about 16:40 UTC), `fd9d629f` (about 17:19 UTC) and `8c04506c` (commit time 17:30:34 UTC, seen at 18:00 UTC). The held batch-59 and batch-60 commits were rebased and validated (41 checks) at each move: `f4828a22`/`cebbce8a` on `a7756b1d`, `adee8195`/`763e36fe` on `16e093ac`, `922bd057`/`b7a9df48` on `d71461de`, `70d522cc`/`a8e6cb02` on `fd9d629f`, and `eee609d4`/`64499831` on `8c04506c`. No full idle hour opened in this round, so no push was made.
+
+Batch 61 worked the next 25 admin-1 entries in queue order on 2026-12-19, all Afghanistan provinces: Badghis, Hirat, Nimroz, Farah, Kunar, Nuristan, Nangarhar, Khost, Paktya, Paktika, Zabul, Kandahar, Hilmand, Uruzgan, Ghazni, Parwan, Kabul, Laghman, Logar, Kapisa, Wardak, Bamyan, Parwan (Afghanistan), Sari Pul and Ghor. The queue next continues at `af-baghlan` in Afghanistan.
+
+Official check — Afghanistan: unchanged from batch 60 and applied to all 25 provinces; available road layers are OSM/HDX community exports or World Bank road network data with no recreational trail or cycling route layer and no open route files; tourism pages describe routes in text; community GPX platforms such as Wikiloc and Bikemap are not official. No reusable official MTB route-line feed exists. Sources: https://data.humdata.org/dataset/hotosm_afg_roads, https://energydata.info/dataset/afghanistan-road-network.
+
+Each region records its check and any mapped trails stay map-only with the existing badge. The crawl found **0 candidates** in all 25 provinces, the overlap filter dropped 0 and the length filter withheld 0. **No new trails or riding areas were published in this batch.** Batch 61 adds **0 published trails, 0 riding areas and 0 withheld entries**, and adds 25 official-check sources.
+
+Totals after batch 61: **106,175 published trails** (8,362 official, 97,813 map-only), **1,026 riding areas**, **91,983 withheld**, **1,769 sources**. Queue: **3,534 regions — 1,878 done, 0 failed, 1,656 queued** (next is `af-baghlan`). `npm run validate:biking` passed 41 checks; `npm run build` passed. The Afghanistan extract (113 MB) was deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
+
+Batch 61 is committed locally and held together with the rebased batch-59 and batch-60 commits because remote `main` kept moving and no full idle hour opened in this round.
