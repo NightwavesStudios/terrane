@@ -1,0 +1,119 @@
+{
+ "regionId": "il-haifa",
+ "region": "Haifa",
+ "country": "Israel",
+ "generated": "2026-12-19",
+ "bbox": [
+  32.38118,
+  34.8678,
+  32.89308,
+  35.21036
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [
+  {
+   "id": "il-haifa-haifa",
+   "slug": "il-haifa-haifa",
+   "name": "Haifa",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "il-haifa-trail-67bf6289",
+   "slug": "trail-67bf6289",
+   "name": "ריקי",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Haifa",
+   "parentAreaId": "il-haifa-haifa",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "6"
+    ]
+   },
+   "lengthKm": 4.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Haifa, MTB scale 0, 4.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cemetary Access Road",
+   "parent": "Haifa",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "NeotPeres-Tira",
+   "parent": "Haifa",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Tira rtails",
+   "parent": "Haifa",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "חיבור יער קריית אתא - אלון הגליל",
+   "parent": "lwn",
+   "lengthKm": 0.37,
+   "reason": "same name as Haifa"
+  },
+  {
+   "name": "Alonim Wadi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ehud 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shvil Ramat Yishay",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
