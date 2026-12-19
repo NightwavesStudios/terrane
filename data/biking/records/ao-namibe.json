@@ -1,0 +1,51 @@
+{
+ "regionId": "ao-namibe",
+ "region": "Namibe",
+ "country": "Angola",
+ "generated": "2026-12-19",
+ "bbox": [
+  -17.26587,
+  11.66939,
+  -13.52166,
+  13.68111
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Residência",
+   "parent": "Namibe",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Via residencial",
+   "parent": "Namibe",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "rua secundaria",
+   "parent": "Namibe",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Picada Fazenda Cachissapa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua adjacente ao rio capitão",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
