@@ -1,0 +1,49 @@
+{
+ "regionId": "ec-santo-domingo-de-los-tsachilas",
+ "region": "Santo Domingo de los Tsáchilas",
+ "country": "Ecuador",
+ "generated": "2026-12-19",
+ "bbox": [
+  -0.69588,
+  -79.60731,
+  0.04692,
+  -78.74537
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Casa Divina Lodge",
+   "parent": "Santo Domingo de los Tsáchilas",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Pasaje Ecuador",
+   "parent": "Santo Domingo de los Tsáchilas",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Camino via Tarabita y Santuario de cascadas.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero de la 23 a la cascada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via a Saloya",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

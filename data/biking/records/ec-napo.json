@@ -1,0 +1,35 @@
+{
+ "regionId": "ec-napo",
+ "region": "Napo",
+ "country": "Ecuador",
+ "generated": "2026-12-19",
+ "bbox": [
+  -1.52637,
+  -78.92755,
+  -0.96356,
+  -78.11417
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "chaquiñan a la gonzales suarez",
+   "parent": "Napo",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chakiñan central Yanaturo",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

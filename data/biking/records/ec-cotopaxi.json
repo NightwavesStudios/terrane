@@ -1,0 +1,53 @@
+{
+ "regionId": "ec-cotopaxi",
+ "region": "Cotopaxi",
+ "country": "Ecuador",
+ "generated": "2026-12-19",
+ "bbox": [
+  -1.20928,
+  -79.32298,
+  -0.34515,
+  -78.38779
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Camino a Poza Azul",
+   "parent": "Cotopaxi",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Camino a Toma de Agua",
+   "parent": "Cotopaxi",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Félix Valencia",
+   "parent": "Cotopaxi",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Sendero a Malqui Machay",
+   "parent": "Cotopaxi",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chakiñan central Yanaturo",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

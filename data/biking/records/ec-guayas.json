@@ -1,0 +1,151 @@
+{
+ "regionId": "ec-guayas",
+ "region": "Guayas",
+ "country": "Ecuador",
+ "generated": "2026-12-19",
+ "bbox": [
+  -3.06467,
+  -80.54275,
+  -0.83731,
+  -79.12728
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 9 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [
+  {
+   "id": "ec-guayas-guayas",
+   "slug": "ec-guayas-guayas",
+   "name": "Guayas",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ec-guayas-mama-rumi",
+   "slug": "mama-rumi",
+   "name": "Mama Rumi",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Guayas",
+   "parentAreaId": "ec-guayas-guayas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 3.06,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Guayas, MTB scale 4, 3.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Camino a Poza Azul",
+   "parent": "Guayas",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Camino a Toma de Agua",
+   "parent": "Guayas",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Entrda a la Ecuela del Recinto Unión de Pacana",
+   "parent": "Guayas",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Pista Lago Espol",
+   "parent": "Guayas",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Suirancofi",
+   "parent": "Guayas",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Trillo de Pazmiño",
+   "parent": "Guayas",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Bajada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino rural Ñeçuvenia - San Pablo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Castrillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Odisea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mini 507",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero a Paredones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zunitrillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino del inca",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

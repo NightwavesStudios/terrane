@@ -1,0 +1,45 @@
+{
+ "regionId": "ec-bolivar",
+ "region": "Bolivar",
+ "country": "Ecuador",
+ "generated": "2026-12-19",
+ "bbox": [
+  -2.20369,
+  -79.38838,
+  -1.15228,
+  -78.85265
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Cueva de dos pisos",
+   "parent": "Bolivar",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Entrda a la Ecuela del Recinto Unión de Pacana",
+   "parent": "Bolivar",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Mama Rumi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta de aventura Chimborazo",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

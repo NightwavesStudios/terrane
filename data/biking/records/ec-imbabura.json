@@ -1,0 +1,41 @@
+{
+ "regionId": "ec-imbabura",
+ "region": "Imbabura",
+ "country": "Ecuador",
+ "generated": "2026-12-19",
+ "bbox": [
+  0.13327,
+  -79.0107,
+  0.87194,
+  -77.81408
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Ruta del Conejo - Rabbit Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta del Lobo - Fox trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta del Lobo - Fox trail - Ruta del Conejo - Rabbit trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía LA CARBONERA",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

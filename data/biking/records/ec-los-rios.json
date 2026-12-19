@@ -1,0 +1,47 @@
+{
+ "regionId": "ec-los-rios",
+ "region": "Los Rios",
+ "country": "Ecuador",
+ "generated": "2026-12-19",
+ "bbox": [
+  -2.15434,
+  -79.87055,
+  -0.54374,
+  -79.08682
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Camino a Poza Azul",
+   "parent": "Los Rios",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Camino a Toma de Agua",
+   "parent": "Los Rios",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Entrda a la Ecuela del Recinto Unión de Pacana",
+   "parent": "Los Rios",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Mama Rumi",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
