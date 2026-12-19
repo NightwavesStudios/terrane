@@ -8,142 +8,17 @@
  },
  "counts": {
   "regions": 3534,
-  "done": 1703,
+  "done": 1728,
   "failed": 0,
-  "queued": 1831,
+  "queued": 1806,
   "trails": 107407,
   "official": 8253,
   "mapOnly": 99154,
-  "withheld": 89954,
+  "withheld": 89958,
   "areas": 1006,
-  "empty": 1219
+  "empty": 1244
  },
  "queued": [
-  {
-   "id": "ci-lagunes",
-   "region": "Lagunes",
-   "country": "Ivory Coast"
-  },
-  {
-   "id": "ci-haut-sassandra",
-   "region": "Haut-Sassandra",
-   "country": "Ivory Coast"
-  },
-  {
-   "id": "ci-agneby",
-   "region": "Agnéby",
-   "country": "Ivory Coast"
-  },
-  {
-   "id": "ci-n-zi-comoe",
-   "region": "N'zi-Comoé",
-   "country": "Ivory Coast"
-  },
-  {
-   "id": "ci-marahoue",
-   "region": "Marahoué",
-   "country": "Ivory Coast"
-  },
-  {
-   "id": "ci-fromager",
-   "region": "Fromager",
-   "country": "Ivory Coast"
-  },
-  {
-   "id": "ci-vallee-du-bandama",
-   "region": "Vallée du Bandama",
-   "country": "Ivory Coast"
-  },
-  {
-   "id": "ci-lacs",
-   "region": "Lacs",
-   "country": "Ivory Coast"
-  },
-  {
-   "id": "ci-worodougou",
-   "region": "Worodougou",
-   "country": "Ivory Coast"
-  },
-  {
-   "id": "bw-north-west",
-   "region": "North-West",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-central-botswana",
-   "region": "Central (Botswana)",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-north-east",
-   "region": "North-East",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-kgatleng",
-   "region": "Kgatleng",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-south-east",
-   "region": "South-East",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-southern-botswana",
-   "region": "Southern (Botswana)",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-kgalagadi",
-   "region": "Kgalagadi",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-ghanzi",
-   "region": "Ghanzi",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-kweneng",
-   "region": "Kweneng",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-gaborone",
-   "region": "Gaborone",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-jwaneng",
-   "region": "Jwaneng",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-francistown",
-   "region": "Francistown",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-lobatse",
-   "region": "Lobatse",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-selebi-phikwe",
-   "region": "Selebi-Phikwe",
-   "country": "Botswana"
-  },
-  {
-   "id": "bw-sowa",
-   "region": "Sowa",
-   "country": "Botswana"
-  },
-  {
-   "id": "do-monte-cristi",
-   "region": "Monte Cristi",
-   "country": "Dominican Republic"
-  },
   {
    "id": "do-dajabon",
    "region": "Dajabón",
@@ -17104,6 +16979,366 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "bw-central-botswana",
+   "region": "Central (Botswana)",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -23.94789,
+    23.87904,
+    -18.99993,
+    29.35007
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-francistown",
+   "region": "Francistown",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -21.2158,
+    27.44251,
+    -21.1069,
+    27.55931
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-gaborone",
+   "region": "Gaborone",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -24.71617,
+    25.83493,
+    -24.50744,
+    26.03335
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-ghanzi",
+   "region": "Ghanzi",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -23.31853,
+    19.97835,
+    -20.99996,
+    25.43931
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-jwaneng",
+   "region": "Jwaneng",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -24.66033,
+    24.63765,
+    -24.46119,
+    24.82058
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-kgalagadi",
+   "region": "Kgalagadi",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -26.89179,
+    19.97986,
+    -23.30855,
+    24.50085
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-kgatleng",
+   "region": "Kgatleng",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -24.66085,
+    25.8862,
+    -23.56626,
+    26.9666
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-kweneng",
+   "region": "Kweneng",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -24.76908,
+    22.95543,
+    -22.95188,
+    26.02041
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-lobatse",
+   "region": "Lobatse",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -25.23897,
+    25.65934,
+    -25.17181,
+    25.7056
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-north-east",
+   "region": "North-East",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -21.55191,
+    27.21525,
+    -20.47301,
+    27.99041
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-north-west",
+   "region": "North-West",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -20.99996,
+    20.97508,
+    -17.78181,
+    25.96745
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-selebi-phikwe",
+   "region": "Selebi-Phikwe",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -21.99697,
+    27.80776,
+    -21.92074,
+    27.88289
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-south-east",
+   "region": "South-East",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -25.46332,
+    25.54235,
+    -24.55891,
+    26.16591
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-southern-botswana",
+   "region": "Southern (Botswana)",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -25.82922,
+    23.04932,
+    -23.9991,
+    25.68725
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
+   "id": "bw-sowa",
+   "region": "Sowa",
+   "country": "Botswana",
+   "extract": "africa/botswana/botswana",
+   "bbox": [
+    -20.59864,
+    26.12043,
+    -20.54459,
+    26.256
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Department of Surveys and Mapping provides topographic, thematic and orthophoto maps and geospatial layers on request but publishes no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text and points to community apps; event GPX files are private-organiser files and community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Department of Surveys and Mapping publishes topographic, thematic and orthophoto mapping and geospatial layers on request with no recreational trail or cycling layer and no open route files; Botswana Tourism Organisation describes cycling safaris in text; event organisers' GPX files and community GPX platforms are not official"
+  },
+  {
    "id": "bz-cayo",
    "region": "Cayo",
    "country": "Belize",
@@ -18038,6 +18273,30 @@
    "note": "no accessible named route-line feed: Daisen's MTB page has photos/map images only and the Tokuji outdoor-centre page gives course text without GPX/KML; prefecture cycling maps are road-cycling PDFs. No map-data shapes or point-only records were added."
   },
   {
+   "id": "ci-agneby",
+   "region": "Agnéby",
+   "country": "Ivory Coast",
+   "extract": "africa/ivory-coast/ivory-coast",
+   "bbox": [
+    5.60116,
+    -4.65912,
+    6.64468,
+    -3.38462
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Côte d'Ivoire GeoPortal (BNETD) publishes land cover, administrative boundaries, geodetic networks, hydrography, infrastructure and road layers with no recreational trail or cycling layer and no open route files; the World Bank and HDX road layers are roads only; tourism pages describe destinations and events in text; community GPX platforms such as Trailforks and Komoot are not official"
+  },
+  {
    "id": "ci-bafing",
    "region": "Bafing",
    "country": "Ivory Coast",
@@ -18182,6 +18441,150 @@
    "sourceType": "The Côte d'Ivoire GeoPortal (BNETD) publishes land cover, administrative boundaries, geodetic networks, hydrography, infrastructure and road layers with no recreational trail or cycling layer and no open route files; the World Bank and HDX road layers are roads only; tourism pages describe destinations and events in text; community GPX platforms such as Trailforks and Komoot are not official"
   },
   {
+   "id": "ci-fromager",
+   "region": "Fromager",
+   "country": "Ivory Coast",
+   "extract": "africa/ivory-coast/ivory-coast",
+   "bbox": [
+    5.67821,
+    -6.39994,
+    6.64073,
+    -5.21267
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Côte d'Ivoire GeoPortal (BNETD) publishes land cover, administrative boundaries, geodetic networks, hydrography, infrastructure and road layers with no recreational trail or cycling layer and no open route files; the World Bank and HDX road layers are roads only; tourism pages describe destinations and events in text; community GPX platforms such as Trailforks and Komoot are not official"
+  },
+  {
+   "id": "ci-haut-sassandra",
+   "region": "Haut-Sassandra",
+   "country": "Ivory Coast",
+   "extract": "africa/ivory-coast/ivory-coast",
+   "bbox": [
+    6.24667,
+    -7.08532,
+    7.7856,
+    -5.93185
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Côte d'Ivoire GeoPortal (BNETD) publishes land cover, administrative boundaries, geodetic networks, hydrography, infrastructure and road layers with no recreational trail or cycling layer and no open route files; the World Bank and HDX road layers are roads only; tourism pages describe destinations and events in text; community GPX platforms such as Trailforks and Komoot are not official"
+  },
+  {
+   "id": "ci-lacs",
+   "region": "Lacs",
+   "country": "Ivory Coast",
+   "extract": "africa/ivory-coast/ivory-coast",
+   "bbox": [
+    6.23564,
+    -5.67616,
+    7.54925,
+    -4.63209
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Côte d'Ivoire GeoPortal (BNETD) publishes land cover, administrative boundaries, geodetic networks, hydrography, infrastructure and road layers with no recreational trail or cycling layer and no open route files; the World Bank and HDX road layers are roads only; tourism pages describe destinations and events in text; community GPX platforms such as Trailforks and Komoot are not official"
+  },
+  {
+   "id": "ci-lagunes",
+   "region": "Lagunes",
+   "country": "Ivory Coast",
+   "extract": "africa/ivory-coast/ivory-coast",
+   "bbox": [
+    5.09888,
+    -5.44294,
+    6.38075,
+    -3.40229
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Côte d'Ivoire GeoPortal (BNETD) publishes land cover, administrative boundaries, geodetic networks, hydrography, infrastructure and road layers with no recreational trail or cycling layer and no open route files; the World Bank and HDX road layers are roads only; tourism pages describe destinations and events in text; community GPX platforms such as Trailforks and Komoot are not official"
+  },
+  {
+   "id": "ci-marahoue",
+   "region": "Marahoué",
+   "country": "Ivory Coast",
+   "extract": "africa/ivory-coast/ivory-coast",
+   "bbox": [
+    6.48865,
+    -6.44578,
+    7.74392,
+    -5.40992
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Côte d'Ivoire GeoPortal (BNETD) publishes land cover, administrative boundaries, geodetic networks, hydrography, infrastructure and road layers with no recreational trail or cycling layer and no open route files; the World Bank and HDX road layers are roads only; tourism pages describe destinations and events in text; community GPX platforms such as Trailforks and Komoot are not official"
+  },
+  {
+   "id": "ci-n-zi-comoe",
+   "region": "N'zi-Comoé",
+   "country": "Ivory Coast",
+   "extract": "africa/ivory-coast/ivory-coast",
+   "bbox": [
+    6.18539,
+    -4.9716,
+    8.02832,
+    -3.50275
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Côte d'Ivoire GeoPortal (BNETD) publishes land cover, administrative boundaries, geodetic networks, hydrography, infrastructure and road layers with no recreational trail or cycling layer and no open route files; the World Bank and HDX road layers are roads only; tourism pages describe destinations and events in text; community GPX platforms such as Trailforks and Komoot are not official"
+  },
+  {
    "id": "ci-savanes-ivory-coast",
    "region": "Savanes (Ivory Coast)",
    "country": "Ivory Coast",
@@ -18239,6 +18642,54 @@
     -3.53875,
     6.24958,
     -2.73014
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Côte d'Ivoire GeoPortal (BNETD) publishes land cover, administrative boundaries, geodetic networks, hydrography, infrastructure and road layers with no recreational trail or cycling layer and no open route files; the World Bank and HDX road layers are roads only; tourism pages describe destinations and events in text; community GPX platforms such as Trailforks and Komoot are not official"
+  },
+  {
+   "id": "ci-vallee-du-bandama",
+   "region": "Vallée du Bandama",
+   "country": "Ivory Coast",
+   "extract": "africa/ivory-coast/ivory-coast",
+   "bbox": [
+    7.22759,
+    -5.79574,
+    9.38666,
+    -3.92102
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Côte d'Ivoire GeoPortal (BNETD) and institutional datasets publish land cover, administrative boundaries, geodetic reference data, hydrography, infrastructure and World Bank/OSM roads but no trail or cycling layer and no official GPX/route downloads; tourism pages describe destinations and events in text; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "The Côte d'Ivoire GeoPortal (BNETD) publishes land cover, administrative boundaries, geodetic networks, hydrography, infrastructure and road layers with no recreational trail or cycling layer and no open route files; the World Bank and HDX road layers are roads only; tourism pages describe destinations and events in text; community GPX platforms such as Trailforks and Komoot are not official"
+  },
+  {
+   "id": "ci-worodougou",
+   "region": "Worodougou",
+   "country": "Ivory Coast",
+   "extract": "africa/ivory-coast/ivory-coast",
+   "bbox": [
+    7.6184,
+    -7.23358,
+    9.21091,
+    -5.34553
    ],
    "batch": "2026-12-19",
    "finished": "2026-12-19",
@@ -20021,6 +20472,30 @@
    "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "do-monte-cristi",
+   "region": "Monte Cristi",
+   "country": "Dominican Republic",
+   "extract": "central-america/haiti-and-domrep/haiti-and-domrep",
+   "bbox": [
+    19.53222,
+    -71.77107,
+    19.91035,
+    -71.13397
+   ],
+   "batch": "2026-12-19",
+   "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the national open data portal (datos.gob.do) and geospatial institutions publish boundaries, hydrography, hazards and base mapping but no trail or cycling route layer and no open route files; tourism pages describe trails in text; community GPX platforms are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the national open data portal (datos.gob.do) and geospatial institutions publish boundaries, hydrography, hazards and base mapping but no trail or cycling route layer and no open route files; tourism pages describe trails in text; community GPX platforms are not official. No map-data trails were found.",
+   "sourceType": "Datos Abiertos República Dominicana (datos.gob.do) and geospatial institutions publish boundaries, hydrography, hazards and base mapping with no recreational trail or cycling route layer and no open route files; tourism pages describe trails in text; community GPX platforms such as Trailforks and Bikemap are not official"
   },
   {
    "id": "dolnoslaskie",
