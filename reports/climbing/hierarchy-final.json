@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-19",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57237,
-    "mapPointsBefore": 12196,
-    "mapPointsAfter": 12194,
-    "drawnBefore": 12196,
-    "drawnAfter": 12194,
-    "sectionsBefore": 44414,
-    "sectionsAfter": 44416,
-    "regions": 627,
-    "familiesChanged": 1,
-    "movedToSection": 2,
+    "publishedRows": 57285,
+    "mapPointsBefore": 12237,
+    "mapPointsAfter": 12232,
+    "drawnBefore": 12237,
+    "drawnAfter": 12232,
+    "sectionsBefore": 44420,
+    "sectionsAfter": 44425,
+    "regions": 628,
+    "familiesChanged": 2,
+    "movedToSection": 5,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 2
+    "distinctCoordinateSections": 5
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,8 +57,15 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "203553463",
-      "name": "La Slye",
+      "key": "121202551",
+      "name": "Montagne à Gamache",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "126639137",
+      "name": "Chute Neigette",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
@@ -66,17 +73,38 @@
   ],
   "moved": [
     {
-      "name": "Premier secteur",
-      "key": "203553480",
-      "cragKey": "203553463",
-      "cragName": "La Slye",
+      "name": "La Forêt",
+      "key": "126639300",
+      "cragKey": "126639137",
+      "cragName": "Chute Neigette",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Tortue des Bois",
-      "key": "203553486",
-      "cragKey": "203553463",
-      "cragName": "La Slye",
+      "name": "La Plage",
+      "key": "126639173",
+      "cragKey": "126639137",
+      "cragName": "Chute Neigette",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Mur de L'amour",
+      "key": "201332802",
+      "cragKey": "121202551",
+      "cragName": "Montagne à Gamache",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Mur de la Passion",
+      "key": "201332811",
+      "cragKey": "121202551",
+      "cragName": "Montagne à Gamache",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pilier de la Tranquilité",
+      "key": "201332840",
+      "cragKey": "121202551",
+      "cragName": "Montagne à Gamache",
       "exactCoordinateSibling": false
     }
   ],
