@@ -1,0 +1,41 @@
+{
+ "regionId": "ee-tartu",
+ "region": "Tartu",
+ "country": "Estonia",
+ "generated": "2026-12-19",
+ "bbox": [
+  58.12056,
+  26.0387,
+  58.7094,
+  27.55489
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Mõisavärava",
+   "parent": "Tartu",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Tartu maratoni rada",
+   "parent": "Tartu",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rattakrossi ekstreemrada",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "regionId": "il-hamerkaz",
+ "region": "HaMerkaz",
+ "country": "Israel",
+ "generated": "2026-12-19",
+ "bbox": [
+  31.76584,
+  34.66594,
+  32.40903,
+  35.03901
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [
+  {
+   "id": "il-hamerkaz-hamerkaz",
+   "slug": "il-hamerkaz-hamerkaz",
+   "name": "HaMerkaz",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "il-hamerkaz-sportec",
+   "slug": "sportec",
+   "name": "נפחא",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "HaMerkaz",
+   "parentAreaId": "il-hamerkaz-hamerkaz",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 4.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in HaMerkaz, MTB scale 2, 4.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "1116",
+   "parent": "HaMerkaz",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Hagor Agriculture Pass",
+   "parent": "HaMerkaz",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Ofra Haza",
+   "parent": "HaMerkaz",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "zulu",
+   "parent": "HaMerkaz",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "ארתור 3",
+   "parent": "HaMerkaz",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "2364",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "3955",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ARAD South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Arthur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "k21",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "נאות קדומים 2",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
