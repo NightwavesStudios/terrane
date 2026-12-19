@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-19",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57327,
-    "mapPointsBefore": 12267,
-    "mapPointsAfter": 12262,
-    "drawnBefore": 12267,
-    "drawnAfter": 12262,
-    "sectionsBefore": 44432,
-    "sectionsAfter": 44437,
-    "regions": 628,
+    "publishedRows": 57357,
+    "mapPointsBefore": 12291,
+    "mapPointsAfter": 12290,
+    "drawnBefore": 12291,
+    "drawnAfter": 12290,
+    "sectionsBefore": 44437,
+    "sectionsAfter": 44438,
+    "regions": 629,
     "familiesChanged": 1,
-    "movedToSection": 5,
+    "movedToSection": 1,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 5
+    "distinctCoordinateSections": 1
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,47 +57,19 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "201132499",
-      "name": "Lac en Coeur",
-      "beforeMapPoints": 6,
+      "key": "125009572",
+      "name": "L'Anse St Jean",
+      "beforeMapPoints": 2,
       "afterMapPoints": 1,
-      "changedRows": 5
+      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "Centre d'accueil",
-      "key": "201132548",
-      "cragKey": "201132499",
-      "cragName": "Lac en Coeur",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "De la Pentecôte",
-      "key": "201132563",
-      "cragKey": "201132499",
-      "cragName": "Lac en Coeur",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Des Dédalles",
-      "key": "201132584",
-      "cragKey": "201132499",
-      "cragName": "Lac en Coeur",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "La Cours des Grands",
-      "key": "201132557",
-      "cragKey": "201132499",
-      "cragName": "Lac en Coeur",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "La Gallerie",
-      "key": "201132578",
-      "cragKey": "201132499",
-      "cragName": "Lac en Coeur",
+      "name": "Le gros bloc de la plage",
+      "key": "124417723",
+      "cragKey": "125009572",
+      "cragName": "L'Anse St Jean",
       "exactCoordinateSibling": false
     }
   ],

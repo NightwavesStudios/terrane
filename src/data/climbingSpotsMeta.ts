@@ -5,12 +5,12 @@
  * OpenBeta publishes its climbing data under CC0 1.0. Each record keeps the
  * place name, hierarchy, coordinates, source key and discipline totals.
  *
- * 57,327 of 57,583 source records are published.
+ * 57,357 of 57,614 source records are published.
  * 451 are independently verified (451 verification identities;
  * 0 suppressed as duplicate copies) by an exact English Wikipedia article,
  * a Wikidata point within 2 km and a climbing-area or climbable-landform
- * category. 49,431 carry recorded-climb evidence; 7,896 are
- * source-only and say so. 41,137 rows cite their exact OpenBeta area page. 256 are blocked by the admission audit
+ * category. 49,431 carry recorded-climb evidence; 7,926 are
+ * source-only and say so. 41,137 rows cite their exact OpenBeta area page. 257 are blocked by the admission audit
  * (known closure/private/no-access, facility/tour product, unusable, a
  * synthetic source row with no directory identity, or no exact source page)
  * or suppressed as duplicate identities; 110 of those are the
@@ -19,33 +19,33 @@
  */
 export const CLIMBING_SPOTS_META = {
   generatedAt: "2026-12-19",
-  count: 57327,
-  sourceCount: 57583,
+  count: 57357,
+  sourceCount: 57614,
   verified: 451,
   verificationIdentities: 451,
   verifiedDuplicateSuppressed: 0,
   recorded: 49431,
   activityContainers: 0,
-  sourceOnly: 7896,
-  suppressed: 256,
+  sourceOnly: 7926,
+  suppressed: 257,
   duplicateSuppressed: 110,
   evidenceBlocked: 4,
-  admissionBlocked: 138,
+  admissionBlocked: 139,
   facilityBlocked: 12,
-  closureBlocked: 112,
-  activityUnresolved: 7896,
-  roots: 8970,
-  mountainProjectLinked: 37561,
+  closureBlocked: 113,
+  activityUnresolved: 7926,
+  roots: 8997,
+  mountainProjectLinked: 37591,
   openBetaLinked: 41137,
   osmElementLinked: 8294,
-  tier1: 43839,
+  tier1: 43869,
   tier2: 8294,
   withDisciplines: 49431,
-  withRegion: 49603,
+  withRegion: 49633,
   /* A whole-degree source point is a regional default, not a surveyed crag;
      0,0 is treated as missing. The records stay in the catalogue, but neither
      class is used for distance or globe placement. */
-  mappedCoordinates: 57247,
+  mappedCoordinates: 57277,
   coarseCoordinates: 80,
   missingCoordinates: 0,
   countries: 79,
