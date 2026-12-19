@@ -1,0 +1,41 @@
+{
+ "regionId": "sn-thies",
+ "region": "Thiès",
+ "country": "Senegal",
+ "generated": "2026-12-19",
+ "bbox": [
+  14.12489,
+  -17.18198,
+  15.47733,
+  -16.13242
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Accès plage",
+   "parent": "Thiès",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Gué entouré de puits de sel",
+   "parent": "Thiès",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Contournement de la lagune",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

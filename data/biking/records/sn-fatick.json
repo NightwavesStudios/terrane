@@ -1,0 +1,49 @@
+{
+ "regionId": "sn-fatick",
+ "region": "Fatick",
+ "country": "Senegal",
+ "generated": "2026-12-19",
+ "bbox": [
+  13.58517,
+  -16.81128,
+  14.74174,
+  -15.43126
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Gué entouré de puits de sel",
+   "parent": "Fatick",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "route vers nianguène",
+   "parent": "Fatick",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Contournement de la lagune",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Digue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Mansarenko - Karang Baa - Karang",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
