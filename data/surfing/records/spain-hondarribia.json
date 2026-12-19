@@ -1,0 +1,71 @@
+{
+  "region": "Hondarribia",
+  "regionId": "spain-hondarribia",
+  "country": "Spain",
+  "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "The official Turismo Euskadi page states: \"Hondarribia es un spot alternativo para los días de maretón. Se trata de una derecha larga y maniobrable que rompe junto al espigón y da buenas sesiones, sobre todo en invierno. Único spot del municipio, es uno de los más bellos de la costa vasca.\" The page links a Google Maps locator and the legal information page. Caveat: the page prints no lat/lon; the point 43.3806005517495, -1.7935794886811 comes from the official Gipuzkoa beach page for the same beach, so it is a beach-level point near the breakwater, not a peak coordinate. No boundary join and no OpenStreetMap node is used.",
+  "retrieved": "2026-12-19",
+  "checkedAt": "2026-12-19",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "turismo-euskadi-playa-de-hondarribia",
+      "name": "Turismo Euskadi — Playa de Hondarribia",
+      "url": "https://turismo.euskadi.eus/es/playas-embalses-rios/playa-de-hondarribia/aa30-12375/es",
+      "tier": "authority",
+      "licence": "Official Euskadi.eus page of Turismo Euskadi — Gobierno Vasco; legal information linked in the footer; facts only, no page text or images are reproduced.",
+      "licenceUrl": "https://www.euskadi.eus/informacion/-/informacion-legal/",
+      "attribution": "Turismo Euskadi — Gobierno Vasco (Euskadi.eus)",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "es-hon-playa-de-hondarribia",
+      "slug": "playa-de-hondarribia",
+      "name": "Playa de Hondarribia",
+      "country": "Spain",
+      "region": "Hondarribia",
+      "official": {
+        "id": "turismo-euskadi-playa-de-hondarribia",
+        "name": "Turismo Euskadi — Playa de Hondarribia",
+        "url": "https://turismo.euskadi.eus/es/playas-embalses-rios/playa-de-hondarribia/aa30-12375/es",
+        "tier": "authority",
+        "licence": "Official Euskadi.eus page of Turismo Euskadi — Gobierno Vasco; legal information linked in the footer; facts only, no page text or images are reproduced.",
+        "licenceUrl": "https://www.euskadi.eus/informacion/-/informacion-legal/",
+        "attribution": "Turismo Euskadi — Gobierno Vasco (Euskadi.eus)",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-19"
+      },
+      "coordinates": {
+        "lat": 43.3806005517495,
+        "lon": -1.7935794886811,
+        "basis": "Google Maps link on the official Gipuzkoa beach page for Hondarribia"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-19",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}
