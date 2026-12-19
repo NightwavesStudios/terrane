@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-19",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56971,
-    "mapPointsBefore": 11978,
-    "mapPointsAfter": 11974,
-    "drawnBefore": 11978,
-    "drawnAfter": 11974,
-    "sectionsBefore": 44374,
-    "sectionsAfter": 44378,
+    "publishedRows": 56997,
+    "mapPointsBefore": 11996,
+    "mapPointsAfter": 11993,
+    "drawnBefore": 11996,
+    "drawnAfter": 11993,
+    "sectionsBefore": 44382,
+    "sectionsAfter": 44385,
     "regions": 619,
-    "familiesChanged": 2,
-    "movedToSection": 4,
+    "familiesChanged": 1,
+    "movedToSection": 3,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 4,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 4
+    "distinctCoordinateSections": 3
   },
   "suppressedRegionalDefaults": [
     {
@@ -50,47 +50,33 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "118015045",
-      "name": "Radium Highway (93 South)",
-      "beforeMapPoints": 3,
+      "key": "124759962",
+      "name": "Weeping Wall Rock",
+      "beforeMapPoints": 4,
       "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "117653772",
-      "name": "Silver City",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
+      "changedRows": 3
     }
   ],
   "moved": [
     {
-      "name": "Castleview",
-      "key": "203567325",
-      "cragKey": "118015045",
-      "cragName": "Radium Highway (93 South)",
+      "name": "El Penata Clamor",
+      "key": "124760291",
+      "cragKey": "124759962",
+      "cragName": "Weeping Wall Rock",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Mesolithic",
-      "key": "203623489",
-      "cragKey": "117653772",
-      "cragName": "Silver City",
+      "name": "Stratus Boulder",
+      "key": "124759983",
+      "cragKey": "124759962",
+      "cragName": "Weeping Wall Rock",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Storm Creek Headwall",
-      "key": "109763670",
-      "cragKey": "118015045",
-      "cragName": "Radium Highway (93 South)",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Zombie Dihedral",
-      "key": "124110474",
-      "cragKey": "117653772",
-      "cragName": "Silver City",
+      "name": "Vacation Wall",
+      "key": "124760355",
+      "cragKey": "124759962",
+      "cragName": "Weeping Wall Rock",
       "exactCoordinateSibling": false
     }
   ],
