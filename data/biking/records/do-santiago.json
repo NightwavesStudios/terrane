@@ -1,0 +1,35 @@
+{
+ "regionId": "do-santiago",
+ "region": "Santiago",
+ "country": "Dominican Republic",
+ "generated": "2026-12-19",
+ "bbox": [
+  19.02561,
+  -71.24704,
+  19.6511,
+  -70.5477
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "La Ciénaga - Los Tablones (4 km)",
+   "parent": "Santiago",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "los riitos gurabo",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

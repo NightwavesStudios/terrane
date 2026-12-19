@@ -1,0 +1,35 @@
+{
+ "regionId": "do-samana",
+ "region": "Samaná",
+ "country": "Dominican Republic",
+ "generated": "2026-12-19",
+ "bbox": [
+  19.00889,
+  -69.79282,
+  19.36335,
+  -69.15836
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Calle Carmen",
+   "parent": "Samaná",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Beach frontage road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
