@@ -1,0 +1,35 @@
+{
+ "regionId": "uz-surkhandarya",
+ "region": "Surkhandarya",
+ "country": "Uzbekistan",
+ "generated": "2026-12-19",
+ "bbox": [
+  37.18515,
+  66.49349,
+  39.00298,
+  68.36066
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Rohi Soytagob",
+   "parent": "Surkhandarya",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Piyodalar yo`li",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
