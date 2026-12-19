@@ -1,0 +1,71 @@
+{
+ "region": "Noosa",
+ "regionId": "australia-noosa",
+ "country": "Australia",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official Visit Noosa surfing itinerary states: \"Noosa Main Beach is famous for its sheltered waters and clean waves, protected by the Noosa National Park Headland.\" Its embedded itinerary GeoJSON feature says \"NOOSA MAIN BEACH\" with coordinates -26.386729552733,153.09170006057. The footer visibly links \"Privacy Policy\". No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-19",
+ "checkedAt": "2026-12-19",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "visit-noosa-surfing-reserve",
+   "name": "Visit Noosa — Surfing in the Noosa World Surfing Reserve",
+   "url": "https://www.visitnoosa.com.au/itineraries/surfing-in-the-noosa-world-surfing-reserve",
+   "tier": "authority",
+   "licence": "Official Noosa destination marketing page; privacy policy linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.visitnoosa.com.au/privacy-policy",
+   "attribution": "Tourism Noosa (Visit Noosa)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "au-noo-noosa-main-beach",
+   "slug": "noosa-main-beach",
+   "name": "Noosa Main Beach",
+   "country": "Australia",
+   "region": "Noosa",
+   "official": {
+    "id": "visit-noosa-surfing-reserve",
+    "name": "Visit Noosa — Surfing in the Noosa World Surfing Reserve",
+    "url": "https://www.visitnoosa.com.au/itineraries/surfing-in-the-noosa-world-surfing-reserve",
+    "tier": "authority",
+    "licence": "Official Noosa destination marketing page; privacy policy linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.visitnoosa.com.au/privacy-policy",
+    "attribution": "Tourism Noosa (Visit Noosa)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "coordinates": {
+    "lat": -26.386729552733,
+    "lon": 153.09170006057,
+    "basis": "Embedded itinerary GeoJSON feature on the official Visit Noosa page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-19",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}

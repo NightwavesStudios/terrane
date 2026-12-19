@@ -1,0 +1,71 @@
+{
+ "region": "Llanes",
+ "regionId": "spain-llanes",
+ "country": "Spain",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official Llanes tourism page states: \"Considerada de alta peligrosidad para el baño por estar expuesta a fuertes oleajes, es muy utilizada por los amantes del surf.\" Its embedded tourism map JSON for Playa de San Antolín gives 43.441932383590,-4.874828665191. The footer visibly links \"Nota legal\". No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-19",
+ "checkedAt": "2026-12-19",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "llanes-san-antolin",
+   "name": "Turismo en Llanes — Playa de San Antolín",
+   "url": "https://www.llanes.es/es/content/disfruta-playas/playa-de-san-antolin",
+   "tier": "authority",
+   "licence": "Official Ayuntamiento de Llanes tourism page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.llanes.es/es/nota-legal",
+   "attribution": "Turismo en Llanes (Ayuntamiento de Llanes)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "es-lla-playa-de-san-antolin",
+   "slug": "playa-de-san-antolin",
+   "name": "Playa de San Antolín",
+   "country": "Spain",
+   "region": "Llanes",
+   "official": {
+    "id": "llanes-san-antolin",
+    "name": "Turismo en Llanes — Playa de San Antolín",
+    "url": "https://www.llanes.es/es/content/disfruta-playas/playa-de-san-antolin",
+    "tier": "authority",
+    "licence": "Official Ayuntamiento de Llanes tourism page; legal notice linked in the footer; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.llanes.es/es/nota-legal",
+    "attribution": "Turismo en Llanes (Ayuntamiento de Llanes)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "coordinates": {
+    "lat": 43.44193238359,
+    "lon": -4.874828665191,
+    "basis": "Embedded tourism map JSON on the official Llanes page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-19",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}
