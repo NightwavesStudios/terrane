@@ -1,0 +1,71 @@
+{
+ "region": "Tarnos",
+ "regionId": "france-tarnos",
+ "country": "France",
+ "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+ "method": "The official Tourisme Landes page for Plage du Métro lists \"Activités: Surf\" and describes the beach with its surf school and tourist office antenna. Its Google Maps directions link carries destination=43.5593155,-1.5003655. The footer visibly links \"Mentions légales\" and \"Politique de confidentialité\". No boundary join and no OpenStreetMap node is used.",
+ "retrieved": "2026-12-19",
+ "checkedAt": "2026-12-19",
+ "osmSnapshot": null,
+ "osmUrl": null,
+ "audit": {
+  "osmNodes": 0,
+  "inRegion": 0,
+  "outsideRegion": 0,
+  "ways": 0,
+  "relations": 0,
+  "culled": {},
+  "duplicates": 0,
+  "published": 1
+ },
+ "licences": [
+  {
+   "id": "tourismelandes-plage-du-metro",
+   "name": "Tourisme Landes — Plage du Métro",
+   "url": "https://www.tourismelandes.com/loisir/plage-du-metro-loiaqu04001m8ax8",
+   "tier": "authority",
+   "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.tourismelandes.com/mentions-legales/",
+   "attribution": "Tourisme Landes (Landes Attractivité)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2026-12-19"
+  }
+ ],
+ "breaks": [
+  {
+   "id": "fr-tar-plage-du-metro",
+   "slug": "plage-du-metro",
+   "name": "Plage du Métro",
+   "country": "France",
+   "region": "Tarnos",
+   "official": {
+    "id": "tourismelandes-plage-du-metro",
+    "name": "Tourisme Landes — Plage du Métro",
+    "url": "https://www.tourismelandes.com/loisir/plage-du-metro-loiaqu04001m8ax8",
+    "tier": "authority",
+    "licence": "Official French tourist office page; legal notice and privacy policy linked; facts only, no page text or images reproduced.",
+    "licenceUrl": "https://www.tourismelandes.com/mentions-legales/",
+    "attribution": "Tourisme Landes (Landes Attractivité)",
+    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+    "role": "Break name, break map point and wave-surfing statement.",
+    "retrieved": "2026-12-19"
+   },
+   "coordinates": {
+    "lat": 43.5593155,
+    "lon": -1.5003655,
+    "basis": "Google Maps directions link and Localisation block on the official Tourisme Landes page"
+   },
+   "breakType": null,
+   "fieldSources": {},
+   "retrieved": "2026-12-19",
+   "bestSwell": null,
+   "bestWind": null,
+   "bestTide": null,
+   "bestSeason": null,
+   "difficulty": null,
+   "accessNote": null,
+   "hazards": []
+  }
+ ]
+}
