@@ -1,0 +1,39 @@
+{
+ "regionId": "gh-central-ghana",
+ "region": "Central (Ghana)",
+ "country": "Ghana",
+ "generated": "2026-12-19",
+ "bbox": [
+  5.01927,
+  -2.1718,
+  6.29765,
+  -0.35931
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Tseditsey Path",
+   "parent": "Central (Ghana)",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Adakabo Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gyamanfo-Ekwaku Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "regionId": "gh-western-ghana",
+ "region": "Western (Ghana)",
+ "country": "Ghana",
+ "generated": "2026-12-19",
+ "bbox": [
+  4.73713,
+  -3.26251,
+  7.05405,
+  -1.42115
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Campus way",
+   "parent": "Western (Ghana)",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Nso akyi",
+   "parent": "Western (Ghana)",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Tseditsey Path",
+   "parent": "Western (Ghana)",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Adakabo Path",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
