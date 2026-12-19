@@ -1,0 +1,77 @@
+{
+ "regionId": "ge-kvemo-kartli",
+ "region": "Kvemo Kartli",
+ "country": "Georgia",
+ "generated": "2026-12-19",
+ "bbox": [
+  41.16462,
+  43.67271,
+  41.84416,
+  45.3331
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [
+  {
+   "id": "ge-kvemo-kartli-kvemo-kartli",
+   "slug": "ge-kvemo-kartli-kvemo-kartli",
+   "name": "Kvemo Kartli",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ge-kvemo-kartli-trail-6fb961bd",
+   "slug": "trail-6fb961bd",
+   "name": "ჯიპის გზა",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kvemo Kartli",
+   "parentAreaId": "ge-kvemo-kartli-kvemo-kartli",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Kvemo Kartli, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "9 ძმა ხერხეულიძის ქუჩა",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

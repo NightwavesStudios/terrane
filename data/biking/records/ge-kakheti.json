@@ -1,0 +1,35 @@
+{
+ "regionId": "ge-kakheti",
+ "region": "Kakheti",
+ "country": "Georgia",
+ "generated": "2026-12-19",
+ "bbox": [
+  41.04411,
+  45.02137,
+  42.55984,
+  46.6948
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "ანძის აღმართი",
+   "parent": "Kakheti",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Valley road from Babaneuri to Argokhi",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

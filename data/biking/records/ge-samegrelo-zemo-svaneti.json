@@ -1,0 +1,85 @@
+{
+ "regionId": "ge-samegrelo-zemo-svaneti",
+ "region": "Samegrelo-Zemo Svaneti",
+ "country": "Georgia",
+ "generated": "2026-12-19",
+ "bbox": [
+  42.05934,
+  41.55119,
+  43.23602,
+  43.17523
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-19"
+ },
+ "areas": [
+  {
+   "id": "ge-samegrelo-zemo-svaneti-samegrelo-zemo-svaneti",
+   "slug": "ge-samegrelo-zemo-svaneti-samegrelo-zemo-svaneti",
+   "name": "Samegrelo-Zemo Svaneti",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ge-samegrelo-zemo-svaneti-ughviri-tetnuldi",
+   "slug": "ughviri-tetnuldi",
+   "name": "\u10d9\u10d0\u10da\u10d0-\u10ed\u10d5\u10d4\u10da\u10e4\u10d8",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Samegrelo-Zemo Svaneti",
+   "parentAreaId": "ge-samegrelo-zemo-svaneti-samegrelo-zemo-svaneti",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 3.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Samegrelo-Zemo Svaneti, MTB scale 0, 3.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "1-\u10da\u10d8 \u10e5\u10e3\u10e9\u10d0",
+   "parent": "Samegrelo-Zemo Svaneti",
+   "lengthKm": 0.07,
+   "reason": "length"
+  }
+ ]
+}
