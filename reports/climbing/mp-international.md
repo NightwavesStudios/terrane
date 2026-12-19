@@ -4,15 +4,15 @@ Generated: 2026-12-19
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **9,070**
-- Areas with a usable point: **9,020**
-- Directory ids with a row: **9,018**
-- Rows added by this source: **7,744**
-- New rows that still carry a map point: **2,946**
-- Matched to an existing crag: **1,276**
-- Queue remaining: **293**
+- Directory areas seen: **9,130**
+- Areas with a usable point: **9,080**
+- Directory ids with a row: **9,078**
+- Rows added by this source: **7,751**
+- New rows that still carry a map point: **2,953**
+- Matched to an existing crag: **1,329**
+- Queue remaining: **283**
 
-Last batch: 303, 30 pages in 1812s, 30 network and 0 cache.
+Last batch: 305, 30 pages in 1813s, 30 network and 0 cache.
 
 ## New map points per country
 
@@ -20,7 +20,7 @@ Last batch: 303, 30 pages in 1812s, 30 network and 0 cache.
 | --- | ---: | ---: | ---: | ---: |
 | Spain | 1419 | 1419 | 328 | 1401 |
 | Italy | 983 | 983 | 291 | 950 |
-| Canada | 1977 | 1976 | 841 | 922 |
+| Canada | 2037 | 2036 | 848 | 929 |
 | United Kingdom | 919 | 919 | 154 | 914 |
 | France | 829 | 829 | 262 | 776 |
 | Germany | 789 | 788 | 337 | 757 |
@@ -65,7 +65,7 @@ Last batch: 303, 30 pages in 1812s, 30 network and 0 cache.
 
 | Country | Rows | Rows with an MP id | Harvested areas | Reason |
 | --- | ---: | ---: | ---: | --- |
-| Canada | 2971 | 0 | 1977 | below the MP id share threshold; the next batch adds more areas |
+| Canada | 2971 | 0 | 2037 | below the MP id share threshold; the next batch adds more areas |
 | Germany | 1494 | 0 | 789 | below the MP id share threshold; the next batch adds more areas |
 | France | 1191 | 0 | 829 | below the MP id share threshold; the next batch adds more areas |
 | Poland | 1171 | 0 | 68 | below the MP id share threshold; the next batch adds more areas |
