@@ -1,0 +1,71 @@
+{
+  "region": "Bakio",
+  "regionId": "spain-bakio",
+  "country": "Spain",
+  "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "The official Turismo Euskadi page states: \"Es una playa que ofrece olas de picos de derechas e izquierdas, con tres zonas diferenciadas… Es idónea para surfistas de todos los niveles. Ofrece olas prácticamente todo el año… Aguanta hasta 2,5-3 metros y acoge importantes eventos de surf.\" Its embedded geoJSON gives 43.4302345617966,-2.80576229095459. The footer visibly links \"Información legal\". No boundary join and no OpenStreetMap node is used.",
+  "retrieved": "2026-12-19",
+  "checkedAt": "2026-12-19",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "euskadi-playa-de-bakio",
+      "name": "Turismo Euskadi — Playa de Bakio",
+      "url": "https://www.euskadi.eus/gobierno-vasco/-/es/playas-embalses-rios/playa-de-bakio",
+      "tier": "authority",
+      "licence": "Official Euskadi.eus page of Turismo Euskadi — Gobierno Vasco; legal information linked in the footer; facts only, no page text or images are reproduced.",
+      "licenceUrl": "https://www.euskadi.eus/informacion/-/informacion-legal/",
+      "attribution": "Turismo Euskadi — Gobierno Vasco (Euskadi.eus)",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "es-bak-playa-de-bakio",
+      "slug": "playa-de-bakio",
+      "name": "Playa de Bakio",
+      "country": "Spain",
+      "region": "Bakio",
+      "official": {
+        "id": "euskadi-playa-de-bakio",
+        "name": "Turismo Euskadi — Playa de Bakio",
+        "url": "https://www.euskadi.eus/gobierno-vasco/-/es/playas-embalses-rios/playa-de-bakio",
+        "tier": "authority",
+        "licence": "Official Euskadi.eus page of Turismo Euskadi — Gobierno Vasco; legal information linked in the footer; facts only, no page text or images are reproduced.",
+        "licenceUrl": "https://www.euskadi.eus/informacion/-/informacion-legal/",
+        "attribution": "Turismo Euskadi — Gobierno Vasco (Euskadi.eus)",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-19"
+      },
+      "coordinates": {
+        "lat": 43.4302345617966,
+        "lon": -2.80576229095459,
+        "basis": "Embedded geoJSON on the official Turismo Euskadi page"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-19",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "region": "Killcare",
+  "regionId": "australia-killcare",
+  "country": "Australia",
+  "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "The official NSW Beachwatch page states: \"Killcare Beach is a beautiful stretch of sand with views of the Tasman Sea and Sydney's northern beaches. It's popular with families in summer, and a rockpool at the western end of the beach is perfect for little ones. The waves here will suit experienced surfers.\" Its official Beachwatch sites GeoJSON feed gives -33.532601,151.359665, keyed to the page site identifier and View on map link. The footer visibly links \"Copyright and Disclaimer\" and \"Privacy and security\". No boundary join and no OpenStreetMap node is used.",
+  "retrieved": "2026-12-19",
+  "checkedAt": "2026-12-19",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "beachwatch-killcare-beach",
+      "name": "NSW Beachwatch — Killcare Beach",
+      "url": "https://www.beachwatch.nsw.gov.au/siteDetails/KillcareBeach",
+      "tier": "authority",
+      "licence": "Official NSW Beachwatch page; copyright disclaimer and privacy links in the footer; facts only, no page text or images are reproduced.",
+      "licenceUrl": "https://www.nsw.gov.au/nsw-government/about-website/copyright",
+      "attribution": "NSW Government — Beachwatch",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "au-kil-killcare-beach",
+      "slug": "killcare-beach",
+      "name": "Killcare Beach",
+      "country": "Australia",
+      "region": "Killcare",
+      "official": {
+        "id": "beachwatch-killcare-beach",
+        "name": "NSW Beachwatch — Killcare Beach",
+        "url": "https://www.beachwatch.nsw.gov.au/siteDetails/KillcareBeach",
+        "tier": "authority",
+        "licence": "Official NSW Beachwatch page; copyright disclaimer and privacy links in the footer; facts only, no page text or images are reproduced.",
+        "licenceUrl": "https://www.nsw.gov.au/nsw-government/about-website/copyright",
+        "attribution": "NSW Government — Beachwatch",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-19"
+      },
+      "coordinates": {
+        "lat": -33.532601,
+        "lon": 151.359665,
+        "basis": "Official Beachwatch sites GeoJSON feed keyed to the page site identifier"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-19",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}
