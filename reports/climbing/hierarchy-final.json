@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-19",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56997,
-    "mapPointsBefore": 11996,
-    "mapPointsAfter": 11993,
-    "drawnBefore": 11996,
-    "drawnAfter": 11993,
-    "sectionsBefore": 44382,
-    "sectionsAfter": 44385,
+    "publishedRows": 57020,
+    "mapPointsBefore": 12016,
+    "mapPointsAfter": 12007,
+    "drawnBefore": 12016,
+    "drawnAfter": 12007,
+    "sectionsBefore": 44385,
+    "sectionsAfter": 44394,
     "regions": 619,
-    "familiesChanged": 1,
-    "movedToSection": 3,
+    "familiesChanged": 5,
+    "movedToSection": 9,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 4,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 3
+    "exactCoordinateSiblings": 1,
+    "distinctCoordinateSections": 8
   },
   "suppressedRegionalDefaults": [
     {
@@ -50,34 +50,104 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "124759962",
-      "name": "Weeping Wall Rock",
+      "key": "203011755",
+      "name": "Cinquefoil",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
+    },
+    {
+      "key": "125054698",
+      "name": "Millennium Park",
+      "beforeMapPoints": 4,
+      "afterMapPoints": 1,
+      "changedRows": 3
+    },
+    {
+      "key": "125002209",
+      "name": "Bearspaw Bluffs Bouldering",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "125002062",
+      "name": "Split Rock Bouldering",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "201611962",
+      "name": "Syncline",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "El Penata Clamor",
-      "key": "124760291",
-      "cragKey": "124759962",
-      "cragName": "Weeping Wall Rock",
+      "name": "Big Brother",
+      "key": "125059986",
+      "cragKey": "125054698",
+      "cragName": "Millennium Park",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Stratus Boulder",
-      "key": "124759983",
-      "cragKey": "124759962",
-      "cragName": "Weeping Wall Rock",
+      "name": "Cinquefoil Center",
+      "key": "203011759",
+      "cragKey": "203011755",
+      "cragName": "Cinquefoil",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Vacation Wall",
-      "key": "124760355",
-      "cragKey": "124759962",
-      "cragName": "Weeping Wall Rock",
+      "name": "Cinquefoil Left",
+      "key": "203011806",
+      "cragKey": "203011755",
+      "cragName": "Cinquefoil",
       "exactCoordinateSibling": false
+    },
+    {
+      "name": "Cinquefoil Right",
+      "key": "203767307",
+      "cragKey": "203011755",
+      "cragName": "Cinquefoil",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Little Brother",
+      "key": "125060340",
+      "cragKey": "125054698",
+      "cragName": "Millennium Park",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Middle Brother",
+      "key": "125060212",
+      "cragKey": "125054698",
+      "cragName": "Millennium Park",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "North Boulder",
+      "key": "125002074",
+      "cragKey": "125002062",
+      "cragName": "Split Rock Bouldering",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Second Buttress",
+      "key": "201612041",
+      "cragKey": "201611962",
+      "cragName": "Syncline",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Ravine",
+      "key": "125002223",
+      "cragKey": "125002209",
+      "cragName": "Bearspaw Bluffs Bouldering",
+      "exactCoordinateSibling": true
     }
   ],
   "gained": []

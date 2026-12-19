@@ -4,15 +4,15 @@ Generated: 2026-12-19
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **8,770**
-- Areas with a usable point: **8,720**
-- Directory ids with a row: **8,718**
-- Rows added by this source: **7,586**
-- New rows that still carry a map point: **2,814**
-- Matched to an existing crag: **1,134**
-- Queue remaining: **280**
+- Directory areas seen: **8,830**
+- Areas with a usable point: **8,780**
+- Directory ids with a row: **8,778**
+- Rows added by this source: **7,615**
+- New rows that still carry a map point: **2,834**
+- Matched to an existing crag: **1,165**
+- Queue remaining: **290**
 
-Last batch: 293, 30 pages in 1815s, 30 network and 0 cache.
+Last batch: 295, 30 pages in 1811s, 30 network and 0 cache.
 
 ## New map points per country
 
@@ -21,8 +21,8 @@ Last batch: 293, 30 pages in 1815s, 30 network and 0 cache.
 | Spain | 1419 | 1419 | 328 | 1401 |
 | Italy | 983 | 983 | 291 | 950 |
 | United Kingdom | 919 | 919 | 154 | 914 |
+| Canada | 1737 | 1736 | 712 | 793 |
 | France | 829 | 829 | 262 | 776 |
-| Canada | 1677 | 1676 | 687 | 764 |
 | Germany | 789 | 788 | 337 | 757 |
 | Greece | 355 | 355 | 141 | 350 |
 | Switzerland | 322 | 322 | 147 | 303 |
@@ -65,7 +65,7 @@ Last batch: 293, 30 pages in 1815s, 30 network and 0 cache.
 
 | Country | Rows | Rows with an MP id | Harvested areas | Reason |
 | --- | ---: | ---: | ---: | --- |
-| Canada | 2971 | 0 | 1677 | below the MP id share threshold; the next batch adds more areas |
+| Canada | 2971 | 0 | 1737 | below the MP id share threshold; the next batch adds more areas |
 | Germany | 1494 | 0 | 789 | below the MP id share threshold; the next batch adds more areas |
 | France | 1191 | 0 | 829 | below the MP id share threshold; the next batch adds more areas |
 | Poland | 1171 | 0 | 68 | below the MP id share threshold; the next batch adds more areas |
