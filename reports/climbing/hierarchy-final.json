@@ -2,20 +2,20 @@
   "generatedAt": "2026-12-19",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57192,
-    "mapPointsBefore": 12157,
-    "mapPointsAfter": 12156,
-    "drawnBefore": 12157,
-    "drawnAfter": 12156,
-    "sectionsBefore": 44411,
-    "sectionsAfter": 44412,
-    "regions": 624,
+    "publishedRows": 57227,
+    "mapPointsBefore": 12188,
+    "mapPointsAfter": 12186,
+    "drawnBefore": 12188,
+    "drawnAfter": 12186,
+    "sectionsBefore": 44412,
+    "sectionsAfter": 44414,
+    "regions": 627,
     "familiesChanged": 1,
-    "movedToSection": 1,
+    "movedToSection": 2,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 1
+    "distinctCoordinateSections": 2
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,19 +57,26 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "200562646",
-      "name": "Bracebridge Resource Management Centre (BRMC)",
-      "beforeMapPoints": 2,
+      "key": "124122501",
+      "name": "Tewkesbury",
+      "beforeMapPoints": 3,
       "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 2
     }
   ],
   "moved": [
     {
-      "name": "Riverside erratic",
-      "key": "200562684",
-      "cragKey": "200562646",
-      "cragName": "Bracebridge Resource Management Centre (BRMC)",
+      "name": "Bloc de L'Équilibriste",
+      "key": "124122925",
+      "cragKey": "124122501",
+      "cragName": "Tewkesbury",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Bloc du Diamant brut",
+      "key": "124122616",
+      "cragKey": "124122501",
+      "cragName": "Tewkesbury",
       "exactCoordinateSibling": false
     }
   ],
