@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 8651,
-  "directoryAreas": 8601,
-  "queueRemaining": 307,
-  "batchesSoFar": 289,
+  "areasSeen": 8710,
+  "directoryAreas": 8660,
+  "queueRemaining": 280,
+  "batchesSoFar": 291,
   "lastBatch": {
-    "number": 289,
+    "number": 291,
     "roots": [
       "106135596",
       "106660030",
@@ -17,26 +17,26 @@
       "107833406",
       "113864722"
     ],
-    "startedAt": "2026-12-18T23:26:11.038Z",
-    "finishedAt": "2026-12-18T23:56:25.511Z",
-    "durationSeconds": 1814,
+    "startedAt": "2026-12-19T00:52:09.705Z",
+    "finishedAt": "2026-12-19T01:22:22.922Z",
+    "durationSeconds": 1813,
     "pagesProcessed": 30,
-    "networkFetches": 30,
+    "networkFetches": 29,
     "cacheHits": 0,
-    "failures": 0,
-    "areasWithFacts": 30,
+    "failures": 1,
+    "areasWithFacts": 29,
     "countriesTouched": [
       "Canada"
     ],
-    "queueRemaining": 307
+    "queueRemaining": 280
   },
   "coverage": {
-    "directoryIdsWithRow": 8599,
-    "rowsAdded": 7545,
-    "matchedByMpIdOrLocation": 1056,
-    "addedRowsStillPresent": 7545,
-    "addedRowsWithMapPoint": 2785,
-    "addedRowsMergedOrBlocked": 4760,
+    "directoryIdsWithRow": 8658,
+    "rowsAdded": 7559,
+    "matchedByMpIdOrLocation": 1101,
+    "addedRowsStillPresent": 7559,
+    "addedRowsWithMapPoint": 2794,
+    "addedRowsMergedOrBlocked": 4765,
     "addedThisPass": 0,
     "matchedThisPass": 0
   },
@@ -78,10 +78,10 @@
     },
     {
       "country": "Canada",
-      "directoryAreas": 1558,
-      "rows": 1557,
-      "mapPoints": 615,
-      "added": 723
+      "directoryAreas": 1617,
+      "rows": 1616,
+      "mapPoints": 646,
+      "added": 737
     },
     {
       "country": "Greece",
@@ -343,8 +343,8 @@
       "rowsWithMpId": 0,
       "rowsWithoutMpId": 2971,
       "mpIdShare": 0,
-      "harvestedAreas": 1558,
-      "rowsNow": 3687,
+      "harvestedAreas": 1617,
+      "rowsNow": 3700,
       "reason": "below the MP id share threshold; the next batch adds more areas"
     },
     {
@@ -1994,6 +1994,26 @@
       "directoryAreas": 8601,
       "added": 10,
       "matched": 22,
+      "addedCountries": {
+        "Canada": 10
+      }
+    },
+    {
+      "at": "2026-12-19T00:52:04.578Z",
+      "batch": 290,
+      "directoryAreas": 8631,
+      "added": 4,
+      "matched": 28,
+      "addedCountries": {
+        "Canada": 4
+      }
+    },
+    {
+      "at": "2026-12-19T01:23:07.391Z",
+      "batch": 291,
+      "directoryAreas": 8660,
+      "added": 10,
+      "matched": 21,
       "addedCountries": {
         "Canada": 10
       }

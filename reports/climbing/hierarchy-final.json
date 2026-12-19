@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 56947,
-    "mapPointsBefore": 11957,
-    "mapPointsAfter": 11954,
-    "drawnBefore": 11957,
-    "drawnAfter": 11954,
-    "sectionsBefore": 44371,
-    "sectionsAfter": 44374,
+    "publishedRows": 56971,
+    "mapPointsBefore": 11978,
+    "mapPointsAfter": 11974,
+    "drawnBefore": 11978,
+    "drawnAfter": 11974,
+    "sectionsBefore": 44374,
+    "sectionsAfter": 44378,
     "regions": 619,
-    "familiesChanged": 1,
-    "movedToSection": 3,
+    "familiesChanged": 2,
+    "movedToSection": 4,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 4,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 3
+    "distinctCoordinateSections": 4
   },
   "suppressedRegionalDefaults": [
     {
@@ -50,33 +50,47 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "201502713",
-      "name": "Expressions Wall",
-      "beforeMapPoints": 4,
+      "key": "118015045",
+      "name": "Radium Highway (93 South)",
+      "beforeMapPoints": 3,
       "afterMapPoints": 1,
-      "changedRows": 3
+      "changedRows": 2
+    },
+    {
+      "key": "117653772",
+      "name": "Silver City",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
     }
   ],
   "moved": [
     {
-      "name": "Bench Area",
-      "key": "201502723",
-      "cragKey": "201502713",
-      "cragName": "Expressions Wall",
+      "name": "Castleview",
+      "key": "203567325",
+      "cragKey": "118015045",
+      "cragName": "Radium Highway (93 South)",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Far Left Area",
-      "key": "201528383",
-      "cragKey": "201502713",
-      "cragName": "Expressions Wall",
+      "name": "Mesolithic",
+      "key": "203623489",
+      "cragKey": "117653772",
+      "cragName": "Silver City",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Perch Area",
-      "key": "201528268",
-      "cragKey": "201502713",
-      "cragName": "Expressions Wall",
+      "name": "Storm Creek Headwall",
+      "key": "109763670",
+      "cragKey": "118015045",
+      "cragName": "Radium Highway (93 South)",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Zombie Dihedral",
+      "key": "124110474",
+      "cragKey": "117653772",
+      "cragName": "Silver City",
       "exactCoordinateSibling": false
     }
   ],

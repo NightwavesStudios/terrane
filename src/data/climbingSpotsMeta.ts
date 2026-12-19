@@ -5,12 +5,12 @@
  * OpenBeta publishes its climbing data under CC0 1.0. Each record keeps the
  * place name, hierarchy, coordinates, source key and discipline totals.
  *
- * 56,957 of 57,198 source records are published.
+ * 56,970 of 57,212 source records are published.
  * 451 are independently verified (451 verification identities;
  * 0 suppressed as duplicate copies) by an exact English Wikipedia article,
  * a Wikidata point within 2 km and a climbing-area or climbable-landform
- * category. 49,431 carry recorded-climb evidence; 7,526 are
- * source-only and say so. 41,137 rows cite their exact OpenBeta area page. 241 are blocked by the admission audit
+ * category. 49,431 carry recorded-climb evidence; 7,539 are
+ * source-only and say so. 41,137 rows cite their exact OpenBeta area page. 242 are blocked by the admission audit
  * (known closure/private/no-access, facility/tour product, unusable, a
  * synthetic source row with no directory identity, or no exact source page)
  * or suppressed as duplicate identities; 110 of those are the
@@ -18,34 +18,34 @@
  * shards with audit code 0.
  */
 export const CLIMBING_SPOTS_META = {
-  generatedAt: "2026-12-18",
-  count: 56957,
-  sourceCount: 57198,
+  generatedAt: "2026-12-19",
+  count: 56970,
+  sourceCount: 57212,
   verified: 451,
   verificationIdentities: 451,
   verifiedDuplicateSuppressed: 0,
   recorded: 49431,
   activityContainers: 0,
-  sourceOnly: 7526,
-  suppressed: 241,
+  sourceOnly: 7539,
+  suppressed: 242,
   duplicateSuppressed: 110,
   evidenceBlocked: 4,
-  admissionBlocked: 123,
-  facilityBlocked: 11,
+  admissionBlocked: 124,
+  facilityBlocked: 12,
   closureBlocked: 98,
-  activityUnresolved: 7526,
-  roots: 8679,
-  mountainProjectLinked: 37191,
+  activityUnresolved: 7539,
+  roots: 8688,
+  mountainProjectLinked: 37204,
   openBetaLinked: 41137,
   osmElementLinked: 8294,
-  tier1: 43469,
+  tier1: 43482,
   tier2: 8294,
   withDisciplines: 49431,
-  withRegion: 49233,
+  withRegion: 49246,
   /* A whole-degree source point is a regional default, not a surveyed crag;
      0,0 is treated as missing. The records stay in the catalogue, but neither
      class is used for distance or globe placement. */
-  mappedCoordinates: 56877,
+  mappedCoordinates: 56890,
   coarseCoordinates: 80,
   missingCoordinates: 0,
   countries: 79,

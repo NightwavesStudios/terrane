@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "source": "OpenBeta + English Wikipedia/Wikidata + admission audit",
   "method": "Every source row is classified. Published rows must be a real climbing place with a public source page (an exact Mountain Project area id or an exact Wikipedia article); known closure/private/no-access and facility/tour-product rows are blocked; numeric source-only rows stay published with the activity gap stated; unverified OpenBeta UUID rows with no per-record page are quarantined rather than shown without a citation. Verified requires an exact article title, a Wikidata point within 2 km, a non-settlement item and a climbing-area or climbable-landform category. Recorded means OpenBeta aggregates at least one climb under the area or a descendant.",
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 57198,
-    "published": 56957,
-    "blocked": 241,
+    "checked": 57212,
+    "published": 56970,
+    "blocked": 242,
     "blockedByReason": {
       "duplicate_identity": 110,
-      "facility_or_tour_product": 11,
+      "facility_or_tour_product": 12,
       "known_closure_or_no_access": 51,
       "no_activity_evidence": 4,
       "parent_known_closure_or_no_access": 47,
       "placeholder_name": 4,
       "synthetic_source_record": 14
     },
-    "facilityOrTourBlocked": 11,
+    "facilityOrTourBlocked": 12,
     "knownClosureOrNoAccessBlocked": 98,
     "facilityOrTourPublished": 0,
     "knownClosureOrNoAccessPublished": 0,
@@ -28,15 +28,15 @@
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 21,
     "accessWordingReview": 8,
-    "activityUnresolved": 7526,
+    "activityUnresolved": 7539,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 7505,
+      "source_only_no_activity": 7518,
       "facility_like_name_without_activity": 21
     },
     "samples": {
       "blockedByReason": {
         "duplicate_identity": 110,
-        "facility_or_tour_product": 11,
+        "facility_or_tour_product": 12,
         "known_closure_or_no_access": 51,
         "no_activity_evidence": 4,
         "parent_known_closure_or_no_access": 47,
@@ -55,6 +55,12 @@
           "name": "Picnic Area Main",
           "kind": "picnic",
           "country": "Cyprus"
+        },
+        {
+          "key": "119096066",
+          "name": "Rampart Creek Hostel Campground",
+          "kind": "campground",
+          "country": "Canada"
         },
         {
           "key": "122431550",
@@ -314,9 +320,9 @@
         }
       ],
       "activityUnresolved": {
-        "count": 7531,
+        "count": 7544,
         "byReason": {
-          "source_only_no_activity": 7505,
+          "source_only_no_activity": 7518,
           "facility_like_name_without_activity": 21
         },
         "samples": [
@@ -452,39 +458,39 @@
     ]
   },
   "counts": {
-    "total": 57198,
-    "published": 56957,
+    "total": 57212,
+    "published": 56970,
     "duplicateSuppressed": 110,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 7526,
-    "suppressed": 241,
+    "sourceOnly": 7539,
+    "suppressed": 242,
     "evidenceBlocked": 4,
-    "admissionBlocked": 123,
-    "facilityBlocked": 11,
+    "admissionBlocked": 124,
+    "facilityBlocked": 12,
     "facilityContainersBlocked": 5,
     "reparentedChildren": 0,
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 98,
-    "activityUnresolved": 7526,
+    "activityUnresolved": 7539,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 21,
     "accessWordingReview": 8,
-    "roots": 8679,
-    "mountainProjectLinked": 37191,
+    "roots": 8688,
+    "mountainProjectLinked": 37204,
     "openBetaLinked": 41137,
     "osmELEMENTLinked": 8294,
-    "tier1": 43469,
+    "tier1": 43482,
     "tier2": 8294,
     "tier3": 5194,
     "withDisciplines": 49431,
-    "withRegion": 49233,
-    "mappedCoordinates": 56877,
+    "withRegion": 49246,
+    "mappedCoordinates": 56890,
     "coarseCoordinates": 80,
     "missingCoordinates": 0,
     "countries": 79
@@ -504,7 +510,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 7526,
+      "activityUnresolvedPublished": 7539,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
@@ -529,16 +535,16 @@
     "verified": 451,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 7526,
-    "activityUnresolved": 7526,
-    "blocked": 241,
+    "sourceOnly": 7539,
+    "activityUnresolved": 7539,
+    "blocked": 242,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
   },
   "suppressed": {
     "reasons": {
       "duplicate_identity": 110,
-      "facility_or_tour_product": 11,
+      "facility_or_tour_product": 12,
       "known_closure_or_no_access": 51,
       "no_activity_evidence": 4,
       "parent_known_closure_or_no_access": 47,
@@ -628,6 +634,7 @@
       "118699681": "known_closure_or_no_access",
       "118746499": "placeholder_name",
       "118946863": "parent_known_closure_or_no_access",
+      "119096066": "facility_or_tour_product",
       "119113582": "duplicate_identity",
       "119154830": "known_closure_or_no_access",
       "120037303": "duplicate_identity",
@@ -791,7 +798,7 @@
     "byCountry": {
       "United States of America": 101,
       "Switzerland": 70,
-      "Canada": 46,
+      "Canada": 47,
       "Austria": 7,
       "Spain": 5,
       "France": 2,
@@ -957,6 +964,14 @@
         "detail": "closed"
       },
       {
+        "key": "119096066",
+        "name": "Rampart Creek Hostel Campground",
+        "country": "Canada",
+        "parentKey": null,
+        "reason": "facility_or_tour_product",
+        "detail": "campground"
+      },
+      {
         "key": "ob0837088217c3",
         "name": "Dark Side (Closed to climbing, included for historic reference), The",
         "country": "United States of America",
@@ -1115,14 +1130,6 @@
         "parentKey": "oba4a806145e37",
         "reason": "duplicate_identity",
         "detail": null
-      },
-      {
-        "key": "obca69d32480bf",
-        "name": "Bradbury Mountain State Park (CLOSED to Climbing Oct '17)",
-        "country": "United States of America",
-        "parentKey": "obfccee9a30f3e",
-        "reason": "known_closure_or_no_access",
-        "detail": "closed"
       }
     ]
   },
