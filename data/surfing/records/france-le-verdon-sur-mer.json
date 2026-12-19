@@ -1,0 +1,71 @@
+{
+  "region": "Le Verdon-sur-Mer",
+  "regionId": "france-le-verdon-sur-mer",
+  "country": "France",
+  "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "The official Médoc Atlantique Tourisme page states: \"Endroit idéal pour s'essayer au surf et au bodyboard, elle est aussi un super spot de pique-nique : dîner au coucher du soleil avec la vue sur le Phare de Cordouan, difficile de trouver un endroit plus joli !\" and describes \"La plage de Saint Nicolas est une magnifique plage océane naturelle\". Its map div data-lat and data-lng and M'y rendre link give 45.570661,-1.07362. The footer visibly links \"Mentions légales\". No boundary join and no OpenStreetMap node is used.",
+  "retrieved": "2026-12-19",
+  "checkedAt": "2026-12-19",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "medoc-plage-de-saint-nicolas",
+      "name": "Médoc Atlantique Tourisme — Plage surveillée de Saint-Nicolas",
+      "url": "https://www.medoc-atlantique.com/sit/plage-surveillee-de-saint-nicolas-7117330",
+      "tier": "authority",
+      "licence": "Official Médoc Atlantique Tourisme page; legal notice linked in the footer; facts only, no page text or images are reproduced.",
+      "licenceUrl": "https://www.medoc-atlantique.com/mentions-legales/",
+      "attribution": "Médoc Atlantique Tourisme",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "fr-lvd-plage-de-saint-nicolas",
+      "slug": "plage-de-saint-nicolas",
+      "name": "Plage de Saint-Nicolas",
+      "country": "France",
+      "region": "Le Verdon-sur-Mer",
+      "official": {
+        "id": "medoc-plage-de-saint-nicolas",
+        "name": "Médoc Atlantique Tourisme — Plage surveillée de Saint-Nicolas",
+        "url": "https://www.medoc-atlantique.com/sit/plage-surveillee-de-saint-nicolas-7117330",
+        "tier": "authority",
+        "licence": "Official Médoc Atlantique Tourisme page; legal notice linked in the footer; facts only, no page text or images are reproduced.",
+        "licenceUrl": "https://www.medoc-atlantique.com/mentions-legales/",
+        "attribution": "Médoc Atlantique Tourisme",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-19"
+      },
+      "coordinates": {
+        "lat": 45.570661,
+        "lon": -1.07362,
+        "basis": "Map div data-lat and data-lng and M'y rendre link on the official Médoc Atlantique Tourisme page"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-19",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}

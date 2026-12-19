@@ -1,0 +1,71 @@
+{
+  "region": "Budgewoi",
+  "regionId": "australia-budgewoi",
+  "country": "Australia",
+  "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "The official NSW Beachwatch page states: \"Lakes Beach is a stunning stretch of coastline, offering a mix of surf breaks and calmer swimming areas that cater to a wide range of interests.\" Its official Beachwatch sites GeoJSON feed gives -33.254206,151.563358, keyed to the page site identifier and View on map link. The footer visibly links \"Copyright and Disclaimer\" and \"Privacy and security\". Lakes Beach is about 1.6 km south of Budgewoi Beach in the Budgewoi coastal strip; the NSW Government Budgewoi Beach page has no surf wording, so the break is recorded under the adjacent-locality rule used earlier for Grants Beach and Dunbogan Beach. No boundary join and no OpenStreetMap node is used.",
+  "retrieved": "2026-12-19",
+  "checkedAt": "2026-12-19",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "beachwatch-lakes-beach",
+      "name": "NSW Beachwatch — Lakes Beach",
+      "url": "https://www.beachwatch.nsw.gov.au/siteDetails/LakesBeach",
+      "tier": "authority",
+      "licence": "Official NSW Beachwatch page; copyright disclaimer and privacy links in the footer; facts only, no page text or images are reproduced.",
+      "licenceUrl": "https://www.nsw.gov.au/nsw-government/about-website/copyright",
+      "attribution": "NSW Government — Beachwatch",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "au-bgw-lakes-beach",
+      "slug": "lakes-beach",
+      "name": "Lakes Beach",
+      "country": "Australia",
+      "region": "Budgewoi",
+      "official": {
+        "id": "beachwatch-lakes-beach",
+        "name": "NSW Beachwatch — Lakes Beach",
+        "url": "https://www.beachwatch.nsw.gov.au/siteDetails/LakesBeach",
+        "tier": "authority",
+        "licence": "Official NSW Beachwatch page; copyright disclaimer and privacy links in the footer; facts only, no page text or images are reproduced.",
+        "licenceUrl": "https://www.nsw.gov.au/nsw-government/about-website/copyright",
+        "attribution": "NSW Government — Beachwatch",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-19"
+      },
+      "coordinates": {
+        "lat": -33.254206,
+        "lon": 151.563358,
+        "basis": "Official Beachwatch sites GeoJSON feed keyed to the page site identifier"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-19",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}

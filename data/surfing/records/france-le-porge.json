@@ -1,0 +1,71 @@
+{
+  "region": "Le Porge",
+  "regionId": "france-le-porge",
+  "country": "France",
+  "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "The official Mairie de Le Porge site states: \"Bienvenue sur le site officiel de la plage du Gressier à Le Porge. ... Nager, bronzer, se balader, surfer, pour toutes vos activités...c'est ici que ça se passe !\" and legal notice confirms the site is the property of the Mairie de Le Porge. Its embedded GeoJSON map gives 44.894209,-1.217355 for the Poste de secours marker on the beach. The footer visibly links \"Mentions Légales\". The point is the lifeguard post marker on Plage du Gressier, not an exact break peak; the basis is recorded as such. No boundary join and no OpenStreetMap node is used.",
+  "retrieved": "2026-12-19",
+  "checkedAt": "2026-12-19",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "leporge-ocean-plage-du-gressier",
+      "name": "Le Porge Océan — Plage du Gressier (Mairie de Le Porge)",
+      "url": "https://leporge-ocean.fr/",
+      "tier": "authority",
+      "licence": "Official site of the Mairie de Le Porge for Plage du Gressier; legal notice linked in the footer; facts only, no page text or images are reproduced.",
+      "licenceUrl": "https://leporge-ocean.fr/mentions-legales.html",
+      "attribution": "Mairie de Le Porge — Le Porge Océan",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "fr-lpo-plage-du-gressier",
+      "slug": "plage-du-gressier",
+      "name": "Plage du Gressier",
+      "country": "France",
+      "region": "Le Porge",
+      "official": {
+        "id": "leporge-ocean-plage-du-gressier",
+        "name": "Le Porge Océan — Plage du Gressier (Mairie de Le Porge)",
+        "url": "https://leporge-ocean.fr/",
+        "tier": "authority",
+        "licence": "Official site of the Mairie de Le Porge for Plage du Gressier; legal notice linked in the footer; facts only, no page text or images are reproduced.",
+        "licenceUrl": "https://leporge-ocean.fr/mentions-legales.html",
+        "attribution": "Mairie de Le Porge — Le Porge Océan",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-19"
+      },
+      "coordinates": {
+        "lat": 44.894209,
+        "lon": -1.217355,
+        "basis": "Embedded GeoJSON map Poste de secours marker on the official Mairie de Le Porge site; lifeguard post on the beach, not an exact break peak"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-19",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}
