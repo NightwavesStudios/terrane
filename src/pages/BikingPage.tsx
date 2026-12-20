@@ -1,9 +1,13 @@
+import { lazy, Suspense } from "react";
 import PageHeader from "../components/PageHeader";
 import PageMetaTags from "../components/PageMetaTags";
 import PlaceGroupNav from "../components/PlaceGroupNav";
-import BikingBrowse from "../components/BikingBrowse";
-import { OFFICIAL_TRAIL_COUNT, TRAILS, TRAIL_COUNT } from "../lib/biking";
+import { OFFICIAL_TRAIL_COUNT, TRAIL_COUNT } from "../lib/bikingCounts";
 import { fixedPageMeta } from "../lib/siteMeta";
+
+/* The whole trail catalogue is hundreds of megabytes. The page title and the
+   counts render at once; the list loads its records only on this page. */
+const BikingBrowse = lazy(() => import("../components/BikingBrowse"));
 
 /**
  * The Cycling & Riding group of the places browsing. Mountain Biking is the
@@ -13,14 +17,7 @@ import { fixedPageMeta } from "../lib/siteMeta";
 export default function BikingPage() {
   return (
     <div className="content-page">
-      <PageMetaTags
-        meta={fixedPageMeta("/cycling", {
-          items: TRAILS.map((trail) => ({
-            name: trail.name,
-            path: `/cycling/${trail.slug}`,
-          })),
-        })}
-      />
+      <PageMetaTags meta={fixedPageMeta("/cycling")} />
       <PageHeader
         eyebrow="Places"
         title={
@@ -33,7 +30,9 @@ export default function BikingPage() {
 
       <PlaceGroupNav active="biking" />
 
-      <BikingBrowse />
+      <Suspense fallback={<p className="place-status">Loading…</p>}>
+        <BikingBrowse />
+      </Suspense>
     </div>
   );
 }

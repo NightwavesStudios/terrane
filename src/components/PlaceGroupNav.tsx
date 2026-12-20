@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { CATALOGUE_COUNTS } from "../lib/catalogueCounts";
 import { CAVE_COUNT } from "../lib/caving";
-import { TRAIL_COUNT } from "../lib/biking";
+import { TRAIL_COUNT } from "../lib/bikingCounts";
 import { SURF_BREAK_COUNT } from "../lib/surfing";
 
 export type PlaceGroup = "climbing" | "caving" | "biking" | "water";

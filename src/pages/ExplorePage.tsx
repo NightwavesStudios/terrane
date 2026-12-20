@@ -37,7 +37,7 @@ import {
   type Cave,
   type CaveActivity,
 } from "../lib/caving";
-import { TRAIL_COUNT } from "../lib/biking";
+import { TRAIL_COUNT } from "../lib/bikingCounts";
 import { SURF_BREAK_COUNT } from "../lib/surfing";
 import type { AlpineObjective } from "../lib/alpine";
 import type { FerrataRoute } from "../lib/ferrata";

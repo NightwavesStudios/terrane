@@ -23,6 +23,21 @@ function failedNames(result) {
   return result.checks.filter((check) => !check.ok).map((check) => check.name);
 }
 
+/* A break whose only source is map data. The catalogue also has breaks with an
+   official source, and those may state a break type or an access note; these
+   cases must break a map-data record to test the rule. */
+function mapDataEntry(catalog) {
+  const entry = catalog.breaks.find(
+    (row) =>
+      row.source?.tier === "map-data" &&
+      (row.sources ?? []).some(
+        (source) => source.id === row.source.id && source.tier === "map-data",
+      ),
+  );
+  if (!entry) throw new Error("no map-data break in the catalogue");
+  return entry;
+}
+
 describe("validateSurfing", () => {
   it("passes the catalogue we publish", () => {
     const { catalog, index, meta } = load();
@@ -52,7 +67,7 @@ describe("validateSurfing", () => {
   it("fails a break type claimed from map data", () => {
     const { catalog, index, meta } = load();
     const broken = structuredClone(catalog);
-    const entry = broken.breaks[0];
+    const entry = mapDataEntry(broken);
     entry.breakType = "beach";
     entry.fieldSources.breakType = entry.source.id;
     expect(failedNames(validateSurfing(broken, index, meta))).toContain(
@@ -63,7 +78,7 @@ describe("validateSurfing", () => {
   it("fails an access note claimed from map data", () => {
     const { catalog, index, meta } = load();
     const broken = structuredClone(catalog);
-    const entry = broken.breaks[0];
+    const entry = mapDataEntry(broken);
     entry.accessNote = "Park at the beach car park.";
     entry.fieldSources.accessNote = entry.source.id;
     expect(failedNames(validateSurfing(broken, index, meta))).toContain(
@@ -74,7 +89,7 @@ describe("validateSurfing", () => {
   it("fails a swell window claimed from map data", () => {
     const { catalog, index, meta } = load();
     const broken = structuredClone(catalog);
-    const entry = broken.breaks[0];
+    const entry = mapDataEntry(broken);
     entry.bestSwell = "2-3 m from the north-west";
     entry.bestTide = "mid tide";
     entry.fieldSources.bestSwell = entry.source.id;

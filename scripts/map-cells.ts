@@ -539,12 +539,14 @@ export async function buildMapCells(): Promise<MapCellArtifacts> {
   for (const { row } of trailRows) {
     const line = row[5];
     /* One file per line: the file of its middle vertex, so a line that crosses
-       several shape cells is drawn once and never cut. */
+       several shape cells is drawn once and never cut. A trail belongs only to
+       its shape cell: it is a line, not a point, so it does not add a point cell
+       to the index. An index cell with no file behind it would be requested and
+       fail. */
     const [lon, lat] = line[Math.floor(line.length / 2)];
     const key = shapeKeyFor(lat, lon);
     (shapeRow(key).t ??= []).push(row);
     bumpShape(key, 0);
-    bump(cellKeyFor(lat, lon), 4);
   }
 
   const areas = await areaOutlines();

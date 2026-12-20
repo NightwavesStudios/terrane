@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import AppShell from "./components/AppShell";
 import AlpineDetailPage from "./pages/AlpineDetailPage";
@@ -15,10 +16,22 @@ import SavedPage from "./pages/SavedPage";
 import SettingsPage from "./pages/SettingsPage";
 import SignInPage from "./pages/SignInPage";
 import SurfBreakPage from "./pages/SurfBreakPage";
-import TrailDetailPage from "./pages/TrailDetailPage";
 import WaterPage from "./pages/WaterPage";
 import { LocationProvider } from "./state/LocationContext";
 import { RecordProvider } from "./state/RecordContext";
+
+/* The biking catalogue is hundreds of megabytes of trail records. The trail
+   list and the trail page load it only when a cycling page opens, never with
+   the map at startup. */
+const TrailDetailPage = lazy(() => import("./pages/TrailDetailPage"));
+
+function RouteLoading() {
+  return (
+    <div className="content-page">
+      <p className="place-status">Loading…</p>
+    </div>
+  );
+}
 
 export function AppRoutes() {
   return (
@@ -40,7 +53,14 @@ export function AppRoutes() {
             {/* Cycling & Riding sits beside caving. One record is one whole
                 trail; the riding areas keep their own records. */}
             <Route path="cycling" element={<BikingPage />} />
-            <Route path="cycling/:slug" element={<TrailDetailPage />} />
+            <Route
+              path="cycling/:slug"
+              element={
+                <Suspense fallback={<RouteLoading />}>
+                  <TrailDetailPage />
+                </Suspense>
+              }
+            />
             {/* The Water group holds one group for now, Surfing: one point per
                 named surf break. */}
             <Route path="water" element={<WaterPage />} />

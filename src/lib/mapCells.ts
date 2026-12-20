@@ -291,7 +291,15 @@ export function cellsInBounds(
   ring = 1,
 ): string[] {
   return keysInBounds(bounds, index.cell, index.columns, index.rows, ring).filter(
-    (key) => index.counts.has(key),
+    (key) => {
+      const counts = index.counts.get(key);
+      if (!counts) return false;
+      /* Only a cell that holds a point record has a point cell file. A trail
+         lives in a shape cell, so a biking count alone is not a point cell. */
+      return (
+        counts.spot + counts.ferrata + counts.alpine + counts.cave + counts.surf > 0
+      );
+    },
   );
 }
 
@@ -480,10 +488,32 @@ function pointsFromFile(file: CellFile): MapCellPoints {
   };
 }
 
+/* A response the server will keep giving: retrying it cannot help. */
+function isPermanentStatus(status: number): boolean {
+  return status >= 400 && status < 500 && status !== 408 && status !== 429;
+}
+
+class CellFetchError extends Error {
+  constructor(
+    message: string,
+    readonly permanent: boolean,
+  ) {
+    super(message);
+    this.name = "CellFetchError";
+  }
+}
+
+function isPermanentError(error: unknown): boolean {
+  return error instanceof CellFetchError && error.permanent;
+}
+
 async function fetchCell(key: string): Promise<MapCellPoints> {
   const response = await fetch(`${CELL_ROOT}/${key}.json`);
   if (!response.ok) {
-    throw new Error(`The map cell returned HTTP ${response.status}.`);
+    throw new CellFetchError(
+      `The map cell returned HTTP ${response.status}.`,
+      isPermanentStatus(response.status),
+    );
   }
   return pointsFromFile((await response.json()) as CellFile);
 }
@@ -503,8 +533,10 @@ export function loadMapCell(key: string): Promise<MapCellPoints> {
     let points: MapCellPoints;
     try {
       points = await fetchCell(key);
-    } catch {
-      /* One retry, after a moment, before the page is told. */
+    } catch (error) {
+      /* One retry, after a moment, before the page is told. A missing file or
+         another permanent refusal is not asked for a second time. */
+      if (isPermanentError(error)) throw error;
       await new Promise((resolve) => setTimeout(resolve, 400));
       points = await fetchCell(key);
     }
@@ -531,7 +563,10 @@ const shapeRequests = new Map<string, Promise<MapShapePoints>>();
 async function fetchShapeCell(key: string): Promise<MapShapePoints> {
   const response = await fetch(`${CELL_ROOT}/${key}.json`);
   if (!response.ok) {
-    throw new Error(`The map shape cell returned HTTP ${response.status}.`);
+    throw new CellFetchError(
+      `The map shape cell returned HTTP ${response.status}.`,
+      isPermanentStatus(response.status),
+    );
   }
   const file = (await response.json()) as CellFile;
   return {
@@ -554,7 +589,8 @@ export function loadShapeCell(key: string): Promise<MapShapePoints> {
     let shapes: MapShapePoints;
     try {
       shapes = await fetchShapeCell(key);
-    } catch {
+    } catch (error) {
+      if (isPermanentError(error)) throw error;
       await new Promise((resolve) => setTimeout(resolve, 400));
       shapes = await fetchShapeCell(key);
     }

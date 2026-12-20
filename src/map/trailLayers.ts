@@ -121,7 +121,9 @@ export function ensureShapeLayers(
     setData(map, AREA_SOURCE, areaData);
   }
 
+  let created = false;
   if (!map.getLayer(AREA_FILL)) {
+    created = true;
     map.addLayer(
       {
         id: AREA_FILL,
@@ -193,12 +195,14 @@ export function ensureShapeLayers(
     }
   }
 
-  for (const layer of [TRAIL_HIT, AREA_FILL]) {
-    map.on("mouseenter", layer, () => {
-      map.getCanvas().style.cursor = "pointer";
-    });
-    map.on("mouseleave", layer, () => {
-      map.getCanvas().style.cursor = "";
-    });
+  if (created) {
+    for (const layer of [TRAIL_HIT, AREA_FILL]) {
+      map.on("mouseenter", layer, () => {
+        map.getCanvas().style.cursor = "pointer";
+      });
+      map.on("mouseleave", layer, () => {
+        map.getCanvas().style.cursor = "";
+      });
+    }
   }
 }

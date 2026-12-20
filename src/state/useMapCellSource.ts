@@ -28,6 +28,8 @@ import {
 
 /** How many cell files are in flight at once. */
 const CONCURRENCY = 6;
+/** Shape files carry whole trail lines, so only a few load at once. */
+const SHAPE_CONCURRENCY = 3;
 /** A pan settles before the hook asks for new cells. */
 const VIEW_DELAY = 150;
 /** Merged arrivals are published at most this often. */
@@ -43,7 +45,7 @@ const NEAREST_CELLS = 8;
 /** No view asks for more than this many cells at once. */
 const CELL_LIMIT = 48;
 /** A shape cell smaller than this on screen is not worth a whole line file. */
-const SHAPE_MIN_PIXELS = 12;
+const SHAPE_MIN_PIXELS = 24;
 
 export interface MapCellCount {
   key: string;
@@ -106,6 +108,15 @@ export function useMapCellSource(
   const shapes = useRef(new Map<string, MapShapePoints>());
   const pendingShapes = useRef(new Set<string>());
   const failedShapes = useRef(new Set<string>());
+  /* Arrivals are published only for the side that changed, so a new point cell
+     never replaces the trail list and a new trail cell never rebuilds the
+     place features. */
+  const cellsDirty = useRef(false);
+  const shapesDirty = useRef(false);
+  const trailCache = useRef<{
+    trails: MapCellPoints["trails"];
+    areas: MapCellPoints["areas"];
+  }>({ trails: [], areas: [] });
   const grid = useRef<MapCellIndex | null>(null);
   /* Read by `pump`, so a switched-off shape category stops its own downloads. */
   const shapesWanted = useRef(options.shapes ?? true);
@@ -114,27 +125,37 @@ export function useMapCellSource(
   const viewTimer = useRef<number | undefined>(undefined);
 
   const flush = useCallback(() => {
-    const trails: MapCellPoints["trails"] = [];
-    const areas: MapCellPoints["areas"] = [];
-    for (const shape of shapes.current.values()) {
-      trails.push(...shape.trails);
-      areas.push(...shape.areas);
+    const pointsChanged = cellsDirty.current;
+    const shapesChanged = shapesDirty.current;
+    cellsDirty.current = false;
+    shapesDirty.current = false;
+    if (!pointsChanged && !shapesChanged) return;
+
+    if (shapesChanged) {
+      const trails: MapCellPoints["trails"] = [];
+      const areas: MapCellPoints["areas"] = [];
+      for (const shape of shapes.current.values()) {
+        trails.push(...shape.trails);
+        areas.push(...shape.areas);
+      }
+      trailCache.current = { trails, areas };
     }
-    setPoints(
-      mergeCells([
-        ...cells.current.values(),
-        {
-          spots: [],
-          ferrata: [],
-          alpine: [],
-          caves: [],
-          trails,
-          areas,
-          surfBreaks: [],
-        },
-      ]),
-    );
-    setLoaded(new Set(cells.current.keys()));
+
+    const merged = pointsChanged ? mergeCells(cells.current.values()) : null;
+    if (merged) setLoaded(new Set(cells.current.keys()));
+
+    setPoints((previous) => {
+      const pointPart = merged ?? previous;
+      return {
+        spots: pointPart.spots,
+        ferrata: pointPart.ferrata,
+        alpine: pointPart.alpine,
+        caves: pointPart.caves,
+        surfBreaks: pointPart.surfBreaks,
+        trails: trailCache.current.trails,
+        areas: trailCache.current.areas,
+      };
+    });
   }, []);
 
   const scheduleFlush = useCallback(() => {
@@ -193,6 +214,7 @@ export function useMapCellSource(
       loadMapCell(key)
         .then((cell) => {
           cells.current.set(key, cell);
+          cellsDirty.current = true;
           scheduleFlush();
         })
         .catch(() => {
@@ -212,7 +234,9 @@ export function useMapCellSource(
     const lon = (focus.bounds.west + focus.bounds.east) / 2;
     const lat = (focus.bounds.south + focus.bounds.north) / 2;
     const shapePixels = (current.shapeCell / 360) * 512 * 2 ** focus.zoom;
-    const shapeKeys = shapeCellsInBounds(current, focus.bounds, 1).sort(
+    /* Only the shape cells the view touches, never a ring around it: a shape
+       file holds whole lines and can be several megabytes. */
+    const shapeKeys = shapeCellsInBounds(current, focus.bounds, 0).sort(
       (left, right) =>
         distanceTo(left.slice(2), current.shapeCell, lon, lat) -
         distanceTo(right.slice(2), current.shapeCell, lon, lat),
@@ -231,7 +255,7 @@ export function useMapCellSource(
     }
     for (const key of shapeKeys) {
       if (!chosenShapes.has(key)) continue;
-      if (pendingShapes.current.size >= CONCURRENCY) return;
+      if (pendingShapes.current.size >= SHAPE_CONCURRENCY) return;
       if (
         shapes.current.has(key) ||
         pendingShapes.current.has(key) ||
@@ -243,14 +267,18 @@ export function useMapCellSource(
       loadShapeCell(key)
         .then((shape) => {
           shapes.current.set(key, shape);
+          shapesDirty.current = true;
           scheduleFlush();
         })
         .catch(() => {
           failedShapes.current.add(key);
-          setError("Some map points did not load.");
+          setError("Some map trails did not load.");
         })
         .finally(() => {
           pendingShapes.current.delete(key);
+          /* A finished slot asks for the next cell, so one slow or failed file
+             cannot leave the rest of the view half loaded. */
+          pump();
         });
     }
   }, [scheduleFlush, wantedCells]);

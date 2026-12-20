@@ -1020,6 +1020,8 @@ export default function MapGlobe({
             return;
           }
           if (!id.startsWith(POI_PIE_PREFIX)) return;
+          if (attemptedMarkers.has(id) || liveMap.hasImage(id)) return;
+          attemptedMarkers.add(id);
           const image = poiPieImage(id.slice(POI_PIE_PREFIX.length));
           if (image) {
             liveMap.addImage(id, image, {

@@ -1,4 +1,11 @@
 import index from "../../data/biking/trails/index.json";
+import {
+  MAP_ONLY_TRAIL_COUNT,
+  OFFICIAL_TRAIL_COUNT,
+  TRAIL_COUNT,
+} from "./bikingCounts";
+
+export { MAP_ONLY_TRAIL_COUNT, OFFICIAL_TRAIL_COUNT, TRAIL_COUNT };
 
 /**
  * The mountain-biking catalogue.
@@ -139,7 +146,6 @@ ALL_TRAILS.sort(
 ALL_AREAS.sort((left, right) => left.name.localeCompare(right.name));
 
 export const TRAILS: readonly BikeTrail[] = ALL_TRAILS;
-export const TRAIL_COUNT = index.counts.published;
 export const RIDING_AREAS: readonly RidingArea[] = ALL_AREAS;
 
 /** The three riding categories, in the order the group lists them. */
@@ -168,9 +174,6 @@ export const TRAIL_ACCESS_LABELS: Record<TrailAccess, string> = {
 export function trailAccessLabel(trail: BikeTrail): string {
   return TRAIL_ACCESS_LABELS[trail.accessKind] ?? TRAIL_ACCESS_LABELS["map-only"];
 }
-
-export const OFFICIAL_TRAIL_COUNT = index.counts.official;
-export const MAP_ONLY_TRAIL_COUNT = index.counts.mapOnly;
 
 const TRAIL_BY_SLUG = new Map(TRAILS.map((trail) => [trail.slug, trail]));
 
