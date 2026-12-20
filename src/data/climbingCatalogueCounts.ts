@@ -6,11 +6,11 @@
  * the published rows.
  */
 export const CLIMBING_CATALOGUE_COUNTS = {
-  generated: "2026-12-19",
-  publishedRows: 57357,
-  listed: 12290,
-  mapPoints: 12290,
-  blocked: 257,
+  generated: "2026-12-20",
+  publishedRows: 57396,
+  listed: 12309,
+  mapPoints: 12309,
+  blocked: 258,
   activities: {
     "bouldering": 3064,
     "single-pitch-climbing": 6689,

@@ -1,25 +1,25 @@
 # Mountain Project International coverage
 
-Generated: 2026-12-19
+Generated: 2026-12-20
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **9,710**
-- Areas with a usable point: **9,660**
-- Directory ids with a row: **9,655**
-- Rows added by this source: **7,961**
-- New rows that still carry a map point: **3,111**
-- Matched to an existing crag: **1,699**
-- Queue remaining: **271**
+- Directory areas seen: **9,790**
+- Areas with a usable point: **9,740**
+- Directory ids with a row: **9,735**
+- Rows added by this source: **8,001**
+- New rows that still carry a map point: **3,130**
+- Matched to an existing crag: **1,739**
+- Queue remaining: **264**
 
-Last batch: 323, 40 pages in 2418s, 40 network and 0 cache.
+Last batch: 325, 40 pages in 2417s, 40 network and 0 cache.
 
 ## New map points per country
 
 | Country | Directory areas | Rows now | Map points | Rows added |
 | --- | ---: | ---: | ---: | ---: |
 | Spain | 1419 | 1419 | 328 | 1401 |
-| Canada | 2617 | 2613 | 1017 | 1139 |
+| Canada | 2697 | 2693 | 1041 | 1179 |
 | Italy | 983 | 983 | 291 | 950 |
 | United Kingdom | 919 | 919 | 154 | 914 |
 | France | 829 | 829 | 262 | 776 |
@@ -65,7 +65,7 @@ Last batch: 323, 40 pages in 2418s, 40 network and 0 cache.
 
 | Country | Rows | Rows with an MP id | Harvested areas | Reason |
 | --- | ---: | ---: | ---: | --- |
-| Canada | 2971 | 0 | 2617 | below the MP id share threshold; the next batch adds more areas |
+| Canada | 2971 | 0 | 2697 | below the MP id share threshold; the next batch adds more areas |
 | Germany | 1494 | 0 | 789 | below the MP id share threshold; the next batch adds more areas |
 | France | 1191 | 0 | 829 | below the MP id share threshold; the next batch adds more areas |
 | Poland | 1171 | 0 | 68 | below the MP id share threshold; the next batch adds more areas |
