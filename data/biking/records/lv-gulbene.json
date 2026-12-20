@@ -1,0 +1,122 @@
+{
+ "regionId": "lv-gulbene",
+ "region": "Gulbene",
+ "country": "Latvia",
+ "generated": "2026-12-20",
+ "bbox": [
+  56.94841,
+  26.00413,
+  57.40647,
+  27.15657
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [
+  {
+   "id": "lv-gulbene-gulbene",
+   "slug": "lv-gulbene-gulbene",
+   "name": "Gulbene",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "lv-gulbene-biatlona-trase-mezinieki",
+   "slug": "biatlona-trase-mezinieki",
+   "name": "Biatlona trase Me\u017einieki",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gulbene",
+   "parentAreaId": "lv-gulbene-gulbene",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gulbene, MTB scale 2, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "lv-gulbene-melturi-gulbene-greenway-zalais-cels",
+   "slug": "melturi-gulbene-greenway-zalais-cels",
+   "name": "Melturi - Gulbene (Greenway, za\u013cais ce\u013c\u0161)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gulbene",
+   "parentAreaId": "lv-gulbene-gulbene",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 8.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gulbene, MTB scale 0, 8.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Tilts p\u0101r Tirzas upi",
+   "parent": "Gulbene",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "T\u012bnes pakaln\u012bte",
+   "parent": "Gulbene",
+   "lengthKm": 0.07,
+   "reason": "length"
+  }
+ ]
+}

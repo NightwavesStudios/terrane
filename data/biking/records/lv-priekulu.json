@@ -1,0 +1,89 @@
+{
+ "regionId": "lv-priekulu",
+ "region": "Priekulu",
+ "country": "Latvia",
+ "generated": "2026-12-20",
+ "bbox": [
+  57.20847,
+  25.23148,
+  57.46864,
+  25.65795
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [
+  {
+   "id": "lv-priekulu-priekulu",
+   "slug": "lv-priekulu-priekulu",
+   "name": "Priekulu",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "lv-priekulu-barona-taka",
+   "slug": "barona-taka",
+   "name": "Barona taka",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Priekulu",
+   "parentAreaId": "lv-priekulu-priekulu",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 3.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Priekulu, difficulty not published, 3.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cēsis - Valmiera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cēsu Olimpiskais Centrs - Priekuļu biatlona trase",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Melturi-Gulbene (Greenway, zaļais ceļš)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Priekuļu iela",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
