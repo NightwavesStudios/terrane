@@ -1,0 +1,117 @@
+{
+ "regionId": "my-sarawak",
+ "region": "Sarawak",
+ "country": "Malaysia",
+ "trails": [
+  {
+   "id": "my-sarawak-trail-no-1",
+   "slug": "trail-no-1",
+   "name": "Trail No. 1",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sarawak",
+   "parentAreaId": "my-sarawak-sarawak",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sarawak, IMBA 2, 0.6 km.",
+   "accessSourceId": "osm",
+   "regionId": "my-sarawak",
+   "region": "Sarawak",
+   "country": "Malaysia",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 113.99173,
+    "lat": 4.38199
+   },
+   "geometryFile": "my-sarawak.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "my-sarawak-sarawak",
+   "slug": "my-sarawak-sarawak",
+   "name": "Sarawak",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "my-sarawak",
+   "region": "Sarawak",
+   "country": "Malaysia"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "Jambatan Ilmu",
+   "region": "Sarawak",
+   "parentArea": "Sarawak",
+   "lengthKm": 0.04,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Jambatan Muara Sungai Bintangor",
+   "region": "Sarawak",
+   "parentArea": "Sarawak",
+   "lengthKm": 0.02,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Botanical Loop",
+   "region": "Sarawak",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  }
+ ]
+}

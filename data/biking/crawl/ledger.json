@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 3534,
-  "done": 2513,
+  "done": 2543,
   "failed": 0,
-  "queued": 1021,
-  "trails": 107492,
-  "official": 8256,
-  "mapOnly": 99236,
-  "withheld": 91165,
-  "areas": 1081,
-  "empty": 1954
+  "queued": 991,
+  "trails": 107645,
+  "official": 8257,
+  "mapOnly": 99388,
+  "withheld": 91550,
+  "areas": 1091,
+  "empty": 1974
  },
  "queued": [
-  {
-   "id": "zm-north-western",
-   "region": "North-Western",
-   "country": "Zambia"
-  },
-  {
-   "id": "zm-luapula",
-   "region": "Luapula",
-   "country": "Zambia"
-  },
-  {
-   "id": "zm-copperbelt",
-   "region": "Copperbelt",
-   "country": "Zambia"
-  },
-  {
-   "id": "zm-central-zambia",
-   "region": "Central (Zambia)",
-   "country": "Zambia"
-  },
-  {
-   "id": "bn-temburong",
-   "region": "Temburong",
-   "country": "Brunei"
-  },
-  {
-   "id": "bn-brunei-and-muara",
-   "region": "Brunei and Muara",
-   "country": "Brunei"
-  },
-  {
-   "id": "bn-tutong",
-   "region": "Tutong",
-   "country": "Brunei"
-  },
-  {
-   "id": "bn-belait",
-   "region": "Belait",
-   "country": "Brunei"
-  },
-  {
-   "id": "my-sabah",
-   "region": "Sabah",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-perlis",
-   "region": "Perlis",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-kedah",
-   "region": "Kedah",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-kelantan",
-   "region": "Kelantan",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-perak",
-   "region": "Perak",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-sarawak",
-   "region": "Sarawak",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-pulau-pinang",
-   "region": "Pulau Pinang",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-selangor",
-   "region": "Selangor",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-negeri-sembilan",
-   "region": "Negeri Sembilan",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-melaka",
-   "region": "Melaka",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-johor",
-   "region": "Johor",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-pahang",
-   "region": "Pahang",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-terengganu",
-   "region": "Terengganu",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-labuan",
-   "region": "Labuan",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-kuala-lumpur",
-   "region": "Kuala Lumpur",
-   "country": "Malaysia"
-  },
-  {
-   "id": "my-putrajaya",
-   "region": "Putrajaya",
-   "country": "Malaysia"
-  },
-  {
-   "id": "sg-south-west",
-   "region": "South West",
-   "country": "Singapore"
-  },
-  {
-   "id": "sg-central-singapore",
-   "region": "Central Singapore",
-   "country": "Singapore"
-  },
-  {
-   "id": "sg-south-east-singapore",
-   "region": "South East (Singapore)",
-   "country": "Singapore"
-  },
-  {
-   "id": "sg-north-east-singapore",
-   "region": "North East (Singapore)",
-   "country": "Singapore"
-  },
-  {
-   "id": "sg-north-west-singapore",
-   "region": "North West (Singapore)",
-   "country": "Singapore"
-  },
-  {
-   "id": "mz-maputo",
-   "region": "Maputo",
-   "country": "Mozambique"
-  },
   {
    "id": "mz-cabo-delgado",
    "region": "Cabo Delgado",
@@ -13335,6 +13185,102 @@
    "areas": 0,
    "note": "no reusable MTB route-line feed: BTA has articles only under restrictive terms, the Planning GIS Railway Trail is incomplete shared-use road segments with no reuse licence, parks publish a PDF map series, parish sites have no route files, no open-data portal exists, and government terms reserve Crown copyright. No map-data trails were found.",
    "sourceType": "Bermuda Tourism Authority articles describe the Railway Trail and Southlands without route files and its terms limit use to personal non-commercial viewing and prohibit automated downloading; the Department of Planning ArcGIS road layer includes 29 Railway Trail segments but it is incomplete, shared-use rather than MTB-specific, and has no express reuse licence; the National Parks layer is polygons only; the Department of Parks publishes a PDF map series only; parish and municipal sites offer no route files; no official open-data portal exists; Government of Bermuda terms state Crown copyright with no licence unless expressly stated"
+  },
+  {
+   "id": "bn-belait",
+   "region": "Belait",
+   "country": "Brunei",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    4.01668,
+    113.99879,
+    4.68125,
+    114.81721
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Brunei Open Data portal (data.gov.bn) holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Primary Resources and Tourism (mofe.gov.bn) publishes destination pages and bruneitourism.com returned 403, with no GPX or KML route files found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: the Brunei Open Data portal (data.gov.bn) holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Primary Resources and Tourism (mofe.gov.bn) publishes destination pages and bruneitourism.com returned 403, with no GPX or KML route files found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "The Brunei Open Data portal (data.gov.bn) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Primary Resources and Tourism (mofe.gov.bn) publishes destination information in text and bruneitourism.com returned 403, with no downloadable GPX or KML route files; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "bn-brunei-and-muara",
+   "region": "Brunei and Muara",
+   "country": "Brunei",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    4.73058,
+    114.73618,
+    5.0572,
+    115.1032
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Brunei Open Data portal (data.gov.bn) holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Primary Resources and Tourism (mofe.gov.bn) publishes destination pages and bruneitourism.com returned 403, with no GPX or KML route files found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Brunei Open Data portal (data.gov.bn) holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Primary Resources and Tourism (mofe.gov.bn) publishes destination pages and bruneitourism.com returned 403, with no GPX or KML route files found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Brunei Open Data portal (data.gov.bn) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Primary Resources and Tourism (mofe.gov.bn) publishes destination information in text and bruneitourism.com returned 403, with no downloadable GPX or KML route files; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "bn-temburong",
+   "region": "Temburong",
+   "country": "Brunei",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    4.31377,
+    115.02278,
+    4.90884,
+    115.36074
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Brunei Open Data portal (data.gov.bn) holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Primary Resources and Tourism (mofe.gov.bn) publishes destination pages and bruneitourism.com returned 403, with no GPX or KML route files found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Brunei Open Data portal (data.gov.bn) holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Primary Resources and Tourism (mofe.gov.bn) publishes destination pages and bruneitourism.com returned 403, with no GPX or KML route files found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Brunei Open Data portal (data.gov.bn) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Primary Resources and Tourism (mofe.gov.bn) publishes destination information in text and bruneitourism.com returned 403, with no downloadable GPX or KML route files; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "bn-tutong",
+   "region": "Tutong",
+   "country": "Brunei",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    4.30024,
+    114.49444,
+    4.89875,
+    114.8479
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Brunei Open Data portal (data.gov.bn) holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Primary Resources and Tourism (mofe.gov.bn) publishes destination pages and bruneitourism.com returned 403, with no GPX or KML route files found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Brunei Open Data portal (data.gov.bn) holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Primary Resources and Tourism (mofe.gov.bn) publishes destination pages and bruneitourism.com returned 403, with no GPX or KML route files found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Brunei Open Data portal (data.gov.bn) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Primary Resources and Tourism (mofe.gov.bn) publishes destination information in text and bruneitourism.com returned 403, with no downloadable GPX or KML route files; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
    "id": "bo-chuquisaca",
@@ -47672,6 +47618,390 @@
    "sourceType": "Malawi Tourism describes cycling and mountain biking in text and points to forest lodge and national park operators, with no downloadable route files or open route export; Nyika National Park mountain-bike information comes from the Department of National Parks and Wildlife and Chelinda operators without route geometry files, and the Dzalanyama Forest Reserve GPX and KML routes are published by a private lodge with no open licence; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
+   "id": "my-johor",
+   "region": "Johor",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    1.27045,
+    102.4806,
+    2.8911,
+    104.29469
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 43 mapped trails stay map-only.",
+   "source": null,
+   "trails": 43,
+   "official": 0,
+   "mapOnly": 43,
+   "withheld": 31,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 43 mapped trails stay map-only.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-kedah",
+   "region": "Kedah",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    5.08093,
+    99.64523,
+    6.52675,
+    101.09427
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 19 mapped trails stay map-only.",
+   "source": null,
+   "trails": 19,
+   "official": 0,
+   "mapOnly": 19,
+   "withheld": 9,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 19 mapped trails stay map-only.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-kelantan",
+   "region": "Kelantan",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    4.55559,
+    101.34336,
+    6.25751,
+    102.66632
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-kuala-lumpur",
+   "region": "Kuala Lumpur",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    3.02692,
+    101.62174,
+    3.23221,
+    101.76312
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 37 mapped trails stay map-only.",
+   "source": null,
+   "trails": 37,
+   "official": 0,
+   "mapOnly": 37,
+   "withheld": 22,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 37 mapped trails stay map-only.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-labuan",
+   "region": "Labuan",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    5.25218,
+    115.15919,
+    5.3874,
+    115.25978
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-melaka",
+   "region": "Melaka",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    2.09298,
+    101.98707,
+    2.49228,
+    102.59935
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-negeri-sembilan",
+   "region": "Negeri Sembilan",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    2.39133,
+    101.7212,
+    3.28342,
+    102.70456
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-pahang",
+   "region": "Pahang",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    2.44595,
+    101.34196,
+    4.78147,
+    103.64031
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 19 mapped trails stay map-only.",
+   "source": null,
+   "trails": 19,
+   "official": 0,
+   "mapOnly": 19,
+   "withheld": 69,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 19 mapped trails stay map-only.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-perak",
+   "region": "Perak",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    3.66825,
+    100.36451,
+    5.91135,
+    101.7533
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 5,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-perlis",
+   "region": "Perlis",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    6.26053,
+    100.12729,
+    6.70796,
+    100.37766
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-pulau-pinang",
+   "region": "Pulau Pinang",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    5.12005,
+    100.17897,
+    5.56898,
+    100.55911
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 26,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-putrajaya",
+   "region": "Putrajaya",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    2.87424,
+    101.6669,
+    2.98121,
+    101.73113
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-sabah",
+   "region": "Sabah",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    4.14595,
+    115.35963,
+    7.35578,
+    119.27809
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 6 mapped trails stay map-only.",
+   "source": null,
+   "trails": 6,
+   "official": 0,
+   "mapOnly": 6,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 6 mapped trails stay map-only.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-sarawak",
+   "region": "Sarawak",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    0.85137,
+    109.52844,
+    4.96233,
+    115.6754
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 3,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-selangor",
+   "region": "Selangor",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    2.59585,
+    100.81227,
+    3.86168,
+    101.96451
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 84,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "my-terengganu",
+   "region": "Terengganu",
+   "country": "Malaysia",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    3.87532,
+    102.38629,
+    5.85476,
+    103.49643
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Malaysia open data portal data.gov.my holds government datasets with no cycling or mountain-bike route geometry; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text, malaysia.travel and sabahtourism.com returned 403, and no state or national MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Malaysia open data portal (data.gov.my) holds government datasets and no cycling or mountain-bike route-line dataset was found; the Ministry of Tourism, Arts and Culture (motac.gov.my) publishes destination information in text; malaysia.travel and sabahtourism.com returned 403; no national or state park operator route-line feed with GPX or KML route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
    "id": "myanmar",
    "region": "Myanmar",
    "country": "Myanmar",
@@ -47694,6 +48024,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "no accessible named route-line feed: MoHT ecotourism pages mention cycling at sites without named trails, distances or GPX lines. No map-data shapes or point-only records were added."
+  },
+  {
+   "id": "mz-maputo",
+   "region": "Maputo",
+   "country": "Mozambique",
+   "extract": "africa/mozambique/mozambique",
+   "bbox": [
+    -26.86027,
+    31.90583,
+    -24.21123,
+    33.13971
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: Visit Mozambique (INATUR) tourism pages describe cycling and national tourist routes in text only with no GPX or route geometry; the ANE road catalogue (catalogo.mozgis.gov.mz) holds general roads only; the official tourism and government sites did not respond to direct requests; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: Visit Mozambique (INATUR) tourism pages describe cycling and national tourist routes in text only with no GPX or route geometry; the ANE road catalogue (catalogo.mozgis.gov.mz) holds general roads only; the official tourism and government sites did not respond to direct requests; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Visit Mozambique (INATUR, I.P.) publishes cycling and national tourist route pages in text only, with no downloadable GPX or route geometry; the ANE road catalogue (catalogo.mozgis.gov.mz) holds general roads only; the official tourism and government sites did not respond to direct requests; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
    "id": "na-caprivi",
@@ -54799,6 +55153,126 @@
    "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "sg-central-singapore",
+   "region": "Central Singapore",
+   "country": "Singapore",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    1.27192,
+    103.80635,
+    1.42658,
+    103.90944
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "the official NParks Central Nature Reserve Biking Route GeoJSON on data.gov.sg covers the Bukit Timah Mountain Bike Trail in the North West region and is imported as official there; for this region the NParks park tracks and the LTA Cycling Path Network are urban park paths and road-side cycle paths, not mountain-bike trails, and no MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "the official NParks Central Nature Reserve Biking Route GeoJSON on data.gov.sg covers the Bukit Timah Mountain Bike Trail in the North West region and is imported as official there; for this region the NParks park tracks and the LTA Cycling Path Network are urban park paths and road-side cycle paths, not mountain-bike trails, and no MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The National Parks Board (NParks) publishes the Central Nature Reserve Biking Route GeoJSON on data.gov.sg under the Singapore Open Data Licence 1.0; its 23 numbered sections join into the 7 km Bukit Timah Mountain Bike Trail in the North West region. The NParks Tracks dataset and the LTA Cycling Path Network (also on data.gov.sg) hold urban park paths and road-side cycle paths, not mountain-bike trails; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "sg-north-east-singapore",
+   "region": "North East (Singapore)",
+   "country": "Singapore",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    1.35401,
+    103.89762,
+    1.41261,
+    103.96581
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "the official NParks Central Nature Reserve Biking Route GeoJSON on data.gov.sg covers the Bukit Timah Mountain Bike Trail in the North West region and is imported as official there; for this region the NParks park tracks and the LTA Cycling Path Network are urban park paths and road-side cycle paths, not mountain-bike trails, and no MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 9,
+   "areas": 0,
+   "note": "the official NParks Central Nature Reserve Biking Route GeoJSON on data.gov.sg covers the Bukit Timah Mountain Bike Trail in the North West region and is imported as official there; for this region the NParks park tracks and the LTA Cycling Path Network are urban park paths and road-side cycle paths, not mountain-bike trails, and no MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The National Parks Board (NParks) publishes the Central Nature Reserve Biking Route GeoJSON on data.gov.sg under the Singapore Open Data Licence 1.0; its 23 numbered sections join into the 7 km Bukit Timah Mountain Bike Trail in the North West region. The NParks Tracks dataset and the LTA Cycling Path Network (also on data.gov.sg) hold urban park paths and road-side cycle paths, not mountain-bike trails; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "sg-north-west-singapore",
+   "region": "North West (Singapore)",
+   "country": "Singapore",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    1.32488,
+    103.75845,
+    1.44863,
+    103.88147
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "official",
+   "accessScope": "Official NParks Central Nature Reserve Biking Route GeoJSON on data.gov.sg covers the Bukit Timah Mountain Bike Trail in this region with 1 published trail(s); all OpenStreetMap map-only fill was withheld because the region has an official source.",
+   "source": "sg-nparks-cnr-biking-route",
+   "trails": 1,
+   "official": 1,
+   "mapOnly": 0,
+   "withheld": 32,
+   "areas": 1,
+   "note": "Official NParks Central Nature Reserve Biking Route GeoJSON on data.gov.sg covers the Bukit Timah Mountain Bike Trail in this region with 1 published trail(s); all OpenStreetMap map-only fill was withheld because the region has an official source.",
+   "sourceType": "official NParks Central Nature Reserve Biking Route GeoJSON on data.gov.sg (Singapore Open Data Licence 1.0) with the 23-section Bukit Timah Mountain Bike Trail published as one official trail; no OpenStreetMap map fill"
+  },
+  {
+   "id": "sg-south-east-singapore",
+   "region": "South East (Singapore)",
+   "country": "Singapore",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    1.30524,
+    103.87302,
+    1.38996,
+    104.00343
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "the official NParks Central Nature Reserve Biking Route GeoJSON on data.gov.sg covers the Bukit Timah Mountain Bike Trail in the North West region and is imported as official there; for this region the NParks park tracks and the LTA Cycling Path Network are urban park paths and road-side cycle paths, not mountain-bike trails, and no MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "the official NParks Central Nature Reserve Biking Route GeoJSON on data.gov.sg covers the Bukit Timah Mountain Bike Trail in the North West region and is imported as official there; for this region the NParks park tracks and the LTA Cycling Path Network are urban park paths and road-side cycle paths, not mountain-bike trails, and no MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The National Parks Board (NParks) publishes the Central Nature Reserve Biking Route GeoJSON on data.gov.sg under the Singapore Open Data Licence 1.0; its 23 numbered sections join into the 7 km Bukit Timah Mountain Bike Trail in the North West region. The NParks Tracks dataset and the LTA Cycling Path Network (also on data.gov.sg) hold urban park paths and road-side cycle paths, not mountain-bike trails; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "sg-south-west",
+   "region": "South West",
+   "country": "Singapore",
+   "extract": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "bbox": [
+    1.26431,
+    103.64039,
+    1.43098,
+    103.84693
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "the official NParks Central Nature Reserve Biking Route GeoJSON on data.gov.sg covers the Bukit Timah Mountain Bike Trail in the North West region and is imported as official there; for this region the NParks park tracks and the LTA Cycling Path Network are urban park paths and road-side cycle paths, not mountain-bike trails, and no MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 33,
+   "areas": 0,
+   "note": "the official NParks Central Nature Reserve Biking Route GeoJSON on data.gov.sg covers the Bukit Timah Mountain Bike Trail in the North West region and is imported as official there; for this region the NParks park tracks and the LTA Cycling Path Network are urban park paths and road-side cycle paths, not mountain-bike trails, and no MTB route-line feed was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The National Parks Board (NParks) publishes the Central Nature Reserve Biking Route GeoJSON on data.gov.sg under the Singapore Open Data Licence 1.0; its 23 numbered sections join into the 7 km Bukit Timah Mountain Bike Trail in the North West region. The NParks Tracks dataset and the LTA Cycling Path Network (also on data.gov.sg) hold urban park paths and road-side cycle paths, not mountain-bike trails; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
    "id": "shaanxi",
@@ -64426,6 +64900,54 @@
    "note": "trails carry the verified page: Bike Aréna Vsetín, Visit Valašsko, Slavex Trails and Trail U Jericha official pages for nine named trails; the other 19 mapped trails stay map-only"
   },
   {
+   "id": "zm-central-zambia",
+   "region": "Central (Zambia)",
+   "country": "Zambia",
+   "extract": "africa/zambia/zambia",
+   "bbox": [
+    -15.74441,
+    25.32154,
+    -12.00051,
+    31.42943
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Zambia Tourism Agency portal publishes event and destination pages such as the Susi Chuma Mountain Bike Challenge in text with no GPX or route geometry; no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 25 mapped trails stay map-only.",
+   "source": null,
+   "trails": 25,
+   "official": 0,
+   "mapOnly": 25,
+   "withheld": 12,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: the Zambia Tourism Agency portal publishes event and destination pages such as the Susi Chuma Mountain Bike Challenge in text with no GPX or route geometry; no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 25 mapped trails stay map-only.",
+   "sourceType": "The Zambia Tourism Agency portal (zambiatourism.com) publishes destination and event pages, including the Kasanka Cycle Challenge and Susi Chuma Mountain Bike Challenge, in text with no downloadable GPX or route geometry; the national statistical portal (zamstats.gov.zm) holds statistics only and no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "zm-copperbelt",
+   "region": "Copperbelt",
+   "country": "Zambia",
+   "extract": "africa/zambia/zambia",
+   "bbox": [
+    -13.92106,
+    26.78899,
+    -12.24297,
+    29.06539
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Zambia Tourism Agency portal publishes event and destination pages such as the Susi Chuma Mountain Bike Challenge in text with no GPX or route geometry; no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Zambia Tourism Agency portal publishes event and destination pages such as the Susi Chuma Mountain Bike Challenge in text with no GPX or route geometry; no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Zambia Tourism Agency portal (zambiatourism.com) publishes destination and event pages, including the Kasanka Cycle Challenge and Susi Chuma Mountain Bike Challenge, in text with no downloadable GPX or route geometry; the national statistical portal (zamstats.gov.zm) holds statistics only and no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
    "id": "zm-eastern-zambia",
    "region": "Eastern (Zambia)",
    "country": "Zambia",
@@ -64435,6 +64957,30 @@
     29.99422,
     -11.64403,
     33.52713
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Zambia Tourism Agency portal publishes event and destination pages such as the Susi Chuma Mountain Bike Challenge in text with no GPX or route geometry; no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Zambia Tourism Agency portal publishes event and destination pages such as the Susi Chuma Mountain Bike Challenge in text with no GPX or route geometry; no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Zambia Tourism Agency portal (zambiatourism.com) publishes destination and event pages, including the Kasanka Cycle Challenge and Susi Chuma Mountain Bike Challenge, in text with no downloadable GPX or route geometry; the national statistical portal (zamstats.gov.zm) holds statistics only and no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "zm-luapula",
+   "region": "Luapula",
+   "country": "Zambia",
+   "extract": "africa/zambia/zambia",
+   "bbox": [
+    -12.45495,
+    28.35246,
+    -8.37273,
+    30.45693
    ],
    "batch": "2026-12-20",
    "finished": "2026-12-20",
@@ -64493,6 +65039,30 @@
    "official": 0,
    "mapOnly": 0,
    "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Zambia Tourism Agency portal publishes event and destination pages such as the Susi Chuma Mountain Bike Challenge in text with no GPX or route geometry; no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Zambia Tourism Agency portal (zambiatourism.com) publishes destination and event pages, including the Kasanka Cycle Challenge and Susi Chuma Mountain Bike Challenge, in text with no downloadable GPX or route geometry; the national statistical portal (zamstats.gov.zm) holds statistics only and no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "zm-north-western",
+   "region": "North-Western",
+   "country": "Zambia",
+   "extract": "africa/zambia/zambia",
+   "bbox": [
+    -14.71657,
+    21.97988,
+    -10.87231,
+    27.58982
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Zambia Tourism Agency portal publishes event and destination pages such as the Susi Chuma Mountain Bike Challenge in text with no GPX or route geometry; no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 37,
    "areas": 0,
    "note": "no reusable MTB route-line feed: the Zambia Tourism Agency portal publishes event and destination pages such as the Susi Chuma Mountain Bike Challenge in text with no GPX or route geometry; no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
    "sourceType": "The Zambia Tourism Agency portal (zambiatourism.com) publishes destination and event pages, including the Kasanka Cycle Challenge and Susi Chuma Mountain Bike Challenge, in text with no downloadable GPX or route geometry; the national statistical portal (zamstats.gov.zm) holds statistics only and no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"

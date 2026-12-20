@@ -1,0 +1,247 @@
+{
+ "regionId": "sg-north-west-singapore",
+ "region": "North West (Singapore)",
+ "country": "Singapore",
+ "generated": "2026-12-20",
+ "bbox": [
+  1.32488,
+  103.75845,
+  1.44863,
+  103.88147
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 1 route from National Parks Board Singapore — Central Nature Reserve Biking Route (data.gov.sg) (1 added, 0 mapped trails upgraded official, 0 rejected); 11 OpenStreetMap map-only trails withheld so the region has no map fill.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [
+  {
+   "id": "sg-north-west-bukit-timah",
+   "slug": "bukit-timah-nature-reserve",
+   "name": "Bukit Timah Nature Reserve",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "National Parks Board (NParks) publishes the Bukit Timah Mountain Bike Trail page and the open Central Nature Reserve Biking Route GeoJSON on data.gov.sg under the Singapore Open Data Licence 1.0; the GeoJSON's 23 numbered sections join end to end into the 7 km trail in Bukit Timah Nature Reserve.",
+   "accessNote": "Official NParks Bukit Timah Mountain Bike Trail from the Central Nature Reserve Biking Route GeoJSON on data.gov.sg (Singapore Open Data Licence 1.0). Free of charge; follow NParks signs and rules.",
+   "trails": 1,
+   "source": {
+    "name": "National Parks Board Singapore — Central Nature Reserve Biking Route (data.gov.sg)",
+    "url": "https://data.gov.sg/datasets/d_147e0d9d2f38453d2aa58d52716b78f1/view",
+    "tier": 3,
+    "licence": "Singapore-Open-Data-Licence-1.0",
+    "retrieved": "2026-12-20"
+   },
+   "sourceLine": "Source: National Parks Board Singapore — Central Nature Reserve Biking Route (data.gov.sg) — https://data.gov.sg/datasets/d_147e0d9d2f38453d2aa58d52716b78f1/view (retrieved 2026-12-20).",
+   "licenceLine": "Licence: Singapore-Open-Data-Licence-1.0 — https://data.gov.sg/open-data-licence. National Parks Board Singapore."
+  }
+ ],
+ "trails": [
+  {
+   "id": "sg-north-west-bukit-timah-mtb",
+   "slug": "bukit-timah-mountain-bike-trail",
+   "name": "Bukit Timah Mountain Bike Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bukit Timah Nature Reserve",
+   "parentAreaId": "sg-north-west-bukit-timah",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 6.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "National Parks Board (NParks) publishes the Bukit Timah Mountain Bike Trail page and the open Central Nature Reserve Biking Route GeoJSON on data.gov.sg under the Singapore Open Data Licence 1.0; the GeoJSON's 23 numbered sections join end to end into the 7 km trail in Bukit Timah Nature Reserve.",
+   "accessNote": "Official NParks Bukit Timah Mountain Bike Trail from the Central Nature Reserve Biking Route GeoJSON on data.gov.sg (Singapore Open Data Licence 1.0). Free of charge; follow NParks signs and rules.",
+   "summary": "Bukit Timah Mountain Bike Trail, 6.9 km official NParks mountain-bike trail in Bukit Timah Nature Reserve, joined from the 23 numbered sections in the NParks Central Nature Reserve Biking Route GeoJSON.",
+   "accessSourceId": "sg-nparks-cnr-biking-route",
+   "sourceId": "sg-nparks-cnr-biking-route",
+   "sourceLine": "Source: National Parks Board Singapore — Central Nature Reserve Biking Route (data.gov.sg) — https://data.gov.sg/datasets/d_147e0d9d2f38453d2aa58d52716b78f1/view (retrieved 2026-12-20).",
+   "licenceLine": "Licence: Singapore-Open-Data-Licence-1.0 — https://data.gov.sg/open-data-licence. National Parks Board Singapore."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bottomless",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Calamus Flow",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Car Park to Chestnut South Connector",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chestnut Nature Park South Hiking Trail",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Comfortably Numb",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Cubs",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Dairy Farm Nature Park",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Dairy Farm Pass",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Dive Bomber",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Drop & Rock",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Fairways Drive",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Figwood Heights",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Little Wings",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Meek Creek",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Paku Waku",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "SQueeky",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Senapang Link",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Side Step",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Tender Foot",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel Vision",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Watchover Blue",
+   "parent": "North West (Singapore)",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Asas Grinds",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Black Crawler",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Blue Quail",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Centipede",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Central Catchment Park Connector",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Chestnut Nature Park South Biking Trail",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Grasshopper",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Heart of Darkness",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Kinematic Lab",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Slider",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  },
+  {
+   "name": "Viper Zone",
+   "reason": "OpenStreetMap map-only trail withheld because the region has an official source"
+  }
+ ]
+}
