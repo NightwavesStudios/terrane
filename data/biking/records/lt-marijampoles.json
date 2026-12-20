@@ -1,0 +1,49 @@
+{
+ "regionId": "lt-marijampoles",
+ "region": "Marijampoles",
+ "country": "Lithuania",
+ "generated": "2026-12-20",
+ "bbox": [
+  54.22629,
+  22.57117,
+  55.10537,
+  23.77879
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Meilės tiltelis",
+   "parent": "Marijampoles",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pilėnų g.",
+   "parent": "Marijampoles",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Dvaro g.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Palankių g.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Šaltinių takas",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "regionId": "kz-east-kazakhstan",
+ "region": "East Kazakhstan",
+ "country": "Kazakhstan",
+ "generated": "2026-12-20",
+ "bbox": [
+  45.54838,
+  76.63008,
+  51.68638,
+  87.3238
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [
+  {
+   "id": "kz-east-kazakhstan-east-kazakhstan",
+   "slug": "kz-east-kazakhstan-east-kazakhstan",
+   "name": "East Kazakhstan",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "kz-east-kazakhstan-almasay-oskemen",
+   "slug": "almasay-oskemen",
+   "name": "\u0410\u043b\u043c\u0430\u0441\u0430\u0439 \u2013 \u04e8\u0441\u043a\u0435\u043c\u0435\u043d",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "East Kazakhstan",
+   "parentAreaId": "kz-east-kazakhstan-east-kazakhstan",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 10.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in East Kazakhstan, MTB scale 1, 10.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": []
+}
