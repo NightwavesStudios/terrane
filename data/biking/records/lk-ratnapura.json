@@ -1,0 +1,55 @@
+{
+ "regionId": "lk-ratnapura",
+ "region": "Ratnapura",
+ "country": "Sri Lanka",
+ "generated": "2026-12-20",
+ "bbox": [
+  6.23231,
+  80.17705,
+  6.92462,
+  80.94755
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Path",
+   "parent": "Ratnapura",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Path to Hostel and House",
+   "parent": "Ratnapura",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Sugarcane Cyltivation Road",
+   "parent": "Ratnapura",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Amundara Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugarcane Cultivation Major Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugarcane Cultivation Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "regionId": "lk-ampara",
+ "region": "Ampāra",
+ "country": "Sri Lanka",
+ "generated": "2026-12-20",
+ "bbox": [
+  6.51027,
+  80.98806,
+  7.73911,
+  81.89031
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Gravel Road",
+   "parent": "Ampāra",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Prince Bridge",
+   "parent": "Ampāra",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "SK Hajiyar Lane",
+   "parent": "Ampāra",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Foot_Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Village Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Welikkakandy Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Welikkakandy Veethy",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

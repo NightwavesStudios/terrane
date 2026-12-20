@@ -1,0 +1,39 @@
+{
+ "regionId": "lk-hambantota",
+ "region": "Hambantŏṭa",
+ "country": "Sri Lanka",
+ "generated": "2026-12-20",
+ "bbox": [
+  5.97564,
+  80.61175,
+  6.5788,
+  81.71205
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Sugarcane Cyltivation Road",
+   "parent": "Hambantŏṭa",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Sugarcane Cultivation Major Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugarcane Cultivation Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

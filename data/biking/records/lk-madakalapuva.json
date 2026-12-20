@@ -1,0 +1,45 @@
+{
+ "regionId": "lk-madakalapuva",
+ "region": "Maḍakalapuva",
+ "country": "Sri Lanka",
+ "generated": "2026-12-20",
+ "bbox": [
+  7.4028,
+  81.22701,
+  8.26329,
+  81.82325
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Prince Bridge",
+   "parent": "Maḍakalapuva",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "SK Hajiyar Lane",
+   "parent": "Maḍakalapuva",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Welikkakandy Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Welikkakandy Veethy",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

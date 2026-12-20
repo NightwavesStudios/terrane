@@ -1,0 +1,35 @@
+{
+ "regionId": "py-itapua",
+ "region": "Itapúa",
+ "country": "Paraguay",
+ "generated": "2026-12-20",
+ "bbox": [
+  -27.58684,
+  -56.69026,
+  -26.07758,
+  -54.66366
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Tucumán",
+   "parent": "Itapúa",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Independencia",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
