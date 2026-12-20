@@ -1,0 +1,71 @@
+{
+  "region": "Kaipara District",
+  "regionId": "new-zealand-kaipara",
+  "country": "New Zealand",
+  "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "The official Kaipara District destination page https://kaipara.org.nz/visit-places-to-see-magical-mangawhai states that 'the Mangawhai Bar is a dynamic and often challenging surf break where the estuary meets the ocean', and separately describes Mangawhai Surf Beach's 'consistent surf breaks' and surfers year-round. The break point is the printed latitude/longitude at the head of that same page (36°4'52.744''S 174°35'56.036''E, degrees-minutes-seconds converted to decimal), which is labelled on the page as 'Mangawhai Heads Beach' — the beach at the estuary mouth rather than the bar line itself, so the point is approximate/derived for the break. Caveats: approximate/derived point from the beach coordinate; privacy-policy-only terms linked in the footer; generic destination-tourism description. Facts only; no page text or images are reproduced. No boundary join and no OpenStreetMap node is used.",
+  "retrieved": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "kaipara-destination-mangawhai",
+      "name": "Kaipara District (kaipara.org.nz) — Come up to magical Mangawhai",
+      "url": "https://kaipara.org.nz/visit-places-to-see-magical-mangawhai",
+      "tier": "authority",
+      "licence": "Official Kaipara District destination website page; T&Cs and Privacy Policy linked in the site footer (privacy-policy-only terms); facts only, no page text or images are reproduced.",
+      "licenceUrl": "https://www.kaipara.govt.nz/privacy",
+      "attribution": "Kaipara District",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "nz-kip-mangawhai-bar",
+      "slug": "mangawhai-bar",
+      "name": "Mangawhai Bar",
+      "country": "New Zealand",
+      "region": "Kaipara District",
+      "official": {
+        "id": "kaipara-destination-mangawhai",
+        "name": "Kaipara District (kaipara.org.nz) — Come up to magical Mangawhai",
+        "url": "https://kaipara.org.nz/visit-places-to-see-magical-mangawhai",
+        "tier": "authority",
+        "licence": "Official Kaipara District destination website page; T&Cs and Privacy Policy linked in the site footer (privacy-policy-only terms); facts only, no page text or images are reproduced.",
+        "licenceUrl": "https://www.kaipara.govt.nz/privacy",
+        "attribution": "Kaipara District",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-20"
+      },
+      "coordinates": {
+        "lat": -36.081318,
+        "lon": 174.598899,
+        "basis": "Printed degrees-minutes-seconds coordinates on the same page (36°4'52.744''S 174°35'56.036''E), labelled 'Mangawhai Heads Beach'; converted to decimal — the point is the beach at the estuary mouth adjacent to the named bar, so it is an approximate/derived break point."
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-20",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}

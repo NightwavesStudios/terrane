@@ -1,0 +1,71 @@
+{
+  "region": "Hauraki District",
+  "regionId": "new-zealand-hauraki",
+  "country": "New Zealand",
+  "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "The official Hauraki Coromandel regional tourism page https://thecoromandel.nz/explore/whiritoa-beach-and-waimama-bay (Destination Hauraki Coromandel) states the beach is 'a great place to fish, surf and snorkel' and adds a break-specific description: 'SURFING WHIRITOA: The steep shore creates a solid beach break for the experienced surfer chasing short rides and a wandering sandbar for those keen to search.' The break point is taken from that same page's 'Get Directions' Google Maps link, whose URL encodes the coordinates -37.27818,175.9006176 for the beach/break itself rather than an office; no printed lat/lon appears. Caveats: privacy-policy-only terms; the page's free-text Location field reads 'Thames 3500' and its Activity tag says 'Thames', yet the same page directs consent enquiries to Hauraki District Council and Whiritoa Beach lies in Hauraki District. Facts only; no page text or images are reproduced. No boundary join and no OpenStreetMap node is used.",
+  "retrieved": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "destination-hauraki-coromandel-whiritoa",
+      "name": "Destination Hauraki Coromandel (thecoromandel.nz) — Whiritoa Beach and Waimama Bay",
+      "url": "https://thecoromandel.nz/explore/whiritoa-beach-and-waimama-bay",
+      "tier": "authority",
+      "licence": "Official regional tourism organisation page; Privacy Policy linked in the site footer (privacy-policy-only terms); facts only, no page text or images are reproduced.",
+      "licenceUrl": "https://thecoromandel.nz/industry/about-us/policy",
+      "attribution": "Destination Hauraki Coromandel",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "nz-hau-whiritoa-beach",
+      "slug": "whiritoa-beach",
+      "name": "Whiritoa Beach",
+      "country": "New Zealand",
+      "region": "Hauraki District",
+      "official": {
+        "id": "destination-hauraki-coromandel-whiritoa",
+        "name": "Destination Hauraki Coromandel (thecoromandel.nz) — Whiritoa Beach and Waimama Bay",
+        "url": "https://thecoromandel.nz/explore/whiritoa-beach-and-waimama-bay",
+        "tier": "authority",
+        "licence": "Official regional tourism organisation page; Privacy Policy linked in the site footer (privacy-policy-only terms); facts only, no page text or images are reproduced.",
+        "licenceUrl": "https://thecoromandel.nz/industry/about-us/policy",
+        "attribution": "Destination Hauraki Coromandel",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-20"
+      },
+      "coordinates": {
+        "lat": -37.27818,
+        "lon": 175.9006176,
+        "basis": "Google Maps 'Get Directions' link on the same page whose URL encodes the coordinates of the beach itself (daddr=-37.27818,175.9006176); no printed lat/lon."
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-20",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}
