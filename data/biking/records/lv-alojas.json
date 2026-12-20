@@ -1,0 +1,87 @@
+{
+ "regionId": "lv-alojas",
+ "region": "Alojas",
+ "country": "Latvia",
+ "generated": "2026-12-20",
+ "bbox": [
+  57.61204,
+  24.5741,
+  57.9922,
+  25.09871
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [
+  {
+   "id": "lv-alojas-alojas",
+   "slug": "lv-alojas-alojas",
+   "name": "Alojas",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "lv-alojas-valmiera-ainazi-greenway-zalais-cels",
+   "slug": "valmiera-ainazi-greenway-zalais-cels",
+   "name": "Valmiera - Ainaži (Greenway, zaļais ceļš)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Alojas",
+   "parentAreaId": "lv-alojas-alojas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.31,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Alojas, difficulty not published, 2.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Rūķu taka",
+   "parent": "Alojas",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Limbaži - Mazsalaca (Greenway, zaļais ceļš)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zaļais dzelzceļš",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

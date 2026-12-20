@@ -1,0 +1,47 @@
+{
+ "regionId": "et-oromiya",
+ "region": "Oromiya",
+ "country": "Ethiopia",
+ "generated": "2026-12-20",
+ "bbox": [
+  3.51358,
+  34.0831,
+  10.38223,
+  42.91431
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Road",
+   "parent": "Oromiya",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "K madiya Duuba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maji Alt.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oluwalua Ife Yutunde Lencho Chima",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "karaa Qushaasha dur",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
