@@ -1,0 +1,125 @@
+{
+ "regionId": "ir-sistan-and-baluchestan",
+ "region": "Sistan and Baluchestan",
+ "country": "Iran",
+ "generated": "2026-12-20",
+ "bbox": [
+  25.05941,
+  58.77495,
+  31.44889,
+  63.31963
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [
+  {
+   "id": "ir-sistan-and-baluchestan-sistan-and-baluchestan",
+   "slug": "ir-sistan-and-baluchestan-sistan-and-baluchestan",
+   "name": "Sistan and Baluchestan",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ir-sistan-and-baluchestan-trail-0bf5880a",
+   "slug": "trail-0bf5880a",
+   "name": "برق ۱",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sistan and Baluchestan",
+   "parentAreaId": "ir-sistan-and-baluchestan-sistan-and-baluchestan",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sistan and Baluchestan, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "استاد محمد جهانتاب 3",
+   "parent": "Sistan and Baluchestan",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "باقری 81",
+   "parent": "Sistan and Baluchestan",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "باقری 85",
+   "parent": "Sistan and Baluchestan",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "باقری 87",
+   "parent": "Sistan and Baluchestan",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "باقری 89",
+   "parent": "Sistan and Baluchestan",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "شهید شوری زاده 12",
+   "parent": "Sistan and Baluchestan",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "شهید شوری زاده 9",
+   "parent": "Sistan and Baluchestan",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "نبوت 10",
+   "parent": "Sistan and Baluchestan",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "kalandoki RD",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

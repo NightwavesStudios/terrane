@@ -1,0 +1,77 @@
+{
+ "regionId": "ir-kordestan",
+ "region": "Kordestan",
+ "country": "Iran",
+ "generated": "2026-12-20",
+ "bbox": [
+  34.73909,
+  45.50142,
+  36.50769,
+  48.22572
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [
+  {
+   "id": "ir-kordestan-kordestan",
+   "slug": "ir-kordestan-kordestan",
+   "name": "Kordestan",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ir-kordestan-goweiz-koyer-rd",
+   "slug": "goweiz-koyer-rd",
+   "name": "جاده گویزه کور",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kordestan",
+   "parentAreaId": "ir-kordestan-kordestan",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 6.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Kordestan, difficulty not published, 6.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "farm roud",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
