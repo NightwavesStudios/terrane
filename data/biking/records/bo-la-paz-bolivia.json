@@ -1,0 +1,51 @@
+{
+ "regionId": "bo-la-paz-bolivia",
+ "region": "La Paz (Bolivia)",
+ "country": "Bolivia",
+ "generated": "2026-12-20",
+ "bbox": [
+  -18.03908,
+  -69.66649,
+  -11.90485,
+  -66.75845
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Sendero Madidi Kullpana Ecolodge",
+   "parent": "La Paz (Bolivia)",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Chimpa - Colaya",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Norte - Sur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a San Isidro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San Isidro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loma Loma",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

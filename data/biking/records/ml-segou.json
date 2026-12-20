@@ -1,0 +1,39 @@
+{
+ "regionId": "ml-segou",
+ "region": "Ségou",
+ "country": "Mali",
+ "generated": "2026-12-20",
+ "bbox": [
+  12.55495,
+  -7.08101,
+  15.55295,
+  -3.95802
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "C P V",
+   "parent": "Ségou",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "C P C",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R C",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
