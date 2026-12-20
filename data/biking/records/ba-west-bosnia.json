@@ -1,0 +1,43 @@
+{
+ "regionId": "ba-west-bosnia",
+ "region": "West Bosnia",
+ "country": "Bosnia and Herzegovina",
+ "generated": "2026-12-20",
+ "bbox": [
+  43.52775,
+  16.18664,
+  44.45527,
+  17.53054
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Čulin mlin",
+   "parent": "West Bosnia",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Cesta na Maglaj",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Put na Troglav iz Sajkovića",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Put na vrh Troglava",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "regionId": "pk-baluchistan",
+ "region": "Baluchistan",
+ "country": "Pakistan",
+ "generated": "2026-12-20",
+ "bbox": [
+  24.89203,
+  60.84438,
+  32.06114,
+  70.25817
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Serene walk",
+   "parent": "Baluchistan",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "shaheer shah's road",
+   "parent": "Baluchistan",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Drang Rd",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jamnindo Marri Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panjpai Link Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Village Taj Muhammad Marri Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "regionId": "ba-una-sana",
+ "region": "Una-Sana",
+ "country": "Bosnia and Herzegovina",
+ "generated": "2026-12-20",
+ "bbox": [
+  44.35053,
+  15.71607,
+  45.21853,
+  16.88253
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Željezni most",
+   "parent": "Una-Sana",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Duračci",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ljutica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planinarska staza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poljski put Rakovčani",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poučna staza \"Putevima prošlosti\"",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
