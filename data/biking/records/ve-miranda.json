@@ -1,0 +1,61 @@
+{
+ "regionId": "ve-miranda",
+ "region": "Miranda",
+ "country": "Venezuela",
+ "generated": "2026-12-20",
+ "bbox": [
+  9.9289,
+  -67.22016,
+  10.65217,
+  -65.42577
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Calle Tamanaco",
+   "parent": "Miranda",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Sendero MTB Las Terrazas Los Paulinos",
+   "parent": "Miranda",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Perro Bravo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pica Orlandito",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero San Bernardino - PGP Papelón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero al Topo Pabellón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tanque Boquerón - Galipan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía a Estacionamiento Belén",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

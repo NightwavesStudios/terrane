@@ -1,0 +1,49 @@
+{
+ "regionId": "ve-portuguesa",
+ "region": "Portuguesa",
+ "country": "Venezuela",
+ "generated": "2026-12-20",
+ "bbox": [
+  8.11199,
+  -70.18246,
+  9.84426,
+  -68.57281
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Peña - Baronero",
+   "parent": "Portuguesa",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "SIN NOMBRE",
+   "parent": "Portuguesa",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Corozo - Justo Moreno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ribereña Veguita Pte. Páez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Agrícola P1 - Marqueseña",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

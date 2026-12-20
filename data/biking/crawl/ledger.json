@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "note": "The crawl ledger. `done` is what each finished region produced, `failed` is what could not be read and why, `queued` is what is still to do. A run skips a region that is in `done`, so the crawl continues from here.",
  "queue": {
   "file": "data/biking/crawl/queue.json",
@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 3534,
-  "done": 2003,
+  "done": 2033,
   "failed": 0,
-  "queued": 1531,
+  "queued": 1501,
   "trails": 107422,
   "official": 8253,
   "mapOnly": 99169,
-  "withheld": 90333,
+  "withheld": 90403,
   "areas": 1020,
-  "empty": 1505
+  "empty": 1535
  },
  "queued": [
-  {
-   "id": "ve-trujillo",
-   "region": "Trujillo",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-falcon",
-   "region": "Falcón",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-yaracuy",
-   "region": "Yaracuy",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-carabobo",
-   "region": "Carabobo",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-aragua",
-   "region": "Aragua",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-vargas",
-   "region": "Vargas",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-miranda",
-   "region": "Miranda",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-anzoategui",
-   "region": "Anzoátegui",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-sucre",
-   "region": "Sucre",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-monagas",
-   "region": "Monagas",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-nueva-esparta",
-   "region": "Nueva Esparta",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-dependencias-federales",
-   "region": "Dependencias Federales",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-guarico",
-   "region": "Guárico",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-cojedes",
-   "region": "Cojedes",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-distrito-capital",
-   "region": "Distrito Capital",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-barinas",
-   "region": "Barinas",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-lara",
-   "region": "Lara",
-   "country": "Venezuela"
-  },
-  {
-   "id": "ve-portuguesa",
-   "region": "Portuguesa",
-   "country": "Venezuela"
-  },
-  {
-   "id": "gt-jutiapa",
-   "region": "Jutiapa",
-   "country": "Guatemala"
-  },
-  {
-   "id": "gt-chiquimula",
-   "region": "Chiquimula",
-   "country": "Guatemala"
-  },
-  {
-   "id": "gt-peten",
-   "region": "Petén",
-   "country": "Guatemala"
-  },
-  {
-   "id": "gt-san-marcos",
-   "region": "San Marcos",
-   "country": "Guatemala"
-  },
-  {
-   "id": "gt-huehuetenango",
-   "region": "Huehuetenango",
-   "country": "Guatemala"
-  },
-  {
-   "id": "gt-quiche",
-   "region": "Quiché",
-   "country": "Guatemala"
-  },
-  {
-   "id": "gt-alta-verapaz",
-   "region": "Alta Verapaz",
-   "country": "Guatemala"
-  },
-  {
-   "id": "gt-izabal",
-   "region": "Izabal",
-   "country": "Guatemala"
-  },
-  {
-   "id": "gt-zacapa",
-   "region": "Zacapa",
-   "country": "Guatemala"
-  },
-  {
-   "id": "gt-retalhuleu",
-   "region": "Retalhuleu",
-   "country": "Guatemala"
-  },
-  {
-   "id": "gt-suchitepequez",
-   "region": "Suchitepéquez",
-   "country": "Guatemala"
-  },
-  {
-   "id": "gt-escuintla",
-   "region": "Escuintla",
-   "country": "Guatemala"
-  },
   {
    "id": "gt-santa-rosa",
    "region": "Santa Rosa",
@@ -25578,6 +25428,294 @@
    "withheld": 80,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "gt-alta-verapaz",
+   "region": "Alta Verapaz",
+   "country": "Guatemala",
+   "extract": "central-america/guatemala/guatemala",
+   "bbox": [
+    15.15106,
+    -90.81815,
+    16.08238,
+    -89.39635
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "INGUAT (Guatemala Tourism Institute) publishes department and tourist maps as PDF and image downloads with no route geometry, and CONAP tourism pages describe five scenic routes in text; the IGN geoportal offers basic cartography by request with no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "gt-chiquimula",
+   "region": "Chiquimula",
+   "country": "Guatemala",
+   "extract": "central-america/guatemala/guatemala",
+   "bbox": [
+    14.41548,
+    -89.73635,
+    14.94932,
+    -89.14269
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "INGUAT (Guatemala Tourism Institute) publishes department and tourist maps as PDF and image downloads with no route geometry, and CONAP tourism pages describe five scenic routes in text; the IGN geoportal offers basic cartography by request with no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "gt-escuintla",
+   "region": "Escuintla",
+   "country": "Guatemala",
+   "extract": "central-america/guatemala/guatemala",
+   "bbox": [
+    13.91113,
+    -91.55187,
+    14.4893,
+    -90.51571
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "INGUAT (Guatemala Tourism Institute) publishes department and tourist maps as PDF and image downloads with no route geometry, and CONAP tourism pages describe five scenic routes in text; the IGN geoportal offers basic cartography by request with no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "gt-huehuetenango",
+   "region": "Huehuetenango",
+   "country": "Guatemala",
+   "extract": "central-america/guatemala/guatemala",
+   "bbox": [
+    15.15597,
+    -92.10593,
+    16.06987,
+    -90.9948
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "INGUAT (Guatemala Tourism Institute) publishes department and tourist maps as PDF and image downloads with no route geometry, and CONAP tourism pages describe five scenic routes in text; the IGN geoportal offers basic cartography by request with no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "gt-izabal",
+   "region": "Izabal",
+   "country": "Guatemala",
+   "extract": "central-america/guatemala/guatemala",
+   "bbox": [
+    15.07128,
+    -89.66137,
+    15.96963,
+    -88.22094
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "INGUAT (Guatemala Tourism Institute) publishes department and tourist maps as PDF and image downloads with no route geometry, and CONAP tourism pages describe five scenic routes in text; the IGN geoportal offers basic cartography by request with no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "gt-jutiapa",
+   "region": "Jutiapa",
+   "country": "Guatemala",
+   "extract": "central-america/guatemala/guatemala",
+   "bbox": [
+    13.7314,
+    -90.29286,
+    14.57761,
+    -89.49615
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "INGUAT (Guatemala Tourism Institute) publishes department and tourist maps as PDF and image downloads with no route geometry, and CONAP tourism pages describe five scenic routes in text; the IGN geoportal offers basic cartography by request with no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "gt-peten",
+   "region": "Petén",
+   "country": "Guatemala",
+   "extract": "central-america/guatemala/guatemala",
+   "bbox": [
+    15.84211,
+    -91.4425,
+    17.81602,
+    -89.1492
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 15,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "INGUAT (Guatemala Tourism Institute) publishes department and tourist maps as PDF and image downloads with no route geometry, and CONAP tourism pages describe five scenic routes in text; the IGN geoportal offers basic cartography by request with no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "gt-quiche",
+   "region": "Quiché",
+   "country": "Guatemala",
+   "extract": "central-america/guatemala/guatemala",
+   "bbox": [
+    14.80711,
+    -91.33222,
+    16.07926,
+    -90.4315
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "INGUAT (Guatemala Tourism Institute) publishes department and tourist maps as PDF and image downloads with no route geometry, and CONAP tourism pages describe five scenic routes in text; the IGN geoportal offers basic cartography by request with no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "gt-retalhuleu",
+   "region": "Retalhuleu",
+   "country": "Guatemala",
+   "extract": "central-america/guatemala/guatemala",
+   "bbox": [
+    14.11735,
+    -92.1624,
+    14.74013,
+    -91.51051
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "INGUAT (Guatemala Tourism Institute) publishes department and tourist maps as PDF and image downloads with no route geometry, and CONAP tourism pages describe five scenic routes in text; the IGN geoportal offers basic cartography by request with no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "gt-san-marcos",
+   "region": "San Marcos",
+   "country": "Guatemala",
+   "extract": "central-america/guatemala/guatemala",
+   "bbox": [
+    14.48733,
+    -92.24626,
+    15.45447,
+    -91.61611
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "INGUAT (Guatemala Tourism Institute) publishes department and tourist maps as PDF and image downloads with no route geometry, and CONAP tourism pages describe five scenic routes in text; the IGN geoportal offers basic cartography by request with no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "gt-suchitepequez",
+   "region": "Suchitepéquez",
+   "country": "Guatemala",
+   "extract": "central-america/guatemala/guatemala",
+   "bbox": [
+    14.04829,
+    -91.66523,
+    14.73957,
+    -91.09539
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 6,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "INGUAT (Guatemala Tourism Institute) publishes department and tourist maps as PDF and image downloads with no route geometry, and CONAP tourism pages describe five scenic routes in text; the IGN geoportal offers basic cartography by request with no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "gt-zacapa",
+   "region": "Zacapa",
+   "country": "Guatemala",
+   "extract": "central-america/guatemala/guatemala",
+   "bbox": [
+    14.77987,
+    -89.878,
+    15.30289,
+    -89.14694
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: INGUAT publishes department and tourist maps as PDF and image downloads with no route geometry; CONAP tourism pages describe five scenic routes in text; IGN offers basic cartography by request and has no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "INGUAT (Guatemala Tourism Institute) publishes department and tourist maps as PDF and image downloads with no route geometry, and CONAP tourism pages describe five scenic routes in text; the IGN geoportal offers basic cartography by request with no trail layer; the Caminos road maps show general roads; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
    "id": "guadeloupe",
@@ -53327,6 +53465,30 @@
    "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
+   "id": "ve-anzoategui",
+   "region": "Anzoátegui",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    7.65982,
+    -65.70405,
+    10.2617,
+    -62.68583
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
    "id": "ve-apure",
    "region": "Apure",
    "country": "Venezuela",
@@ -53351,6 +53513,54 @@
    "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
+   "id": "ve-aragua",
+   "region": "Aragua",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    9.39162,
+    -67.87588,
+    10.54308,
+    -66.54306
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 8,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-barinas",
+   "region": "Barinas",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    7.28741,
+    -71.84773,
+    9.0234,
+    -67.51673
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
    "id": "ve-bolivar-venezuela",
    "region": "Bolívar (Venezuela)",
    "country": "Venezuela",
@@ -53363,6 +53573,54 @@
    ],
    "batch": "2026-12-19",
    "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-carabobo",
+   "region": "Carabobo",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    9.81912,
+    -68.42318,
+    10.59512,
+    -67.52577
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-cojedes",
+   "region": "Cojedes",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    8.53281,
+    -68.9924,
+    10.12868,
+    -67.75521
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
    "access": "map-only",
    "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
    "source": null,
@@ -53399,6 +53657,126 @@
    "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
+   "id": "ve-dependencias-federales",
+   "region": "Dependencias Federales",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    10.88495,
+    -67.68883,
+    12.069,
+    -64.55215
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-distrito-capital",
+   "region": "Distrito Capital",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    10.39303,
+    -67.15318,
+    10.5752,
+    -66.85364
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-falcon",
+   "region": "Falcón",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    10.30477,
+    -71.28201,
+    12.19892,
+    -68.23884
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-guarico",
+   "region": "Guárico",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    7.63612,
+    -68.03649,
+    10.01944,
+    -64.78994
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-lara",
+   "region": "Lara",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    9.39565,
+    -70.85815,
+    10.76482,
+    -68.88463
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
    "id": "ve-merida",
    "region": "Mérida",
    "country": "Venezuela",
@@ -53411,6 +53789,126 @@
    ],
    "batch": "2026-12-19",
    "finished": "2026-12-19",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-miranda",
+   "region": "Miranda",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    9.9289,
+    -67.22016,
+    10.65217,
+    -65.42577
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 8,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-monagas",
+   "region": "Monagas",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    8.38572,
+    -64.06167,
+    10.31467,
+    -62.00507
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-nueva-esparta",
+   "region": "Nueva Esparta",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    10.73371,
+    -64.40856,
+    11.17915,
+    -63.78767
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-portuguesa",
+   "region": "Portuguesa",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    8.11199,
+    -70.18246,
+    9.84426,
+    -68.57281
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-sucre",
+   "region": "Sucre",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    10.04206,
+    -64.53608,
+    10.76203,
+    -61.84577
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
    "access": "map-only",
    "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
    "source": null,
@@ -53442,6 +53940,78 @@
    "official": 0,
    "mapOnly": 0,
    "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-trujillo",
+   "region": "Trujillo",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    8.95534,
+    -71.09081,
+    10.03652,
+    -70.01306
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-vargas",
+   "region": "Vargas",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    10.3959,
+    -67.40513,
+    10.63272,
+    -66.30799
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ve-yaracuy",
+   "region": "Yaracuy",
+   "country": "Venezuela",
+   "extract": "south-america/venezuela/venezuela",
+   "bbox": [
+    9.85108,
+    -69.23771,
+    10.7365,
+    -68.25174
+   ],
+   "batch": "2026-12-20",
+   "finished": "2026-12-20",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
    "areas": 0,
    "note": "no reusable MTB route-line feed: MINTUR publishes tourism route validation forms in DOCX, XLS and PDF with no route geometry; tourism pages describe riding locations in text; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
    "sourceType": "MINTUR (Venezuela Ministry of Tourism) publishes tourism route validation forms in DOCX, XLS and PDF format with no route geometry, and tourism pages describe riding locations in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"

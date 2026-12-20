@@ -1,0 +1,63 @@
+{
+ "regionId": "ve-aragua",
+ "region": "Aragua",
+ "country": "Venezuela",
+ "generated": "2026-12-20",
+ "bbox": [
+  9.39162,
+  -67.87588,
+  10.54308,
+  -66.54306
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Calle Tamanaco",
+   "parent": "Aragua",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Callejon de Tierra",
+   "parent": "Aragua",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Sendero MTB Las Terrazas Los Paulinos",
+   "parent": "Aragua",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Perro Bravo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pica Orlandito",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero San Bernardino - PGP Papelón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero al Topo Pabellón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía a Estacionamiento Belén",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

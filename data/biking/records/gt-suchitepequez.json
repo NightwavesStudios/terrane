@@ -1,0 +1,53 @@
+{
+ "regionId": "gt-suchitepequez",
+ "region": "Suchitepéquez",
+ "country": "Guatemala",
+ "generated": "2026-12-20",
+ "bbox": [
+  14.04829,
+  -91.66523,
+  14.73957,
+  -91.09539
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Calle de Hotel Uxlabil a Basurero",
+   "parent": "Suchitepéquez",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Callejón San Juanerita",
+   "parent": "Suchitepéquez",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chotapal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pachojilaj",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "la puerta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sanik ya",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

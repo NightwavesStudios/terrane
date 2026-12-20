@@ -1,0 +1,39 @@
+{
+ "regionId": "ve-distrito-capital",
+ "region": "Distrito Capital",
+ "country": "Venezuela",
+ "generated": "2026-12-20",
+ "bbox": [
+  10.39303,
+  -67.15318,
+  10.5752,
+  -66.85364
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Calle Tamanaco",
+   "parent": "Distrito Capital",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Sendero San Bernardino - PGP Papelón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tanque Boquerón - Galipan",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
