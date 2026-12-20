@@ -1,0 +1,71 @@
+{
+  "region": "Shimoda",
+  "regionId": "japan-shimoda",
+  "country": "Japan",
+  "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "Izu Peninsula official tourism site (伊豆観光公式サイト 美伊豆 B-Izu, operated by 一般社団法人美しい伊豆創造センター, the Izu Peninsula DMO) page for 多々戸浜海水浴場 in 下田市吉佐美: the page states 'サーフィンやマリンスポーツをする人々の間では特に有名です' and 'ボディボード初級者からベテランサーファーまで幅広い支持を集めていて、サーフィンの全国大会等も行なわれています'. Break name used is the beach name printed on the page, 多々戸浜. Break point: the page carries the same link twice (address line and '地図を見る'), target https://www.google.com/maps/search/?api=1&query=34.6604465,138.9314252 — coordinates 34.6604465, 138.9314252 are encoded in the query parameter; no lat/lon is printed in the text. Caveats: beach-level (海水浴場) approximate point, not a specific peak or surveyed marker; the publisher is the regional DMO rather than Shimoda City itself — Shimoda City's own 多々戸浜海水浴場 page (https://www.city.shimoda.shizuoka.jp/category/100300itiban_resort/110792.html) carries the same surfing statement and its own site policy, but no coordinate-encoded map link could be verified in the retrieved page content. Reuse terms are on the site-wide policy page linked from the site footer ('サイトポリシー'): https://b-izu.com/site-policy. Facts only; no page text or images are reproduced. No boundary join and no OpenStreetMap node is used.",
+  "retrieved": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "bizu-tatadohama",
+      "name": "伊豆観光公式サイト 美伊豆 B-Izu（一般社団法人美しい伊豆創造センター運営） — 多々戸浜海水浴場",
+      "url": "https://b-izu.com/spot/post-14398",
+      "tier": "authority",
+      "licence": "Official regional tourism bureau (Izu Peninsula DMO) page; サイトポリシー（プライバシーポリシー等）linked in the site-wide footer; facts only, no page text or images are reproduced.",
+      "licenceUrl": "https://b-izu.com/site-policy",
+      "attribution": "一般社団法人美しい伊豆創造センター（美伊豆 B-Izu）",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "jp-smd-tatadohama",
+      "slug": "tatadohama",
+      "name": "多々戸浜",
+      "country": "Japan",
+      "region": "Shimoda",
+      "official": {
+        "id": "bizu-tatadohama",
+        "name": "伊豆観光公式サイト 美伊豆 B-Izu（一般社団法人美しい伊豆創造センター運営） — 多々戸浜海水浴場",
+        "url": "https://b-izu.com/spot/post-14398",
+        "tier": "authority",
+        "licence": "Official regional tourism bureau (Izu Peninsula DMO) page; サイトポリシー（プライバシーポリシー等）linked in the site-wide footer; facts only, no page text or images are reproduced.",
+        "licenceUrl": "https://b-izu.com/site-policy",
+        "attribution": "一般社団法人美しい伊豆創造センター（美伊豆 B-Izu）",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-20"
+      },
+      "coordinates": {
+        "lat": 34.6604465,
+        "lon": 138.9314252,
+        "basis": "Coordinates encoded in the map link target on the page itself: https://www.google.com/maps/search/?api=1&query=34.6604465,138.9314252 (appears as the address link and as '地図を見る'). No printed lat/lon. Approximate beach-level (海水浴場) point, not a specific peak."
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-20",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}

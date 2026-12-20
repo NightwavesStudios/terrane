@@ -1,0 +1,71 @@
+{
+  "region": "Bega Valley Shire",
+  "regionId": "australia-bega-valley",
+  "country": "Australia",
+  "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "NSW Government location page (managed by the Department of Customer Service) for Haywards Beach, Bermagui, in Bega Valley Shire, states that the beach is 'also known as Camel Rock Surf Beach' and is 'best known for its iconic Camel Rock, great surf', and that 'Haywards Beach has some great beach breaks and is regarded as a surfing mecca among locals'. The break point comes from the page's own 'Open in maps' link target, https://www.google.com/maps/search/?api=1&query=-36.378101990028%2C150.07697352797, which URL-encodes lat -36.378102 and lon 150.076974; no coordinates are printed in the page text, only the address 'Wallaga Lake Road, Bermagui NSW 2546'. Caveats: this is a beach-level point for the beach/camel-shaped rock landmark, not a surveyed take-off zone for any individual peak, and the page explicitly notes the page is a general reference source only with third-party contact details (Bermagui Chamber of Commerce). Reuse terms are published site-wide in the NSW Government footer and in an on-page disclaimer, not page-specific. Terms links: https://www.nsw.gov.au/nsw-government/about-website/copyright (Copyright), https://www.nsw.gov.au/nsw-government/about-website/disclaimer (Disclaimer), https://www.nsw.gov.au/nsw-government/about-website/privacy-statement (Privacy statement). Facts only; no page text or images are reproduced. No boundary join and no OpenStreetMap node is used.",
+  "retrieved": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "nswgov-haywards-beach",
+      "name": "NSW Government (Department of Customer Service) — Haywards Beach",
+      "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/haywards-beach",
+      "tier": "authority",
+      "licence": "Official state government page; copyright, disclaimer and privacy statement linked site-wide in the NSW Government footer plus an on-page disclaimer; facts only, no page text or images are reproduced.",
+      "licenceUrl": "https://www.nsw.gov.au/nsw-government/about-website/copyright",
+      "attribution": "State of New South Wales (nsw.gov.au)",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "au-beg-camel-rock-surf-beach",
+      "slug": "camel-rock-surf-beach",
+      "name": "Camel Rock Surf Beach (Haywards Beach)",
+      "country": "Australia",
+      "region": "Bega Valley Shire",
+      "official": {
+        "id": "nswgov-haywards-beach",
+        "name": "NSW Government (Department of Customer Service) — Haywards Beach",
+        "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/haywards-beach",
+        "tier": "authority",
+        "licence": "Official state government page; copyright, disclaimer and privacy statement linked site-wide in the NSW Government footer plus an on-page disclaimer; facts only, no page text or images are reproduced.",
+        "licenceUrl": "https://www.nsw.gov.au/nsw-government/about-website/copyright",
+        "attribution": "State of New South Wales (nsw.gov.au)",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-20"
+      },
+      "coordinates": {
+        "lat": -36.378102,
+        "lon": 150.076974,
+        "basis": "Decoded from the page's own 'Open in maps' link target https://www.google.com/maps/search/?api=1&query=-36.378101990028%2C150.07697352797 (query parameter holds the comma-separated lat/lon); no printed coordinates in page text. Beach-level point for the beach/rock landmark, not a specific peak."
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-20",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}

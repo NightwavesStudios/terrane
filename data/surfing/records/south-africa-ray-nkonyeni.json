@@ -1,0 +1,71 @@
+{
+  "region": "Ray Nkonyeni",
+  "regionId": "south-africa-ray-nkonyeni",
+  "country": "South Africa",
+  "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "Page: Ugu South Coast Tourism (USCT, the official destination management organisation for the Ugu District, which includes Ray Nkonyeni) listing for St Michael's Beach. The page states the beach is 'Offering: surf lessons from the country's top surfers, lifeguards on duty, restaurant on the beach, ample parking and a big tidal pool' — an explicit surfing statement for this beach (a). The page's 'Get Directions' link target is https://maps.google.com/?daddr=-30.819832,30.4046127, which encodes the beach point as -30.819832, 30.4046127 in the daddr parameter (b); no separate printed lat/lon appears on the page. Caveats: the address printed on the page is '1 Marine Dr, Margate'; the coordinate is a beach-level point in St Michaels-on-Sea, an adjacent locality to Margate (~2.5 km north-east), and is the DMO listing point for the beach rather than a surveyed surf-break apex — treat as approximate/beach-level. Reuse terms: the page itself shows no footer legal/privacy links; terms are visible on the parent authority site, Ugu South Coast Tourism's 'DISCLAIMER' page linked in the footer of https://www.tourismsouthcoast.co.za/ (c). Facts only; no page text or images are reproduced. No boundary join and no OpenStreetMap node is used.",
+  "retrieved": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "usct-st-michaels-beach",
+      "name": "Ugu South Coast Tourism — St Michael's Beach",
+      "url": "https://www.visitkznsouthcoast.co.za/vic/margate/st-michaels-beach",
+      "tier": "authority",
+      "licence": "Official destination management organisation listing page; reuse terms appear only as a site-wide 'DISCLAIMER' link in the parent authority footer at https://www.tourismsouthcoast.co.za/ ; facts only, no page text or images are reproduced.",
+      "licenceUrl": "https://tourismsouthcoast.co.za/disclaimer/",
+      "attribution": "Ugu South Coast Tourism",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "za-rnk-st-michaels-beach",
+      "slug": "st-michaels-beach",
+      "name": "St Michael's Beach",
+      "country": "South Africa",
+      "region": "Ray Nkonyeni",
+      "official": {
+        "id": "usct-st-michaels-beach",
+        "name": "Ugu South Coast Tourism — St Michael's Beach",
+        "url": "https://www.visitkznsouthcoast.co.za/vic/margate/st-michaels-beach",
+        "tier": "authority",
+        "licence": "Official destination management organisation listing page; reuse terms appear only as a site-wide 'DISCLAIMER' link in the parent authority footer at https://www.tourismsouthcoast.co.za/ ; facts only, no page text or images are reproduced.",
+        "licenceUrl": "https://tourismsouthcoast.co.za/disclaimer/",
+        "attribution": "Ugu South Coast Tourism",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-20"
+      },
+      "coordinates": {
+        "lat": -30.819832,
+        "lon": 30.4046127,
+        "basis": "Coordinates encoded in the page's 'Get Directions' map link target: https://maps.google.com/?daddr=-30.819832,30.4046127 (daddr parameter). No printed lat/lon on the page. Point is beach-level for the beach listing, approximate; the page address is given as 1 Marine Dr, Margate (adjacent locality St Michaels-on-Sea)."
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-20",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}
