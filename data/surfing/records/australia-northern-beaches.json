@@ -1,0 +1,71 @@
+{
+  "region": "Northern Beaches",
+  "regionId": "australia-northern-beaches",
+  "country": "Australia",
+  "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
+  "method": "Northern Beaches Council's Bungan Beach recreation-area page states 'Bungan Beach is a surf beach that is 600m long...' and, under General Conditions, 'Excellent surfing conditions at the north end' and 'Good surfing breaks along the beach. Best in north easterly winds'. Its 'Map of Bungan Beach' link resolves to https://www.google.com/maps/search/?api=1&query=-33.6675885%2C151.3193807, encoding -33.6675885, 151.3193807. Caveats: the surfing statement is a generic beach-level statement with no individually named wave; the encoded point is the council's single marker for Bungan Beach, approximate rather than a surveyed break location. Terms: council Disclaimer page carrying the copyright notice. Facts only; no page text or images are reproduced. No boundary join and no OpenStreetMap node is used.",
+  "retrieved": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "nbc-bungan-beach",
+      "name": "Northern Beaches Council — Bungan Beach",
+      "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/bungan-beach",
+      "tier": "authority",
+      "licence": "Official local council page; Disclaimer (conditions of use and copyright notice) linked; facts only, no page text or images are reproduced.",
+      "licenceUrl": "https://www.northernbeaches.nsw.gov.au/disclaimer",
+      "attribution": "Northern Beaches Council",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "au-nbe-bungan-beach",
+      "slug": "bungan-beach",
+      "name": "Bungan Beach",
+      "country": "Australia",
+      "region": "Northern Beaches",
+      "official": {
+        "id": "nbc-bungan-beach",
+        "name": "Northern Beaches Council — Bungan Beach",
+        "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/bungan-beach",
+        "tier": "authority",
+        "licence": "Official local council page; Disclaimer (conditions of use and copyright notice) linked; facts only, no page text or images are reproduced.",
+        "licenceUrl": "https://www.northernbeaches.nsw.gov.au/disclaimer",
+        "attribution": "Northern Beaches Council",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-20"
+      },
+      "coordinates": {
+        "lat": -33.6675885,
+        "lon": 151.3193807,
+        "basis": "Map link URL on the council page encodes the coordinates of Bungan Beach: google.com/maps/search/?api=1&query=-33.6675885%2C151.3193807."
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-20",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
+}
