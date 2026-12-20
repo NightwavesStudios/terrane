@@ -1,0 +1,35 @@
+{
+ "regionId": "ae-neutral-zone-united-arab-emirates",
+ "region": "Neutral Zone (United Arab Emirates)",
+ "country": "United Arab Emirates",
+ "generated": "2026-12-20",
+ "bbox": [
+  24.72997,
+  55.95765,
+  24.88611,
+  56.1057
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "مسار الحدود",
+   "parent": "Neutral Zone (United Arab Emirates)",
+   "lengthKm": 3.62,
+   "reason": "same slug as Border Track"
+  },
+  {
+   "name": "Border Track",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
