@@ -1,3 +1,4 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import Icon from "./Icon";
 import {
@@ -21,6 +22,9 @@ import {
  * source names, and a trail with no stated area sits in its own final group
  * rather than in a guessed one.
  */
+
+/** Rows drawn at first, and added each time the list nears the bottom. */
+const PAGE_SIZE = 24;
 
 function categoryFromParam(value: string | null): BikingActivity {
   const found = RIDING_CATEGORIES.find(
@@ -74,6 +78,8 @@ function TrailRow({ trail }: { trail: BikeTrail }) {
 export default function BikingBrowse() {
   const [params, setParams] = useSearchParams();
   const category = categoryFromParam(params.get("riding"));
+  const [visible, setVisible] = useState(PAGE_SIZE);
+  const sentinelRef = useRef<HTMLDivElement | null>(null);
 
   function select(next: BikingActivity) {
     const updated = new URLSearchParams(params);
@@ -81,17 +87,67 @@ export default function BikingBrowse() {
     setParams(updated, { replace: true });
   }
 
-  const listed = TRAILS.filter((trail) => trail.activities.includes(category));
-  const officialListed = listed.filter((trail) => trail.accessKind === "official").length;
-  const groups = trailsByArea(listed);
+  /* The catalogue is large. The category filter, the tab totals and the area
+     groups are worked out once per category, not again for every page that
+     scrolls into view. */
+  const tabTotals = useMemo(
+    () =>
+      RIDING_CATEGORIES.map(
+        (entry) =>
+          TRAILS.filter((trail) => trail.activities.includes(entry.id)).length,
+      ),
+    [],
+  );
+  const listed = useMemo(
+    () => TRAILS.filter((trail) => trail.activities.includes(category)),
+    [category],
+  );
+  const officialListed = useMemo(
+    () => listed.filter((trail) => trail.accessKind === "official").length,
+    [listed],
+  );
+  const groups = useMemo(() => trailsByArea(listed), [listed]);
+  const hasMore = visible < listed.length;
+  const shown = useMemo(() => {
+    const out: { group: (typeof groups)[number]; trails: BikeTrail[] }[] = [];
+    let remaining = visible;
+    for (const group of groups) {
+      if (remaining <= 0) break;
+      const trails = group.trails.slice(0, remaining);
+      if (trails.length) out.push({ group, trails });
+      remaining -= trails.length;
+    }
+    return out;
+  }, [groups, visible]);
+
+  useEffect(() => {
+    setVisible(PAGE_SIZE);
+  }, [category]);
+
+  const loadMore = useCallback(() => {
+    setVisible((current) => Math.min(current + PAGE_SIZE, listed.length));
+  }, [listed.length]);
+
+  /* Add the next page when the end of the list comes near the viewport. The
+     button below is the fallback when the browser has no observer. */
+  useEffect(() => {
+    if (!hasMore) return;
+    const sentinel = sentinelRef.current;
+    if (!sentinel || typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) loadMore();
+      },
+      { rootMargin: "200px 0px" },
+    );
+    observer.observe(sentinel);
+    return () => observer.disconnect();
+  }, [hasMore, visible, loadMore]);
 
   return (
     <>
       <div className="place-styles" role="tablist" aria-label="Riding category">
-        {RIDING_CATEGORIES.map((entry) => {
-          const total = TRAILS.filter((trail) =>
-            trail.activities.includes(entry.id),
-          ).length;
+        {RIDING_CATEGORIES.map((entry, index) => {
           return (
             <button
               key={entry.id}
@@ -101,7 +157,7 @@ export default function BikingBrowse() {
               className={`type-tab${category === entry.id ? " type-tab--active" : ""}`}
               onClick={() => select(entry.id)}
             >
-              {entry.label} <small>{total}</small>
+              {entry.label} <small>{tabTotals[index]}</small>
             </button>
           );
         })}
@@ -122,22 +178,31 @@ export default function BikingBrowse() {
       </div>
 
       {listed.length ? (
-        groups.map((group, index) => (
-          <section key={group.area} aria-labelledby={`riding-area-${index}`}>
-            <div className="poi-section-head">
-              <h2 id={`riding-area-${index}`}>{group.area}</h2>
-              <span className="poi-badge poi-badge--quiet">
-                {group.trails.length}{" "}
-                {group.trails.length === 1 ? "trail" : "trails"}
-              </span>
+        <>
+          {shown.map(({ group, trails }, index) => (
+            <section key={group.area} aria-labelledby={`riding-area-${index}`}>
+              <div className="poi-section-head">
+                <h2 id={`riding-area-${index}`}>{group.area}</h2>
+                <span className="poi-badge poi-badge--quiet">
+                  {group.trails.length}{" "}
+                  {group.trails.length === 1 ? "trail" : "trails"}
+                </span>
+              </div>
+              <div className="list-index place-list">
+                {trails.map((trail) => (
+                  <TrailRow key={trail.id} trail={trail} />
+                ))}
+              </div>
+            </section>
+          ))}
+          {hasMore ? (
+            <div className="form-actions" ref={sentinelRef}>
+              <button type="button" className="button" onClick={loadMore}>
+                Show {Math.min(PAGE_SIZE, listed.length - visible)} more trails
+              </button>
             </div>
-            <div className="list-index place-list">
-              {group.trails.map((trail) => (
-                <TrailRow key={trail.id} trail={trail} />
-              ))}
-            </div>
-          </section>
-        ))
+          ) : null}
+        </>
       ) : (
         <p className="place-status">
           No {RIDING_CATEGORIES.find((entry) => entry.id === category)?.label}{" "}
