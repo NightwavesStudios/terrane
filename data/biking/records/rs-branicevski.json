@@ -1,0 +1,79 @@
+{
+ "regionId": "rs-branicevski",
+ "region": "Branicevski",
+ "country": "Republic of Serbia",
+ "generated": "2026-12-20",
+ "bbox": [
+  44.06548,
+  21.03684,
+  44.82666,
+  22.03617
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [
+  {
+   "id": "rs-branicevski-branicevski",
+   "slug": "rs-branicevski-branicevski",
+   "name": "Branicevski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "rs-branicevski-stenjevac",
+   "slug": "stenjevac",
+   "name": "\u0421\u0442\u0435\u045a\u0435\u0432\u0430\u0446",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Branicevski",
+   "parentAreaId": "rs-branicevski-branicevski",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 1.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Branicevski, MTB scale 1, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": []
+}

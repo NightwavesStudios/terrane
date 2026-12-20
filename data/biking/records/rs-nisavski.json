@@ -1,0 +1,78 @@
+{
+ "regionId": "rs-nisavski",
+ "region": "Ni\u0161avski",
+ "country": "Republic of Serbia",
+ "generated": "2026-12-20",
+ "bbox": [
+  43.05468,
+  21.4659,
+  43.80293,
+  22.35153
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [
+  {
+   "id": "rs-nisavski-nisavski",
+   "slug": "rs-nisavski-nisavski",
+   "name": "Ni\u0161avski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "rs-nisavski-ratarska",
+   "slug": "ratarska",
+   "name": "\u0420\u0430\u0442\u0430\u0440\u0441\u043a\u0430",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ni\u0161avski",
+   "parentAreaId": "rs-nisavski-nisavski",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ni\u0161avski, MTB scale 0, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": []
+}
