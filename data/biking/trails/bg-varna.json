@@ -1,0 +1,128 @@
+{
+ "regionId": "bg-varna",
+ "region": "Varna",
+ "country": "Bulgaria",
+ "trails": [
+  {
+   "id": "bg-varna-trail-cd5b1e29",
+   "slug": "trail-cd5b1e29",
+   "name": "алея Юг",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Varna",
+   "parentAreaId": "bg-varna-varna",
+   "routes": [
+    "Веломаршрут Варна - с. Прилеп"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Varna, MTB scale 1, 3.6 km.",
+   "accessSourceId": "osm",
+   "regionId": "bg-varna",
+   "region": "Varna",
+   "country": "Bulgaria",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 27.93402,
+    "lat": 43.27604
+   },
+   "geometryFile": "bg-varna.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "bg-varna-varna",
+   "slug": "bg-varna-varna",
+   "name": "Varna",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "bg-varna",
+   "region": "Varna",
+   "country": "Bulgaria"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "3-та",
+   "region": "Varna",
+   "parentArea": "Varna",
+   "lengthKm": 0.06,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "33-та",
+   "region": "Varna",
+   "parentArea": "Varna",
+   "lengthKm": 0.25,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "8-ма",
+   "region": "Varna",
+   "parentArea": "Varna",
+   "lengthKm": 0.04,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "М1",
+   "region": "Varna",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  }
+ ]
+}

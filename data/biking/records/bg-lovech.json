@@ -1,0 +1,80 @@
+{
+ "regionId": "bg-lovech",
+ "region": "Lovech",
+ "country": "Bulgaria",
+ "generated": "2026-12-20",
+ "bbox": [
+  42.70943,
+  23.95836,
+  43.36381,
+  25.11653
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [
+  {
+   "id": "bg-lovech-lovech",
+   "slug": "bg-lovech-lovech",
+   "name": "Lovech",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "bg-lovech-trail-fb37d5bd",
+   "slug": "trail-fb37d5bd",
+   "name": "\u0425. \u0422\u044a\u0436\u0430",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lovech",
+   "parentAreaId": "bg-lovech-lovech",
+   "routes": [
+    "\u041c\u0422\u0411 \u0441.\u0422\u044a\u0436\u0430 - \u0445.\u0422\u044a\u0436\u0430 - \u0432\u0440 \u0411\u043e\u0442\u0435\u0432"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.25,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lovech, MTB scale 1, 3.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": []
+}

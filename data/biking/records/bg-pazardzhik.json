@@ -1,0 +1,105 @@
+{
+ "regionId": "bg-pazardzhik",
+ "region": "Pazardzhik",
+ "country": "Bulgaria",
+ "generated": "2026-12-20",
+ "bbox": [
+  41.68635,
+  23.76251,
+  42.62967,
+  24.51574
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [
+  {
+   "id": "bg-pazardzhik-pazardzhik",
+   "slug": "bg-pazardzhik-pazardzhik",
+   "name": "Pazardzhik",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "bg-pazardzhik-trail-99b1bf9e",
+   "slug": "trail-99b1bf9e",
+   "name": "Бор",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Pazardzhik",
+   "parentAreaId": "bg-pazardzhik-pazardzhik",
+   "routes": [
+    "Beslet - Kochan"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 16.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Pazardzhik, MTB scale 2, 16.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Varvarski bani - Vilite",
+   "parent": "Pazardzhik",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Luka - Smadenitsa / Лука - Смаденица",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Varvara - Sveti Georgi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Varvarski bani - Hizha Ravno bore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Булин чаир - 4ти километър",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

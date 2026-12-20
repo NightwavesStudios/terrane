@@ -1,0 +1,84 @@
+{
+ "regionId": "bg-sliven",
+ "region": "Sliven",
+ "country": "Bulgaria",
+ "generated": "2026-12-20",
+ "bbox": [
+  42.15272,
+  25.81086,
+  43.04151,
+  26.66373
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [
+  {
+   "id": "bg-sliven-sliven",
+   "slug": "bg-sliven-sliven",
+   "name": "Sliven",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "bg-sliven-trail-641e97d3",
+   "slug": "trail-641e97d3",
+   "name": "Кривокрушинска пътека",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sliven",
+   "parentAreaId": "bg-sliven-sliven",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 7.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sliven, MTB scale 3, 7.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Път към кръста (45 мин)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

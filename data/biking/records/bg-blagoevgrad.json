@@ -1,0 +1,55 @@
+{
+ "regionId": "bg-blagoevgrad",
+ "region": "Blagoevgrad",
+ "country": "Bulgaria",
+ "generated": "2026-12-20",
+ "bbox": [
+  41.31267,
+  22.84562,
+  42.1783,
+  24.1977
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Varvarski bani - Vilite",
+   "parent": "Blagoevgrad",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "11-та застава - Владово дере",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Luka - Smadenitsa / Лука - Смаденица",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Varvara - Sveti Georgi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Varvarski bani - Hizha Ravno bore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Билото",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Булин чаир - 4ти километър",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

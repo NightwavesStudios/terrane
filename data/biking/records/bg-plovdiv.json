@@ -1,0 +1,95 @@
+{
+ "regionId": "bg-plovdiv",
+ "region": "Plovdiv",
+ "country": "Bulgaria",
+ "generated": "2026-12-20",
+ "bbox": [
+  41.79334,
+  24.3602,
+  42.79248,
+  25.32954
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-20"
+ },
+ "areas": [
+  {
+   "id": "bg-plovdiv-plovdiv",
+   "slug": "bg-plovdiv-plovdiv",
+   "name": "Plovdiv",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "bg-plovdiv-h-partizanska-pesen-h-mazalat",
+   "slug": "h-partizanska-pesen-h-mazalat",
+   "name": "Бойково",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Plovdiv",
+   "parentAreaId": "bg-plovdiv-plovdiv",
+   "routes": [
+    "МТБ Кръстец - Бедек - Бузлуджа - Шипка - Узана - Партизанска Песен - Мазалат"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "5"
+    ]
+   },
+   "lengthKm": 22.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Plovdiv, MTB scale 1, 22.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "h.Partizanska pesen-h.Mazalat",
+   "parent": "Plovdiv",
+   "lengthKm": 4.73,
+   "reason": "same slug as Бойково"
+  },
+  {
+   "name": "Path to Sopot Winery",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
