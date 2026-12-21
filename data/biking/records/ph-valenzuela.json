@@ -1,0 +1,45 @@
+{
+ "regionId": "ph-valenzuela",
+ "region": "Valenzuela",
+ "country": "Philippines",
+ "generated": "2026-12-21",
+ "bbox": [
+  14.66022,
+  120.93188,
+  14.73948,
+  121.03729
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Pathway",
+   "parent": "Valenzuela",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "San Andres Ⅰ",
+   "parent": "Valenzuela",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Dampalit Megadike",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valenzuela Boardwalk",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
