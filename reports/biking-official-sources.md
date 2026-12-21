@@ -2485,3 +2485,19 @@ No official route-line feed was found for these 30 regions, so mapped trails sta
 Totals after batch 99 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,551 published trails** (8,366 official, 98,185 map-only), **1,180 riding areas**, **96,821 withheld**, **2,886 sources**. Queue: **3,534 regions — 2,993 done, 0 failed, 541 queued** (next is `ug-jinja`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
 
 The gates ended at 13:19 UTC, after the 13:16 UTC idle hour had already opened (remote `main` was idle for 1 hour 3 minutes). The commit is therefore pushed once at 13:19 UTC, with no wait needed.
+
+## Batch 100: 30 more Uganda regions
+
+At the start of the round (13:20 UTC on 2026-12-21), remote `main` was `886b8756` (this chat's own batch 99 push at 13:19 UTC), so its idle hour opened at 14:19 UTC.
+
+Batch 100 worked the next 30 admin-1 entries in queue order on 2026-12-21, all Uganda regions: Jinja, Apac, Nakasongola, Masindi, Kayunga, Luweero, Amolatar, Mityana, Kiboga, Mpigi, Butambala, Gomba, Wakiso, Nakaseke, Kyankwanzi, Kaberamaido, Dokolo, Kyenjojo, Kamwenge, Kyegegwa, Sembabule, Kibale, Mubende, Oyam, Lira, Kole, Pader, Ibanda, Mbarara and Gulu. The queue next continues at `ug-kiryandongo` in Uganda.
+
+The crawl run started at 13:20 UTC. A cloud runner restart at 13:57 UTC stopped the run at 13 of 30 done, with 0 failed and the Uganda extract still in the cache. The 17 missing regions (Nakaseke, Kyankwanzi, Kaberamaido, Dokolo, Kyenjojo, Kamwenge, Kyegegwa, Sembabule, Kibale, Mubende, Oyam, Lira, Kole, Pader, Ibanda, Mbarara and Gulu) were resumed with `--retry --batch 17`, and the batch finished 30/30 with 0 failed at 14:32 UTC. The Uganda extract (373 MB) was deleted after the resume; `.cache/biking/crawl` remains 7.7 MB.
+
+Official check — Uganda: unchanged from batch 98/99; the earlier official check found no accessible named route-line feed — the National Forestry Authority offers only a forest-reserve shapefile and the national geoportal holds park boundaries without trails; the Uganda Wildlife Authority (ugandawildlife.org), NFA (nfa.go.ug) and Uganda Tourism Board (visituganda.com) publish visitor and conservation pages with no route files; OSM/HDX road layers hold general roads only; private and community trail sites are not official. Sources: https://nfa.go.ug/gis-mapping-inventory, https://www.ugandawildlife.org/, https://www.visituganda.com/, https://data.humdata.org/dataset/hotosm_uga_roads.
+
+No official route-line feed was found for these 30 regions, so mapped trails stay map-only with the existing badge. The crawl found only short or repeating candidates. The overlap filter withheld 53 repeats of existing trails at the same name and point: Kiboga 17, Nakaseke 16 and Mubende 17 repeat the same trail names (Acacia Avenue, Bbira Ridge, Forest Road, Moguls, Sandy Lane and others), plus Luweero 1, Pader 1 and Gulu 1. The length filter withheld 7 more under 0.35 km (Jinja 1, Kamwenge 1, Pader 2, Mbarara 1, Gulu 2). **No trail and no riding area were published in this batch**; the 0.35 km cut and the overlap filter were not changed. Batch 100 adds **0 published trails, 0 riding areas and 60 withheld entries** (7 length, 53 overlap duplicate), and adds 30 official-check sources.
+
+Totals after batch 100 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,551 published trails** (8,366 official, 98,185 map-only), **1,180 riding areas**, **96,881 withheld**, **2,916 sources**. Queue: **3,534 regions — 3,023 done, 0 failed, 511 queued** (next is `ug-kiryandongo`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
+
+The crawl ended at 14:32 UTC, after the 14:19 UTC idle hour had already opened (remote `main` was idle since 13:19 UTC). The commit is therefore pushed once at 14:33 UTC, with no wait needed.

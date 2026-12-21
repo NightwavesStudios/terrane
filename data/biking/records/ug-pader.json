@@ -1,0 +1,41 @@
+{
+ "regionId": "ug-pader",
+ "region": "Pader",
+ "country": "Uganda",
+ "generated": "2026-12-21",
+ "bbox": [
+  2.52416,
+  32.47402,
+  3.17993,
+  33.24896
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "dirtpath",
+   "parent": "Pader",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "footpath",
+   "parent": "Pader",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "dirtroad",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
