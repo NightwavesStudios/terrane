@@ -1,0 +1,85 @@
+{
+ "regionId": "mm-chin",
+ "region": "Chin",
+ "country": "Myanmar",
+ "generated": "2026-12-21",
+ "bbox": [
+  20.65156,
+  92.57557,
+  24.08889,
+  94.1701
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "mm-chin-chin",
+   "slug": "mm-chin-chin",
+   "name": "Chin",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "mm-chin-dr-cope-road",
+   "slug": "dr-cope-road",
+   "name": "Dr. Cope Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Chin",
+   "parentAreaId": "mm-chin-chin",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Chin, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Dr. Vumson Suantak Road",
+   "parent": "Chin",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Pu Lian Kam (Chief) Road",
+   "parent": "Chin",
+   "lengthKm": 0.22,
+   "reason": "length"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "note": "The crawl ledger. `done` is what each finished region produced, `failed` is what could not be read and why, `queued` is what is still to do. A run skips a region that is in `done`, so the crawl continues from here.",
  "queue": {
   "file": "data/biking/crawl/queue.json",
@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 3534,
-  "done": 2603,
+  "done": 2633,
   "failed": 0,
-  "queued": 931,
-  "trails": 107681,
+  "queued": 901,
+  "trails": 107694,
   "official": 8257,
-  "mapOnly": 99424,
-  "withheld": 91652,
-  "areas": 1102,
-  "empty": 2023
+  "mapOnly": 99437,
+  "withheld": 91679,
+  "areas": 1111,
+  "empty": 2044
  },
  "queued": [
-  {
-   "id": "ae-ajman",
-   "region": "Ajman",
-   "country": "United Arab Emirates"
-  },
-  {
-   "id": "pe-tacna",
-   "region": "Tacna",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-madre-de-dios",
-   "region": "Madre de Dios",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-loreto",
-   "region": "Loreto",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-amazonas-peru",
-   "region": "Amazonas (Peru)",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-cajamarca",
-   "region": "Cajamarca",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-tumbes",
-   "region": "Tumbes",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-piura",
-   "region": "Piura",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-ucayali",
-   "region": "Ucayali",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-puno",
-   "region": "Puno",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-moquegua",
-   "region": "Moquegua",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-arequipa",
-   "region": "Arequipa",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-ica",
-   "region": "Ica",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-lima",
-   "region": "Lima",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-lima-province",
-   "region": "Lima Province",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-callao",
-   "region": "Callao",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-ancash",
-   "region": "Áncash",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-la-libertad-peru",
-   "region": "La Libertad (Peru)",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-lambayeque",
-   "region": "Lambayeque",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-cusco",
-   "region": "Cusco",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-ayacucho",
-   "region": "Ayacucho",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-apurimac",
-   "region": "Apurímac",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-huancavelica",
-   "region": "Huancavelica",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-san-martin",
-   "region": "San Martín",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-huanuco",
-   "region": "Huánuco",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-pasco",
-   "region": "Pasco",
-   "country": "Peru"
-  },
-  {
-   "id": "pe-junin",
-   "region": "Junín",
-   "country": "Peru"
-  },
-  {
-   "id": "mm-rakhine",
-   "region": "Rakhine",
-   "country": "Myanmar"
-  },
-  {
-   "id": "mm-chin",
-   "region": "Chin",
-   "country": "Myanmar"
-  },
-  {
-   "id": "mm-kachin",
-   "region": "Kachin",
-   "country": "Myanmar"
-  },
   {
    "id": "mm-sagaing",
    "region": "Sagaing",
@@ -4889,6 +4739,30 @@
    "withheld": 4,
    "areas": 1,
    "note": "no reusable MTB route-line feed: the earlier official check found Dubai Municipality Hatta and Mushrif pages and a Visit Hatta trail map PDF with 21 numbered Hatta routes over 53 km and 3 Mushrif tracks, with distances and grades but no accessible route-line file; Dubai RTA lists urban cycling tracks in text; data.gov.ae and visitdubai.com did not respond or returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 7 mapped trails stay map-only.",
+   "sourceType": "Dubai Municipality Hatta and Mushrif mountain-bike pages and the Visit Hatta trail map PDF give route names, grades and a distance table for 21 numbered Hatta routes over 53 km and 3 Mushrif tracks, but no GPX, KML or GeoJSON route-line file; Dubai RTA lists urban cycling tracks in text; data.gov.ae and visitdubai.com did not respond or returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ae-ajman",
+   "region": "Ajman",
+   "country": "United Arab Emirates",
+   "extract": "asia/gcc-states/gcc-states",
+   "bbox": [
+    25.28205,
+    55.4245,
+    25.46016,
+    56.007
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found Dubai Municipality Hatta and Mushrif pages and a Visit Hatta trail map PDF with 21 numbered Hatta routes over 53 km and 3 Mushrif tracks, with distances and grades but no accessible route-line file; Dubai RTA lists urban cycling tracks in text; data.gov.ae and visitdubai.com did not respond or returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found Dubai Municipality Hatta and Mushrif pages and a Visit Hatta trail map PDF with 21 numbered Hatta routes over 53 km and 3 Mushrif tracks, with distances and grades but no accessible route-line file; Dubai RTA lists urban cycling tracks in text; data.gov.ae and visitdubai.com did not respond or returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
    "sourceType": "Dubai Municipality Hatta and Mushrif mountain-bike pages and the Visit Hatta trail map PDF give route names, grades and a distance table for 21 numbered Hatta routes over 53 km and 3 Mushrif tracks, but no GPX, KML or GeoJSON route-line file; Dubai RTA lists urban cycling tracks in text; data.gov.ae and visitdubai.com did not respond or returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
@@ -43491,6 +43365,78 @@
    "sourceType": "Mali has no national open data portal and the national tourism web domains did not resolve; the Ministry of Youth and Sports portal publishes no route-line files or cycling route geometry, so no official route feed with an open licence was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
+   "id": "mm-chin",
+   "region": "Chin",
+   "country": "Myanmar",
+   "extract": "asia/myanmar/myanmar",
+   "bbox": [
+    20.65156,
+    92.57557,
+    24.08889,
+    94.1701
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Hotels and Tourism (tourism.gov.mm) ecotourism pages mention cycling at sites without named trails, distances or GPX lines; data.gov.mm did not respond and myanmartravel.com returned 403; the Forest Department ecotourism policy PDF lists no cycling routes; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 2,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: the Ministry of Hotels and Tourism (tourism.gov.mm) ecotourism pages mention cycling at sites without named trails, distances or GPX lines; data.gov.mm did not respond and myanmartravel.com returned 403; the Forest Department ecotourism policy PDF lists no cycling routes; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "The Ministry of Hotels and Tourism Myanmar (tourism.gov.mm) ecotourism pages mention cycling at sites without named trails, distances or GPX lines; the national open data portal domain data.gov.mm did not respond and myanmartravel.com returned 403; the Forest Department ecotourism policy and management strategy PDF lists no cycling routes; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "mm-kachin",
+   "region": "Kachin",
+   "country": "Myanmar",
+   "extract": "asia/myanmar/myanmar",
+   "bbox": [
+    23.64437,
+    95.84038,
+    28.53847,
+    98.75555
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Hotels and Tourism (tourism.gov.mm) ecotourism pages mention cycling at sites without named trails, distances or GPX lines; data.gov.mm did not respond and myanmartravel.com returned 403; the Forest Department ecotourism policy PDF lists no cycling routes; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the Ministry of Hotels and Tourism (tourism.gov.mm) ecotourism pages mention cycling at sites without named trails, distances or GPX lines; data.gov.mm did not respond and myanmartravel.com returned 403; the Forest Department ecotourism policy PDF lists no cycling routes; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The Ministry of Hotels and Tourism Myanmar (tourism.gov.mm) ecotourism pages mention cycling at sites without named trails, distances or GPX lines; the national open data portal domain data.gov.mm did not respond and myanmartravel.com returned 403; the Forest Department ecotourism policy and management strategy PDF lists no cycling routes; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "mm-rakhine",
+   "region": "Rakhine",
+   "country": "Myanmar",
+   "extract": "asia/myanmar/myanmar",
+   "bbox": [
+    17.36667,
+    92.17497,
+    21.46189,
+    94.90297
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the Ministry of Hotels and Tourism (tourism.gov.mm) ecotourism pages mention cycling at sites without named trails, distances or GPX lines; data.gov.mm did not respond and myanmartravel.com returned 403; the Forest Department ecotourism policy PDF lists no cycling routes; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: the Ministry of Hotels and Tourism (tourism.gov.mm) ecotourism pages mention cycling at sites without named trails, distances or GPX lines; data.gov.mm did not respond and myanmartravel.com returned 403; the Forest Department ecotourism policy PDF lists no cycling routes; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "The Ministry of Hotels and Tourism Myanmar (tourism.gov.mm) ecotourism pages mention cycling at sites without named trails, distances or GPX lines; the national open data portal domain data.gov.mm did not respond and myanmartravel.com returned 403; the Forest Department ecotourism policy and management strategy PDF lists no cycling routes; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
    "id": "mn-arhangay",
    "region": "Arhangay",
    "country": "Mongolia",
@@ -51285,6 +51231,630 @@
    "areas": 1,
    "note": "Official Loire-Atlantique PDIPR VTT routes cover 242 published trails; all map-only fill was withheld because the region has an official source.",
    "sourceType": "official Département de Loire-Atlantique PDIPR VTT-tagged routes (Loire-Atlantique coverage); no OpenStreetMap map fill"
+  },
+  {
+   "id": "pe-amazonas-peru",
+   "region": "Amazonas (Peru)",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -7.01321,
+    -78.77537,
+    -2.96715,
+    -77.16368
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 1,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-ancash",
+   "region": "Áncash",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -10.74828,
+    -78.66196,
+    -8.01073,
+    -76.73815
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 4,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-apurimac",
+   "region": "Apurímac",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -14.82034,
+    -73.85006,
+    -13.2056,
+    -72.08236
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 1,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-arequipa",
+   "region": "Arequipa",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -17.31799,
+    -75.07575,
+    -14.65916,
+    -70.83712
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-ayacucho",
+   "region": "Ayacucho",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -15.60835,
+    -75.13187,
+    -12.14711,
+    -72.83573
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-cajamarca",
+   "region": "Cajamarca",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -7.7679,
+    -79.46388,
+    -4.58511,
+    -77.75442
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-callao",
+   "region": "Callao",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -12.11591,
+    -77.25366,
+    -11.99903,
+    -77.10762
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-cusco",
+   "region": "Cusco",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -15.3341,
+    -73.96147,
+    -11.19963,
+    -70.35578
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 2,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-huancavelica",
+   "region": "Huancavelica",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -14.14291,
+    -75.80191,
+    -11.97787,
+    -74.28133
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-huanuco",
+   "region": "Huánuco",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -10.44375,
+    -77.32254,
+    -8.37975,
+    -74.50968
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 3,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-ica",
+   "region": "Ica",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -15.43766,
+    -76.47025,
+    -12.98205,
+    -74.6905
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-junin",
+   "region": "Junín",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -12.68656,
+    -76.49326,
+    -10.68126,
+    -73.4352
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-la-libertad-peru",
+   "region": "La Libertad (Peru)",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -8.96374,
+    -79.69701,
+    -6.96092,
+    -76.85631
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-lambayeque",
+   "region": "Lambayeque",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -7.16136,
+    -80.63074,
+    -5.54736,
+    -79.16242
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-lima",
+   "region": "Lima",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -13.32044,
+    -77.8906,
+    -10.28681,
+    -75.4672
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 1,
+   "areas": 1,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-lima-province",
+   "region": "Lima Province",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -12.50934,
+    -77.19761,
+    -11.5534,
+    -76.64459
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-loreto",
+   "region": "Loreto",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -8.64516,
+    -77.81037,
+    -0.02909,
+    -69.96257
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-madre-de-dios",
+   "region": "Madre de Dios",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -13.34673,
+    -72.38379,
+    -9.95589,
+    -68.68425
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-moquegua",
+   "region": "Moquegua",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -17.7933,
+    -71.48848,
+    -15.98528,
+    -70.02076
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-pasco",
+   "region": "Pasco",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -11.10341,
+    -76.74996,
+    -9.64985,
+    -74.16715
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-piura",
+   "region": "Piura",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -6.47694,
+    -81.33756,
+    -4.06503,
+    -79.23369
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-puno",
+   "region": "Puno",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -17.30018,
+    -71.12625,
+    -13.01145,
+    -68.83349
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-san-martin",
+   "region": "San Martín",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -8.73507,
+    -77.78137,
+    -5.38463,
+    -75.46627
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-tacna",
+   "region": "Tacna",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -18.33775,
+    -71.17581,
+    -16.81716,
+    -69.50834
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-tumbes",
+   "region": "Tumbes",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -4.21168,
+    -81.06249,
+    -3.3935,
+    -80.16505
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "pe-ucayali",
+   "region": "Ucayali",
+   "country": "Peru",
+   "extract": "south-america/peru/peru",
+   "bbox": [
+    -11.42928,
+    -75.97414,
+    -7.32033,
+    -70.52375
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: SERNANP protected-area cycling pages name 2 to 4 routes in text with no GPX, KML or GeoJSON downloads; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and IPD pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry (the only cycling dataset found earlier is a Lima urban cycle lanes CSV); OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "SERNANP protected-area cycling pages (visitaareasnaturales.sernanp.gob.pe) name 2 to 4 cycling routes in text with no downloadable GPX, KML or GeoJSON; PROMPERÚ peru.travel cycling pages describe routes in text only; MINCETUR and Instituto Peruano del Deporte pages publish no route files; the national open data portal datosabiertos.gob.pe holds no MTB route geometry, the only cycling dataset found earlier being a Lima urban cycle lanes CSV; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
    "id": "peak-district-england",

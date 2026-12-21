@@ -1,0 +1,85 @@
+{
+ "regionId": "pe-apurimac",
+ "region": "Apur\u00edmac",
+ "country": "Peru",
+ "generated": "2026-12-21",
+ "bbox": [
+  -14.82034,
+  -73.85006,
+  -13.2056,
+  -72.08236
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "pe-apurimac-apurimac",
+   "slug": "pe-apurimac-apurimac",
+   "name": "Apur\u00edmac",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pe-apurimac-shortcut-to-paved-road-in-the-valley",
+   "slug": "shortcut-to-paved-road-in-the-valley",
+   "name": "shortcut to paved road in the valley",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Apur\u00edmac",
+   "parentAreaId": "pe-apurimac-apurimac",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Apur\u00edmac, MTB scale 1, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Puente Peatonal Paucarbamba",
+   "parent": "Apur\u00edmac",
+   "lengthKm": 0.05,
+   "reason": "length"
+  }
+ ]
+}

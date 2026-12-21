@@ -1,0 +1,89 @@
+{
+ "regionId": "pe-cusco",
+ "region": "Cusco",
+ "country": "Peru",
+ "generated": "2026-12-21",
+ "bbox": [
+  -15.3341,
+  -73.96147,
+  -11.19963,
+  -70.35578
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "pe-cusco-cusco",
+   "slug": "pe-cusco-cusco",
+   "name": "Cusco",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pe-cusco-via-trocha-yanaoca-killihuara-utapia-jilanaca",
+   "slug": "via-trocha-yanaoca-killihuara-utapia-jilanaca",
+   "name": "via trocha, yanaoca,killihuara,utapia,jilanaca",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cusco",
+   "parentAreaId": "pe-cusco-cusco",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.32,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Cusco, IMBA 2, 4.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Puente Peatonal Paucarbamba",
+   "parent": "Cusco",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "shortcut to paved road in the valley",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

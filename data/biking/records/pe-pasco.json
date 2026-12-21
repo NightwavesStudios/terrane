@@ -1,0 +1,43 @@
+{
+ "regionId": "pe-pasco",
+ "region": "Pasco",
+ "country": "Peru",
+ "generated": "2026-12-21",
+ "bbox": [
+  -11.10341,
+  -76.74996,
+  -9.64985,
+  -74.16715
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Puente Tomayrica",
+   "parent": "Pasco",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Camino del Inca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jirón Los Incas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jirón Malecon Jose Carlos Mariatequi",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

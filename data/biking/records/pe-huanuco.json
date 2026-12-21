@@ -1,0 +1,95 @@
+{
+ "regionId": "pe-huanuco",
+ "region": "Huánuco",
+ "country": "Peru",
+ "generated": "2026-12-21",
+ "bbox": [
+  -10.44375,
+  -77.32254,
+  -8.37975,
+  -74.50968
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "pe-huanuco-huanuco",
+   "slug": "pe-huanuco-huanuco",
+   "name": "Huánuco",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pe-huanuco-jiron-malecon-jose-carlos-mariatequi",
+   "slug": "jiron-malecon-jose-carlos-mariatequi",
+   "name": "Jirón Malecon Jose Carlos Mariatequi",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Huánuco",
+   "parentAreaId": "pe-huanuco-huanuco",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Huánuco, MTB scale 0, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Pasaje Manuel Chavez",
+   "parent": "Huánuco",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Puente Tomayrica",
+   "parent": "Huánuco",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Jirón Tupac Amaru",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
